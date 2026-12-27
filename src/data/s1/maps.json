@@ -614,6 +614,50 @@
       ]
     },
     {
+      "id": "focus-wei-jin-division",
+      "topicId": "wei-jin-division",
+      "section": "arms",
+      "base": "gorges",
+      "label": { "zh-HK": "夷陵攻防", "zh-CN": "夷陵攻防", "en": "Yiling" },
+      "era": { "zh-HK": "219至223年｜三峽東口", "zh-CN": "219至223年｜三峡东口", "en": "219–223 · Eastern end of the Three Gorges" },
+      "title": { "zh-HK": "從益州出兵，為何要爭夷陵？", "zh-CN": "从益州出兵，为何要争夷陵？", "en": "Why did an army from Yi Province have to fight for Yiling?" },
+      "reading": { "zh-HK": "沿長江由白帝城向東追蹤劉備的進軍方向。越過巫峽和秭歸，便接近三峽東口的夷陵。再往東是吳軍控制的江陵一帶。", "zh-CN": "沿长江由白帝城向东追踪刘备的进军方向。越过巫峡和秭归，便接近三峡东口的夷陵。再往东是吴军控制的江陵一带。", "en": "Trace Liu Bei’s advance east from Baidi along the Yangzi. Beyond Wu Gorge and Zigui lay Yiling at the eastern end of the gorges. Farther east was the area around Jiangling, held by Wu." },
+      "question": { "zh-HK": "陸遜說失去夷陵，荊州便值得憂慮。地圖如何幫助我們理解這句話？", "zh-CN": "陆逊说失去夷陵，荆州便值得忧虑。地图如何帮助我们理解这句话？", "en": "Lu Xun warned that losing Yiling would put Jing Province at risk. How does the map explain his concern?" },
+      "answer": { "zh-HK": "吳軍守住夷陵，便能在蜀軍走出峽谷時阻擊。若讓對方進入下游較開闊的地區，要保護江陵等地便更困難。", "zh-CN": "吴军守住夷陵，便能在蜀军走出峡谷时阻击。若让对方进入下游较开阔的地区，要保护江陵等地便更困难。", "en": "Wu could block Shu where troops emerged from the gorges. Once they reached more open ground downstream, protecting places such as Jiangling would become harder." },
+      "reference": { "label": {"zh-HK": "《三國志》〈陸遜傳〉", "zh-CN": "《三国志》〈陆逊传〉", "en": "Records of the Three Kingdoms, Biography of Lu Xun"}, "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B758" },
+      "paths": [{ "type": "move", "d": "M115 119 L131 114 L159 126 L177 124" }, { "type": "move", "d": "M193 125 L204 127 L216 143 L218 144" }],
+      "points": [
+        { "type": "site", "x": 108, "y": 121, "dx": -12, "dy": 6, "label": {"zh-HK": "白帝城", "zh-CN": "白帝城", "en": "Baidi"} },
+        { "type": "region", "x": 141, "y": 97, "dx": 0, "dy": 0, "label": {"zh-HK": "巫峽", "zh-CN": "巫峡", "en": "Wu Gorge"} },
+        { "type": "site", "x": 186, "y": 123, "dx": 0, "dy": 32, "label": {"zh-HK": "秭歸", "zh-CN": "秭归", "en": "Zigui"} },
+        { "type": "battle", "x": 226, "y": 147, "dx": 12, "dy": 6, "label": {"zh-HK": "夷陵", "zh-CN": "夷陵", "en": "Yiling"} },
+        { "type": "site", "x": 288, "y": 174, "dx": 12, "dy": 6, "label": {"zh-HK": "江陵", "zh-CN": "江陵", "en": "Jiangling"} },
+        { "type": "water", "x": 312, "y": 240, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ]
+    },
+    {
+      "id": "context-wei-jin-division",
+      "topicId": "wei-jin-division",
+      "section": "arms",
+      "base": "shu",
+      "label": { "zh-HK": "北伐運糧", "zh-CN": "北伐运粮", "en": "Supplying Shu" },
+      "era": { "zh-HK": "234年｜漢中與關中", "zh-CN": "234年｜汉中与关中", "en": "234 · Hanzhong and Guanzhong" },
+      "title": { "zh-HK": "五丈原的糧食從哪裏來？", "zh-CN": "五丈原的粮食从哪里来？", "en": "Where could troops at Wuzhang get grain?" },
+      "reading": { "zh-HK": "從蜀漢都城成都向北看漢中，再沿箭頭追蹤蜀軍經褒斜道出秦嶺的大方向。五丈原接近渭水，和漢中之間隔着山脈。", "zh-CN": "从蜀汉都城成都向北看汉中，再沿箭头追踪蜀军经褒斜道出秦岭的大方向。五丈原接近渭水，和汉中之间隔着山脉。", "en": "Look north from Chengdu, the Shu capital, to Hanzhong. The arrow follows the general direction of the Baoxie route through the Qinling Mountains. The army at Wuzhang was near the Wei River, across the mountains from Hanzhong." },
+      "question": { "zh-HK": "從地圖看，在渭水附近屯田能減輕哪一段路的壓力？", "zh-CN": "从地图看，在渭水附近屯田能减轻哪一段路的压力？", "en": "Which journey could farming near the Wei River reduce?" },
+      "answer": { "zh-HK": "部分糧食在前線附近生產，便可減少從漢中翻越秦嶺的運糧次數。要知道實際節省多少，還須查考收成和駐軍人數。", "zh-CN": "部分粮食在前线附近生产，便可减少从汉中翻越秦岭的运粮次数。要知道实际节省多少，还须查考收成和驻军人数。", "en": "Growing some grain near the front could reduce crossings from Hanzhong. Estimating the saving would require harvest figures and troop numbers." },
+      "reference": { "label": {"zh-HK": "《三國志》〈諸葛亮傳〉", "zh-CN": "《三国志》〈诸葛亮传〉", "en": "Records of the Three Kingdoms, Biography of Zhuge Liang"}, "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B735" },
+      "paths": [{ "type": "mountain", "d": "M114 102 L169 106 L224 99 L276 91 L319 85 L394 96" }, { "type": "river", "d": "M157 37 L198 56 L246 67 L287 68 L315 68 L395 59" }, { "type": "move", "d": "M257 117 L256 112 L274 99 L278 86 L283 78" }],
+      "points": [
+        { "type": "capital", "x": 118, "y": 234, "dx": 12, "dy": 6, "label": {"zh-HK": "成都", "zh-CN": "成都", "en": "Chengdu"} },
+        { "type": "site", "x": 258, "y": 124, "dx": 0, "dy": 27, "label": {"zh-HK": "漢中", "zh-CN": "汉中", "en": "Hanzhong"} },
+        { "type": "battle", "x": 287, "y": 70, "dx": -10, "dy": -10, "label": {"zh-HK": "五丈原", "zh-CN": "五丈原", "en": "Wuzhang"} },
+        { "type": "site", "x": 348, "y": 70, "dx": 0, "dy": 43, "label": {"zh-HK": "長安", "zh-CN": "长安", "en": "Chang’an"} },
+        { "type": "region", "x": 173, "y": 92, "dx": 0, "dy": 0, "label": {"zh-HK": "秦嶺", "zh-CN": "秦岭", "en": "Qinling"} },
+        { "type": "water", "x": 250, "y": 40, "dx": 0, "dy": 0, "label": {"zh-HK": "渭水", "zh-CN": "渭水", "en": "Wei River"} }
+      ]
+    },
+    {
       "topicId": "north-politics-jiangnan",
       "section": "jiangnan",
       "base": "central",
@@ -680,6 +724,52 @@
       ]
     },
     {
+      "id": "focus-north-politics-jiangnan",
+      "topicId": "north-politics-jiangnan",
+      "section": "northern-politics",
+      "base": "tuoba",
+      "label": { "zh-HK": "北魏的對手", "zh-CN": "北魏的对手", "en": "Northern rivals" },
+      "era": { "zh-HK": "427至439年｜北方諸城", "zh-CN": "427至439年｜北方诸城", "en": "427–439 · Cities of the north" },
+      "title": { "zh-HK": "統一北方要面對哪些方向的對手？", "zh-CN": "统一北方要面对哪些方向的对手？", "en": "In which directions did Northern Wei face rivals?" },
+      "reading": { "zh-HK": "以平城為中心找三座城。北魏427年攻下夏都統萬，436年攻入北燕都城和龍，439年又攻取北涼都城姑臧。城旁數字是北魏攻取該城的年份。", "zh-CN": "以平城为中心找三座城。北魏427年攻下夏都统万，436年攻入北燕都城和龙，439年又攻取北凉都城姑臧。城旁数字是北魏攻取该城的年份。", "en": "Start from Pingcheng. Northern Wei took Tongwan from Xia in 427, Helong from Northern Yan in 436 and Guzang from Northern Liang in 439. Dates mark the capture of each capital." },
+      "question": { "zh-HK": "為何不能把三座城按年份連成一條進軍路線？", "zh-CN": "为何不能把三座城按年份连成一条进军路线？", "en": "Why would joining the cities in date order give a misleading campaign route?" },
+      "answer": { "zh-HK": "三地分屬不同政權，戰事相隔多年。年份能說明哪座城先被攻下，實際行軍路線要另查出發地和途經地。", "zh-CN": "三地分属不同政权，战事相隔多年。年份能说明哪座城先被攻下，实际行军路线要另查出发地和途经地。", "en": "These were different states and campaigns years apart. The dates give the order of capture. We would need starting points and intermediate stops to reconstruct the marches." },
+      "reference": { "label": {"zh-HK": "《魏書》〈世祖紀上〉", "zh-CN": "《魏书》〈世祖纪上〉", "en": "Book of Wei, Annals of Emperor Taiwu, part one"}, "url": "https://zh.wikisource.org/wiki/%E9%AD%8F%E6%9B%B8/%E5%8D%B74%E4%B8%8A" },
+      "paths": [],
+      "points": [
+        { "type": "capital", "x": 227, "y": 110, "dx": 12, "dy": 6, "label": {"zh-HK": "平城", "zh-CN": "平城", "en": "Pingcheng"} },
+        { "type": "battle", "x": 161, "y": 169, "dx": 12, "dy": 6, "label": {"zh-HK": "統萬 427", "zh-CN": "统万 427", "en": "Tongwan 427"} },
+        { "type": "battle", "x": 333, "y": 68, "dx": -12, "dy": 6, "label": {"zh-HK": "和龍 436", "zh-CN": "和龙 436", "en": "Helong 436"} },
+        { "type": "battle", "x": 69, "y": 171, "dx": 0, "dy": -16, "label": {"zh-HK": "姑臧 439", "zh-CN": "姑臧 439", "en": "Guzang 439"} },
+        { "type": "water", "x": 206, "y": 245, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow River"} },
+        { "type": "region", "x": 67, "y": 108, "dx": 0, "dy": 0, "label": {"zh-HK": "河西走廊", "zh-CN": "河西走廊", "en": "Hexi Corridor"} }
+      ]
+    },
+    {
+      "id": "context-north-politics-jiangnan",
+      "topicId": "north-politics-jiangnan",
+      "section": "jiangnan",
+      "base": "xuzhou",
+      "label": { "zh-HK": "江南的徐州", "zh-CN": "江南的徐州", "en": "Two Xus" },
+      "era": { "zh-HK": "431年｜淮河與長江之間", "zh-CN": "431年｜淮河与长江之间", "en": "431 · Huai and Yangzi" },
+      "title": { "zh-HK": "「南徐州」和北方徐州相隔多遠？", "zh-CN": "「南徐州」和北方徐州相隔多远？", "en": "What separated Southern Xu from Xu in the north?" },
+      "reading": { "zh-HK": "先找北方徐州的治所彭城，再向南找到南徐州的治所京口。兩城隔着淮河和長江。京口附近的江北還有廣陵，也是重要渡江據點。", "zh-CN": "先找北方徐州的治所彭城，再向南找到南徐州的治所京口。两城隔着淮河和长江。京口附近的江北还有广陵，也是重要渡江据点。", "en": "Find Pengcheng, seat of Xu in the north, then Jingkou, seat of Southern Xu. Both the Huai and Yangzi lay between them. Guangling on the north bank near Jingkou was another important crossing point." },
+      "question": { "zh-HK": "兩地名稱相似，與北方人南遷有何關係？", "zh-CN": "两地名称相似，与北方人南迁有何关系？", "en": "How did migration help give the two provinces similar names?" },
+      "answer": { "zh-HK": "朝廷沿用部分北方州郡名稱安置移民。後來州界和管轄戶口改變，名稱仍留下人口遷徙的線索。", "zh-CN": "朝廷沿用部分北方州郡名称安置移民。后来州界和管辖户口改变，名称仍留下人口迁徙的线索。", "en": "Officials reused northern administrative names in settling migrants. The names preserved traces of migration even as boundaries and the people under each authority changed." },
+      "reference": { "label": {"zh-HK": "《宋書》〈州郡志一〉南徐州條", "zh-CN": "《宋书》〈州郡志一〉南徐州条", "en": "Book of Song, Geography, part one, entry on Southern Xu"}, "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E6%9B%B8/%E5%8D%B735" },
+      "paths": [{ "type": "river", "d": "M2 182 L47 181 L93 173 L118 154 L179 145 L222 130 L247 110 L280 99 L346 67" }],
+      "points": [
+        { "type": "site", "x": 97, "y": 56, "dx": 12, "dy": 6, "label": {"zh-HK": "彭城", "zh-CN": "彭城", "en": "Pengcheng"} },
+        { "type": "site", "x": 281, "y": 212, "dx": 12, "dy": 6, "label": {"zh-HK": "京口", "zh-CN": "京口", "en": "Jingkou"} },
+        { "type": "site", "x": 280, "y": 195, "dx": -12, "dy": 6, "label": {"zh-HK": "廣陵", "zh-CN": "广陵", "en": "Guangling"} },
+        { "type": "capital", "x": 227, "y": 222, "dx": -12, "dy": 6, "label": {"zh-HK": "建康", "zh-CN": "建康", "en": "Jiankang"} },
+        { "type": "water", "x": 78, "y": 193, "dx": 0, "dy": 10, "label": {"zh-HK": "淮河", "zh-CN": "淮河", "en": "Huai"} },
+        { "type": "water", "x": 144, "y": 262, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} },
+        { "type": "region", "x": 88, "y": 29, "dx": 0, "dy": 0, "label": {"zh-HK": "徐州", "zh-CN": "徐州", "en": "Xu"} },
+        { "type": "region", "x": 322, "y": 273, "dx": 0, "dy": 0, "label": {"zh-HK": "南徐州", "zh-CN": "南徐州", "en": "Southern Xu"} }
+      ]
+    },
+    {
       "topicId": "wei-jin-culture",
       "section": "grotto-art",
       "base": "grottoes",
@@ -739,6 +829,47 @@
         { "type": "site", "x": 220, "y": 158, "dx": 0, "dy": -17, "label": {"zh-HK": "長安", "zh-CN": "长安", "en": "Chang’an"} },
         { "type": "site", "x": 258, "y": 154, "dx": 12, "dy": 6, "label": {"zh-HK": "龍門", "zh-CN": "龙门", "en": "Longmen"} },
         { "type": "water", "x": 235, "y": 95, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow R."} }
+      ]
+    },
+    {
+      "id": "focus-wei-jin-culture",
+      "topicId": "wei-jin-culture",
+      "section": "gentry-life",
+      "base": "xunyang",
+      "label": { "zh-HK": "陶淵明辭官", "zh-CN": "陶渊明辞官", "en": "Tao’s return" },
+      "era": { "zh-HK": "405年｜長江中游", "zh-CN": "405年｜长江中游", "en": "405 · Middle Yangzi" },
+      "title": { "zh-HK": "陶淵明為甚麼願意到彭澤做官？", "zh-CN": "陶渊明为什么愿意到彭泽做官？", "en": "Why did Tao Yuanming accept a post at Pengze?" },
+      "reading": { "zh-HK": "陶淵明在《歸去來兮辭》序說「彭澤去家百里」。圖中以柴桑一帶標示家鄉，以彭澤一帶標示任職地，再找出妹妹去世的武昌（今鄂州）。", "zh-CN": "陶渊明在《归去来兮辞》序说「彭泽去家百里」。图中以柴桑一带标示家乡，以彭泽一带标示任职地，再找出妹妹去世的武昌（今鄂州）。", "en": "In his preface Tao says Pengze was a hundred li from home. Locate his home area around Chaisang, the county of Pengze where he served, and Wuchang, now Ezhou, where his sister died." },
+      "question": { "zh-HK": "能否用直線距離，斷定詩人所說的「百里」是否準確？", "zh-CN": "能否用直线距离，断定诗人所说的「百里」是否准确？", "en": "Could a straight line establish the accuracy of his “hundred li”?" },
+      "answer": { "zh-HK": "圖上標的是大致地區，當年的里程還要看道路、水道、渡口和「里」的長度。序文能告訴我們他在意離家遠近。", "zh-CN": "图上标的是大致地区，当年的里程还要看道路、水道、渡口和「里」的长度。序文能告诉我们他在意离家远近。", "en": "The markers show approximate areas. Distances depended on roads, waterways, ferries and the historical length of a li. The preface tells us that proximity to home mattered to him." },
+      "reference": { "label": {"zh-HK": "陶淵明《歸去來辭並序》", "zh-CN": "陶渊明《归去来辞并序》", "en": "Tao Yuanming, The Return and its preface"}, "url": "https://zh.wikisource.org/wiki/%E6%AD%B8%E5%8E%BB%E4%BE%86%E8%BE%AD" },
+      "paths": [],
+      "points": [
+        { "type": "site", "x": 89, "y": 70, "dx": 12, "dy": 6, "label": {"zh-HK": "武昌", "zh-CN": "武昌", "en": "Wuchang"} },
+        { "type": "site", "x": 180, "y": 155, "dx": -12, "dy": 6, "label": {"zh-HK": "柴桑一帶", "zh-CN": "柴桑一带", "en": "Chaisang area"} },
+        { "type": "site", "x": 245, "y": 135, "dx": 12, "dy": 6, "label": {"zh-HK": "彭澤一帶", "zh-CN": "彭泽一带", "en": "Pengze area"} },
+        { "type": "region", "x": 200, "y": 172, "dx": 0, "dy": 10, "label": {"zh-HK": "廬山", "zh-CN": "庐山", "en": "Mt Lu"} },
+        { "type": "water", "x": 138, "y": 109, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ]
+    },
+    {
+      "id": "context-wei-jin-culture",
+      "topicId": "wei-jin-culture",
+      "section": "grotto-art",
+      "base": "zhounorth",
+      "label": { "zh-HK": "北魏與佛教", "zh-CN": "北魏与佛教", "en": "Court and faith" },
+      "era": { "zh-HK": "446至516年｜長安、平城與洛陽", "zh-CN": "446至516年｜长安、平城与洛阳", "en": "446–516 · Chang’an, Pingcheng and Luoyang" },
+      "title": { "zh-HK": "北魏朝廷怎樣改變佛教的發展？", "zh-CN": "北魏朝廷怎样改变佛教的发展？", "en": "How did the Northern Wei court shape Buddhism?" },
+      "reading": { "zh-HK": "從西南的長安讀起。446年太武帝在此下令禁佛。文成帝復佛後，曇曜在平城以西的雲岡主持開窟。遷都洛陽後，胡太后在宮門以南建永寧寺。", "zh-CN": "从西南的长安读起。446年太武帝在此下令禁佛。文成帝复佛后，昙曜在平城以西的云冈主持开窟。迁都洛阳后，胡太后在宫门以南建永宁寺。", "en": "Start at Chang’an in the southwest, where Taiwu ordered suppression in 446. After Wencheng restored worship, Tanyao directed cave building at Yungang west of Pingcheng. Following the move to Luoyang, Empress Dowager Hu built Yongning Temple south of the palace gate." },
+      "question": { "zh-HK": "若只看石窟和寺院的位置，會漏掉哪一段歷史？", "zh-CN": "若只看石窟和寺院的位置，会漏掉哪一段历史？", "en": "What could we miss if we studied only the locations of surviving monuments?" },
+      "answer": { "zh-HK": "禁佛曾令石像和經卷遭到破壞。要解釋為何某些時期留下的遺物較少，要連同政策記錄一起看。", "zh-CN": "禁佛曾令石像和经卷遭到破坏。要解释为何某些时期留下的遗物较少，要连同政策记录一起看。", "en": "Suppression brought the destruction of images and scriptures. Policy records can help explain gaps in the surviving material." },
+      "reference": { "label": {"zh-HK": "《魏書》〈釋老志〉", "zh-CN": "《魏书》〈释老志〉", "en": "Book of Wei, Treatise on Buddhism and Daoism"}, "url": "https://zh.wikisource.org/wiki/%E9%AD%8F%E6%9B%B8/%E5%8D%B7114" },
+      "paths": [],
+      "points": [
+        { "type": "site", "x": 89, "y": 232, "dx": 0, "dy": 28, "label": {"zh-HK": "長安 446", "zh-CN": "长安 446", "en": "Chang’an 446"} },
+        { "type": "capital", "x": 225, "y": 32, "dx": 0, "dy": 30, "label": {"zh-HK": "平城、雲岡", "zh-CN": "平城、云冈", "en": "Pingcheng, Yungang"} },
+        { "type": "capital", "x": 204, "y": 216, "dx": 0, "dy": 29, "label": {"zh-HK": "洛陽 516", "zh-CN": "洛阳 516", "en": "Luoyang 516"} },
+        { "type": "water", "x": 130, "y": 117, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow River"} }
       ]
     }
   ],
