@@ -20,6 +20,27 @@
       "paths": []
     },
     {
+      "id": "detail-five-dynasties-song-unification",
+      "topicId": "five-dynasties-song-unification",
+      "section": "song-founding-policies",
+      "base": "empire",
+      "label": { "zh-HK": "宋初統一", "zh-CN": "宋初统一", "en": "Song chronology" },
+      "era": { "zh-HK": "965 至 979 年", "zh-CN": "965 至 979 年", "en": "965–979" },
+      "title": { "zh-HK": "從年份追蹤宋初的統一進程", "zh-CN": "从年份追踪宋初的统一进程", "en": "Following the dates of Song expansion" },
+      "reading": { "zh-HK": "各年份表示宋朝取得當地政權中心的時間。杭州的吳越在 978 年納土，太原的北漢在翌年覆亡。", "zh-CN": "各年份表示宋朝取得当地政权中心的时间。杭州的吴越在 978 年纳土，太原的北汉在翌年覆亡。", "en": "Dates mark when each centre came under Song control. Wuyue surrendered its lands in 978. Northern Han fell the following year." },
+      "question": { "zh-HK": "圖中最早歸宋的中心是哪裏？", "zh-CN": "图中最早归宋的中心是哪里？", "en": "Which dated centre came under Song control first?" },
+      "answer": { "zh-HK": "成都，後蜀在 965 年滅亡。", "zh-CN": "成都，后蜀在 965 年灭亡。", "en": "Chengdu, when Later Shu fell in 965." },
+      "points": [
+        { "type": "site", "x": 95, "y": 163, "dx": 0, "dy": 27, "label": {"zh-HK": "成都 965", "zh-CN": "成都 965", "en": "Chengdu 965"} },
+        { "type": "site", "x": 203, "y": 262, "dx": -10, "dy": 6, "label": {"zh-HK": "廣州 971", "zh-CN": "广州 971", "en": "Guangzhou 971"} },
+        { "type": "site", "x": 268, "y": 145, "dx": -10, "dy": -6, "label": {"zh-HK": "金陵 975", "zh-CN": "金陵 975", "en": "Jinling 975"} },
+        { "type": "site", "x": 284, "y": 168, "dx": 0, "dy": 25, "label": {"zh-HK": "杭州 978", "zh-CN": "杭州 978", "en": "Hangzhou 978"} },
+        { "type": "site", "x": 195, "y": 68, "dx": 0, "dy": -13, "label": {"zh-HK": "太原 979", "zh-CN": "太原 979", "en": "Taiyuan 979"} },
+        { "type": "capital", "x": 215, "y": 108, "dx": 11, "dy": 6, "label": {"zh-HK": "開封", "zh-CN": "开封", "en": "Kaifeng"} }
+      ],
+      "paths": []
+    },
+    {
       "topicId": "song-politics-economy",
       "section": "southern-trade-hk",
       "base": "empire",
@@ -41,6 +62,26 @@
       ]
     },
     {
+      "id": "detail-song-politics-economy",
+      "topicId": "song-politics-economy",
+      "section": "southern-trade-hk",
+      "base": "hk",
+      "label": { "zh-HK": "香港海產", "zh-CN": "香港海产", "en": "Marine resources" },
+      "era": { "zh-HK": "宋元時期", "zh-CN": "宋元时期", "en": "Song and Yuan periods" },
+      "title": { "zh-HK": "香港的鹽場與珠池", "zh-CN": "香港的盐场与珠池", "en": "Salt and pearls in Hong Kong" },
+      "reading": { "zh-HK": "官富場與九龍沿岸的鹽業有關。大埔海一帶曾出產珍珠。標記代表大致地區，古代岸線與今天有別。", "zh-CN": "官富场与九龙沿岸的盐业有关。大埔海一带曾出产珍珠。标记代表大致地区，古代岸线与今天有别。", "en": "Guanfu was associated with salt production on the Kowloon coast. Pearls came from the Tai Po Sea area. The markers show general areas on a modern coastline." },
+      "question": { "zh-HK": "哪一處更接近今天的吐露港？", "zh-CN": "哪一处更接近今天的吐露港？", "en": "Which area is closer to modern Tolo Harbour?" },
+      "answer": { "zh-HK": "大埔海。這片海域曾有採珠活動。", "zh-CN": "大埔海。这片海域曾有采珠活动。", "en": "The Tai Po Sea area, where pearl oysters were collected." },
+      "points": [
+        { "type": "site", "x": 225, "y": 187, "dx": 11, "dy": 5, "label": {"zh-HK": "官富場", "zh-CN": "官富场", "en": "Guanfu"} },
+        { "type": "site", "x": 239, "y": 99, "dx": -11, "dy": -4, "label": {"zh-HK": "大埔海", "zh-CN": "大埔海", "en": "Tai Po Sea"} },
+        { "type": "region", "x": 194, "y": 238, "dx": 0, "dy": 0, "label": {"zh-HK": "香港島", "zh-CN": "香港岛", "en": "Hong Kong I."} },
+        { "type": "water", "x": 333, "y": 80, "dx": 0, "dy": 0, "label": {"zh-HK": "大鵬灣", "zh-CN": "大鹏湾", "en": "Mirs Bay"} },
+        { "type": "region", "x": 53, "y": 232, "dx": 0, "dy": 0, "label": {"zh-HK": "大嶼山", "zh-CN": "大屿山", "en": "Lantau"} }
+      ],
+      "paths": []
+    },
+    {
       "topicId": "yuan-governance",
       "section": "mongol-rise",
       "base": "empire",
@@ -57,6 +98,28 @@
         { "type": "water", "x": 301, "y": 281, "dx": 0, "dy": 0, "label": {"zh-HK": "南海", "zh-CN": "南海", "en": "South China Sea"} }
       ],
       "paths": []
+    },
+    {
+      "id": "detail-yuan-governance",
+      "topicId": "yuan-governance",
+      "section": "yuan-ethnic",
+      "base": "northeast",
+      "label": { "zh-HK": "兩都驛路", "zh-CN": "两都驿路", "en": "Two Yuan capitals" },
+      "era": { "zh-HK": "元代", "zh-CN": "元代", "en": "Yuan dynasty" },
+      "title": { "zh-HK": "上都和大都之間", "zh-CN": "上都和大都之间", "en": "Between Shangdu and Dadu" },
+      "reading": { "zh-HK": "元朝皇帝曾往來兩都。驛站可供使者換馬和休息，箭頭只表示兩都間的聯繫方向。", "zh-CN": "元朝皇帝曾往来两都。驿站可供使者换马和休息，箭头只表示两都间的联系方向。", "en": "Yuan rulers travelled between two capitals. Relay stations allowed messengers to change horses and rest. The arrows show general directions only." },
+      "question": { "zh-HK": "哪座都城較接近北方草原？", "zh-CN": "哪座都城较接近北方草原？", "en": "Which capital was closer to the northern steppe?" },
+      "answer": { "zh-HK": "上都，位於今天內蒙古正藍旗一帶。", "zh-CN": "上都，位于今天内蒙古正蓝旗一带。", "en": "Shangdu, near present-day Zhenglan Banner in Inner Mongolia." },
+      "points": [
+        { "type": "capital", "x": 144, "y": 143, "dx": 15, "dy": 9, "label": {"zh-HK": "大都", "zh-CN": "大都", "en": "Dadu"} },
+        { "type": "capital", "x": 138, "y": 74, "dx": -12, "dy": 4, "label": {"zh-HK": "上都", "zh-CN": "上都", "en": "Shangdu"} },
+        { "type": "region", "x": 248, "y": 56, "dx": 0, "dy": 0, "label": {"zh-HK": "草原", "zh-CN": "草原", "en": "Steppe"} },
+        { "type": "water", "x": 259, "y": 180, "dx": 0, "dy": 0, "label": {"zh-HK": "渤海", "zh-CN": "渤海", "en": "Bohai"} }
+      ],
+      "paths": [
+        { "type": "move", "d": "M137 134 Q115 111 133 82" },
+        { "type": "move", "d": "M145 82 Q168 107 149 135" }
+      ]
     }
   ],
   "map-ming": [
@@ -80,6 +143,28 @@
       ]
     },
     {
+      "id": "detail-ming-autocracy",
+      "topicId": "ming-autocracy",
+      "section": "late-yuan-founding",
+      "base": "central",
+      "label": { "zh-HK": "元末起義", "zh-CN": "元末起义", "en": "Yuan uprisings" },
+      "era": { "zh-HK": "1351 至 1368 年", "zh-CN": "1351 至 1368 年", "en": "1351–1368" },
+      "title": { "zh-HK": "從淮河流域到應天", "zh-CN": "从淮河流域到应天", "en": "From the Huai valley to Yingtian" },
+      "reading": { "zh-HK": "潁州一帶爆發紅巾軍起義。朱元璋在濠州投軍，後來攻取集慶，改名應天府。", "zh-CN": "颍州一带爆发红巾军起义。朱元璋在濠州投军，后来攻取集庆，改名应天府。", "en": "A Red Turban uprising began around Yingzhou. Zhu Yuanzhang joined rebels at Haozhou and later took Jiqing, renaming it Yingtian." },
+      "question": { "zh-HK": "潁州和濠州靠近哪一條河？", "zh-CN": "颍州和濠州靠近哪一条河？", "en": "Which river runs near Yingzhou and Haozhou?" },
+      "answer": { "zh-HK": "淮河。兩處都屬淮河流域。", "zh-CN": "淮河。两处都属淮河流域。", "en": "The Huai. Both belong to its drainage basin." },
+      "points": [
+        { "type": "site", "x": 237, "y": 183, "dx": -10, "dy": 4, "label": {"zh-HK": "潁州", "zh-CN": "颍州", "en": "Yingzhou"} },
+        { "type": "site", "x": 265, "y": 184, "dx": 8, "dy": -18, "label": {"zh-HK": "濠州", "zh-CN": "濠州", "en": "Haozhou"} },
+        { "type": "capital", "x": 285, "y": 200, "dx": 9, "dy": 23, "label": {"zh-HK": "應天", "zh-CN": "应天", "en": "Yingtian"} },
+        { "type": "capital", "x": 246, "y": 51, "dx": 11, "dy": 6, "label": {"zh-HK": "大都", "zh-CN": "大都", "en": "Dadu"} },
+        { "type": "water", "x": 221, "y": 215, "dx": 0, "dy": 0, "label": {"zh-HK": "淮河", "zh-CN": "淮河", "en": "Huai"} }
+      ],
+      "paths": [
+        { "type": "river", "d": "M206 180 Q236 205 265 183 T310 181" }
+      ]
+    },
+    {
       "topicId": "ming-rise-fall",
       "section": "wall-beijing",
       "base": "central",
@@ -98,6 +183,28 @@
       ],
       "paths": [
         { "type": "wall", "d": "M187 45 L207 43 L219 58 L238 44 L251 37 L267 41 L276 35 L289 38 L298 49" }
+      ]
+    },
+    {
+      "id": "detail-ming-rise-fall",
+      "topicId": "ming-rise-fall",
+      "section": "zheng-he",
+      "base": "ocean",
+      "label": { "zh-HK": "鄭和航海", "zh-CN": "郑和航海", "en": "Zheng He" },
+      "era": { "zh-HK": "1405 至 1433 年", "zh-CN": "1405 至 1433 年", "en": "1405–1433" },
+      "title": { "zh-HK": "印度洋沿岸的港口", "zh-CN": "印度洋沿岸的港口", "en": "Ports on the Indian Ocean" },
+      "reading": { "zh-HK": "鄭和船隊經東南亞進入印度洋，曾到錫蘭和古里。虛線示意不同航次涉及的海域，並非一次航行的完整航線。", "zh-CN": "郑和船队经东南亚进入印度洋，曾到锡兰和古里。虚线示意不同航次涉及的海域，并非一次航行的完整航线。", "en": "Zheng He’s fleets reached Sri Lanka and Calicut via Southeast Asia. Dashes link waters visited on several voyages, rather than recording a single itinerary." },
+      "question": { "zh-HK": "從中國海岸往印度洋，船隊在哪裏可穿過狹長水道？", "zh-CN": "从中国海岸往印度洋，船队在哪里可穿过狭长水道？", "en": "Where could the fleet pass through narrow waters towards the Indian Ocean?" },
+      "answer": { "zh-HK": "在滿剌加附近，馬來半島和蘇門答臘島之間。", "zh-CN": "在满剌加附近，马来半岛和苏门答腊岛之间。", "en": "Near Malacca, between the Malay Peninsula and Sumatra." },
+      "points": [
+        { "type": "site", "x": 347, "y": 63, "dx": -9, "dy": -5, "label": {"zh-HK": "長樂", "zh-CN": "长乐", "en": "Changle"} },
+        { "type": "site", "x": 239, "y": 211, "dx": 10, "dy": 24, "label": {"zh-HK": "滿剌加", "zh-CN": "满剌加", "en": "Malacca"} },
+        { "type": "site", "x": 101, "y": 187, "dx": 10, "dy": 24, "label": {"zh-HK": "錫蘭", "zh-CN": "锡兰", "en": "Ceylon"} },
+        { "type": "site", "x": 74, "y": 155, "dx": -10, "dy": -5, "label": {"zh-HK": "古里", "zh-CN": "古里", "en": "Calicut"} },
+        { "type": "water", "x": 131, "y": 269, "dx": 0, "dy": 0, "label": {"zh-HK": "印度洋", "zh-CN": "印度洋", "en": "Indian Ocean"} }
+      ],
+      "paths": [
+        { "type": "trade", "d": "M347 63 Q366 85 330 126 L302 164 L252 218 L239 211 L222 201 L201 176 Q152 186 102 188 Q69 192 74 155" }
       ]
     }
   ],
@@ -125,6 +232,25 @@
       ]
     },
     {
+      "id": "detail-qing-multiethnic",
+      "topicId": "qing-multiethnic",
+      "section": "ethnic-policies",
+      "base": "frontier",
+      "label": { "zh-HK": "清代邊疆", "zh-CN": "清代边疆", "en": "Qing frontiers" },
+      "era": { "zh-HK": "清前期", "zh-CN": "清前期", "en": "Early Qing" },
+      "title": { "zh-HK": "從北京看不同地區", "zh-CN": "从北京看不同地区", "en": "Regions viewed from Beijing" },
+      "reading": { "zh-HK": "承德是皇帝與蒙古王公會面的重要地點。清廷在拉薩設駐藏大臣，在伊犁設將軍，因地制宜。", "zh-CN": "承德是皇帝与蒙古王公会面的重要地点。清廷在拉萨设驻藏大臣，在伊犁设将军，因地制宜。", "en": "Chengde hosted meetings with Mongol princes. The Qing stationed imperial residents in Lhasa and a general in Ili. Different areas had different arrangements." },
+      "question": { "zh-HK": "北京與承德之間，比北京到拉薩近還是遠？", "zh-CN": "北京与承德之间，比北京到拉萨近还是远？", "en": "Is Chengde nearer to Beijing than Lhasa is?" },
+      "answer": { "zh-HK": "承德較近，在北京東北。", "zh-CN": "承德较近，在北京东北。", "en": "Chengde lies much closer, just northeast of Beijing." },
+      "points": [
+        { "type": "capital", "x": 320, "y": 95, "dx": -12, "dy": 16, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} },
+        { "type": "site", "x": 333, "y": 85, "dx": 0, "dy": -14, "label": {"zh-HK": "承德", "zh-CN": "承德", "en": "Chengde"} },
+        { "type": "site", "x": 109, "y": 191, "dx": 11, "dy": 5, "label": {"zh-HK": "拉薩", "zh-CN": "拉萨", "en": "Lhasa"} },
+        { "type": "site", "x": 25, "y": 57, "dx": 11, "dy": 6, "label": {"zh-HK": "伊犁", "zh-CN": "伊犁", "en": "Ili"} }
+      ],
+      "paths": []
+    },
+    {
       "topicId": "qing-external-internal",
       "section": "taiping",
       "base": "empire",
@@ -147,6 +273,26 @@
       ]
     },
     {
+      "id": "detail-qing-external-internal",
+      "topicId": "qing-external-internal",
+      "section": "opium-wars-hk",
+      "base": "harbour",
+      "label": { "zh-HK": "香港三個年份", "zh-CN": "香港三个年份", "en": "Hong Kong dates" },
+      "era": { "zh-HK": "1842、1860、1898 年", "zh-CN": "1842、1860、1898 年", "en": "1842, 1860, 1898" },
+      "title": { "zh-HK": "從維港兩岸看三次變動", "zh-CN": "从维港两岸看三次变动", "en": "Three changes around Victoria Harbour" },
+      "reading": { "zh-HK": "年份標示地點所屬地區被割讓或租借的時間。海岸採用現代輪廓，標記不代表當年的精確邊界。", "zh-CN": "年份标示地点所属地区被割让或租借的时间。海岸采用现代轮廓，标记不代表当年的精确边界。", "en": "Each year links a place to a cession or lease. Modern shores provide orientation. Points do not trace historical boundaries." },
+      "question": { "zh-HK": "哪個標記在維多利亞港的南岸？", "zh-CN": "哪个标记在维多利亚港的南岸？", "en": "Which marker lies south of Victoria Harbour?" },
+      "answer": { "zh-HK": "香港島上的中環，所屬地區在 1842 年割讓。", "zh-CN": "香港岛上的中环，所属地区在 1842 年割让。", "en": "Central on Hong Kong Island, ceded in 1842." },
+      "points": [
+        { "type": "site", "x": 181, "y": 205, "dx": -10, "dy": 25, "label": {"zh-HK": "中環 1842", "zh-CN": "中环 1842", "en": "Central 1842"} },
+        { "type": "site", "x": 203, "y": 182, "dx": 0, "dy": -18, "label": {"zh-HK": "尖沙咀 1860", "zh-CN": "尖沙咀 1860", "en": "Tsim Sha Tsui 1860"} },
+        { "type": "site", "x": 229, "y": 78, "dx": -10, "dy": -5, "label": {"zh-HK": "沙田 1898", "zh-CN": "沙田 1898", "en": "Sha Tin 1898"} },
+        { "type": "water", "x": 307, "y": 207, "dx": 0, "dy": 0, "label": {"zh-HK": "維港", "zh-CN": "维港", "en": "Victoria Hbr"} },
+        { "type": "region", "x": 217, "y": 275, "dx": 0, "dy": 0, "label": {"zh-HK": "香港島", "zh-CN": "香港岛", "en": "Hong Kong I."} }
+      ],
+      "paths": []
+    },
+    {
       "topicId": "late-qing-reforms",
       "section": "self-strengthening",
       "base": "empire",
@@ -162,6 +308,27 @@
         { "type": "site", "x": 274, "y": 223, "dx": -11, "dy": 6, "label": {"zh-HK": "福州", "zh-CN": "福州", "en": "Fuzhou"} },
         { "type": "water", "x": 320, "y": 205, "dx": 0, "dy": 0, "label": {"zh-HK": "東海", "zh-CN": "东海", "en": "East China Sea"} },
         { "type": "capital", "x": 240, "y": 41, "dx": 11, "dy": 6, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} }
+      ],
+      "paths": []
+    },
+    {
+      "id": "detail-late-qing-reforms",
+      "topicId": "late-qing-reforms",
+      "section": "self-strengthening",
+      "base": "northeast",
+      "label": { "zh-HK": "北洋海防", "zh-CN": "北洋海防", "en": "Northern fleet" },
+      "era": { "zh-HK": "晚清", "zh-CN": "晚清", "en": "Late Qing" },
+      "title": { "zh-HK": "渤海入口的海軍基地", "zh-CN": "渤海入口的海军基地", "en": "Naval bases at the Bohai entrance" },
+      "reading": { "zh-HK": "旅順在遼東半島，威海衞在山東半島。沿海路前往天津的船隻須進入渤海。", "zh-CN": "旅顺在辽东半岛，威海卫在山东半岛。沿海路前往天津的船只须进入渤海。", "en": "Lüshun lies on the Liaodong Peninsula and Weihaiwei on the Shandong Peninsula. Ships approaching Tianjin by sea enter the Bohai." },
+      "question": { "zh-HK": "北京與天津哪處更接近渤海西岸？", "zh-CN": "北京与天津哪处更接近渤海西岸？", "en": "Which lies closer to the western Bohai coast, Beijing or Tianjin?" },
+      "answer": { "zh-HK": "天津。它是通往北京的重要港口城市。", "zh-CN": "天津。它是通往北京的重要港口城市。", "en": "Tianjin, a major port serving Beijing." },
+      "points": [
+        { "type": "capital", "x": 144, "y": 144, "dx": -11, "dy": 5, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} },
+        { "type": "site", "x": 165, "y": 165, "dx": -11, "dy": 11, "label": {"zh-HK": "天津", "zh-CN": "天津", "en": "Tianjin"} },
+        { "type": "site", "x": 274, "y": 174, "dx": 0, "dy": -14, "label": {"zh-HK": "旅順", "zh-CN": "旅顺", "en": "Lüshun"} },
+        { "type": "site", "x": 297, "y": 211, "dx": 0, "dy": 25, "label": {"zh-HK": "威海衞", "zh-CN": "威海卫", "en": "Weihaiwei"} },
+        { "type": "water", "x": 223, "y": 185, "dx": 0, "dy": 0, "label": {"zh-HK": "渤海", "zh-CN": "渤海", "en": "Bohai"} },
+        { "type": "water", "x": 320, "y": 278, "dx": 0, "dy": 0, "label": {"zh-HK": "黃海", "zh-CN": "黄海", "en": "Yellow Sea"} }
       ],
       "paths": []
     }

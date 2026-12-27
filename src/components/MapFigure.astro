@@ -1,6 +1,6 @@
 ---
 import MapDrawing from './MapDrawing.astro';
-import { getPeriod, studyMaps, uiText } from '../lib/data';
+import { getPeriod, mapKey, studyMaps, uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
 import type { Locale } from '../lib/types';
 
@@ -19,11 +19,11 @@ const maps = studyMaps[mapId];
   <h2 id="atlas-title">{uiText('atlasTitle', locale)}</h2>
   <nav aria-label={uiText('atlasTitle', locale)} class="switches no-print">
     {maps.map((map) => (
-      <a href={`#map-${map.topicId}`} data-map-switch>{map.label[locale]}</a>
+      <a href={`#map-${mapKey(map)}`} data-map-switch>{map.label[locale]}</a>
     ))}
   </nav>
   {maps.map((map) => {
-    const id = `map-${map.topicId}`;
+    const id = `map-${mapKey(map)}`;
     const lesson = localeHref(locale, `${grade}/${periodId}/${map.topicId}`, base);
     const places = map.points.filter((point) => ['site', 'capital', 'battle'].includes(point.type));
     return (
@@ -60,7 +60,7 @@ const maps = studyMaps[mapId];
           </div>
           <div class="study-links no-print">
             <a href={`${lesson}#${map.section}`}>{uiText('atlasStudy', locale)} →</a>
-            <a href={`#q-map-${map.topicId}`}>{uiText('tryMap', locale)} ↓</a>
+            <a href={`#q-map-${mapKey(map)}`}>{uiText('tryMap', locale)} ↓</a>
           </div>
         </figcaption>
       </figure>

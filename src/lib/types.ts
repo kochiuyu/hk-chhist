@@ -144,7 +144,8 @@ export interface QuizQuestion {
     license: string;
     licenseUrl?: string;
   };
-  map?: boolean;
+  /** true selects the lesson's original map. A string selects a named map. */
+  map?: boolean | string;
   source?: {
     lang?: 'zh-Hant' | 'zh-Hans';
     citation: Localized;
@@ -174,6 +175,8 @@ export interface QuizSet {
 }
 
 export interface StudyMap {
+  /** The original map uses its topic ID for stable links. */
+  id?: string;
   topicId: string;
   section: string;
   base: string;
@@ -184,7 +187,7 @@ export interface StudyMap {
   question: Localized;
   answer: Localized;
   paths: {
-    type: 'ties' | 'canal' | 'trade' | 'move' | 'flight' | 'wall' | 'river' | 'mountain';
+    type: 'ties' | 'canal' | 'trade' | 'move' | 'flight' | 'wall' | 'rail' | 'river' | 'lake' | 'mountain';
     d: string;
   }[];
   points: {

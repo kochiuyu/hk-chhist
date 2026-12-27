@@ -1364,23 +1364,349 @@
       "answer": 3,
       "explanation": { "zh-HK": "煙囪可能用來排放燃燒廢氣。要確認機械種類，可查設備清單。", "zh-CN": "烟囱可能用来排放燃烧废气。要确认机械种类，可查设备清单。", "en": "A chimney could carry exhaust from burning fuel. Equipment inventories could identify the machinery." },
       "imageFrom": "q-photo-late-qing-reforms"
+    },
+    {
+      "id": "q-scene-five-dynasties-song-unification",
+      "topicId": "five-dynasties-song-unification",
+      "periodId": "song-yuan",
+      "noteAnchor": "song-founding-policies",
+      "stem": { "zh-HK": "若要在模型上追查城門與城內交通的關係，應先記錄甚麼？", "zh-CN": "若要在模型上追查城门与城内交通的关系，应先记录什么？", "en": "What would you mark first to study how people entered and moved through the capital?" },
+      "options": [
+        { "zh-HK": "城牆模型所用的物料", "zh-CN": "城墙模型所用的物料", "en": "What the model walls are made from" },
+        { "zh-HK": "每座房屋的屋頂顏色", "zh-CN": "每座房屋的屋顶颜色", "en": "The colour of every roof" },
+        { "zh-HK": "復原模型的展出日期", "zh-CN": "复原模型的展出日期", "en": "The date the model went on display" },
+        { "zh-HK": "城門與街道相接的位置", "zh-CN": "城门与街道相接的位置", "en": "Where gates connect to streets" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "從前景的城門可向城內追蹤一條長街。要檢驗復原是否準確，還可查城址發掘圖。", "zh-CN": "从前景的城门可向城内追踪一条长街。要检验复原是否准确，还可查城址发掘图。", "en": "Follow the long street leading inland from the foreground gate. Excavation plans could help check this reconstruction." },
+      "image": {
+        "file": "history/five-dynasties-song-unification-detail.jpg",
+        "width": 960,
+        "height": 640,
+        "caption": { "zh-HK": "北宋都城開封的復原模型。", "zh-CN": "北宋都城开封的复原模型。", "en": "A reconstruction of Kaifeng, capital of the Northern Song." },
+        "credit": "Gary Todd",
+        "url": "https://commons.wikimedia.org/wiki/File:Model_of_Kaifeng_in_Northern_Song_Dynasty_a.jpg",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    },
+    {
+      "id": "q-map-detail-five-dynasties-song-unification",
+      "topicId": "five-dynasties-song-unification",
+      "periodId": "song-yuan",
+      "noteAnchor": "song-founding-policies",
+      "stem": { "zh-HK": "把圖中有年份的地點逐一按時間連線，最後一段從哪裏到哪裏？", "zh-CN": "把图中有年份的地点逐一按时间连线，最后一段从哪里到哪里？", "en": "Join the dated places chronologically. Which pair forms the last segment?" },
+      "options": [
+        { "zh-HK": "杭州至太原", "zh-CN": "杭州至太原", "en": "Hangzhou to Taiyuan" },
+        { "zh-HK": "金陵至杭州", "zh-CN": "金陵至杭州", "en": "Jinling to Hangzhou" },
+        { "zh-HK": "成都至廣州", "zh-CN": "成都至广州", "en": "Chengdu to Guangzhou" },
+        { "zh-HK": "廣州至金陵", "zh-CN": "广州至金陵", "en": "Guangzhou to Jinling" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "先看 978 和 979 兩個最晚的年份。最後一段由東南轉向北方。連線表示時序，並非行軍路線。", "zh-CN": "先看 978 和 979 两个最晚的年份。最后一段由东南转向北方。连线表示时序，并非行军路线。", "en": "The last two dates are 978 and 979. The sequence turns north from the southeast. It shows timing, not a marching route." },
+      "map": "detail-five-dynasties-song-unification"
+    },
+    {
+      "id": "q-scene-song-politics-economy",
+      "topicId": "song-politics-economy",
+      "periodId": "song-yuan",
+      "noteAnchor": "southern-trade-hk",
+      "stem": { "zh-HK": "學生想檢驗船艙有沒有分隔。圖中哪個細節最值得放大？", "zh-CN": "学生想检验船舱有没有分隔。图中哪个细节最值得放大？", "en": "Which detail would you enlarge to investigate whether the hull had compartments?" },
+      "options": [
+        { "zh-HK": "橫跨船身的多道木板", "zh-CN": "横跨船身的多道木板", "en": "Repeated crosswise boards" },
+        { "zh-HK": "船身下方的現代支架", "zh-CN": "船身下方的现代支架", "en": "Modern supports beneath the hull" },
+        { "zh-HK": "展館窗戶的數目", "zh-CN": "展馆窗户的数目", "en": "The number of gallery windows" },
+        { "zh-HK": "船旁地板的反光", "zh-CN": "船旁地板的反光", "en": "Reflections on the gallery floor" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "橫向木板把船身分成多段，可能是艙壁。若要判斷是否水密，還要檢查接縫。", "zh-CN": "横向木板把船身分成多段，可能是舱壁。若要判断是否水密，还要检查接缝。", "en": "The transverse boards divide the hull into sections. Researchers would need to examine the joints to test whether the compartments were watertight." },
+      "image": {
+        "file": "history/song-politics-economy-detail.jpg",
+        "width": 960,
+        "height": 710,
+        "caption": { "zh-HK": "福建泉州灣出土的南宋海船遺存。", "zh-CN": "福建泉州湾出土的南宋海船遗存。", "en": "Surviving timbers of a Southern Song ship excavated at Quanzhou Bay, Fujian." },
+        "credit": "meckleychina",
+        "url": "https://commons.wikimedia.org/wiki/File:Song_Dynasty_Ancient_Ship_of_Quanzhou_Bay_20061229.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    },
+    {
+      "id": "q-map-detail-song-politics-economy",
+      "topicId": "song-politics-economy",
+      "periodId": "song-yuan",
+      "noteAnchor": "southern-trade-hk",
+      "stem": { "zh-HK": "由官富場一帶到大埔海調查採珠史，兩地的直線方向如何？", "zh-CN": "由官富场一带到大埔海调查采珠史，两地的直线方向如何？", "en": "What is the general bearing from the saltworks area to the pearl grounds?" },
+      "options": [
+        { "zh-HK": "向東出大鵬灣", "zh-CN": "向东出大鹏湾", "en": "East out of Mirs Bay" },
+        { "zh-HK": "大致向北", "zh-CN": "大致向北", "en": "North" },
+        { "zh-HK": "向西到大嶼山", "zh-CN": "向西到大屿山", "en": "West towards Lantau" },
+        { "zh-HK": "大致向南", "zh-CN": "大致向南", "en": "South" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "先找九龍沿岸的鹽場，再找上方的大埔海。這是相對方位，沿海道路會有轉折。", "zh-CN": "先找九龙沿岸的盐场，再找上方的大埔海。这是相对方位，沿海道路会有转折。", "en": "Find the saltworks on the Kowloon coast and then the Tai Po Sea above it. This is a bearing. A coastal journey would involve turns." },
+      "map": "detail-song-politics-economy"
+    },
+    {
+      "id": "q-scene-yuan-governance",
+      "topicId": "yuan-governance",
+      "periodId": "song-yuan",
+      "noteAnchor": "inventions-extended",
+      "stem": { "zh-HK": "把兩件物品並列，最能解釋印刷術解決了甚麼問題？", "zh-CN": "把两件物品并列，最能解释印刷术解决了什么问题？", "en": "What advantage of printing does the pair demonstrate?" },
+      "options": [
+        { "zh-HK": "保證各地商人都接受紙鈔", "zh-CN": "保证各地商人都接受纸钞", "en": "Ensuring acceptance by every trader" },
+        { "zh-HK": "令紙鈔永遠不會貶值", "zh-CN": "令纸钞永远不会贬值", "en": "Preventing any fall in value" },
+        { "zh-HK": "免去所有運輸和保管費", "zh-CN": "免去所有运输和保管费", "en": "Eliminating all storage costs" },
+        { "zh-HK": "反覆製作版式相同的紙鈔", "zh-CN": "反复制作版式相同的纸钞", "en": "Reproducing a standard layout" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "印版和紙鈔的邊框、文字區相互對應。同一塊版可反覆印製，貨幣信用還取決於其他條件。", "zh-CN": "印版和纸钞的边框、文字区相互对应。同一块版可反复印制，货币信用还取决于其他条件。", "en": "Match the borders and text panels on the block and note. A block could make repeated impressions. Confidence in the currency depended on other factors." },
+      "image": {
+        "file": "history/yuan-governance-detail.jpg",
+        "width": 960,
+        "height": 700,
+        "caption": { "zh-HK": "元代至元寶鈔及印版。", "zh-CN": "元代至元宝钞及印版。", "en": "A Yuan Zhiyuan banknote and printing block." },
+        "credit": "PHGCOM",
+        "url": "https://commons.wikimedia.org/wiki/File:Yuan_dynasty_banknote_with_its_printing_plate_1287.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "id": "q-map-detail-yuan-governance",
+      "topicId": "yuan-governance",
+      "periodId": "song-yuan",
+      "noteAnchor": "yuan-ethnic",
+      "stem": { "zh-HK": "使者由大都往上都，再帶回覆奏。按圖，他的去程與回程大致如何？", "zh-CN": "使者由大都往上都，再带回复奏。按图，他的去程与回程大致如何？", "en": "A messenger goes from Dadu to Shangdu and returns with a reply. Which directions fit?" },
+      "options": [
+        { "zh-HK": "先向西，後向東", "zh-CN": "先向西，后向东", "en": "West then east" },
+        { "zh-HK": "先向南，後向北", "zh-CN": "先向南，后向北", "en": "South then north" },
+        { "zh-HK": "先向北，後向南", "zh-CN": "先向北，后向南", "en": "North then south" },
+        { "zh-HK": "先向東，後向西", "zh-CN": "先向东，后向西", "en": "East then west" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "兩座都城在圖上幾乎上下對齊，上都較北。兩支箭頭代表相反方向的聯繫。", "zh-CN": "两座都城在图上几乎上下对齐，上都较北。两支箭头代表相反方向的联系。", "en": "The capitals almost line up vertically. Shangdu lies farther north. The arrows show communication in both directions." },
+      "map": "detail-yuan-governance"
+    },
+    {
+      "id": "q-scene-ming-autocracy",
+      "topicId": "ming-autocracy",
+      "periodId": "ming",
+      "noteAnchor": "late-yuan-founding",
+      "stem": { "zh-HK": "要把這枚錢與朱元璋在位時期聯繫起來，哪項線索最有用？", "zh-CN": "要把这枚钱与朱元璋在位时期联系起来，哪项线索最有用？", "en": "Which clue most closely connects the coin with Zhu Yuanzhang’s reign?" },
+      "options": [
+        { "zh-HK": "外圓內方的整體形狀", "zh-CN": "外圆内方的整体形状", "en": "A round disc with a square centre" },
+        { "zh-HK": "青銅表面的綠色痕跡", "zh-CN": "青铜表面的绿色痕迹", "en": "Green deposits on the bronze" },
+        { "zh-HK": "正面可讀出的「洪武」二字", "zh-CN": "正面可读出的「洪武」二字", "en": "The characters 洪武 on the face" },
+        { "zh-HK": "錢幣中央穿繩用的方孔", "zh-CN": "钱币中央穿绳用的方孔", "en": "The square hole for a cord" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "「洪武」是明太祖的年號，方孔圓錢則在多個朝代都見得到。", "zh-CN": "「洪武」是明太祖的年号，方孔圆钱则在多个朝代都见得到。", "en": "Hongwu was the reign title of the Ming founder. Coins with square holes circulated under many dynasties." },
+      "image": {
+        "file": "history/ming-autocracy-detail.jpg",
+        "width": 592,
+        "height": 282,
+        "caption": { "zh-HK": "明初銅錢，正反兩面並列。", "zh-CN": "明初铜钱，正反两面并列。", "en": "Two faces of an early Ming coin." },
+        "credit": "Scott Semans",
+        "url": "https://commons.wikimedia.org/wiki/File:Hong_Wu_Tong_Bao_(%E6%B4%AA%E6%AD%A6%E9%80%9A%E5%AF%B6)_1_W%C3%A9n_(Guilin_Mint)_-_Scott_Semans.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
+    },
+    {
+      "id": "q-map-detail-ming-autocracy",
+      "topicId": "ming-autocracy",
+      "periodId": "ming",
+      "noteAnchor": "late-yuan-founding",
+      "stem": { "zh-HK": "把朱元璋投軍地和後來稱帝地連起來，最合適的描述是哪一項？", "zh-CN": "把朱元璋投军地和后来称帝地连起来，最合适的描述是哪一项？", "en": "Which description connects the place Zhu joined the rebels with the place he became emperor?" },
+      "options": [
+        { "zh-HK": "從江南向北到達大都", "zh-CN": "从江南向北到达大都", "en": "North from Jiangnan to Dadu" },
+        { "zh-HK": "由淮河流域向東南到長江下游", "zh-CN": "由淮河流域向东南到长江下游", "en": "Southeast from the Huai to the lower Yangzi" },
+        { "zh-HK": "從長江口向西深入四川", "zh-CN": "从长江口向西深入四川", "en": "West from the Yangzi mouth into Sichuan" },
+        { "zh-HK": "由黃河上游向東到海邊", "zh-CN": "由黄河上游向东到海边", "en": "East from the upper Yellow River to the coast" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "濠州接近淮河，應天在其右下方的長江南岸。兩個標記呈現政治重心的轉移。", "zh-CN": "濠州接近淮河，应天在其右下方的长江南岸。两个标记呈现政治重心的转移。", "en": "Haozhou is near the Huai. Yingtian lies below and to its right on the south bank of the Yangzi. The shift linked two river basins." },
+      "map": "detail-ming-autocracy"
+    },
+    {
+      "id": "q-scene-ming-rise-fall",
+      "topicId": "ming-rise-fall",
+      "periodId": "ming",
+      "noteAnchor": "zheng-he",
+      "stem": { "zh-HK": "石碑使用多種文字，對研究鄭和航海有何啟示？", "zh-CN": "石碑使用多种文字，对研究郑和航海有何启示？", "en": "What does the use of several scripts suggest about Zheng He’s voyages?" },
+      "options": [
+        { "zh-HK": "所有船員都懂三種文字", "zh-CN": "所有船员都懂三种文字", "en": "Every sailor could read all three scripts" },
+        { "zh-HK": "船隊接觸不同語文社群", "zh-CN": "船队接触不同语文社群", "en": "Contact with different language communities" },
+        { "zh-HK": "三段文字的意思必定相同", "zh-CN": "三段文字的意思必定相同", "en": "The three texts must be identical" },
+        { "zh-HK": "當地只使用一種語言", "zh-CN": "当地只使用一种语言", "en": "Only one language was used locally" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "同一碑面安排不同文字，反映跨語文溝通的需要。要判斷內容是否相同，須分別譯讀。", "zh-CN": "同一碑面安排不同文字，反映跨语文沟通的需要。要判断内容是否相同，须分别译读。", "en": "The layout accommodates several reading communities. The texts must be translated separately before comparing their messages." },
+      "image": {
+        "file": "history/ming-rise-fall-detail.jpg",
+        "width": 960,
+        "height": 1526,
+        "caption": { "zh-HK": "南京展示的加勒碑複製品。原碑在斯里蘭卡發現，刻有中文、泰米爾文和波斯文。", "zh-CN": "南京展示的加勒碑复制品。原碑在斯里兰卡发现，刻有中文、泰米尔文和波斯文。", "en": "Replica in Nanjing of the Galle inscription found in Sri Lanka. The original carries Chinese, Tamil and Persian." },
+        "credit": "User:Vmenkov",
+        "url": "https://commons.wikimedia.org/wiki/File:Galle_stele_replica,_Treasure_Boat_Shipyard_in_Nanjing.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "q-map-detail-ming-rise-fall",
+      "topicId": "ming-rise-fall",
+      "periodId": "ming",
+      "noteAnchor": "zheng-he",
+      "stem": { "zh-HK": "若要在圖上標出加勒三語碑的發現地，應選哪個標記？", "zh-CN": "若要在图上标出加勒三语碑的发现地，应选哪个标记？", "en": "Which marker belongs with the Galle inscription found in modern Sri Lanka?" },
+      "options": [
+        { "zh-HK": "中國東南沿海的長樂", "zh-CN": "中国东南沿海的长乐", "en": "Changle on the Chinese coast" },
+        { "zh-HK": "印度南端以南的錫蘭", "zh-CN": "印度南端以南的锡兰", "en": "Ceylon off southern India" },
+        { "zh-HK": "印度西岸的古里", "zh-CN": "印度西岸的古里", "en": "Calicut on India’s west coast" },
+        { "zh-HK": "馬來半島的滿剌加", "zh-CN": "马来半岛的满剌加", "en": "Malacca on the Malay Peninsula" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "加勒在今天的斯里蘭卡，即圖上的錫蘭。島嶼與印度西岸的古里隔海相望。", "zh-CN": "加勒在今天的斯里兰卡，即图上的锡兰。岛屿与印度西岸的古里隔海相望。", "en": "Ceylon is the historical island name. Galle is on its south coast, across the water from the Indian mainland." },
+      "map": "detail-ming-rise-fall"
+    },
+    {
+      "id": "q-scene-qing-multiethnic",
+      "topicId": "qing-multiethnic",
+      "periodId": "qing",
+      "noteAnchor": "ethnic-policies",
+      "stem": { "zh-HK": "有同學想研究這座廟怎樣借鑑西藏建築。哪項做法最有針對性？", "zh-CN": "有同学想研究这座庙怎样借鉴西藏建筑。哪项做法最有针对性？", "en": "How could a student investigate the influence of Tibetan architecture here?" },
+      "options": [
+        { "zh-HK": "把紅牆和屋頂布局與布達拉宮比較", "zh-CN": "把红墙和屋顶布局与布达拉宫比较", "en": "Compare the red walls and roofline with the Potala Palace" },
+        { "zh-HK": "比較兩地今天的遊客人數", "zh-CN": "比较两地今天的游客人数", "en": "Compare present-day visitor totals at the two sites" },
+        { "zh-HK": "量度承德到北京的公路長度", "zh-CN": "量度承德到北京的公路长度", "en": "Measure the road distance to Beijing" },
+        { "zh-HK": "數算照片前方的樹木", "zh-CN": "数算照片前方的树木", "en": "Count the trees in front of the temple" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "高大的紅牆和頂部樓閣可作比較。若要解釋朝廷的政治用意，還要讀建廟碑記等文獻。", "zh-CN": "高大的红墙和顶部楼阁可作比较。若要解释朝廷的政治用意，还要读建庙碑记等文献。", "en": "The tall red walls and rooftop structures invite comparison. An inscription on the temple’s founding could shed light on court intentions." },
+      "image": {
+        "file": "history/qing-multiethnic-detail.jpg",
+        "width": 960,
+        "height": 720,
+        "caption": { "zh-HK": "承德普陀宗乘之廟，清代乾隆年間興建。", "zh-CN": "承德普陀宗乘之庙，清代乾隆年间兴建。", "en": "Putuo Zongcheng Temple at Chengde, built during the Qianlong reign." },
+        "credit": "Fanghong",
+        "url": "https://commons.wikimedia.org/wiki/File:Budala5.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    },
+    {
+      "id": "q-map-detail-qing-multiethnic",
+      "topicId": "qing-multiethnic",
+      "periodId": "qing",
+      "noteAnchor": "ethnic-policies",
+      "stem": { "zh-HK": "一份公文要由北京送往駐藏大臣，另一份送往伊犁將軍。兩條線在圖上如何分開？", "zh-CN": "一份公文要由北京送往驻藏大臣，另一份送往伊犁将军。两条线在图上如何分开？", "en": "Compare dispatches from Beijing to the imperial residents in Tibet and the general in Ili. How do their destinations differ?" },
+      "options": [
+        { "zh-HK": "兩者都在北京正南", "zh-CN": "两者都在北京正南", "en": "Both are due south of Beijing" },
+        { "zh-HK": "兩者都在承德以東", "zh-CN": "两者都在承德以东", "en": "Both lie east of Chengde" },
+        { "zh-HK": "拉薩在西南，伊犁在西北", "zh-CN": "拉萨在西南，伊犁在西北", "en": "Lhasa is southwest and Ili northwest" },
+        { "zh-HK": "拉薩在東北，伊犁在西南", "zh-CN": "拉萨在东北，伊犁在西南", "en": "Lhasa is northeast and Ili southwest" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "先看兩地都在北京左方，再比較緯度。拉薩比北京偏南，伊犁偏北。", "zh-CN": "先看两地都在北京左方，再比较纬度。拉萨比北京偏南，伊犁偏北。", "en": "Both destinations lie to the left of Beijing. Lhasa is farther south and Ili farther north." },
+      "map": "detail-qing-multiethnic"
+    },
+    {
+      "id": "q-scene-qing-external-internal",
+      "topicId": "qing-external-internal",
+      "periodId": "qing",
+      "noteAnchor": "opium-wars-hk",
+      "stem": { "zh-HK": "放大街道前景。哪一項城市活動有直接的影像證據？", "zh-CN": "放大街道前景。哪一项城市活动有直接的影像证据？", "en": "Enlarge the street in the foreground. Which activity is directly visible?" },
+      "options": [
+        { "zh-HK": "貨船在街旁裝卸", "zh-CN": "货船在街旁装卸", "en": "Ships unloading beside the road" },
+        { "zh-HK": "電車沿架空電線行駛", "zh-CN": "电车沿架空电线行驶", "en": "Trams running under overhead wires" },
+        { "zh-HK": "人力推拉兩輪車", "zh-CN": "人力推拉两轮车", "en": "People moving a cart by hand" },
+        { "zh-HK": "鐵路列車駛入車站", "zh-CN": "铁路列车驶入车站", "en": "Trains pulling into a station" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "前景可見人用力推拉一輛大輪車。單一街景無法量出全港交通工具的使用比例。", "zh-CN": "前景可见人用力推拉一辆大轮车。单一街景无法量出全港交通工具的使用比例。", "en": "The foreground shows people moving a large two-wheeled cart. One view cannot tell us how common this form of transport was." },
+      "image": {
+        "file": "history/qing-external-internal-detail.jpg",
+        "width": 620,
+        "height": 340,
+        "caption": { "zh-HK": "約 1901 年，從香港皇后大道望向海軍船塢一帶。", "zh-CN": "约 1901 年，从香港皇后大道望向海军船坞一带。", "en": "Queen’s Road near the naval dockyard in Hong Kong, around 1901." },
+        "credit": "R.C. Hurley",
+        "url": "https://commons.wikimedia.org/wiki/File:HK_dockyard_1894.jpg",
+        "license": "Public domain"
+      }
+    },
+    {
+      "id": "q-map-detail-qing-external-internal",
+      "topicId": "qing-external-internal",
+      "periodId": "qing",
+      "noteAnchor": "opium-wars-hk",
+      "stem": { "zh-HK": "由中環往尖沙咀再到沙田，三站涉及的條約安排依次是甚麼？", "zh-CN": "由中环往尖沙咀再到沙田，三站涉及的条约安排依次是什么？", "en": "From Central to Tsim Sha Tsui and then Sha Tin, which sequence of arrangements applies?" },
+      "options": [
+        { "zh-HK": "租借、割讓、割讓", "zh-CN": "租借、割让、割让", "en": "Lease, cession, cession" },
+        { "zh-HK": "割讓、租借、租借", "zh-CN": "割让、租借、租借", "en": "Cession, lease, lease" },
+        { "zh-HK": "租借、租借、割讓", "zh-CN": "租借、租借、割让", "en": "Lease, lease, cession" },
+        { "zh-HK": "割讓、割讓、租借", "zh-CN": "割让、割让、租借", "en": "Cession, cession, lease" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "先按標記讀出 1842、1860 和 1898。首兩次是割讓，第三次是九十九年租借。", "zh-CN": "先按标记读出 1842、1860 和 1898。首两次是割让，第三次是九十九年租借。", "en": "Read the markers in order. The 1842 and 1860 changes were cessions. The 1898 agreement was a 99-year lease." },
+      "map": "detail-qing-external-internal"
+    },
+    {
+      "id": "q-scene-late-qing-reforms",
+      "topicId": "late-qing-reforms",
+      "periodId": "qing",
+      "noteAnchor": "self-strengthening",
+      "stem": { "zh-HK": "研究者認為照片顯示軍艦採用蒸汽動力。哪項線索最值得用輪機檔案核實？", "zh-CN": "研究者认为照片显示军舰采用蒸汽动力。哪项线索最值得用轮机档案核实？", "en": "Which feature would you check against engineering records for evidence of steam power?" },
+      "options": [
+        { "zh-HK": "遠處海岸的輪廓", "zh-CN": "远处海岸的轮廓", "en": "The outline of the distant shore" },
+        { "zh-HK": "水面的倒影", "zh-CN": "水面的倒影", "en": "Reflections on the water" },
+        { "zh-HK": "艦旁小艇的數目", "zh-CN": "舰旁小艇的数目", "en": "The number of small boats nearby" },
+        { "zh-HK": "艦身中部的煙囪", "zh-CN": "舰身中部的烟囱", "en": "Funnels amidships" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "燃煤鍋爐需要排煙。桅杆與煙囪可以並存，判斷推進方式仍宜核對輪機資料。", "zh-CN": "燃煤锅炉需要排烟。桅杆与烟囱可以并存，判断推进方式仍宜核对轮机资料。", "en": "Coal-fired boilers needed exhaust outlets. A vessel could have both masts and funnels, so engine records help confirm its propulsion." },
+      "image": {
+        "file": "history/late-qing-reforms-detail.jpg",
+        "width": 960,
+        "height": 736,
+        "caption": { "zh-HK": "北洋海軍鐵甲艦「定遠」號。", "zh-CN": "北洋海军铁甲舰「定远」号。", "en": "Dingyuan, an armoured ship of the Beiyang Fleet." },
+        "credit": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:ChineseTing-yuen.jpg",
+        "license": "Public domain"
+      }
+    },
+    {
+      "id": "q-map-detail-late-qing-reforms",
+      "topicId": "late-qing-reforms",
+      "periodId": "qing",
+      "noteAnchor": "self-strengthening",
+      "stem": { "zh-HK": "由黃海駛入渤海，哪兩處基地分處入口南北？", "zh-CN": "由黄海驶入渤海，哪两处基地分处入口南北？", "en": "Which bases flank the maritime approach from the Yellow Sea to the Bohai?" },
+      "options": [
+        { "zh-HK": "南有威海衞，北有旅順", "zh-CN": "南有威海卫，北有旅顺", "en": "Weihaiwei south and Lüshun north" },
+        { "zh-HK": "南有北京，北有天津", "zh-CN": "南有北京，北有天津", "en": "Beijing south and Tianjin north" },
+        { "zh-HK": "南有天津，北有北京", "zh-CN": "南有天津，北有北京", "en": "Tianjin south and Beijing north" },
+        { "zh-HK": "南有旅順，北有威海衞", "zh-CN": "南有旅顺，北有威海卫", "en": "Lüshun south and Weihaiwei north" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "沿海岸找出相對的兩個半島。威海衞在南面，旅順在北面，兩處可監察進入渤海的海路。", "zh-CN": "沿海岸找出相对的两个半岛。威海卫在南面，旅顺在北面，两处可监察进入渤海的海路。", "en": "Look for the facing peninsulas. Weihaiwei in the south and Lüshun in the north could watch shipping approaching the Bohai." },
+      "map": "detail-late-qing-reforms"
     }
   ],
   "sets": [
     { "id": "s2-mixed", "kind": "s2", "title": { "zh-HK": "中二綜合自測", "zh-CN": "中二综合自测", "en": "S2 mixed self-check" }, "questionIds": ["q-five-2", "q-song-1", "q-song-3", "q-yuan-1", "q-mingauto-2", "q-mingrise-1", "q-qingmulti-2", "q-qingext-1", "q-qingext-3", "q-reform-1"] },
     { "id": "s2-sources", "kind": "s2", "title": { "zh-HK": "中二史料研習", "zh-CN": "中二史料研习", "en": "S2 source study" }, "questionIds": ["q-reading-five-dynasties-song-unification", "q-reading-song-politics-economy", "q-reading-yuan-governance", "q-reading-ming-autocracy", "q-reading-ming-rise-fall", "q-reading-qing-multiethnic", "q-reading-qing-external-internal", "q-reading-late-qing-reforms"] },
-    { "id": "s2-maps", "kind": "s2", "title": { "zh-HK": "中二讀圖練習", "zh-CN": "中二读图练习", "en": "S2 Map practice" }, "questionIds": ["q-map-five-dynasties-song-unification", "q-map-song-politics-economy", "q-map-yuan-governance", "q-map-ming-autocracy", "q-map-ming-rise-fall", "q-map-qing-multiethnic", "q-map-qing-external-internal", "q-map-late-qing-reforms", "q-route-five-dynasties-song-unification", "q-route-song-politics-economy", "q-route-yuan-governance", "q-route-ming-autocracy", "q-route-ming-rise-fall", "q-route-qing-multiethnic", "q-route-qing-external-internal", "q-route-late-qing-reforms"] },
-    { "id": "s2-pictures", "kind": "s2", "title": { "zh-HK": "中二圖像研習", "zh-CN": "中二图像研习", "en": "S2 Picture study" }, "questionIds": ["q-photo-five-dynasties-song-unification", "q-photo-song-politics-economy", "q-photo-yuan-governance", "q-photo-ming-autocracy", "q-photo-ming-rise-fall", "q-photo-qing-multiethnic", "q-photo-qing-external-internal", "q-photo-late-qing-reforms", "q-look-five-dynasties-song-unification", "q-look-song-politics-economy", "q-look-yuan-governance", "q-look-ming-autocracy", "q-look-ming-rise-fall", "q-look-qing-multiethnic", "q-look-qing-external-internal", "q-look-late-qing-reforms"] },
-    { "id": "period-song-yuan", "kind": "period", "periodId": "song-yuan", "title": { "zh-HK": "宋元自測", "zh-CN": "宋元自测", "en": "Song-Yuan self-check" }, "questionIds": ["q-five-1", "q-five-2", "q-song-1", "q-song-2", "q-song-3", "q-yuan-1", "q-yuan-2", "q-evidence-five-dynasties-song-unification", "q-photo-five-dynasties-song-unification", "q-map-five-dynasties-song-unification", "q-evidence-song-politics-economy", "q-photo-song-politics-economy", "q-map-song-politics-economy", "q-evidence-yuan-governance", "q-photo-yuan-governance", "q-map-yuan-governance", "q-reading-five-dynasties-song-unification", "q-case-five-dynasties-song-unification", "q-look-five-dynasties-song-unification", "q-apply-five-dynasties-song-unification", "q-route-five-dynasties-song-unification", "q-case-song-politics-economy", "q-reading-song-politics-economy", "q-look-song-politics-economy", "q-route-song-politics-economy", "q-apply-yuan-governance", "q-look-yuan-governance", "q-case-yuan-governance", "q-reading-yuan-governance", "q-route-yuan-governance"] },
-    { "id": "period-ming", "kind": "period", "periodId": "ming", "title": { "zh-HK": "明自測", "zh-CN": "明自测", "en": "Ming self-check" }, "questionIds": ["q-mingauto-1", "q-mingauto-2", "q-mingrise-1", "q-mingrise-2", "q-mingrise-3", "q-evidence-ming-autocracy", "q-photo-ming-autocracy", "q-map-ming-autocracy", "q-evidence-ming-rise-fall", "q-photo-ming-rise-fall", "q-map-ming-rise-fall", "q-reading-ming-autocracy", "q-apply-ming-autocracy", "q-route-ming-autocracy", "q-look-ming-autocracy", "q-case-ming-autocracy", "q-route-ming-rise-fall", "q-look-ming-rise-fall", "q-case-ming-rise-fall", "q-reading-ming-rise-fall"] },
-    { "id": "period-qing", "kind": "period", "periodId": "qing", "title": { "zh-HK": "清自測", "zh-CN": "清自测", "en": "Qing self-check" }, "questionIds": ["q-qingmulti-1", "q-qingmulti-2", "q-qingext-1", "q-qingext-2", "q-qingext-3", "q-reform-1", "q-reform-2", "q-evidence-qing-multiethnic", "q-photo-qing-multiethnic", "q-map-qing-multiethnic", "q-evidence-qing-external-internal", "q-photo-qing-external-internal", "q-map-qing-external-internal", "q-evidence-late-qing-reforms", "q-photo-late-qing-reforms", "q-map-late-qing-reforms", "q-look-qing-multiethnic", "q-case-qing-multiethnic", "q-apply-qing-multiethnic", "q-reading-qing-multiethnic", "q-route-qing-multiethnic", "q-look-qing-external-internal", "q-reading-qing-external-internal", "q-case-qing-external-internal", "q-route-qing-external-internal", "q-case-late-qing-reforms", "q-reading-late-qing-reforms", "q-route-late-qing-reforms", "q-apply-late-qing-reforms", "q-look-late-qing-reforms"] },
-    { "id": "topic-five-dynasties-song-unification", "kind": "topic", "periodId": "song-yuan", "topicId": "five-dynasties-song-unification", "title": { "zh-HK": "五代的興替與宋的統一", "zh-CN": "五代的兴替与宋的统一", "en": "Five Dynasties and Song unification" }, "questionIds": ["q-five-1", "q-five-2", "q-evidence-five-dynasties-song-unification", "q-photo-five-dynasties-song-unification", "q-map-five-dynasties-song-unification", "q-reading-five-dynasties-song-unification", "q-case-five-dynasties-song-unification", "q-look-five-dynasties-song-unification", "q-apply-five-dynasties-song-unification", "q-route-five-dynasties-song-unification"] },
-    { "id": "topic-song-politics-economy", "kind": "topic", "periodId": "song-yuan", "topicId": "song-politics-economy", "title": { "zh-HK": "兩宋政治及經濟的發展", "zh-CN": "两宋政治及经济的发展", "en": "Song politics and economy" }, "questionIds": ["q-song-1", "q-song-2", "q-song-3", "q-evidence-song-politics-economy", "q-photo-song-politics-economy", "q-map-song-politics-economy", "q-case-song-politics-economy", "q-reading-song-politics-economy", "q-look-song-politics-economy", "q-route-song-politics-economy"] },
-    { "id": "topic-yuan-governance", "kind": "topic", "periodId": "song-yuan", "topicId": "yuan-governance", "title": { "zh-HK": "元朝的統治", "zh-CN": "元朝的统治", "en": "Yuan governance" }, "questionIds": ["q-yuan-1", "q-yuan-2", "q-evidence-yuan-governance", "q-photo-yuan-governance", "q-map-yuan-governance", "q-apply-yuan-governance", "q-look-yuan-governance", "q-case-yuan-governance", "q-reading-yuan-governance", "q-route-yuan-governance"] },
-    { "id": "topic-ming-autocracy", "kind": "topic", "periodId": "ming", "topicId": "ming-autocracy", "title": { "zh-HK": "明代的君主集權政治", "zh-CN": "明代的君主集权政治", "en": "Ming autocracy" }, "questionIds": ["q-mingauto-1", "q-mingauto-2", "q-evidence-ming-autocracy", "q-photo-ming-autocracy", "q-map-ming-autocracy", "q-reading-ming-autocracy", "q-apply-ming-autocracy", "q-route-ming-autocracy", "q-look-ming-autocracy", "q-case-ming-autocracy"] },
-    { "id": "topic-ming-rise-fall", "kind": "topic", "periodId": "ming", "topicId": "ming-rise-fall", "title": { "zh-HK": "明代國勢的張弛", "zh-CN": "明代国势的张弛", "en": "Ming rise and fall" }, "questionIds": ["q-mingrise-1", "q-mingrise-2", "q-mingrise-3", "q-evidence-ming-rise-fall", "q-photo-ming-rise-fall", "q-map-ming-rise-fall", "q-route-ming-rise-fall", "q-look-ming-rise-fall", "q-case-ming-rise-fall", "q-reading-ming-rise-fall"] },
-    { "id": "topic-qing-multiethnic", "kind": "topic", "periodId": "qing", "topicId": "qing-multiethnic", "title": { "zh-HK": "清朝與統一多民族國家的鞏固與發展", "zh-CN": "清朝与统一多民族国家的巩固与发展", "en": "Qing multi-ethnic state" }, "questionIds": ["q-qingmulti-1", "q-qingmulti-2", "q-evidence-qing-multiethnic", "q-photo-qing-multiethnic", "q-map-qing-multiethnic", "q-look-qing-multiethnic", "q-case-qing-multiethnic", "q-apply-qing-multiethnic", "q-reading-qing-multiethnic", "q-route-qing-multiethnic"] },
-    { "id": "topic-qing-external-internal", "kind": "topic", "periodId": "qing", "topicId": "qing-external-internal", "title": { "zh-HK": "外力衝擊與內憂", "zh-CN": "外力冲击与内忧", "en": "External threats and internal problems" }, "questionIds": ["q-qingext-1", "q-qingext-2", "q-qingext-3", "q-evidence-qing-external-internal", "q-photo-qing-external-internal", "q-map-qing-external-internal", "q-look-qing-external-internal", "q-reading-qing-external-internal", "q-case-qing-external-internal", "q-route-qing-external-internal"] },
-    { "id": "topic-late-qing-reforms", "kind": "topic", "periodId": "qing", "topicId": "late-qing-reforms", "title": { "zh-HK": "清廷的圖強", "zh-CN": "清廷的图强", "en": "Late Qing reforms" }, "questionIds": ["q-reform-1", "q-reform-2", "q-evidence-late-qing-reforms", "q-photo-late-qing-reforms", "q-map-late-qing-reforms", "q-case-late-qing-reforms", "q-reading-late-qing-reforms", "q-route-late-qing-reforms", "q-apply-late-qing-reforms", "q-look-late-qing-reforms"] }
+    { "id": "s2-maps", "kind": "s2", "title": { "zh-HK": "中二讀圖練習", "zh-CN": "中二读图练习", "en": "S2 Map practice" }, "questionIds": ["q-map-five-dynasties-song-unification", "q-map-detail-five-dynasties-song-unification", "q-map-song-politics-economy", "q-map-detail-song-politics-economy", "q-map-yuan-governance", "q-map-detail-yuan-governance", "q-map-ming-autocracy", "q-map-detail-ming-autocracy", "q-map-ming-rise-fall", "q-map-detail-ming-rise-fall", "q-map-qing-multiethnic", "q-map-detail-qing-multiethnic", "q-map-qing-external-internal", "q-map-detail-qing-external-internal", "q-map-late-qing-reforms", "q-map-detail-late-qing-reforms", "q-route-five-dynasties-song-unification", "q-route-song-politics-economy", "q-route-yuan-governance", "q-route-ming-autocracy", "q-route-ming-rise-fall", "q-route-qing-multiethnic", "q-route-qing-external-internal", "q-route-late-qing-reforms"] },
+    { "id": "s2-pictures", "kind": "s2", "title": { "zh-HK": "中二圖像研習", "zh-CN": "中二图像研习", "en": "S2 Picture study" }, "questionIds": ["q-photo-five-dynasties-song-unification", "q-scene-five-dynasties-song-unification", "q-photo-song-politics-economy", "q-scene-song-politics-economy", "q-photo-yuan-governance", "q-scene-yuan-governance", "q-photo-ming-autocracy", "q-scene-ming-autocracy", "q-photo-ming-rise-fall", "q-scene-ming-rise-fall", "q-photo-qing-multiethnic", "q-scene-qing-multiethnic", "q-photo-qing-external-internal", "q-scene-qing-external-internal", "q-photo-late-qing-reforms", "q-scene-late-qing-reforms", "q-look-five-dynasties-song-unification", "q-look-song-politics-economy", "q-look-yuan-governance", "q-look-ming-autocracy", "q-look-ming-rise-fall", "q-look-qing-multiethnic", "q-look-qing-external-internal", "q-look-late-qing-reforms"] },
+    { "id": "period-song-yuan", "kind": "period", "periodId": "song-yuan", "title": { "zh-HK": "宋元自測", "zh-CN": "宋元自测", "en": "Song-Yuan self-check" }, "questionIds": ["q-five-1", "q-five-2", "q-song-1", "q-song-2", "q-song-3", "q-yuan-1", "q-yuan-2", "q-evidence-five-dynasties-song-unification", "q-photo-five-dynasties-song-unification", "q-scene-five-dynasties-song-unification", "q-map-five-dynasties-song-unification", "q-map-detail-five-dynasties-song-unification", "q-evidence-song-politics-economy", "q-photo-song-politics-economy", "q-scene-song-politics-economy", "q-map-song-politics-economy", "q-map-detail-song-politics-economy", "q-evidence-yuan-governance", "q-photo-yuan-governance", "q-scene-yuan-governance", "q-map-yuan-governance", "q-map-detail-yuan-governance", "q-reading-five-dynasties-song-unification", "q-case-five-dynasties-song-unification", "q-look-five-dynasties-song-unification", "q-apply-five-dynasties-song-unification", "q-route-five-dynasties-song-unification", "q-case-song-politics-economy", "q-reading-song-politics-economy", "q-look-song-politics-economy", "q-route-song-politics-economy", "q-apply-yuan-governance", "q-look-yuan-governance", "q-case-yuan-governance", "q-reading-yuan-governance", "q-route-yuan-governance"] },
+    { "id": "period-ming", "kind": "period", "periodId": "ming", "title": { "zh-HK": "明自測", "zh-CN": "明自测", "en": "Ming self-check" }, "questionIds": ["q-mingauto-1", "q-mingauto-2", "q-mingrise-1", "q-mingrise-2", "q-mingrise-3", "q-evidence-ming-autocracy", "q-photo-ming-autocracy", "q-scene-ming-autocracy", "q-map-ming-autocracy", "q-map-detail-ming-autocracy", "q-evidence-ming-rise-fall", "q-photo-ming-rise-fall", "q-scene-ming-rise-fall", "q-map-ming-rise-fall", "q-map-detail-ming-rise-fall", "q-reading-ming-autocracy", "q-apply-ming-autocracy", "q-route-ming-autocracy", "q-look-ming-autocracy", "q-case-ming-autocracy", "q-route-ming-rise-fall", "q-look-ming-rise-fall", "q-case-ming-rise-fall", "q-reading-ming-rise-fall"] },
+    { "id": "period-qing", "kind": "period", "periodId": "qing", "title": { "zh-HK": "清自測", "zh-CN": "清自测", "en": "Qing self-check" }, "questionIds": ["q-qingmulti-1", "q-qingmulti-2", "q-qingext-1", "q-qingext-2", "q-qingext-3", "q-reform-1", "q-reform-2", "q-evidence-qing-multiethnic", "q-photo-qing-multiethnic", "q-scene-qing-multiethnic", "q-map-qing-multiethnic", "q-map-detail-qing-multiethnic", "q-evidence-qing-external-internal", "q-photo-qing-external-internal", "q-scene-qing-external-internal", "q-map-qing-external-internal", "q-map-detail-qing-external-internal", "q-evidence-late-qing-reforms", "q-photo-late-qing-reforms", "q-scene-late-qing-reforms", "q-map-late-qing-reforms", "q-map-detail-late-qing-reforms", "q-look-qing-multiethnic", "q-case-qing-multiethnic", "q-apply-qing-multiethnic", "q-reading-qing-multiethnic", "q-route-qing-multiethnic", "q-look-qing-external-internal", "q-reading-qing-external-internal", "q-case-qing-external-internal", "q-route-qing-external-internal", "q-case-late-qing-reforms", "q-reading-late-qing-reforms", "q-route-late-qing-reforms", "q-apply-late-qing-reforms", "q-look-late-qing-reforms"] },
+    { "id": "topic-five-dynasties-song-unification", "kind": "topic", "periodId": "song-yuan", "topicId": "five-dynasties-song-unification", "title": { "zh-HK": "五代的興替與宋的統一", "zh-CN": "五代的兴替与宋的统一", "en": "Five Dynasties and Song unification" }, "questionIds": ["q-five-1", "q-five-2", "q-evidence-five-dynasties-song-unification", "q-photo-five-dynasties-song-unification", "q-scene-five-dynasties-song-unification", "q-map-five-dynasties-song-unification", "q-map-detail-five-dynasties-song-unification", "q-reading-five-dynasties-song-unification", "q-case-five-dynasties-song-unification", "q-look-five-dynasties-song-unification", "q-apply-five-dynasties-song-unification", "q-route-five-dynasties-song-unification"] },
+    { "id": "topic-song-politics-economy", "kind": "topic", "periodId": "song-yuan", "topicId": "song-politics-economy", "title": { "zh-HK": "兩宋政治及經濟的發展", "zh-CN": "两宋政治及经济的发展", "en": "Song politics and economy" }, "questionIds": ["q-song-1", "q-song-2", "q-song-3", "q-evidence-song-politics-economy", "q-photo-song-politics-economy", "q-scene-song-politics-economy", "q-map-song-politics-economy", "q-map-detail-song-politics-economy", "q-case-song-politics-economy", "q-reading-song-politics-economy", "q-look-song-politics-economy", "q-route-song-politics-economy"] },
+    { "id": "topic-yuan-governance", "kind": "topic", "periodId": "song-yuan", "topicId": "yuan-governance", "title": { "zh-HK": "元朝的統治", "zh-CN": "元朝的统治", "en": "Yuan governance" }, "questionIds": ["q-yuan-1", "q-yuan-2", "q-evidence-yuan-governance", "q-photo-yuan-governance", "q-scene-yuan-governance", "q-map-yuan-governance", "q-map-detail-yuan-governance", "q-apply-yuan-governance", "q-look-yuan-governance", "q-case-yuan-governance", "q-reading-yuan-governance", "q-route-yuan-governance"] },
+    { "id": "topic-ming-autocracy", "kind": "topic", "periodId": "ming", "topicId": "ming-autocracy", "title": { "zh-HK": "明代的君主集權政治", "zh-CN": "明代的君主集权政治", "en": "Ming autocracy" }, "questionIds": ["q-mingauto-1", "q-mingauto-2", "q-evidence-ming-autocracy", "q-photo-ming-autocracy", "q-scene-ming-autocracy", "q-map-ming-autocracy", "q-map-detail-ming-autocracy", "q-reading-ming-autocracy", "q-apply-ming-autocracy", "q-route-ming-autocracy", "q-look-ming-autocracy", "q-case-ming-autocracy"] },
+    { "id": "topic-ming-rise-fall", "kind": "topic", "periodId": "ming", "topicId": "ming-rise-fall", "title": { "zh-HK": "明代國勢的張弛", "zh-CN": "明代国势的张弛", "en": "Ming rise and fall" }, "questionIds": ["q-mingrise-1", "q-mingrise-2", "q-mingrise-3", "q-evidence-ming-rise-fall", "q-photo-ming-rise-fall", "q-scene-ming-rise-fall", "q-map-ming-rise-fall", "q-map-detail-ming-rise-fall", "q-route-ming-rise-fall", "q-look-ming-rise-fall", "q-case-ming-rise-fall", "q-reading-ming-rise-fall"] },
+    { "id": "topic-qing-multiethnic", "kind": "topic", "periodId": "qing", "topicId": "qing-multiethnic", "title": { "zh-HK": "清朝與統一多民族國家的鞏固與發展", "zh-CN": "清朝与统一多民族国家的巩固与发展", "en": "Qing multi-ethnic state" }, "questionIds": ["q-qingmulti-1", "q-qingmulti-2", "q-evidence-qing-multiethnic", "q-photo-qing-multiethnic", "q-scene-qing-multiethnic", "q-map-qing-multiethnic", "q-map-detail-qing-multiethnic", "q-look-qing-multiethnic", "q-case-qing-multiethnic", "q-apply-qing-multiethnic", "q-reading-qing-multiethnic", "q-route-qing-multiethnic"] },
+    { "id": "topic-qing-external-internal", "kind": "topic", "periodId": "qing", "topicId": "qing-external-internal", "title": { "zh-HK": "外力衝擊與內憂", "zh-CN": "外力冲击与内忧", "en": "External threats and internal problems" }, "questionIds": ["q-qingext-1", "q-qingext-2", "q-qingext-3", "q-evidence-qing-external-internal", "q-photo-qing-external-internal", "q-scene-qing-external-internal", "q-map-qing-external-internal", "q-map-detail-qing-external-internal", "q-look-qing-external-internal", "q-reading-qing-external-internal", "q-case-qing-external-internal", "q-route-qing-external-internal"] },
+    { "id": "topic-late-qing-reforms", "kind": "topic", "periodId": "qing", "topicId": "late-qing-reforms", "title": { "zh-HK": "清廷的圖強", "zh-CN": "清廷的图强", "en": "Late Qing reforms" }, "questionIds": ["q-reform-1", "q-reform-2", "q-evidence-late-qing-reforms", "q-photo-late-qing-reforms", "q-scene-late-qing-reforms", "q-map-late-qing-reforms", "q-map-detail-late-qing-reforms", "q-case-late-qing-reforms", "q-reading-late-qing-reforms", "q-route-late-qing-reforms", "q-apply-late-qing-reforms", "q-look-late-qing-reforms"] }
   ]
 }

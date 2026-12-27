@@ -13,9 +13,9 @@ The site follows the nine official periods and the three strands 政治演變 / 
 
 ## Study materials
 
-- S1 covers four periods and 13 topics. Each lesson links to its notes, map, key terms, related people and self-check.
+- S1 covers four periods and 13 topics. Each lesson links to its notes, maps, key terms, related people and self-check.
 - The glossary entries across S1, S2 and S3 have short explanations, fuller definitions and examples. Select a dotted term in any lesson to read an explanation in place. Escape returns to the term. Without JavaScript the links open the full entries directly.
-- Each of the 27 lessons offers ten multiple-choice questions. The 270 questions across S1 (130), S2 (80) and S3 (60) include 54 map questions, 54 picture questions and 40 written source studies. Each lesson, period and revision set refers to the same question IDs. The mixed quiz is a selection from this bank.
+- Each of the 27 lessons offers 12 multiple-choice questions. The 324 questions across S1 (156), S2 (96) and S3 (72) include 81 map questions, 81 picture questions and 40 written source studies. Each lesson, period and revision set refers to the same question IDs. The mixed quiz is a selection from this bank.
 - The timeline, figure directory and glossary support search across Traditional Chinese, Simplified Chinese and English. Hide dates, names or definitions to practise recall. The filter settings travel with a copied link.
 - Traditional Chinese starts at `/hk-chhist/`, Simplified Chinese at `/hk-chhist/zh-cn/` and English at `/hk-chhist/en/`. S2 covers eight topics across three periods and S3 covers six topics across two periods. Both include notes, period maps and revision sets.
 
@@ -47,13 +47,15 @@ The initial readings were prepared with [ToJyutping](https://github.com/CanCLID/
 
 ### Tables and picture studies
 
-Each lesson has a comparison or chronology in its grade’s `tables.json`. Its section ID controls where the table and explanation appear in the notes. Each grade’s picture set pairs two questions with each visual source. The first question stores the caption, credit, Wikimedia Commons URL and licence in `quizzes.json`. A second question references it by ID in `imageFrom` so both questions work independently in review and print. Local JPEG copies in `public/history/` let students open the images at full size and print worksheets without contacting Commons.
+Each lesson has a comparison or chronology in its grade’s `tables.json`. Its section ID controls where the table and explanation appear in the notes. Each lesson has three picture questions using two different images. For each image, store the caption, credit, Wikimedia Commons URL and licence in `quizzes.json`. A second question about the same image references the first question by ID in `imageFrom` so both work independently in review and print. Local JPEG copies in `public/history/` let students open the images at full size and print worksheets without contacting Commons.
 
 ### Maps
 
 The atlas and quiz share the overlays in each grade’s `maps.json`. They show approximate historical locations and routes. Modern coasts and selected rivers provide orientation. River courses and coastlines have shifted, and the diagrams do not reconstruct territorial boundaries. The present-day Tuen Mun marker identifies the general area. The exact site of the Tang garrison remains uncertain.
 
-The six local SVG backgrounds in `public/maps/` use simplified [Natural Earth public-domain data](https://www.naturalearthdata.com/about/terms-of-use/). They use [1:50m land](https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_land.zip) v4.1.0 and [rivers](https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip) v5.0.0, with [1:10m land](https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip) v5.1.1 for the estuary. The Pearl River approach and a short stretch of the lower Yangzi are schematic.
+Each lesson has two maps and three map questions. In `quizzes.json`, use `"map": true` for the original map keyed by the topic ID. For an additional map, use its unique `id` as the value of `map` and name its practice question `q-map-<id>`. The atlas uses `#map-<id>` for the corresponding figure.
+
+The 18 local SVG backgrounds in `public/maps/` use simplified [Natural Earth public-domain data](https://www.naturalearthdata.com/about/terms-of-use/). They use [1:50m land](https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_land.zip) v4.1.0 and [rivers](https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip) v5.0.0, with [1:10m land](https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip) v5.1.1 for the estuary, Jiangnan, Hong Kong, Victoria Harbour and the southeast coast. Some waterways, including stretches of the Huai and lower Yangzi, are schematic.
 
 For a new place marker, linearly map longitude from west to east onto 0–400 and latitude from north to south onto 0–310. The label offsets `dx` and `dy` use the same units. Check all three languages for overlapping labels.
 
@@ -65,6 +67,18 @@ For a new place marker, linearly map longitude from west to east onto 0–400 an
 | grottoes | 88 | 126 | 47 | 22 |
 | canal | 105 | 125 | 42 | 29 |
 | estuary | 112.45 | 114.55 | 23.43 | 21.94 |
+| plains | 104 | 120 | 40 | 30 |
+| states | 105 | 124 | 42 | 28 |
+| lingnan | 106 | 117 | 30 | 20 |
+| hexi | 92 | 110 | 43 | 33 |
+| jiangnan | 116.8 | 122.7 | 33 | 28.65 |
+| capital | 106 | 114 | 37 | 31 |
+| hk | 113.88 | 114.45 | 22.59 | 22.15 |
+| harbour | 114.03 | 114.31 | 22.44 | 22.2 |
+| ocean | 64 | 128 | 36 | -13.6 |
+| frontier | 78 | 126 | 50 | 17 |
+| northeast | 111 | 126 | 45 | 34 |
+| coast | 111 | 122 | 27 | 19 |
 
 ## Local development
 

@@ -76,9 +76,11 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
         </div>
       </details>
       <div class="links shortcuts">
-        <a href={`${periodHref}#map-${topicId}`}>{uiText('periodMap', locale)} ↗</a>
+        <a href={`${periodHref}#map-${topicId}`}>{uiText('lessonMap', locale)} 1 ↗</a>
+        <a href={`${periodHref}#map-detail-${topicId}`}>{uiText('lessonMap', locale)} 2 ↗</a>
         <a href="#self-check">{uiText('topicQuiz', locale)} ({questions.length})</a>
-        <a href={`#q-photo-${topicId}`}>{uiText('pictureStudy', locale)}</a>
+        <a href={`#q-photo-${topicId}`}>{uiText('pictureStudy', locale)} 1</a>
+        <a href={`#q-scene-${topicId}`}>{uiText('pictureStudy', locale)} 2</a>
         {sourceQuestion && <a href={`#${sourceQuestion.id}`}>{uiText('sourcePractice', locale)}</a>}
       </div>
     </nav>

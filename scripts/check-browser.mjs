@@ -50,10 +50,13 @@ async function checkMaps(page, root) {
   for (const period of periods) {
     await page.goto(`${root}${period.grade}/${period.id}/`);
     for (const map of atlas[period.mapId]) {
-      const id = 'map-' + map.topicId;
+      const id = 'map-' + (map.id ?? map.topicId);
       await page.locator(`[data-map-switch][href="#${id}"]`).press('Enter');
       const active = page.locator('[data-map-view]:visible');
       assert.equal(await active.getAttribute('id'), id);
+      assert.equal(await active.locator('.study-links a').last().getAttribute('href'), '#q-' + id);
+      assert.equal(await page.locator('#q-' + id + ' .quiz-map image').getAttribute('href'),
+        await active.locator('svg image').getAttribute('href'));
       await checkWidth(page);
       assert((await active.locator('.study-links a').first().getAttribute('href')).endsWith('#' + map.section));
       await active.locator('[data-toggle-labels]').click();
@@ -82,11 +85,17 @@ async function checkTermLinks(page, root, width) {
       await page.goto(`${root}${topic.grade}/${topic.periodId}/${topic.id}/`);
       await checkWidth(page);
       assert.equal(await page.locator('.study-table tbody tr').count(), 3);
-      assert((await page.locator('[data-quiz-q]').count()) >= 10);
+      assert((await page.locator('[data-quiz-q]').count()) >= 12);
       assert(await page.locator(`#q-reading-${topic.id} blockquote`).isVisible());
       assert(await page.locator(`#q-route-${topic.id} .quiz-map`).isVisible());
       const image = page.locator(`#q-photo-${topic.id} img`);
       assert.equal(await page.locator(`#q-look-${topic.id} img`).getAttribute('src'), await image.getAttribute('src'));
+      const second = page.locator(`#q-scene-${topic.id} img`);
+      assert.notEqual(await second.getAttribute('src'), await image.getAttribute('src'));
+      await second.evaluate((img) => { img.loading = 'eager'; return img.decode(); });
+      const map = page.locator(`#q-map-detail-${topic.id} .quiz-map`);
+      assert(await map.isVisible());
+      assert.notEqual(await map.locator('desc').textContent(), await page.locator(`#q-map-${topic.id} desc`).textContent());
       await image.evaluate((img) => { img.loading = 'eager'; return img.decode(); });
       assert(await image.evaluate((img) => img.naturalWidth === Number(img.getAttribute('width'))));
       assert(await page.locator(`#q-map-${topic.id} .quiz-map`).isVisible());

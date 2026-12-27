@@ -19,6 +19,27 @@
       "paths": []
     },
     {
+      "id": "detail-xinhai-early-republic",
+      "topicId": "xinhai-early-republic",
+      "section": "diplomacy-may4",
+      "base": "central",
+      "label": { "zh-HK": "五四運動", "zh-CN": "五四运动", "en": "May Fourth" },
+      "era": { "zh-HK": "1919 年", "zh-CN": "1919 年", "en": "1919" },
+      "title": { "zh-HK": "山東問題與城市抗議", "zh-CN": "山东问题与城市抗议", "en": "Shandong and urban protest" },
+      "reading": { "zh-HK": "巴黎和會處理德國在山東的權益，引發北京學生抗議。其後上海工人和商人也參與運動。", "zh-CN": "巴黎和会处理德国在山东的权益，引发北京学生抗议。其后上海工人和商人也参与运动。", "en": "The Paris settlement over German rights in Shandong prompted student protests in Beijing. Workers and merchants in Shanghai later joined the movement." },
+      "question": { "zh-HK": "青島和濟南之間的線表示甚麼？", "zh-CN": "青岛和济南之间的线表示什么？", "en": "What does the line between Qingdao and Jinan represent?" },
+      "answer": { "zh-HK": "膠濟鐵路的大致走向，鐵路權益是山東問題的一部分。", "zh-CN": "胶济铁路的大致走向，铁路权益是山东问题的一部分。", "en": "The approximate course of the Jiaoji Railway. Railway rights were part of the Shandong dispute." },
+      "points": [
+        { "type": "capital", "x": 246, "y": 51, "dx": -11, "dy": 5, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} },
+        { "type": "site", "x": 256, "y": 112, "dx": -11, "dy": 5, "label": {"zh-HK": "濟南", "zh-CN": "济南", "en": "Jinan"} },
+        { "type": "site", "x": 309, "y": 123, "dx": 0, "dy": 25, "label": {"zh-HK": "青島", "zh-CN": "青岛", "en": "Qingdao"} },
+        { "type": "site", "x": 328, "y": 215, "dx": -11, "dy": 5, "label": {"zh-HK": "上海", "zh-CN": "上海", "en": "Shanghai"} }
+      ],
+      "paths": [
+        { "type": "rail", "d": "M256 112 L273 109 L292 111 L309 123" }
+      ]
+    },
+    {
       "topicId": "kmt-cpc-relations",
       "section": "united-fronts",
       "base": "empire",
@@ -38,6 +59,31 @@
       "paths": [
         { "type": "move", "d": "M201 254 Q190 214 200 194 L211 183" },
         { "type": "move", "d": "M209 257 L235 189 Q245 165 262 151" }
+      ]
+    },
+    {
+      "id": "detail-kmt-cpc-relations",
+      "topicId": "kmt-cpc-relations",
+      "section": "united-fronts",
+      "base": "empire",
+      "label": { "zh-HK": "長征", "zh-CN": "长征", "en": "Long March" },
+      "era": { "zh-HK": "1934 至 1935 年", "zh-CN": "1934 至 1935 年", "en": "1934–1935" },
+      "title": { "zh-HK": "中央紅軍行程節點", "zh-CN": "中央红军行程节点", "en": "Stages of the Central Red Army’s march" },
+      "reading": { "zh-HK": "中央紅軍離開江西根據地，經貴州、四川等地，抵達陝北。箭頭連接若干節點，實際行軍多次迂迴。", "zh-CN": "中央红军离开江西根据地，经贵州、四川等地，抵达陕北。箭头连接若干节点，实际行军多次迂回。", "en": "The Central Red Army left its Jiangxi base and reached northern Shaanxi via Guizhou, Sichuan and other areas. Arrows link selected stops, omitting many detours." },
+      "question": { "zh-HK": "哪個地點標誌行程抵達陝北？", "zh-CN": "哪个地点标志行程抵达陕北？", "en": "Which stop marks arrival in northern Shaanxi?" },
+      "answer": { "zh-HK": "吳起鎮，中央紅軍在 1935 年 10 月抵達。", "zh-CN": "吴起镇，中央红军在 1935 年 10 月抵达。", "en": "Wuqi, reached in October 1935." },
+      "points": [
+        { "type": "site", "x": 236, "y": 226, "dx": 10, "dy": 6, "label": {"zh-HK": "瑞金", "zh-CN": "瑞金", "en": "Ruijin"} },
+        { "type": "site", "x": 129, "y": 201, "dx": 0, "dy": 28, "label": {"zh-HK": "遵義", "zh-CN": "遵义", "en": "Zunyi"} },
+        { "type": "site", "x": 73, "y": 173, "dx": -10, "dy": 6, "label": {"zh-HK": "瀘定", "zh-CN": "泸定", "en": "Luding"} },
+        { "type": "site", "x": 143, "y": 80, "dx": 10, "dy": 6, "label": {"zh-HK": "吳起鎮", "zh-CN": "吴起镇", "en": "Wuqi"} },
+        { "type": "capital", "x": 268, "y": 145, "dx": 12, "dy": 6, "label": {"zh-HK": "南京", "zh-CN": "南京", "en": "Nanjing"} },
+        { "type": "site", "x": 203, "y": 262, "dx": 0, "dy": 26, "label": {"zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou"} }
+      ],
+      "paths": [
+        { "type": "move", "d": "M228 228 Q178 263 133 209" },
+        { "type": "move", "d": "M123 197 Q97 192 79 177" },
+        { "type": "move", "d": "M72 165 Q59 113 136 82" }
       ]
     },
     {
@@ -63,6 +109,28 @@
       ]
     },
     {
+      "id": "detail-anti-japanese-war",
+      "topicId": "anti-japanese-war",
+      "section": "hk-occupation",
+      "base": "harbour",
+      "label": { "zh-HK": "香港保衞戰", "zh-CN": "香港保卫战", "en": "Hong Kong battle" },
+      "era": { "zh-HK": "1941 年 12 月", "zh-CN": "1941 年 12 月", "en": "December 1941" },
+      "title": { "zh-HK": "從九龍到港島的戰事", "zh-CN": "从九龙到港岛的战事", "en": "From Kowloon to Hong Kong Island" },
+      "reading": { "zh-HK": "守軍撤離九龍後，日軍在 12 月 18 日晚渡海登陸港島東北岸。其後黃泥涌峽一帶發生激戰。", "zh-CN": "守军撤离九龙后，日军在 12 月 18 日晚渡海登陆港岛东北岸。其后黄泥涌峡一带发生激战。", "en": "After the defenders withdrew from Kowloon, Japanese troops crossed to the island’s northeast coast on 18 December. Heavy fighting followed at Wong Nai Chung Gap." },
+      "question": { "zh-HK": "圖中哪個地點在港島南端一帶？", "zh-CN": "图中哪个地点在港岛南端一带？", "en": "Which place lies near the south of the island?" },
+      "answer": { "zh-HK": "赤柱。它在黃泥涌峽以南。", "zh-CN": "赤柱。它在黄泥涌峡以南。", "en": "Stanley, south of Wong Nai Chung Gap." },
+      "points": [
+        { "type": "site", "x": 281, "y": 168, "dx": 0, "dy": -15, "label": {"zh-HK": "九龍東", "zh-CN": "九龙东", "en": "E. Kowloon"} },
+        { "type": "site", "x": 244, "y": 191, "dx": 11, "dy": 18, "label": {"zh-HK": "北角", "zh-CN": "北角", "en": "North Point"} },
+        { "type": "site", "x": 181, "y": 205, "dx": -12, "dy": 3, "label": {"zh-HK": "中環", "zh-CN": "中环", "en": "Central"} },
+        { "type": "battle", "x": 236, "y": 236, "dx": -10, "dy": 7, "label": {"zh-HK": "黃泥涌峽", "zh-CN": "黄泥涌峡", "en": "Wong Nai Chung Gap"} },
+        { "type": "site", "x": 263, "y": 287, "dx": 11, "dy": 5, "label": {"zh-HK": "赤柱", "zh-CN": "赤柱", "en": "Stanley"} }
+      ],
+      "paths": [
+        { "type": "move", "d": "M277 171 L250 187" }
+      ]
+    },
+    {
       "topicId": "civil-war",
       "section": "civil-war-overview",
       "base": "empire",
@@ -79,6 +147,26 @@
         { "type": "site", "x": 240, "y": 41, "dx": 11, "dy": 6, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} },
         { "type": "site", "x": 296, "y": 237, "dx": 10, "dy": 5, "label": {"zh-HK": "台北", "zh-CN": "台北", "en": "Taipei"} },
         { "type": "water", "x": 258, "y": 298, "dx": 0, "dy": 0, "label": {"zh-HK": "台灣海峽", "zh-CN": "台湾海峡", "en": "Taiwan Strait"} }
+      ],
+      "paths": []
+    },
+    {
+      "id": "detail-civil-war",
+      "topicId": "civil-war",
+      "section": "civil-war-overview",
+      "base": "central",
+      "label": { "zh-HK": "三大戰役", "zh-CN": "三大战役", "en": "Three campaigns" },
+      "era": { "zh-HK": "1948 至 1949 年", "zh-CN": "1948 至 1949 年", "en": "1948–1949" },
+      "title": { "zh-HK": "從北方到淮海戰場", "zh-CN": "从北方到淮海战场", "en": "From the northeast to the Huai region" },
+      "reading": { "zh-HK": "每個交叉符號標出一場戰役的代表地點，並非整個戰場。錦州、天津和徐州分別對應遼瀋、平津和淮海戰役。", "zh-CN": "每个交叉符号标出一场战役的代表地点，并非整个战场。锦州、天津和徐州分别对应辽沈、平津和淮海战役。", "en": "Each cross marks one location in a wider campaign. Jinzhou, Tianjin and Xuzhou represent the Liaoshen, Pingjin and Huaihai campaigns respectively." },
+      "question": { "zh-HK": "哪個戰場標記最靠近南京？", "zh-CN": "哪个战场标记最靠近南京？", "en": "Which campaign marker is closest to Nanjing?" },
+      "answer": { "zh-HK": "徐州。淮海戰役涉及徐州及周邊廣大地區。", "zh-CN": "徐州。淮海战役涉及徐州及周边广大地区。", "en": "Xuzhou. The Huaihai campaign extended over a wide area around it." },
+      "points": [
+        { "type": "battle", "x": 322, "y": 28, "dx": -12, "dy": 6, "label": {"zh-HK": "錦州", "zh-CN": "锦州", "en": "Jinzhou"} },
+        { "type": "battle", "x": 259, "y": 66, "dx": -12, "dy": 6, "label": {"zh-HK": "天津", "zh-CN": "天津", "en": "Tianjin"} },
+        { "type": "battle", "x": 259, "y": 158, "dx": -12, "dy": 6, "label": {"zh-HK": "徐州", "zh-CN": "徐州", "en": "Xuzhou"} },
+        { "type": "capital", "x": 285, "y": 200, "dx": 10, "dy": 6, "label": {"zh-HK": "南京", "zh-CN": "南京", "en": "Nanjing"} },
+        { "type": "water", "x": 304, "y": 79, "dx": 0, "dy": 0, "label": {"zh-HK": "渤海", "zh-CN": "渤海", "en": "Bohai"} }
       ],
       "paths": []
     }
@@ -108,6 +196,28 @@
       ]
     },
     {
+      "id": "detail-prc-to-1978",
+      "topicId": "prc-to-1978",
+      "section": "foreign-policy",
+      "base": "canal",
+      "label": { "zh-HK": "尼克遜訪華", "zh-CN": "尼克逊访华", "en": "Nixon in China" },
+      "era": { "zh-HK": "1972 年 2 月", "zh-CN": "1972 年 2 月", "en": "February 1972" },
+      "title": { "zh-HK": "從北京到長江三角洲", "zh-CN": "从北京到长江三角洲", "en": "From Beijing to the Yangzi delta" },
+      "reading": { "zh-HK": "美國總統尼克遜訪華期間先到北京，再到杭州、上海。箭頭連接訪問城市，不代表實際飛行航線。", "zh-CN": "美国总统尼克逊访华期间先到北京，再到杭州、上海。箭头连接访问城市，不代表实际飞行航线。", "en": "US President Richard Nixon visited Beijing, Hangzhou and Shanghai in turn. Arrows show the order of cities, not actual flight paths." },
+      "question": { "zh-HK": "哪兩站的直線距離最短？", "zh-CN": "哪两站的直线距离最短？", "en": "Which two stops lie closest together?" },
+      "answer": { "zh-HK": "杭州與上海，兩地均在長江三角洲地區。", "zh-CN": "杭州与上海，两地均在长江三角洲地区。", "en": "Hangzhou and Shanghai, both in the Yangzi delta." },
+      "points": [
+        { "type": "capital", "x": 228, "y": 50, "dx": -11, "dy": 6, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} },
+        { "type": "site", "x": 303, "y": 280, "dx": -12, "dy": 7, "label": {"zh-HK": "杭州", "zh-CN": "杭州", "en": "Hangzhou"} },
+        { "type": "site", "x": 329, "y": 257, "dx": 0, "dy": -14, "label": {"zh-HK": "上海", "zh-CN": "上海", "en": "Shanghai"} },
+        { "type": "water", "x": 246, "y": 235, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ],
+      "paths": [
+        { "type": "move", "d": "M230 61 Q278 134 302 270" },
+        { "type": "move", "d": "M309 275 L324 260" }
+      ]
+    },
+    {
       "topicId": "reform-opening",
       "section": "hk-reform-role",
       "base": "estuary",
@@ -128,6 +238,28 @@
       "paths": [
         { "type": "trade", "d": "M249 81 Q254 151 306 184 L327 239" }
       ]
+    },
+    {
+      "id": "detail-reform-opening",
+      "topicId": "reform-opening",
+      "section": "reform-measures",
+      "base": "coast",
+      "label": { "zh-HK": "首批經濟特區", "zh-CN": "首批经济特区", "en": "First special zones" },
+      "era": { "zh-HK": "1980 年", "zh-CN": "1980 年", "en": "1980" },
+      "title": { "zh-HK": "沿海四個經濟特區", "zh-CN": "沿海四个经济特区", "en": "Four coastal special economic zones" },
+      "reading": { "zh-HK": "深圳、珠海、汕頭和廈門是首批經濟特區。另標香港、澳門和台灣，方便比較各特區對外聯繫的地理條件。", "zh-CN": "深圳、珠海、汕头和厦门是首批经济特区。另标香港、澳门和台湾，方便比较各特区对外联系的地理条件。", "en": "Shenzhen, Zhuhai, Shantou and Xiamen were the first special economic zones. Hong Kong, Macao and Taiwan provide reference points for external links." },
+      "question": { "zh-HK": "哪個特區位於福建沿海，隔海面向台灣？", "zh-CN": "哪个特区位于福建沿海，隔海面向台湾？", "en": "Which zone on the Fujian coast faces Taiwan?" },
+      "answer": { "zh-HK": "廈門，其餘三個特區都在廣東。", "zh-CN": "厦门，其余三个特区都在广东。", "en": "Xiamen. The other three zones are in Guangdong." },
+      "points": [
+        { "type": "site", "x": 111, "y": 172, "dx": 12, "dy": -6, "label": {"zh-HK": "深圳", "zh-CN": "深圳", "en": "Shenzhen"} },
+        { "type": "site", "x": 93, "y": 183, "dx": -10, "dy": -10, "label": {"zh-HK": "珠海", "zh-CN": "珠海", "en": "Zhuhai"} },
+        { "type": "site", "x": 207, "y": 141, "dx": 0, "dy": -15, "label": {"zh-HK": "汕頭", "zh-CN": "汕头", "en": "Shantou"} },
+        { "type": "site", "x": 258, "y": 98, "dx": 0, "dy": -14, "label": {"zh-HK": "廈門", "zh-CN": "厦门", "en": "Xiamen"} },
+        { "type": "region", "x": 116, "y": 200, "dx": 10, "dy": 5, "label": {"zh-HK": "香港", "zh-CN": "香港", "en": "Hong Kong"} },
+        { "type": "region", "x": 86, "y": 202, "dx": -10, "dy": 5, "label": {"zh-HK": "澳門", "zh-CN": "澳门", "en": "Macao"} },
+        { "type": "region", "x": 356, "y": 124, "dx": 0, "dy": 0, "label": {"zh-HK": "台灣", "zh-CN": "台湾", "en": "Taiwan"} }
+      ],
+      "paths": []
     }
   ]
 }

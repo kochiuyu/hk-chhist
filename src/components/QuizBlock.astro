@@ -2,7 +2,7 @@
 import MapDrawing from './MapDrawing.astro';
 import QuizProgress from './QuizProgress.astro';
 import { localeHref } from '../lib/i18n';
-import { getPeriod, topicPath, lessonLabel, imagesByQuestion, mapsByTopic, uiText } from '../lib/data';
+import { getPeriod, topicPath, lessonLabel, imagesByQuestion, mapKey, mapsById, uiText } from '../lib/data';
 import type { Locale, QuizQuestion } from '../lib/types';
 
 interface Props {
@@ -42,7 +42,7 @@ const base = import.meta.env.BASE_URL;
   <div id="questions">
     {questions.map((question, index) => {
       const image = question.imageFrom ? imagesByQuestion.get(question.imageFrom) : question.image;
-      const map = question.map && mapsByTopic.get(question.topicId);
+      const map = question.map && mapsById.get(question.map === true ? question.topicId : question.map);
       const answer = question.options[question.answer][locale];
       const noteHref = `${localeHref(locale, topicPath(question.periodId, question.topicId), base)}#${question.noteAnchor}`;
       return (
@@ -109,7 +109,7 @@ const base = import.meta.env.BASE_URL;
           <div class="quiz-explain" data-explain hidden>
             <div class="right-answer"><strong>{uiText('rightAnswer', locale)}</strong> · <span class="choice-letter">{String.fromCharCode(65 + question.answer)}. </span>{answer}</div>
             <p>{question.explanation[locale]}</p>
-            {map && <a href={`${localeHref(locale, `${getPeriod(question.periodId).grade}/${question.periodId}`, base)}#map-${question.topicId}`}>{uiText('atlasTopic', locale)} →</a>}
+            {map && <a href={`${localeHref(locale, `${getPeriod(question.periodId).grade}/${question.periodId}`, base)}#map-${mapKey(map)}`}>{uiText('atlasTopic', locale)} →</a>}
             <p class="no-print"><a href={noteHref}>{uiText('seeNotes', locale)}</a> · {lessonLabel(question.topicId, locale)}</p>
             <a class="continue no-print" href="#quiz-results" data-continue
               data-next={uiText('nextQuestion', locale)} data-results={uiText('viewResults', locale)}></a>

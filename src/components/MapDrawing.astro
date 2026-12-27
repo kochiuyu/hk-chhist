@@ -14,7 +14,7 @@ const keys = new Set([...map.points, ...map.paths].map((item) => String(item.typ
 const places = map.points.filter((point) => ['site', 'capital', 'battle'].includes(point.type));
 const legend = {
   capital: 'atlasCapital', site: 'atlasPlace', battle: 'atlasBattle', ties: 'atlasTies',
-  trade: 'atlasTrade', move: 'atlasMove', flight: 'atlasFlight', canal: 'atlasCanal', wall: 'atlasWall',
+  trade: 'atlasTrade', move: 'atlasMove', flight: 'atlasFlight', canal: 'atlasCanal', wall: 'atlasWall', rail: 'atlasRail',
 };
 ---
 <svg viewBox="0 0 400 310" role="img" aria-labelledby={`${id}-title`} aria-describedby={`${id}-description`}>
@@ -63,13 +63,15 @@ const legend = {
   .site circle, .capital rect { stroke: white; stroke-width: 2px; fill: var(--teal); }
   .capital rect { fill: #a23827; }
   svg .battle path { stroke: #a23827; stroke-width: 4px; }
-  svg .river { stroke: #5d939f; stroke-width: 2px; }
+  svg .lake { fill: #c4dfe0; }
+  svg .river, svg .lake { stroke: #5d939f; stroke-width: 2px; }
   svg .mountain { stroke: #866b4d; stroke-width: 1.6px; }
   svg .ties { stroke: var(--brick); stroke-width: 2px; stroke-dasharray: 3 4; }
   svg .canal { stroke: #233f94; stroke-width: 4px; stroke-linejoin: round; }
   svg .trade, svg .move, svg .flight { stroke: #a23827; stroke-width: 3.4px; stroke-linejoin: round; }
   svg .trade { stroke-dasharray: 8 4; }
   svg .flight { stroke: #28467c; stroke-dasharray: 6 3; }
+  svg .rail { stroke: #53265e; stroke-width: 4px; stroke-dasharray: 9 2 2 2; }
   svg .wall { stroke: #4f493b; stroke-dasharray: 5 1; stroke-width: 5px; }
   .legend { list-style: none; margin: 0.7rem 0 0; padding: 0; display: flex; gap: 0.35rem 1rem; flex-wrap: wrap; font-size: 0.9rem; }
   .legend li { display: flex; align-items: center; gap: 0.35rem; }
@@ -84,6 +86,7 @@ const legend = {
   i.trade { border-top: 3px dashed #a23827; }
   i.canal { border-top: 4px solid #233f94; }
   i.ties { border-top: 2px dotted var(--brick); }
+  i.rail { border-top: 4px dashed #53265e; }
   i.wall { border-top: 4px dashed #4f493b; }
   .pin { display: none; }
   @media screen {

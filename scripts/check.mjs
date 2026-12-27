@@ -407,9 +407,9 @@ const atlas = Object.assign({}, ...Object.values(grades).map((grade) => grade.ma
 walkLocalized(localSources, 's1.localSources');
 const sectionIds = new Map(allTopics.map((topic) => [topic.id, new Set(topic.sections.map((section) => section.id))]));
 // A lesson and its map link to each other. Both ends must exist in every locale.
-const mapped = new Set();
+const mapped = new Map();
 const pointTypes = ['capital', 'site', 'battle', 'region', 'water'];
-const pathTypes = ['ties', 'canal', 'trade', 'move', 'flight', 'wall', 'river', 'mountain'];
+const pathTypes = ['ties', 'canal', 'trade', 'move', 'flight', 'wall', 'rail', 'river', 'lake', 'mountain'];
 for (const period of periods) {
   const views = atlas[period.mapId];
   if (!views?.length) {
@@ -418,8 +418,9 @@ for (const period of periods) {
   }
   for (const view of views) {
     const { topicId, section, base, points, paths } = view;
-    if (mapped.has(topicId)) fail(`multiple maps for ${topicId}`);
-    mapped.add(topicId);
+    const key = view.id ?? topicId;
+    if (!key || mapped.has(key)) fail(`invalid or duplicate map id ${key}`);
+    mapped.set(key, view);
     if (!allTopics.some((topic) => topic.id === topicId && topic.periodId === period.id)) fail(`map ${topicId} in wrong period`);
     if (!sectionIds.get(topicId)?.has(section)) fail(`map ${topicId} links to missing section ${section}`);
     if (!existsSync(`public/maps/${base}.svg`)) fail(`map ${topicId} missing base ${base}`);
@@ -437,7 +438,12 @@ for (const period of periods) {
   }
 }
 for (const { id } of allTopics) {
-  if (!mapped.has(id)) fail(`missing map for ${id}`);
+  const first = mapped.get(id);
+  const second = mapped.get(`detail-${id}`);
+  if (!first || !second || first.topicId !== id || second.topicId !== id) fail(`missing map for ${id}`);
+  else if (first.base === second.base && JSON.stringify(first.points) === JSON.stringify(second.points)) {
+    fail(`duplicate atlas views for ${id}`);
+  }
 }
 
 const periodIds = new Set(s1.map((period) => period.id));
@@ -488,7 +494,8 @@ for (const question of quizzes.questions) {
     required.push(`${gradeForPeriod.get(question.periodId)}-sources`);
   }
   if (question.map) {
-    if (!mapped.has(question.topicId)) fail(`missing quiz map for ${question.id}`);
+    const key = question.map === true ? question.topicId : question.map;
+    if (mapped.get(key)?.topicId !== question.topicId) fail(`invalid quiz map for ${question.id}`);
     required.push(`${gradeForPeriod.get(question.periodId)}-maps`);
   }
   if (question.imageFrom) {
@@ -523,16 +530,20 @@ for (const set of quizzes.sets) {
 for (const { id: topicId } of allTopics) {
   const ids = quizSets.get(`topic-${topicId}`)?.questionIds ?? [];
   const lesson = ids.map((id) => questions.get(id)).filter(Boolean);
-  if (lesson.length < 10 || lesson.some((q) => q.options.length !== 4)) {
-    fail(`${topicId} needs at least ten four-choice questions`);
+  if (lesson.length < 12 || lesson.some((q) => q.options.length !== 4)) {
+    fail(`${topicId} needs at least twelve four-choice questions`);
   }
   for (const locale of LOCALES) {
     const stems = lesson.map((q) => q.stem[locale].trim());
     if (new Set(stems).size !== lesson.length) fail(`duplicate ${locale} question in ${topicId}`);
   }
   if (!lesson.some((q) => q.source)) fail(`missing source study for ${topicId}`);
-  if (lesson.filter((q) => q.image || q.imageFrom).length < 2) fail(`needs two picture questions in ${topicId}`);
-  if (lesson.filter((q) => q.map).length < 2) fail(`needs two map questions in ${topicId}`);
+  const pictures = lesson.flatMap((q) => q.image ? [q.image] : []);
+  if (new Set(pictures.map((p) => p.file)).size < 2 || new Set(pictures.map((p) => p.url)).size < 2) {
+    fail(`needs two different pictures in ${topicId}`);
+  }
+  if (!questions.get(`q-scene-${topicId}`)?.image) fail(`missing second picture for ${topicId}`);
+  if (questions.get(`q-map-detail-${topicId}`)?.map !== `detail-${topicId}`) fail(`missing second map question for ${topicId}`);
   if (!questions.get(`q-photo-${topicId}`)?.image) fail(`missing picture question for ${topicId}`);
   if (!questions.has(`q-evidence-${topicId}`)) fail(`missing evidence question for ${topicId}`);
   if (!questions.get(`q-map-${topicId}`)?.map) fail(`missing map question for ${topicId}`);

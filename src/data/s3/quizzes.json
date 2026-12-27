@@ -1023,20 +1023,261 @@
       "answer": 2,
       "explanation": { "zh-HK": "一張街景記錄某時某地。推論整個城市的變化還須比較各區資料。", "zh-CN": "一张街景记录某时某地。推论整个城市的变化还须比较各区资料。", "en": "A street view records one place and time. Citywide conclusions require evidence from other districts." },
       "imageFrom": "q-photo-reform-opening"
+    },
+    {
+      "id": "q-scene-xinhai-early-republic",
+      "topicId": "xinhai-early-republic",
+      "periodId": "republic-of-china",
+      "noteAnchor": "revolution-hk",
+      "stem": { "zh-HK": "照片中哪個細節最不支持「拍攝時所有人正在射擊」這個圖說？", "zh-CN": "照片中哪个细节最不支持「拍摄时所有人正在射击」这个图说？", "en": "Which detail most clearly challenges a caption claiming that everyone was firing at this moment?" },
+      "options": [
+        { "zh-HK": "人群站在建築物前", "zh-CN": "人群站在建筑物前", "en": "Buildings stand behind the men" },
+        { "zh-HK": "隊伍分列道路兩旁", "zh-CN": "队伍分列道路两旁", "en": "The men form more than one line" },
+        { "zh-HK": "士兵身穿軍服", "zh-CN": "士兵身穿军服", "en": "Soldiers wear uniforms" },
+        { "zh-HK": "多枝步槍相靠架在地面", "zh-CN": "多枝步枪相靠架在地面", "en": "Many rifles are stacked on the ground" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "許多槍枝已架好，部分人面向鏡頭。這幅照片不能證明拍攝前後有沒有交戰。", "zh-CN": "许多枪枝已架好，部分人面向镜头。这幅照片不能证明拍摄前后有没有交战。", "en": "Many weapons are stacked and some men face the camera. The photograph cannot settle what happened before or after the exposure." },
+      "image": {
+        "file": "history/xinhai-early-republic-detail.jpg",
+        "width": 950,
+        "height": 563,
+        "caption": { "zh-HK": "1911 年，漢口的革命軍。", "zh-CN": "1911 年，汉口的革命军。", "en": "Revolutionary troops in Hankou, 1911." },
+        "credit": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Revolutionary_soldiers_prepare_to_attack_Hankow.jpg",
+        "license": "Public domain"
+      }
+    },
+    {
+      "id": "q-map-detail-xinhai-early-republic",
+      "topicId": "xinhai-early-republic",
+      "periodId": "republic-of-china",
+      "noteAnchor": "diplomacy-may4",
+      "stem": { "zh-HK": "若要在膠濟鐵路通海的一端放上港口照片，應放在哪裏？", "zh-CN": "若要在胶济铁路通海的一端放上港口照片，应放在哪里？", "en": "Where should a port photograph go at the seaward end of the Jiaoji Railway?" },
+      "options": [
+        { "zh-HK": "上海", "zh-CN": "上海", "en": "Shanghai" },
+        { "zh-HK": "青島", "zh-CN": "青岛", "en": "Qingdao" },
+        { "zh-HK": "濟南", "zh-CN": "济南", "en": "Jinan" },
+        { "zh-HK": "北京", "zh-CN": "北京", "en": "Beijing" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "沿鐵路線向東到海邊便是青島。上海雖然也是港口，卻位於這條鐵路以南。", "zh-CN": "沿铁路线向东到海边便是青岛。上海虽然也是港口，却位于这条铁路以南。", "en": "Trace the railway east to the shore at Qingdao. Shanghai is also a port but lies well south of this railway." },
+      "map": "detail-xinhai-early-republic"
+    },
+    {
+      "id": "q-scene-kmt-cpc-relations",
+      "topicId": "kmt-cpc-relations",
+      "periodId": "republic-of-china",
+      "noteAnchor": "united-fronts",
+      "stem": { "zh-HK": "哪項細節最能幫助學生區分典禮合照和軍校日常操練的照片？", "zh-CN": "哪项细节最能帮助学生区分典礼合照和军校日常操练的照片？", "en": "Which clue best distinguishes a formal group portrait from a photograph of cadets drilling?" },
+      "options": [
+        { "zh-HK": "照片以黑白方式保存", "zh-CN": "照片以黑白方式保存", "en": "The photograph is in black and white" },
+        { "zh-HK": "背景可見建築物", "zh-CN": "背景可见建筑物", "en": "A building is visible in the background" },
+        { "zh-HK": "人物面向鏡頭在門前排好位置", "zh-CN": "人物面向镜头在门前排好位置", "en": "People posed facing the camera at an entrance" },
+        { "zh-HK": "畫面中有人穿着軍服", "zh-CN": "画面中有人穿着军服", "en": "Some people are wearing uniforms" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "合照中央與兩側的人物站定面向鏡頭。軍服和黑白色調在兩類照片中都可能出現。", "zh-CN": "合照中央与两侧的人物站定面向镜头。军服和黑白色调在两类照片中都可能出现。", "en": "The central group and flanking ranks face the camera together. Uniforms and monochrome photography could appear in either setting." },
+      "image": {
+        "file": "history/kmt-cpc-relations-detail.jpg",
+        "width": 960,
+        "height": 676,
+        "caption": { "zh-HK": "1924 年孫中山出席黃埔軍校開學典禮的合照。", "zh-CN": "1924 年孙中山出席黄埔军校开学典礼的合照。", "en": "Sun Yat-sen at the opening of Whampoa Military Academy in 1924." },
+        "credit": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Sun_Yat-sen_in_Whampoa_Military_Academy_open_ceremony.jpg",
+        "license": "Public domain"
+      }
+    },
+    {
+      "id": "q-map-detail-kmt-cpc-relations",
+      "topicId": "kmt-cpc-relations",
+      "periodId": "republic-of-china",
+      "noteAnchor": "united-fronts",
+      "stem": { "zh-HK": "沿圖中的箭頭，何處位於遵義之後、吳起鎮之前？", "zh-CN": "沿图中的箭头，何处位于遵义之后、吴起镇之前？", "en": "Following the arrows, which stop lies after Zunyi but before Wuqi?" },
+      "options": [
+        { "zh-HK": "瀘定", "zh-CN": "泸定", "en": "Luding" },
+        { "zh-HK": "瑞金", "zh-CN": "瑞金", "en": "Ruijin" },
+        { "zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou" },
+        { "zh-HK": "南京", "zh-CN": "南京", "en": "Nanjing" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "從瑞金出發，箭頭經遵義向西北至瀘定，再轉往陝北。這幅圖只追蹤中央紅軍。", "zh-CN": "从瑞金出发，箭头经遵义向西北至泸定，再转往陕北。这幅图只追踪中央红军。", "en": "From Ruijin the arrows lead via Zunyi to Luding and then north towards Shaanxi. The route shown is that of the Central Red Army." },
+      "map": "detail-kmt-cpc-relations"
+    },
+    {
+      "id": "q-scene-anti-japanese-war",
+      "topicId": "anti-japanese-war",
+      "periodId": "republic-of-china",
+      "noteAnchor": "hk-occupation",
+      "stem": { "zh-HK": "若要估計當時駐港加拿大部隊的總人數，照片的主要限制是甚麼？", "zh-CN": "若要估计当时驻港加拿大部队的总人数，照片的主要限制是什么？", "en": "Why would a headcount from this image give an uncertain estimate of total Canadian strength in Hong Kong?" },
+      "options": [
+        { "zh-HK": "畫面可能只包括部隊的一部分", "zh-CN": "画面可能只包括部队的一部分", "en": "The frame may show only part of the force" },
+        { "zh-HK": "黑白照片無法辨認人影", "zh-CN": "黑白照片无法辨认人影", "en": "Black and white conceals all outlines" },
+        { "zh-HK": "山坡遮住了所有士兵", "zh-CN": "山坡遮住了所有士兵", "en": "The hillside hides every soldier" },
+        { "zh-HK": "照片沒有拍到任何隊列", "zh-CN": "照片没有拍到任何队列", "en": "The image shows no formation" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "鏡頭只涵蓋一段隊列。要估算總人數，可核對抵港名冊和駐軍紀錄。", "zh-CN": "镜头只涵盖一段队列。要估算总人数，可核对抵港名册和驻军纪录。", "en": "The camera covers a stretch of the ranks. Arrival lists and garrison records could establish the total." },
+      "image": {
+        "file": "history/anti-japanese-war-detail.jpg",
+        "width": 300,
+        "height": 230,
+        "caption": { "zh-HK": "約 1941 年在香港的加拿大部隊。", "zh-CN": "约 1941 年在香港的加拿大部队。", "en": "Canadian troops in Hong Kong, around 1941." },
+        "credit": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Canadian_Contingent_in_Hong_Kong_-_1941.jpg",
+        "license": "Public domain"
+      }
+    },
+    {
+      "id": "q-map-detail-anti-japanese-war",
+      "topicId": "anti-japanese-war",
+      "periodId": "republic-of-china",
+      "noteAnchor": "hk-occupation",
+      "stem": { "zh-HK": "箭頭從九龍東部跨海後，最先接近哪一處？", "zh-CN": "箭头从九龙东部跨海后，最先接近哪一处？", "en": "Which location does the arrow from eastern Kowloon approach first after crossing the harbour?" },
+      "options": [
+        { "zh-HK": "中環", "zh-CN": "中环", "en": "Central" },
+        { "zh-HK": "黃泥涌峽", "zh-CN": "黄泥涌峡", "en": "Wong Nai Chung Gap" },
+        { "zh-HK": "北角", "zh-CN": "北角", "en": "North Point" },
+        { "zh-HK": "赤柱", "zh-CN": "赤柱", "en": "Stanley" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "找出跨海箭頭尖端。北角在港島北岸，黃泥涌峽則要往島內走。箭頭只概括其中一路渡海方向。", "zh-CN": "找出跨海箭头尖端。北角在港岛北岸，黄泥涌峡则要往岛内走。箭头只概括其中一路渡海方向。", "en": "Find the tip of the crossing arrow. North Point lies on the north shore and Wong Nai Chung Gap inland. The arrow sketches one crossing." },
+      "map": "detail-anti-japanese-war"
+    },
+    {
+      "id": "q-scene-civil-war",
+      "topicId": "civil-war",
+      "periodId": "republic-of-china",
+      "noteAnchor": "civil-war-overview",
+      "stem": { "zh-HK": "若只根據街道兩旁的人群，哪個圖說最穩妥？", "zh-CN": "若只根据街道两旁的人群，哪个图说最稳妥？", "en": "Which caption stays closest to the evidence along the street?" },
+      "options": [
+        { "zh-HK": "附近各省同日舉行同樣活動", "zh-CN": "附近各省同日举行同样活动", "en": "Nearby provinces held identical events that day" },
+        { "zh-HK": "隊伍經過時，街旁聚集了許多人", "zh-CN": "队伍经过时，街旁聚集了许多人", "en": "Crowds lined the route as the column passed" },
+        { "zh-HK": "所有觀眾都持同一政治立場", "zh-CN": "所有观众都持同一政治立场", "en": "All onlookers held the same political views" },
+        { "zh-HK": "全城每一戶都派了代表到場", "zh-CN": "全城每一户都派了代表到场", "en": "Every household in the city sent a representative" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "照片可見人群的位置和密度。背景、動機和政治立場需要訪談或其他文字材料補充。", "zh-CN": "照片可见人群的位置和密度。背景、动机和政治立场需要访谈或其他文字材料补充。", "en": "The image records where people stood and how closely packed they were. Their motives would require testimony or other records." },
+      "image": {
+        "file": "history/civil-war-detail.jpg",
+        "width": 780,
+        "height": 613,
+        "caption": { "zh-HK": "1949 年，解放軍進入北平的街頭景象。", "zh-CN": "1949 年，解放军进入北平的街头景象。", "en": "Street scene as the People’s Liberation Army entered Beiping, 1949." },
+        "credit": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:PLA_Enters_Peking.jpg",
+        "license": "Public domain"
+      }
+    },
+    {
+      "id": "q-map-detail-civil-war",
+      "topicId": "civil-war",
+      "periodId": "republic-of-china",
+      "noteAnchor": "civil-war-overview",
+      "stem": { "zh-HK": "只按地理位置把三個戰場標記由北往南排列，次序是甚麼？", "zh-CN": "只按地理位置把三个战场标记由北往南排列，次序是什么？", "en": "Which order runs from the northernmost battle marker to the southernmost?" },
+      "options": [
+        { "zh-HK": "天津、錦州、徐州", "zh-CN": "天津、锦州、徐州", "en": "Tianjin, Jinzhou, Xuzhou" },
+        { "zh-HK": "錦州、天津、徐州", "zh-CN": "锦州、天津、徐州", "en": "Jinzhou, Tianjin, Xuzhou" },
+        { "zh-HK": "錦州、徐州、天津", "zh-CN": "锦州、徐州、天津", "en": "Jinzhou, Xuzhou, Tianjin" },
+        { "zh-HK": "徐州、天津、錦州", "zh-CN": "徐州、天津、锦州", "en": "Xuzhou, Tianjin, Jinzhou" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "先找東北的錦州，再沿圖向下找天津和徐州。南北次序不能代替戰役的起訖日期。", "zh-CN": "先找东北的锦州，再沿图向下找天津和徐州。南北次序不能代替战役的起讫日期。", "en": "Read down from Jinzhou in the northeast to Tianjin and Xuzhou. Geographic order alone does not establish campaign dates." },
+      "map": "detail-civil-war"
+    },
+    {
+      "id": "q-scene-prc-to-1978",
+      "topicId": "prc-to-1978",
+      "periodId": "prc",
+      "noteAnchor": "founding-socialism",
+      "stem": { "zh-HK": "若要研究這次宣告如何讓在場群眾聽見，畫面中哪項線索最有用？", "zh-CN": "若要研究这次宣告如何让在场群众听见，画面中哪项线索最有用？", "en": "Which visible clue would help investigate how the crowd could hear the proclamation?" },
+      "options": [
+        { "zh-HK": "旁邊人物的衣着", "zh-CN": "旁边人物的衣着", "en": "The clothing of the officials" },
+        { "zh-HK": "講者手上的文稿", "zh-CN": "讲者手上的文稿", "en": "The paper in the speaker’s hands" },
+        { "zh-HK": "講者面前的麥克風", "zh-CN": "讲者面前的麦克风", "en": "The microphones near the speaker" },
+        { "zh-HK": "背後的窗格", "zh-CN": "背后的窗格", "en": "The latticework behind him" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "麥克風提示現場可能使用擴音設備。要確定廣播範圍，還須查電台和設備紀錄。", "zh-CN": "麦克风提示现场可能使用扩音设备。要确定广播范围，还须查电台和设备纪录。", "en": "The microphones suggest sound amplification. Broadcast and equipment records would help establish how far the speech reached." },
+      "image": {
+        "file": "history/prc-to-1978-detail.jpg",
+        "width": 771,
+        "height": 566,
+        "caption": { "zh-HK": "1949 年 10 月 1 日，毛澤東在北京宣告中華人民共和國成立。", "zh-CN": "1949 年 10 月 1 日，毛泽东在北京宣告中华人民共和国成立。", "en": "Mao Zedong announcing the founding of the People’s Republic of China in Beijing, 1 October 1949." },
+        "credit": "Wikimedia Commons (Orihara1)",
+        "url": "https://commons.wikimedia.org/wiki/File:Mao_Proclaiming_New_China.JPG",
+        "license": "Public domain"
+      }
+    },
+    {
+      "id": "q-map-detail-prc-to-1978",
+      "topicId": "prc-to-1978",
+      "periodId": "prc",
+      "noteAnchor": "foreign-policy",
+      "stem": { "zh-HK": "《上海公報》在最後一站發表。由上一站往這一站，方向大致如何？", "zh-CN": "《上海公报》在最后一站发表。由上一站往这一站，方向大致如何？", "en": "The Shanghai Communiqué was issued at the final stop. Which direction links the last two stops?" },
+      "options": [
+        { "zh-HK": "由杭州向西北", "zh-CN": "由杭州向西北", "en": "Northwest from Hangzhou" },
+        { "zh-HK": "由上海向西南", "zh-CN": "由上海向西南", "en": "Southwest from Shanghai" },
+        { "zh-HK": "由北京向正西", "zh-CN": "由北京向正西", "en": "Due west from Beijing" },
+        { "zh-HK": "由杭州向東北", "zh-CN": "由杭州向东北", "en": "Northeast from Hangzhou" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "最後一段箭頭由杭州往右上方的上海。北京至杭州才是較長的南下行程。", "zh-CN": "最后一段箭头由杭州往右上方的上海。北京至杭州才是较长的南下行程。", "en": "The last arrow points up and right from Hangzhou to Shanghai. The long southward leg connects Beijing to Hangzhou." },
+      "map": "detail-prc-to-1978"
+    },
+    {
+      "id": "q-scene-reform-opening",
+      "topicId": "reform-opening",
+      "periodId": "prc",
+      "noteAnchor": "hk-reform-role",
+      "stem": { "zh-HK": "哪兩個可見特徵最能說明港口如何把儲存與海運連起來？", "zh-CN": "哪两个可见特征最能说明港口如何把储存与海运连起来？", "en": "Which pair of features best shows the link between storage and sea transport?" },
+      "options": [
+        { "zh-HK": "市區樓宇和山坡樹木", "zh-CN": "市区楼宇和山坡树木", "en": "City buildings and wooded slopes" },
+        { "zh-HK": "遠方山脈和海面霧氣", "zh-CN": "远方山脉和海面雾气", "en": "Distant hills and haze over the water" },
+        { "zh-HK": "道路彎位和天空雲層", "zh-CN": "道路弯位和天空云层", "en": "Road bends and cloud cover" },
+        { "zh-HK": "成排貨櫃和岸邊吊機", "zh-CN": "成排货柜和岸边吊机", "en": "Rows of containers and quayside cranes" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "貨櫃先集中堆放，岸邊吊機可把貨櫃裝上船。要查目的地則要看貨運單據。", "zh-CN": "货柜先集中堆放，岸边吊机可把货柜装上船。要查目的地则要看货运单据。", "en": "The yard holds containers beside cranes that load ships. Shipping documents would be needed to identify destinations." },
+      "image": {
+        "file": "history/reform-opening-detail.jpg",
+        "width": 960,
+        "height": 540,
+        "caption": { "zh-HK": "深圳鹽田港貨櫃碼頭的俯瞰照片。", "zh-CN": "深圳盐田港货柜码头的俯瞰照片。", "en": "An elevated view of the container terminal at Yantian, Shenzhen." },
+        "credit": "Gigel.atat",
+        "url": "https://commons.wikimedia.org/wiki/File:Yantian-port_from_above.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "q-map-detail-reform-opening",
+      "topicId": "reform-opening",
+      "periodId": "prc",
+      "noteAnchor": "reform-measures",
+      "stem": { "zh-HK": "圖中哪兩個特區分別最接近香港和澳門？", "zh-CN": "图中哪两个特区分别最接近香港和澳门？", "en": "Which zones are nearest to Hong Kong and Macao respectively?" },
+      "options": [
+        { "zh-HK": "深圳、珠海", "zh-CN": "深圳、珠海", "en": "Shenzhen and Zhuhai" },
+        { "zh-HK": "珠海、深圳", "zh-CN": "珠海、深圳", "en": "Zhuhai and Shenzhen" },
+        { "zh-HK": "汕頭、廈門", "zh-CN": "汕头、厦门", "en": "Shantou and Xiamen" },
+        { "zh-HK": "廈門、汕頭", "zh-CN": "厦门、汕头", "en": "Xiamen and Shantou" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "在珠江口東側，深圳緊鄰香港。在西側，珠海與澳門相鄰。兩對地點有陸路聯繫。", "zh-CN": "在珠江口东侧，深圳紧邻香港。在西侧，珠海与澳门相邻。两对地点有陆路联系。", "en": "Shenzhen borders Hong Kong east of the estuary. Zhuhai borders Macao to the west. Both pairs have overland connections." },
+      "map": "detail-reform-opening"
     }
   ],
   "sets": [
     { "id": "s3-mixed", "kind": "s3", "title": { "zh-HK": "中三綜合自測", "zh-CN": "中三综合自测", "en": "S3 mixed self-check" }, "questionIds": ["q-xinhai-1", "q-xinhai-2", "q-kmt-2", "q-kmt-3", "q-war-2", "q-civil-2", "q-prc-1", "q-prc-3", "q-reformprc-2", "q-reformprc-3"] },
     { "id": "s3-sources", "kind": "s3", "title": { "zh-HK": "中三史料研習", "zh-CN": "中三史料研习", "en": "S3 source study" }, "questionIds": ["q-reading-xinhai-early-republic", "q-reading-kmt-cpc-relations", "q-reading-anti-japanese-war", "q-reading-civil-war", "q-reading-prc-to-1978", "q-reading-reform-opening"] },
-    { "id": "s3-maps", "kind": "s3", "title": { "zh-HK": "中三讀圖練習", "zh-CN": "中三读图练习", "en": "S3 Map practice" }, "questionIds": ["q-map-xinhai-early-republic", "q-map-kmt-cpc-relations", "q-map-anti-japanese-war", "q-map-civil-war", "q-map-prc-to-1978", "q-map-reform-opening", "q-route-xinhai-early-republic", "q-route-kmt-cpc-relations", "q-route-anti-japanese-war", "q-route-civil-war", "q-route-prc-to-1978", "q-route-reform-opening"] },
-    { "id": "s3-pictures", "kind": "s3", "title": { "zh-HK": "中三圖像研習", "zh-CN": "中三图像研习", "en": "S3 Picture study" }, "questionIds": ["q-photo-xinhai-early-republic", "q-photo-kmt-cpc-relations", "q-photo-anti-japanese-war", "q-photo-civil-war", "q-photo-prc-to-1978", "q-photo-reform-opening", "q-look-xinhai-early-republic", "q-look-kmt-cpc-relations", "q-look-anti-japanese-war", "q-look-civil-war", "q-look-prc-to-1978", "q-look-reform-opening"] },
-    { "id": "period-republic-of-china", "kind": "period", "periodId": "republic-of-china", "title": { "zh-HK": "中華民國自測", "zh-CN": "中华民国自测", "en": "Republic of China self-check" }, "questionIds": ["q-xinhai-1", "q-xinhai-2", "q-xinhai-3", "q-xinhai-4", "q-kmt-1", "q-kmt-2", "q-kmt-3", "q-war-1", "q-war-2", "q-civil-1", "q-civil-2", "q-evidence-xinhai-early-republic", "q-photo-xinhai-early-republic", "q-map-xinhai-early-republic", "q-evidence-kmt-cpc-relations", "q-photo-kmt-cpc-relations", "q-map-kmt-cpc-relations", "q-evidence-anti-japanese-war", "q-photo-anti-japanese-war", "q-map-anti-japanese-war", "q-evidence-civil-war", "q-photo-civil-war", "q-map-civil-war", "q-reading-xinhai-early-republic", "q-route-xinhai-early-republic", "q-look-xinhai-early-republic", "q-reading-kmt-cpc-relations", "q-route-kmt-cpc-relations", "q-case-kmt-cpc-relations", "q-look-kmt-cpc-relations", "q-case-anti-japanese-war", "q-apply-anti-japanese-war", "q-look-anti-japanese-war", "q-route-anti-japanese-war", "q-reading-anti-japanese-war", "q-case-civil-war", "q-reading-civil-war", "q-look-civil-war", "q-apply-civil-war", "q-route-civil-war"] },
-    { "id": "period-prc", "kind": "period", "periodId": "prc", "title": { "zh-HK": "中華人民共和國自測", "zh-CN": "中华人民共和国自测", "en": "PRC self-check" }, "questionIds": ["q-prc-1", "q-prc-2", "q-prc-3", "q-reformprc-1", "q-reformprc-2", "q-reformprc-3", "q-evidence-prc-to-1978", "q-photo-prc-to-1978", "q-map-prc-to-1978", "q-evidence-reform-opening", "q-photo-reform-opening", "q-map-reform-opening", "q-case-prc-to-1978", "q-reading-prc-to-1978", "q-look-prc-to-1978", "q-route-prc-to-1978", "q-case-reform-opening", "q-route-reform-opening", "q-reading-reform-opening", "q-look-reform-opening"] },
-    { "id": "topic-xinhai-early-republic", "kind": "topic", "periodId": "republic-of-china", "topicId": "xinhai-early-republic", "title": { "zh-HK": "辛亥革命與民初政局", "zh-CN": "辛亥革命与民初政局", "en": "1911 Revolution and early Republic" }, "questionIds": ["q-xinhai-1", "q-xinhai-2", "q-xinhai-3", "q-xinhai-4", "q-evidence-xinhai-early-republic", "q-photo-xinhai-early-republic", "q-map-xinhai-early-republic", "q-reading-xinhai-early-republic", "q-route-xinhai-early-republic", "q-look-xinhai-early-republic"] },
-    { "id": "topic-kmt-cpc-relations", "kind": "topic", "periodId": "republic-of-china", "topicId": "kmt-cpc-relations", "title": { "zh-HK": "國共合作與分裂", "zh-CN": "国共合作与分裂", "en": "KMT-CPC cooperation and split" }, "questionIds": ["q-kmt-1", "q-kmt-2", "q-kmt-3", "q-evidence-kmt-cpc-relations", "q-photo-kmt-cpc-relations", "q-map-kmt-cpc-relations", "q-reading-kmt-cpc-relations", "q-route-kmt-cpc-relations", "q-case-kmt-cpc-relations", "q-look-kmt-cpc-relations"] },
-    { "id": "topic-anti-japanese-war", "kind": "topic", "periodId": "republic-of-china", "topicId": "anti-japanese-war", "title": { "zh-HK": "日本侵華與抗日戰爭", "zh-CN": "日本侵华与抗日战争", "en": "Japanese invasion and Anti-Japanese War" }, "questionIds": ["q-war-1", "q-war-2", "q-evidence-anti-japanese-war", "q-photo-anti-japanese-war", "q-map-anti-japanese-war", "q-case-anti-japanese-war", "q-apply-anti-japanese-war", "q-look-anti-japanese-war", "q-route-anti-japanese-war", "q-reading-anti-japanese-war"] },
-    { "id": "topic-civil-war", "kind": "topic", "periodId": "republic-of-china", "topicId": "civil-war", "title": { "zh-HK": "國共內戰", "zh-CN": "国共内战", "en": "Chinese Civil War" }, "questionIds": ["q-civil-1", "q-civil-2", "q-evidence-civil-war", "q-photo-civil-war", "q-map-civil-war", "q-case-civil-war", "q-reading-civil-war", "q-look-civil-war", "q-apply-civil-war", "q-route-civil-war"] },
-    { "id": "topic-prc-to-1978", "kind": "topic", "periodId": "prc", "topicId": "prc-to-1978", "title": { "zh-HK": "建國至 1978 年間的內政與外交", "zh-CN": "建国至 1978 年间的内政与外交", "en": "PRC domestic affairs and diplomacy to 1978" }, "questionIds": ["q-prc-1", "q-prc-2", "q-prc-3", "q-evidence-prc-to-1978", "q-photo-prc-to-1978", "q-map-prc-to-1978", "q-case-prc-to-1978", "q-reading-prc-to-1978", "q-look-prc-to-1978", "q-route-prc-to-1978"] },
-    { "id": "topic-reform-opening", "kind": "topic", "periodId": "prc", "topicId": "reform-opening", "title": { "zh-HK": "改革開放政策", "zh-CN": "改革开放政策", "en": "Reform and opening" }, "questionIds": ["q-reformprc-1", "q-reformprc-2", "q-reformprc-3", "q-evidence-reform-opening", "q-photo-reform-opening", "q-map-reform-opening", "q-case-reform-opening", "q-route-reform-opening", "q-reading-reform-opening", "q-look-reform-opening"] }
+    { "id": "s3-maps", "kind": "s3", "title": { "zh-HK": "中三讀圖練習", "zh-CN": "中三读图练习", "en": "S3 Map practice" }, "questionIds": ["q-map-xinhai-early-republic", "q-map-detail-xinhai-early-republic", "q-map-kmt-cpc-relations", "q-map-detail-kmt-cpc-relations", "q-map-anti-japanese-war", "q-map-detail-anti-japanese-war", "q-map-civil-war", "q-map-detail-civil-war", "q-map-prc-to-1978", "q-map-detail-prc-to-1978", "q-map-reform-opening", "q-map-detail-reform-opening", "q-route-xinhai-early-republic", "q-route-kmt-cpc-relations", "q-route-anti-japanese-war", "q-route-civil-war", "q-route-prc-to-1978", "q-route-reform-opening"] },
+    { "id": "s3-pictures", "kind": "s3", "title": { "zh-HK": "中三圖像研習", "zh-CN": "中三图像研习", "en": "S3 Picture study" }, "questionIds": ["q-photo-xinhai-early-republic", "q-scene-xinhai-early-republic", "q-photo-kmt-cpc-relations", "q-scene-kmt-cpc-relations", "q-photo-anti-japanese-war", "q-scene-anti-japanese-war", "q-photo-civil-war", "q-scene-civil-war", "q-photo-prc-to-1978", "q-scene-prc-to-1978", "q-photo-reform-opening", "q-scene-reform-opening", "q-look-xinhai-early-republic", "q-look-kmt-cpc-relations", "q-look-anti-japanese-war", "q-look-civil-war", "q-look-prc-to-1978", "q-look-reform-opening"] },
+    { "id": "period-republic-of-china", "kind": "period", "periodId": "republic-of-china", "title": { "zh-HK": "中華民國自測", "zh-CN": "中华民国自测", "en": "Republic of China self-check" }, "questionIds": ["q-xinhai-1", "q-xinhai-2", "q-xinhai-3", "q-xinhai-4", "q-kmt-1", "q-kmt-2", "q-kmt-3", "q-war-1", "q-war-2", "q-civil-1", "q-civil-2", "q-evidence-xinhai-early-republic", "q-photo-xinhai-early-republic", "q-scene-xinhai-early-republic", "q-map-xinhai-early-republic", "q-map-detail-xinhai-early-republic", "q-evidence-kmt-cpc-relations", "q-photo-kmt-cpc-relations", "q-scene-kmt-cpc-relations", "q-map-kmt-cpc-relations", "q-map-detail-kmt-cpc-relations", "q-evidence-anti-japanese-war", "q-photo-anti-japanese-war", "q-scene-anti-japanese-war", "q-map-anti-japanese-war", "q-map-detail-anti-japanese-war", "q-evidence-civil-war", "q-photo-civil-war", "q-scene-civil-war", "q-map-civil-war", "q-map-detail-civil-war", "q-reading-xinhai-early-republic", "q-route-xinhai-early-republic", "q-look-xinhai-early-republic", "q-reading-kmt-cpc-relations", "q-route-kmt-cpc-relations", "q-case-kmt-cpc-relations", "q-look-kmt-cpc-relations", "q-case-anti-japanese-war", "q-apply-anti-japanese-war", "q-look-anti-japanese-war", "q-route-anti-japanese-war", "q-reading-anti-japanese-war", "q-case-civil-war", "q-reading-civil-war", "q-look-civil-war", "q-apply-civil-war", "q-route-civil-war"] },
+    { "id": "period-prc", "kind": "period", "periodId": "prc", "title": { "zh-HK": "中華人民共和國自測", "zh-CN": "中华人民共和国自测", "en": "PRC self-check" }, "questionIds": ["q-prc-1", "q-prc-2", "q-prc-3", "q-reformprc-1", "q-reformprc-2", "q-reformprc-3", "q-evidence-prc-to-1978", "q-photo-prc-to-1978", "q-scene-prc-to-1978", "q-map-prc-to-1978", "q-map-detail-prc-to-1978", "q-evidence-reform-opening", "q-photo-reform-opening", "q-scene-reform-opening", "q-map-reform-opening", "q-map-detail-reform-opening", "q-case-prc-to-1978", "q-reading-prc-to-1978", "q-look-prc-to-1978", "q-route-prc-to-1978", "q-case-reform-opening", "q-route-reform-opening", "q-reading-reform-opening", "q-look-reform-opening"] },
+    { "id": "topic-xinhai-early-republic", "kind": "topic", "periodId": "republic-of-china", "topicId": "xinhai-early-republic", "title": { "zh-HK": "辛亥革命與民初政局", "zh-CN": "辛亥革命与民初政局", "en": "1911 Revolution and early Republic" }, "questionIds": ["q-xinhai-1", "q-xinhai-2", "q-xinhai-3", "q-xinhai-4", "q-evidence-xinhai-early-republic", "q-photo-xinhai-early-republic", "q-scene-xinhai-early-republic", "q-map-xinhai-early-republic", "q-map-detail-xinhai-early-republic", "q-reading-xinhai-early-republic", "q-route-xinhai-early-republic", "q-look-xinhai-early-republic"] },
+    { "id": "topic-kmt-cpc-relations", "kind": "topic", "periodId": "republic-of-china", "topicId": "kmt-cpc-relations", "title": { "zh-HK": "國共合作與分裂", "zh-CN": "国共合作与分裂", "en": "KMT-CPC cooperation and split" }, "questionIds": ["q-kmt-1", "q-kmt-2", "q-kmt-3", "q-evidence-kmt-cpc-relations", "q-photo-kmt-cpc-relations", "q-scene-kmt-cpc-relations", "q-map-kmt-cpc-relations", "q-map-detail-kmt-cpc-relations", "q-reading-kmt-cpc-relations", "q-route-kmt-cpc-relations", "q-case-kmt-cpc-relations", "q-look-kmt-cpc-relations"] },
+    { "id": "topic-anti-japanese-war", "kind": "topic", "periodId": "republic-of-china", "topicId": "anti-japanese-war", "title": { "zh-HK": "日本侵華與抗日戰爭", "zh-CN": "日本侵华与抗日战争", "en": "Japanese invasion and Anti-Japanese War" }, "questionIds": ["q-war-1", "q-war-2", "q-evidence-anti-japanese-war", "q-photo-anti-japanese-war", "q-scene-anti-japanese-war", "q-map-anti-japanese-war", "q-map-detail-anti-japanese-war", "q-case-anti-japanese-war", "q-apply-anti-japanese-war", "q-look-anti-japanese-war", "q-route-anti-japanese-war", "q-reading-anti-japanese-war"] },
+    { "id": "topic-civil-war", "kind": "topic", "periodId": "republic-of-china", "topicId": "civil-war", "title": { "zh-HK": "國共內戰", "zh-CN": "国共内战", "en": "Chinese Civil War" }, "questionIds": ["q-civil-1", "q-civil-2", "q-evidence-civil-war", "q-photo-civil-war", "q-scene-civil-war", "q-map-civil-war", "q-map-detail-civil-war", "q-case-civil-war", "q-reading-civil-war", "q-look-civil-war", "q-apply-civil-war", "q-route-civil-war"] },
+    { "id": "topic-prc-to-1978", "kind": "topic", "periodId": "prc", "topicId": "prc-to-1978", "title": { "zh-HK": "建國至 1978 年間的內政與外交", "zh-CN": "建国至 1978 年间的内政与外交", "en": "PRC domestic affairs and diplomacy to 1978" }, "questionIds": ["q-prc-1", "q-prc-2", "q-prc-3", "q-evidence-prc-to-1978", "q-photo-prc-to-1978", "q-scene-prc-to-1978", "q-map-prc-to-1978", "q-map-detail-prc-to-1978", "q-case-prc-to-1978", "q-reading-prc-to-1978", "q-look-prc-to-1978", "q-route-prc-to-1978"] },
+    { "id": "topic-reform-opening", "kind": "topic", "periodId": "prc", "topicId": "reform-opening", "title": { "zh-HK": "改革開放政策", "zh-CN": "改革开放政策", "en": "Reform and opening" }, "questionIds": ["q-reformprc-1", "q-reformprc-2", "q-reformprc-3", "q-evidence-reform-opening", "q-photo-reform-opening", "q-scene-reform-opening", "q-map-reform-opening", "q-map-detail-reform-opening", "q-case-reform-opening", "q-route-reform-opening", "q-reading-reform-opening", "q-look-reform-opening"] }
   ]
 }
