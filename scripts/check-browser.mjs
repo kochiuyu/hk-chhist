@@ -11,6 +11,7 @@ const data = (name, grade = 's1') => JSON.parse(readFileSync(`src/data/${grade}/
 const grades = ['s1', 's2', 's3'];
 const periods = grades.flatMap((grade) => data('periods', grade).map((period) => ({ ...period, grade })));
 const topics = grades.flatMap((grade) => data('topics', grade).map((topic) => ({ ...topic, grade })));
+const visuals = new Map(grades.flatMap((grade) => data('visuals', grade)).map((v) => [v.topicId, v]));
 const figures = grades.flatMap((grade) => data('figures', grade));
 const glossary = grades.flatMap((grade) => data('glossary', grade));
 const lookupExamples = [
@@ -78,6 +79,40 @@ async function checkMaps(page, root) {
   }
 }
 
+async function checkLessonVisual(page, topic, locale) {
+  const { section, map, photo, question, answer } = visuals.get(topic.id);
+  const id = `visual-${topic.id}`;
+  assert(await page.locator(`.shortcuts a[href="#${id}"]`).isVisible());
+  const panel = page.locator(`#${section} #${id}`);
+  assert.deepEqual(await panel.locator('svg .letter').allTextContents(), ['A', 'B']);
+  assert(await panel.locator('svg').evaluate((svg) => {
+    const bounds = svg.getBoundingClientRect();
+    const labels = [...svg.querySelectorAll('text:not(.letter), circle')].map((node) => node.getBoundingClientRect());
+    return labels.every((a, i) => a.left >= bounds.left && a.right <= bounds.right
+      && a.top >= bounds.top && a.bottom <= bounds.bottom && labels.slice(i + 1).every((b) =>
+        a.right <= b.left || b.right <= a.left || a.bottom <= b.top || b.bottom <= a.top));
+  }), `Crowded map on ${page.url()}`);
+  assert.deepEqual(await panel.locator('li span').allTextContents(),
+    [...map.notes, ...photo.notes.map((n) => n.text)].map((text) => text[locale]));
+  assert.equal(await panel.locator('img').getAttribute('alt'), photo.caption[locale]);
+  assert.equal(await panel.locator('.photograph small a').first().getAttribute('href'), photo.url);
+  assert(await panel.locator('.photo').evaluate(async (link) => {
+    const image = link.querySelector('img');
+    image.loading = 'eager';
+    await image.decode();
+    const box = image.getBoundingClientRect();
+    const pins = link.querySelectorAll('b');
+    return image.src === link.href && image.naturalWidth === +image.getAttribute('width')
+      && image.naturalHeight === +image.getAttribute('height') && pins.length === 2 && [...pins].every((pin) => {
+        const p = pin.getBoundingClientRect();
+        return p.left >= box.left && p.right <= box.right && p.top >= box.top && p.bottom <= box.bottom;
+      });
+  }), topic.id);
+  assert.equal(await panel.locator('summary').textContent(), question[locale]);
+  await panel.locator('summary').evaluate((summary) => summary.click());
+  assert.equal(await panel.locator('details[open] p:visible').textContent(), answer[locale]);
+}
+
 async function checkTermLinks(page, root, width) {
   const locale = await page.locator('html').getAttribute('lang');
   for (const size of [width, width < 800 ? 1200 : 320]) {
@@ -85,6 +120,7 @@ async function checkTermLinks(page, root, width) {
     for (const topic of topics) {
       await page.goto(`${root}${topic.grade}/${topic.periodId}/${topic.id}/`);
       await checkWidth(page);
+      await checkLessonVisual(page, topic, locale);
       assert.equal(await page.locator('.study-table tbody tr').count(), 3);
       assert((await page.locator('[data-quiz-q]').count()) >= 12);
       const passages = await page.locator('[data-quiz-q] .source blockquote').evaluateAll((nodes) =>
@@ -201,7 +237,9 @@ async function checkGradeNavigation(page, root) {
     await page.locator(`#${first.id} [data-explain] a`).first().click();
     assert(page.url().endsWith(`/${grade}/${first.periodId}/${first.topicId}/#${first.noteAnchor}`));
     await checkWidth(page);
-    await page.locator('.shortcuts a').first().click();
+    await page.locator(`.shortcuts a[href="#visual-${first.topicId}"]`).click();
+    assert(await page.locator('.lesson-visual:target svg').isVisible());
+    await page.locator(`.shortcuts a[href$="#map-${first.topicId}"]`).click();
     assert(await page.locator(`#map-${first.topicId} svg`).isVisible());
     await checkWidth(page);
     for (const name of ['timeline', 'figures', 'glossary']) {
@@ -313,9 +351,12 @@ async function checkTimeline(page, root) {
   await expand.click();
   assert.equal(await page.locator('.timeline details[open]').count(), 0);
   await page.locator('#timeline-query').fill('1915');
+  await page.waitForURL((url) => url.searchParams.get('query') === '1915');
   await page.reload();
   assert.equal(new URL(page.url()).hash, '#timeline');
   assert(await page.locator('#event-demands-1915').isVisible());
+  assert.equal(await page.locator('#timeline-query').inputValue(), '1915');
+  await page.locator('#event-yuan-death-1916').waitFor({ state: 'hidden' });
   assert(await page.locator('#event-yuan-death-1916').isHidden());
 }
 

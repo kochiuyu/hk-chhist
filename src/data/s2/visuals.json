@@ -1,0 +1,290 @@
+[
+  {
+    "topicId": "five-dynasties-song-unification",
+    "section": "five-ten",
+    "title": { "zh-HK": "五代十國｜吳越的水利", "zh-CN": "五代十国｜吴越的水利", "en": "Wuyue and water management" },
+    "map": {
+      "base": "canal",
+      "paths": [],
+      "points": [
+        { "type": "site", "x": 303, "y": 280, "dx": -17, "dy": 6, "label": {"zh-HK": "杭州", "zh-CN": "杭州", "en": "Hangzhou"} },
+        { "type": "site", "x": 186, "y": 172, "dx": 17, "dy": 5, "label": {"zh-HK": "開封", "zh-CN": "开封", "en": "Kaifeng"} },
+        { "type": "site", "x": 276, "y": 238, "dx": -12, "dy": -6, "label": {"zh-HK": "金陵", "zh-CN": "金陵", "en": "Jinling"} },
+        { "type": "site", "x": 151, "y": 98, "dx": 0, "dy": -13, "label": {"zh-HK": "太原", "zh-CN": "太原", "en": "Taiyuan"} },
+        { "type": "water", "x": 107, "y": 255, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ],
+      "notes": [
+        { "zh-HK": "吳越以杭州為都，西湖的疏浚關係到居民用水和周圍農田。", "zh-CN": "吴越以杭州为都，西湖的疏浚关系到居民用水和周围农田。", "en": "Hangzhou was Wuyue’s capital. Dredging West Lake helped supply the city and nearby fields." },
+        { "zh-HK": "開封先後是中原多個政權的都城。吳越則由錢氏統治了幾代。", "zh-CN": "开封先后是中原多个政权的都城。吴越则由钱氏统治了几代。", "en": "Several northern rulers held court at Kaifeng while the Qian family governed Wuyue for generations." }
+      ]
+    },
+    "photo": {
+      "file": "history/lesson-five-dynasties-song-unification.jpg",
+      "width": 1280,
+      "height": 960,
+      "caption": { "zh-HK": "2025 年杭州西湖。水面有石塔，遠處山麓有雷峰塔。", "zh-CN": "2025 年杭州西湖。水面有石塔，远处山麓有雷峰塔。", "en": "Hangzhou’s West Lake in 2025. A stone pagoda rises from the water, with Leifeng Pagoda beyond." },
+      "credit": "Takashishin",
+      "url": "https://commons.wikimedia.org/wiki/File:West_Lake,_Hangzhou_2025.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "notes": [
+        { "x": 26, "y": 47, "text": {"zh-HK": "湖中小塔可用來辨認前景，不能用它量出吳越時的水深。", "zh-CN": "湖中小塔可用来辨认前景，不能用它量出吴越时的水深。", "en": "The small stone pagoda marks the foreground. It cannot tell us how deep the lake was under Wuyue."} },
+        { "x": 61, "y": 35, "text": {"zh-HK": "遠處的雷峰塔是重建的。今天的景物包含多個時期的變化。", "zh-CN": "远处的雷峰塔是重建的。今天的景物包含多个时期的变化。", "en": "The distant Leifeng Pagoda is a reconstruction. The view reflects many periods of change."} }
+      ]
+    },
+    "question": { "zh-HK": "要查錢氏有沒有持續治理西湖，可再找甚麼？", "zh-CN": "要查钱氏有没有持续治理西湖，可再找什么？", "en": "What could establish whether the Qian rulers maintained the lake?" },
+    "answer": { "zh-HK": "可查負責疏浚的人員編制、清淤記錄和地方志，跟今天的景觀互相參照。", "zh-CN": "可查负责疏浚的人员编制、清淤记录和地方志，跟今天的景观互相参照。", "en": "Look for records of dredging crews, silt clearance and local gazetteers to compare with today’s landscape." }
+  },
+  {
+    "topicId": "song-politics-economy",
+    "section": "southern-trade-hk",
+    "title": { "zh-HK": "宋代｜海港背後的道路", "zh-CN": "宋代｜海港背后的道路", "en": "Roads behind a Song seaport" },
+    "map": {
+      "base": "coast",
+      "paths": [{ "type": "trade", "d": "M279 79 Q301 67 302 36" }],
+      "points": [
+        { "type": "site", "x": 279, "y": 79, "dx": -17, "dy": 6, "label": {"zh-HK": "洛陽橋", "zh-CN": "洛阳桥", "en": "Luoyang Br."} },
+        { "type": "site", "x": 302, "y": 36, "dx": -17, "dy": 6, "label": {"zh-HK": "福州", "zh-CN": "福州", "en": "Fuzhou"} },
+        { "type": "site", "x": 83, "y": 150, "dx": 12, "dy": 6, "label": {"zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou"} },
+        { "type": "site", "x": 115, "y": 183, "dx": 0, "dy": 26, "label": {"zh-HK": "香港", "zh-CN": "香港", "en": "Hong Kong"} },
+        { "type": "water", "x": 249, "y": 226, "dx": 0, "dy": 0, "label": {"zh-HK": "南海", "zh-CN": "南海", "en": "South China Sea"} }
+      ],
+      "notes": [
+        { "zh-HK": "洛陽橋在泉州城東北，跨越洛陽江口，連接城外的沿海道路。", "zh-CN": "洛阳桥在泉州城东北，跨越洛阳江口，连接城外的沿海道路。", "en": "Luoyang Bridge crosses an estuary northeast of Quanzhou, linking the city to coastal roads." },
+        { "zh-HK": "向北可通福州。貨物到海港前，可能已走過多段陸路和橋梁。", "zh-CN": "向北可通福州。货物到海港前，可能已走过多段陆路和桥梁。", "en": "The road led north towards Fuzhou. Goods could cross several stretches of road and bridge before reaching a ship." }
+      ]
+    },
+    "photo": {
+      "file": "history/lesson-song-politics-economy.jpg",
+      "width": 1280,
+      "height": 853,
+      "caption": { "zh-HK": "福建泉州洛陽橋，2017 年攝。石墩在水中排成長列，托起橋面。", "zh-CN": "福建泉州洛阳桥，2017 年摄。石墩在水中排成长列，托起桥面。", "en": "Luoyang Bridge near Quanzhou in 2017. Rows of stone piers support the deck over tidal water." },
+      "credit": "Tyg728",
+      "url": "https://commons.wikimedia.org/wiki/File:Quanzhou_Luoyang_Bridge_20170727.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "notes": [
+        { "x": 42, "y": 61, "text": {"zh-HK": "橋墩之間留有空隙，潮水可以通過。", "zh-CN": "桥墩之间留有空隙，潮水可以通过。", "en": "Openings between the piers allow tidal water to pass."} },
+        { "x": 69, "y": 67, "text": {"zh-HK": "石板連成橋面，行人過江時可以減少等候渡船的時間。", "zh-CN": "石板连成桥面，行人过江时可以减少等候渡船的时间。", "en": "A continuous stone deck reduced travellers’ dependence on ferries."} }
+      ]
+    },
+    "question": { "zh-HK": "北宋建成的橋梁怎樣支持後來的海外貿易？", "zh-CN": "北宋建成的桥梁怎样支持后来的海外贸易？", "en": "How could a Northern Song bridge help later overseas trade?" },
+    "answer": { "zh-HK": "內地貨物較容易集中到港口，卸下的進口貨也可以分運到沿線市鎮。", "zh-CN": "内地货物较容易集中到港口，卸下的进口货也可以分运到沿线市镇。", "en": "It eased the collection of cargo at the port and the distribution of imports to towns inland." }
+  },
+  {
+    "topicId": "yuan-governance",
+    "section": "yuan-ethnic",
+    "title": { "zh-HK": "元代｜糧船進入大都", "zh-CN": "元代｜粮船进入大都", "en": "Grain boats entering Yuan Dadu" },
+    "map": {
+      "base": "jingjin",
+      "paths": [{ "type": "canal", "d": "M99 109 L109 118 L135 115 Q138 168 169 185 L205 238" }, { "type": "river", "d": "M205 238 Q215 249 227 246 T250 256 L276 261" }],
+      "points": [
+        { "type": "site", "x": 99, "y": 109, "dx": 0, "dy": -22, "label": {"zh-HK": "大都", "zh-CN": "大都", "en": "Dadu"} },
+        { "type": "site", "x": 135, "y": 115, "dx": 17, "dy": 5, "label": {"zh-HK": "通州", "zh-CN": "通州", "en": "Tongzhou"} },
+        { "type": "site", "x": 205, "y": 238, "dx": -13, "dy": 6, "label": {"zh-HK": "直沽", "zh-CN": "直沽", "en": "Zhigu"} },
+        { "type": "site", "x": 56, "y": 54, "dx": 10, "dy": -5, "label": {"zh-HK": "居庸關", "zh-CN": "居庸关", "en": "Juyong Pass"} },
+        { "type": "water", "x": 327, "y": 280, "dx": 0, "dy": 0, "label": {"zh-HK": "渤海", "zh-CN": "渤海", "en": "Bohai"} }
+      ],
+      "notes": [
+        { "zh-HK": "萬寧橋位於大都城內的水道上，接近漕船卸貨的積水潭。", "zh-CN": "万宁桥位于大都城内的水道上，接近漕船卸货的积水潭。", "en": "Wanning Bridge crossed a waterway near Jishuitan, a place where grain boats unloaded in Dadu." },
+        { "zh-HK": "糧船到通州後，可經通惠河繼續向西，減少改用車馬轉運。", "zh-CN": "粮船到通州后，可经通惠河继续向西，减少改用车马转运。", "en": "From Tongzhou, the Tonghui Canal took boats west, saving transfers to carts and pack animals." }
+      ]
+    },
+    "photo": {
+      "file": "history/lesson-yuan-governance.jpg",
+      "width": 1280,
+      "height": 960,
+      "caption": { "zh-HK": "北京萬寧橋與橋下水道，2023 年攝。石橋橫跨水面，岸邊有步道。", "zh-CN": "北京万宁桥与桥下水道，2023 年摄。石桥横跨水面，岸边有步道。", "en": "Beijing’s Wanning Bridge and channel in 2023. A stone bridge crosses the water between paths." },
+      "credit": "EditQ",
+      "url": "https://commons.wikimedia.org/wiki/File:Wanning_Bridge_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "notes": [
+        { "x": 39, "y": 40, "text": {"zh-HK": "橋洞的高度和寬度限制能夠通過的船隻。", "zh-CN": "桥洞的高度和宽度限制能够通过的船只。", "en": "The arch limits the height and width of boats passing underneath."} },
+        { "x": 71, "y": 70, "text": {"zh-HK": "留意水面和堤岸的高低差。水位下降也可能令重載船擱淺。", "zh-CN": "留意水面和堤岸的高低差。水位下降也可能令重载船搁浅。", "en": "Compare the waterline with the bank. Low water can ground a heavily loaded boat."} }
+      ]
+    },
+    "question": { "zh-HK": "為何挖通河道以後還要管理水位？", "zh-CN": "为何挖通河道以后还要管理水位？", "en": "Why did a completed canal still need water management?" },
+    "answer": { "zh-HK": "水太淺船底會碰泥，太高又可能穿不過橋洞。閘壩可分段調節水位。", "zh-CN": "水太浅船底会碰泥，太高又可能穿不过桥洞。闸坝可分段调节水位。", "en": "A boat can run aground in shallow water or fail to clear a bridge in high water. Gates help regulate each reach." }
+  },
+  {
+    "topicId": "ming-autocracy",
+    "section": "late-yuan-founding",
+    "title": { "zh-HK": "明初｜江南的政治中心", "zh-CN": "明初｜江南的政治中心", "en": "The early Ming centre in the lower Yangzi" },
+    "map": {
+      "base": "canal",
+      "paths": [],
+      "points": [
+        { "type": "site", "x": 276, "y": 238, "dx": 17, "dy": 6, "label": {"zh-HK": "應天", "zh-CN": "应天", "en": "Yingtian"} },
+        { "type": "site", "x": 251, "y": 218, "dx": -17, "dy": 5, "label": {"zh-HK": "濠州", "zh-CN": "濠州", "en": "Haozhou"} },
+        { "type": "site", "x": 228, "y": 50, "dx": 0, "dy": -14, "label": {"zh-HK": "大都", "zh-CN": "大都", "en": "Dadu"} },
+        { "type": "site", "x": 186, "y": 172, "dx": 0, "dy": -13, "label": {"zh-HK": "開封", "zh-CN": "开封", "en": "Kaifeng"} },
+        { "type": "water", "x": 140, "y": 279, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ],
+      "notes": [
+        { "zh-HK": "朱元璋以應天為基地，建明後在城東的鐘山一帶營建孝陵。", "zh-CN": "朱元璋以应天为基地，建明后在城东的钟山一带营建孝陵。", "en": "Zhu Yuanzhang made Yingtian his base. After founding the Ming he built his mausoleum east of the city." },
+        { "zh-HK": "他早年在淮河流域的濠州參加紅巾軍，後來渡江取得應天。", "zh-CN": "他早年在淮河流域的濠州参加红巾军，后来渡江取得应天。", "en": "He joined the Red Turbans at Haozhou in the Huai basin before crossing the Yangzi and taking Yingtian." }
+      ]
+    },
+    "photo": {
+      "file": "history/lesson-ming-autocracy.jpg",
+      "width": 1280,
+      "height": 779,
+      "caption": { "zh-HK": "南京明孝陵神道，2007 年攝。石象分列道路兩側。", "zh-CN": "南京明孝陵神道，2007 年摄。石象分列道路两侧。", "en": "Spirit Way at the Ming Xiaoling mausoleum in Nanjing in 2007. Stone elephants flank a ceremonial road." },
+      "credit": "Kimon Berlin",
+      "url": "https://commons.wikimedia.org/wiki/File:Ming_Xiaoling_Mausoleum_Spirit_Way.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "notes": [
+        { "x": 23, "y": 44, "text": {"zh-HK": "大型石象要經採石、運輸和雕刻等工序才可安放。", "zh-CN": "大型石象要经采石、运输和雕刻等工序才可安放。", "en": "Placing such large elephants required quarrying, transport and carving."} },
+        { "x": 61, "y": 62, "text": {"zh-HK": "沿道路看向深處，動物石像成對排列，引導人往陵區走。", "zh-CN": "沿道路看向深处，动物石像成对排列，引导人往陵区走。", "en": "Pairs of animals line the route, guiding the eye towards the burial precinct."} }
+      ]
+    },
+    "question": { "zh-HK": "陵墓選址怎樣補充都城變遷的記錄？", "zh-CN": "陵墓选址怎样补充都城变迁的记录？", "en": "What does the location of this tomb add to the story of the capitals?" },
+    "answer": { "zh-HK": "明成祖遷都北京後，開國皇帝的陵墓仍在南京，保留了明初政治中心的痕跡。", "zh-CN": "明成祖迁都北京后，开国皇帝的陵墓仍在南京，保留了明初政治中心的痕迹。", "en": "After the court moved to Beijing, the founder’s tomb remained in Nanjing, marking the earlier seat of power." }
+  },
+  {
+    "topicId": "ming-rise-fall",
+    "section": "wall-beijing",
+    "title": { "zh-HK": "明代｜北方都城的供應", "zh-CN": "明代｜北方都城的供应", "en": "Supplying the Ming capital" },
+    "map": {
+      "base": "northeast",
+      "paths": [{ "type": "wall", "d": "M75 131 L96 119 L111 124 L134 131 L151 118 L168 128 L187 123 L205 130 L215 126 L234 141" }, { "type": "canal", "d": "M173 280 Q131 211 165 166 L153 144" }],
+      "points": [
+        { "type": "site", "x": 144, "y": 143, "dx": -17, "dy": 6, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} },
+        { "type": "site", "x": 165, "y": 166, "dx": 17, "dy": 6, "label": {"zh-HK": "天津", "zh-CN": "天津", "en": "Tianjin"} },
+        { "type": "region", "x": 169, "y": 117, "dx": 0, "dy": 0, "label": {"zh-HK": "長城", "zh-CN": "长城", "en": "Great Wall"} },
+        { "type": "site", "x": 233, "y": 141, "dx": 12, "dy": -9, "label": {"zh-HK": "山海關", "zh-CN": "山海关", "en": "Shanhai"} },
+        { "type": "water", "x": 267, "y": 200, "dx": 0, "dy": 0, "label": {"zh-HK": "渤海", "zh-CN": "渤海", "en": "Bohai"} }
+      ],
+      "notes": [
+        { "zh-HK": "北京靠近北方關口，便於朝廷處理防務，也需要長期供應大量糧食。", "zh-CN": "北京靠近北方关口，便于朝廷处理防务，也需要长期供应大量粮食。", "en": "Beijing was close to northern passes, helping the court manage defence. The city also needed regular grain deliveries." },
+        { "zh-HK": "天津一帶連接海路和內河，漕糧經此北上，供應京城。", "zh-CN": "天津一带连接海路和内河，漕粮经此北上，供应京城。", "en": "Sea routes and inland waterways met around Tianjin. Grain passed through on its way north." }
+      ]
+    },
+    "photo": {
+      "file": "history/lesson-ming-rise-fall.jpg",
+      "width": 1280,
+      "height": 640,
+      "caption": { "zh-HK": "2012 年從景山向南望紫禁城。中央殿宇沿直線排列，兩旁建有院落。", "zh-CN": "2012 年从景山向南望紫禁城。中央殿宇沿直线排列，两旁建有院落。", "en": "Looking south over the Forbidden City from Jingshan in 2012. Halls line a central axis between courtyards." },
+      "credit": "Pixelflake",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "notes": [
+        { "x": 49, "y": 61, "text": {"zh-HK": "從近處向遠處找屋頂的中心，看看它們怎樣排成一線。", "zh-CN": "从近处向远处找屋顶的中心，看看它们怎样排成一线。", "en": "Trace the centres of successive roofs to find the main axis."} },
+        { "x": 76, "y": 80, "text": {"zh-HK": "軸線旁邊還有許多院落，從高處較容易看出規模。", "zh-CN": "轴线旁边还有许多院落，从高处较容易看出规模。", "en": "The elevated view reveals the extent of the courtyards beside the axis."} }
+      ]
+    },
+    "question": { "zh-HK": "皇宮的規模與漕運有何關係？", "zh-CN": "皇宫的规模与漕运有何关系？", "en": "How did palace life depend on water transport?" },
+    "answer": { "zh-HK": "宮廷、官署和守軍都要定期取得糧食。照片能顯示建築規模，實際用糧須查帳冊。", "zh-CN": "宫廷、官署和守军都要定期取得粮食。照片能显示建筑规模，实际用粮须查帐册。", "en": "The court, officials and troops needed regular food supplies. The view suggests scale. Accounts would establish quantities." }
+  },
+  {
+    "topicId": "qing-multiethnic",
+    "section": "unification-golden",
+    "title": { "zh-HK": "1644 年｜山海關內外", "zh-CN": "1644 年｜山海关内外", "en": "The two sides of Shanhai Pass in 1644" },
+    "map": {
+      "base": "northeast",
+      "paths": [{ "type": "wall", "d": "M75 131 L96 119 L111 124 L134 131 L151 118 L168 128 L187 123 L205 130 L215 126 L234 141" }, { "type": "move", "d": "M331 90 L279 98 L243 129 M221 144 Q193 156 158 144" }],
+      "points": [
+        { "type": "site", "x": 234, "y": 141, "dx": 18, "dy": 5, "label": {"zh-HK": "山海關", "zh-CN": "山海关", "en": "Shanhai"} },
+        { "type": "site", "x": 144, "y": 143, "dx": -17, "dy": 6, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} },
+        { "type": "site", "x": 331, "y": 90, "dx": -11, "dy": -6, "label": {"zh-HK": "盛京", "zh-CN": "盛京", "en": "Shengjing"} },
+        { "type": "region", "x": 200, "y": 130, "dx": 0, "dy": -22, "label": {"zh-HK": "長城", "zh-CN": "长城", "en": "Great Wall"} },
+        { "type": "water", "x": 245, "y": 182, "dx": 0, "dy": 0, "label": {"zh-HK": "渤海", "zh-CN": "渤海", "en": "Bohai"} }
+      ],
+      "notes": [
+        { "zh-HK": "山海關在山地和渤海之間，由遼西沿海向關內進軍要經過這條狹道。", "zh-CN": "山海关在山地和渤海之间，由辽西沿海向关内进军要经过这条狭道。", "en": "Shanhai Pass controlled a narrow coastal approach between the hills and the Bohai Sea." },
+        { "zh-HK": "北京在關西。清軍入關後向北京推進，朝廷其後從盛京遷來。", "zh-CN": "北京在关西。清军入关后向北京推进，朝廷其后从盛京迁来。", "en": "Beijing lies west of the pass. Qing forces advanced there and the court later moved from Shengjing." }
+      ]
+    },
+    "photo": {
+      "file": "history/lesson-qing-multiethnic.jpg",
+      "width": 1280,
+      "height": 600,
+      "caption": { "zh-HK": "1995 年山海關老龍頭景觀。城牆延伸至海邊，城臺高出牆面。", "zh-CN": "1995 年山海关老龙头景观。城墙延伸至海边，城台高出墙面。", "en": "The Old Dragon’s Head at Shanhai Pass in 1995. A tower rises above a wall reaching the sea." },
+      "credit": "Prince Roy",
+      "url": "https://commons.wikimedia.org/wiki/File:Old_Dragon%27s_Head_of_Great_Wall.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "notes": [
+        { "x": 27, "y": 37, "text": {"zh-HK": "高出的城臺有利於觀察海岸和來路。", "zh-CN": "高出的城台有利于观察海岸和来路。", "en": "The raised tower gives a view along the coast and the approaches."} },
+        { "x": 58, "y": 79, "text": {"zh-HK": "海水迫近牆腳，沿岸前進的陸軍可以繞行的空間很小。", "zh-CN": "海水迫近墙脚，沿岸前进的陆军可以绕行的空间很小。", "en": "The water leaves little room for forces on land to go around the wall."} }
+      ]
+    },
+    "question": { "zh-HK": "有這樣的地勢，清軍為何仍能入關？", "zh-CN": "有这样的地势，清军为何仍能入关？", "en": "How could Qing troops enter despite this terrain?" },
+    "answer": { "zh-HK": "明將吳三桂與清軍合力對付李自成。關口能否阻擋軍隊，也取決於守將的選擇。", "zh-CN": "明将吴三桂与清军合力对付李自成。关口能否阻挡军队，也取决于守将的选择。", "en": "Ming commander Wu Sangui joined Qing forces against Li Zicheng. A pass also depended on its defenders’ decisions." }
+  },
+  {
+    "topicId": "qing-external-internal",
+    "section": "boxer",
+    "title": { "zh-HK": "1900 年｜從大沽到北京", "zh-CN": "1900 年｜从大沽到北京", "en": "From Dagu to Beijing in 1900" },
+    "map": {
+      "base": "jingjin",
+      "paths": [{ "type": "river", "d": "M205 238 Q215 249 227 246 T250 256 L276 261" }, { "type": "move", "d": "M276 261 L220 240 M194 227 L139 150 L108 123" }],
+      "points": [
+        { "type": "site", "x": 276, "y": 261, "dx": 18, "dy": 5, "label": {"zh-HK": "大沽", "zh-CN": "大沽", "en": "Dagu"} },
+        { "type": "site", "x": 205, "y": 238, "dx": -18, "dy": 5, "label": {"zh-HK": "天津", "zh-CN": "天津", "en": "Tianjin"} },
+        { "type": "site", "x": 100, "y": 113, "dx": -12, "dy": -10, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} },
+        { "type": "water", "x": 337, "y": 291, "dx": 0, "dy": 0, "label": {"zh-HK": "渤海", "zh-CN": "渤海", "en": "Bohai"} },
+        { "type": "water", "x": 281, "y": 217, "dx": 0, "dy": 0, "label": {"zh-HK": "海河", "zh-CN": "海河", "en": "Hai River"} }
+      ],
+      "notes": [
+        { "zh-HK": "大沽在海河入海處。從渤海登陸的軍隊要先取得進入河口的通道。", "zh-CN": "大沽在海河入海处。从渤海登陆的军队要先取得进入河口的通道。", "en": "Dagu stands at the mouth of the Hai River, controlling access from the Bohai Sea." },
+        { "zh-HK": "天津是通往北京的水陸轉運點。聯軍攻下天津後，再向西北進軍。", "zh-CN": "天津是通往北京的水陆转运点。联军攻下天津后，再向西北进军。", "en": "Tianjin linked water and land transport. Allied forces advanced northwest after taking the city." }
+      ]
+    },
+    "photo": {
+      "file": "history/lesson-qing-external-internal.jpg",
+      "width": 1280,
+      "height": 960,
+      "caption": { "zh-HK": "2024 年大沽口砲台遺址的展示。砲身置於可轉動的底座上。", "zh-CN": "2024 年大沽口砲台遗址的展示。砲身置于可转动的底座上。", "en": "A display at the Dagu forts site in 2024. A gun rests on a rotating mounting." },
+      "credit": "Vitsuha",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%B2%BD%E7%A0%B2%E5%8F%B0_%E5%A8%81%E5%AD%97%E7%A0%B2%E5%8F%B0.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "notes": [
+        { "x": 53, "y": 44, "text": {"zh-HK": "從砲管看射擊方向。守軍要讓火力覆蓋船隻接近的水面。", "zh-CN": "从砲管看射击方向。守军要让火力覆盖船只接近的水面。", "en": "Follow the barrel’s direction. Defenders needed to cover the water where ships approached."} },
+        { "x": 67, "y": 80, "text": {"zh-HK": "弧形軌道容許砲架轉動，改變瞄準方向。", "zh-CN": "弧形轨道容许砲架转动，改变瞄准方向。", "en": "A curved track allowed the mounting to turn and aim in different directions."} }
+      ]
+    },
+    "question": { "zh-HK": "《辛丑條約》要求拆除大沽等砲台，為何影響到北京？", "zh-CN": "《辛丑条约》要求拆除大沽等砲台，为何影响到北京？", "en": "Why did the Boxer Protocol’s demolition clause affect Beijing?" },
+    "answer": { "zh-HK": "拆去河口防線，加上外國可沿交通線駐兵，清廷更難控制從海岸增援北京的路線。", "zh-CN": "拆去河口防线，加上外国可沿交通线驻兵，清廷更难控制从海岸增援北京的路线。", "en": "Removing coastal defences and allowing foreign garrisons along the corridor weakened Qing control over access to Beijing." }
+  },
+  {
+    "topicId": "late-qing-reforms",
+    "section": "self-strengthening",
+    "title": { "zh-HK": "晚清｜新式學堂培養誰？", "zh-CN": "晚清｜新式学堂培养谁？", "en": "Who trained in late Qing schools?" },
+    "map": {
+      "base": "empire",
+      "paths": [],
+      "points": [
+        { "type": "site", "x": 240, "y": 41, "dx": -17, "dy": 6, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} },
+        { "type": "site", "x": 276, "y": 224, "dx": 17, "dy": 6, "label": {"zh-HK": "馬尾", "zh-CN": "马尾", "en": "Mawei"} },
+        { "type": "site", "x": 300, "y": 155, "dx": 0, "dy": -14, "label": {"zh-HK": "上海", "zh-CN": "上海", "en": "Shanghai"} },
+        { "type": "site", "x": 215, "y": 164, "dx": -12, "dy": 5, "label": {"zh-HK": "武昌", "zh-CN": "武昌", "en": "Wuchang"} },
+        { "type": "site", "x": 203, "y": 262, "dx": -12, "dy": 6, "label": {"zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou"} }
+      ],
+      "notes": [
+        { "zh-HK": "北京同文館培養翻譯，後來增設科學課程。美國人丁韙良曾任總教習。", "zh-CN": "北京同文馆培养翻译，后来增设科学课程。美国人丁韪良曾任总教习。", "en": "Beijing’s Tongwenguan trained interpreters and added science courses. W. A. P. Martin served as its head." },
+        { "zh-HK": "馬尾船政學堂重視製造和航海，學生也要學外語才能讀懂技術資料。", "zh-CN": "马尾船政学堂重视制造和航海，学生也要学外语才能读懂技术资料。", "en": "At Mawei, students of shipbuilding and navigation also needed languages to read technical material." }
+      ]
+    },
+    "photo": {
+      "file": "history/lesson-late-qing-reforms.jpg",
+      "width": 1280,
+      "height": 1659,
+      "caption": { "zh-HK": "1901 年出版的丁韙良與學生合照。眾人圍桌排列，身後有字畫。", "zh-CN": "1901 年出版的丁韪良与学生合照。众人围桌排列，身后有字画。", "en": "W. A. P. Martin and students in a photograph published in 1901. They pose around a desk in front of hanging scrolls." },
+      "credit": "Unknown photographer",
+      "url": "https://commons.wikimedia.org/wiki/File:W._A._P._Martin_%26_students.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+      "notes": [
+        { "x": 46, "y": 62, "text": {"zh-HK": "桌子放在中間，學生分坐兩側或站在後排。這樣的安排怎樣突出老師？", "zh-CN": "桌子放在中间，学生分坐两侧或站在后排。这样的安排怎样突出老师？", "en": "The desk is in the centre, with students seated on either side or standing behind. How does this arrangement draw attention to the teacher?"} },
+        { "x": 25, "y": 28, "text": {"zh-HK": "背景的漢字和書畫，顯示拍攝時選用的室內陳設。", "zh-CN": "背景的汉字和书画，显示拍摄时选用的室内陈设。", "en": "Chinese calligraphy and painting reveal the setting chosen for the portrait."} }
+      ]
+    },
+    "question": { "zh-HK": "怎樣證明這些學生學過哪些科目？", "zh-CN": "怎样证明这些学生学过哪些科目？", "en": "How could we find out which subjects these students studied?" },
+    "answer": { "zh-HK": "合照留下人物和環境，還要核對學生名冊、課表和試卷。出版年份也未必是拍攝年份。", "zh-CN": "合照留下人物和环境，还要核对学生名册、课表和试卷。出版年份也未必是拍摄年份。", "en": "Check enrolment lists, timetables and papers against the group. The publication year may differ from the date of the sitting." }
+  }
+]

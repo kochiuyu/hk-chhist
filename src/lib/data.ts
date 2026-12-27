@@ -1,3 +1,6 @@
+import s1Visuals from '../data/s1/visuals.json';
+import s2Visuals from '../data/s2/visuals.json';
+import s3Visuals from '../data/s3/visuals.json';
 import s1Maps from '../data/s1/maps.json';
 import s2Maps from '../data/s2/maps.json';
 import s3Maps from '../data/s3/maps.json';
@@ -33,6 +36,7 @@ import type {
   GradeId,
   Locale,
   LessonTable,
+  LessonVisual,
   PeriodContent,
   QuizQuestion,
   QuizSet,
@@ -45,6 +49,8 @@ import type {
 export const curriculum = curriculumJson as CurriculumFile;
 export const ui = uiJson as Record<string, Record<Locale, string>>;
 
+const visuals = [...s1Visuals, ...s2Visuals, ...s3Visuals] as LessonVisual[];
+export const visualsByTopic = new Map(visuals.map((visual) => [visual.topicId, visual]));
 const tables: LessonTable[] = [...s1Tables, ...s2Tables, ...s3Tables];
 export const tablesByTopic = new Map(tables.map((table) => [table.topicId, table]));
 export const studyMaps = { ...s1Maps, ...s2Maps, ...s3Maps } as Record<string, StudyMap[]>;

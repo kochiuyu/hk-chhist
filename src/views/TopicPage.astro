@@ -7,12 +7,13 @@ import LocalSources from '../components/LocalSources.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import SectionDates from '../components/SectionDates.astro';
+import LessonVisual from '../components/LessonVisual.astro';
 import StudyTable from '../components/StudyTable.astro';
 import QuizBlock from '../components/QuizBlock.astro';
 import { localeHref } from '../lib/i18n';
 import {
   getPeriod, getQuizSet, getTopicContent, getTopic, lessonLabel, periodLabel, periodsByGrade,
-  questionsForSet, allFigures, allGlossary, allTimeline, topicQuizId, tablesByTopic, uiText,
+  questionsForSet, allFigures, allGlossary, allTimeline, topicQuizId, tablesByTopic, visualsByTopic, uiText,
 } from '../lib/data';
 import type { Locale } from '../lib/types';
 
@@ -32,6 +33,7 @@ const figures = allFigures.filter((figure) => figure.topicIds.includes(topicId))
 const glossaryHref = localeHref(locale, 'glossary', base);
 const termIds = new Set(content.sections.flatMap((section) => Object.keys(section.terms)));
 const terms = allGlossary.filter((term) => termIds.has(term.id));
+const visual = visualsByTopic.get(topicId);
 const table = tablesByTopic.get(topicId);
 const quiz = getQuizSet(topicQuizId(topicId));
 const questions = questionsForSet(quiz);
@@ -78,6 +80,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
         </div>
       </details>
       <div class="links shortcuts">
+        {visual && <a href={`#visual-${topicId}`}>{uiText('visualStudy', locale)} ↓</a>}
         <a href={`${periodHref}#map-${topicId}`}>{uiText('lessonMap', locale)} 1 ↗</a>
         <a href={`${periodHref}#map-detail-${topicId}`}>{uiText('lessonMap', locale)} 2 ↗</a>
         <a href="#self-check">{uiText('topicQuiz', locale)} ({questions.length})</a>
@@ -128,6 +131,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
               <h4 id={`explain-${section.id}`}>{section.explanation.title[locale]}</h4>
               {section.explanation.paragraphs.map((paragraph) => <p>{paragraph[locale]}</p>)}
             </div>
+            {visual?.section === section.id && <LessonVisual {visual} {locale} />}
             <div class="case-study">
               <h4 id={`case-${section.id}`}>{section.caseStudy.title[locale]}</h4>
               {section.caseStudy.paragraphs.map((paragraph) => <p>{paragraph[locale]}</p>)}

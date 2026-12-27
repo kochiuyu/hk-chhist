@@ -1,0 +1,218 @@
+[
+  {
+    "topicId": "xinhai-early-republic",
+    "section": "revolution-hk",
+    "title": { "zh-HK": "晚清｜香港與廣州的革命網絡", "zh-CN": "晚清｜香港与广州的革命网络", "en": "Revolutionary networks in the late Qing" },
+    "map": {
+      "base": "estuary",
+      "paths": [{ "type": "move", "d": "M314 229 Q222 199 217 131 Q212 77 169 66" }],
+      "points": [
+        { "type": "site", "x": 324, "y": 239, "dx": -18, "dy": 5, "label": {"zh-HK": "香港", "zh-CN": "香港", "en": "Hong Kong"} },
+        { "type": "site", "x": 156, "y": 62, "dx": -18, "dy": 5, "label": {"zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou"} },
+        { "type": "site", "x": 217, "y": 131, "dx": -12, "dy": -4, "label": {"zh-HK": "虎門", "zh-CN": "虎门", "en": "Humen"} },
+        { "type": "site", "x": 208, "y": 256, "dx": 0, "dy": 25, "label": {"zh-HK": "澳門", "zh-CN": "澳门", "en": "Macao"} },
+        { "type": "water", "x": 181, "y": 177, "dx": 0, "dy": 0, "label": {"zh-HK": "珠江口", "zh-CN": "珠江口", "en": "Estuary"} }
+      ],
+      "notes": [
+        { "zh-HK": "孫中山在香港學醫期間，常與友人討論時局。香港也有輪船通往廣州。", "zh-CN": "孙中山在香港学医期间，常与友人讨论时局。香港也有轮船通往广州。", "en": "While studying medicine in Hong Kong, Sun Yat-sen often discussed politics with friends. Steamers linked the city to Guangzhou." },
+        { "zh-HK": "從香港經虎門可到廣州。1895 年，革命黨人計劃在廣州起事，從香港運送人員和武器。", "zh-CN": "从香港经虎门可到广州。1895 年，革命党人计划在广州起事，从香港运送人员和武器。", "en": "Guangzhou lay upriver from Humen. In 1895 revolutionaries planned an uprising there with men and arms from Hong Kong." }
+      ]
+    },
+    "photo": {
+      "file": "history/lesson-xinhai-early-republic.jpg",
+      "width": 800,
+      "height": 569,
+      "caption": { "zh-HK": "晚清「四大寇」與友人合照。前排四人坐着，後排一人站立。", "zh-CN": "晚清「四大寇」与友人合照。前排四人坐着，后排一人站立。", "en": "The “Four Bandits” and a friend in the late Qing. Four men sit in front and one stands behind." },
+      "credit": "Unknown photographer",
+      "url": "https://commons.wikimedia.org/wiki/File:Si_Da_Kou.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+      "notes": [
+        { "x": 36, "y": 47, "text": {"zh-HK": "前排左起為楊鶴齡、孫中山、陳少白、尤列。他們以「四大寇」自稱。", "zh-CN": "前排左起为杨鹤龄、孙中山、陈少白、尤列。他们以「四大寇」自称。", "en": "Seated from left are Yang Heling, Sun Yat-sen, Chan Siu-pak and Yau Lit. They called themselves the “Four Bandits”."} },
+        { "x": 59, "y": 19, "text": {"zh-HK": "站着的是關景良。只憑合照的人數，容易誤以為這個稱號包括他。", "zh-CN": "站着的是关景良。只凭合照的人数，容易误以为这个称号包括他。", "en": "Guan Jingliang stands behind them. Counting faces alone could lead us to include him in the nickname."} }
+      ]
+    },
+    "question": { "zh-HK": "合照能證明五人都參加了廣州起義嗎？", "zh-CN": "合照能证明五人都参加了广州起义吗？", "en": "Does the portrait prove all five took part in the Guangzhou uprising?" },
+    "answer": { "zh-HK": "照片顯示五人曾經聚首。要查明誰負責運送武器、誰參與起事，還要比對當時的書信和行動紀錄。", "zh-CN": "照片显示五人曾经聚首。要查明谁负责运送武器、谁参与起事，还要比对当时的书信和行动纪录。", "en": "The photograph puts them together on one occasion. Check letters and records of the operation to learn who arranged arms shipments and who joined the uprising." }
+  },
+  {
+    "topicId": "kmt-cpc-relations",
+    "section": "hk-1920s",
+    "title": { "zh-HK": "省港大罷工｜離港工人往哪裏去？", "zh-CN": "省港大罢工｜离港工人往哪里去？", "en": "Where did workers go during the Canton–Hong Kong strike?" },
+    "map": {
+      "base": "estuary",
+      "paths": [{ "type": "rail", "d": "M156 62 L194 70 L248 81 L279 126 L318 187 L334 212 L328 235" }],
+      "points": [
+        { "type": "site", "x": 328, "y": 235, "dx": -17, "dy": 5, "label": {"zh-HK": "尖沙咀", "zh-CN": "尖沙咀", "en": "Tsim Sha Tsui"} },
+        { "type": "site", "x": 156, "y": 62, "dx": -18, "dy": 5, "label": {"zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou"} },
+        { "type": "site", "x": 318, "y": 187, "dx": -12, "dy": 5, "label": {"zh-HK": "羅湖", "zh-CN": "罗湖", "en": "Lo Wu"} },
+        { "type": "site", "x": 248, "y": 81, "dx": 0, "dy": 27, "label": {"zh-HK": "東莞", "zh-CN": "东莞", "en": "Dongguan"} },
+        { "type": "site", "x": 206, "y": 260, "dx": 0, "dy": 26, "label": {"zh-HK": "澳門", "zh-CN": "澳门", "en": "Macao"} }
+      ],
+      "notes": [
+        { "zh-HK": "尖沙咀是九廣鐵路的南端。沿線北上，經羅湖可到廣東境內。", "zh-CN": "尖沙咀是九广铁路的南端。沿线北上，经罗湖可到广东境内。", "en": "Tsim Sha Tsui was the southern terminus of the Kowloon–Canton Railway. The line ran north across Lo Wu into Guangdong." },
+        { "zh-HK": "1925 年罷工期間，廣州設有罷工委員會，為離開香港的工人安排食宿。", "zh-CN": "1925 年罢工期间，广州设有罢工委员会，为离开香港的工人安排食宿。", "en": "During the 1925 strike a committee in Guangzhou arranged food and lodging for workers leaving Hong Kong." }
+      ]
+    },
+    "photo": {
+      "file": "history/lesson-kmt-cpc-relations.jpg",
+      "width": 600,
+      "height": 400,
+      "caption": { "zh-HK": "二十世紀初尖沙咀火車站附近的蒸汽火車和路軌。", "zh-CN": "二十世纪初尖沙咀火车站附近的蒸汽火车和路轨。", "en": "A steam train and tracks near Tsim Sha Tsui station in the early twentieth century." },
+      "credit": "Unknown photographer · Wrightbus (zh.wikipedia)",
+      "url": "https://commons.wikimedia.org/wiki/File:Kcr_tst_1916.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+      "notes": [
+        { "x": 29, "y": 26, "text": {"zh-HK": "火車頭後連着數節車廂。一列車可以運送許多乘客或大量貨物。", "zh-CN": "火车头后连着数节车厢。一列车可以运送许多乘客或大量货物。", "en": "Several carriages follow the engine. A single train could move many people or a large consignment of goods."} },
+        { "x": 70, "y": 62, "text": {"zh-HK": "多條路軌在站外匯合。這個位置一旦停駛，會牽連哪些地方？", "zh-CN": "多条路轨在站外汇合。这个位置一旦停驶，会牵连哪些地方？", "en": "Tracks converge outside the station. Which places along the line would feel a stoppage here?"} }
+      ]
+    },
+    "question": { "zh-HK": "工人離港時是否都乘搭火車？", "zh-CN": "工人离港时是否都乘搭火车？", "en": "Did all departing workers take the train?" },
+    "answer": { "zh-HK": "地圖顯示鐵路連接兩地，照片記錄車站設施。罷工會令交通中斷，有工人徒步北上。要估計各種走法的人數，可查當時的報章和車務紀錄。", "zh-CN": "地图显示铁路连接两地，照片记录车站设施。罢工会令交通中断，有工人徒步北上。要估计各种走法的人数，可查当时的报章和车务纪录。", "en": "The line connected the cities and the photograph shows station facilities. Strikes could disrupt services and some workers walked north. Contemporary newspapers and railway logs could help estimate numbers on each route." }
+  },
+  {
+    "topicId": "anti-japanese-war",
+    "section": "hk-occupation",
+    "title": { "zh-HK": "1941 年｜海防炮台與日軍登陸點", "zh-CN": "1941 年｜海防炮台与日军登陆点", "en": "1941 • Coastal guns and a landing site" },
+    "map": {
+      "base": "harbour",
+      "paths": [{ "type": "move", "d": "M282 117 L249 180" }],
+      "points": [
+        { "type": "site", "x": 143, "y": 220, "dx": -18, "dy": 5, "label": {"zh-HK": "摩星嶺", "zh-CN": "摩星岭", "en": "Mt Davis"} },
+        { "type": "site", "x": 243, "y": 194, "dx": 18, "dy": 6, "label": {"zh-HK": "北角", "zh-CN": "北角", "en": "North Point"} },
+        { "type": "site", "x": 200, "y": 168, "dx": 0, "dy": -18, "label": {"zh-HK": "尖沙咀", "zh-CN": "尖沙咀", "en": "Tsim Sha Tsui"} },
+        { "type": "site", "x": 229, "y": 232, "dx": 0, "dy": 32, "label": {"zh-HK": "黃泥涌峽", "zh-CN": "黄泥涌峡", "en": "Wong Nai Chung"} },
+        { "type": "region", "x": 129, "y": 84, "dx": 0, "dy": 0, "label": {"zh-HK": "九龍", "zh-CN": "九龙", "en": "Kowloon"} }
+      ],
+      "notes": [
+        { "zh-HK": "摩星嶺位於港島西端，炮台可監視維多利亞港西面入口。", "zh-CN": "摩星岭位于港岛西端，炮台可监视维多利亚港西面入口。", "en": "The Mount Davis battery on western Hong Kong Island overlooked the western approach to Victoria Harbour." },
+        { "zh-HK": "12 月 18 日晚，日軍從九龍渡海，在北角等地登陸，向港島內陸推進。", "zh-CN": "12 月 18 日晚，日军从九龙渡海，在北角等地登陆，向港岛内陆推进。", "en": "On the night of 18 December Japanese troops crossed from Kowloon, landed at North Point and other sites, and pushed inland." }
+      ]
+    },
+    "photo": {
+      "file": "history/lesson-anti-japanese-war.jpg",
+      "width": 634,
+      "height": 401,
+      "caption": { "zh-HK": "1941 年香港摩星嶺炮台。大炮和人員集中在露天炮位。", "zh-CN": "1941 年香港摩星岭炮台。大炮和人员集中在露天炮位。", "en": "Mount Davis battery, Hong Kong, in 1941. A gun and personnel occupy an open emplacement." },
+      "credit": "Unknown photographer",
+      "url": "https://commons.wikimedia.org/wiki/File:Mount_Davis_Battery_F2.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+      "notes": [
+        { "x": 30, "y": 25, "text": {"zh-HK": "比較炮身和旁邊的人，可估計這門海防炮的大小。", "zh-CN": "比较炮身和旁边的人，可估计这门海防炮的大小。", "en": "Compare the barrel with the people nearby to judge the scale of this coastal gun."} },
+        { "x": 65, "y": 50, "text": {"zh-HK": "人員站在固定炮座周圍。把這門炮調到島的另一端有甚麼困難？", "zh-CN": "人员站在固定炮座周围。把这门炮调到岛的另一端有什么困难？", "en": "People stand around a fixed mounting. What would it take to move the gun to the other end of the island?"} }
+      ]
+    },
+    "question": { "zh-HK": "日軍為何可以避開從西面入口進港？", "zh-CN": "日军为何可以避开从西面入口进港？", "en": "How could the attackers bypass the western harbour entrance?" },
+    "answer": { "zh-HK": "日軍佔領九龍後，能從港島對岸直接渡海。兩個標記顯示炮台與登陸點的相對位置。要判斷大炮能否射及登陸點，還須知道射程和地形。", "zh-CN": "日军占领九龙后，能从港岛对岸直接渡海。两个标记显示炮台与登陆点的相对位置。要判断大炮能否射及登陆点，还须知道射程和地形。", "en": "Holding Kowloon let troops cross directly from the opposite shore. The two markers locate the gun and the landing. To decide whether the gun could cover that landing we also need its range and the intervening terrain." }
+  },
+  {
+    "topicId": "civil-war",
+    "section": "civil-war-overview",
+    "title": { "zh-HK": "1945 年｜從延安飛往重慶", "zh-CN": "1945 年｜从延安飞往重庆", "en": "1945 • Flying from Yan’an to Chongqing" },
+    "map": {
+      "base": "central",
+      "paths": [{ "type": "move", "d": "M131 126 Q84 170 89 231" }],
+      "points": [
+        { "type": "site", "x": 136, "y": 113, "dx": 17, "dy": 5, "label": {"zh-HK": "延安", "zh-CN": "延安", "en": "Yan’an"} },
+        { "type": "site", "x": 89, "y": 246, "dx": 17, "dy": 6, "label": {"zh-HK": "重慶", "zh-CN": "重庆", "en": "Chongqing"} },
+        { "type": "site", "x": 127, "y": 157, "dx": 12, "dy": 6, "label": {"zh-HK": "西安", "zh-CN": "西安", "en": "Xi’an"} },
+        { "type": "site", "x": 285, "y": 200, "dx": 12, "dy": 5, "label": {"zh-HK": "南京", "zh-CN": "南京", "en": "Nanjing"} },
+        { "type": "water", "x": 224, "y": 266, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ],
+      "notes": [
+        { "zh-HK": "抗戰勝利後，毛澤東從中共中央所在地延安啟程，前往與蔣介石會談。", "zh-CN": "抗战胜利后，毛泽东从中共中央所在地延安启程，前往与蒋介石会谈。", "en": "After victory over Japan, Mao Zedong set out from Yan’an, the Communist headquarters, to meet Chiang Kai-shek." },
+        { "zh-HK": "重慶是抗戰時國民政府所在地。雙方在這裏商討戰後政治安排和軍隊問題。", "zh-CN": "重庆是抗战时国民政府所在地。双方在这里商讨战后政治安排和军队问题。", "en": "Chongqing was the seat of the wartime Nationalist government. The two sides discussed postwar government and control of armed forces here." }
+      ]
+    },
+    "photo": {
+      "file": "history/lesson-civil-war.jpg",
+      "width": 1280,
+      "height": 861,
+      "caption": { "zh-HK": "1945 年 8 月 28 日，毛澤東等人在延安機場出發前合照。", "zh-CN": "1945 年 8 月 28 日，毛泽东等人在延安机场出发前合照。", "en": "Mao Zedong and others at Yan’an airfield before departure on 28 August 1945." },
+      "credit": "Unknown photographer",
+      "url": "https://commons.wikimedia.org/wiki/File:Mao_Zedong_before_going_to_Chongqing.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+      "notes": [
+        { "x": 25, "y": 49, "text": {"zh-HK": "左二是毛澤東，左一是國民政府代表張治中。兩人將一同前往重慶。", "zh-CN": "左二是毛泽东，左一是国民政府代表张治中。两人将一同前往重庆。", "en": "Mao, second from left, would travel with Nationalist representative Zhang Zhizhong, at far left."} },
+        { "x": 50, "y": 40, "text": {"zh-HK": "中間的是美國駐華大使赫爾利。他曾參與促成這次會談。", "zh-CN": "中间的是美国驻华大使赫尔利。他曾参与促成这次会谈。", "en": "US ambassador Patrick Hurley, in the centre, helped arrange the talks."} }
+      ]
+    },
+    "question": { "zh-HK": "從這次同行到簽訂《雙十協定》，有哪些問題仍未解決？", "zh-CN": "从这次同行到签订《双十协定》，有哪些问题仍未解决？", "en": "What issues remained unresolved even after this journey and the Double Tenth Agreement?" },
+    "answer": { "zh-HK": "合照說明各方曾促成會面。10 月的協定提出和平建國，但軍隊改編和中共控制地區的政權安排仍有分歧。", "zh-CN": "合照说明各方曾促成会面。10 月的协定提出和平建国，但军队改编和中共控制地区的政权安排仍有分歧。", "en": "The group illustrates the effort to bring the parties together. The October agreement endorsed peaceful reconstruction, but the sides still disagreed over military reorganisation and government in Communist-held areas." }
+  },
+  {
+    "topicId": "prc-to-1978",
+    "section": "founding-socialism",
+    "title": { "zh-HK": "第一個五年計劃｜火車怎樣過長江？", "zh-CN": "第一个五年计划｜火车怎样过长江？", "en": "The First Five-Year Plan • Crossing the Yangzi by rail" },
+    "map": {
+      "base": "empire",
+      "paths": [{ "type": "rail", "d": "M240 41 L218 74 L207 109 L215 164 L202 198 L201 238 L203 262" }],
+      "points": [
+        { "type": "site", "x": 215, "y": 164, "dx": 17, "dy": 6, "label": {"zh-HK": "武漢", "zh-CN": "武汉", "en": "Wuhan"} },
+        { "type": "site", "x": 203, "y": 262, "dx": 17, "dy": 6, "label": {"zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou"} },
+        { "type": "site", "x": 240, "y": 41, "dx": 0, "dy": -14, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} },
+        { "type": "site", "x": 207, "y": 109, "dx": -12, "dy": 6, "label": {"zh-HK": "鄭州", "zh-CN": "郑州", "en": "Zhengzhou"} },
+        { "type": "water", "x": 153, "y": 187, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ],
+      "notes": [
+        { "zh-HK": "武漢的漢口和武昌隔江相望。大橋建成前，南北往來的火車車廂要靠輪渡過江。", "zh-CN": "武汉的汉口和武昌隔江相望。大桥建成前，南北往来的火车车厢要靠轮渡过江。", "en": "Hankou and Wuchang face each other across the Yangzi in Wuhan. Railway ferries carried carriages across before the bridge opened." },
+        { "zh-HK": "粵漢鐵路從廣州北上至武昌。1957 年武漢長江大橋通車，這條線與京漢鐵路接通。", "zh-CN": "粤汉铁路从广州北上至武昌。1957 年武汉长江大桥通车，这条线与京汉铁路接通。", "en": "The line north from Guangzhou ended at Wuchang. In 1957 the Wuhan bridge connected it to the Beijing–Hankou railway." }
+      ]
+    },
+    "photo": {
+      "file": "history/lesson-prc-to-1978.jpg",
+      "width": 1280,
+      "height": 960,
+      "caption": { "zh-HK": "2009 年拍攝的武漢長江大橋。兩層橋面由鋼架和橋墩支承。", "zh-CN": "2009 年拍摄的武汉长江大桥。两层桥面由钢架和桥墩支承。", "en": "Wuhan Yangtze River Bridge in 2009. Steel trusses and piers support two decks." },
+      "credit": "Fllee",
+      "url": "https://commons.wikimedia.org/wiki/File:Wuhan_Yangtze_River_Bridge-1.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "notes": [
+        { "x": 30, "y": 39, "text": {"zh-HK": "上層供汽車行駛，可沿着路燈辨認公路的走向。", "zh-CN": "上层供汽车行驶，可沿着路灯辨认公路的走向。", "en": "Road traffic uses the upper deck. Follow the line of lamps to trace the road."} },
+        { "x": 39, "y": 53, "text": {"zh-HK": "在鋼架之間尋找下層鐵路。火車現在可直接跨越江面。", "zh-CN": "在钢架之间寻找下层铁路。火车现在可直接跨越江面。", "en": "Find the lower railway deck between the trusses. Trains could now cross directly."} }
+      ]
+    },
+    "question": { "zh-HK": "為甚麼武漢一座橋可以縮短北京到廣州的運輸時間？", "zh-CN": "为什么武汉一座桥可以缩短北京到广州的运输时间？", "en": "How could one bridge in Wuhan shorten a journey from Beijing to Guangzhou?" },
+    "answer": { "zh-HK": "沿線南北兩段原本要靠輪渡銜接。列車可直接駛過大橋後，省去分批上船、渡江和重新編組的時間。", "zh-CN": "沿线南北两段原本要靠轮渡衔接。列车可直接驶过大桥后，省去分批上船、渡江和重新编组的时间。", "en": "Ferries once joined the two sections. Running straight across saved time spent loading carriages in batches, ferrying them over and reassembling the train." }
+  },
+  {
+    "topicId": "reform-opening",
+    "section": "handover-basic-law",
+    "title": { "zh-HK": "港珠澳大橋｜航道與跨境交通", "zh-CN": "港珠澳大桥｜航道与跨境交通", "en": "The Hong Kong–Zhuhai–Macao Bridge • Ships and road traffic" },
+    "map": {
+      "base": "estuary",
+      "paths": [{ "type": "bridge", "d": "M211 243 L220 245 L251 240 L265 239 L282 235 L294 221" }],
+      "points": [
+        { "type": "site", "x": 265, "y": 239, "dx": 0, "dy": -24, "label": {"zh-HK": "東人工島", "zh-CN": "东人工岛", "en": "East island"} },
+        { "type": "site", "x": 211, "y": 243, "dx": -17, "dy": -6, "label": {"zh-HK": "珠海", "zh-CN": "珠海", "en": "Zhuhai"} },
+        { "type": "site", "x": 210, "y": 264, "dx": -17, "dy": 12, "label": {"zh-HK": "澳門", "zh-CN": "澳门", "en": "Macao"} },
+        { "type": "site", "x": 324, "y": 239, "dx": 0, "dy": 27, "label": {"zh-HK": "香港", "zh-CN": "香港", "en": "Hong Kong"} },
+        { "type": "water", "x": 246, "y": 160, "dx": 0, "dy": 0, "label": {"zh-HK": "珠江口", "zh-CN": "珠江口", "en": "Pearl River estuary"} }
+      ],
+      "notes": [
+        { "zh-HK": "東人工島位於大嶼山以西。從香港往西行，車輛在這裏由橋面駛入海底隧道。", "zh-CN": "东人工岛位于大屿山以西。从香港往西行，车辆在这里由桥面驶入海底隧道。", "en": "The eastern artificial island lies west of Lantau. Vehicles heading west from Hong Kong leave the bridge here and enter a submerged tunnel." },
+        { "zh-HK": "跨海通道在珠江口西岸連接珠海和澳門。三地分設口岸，旅客按目的地辦理出入境手續。", "zh-CN": "跨海通道在珠江口西岸连接珠海和澳门。三地分设口岸，旅客按目的地办理出入境手续。", "en": "The crossing reaches Zhuhai and Macao on the western shore. Each city has a port where travellers complete border formalities." }
+      ]
+    },
+    "photo": {
+      "file": "history/lesson-reform-opening.jpg",
+      "width": 1280,
+      "height": 960,
+      "caption": { "zh-HK": "2017 年 5 月施工中的港珠澳大橋東人工島，周圍有船隻。", "zh-CN": "2017 年 5 月施工中的港珠澳大桥东人工岛，周围有船只。", "en": "The eastern artificial island under construction in May 2017, with vessels nearby." },
+      "credit": "Stomatapoll",
+      "url": "https://commons.wikimedia.org/wiki/File:Hong_Kong-Zhuhai-Macao_Bridge_Eastern_Artificial_Island_8-May-2017_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "notes": [
+        { "x": 33, "y": 44, "text": {"zh-HK": "沿左面的引橋看向島上。人工島讓道路逐漸下降，接上海底隧道。", "zh-CN": "沿左面的引桥看向岛上。人工岛让道路逐渐下降，接上海底隧道。", "en": "Trace the approach bridge from the left. The island lets the roadway descend to meet the tunnel."} },
+        { "x": 63, "y": 18, "text": {"zh-HK": "留意島外水面的船隻。來往珠江口的大型船隻需要足夠的通航空間。", "zh-CN": "留意岛外水面的船只。来往珠江口的大型船只需要足够的通航空间。", "en": "Look for ships beyond the island. Large vessels using the estuary need room to pass."} }
+      ]
+    },
+    "question": { "zh-HK": "為何跨海通道有一段要在海底行走？", "zh-CN": "为何跨海通道有一段要在海底行走？", "en": "Why does part of the crossing run underwater?" },
+    "answer": { "zh-HK": "隧道從主要航道下方穿過，船隻不受橋面高度限制。照片記錄施工階段，大橋在翌年才正式通車。", "zh-CN": "隧道从主要航道下方穿过，船只不受桥面高度限制。照片记录施工阶段，大桥在翌年才正式通车。", "en": "The tunnel passes beneath the main shipping channel, so a bridge deck imposes no height limit on ships there. The photograph shows construction. Traffic began the following year." }
+  }
+]

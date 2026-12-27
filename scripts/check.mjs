@@ -47,6 +47,7 @@ function loadGrade(grade) {
     figures: readJson(`src/data/${grade}/figures.json`),
     glossary: readJson(`src/data/${grade}/glossary.json`),
     timeline: readJson(`src/data/${grade}/timeline.json`),
+    visuals: readJson(`src/data/${grade}/visuals.json`),
     tables: readJson(`src/data/${grade}/tables.json`),
     maps: readJson(`src/data/${grade}/maps.json`),
     quizzes: readJson(`src/data/${grade}/quizzes.json`),
@@ -69,6 +70,7 @@ for (const grade of ['s1', 's2', 's3']) {
   walkLocalized(grades[grade].figures, `${grade}.figures`);
   walkLocalized(grades[grade].glossary, `${grade}.glossary`);
   walkLocalized(grades[grade].timeline, `${grade}.timeline`);
+  walkLocalized(grades[grade].visuals, `${grade}.visuals`);
   walkLocalized(grades[grade].tables, `${grade}.tables`);
   walkLocalized(grades[grade].maps, `${grade}.maps`);
   walkLocalized(grades[grade].quizzes, `${grade}.quizzes`);
@@ -324,6 +326,11 @@ function validateGrade(gradeId) {
     }
   }
 
+  const visualIds = new Set(data.visuals.map((visual) => visual.topicId));
+  if (data.visuals.length !== expectedTopicCount || [...curriculumTopicIds].some((id) => !visualIds.has(id))) {
+    fail(`${gradeId} needs one map and photo study per topic`);
+  }
+
   const tables = new Map(data.tables.map((table) => [table.topicId, table]));
   if (data.tables.length !== expectedTopicCount) fail(`${gradeId} needs one table per topic`);
   for (const id of curriculumTopicIds) {
@@ -440,7 +447,46 @@ const sectionIds = new Map(allTopics.map((topic) => [topic.id, new Set(topic.sec
 // A lesson and its map link to each other. Both ends must exist in every locale.
 const mapped = new Map();
 const pointTypes = ['capital', 'site', 'battle', 'region', 'water'];
-const pathTypes = ['ties', 'canal', 'trade', 'move', 'flight', 'wall', 'rail', 'river', 'lake', 'mountain'];
+const pathTypes = ['ties', 'canal', 'trade', 'move', 'flight', 'wall', 'rail', 'bridge', 'river', 'lake', 'mountain'];
+function checkDrawing({ base, points, paths }, topicId) {
+  if (!existsSync(`public/maps/${base}.svg`)) fail(`map ${topicId} missing base ${base}`);
+  if (!points.some((p) => ['capital', 'site', 'battle'].includes(p.type))) fail(`map ${topicId} needs a place to identify`);
+  for (const { type, x, y, dx, dy, label } of points) {
+    if (!isLocalized(label) || !pointTypes.includes(type)) fail(`map ${topicId} invalid point ${type}`);
+    if (![x, y, dx, dy].every(Number.isFinite) || x < 0 || x > 400 || y < 0 || y > 310) fail(`map ${topicId} invalid coordinates`);
+  }
+  for (const { type, d } of paths) {
+    if (!pathTypes.includes(type) || !d?.startsWith('M')) fail(`map ${topicId} invalid path ${type}`);
+  }
+}
+
+function checkImage(image, id) {
+  const { file, caption, credit, url, license, licenseUrl, width, height } = image;
+  if (!existsSync(`public/${file}`) || !isLocalized(caption) || !credit || !url?.startsWith('https://')
+    || !license || (license !== 'Public domain' && !licenseUrl?.startsWith('https://')) || !(width > 0 && height > 0)) {
+    fail(`invalid image or credit for ${id}`);
+  }
+}
+
+const usedPhotos = new Set(quizzes.questions.filter((q) => q.image).map((q) => q.image.url));
+for (const { topicId, section, title, map, photo, question, answer } of Object.values(grades).flatMap((g) => g.visuals)) {
+  if (!sectionIds.get(topicId)?.has(section) || ![title, question, answer].every(isLocalized)) {
+    fail(`invalid map and photo study for ${topicId}`);
+  }
+  checkDrawing(map, topicId);
+  if (map.notes.length !== 2 || !map.notes.every(isLocalized)
+    || map.points.length < 2 || map.points.slice(0, 2).some((point) => point.type !== 'site')) {
+    fail(`missing map markers or notes for ${topicId}`);
+  }
+  checkImage(photo, topicId);
+  if (usedPhotos.has(photo.url)) fail(`duplicate lesson photograph for ${topicId}`);
+  usedPhotos.add(photo.url);
+  if (!photo.licenseUrl?.startsWith('https://') || photo.notes.length !== 2
+    || photo.notes.some(({ x, y, text }) => !isLocalized(text) || ![x, y].every((v) => Number.isFinite(v) && v > 0 && v < 100))) {
+    fail(`invalid photo annotations or licence for ${topicId}`);
+  }
+}
+
 for (const period of periods) {
   const views = atlas[period.mapId];
   if (!views?.length) {
@@ -448,23 +494,15 @@ for (const period of periods) {
     continue;
   }
   for (const view of views) {
-    const { topicId, section, base, points, paths } = view;
+    const { topicId, section } = view;
     const key = view.id ?? topicId;
     if (!key || mapped.has(key)) fail(`invalid or duplicate map id ${key}`);
     mapped.set(key, view);
     if (!allTopics.some((topic) => topic.id === topicId && topic.periodId === period.id)) fail(`map ${topicId} in wrong period`);
     if (!sectionIds.get(topicId)?.has(section)) fail(`map ${topicId} links to missing section ${section}`);
-    if (!existsSync(`public/maps/${base}.svg`)) fail(`map ${topicId} missing base ${base}`);
+    checkDrawing(view, key);
     for (const key of ['label', 'title', 'era', 'reading', 'question', 'answer']) {
       if (!isLocalized(view[key])) fail(`map ${topicId} missing ${key}`);
-    }
-    if (!points.some((p) => ['capital', 'site', 'battle'].includes(p.type))) fail(`map ${topicId} needs a place to identify`);
-    for (const { type, x, y, dx, dy, label } of points) {
-      if (!isLocalized(label) || !pointTypes.includes(type)) fail(`map ${topicId} invalid point ${type}`);
-      if (![x, y, dx, dy].every(Number.isFinite) || x < 0 || x > 400 || y < 0 || y > 310) fail(`map ${topicId} invalid coordinates`);
-    }
-    for (const { type, d } of paths) {
-      if (!pathTypes.includes(type) || !d?.startsWith('M')) fail(`map ${topicId} invalid path ${type}`);
     }
   }
 }
@@ -559,11 +597,7 @@ for (const question of quizzes.questions) {
     required.push(`${gradeForPeriod.get(question.periodId)}-pictures`);
   }
   if (question.image) {
-    const { file, caption, credit, url, license, licenseUrl, width, height } = question.image;
-    if (!existsSync(`public/${file}`) || !isLocalized(caption) || !credit || !url?.startsWith('https://')
-      || !license || (license !== 'Public domain' && !licenseUrl?.startsWith('https://')) || !(width > 0 && height > 0)) {
-      fail(`invalid image or credit for ${question.id}`);
-    }
+    checkImage(question.image, question.id);
     required.push(`${gradeForPeriod.get(question.periodId)}-pictures`);
   }
   for (const setId of required) {

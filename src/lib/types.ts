@@ -200,7 +200,7 @@ export interface StudyMap {
   question: Localized;
   answer: Localized;
   paths: {
-    type: 'ties' | 'canal' | 'trade' | 'move' | 'flight' | 'wall' | 'rail' | 'river' | 'lake' | 'mountain';
+    type: 'ties' | 'canal' | 'trade' | 'move' | 'flight' | 'wall' | 'rail' | 'bridge' | 'river' | 'lake' | 'mountain';
     d: string;
   }[];
   points: {
@@ -211,4 +211,18 @@ export interface StudyMap {
     dy: number;
     label: Localized;
   }[];
+}
+
+export interface LessonVisual {
+  topicId: string;
+  section: string;
+  title: Localized;
+  map: Pick<StudyMap, 'base' | 'points' | 'paths'> & { notes: Localized[] };
+  photo: NonNullable<QuizQuestion['image']> & {
+    licenseUrl: string;
+    /** Percentages of the full, uncropped photograph. */
+    notes: { x: number; y: number; text: Localized }[];
+  };
+  question: Localized;
+  answer: Localized;
 }
