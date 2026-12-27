@@ -5,11 +5,12 @@
  * @param {import('./types').Locale} locale
  */
 export function linkTerms(section, locale) {
-  const remaining = new Map(Object.entries(section.terms ?? {}));
+  const remaining = new Map(Object.entries(section.terms));
   const paragraphs = section.body.map((paragraph) => {
     const text = paragraph[locale];
     const matches = [];
     for (const [id, phrase] of remaining) {
+      if (!phrase) throw new Error(`Missing label for ${id} in ${section.id}`);
       const label = phrase[locale];
       const start = text.indexOf(label);
       if (start < 0) continue;

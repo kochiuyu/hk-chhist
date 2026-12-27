@@ -1,32 +1,782 @@
 [
-  { "id": "revive-china", "periodId": "republic-of-china", "topicIds": ["xinhai-early-republic"], "strand": "political", "term": { "zh-HK": "興中會", "zh-CN": "兴中会", "en": "Revive China Society" }, "definition": { "zh-HK": "1894 年孫中山在檀香山成立的革命團體，其後在香港設立機關。", "zh-CN": "1894 年孙中山在檀香山成立的革命团体，其后在香港设立机关。", "en": "The revolutionary society founded by Sun Yat-sen in Honolulu in 1894, later with organs in Hong Kong." } },
-  { "id": "tongmenghui", "periodId": "republic-of-china", "topicIds": ["xinhai-early-republic"], "strand": "political", "term": { "zh-HK": "同盟會", "zh-CN": "同盟会", "en": "Tongmenghui" }, "definition": { "zh-HK": "1905 年在東京成立的革命組織，提出民族、民權、民生。", "zh-CN": "1905 年在东京成立的革命组织，提出民族、民权、民生。", "en": "The revolutionary organisation founded in Tokyo in 1905, advancing nationalism, democracy and people’s livelihood." } },
-  { "id": "three-principles", "periodId": "republic-of-china", "topicIds": ["xinhai-early-republic"], "strand": "political", "term": { "zh-HK": "三民主義", "zh-CN": "三民主义", "en": "Three Principles of the People" }, "definition": { "zh-HK": "孫中山提出的民族、民權、民生主張，是革命運動的綱領。", "zh-CN": "孙中山提出的民族、民权、民生主张，是革命运动的纲领。", "en": "Sun Yat-sen’s principles of nationalism, democracy and people’s livelihood, the programme of the revolutionary movement." } },
-  { "id": "xinhai", "periodId": "republic-of-china", "topicIds": ["xinhai-early-republic"], "strand": "political", "term": { "zh-HK": "辛亥革命", "zh-CN": "辛亥革命", "en": "1911 Revolution" }, "definition": { "zh-HK": "1911 年武昌起義及其後各省響應，推翻帝制、建立共和。", "zh-CN": "1911 年武昌起义及其后各省响应，推翻帝制、建立共和。", "en": "The 1911 Wuchang rising and provincial responses, which ended monarchy and founded a republic." } },
-  { "id": "hk-revolution-role", "periodId": "republic-of-china", "topicIds": ["xinhai-early-republic"], "strand": "hongkong", "term": { "zh-HK": "香港在革命運動中的角色", "zh-CN": "香港在革命运动中的角色", "en": "Hong Kong’s role in the revolutionary movement" }, "definition": { "zh-HK": "香港是革命黨人往來、宣傳與籌款的基地，孫中山曾在此習醫。", "zh-CN": "香港是革命党人往来、宣传与筹款的基地，孙中山曾在此习医。", "en": "Hong Kong was a base for travel, propaganda and fundraising; Sun Yat-sen studied medicine there." } },
-  { "id": "warlord-politics", "periodId": "republic-of-china", "topicIds": ["xinhai-early-republic"], "strand": "political", "term": { "zh-HK": "軍閥政治", "zh-CN": "军阀政治", "en": "Warlord politics" }, "definition": { "zh-HK": "袁世凱死後北洋分裂、地方軍人割據，武力決定政權的局面。", "zh-CN": "袁世凯死后北洋分裂、地方军人割据，武力决定政权的局面。", "en": "After Yuan Shikai, Beiyang split and regional commanders held power by force." } },
-  { "id": "twenty-one-demands", "periodId": "republic-of-china", "topicIds": ["xinhai-early-republic"], "strand": "political", "term": { "zh-HK": "二十一條", "zh-CN": "二十一条", "en": "Twenty-One Demands" }, "definition": { "zh-HK": "1915 年日本向袁世凱政府提出的要求，部分被接受，國人視為國恥。", "zh-CN": "1915 年日本向袁世凯政府提出的要求，部分被接受，国人视为国耻。", "en": "Japan’s 1915 demands on Yuan Shikai’s government; partial acceptance was treated as a national humiliation." } },
-  { "id": "may-fourth", "periodId": "republic-of-china", "topicIds": ["xinhai-early-republic"], "strand": "political", "term": { "zh-HK": "五四運動", "zh-CN": "五四运动", "en": "May Fourth Movement" }, "definition": { "zh-HK": "1919 年因巴黎和會山東問題而起的愛國運動，擴展至罷工罷市。", "zh-CN": "1919 年因巴黎和会山东问题而起的爱国运动，扩展至罢工罢市。", "en": "The 1919 patriotic movement sparked by the Shandong decision at Paris, spreading to strikes and boycotts." } },
-  { "id": "vernacular", "periodId": "republic-of-china", "topicIds": ["xinhai-early-republic"], "strand": "cultural", "term": { "zh-HK": "白話文", "zh-CN": "白话文", "en": "Vernacular Chinese" }, "definition": { "zh-HK": "新文化運動提倡的書面語，改變民國時期的書寫與報刊面貌。", "zh-CN": "新文化运动提倡的书面语，改变民国时期的书写与报刊面貌。", "en": "The written vernacular promoted by the New Culture Movement, changing Republican writing and the press." } },
-  { "id": "first-united-front", "periodId": "republic-of-china", "topicIds": ["kmt-cpc-relations"], "strand": "political", "term": { "zh-HK": "聯俄容共", "zh-CN": "联俄容共", "en": "Alliance with the Soviets and admission of Communists" }, "definition": { "zh-HK": "1924 年國民黨改組後的政策，第一次國共合作開始。", "zh-CN": "1924 年国民党改组后的政策，第一次国共合作开始。", "en": "KMT policy after the 1924 reorganisation, opening the First United Front." } },
-  { "id": "party-purge", "periodId": "republic-of-china", "topicIds": ["kmt-cpc-relations"], "strand": "political", "term": { "zh-HK": "清黨", "zh-CN": "清党", "en": "Party purge" }, "definition": { "zh-HK": "1927 年蔣介石在上海等地清除共產黨人，國共第一次合作破裂。", "zh-CN": "1927 年蒋介石在上海等地清除共产党人，国共第一次合作破裂。", "en": "Chiang Kai-shek’s 1927 removal of Communists in Shanghai and elsewhere, ending the First United Front." } },
-  { "id": "long-march", "periodId": "republic-of-china", "topicIds": ["kmt-cpc-relations"], "strand": "political", "term": { "zh-HK": "長征", "zh-CN": "长征", "en": "Long March" }, "definition": { "zh-HK": "1934 年起紅軍因圍剿而戰略轉移，1936 年三大主力會師。", "zh-CN": "1934 年起红军因围剿而战略转移，1936 年三大主力会师。", "en": "The Red Army’s strategic retreat from 1934 under encirclement; the main forces joined in 1936." } },
-  { "id": "xian-incident", "periodId": "republic-of-china", "topicIds": ["kmt-cpc-relations"], "strand": "political", "term": { "zh-HK": "西安事變", "zh-CN": "西安事变", "en": "Xi’an Incident" }, "definition": { "zh-HK": "1936 年張學良、楊虎城扣留蔣介石，要求停止內戰、一致抗日，其後國共走向再合作。", "zh-CN": "1936 年张学良、杨虎城扣留蒋介石，要求停止内战、一致抗日，其后国共走向再合作。", "en": "In 1936 Zhang Xueliang and Yang Hucheng detained Chiang and demanded an end to civil war; KMT–CPC cooperation followed." } },
-  { "id": "canton-hk-strike", "periodId": "republic-of-china", "topicIds": ["kmt-cpc-relations"], "strand": "hongkong", "term": { "zh-HK": "省港大罷工", "zh-CN": "省港大罢工", "en": "Canton–Hong Kong strike" }, "definition": { "zh-HK": "1925 年五卅慘案後爆發，香港工人返廣州、抵制英貨，反映 1920 年代內地與香港的關係。", "zh-CN": "1925 年五卅惨案后爆发，香港工人返广州、抵制英货，反映 1920 年代内地与香港的关系。", "en": "After the 1925 May Thirtieth Incident, Hong Kong workers returned to Guangzhou and British goods were boycotted, showing 1920s mainland–Hong Kong ties." } },
-  { "id": "mukden", "periodId": "republic-of-china", "topicIds": ["anti-japanese-war"], "strand": "political", "term": { "zh-HK": "九一八事變", "zh-CN": "九一八事变", "en": "Mukden Incident" }, "definition": { "zh-HK": "1931 年日本發動事變並佔領東北，次年成立偽滿洲國。", "zh-CN": "1931 年日本发动事变并占领东北，次年成立伪满洲国。", "en": "Japan’s 1931 incident and occupation of the Northeast, followed by the puppet Manchukuo." } },
-  { "id": "july-seventh", "periodId": "republic-of-china", "topicIds": ["anti-japanese-war"], "strand": "political", "term": { "zh-HK": "七七事變", "zh-CN": "七七事变", "en": "Marco Polo Bridge Incident" }, "definition": { "zh-HK": "1937 年 7 月 7 日盧溝橋事變，全面抗戰開始。", "zh-CN": "1937 年 7 月 7 日卢沟桥事变，全面抗战开始。", "en": "The 7 July 1937 clash at Lugou Bridge, which began full-scale resistance." } },
-  { "id": "hk-occupation", "periodId": "republic-of-china", "topicIds": ["anti-japanese-war"], "strand": "hongkong", "term": { "zh-HK": "香港淪陷", "zh-CN": "香港沦陷", "en": "Fall of Hong Kong" }, "definition": { "zh-HK": "1941 年 12 月 25 日駐港英軍投降，香港進入三年零八個月日治。", "zh-CN": "1941 年 12 月 25 日驻港英军投降，香港进入三年零八个月日治。", "en": "The British garrison surrendered on 25 December 1941, opening three years and eight months of Japanese occupation." } },
-  { "id": "east-river-column", "periodId": "republic-of-china", "topicIds": ["anti-japanese-war"], "strand": "hongkong", "term": { "zh-HK": "東江縱隊", "zh-CN": "东江纵队", "en": "East River Column" }, "definition": { "zh-HK": "抗戰時期在廣東及香港活動的抗日武裝，港九大隊參與游擊、情報與營救。", "zh-CN": "抗战时期在广东及香港活动的抗日武装，港九大队参与游击、情报与营救。", "en": "An anti-Japanese force active in Guangdong and Hong Kong; its Hong Kong–Kowloon brigade did guerrilla, intelligence and rescue work." } },
-  { "id": "civil-war", "periodId": "republic-of-china", "topicIds": ["civil-war"], "strand": "political", "term": { "zh-HK": "國共內戰", "zh-CN": "国共内战", "en": "Chinese Civil War" }, "definition": { "zh-HK": "抗戰勝利後國共再次分裂，1946 年全面內戰爆發，1949 年國民黨退守台灣。", "zh-CN": "抗战胜利后国共再次分裂，1946 年全面内战爆发，1949 年国民党退守台湾。", "en": "After victory over Japan the parties split again; full war began in 1946 and the KMT withdrew to Taiwan in 1949." } },
-  { "id": "prc-founding", "periodId": "prc", "topicIds": ["prc-to-1978"], "strand": "political", "term": { "zh-HK": "中華人民共和國成立", "zh-CN": "中华人民共和国成立", "en": "Founding of the PRC" }, "definition": { "zh-HK": "1949 年 10 月 1 日中央人民政府成立。", "zh-CN": "1949 年 10 月 1 日中央人民政府成立。", "en": "The Central People’s Government was proclaimed on 1 October 1949." } },
-  { "id": "first-five-year", "periodId": "prc", "topicIds": ["prc-to-1978"], "strand": "political", "term": { "zh-HK": "第一個五年計劃", "zh-CN": "第一个五年计划", "en": "First Five-year Plan" }, "definition": { "zh-HK": "1953 至 1957 年優先發展重工業，並進行社會主義改造。", "zh-CN": "1953 至 1957 年优先发展重工业，并进行社会主义改造。", "en": "The 1953–1957 plan that prioritised heavy industry and socialist transformation." } },
-  { "id": "cultural-revolution", "periodId": "prc", "topicIds": ["prc-to-1978"], "strand": "political", "term": { "zh-HK": "文化大革命", "zh-CN": "文化大革命", "en": "Cultural Revolution" }, "definition": { "zh-HK": "1966 年發動、1976 年結束的政治運動，對民主法制、經濟與教育造成嚴重破壞。", "zh-CN": "1966 年发动、1976 年结束的政治运动，对民主法制、经济与教育造成严重破坏。", "en": "The political campaign launched in 1966 and ended in 1976, severely damaging legality, the economy and education." } },
-  { "id": "lean-to-one-side", "periodId": "prc", "topicIds": ["prc-to-1978"], "strand": "political", "term": { "zh-HK": "一邊倒", "zh-CN": "一边倒", "en": "Leaning to one side" }, "definition": { "zh-HK": "建國初期與蘇聯結盟的外交方針。", "zh-CN": "建国初期与苏联结盟的外交方针。", "en": "Early PRC foreign policy of alliance with the Soviet Union." } },
-  { "id": "dongjiang-water", "periodId": "prc", "topicIds": ["prc-to-1978"], "strand": "hongkong", "term": { "zh-HK": "東江水", "zh-CN": "东江水", "en": "Dongjiang water" }, "definition": { "zh-HK": "內地長期供應香港的淡水，是建國以來內地與香港民生關係的重要內容。", "zh-CN": "内地长期供应香港的淡水，是建国以来内地与香港民生关系的重要内容。", "en": "Fresh water long supplied from the mainland, a key livelihood link between the mainland and Hong Kong since 1949." } },
-  { "id": "household-responsibility", "periodId": "prc", "topicIds": ["reform-opening"], "strand": "political", "term": { "zh-HK": "家庭聯產承包責任制", "zh-CN": "家庭联产承包责任制", "en": "Household responsibility system" }, "definition": { "zh-HK": "改革開放初期農村的重要措施，把生產責任落到農戶。", "zh-CN": "改革开放初期农村的重要措施，把生产责任落到农户。", "en": "A key early reform in the countryside, placing production responsibility on farm households." } },
-  { "id": "sez", "periodId": "prc", "topicIds": ["reform-opening"], "strand": "political", "term": { "zh-HK": "經濟特區", "zh-CN": "经济特区", "en": "Special economic zones" }, "definition": { "zh-HK": "1980 年設立深圳、珠海、汕頭、廈門經濟特區，作為對外開放窗口。", "zh-CN": "1980 年设立深圳、珠海、汕头、厦门经济特区，作为对外开放窗口。", "en": "Shenzhen, Zhuhai, Shantou and Xiamen were designated special economic zones in 1980 as windows of opening." } },
-  { "id": "hk-reform-role", "periodId": "prc", "topicIds": ["reform-opening"], "strand": "hongkong", "term": { "zh-HK": "香港在改革開放中的作用", "zh-CN": "香港在改革开放中的作用", "en": "Hong Kong’s role in reform and opening" }, "definition": { "zh-HK": "香港提供資金、管理經驗與對外聯繫，支援內地尤其是珠三角的開放。", "zh-CN": "香港提供资金、管理经验与对外联系，支援内地尤其是珠三角的开放。", "en": "Hong Kong supplied capital, management and external links, supporting mainland opening, especially in the Pearl River Delta." } },
-  { "id": "joint-declaration", "periodId": "prc", "topicIds": ["reform-opening"], "strand": "hongkong", "term": { "zh-HK": "《中英聯合聲明》", "zh-CN": "《中英联合声明》", "en": "Sino-British Joint Declaration" }, "definition": { "zh-HK": "1984 年簽署，確認中國將於 1997 年 7 月 1 日對香港恢復行使主權。", "zh-CN": "1984 年签署，确认中国将于 1997 年 7 月 1 日对香港恢复行使主权。", "en": "Signed in 1984, confirming that China would resume sovereignty over Hong Kong on 1 July 1997." } },
-  { "id": "basic-law", "periodId": "prc", "topicIds": ["reform-opening"], "strand": "hongkong", "term": { "zh-HK": "《基本法》", "zh-CN": "《基本法》", "en": "Basic Law" }, "definition": { "zh-HK": "1990 年頒布，是香港特別行政區的憲制性文件，落實「一國兩制」。", "zh-CN": "1990 年颁布，是香港特别行政区的宪制性文件，落实「一国两制」。", "en": "Promulgated in 1990 as the constitutional document of the HKSAR, giving effect to “one country, two systems”." } },
-  { "id": "handover-1997", "periodId": "prc", "topicIds": ["reform-opening"], "strand": "hongkong", "term": { "zh-HK": "香港回歸", "zh-CN": "香港回归", "en": "Handover of Hong Kong" }, "definition": { "zh-HK": "1997 年 7 月 1 日中國對香港恢復行使主權，香港特別行政區成立。", "zh-CN": "1997 年 7 月 1 日中国对香港恢复行使主权，香港特别行政区成立。", "en": "On 1 July 1997 China resumed sovereignty and the Hong Kong Special Administrative Region was established." } }
+  {
+    "id": "revive-china",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "xinhai-early-republic"
+    ],
+    "term": { "zh-HK": "興中會", "zh-CN": "兴中会", "en": "Revive China Society" },
+    "short": { "zh-HK": "孫中山在 1894 年成立、以推翻清朝為目標的革命團體。", "zh-CN": "孙中山在 1894 年成立、以推翻清朝为目标的革命团体。", "en": "A revolutionary organisation founded by Sun Yat-sen in 1894 to overthrow the Qing." },
+    "definition": { "zh-HK": "孫中山先在檀香山聯絡華僑，再在香港組織力量，利用兩地網絡籌款和策劃起義。", "zh-CN": "孙中山先在檀香山联络华侨，再在香港组织力量，利用两地网络筹款和策划起义。", "en": "Sun drew support from overseas Chinese in Honolulu and organised in Hong Kong. These networks raised funds and planned uprisings." },
+    "example": { "zh-HK": "1895 年興中會成員在香港策劃廣州起義。", "zh-CN": "1895 年兴中会成员在香港策划广州起义。", "en": "Members planned the 1895 Guangzhou uprising from Hong Kong." },
+    "noteAnchor": "revolution-hk"
+  },
+  {
+    "id": "hk-revolution-role",
+    "strand": "hongkong",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "xinhai-early-republic"
+    ],
+    "term": { "zh-HK": "香港在革命運動中的角色", "zh-CN": "香港在革命运动中的角色", "en": "Hong Kong’s role in the revolutionary movement" },
+    "short": { "zh-HK": "香港是晚清革命黨人宣傳、籌款和聯絡的基地。", "zh-CN": "香港是晚清革命党人宣传、筹款和联络的基地。", "en": "Hong Kong served as a base for publicity, fundraising and communication in the late Qing." },
+    "definition": { "zh-HK": "香港在英國管治下，清廷不能直接在港執法。革命黨人仍受香港政府限制，活動並非完全自由。", "zh-CN": "香港在英国管治下，清廷不能直接在港执法。革命党人仍受香港政府限制，活动并非完全自由。", "en": "The Qing could not enforce its laws directly in British-ruled Hong Kong. Local authorities could still restrict revolutionary activity." },
+    "example": { "zh-HK": "《中國日報》在香港出版，向讀者介紹革命主張。", "zh-CN": "《中国日报》在香港出版，向读者介绍革命主张。", "en": "The Hong Kong newspaper Chung Kwok Yat Po promoted revolutionary ideas from 1900." },
+    "noteAnchor": "revolution-hk"
+  },
+  {
+    "id": "tongmenghui",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "xinhai-early-republic"
+    ],
+    "term": { "zh-HK": "同盟會", "zh-CN": "同盟会", "en": "Tongmenghui" },
+    "short": { "zh-HK": "1905 年在東京成立、聯合多個革命團體的組織。", "zh-CN": "1905 年在东京成立、联合多个革命团体的组织。", "en": "An alliance of revolutionary groups formed in Tokyo in 1905." },
+    "definition": { "zh-HK": "同盟會把分散各地的革命力量聯繫起來，以共同綱領宣傳，並策劃武裝起義。", "zh-CN": "同盟会把分散各地的革命力量联系起来，以共同纲领宣传，并策划武装起义。", "en": "The alliance linked activists in different places, promoted a shared programme and organised armed uprisings." },
+    "example": { "zh-HK": "同盟會透過機關報《民報》宣傳革命主張。", "zh-CN": "同盟会透过机关报《民报》宣传革命主张。", "en": "The alliance promoted its ideas in its journal Minbao." },
+    "noteAnchor": "revolution-hk"
+  },
+  {
+    "id": "three-principles",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "xinhai-early-republic"
+    ],
+    "term": { "zh-HK": "三民主義", "zh-CN": "三民主义", "en": "Three Principles of the People" },
+    "short": { "zh-HK": "孫中山用民族、民權和民生概括的政治主張。", "zh-CN": "孙中山用民族、民权和民生概括的政治主张。", "en": "Sun Yat-sen’s programme of nationalism, people’s rights and people’s livelihood." },
+    "definition": { "zh-HK": "民族關乎國家和民族的自主，民權關乎政治權利，民生關乎經濟和日常生活。孫中山在不同時期對三者的解釋有所發展。", "zh-CN": "民族关乎国家和民族的自主，民权关乎政治权利，民生关乎经济和日常生活。孙中山在不同时期对三者的解释有所发展。", "en": "The principles addressed national self-determination, political rights and material well-being. Sun developed his interpretation of each over time." },
+    "example": { "zh-HK": "選舉政府涉及民權，平均地權則屬民生主張。", "zh-CN": "选举政府涉及民权，平均地权则属民生主张。", "en": "Electing a government concerns political rights. Equalising land rights concerns livelihood." },
+    "noteAnchor": "revolution-hk"
+  },
+  {
+    "id": "xinhai",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "xinhai-early-republic"
+    ],
+    "term": { "zh-HK": "辛亥革命", "zh-CN": "辛亥革命", "en": "1911 Revolution" },
+    "short": { "zh-HK": "1911 年武昌起義引發各省響應，促成清朝結束和民國成立。", "zh-CN": "1911 年武昌起义引发各省响应，促成清朝结束和民国成立。", "en": "The revolution that spread from Wuchang in 1911 and led to the end of Qing rule and the founding of the Republic." },
+    "definition": { "zh-HK": "辛亥是 1911 年的干支名稱。起義發生在這一年，民國成立和清帝退位則在次年。", "zh-CN": "辛亥是 1911 年的干支名称。起义发生在这一年，民国成立和清帝退位则在次年。", "en": "Xinhai was the calendar name for 1911. The uprising took place that year, while the Republic began and the emperor abdicated the next year." },
+    "example": { "zh-HK": "武昌起義在 1911 年 10 月，孫中山就任臨時大總統在 1912 年 1 月。", "zh-CN": "武昌起义在 1911 年 10 月，孙中山就任临时大总统在 1912 年 1 月。", "en": "The uprising began in October 1911. Sun became provisional president in January 1912." },
+    "noteAnchor": "revolution-hk"
+  },
+  {
+    "id": "republic",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "xinhai-early-republic"
+    ],
+    "term": { "zh-HK": "共和制", "zh-CN": "共和制", "en": "Republic" },
+    "short": { "zh-HK": "國家元首由一定程序選出或產生，職位不由皇室世襲的政體。", "zh-CN": "国家元首由一定程序选出或产生，职位不由皇室世袭的政体。", "en": "A form of government in which the head of state holds office through a public process rather than royal inheritance." },
+    "definition": { "zh-HK": "共和國可以採用不同的選舉方式。要知道誰能參政，還要查閱當時的選舉和議會制度。", "zh-CN": "共和国可以采用不同的选举方式。要知道谁能参政，还要查阅当时的选举和议会制度。", "en": "Republics use different methods of choosing leaders. Electoral and parliamentary rules show who can take part in practice." },
+    "example": { "zh-HK": "孫中山由各省代表選為臨時大總統。", "zh-CN": "孙中山由各省代表选为临时大总统。", "en": "Provincial representatives elected Sun Yat-sen provisional president." },
+    "noteAnchor": "revolution-hk"
+  },
+  {
+    "id": "beiyang",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "xinhai-early-republic"
+    ],
+    "term": { "zh-HK": "北洋軍", "zh-CN": "北洋军", "en": "Beiyang Army" },
+    "short": { "zh-HK": "清末袁世凱等人編練的新式軍隊，是民初重要的軍事力量。", "zh-CN": "清末袁世凯等人编练的新式军队，是民初重要的军事力量。", "en": "A modern army developed by Yuan Shikai and others in the late Qing that retained power in the early Republic." },
+    "definition": { "zh-HK": "軍官常與提拔自己的將領關係密切。袁世凱死後，原來的部隊分成不同派系。", "zh-CN": "军官常与提拔自己的将领关系密切。袁世凯死后，原来的部队分成不同派系。", "en": "Officers often remained loyal to commanders who had promoted them. After Yuan’s death the forces split into rival factions." },
+    "example": { "zh-HK": "皖系和直系都源自北洋軍，1920 年卻互相開戰。", "zh-CN": "皖系和直系都源自北洋军，1920 年却互相开战。", "en": "Both the Anhui and Zhili factions had Beiyang roots, yet they fought each other in 1920." },
+    "noteAnchor": "warlords"
+  },
+  {
+    "id": "warlord-politics",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "xinhai-early-republic"
+    ],
+    "term": { "zh-HK": "軍閥政治", "zh-CN": "军阀政治", "en": "Warlord politics" },
+    "short": { "zh-HK": "軍事首領靠自己控制的軍隊爭奪政權、分區管治的局面。", "zh-CN": "军事首领靠自己控制的军队争夺政权、分区管治的局面。", "en": "A situation in which military leaders use their own armies to compete for political power and rule different areas." },
+    "definition": { "zh-HK": "民初軍閥可在地方籌餉、招兵，又爭奪北京政府。中央難以使各地執行同一政令。", "zh-CN": "民初军阀可在地方筹饷、招兵，又争夺北京政府。中央难以使各地执行同一政令。", "en": "Early Republican commanders raised money and troops locally while competing for Beijing. The centre struggled to enforce its decisions nationwide." },
+    "example": { "zh-HK": "直系與奉系為控制北京政府，在 1922 和 1924 年兩度交戰。", "zh-CN": "直系与奉系为控制北京政府，在 1922 和 1924 年两度交战。", "en": "The Zhili and Fengtian factions fought for control of Beijing in 1922 and 1924." },
+    "noteAnchor": "warlords"
+  },
+  {
+    "id": "twenty-one-demands",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "xinhai-early-republic"
+    ],
+    "term": { "zh-HK": "二十一條", "zh-CN": "二十一条", "en": "Twenty-One Demands" },
+    "short": { "zh-HK": "日本在 1915 年向中國提出、企圖擴大在華權益的一系列要求。", "zh-CN": "日本在 1915 年向中国提出、企图扩大在华权益的一系列要求。", "en": "A set of demands Japan made in 1915 to extend its privileges in China." },
+    "definition": { "zh-HK": "要求涉及山東、南滿等地。袁世凱政府在最後通牒壓力下接受其中一部分，國內出現抗議。", "zh-CN": "要求涉及山东、南满等地。袁世凯政府在最后通牒压力下接受其中一部分，国内出现抗议。", "en": "The demands concerned Shandong, southern Manchuria and other areas. Yuan accepted some under an ultimatum, provoking protests." },
+    "example": { "zh-HK": "日本要求中國承認它接收德國原在山東享有的權益。", "zh-CN": "日本要求中国承认它接收德国原在山东享有的权益。", "en": "Japan sought recognition of its takeover of Germany’s privileges in Shandong." },
+    "noteAnchor": "diplomacy-may4"
+  },
+  {
+    "id": "may-fourth",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "xinhai-early-republic"
+    ],
+    "term": { "zh-HK": "五四運動", "zh-CN": "五四运动", "en": "May Fourth Movement" },
+    "short": { "zh-HK": "1919 年因巴黎和會處理山東問題而引發的抗議運動。", "zh-CN": "1919 年因巴黎和会处理山东问题而引发的抗议运动。", "en": "A protest movement sparked by the 1919 Paris decision on Shandong." },
+    "definition": { "zh-HK": "運動從北京學生示威擴展到多地，工人和商人也參與。外交問題因此成為社會各界共同關注的事。", "zh-CN": "运动从北京学生示威扩展到多地，工人和商人也参与。外交问题因此成为社会各界共同关注的事。", "en": "Student demonstrations in Beijing spread to other cities. Workers and merchants joined, turning diplomacy into an issue for a wider public." },
+    "example": { "zh-HK": "上海工人停工、商店關門，以不同方式支持學生訴求。", "zh-CN": "上海工人停工、商店关门，以不同方式支持学生诉求。", "en": "Shanghai workers stopped work and shopkeepers closed their doors in support of student demands." },
+    "noteAnchor": "diplomacy-may4"
+  },
+  {
+    "id": "new-culture",
+    "strand": "cultural",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "xinhai-early-republic"
+    ],
+    "term": { "zh-HK": "新文化運動", "zh-CN": "新文化运动", "en": "New Culture Movement" },
+    "short": { "zh-HK": "民初知識分子透過刊物、教育和文學反思傳統、提倡新思想的運動。", "zh-CN": "民初知识分子透过刊物、教育和文学反思传统、提倡新思想的运动。", "en": "An early Republican movement that used journals, education and literature to question traditions and propose new ideas." },
+    "definition": { "zh-HK": "1915 年起，《青年雜誌》（後改名《新青年》）刊登討論思想、倫理和文學的文章。這股思潮在五四示威前已經出現。", "zh-CN": "1915 年起，《青年杂志》（后改名《新青年》）刊登讨论思想、伦理和文学的文章。这股思潮在五四示威前已经出现。", "en": "From 1915 the journal later called New Youth published debates on ideas, ethics and literature. These began before the May Fourth protests." },
+    "example": { "zh-HK": "胡適在《新青年》發表〈文學改良芻議〉，主張改革寫作。", "zh-CN": "胡适在《新青年》发表〈文学改良刍议〉，主张改革写作。", "en": "Hu Shi published proposals for changing literary writing in New Youth." },
+    "noteAnchor": "republican-culture"
+  },
+  {
+    "id": "vernacular",
+    "strand": "cultural",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "xinhai-early-republic"
+    ],
+    "term": { "zh-HK": "白話文", "zh-CN": "白话文", "en": "Vernacular Chinese" },
+    "short": { "zh-HK": "用接近日常口語的詞彙和句式寫成的文字。", "zh-CN": "用接近日常口语的词汇和句式写成的文字。", "en": "Writing that uses vocabulary and sentence patterns closer to everyday speech." },
+    "definition": { "zh-HK": "白話作品早已存在。新文化運動推動白話文在教材、報刊和新文學中更廣泛使用。", "zh-CN": "白话作品早已存在。新文化运动推动白话文在教材、报刊和新文学中更广泛使用。", "en": "Vernacular works had existed for centuries. The New Culture Movement expanded their use in textbooks, journals and modern literature." },
+    "example": { "zh-HK": "魯迅在 1918 年發表的〈狂人日記〉，日記正文用白話寫成。", "zh-CN": "鲁迅在 1918 年发表的〈狂人日记〉，日记正文用白话写成。", "en": "Lu Xun wrote the diary entries in his 1918 story A Madman’s Diary in vernacular Chinese." },
+    "noteAnchor": "republican-culture"
+  },
+  {
+    "id": "first-united-front",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "kmt-cpc-relations"
+    ],
+    "term": { "zh-HK": "聯俄容共", "zh-CN": "联俄容共", "en": "Soviet alliance and Communist participation" },
+    "short": { "zh-HK": "國民黨爭取蘇聯支援，容許中共黨員以個人身分加入國民黨。", "zh-CN": "国民党争取苏联支援，容许中共党员以个人身份加入国民党。", "en": "The KMT sought Soviet help and admitted individual Communists into its ranks." },
+    "definition": { "zh-HK": "「俄」在這裏指蘇聯。1924 年兩黨開始第一次合作，中共保留自己的組織。", "zh-CN": "「俄」在这里指苏联。1924 年两党开始第一次合作，中共保留自己的组织。", "en": "The policy took shape in 1924. Communists could join the KMT individually while the CPC retained its own organisation." },
+    "example": { "zh-HK": "中共黨員周恩來曾在國民黨創辦的黃埔軍校主持政治工作。", "zh-CN": "中共党员周恩来曾在国民党创办的黄埔军校主持政治工作。", "en": "Zhou Enlai, a Communist, directed political work at the KMT’s Whampoa Military Academy." },
+    "noteAnchor": "united-fronts"
+  },
+  {
+    "id": "northern-expedition",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "kmt-cpc-relations"
+    ],
+    "term": { "zh-HK": "北伐", "zh-CN": "北伐", "en": "Northern Expedition" },
+    "short": { "zh-HK": "1926 年國民革命軍從南方向北進軍，討伐軍閥的行動。", "zh-CN": "1926 年国民革命军从南方向北进军，讨伐军阀的行动。", "en": "A campaign launched from southern China in 1926 against regional warlords." },
+    "definition": { "zh-HK": "第一次國共合作為出兵提供組織和人員。1927 年兩黨分裂後，國民黨仍繼續北伐。", "zh-CN": "第一次国共合作为出兵提供组织和人员。1927 年两党分裂后，国民党仍继续北伐。", "en": "The first alliance helped organise and staff the campaign. The KMT continued the advance after the parties split in 1927." },
+    "example": { "zh-HK": "北伐軍從廣東出發，攻入湖南和湖北，奪取武漢一帶。", "zh-CN": "北伐军从广东出发，攻入湖南和湖北，夺取武汉一带。", "en": "Forces advanced from Guangdong through Hunan into Hubei and took the Wuhan area." },
+    "noteAnchor": "united-fronts"
+  },
+  {
+    "id": "party-purge",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "kmt-cpc-relations"
+    ],
+    "term": { "zh-HK": "清黨", "zh-CN": "清党", "en": "Party purge" },
+    "short": { "zh-HK": "以開除、逮捕甚至殺害等方式排除被視為敵對的黨員。", "zh-CN": "以开除、逮捕甚至杀害等方式排除被视为敌对的党员。", "en": "Removing people seen as opponents from a party, including through expulsion, arrest or killing." },
+    "definition": { "zh-HK": "這裏指 1927 年國民黨內清除共產黨人及其支持者的行動。第一次國共合作因而破裂。", "zh-CN": "这里指 1927 年国民党内清除共产党人及其支持者的行动。第一次国共合作因而破裂。", "en": "Here the term refers to the removal of Communists and their supporters from the KMT in 1927. The first alliance collapsed." },
+    "example": { "zh-HK": "1927 年 4 月，上海的工人糾察隊被解除武裝，許多工運人士被捕。", "zh-CN": "1927 年 4 月，上海的工人纠察队被解除武装，许多工运人士被捕。", "en": "In April 1927 workers’ pickets in Shanghai were disarmed and many labour organisers arrested." },
+    "noteAnchor": "united-fronts"
+  },
+  {
+    "id": "base-area",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "kmt-cpc-relations"
+    ],
+    "term": { "zh-HK": "根據地", "zh-CN": "根据地", "en": "Revolutionary base area" },
+    "short": { "zh-HK": "一支政治或軍事力量可以立足、取得補給和組織活動的地區。", "zh-CN": "一支政治或军事力量可以立足、取得补给和组织活动的地区。", "en": "An area where a political or military force can organise, recruit and obtain supplies." },
+    "definition": { "zh-HK": "國共分裂後，中共在農村建立地方政權，組織軍隊和籌集糧食，使部隊能較長期活動。", "zh-CN": "国共分裂后，中共在农村建立地方政权，组织军队和筹集粮食，使部队能较长期活动。", "en": "After the split, the CPC set up local administrations in the countryside, raised troops and collected supplies to sustain its forces." },
+    "example": { "zh-HK": "江西瑞金曾是中央革命根據地的政治中心。", "zh-CN": "江西瑞金曾是中央革命根据地的政治中心。", "en": "Ruijin in Jiangxi served as the political centre of the Central Revolutionary Base Area." },
+    "noteAnchor": "united-fronts"
+  },
+  {
+    "id": "encirclement",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "kmt-cpc-relations"
+    ],
+    "term": { "zh-HK": "圍剿", "zh-CN": "围剿", "en": "Encirclement campaigns" },
+    "short": { "zh-HK": "軍隊從多個方向包圍對方，設法切斷補給再進攻。", "zh-CN": "军队从多个方向包围对方，设法切断补给再进攻。", "en": "Military operations to surround an opponent, cut supply routes and attack." },
+    "definition": { "zh-HK": "國民政府多次派兵進攻中共根據地，希望阻止紅軍擴展，並奪取當地控制權。", "zh-CN": "国民政府多次派兵进攻中共根据地，希望阻止红军扩展，并夺取当地控制权。", "en": "The Nationalist government launched repeated operations to halt the Red Army’s expansion and take its bases." },
+    "example": { "zh-HK": "第五次圍剿期間，國民黨軍逐步修築碉堡，收窄紅軍活動範圍。", "zh-CN": "第五次围剿期间，国民党军逐步修筑碉堡，收窄红军活动范围。", "en": "In the fifth campaign, Nationalist forces built blockhouses to restrict Red Army movement." },
+    "noteAnchor": "united-fronts"
+  },
+  {
+    "id": "long-march",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "kmt-cpc-relations"
+    ],
+    "term": { "zh-HK": "長征", "zh-CN": "长征", "en": "Long March" },
+    "short": { "zh-HK": "1934 至 1936 年間，多支紅軍為擺脫圍剿而進行的長途撤退和轉移。", "zh-CN": "1934 至 1936 年间，多支红军为摆脱围剿而进行的长途撤退和转移。", "en": "A series of long retreats by Red Army forces escaping encirclement between 1934 and 1936." },
+    "definition": { "zh-HK": "各支部隊從不同根據地出發，翻越山區、渡過大河，最後在西北會合。", "zh-CN": "各支部队从不同根据地出发，翻越山区、渡过大河，最后在西北会合。", "en": "Forces left separate bases, crossed mountains and major rivers and eventually joined up in the northwest." },
+    "example": { "zh-HK": "中央紅軍從江西出發，1935 年到達陝北。", "zh-CN": "中央红军从江西出发，1935 年到达陕北。", "en": "The Central Red Army left Jiangxi and reached northern Shaanxi in 1935." },
+    "noteAnchor": "united-fronts"
+  },
+  {
+    "id": "xian-incident",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "kmt-cpc-relations"
+    ],
+    "term": { "zh-HK": "西安事變", "zh-CN": "西安事变", "en": "Xi’an Incident" },
+    "short": { "zh-HK": "1936 年張學良和楊虎城扣留蔣介石，要求停戰抗日的事件。", "zh-CN": "1936 年张学良和杨虎城扣留蒋介石，要求停战抗日的事件。", "en": "The detention of Chiang Kai-shek in 1936 to demand an end to civil war and resistance to Japan." },
+    "definition": { "zh-HK": "張、楊希望改變優先圍剿中共的政策。各方談判後蔣獲釋，為國共再合作創造條件。", "zh-CN": "张、杨希望改变优先围剿中共的政策。各方谈判后蒋获释，为国共再合作创造条件。", "en": "Zhang and Yang wanted resistance to Japan to take priority over attacks on the CPC. Chiang’s negotiated release helped open the way to renewed cooperation." },
+    "example": { "zh-HK": "中共派周恩來到西安參與談判。", "zh-CN": "中共派周恩来到西安参与谈判。", "en": "The CPC sent Zhou Enlai to Xi’an to take part in the negotiations." },
+    "noteAnchor": "united-fronts"
+  },
+  {
+    "id": "canton-hk-strike",
+    "strand": "hongkong",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "kmt-cpc-relations"
+    ],
+    "term": { "zh-HK": "省港大罷工", "zh-CN": "省港大罢工", "en": "Canton–Hong Kong strike" },
+    "short": { "zh-HK": "1925 至 1926 年，香港和廣州工人參與的反英罷工和抵制運動。", "zh-CN": "1925 至 1926 年，香港和广州工人参与的反英罢工和抵制运动。", "en": "A strike and boycott involving workers in Hong Kong and Guangzhou in 1925–26 against British power." },
+    "definition": { "zh-HK": "「省」指廣東省城廣州。罷工者在廣州得到支援，抵制英貨的行動令香港港口和商店同受影響。", "zh-CN": "「省」指广东省城广州。罢工者在广州得到支援，抵制英货的行动令香港港口和商店同受影响。", "en": "The first Chinese character refers to Guangzhou, the provincial capital. Support there sustained strikers. A boycott of British goods affected docks and shops." },
+    "example": { "zh-HK": "碼頭工人停工，即使貨船抵港，商人也難以提貨。", "zh-CN": "码头工人停工，即使货船抵港，商人也难以提货。", "en": "With dockworkers on strike, merchants struggled to collect goods even when ships arrived." },
+    "noteAnchor": "hk-1920s"
+  },
+  {
+    "id": "boycott",
+    "strand": "hongkong",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "kmt-cpc-relations"
+    ],
+    "term": { "zh-HK": "抵制", "zh-CN": "抵制", "en": "Boycott" },
+    "short": { "zh-HK": "一群人約定不買某些貨品或不與某方交易，藉此施加壓力。", "zh-CN": "一群人约定不买某些货品或不与某方交易，借此施加压力。", "en": "A collective refusal to buy particular goods or deal with someone to put pressure on them." },
+    "definition": { "zh-HK": "罷工者停止提供勞動，抵制者停止購買。兩種行動可以同時進行，讓工人和消費者都能參與。", "zh-CN": "罢工者停止提供劳动，抵制者停止购买。两种行动可以同时进行，让工人和消费者都能参与。", "en": "Strikers withdraw their labour. People taking part in a boycott withhold purchases. Both actions can happen together." },
+    "example": { "zh-HK": "省港大罷工期間，有人拒買英貨，令有關商戶的銷售減少。", "zh-CN": "省港大罢工期间，有人拒买英货，令有关商户的销售减少。", "en": "During the Canton–Hong Kong strike, people refused to buy British goods, reducing sales." },
+    "noteAnchor": "hk-1920s"
+  },
+  {
+    "id": "mukden",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "anti-japanese-war"
+    ],
+    "term": { "zh-HK": "九一八事變", "zh-CN": "九一八事变", "en": "Mukden Incident" },
+    "short": { "zh-HK": "1931 年日軍以鐵路爆炸為藉口進攻瀋陽、擴大侵佔東北的事件。", "zh-CN": "1931 年日军以铁路爆炸为借口进攻沈阳、扩大侵占东北的事件。", "en": "The 1931 incident Japan used to attack Shenyang and occupy northeastern China." },
+    "definition": { "zh-HK": "「九一八」指 9 月 18 日，Mukden 是瀋陽的舊稱。關東軍製造爆炸，再把責任推給中國軍隊。", "zh-CN": "「九一八」指 9 月 18 日，Mukden 是沈阳的旧称。关东军制造爆炸，再把责任推给中国军队。", "en": "The Chinese name records 18 September. Mukden is an older name for Shenyang. The Kwantung Army staged the explosion and blamed Chinese troops." },
+    "example": { "zh-HK": "日軍當晚進攻中國守軍駐紮的北大營。", "zh-CN": "日军当晚进攻中国守军驻扎的北大营。", "en": "That night Japanese troops attacked the Chinese garrison at Beidaying." },
+    "noteAnchor": "invasion-course"
+  },
+  {
+    "id": "july-seventh",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "anti-japanese-war"
+    ],
+    "term": { "zh-HK": "七七事變", "zh-CN": "七七事变", "en": "Marco Polo Bridge Incident" },
+    "short": { "zh-HK": "1937 年 7 月 7 日盧溝橋附近的軍事衝突，標誌全面抗戰開始。", "zh-CN": "1937 年 7 月 7 日卢沟桥附近的军事冲突，标志全面抗战开始。", "en": "A clash near the Marco Polo Bridge on 7 July 1937 marking the start of full-scale war in China." },
+    "definition": { "zh-HK": "盧溝橋在北平西南。日軍以演習時有士兵失蹤為由要求進入宛平城，衝突隨後擴大。", "zh-CN": "卢沟桥在北平西南。日军以演习时有士兵失踪为由要求进入宛平城，冲突随后扩大。", "en": "The bridge lies southwest of Beijing. Japanese troops demanded entry to Wanping after reporting a soldier missing during exercises. The conflict escalated." },
+    "example": { "zh-HK": "一個多月後，上海也爆發大規模戰事。", "zh-CN": "一个多月后，上海也爆发大规模战事。", "en": "Just over a month later, major fighting broke out in Shanghai." },
+    "noteAnchor": "invasion-course"
+  },
+  {
+    "id": "guerrilla",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "anti-japanese-war"
+    ],
+    "term": { "zh-HK": "游擊戰", "zh-CN": "游击战", "en": "Guerrilla warfare" },
+    "short": { "zh-HK": "小隊利用熟悉的地形，靈活移動，突襲後迅速撤離的作戰方式。", "zh-CN": "小队利用熟悉的地形，灵活移动，突袭后迅速撤离的作战方式。", "en": "Fighting in small mobile groups that use local terrain to strike and withdraw quickly." },
+    "definition": { "zh-HK": "在敵軍控制的地區，游擊隊往往依靠居民提供消息和補給，設法牽制對方兵力。", "zh-CN": "在敌军控制的地区，游击队往往依靠居民提供消息和补给，设法牵制对方兵力。", "en": "Behind enemy lines, guerrillas often relied on local people for information and supplies and kept opposing forces occupied." },
+    "example": { "zh-HK": "抗戰時期，敵後部隊襲擊運輸線，使日軍要增派兵力守衞。", "zh-CN": "抗战时期，敌后部队袭击运输线，使日军要增派兵力守卫。", "en": "During the war, attacks on transport routes forced Japanese troops to devote more men to guarding them." },
+    "noteAnchor": "invasion-course"
+  },
+  {
+    "id": "protracted-war",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "anti-japanese-war"
+    ],
+    "term": { "zh-HK": "持久戰", "zh-CN": "持久战", "en": "Protracted resistance" },
+    "short": { "zh-HK": "避免短期內耗盡力量，設法長期抵抗對方的作戰策略。", "zh-CN": "避免短期内耗尽力量，设法长期抵抗对方的作战策略。", "en": "A strategy of conserving strength so resistance can continue over a long war." },
+    "definition": { "zh-HK": "軍隊撤往內地可以保存兵力。工廠遷移後能繼續生產，敵後部隊則設法增加對方補給的困難。", "zh-CN": "军队撤往内地可以保存兵力。工厂迁移后能继续生产，敌后部队则设法增加对方补给的困难。", "en": "Withdrawing inland could preserve troops and industrial capacity. Forces behind enemy lines tried to make supplying the invasion more difficult." },
+    "example": { "zh-HK": "沿海機器設備搬到西南後，工廠可以繼續供應軍需品。", "zh-CN": "沿海机器设备搬到西南后，工厂可以继续供应军需品。", "en": "Machinery moved from the coast to the southwest could continue producing military supplies." },
+    "noteAnchor": "invasion-course"
+  },
+  {
+    "id": "hk-occupation",
+    "strand": "hongkong",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "anti-japanese-war"
+    ],
+    "term": { "zh-HK": "香港淪陷", "zh-CN": "香港沦陷", "en": "Fall of Hong Kong" },
+    "short": { "zh-HK": "1941 年 12 月 25 日，香港守軍投降，日軍佔領香港。", "zh-CN": "1941 年 12 月 25 日，香港守军投降，日军占领香港。", "en": "The surrender of Hong Kong to Japanese forces on 25 December 1941." },
+    "definition": { "zh-HK": "日軍從 12 月 8 日開始進攻，先後進入新界、九龍和香港島。日佔一直持續到 1945 年 8 月。", "zh-CN": "日军从 12 月 8 日开始进攻，先后进入新界、九龙和香港岛。日占一直持续到 1945 年 8 月。", "en": "The attack began on 8 December. Japanese forces advanced through the New Territories and Kowloon to Hong Kong Island. Occupation lasted until August 1945." },
+    "example": { "zh-HK": "投降當天是聖誕節，香港人也稱這天為「黑色聖誕」。", "zh-CN": "投降当天是圣诞节，香港人也称这天为「黑色圣诞」。", "en": "The surrender fell on Christmas Day, remembered locally as Black Christmas." },
+    "noteAnchor": "hk-occupation"
+  },
+  {
+    "id": "east-river-column",
+    "strand": "hongkong",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "anti-japanese-war"
+    ],
+    "term": { "zh-HK": "東江縱隊", "zh-CN": "东江纵队", "en": "East River Column" },
+    "short": { "zh-HK": "抗戰期間在廣東活動、由中共領導的抗日游擊部隊。", "zh-CN": "抗战期间在广东活动、由中共领导的抗日游击部队。", "en": "A Communist-led resistance force active in Guangdong during the war against Japan." },
+    "definition": { "zh-HK": "東江縱隊在 1943 年正式成立。港九大隊早在 1942 年已展開活動，後來成為縱隊的一部分。", "zh-CN": "东江纵队在 1943 年正式成立。港九大队早在 1942 年已展开活动，后来成为纵队的一部分。", "en": "The column formally took shape in 1943. The Hong Kong and Kowloon unit had been active since 1942 and later became part of it." },
+    "example": { "zh-HK": "游擊隊曾協助在香港附近墜機的盟軍飛行員脫險。", "zh-CN": "游击队曾协助在香港附近坠机的盟军飞行员脱险。", "en": "Guerrillas helped Allied pilots downed near Hong Kong reach safety." },
+    "noteAnchor": "hk-occupation"
+  },
+  {
+    "id": "liberation-hk",
+    "strand": "hongkong",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "anti-japanese-war"
+    ],
+    "term": { "zh-HK": "香港重光", "zh-CN": "香港重光", "en": "End of Japanese occupation in Hong Kong" },
+    "short": { "zh-HK": "1945 年 8 月日軍佔領香港的時期結束。", "zh-CN": "1945 年 8 月日军占领香港的时期结束。", "en": "The end of Japanese rule in Hong Kong in August 1945." },
+    "definition": { "zh-HK": "日本宣布投降後，英國海軍抵港，英國恢復管治。正式受降儀式在 9 月舉行。", "zh-CN": "日本宣布投降后，英国海军抵港，英国恢复管治。正式受降仪式在 9 月举行。", "en": "After Japan announced surrender, the British fleet arrived and British administration resumed. A formal surrender ceremony followed in September." },
+    "example": { "zh-HK": "1945 年 8 月 30 日，夏慤率領英國艦隊抵達香港。", "zh-CN": "1945 年 8 月 30 日，夏悫率领英国舰队抵达香港。", "en": "On 30 August 1945 Rear Admiral Cecil Harcourt led a British fleet into Hong Kong." },
+    "noteAnchor": "hk-occupation"
+  },
+  {
+    "id": "chongqing-talks",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "civil-war"
+    ],
+    "term": { "zh-HK": "重慶談判", "zh-CN": "重庆谈判", "en": "Chongqing negotiations" },
+    "short": { "zh-HK": "1945 年抗戰結束後，國共兩黨在重慶討論戰後安排的會談。", "zh-CN": "1945 年抗战结束后，国共两党在重庆讨论战后安排的会谈。", "en": "Talks in 1945 between the Nationalists and Communists about governing China after Japan’s surrender." },
+    "definition": { "zh-HK": "雙方同意爭取和平，但對軍隊如何整編、地方政權如何安排仍有分歧。", "zh-CN": "双方同意争取和平，但对军队如何整编、地方政权如何安排仍有分歧。", "en": "Both sides endorsed peace but differed over reorganising armies and deciding who would govern particular areas." },
+    "example": { "zh-HK": "《雙十協定》在 10 月 10 日簽訂，日期就是名稱的由來。", "zh-CN": "《双十协定》在 10 月 10 日签订，日期就是名称的由来。", "en": "The Double Tenth Agreement took its name from the signing date, 10 October." },
+    "noteAnchor": "civil-war-overview"
+  },
+  {
+    "id": "civil-war",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "civil-war"
+    ],
+    "term": { "zh-HK": "國共內戰", "zh-CN": "国共内战", "en": "Chinese Civil War" },
+    "short": { "zh-HK": "國民黨和共產黨為爭奪政權而進行的戰爭。", "zh-CN": "国民党和共产党为争夺政权而进行的战争。", "en": "The struggle for control of China between the Nationalists and Communists." },
+    "definition": { "zh-HK": "兩黨在抗戰前已經交戰。抗日合作結束後，1946 年大規模戰事再起，1949 年中國大陸政權更替。", "zh-CN": "两党在抗战前已经交战。抗日合作结束后，1946 年大规模战事再起，1949 年中国大陆政权更替。", "en": "The two parties fought before the war with Japan. After their wartime alliance, major fighting resumed in 1946 and power on the mainland changed hands in 1949." },
+    "example": { "zh-HK": "1949 年 4 月解放軍渡過長江，南京易手。", "zh-CN": "1949 年 4 月解放军渡过长江，南京易手。", "en": "In April 1949 the PLA crossed the Yangzi and took Nanjing." },
+    "noteAnchor": "civil-war-overview"
+  },
+  {
+    "id": "campaigns",
+    "strand": "political",
+    "periodId": "republic-of-china",
+    "topicIds": [
+      "civil-war"
+    ],
+    "term": { "zh-HK": "三大戰役", "zh-CN": "三大战役", "en": "Three major campaigns" },
+    "short": { "zh-HK": "1948 至 1949 年遼瀋、淮海、平津三場改變內戰形勢的戰役。", "zh-CN": "1948 至 1949 年辽沈、淮海、平津三场改变内战形势的战役。", "en": "The Liaoshen, Huaihai and Pingjin campaigns that changed the course of the civil war in 1948–49." },
+    "definition": { "zh-HK": "戰場分別在東北、徐州一帶和北平天津一帶。國民黨軍大量主力被殲、被俘或改編，防線南移。", "zh-CN": "战场分别在东北、徐州一带和北平天津一带。国民党军大量主力被歼、被俘或改编，防线南移。", "en": "Fighting centred on the northeast, Xuzhou and the Beiping–Tianjin area. Nationalist armies suffered heavy losses, surrendered or changed sides. Their defences moved south." },
+    "example": { "zh-HK": "平津戰役末期，北平守軍接受改編，解放軍進入北平。", "zh-CN": "平津战役末期，北平守军接受改编，解放军进入北平。", "en": "Towards the end of the Pingjin campaign, the Beiping garrison accepted reorganisation and the PLA entered the city." },
+    "noteAnchor": "civil-war-overview"
+  },
+  {
+    "id": "prc-founding",
+    "strand": "political",
+    "periodId": "prc",
+    "topicIds": [
+      "prc-to-1978"
+    ],
+    "term": { "zh-HK": "中華人民共和國成立", "zh-CN": "中华人民共和国成立", "en": "Founding of the People’s Republic of China" },
+    "short": { "zh-HK": "1949 年 10 月 1 日在北京宣告新政府成立。", "zh-CN": "1949 年 10 月 1 日在北京宣告新政府成立。", "en": "The proclamation of the new central government in Beijing on 1 October 1949." },
+    "definition": { "zh-HK": "同年 9 月，中國人民政治協商會議通過《共同綱領》，決定以北京為首都。新政府隨後在大陸各地建立行政機構。", "zh-CN": "同年 9 月，中国人民政治协商会议通过《共同纲领》，决定以北京为首都。新政府随后在大陆各地建立行政机构。", "en": "In September the Chinese People’s Political Consultative Conference adopted the Common Programme and chose Beijing as capital. The new government established administrative bodies across the mainland." },
+    "example": { "zh-HK": "10 月 1 日的開國大典在天安門廣場舉行。", "zh-CN": "10 月 1 日的开国大典在天安门广场举行。", "en": "The founding ceremony took place in Tiananmen Square on 1 October." },
+    "noteAnchor": "founding-socialism"
+  },
+  {
+    "id": "land-reform",
+    "strand": "political",
+    "periodId": "prc",
+    "topicIds": [
+      "prc-to-1978"
+    ],
+    "term": { "zh-HK": "土地改革", "zh-CN": "土地改革", "en": "Land reform" },
+    "short": { "zh-HK": "這裏指把地主土地重新分配給少地和無地農民的運動。", "zh-CN": "这里指把地主土地重新分配给少地和无地农民的运动。", "en": "Here this means redistributing landlords’ land to farmers with little or no land." },
+    "definition": { "zh-HK": "1950 年《土地改革法》在新解放區推行。這一階段的重點是改變土地所有權，後來合作化再改變生產組織。", "zh-CN": "1950 年《土地改革法》在新解放区推行。这一阶段的重点是改变土地所有权，后来合作化再改变生产组织。", "en": "The 1950 Agrarian Reform Law applied to areas newly under government control. Ownership changed first. Later cooperatives reorganised production." },
+    "example": { "zh-HK": "原來租田的農戶分到土地後，可以耕種自己名下的田。", "zh-CN": "原来租田的农户分到土地后，可以耕种自己名下的田。", "en": "A tenant family receiving land could now farm a plot registered in its own name." },
+    "noteAnchor": "founding-socialism"
+  },
+  {
+    "id": "first-five-year",
+    "strand": "political",
+    "periodId": "prc",
+    "topicIds": [
+      "prc-to-1978"
+    ],
+    "term": { "zh-HK": "第一個五年計劃", "zh-CN": "第一个五年计划", "en": "First Five-Year Plan" },
+    "short": { "zh-HK": "1953 至 1957 年，國家集中資源發展重工業的經濟計劃。", "zh-CN": "1953 至 1957 年，国家集中资源发展重工业的经济计划。", "en": "A national economic plan that concentrated investment in heavy industry from 1953 to 1957." },
+    "definition": { "zh-HK": "政府決定主要建設項目和投資次序，在蘇聯協助下興建鋼鐵、汽車和機械等工廠。", "zh-CN": "政府决定主要建设项目和投资次序，在苏联协助下兴建钢铁、汽车和机械等工厂。", "en": "The government chose which projects to fund first. Soviet assistance supported construction of steel, vehicle and machinery plants." },
+    "example": { "zh-HK": "長春第一汽車製造廠在 1956 年生產出解放牌貨車。", "zh-CN": "长春第一汽车制造厂在 1956 年生产出解放牌货车。", "en": "The First Automobile Works in Changchun produced Jiefang trucks in 1956." },
+    "noteAnchor": "founding-socialism"
+  },
+  {
+    "id": "socialist-transformation",
+    "strand": "political",
+    "periodId": "prc",
+    "topicIds": [
+      "prc-to-1978"
+    ],
+    "term": { "zh-HK": "社會主義改造", "zh-CN": "社会主义改造", "en": "Socialist transformation" },
+    "short": { "zh-HK": "把以私人經營為主的生產逐步改為集體或國家主導的過程。", "zh-CN": "把以私人经营为主的生产逐步改为集体或国家主导的过程。", "en": "A shift from mainly private production to collective or state-directed production." },
+    "definition": { "zh-HK": "五十年代中期，農業和手工業組織合作社，私營工商業則透過公私合營等方式改組。", "zh-CN": "五十年代中期，农业和手工业组织合作社，私营工商业则透过公私合营等方式改组。", "en": "In the mid-1950s agriculture and handicrafts were organised into cooperatives. Private firms were reorganised through joint management with the state." },
+    "example": { "zh-HK": "幾戶農民加入合作社後，由合作社統一安排耕作。", "zh-CN": "几户农民加入合作社后，由合作社统一安排耕作。", "en": "Once households joined a cooperative, the cooperative coordinated work on their fields." },
+    "noteAnchor": "founding-socialism"
+  },
+  {
+    "id": "great-leap",
+    "strand": "political",
+    "periodId": "prc",
+    "topicIds": [
+      "prc-to-1978"
+    ],
+    "term": { "zh-HK": "大躍進", "zh-CN": "大跃进", "en": "Great Leap Forward" },
+    "short": { "zh-HK": "1958 年開始、企圖在短期內大幅提高工農業產量的運動。", "zh-CN": "1958 年开始、企图在短期内大幅提高工农业产量的运动。", "en": "A campaign launched in 1958 to raise industrial and agricultural output very quickly." },
+    "definition": { "zh-HK": "高指標帶來虛報壓力。人力調配失當、徵糧過多等政策問題，令農業和糧食供應受到嚴重破壞。", "zh-CN": "高指标带来虚报压力。人力调配失当、征粮过多等政策问题，令农业和粮食供应受到严重破坏。", "en": "High targets encouraged false reporting. Misallocated labour and excessive grain collection seriously damaged farming and food supplies." },
+    "example": { "zh-HK": "一些農村抽調農民煉鋼，農忙時田裏反而缺人。", "zh-CN": "一些农村抽调农民炼钢，农忙时田里反而缺人。", "en": "Some villages sent farmers to make steel, leaving too few hands for busy periods in the fields." },
+    "noteAnchor": "founding-socialism"
+  },
+  {
+    "id": "commune",
+    "strand": "political",
+    "periodId": "prc",
+    "topicIds": [
+      "prc-to-1978"
+    ],
+    "term": { "zh-HK": "人民公社", "zh-CN": "人民公社", "en": "People’s communes" },
+    "short": { "zh-HK": "1958 年起在農村大規模建立、兼管地方行政和集體生產的組織。", "zh-CN": "1958 年起在农村大规模建立、兼管地方行政和集体生产的组织。", "en": "Large rural organisations set up from 1958 to combine local government with collective production." },
+    "definition": { "zh-HK": "一個公社包括多條村落。勞動和收入分配的安排曾多次改變，六十年代初主要由較小的生產隊核算。", "zh-CN": "一个公社包括多条村落。劳动和收入分配的安排曾多次改变，六十年代初主要由较小的生产队核算。", "en": "A commune covered several villages. Arrangements changed over time. By the early 1960s smaller production teams generally kept accounts and distributed income." },
+    "example": { "zh-HK": "社員參加集體耕作，生產隊按工分等因素分配收成。", "zh-CN": "社员参加集体耕作，生产队按工分等因素分配收成。", "en": "Members worked collectively and production teams used work points among other factors to divide the harvest." },
+    "noteAnchor": "founding-socialism"
+  },
+  {
+    "id": "cultural-revolution",
+    "strand": "political",
+    "periodId": "prc",
+    "topicIds": [
+      "prc-to-1978"
+    ],
+    "term": { "zh-HK": "文化大革命", "zh-CN": "文化大革命", "en": "Cultural Revolution" },
+    "short": { "zh-HK": "毛澤東在 1966 年發動、延續至 1976 年的政治運動，簡稱文革。", "zh-CN": "毛泽东在 1966 年发动、延续至 1976 年的政治运动，简称文革。", "en": "A political movement launched by Mao Zedong in 1966 that lasted until 1976." },
+    "definition": { "zh-HK": "運動衝擊黨政機關和學校。幹部、教師、知識分子和許多普通人受到迫害，社會秩序和教育遭到嚴重破壞。", "zh-CN": "运动冲击党政机关和学校。干部、教师、知识分子和许多普通人受到迫害，社会秩序和教育遭到严重破坏。", "en": "The movement disrupted government and schools. Officials, teachers, intellectuals and ordinary people suffered persecution, with lasting damage to education and society." },
+    "example": { "zh-HK": "全國統一高考中斷多年，到 1977 年才恢復。", "zh-CN": "全国统一高考中断多年，到 1977 年才恢复。", "en": "The national university entrance examination resumed in 1977 after years of interruption." },
+    "noteAnchor": "cultural-revolution"
+  },
+  {
+    "id": "red-guards",
+    "strand": "political",
+    "periodId": "prc",
+    "topicIds": [
+      "prc-to-1978"
+    ],
+    "term": { "zh-HK": "紅衛兵", "zh-CN": "红卫兵", "en": "Red Guard groups" },
+    "short": { "zh-HK": "文革初期以青年學生為主、響應毛澤東號召的群眾組織。", "zh-CN": "文革初期以青年学生为主、响应毛泽东号召的群众组织。", "en": "Groups formed mainly by young students in response to Mao’s calls early in the Cultural Revolution." },
+    "definition": { "zh-HK": "各地組織分成不同派別。部分成員參與抄家、破壞文物和暴力批鬥。", "zh-CN": "各地组织分成不同派别。部分成员参与抄家、破坏文物和暴力批斗。", "en": "Local organisations split into factions. Some members raided homes, destroyed cultural objects and carried out violent denunciations." },
+    "example": { "zh-HK": "一些學校的紅衛兵張貼大字報，公開指控校長和教師。", "zh-CN": "一些学校的红卫兵张贴大字报，公开指控校长和教师。", "en": "In some schools Red Guards posted public accusations against principals and teachers." },
+    "noteAnchor": "cultural-revolution"
+  },
+  {
+    "id": "cold-war",
+    "strand": "political",
+    "periodId": "prc",
+    "topicIds": [
+      "prc-to-1978"
+    ],
+    "term": { "zh-HK": "冷戰", "zh-CN": "冷战", "en": "Cold War" },
+    "short": { "zh-HK": "第二次世界大戰後，美國和蘇聯為首的兩大陣營長期對峙。", "zh-CN": "第二次世界大战后，美国和苏联为首的两大阵营长期对峙。", "en": "The long rivalry between blocs led by the United States and the Soviet Union after the Second World War." },
+    "definition": { "zh-HK": "美蘇避免直接爆發全面戰爭，卻在軍備、科技、外交和地區衝突中競爭。其他國家的結盟選擇也受影響。", "zh-CN": "美苏避免直接爆发全面战争，却在军备、科技、外交和地区冲突中竞争。其他国家的结盟选择也受影响。", "en": "The two powers avoided full-scale war with each other but competed in arms, technology, diplomacy and regional conflicts. This influenced how other countries chose allies." },
+    "example": { "zh-HK": "韓戰期間，美國和蘇聯分別支持交戰的不同陣營。", "zh-CN": "韩战期间，美国和苏联分别支持交战的不同阵营。", "en": "The US and Soviet Union supported opposing sides in the Korean War." },
+    "noteAnchor": "foreign-policy"
+  },
+  {
+    "id": "lean-to-one-side",
+    "strand": "political",
+    "periodId": "prc",
+    "topicIds": [
+      "prc-to-1978"
+    ],
+    "term": { "zh-HK": "一邊倒", "zh-CN": "一边倒", "en": "Leaning to one side" },
+    "short": { "zh-HK": "中華人民共和國成立初期，在冷戰中選擇與蘇聯陣營結盟的方針。", "zh-CN": "中华人民共和国成立初期，在冷战中选择与苏联阵营结盟的方针。", "en": "The early PRC policy of aligning with the Soviet side in the Cold War." },
+    "definition": { "zh-HK": "中國希望取得安全保障、貸款和技術援助。中蘇關係後來惡化，中國的外交選擇也有變化。", "zh-CN": "中国希望取得安全保障、贷款和技术援助。中苏关系后来恶化，中国的外交选择也有变化。", "en": "China sought security, loans and technical assistance. Its foreign policy shifted as relations with the Soviet Union deteriorated." },
+    "example": { "zh-HK": "1950 年中蘇簽訂《中蘇友好同盟互助條約》。", "zh-CN": "1950 年中苏签订《中苏友好同盟互助条约》。", "en": "China and the Soviet Union signed a treaty of friendship, alliance and mutual assistance in 1950." },
+    "noteAnchor": "foreign-policy"
+  },
+  {
+    "id": "un-representation",
+    "strand": "political",
+    "periodId": "prc",
+    "topicIds": [
+      "prc-to-1978"
+    ],
+    "term": { "zh-HK": "第 2758 號決議", "zh-CN": "第 2758 号决议", "en": "UN General Assembly Resolution 2758" },
+    "short": { "zh-HK": "1971 年聯合國大會就中國在聯合國的代表權通過的決議。", "zh-CN": "1971 年联合国大会就中国在联合国的代表权通过的决议。", "en": "A 1971 General Assembly decision on who represented China at the United Nations." },
+    "definition": { "zh-HK": "決議恢復中華人民共和國在聯合國的權利，承認其政府代表為中國在該組織的唯一合法代表。", "zh-CN": "决议恢复中华人民共和国在联合国的权利，承认其政府代表为中国在该组织的唯一合法代表。", "en": "The resolution restored the PRC’s rights at the UN and recognised its government’s representatives as the only legitimate representatives of China there." },
+    "example": { "zh-HK": "決議通過後，中華人民共和國政府派代表出席聯合國安理會。", "zh-CN": "决议通过后，中华人民共和国政府派代表出席联合国安理会。", "en": "Following the vote, representatives of the PRC took China’s place on the Security Council." },
+    "noteAnchor": "foreign-policy"
+  },
+  {
+    "id": "re-export",
+    "strand": "hongkong",
+    "periodId": "prc",
+    "topicIds": [
+      "prc-to-1978"
+    ],
+    "term": { "zh-HK": "轉口貿易", "zh-CN": "转口贸易", "en": "Re-export trade" },
+    "short": { "zh-HK": "從一地輸入貨物，再把貨物輸往另一地出售。", "zh-CN": "从一地输入货物，再把货物输往另一地出售。", "en": "Importing goods from one place and exporting them again for sale elsewhere." },
+    "definition": { "zh-HK": "貨物在中轉地一般沒有經過改變產品性質的加工。商人可提供倉儲、運輸、融資和聯絡買家的服務。", "zh-CN": "货物在中转地一般没有经过改变产品性质的加工。商人可提供仓储、运输、融资和联络买家的服务。", "en": "The goods generally undergo no processing that changes their basic character. Intermediaries can provide storage, transport, finance and contacts with buyers." },
+    "example": { "zh-HK": "香港商人從內地購入瓷器，再把同一批瓷器運往海外出售。", "zh-CN": "香港商人从内地购入瓷器，再把同一批瓷器运往海外出售。", "en": "A Hong Kong trader buys ceramics from the mainland and ships the same goods to an overseas buyer." },
+    "noteAnchor": "hk-since-1949"
+  },
+  {
+    "id": "foreign-exchange",
+    "strand": "hongkong",
+    "periodId": "prc",
+    "topicIds": [
+      "prc-to-1978"
+    ],
+    "term": { "zh-HK": "外匯", "zh-CN": "外汇", "en": "Foreign exchange" },
+    "short": { "zh-HK": "可以用來支付國際交易的外國貨幣和相關資產。", "zh-CN": "可以用来支付国际交易的外国货币和相关资产。", "en": "Foreign currencies and related assets that can be used to pay for international transactions." },
+    "definition": { "zh-HK": "出口貨物可賺取外匯。進口機器、原料或技術時，賣方可能要求買方以指定外幣付款。", "zh-CN": "出口货物可赚取外汇。进口机器、原料或技术时，卖方可能要求买方以指定外币付款。", "en": "Exports can earn foreign currency. Suppliers of imported machinery, materials or technology may require payment in a particular currency." },
+    "example": { "zh-HK": "內地企業出口商品收到美元後，可以用美元支付進口設備的貨款。", "zh-CN": "内地企业出口商品收到美元后，可以用美元支付进口设备的货款。", "en": "A mainland firm earning US dollars from exports can pay for imported equipment in dollars." },
+    "noteAnchor": "hk-since-1949"
+  },
+  {
+    "id": "dongjiang-water",
+    "strand": "hongkong",
+    "periodId": "prc",
+    "topicIds": [
+      "prc-to-1978"
+    ],
+    "term": { "zh-HK": "東江水", "zh-CN": "东江水", "en": "Dongjiang water" },
+    "short": { "zh-HK": "從廣東東江引來、供應香港的淡水。", "zh-CN": "从广东东江引来、供应香港的淡水。", "en": "Fresh water supplied to Hong Kong from Guangdong’s Dongjiang River." },
+    "definition": { "zh-HK": "香港本地水庫靠降雨補充，旱年容易缺水。1965 年東深供水工程通水，增加了較穩定的外來水源。", "zh-CN": "香港本地水库靠降雨补充，旱年容易缺水。1965 年东深供水工程通水，增加了较稳定的外来水源。", "en": "Hong Kong’s reservoirs depend on rain. The Dongjiang–Shenzhen supply scheme brought a more reliable external source from 1965." },
+    "example": { "zh-HK": "東江水經深圳輸入香港，經處理後供家庭使用。", "zh-CN": "东江水经深圳输入香港，经处理后供家庭使用。", "en": "Water travels through Shenzhen to Hong Kong for treatment and household use." },
+    "noteAnchor": "hk-since-1949"
+  },
+  {
+    "id": "reform-opening",
+    "strand": "political",
+    "periodId": "prc",
+    "topicIds": [
+      "reform-opening"
+    ],
+    "term": { "zh-HK": "改革開放", "zh-CN": "改革开放", "en": "Reform and opening up" },
+    "short": { "zh-HK": "1978 年後改變經濟管理方式、擴大對外經濟往來的政策。", "zh-CN": "1978 年后改变经济管理方式、扩大对外经济往来的政策。", "en": "Policies after 1978 that changed domestic economic management and expanded overseas ties." },
+    "definition": { "zh-HK": "改革逐步給農戶和企業較多決定權。開放讓各地吸收外資、引進技術和開拓海外市場。", "zh-CN": "改革逐步给农户和企业较多决定权。开放让各地吸收外资、引进技术和开拓海外市场。", "en": "Reform gave households and firms greater discretion. Opening up let regions attract investment, acquire technology and sell abroad." },
+    "example": { "zh-HK": "農戶承包耕地是改革的例子，深圳引進外資設廠則體現開放。", "zh-CN": "农户承包耕地是改革的例子，深圳引进外资设厂则体现开放。", "en": "Household farming contracts illustrate reform. Overseas investment in Shenzhen factories illustrates opening up." },
+    "noteAnchor": "reform-measures"
+  },
+  {
+    "id": "household-responsibility",
+    "strand": "political",
+    "periodId": "prc",
+    "topicIds": [
+      "reform-opening"
+    ],
+    "term": { "zh-HK": "家庭聯產承包責任制", "zh-CN": "家庭联产承包责任制", "en": "Household responsibility system" },
+    "short": { "zh-HK": "農戶承包集體土地，按合約負責生產，所得與產量掛鈎。", "zh-CN": "农户承包集体土地，按合约负责生产，所得与产量挂钩。", "en": "Families farm collectively owned land under contract and share in the gains from higher output." },
+    "definition": { "zh-HK": "農戶有更大空間安排人手和種植。完成合約責任後，家庭可處理剩餘農產品，土地所有權仍屬集體。", "zh-CN": "农户有更大空间安排人手和种植。完成合约责任后，家庭可处理剩余农产品，土地所有权仍属集体。", "en": "Households gained control over labour and crops. After meeting obligations they could dispose of surplus produce. The collective retained ownership." },
+    "example": { "zh-HK": "一戶農民多收了一批稻米，履行合約後可把餘糧出售。", "zh-CN": "一户农民多收了一批稻米，履行合约后可把余粮出售。", "en": "A family with a larger rice harvest could sell the surplus after meeting its commitments." },
+    "noteAnchor": "reform-measures"
+  },
+  {
+    "id": "sez",
+    "strand": "political",
+    "periodId": "prc",
+    "topicIds": [
+      "reform-opening"
+    ],
+    "term": { "zh-HK": "經濟特區", "zh-CN": "经济特区", "en": "Special economic zones" },
+    "short": { "zh-HK": "在指定地區試行不同經濟政策，吸引投資和技術。", "zh-CN": "在指定地区试行不同经济政策，吸引投资和技术。", "en": "Designated areas that test economic policies to attract investment and technology." },
+    "definition": { "zh-HK": "經濟特區在投資、稅務和對外貿易等方面採用較靈活的安排，成功經驗可推廣到其他地方。", "zh-CN": "经济特区在投资、税务和对外贸易等方面采用较灵活的安排，成功经验可推广到其他地方。", "en": "Zones could experiment with investment, tax and trade arrangements. Other places could adopt successful measures." },
+    "example": { "zh-HK": "深圳是 1980 年首批四個經濟特區之一，毗鄰香港。", "zh-CN": "深圳是 1980 年首批四个经济特区之一，毗邻香港。", "en": "Shenzhen, next to Hong Kong, was one of the four zones established in 1980." },
+    "noteAnchor": "reform-measures"
+  },
+  {
+    "id": "tariff",
+    "strand": "political",
+    "periodId": "prc",
+    "topicIds": [
+      "reform-opening"
+    ],
+    "term": { "zh-HK": "關稅", "zh-CN": "关税", "en": "Tariff" },
+    "short": { "zh-HK": "政府在貨物進出口時徵收的稅，常見的是進口稅。", "zh-CN": "政府在货物进出口时征收的税，常见的是进口税。", "en": "A tax on goods crossing a customs border, most commonly on imports." },
+    "definition": { "zh-HK": "進口商繳稅後，可能把部分成本轉到售價上。稅率改變會影響進口貨和本地貨的競爭。", "zh-CN": "进口商缴税后，可能把部分成本转到售价上。税率改变会影响进口货和本地货的竞争。", "en": "Importers may pass some of the tax on to buyers. A change in the rate can affect competition between imported and local goods." },
+    "example": { "zh-HK": "假設貨值一千元，按貨值徵收一成關稅，進口商便要繳一百元。", "zh-CN": "假设货值一千元，按货值征收一成关税，进口商便要缴一百元。", "en": "If goods are valued at $1,000 and the tariff is 10%, the importer owes $100." },
+    "noteAnchor": "international-role"
+  },
+  {
+    "id": "wto",
+    "strand": "political",
+    "periodId": "prc",
+    "topicIds": [
+      "reform-opening"
+    ],
+    "term": { "zh-HK": "世界貿易組織", "zh-CN": "世界贸易组织", "en": "World Trade Organization" },
+    "short": { "zh-HK": "成員共同商訂貿易規則、處理貿易爭議的國際組織，簡稱 WTO。", "zh-CN": "成员共同商订贸易规则、处理贸易争议的国际组织，简称 WTO。", "en": "An international organisation whose members negotiate trade rules and settle trade disputes, known as the WTO." },
+    "definition": { "zh-HK": "中國在 2001 年加入。成員須遵守市場開放等承諾，也可按程序質疑其他成員的貿易措施。", "zh-CN": "中国在 2001 年加入。成员须遵守市场开放等承诺，也可按程序质疑其他成员的贸易措施。", "en": "China joined in 2001. Members must honour commitments on market access and may challenge other members’ trade measures through agreed procedures." },
+    "example": { "zh-HK": "若一個成員認為另一方徵收的關稅超出承諾上限，可以要求磋商。", "zh-CN": "若一个成员认为另一方征收的关税超出承诺上限，可以要求磋商。", "en": "A member that believes a tariff exceeds an agreed limit can request consultations." },
+    "noteAnchor": "international-role"
+  },
+  {
+    "id": "multilateral",
+    "strand": "political",
+    "periodId": "prc",
+    "topicIds": [
+      "reform-opening"
+    ],
+    "term": { "zh-HK": "多邊外交", "zh-CN": "多边外交", "en": "Multilateral diplomacy" },
+    "short": { "zh-HK": "多個國家一起商討共同問題的外交方式。", "zh-CN": "多个国家一起商讨共同问题的外交方式。", "en": "Diplomacy involving several countries working on a shared issue." },
+    "definition": { "zh-HK": "各國常透過國際組織開會，協商共同規則或分擔責任。", "zh-CN": "各国常透过国际组织开会，协商共同规则或分担责任。", "en": "Countries often meet through international organisations to agree on rules or share responsibilities." },
+    "example": { "zh-HK": "多國在聯合國會議討論維和任務，便是多邊外交。", "zh-CN": "多国在联合国会议讨论维和任务，便是多边外交。", "en": "Several governments debating a peacekeeping mission at the UN are practising multilateral diplomacy." },
+    "noteAnchor": "international-role"
+  },
+  {
+    "id": "financing",
+    "strand": "hongkong",
+    "periodId": "prc",
+    "topicIds": [
+      "reform-opening"
+    ],
+    "term": { "zh-HK": "融資", "zh-CN": "融资", "en": "Financing" },
+    "short": { "zh-HK": "為一項生意或工程籌集所需資金。", "zh-CN": "为一项生意或工程筹集所需资金。", "en": "Raising the money needed for a business or project." },
+    "definition": { "zh-HK": "企業往往先要購買材料、支付工資，交貨後才收到貨款。銀行貸款或投資者提供的資金可以填補這段時間的需要。", "zh-CN": "企业往往先要购买材料、支付工资，交货后才收到货款。银行贷款或投资者提供的资金可以填补这段时间的需要。", "en": "A firm may have to buy materials and pay wages before receiving payment on delivery. Bank loans or investors can cover the gap." },
+    "example": { "zh-HK": "香港玩具商接到訂單後向銀行貸款買原料，收到貨款後還貸。", "zh-CN": "香港玩具商接到订单后向银行贷款买原料，收到货款后还贷。", "en": "A Hong Kong toy firm borrows to buy materials and repays the bank after its customer pays." },
+    "noteAnchor": "hk-reform-role"
+  },
+  {
+    "id": "front-shop",
+    "strand": "hongkong",
+    "periodId": "prc",
+    "topicIds": [
+      "reform-opening"
+    ],
+    "term": { "zh-HK": "前店後廠", "zh-CN": "前店后厂", "en": "Front shop, back factory" },
+    "short": { "zh-HK": "香港處理接單和銷售，珠三角工廠負責生產的分工模式。", "zh-CN": "香港处理接单和销售，珠三角工厂负责生产的分工模式。", "en": "A division of work in which Hong Kong handles orders and sales while Pearl River Delta factories manufacture goods." },
+    "definition": { "zh-HK": "「店」可指負責客戶、融資和物流的辦事處。「廠」則按訂單加工和裝配產品。", "zh-CN": "「店」可指负责客户、融资和物流的办事处。「厂」则按订单加工和装配产品。", "en": "The shop may be an office managing clients, finance and delivery. The factory processes materials and assembles products to order." },
+    "example": { "zh-HK": "香港公司向外商接到成衣訂單，東莞工廠按樣辦裁剪和縫製。", "zh-CN": "香港公司向外商接到成衣订单，东莞工厂按样办裁剪和缝制。", "en": "A Hong Kong firm takes a clothing order and a Dongguan factory cuts and sews garments to match a sample." },
+    "noteAnchor": "hk-reform-role"
+  },
+  {
+    "id": "hk-reform-role",
+    "strand": "hongkong",
+    "periodId": "prc",
+    "topicIds": [
+      "reform-opening"
+    ],
+    "term": { "zh-HK": "香港在改革開放中的作用", "zh-CN": "香港在改革开放中的作用", "en": "Hong Kong’s role in reform and opening up" },
+    "short": { "zh-HK": "香港為內地企業帶來資金、技術、管理經驗和海外客戶。", "zh-CN": "香港为内地企业带来资金、技术、管理经验和海外客户。", "en": "Hong Kong connected mainland firms with capital, technology, management skills and overseas customers." },
+    "definition": { "zh-HK": "香港靠近珠三角，銀行、港口和貿易公司能協助廠商籌款、付運和收款。生產擴張也增加香港服務業的生意。", "zh-CN": "香港靠近珠三角，银行、港口和贸易公司能协助厂商筹款、付运和收款。生产扩张也增加香港服务业的生意。", "en": "Hong Kong banks, ports and trading firms helped nearby producers finance, ship and collect payment for goods. More production also generated business for Hong Kong services." },
+    "example": { "zh-HK": "港商投資深圳的工廠，再透過香港安排貨物出口。", "zh-CN": "港商投资深圳的工厂，再透过香港安排货物出口。", "en": "A Hong Kong investor could finance a Shenzhen plant and arrange exports through Hong Kong." },
+    "noteAnchor": "hk-reform-role"
+  },
+  {
+    "id": "joint-declaration",
+    "strand": "hongkong",
+    "periodId": "prc",
+    "topicIds": [
+      "reform-opening"
+    ],
+    "term": { "zh-HK": "《中英聯合聲明》", "zh-CN": "《中英联合声明》", "en": "Sino-British Joint Declaration" },
+    "short": { "zh-HK": "中英兩國在 1984 年簽署、就香港前途作出安排的國際協議。", "zh-CN": "中英两国在 1984 年签署、就香港前途作出安排的国际协议。", "en": "The 1984 agreement between China and Britain on Hong Kong’s future." },
+    "definition": { "zh-HK": "文件列明兩國政府在 1997 年 7 月 1 日的交接安排，也載有中國政府對香港的基本方針政策。", "zh-CN": "文件列明两国政府在 1997 年 7 月 1 日的交接安排，也载有中国政府对香港的基本方针政策。", "en": "The agreement set out the transfer arrangements for 1 July 1997 and the Chinese government’s basic policies towards Hong Kong." },
+    "example": { "zh-HK": "1984 年簽署文件時，距離實際交接還有十多年。", "zh-CN": "1984 年签署文件时，距离实际交接还有十多年。", "en": "More than a decade separated the signing in 1984 from the actual transfer." },
+    "noteAnchor": "handover-basic-law"
+  },
+  {
+    "id": "one-country",
+    "strand": "hongkong",
+    "periodId": "prc",
+    "topicIds": [
+      "reform-opening"
+    ],
+    "term": { "zh-HK": "一國兩制", "zh-CN": "一国两制", "en": "One country, two systems" },
+    "short": { "zh-HK": "在一個國家內，內地和香港實行不同制度的安排。", "zh-CN": "在一个国家内，内地和香港实行不同制度的安排。", "en": "An arrangement under which the mainland and Hong Kong operate different systems within one country." },
+    "definition": { "zh-HK": "《基本法》訂明香港原有的資本主義制度和生活方式五十年不變。中央人民政府負責香港的外交和防務。", "zh-CN": "《基本法》订明香港原有的资本主义制度和生活方式五十年不变。中央人民政府负责香港的外交和防务。", "en": "The Basic Law provides that Hong Kong’s capitalist system and way of life remain unchanged for 50 years. The central government is responsible for foreign affairs and defence." },
+    "example": { "zh-HK": "香港回歸後，港元繼續作為香港的法定貨幣。", "zh-CN": "香港回归后，港元继续作为香港的法定货币。", "en": "The Hong Kong dollar remained legal tender in Hong Kong after 1997." },
+    "noteAnchor": "handover-basic-law"
+  },
+  {
+    "id": "basic-law",
+    "strand": "hongkong",
+    "periodId": "prc",
+    "topicIds": [
+      "reform-opening"
+    ],
+    "term": { "zh-HK": "《基本法》", "zh-CN": "《基本法》", "en": "Basic Law" },
+    "short": { "zh-HK": "規定香港特別行政區制度和居民基本權利的憲制性文件。", "zh-CN": "规定香港特别行政区制度和居民基本权利的宪制性文件。", "en": "The constitutional document setting out Hong Kong’s system of government and residents’ basic rights." },
+    "definition": { "zh-HK": "全國人大在 1990 年通過《基本法》，1997 年 7 月 1 日生效。條文包括中央和特區的關係、政治體制及經濟制度。", "zh-CN": "全国人大在 1990 年通过《基本法》，1997 年 7 月 1 日生效。条文包括中央和特区的关系、政治体制及经济制度。", "en": "Adopted by the National People’s Congress in 1990, it took effect on 1 July 1997. It covers central and regional powers, political institutions and the economy." },
+    "example": { "zh-HK": "《基本法》第 154 條規定，香港特區政府可對外國人入境、逗留和離境實行出入境管制。", "zh-CN": "《基本法》第 154 条规定，香港特区政府可对外国人入境、逗留和离境实行出入境管制。", "en": "Article 154 provides for Hong Kong to apply immigration controls to people from foreign countries." },
+    "noteAnchor": "handover-basic-law"
+  },
+  {
+    "id": "sar",
+    "strand": "hongkong",
+    "periodId": "prc",
+    "topicIds": [
+      "reform-opening"
+    ],
+    "term": { "zh-HK": "特別行政區", "zh-CN": "特别行政区", "en": "Special administrative region" },
+    "short": { "zh-HK": "國家依法設立、按基本法實行特定制度的地方行政區。", "zh-CN": "国家依法设立、按基本法实行特定制度的地方行政区。", "en": "A region constituted by law with its own system of administration under a basic law." },
+    "definition": { "zh-HK": "香港特別行政區直轄中央人民政府，按《基本法》享有高度自治權，包括行政管理權和立法權等。", "zh-CN": "香港特别行政区直辖中央人民政府，按《基本法》享有高度自治权，包括行政管理权和立法权等。", "en": "The Hong Kong SAR comes directly under the central government. The Basic Law grants it a high degree of autonomy, including executive and legislative powers." },
+    "example": { "zh-HK": "香港特區立法會按《基本法》規定的程序制定本地法律。", "zh-CN": "香港特区立法会按《基本法》规定的程序制定本地法律。", "en": "Hong Kong’s Legislative Council makes local laws under procedures set out in the Basic Law." },
+    "noteAnchor": "handover-basic-law"
+  },
+  {
+    "id": "handover-1997",
+    "strand": "hongkong",
+    "periodId": "prc",
+    "topicIds": [
+      "reform-opening"
+    ],
+    "term": { "zh-HK": "香港回歸", "zh-CN": "香港回归", "en": "Handover of Hong Kong" },
+    "short": { "zh-HK": "1997 年 7 月 1 日中國對香港恢復行使主權，香港特別行政區成立。", "zh-CN": "1997 年 7 月 1 日中国对香港恢复行使主权，香港特别行政区成立。", "en": "On 1 July 1997 China resumed the exercise of sovereignty over Hong Kong and the SAR was established." },
+    "definition": { "zh-HK": "交接範圍包括香港島、九龍和新界。英國結束管治，《基本法》在特區成立當天生效。", "zh-CN": "交接范围包括香港岛、九龙和新界。英国结束管治，《基本法》在特区成立当天生效。", "en": "The transfer covered Hong Kong Island, Kowloon and the New Territories. British administration ended and the Basic Law took effect." },
+    "example": { "zh-HK": "香港會議展覽中心舉行交接儀式，特區政府隨後宣誓就職。", "zh-CN": "香港会议展览中心举行交接仪式，特区政府随后宣誓就职。", "en": "The handover ceremony took place at the Hong Kong Convention and Exhibition Centre, followed by the swearing-in of the SAR government." },
+    "noteAnchor": "handover-basic-law"
+  },
+  {
+    "id": "rationing",
+    "strand": "cultural",
+    "periodId": "prc",
+    "topicIds": [
+      "reform-opening"
+    ],
+    "term": { "zh-HK": "票證制度", "zh-CN": "票证制度", "en": "Rationing system" },
+    "short": { "zh-HK": "政府用票證規定居民可購買某些貨物的數量。", "zh-CN": "政府用票证规定居民可购买某些货物的数量。", "en": "A system using coupons to limit how much of certain goods people could buy." },
+    "definition": { "zh-HK": "物資供應有限時，票證用來分配購買額。票證代表可購買的數量，一般仍需另付貨款。", "zh-CN": "物资供应有限时，票证用来分配购买额。票证代表可购买的数量，一般仍需另付货款。", "en": "When supplies were limited, coupons allocated purchasing quotas. A coupon specified a quantity and the buyer usually still had to pay." },
+    "example": { "zh-HK": "一家人手上有現金，布票用完後仍不能在指定商店多買配給的布。", "zh-CN": "一家人手上有现金，布票用完后仍不能在指定商店多买配给的布。", "en": "A family with cash but no cloth coupons left could not buy more rationed cloth at the designated shop." },
+    "noteAnchor": "livelihood-extended"
+  }
 ]

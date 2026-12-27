@@ -56,7 +56,7 @@ export interface StudySection {
   id: string;
   heading: Localized;
   body: Localized[];
-  terms?: Record<string, Localized>;
+  terms: Partial<Record<string, Localized>>;
   comparison?: {
     title: Localized;
     items: { label: Localized; text: Localized }[];
@@ -98,10 +98,10 @@ export interface GlossaryTerm {
   topicIds: string[];
   strand?: StrandId;
   term: Localized;
-  short?: Localized;
+  short: Localized;
   definition: Localized;
-  example?: Localized;
-  noteAnchor?: string;
+  example: Localized;
+  noteAnchor: string;
 }
 
 export interface TimelineEvent {

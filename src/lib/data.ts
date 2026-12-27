@@ -27,7 +27,6 @@ import type {
   GlossaryTerm,
   GradeId,
   Locale,
-  Localized,
   PeriodContent,
   QuizQuestion,
   QuizSet,
@@ -44,7 +43,7 @@ export const mapsByTopic = new Map(Object.values(studyMaps).flat().map((map) => 
 export const s1Periods = s1PeriodsJson as PeriodContent[];
 export const s1Topics = s1TopicsJson as TopicContent[];
 export const s1Figures = s1FiguresJson as FigureRecord[];
-export const s1Glossary = s1GlossaryJson as (GlossaryTerm & { short: Localized; example: Localized; noteAnchor: string })[];
+export const s1Glossary = s1GlossaryJson as GlossaryTerm[];
 export const s1Timeline = s1TimelineJson as TimelineEvent[];
 export const s1Questions = s1QuizzesJson.questions as QuizQuestion[];
 export const s1QuizSets = s1QuizzesJson.sets as QuizSet[];

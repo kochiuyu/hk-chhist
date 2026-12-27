@@ -312,8 +312,48 @@ for (const name of ['孔子', '勾踐', '蘇秦', '荊軻']) {
   }
 }
 
+// Term IDs and links are shared across grades. A later lesson can revisit an earlier term.
+const glossary = Object.values(grades).flatMap((grade) => grade.glossary);
+const allTopics = Object.values(grades).flatMap((grade) => grade.topics);
+const glossaryIds = new Set(glossary.map((term) => term.id));
+if (glossaryIds.size !== glossary.length) fail('duplicate glossary ID');
+for (const term of glossary) {
+  if (!/^[a-z0-9-]+$/.test(term.id) || !term.topicIds.length) fail(`invalid glossary entry ${term.id}`);
+  for (const key of ['term', 'short', 'definition', 'example']) {
+    if (!isLocalized(term[key])) fail(`missing ${key} for ${term.id}`);
+  }
+  for (const id of term.topicIds) {
+    const topic = allTopics.find((topic) => topic.id === id);
+    const section = topic?.sections.find((section) => section.id === term.noteAnchor);
+    if (topic?.periodId !== term.periodId || !section?.terms?.[term.id]) {
+      fail(`glossary entry ${term.id} must link back to a section explaining it in ${id}`);
+    }
+  }
+}
+for (const topic of allTopics) {
+  for (const section of topic.sections) {
+    const refs = Object.entries(section.terms ?? {});
+    if (!refs.length) fail(`missing glossary links in ${section.id}`);
+    for (const [id, phrase] of refs) {
+      if (!glossaryIds.has(id) || !isLocalized(phrase)) fail(`invalid term link ${id} in ${section.id}`);
+    }
+    for (const locale of LOCALES) {
+      try {
+        linkTerms(section, locale);
+      } catch (error) {
+        fail(error.message);
+      }
+    }
+    const pair = section.comparison;
+    if (pair && (!isLocalized(pair.title) || pair.items.length !== 2
+      || pair.items.some((item) => !isLocalized(item.label) || !isLocalized(item.text)))) {
+      fail(`incomplete comparison in ${section.id}`);
+    }
+  }
+}
+
 // S1 also has interactive maps, annotated readings and inline term references.
-const { periods, topics, figures, glossary, timeline, quizzes } = grades.s1;
+const { periods, topics, figures, timeline, quizzes } = grades.s1;
 const curriculumTopicIds = new Set(s1.flatMap((period) => period.topics.map((topic) => topic.id)));
 const localSources = readJson('src/data/s1/local-sources.json');
 const atlas = readJson('src/data/s1/maps.json');
@@ -362,43 +402,6 @@ for (const figure of figures) {
   if (!periodIds.has(figure.periodId)) fail(`figure ${figure.id} unknown period`);
   for (const topicId of figure.topicIds) {
     if (!curriculumTopicIds.has(topicId)) fail(`figure ${figure.id} unknown topic ${topicId}`);
-  }
-}
-const glossaryIds = new Set(glossary.map((term) => term.id));
-if (glossaryIds.size !== glossary.length) fail('duplicate glossary ID');
-for (const term of glossary) {
-  if (!/^[a-z0-9-]+$/.test(term.id) || !term.topicIds.length) fail(`invalid glossary entry ${term.id}`);
-  for (const key of ['term', 'short', 'definition', 'example']) {
-    if (!isLocalized(term[key])) fail(`missing ${key} for ${term.id}`);
-  }
-  for (const id of term.topicIds) {
-    const topic = topics.find((topic) => topic.id === id);
-    const section = topic?.sections.find((section) => section.id === term.noteAnchor);
-    if (topic?.periodId !== term.periodId || !section?.terms?.[term.id]) {
-      fail(`glossary entry ${term.id} must link back to a section explaining it in ${id}`);
-    }
-  }
-  if (!periodIds.has(term.periodId)) fail(`glossary ${term.id} unknown period`);
-}
-for (const topic of topics) {
-  for (const section of topic.sections) {
-    const refs = Object.entries(section.terms ?? {});
-    if (!refs.length) fail(`missing glossary links in ${section.id}`);
-    for (const [id, phrase] of refs) {
-      if (!glossaryIds.has(id) || !isLocalized(phrase)) fail(`invalid term link ${id} in ${section.id}`);
-    }
-    for (const locale of LOCALES) {
-      try {
-        linkTerms(section, locale);
-      } catch (error) {
-        fail(error.message);
-      }
-    }
-    const pair = section.comparison;
-    if (pair && (!isLocalized(pair.title) || pair.items.length !== 2
-      || pair.items.some((item) => !isLocalized(item.label) || !isLocalized(item.text)))) {
-      fail(`incomplete comparison in ${section.id}`);
-    }
   }
 }
 for (const [index, event] of timeline.entries()) {

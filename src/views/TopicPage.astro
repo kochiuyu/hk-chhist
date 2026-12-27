@@ -8,7 +8,7 @@ import QuizBlock from '../components/QuizBlock.astro';
 import { localeHref } from '../lib/i18n';
 import {
   getPeriod, getQuizSet, getTopicContent, getTopic, lessonLabel, periodLabel, periodsByGrade,
-  questionsForSet, allFigures, allGlossary, s1Glossary, topicQuizId, uiText,
+  questionsForSet, allFigures, allGlossary, topicQuizId, uiText,
 } from '../lib/data';
 import type { Locale } from '../lib/types';
 
@@ -25,9 +25,8 @@ const topic = getTopic(periodId, topicId);
 const content = getTopicContent(topicId);
 const figures = allFigures.filter((figure) => figure.topicIds.includes(topicId));
 const glossaryHref = localeHref(locale, 'glossary', base);
-const termIds = new Set(content.sections.flatMap((section) => Object.keys(section.terms ?? {})));
-const lookups = s1Glossary.filter((term) => termIds.has(term.id));
-const terms = period.grade === 's1' ? lookups : allGlossary.filter((term) => term.topicIds.includes(topicId));
+const termIds = new Set(content.sections.flatMap((section) => Object.keys(section.terms)));
+const terms = allGlossary.filter((term) => termIds.has(term.id));
 const quiz = getQuizSet(topicQuizId(topicId));
 const questions = questionsForSet(quiz);
 const sourceQuestion = questions.find((question) => question.source);
@@ -102,7 +101,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
       </details>
 
       <h2 id="notes">{uiText('studyNotes', locale)}</h2>
-      {lookups.length > 0 && <p class="term-hint no-print">{uiText('termHint', locale)}</p>}
+      {terms.length > 0 && <p class="term-hint no-print">{uiText('termHint', locale)}</p>}
       {content.sections.map((section, i) => (
         <>
           <section id={section.id}>
@@ -146,7 +145,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
           {terms.map((term) => (
             <details data-print-expand>
               <summary>{term.term[locale]}</summary>
-              {term.short && <p>{term.short[locale]}</p>}
+              <p>{term.short[locale]}</p>
               <p>{term.definition[locale]}</p>
               <a class="no-print" href={`${glossaryHref}#term-${term.id}`}>{uiText('termFull', locale)} →</a>
             </details>
@@ -183,7 +182,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
     </div>
   </div>
 
-  <TermLookup {locale} terms={lookups} {glossaryHref} />
+  <TermLookup {locale} {terms} {glossaryHref} />
   <nav class="more no-print" aria-label={uiText('topicNav', locale)}>
     {previous && (
       <a href={previous.href} rel="prev">

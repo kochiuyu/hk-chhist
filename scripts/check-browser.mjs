@@ -9,8 +9,14 @@ import { chromium } from 'playwright-core';
 const executablePath = process.env.CHROMIUM_PATH || ['/usr/bin/chromium', '/usr/bin/google-chrome'].find(existsSync);
 const data = (name, grade = 's1') => JSON.parse(readFileSync(`src/data/${grade}/${name}.json`, 'utf8'));
 const periods = data('periods');
-const topics = data('topics');
-const glossary = data('glossary');
+const grades = ['s1', 's2', 's3'];
+const topics = grades.flatMap((grade) => data('topics', grade).map((topic) => ({ ...topic, grade })));
+const glossary = grades.flatMap((grade) => data('glossary', grade));
+const lookupExamples = [
+  ['s1/qin-han/qin-unification/', 'qin-measures', 'commanderies'],
+  ['s2/qing/qing-external-internal/', 'jiawu-nt', 'new-territories-lease'],
+  ['s3/prc/reform-opening/', 'handover-basic-law', 'basic-law'],
+];
 const atlas = data('maps');
 const { questions } = data('quizzes');
 const errors = [];
@@ -72,7 +78,7 @@ async function checkTermLinks(page, root, width) {
   for (const size of [width, width < 800 ? 1200 : 320]) {
     await page.setViewportSize({ width: size, height: 830 });
     for (const topic of topics) {
-      await page.goto(`${root}s1/${topic.periodId}/${topic.id}/`);
+      await page.goto(`${root}${topic.grade}/${topic.periodId}/${topic.id}/`);
       await checkWidth(page);
       const links = await page.locator('a[data-term]').evaluateAll((nodes) => nodes.map((node) => {
         const dialog = document.getElementById(node.getAttribute('aria-controls'));
@@ -100,8 +106,15 @@ async function checkTermLinks(page, root, width) {
     }
   }
   await page.setViewportSize({ width, height: 830 });
-  await page.goto(root + 's1/qin-han/qin-unification/#qin-measures');
-  const term = page.locator('#qin-measures [data-term=commanderies]');
+  for (const [path, section, id] of lookupExamples) {
+    await checkLookup(page, root, width, path, section, id);
+  }
+}
+
+async function checkLookup(page, root, width, path, section, id) {
+  await page.goto(root + path + '#' + section);
+  const term = page.locator(`#${section} [data-term="${id}"]`);
+  await term.evaluate((el) => el.scrollIntoView({ block: 'center' }));
   const dialog = page.getByRole('dialog');
   await term.focus();
   const position = await page.evaluate(() => scrollY);
@@ -116,15 +129,16 @@ async function checkTermLinks(page, root, width) {
   assert(await term.evaluate((el) => document.activeElement === el));
   await term.press('Enter');
   await dialog.locator('a').press('Enter');
-  await page.waitForURL(root + 'glossary/#term-commanderies');
-  const entry = page.locator('#term-commanderies');
+  await page.waitForURL(root + 'glossary/#term-' + id);
+  const entry = page.locator('#term-' + id);
+  assert.equal(await entry.locator('.more a').first().evaluate((a) => a.href), root + path + '#' + section);
   assert(await entry.evaluate((el) => el.matches(':target') && el.getBoundingClientRect().top < innerHeight));
   await page.locator('[data-recall]').click();
   assert(await entry.locator('.example').isHidden());
   await entry.locator('[data-reveal-memory]').click();
   assert(await entry.locator('.example').isVisible());
   await page.goBack();
-  await page.waitForFunction((y) => document.activeElement.dataset.term === 'commanderies' && scrollY === y, position);
+  await page.waitForFunction(({ id, position }) => document.activeElement.dataset.term === id && scrollY === position, { id, position });
   await page.emulateMedia({ media: 'print' });
   await page.evaluate(() => window.dispatchEvent(new Event('beforeprint')));
   assert.equal(await page.locator('.terms details:not([open])').count(), 0);
@@ -279,10 +293,12 @@ try {
   assert.equal(await offline.locator('[data-map-view]:visible').count(), atlas['map-qin-han'].length);
   await offline.locator('.quiz-q summary').first().click();
   assert(await offline.locator('.quiz-q details[open] strong').first().isVisible());
-  await offline.goto(base + 'en/s1/qin-han/qin-unification/');
-  await offline.locator('#qin-measures [data-term=commanderies]').click();
-  await offline.waitForURL(base + 'en/glossary/#term-commanderies');
-  assert(await offline.locator('#term-commanderies .example').isVisible());
+  for (const [path, section, id] of lookupExamples) {
+    await offline.goto(base + 'en/' + path);
+    await offline.locator(`#${section} [data-term="${id}"]`).click();
+    await offline.waitForURL(base + 'en/glossary/#term-' + id);
+    assert(await offline.locator(`#term-${id} .example`).isVisible());
+  }
   await offline.close();
   assert.deepEqual(errors, []);
   console.log('Browser checks passed.');

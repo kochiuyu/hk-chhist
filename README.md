@@ -14,7 +14,7 @@ The site follows the nine official periods and the three strands 政治演變 / 
 ## Study materials
 
 - S1 covers four periods and 13 topics. Each lesson links to its notes, map, key terms, related people and self-check.
-- The 62 S1 glossary entries have short explanations, fuller definitions and examples. Select a dotted term in any S1 lesson to read an explanation in place. Escape returns to the term. Without JavaScript the links open the full entries directly.
+- The glossary entries across S1, S2 and S3 have short explanations, fuller definitions and examples. Select a dotted term in any lesson to read an explanation in place. Escape returns to the term. Without JavaScript the links open the full entries directly.
 - The 51 S1 questions include 13 source readings and 13 map questions. Each lesson, period and revision set refers to the same question IDs. The mixed quiz is a selection from this bank.
 - The timeline, figure directory and glossary support search across Traditional Chinese, Simplified Chinese and English. Hide dates, names or definitions to practise recall. The filter settings travel with a copied link.
 - Traditional Chinese starts at `/hk-chhist/`, Simplified Chinese at `/hk-chhist/zh-cn/` and English at `/hk-chhist/en/`. S2 covers eight topics across three periods and S3 covers six topics across two periods. Both include notes, period maps and revision sets.
@@ -25,7 +25,7 @@ From **Revision & Quizzes**, open a topic, period or whole-grade set. **Print bl
 
 ### Local results
 
-The site keeps three values in browser local storage. The language preference is `hk-chhist-locale`. The last lesson shortcut uses `hk-chhist-last-lesson` and can be dismissed on the homepage or S1 page. The latest checked result per question is stored in `hk-chhist-quiz-progress`. A question counts once even if it appears in several sets or languages. **Clear choice** resets the form for one question. **Clear quiz results** on the revision page erases the saved results after confirmation.
+The site keeps three values in browser local storage. The language preference is `hk-chhist-locale`. The last lesson shortcut uses `hk-chhist-last-lesson` and can be dismissed on the homepage or grade pages. The latest checked result per question is stored in `hk-chhist-quiz-progress`. A question counts once even if it appears in several sets or languages. **Clear choice** resets the form for one question. **Clear quiz results** on the revision page erases the saved results after confirmation.
 
 On a shared computer, other users of the same browser profile can see those results. If storage is unavailable, the current page can still mark answers. Without JavaScript, readers can use the notes, maps and manual answer disclosures.
 
@@ -33,7 +33,7 @@ On a shared computer, other users of the same browser profile can see those resu
 
 `src/data/s1/quizzes.json` and `src/data/s1/local-sources.json` include 17 classical Chinese quotations. Each citation links to the relevant [Chinese Wikisource](https://zh.wikisource.org/) text. Translations, vocabulary notes, interpretations and quiz choices are study aids. The Hong Kong comparisons use the *Records of the Grand Historian* (vols. 6 and 113) and the *New Book of Tang* (vols. 43A and 43B).
 
-In `src/data/s1/topics.json`, a section’s `terms` object maps glossary IDs to the exact phrase to link in each language. Only the first occurrence in the section body is linked. Keep the source text and quiz choices separate. For a new entry in `glossary.json`, supply `term`, `short`, `definition` and `example` in all three languages and set `noteAnchor` to the main section teaching it. The glossary also links to other lessons using the term.
+In each grade’s `topics.json` file, a section’s `terms` object maps glossary IDs to the exact phrase to link in each language. Only the first occurrence in the section body is linked. Keep the source text and quiz choices separate. For a new entry in `glossary.json`, supply `term`, `short`, `definition` and `example` in all three languages and set `noteAnchor` to the main section teaching it. The glossary also links to other lessons using the term, including those in other grades. Keep IDs unique across grades.
 
 The atlas and quiz share the overlays in `src/data/s1/maps.json`. They show approximate historical locations and routes. Modern coasts and selected rivers provide orientation. River courses and coastlines have shifted, and the diagrams do not reconstruct territorial boundaries. The present-day Tuen Mun marker identifies the general area. The exact site of the Tang garrison remains uncertain.
 
