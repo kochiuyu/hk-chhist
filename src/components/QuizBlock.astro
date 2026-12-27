@@ -48,7 +48,8 @@ const base = import.meta.env.BASE_URL;
       // allTimeline is chronological. Only the prompt uses the shuffled order.
       const events = timeline ? allTimeline.filter((event) => timeline.eventIds.includes(event.id)) : [];
       const answer = question.options[question.answer][locale];
-      const noteHref = `${localeHref(locale, topicPath(question.periodId, question.topicId), base)}#${question.noteAnchor}`;
+      const lessonHref = localeHref(locale, topicPath(question.periodId, question.topicId), base);
+      const noteHref = `${lessonHref}#${question.noteAnchor}`;
       return (
         <fieldset id={question.id} class="quiz-q" tabindex="-1" hidden={review} data-quiz-q data-qid={question.id} data-answer={String(question.answer)} data-choose={uiText('chooseFirst', locale)} data-correct-text={uiText('correct', locale)} data-incorrect-text={uiText('incorrect', locale)}>
           <legend><span data-number>{index + 1}</span>. {question.stem[locale]}</legend>
@@ -130,6 +131,7 @@ const base = import.meta.env.BASE_URL;
               </ul>
             )}
             {map && <a href={`${localeHref(locale, `${getPeriod(question.periodId).grade}/${question.periodId}`, base)}#map-${mapKey(map)}`}>{uiText('atlasTopic', locale)} →</a>}
+            {image?.notes && <a class="no-print" href={`${lessonHref}#photo-${question.id}`}>{uiText('photoNotes', locale)} →</a>}
             <p class="no-print"><a href={noteHref}>{uiText('seeNotes', locale)}</a> · {lessonLabel(question.topicId, locale)}</p>
             <a class="continue no-print" href="#quiz-results" data-continue
               data-next={uiText('nextQuestion', locale)} data-results={uiText('viewResults', locale)}></a>

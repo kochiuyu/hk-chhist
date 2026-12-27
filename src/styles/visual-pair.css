@@ -1,0 +1,21 @@
+.visual-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.visual-pair figure { margin: 0; min-width: 0; }
+.visual-pair b {
+  display: grid; place-items: center; width: 1.65rem; height: 1.65rem;
+  font: bold 1rem/1 var(--sans); background: var(--teal); color: white; border-radius: 50%;
+}
+.visual-pair figcaption { line-height: 1.6; }
+.visual-pair figcaption p { margin: 0.6rem 0; font-size: 0.94rem; }
+.visual-pair ol { list-style: none; margin: 0.8rem 0; padding: 0; }
+.visual-pair li { display: flex; align-items: baseline; gap: 0.5rem; margin: 0.6rem 0; }
+.visual-pair li b { flex: none; }
+.visual-pair small { display: block; color: var(--muted); font-size: 0.85rem; }
+@media screen and (max-width: 46rem) {
+  .visual-pair { grid-template-columns: 1fr; }
+}
+@media print {
+  .visual-pair { break-inside: avoid; }
+  .visual-pair b { print-color-adjust: exact; }
+  .visual-pair small { font-size: 8pt; }
+  .visual-pair li, .visual-pair figcaption p { font-size: 9.5pt; line-height: 1.35; margin: 0.35rem 0; }
+}

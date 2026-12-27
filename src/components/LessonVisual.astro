@@ -1,6 +1,7 @@
 ---
 import { uiText } from '../lib/data';
 import type { LessonVisual, Locale } from '../lib/types';
+import AnnotatedPhoto from './AnnotatedPhoto.astro';
 import MapDrawing from './MapDrawing.astro';
 
 interface Props {
@@ -10,9 +11,6 @@ interface Props {
 const { visual, locale } = Astro.props;
 const { map, photo } = visual;
 const id = `visual-${visual.topicId}`;
-const src = import.meta.env.BASE_URL + photo.file;
-// Fit the full photograph into the map's aspect ratio. Pins use the image box.
-const width = Math.min(100, 100 * (photo.width / photo.height) * (310 / 400));
 ---
 <div class="lesson-visual" id={id}>
   <span class="kicker">{uiText('visualStudy', locale)}</span>
@@ -29,25 +27,7 @@ const width = Math.min(100, 100 * (photo.width / photo.height) * (310 / 400));
         <small>{uiText('mapIntro', locale)} · <a href="https://www.naturalearthdata.com/">Natural Earth</a></small>
       </figcaption>
     </figure>
-    <figure class="photograph">
-      <div class="frame">
-        <a href={src} class="photo" style={`width:${width}%`} title={uiText('openPicture', locale)}>
-          <img src={src} width={photo.width} height={photo.height} alt={photo.caption[locale]} loading="lazy" />
-          {photo.notes.map(({ x, y }, index) => (
-            <b aria-hidden="true" style={`left:${x}%;top:${y}%`}>{index + 1}</b>
-          ))}
-        </a>
-      </div>
-      <figcaption>
-        <p>{photo.caption[locale]} <a class="no-print" href={src}>{uiText('openPicture', locale)} ↗</a></p>
-        <ol>
-          {photo.notes.map(({ text }, index) => (
-            <li><b>{index + 1}</b><span>{text[locale]}</span></li>
-          ))}
-        </ol>
-        <small><a href={photo.url}>{photo.credit}</a> · Wikimedia Commons · <a href={photo.licenseUrl}>{photo.license}</a></small>
-      </figcaption>
-    </figure>
+    <AnnotatedPhoto {photo} {locale} />
   </div>
   <details data-print-expand>
     <summary>{visual.question[locale]}</summary>
@@ -59,34 +39,11 @@ const width = Math.min(100, 100 * (photo.width / photo.height) * (310 / 400));
   .lesson-visual { margin: 1.7rem 0; padding-top: 0.65rem; border-block: 2px solid var(--teal); scroll-margin-top: 1rem; }
   .kicker { color: var(--brick); font: 700 0.9rem var(--sans); letter-spacing: 0.05em; }
   h4 { color: var(--teal); font: bold 1.35rem/1.4 var(--serif); margin: 0.25rem 0 0.9rem; }
-  .visual-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
-  figure { margin: 0; min-width: 0; }
-  .frame { aspect-ratio: 400/310; display: grid; place-items: center; background: #efe9dd; }
-  .photo { position: relative; display: block; cursor: zoom-in; }
-  img { display: block; width: 100%; height: auto; }
-  b {
-    display: grid; place-items: center; width: 1.65rem; height: 1.65rem;
-    font: bold 1rem/1 var(--sans); background: var(--teal); color: white; border-radius: 50%;
-  }
-  .photograph b { background: var(--brick); }
-  .photo b { position: absolute; transform: translate(-50%, -50%); border: 2px solid white; box-shadow: 0 1px 4px #0008; }
-  figcaption { line-height: 1.6; }
-  figcaption p { margin: 0.6rem 0; font-size: 0.94rem; }
-  ol { list-style: none; margin: 0.8rem 0; padding: 0; }
-  li { display: flex; align-items: baseline; gap: 0.5rem; margin: 0.6rem 0; }
-  li b { flex: none; }
-  small { display: block; color: var(--muted); font-size: 0.85rem; }
   details { margin-top: 0.9rem; border-top: 1px solid var(--line); }
   summary { cursor: pointer; color: var(--teal); font-weight: 700; padding-block: 0.75rem; }
   details p { margin: 0 0 1rem; }
-  @media screen and (max-width: 46rem) {
-    .visual-pair { grid-template-columns: 1fr; }
-    .frame { aspect-ratio: auto; }
-  }
   @media print {
     .lesson-visual { break-inside: avoid; font-size: 10pt; }
-    b { print-color-adjust: exact; }
-    small { font-size: 8pt; }
-    li, figcaption p, details p { font-size: 9.5pt; line-height: 1.35; margin: 0.35rem 0; }
+    details p { font-size: 9.5pt; line-height: 1.35; margin: 0.35rem 0; }
   }
 </style>

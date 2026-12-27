@@ -1,0 +1,48 @@
+---
+import { uiText } from '../lib/data';
+import type { Locale, QuizQuestion } from '../lib/types';
+import '../styles/visual-pair.css';
+
+interface Props {
+  photo: NonNullable<QuizQuestion['image']>;
+  locale: Locale;
+  questionId?: string;
+}
+const { photo, locale, questionId } = Astro.props;
+const src = import.meta.env.BASE_URL + photo.file;
+// Fit the full photograph into the shared frame's aspect ratio. Pins use the image box.
+const width = Math.min(100, 100 * (photo.width / photo.height) * (310 / 400));
+---
+<figure class="photograph" id={questionId && `photo-${questionId}`}>
+  <div class="frame">
+    <a href={src} class="photo" style={`width:${width}%`} title={uiText('openPicture', locale)}>
+      <img src={src} width={photo.width} height={photo.height} alt={photo.caption[locale]} loading="lazy" />
+      {photo.notes?.map(({ x, y }, index) => (
+        <b aria-hidden="true" style={`left:${x}%;top:${y}%`}>{index + 1}</b>
+      ))}
+    </a>
+  </div>
+  <figcaption>
+    <p>{photo.caption[locale]} <a class="no-print" href={src}>{uiText('openPicture', locale)} ↗</a></p>
+    <ol>
+      {photo.notes?.map(({ text }, index) => (
+        <li><b>{index + 1}</b><span>{text[locale]}</span></li>
+      ))}
+    </ol>
+    <small><a href={photo.url}>{photo.credit}</a> · Wikimedia Commons · <a href={photo.licenseUrl}>{photo.license}</a></small>
+    {questionId && <a class="try-photo no-print" href={`#${questionId}`}>{uiText('tryPicture', locale)} →</a>}
+  </figcaption>
+</figure>
+
+<style>
+  .frame { aspect-ratio: 400/310; display: grid; place-items: center; background: #efe9dd; }
+  .photo { position: relative; display: block; cursor: zoom-in; }
+  img { display: block; width: 100%; height: auto; }
+  .photograph b { background: var(--brick); }
+  .photo b { position: absolute; transform: translate(-50%, -50%); border: 2px solid white; box-shadow: 0 1px 4px #0008; }
+  .try-photo { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+  figure:target { outline: 2px solid var(--teal); outline-offset: 0.3rem; }
+  @media screen and (max-width: 46rem) {
+    .frame { aspect-ratio: auto; }
+  }
+</style>

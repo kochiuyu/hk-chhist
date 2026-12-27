@@ -21,6 +21,7 @@ const lookupExamples = [
 ];
 const atlas = Object.assign({}, ...grades.map((grade) => data('maps', grade)));
 const { questions } = data('quizzes');
+const photoStudies = grades.flatMap((grade) => data('quizzes', grade).questions.filter((q) => q.image?.notes));
 const lessonSources = grades.flatMap((grade) => data('quizzes', grade).questions.filter((q) => q.source));
 const errors = [];
 // Astro can report the requested port even if it falls back to another one.
@@ -108,6 +109,23 @@ async function checkMaps(page, root) {
   }
 }
 
+async function checkPhoto(panel, photo, locale) {
+  assert.equal(await panel.locator('img').getAttribute('alt'), photo.caption[locale]);
+  assert.equal(await panel.locator('small a').first().getAttribute('href'), photo.url);
+  assert(await panel.locator('.photo').evaluate(async (link) => {
+    const image = link.querySelector('img');
+    image.loading = 'eager';
+    await image.decode();
+    const box = image.getBoundingClientRect();
+    const pins = link.querySelectorAll('b');
+    return image.src === link.href && image.naturalWidth === +image.getAttribute('width')
+      && image.naturalHeight === +image.getAttribute('height') && pins.length === 2 && [...pins].every((pin) => {
+        const p = pin.getBoundingClientRect();
+        return p.left >= box.left && p.right <= box.right && p.top >= box.top && p.bottom <= box.bottom;
+      });
+  }), photo.file);
+}
+
 async function checkLessonVisual(page, topic, locale) {
   const { section, map, photo, question, answer } = visuals.get(topic.id);
   const id = `visual-${topic.id}`;
@@ -123,20 +141,19 @@ async function checkLessonVisual(page, topic, locale) {
   }), `Crowded map on ${page.url()}`);
   assert.deepEqual(await panel.locator('li span').allTextContents(),
     [...map.notes, ...photo.notes.map((n) => n.text)].map((text) => text[locale]));
-  assert.equal(await panel.locator('img').getAttribute('alt'), photo.caption[locale]);
-  assert.equal(await panel.locator('.photograph small a').first().getAttribute('href'), photo.url);
-  assert(await panel.locator('.photo').evaluate(async (link) => {
-    const image = link.querySelector('img');
-    image.loading = 'eager';
-    await image.decode();
-    const box = image.getBoundingClientRect();
-    const pins = link.querySelectorAll('b');
-    return image.src === link.href && image.naturalWidth === +image.getAttribute('width')
-      && image.naturalHeight === +image.getAttribute('height') && pins.length === 2 && [...pins].every((pin) => {
-        const p = pin.getBoundingClientRect();
-        return p.left >= box.left && p.right <= box.right && p.top >= box.top && p.bottom <= box.bottom;
-      });
-  }), topic.id);
+  await checkPhoto(panel.locator('.photograph'), photo, locale);
+  const studies = photoStudies.filter((q) => q.topicId === topic.id);
+  assert(await page.locator('.shortcuts a[href="#photos"]').isVisible());
+  assert.equal(await page.locator('.photo-gallery .photograph').count(), studies.length);
+  for (const study of studies) {
+    const card = page.locator(`.photo-gallery #photo-${study.id}`);
+    await checkPhoto(card, study.image, locale);
+    assert.deepEqual(await card.locator('li span').allTextContents(), study.image.notes.map((n) => n.text[locale]));
+    assert.equal(await card.locator('.try-photo').getAttribute('href'), '#' + study.id);
+    const quiz = page.locator('#' + study.id);
+    assert.equal(await quiz.locator('img').getAttribute('src'), await card.locator('img').getAttribute('src'));
+    assert.equal(await quiz.locator(`[data-explain] a[href$="#photo-${study.id}"]`).count(), 1);
+  }
   assert.equal(await panel.locator('summary').textContent(), question[locale]);
   await panel.locator('summary').evaluate((summary) => summary.click());
   assert.equal(await panel.locator('details[open] p:visible').textContent(), answer[locale]);
@@ -151,7 +168,7 @@ async function checkTermLinks(page, root, width) {
       await checkWidth(page);
       await checkLessonVisual(page, topic, locale);
       assert.equal(await page.locator('.study-table tbody tr').count(), 3);
-      assert((await page.locator('[data-quiz-q]').count()) >= 21);
+      assert((await page.locator('[data-quiz-q]').count()) >= 23);
       const lessonMaps = Object.values(atlas).flat().filter((map) => map.topicId === topic.id);
       assert.deepEqual(await page.locator('.shortcuts .map-link').evaluateAll((links) => links.map((a) => a.href)),
         lessonMaps.map((map) => `${root}${topic.grade}/${topic.periodId}/#map-${map.id ?? topic.id}`));

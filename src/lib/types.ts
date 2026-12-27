@@ -142,6 +142,13 @@ export interface LessonTable {
   detail: Localized;
 }
 
+export interface PhotoNote {
+  /** Percentages of the full, uncropped photograph. */
+  x: number;
+  y: number;
+  text: Localized;
+}
+
 export interface QuizQuestion {
   /** Sequence questions number the events in the order given here. */
   timeline?: { skill: 'sequence' | 'connection'; eventIds: string[] };
@@ -156,6 +163,7 @@ export interface QuizQuestion {
     url: string;
     license: string;
     licenseUrl?: string;
+    notes?: PhotoNote[];
   };
   /** true selects the lesson's original map. A string selects a named map. */
   map?: boolean | string;
@@ -220,8 +228,7 @@ export interface LessonVisual {
   map: Pick<StudyMap, 'base' | 'points' | 'paths'> & { notes: Localized[] };
   photo: NonNullable<QuizQuestion['image']> & {
     licenseUrl: string;
-    /** Percentages of the full, uncropped photograph. */
-    notes: { x: number; y: number; text: Localized }[];
+    notes: PhotoNote[];
   };
   question: Localized;
   answer: Localized;

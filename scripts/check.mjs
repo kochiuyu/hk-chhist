@@ -460,6 +460,13 @@ function checkDrawing({ base, points, paths }, topicId) {
   }
 }
 
+function checkPhotoNotes(photo, id) {
+  if (!photo.licenseUrl?.startsWith('https://') || photo.notes?.length !== 2
+    || photo.notes.some(({ x, y, text }) => !isLocalized(text) || ![x, y].every((v) => Number.isFinite(v) && v > 0 && v < 100))) {
+    fail(`invalid photo annotations or licence for ${id}`);
+  }
+}
+
 function checkImage(image, id) {
   const { file, caption, credit, url, license, licenseUrl, width, height } = image;
   if (!existsSync(`public/${file}`) || !isLocalized(caption) || !credit || !url?.startsWith('https://')
@@ -481,10 +488,7 @@ for (const { topicId, section, title, map, photo, question, answer } of Object.v
   checkImage(photo, topicId);
   if (usedPhotos.has(photo.url)) fail(`duplicate lesson photograph for ${topicId}`);
   usedPhotos.add(photo.url);
-  if (!photo.licenseUrl?.startsWith('https://') || photo.notes.length !== 2
-    || photo.notes.some(({ x, y, text }) => !isLocalized(text) || ![x, y].every((v) => Number.isFinite(v) && v > 0 && v < 100))) {
-    fail(`invalid photo annotations or licence for ${topicId}`);
-  }
+  checkPhotoNotes(photo, topicId);
 }
 
 for (const period of periods) {
@@ -597,6 +601,7 @@ for (const question of quizzes.questions) {
   }
   if (question.image) {
     checkImage(question.image, question.id);
+    if (question.image.notes) checkPhotoNotes(question.image, question.id);
     required.push(`${gradeForPeriod.get(question.periodId)}-pictures`);
   }
   for (const setId of required) {
@@ -630,8 +635,8 @@ for (const [grade, data] of Object.entries(grades)) {
 for (const { id: topicId } of allTopics) {
   const ids = quizSets.get(`topic-${topicId}`)?.questionIds ?? [];
   const lesson = ids.map((id) => questions.get(id)).filter(Boolean);
-  if (lesson.length < 21 || lesson.some((q) => q.options.length !== 4)) {
-    fail(`${topicId} needs at least 21 four-choice questions`);
+  if (lesson.length < 23 || lesson.some((q) => q.options.length !== 4)) {
+    fail(`${topicId} needs at least 23 four-choice questions`);
   }
   for (const locale of LOCALES) {
     const stems = lesson.map((q) => q.stem[locale].trim());
@@ -652,9 +657,10 @@ for (const { id: topicId } of allTopics) {
     fail(`needs three different passages from at least two texts in ${topicId}`);
   }
   const pictures = lesson.flatMap((q) => q.image ? [q.image] : []);
-  if (new Set(pictures.map((p) => p.file)).size < 2 || new Set(pictures.map((p) => p.url)).size < 2) {
-    fail(`needs two different pictures in ${topicId}`);
+  if (new Set(pictures.map((p) => p.file)).size < 4 || new Set(pictures.map((p) => p.url)).size < 4) {
+    fail(`needs four different pictures in ${topicId}`);
   }
+  if (pictures.filter((p) => p.notes).length < 2) fail(`missing annotated photos in ${topicId}`);
   if (!questions.get(`q-scene-${topicId}`)?.image) fail(`missing second picture for ${topicId}`);
   if (questions.get(`q-map-detail-${topicId}`)?.map !== `detail-${topicId}`) fail(`missing second map question for ${topicId}`);
   if (questions.get(`q-map-explore-${topicId}`)?.map !== `explore-${topicId}`) fail(`missing third map question for ${topicId}`);
