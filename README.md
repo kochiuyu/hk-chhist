@@ -13,8 +13,8 @@ The site follows the nine official periods and the three strands 政治演變 / 
 
 ## What this release includes
 
-- Thorough S1 notes, timelines, figures, glossary, schematic study maps, and self-check quizzes for all four S1 periods and 13 official topics
-- S2 and S3 pages that list the official periods, topics, lesson caps, and Hong Kong development themes, marked 即將推出 / Coming Soon
+- Thorough S1, S2 and S3 notes, timelines, figures, glossary, schematic study maps, and self-check quizzes for all nine official periods and 27 official topics
+- Cross-grade Timeline, Figures, Glossary, and Revision pages with grade, period, and strand filters, missed-question revision, and device `localStorage` progress
 - Trilingual routes: Traditional Chinese at `/hk-chhist/`, Simplified Chinese at `/hk-chhist/zh-cn/`, English at `/hk-chhist/en/`
 
 ## Local development
@@ -32,7 +32,7 @@ npm run build
 npm run check:dist
 ```
 
-`npm run check` validates curriculum and S1 data, locale completeness, quiz integrity, and TypeScript. `npm run check:dist` confirms the built locale routes and internal links under the `/hk-chhist` base path.
+`npm run check` validates curriculum and S1–S3 data, locale completeness, quiz integrity, and TypeScript. `npm run check:dist` confirms the built locale routes and internal links under the `/hk-chhist` base path.
 
 ## Deployment
 

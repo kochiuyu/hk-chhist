@@ -1,40 +1,686 @@
 [
-  { "id": "yangshao", "periodId": "prehistoric-xia-shang-zhou", "topicIds": ["origin-of-chinese-ethnicities"], "term": { "zh-HK": "仰韶文化", "zh-CN": "仰韶文化", "en": "Yangshao culture" }, "definition": { "zh-HK": "黃河流域新石器文化，以彩陶著稱，是說明中國多元一體文化起源的常用例子。", "zh-CN": "黄河流域新石器文化，以彩陶著称，是说明中国多元一体文化起源的常用例子。", "en": "A Neolithic culture of the Yellow River region, known for painted pottery and a standard example of unity in diversity." } },
-  { "id": "liangzhu", "periodId": "prehistoric-xia-shang-zhou", "topicIds": ["origin-of-chinese-ethnicities"], "term": { "zh-HK": "良渚文化", "zh-CN": "良渚文化", "en": "Liangzhu culture" }, "definition": { "zh-HK": "長江下游新石器文化，以玉器、祭壇和水利設施著稱。", "zh-CN": "长江下游新石器文化，以玉器、祭坛和水利设施著称。", "en": "A Neolithic culture of the lower Yangzi, known for jade, altars and water works." } },
-  { "id": "zhonghua-minzu", "periodId": "prehistoric-xia-shang-zhou", "topicIds": ["origin-of-chinese-ethnicities"], "term": { "zh-HK": "中華民族", "zh-CN": "中华民族", "en": "Zhonghua minzu" }, "definition": { "zh-HK": "課程用語，指中國境內各民族在長期演進中形成的共同體。", "zh-CN": "课程用语，指中国境内各民族在长期演进中形成的共同体。", "en": "The syllabus term for the community formed over a long evolution by the peoples of China." } },
-  { "id": "oracle-bones", "periodId": "prehistoric-xia-shang-zhou", "topicIds": ["origin-of-chinese-ethnicities"], "term": { "zh-HK": "甲骨文", "zh-CN": "甲骨文", "en": "Oracle-bone script" }, "definition": { "zh-HK": "商代刻在龜甲獸骨上的文字，主要用於王室占卜，是研究商史的重要史料。", "zh-CN": "商代刻在龟甲兽骨上的文字，主要用于王室占卜，是研究商史的重要史料。", "en": "Shang writing on turtle shells and animal bones, used mainly for royal divination and a key source for Shang history." } },
-  { "id": "enfeoffment", "periodId": "prehistoric-xia-shang-zhou", "topicIds": ["western-zhou-feudal"], "term": { "zh-HK": "封建", "zh-CN": "封建", "en": "Feudal / enfeoffment system" }, "definition": { "zh-HK": "西周把土地和人民分封給親族、功臣，建立諸侯國，以屏藩王室。", "zh-CN": "西周把土地和人民分封给亲族、功臣，建立诸侯国，以屏藩王室。", "en": "The Western Zhou grant of land and people to kin and meritorious officials, creating regional states that guarded the royal house." } },
-  { "id": "zongfa", "periodId": "prehistoric-xia-shang-zhou", "topicIds": ["western-zhou-feudal"], "term": { "zh-HK": "宗法制", "zh-CN": "宗法制", "en": "Lineage / clan law system" }, "definition": { "zh-HK": "以嫡長子繼承為核心的血緣制度，與封建配合，維繫西周政治秩序。", "zh-CN": "以嫡长子继承为核心的血缘制度，与封建配合，维系西周政治秩序。", "en": "A kinship system centred on succession by the eldest son of the principal wife, working with enfeoffment to hold the Western Zhou order." } },
-  { "id": "hegemony", "periodId": "prehistoric-xia-shang-zhou", "topicIds": ["spring-autumn-warring-states"], "term": { "zh-HK": "春秋爭霸", "zh-CN": "春秋争霸", "en": "Spring and Autumn hegemony" }, "definition": { "zh-HK": "周天子權威下降後，強大諸侯主持會盟、爭奪霸主地位的局面。", "zh-CN": "周天子权威下降后，强大诸侯主持会盟、争夺霸主地位的局面。", "en": "After royal authority declined, powerful lords convened covenants and competed for the position of hegemon." } },
-  { "id": "shang-yang-reform", "periodId": "prehistoric-xia-shang-zhou", "topicIds": ["spring-autumn-warring-states"], "term": { "zh-HK": "商鞅變法", "zh-CN": "商鞅变法", "en": "Shang Yang’s reforms" }, "definition": { "zh-HK": "秦孝公時由商鞅主持的變法，獎勵耕戰、推行縣制、嚴明法令，使秦國富強。", "zh-CN": "秦孝公时由商鞅主持的变法，奖励耕战、推行县制、严明法令，使秦国富强。", "en": "Reforms under Duke Xiao of Qin, led by Shang Yang, rewarding farming and war, extending counties and enforcing strict laws." } },
-  { "id": "hundred-schools", "periodId": "prehistoric-xia-shang-zhou", "topicIds": ["spring-autumn-warring-states"], "term": { "zh-HK": "百家爭鳴", "zh-CN": "百家争鸣", "en": "Hundred Schools of Thought" }, "definition": { "zh-HK": "春秋戰國時期儒、道、墨、法等學派互相辯論、提出不同治國主張的局面。", "zh-CN": "春秋战国时期儒、道、墨、法等学派互相辩论、提出不同治国主张的局面。", "en": "The Spring and Autumn and Warring States debates among Confucian, Daoist, Mohist, Legalist and other schools." } },
-  { "id": "centralisation", "periodId": "qin-han", "topicIds": ["qin-unification"], "term": { "zh-HK": "中央集權", "zh-CN": "中央集权", "en": "Centralisation of power" }, "definition": { "zh-HK": "秦統一後廢分封、行郡縣，軍政大權集中於皇帝與中央朝廷。", "zh-CN": "秦统一后废分封、行郡县，军政大权集中于皇帝与中央朝廷。", "en": "After unification Qin abolished enfeoffment, used commanderies and counties, and concentrated power in the emperor and central court." } },
-  { "id": "burning-books", "periodId": "qin-han", "topicIds": ["qin-unification"], "term": { "zh-HK": "焚書坑儒", "zh-CN": "焚书坑儒", "en": "Burning of books and burying of Confucian scholars" }, "definition": { "zh-HK": "秦始皇限制民間收藏《詩》《書》等典籍，並打擊批評朝政的儒生。", "zh-CN": "秦始皇限制民间收藏《诗》《书》等典籍，并打击批评朝政的儒生。", "en": "Qin restrictions on private copies of texts such as the Odes and Documents, and punishment of scholars who criticised the court." } },
-  { "id": "lingnan", "periodId": "qin-han", "topicIds": ["qin-unification"], "term": { "zh-HK": "嶺南", "zh-CN": "岭南", "en": "Lingnan" }, "definition": { "zh-HK": "南嶺以南地區。秦開發嶺南並設南海等郡，香港正式成為中國版圖的一部分。", "zh-CN": "南岭以南地区。秦开发岭南并设南海等郡，香港正式成为中国版图的一部分。", "en": "The region south of the Nanling Mountains. Qin developed Lingnan and set up Nanhai and other commanderies; Hong Kong officially became part of Chinese territory." } },
-  { "id": "chu-han", "periodId": "qin-han", "topicIds": ["qin-unification"], "term": { "zh-HK": "楚漢相爭", "zh-CN": "楚汉相争", "en": "Chu–Han contention" }, "definition": { "zh-HK": "秦亡後項羽與劉邦爭奪天下的戰爭，公元前 202 年劉邦勝出。", "zh-CN": "秦亡后项羽与刘邦争夺天下的战争，公元前 202 年刘邦胜出。", "en": "The war between Xiang Yu and Liu Bang after Qin’s fall; Liu Bang won in 202 BCE." } },
-  { "id": "confucian-orthodoxy", "periodId": "qin-han", "topicIds": ["han-politics-exchange"], "term": { "zh-HK": "獨尊儒術", "zh-CN": "独尊儒术", "en": "Promotion of Confucian study" }, "definition": { "zh-HK": "漢武帝採納董仲舒建議，以儒家經典為官方學術，並興太學培養儒生。", "zh-CN": "汉武帝采纳董仲舒建议，以儒家经典为官方学术，并兴太学培养儒生。", "en": "Emperor Wu accepted Dong Zhongshu’s advice, made Confucian classics the official learning, and founded the Imperial Academy." } },
-  { "id": "scholar-government", "periodId": "qin-han", "topicIds": ["han-politics-exchange"], "term": { "zh-HK": "士人政府", "zh-CN": "士人政府", "en": "Scholar bureaucracy" }, "definition": { "zh-HK": "以儒生出任官僚的政府形態，是漢武帝文治的重要內容。", "zh-CN": "以儒生出任官僚的政府形态，是汉武帝文治的重要内容。", "en": "A government staffed by Confucian scholars, a core part of Emperor Wu’s civil administration." } },
-  { "id": "consort-eunuch", "periodId": "qin-han", "topicIds": ["han-politics-exchange"], "term": { "zh-HK": "戚宦政治", "zh-CN": "戚宦政治", "en": "Consort-and-eunuch politics" }, "definition": { "zh-HK": "昭宣以後外戚與宦官把持朝政的局面，是漢朝衰亡的重要原因。", "zh-CN": "昭宣以后外戚与宦官把持朝政的局面，是汉朝衰亡的重要原因。", "en": "The domination of government by consort families and eunuchs after Emperors Zhao and Xuan, a major cause of Han decline." } },
-  { "id": "western-regions", "periodId": "qin-han", "topicIds": ["han-politics-exchange"], "term": { "zh-HK": "西域", "zh-CN": "西域", "en": "Western Regions" }, "definition": { "zh-HK": "漢代對玉門關、陽關以西地區的稱呼。兩漢通西域促進中外文化交流。", "zh-CN": "汉代对玉门关、阳关以西地区的称呼。两汉通西域促进中外文化交流。", "en": "The Han name for lands west of the Yumen and Yangguan passes. Han contact there promoted foreign exchange." } },
-  { "id": "silk-road", "periodId": "qin-han", "topicIds": ["han-politics-exchange"], "term": { "zh-HK": "絲綢之路", "zh-CN": "丝绸之路", "en": "Silk Road" }, "definition": { "zh-HK": "漢代以後連接中原與中亞、西亞的交通網絡，絲綢等商品與文化由此往來。", "zh-CN": "汉代以后连接中原与中亚、西亚的交通网络，丝绸等商品与文化由此往来。", "en": "The route network linking the Central Plains with Central and Western Asia, along which silk and ideas travelled." } },
-  { "id": "papermaking", "periodId": "qin-han", "topicIds": ["han-politics-exchange"], "term": { "zh-HK": "造紙術", "zh-CN": "造纸术", "en": "Papermaking" }, "definition": { "zh-HK": "延伸部分課題。西漢已有早期紙張，東漢蔡倫改進造紙術。", "zh-CN": "延伸部分课题。西汉已有早期纸张，东汉蔡伦改进造纸术。", "en": "An Extended Part topic. Early paper existed in Western Han; Cai Lun improved the craft in Eastern Han." } },
-  { "id": "red-cliffs", "periodId": "three-kingdoms-jin-nb", "topicIds": ["wei-jin-division"], "term": { "zh-HK": "赤壁之戰", "zh-CN": "赤壁之战", "en": "Battle of Red Cliffs" }, "definition": { "zh-HK": "公元 208 年孫劉聯軍擊敗曹操的戰役，是三國鼎立形成的關鍵。", "zh-CN": "公元 208 年孙刘联军击败曹操的战役，是三国鼎立形成的关键。", "en": "The 208 CE battle in which the Sun–Liu allies defeated Cao Cao, decisive for the Three Kingdoms balance." } },
-  { "id": "southern-navy", "periodId": "three-kingdoms-jin-nb", "topicIds": ["wei-jin-division"], "term": { "zh-HK": "南方水軍", "zh-CN": "南方水军", "en": "Southern navy" }, "definition": { "zh-HK": "延伸部分課題。南方江河密布，政權倚重舟師防守與作戰。", "zh-CN": "延伸部分课题。南方江河密布，政权倚重舟师防守与作战。", "en": "An Extended Part topic. River-laced southern regimes relied on fleets for defence and war." } },
-  { "id": "northern-cavalry", "periodId": "three-kingdoms-jin-nb", "topicIds": ["wei-jin-division"], "term": { "zh-HK": "北方騎兵", "zh-CN": "北方骑兵", "en": "Northern cavalry" }, "definition": { "zh-HK": "延伸部分課題。北方平原與草原適合騎兵，五胡與北朝政權以此見長。", "zh-CN": "延伸部分课题。北方平原与草原适合骑兵，五胡与北朝政权以此见长。", "en": "An Extended Part topic. Northern plains and steppe favoured cavalry, a strength of northern regimes." } },
-  { "id": "hu-migration", "periodId": "three-kingdoms-jin-nb", "topicIds": ["north-politics-jiangnan"], "term": { "zh-HK": "胡人內徙", "zh-CN": "胡人内徙", "en": "Inward migration of northern peoples" }, "definition": { "zh-HK": "匈奴、鮮卑等北方民族遷入中原邊地並與漢人雜居，是魏晉南北朝北方政局的重要背景。", "zh-CN": "匈奴、鲜卑等北方民族迁入中原边地并与汉人杂居，是魏晋南北朝北方政局的重要背景。", "en": "The movement of Xiongnu, Xianbei and other northern peoples into frontier and Central Plains areas, key background to northern politics." } },
-  { "id": "sinicisation", "periodId": "three-kingdoms-jin-nb", "topicIds": ["north-politics-jiangnan"], "term": { "zh-HK": "漢化措施", "zh-CN": "汉化措施", "en": "Sinicisation measures" }, "definition": { "zh-HK": "孝文帝推行的改漢服、說漢語、改漢姓、鼓勵通婚等文化及風俗改革。", "zh-CN": "孝文帝推行的改汉服、说汉语、改汉姓、鼓励通婚等文化及风俗改革。", "en": "Emperor Xiaowen’s reforms in dress, language, surnames and intermarriage." } },
-  { "id": "southward-migration", "periodId": "three-kingdoms-jin-nb", "topicIds": ["north-politics-jiangnan"], "term": { "zh-HK": "人口南遷", "zh-CN": "人口南迁", "en": "Southward migration" }, "definition": { "zh-HK": "永嘉之亂後北方人口南移，帶來勞動力與技術，推動江南開發。", "zh-CN": "永嘉之乱后北方人口南移，带来劳动力与技术，推动江南开发。", "en": "Northern movement south after the Yongjia disaster, bringing labour and skills that developed Jiangnan." } },
-  { "id": "nine-ranks", "periodId": "three-kingdoms-jin-nb", "topicIds": ["wei-jin-culture"], "term": { "zh-HK": "九品中正制", "zh-CN": "九品中正制", "en": "Nine-rank arbiter system" }, "definition": { "zh-HK": "魏晉南北朝按門第評定人才的選官制度，鞏固士族地位。", "zh-CN": "魏晋南北朝按门第评定人才的选官制度，巩固士族地位。", "en": "The Wei-Jin-Nanbeichao system that graded men by family standing and reinforced the gentry." } },
-  { "id": "grotto", "periodId": "three-kingdoms-jin-nb", "topicIds": ["wei-jin-culture"], "term": { "zh-HK": "石窟藝術", "zh-CN": "石窟艺术", "en": "Grotto art" }, "definition": { "zh-HK": "選教課題。北朝石窟中的壁畫與雕塑，反映佛教傳播與中外文化交流。", "zh-CN": "选教课题。北朝石窟中的壁画与雕塑，反映佛教传播与中外文化交流。", "en": "An elective topic. Northern grotto murals and sculptures showing Buddhism and foreign exchange." } },
-  { "id": "kaihuang", "periodId": "sui-tang", "topicIds": ["sui-kaihuang"], "term": { "zh-HK": "開皇之治", "zh-CN": "开皇之治", "en": "Kaihuang golden age" }, "definition": { "zh-HK": "隋文帝開皇年間因整理戶籍、授田、置倉窖而出現的治世。", "zh-CN": "隋文帝开皇年间因整理户籍、授田、置仓窖而出现的治世。", "en": "The well-governed Kaihuang reign of Emperor Wen, based on household registration, land allotment and granaries." } },
-  { "id": "equal-field", "periodId": "sui-tang", "topicIds": ["sui-kaihuang"], "term": { "zh-HK": "均田制", "zh-CN": "均田制", "en": "Equal-field system" }, "definition": { "zh-HK": "按戶授田的土地制度，隋唐用以穩定農業與稅役。", "zh-CN": "按户授田的土地制度，隋唐用以稳定农业与税役。", "en": "A land system allotting fields by household, used by Sui and Tang to stabilise farming and tax labour." } },
-  { "id": "grand-canal", "periodId": "sui-tang", "topicIds": ["sui-grand-canal"], "term": { "zh-HK": "大運河", "zh-CN": "大运河", "en": "Grand Canal" }, "definition": { "zh-HK": "隋代以洛陽為中心開通的南北運河，促進交流並有助鞏固統一。", "zh-CN": "隋代以洛阳为中心开通的南北运河，促进交流并有助巩固统一。", "en": "The Sui north–south canal centred on Luoyang, promoting exchange and helping secure unification." } },
-  { "id": "three-departments", "periodId": "sui-tang", "topicIds": ["tang-founding-prosperity"], "term": { "zh-HK": "三省制", "zh-CN": "三省制", "en": "Three Departments" }, "definition": { "zh-HK": "中書省草擬、門下省審議、尚書省執行的中央政制，貞觀年間得以確立。", "zh-CN": "中书省草拟、门下省审议、尚书省执行的中央政制，贞观年间得以确立。", "en": "The central system in which Zhongshu drafted, Menxia reviewed and Shangshu executed, confirmed in the Zhenguan reign." } },
-  { "id": "imperial-exam", "periodId": "sui-tang", "topicIds": ["tang-founding-prosperity"], "term": { "zh-HK": "科舉制", "zh-CN": "科举制", "en": "Imperial examination system" }, "definition": { "zh-HK": "以考試選拔官員的制度。唐代進士科尤受重視。", "zh-CN": "以考试选拔官员的制度。唐代进士科尤受重视。", "en": "Selection of officials by examination. The Tang jinshi degree was especially valued." } },
-  { "id": "zhenguan", "periodId": "sui-tang", "topicIds": ["tang-founding-prosperity"], "term": { "zh-HK": "貞觀之治", "zh-CN": "贞观之治", "en": "Zhenguan golden age" }, "definition": { "zh-HK": "唐太宗貞觀年間的治世，治績包括三省制、科舉、用人唯才與擴展版圖。", "zh-CN": "唐太宗贞观年间的治世，治绩包括三省制、科举、用人唯才与扩展版图。", "en": "The well-governed Zhenguan reign of Taizong, marked by the Three Departments, examinations, talent and expansion." } },
-  { "id": "kaiyuan", "periodId": "sui-tang", "topicIds": ["tang-founding-prosperity"], "term": { "zh-HK": "開元之治", "zh-CN": "开元之治", "en": "Kaiyuan golden age" }, "definition": { "zh-HK": "延伸部分課題。唐玄宗開元年號期間的盛世。", "zh-CN": "延伸部分课题。唐玄宗开元年号期间的盛世。", "en": "An Extended Part topic. The prosperous Kaiyuan years of Emperor Xuanzong." } },
-  { "id": "fanzhen", "periodId": "sui-tang", "topicIds": ["an-lushan-tang-decline"], "term": { "zh-HK": "藩鎮", "zh-CN": "藩镇", "en": "Provincial warlords / fanzhen" }, "definition": { "zh-HK": "安史之亂後擁兵自重的節度使割據勢力，河北三鎮最為典型。", "zh-CN": "安史之乱后拥兵自重的节度使割据势力，河北三镇最为典型。", "en": "Military governors who kept independent armies after the An Lushan Rebellion; the three Hebei commands were typical." } },
-  { "id": "eunuch-disaster", "periodId": "sui-tang", "topicIds": ["an-lushan-tang-decline"], "term": { "zh-HK": "宦禍", "zh-CN": "宦祸", "en": "Eunuch domination" }, "definition": { "zh-HK": "唐代中後期宦官掌握禁軍、干預皇位繼承的局面。", "zh-CN": "唐代中后期宦官掌握禁军、干预皇位继承的局面。", "en": "Late Tang eunuch control of the palace armies and interference in imperial succession." } },
-  { "id": "tuen-mun", "periodId": "sui-tang", "topicIds": ["tang-open-society"], "term": { "zh-HK": "屯門鎮", "zh-CN": "屯门镇", "en": "Tuen Mun Military District" }, "definition": { "zh-HK": "唐代設於今天香港屯門一帶的軍鎮，負責防守廣州對外海路。", "zh-CN": "唐代设于今天香港屯门一带的军镇，负责防守广州对外海路。", "en": "A Tang garrison in today’s Tuen Mun, Hong Kong, guarding the sea approaches to Guangzhou." } },
-  { "id": "xuanzang-journey", "periodId": "sui-tang", "topicIds": ["tang-open-society"], "term": { "zh-HK": "玄奘西行", "zh-CN": "玄奘西行", "en": "Xuanzang’s journey to the West" }, "definition": { "zh-HK": "選教課題。玄奘赴天竺求法，促進中印文化交流。", "zh-CN": "选教课题。玄奘赴天竺求法，促进中印文化交流。", "en": "An elective topic. Xuanzang’s journey to India, which advanced Sino-Indian cultural exchange." } }
+  {
+    "id": "yangshao",
+    "periodId": "prehistoric-xia-shang-zhou",
+    "topicIds": [
+      "origin-of-chinese-ethnicities"
+    ],
+    "term": {
+      "zh-HK": "仰韶文化",
+      "zh-CN": "仰韶文化",
+      "en": "Yangshao culture"
+    },
+    "definition": {
+      "zh-HK": "黃河流域新石器文化，以彩陶著稱，是說明中國多元一體文化起源的常用例子。",
+      "zh-CN": "黄河流域新石器文化，以彩陶著称，是说明中国多元一体文化起源的常用例子。",
+      "en": "A Neolithic culture of the Yellow River region, known for painted pottery and a standard example of unity in diversity."
+    },
+    "strand": "cultural"
+  },
+  {
+    "id": "liangzhu",
+    "periodId": "prehistoric-xia-shang-zhou",
+    "topicIds": [
+      "origin-of-chinese-ethnicities"
+    ],
+    "term": {
+      "zh-HK": "良渚文化",
+      "zh-CN": "良渚文化",
+      "en": "Liangzhu culture"
+    },
+    "definition": {
+      "zh-HK": "長江下游新石器文化，以玉器、祭壇和水利設施著稱。",
+      "zh-CN": "长江下游新石器文化，以玉器、祭坛和水利设施著称。",
+      "en": "A Neolithic culture of the lower Yangzi, known for jade, altars and water works."
+    },
+    "strand": "cultural"
+  },
+  {
+    "id": "zhonghua-minzu",
+    "periodId": "prehistoric-xia-shang-zhou",
+    "topicIds": [
+      "origin-of-chinese-ethnicities"
+    ],
+    "term": {
+      "zh-HK": "中華民族",
+      "zh-CN": "中华民族",
+      "en": "Zhonghua minzu"
+    },
+    "definition": {
+      "zh-HK": "課程用語，指中國境內各民族在長期演進中形成的共同體。",
+      "zh-CN": "课程用语，指中国境内各民族在长期演进中形成的共同体。",
+      "en": "The syllabus term for the community formed over a long evolution by the peoples of China."
+    },
+    "strand": "cultural"
+  },
+  {
+    "id": "oracle-bones",
+    "periodId": "prehistoric-xia-shang-zhou",
+    "topicIds": [
+      "origin-of-chinese-ethnicities"
+    ],
+    "term": {
+      "zh-HK": "甲骨文",
+      "zh-CN": "甲骨文",
+      "en": "Oracle-bone script"
+    },
+    "definition": {
+      "zh-HK": "商代刻在龜甲獸骨上的文字，主要用於王室占卜，是研究商史的重要史料。",
+      "zh-CN": "商代刻在龟甲兽骨上的文字，主要用于王室占卜，是研究商史的重要史料。",
+      "en": "Shang writing on turtle shells and animal bones, used mainly for royal divination and a key source for Shang history."
+    },
+    "strand": "cultural"
+  },
+  {
+    "id": "enfeoffment",
+    "periodId": "prehistoric-xia-shang-zhou",
+    "topicIds": [
+      "western-zhou-feudal"
+    ],
+    "term": {
+      "zh-HK": "封建",
+      "zh-CN": "封建",
+      "en": "Feudal / enfeoffment system"
+    },
+    "definition": {
+      "zh-HK": "西周把土地和人民分封給親族、功臣，建立諸侯國，以屏藩王室。",
+      "zh-CN": "西周把土地和人民分封给亲族、功臣，建立诸侯国，以屏藩王室。",
+      "en": "The Western Zhou grant of land and people to kin and meritorious officials, creating regional states that guarded the royal house."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "zongfa",
+    "periodId": "prehistoric-xia-shang-zhou",
+    "topicIds": [
+      "western-zhou-feudal"
+    ],
+    "term": {
+      "zh-HK": "宗法制",
+      "zh-CN": "宗法制",
+      "en": "Lineage / clan law system"
+    },
+    "definition": {
+      "zh-HK": "以嫡長子繼承為核心的血緣制度，與封建配合，維繫西周政治秩序。",
+      "zh-CN": "以嫡长子继承为核心的血缘制度，与封建配合，维系西周政治秩序。",
+      "en": "A kinship system centred on succession by the eldest son of the principal wife, working with enfeoffment to hold the Western Zhou order."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "hegemony",
+    "periodId": "prehistoric-xia-shang-zhou",
+    "topicIds": [
+      "spring-autumn-warring-states"
+    ],
+    "term": {
+      "zh-HK": "春秋爭霸",
+      "zh-CN": "春秋争霸",
+      "en": "Spring and Autumn hegemony"
+    },
+    "definition": {
+      "zh-HK": "周天子權威下降後，強大諸侯主持會盟、爭奪霸主地位的局面。",
+      "zh-CN": "周天子权威下降后，强大诸侯主持会盟、争夺霸主地位的局面。",
+      "en": "After royal authority declined, powerful lords convened covenants and competed for the position of hegemon."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "shang-yang-reform",
+    "periodId": "prehistoric-xia-shang-zhou",
+    "topicIds": [
+      "spring-autumn-warring-states"
+    ],
+    "term": {
+      "zh-HK": "商鞅變法",
+      "zh-CN": "商鞅变法",
+      "en": "Shang Yang’s reforms"
+    },
+    "definition": {
+      "zh-HK": "秦孝公時由商鞅主持的變法，獎勵耕戰、推行縣制、嚴明法令，使秦國富強。",
+      "zh-CN": "秦孝公时由商鞅主持的变法，奖励耕战、推行县制、严明法令，使秦国富强。",
+      "en": "Reforms under Duke Xiao of Qin, led by Shang Yang, rewarding farming and war, extending counties and enforcing strict laws."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "hundred-schools",
+    "periodId": "prehistoric-xia-shang-zhou",
+    "topicIds": [
+      "spring-autumn-warring-states"
+    ],
+    "term": {
+      "zh-HK": "百家爭鳴",
+      "zh-CN": "百家争鸣",
+      "en": "Hundred Schools of Thought"
+    },
+    "definition": {
+      "zh-HK": "春秋戰國時期儒、道、墨、法等學派互相辯論、提出不同治國主張的局面。",
+      "zh-CN": "春秋战国时期儒、道、墨、法等学派互相辩论、提出不同治国主张的局面。",
+      "en": "The Spring and Autumn and Warring States debates among Confucian, Daoist, Mohist, Legalist and other schools."
+    },
+    "strand": "cultural"
+  },
+  {
+    "id": "centralisation",
+    "periodId": "qin-han",
+    "topicIds": [
+      "qin-unification"
+    ],
+    "term": {
+      "zh-HK": "中央集權",
+      "zh-CN": "中央集权",
+      "en": "Centralisation of power"
+    },
+    "definition": {
+      "zh-HK": "秦統一後廢分封、行郡縣，軍政大權集中於皇帝與中央朝廷。",
+      "zh-CN": "秦统一后废分封、行郡县，军政大权集中于皇帝与中央朝廷。",
+      "en": "After unification Qin abolished enfeoffment, used commanderies and counties, and concentrated power in the emperor and central court."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "burning-books",
+    "periodId": "qin-han",
+    "topicIds": [
+      "qin-unification"
+    ],
+    "term": {
+      "zh-HK": "焚書坑儒",
+      "zh-CN": "焚书坑儒",
+      "en": "Burning of books and burying of Confucian scholars"
+    },
+    "definition": {
+      "zh-HK": "秦始皇限制民間收藏《詩》《書》等典籍，並打擊批評朝政的儒生。",
+      "zh-CN": "秦始皇限制民间收藏《诗》《书》等典籍，并打击批评朝政的儒生。",
+      "en": "Qin restrictions on private copies of texts such as the Odes and Documents, and punishment of scholars who criticised the court."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "lingnan",
+    "periodId": "qin-han",
+    "topicIds": [
+      "qin-unification"
+    ],
+    "term": {
+      "zh-HK": "嶺南",
+      "zh-CN": "岭南",
+      "en": "Lingnan"
+    },
+    "definition": {
+      "zh-HK": "南嶺以南地區。秦開發嶺南並設南海等郡，香港正式成為中國版圖的一部分。",
+      "zh-CN": "南岭以南地区。秦开发岭南并设南海等郡，香港正式成为中国版图的一部分。",
+      "en": "The region south of the Nanling Mountains. Qin developed Lingnan and set up Nanhai and other commanderies; Hong Kong officially became part of Chinese territory."
+    },
+    "strand": "hongkong"
+  },
+  {
+    "id": "chu-han",
+    "periodId": "qin-han",
+    "topicIds": [
+      "qin-unification"
+    ],
+    "term": {
+      "zh-HK": "楚漢相爭",
+      "zh-CN": "楚汉相争",
+      "en": "Chu–Han contention"
+    },
+    "definition": {
+      "zh-HK": "秦亡後項羽與劉邦爭奪天下的戰爭，公元前 202 年劉邦勝出。",
+      "zh-CN": "秦亡后项羽与刘邦争夺天下的战争，公元前 202 年刘邦胜出。",
+      "en": "The war between Xiang Yu and Liu Bang after Qin’s fall; Liu Bang won in 202 BCE."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "confucian-orthodoxy",
+    "periodId": "qin-han",
+    "topicIds": [
+      "han-politics-exchange"
+    ],
+    "term": {
+      "zh-HK": "獨尊儒術",
+      "zh-CN": "独尊儒术",
+      "en": "Promotion of Confucian study"
+    },
+    "definition": {
+      "zh-HK": "漢武帝採納董仲舒建議，以儒家經典為官方學術，並興太學培養儒生。",
+      "zh-CN": "汉武帝采纳董仲舒建议，以儒家经典为官方学术，并兴太学培养儒生。",
+      "en": "Emperor Wu accepted Dong Zhongshu’s advice, made Confucian classics the official learning, and founded the Imperial Academy."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "scholar-government",
+    "periodId": "qin-han",
+    "topicIds": [
+      "han-politics-exchange"
+    ],
+    "term": {
+      "zh-HK": "士人政府",
+      "zh-CN": "士人政府",
+      "en": "Scholar bureaucracy"
+    },
+    "definition": {
+      "zh-HK": "以儒生出任官僚的政府形態，是漢武帝文治的重要內容。",
+      "zh-CN": "以儒生出任官僚的政府形态，是汉武帝文治的重要内容。",
+      "en": "A government staffed by Confucian scholars, a core part of Emperor Wu’s civil administration."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "consort-eunuch",
+    "periodId": "qin-han",
+    "topicIds": [
+      "han-politics-exchange"
+    ],
+    "term": {
+      "zh-HK": "戚宦政治",
+      "zh-CN": "戚宦政治",
+      "en": "Consort-and-eunuch politics"
+    },
+    "definition": {
+      "zh-HK": "昭宣以後外戚與宦官把持朝政的局面，是漢朝衰亡的重要原因。",
+      "zh-CN": "昭宣以后外戚与宦官把持朝政的局面，是汉朝衰亡的重要原因。",
+      "en": "The domination of government by consort families and eunuchs after Emperors Zhao and Xuan, a major cause of Han decline."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "western-regions",
+    "periodId": "qin-han",
+    "topicIds": [
+      "han-politics-exchange"
+    ],
+    "term": {
+      "zh-HK": "西域",
+      "zh-CN": "西域",
+      "en": "Western Regions"
+    },
+    "definition": {
+      "zh-HK": "漢代對玉門關、陽關以西地區的稱呼。兩漢通西域促進中外文化交流。",
+      "zh-CN": "汉代对玉门关、阳关以西地区的称呼。两汉通西域促进中外文化交流。",
+      "en": "The Han name for lands west of the Yumen and Yangguan passes. Han contact there promoted foreign exchange."
+    },
+    "strand": "cultural"
+  },
+  {
+    "id": "silk-road",
+    "periodId": "qin-han",
+    "topicIds": [
+      "han-politics-exchange"
+    ],
+    "term": {
+      "zh-HK": "絲綢之路",
+      "zh-CN": "丝绸之路",
+      "en": "Silk Road"
+    },
+    "definition": {
+      "zh-HK": "漢代以後連接中原與中亞、西亞的交通網絡，絲綢等商品與文化由此往來。",
+      "zh-CN": "汉代以后连接中原与中亚、西亚的交通网络，丝绸等商品与文化由此往来。",
+      "en": "The route network linking the Central Plains with Central and Western Asia, along which silk and ideas travelled."
+    },
+    "strand": "cultural"
+  },
+  {
+    "id": "papermaking",
+    "periodId": "qin-han",
+    "topicIds": [
+      "han-politics-exchange"
+    ],
+    "term": {
+      "zh-HK": "造紙術",
+      "zh-CN": "造纸术",
+      "en": "Papermaking"
+    },
+    "definition": {
+      "zh-HK": "延伸部分課題。西漢已有早期紙張，東漢蔡倫改進造紙術。",
+      "zh-CN": "延伸部分课题。西汉已有早期纸张，东汉蔡伦改进造纸术。",
+      "en": "An Extended Part topic. Early paper existed in Western Han; Cai Lun improved the craft in Eastern Han."
+    },
+    "strand": "cultural"
+  },
+  {
+    "id": "red-cliffs",
+    "periodId": "three-kingdoms-jin-nb",
+    "topicIds": [
+      "wei-jin-division"
+    ],
+    "term": {
+      "zh-HK": "赤壁之戰",
+      "zh-CN": "赤壁之战",
+      "en": "Battle of Red Cliffs"
+    },
+    "definition": {
+      "zh-HK": "公元 208 年孫劉聯軍擊敗曹操的戰役，是三國鼎立形成的關鍵。",
+      "zh-CN": "公元 208 年孙刘联军击败曹操的战役，是三国鼎立形成的关键。",
+      "en": "The 208 CE battle in which the Sun–Liu allies defeated Cao Cao, decisive for the Three Kingdoms balance."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "southern-navy",
+    "periodId": "three-kingdoms-jin-nb",
+    "topicIds": [
+      "wei-jin-division"
+    ],
+    "term": {
+      "zh-HK": "南方水軍",
+      "zh-CN": "南方水军",
+      "en": "Southern navy"
+    },
+    "definition": {
+      "zh-HK": "延伸部分課題。南方江河密布，政權倚重舟師防守與作戰。",
+      "zh-CN": "延伸部分课题。南方江河密布，政权倚重舟师防守与作战。",
+      "en": "An Extended Part topic. River-laced southern regimes relied on fleets for defence and war."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "northern-cavalry",
+    "periodId": "three-kingdoms-jin-nb",
+    "topicIds": [
+      "wei-jin-division"
+    ],
+    "term": {
+      "zh-HK": "北方騎兵",
+      "zh-CN": "北方骑兵",
+      "en": "Northern cavalry"
+    },
+    "definition": {
+      "zh-HK": "延伸部分課題。北方平原與草原適合騎兵，五胡與北朝政權以此見長。",
+      "zh-CN": "延伸部分课题。北方平原与草原适合骑兵，五胡与北朝政权以此见长。",
+      "en": "An Extended Part topic. Northern plains and steppe favoured cavalry, a strength of northern regimes."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "hu-migration",
+    "periodId": "three-kingdoms-jin-nb",
+    "topicIds": [
+      "north-politics-jiangnan"
+    ],
+    "term": {
+      "zh-HK": "胡人內徙",
+      "zh-CN": "胡人内徙",
+      "en": "Inward migration of northern peoples"
+    },
+    "definition": {
+      "zh-HK": "匈奴、鮮卑等北方民族遷入中原邊地並與漢人雜居，是魏晉南北朝北方政局的重要背景。",
+      "zh-CN": "匈奴、鲜卑等北方民族迁入中原边地并与汉人杂居，是魏晋南北朝北方政局的重要背景。",
+      "en": "The movement of Xiongnu, Xianbei and other northern peoples into frontier and Central Plains areas, key background to northern politics."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "sinicisation",
+    "periodId": "three-kingdoms-jin-nb",
+    "topicIds": [
+      "north-politics-jiangnan"
+    ],
+    "term": {
+      "zh-HK": "漢化措施",
+      "zh-CN": "汉化措施",
+      "en": "Sinicisation measures"
+    },
+    "definition": {
+      "zh-HK": "孝文帝推行的改漢服、說漢語、改漢姓、鼓勵通婚等文化及風俗改革。",
+      "zh-CN": "孝文帝推行的改汉服、说汉语、改汉姓、鼓励通婚等文化及风俗改革。",
+      "en": "Emperor Xiaowen’s reforms in dress, language, surnames and intermarriage."
+    },
+    "strand": "cultural"
+  },
+  {
+    "id": "southward-migration",
+    "periodId": "three-kingdoms-jin-nb",
+    "topicIds": [
+      "north-politics-jiangnan"
+    ],
+    "term": {
+      "zh-HK": "人口南遷",
+      "zh-CN": "人口南迁",
+      "en": "Southward migration"
+    },
+    "definition": {
+      "zh-HK": "永嘉之亂後北方人口南移，帶來勞動力與技術，推動江南開發。",
+      "zh-CN": "永嘉之乱后北方人口南移，带来劳动力与技术，推动江南开发。",
+      "en": "Northern movement south after the Yongjia disaster, bringing labour and skills that developed Jiangnan."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "nine-ranks",
+    "periodId": "three-kingdoms-jin-nb",
+    "topicIds": [
+      "wei-jin-culture"
+    ],
+    "term": {
+      "zh-HK": "九品中正制",
+      "zh-CN": "九品中正制",
+      "en": "Nine-rank arbiter system"
+    },
+    "definition": {
+      "zh-HK": "魏晉南北朝按門第評定人才的選官制度，鞏固士族地位。",
+      "zh-CN": "魏晋南北朝按门第评定人才的选官制度，巩固士族地位。",
+      "en": "The Wei-Jin-Nanbeichao system that graded men by family standing and reinforced the gentry."
+    },
+    "strand": "cultural"
+  },
+  {
+    "id": "grotto",
+    "periodId": "three-kingdoms-jin-nb",
+    "topicIds": [
+      "wei-jin-culture"
+    ],
+    "term": {
+      "zh-HK": "石窟藝術",
+      "zh-CN": "石窟艺术",
+      "en": "Grotto art"
+    },
+    "definition": {
+      "zh-HK": "選教課題。北朝石窟中的壁畫與雕塑，反映佛教傳播與中外文化交流。",
+      "zh-CN": "选教课题。北朝石窟中的壁画与雕塑，反映佛教传播与中外文化交流。",
+      "en": "An elective topic. Northern grotto murals and sculptures showing Buddhism and foreign exchange."
+    },
+    "strand": "cultural"
+  },
+  {
+    "id": "kaihuang",
+    "periodId": "sui-tang",
+    "topicIds": [
+      "sui-kaihuang"
+    ],
+    "term": {
+      "zh-HK": "開皇之治",
+      "zh-CN": "开皇之治",
+      "en": "Kaihuang golden age"
+    },
+    "definition": {
+      "zh-HK": "隋文帝開皇年間因整理戶籍、授田、置倉窖而出現的治世。",
+      "zh-CN": "隋文帝开皇年间因整理户籍、授田、置仓窖而出现的治世。",
+      "en": "The well-governed Kaihuang reign of Emperor Wen, based on household registration, land allotment and granaries."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "equal-field",
+    "periodId": "sui-tang",
+    "topicIds": [
+      "sui-kaihuang"
+    ],
+    "term": {
+      "zh-HK": "均田制",
+      "zh-CN": "均田制",
+      "en": "Equal-field system"
+    },
+    "definition": {
+      "zh-HK": "按戶授田的土地制度，隋唐用以穩定農業與稅役。",
+      "zh-CN": "按户授田的土地制度，隋唐用以稳定农业与税役。",
+      "en": "A land system allotting fields by household, used by Sui and Tang to stabilise farming and tax labour."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "grand-canal",
+    "periodId": "sui-tang",
+    "topicIds": [
+      "sui-grand-canal"
+    ],
+    "term": {
+      "zh-HK": "大運河",
+      "zh-CN": "大运河",
+      "en": "Grand Canal"
+    },
+    "definition": {
+      "zh-HK": "隋代以洛陽為中心開通的南北運河，促進交流並有助鞏固統一。",
+      "zh-CN": "隋代以洛阳为中心开通的南北运河，促进交流并有助巩固统一。",
+      "en": "The Sui north–south canal centred on Luoyang, promoting exchange and helping secure unification."
+    },
+    "strand": "cultural"
+  },
+  {
+    "id": "three-departments",
+    "periodId": "sui-tang",
+    "topicIds": [
+      "tang-founding-prosperity"
+    ],
+    "term": {
+      "zh-HK": "三省制",
+      "zh-CN": "三省制",
+      "en": "Three Departments"
+    },
+    "definition": {
+      "zh-HK": "中書省草擬、門下省審議、尚書省執行的中央政制，貞觀年間得以確立。",
+      "zh-CN": "中书省草拟、门下省审议、尚书省执行的中央政制，贞观年间得以确立。",
+      "en": "The central system in which Zhongshu drafted, Menxia reviewed and Shangshu executed, confirmed in the Zhenguan reign."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "imperial-exam",
+    "periodId": "sui-tang",
+    "topicIds": [
+      "tang-founding-prosperity"
+    ],
+    "term": {
+      "zh-HK": "科舉制",
+      "zh-CN": "科举制",
+      "en": "Imperial examination system"
+    },
+    "definition": {
+      "zh-HK": "以考試選拔官員的制度。唐代進士科尤受重視。",
+      "zh-CN": "以考试选拔官员的制度。唐代进士科尤受重视。",
+      "en": "Selection of officials by examination. The Tang jinshi degree was especially valued."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "zhenguan",
+    "periodId": "sui-tang",
+    "topicIds": [
+      "tang-founding-prosperity"
+    ],
+    "term": {
+      "zh-HK": "貞觀之治",
+      "zh-CN": "贞观之治",
+      "en": "Zhenguan golden age"
+    },
+    "definition": {
+      "zh-HK": "唐太宗貞觀年間的治世，治績包括三省制、科舉、用人唯才與擴展版圖。",
+      "zh-CN": "唐太宗贞观年间的治世，治绩包括三省制、科举、用人唯才与扩展版图。",
+      "en": "The well-governed Zhenguan reign of Taizong, marked by the Three Departments, examinations, talent and expansion."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "kaiyuan",
+    "periodId": "sui-tang",
+    "topicIds": [
+      "tang-founding-prosperity"
+    ],
+    "term": {
+      "zh-HK": "開元之治",
+      "zh-CN": "开元之治",
+      "en": "Kaiyuan golden age"
+    },
+    "definition": {
+      "zh-HK": "延伸部分課題。唐玄宗開元年號期間的盛世。",
+      "zh-CN": "延伸部分课题。唐玄宗开元年号期间的盛世。",
+      "en": "An Extended Part topic. The prosperous Kaiyuan years of Emperor Xuanzong."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "fanzhen",
+    "periodId": "sui-tang",
+    "topicIds": [
+      "an-lushan-tang-decline"
+    ],
+    "term": {
+      "zh-HK": "藩鎮",
+      "zh-CN": "藩镇",
+      "en": "Provincial warlords / fanzhen"
+    },
+    "definition": {
+      "zh-HK": "安史之亂後擁兵自重的節度使割據勢力，河北三鎮最為典型。",
+      "zh-CN": "安史之乱后拥兵自重的节度使割据势力，河北三镇最为典型。",
+      "en": "Military governors who kept independent armies after the An Lushan Rebellion; the three Hebei commands were typical."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "eunuch-disaster",
+    "periodId": "sui-tang",
+    "topicIds": [
+      "an-lushan-tang-decline"
+    ],
+    "term": {
+      "zh-HK": "宦禍",
+      "zh-CN": "宦祸",
+      "en": "Eunuch domination"
+    },
+    "definition": {
+      "zh-HK": "唐代中後期宦官掌握禁軍、干預皇位繼承的局面。",
+      "zh-CN": "唐代中后期宦官掌握禁军、干预皇位继承的局面。",
+      "en": "Late Tang eunuch control of the palace armies and interference in imperial succession."
+    },
+    "strand": "political"
+  },
+  {
+    "id": "tuen-mun",
+    "periodId": "sui-tang",
+    "topicIds": [
+      "tang-open-society"
+    ],
+    "term": {
+      "zh-HK": "屯門鎮",
+      "zh-CN": "屯门镇",
+      "en": "Tuen Mun Military District"
+    },
+    "definition": {
+      "zh-HK": "唐代設於今天香港屯門一帶的軍鎮，負責防守廣州對外海路。",
+      "zh-CN": "唐代设于今天香港屯门一带的军镇，负责防守广州对外海路。",
+      "en": "A Tang garrison in today’s Tuen Mun, Hong Kong, guarding the sea approaches to Guangzhou."
+    },
+    "strand": "hongkong"
+  },
+  {
+    "id": "xuanzang-journey",
+    "periodId": "sui-tang",
+    "topicIds": [
+      "tang-open-society"
+    ],
+    "term": {
+      "zh-HK": "玄奘西行",
+      "zh-CN": "玄奘西行",
+      "en": "Xuanzang’s journey to the West"
+    },
+    "definition": {
+      "zh-HK": "選教課題。玄奘赴天竺求法，促進中印文化交流。",
+      "zh-CN": "选教课题。玄奘赴天竺求法，促进中印文化交流。",
+      "en": "An elective topic. Xuanzang’s journey to India, which advanced Sino-Indian cultural exchange."
+    },
+    "strand": "cultural"
+  }
 ]

@@ -4,12 +4,12 @@ import Crumbs from '../components/Crumbs.astro';
 import QuizBlock from '../components/QuizBlock.astro';
 import { localeHref } from '../lib/i18n';
 import {
+  allFigures,
   getPeriod,
   getQuizSet,
-  getS1TopicContent,
   getTopic,
+  getTopicContent,
   questionsForSet,
-  s1Figures,
   topicQuizId,
   uiText,
 } from '../lib/data';
@@ -25,20 +25,21 @@ const { locale, periodId, topicId } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const period = getPeriod(periodId);
 const topic = getTopic(periodId, topicId);
-const content = getS1TopicContent(topicId);
-const figures = s1Figures.filter((figure) => figure.topicIds.includes(topicId));
+const content = getTopicContent(topicId);
+const figures = allFigures.filter((figure) => figure.topicIds.includes(topicId));
 const quiz = getQuizSet(topicQuizId(topicId));
+const gradeLabel = uiText(period.grade, locale);
 ---
 
-<Base locale={locale} current="s1" title={`${topic.name[locale]} · ${uiText('siteTitle', locale)}`} description={content.summary[locale]}>
+<Base locale={locale} current={period.grade} title={`${topic.name[locale]} · ${uiText('siteTitle', locale)}`} description={content.summary[locale]}>
   <Crumbs locale={locale} items={[
-    { href: localeHref(locale, 's1', base), label: uiText('s1', locale) },
-    { href: localeHref(locale, `s1/${period.id}`, base), label: period.name[locale] },
+    { href: localeHref(locale, period.grade, base), label: gradeLabel },
+    { href: localeHref(locale, `${period.grade}/${period.id}`, base), label: period.name[locale] },
     { label: topic.name[locale] },
   ]} />
   <p class="kicker">{period.name[locale]} · {uiText('maxLessons', locale)} {topic.maxLessons} {uiText('lessons', locale)}</p>
   <h1>{topic.number}. {topic.name[locale]}</h1>
-  {topic.kind === 'elective' && (
+  {(topic.kind === 'elective' || topic.electives) && (
     <p><span class="badge">{uiText('elective', locale)} · {topic.electiveChoose === 3 ? uiText('chooseOneOfThree', locale) : uiText('chooseOneOfTwo', locale)}</span></p>
   )}
   <p class="lede">{content.summary[locale]}</p>

@@ -1,34 +1,73 @@
 import curriculumJson from '../data/curriculum.json';
 import uiJson from '../data/ui.json';
-import periodsJson from '../data/s1/periods.json';
-import topicsJson from '../data/s1/topics.json';
-import figuresJson from '../data/s1/figures.json';
-import glossaryJson from '../data/s1/glossary.json';
-import timelineJson from '../data/s1/timeline.json';
-import quizzesJson from '../data/s1/quizzes.json';
+import s1PeriodsJson from '../data/s1/periods.json';
+import s1TopicsJson from '../data/s1/topics.json';
+import s1FiguresJson from '../data/s1/figures.json';
+import s1GlossaryJson from '../data/s1/glossary.json';
+import s1TimelineJson from '../data/s1/timeline.json';
+import s1QuizzesJson from '../data/s1/quizzes.json';
+import s2PeriodsJson from '../data/s2/periods.json';
+import s2TopicsJson from '../data/s2/topics.json';
+import s2FiguresJson from '../data/s2/figures.json';
+import s2GlossaryJson from '../data/s2/glossary.json';
+import s2TimelineJson from '../data/s2/timeline.json';
+import s2QuizzesJson from '../data/s2/quizzes.json';
+import s3PeriodsJson from '../data/s3/periods.json';
+import s3TopicsJson from '../data/s3/topics.json';
+import s3FiguresJson from '../data/s3/figures.json';
+import s3GlossaryJson from '../data/s3/glossary.json';
+import s3TimelineJson from '../data/s3/timeline.json';
+import s3QuizzesJson from '../data/s3/quizzes.json';
 import type {
   CurriculumFile,
   CurriculumPeriod,
   CurriculumTopic,
   FigureRecord,
   GlossaryTerm,
+  GradeId,
   Locale,
   PeriodContent,
   QuizQuestion,
   QuizSet,
+  StrandId,
   TimelineEvent,
   TopicContent,
 } from './types';
 
 export const curriculum = curriculumJson as CurriculumFile;
 export const ui = uiJson as Record<string, Record<Locale, string>>;
-export const s1Periods = periodsJson as PeriodContent[];
-export const s1Topics = topicsJson as TopicContent[];
-export const s1Figures = figuresJson as FigureRecord[];
-export const s1Glossary = glossaryJson as GlossaryTerm[];
-export const s1Timeline = timelineJson as TimelineEvent[];
-export const s1Questions = quizzesJson.questions as QuizQuestion[];
-export const s1QuizSets = quizzesJson.sets as QuizSet[];
+
+export const s1Periods = s1PeriodsJson as PeriodContent[];
+export const s1Topics = s1TopicsJson as TopicContent[];
+export const s1Figures = s1FiguresJson as FigureRecord[];
+export const s1Glossary = s1GlossaryJson as GlossaryTerm[];
+export const s1Timeline = s1TimelineJson as TimelineEvent[];
+export const s1Questions = s1QuizzesJson.questions as QuizQuestion[];
+export const s1QuizSets = s1QuizzesJson.sets as QuizSet[];
+
+export const s2Periods = s2PeriodsJson as PeriodContent[];
+export const s2Topics = s2TopicsJson as TopicContent[];
+export const s2Figures = s2FiguresJson as FigureRecord[];
+export const s2Glossary = s2GlossaryJson as GlossaryTerm[];
+export const s2Timeline = s2TimelineJson as TimelineEvent[];
+export const s2Questions = s2QuizzesJson.questions as QuizQuestion[];
+export const s2QuizSets = s2QuizzesJson.sets as QuizSet[];
+
+export const s3Periods = s3PeriodsJson as PeriodContent[];
+export const s3Topics = s3TopicsJson as TopicContent[];
+export const s3Figures = s3FiguresJson as FigureRecord[];
+export const s3Glossary = s3GlossaryJson as GlossaryTerm[];
+export const s3Timeline = s3TimelineJson as TimelineEvent[];
+export const s3Questions = s3QuizzesJson.questions as QuizQuestion[];
+export const s3QuizSets = s3QuizzesJson.sets as QuizSet[];
+
+export const allPeriods = [...s1Periods, ...s2Periods, ...s3Periods];
+export const allTopics = [...s1Topics, ...s2Topics, ...s3Topics];
+export const allFigures = [...s1Figures, ...s2Figures, ...s3Figures];
+export const allGlossary = [...s1Glossary, ...s2Glossary, ...s3Glossary];
+export const allTimeline = [...s1Timeline, ...s2Timeline, ...s3Timeline];
+export const allQuestions = [...s1Questions, ...s2Questions, ...s3Questions];
+export const allQuizSets = [...s1QuizSets, ...s2QuizSets, ...s3QuizSets];
 
 export function uiText(key: string, locale: Locale): string {
   const entry = ui[key];
@@ -36,7 +75,7 @@ export function uiText(key: string, locale: Locale): string {
   return entry[locale];
 }
 
-export function periodsByGrade(grade: 's1' | 's2' | 's3'): CurriculumPeriod[] {
+export function periodsByGrade(grade: GradeId): CurriculumPeriod[] {
   return curriculum.periods.filter((period) => period.grade === grade);
 }
 
@@ -52,33 +91,41 @@ export function getTopic(periodId: string, topicId: string): CurriculumTopic {
   return topic;
 }
 
-export function getS1PeriodContent(id: string): PeriodContent {
-  const content = s1Periods.find((item) => item.id === id);
-  if (!content) throw new Error(`Missing S1 period content: ${id}`);
+export function getPeriodContent(id: string): PeriodContent {
+  const content = allPeriods.find((item) => item.id === id);
+  if (!content) throw new Error(`Missing period content: ${id}`);
   return content;
+}
+
+export function getTopicContent(id: string): TopicContent {
+  const content = allTopics.find((item) => item.id === id);
+  if (!content) throw new Error(`Missing topic content: ${id}`);
+  return content;
+}
+
+export function getS1PeriodContent(id: string): PeriodContent {
+  return getPeriodContent(id);
 }
 
 export function getS1TopicContent(id: string): TopicContent {
-  const content = s1Topics.find((item) => item.id === id);
-  if (!content) throw new Error(`Missing S1 topic content: ${id}`);
-  return content;
+  return getTopicContent(id);
 }
 
 export function getFigure(id: string): FigureRecord {
-  const figure = s1Figures.find((item) => item.id === id);
+  const figure = allFigures.find((item) => item.id === id);
   if (!figure) throw new Error(`Unknown figure: ${id}`);
   return figure;
 }
 
 export function getQuizSet(id: string): QuizSet {
-  const set = s1QuizSets.find((item) => item.id === id);
+  const set = allQuizSets.find((item) => item.id === id);
   if (!set) throw new Error(`Unknown quiz set: ${id}`);
   return set;
 }
 
 export function questionsForSet(set: QuizSet): QuizQuestion[] {
   return set.questionIds.map((id) => {
-    const question = s1Questions.find((item) => item.id === id);
+    const question = allQuestions.find((item) => item.id === id);
     if (!question) throw new Error(`Unknown question: ${id}`);
     return question;
   });
@@ -90,4 +137,21 @@ export function topicQuizId(topicId: string): string {
 
 export function periodQuizId(periodId: string): string {
   return `period-${periodId}`;
+}
+
+export function gradePath(grade: GradeId): string {
+  return grade;
+}
+
+export function periodPath(periodId: string): string {
+  const period = getPeriod(periodId);
+  return `${period.grade}/${period.id}`;
+}
+
+export function topicPath(periodId: string, topicId: string): string {
+  return `${periodPath(periodId)}/${topicId}`;
+}
+
+export function inferStrand(_topicIds: string[], explicit?: StrandId): StrandId {
+  return explicit ?? 'political';
 }

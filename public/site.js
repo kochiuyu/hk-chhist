@@ -27,17 +27,21 @@
   });
 
   function applyFilters(root) {
+    var grade = (root.querySelector('[data-filter="grade"]') || {}).value || 'all';
     var period = (root.querySelector('[data-filter="period"]') || {}).value || 'all';
     var strand = (root.querySelector('[data-filter="strand"]') || {}).value || 'all';
     var query = ((root.querySelector('[data-filter="query"]') || {}).value || '').trim().toLowerCase();
     var items = root.querySelectorAll('[data-item]');
     var shown = 0;
     items.forEach(function (item) {
-      var okPeriod = period === 'all' || item.getAttribute('data-period') === period;
+      var itemGrade = item.getAttribute('data-grade');
+      var itemPeriod = item.getAttribute('data-period');
+      var okGrade = grade === 'all' || itemGrade === grade || itemGrade === 'all';
+      var okPeriod = period === 'all' || itemPeriod === period;
       var okStrand = strand === 'all' || item.getAttribute('data-strand') === strand;
       var hay = (item.getAttribute('data-search') || item.textContent || '').toLowerCase();
       var okQuery = !query || hay.indexOf(query) !== -1;
-      var show = okPeriod && okStrand && okQuery;
+      var show = okGrade && okPeriod && okStrand && okQuery;
       item.hidden = !show;
       if (show) shown += 1;
     });

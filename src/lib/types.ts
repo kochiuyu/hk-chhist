@@ -4,6 +4,7 @@ export type Locale = (typeof LOCALES)[number];
 export type Localized = Record<Locale, string>;
 
 export type StrandId = 'political' | 'cultural' | 'hongkong';
+export type GradeId = 's1' | 's2' | 's3';
 
 export type TopicKind = 'core' | 'elective';
 
@@ -22,7 +23,7 @@ export interface CurriculumTopic {
 
 export interface CurriculumPeriod {
   id: string;
-  grade: 's1' | 's2' | 's3';
+  grade: GradeId;
   lessons: number;
   status: 'available' | 'upcoming';
   name: Localized;
@@ -42,7 +43,7 @@ export interface CurriculumFile {
   };
   strands: Record<StrandId, Localized>;
   grades: {
-    id: 's1' | 's2' | 's3';
+    id: GradeId;
     name: Localized;
     lessons: number;
     strandLessons: Record<StrandId, number>;
@@ -75,6 +76,7 @@ export interface FigureRecord {
   id: string;
   periodId: string;
   topicIds: string[];
+  strand?: StrandId;
   name: Localized;
   dates: Localized;
   role: Localized;
@@ -86,6 +88,7 @@ export interface GlossaryTerm {
   id: string;
   periodId: string;
   topicIds: string[];
+  strand?: StrandId;
   term: Localized;
   definition: Localized;
 }
@@ -114,7 +117,7 @@ export interface QuizQuestion {
 
 export interface QuizSet {
   id: string;
-  kind: 'topic' | 'period' | 's1';
+  kind: 'topic' | 'period' | 's1' | 's2' | 's3';
   periodId?: string;
   topicId?: string;
   title: Localized;
