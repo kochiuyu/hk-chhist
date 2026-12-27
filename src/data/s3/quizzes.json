@@ -1543,6 +1543,198 @@
         "hint": { "zh-HK": "可自由把一種貨幣換成另一種貨幣。", "zh-CN": "可自由把一种货币换成另一种货币。", "en": "Being able to exchange one currency for another freely." },
         "lang": "zh-Hans"
       }
+    },
+    {
+      "id": "q-sequence-xinhai-early-republic",
+      "topicId": "xinhai-early-republic",
+      "periodId": "republic-of-china",
+      "noteAnchor": "revolution-hk",
+      "timeline": { "skill": "sequence", "eventIds": ["roc-1912", "warlords-1912", "wuchang-1911"] },
+      "stem": { "zh-HK": "辛亥革命前後，以下三件事的先後次序是甚麼？", "zh-CN": "辛亥革命前后，以下三件事的先后次序是什么？", "en": "Which order places these events around the 1911 Revolution from earliest to latest?" },
+      "options": [
+        { "zh-HK": "1 → 3 → 2", "zh-CN": "1 → 3 → 2", "en": "1 → 3 → 2" },
+        { "zh-HK": "3 → 1 → 2", "zh-CN": "3 → 1 → 2", "en": "3 → 1 → 2" },
+        { "zh-HK": "1 → 2 → 3", "zh-CN": "1 → 2 → 3", "en": "1 → 2 → 3" },
+        { "zh-HK": "3 → 2 → 1", "zh-CN": "3 → 2 → 1", "en": "3 → 2 → 1" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "武昌起義後，多省宣布獨立。南京臨時政府在元旦成立，清帝到二月才退位，兩個政權曾短暫並存。", "zh-CN": "武昌起义后，多省宣布独立。南京临时政府在元旦成立，清帝到二月才退位，两个政权曾短暂并存。", "en": "Provinces declared independence after Wuchang. The provisional government began in Nanjing on New Year’s Day. The Qing emperor abdicated in February, so the two governments briefly coexisted." }
+    },
+    {
+      "id": "q-connection-xinhai-early-republic",
+      "topicId": "xinhai-early-republic",
+      "periodId": "republic-of-china",
+      "noteAnchor": "warlords",
+      "timeline": { "skill": "connection", "eventIds": ["warlords-1915", "yuan-death-1916"] },
+      "stem": { "zh-HK": "袁世凱取消帝制後不久去世，為何中央政府仍難統一指揮各地軍隊？", "zh-CN": "袁世凯取消帝制后不久去世，为何中央政府仍难统一指挥各地军队？", "en": "Why did the central government struggle to command regional armies after Yuan Shikai abandoned his monarchy and died?" },
+      "options": [
+        { "zh-HK": "北伐已在北京建立穩固的全國統一政府", "zh-CN": "北伐已在北京建立稳固的全国统一政府", "en": "The Northern Expedition had already established a unified government in Beijing" },
+        { "zh-HK": "北洋將領各有部隊和地盤，袁死後失去共同領袖", "zh-CN": "北洋将领各有部队和地盘，袁死后失去共同领袖", "en": "Beiyang commanders had their own forces and territories and lost their common leader" },
+        { "zh-HK": "護國軍已解散全國軍隊，中央只能重新募兵", "zh-CN": "护国军已解散全国军队，中央只能重新募兵", "en": "The National Protection Army had disbanded every army, forcing recruitment from scratch" },
+        { "zh-HK": "清帝退位時已把全部軍權交給各省議會", "zh-CN": "清帝退位时已把全部军权交给各省议会", "en": "The Qing abdication had placed all troops under provincial assemblies" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "取消帝制沒有解決軍權依附個人的問題。袁死後北洋分裂，各派依靠所掌握的軍隊和財源爭權。", "zh-CN": "取消帝制没有解决军权依附个人的问题。袁死后北洋分裂，各派依靠所掌握的军队和财源争权。", "en": "Abandoning monarchy left personal military loyalties intact. After Yuan died, rival factions used their troops and revenue bases to compete for power." }
+    },
+    {
+      "id": "q-sequence-kmt-cpc-relations",
+      "topicId": "kmt-cpc-relations",
+      "periodId": "republic-of-china",
+      "noteAnchor": "united-fronts",
+      "timeline": { "skill": "sequence", "eventIds": ["purge-1927", "united-fronts-1937", "northern-expedition-1926"] },
+      "stem": { "zh-HK": "北伐與兩次國共合作有何先後？", "zh-CN": "北伐与两次国共合作有何先后？", "en": "Where did the Northern Expedition fall in the sequence of cooperation and division between the two parties?" },
+      "options": [
+        { "zh-HK": "2 → 1 → 3", "zh-CN": "2 → 1 → 3", "en": "2 → 1 → 3" },
+        { "zh-HK": "3 → 2 → 1", "zh-CN": "3 → 2 → 1", "en": "3 → 2 → 1" },
+        { "zh-HK": "3 → 1 → 2", "zh-CN": "3 → 1 → 2", "en": "3 → 1 → 2" },
+        { "zh-HK": "1 → 3 → 2", "zh-CN": "1 → 3 → 2", "en": "1 → 3 → 2" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "北伐在第一次國共合作期間展開。翌年雙方分裂，至全面抗戰時才再度合作。", "zh-CN": "北伐在第一次国共合作期间展开。翌年双方分裂，至全面抗战时才再度合作。", "en": "The Northern Expedition began during the first united front. The parties split the next year and renewed cooperation during the full-scale war against Japan." }
+    },
+    {
+      "id": "q-connection-kmt-cpc-relations",
+      "topicId": "kmt-cpc-relations",
+      "periodId": "republic-of-china",
+      "noteAnchor": "united-fronts",
+      "timeline": { "skill": "connection", "eventIds": ["xian-1936", "united-fronts-1937"] },
+      "stem": { "zh-HK": "西安事變和平解決如何為第二次國共合作創造條件？", "zh-CN": "西安事变和平解决如何为第二次国共合作创造条件？", "en": "How did the peaceful settlement of the Xi’an Incident help prepare the second united front?" },
+      "options": [
+        { "zh-HK": "雙方有機會繼續商談停止內戰、共同抗日", "zh-CN": "双方有机会继续商谈停止内战、共同抗日", "en": "The parties could pursue talks on a truce and joint resistance" },
+        { "zh-HK": "西安事變令日本撤出東北，兩黨可集中進行北伐", "zh-CN": "西安事变令日本撤出东北，两党可集中进行北伐", "en": "Japan withdrew from the northeast, freeing both parties for the Northern Expedition" },
+        { "zh-HK": "兩黨在西安合併為同一政黨，毋須再協商軍隊安排", "zh-CN": "两党在西安合并为同一政党，毋须再协商军队安排", "en": "The parties merged at Xi’an, removing any need to discuss military arrangements" },
+        { "zh-HK": "雙方決定加強圍剿紅軍，迫使紅軍開始長征", "zh-CN": "双方决定加强围剿红军，迫使红军开始长征", "en": "Both intensified campaigns against the Red Army, forcing it to begin the Long March" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "事變和平解決，減低了內戰進一步擴大的危險。翌年全面抗戰爆發，外來威脅促使雙方加快合作。", "zh-CN": "事变和平解决，减低了内战进一步扩大的危险。翌年全面抗战爆发，外来威胁促使双方加快合作。", "en": "A peaceful settlement reduced the danger of escalating civil war. Full-scale invasion the next year increased pressure on both parties to cooperate." }
+    },
+    {
+      "id": "q-sequence-anti-japanese-war",
+      "topicId": "anti-japanese-war",
+      "periodId": "republic-of-china",
+      "noteAnchor": "invasion-course",
+      "timeline": { "skill": "sequence", "eventIds": ["mukden-1931", "hk-fall-1941", "july7-1937"] },
+      "stem": { "zh-HK": "日本侵華期間，以下三件事的先後次序是甚麼？", "zh-CN": "日本侵华期间，以下三件事的先后次序是什么？", "en": "Which order places these events during Japan’s invasion of China from earliest to latest?" },
+      "options": [
+        { "zh-HK": "1 → 3 → 2", "zh-CN": "1 → 3 → 2", "en": "1 → 3 → 2" },
+        { "zh-HK": "1 → 2 → 3", "zh-CN": "1 → 2 → 3", "en": "1 → 2 → 3" },
+        { "zh-HK": "3 → 1 → 2", "zh-CN": "3 → 1 → 2", "en": "3 → 1 → 2" },
+        { "zh-HK": "2 → 1 → 3", "zh-CN": "2 → 1 → 3", "en": "2 → 1 → 3" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "九一八事變發生於東北。近六年後盧溝橋事變觸發全面抗戰。香港在太平洋戰爭爆發後陷落。", "zh-CN": "九一八事变发生于东北。近六年后卢沟桥事变触发全面抗战。香港在太平洋战争爆发后陷落。", "en": "The September 18 Incident took place in the northeast. Nearly six years later the Marco Polo Bridge Incident triggered full-scale war. Hong Kong fell after the Pacific War began." }
+    },
+    {
+      "id": "q-connection-anti-japanese-war",
+      "topicId": "anti-japanese-war",
+      "periodId": "republic-of-china",
+      "noteAnchor": "hk-occupation",
+      "timeline": { "skill": "connection", "eventIds": ["hk-fall-1941", "hk-occupation-1942"] },
+      "stem": { "zh-HK": "香港淪陷後，港九大隊為何採用游擊方式抗日？", "zh-CN": "香港沦陷后，港九大队为何采用游击方式抗日？", "en": "Why did the Hong Kong and Kowloon Independent Brigade use guerrilla tactics after Hong Kong fell?" },
+      "options": [
+        { "zh-HK": "港九大隊獲得正規軍的重型裝備，準備與日軍正面決戰", "zh-CN": "港九大队获得正规军的重型装备，准备与日军正面决战", "en": "The brigade received heavy weapons for a conventional battle against Japan" },
+        { "zh-HK": "英軍仍控制市區，要求大隊守衞港督府的固定防線", "zh-CN": "英军仍控制市区，要求大队守卫港督府的固定防线", "en": "British troops still held the city and needed a fixed defence of Government House" },
+        { "zh-HK": "日軍已簽署降書，大隊要以游擊方式辦理受降", "zh-CN": "日军已签署降书，大队要以游击方式办理受降", "en": "Japan had already signed the surrender and guerrillas had to administer it" },
+        { "zh-HK": "日軍控制市區，隊員可依靠鄉村網絡和熟悉的地形活動", "zh-CN": "日军控制市区，队员可依靠乡村网络和熟悉的地形活动", "en": "Japan held the city, but fighters could use village networks and local terrain" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "香港守軍投降後，正面防線瓦解。游擊隊靠地方支援分散行動，仍可搜集情報、營救人員和襲擊敵軍。", "zh-CN": "香港守军投降后，正面防线瓦解。游击队靠地方支援分散行动，仍可搜集情报、营救人员和袭击敌军。", "en": "The conventional defence collapsed with the surrender. Small units with local support could still gather intelligence, rescue people and attack occupying forces." }
+    },
+    {
+      "id": "q-sequence-civil-war",
+      "topicId": "civil-war",
+      "periodId": "republic-of-china",
+      "noteAnchor": "civil-war-overview",
+      "timeline": { "skill": "sequence", "eventIds": ["civil-war-overview-1948", "civil-war-overview-1949", "civil-war-overview-1945"] },
+      "stem": { "zh-HK": "戰後國共關係的三個轉折，哪個次序由早到晚？", "zh-CN": "战后国共关系的三个转折，哪个次序由早到晚？", "en": "Which order places these post-war turning points in KMT–CPC relations from earliest to latest?" },
+      "options": [
+        { "zh-HK": "3 → 1 → 2", "zh-CN": "3 → 1 → 2", "en": "3 → 1 → 2" },
+        { "zh-HK": "2 → 1 → 3", "zh-CN": "2 → 1 → 3", "en": "2 → 1 → 3" },
+        { "zh-HK": "3 → 2 → 1", "zh-CN": "3 → 2 → 1", "en": "3 → 2 → 1" },
+        { "zh-HK": "1 → 3 → 2", "zh-CN": "1 → 3 → 2", "en": "1 → 3 → 2" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "重慶談判未能消除軍事分歧。全面內戰爆發後，三大戰役改變雙方實力對比，解放軍其後渡江。", "zh-CN": "重庆谈判未能消除军事分歧。全面内战爆发后，三大战役改变双方实力对比，解放军其后渡江。", "en": "Talks in Chongqing left military disputes unresolved. After full-scale civil war broke out, three campaigns shifted the balance of forces before the PLA crossed the Yangzi." }
+    },
+    {
+      "id": "q-connection-civil-war",
+      "topicId": "civil-war",
+      "periodId": "republic-of-china",
+      "noteAnchor": "civil-war-overview",
+      "timeline": { "skill": "connection", "eventIds": ["civil-war-overview-1948", "civil-war-overview-1949"] },
+      "stem": { "zh-HK": "三大戰役如何影響解放軍渡江作戰的條件？", "zh-CN": "三大战役如何影响解放军渡江作战的条件？", "en": "How did the three major campaigns affect the PLA’s ability to cross the Yangzi?" },
+      "options": [
+        { "zh-HK": "三大戰役使國民黨軍重新控制華北，可以從北面夾擊渡江部隊", "zh-CN": "三大战役使国民党军重新控制华北，可以从北面夹击渡江部队", "en": "The campaigns restored Nationalist control of north China for an attack from the rear" },
+        { "zh-HK": "南京先被攻佔，解放軍才可在東北發動遼瀋戰役", "zh-CN": "南京先被攻占，解放军才可在东北发动辽沈战役", "en": "Taking Nanjing first enabled the PLA to launch the Liaoshen campaign in the northeast" },
+        { "zh-HK": "國民黨軍損失大量主力，難以增援長江防線", "zh-CN": "国民党军损失大量主力，难以增援长江防线", "en": "The Nationalists lost major field forces and struggled to reinforce the Yangzi defences" },
+        { "zh-HK": "雙方已同意劃江而治，渡江只是執行和平協定", "zh-CN": "双方已同意划江而治，渡江只是执行和平协定", "en": "Both sides agreed to partition along the river and the crossing implemented a peace deal" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "三大戰役削弱了國民黨軍的兵力和調動能力。解放軍取得優勢後仍須突破江防，才能佔領南京。", "zh-CN": "三大战役削弱了国民党军的兵力和调动能力。解放军取得优势后仍须突破江防，才能占领南京。", "en": "The campaigns reduced Nationalist strength and mobility. Even with this advantage the PLA still had to overcome river defences to take Nanjing." }
+    },
+    {
+      "id": "q-sequence-prc-to-1978",
+      "topicId": "prc-to-1978",
+      "periodId": "prc",
+      "noteAnchor": "founding-socialism",
+      "timeline": { "skill": "sequence", "eventIds": ["cr-1966", "founding-socialism-1958", "five-year-1953"] },
+      "stem": { "zh-HK": "新中國成立後，以下三項政策或運動哪個最早、哪個最遲？", "zh-CN": "新中国成立后，以下三项政策或运动哪个最早、哪个最迟？", "en": "Which order places these early PRC policies and campaigns from earliest to latest?" },
+      "options": [
+        { "zh-HK": "3 → 1 → 2", "zh-CN": "3 → 1 → 2", "en": "3 → 1 → 2" },
+        { "zh-HK": "2 → 3 → 1", "zh-CN": "2 → 3 → 1", "en": "2 → 3 → 1" },
+        { "zh-HK": "3 → 2 → 1", "zh-CN": "3 → 2 → 1", "en": "3 → 2 → 1" },
+        { "zh-HK": "1 → 3 → 2", "zh-CN": "1 → 3 → 2", "en": "1 → 3 → 2" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "第一個五年計劃優先發展重工業，其後大躍進追求高速增產。文化大革命在六十年代中期才發動。", "zh-CN": "第一个五年计划优先发展重工业，其后大跃进追求高速增产。文化大革命在六十年代中期才发动。", "en": "The First Five-Year Plan prioritised heavy industry. The Great Leap Forward then sought rapid increases in output. The Cultural Revolution began in the mid-1960s." }
+    },
+    {
+      "id": "q-connection-prc-to-1978",
+      "topicId": "prc-to-1978",
+      "periodId": "prc",
+      "noteAnchor": "founding-socialism",
+      "timeline": { "skill": "connection", "eventIds": ["founding-socialism-1949", "founding-socialism-1954"] },
+      "stem": { "zh-HK": "《共同綱領》與一九五四年憲法在新中國建政過程中有何關係？", "zh-CN": "《共同纲领》与一九五四年宪法在新中国建政过程中有何关系？", "en": "How were the Common Programme and the 1954 Constitution related in the early PRC?" },
+      "options": [
+        { "zh-HK": "兩份文件分別只適用於農村和城市", "zh-CN": "两份文件分别只适用于农村和城市", "en": "The two texts applied separately to rural and urban areas" },
+        { "zh-HK": "《共同綱領》是為執行一九五四年憲法而制定的細則", "zh-CN": "《共同纲领》是为执行一九五四年宪法而制定的细则", "en": "The Programme was drawn up to implement the 1954 Constitution" },
+        { "zh-HK": "兩份文件都是第一個五年計劃的工業生產指標", "zh-CN": "两份文件都是第一个五年计划的工业生产指标", "en": "Both documents set industrial targets for the First Five-Year Plan" },
+        { "zh-HK": "《共同綱領》先起臨時憲法作用，再由憲法接替", "zh-CN": "《共同纲领》先起临时宪法作用，再由宪法接替", "en": "The Programme served as an interim constitution until 1954" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "一九四九年政協通過《共同綱領》，為新政府提供基本框架。一九五四年第一屆全國人大通過憲法，接替其臨時憲法的作用。", "zh-CN": "一九四九年政协通过《共同纲领》，为新政府提供基本框架。一九五四年第一届全国人大通过宪法，接替其临时宪法的作用。", "en": "The 1949 Programme adopted by the political consultative conference provided a framework for government. The first National People’s Congress adopted a constitution in 1954, taking over that role." }
+    },
+    {
+      "id": "q-sequence-reform-opening",
+      "topicId": "reform-opening",
+      "periodId": "prc",
+      "noteAnchor": "handover-basic-law",
+      "timeline": { "skill": "sequence", "eventIds": ["basic-law-1990", "handover-1997", "joint-1984"] },
+      "stem": { "zh-HK": "香港前途問題的三個重要里程碑，哪個次序由早到晚？", "zh-CN": "香港前途问题的三个重要里程碑，哪个次序由早到晚？", "en": "Which order places these milestones in Hong Kong’s political transition from earliest to latest?" },
+      "options": [
+        { "zh-HK": "3 → 2 → 1", "zh-CN": "3 → 2 → 1", "en": "3 → 2 → 1" },
+        { "zh-HK": "2 → 1 → 3", "zh-CN": "2 → 1 → 3", "en": "2 → 1 → 3" },
+        { "zh-HK": "1 → 3 → 2", "zh-CN": "1 → 3 → 2", "en": "1 → 3 → 2" },
+        { "zh-HK": "3 → 1 → 2", "zh-CN": "3 → 1 → 2", "en": "3 → 1 → 2" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "《中英聯合聲明》公布對香港的基本方針。《基本法》其後頒布，到特區成立當天才生效。", "zh-CN": "《中英联合声明》公布对香港的基本方针。《基本法》其后颁布，到特区成立当天才生效。", "en": "The Joint Declaration set out basic policies for Hong Kong. The Basic Law was promulgated later and took effect on the day the SAR was established." }
+    },
+    {
+      "id": "q-connection-reform-opening",
+      "topicId": "reform-opening",
+      "periodId": "prc",
+      "noteAnchor": "reform-measures",
+      "timeline": { "skill": "connection", "eventIds": ["sez-1980", "hk-reform-role-1985"] },
+      "stem": { "zh-HK": "內地設立經濟特區後，珠三角為何逐漸形成「前店後廠」的分工？", "zh-CN": "内地设立经济特区后，珠三角为何逐渐形成「前店后厂」的分工？", "en": "How did opening special economic zones help a cross-border division of labour develop in the Pearl River Delta?" },
+      "options": [
+        { "zh-HK": "特區禁止外來投資，港商要把生產線全部遷回香港", "zh-CN": "特区禁止外来投资，港商要把生产线全部迁回香港", "en": "The zones banned outside investment and factories had to move back to Hong Kong" },
+        { "zh-HK": "港商在內地設廠，利用香港的海外網絡接單", "zh-CN": "港商在内地设厂，利用香港的海外网络接单", "en": "Firms could produce in the delta and handle orders in Hong Kong" },
+        { "zh-HK": "香港集中設廠生產，珠三角則利用海外網絡接單和銷售", "zh-CN": "香港集中设厂生产，珠三角则利用海外网络接单和销售", "en": "Factories concentrated in Hong Kong while the mainland delta handled overseas orders" },
+        { "zh-HK": "中國加入世貿後才首次容許港商進入珠三角投資", "zh-CN": "中国加入世贸后才首次容许港商进入珠三角投资", "en": "Hong Kong firms first gained access to the delta when China joined the WTO" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "開放政策便利跨境投資。珠三角提供廠房和勞動力，香港已有融資、接單和出口網絡，兩地的條件互相配合。", "zh-CN": "开放政策便利跨境投资。珠三角提供厂房和劳动力，香港已有融资、接单和出口网络，两地的条件互相配合。", "en": "Opening eased cross-border investment. Factory space and labour in the delta complemented Hong Kong’s finance, orders and export networks." }
     }
   ],
   "sets": [
@@ -1550,13 +1742,14 @@
     { "id": "s3-sources", "kind": "s3", "title": { "zh-HK": "中三史料研習", "zh-CN": "中三史料研习", "en": "S3 source study" }, "questionIds": ["q-reading-xinhai-early-republic", "q-reading-kmt-cpc-relations", "q-reading-anti-japanese-war", "q-reading-civil-war", "q-reading-prc-to-1978", "q-reading-reform-opening", "q-document-xinhai-early-republic", "q-testimony-xinhai-early-republic", "q-document-kmt-cpc-relations", "q-testimony-kmt-cpc-relations", "q-document-anti-japanese-war", "q-testimony-anti-japanese-war", "q-document-civil-war", "q-testimony-civil-war", "q-document-prc-to-1978", "q-testimony-prc-to-1978", "q-document-reform-opening", "q-testimony-reform-opening"] },
     { "id": "s3-maps", "kind": "s3", "title": { "zh-HK": "中三讀圖練習", "zh-CN": "中三读图练习", "en": "S3 Map practice" }, "questionIds": ["q-map-xinhai-early-republic", "q-map-detail-xinhai-early-republic", "q-map-kmt-cpc-relations", "q-map-detail-kmt-cpc-relations", "q-map-anti-japanese-war", "q-map-detail-anti-japanese-war", "q-map-civil-war", "q-map-detail-civil-war", "q-map-prc-to-1978", "q-map-detail-prc-to-1978", "q-map-reform-opening", "q-map-detail-reform-opening", "q-route-xinhai-early-republic", "q-route-kmt-cpc-relations", "q-route-anti-japanese-war", "q-route-civil-war", "q-route-prc-to-1978", "q-route-reform-opening"] },
     { "id": "s3-pictures", "kind": "s3", "title": { "zh-HK": "中三圖像研習", "zh-CN": "中三图像研习", "en": "S3 Picture study" }, "questionIds": ["q-photo-xinhai-early-republic", "q-scene-xinhai-early-republic", "q-photo-kmt-cpc-relations", "q-scene-kmt-cpc-relations", "q-photo-anti-japanese-war", "q-scene-anti-japanese-war", "q-photo-civil-war", "q-scene-civil-war", "q-photo-prc-to-1978", "q-scene-prc-to-1978", "q-photo-reform-opening", "q-scene-reform-opening", "q-look-xinhai-early-republic", "q-look-kmt-cpc-relations", "q-look-anti-japanese-war", "q-look-civil-war", "q-look-prc-to-1978", "q-look-reform-opening"] },
-    { "id": "period-republic-of-china", "kind": "period", "periodId": "republic-of-china", "title": { "zh-HK": "中華民國自測", "zh-CN": "中华民国自测", "en": "Republic of China self-check" }, "questionIds": ["q-xinhai-1", "q-xinhai-2", "q-xinhai-3", "q-xinhai-4", "q-kmt-1", "q-kmt-2", "q-kmt-3", "q-war-1", "q-war-2", "q-civil-1", "q-civil-2", "q-evidence-xinhai-early-republic", "q-photo-xinhai-early-republic", "q-scene-xinhai-early-republic", "q-map-xinhai-early-republic", "q-map-detail-xinhai-early-republic", "q-evidence-kmt-cpc-relations", "q-photo-kmt-cpc-relations", "q-scene-kmt-cpc-relations", "q-map-kmt-cpc-relations", "q-map-detail-kmt-cpc-relations", "q-evidence-anti-japanese-war", "q-photo-anti-japanese-war", "q-scene-anti-japanese-war", "q-map-anti-japanese-war", "q-map-detail-anti-japanese-war", "q-evidence-civil-war", "q-photo-civil-war", "q-scene-civil-war", "q-map-civil-war", "q-map-detail-civil-war", "q-reading-xinhai-early-republic", "q-route-xinhai-early-republic", "q-look-xinhai-early-republic", "q-reading-kmt-cpc-relations", "q-route-kmt-cpc-relations", "q-case-kmt-cpc-relations", "q-look-kmt-cpc-relations", "q-case-anti-japanese-war", "q-apply-anti-japanese-war", "q-look-anti-japanese-war", "q-route-anti-japanese-war", "q-reading-anti-japanese-war", "q-case-civil-war", "q-reading-civil-war", "q-look-civil-war", "q-apply-civil-war", "q-route-civil-war", "q-document-xinhai-early-republic", "q-testimony-xinhai-early-republic", "q-document-kmt-cpc-relations", "q-testimony-kmt-cpc-relations", "q-document-anti-japanese-war", "q-testimony-anti-japanese-war", "q-document-civil-war", "q-testimony-civil-war"] },
-    { "id": "period-prc", "kind": "period", "periodId": "prc", "title": { "zh-HK": "中華人民共和國自測", "zh-CN": "中华人民共和国自测", "en": "PRC self-check" }, "questionIds": ["q-prc-1", "q-prc-2", "q-prc-3", "q-reformprc-1", "q-reformprc-2", "q-reformprc-3", "q-evidence-prc-to-1978", "q-photo-prc-to-1978", "q-scene-prc-to-1978", "q-map-prc-to-1978", "q-map-detail-prc-to-1978", "q-evidence-reform-opening", "q-photo-reform-opening", "q-scene-reform-opening", "q-map-reform-opening", "q-map-detail-reform-opening", "q-case-prc-to-1978", "q-reading-prc-to-1978", "q-look-prc-to-1978", "q-route-prc-to-1978", "q-case-reform-opening", "q-route-reform-opening", "q-reading-reform-opening", "q-look-reform-opening", "q-document-prc-to-1978", "q-testimony-prc-to-1978", "q-document-reform-opening", "q-testimony-reform-opening"] },
-    { "id": "topic-xinhai-early-republic", "kind": "topic", "periodId": "republic-of-china", "topicId": "xinhai-early-republic", "title": { "zh-HK": "辛亥革命與民初政局", "zh-CN": "辛亥革命与民初政局", "en": "1911 Revolution and early Republic" }, "questionIds": ["q-xinhai-1", "q-xinhai-2", "q-xinhai-3", "q-xinhai-4", "q-evidence-xinhai-early-republic", "q-photo-xinhai-early-republic", "q-scene-xinhai-early-republic", "q-map-xinhai-early-republic", "q-map-detail-xinhai-early-republic", "q-reading-xinhai-early-republic", "q-route-xinhai-early-republic", "q-look-xinhai-early-republic", "q-document-xinhai-early-republic", "q-testimony-xinhai-early-republic"] },
-    { "id": "topic-kmt-cpc-relations", "kind": "topic", "periodId": "republic-of-china", "topicId": "kmt-cpc-relations", "title": { "zh-HK": "國共合作與分裂", "zh-CN": "国共合作与分裂", "en": "KMT-CPC cooperation and split" }, "questionIds": ["q-kmt-1", "q-kmt-2", "q-kmt-3", "q-evidence-kmt-cpc-relations", "q-photo-kmt-cpc-relations", "q-scene-kmt-cpc-relations", "q-map-kmt-cpc-relations", "q-map-detail-kmt-cpc-relations", "q-reading-kmt-cpc-relations", "q-route-kmt-cpc-relations", "q-case-kmt-cpc-relations", "q-look-kmt-cpc-relations", "q-document-kmt-cpc-relations", "q-testimony-kmt-cpc-relations"] },
-    { "id": "topic-anti-japanese-war", "kind": "topic", "periodId": "republic-of-china", "topicId": "anti-japanese-war", "title": { "zh-HK": "日本侵華與抗日戰爭", "zh-CN": "日本侵华与抗日战争", "en": "Japanese invasion and Anti-Japanese War" }, "questionIds": ["q-war-1", "q-war-2", "q-evidence-anti-japanese-war", "q-photo-anti-japanese-war", "q-scene-anti-japanese-war", "q-map-anti-japanese-war", "q-map-detail-anti-japanese-war", "q-case-anti-japanese-war", "q-apply-anti-japanese-war", "q-look-anti-japanese-war", "q-route-anti-japanese-war", "q-reading-anti-japanese-war", "q-document-anti-japanese-war", "q-testimony-anti-japanese-war"] },
-    { "id": "topic-civil-war", "kind": "topic", "periodId": "republic-of-china", "topicId": "civil-war", "title": { "zh-HK": "國共內戰", "zh-CN": "国共内战", "en": "Chinese Civil War" }, "questionIds": ["q-civil-1", "q-civil-2", "q-evidence-civil-war", "q-photo-civil-war", "q-scene-civil-war", "q-map-civil-war", "q-map-detail-civil-war", "q-case-civil-war", "q-reading-civil-war", "q-look-civil-war", "q-apply-civil-war", "q-route-civil-war", "q-document-civil-war", "q-testimony-civil-war"] },
-    { "id": "topic-prc-to-1978", "kind": "topic", "periodId": "prc", "topicId": "prc-to-1978", "title": { "zh-HK": "建國至 1978 年間的內政與外交", "zh-CN": "建国至 1978 年间的内政与外交", "en": "PRC domestic affairs and diplomacy to 1978" }, "questionIds": ["q-prc-1", "q-prc-2", "q-prc-3", "q-evidence-prc-to-1978", "q-photo-prc-to-1978", "q-scene-prc-to-1978", "q-map-prc-to-1978", "q-map-detail-prc-to-1978", "q-case-prc-to-1978", "q-reading-prc-to-1978", "q-look-prc-to-1978", "q-route-prc-to-1978", "q-document-prc-to-1978", "q-testimony-prc-to-1978"] },
-    { "id": "topic-reform-opening", "kind": "topic", "periodId": "prc", "topicId": "reform-opening", "title": { "zh-HK": "改革開放政策", "zh-CN": "改革开放政策", "en": "Reform and opening" }, "questionIds": ["q-reformprc-1", "q-reformprc-2", "q-reformprc-3", "q-evidence-reform-opening", "q-photo-reform-opening", "q-scene-reform-opening", "q-map-reform-opening", "q-map-detail-reform-opening", "q-case-reform-opening", "q-route-reform-opening", "q-reading-reform-opening", "q-look-reform-opening", "q-document-reform-opening", "q-testimony-reform-opening"] }
+    { "id": "s3-timeline", "kind": "s3", "title": { "zh-HK": "中三時序與因果", "zh-CN": "中三时序与因果", "en": "S3 chronology and causation" }, "questionIds": ["q-sequence-xinhai-early-republic", "q-connection-xinhai-early-republic", "q-sequence-kmt-cpc-relations", "q-connection-kmt-cpc-relations", "q-sequence-anti-japanese-war", "q-connection-anti-japanese-war", "q-sequence-civil-war", "q-connection-civil-war", "q-sequence-prc-to-1978", "q-connection-prc-to-1978", "q-sequence-reform-opening", "q-connection-reform-opening"] },
+    { "id": "period-republic-of-china", "kind": "period", "periodId": "republic-of-china", "title": { "zh-HK": "中華民國自測", "zh-CN": "中华民国自测", "en": "Republic of China self-check" }, "questionIds": ["q-xinhai-1", "q-xinhai-2", "q-xinhai-3", "q-xinhai-4", "q-kmt-1", "q-kmt-2", "q-kmt-3", "q-war-1", "q-war-2", "q-civil-1", "q-civil-2", "q-evidence-xinhai-early-republic", "q-photo-xinhai-early-republic", "q-scene-xinhai-early-republic", "q-map-xinhai-early-republic", "q-map-detail-xinhai-early-republic", "q-evidence-kmt-cpc-relations", "q-photo-kmt-cpc-relations", "q-scene-kmt-cpc-relations", "q-map-kmt-cpc-relations", "q-map-detail-kmt-cpc-relations", "q-evidence-anti-japanese-war", "q-photo-anti-japanese-war", "q-scene-anti-japanese-war", "q-map-anti-japanese-war", "q-map-detail-anti-japanese-war", "q-evidence-civil-war", "q-photo-civil-war", "q-scene-civil-war", "q-map-civil-war", "q-map-detail-civil-war", "q-reading-xinhai-early-republic", "q-route-xinhai-early-republic", "q-look-xinhai-early-republic", "q-reading-kmt-cpc-relations", "q-route-kmt-cpc-relations", "q-case-kmt-cpc-relations", "q-look-kmt-cpc-relations", "q-case-anti-japanese-war", "q-apply-anti-japanese-war", "q-look-anti-japanese-war", "q-route-anti-japanese-war", "q-reading-anti-japanese-war", "q-case-civil-war", "q-reading-civil-war", "q-look-civil-war", "q-apply-civil-war", "q-route-civil-war", "q-document-xinhai-early-republic", "q-testimony-xinhai-early-republic", "q-document-kmt-cpc-relations", "q-testimony-kmt-cpc-relations", "q-document-anti-japanese-war", "q-testimony-anti-japanese-war", "q-document-civil-war", "q-testimony-civil-war", "q-sequence-xinhai-early-republic", "q-connection-xinhai-early-republic", "q-sequence-kmt-cpc-relations", "q-connection-kmt-cpc-relations", "q-sequence-anti-japanese-war", "q-connection-anti-japanese-war", "q-sequence-civil-war", "q-connection-civil-war"] },
+    { "id": "period-prc", "kind": "period", "periodId": "prc", "title": { "zh-HK": "中華人民共和國自測", "zh-CN": "中华人民共和国自测", "en": "PRC self-check" }, "questionIds": ["q-prc-1", "q-prc-2", "q-prc-3", "q-reformprc-1", "q-reformprc-2", "q-reformprc-3", "q-evidence-prc-to-1978", "q-photo-prc-to-1978", "q-scene-prc-to-1978", "q-map-prc-to-1978", "q-map-detail-prc-to-1978", "q-evidence-reform-opening", "q-photo-reform-opening", "q-scene-reform-opening", "q-map-reform-opening", "q-map-detail-reform-opening", "q-case-prc-to-1978", "q-reading-prc-to-1978", "q-look-prc-to-1978", "q-route-prc-to-1978", "q-case-reform-opening", "q-route-reform-opening", "q-reading-reform-opening", "q-look-reform-opening", "q-document-prc-to-1978", "q-testimony-prc-to-1978", "q-document-reform-opening", "q-testimony-reform-opening", "q-sequence-prc-to-1978", "q-connection-prc-to-1978", "q-sequence-reform-opening", "q-connection-reform-opening"] },
+    { "id": "topic-xinhai-early-republic", "kind": "topic", "periodId": "republic-of-china", "topicId": "xinhai-early-republic", "title": { "zh-HK": "辛亥革命與民初政局", "zh-CN": "辛亥革命与民初政局", "en": "1911 Revolution and early Republic" }, "questionIds": ["q-xinhai-1", "q-xinhai-2", "q-xinhai-3", "q-xinhai-4", "q-evidence-xinhai-early-republic", "q-photo-xinhai-early-republic", "q-scene-xinhai-early-republic", "q-map-xinhai-early-republic", "q-map-detail-xinhai-early-republic", "q-reading-xinhai-early-republic", "q-route-xinhai-early-republic", "q-look-xinhai-early-republic", "q-document-xinhai-early-republic", "q-testimony-xinhai-early-republic", "q-sequence-xinhai-early-republic", "q-connection-xinhai-early-republic"] },
+    { "id": "topic-kmt-cpc-relations", "kind": "topic", "periodId": "republic-of-china", "topicId": "kmt-cpc-relations", "title": { "zh-HK": "國共合作與分裂", "zh-CN": "国共合作与分裂", "en": "KMT-CPC cooperation and split" }, "questionIds": ["q-kmt-1", "q-kmt-2", "q-kmt-3", "q-evidence-kmt-cpc-relations", "q-photo-kmt-cpc-relations", "q-scene-kmt-cpc-relations", "q-map-kmt-cpc-relations", "q-map-detail-kmt-cpc-relations", "q-reading-kmt-cpc-relations", "q-route-kmt-cpc-relations", "q-case-kmt-cpc-relations", "q-look-kmt-cpc-relations", "q-document-kmt-cpc-relations", "q-testimony-kmt-cpc-relations", "q-sequence-kmt-cpc-relations", "q-connection-kmt-cpc-relations"] },
+    { "id": "topic-anti-japanese-war", "kind": "topic", "periodId": "republic-of-china", "topicId": "anti-japanese-war", "title": { "zh-HK": "日本侵華與抗日戰爭", "zh-CN": "日本侵华与抗日战争", "en": "Japanese invasion and Anti-Japanese War" }, "questionIds": ["q-war-1", "q-war-2", "q-evidence-anti-japanese-war", "q-photo-anti-japanese-war", "q-scene-anti-japanese-war", "q-map-anti-japanese-war", "q-map-detail-anti-japanese-war", "q-case-anti-japanese-war", "q-apply-anti-japanese-war", "q-look-anti-japanese-war", "q-route-anti-japanese-war", "q-reading-anti-japanese-war", "q-document-anti-japanese-war", "q-testimony-anti-japanese-war", "q-sequence-anti-japanese-war", "q-connection-anti-japanese-war"] },
+    { "id": "topic-civil-war", "kind": "topic", "periodId": "republic-of-china", "topicId": "civil-war", "title": { "zh-HK": "國共內戰", "zh-CN": "国共内战", "en": "Chinese Civil War" }, "questionIds": ["q-civil-1", "q-civil-2", "q-evidence-civil-war", "q-photo-civil-war", "q-scene-civil-war", "q-map-civil-war", "q-map-detail-civil-war", "q-case-civil-war", "q-reading-civil-war", "q-look-civil-war", "q-apply-civil-war", "q-route-civil-war", "q-document-civil-war", "q-testimony-civil-war", "q-sequence-civil-war", "q-connection-civil-war"] },
+    { "id": "topic-prc-to-1978", "kind": "topic", "periodId": "prc", "topicId": "prc-to-1978", "title": { "zh-HK": "建國至 1978 年間的內政與外交", "zh-CN": "建国至 1978 年间的内政与外交", "en": "PRC domestic affairs and diplomacy to 1978" }, "questionIds": ["q-prc-1", "q-prc-2", "q-prc-3", "q-evidence-prc-to-1978", "q-photo-prc-to-1978", "q-scene-prc-to-1978", "q-map-prc-to-1978", "q-map-detail-prc-to-1978", "q-case-prc-to-1978", "q-reading-prc-to-1978", "q-look-prc-to-1978", "q-route-prc-to-1978", "q-document-prc-to-1978", "q-testimony-prc-to-1978", "q-sequence-prc-to-1978", "q-connection-prc-to-1978"] },
+    { "id": "topic-reform-opening", "kind": "topic", "periodId": "prc", "topicId": "reform-opening", "title": { "zh-HK": "改革開放政策", "zh-CN": "改革开放政策", "en": "Reform and opening" }, "questionIds": ["q-reformprc-1", "q-reformprc-2", "q-reformprc-3", "q-evidence-reform-opening", "q-photo-reform-opening", "q-scene-reform-opening", "q-map-reform-opening", "q-map-detail-reform-opening", "q-case-reform-opening", "q-route-reform-opening", "q-reading-reform-opening", "q-look-reform-opening", "q-document-reform-opening", "q-testimony-reform-opening", "q-sequence-reform-opening", "q-connection-reform-opening"] }
   ]
 }

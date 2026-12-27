@@ -21,6 +21,7 @@ const practice = [
   { set: getQuizSet(`${grade}-sources`), lead: grade === 's1' ? 'sourceLead' : 'readSourceLead' },
   { set: getQuizSet(`${grade}-maps`), lead: grade === 's1' ? 'mapQuizLead' : 'mapLead' },
   { set: getQuizSet(`${grade}-pictures`), lead: 'pictureLead' },
+  { set: getQuizSet(`${grade}-timeline`), lead: 'timelineQuizLead' },
 ];
 const upcoming = gradeInfo.status === 'upcoming';
 ---

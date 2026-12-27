@@ -487,6 +487,31 @@ for (const [id, study] of Object.entries(localSources)) {
   for (const source of study.passages) checkSource(source, id);
 }
 
+const eventById = new Map(timeline.map((event) => [event.id, event]));
+function checkTimelineQuestion(question) {
+  const { skill, eventIds } = question.timeline;
+  const events = eventIds.map((id) => eventById.get(id));
+  if (!['sequence', 'connection'].includes(skill) || events.length !== (skill === 'sequence' ? 3 : 2)
+      || new Set(eventIds).size !== events.length || events.some((e) => e?.periodId !== question.periodId)
+      || !events.some((e) => e.topicId === question.topicId)) {
+    fail(`invalid timeline events for ${question.id}`);
+    return;
+  }
+  if (skill !== 'sequence') return;
+  const ordered = [...events].sort((a, b) => a.year - b.year || (a.month ?? 0) - (b.month ?? 0));
+  for (let i = 1; i < ordered.length; i++) {
+    const a = ordered[i - 1], b = ordered[i];
+    if (a.year === b.year && (!a.month || !b.month || a.month === b.month)) fail(`ambiguous dates in ${question.id}`);
+  }
+  const correct = ordered.map((e) => events.indexOf(e) + 1).join(' → ');
+  for (const locale of LOCALES) {
+    const options = question.options.map((option) => option[locale]);
+    if (options[question.answer] !== correct || options.some((option) => option.split(' → ').sort().join(',') !== '1,2,3')) {
+      fail(`invalid ${locale} sequence in ${question.id}`);
+    }
+  }
+}
+
 const questions = new Map(quizzes.questions.map((question) => [question.id, question]));
 if (questions.size !== quizzes.questions.length) fail('duplicate quiz question ids');
 const quizSets = new Map(quizzes.sets.map((set) => [set.id, set]));
@@ -499,6 +524,10 @@ for (const question of quizzes.questions) {
     if (new Set(question.options.map((option) => option[locale])).size !== question.options.length) {
       fail(`duplicate ${locale} choice in ${question.id}`);
     }
+  }
+  if (question.timeline) {
+    checkTimelineQuestion(question);
+    required.push(`${gradeForPeriod.get(question.periodId)}-timeline`);
   }
   if (question.source) {
     checkSource(question.source, question.id);
@@ -535,6 +564,9 @@ for (const set of quizzes.sets) {
   for (const id of set.questionIds) {
     const question = questions.get(id);
     if (!question) fail(`quiz set ${set.id} unknown question ${id}`);
+    else if (set.id.endsWith('-timeline') && (!question.timeline || gradeForPeriod.get(question.periodId) !== set.kind)) {
+      fail(`unrelated question ${id} in ${set.id}`);
+    }
     else if ((set.periodId && set.periodId !== question.periodId) || (set.topicId && set.topicId !== question.topicId)) {
       fail(`question ${id} does not belong in ${set.id}`);
     }
@@ -549,6 +581,9 @@ for (const { id: topicId } of allTopics) {
   for (const locale of LOCALES) {
     const stems = lesson.map((q) => q.stem[locale].trim());
     if (new Set(stems).size !== lesson.length) fail(`duplicate ${locale} question in ${topicId}`);
+  }
+  for (const skill of ['sequence', 'connection']) {
+    if (!lesson.some((q) => q.timeline?.skill === skill)) fail(`missing ${skill} practice for ${topicId}`);
   }
   const passages = lesson.flatMap((q) => q.source ? [q.source] : []);
   const originals = passages.map((s) => s.original.replace(/[\s\p{P}]/gu, ''));

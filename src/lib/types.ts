@@ -136,6 +136,8 @@ export interface LessonTable {
 }
 
 export interface QuizQuestion {
+  /** Sequence questions number the events in the order given here. */
+  timeline?: { skill: 'sequence' | 'connection'; eventIds: string[] };
   /** Reuse a credited image from a companion question in the same lesson. */
   imageFrom?: string;
   image?: {

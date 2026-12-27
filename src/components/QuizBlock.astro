@@ -2,7 +2,7 @@
 import MapDrawing from './MapDrawing.astro';
 import QuizProgress from './QuizProgress.astro';
 import { localeHref } from '../lib/i18n';
-import { getPeriod, topicPath, lessonLabel, imagesByQuestion, mapKey, mapsById, uiText } from '../lib/data';
+import { allTimeline, getPeriod, topicPath, lessonLabel, imagesByQuestion, mapKey, mapsById, uiText } from '../lib/data';
 import type { Locale, QuizQuestion } from '../lib/types';
 
 interface Props {
@@ -43,6 +43,10 @@ const base = import.meta.env.BASE_URL;
     {questions.map((question, index) => {
       const image = question.imageFrom ? imagesByQuestion.get(question.imageFrom) : question.image;
       const map = question.map && mapsById.get(question.map === true ? question.topicId : question.map);
+      const timeline = question.timeline;
+      const sequence = timeline?.skill === 'sequence';
+      // allTimeline is chronological. Only the prompt uses the shuffled order.
+      const events = timeline ? allTimeline.filter((event) => timeline.eventIds.includes(event.id)) : [];
       const answer = question.options[question.answer][locale];
       const noteHref = `${localeHref(locale, topicPath(question.periodId, question.topicId), base)}#${question.noteAnchor}`;
       return (
@@ -90,11 +94,17 @@ const base = import.meta.env.BASE_URL;
               </details>
             </figure>
           )}
-          <ul class="quiz-options">
+          {sequence && timeline && (
+            <ol class="event-list" id={`${question.id}-events`}>
+              {timeline.eventIds.map((id) => <li>{events.find((event) => event.id === id)!.title[locale]}</li>)}
+            </ol>
+          )}
+          <ul class:list={['quiz-options', { sequence }]}>
             {question.options.map((option, optionIndex) => (
               <li>
                 <label>
-                  <input type="radio" name={question.id} value={String(optionIndex)} />
+                  <input type="radio" name={question.id} value={String(optionIndex)}
+                    aria-describedby={sequence ? `${question.id}-events` : undefined} />
                   <span class="choice-letter" aria-hidden="true">{String.fromCharCode(65 + optionIndex)}.</span>
                   <span>{option[locale]}</span>
                 </label>
@@ -109,6 +119,16 @@ const base = import.meta.env.BASE_URL;
           <div class="quiz-explain" data-explain hidden>
             <div class="right-answer"><strong>{uiText('rightAnswer', locale)}</strong> · <span class="choice-letter">{String.fromCharCode(65 + question.answer)}. </span>{answer}</div>
             <p>{question.explanation[locale]}</p>
+            {timeline && (
+              <ul class="event-key">
+                {events.map((event) => (
+                  <li>
+                    <b>{event.yearLabel[locale]}</b>
+                    <a href={`${localeHref(locale, 'timeline', base)}#event-${event.id}`}>{event.title[locale]}</a>
+                  </li>
+                ))}
+              </ul>
+            )}
             {map && <a href={`${localeHref(locale, `${getPeriod(question.periodId).grade}/${question.periodId}`, base)}#map-${mapKey(map)}`}>{uiText('atlasTopic', locale)} →</a>}
             <p class="no-print"><a href={noteHref}>{uiText('seeNotes', locale)}</a> · {lessonLabel(question.topicId, locale)}</p>
             <a class="continue no-print" href="#quiz-results" data-continue
@@ -129,6 +149,16 @@ const base = import.meta.env.BASE_URL;
 </div>
 
 <style>
+  .event-list { padding-left: 2.4rem; margin: 0.35rem 0 1rem; }
+  .event-list li { padding: 0.15rem 0 0.15rem 0.25rem; }
+  .event-list li::marker { font-weight: 700; color: var(--brick); }
+  .sequence { grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr)); }
+  .sequence label { align-items: center; min-height: 2.75rem; }
+  .quiz-options.sequence input { margin: 0; }
+  .event-key { list-style: none; margin: 0.75rem 0; padding: 0; }
+  .event-key li { display: flex; gap: 0 0.9rem; align-items: baseline; flex-wrap: wrap; border-top: 1px solid var(--line); padding: 0.3rem 0; }
+  .event-key b { color: var(--brick); }
+  .event-key a { text-decoration: underline; }
   .choice-letter { display: none; }
   .quiz-status { margin-bottom: 1.5rem; scroll-margin-top: 1.5rem; }
   .continue { display: inline-flex; min-height: 44px; align-items: center; }
@@ -188,6 +218,10 @@ const base = import.meta.env.BASE_URL;
   }
   @media print {
     .quiz-box { margin-bottom: 0; }
+    .event-list { margin-block: 0.25rem; }
+    .event-key { margin: 0; }
+    :global([data-print-mode="answers"]) .quiz-explain .event-key a { display: inline; text-decoration: none; }
+    .sequence { grid-template-columns: repeat(2, 1fr); }
     :global([data-print-mode]) .choice-letter { display: inline; font-weight: 600; }
     :global([data-print-mode]) .quiz-feedback,
     :global([data-print-mode="worksheet"]) .quiz-explain,

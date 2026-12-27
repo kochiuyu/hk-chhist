@@ -16,6 +16,7 @@ const base = import.meta.env.BASE_URL;
 const set = setId === 'missed' ? null : getQuizSet(setId);
 const title = set ? set.title[locale] : uiText('allMissed', locale);
 const introductions: Record<string, string> = {
+  's1-timeline': 'timelineQuizLead', 's2-timeline': 'timelineQuizLead', 's3-timeline': 'timelineQuizLead',
   missed: 'missedIntro', 's1-sources': 'sourceIntro',
   's2-sources': 'readSourceLead', 's3-sources': 'readSourceLead',
   's1-maps': 'mapQuizIntro', 's2-maps': 'mapQuizIntro', 's3-maps': 'mapQuizIntro',

@@ -317,6 +317,34 @@ async function answer(page, question, correct) {
   assert.equal(await field.evaluate((node) => node.classList.contains('is-correct')), correct);
 }
 
+async function checkEventPractice(page, root) {
+  for (const grade of grades) {
+    const { sets, questions } = data('quizzes', grade);
+    const set = sets.find((s) => s.id === grade + '-timeline');
+    await page.goto(root + 'timeline/');
+    await page.locator(`a[href$="/revision/${set.id}/"]`).click();
+    assert.equal(await page.locator('[data-quiz-q]').count(), set.questionIds.length);
+    for (const skill of ['sequence', 'connection']) {
+      const question = questions.find((q) => q.timeline?.skill === skill);
+      const field = page.locator('#' + question.id);
+      assert.equal(await field.locator('.event-list li').count(), skill === 'sequence' ? 3 : 0);
+      assert(await field.locator('.event-key').isHidden());
+      await answer(page, question, skill === 'connection');
+      const links = field.locator('.event-key a');
+      assert.equal(await links.count(), question.timeline.eventIds.length);
+      assert(await links.first().isVisible());
+      const ids = await links.evaluateAll((items) => items.map((item) => item.hash.slice('#event-'.length)));
+      assert.deepEqual(ids, data('timeline', grade).filter((e) => question.timeline.eventIds.includes(e.id)).map((e) => e.id));
+      await checkWidth(page);
+    }
+    const link = page.locator('.event-key a:visible').first();
+    const target = await link.evaluate((a) => a.hash);
+    await link.click();
+    await page.waitForURL(root + 'timeline/' + target);
+    await page.locator('.timeline li' + target + ':target').waitFor({ state: 'visible' });
+  }
+}
+
 async function checkPrinting(page, root) {
   await page.goto(root + 'revision/s1-sources/');
   await page.evaluate(() => { window.print = () => {}; });
@@ -420,6 +448,7 @@ try {
     await checkReview(page, root);
     await checkPrinting(page, root);
     await checkGradeNavigation(page, root);
+    await checkEventPractice(page, root);
     await page.close();
     console.log(`Checked ${prefix || 'zh-HK'} at ${width}px`);
   }
