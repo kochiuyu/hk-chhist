@@ -6,12 +6,13 @@ import { linkTerms } from '../lib/term-links.mjs';
 import LocalSources from '../components/LocalSources.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
+import SectionDates from '../components/SectionDates.astro';
 import StudyTable from '../components/StudyTable.astro';
 import QuizBlock from '../components/QuizBlock.astro';
 import { localeHref } from '../lib/i18n';
 import {
   getPeriod, getQuizSet, getTopicContent, getTopic, lessonLabel, periodLabel, periodsByGrade,
-  questionsForSet, allFigures, allGlossary, topicQuizId, tablesByTopic, uiText,
+  questionsForSet, allFigures, allGlossary, allTimeline, topicQuizId, tablesByTopic, uiText,
 } from '../lib/data';
 import type { Locale } from '../lib/types';
 
@@ -26,6 +27,7 @@ const base = import.meta.env.BASE_URL;
 const period = getPeriod(periodId);
 const topic = getTopic(periodId, topicId);
 const content = getTopicContent(topicId);
+const events = allTimeline.filter((event) => event.topicId === topicId);
 const figures = allFigures.filter((figure) => figure.topicIds.includes(topicId));
 const glossaryHref = localeHref(locale, 'glossary', base);
 const termIds = new Set(content.sections.flatMap((section) => Object.keys(section.terms)));
@@ -122,6 +124,11 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
                 ? <a id={`word-${section.id}-${id}`} data-term={id} href={`${glossaryHref}#term-${id}`}>{text}</a>
                 : text)}</p>
             ))}
+            <div class="case-study">
+              <h4 id={`case-${section.id}`}>{section.caseStudy.title[locale]}</h4>
+              {section.caseStudy.paragraphs.map((paragraph) => <p>{paragraph[locale]}</p>)}
+            </div>
+            <SectionDates locale={locale} events={events.filter((event) => event.noteAnchor === section.id)} />
             {table?.section === section.id && <StudyTable table={table} locale={locale} />}
           </section>
           {section.comparison && (
@@ -263,6 +270,14 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
   section h3 { display: flex; gap: 0.65rem; align-items: baseline; font-size: clamp(1.28rem, 2.4vw, 1.55rem); color: var(--teal); }
   section h3 span { font: italic 1.16rem var(--serif); color: var(--brick); }
   section p { max-width: var(--measure); margin: 0.8rem 0; font-size: 1.125rem; line-height: 1.8; }
+  .case-study h4 {
+    margin: 1.45rem 0 0;
+    padding-inline-start: 0.65rem;
+    border-inline-start: 0.2rem solid var(--brick);
+    font: bold 1.23rem/1.45 var(--serif);
+    color: var(--brick);
+    break-after: avoid;
+  }
   section:target h3, h2:target { color: var(--brick); text-decoration: underline var(--sand) 0.16em; text-underline-offset: 0.18em; }
   .term-hint { font-size: 0.98rem; margin-block: 0.2rem 1.2rem; color: var(--muted); }
   a[data-term] { text-decoration: underline dotted 0.1em; text-underline-offset: 0.2em; }
@@ -319,6 +334,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
     section { margin-bottom: 1rem; }
     a[data-term] { color: inherit; text-decoration: none; }
     section h3 { font-size: 13pt; }
+    .case-study h4 { font-size: 12pt; margin-top: 0.8rem; }
     .check-header { display: block; break-after: avoid; }
     .points { padding: 0.6rem; border: 1px solid var(--line); }
     .outline { border-top: 1px solid var(--line); }

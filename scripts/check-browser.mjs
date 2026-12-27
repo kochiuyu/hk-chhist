@@ -125,6 +125,8 @@ async function checkTermLinks(page, root, width) {
         assert.equal(link.short, term.short[locale]);
         assert.equal(link.example, term.example[locale]);
       }
+      assert.equal(await page.locator('.case-study h4:visible').count(), topic.sections.length);
+      assert.equal(await page.locator('.section-dates:has(a) summary').count(), topic.sections.length);
       assert.equal(await page.locator('.compare').count(), topic.sections.filter((s) => s.comparison).length);
     }
   }

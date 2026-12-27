@@ -56,6 +56,10 @@ export interface StudySection {
   id: string;
   heading: Localized;
   body: Localized[];
+  caseStudy: {
+    title: Localized;
+    paragraphs: Localized[];
+  };
   terms: Partial<Record<string, Localized>>;
   comparison?: {
     title: Localized;

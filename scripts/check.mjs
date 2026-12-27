@@ -317,7 +317,11 @@ function validateGrade(gradeId) {
     if (!['political', 'cultural', 'hongkong'].includes(event.strand)) fail(`timeline ${event.id} bad strand`);
   }
   for (const id of curriculumTopicIds) {
-    if (!data.timeline.some((event) => event.topicId === id)) fail(`missing timeline event for ${id}`);
+    for (const sectionId of sectionIds.get(id) ?? []) {
+      if (!data.timeline.some((event) => event.topicId === id && event.noteAnchor === sectionId)) {
+        fail(`missing timeline event for ${id}/${sectionId}`);
+      }
+    }
   }
 
   const tables = new Map(data.tables.map((table) => [table.topicId, table]));
@@ -401,6 +405,11 @@ for (const topic of allTopics) {
       } catch (error) {
         fail(error.message);
       }
+    }
+    const study = section.caseStudy;
+    if (!isLocalized(study?.title) || !Array.isArray(study.paragraphs)
+      || study.paragraphs.length < 2 || !study.paragraphs.every(isLocalized)) {
+      fail(`incomplete case study in ${section.id}`);
     }
     const pair = section.comparison;
     if (pair && (!isLocalized(pair.title) || pair.items.length !== 2

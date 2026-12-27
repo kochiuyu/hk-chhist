@@ -12,6 +12,7 @@ import {
   getPeriod,
   getQuizSet,
   getPeriodContent,
+  getTopicContent,
   periodLabel,
   periodQuizId,
   questionsForSet,
@@ -76,10 +77,12 @@ const quiz = getQuizSet(periodQuizId(periodId));
       <li>
         <a class="card" href={localeHref(locale, `${period.grade}/${period.id}/${topic.id}`, base)}>
           <h3>{topic.number}. {topic.name[locale]}</h3>
+          <p>{getTopicContent(topic.id).summary[locale]}</p>
           <p>{uiText('maxLessons', locale)} {topic.maxLessons} {uiText('lessons', locale)}</p>
           {(topic.kind === 'elective' || topic.electives) && <span class="badge">{uiText('elective', locale)}</span>}
           {topic.extended && <span class="badge ext">{uiText('extended', locale)}</span>}
           {topic.hongKong && <span class="badge hk">{uiText('hongKong', locale)}</span>}
+          <span class="read-more no-print">{uiText('readLessonNotes', locale)} →</span>
         </a>
       </li>
     ))}
@@ -121,6 +124,7 @@ const quiz = getQuizSet(periodQuizId(periodId));
 </Base>
 
 <style>
+  .read-more { margin-top: auto; color: var(--teal); text-decoration: underline; font-weight: bold; }
   .period-head { display: grid; grid-template-columns: 2.15fr 1fr; gap: 2rem; align-items: start; }
   .period-head .lede { margin: 0.55rem 0 0; }
   .focus { color: var(--teal); padding: 1.25rem; border-inline-start: 1px solid var(--line); }
