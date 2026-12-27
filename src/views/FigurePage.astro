@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import { localeHref } from '../lib/i18n';
+import { getFigure, getPeriod, getTopic, uiText } from '../lib/data';
+import type { Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  figureId: string;
+}
+
+const { locale, figureId } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const figure = getFigure(figureId);
+const period = getPeriod(figure.periodId);
+---
+
+<Base locale={locale} current="figures" title={`${figure.name[locale]} · ${uiText('siteTitle', locale)}`} description={figure.significance[locale]}>
+  <Crumbs locale={locale} items={[
+    { href: localeHref(locale, 'figures', base), label: uiText('navFigures', locale) },
+    { label: figure.name[locale] },
+  ]} />
+  <p class="kicker">{period.name[locale]}</p>
+  <h1>{figure.name[locale]}</h1>
+  {figure.extended && <p><span class="badge ext">{uiText('extended', locale)} · {uiText('caseStudy', locale)}</span></p>}
+  <div class="facts">
+    <p><strong>{uiText('dates', locale)}</strong>：{figure.dates[locale]}</p>
+    <p><strong>{uiText('role', locale)}</strong>：{figure.role[locale]}</p>
+    <p><strong>{uiText('significance', locale)}</strong>：{figure.significance[locale]}</p>
+  </div>
+  <h2>{uiText('relatedTopics', locale)}</h2>
+  <ul>
+    {figure.topicIds.map((topicId) => {
+      const topic = getTopic(figure.periodId, topicId);
+      return <li><a href={localeHref(locale, `s1/${figure.periodId}/${topicId}`, base)}>{topic.name[locale]}</a></li>;
+    })}
+  </ul>
+</Base>

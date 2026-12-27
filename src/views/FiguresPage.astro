@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import { localeHref } from '../lib/i18n';
+import { getPeriod, periodsByGrade, s1Figures, uiText } from '../lib/data';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const periods = periodsByGrade('s1');
+---
+
+<Base locale={locale} current="figures" title={`${uiText('navFigures', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('figuresIntro', locale)}>
+  <Crumbs locale={locale} items={[{ label: uiText('navFigures', locale) }]} />
+  <h1>{uiText('navFigures', locale)}</h1>
+  <p class="lede">{uiText('figuresIntro', locale)}</p>
+  <div data-filter-root>
+    <form class="filters no-print">
+      <div>
+        <label for="figure-period">{uiText('filterPeriod', locale)}</label>
+        <select id="figure-period" data-filter="period">
+          <option value="all">{uiText('filterAll', locale)}</option>
+          {periods.map((period) => <option value={period.id}>{period.name[locale]}</option>)}
+        </select>
+      </div>
+      <p class="note">{uiText('resultCount', locale)}: <span data-count>{s1Figures.length}</span></p>
+    </form>
+    <ul class="grid">
+      {s1Figures.map((figure) => (
+        <li data-item data-period={figure.periodId} data-search={`${figure.name[locale]} ${figure.role[locale]} ${figure.significance[locale]}`}>
+          <a class="card" href={localeHref(locale, `figures/${figure.id}`, base)}>
+            <h2>{figure.name[locale]}</h2>
+            <p>{uiText('dates', locale)}：{figure.dates[locale]}</p>
+            <p>{uiText('role', locale)}：{figure.role[locale]}</p>
+            <p>{figure.significance[locale]}</p>
+            <p class="note">{getPeriod(figure.periodId).name[locale]}</p>
+            {figure.extended && <span class="badge ext">{uiText('extended', locale)}</span>}
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p data-empty hidden>{uiText('noResults', locale)}</p>
+  </div>
+</Base>

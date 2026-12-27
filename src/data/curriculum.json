@@ -1,0 +1,951 @@
+{
+  "sources": {
+    "frameworkBilingual": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/references-and-resources/chinese-history/chinese_history_framework_bilingual_r.pdf",
+    "curriculumGuide": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/CHist_Curr_Guide_S1-3_Chi_final.pdf"
+  },
+  "totals": {
+    "lessonsPerYear": 50,
+    "lessonsTotal": 150,
+    "strands": {
+      "political": { "lessons": 114, "percent": 76 },
+      "cultural": { "lessons": 21, "percent": 14 },
+      "hongkong": { "lessons": 15, "percent": 10 }
+    }
+  },
+  "strands": {
+    "political": { "zh-HK": "政治演變", "zh-CN": "政治演变", "en": "Political change" },
+    "cultural": { "zh-HK": "文化特色", "zh-CN": "文化特色", "en": "Cultural features" },
+    "hongkong": { "zh-HK": "香港發展", "zh-CN": "香港发展", "en": "Hong Kong development" }
+  },
+  "grades": [
+    {
+      "id": "s1",
+      "name": { "zh-HK": "中一", "zh-CN": "中一", "en": "S1" },
+      "lessons": 50,
+      "strandLessons": { "political": 38, "cultural": 11, "hongkong": 1 },
+      "status": "available"
+    },
+    {
+      "id": "s2",
+      "name": { "zh-HK": "中二", "zh-CN": "中二", "en": "S2" },
+      "lessons": 50,
+      "strandLessons": { "political": 38, "cultural": 7, "hongkong": 5 },
+      "status": "upcoming"
+    },
+    {
+      "id": "s3",
+      "name": { "zh-HK": "中三", "zh-CN": "中三", "en": "S3" },
+      "lessons": 50,
+      "strandLessons": { "political": 38, "cultural": 3, "hongkong": 9 },
+      "status": "upcoming"
+    }
+  ],
+  "periods": [
+    {
+      "id": "prehistoric-xia-shang-zhou",
+      "grade": "s1",
+      "lessons": 10,
+      "status": "available",
+      "name": {
+        "zh-HK": "史前至夏商周",
+        "zh-CN": "史前至夏商周",
+        "en": "From Pre-historic Times to the Xia, Shang and Zhou Dynasties"
+      },
+      "focus": {
+        "zh-HK": "中華民族的起源與早期國家的形成",
+        "zh-CN": "中华民族的起源与早期国家的形成",
+        "en": "The Origin of the Chinese Ethnicities (Zhonghua minzu) and the Formation of Early Regimes"
+      },
+      "topics": [
+        {
+          "id": "origin-of-chinese-ethnicities",
+          "number": 1,
+          "maxLessons": 3,
+          "kind": "core",
+          "name": {
+            "zh-HK": "中華民族與早期國家的起源",
+            "zh-CN": "中华民族与早期国家的起源",
+            "en": "Origin of the Chinese Ethnicities (Zhonghua minzu) and Early Regimes"
+          },
+          "expected": [
+            {
+              "zh-HK": "中國多元一體文化的起源（如仰韶、良渚文化）及中華民族的演進歷程。",
+              "zh-CN": "中国多元一体文化的起源（如仰韶、良渚文化）及中华民族的演进历程。",
+              "en": "Unity and Diversity of Chinese Cultures (e.g. Yangshao Culture and Liangzhu Culture) and the Transformation of the Chinese Ethnicities (Zhonghua minzu)."
+            },
+            {
+              "zh-HK": "夏、商、周三代的興替概況。",
+              "zh-CN": "夏、商、周三代的兴替概况。",
+              "en": "History of the Xia, Shang and Zhou Dynasties."
+            }
+          ]
+        },
+        {
+          "id": "western-zhou-feudal",
+          "number": 2,
+          "maxLessons": 3,
+          "kind": "core",
+          "name": {
+            "zh-HK": "西周的封建",
+            "zh-CN": "西周的封建",
+            "en": "Feudal System of the Western Zhou Dynasty"
+          },
+          "expected": [
+            {
+              "zh-HK": "封建制度的內容、作用（如鞏固統治）及其與春秋戰國局面形成的關係。",
+              "zh-CN": "封建制度的内容、作用（如巩固统治）及其与春秋战国局面形成的关系。",
+              "en": "Characteristics and Functions (e.g. Consolidation of the Rule) of the Feudal System; and its Influences on the Spring and Autumn Period and the Warring States Period."
+            }
+          ]
+        },
+        {
+          "id": "spring-autumn-warring-states",
+          "number": 3,
+          "maxLessons": 4,
+          "kind": "core",
+          "name": {
+            "zh-HK": "春秋戰國時期的變局",
+            "zh-CN": "春秋战国时期的变局",
+            "en": "Brief History of the Spring and Autumn Period and the Warring States Period"
+          },
+          "expected": [
+            {
+              "zh-HK": "春秋戰國時期的兼併戰爭、厲行變法（如商鞅變法）與百家爭鳴。",
+              "zh-CN": "春秋战国时期的兼并战争、厉行变法（如商鞅变法）与百家争鸣。",
+              "en": "The Wars, Reforms (e.g. the Reform advocated by Shang Yang), and Emergence of a Broad Range of thoughts and ideas (Contention of a Hundred Schools of Thought) during the Spring and Autumn Period and the Warring States Period."
+            }
+          ],
+          "extended": [
+            {
+              "zh-HK": "人物個案研習：了解該人物的重要事蹟及與其時代的關係。建議人物：孔子、勾踐、蘇秦、荊軻。",
+              "zh-CN": "人物个案研习：了解该人物的重要事迹及与其时代的关系。建议人物：孔子、勾践、苏秦、荆轲。",
+              "en": "Case Study of Historical Personage: their Lives and the time they lived. Suggestion: Confucius, Goujian, Su Qin, Jing Ke."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qin-han",
+      "grade": "s1",
+      "lessons": 14,
+      "status": "available",
+      "name": { "zh-HK": "秦漢", "zh-CN": "秦汉", "en": "Qin and Han Dynasties" },
+      "focus": {
+        "zh-HK": "統一國家的形成與中外文化交流",
+        "zh-CN": "统一国家的形成与中外文化交流",
+        "en": "Emergence of a Unified Country; Cultural Exchange between China and Other Countries"
+      },
+      "topics": [
+        {
+          "id": "qin-unification",
+          "number": 1,
+          "maxLessons": 5,
+          "kind": "core",
+          "name": {
+            "zh-HK": "秦朝的統一、統治措施及衰亡",
+            "zh-CN": "秦朝的统一、统治措施及衰亡",
+            "en": "Unification of China, Administrative Measures and Collapse of the Qin Dynasty"
+          },
+          "expected": [
+            {
+              "zh-HK": "秦朝的統一及其統治措施（中央集權、統一文字、焚書坑儒、厲行法治、統一貨幣及度量衡、修建長城、開發嶺南）與影響（政治、經濟、文化、版圖－香港正式成為中國版圖的一部分）。",
+              "zh-CN": "秦朝的统一及其统治措施（中央集权、统一文字、焚书坑儒、厉行法治、统一货币及度量衡、修建长城、开发岭南）与影响（政治、经济、文化、版图－香港正式成为中国版图的一部分）。",
+              "en": "Unification of China and Administrative Measures (e.g. Centralization of Power, Unification of Chinese Characters, Burning of Books and Burying of Confucian Scholars, Enforcement of the Ruling by Legalism, Implementation of a Uniform Currency and Measurement Units, Construction of the Great Wall, Development of Lingnan [South of the Nanling Mountains] Region) and its Effects (Political, Economic, Cultural and Territorial Aspects — Hong Kong officially became a Part of China) of the Qin Dynasty."
+            },
+            {
+              "zh-HK": "秦朝滅亡的原因與其後的楚漢相爭。",
+              "zh-CN": "秦朝灭亡的原因与其后的楚汉相争。",
+              "en": "Reasons for the Collapse of the Qin Dynasty and the subsequent Power Struggle between Chu and Han Regimes."
+            }
+          ],
+          "hongKong": {
+            "zh-HK": "秦朝開發嶺南後，香港正式成為中國版圖的一部分。",
+            "zh-CN": "秦朝开发岭南后，香港正式成为中国版图的一部分。",
+            "en": "After the Qin development of Lingnan, Hong Kong officially became a part of Chinese territory."
+          }
+        },
+        {
+          "id": "han-politics-exchange",
+          "number": 2,
+          "maxLessons": 9,
+          "kind": "core",
+          "name": {
+            "zh-HK": "兩漢的政治發展與中外文化交流",
+            "zh-CN": "两汉的政治发展与中外文化交流",
+            "en": "Political Development and Cultural Exchange between China and Other Countries in the Han Dynasty (Western Han and Eastern Han)"
+          },
+          "expected": [
+            {
+              "zh-HK": "西漢的建立與漢武帝的文治（獨尊儒術、士人政府）武功對西漢國力發展的影響。",
+              "zh-CN": "西汉的建立与汉武帝的文治（独尊儒术、士人政府）武功对西汉国力发展的影响。",
+              "en": "Founding of the Western Han, and the Impacts of the Civil Administration (Promotion of Confucian Study, Establishment of Bureaucracy) and Military Expansion under Emperor Wu on the Development of the Western Han."
+            },
+            {
+              "zh-HK": "昭宣以後戚宦政治的出現與漢朝的衰亡。",
+              "zh-CN": "昭宣以后戚宦政治的出现与汉朝的衰亡。",
+              "en": "The Domination of Government by both Eunuchs and Nobles after the Reigns of Emperors Zhao and Xuan which, as a Consequence, led to the Downfall of the Han Dynasty."
+            },
+            {
+              "zh-HK": "兩漢通西域與中外文化交流。",
+              "zh-CN": "两汉通西域与中外文化交流。",
+              "en": "Cultural Exchange between China and its Western Territories in the Han Dynasty."
+            }
+          ],
+          "extended": [
+            {
+              "zh-HK": "道教的形成、科技發明（造紙術與天文儀器的發明）。",
+              "zh-CN": "道教的形成、科技发明（造纸术与天文仪器的发明）。",
+              "en": "Formation of Daoism; Technological Inventions of Papermaking and Astronomical Instruments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "three-kingdoms-jin-nb",
+      "grade": "s1",
+      "lessons": 10,
+      "status": "available",
+      "name": {
+        "zh-HK": "三國兩晉南北朝",
+        "zh-CN": "三国两晋南北朝",
+        "en": "The Three Kingdoms, Eastern and Western Jin Dynasties, and Southern and Northern Dynasties"
+      },
+      "focus": {
+        "zh-HK": "長期的分裂與南北方的發展",
+        "zh-CN": "长期的分裂与南北方的发展",
+        "en": "Long-term Division of China and Different Developments in Southern and Northern China"
+      },
+      "topics": [
+        {
+          "id": "wei-jin-division",
+          "number": 1,
+          "maxLessons": 4,
+          "kind": "core",
+          "name": {
+            "zh-HK": "魏晉南北朝的分裂與政權的更替",
+            "zh-CN": "魏晋南北朝的分裂与政权的更替",
+            "en": "Division of China, and the Dynastic Change of Wei, Jin, Southern and Northern Dynasties"
+          },
+          "expected": [
+            {
+              "zh-HK": "三國鼎立局面的形成、兩晉南北朝政權的更替概況。",
+              "zh-CN": "三国鼎立局面的形成、两晋南北朝政权的更替概况。",
+              "en": "Formation of the Three Kingdoms and Rise and Decline of Jin, Southern and Northern Dynasties."
+            }
+          ],
+          "extended": [
+            {
+              "zh-HK": "武備的演進（南方水軍與北方騎兵）。",
+              "zh-CN": "武备的演进（南方水军与北方骑兵）。",
+              "en": "The Evolution of Armaments (Southern Navy and Northern Cavalry)."
+            }
+          ]
+        },
+        {
+          "id": "north-politics-jiangnan",
+          "number": 2,
+          "maxLessons": 4,
+          "kind": "core",
+          "name": {
+            "zh-HK": "北方政局與江南地區的開發",
+            "zh-CN": "北方政局与江南地区的开发",
+            "en": "The Political Situation in North China and the Economic Development of the Yangzi River Delta"
+          },
+          "expected": [
+            {
+              "zh-HK": "北方的政局（胡人內徙）、孝文帝遷都及其推行的漢化措施（文化及風俗）與影響（如民族融和）。",
+              "zh-CN": "北方的政局（胡人内徙）、孝文帝迁都及其推行的汉化措施（文化及风俗）与影响（如民族融和）。",
+              "en": "The Political Situation in Northern China (Immigration of Barbarians), Removal of Capital and the Implementation of Sinicization Measures (Cultural and Custom Aspects) by Emperor Xiaowen and their Impacts (e.g. Inter-marriages between Hans and other Ethnicities)."
+            },
+            {
+              "zh-HK": "人口南遷對江南地區經濟發展的貢獻。",
+              "zh-CN": "人口南迁对江南地区经济发展的贡献。",
+              "en": "Economic Impacts of Southward Migration of Hans on Yangzi China."
+            }
+          ]
+        },
+        {
+          "id": "wei-jin-culture",
+          "number": 3,
+          "maxLessons": 2,
+          "kind": "elective",
+          "electiveChoose": 2,
+          "name": {
+            "zh-HK": "魏晉南北朝的社會文化發展",
+            "zh-CN": "魏晋南北朝的社会文化发展",
+            "en": "The Social and Cultural Developments of Wei, Jin, and the Southern and Northern Dynasties"
+          },
+          "expected": [
+            {
+              "zh-HK": "以下主題，二選一：士族的生活面貌；石窟藝術（如壁畫、雕塑）與中外文化交流。",
+              "zh-CN": "以下主题，二选一：士族的生活面貌；石窟艺术（如壁画、雕塑）与中外文化交流。",
+              "en": "Choose one out of the following two topics: Daily Life of the Gentry Class; Fine Art (Paintings, Sculptures for instance) in Grottos and the Subject of Cultural Exchange between China and Foreign Countries."
+            }
+          ],
+          "electives": [
+            {
+              "id": "gentry-life",
+              "name": { "zh-HK": "士族的生活面貌", "zh-CN": "士族的生活面貌", "en": "Daily Life of the Gentry Class" }
+            },
+            {
+              "id": "grotto-art",
+              "name": {
+                "zh-HK": "石窟藝術（如壁畫、雕塑）與中外文化交流",
+                "zh-CN": "石窟艺术（如壁画、雕塑）与中外文化交流",
+                "en": "Fine Art in Grottos and Cultural Exchange between China and Foreign Countries"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sui-tang",
+      "grade": "s1",
+      "lessons": 16,
+      "status": "available",
+      "name": { "zh-HK": "隋唐", "zh-CN": "隋唐", "en": "Sui and Tang Dynasties" },
+      "focus": {
+        "zh-HK": "隋唐的統一、發展與開放的社會",
+        "zh-CN": "隋唐的统一、发展与开放的社会",
+        "en": "Unification and Development of the Sui and Tang Dynasties, and their Open Societies"
+      },
+      "topics": [
+        {
+          "id": "sui-kaihuang",
+          "number": 1,
+          "maxLessons": 3,
+          "kind": "core",
+          "name": {
+            "zh-HK": "隋朝的統一與開皇之治",
+            "zh-CN": "隋朝的统一与开皇之治",
+            "en": "Unification of the Sui Dynasty and the Kaihuang Reign as a Golden Age"
+          },
+          "expected": [
+            {
+              "zh-HK": "隋朝的統一、開皇之治的措施（整理戶籍及授田、置倉窖）對國家發展的作用與影響。",
+              "zh-CN": "隋朝的统一、开皇之治的措施（整理户籍及授田、置仓窖）对国家发展的作用与影响。",
+              "en": "Unification of the Sui Dynasty and the Impacts of the Measures in the Kaihuang Reign (Compilation of Household Registration and Land Distribution, and Construction of Granaries) on State Development."
+            }
+          ]
+        },
+        {
+          "id": "sui-grand-canal",
+          "number": 2,
+          "maxLessons": 2,
+          "kind": "core",
+          "name": {
+            "zh-HK": "隋代大運河的開通與作用",
+            "zh-CN": "隋代大运河的开通与作用",
+            "en": "Construction and Impacts of the Grand Canal Constructed in the Sui Dynasty"
+          },
+          "expected": [
+            {
+              "zh-HK": "隋代大運河的開通及對促進南北交流與統一的作用。",
+              "zh-CN": "隋代大运河的开通及对促进南北交流与统一的作用。",
+              "en": "Construction of the Grand Canal in the Sui Dynasty and its Functions in Enhancing the Communications and Unification of Northern and Southern China."
+            }
+          ]
+        },
+        {
+          "id": "tang-founding-prosperity",
+          "number": 3,
+          "maxLessons": 3,
+          "kind": "core",
+          "name": {
+            "zh-HK": "唐的建國與盛世",
+            "zh-CN": "唐的建国与盛世",
+            "en": "Founding and Prosperity of the Tang Dynasty"
+          },
+          "expected": [
+            {
+              "zh-HK": "唐的建國、貞觀之治的治績（確立三省制與科舉制、用人唯才和擴展版圖）與影響。",
+              "zh-CN": "唐的建国、贞观之治的治绩（确立三省制与科举制、用人唯才和扩展版图）与影响。",
+              "en": "Establishment of the Tang Dynasty, and the Impacts of Good Administration in the Zhenguan Reign (Establishment of the Three Departments, Implementation of Imperial Examination System, Appointments of Good Officials and Expansion of Territories)."
+            }
+          ],
+          "extended": [
+            {
+              "zh-HK": "武后施政的特色、開元之治的治績與影響。",
+              "zh-CN": "武后施政的特色、开元之治的治绩与影响。",
+              "en": "State Administration by Empress Wu; Administrations and Good Policies in the Kaiyuan Reign and its Impacts."
+            }
+          ]
+        },
+        {
+          "id": "an-lushan-tang-decline",
+          "number": 4,
+          "maxLessons": 5,
+          "kind": "core",
+          "name": {
+            "zh-HK": "安史之亂與唐的衰亡",
+            "zh-CN": "安史之乱与唐的衰亡",
+            "en": "An Lushan Rebellion and the Downfall of the Tang Dynasty"
+          },
+          "expected": [
+            {
+              "zh-HK": "安史之亂的始末、唐中葉後的政局（如藩鎮、宦禍、黨爭、民變）與唐的衰亡。",
+              "zh-CN": "安史之乱的始末、唐中叶后的政局（如藩镇、宦祸、党争、民变）与唐的衰亡。",
+              "en": "History of the An Lushan Rebellion, Politics in the late Tang (e.g. Warlords, Eunuchs, Factional Struggles, Mass Uprisings) and the Downfall of the Tang Dynasty."
+            }
+          ]
+        },
+        {
+          "id": "tang-open-society",
+          "number": 5,
+          "maxLessons": 3,
+          "kind": "elective",
+          "electiveChoose": 3,
+          "name": {
+            "zh-HK": "開放的唐朝社會",
+            "zh-CN": "开放的唐朝社会",
+            "en": "Open Society of the Tang Dynasty"
+          },
+          "expected": [
+            {
+              "zh-HK": "以下主題，三選一：婦女的生活面貌（如服飾打扮、社交娛樂、婚姻）與地位；玄奘西行與中印文化交流；唐代海上貿易與交通的發展，及與周邊國家／地區（如日本、朝鮮、阿拉伯等）的關係；屯門鎮的設置及其在海路交通上的地位。",
+              "zh-CN": "以下主题，三选一：妇女的生活面貌（如服饰打扮、社交娱乐、婚姻）与地位；玄奘西行与中印文化交流；唐代海上贸易与交通的发展，及与周边国家／地区（如日本、朝鲜、阿拉伯等）的关系；屯门镇的设置及其在海路交通上的地位。",
+              "en": "Choose one out of the following three topics: Social Lives and Status of Women (e.g. Costumes, Make-ups, Entertainments and Marriages); Xuanzang’s Journey to the West and the Cultural Exchange between China and India; Transport and Maritime Trade in the Tang Dynasty, and the Relationship between the Tang Dynasty and surrounding Countries (e.g. Japan, Korea, Arabic Empire etc); Establishment of the Tuen Mun Military District and its Role in Maritime Travel."
+            }
+          ],
+          "electives": [
+            {
+              "id": "tang-women",
+              "name": {
+                "zh-HK": "婦女的生活面貌（如服飾打扮、社交娛樂、婚姻）與地位",
+                "zh-CN": "妇女的生活面貌（如服饰打扮、社交娱乐、婚姻）与地位",
+                "en": "Social Lives and Status of Women"
+              }
+            },
+            {
+              "id": "xuanzang",
+              "name": {
+                "zh-HK": "玄奘西行與中印文化交流",
+                "zh-CN": "玄奘西行与中印文化交流",
+                "en": "Xuanzang’s Journey to the West and Cultural Exchange between China and India"
+              }
+            },
+            {
+              "id": "tang-maritime-tuen-mun",
+              "hongKong": true,
+              "name": {
+                "zh-HK": "唐代海上貿易與交通的發展，及與周邊國家／地區的關係；屯門鎮的設置及其在海路交通上的地位",
+                "zh-CN": "唐代海上贸易与交通的发展，及与周边国家／地区的关系；屯门镇的设置及其在海路交通上的地位",
+                "en": "Tang Maritime Trade and the Tuen Mun Military District"
+              }
+            }
+          ],
+          "hongKong": {
+            "zh-HK": "選教課題包括屯門鎮的設置及其在海路交通上的地位。",
+            "zh-CN": "选教课题包括屯门镇的设置及其在海路交通上的地位。",
+            "en": "One elective covers the establishment of the Tuen Mun Military District and its role in maritime travel."
+          }
+        }
+      ]
+    },
+    {
+      "id": "song-yuan",
+      "grade": "s2",
+      "lessons": 15,
+      "status": "upcoming",
+      "name": { "zh-HK": "宋元", "zh-CN": "宋元", "en": "Song and Yuan Dynasties" },
+      "focus": {
+        "zh-HK": "經濟蓬勃與民族關係發展的時代",
+        "zh-CN": "经济蓬勃与民族关系发展的时代",
+        "en": "Economic Prosperity and the Relationship between China and other ethnic groups"
+      },
+      "topics": [
+        {
+          "id": "five-dynasties-song-unification",
+          "number": 1,
+          "maxLessons": 3,
+          "kind": "core",
+          "name": {
+            "zh-HK": "五代的興替與宋的統一",
+            "zh-CN": "五代的兴替与宋的统一",
+            "en": "Rise and Decline of the Five Dynasties and the Unification of the Song Dynasty"
+          },
+          "expected": [
+            {
+              "zh-HK": "五代十國政權的特色與宋初國策（強幹弱枝、重文輕武）的制定。",
+              "zh-CN": "五代十国政权的特色与宋初国策（强干弱枝、重文轻武）的制定。",
+              "en": "Characteristics of the Regimes of the Five Dynasties and Ten Kingdoms; Fundamental State Policies of the Early Song Dynasty."
+            }
+          ]
+        },
+        {
+          "id": "song-politics-economy",
+          "number": 2,
+          "maxLessons": 8,
+          "kind": "core",
+          "name": {
+            "zh-HK": "兩宋政治及經濟的發展",
+            "zh-CN": "两宋政治及经济的发展",
+            "en": "Political and Economic Developments of the Song Dynasty"
+          },
+          "expected": [
+            {
+              "zh-HK": "宋代的文人政治、改革（如王安石變法）與黨爭（如新舊黨爭）。",
+              "zh-CN": "宋代的文人政治、改革（如王安石变法）与党争（如新旧党争）。",
+              "en": "Bureaucracy, Reforms (e.g. Reform under Wang Anshi) and Factional Struggles in the Song Dynasty."
+            },
+            {
+              "zh-HK": "北宋的商業（貨幣經濟）與城市（汴京）發展；宋室南遷後南方經濟與海外貿易（如茶葉、絲綢、陶瓷）。",
+              "zh-CN": "北宋的商业（货币经济）与城市（汴京）发展；宋室南迁后南方经济与海外贸易（如茶叶、丝绸、陶瓷）。",
+              "en": "Commerce and Urban Development during the Northern Song; Economy and Maritime Trade in Southern China after the Removal of the Song Court."
+            }
+          ],
+          "extended": [
+            {
+              "zh-HK": "邊疆民族政權（如遼、夏、金、蒙古）與宋室和戰的概況。",
+              "zh-CN": "边疆民族政权（如辽、夏、金、蒙古）与宋室和战的概况。",
+              "en": "War and Peace between Song China and its surrounding frontier ethnic regimes."
+            }
+          ],
+          "hongKong": {
+            "zh-HK": "宋末皇室與中原人士的南來、香港經濟發展的概況（如製鹽業、採珠業）。",
+            "zh-CN": "宋末皇室与中原人士的南来、香港经济发展的概况（如制盐业、采珠业）。",
+            "en": "Southward migration of the Song imperial family and people of the Central Plain in the late Song, and Hong Kong economic development such as salt-making and pearl collecting."
+          }
+        },
+        {
+          "id": "yuan-governance",
+          "number": 3,
+          "maxLessons": 4,
+          "kind": "core",
+          "name": {
+            "zh-HK": "元朝的統治",
+            "zh-CN": "元朝的统治",
+            "en": "The Governance of the Yuan Dynasty"
+          },
+          "expected": [
+            {
+              "zh-HK": "蒙古的崛起、拓展及元朝的建立。",
+              "zh-CN": "蒙古的崛起、拓展及元朝的建立。",
+              "en": "Rise and Territorial Expansion of Mongols, and the Founding of the Yuan Dynasty."
+            },
+            {
+              "zh-HK": "元朝的統治政策與民族關係。",
+              "zh-CN": "元朝的统治政策与民族关系。",
+              "en": "State Administration in the Yuan Dynasty especially its Measures on Different Ethnic Groups."
+            }
+          ],
+          "extended": [
+            {
+              "zh-HK": "重要發明西傳及其對世界文明發展的貢獻。",
+              "zh-CN": "重要发明西传及其对世界文明发展的贡献。",
+              "en": "Spread of Important Chinese Inventions to the West and their Contributions to World Civilization."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ming",
+      "grade": "s2",
+      "lessons": 10,
+      "status": "upcoming",
+      "name": { "zh-HK": "明", "zh-CN": "明", "en": "The Ming Dynasty" },
+      "focus": {
+        "zh-HK": "君主集權國家的建立與國勢的張弛",
+        "zh-CN": "君主集权国家的建立与国势的张弛",
+        "en": "Establishment of an Autocratic Monarchy, and its Rise and Decline"
+      },
+      "topics": [
+        {
+          "id": "ming-autocracy",
+          "number": 1,
+          "maxLessons": 4,
+          "kind": "core",
+          "name": {
+            "zh-HK": "明代的君主集權政治",
+            "zh-CN": "明代的君主集权政治",
+            "en": "The Politics of Autocratic Monarchy in Ming Dynasty"
+          },
+          "expected": [
+            {
+              "zh-HK": "元末動亂與明太祖建國。",
+              "zh-CN": "元末动乱与明太祖建国。",
+              "en": "Uprisings in the Late Yuan and Ming Dynasty Established by Zhu Yuanzhang."
+            },
+            {
+              "zh-HK": "明初君主集權措施與影響。",
+              "zh-CN": "明初君主集权措施与影响。",
+              "en": "Measures and Effects of the Autocratic Monarchy in the Early Ming."
+            }
+          ]
+        },
+        {
+          "id": "ming-rise-fall",
+          "number": 2,
+          "maxLessons": 6,
+          "kind": "core",
+          "name": {
+            "zh-HK": "明代國勢的張弛",
+            "zh-CN": "明代国势的张弛",
+            "en": "Rise and Fall of the Ming Dynasty"
+          },
+          "expected": [
+            {
+              "zh-HK": "鄭和下西洋的概況與影響（如貿易發展）。",
+              "zh-CN": "郑和下西洋的概况与影响（如贸易发展）。",
+              "en": "Overview of Zheng He’s Voyages to the Western Seas and its Effects (e.g. Trade Development)."
+            },
+            {
+              "zh-HK": "明代的國防建設與都城建築（二選一）：國防建設：明長城；都城建築：北京城。",
+              "zh-CN": "明代的国防建设与都城建筑（二选一）：国防建设：明长城；都城建筑：北京城。",
+              "en": "National Defense and Imperial Capital (select one): Great Wall of Ming Dynasty; Capital Beijing."
+            },
+            {
+              "zh-HK": "晚明政局與明朝滅亡。",
+              "zh-CN": "晚明政局与明朝灭亡。",
+              "en": "Politics in the Late Ming and the Downfall of the Ming Dynasty."
+            }
+          ],
+          "extended": [
+            {
+              "zh-HK": "基督宗教再度來華及影響。",
+              "zh-CN": "基督宗教再度来华及影响。",
+              "en": "The Re-arrival of Christianity to China and its Effects."
+            }
+          ],
+          "electiveChoose": 2,
+          "electives": [
+            {
+              "id": "ming-great-wall",
+              "name": { "zh-HK": "國防建設：明長城", "zh-CN": "国防建设：明长城", "en": "National Defense: Great Wall of Ming Dynasty" }
+            },
+            {
+              "id": "ming-beijing",
+              "name": { "zh-HK": "都城建築：北京城", "zh-CN": "都城建筑：北京城", "en": "Construction of Imperial Capital: Capital Beijing" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qing",
+      "grade": "s2",
+      "lessons": 25,
+      "status": "upcoming",
+      "name": { "zh-HK": "清", "zh-CN": "清", "en": "Qing Dynasty" },
+      "focus": {
+        "zh-HK": "統一多民族國家的發展與外力的衝擊",
+        "zh-CN": "统一多民族国家的发展与外力的冲击",
+        "en": "Development of Multi-ethnic Unified China and its External Threats"
+      },
+      "topics": [
+        {
+          "id": "qing-multiethnic",
+          "number": 1,
+          "maxLessons": 7,
+          "kind": "core",
+          "name": {
+            "zh-HK": "清朝與統一多民族國家的鞏固與發展",
+            "zh-CN": "清朝与统一多民族国家的巩固与发展",
+            "en": "Qing China as an Empire of Multi-ethnic Unified Country"
+          },
+          "expected": [
+            {
+              "zh-HK": "清朝的統一與清初盛世。",
+              "zh-CN": "清朝的统一与清初盛世。",
+              "en": "Unification of the Qing Dynasty and the Early Qing as a Golden Age."
+            },
+            {
+              "zh-HK": "對漢、蒙、藏、回、西南等民族及地區所實施的統治政策及成效。",
+              "zh-CN": "对汉、蒙、藏、回、西南等民族及地区所实施的统治政策及成效。",
+              "en": "Qing Administration and its Effects towards the Ethnic Groups of Hans, Mongols, Tibetans, Huis and those in Southwestern China."
+            },
+            {
+              "zh-HK": "清代的中衰（如吏治敗壞、社會不穩）。",
+              "zh-CN": "清代的中衰（如吏治败坏、社会不稳）。",
+              "en": "Decline of the Qing Dynasty (e.g. Official Corruption and Social Instability)."
+            }
+          ],
+          "hongKong": {
+            "zh-HK": "清初遷界對香港地區發展的影響。",
+            "zh-CN": "清初迁界对香港地区发展的影响。",
+            "en": "Effects of the Order of Great Evacuation on the Hong Kong region in the Early Qing."
+          }
+        },
+        {
+          "id": "qing-external-internal",
+          "number": 2,
+          "maxLessons": 13,
+          "kind": "core",
+          "name": {
+            "zh-HK": "外力衝擊與內憂",
+            "zh-CN": "外力冲击与内忧",
+            "en": "External Threats and Internal Problems"
+          },
+          "expected": [
+            {
+              "zh-HK": "西力東漸、兩次鴉片戰爭及其影響（包括英國佔領香港島及九龍半島）。",
+              "zh-CN": "西力东渐、两次鸦片战争及其影响（包括英国占领香港岛及九龙半岛）。",
+              "en": "Impact of the Arrival of the West and the Two Opium Wars (including the British Cession of Hong Kong Island and Kowloon Peninsula)."
+            },
+            {
+              "zh-HK": "太平天國運動對清廷統治的影響。",
+              "zh-CN": "太平天国运动对清廷统治的影响。",
+              "en": "Effects of the Taiping Uprising on the Qing Empire."
+            },
+            {
+              "zh-HK": "甲午戰爭的背景、《馬關條約》對中國政治、外交及經濟的影響（包括列強在華劃分勢力範圍及英國租借新界）。",
+              "zh-CN": "甲午战争的背景、《马关条约》对中国政治、外交及经济的影响（包括列强在华划分势力范围及英国租借新界）。",
+              "en": "Background of the First Sino-Japanese War and the Effects of the Treaty of Shimonoseki, including the Lease of the New Territories by Britain."
+            },
+            {
+              "zh-HK": "八國聯軍侵華的背景、《辛丑條約》對中國政局的影響。",
+              "zh-CN": "八国联军侵华的背景、《辛丑条约》对中国政局的影响。",
+              "en": "Background of the Eight-Power Expedition, and the Effects of the Boxer Protocol on China’s Political Development."
+            }
+          ],
+          "hongKong": {
+            "zh-HK": "英國佔領香港島及九龍半島；英國租借新界。",
+            "zh-CN": "英国占领香港岛及九龙半岛；英国租借新界。",
+            "en": "British occupation of Hong Kong Island and Kowloon Peninsula; British lease of the New Territories."
+          }
+        },
+        {
+          "id": "late-qing-reforms",
+          "number": 3,
+          "maxLessons": 5,
+          "kind": "core",
+          "name": {
+            "zh-HK": "清廷的圖強",
+            "zh-CN": "清廷的图强",
+            "en": "Reforms in the Late Qing"
+          },
+          "expected": [
+            {
+              "zh-HK": "洋務運動、戊戌維新及清末新政推行的目標、重要措施與影響。",
+              "zh-CN": "洋务运动、戊戌维新及清末新政推行的目标、重要措施与影响。",
+              "en": "Objectives, Measures and Effects of the Self-Strengthening Movement, the Hundred Days’ Reform and the New Policies in the Late Qing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "republic-of-china",
+      "grade": "s3",
+      "lessons": 27,
+      "status": "upcoming",
+      "name": { "zh-HK": "中華民國", "zh-CN": "中华民国", "en": "Republic of China" },
+      "focus": {
+        "zh-HK": "中華民國的建立及面對的困難",
+        "zh-CN": "中华民国的建立及面对的困难",
+        "en": "Founding of the Republic of China and the Difficulties it Encountered"
+      },
+      "topics": [
+        {
+          "id": "xinhai-early-republic",
+          "number": 1,
+          "maxLessons": 13,
+          "kind": "core",
+          "name": {
+            "zh-HK": "辛亥革命與民初政局",
+            "zh-CN": "辛亥革命与民初政局",
+            "en": "The 1911 Revolution and the Political Situation of the Early Republican Times"
+          },
+          "expected": [
+            {
+              "zh-HK": "晚清革命運動的發展、辛亥革命的歷史意義及香港在革命運動中的角色。",
+              "zh-CN": "晚清革命运动的发展、辛亥革命的历史意义及香港在革命运动中的角色。",
+              "en": "Revolutionary Movement in the Late Qing, Historical Significance of the 1911 Revolution and the Role of Hong Kong in the Revolutionary Movement."
+            },
+            {
+              "zh-HK": "軍閥政治的概況及其特點。",
+              "zh-CN": "军阀政治的概况及其特点。",
+              "en": "Overview of the Politics in the Warlord Period, and its Characteristics."
+            },
+            {
+              "zh-HK": "北洋政府的外交挫折與五四運動。",
+              "zh-CN": "北洋政府的外交挫折与五四运动。",
+              "en": "Diplomatic Setbacks of the Beiyang Government and the May Fourth Movement."
+            },
+            {
+              "zh-HK": "民國時期的社會文化發展（白話文的應用／女權興起／消閒娛樂）。",
+              "zh-CN": "民国时期的社会文化发展（白话文的应用／女权兴起／消闲娱乐）。",
+              "en": "Social and Cultural Development in Republican Era."
+            }
+          ],
+          "hongKong": {
+            "zh-HK": "香港在革命運動中的角色。",
+            "zh-CN": "香港在革命运动中的角色。",
+            "en": "The Role of Hong Kong in the Revolutionary Movement."
+          }
+        },
+        {
+          "id": "kmt-cpc-relations",
+          "number": 2,
+          "maxLessons": 5,
+          "kind": "core",
+          "name": {
+            "zh-HK": "國共合作與分裂",
+            "zh-CN": "国共合作与分裂",
+            "en": "Co-operation and Separation between Kuomintang Party (KMT) and Communist Party (CPC)"
+          },
+          "expected": [
+            {
+              "zh-HK": "國共於 1924 至 1937 年由合作到分裂（聯俄容共、清黨、圍剿與長征）到再合作（西安事變）的歷程，兩黨關係轉變的原因及對當時政局發展的影響。",
+              "zh-CN": "国共于 1924 至 1937 年由合作到分裂（联俄容共、清党、围剿与长征）到再合作（西安事变）的历程，两党关系转变的原因及对当时政局发展的影响。",
+              "en": "From the First to the Second United Front: KMT–CPC relations from 1924 to 1937."
+            },
+            {
+              "zh-HK": "1920 年代內地與香港的關係。",
+              "zh-CN": "1920 年代内地与香港的关系。",
+              "en": "Relations between Hong Kong and the Mainland During the 1920s."
+            }
+          ],
+          "hongKong": {
+            "zh-HK": "1920 年代內地與香港的關係。",
+            "zh-CN": "1920 年代内地与香港的关系。",
+            "en": "Relations between Hong Kong and the Mainland during the 1920s."
+          }
+        },
+        {
+          "id": "anti-japanese-war",
+          "number": 3,
+          "maxLessons": 7,
+          "kind": "core",
+          "name": {
+            "zh-HK": "日本侵華與抗日戰爭",
+            "zh-CN": "日本侵华与抗日战争",
+            "en": "The Japanese Invasion on China and the Anti-Japanese War"
+          },
+          "expected": [
+            {
+              "zh-HK": "日本侵略中國的背景、抗日戰爭的經過與結果。",
+              "zh-CN": "日本侵略中国的背景、抗日战争的经过与结果。",
+              "en": "Background of Japanese Invasion on China; Course and Consequences of the Anti-Japanese War."
+            },
+            {
+              "zh-HK": "香港的淪陷及抗日活動。",
+              "zh-CN": "香港的沦陷及抗日活动。",
+              "en": "Japanese Occupation of Hong Kong and Anti-Japanese Activities."
+            }
+          ],
+          "hongKong": {
+            "zh-HK": "香港的淪陷及抗日活動。",
+            "zh-CN": "香港的沦陷及抗日活动。",
+            "en": "Japanese Occupation of Hong Kong and Anti-Japanese Activities."
+          }
+        },
+        {
+          "id": "civil-war",
+          "number": 4,
+          "maxLessons": 2,
+          "kind": "core",
+          "name": { "zh-HK": "國共內戰", "zh-CN": "国共内战", "en": "Chinese Civil War" },
+          "expected": [
+            {
+              "zh-HK": "國共再次分裂、內戰的概況及結果。",
+              "zh-CN": "国共再次分裂、内战的概况及结果。",
+              "en": "Breakdown of the Second KMT and CPC Coalition, and an Overview and Consequences of the Civil War."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prc",
+      "grade": "s3",
+      "lessons": 23,
+      "status": "upcoming",
+      "name": { "zh-HK": "中華人民共和國", "zh-CN": "中华人民共和国", "en": "People’s Republic of China (PRC)" },
+      "focus": {
+        "zh-HK": "共和國的成立、發展及改革開放",
+        "zh-CN": "共和国的成立、发展及改革开放",
+        "en": "The Establishment and Development of the PRC, and the 1978 Economic Reform"
+      },
+      "topics": [
+        {
+          "id": "prc-to-1978",
+          "number": 1,
+          "maxLessons": 13,
+          "kind": "core",
+          "name": {
+            "zh-HK": "建國至 1978 年間的內政與外交",
+            "zh-CN": "建国至 1978 年间的内政与外交",
+            "en": "Domestic Administration and Diplomacy from the Founding of the PRC to 1978"
+          },
+          "expected": [
+            {
+              "zh-HK": "中華人民共和國的成立；1950 至 1953 年間的政治運動；第一個五年計劃的實施；社會主義建設的背景、推行及影響。",
+              "zh-CN": "中华人民共和国的成立；1950 至 1953 年间的政治运动；第一个五年计划的实施；社会主义建设的背景、推行及影响。",
+              "en": "Establishment of the PRC; political movements from 1950 to 1953; the First Five-year Plan; Chinese Socialism."
+            },
+            {
+              "zh-HK": "「文化大革命」的成因、經過及影響。",
+              "zh-CN": "「文化大革命」的成因、经过及影响。",
+              "en": "Causes, Course and Effects of the Cultural Revolution."
+            },
+            {
+              "zh-HK": "1950 至 70 年代中國外交政策的演變。",
+              "zh-CN": "1950 至 70 年代中国外交政策的演变。",
+              "en": "The Changes of China’s Foreign Policies from 1950s to 1970s."
+            },
+            {
+              "zh-HK": "建國以來內地與香港的關係。",
+              "zh-CN": "建国以来内地与香港的关系。",
+              "en": "Relations between the Mainland and Hong Kong since the Establishment of the PRC."
+            }
+          ],
+          "hongKong": {
+            "zh-HK": "建國以來內地與香港的關係。",
+            "zh-CN": "建国以来内地与香港的关系。",
+            "en": "Relations between the Mainland and Hong Kong since the Establishment of the PRC."
+          }
+        },
+        {
+          "id": "reform-opening",
+          "number": 2,
+          "maxLessons": 10,
+          "kind": "core",
+          "name": {
+            "zh-HK": "改革開放政策",
+            "zh-CN": "改革开放政策",
+            "en": "Policies of the Chinese Economic Reform"
+          },
+          "expected": [
+            {
+              "zh-HK": "改革開放政策的目標、重要措施（農工商業改革、成立經濟特區）、成效及其面對的困難。",
+              "zh-CN": "改革开放政策的目标、重要措施（农工商业改革、成立经济特区）、成效及其面对的困难。",
+              "en": "Objectives, Important Measures of the Chinese Economic Reform and its Effectiveness and Difficulties encountered."
+            },
+            {
+              "zh-HK": "改革開放以來中國在國際上的角色及地位。",
+              "zh-CN": "改革开放以来中国在国际上的角色及地位。",
+              "en": "Role of China in International Affairs Since the Chinese Economic Reform."
+            },
+            {
+              "zh-HK": "改革開放中香港發揮的作用。",
+              "zh-CN": "改革开放中香港发挥的作用。",
+              "en": "Role of Hong Kong in the Chinese Economic Reform."
+            },
+            {
+              "zh-HK": "中國與英國就香港前途問題談判的歷程；《基本法》的制定；香港回歸及香港特別行政區的成立和發展概況。",
+              "zh-CN": "中国与英国就香港前途问题谈判的历程；《基本法》的制定；香港回归及香港特别行政区的成立和发展概况。",
+              "en": "Negotiation on the Future of Hong Kong, the Enactment of the Basic Law, Handover of Hong Kong, Development of the HKSAR."
+            }
+          ],
+          "extended": [
+            {
+              "zh-HK": "比較改革開放前後人民生活的轉變（衣、食、住、行）。",
+              "zh-CN": "比较改革开放前后人民生活的转变（衣、食、住、行）。",
+              "en": "Changes in People’s Livelihood Before and After the Reform and Opening-up."
+            }
+          ],
+          "hongKong": {
+            "zh-HK": "改革開放中香港發揮的作用；香港前途談判、《基本法》、回歸及特區發展。",
+            "zh-CN": "改革开放中香港发挥的作用；香港前途谈判、《基本法》、回归及特区发展。",
+            "en": "Hong Kong’s role in the Economic Reform; negotiations, the Basic Law, the handover, and HKSAR development."
+          }
+        }
+      ]
+    }
+  ]
+}

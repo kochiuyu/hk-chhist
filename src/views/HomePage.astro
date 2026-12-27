@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import { localeHref } from '../lib/i18n';
+import { curriculum, uiText } from '../lib/data';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<Base locale={locale} title={`${uiText('homeTitle', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('homeLede', locale)}>
+  <p class="kicker">{uiText('homeKicker', locale)}</p>
+  <h1>{uiText('homeTitle', locale)}</h1>
+  <p class="lede">{uiText('homeLede', locale)}</p>
+  <p class="page-actions">
+    <a class="button" href={localeHref(locale, 's1', base)}>{uiText('startS1', locale)}</a>
+    <a class="button secondary" href="#curriculum">{uiText('viewCurriculum', locale)}</a>
+  </p>
+
+  <h2>{uiText('threeStrands', locale)}</h2>
+  <p class="note">{uiText('strandNote', locale)} {uiText('yearAllocation', locale)}</p>
+  <ul class="grid">
+    {(['political', 'cultural', 'hongkong'] as const).map((id) => (
+      <li class="card">
+        <h3>{curriculum.strands[id][locale]}</h3>
+        <p>{curriculum.totals.strands[id].lessons} {uiText('lessons', locale)} · {curriculum.totals.strands[id].percent}%</p>
+      </li>
+    ))}
+  </ul>
+
+  <h2 id="curriculum">{uiText('ninePeriods', locale)}</h2>
+  {curriculum.grades.map((grade) => (
+    <section>
+      <h3>
+        <a href={localeHref(locale, grade.id, base)}>{grade.name[locale]}</a>
+        {' '}
+        <span class={grade.status === 'upcoming' ? 'badge soon' : 'badge'}>
+          {grade.status === 'upcoming' ? uiText('comingSoon', locale) : uiText('available', locale)}
+        </span>
+      </h3>
+      <p class="note">
+        {uiText('suggestedLessons', locale)} {grade.lessons} {uiText('lessons', locale)}
+        · {uiText('political', locale)} {grade.strandLessons.political}
+        · {uiText('cultural', locale)} {grade.strandLessons.cultural}
+        · {uiText('hongKong', locale)} {grade.strandLessons.hongkong}
+      </p>
+      <ul class="grid">
+        {curriculum.periods.filter((period) => period.grade === grade.id).map((period) => (
+          <li>
+            <a class="card" href={grade.id === 's1' ? localeHref(locale, `s1/${period.id}`, base) : localeHref(locale, grade.id, base)}>
+              <h3>{period.name[locale]}</h3>
+              <p>{period.focus[locale]}</p>
+              <p>{period.lessons} {uiText('lessons', locale)}</p>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  <h2>{uiText('sources', locale)}</h2>
+  <p>
+    <a href={curriculum.sources.frameworkBilingual}>{uiText('frameworkLink', locale)}</a>
+    ·
+    <a href={curriculum.sources.curriculumGuide}>{uiText('guideLink', locale)}</a>
+  </p>
+</Base>

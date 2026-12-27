@@ -1,0 +1,100 @@
+---
+import type { Locale } from '../lib/types';
+import { uiText } from '../lib/data';
+
+interface Props {
+  locale: Locale;
+  mapId: string;
+}
+
+const { locale, mapId } = Astro.props;
+
+const labels: Record<string, Record<Locale, Record<string, string>>> = {
+  'map-prehistoric': {
+    'zh-HK': { title: '西周封建與春秋戰國示意', zhou: '鎬京', lu: '魯', qi: '齊', jin: '晉', chu: '楚', qin: '秦', yue: '越', river: '黃河', note: '圓點表示主要諸侯方位，虛線表示封建屏藩關係，並非精確疆界。' },
+    'zh-CN': { title: '西周封建与春秋战国示意', zhou: '镐京', lu: '鲁', qi: '齐', jin: '晋', chu: '楚', qin: '秦', yue: '越', river: '黄河', note: '圆点表示主要诸侯方位，虚线表示封建屏藩关系，并非精确疆界。' },
+    en: { title: 'Western Zhou enfeoffment and the later Zhou states', zhou: 'Haojing', lu: 'Lu', qi: 'Qi', jin: 'Jin', chu: 'Chu', qin: 'Qin', yue: 'Yue', river: 'Yellow River', note: 'Dots mark approximate positions of major states. Dashed lines show the guarding role of enfeoffment, not precise borders.' },
+  },
+  'map-qin-han': {
+    'zh-HK': { title: '秦統一、嶺南與漢通西域示意', xianyang: '咸陽／長安', nanhai: '南海郡', hk: '香港', west: '西域', wall: '長城', silk: '絲路方向', note: '此圖同時標示秦開發嶺南與漢通西域，路線為示意。' },
+    'zh-CN': { title: '秦统一、岭南与汉通西域示意', xianyang: '咸阳／长安', nanhai: '南海郡', hk: '香港', west: '西域', wall: '长城', silk: '丝路方向', note: '此图同时标示秦开发岭南与汉通西域，路线为示意。' },
+    en: { title: 'Qin unification, Lingnan and Han western routes', xianyang: 'Xianyang / Chang’an', nanhai: 'Nanhai', hk: 'Hong Kong', west: 'Western Regions', wall: 'Great Wall', silk: 'Silk Road direction', note: 'The diagram marks Qin’s Lingnan development and Han western contact. Routes are schematic.' },
+  },
+  'map-wei-jin': {
+    'zh-HK': { title: '三國鼎立與南北發展示意', wei: '魏（洛陽）', shu: '蜀（成都）', wu: '吳（建業）', jiangnan: '江南', pingcheng: '平城', luoyang: '洛陽', river: '長江', note: '北魏後來由平城遷都洛陽。江南因人口南遷而進一步開發。' },
+    'zh-CN': { title: '三国鼎立与南北发展示意', wei: '魏（洛阳）', shu: '蜀（成都）', wu: '吴（建业）', jiangnan: '江南', pingcheng: '平城', luoyang: '洛阳', river: '长江', note: '北魏后来由平城迁都洛阳。江南因人口南迁而进一步开发。' },
+    en: { title: 'Three Kingdoms and north–south development', wei: 'Wei (Luoyang)', shu: 'Shu (Chengdu)', wu: 'Wu (Jianye)', jiangnan: 'Jiangnan', pingcheng: 'Pingcheng', luoyang: 'Luoyang', river: 'Yangzi', note: 'Northern Wei later moved from Pingcheng to Luoyang. Jiangnan developed further after southward migration.' },
+  },
+  'map-sui-tang': {
+    'zh-HK': { title: '隋唐運河、長安與屯門海路示意', luoyang: '洛陽', changan: '長安', jiangdu: '江都', guangzhou: '廣州', tuenmun: '屯門', canal: '大運河', sea: '海路', note: '運河以洛陽為中心；屯門鎮在今天香港，扼守廣州對外海路。' },
+    'zh-CN': { title: '隋唐运河、长安与屯门海路示意', luoyang: '洛阳', changan: '长安', jiangdu: '江都', guangzhou: '广州', tuenmun: '屯门', canal: '大运河', sea: '海路', note: '运河以洛阳为中心；屯门镇在今天香港，扼守广州对外海路。' },
+    en: { title: 'Sui-Tang canal, Chang’an and the Tuen Mun sea route', luoyang: 'Luoyang', changan: 'Chang’an', jiangdu: 'Jiangdu', guangzhou: 'Guangzhou', tuenmun: 'Tuen Mun', canal: 'Grand Canal', sea: 'Sea route', note: 'The canal centred on Luoyang. The Tuen Mun garrison in today’s Hong Kong guarded Guangzhou’s sea route.' },
+  },
+};
+
+const L = labels[mapId][locale];
+---
+
+<figure class="map-figure">
+  <p class="kicker">{uiText('schematicMap', locale)}</p>
+  <h2>{L.title}</h2>
+  {mapId === 'map-prehistoric' && (
+    <svg viewBox="0 0 640 360" role="img" aria-label={L.title}>
+      <rect width="640" height="360" fill="#f3efe6" />
+      <path d="M80 80 C180 40, 280 50, 360 90 C460 140, 520 120, 580 170" fill="none" stroke="#0e3d4a" stroke-width="2" />
+      <text x="500" y="150" font-size="12" fill="#0e3d4a">{L.river}</text>
+      <circle cx="250" cy="120" r="7" fill="#7a2e24" />
+      <text x="258" y="116" font-size="14" fill="#1a1814">{L.zhou}</text>
+      <circle cx="430" cy="110" r="6" fill="#0e3d4a" /><text x="438" y="106" font-size="13">{L.qi}</text>
+      <circle cx="390" cy="150" r="6" fill="#0e3d4a" /><text x="398" y="146" font-size="13">{L.lu}</text>
+      <circle cx="300" cy="150" r="6" fill="#0e3d4a" /><text x="308" y="146" font-size="13">{L.jin}</text>
+      <circle cx="180" cy="140" r="6" fill="#0e3d4a" /><text x="140" y="136" font-size="13">{L.qin}</text>
+      <circle cx="340" cy="230" r="6" fill="#0e3d4a" /><text x="348" y="226" font-size="13">{L.chu}</text>
+      <circle cx="430" cy="250" r="6" fill="#0e3d4a" /><text x="438" y="246" font-size="13">{L.yue}</text>
+      <path d="M250 120 L430 110 M250 120 L390 150 M250 120 L300 150 M250 120 L180 140 M250 120 L340 230" fill="none" stroke="#7a2e24" stroke-dasharray="4 4" />
+    </svg>
+  )}
+  {mapId === 'map-qin-han' && (
+    <svg viewBox="0 0 640 360" role="img" aria-label={L.title}>
+      <rect width="640" height="360" fill="#f3efe6" />
+      <path d="M70 90 H420" fill="none" stroke="#7a2e24" stroke-width="3" />
+      <text x="430" y="94" font-size="13">{L.wall}</text>
+      <circle cx="250" cy="140" r="7" fill="#7a2e24" /><text x="258" y="136" font-size="14">{L.xianyang}</text>
+      <path d="M250 140 C180 130, 120 150, 70 170" fill="none" stroke="#0e3d4a" stroke-width="2" />
+      <text x="70" y="190" font-size="13">{L.west}</text>
+      <text x="90" y="160" font-size="12">{L.silk}</text>
+      <path d="M250 140 C300 200, 340 250, 390 290" fill="none" stroke="#0e3d4a" stroke-width="2" />
+      <circle cx="400" cy="300" r="6" fill="#0e3d4a" /><text x="408" y="296" font-size="13">{L.nanhai}</text>
+      <circle cx="430" cy="322" r="6" fill="#7a2e24" /><text x="438" y="318" font-size="13">{L.hk}</text>
+    </svg>
+  )}
+  {mapId === 'map-wei-jin' && (
+    <svg viewBox="0 0 640 360" role="img" aria-label={L.title}>
+      <rect width="640" height="360" fill="#f3efe6" />
+      <path d="M60 190 H580" fill="none" stroke="#0e3d4a" stroke-width="2" />
+      <text x="70" y="182" font-size="12" fill="#0e3d4a">{L.river}</text>
+      <circle cx="300" cy="120" r="7" fill="#7a2e24" /><text x="308" y="116" font-size="14">{L.wei}</text>
+      <circle cx="180" cy="210" r="7" fill="#0e3d4a" /><text x="188" y="206" font-size="14">{L.shu}</text>
+      <circle cx="430" cy="220" r="7" fill="#0e3d4a" /><text x="438" y="216" font-size="14">{L.wu}</text>
+      <circle cx="400" cy="250" r="5" fill="#7a2e24" /><text x="408" y="254" font-size="13">{L.jiangnan}</text>
+      <circle cx="250" cy="70" r="5" fill="#0e3d4a" /><text x="258" y="66" font-size="13">{L.pingcheng}</text>
+      <circle cx="310" cy="145" r="5" fill="#0e3d4a" /><text x="318" y="149" font-size="13">{L.luoyang}</text>
+      <path d="M250 70 L310 145" fill="none" stroke="#7a2e24" stroke-dasharray="4 4" />
+    </svg>
+  )}
+  {mapId === 'map-sui-tang' && (
+    <svg viewBox="0 0 640 360" role="img" aria-label={L.title}>
+      <rect width="640" height="360" fill="#f3efe6" />
+      <circle cx="220" cy="120" r="7" fill="#7a2e24" /><text x="228" y="116" font-size="14">{L.changan}</text>
+      <circle cx="300" cy="140" r="7" fill="#0e3d4a" /><text x="308" y="136" font-size="14">{L.luoyang}</text>
+      <path d="M300 140 C340 170, 370 210, 400 250" fill="none" stroke="#7a2e24" stroke-width="3" />
+      <text x="308" y="205" font-size="13">{L.canal}</text>
+      <circle cx="400" cy="250" r="5" fill="#0e3d4a" /><text x="408" y="246" font-size="13">{L.jiangdu}</text>
+      <circle cx="390" cy="300" r="6" fill="#0e3d4a" /><text x="330" y="296" font-size="13">{L.guangzhou}</text>
+      <circle cx="450" cy="322" r="6" fill="#7a2e24" /><text x="458" y="326" font-size="13">{L.tuenmun}</text>
+      <path d="M390 300 L450 322" fill="none" stroke="#0e3d4a" stroke-width="2" />
+      <text x="400" y="340" font-size="12">{L.sea}</text>
+    </svg>
+  )}
+  <figcaption>{L.note} {uiText('schematicNote', locale)}</figcaption>
+</figure>

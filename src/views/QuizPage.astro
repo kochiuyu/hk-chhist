@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import QuizBlock from '../components/QuizBlock.astro';
+import { localeHref } from '../lib/i18n';
+import { getQuizSet, questionsForSet, uiText } from '../lib/data';
+import type { Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  setId: string;
+}
+
+const { locale, setId } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const set = getQuizSet(setId);
+---
+
+<Base locale={locale} current="revision" title={`${set.title[locale]} · ${uiText('siteTitle', locale)}`} description={uiText('revisionIntro', locale)}>
+  <Crumbs locale={locale} items={[
+    { href: localeHref(locale, 'revision', base), label: uiText('navRevision', locale) },
+    { label: set.title[locale] },
+  ]} />
+  <h1>{set.title[locale]}</h1>
+  <div class="progress-box no-print" data-progress>
+    <p>{uiText('answered', locale)}：<span data-progress-checked>0</span> · {uiText('missed', locale)}：<span data-progress-missed>0</span></p>
+    <p class="page-actions">
+      <button type="button" class="secondary" data-clear-progress>{uiText('clearProgress', locale)}</button>
+    </p>
+  </div>
+  <QuizBlock locale={locale} questions={questionsForSet(set)} />
+</Base>

@@ -1,0 +1,50 @@
+---
+import { localeHref } from '../lib/i18n';
+import { getPeriod, uiText } from '../lib/data';
+import type { Locale, QuizQuestion } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  questions: QuizQuestion[];
+  showRetry?: boolean;
+}
+
+const { locale, questions, showRetry = true } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<div class="quiz-box">
+  {showRetry && (
+    <div class="quiz-actions no-print">
+      <button type="button" class="secondary" data-retry-missed>{uiText('retryMissed', locale)}</button>
+    </div>
+  )}
+  {questions.map((question, index) => {
+    const period = getPeriod(question.periodId);
+    const noteHref = `${localeHref(locale, `s1/${question.periodId}/${question.topicId}`, base)}#${question.noteAnchor}`;
+    return (
+      <fieldset class="quiz-q" data-quiz-q data-qid={question.id} data-answer={String(question.answer)} data-choose={uiText('chooseFirst', locale)} data-correct-text={uiText('correct', locale)} data-incorrect-text={uiText('incorrect', locale)}>
+        <legend>{index + 1}. {question.stem[locale]}</legend>
+        <ul class="quiz-options">
+          {question.options.map((option, optionIndex) => (
+            <li>
+              <label>
+                <input type="radio" name={question.id} value={String(optionIndex)} />
+                <span>{option[locale]}</span>
+              </label>
+            </li>
+          ))}
+        </ul>
+        <div class="quiz-actions no-print">
+          <button type="button" data-check>{uiText('checkAnswer', locale)}</button>
+          <button type="button" class="secondary" data-reset>{uiText('reset', locale)}</button>
+        </div>
+        <p class="quiz-feedback" data-feedback hidden></p>
+        <div class="quiz-explain" data-explain hidden>
+          <p>{question.explanation[locale]}</p>
+          <p><a href={noteHref}>{uiText('seeNotes', locale)}</a> · {period.name[locale]}</p>
+        </div>
+      </fieldset>
+    );
+  })}
+</div>

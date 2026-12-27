@@ -1,0 +1,57 @@
+---
+import { localeHref } from '../lib/i18n';
+import { getPeriod, periodsByGrade, uiText } from '../lib/data';
+import type { Locale, TimelineEvent } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  events: TimelineEvent[];
+  filterable?: boolean;
+}
+
+const { locale, events, filterable = true } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const periods = periodsByGrade('s1');
+---
+
+<div data-filter-root={filterable ? '' : undefined}>
+  {filterable && (
+    <form class="filters no-print">
+      <div>
+        <label for="timeline-period">{uiText('filterPeriod', locale)}</label>
+        <select id="timeline-period" data-filter="period">
+          <option value="all">{uiText('filterAll', locale)}</option>
+          {periods.map((period) => <option value={period.id}>{period.name[locale]}</option>)}
+        </select>
+      </div>
+      <div>
+        <label for="timeline-strand">{uiText('filterStrand', locale)}</label>
+        <select id="timeline-strand" data-filter="strand">
+          <option value="all">{uiText('filterAll', locale)}</option>
+          <option value="political">{uiText('political', locale)}</option>
+          <option value="cultural">{uiText('cultural', locale)}</option>
+          <option value="hongkong">{uiText('hongKong', locale)}</option>
+        </select>
+      </div>
+      <p class="note">{uiText('resultCount', locale)}: <span data-count>{events.length}</span></p>
+    </form>
+  )}
+  <ol class="timeline">
+    {events.map((event) => (
+      <li data-item data-period={event.periodId} data-strand={event.strand}>
+        <time>{event.yearLabel[locale]}</time>
+        <div>
+          <strong>{event.title[locale]}</strong>
+          <p>{event.detail[locale]}</p>
+          <p class="note">
+            {getPeriod(event.periodId).name[locale]} · {uiText(event.strand === 'hongkong' ? 'hongKong' : event.strand, locale)}
+            {event.topicId && (
+              <> · <a href={localeHref(locale, `s1/${event.periodId}/${event.topicId}`, base)}>{uiText('relatedTopics', locale)}</a></>
+            )}
+          </p>
+        </div>
+      </li>
+    ))}
+  </ol>
+  {filterable && <p data-empty hidden>{uiText('noResults', locale)}</p>}
+</div>

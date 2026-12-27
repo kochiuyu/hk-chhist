@@ -1,0 +1,107 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import QuizBlock from '../components/QuizBlock.astro';
+import { localeHref } from '../lib/i18n';
+import {
+  getPeriod,
+  getQuizSet,
+  getS1TopicContent,
+  getTopic,
+  questionsForSet,
+  s1Figures,
+  topicQuizId,
+  uiText,
+} from '../lib/data';
+import type { Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  periodId: string;
+  topicId: string;
+}
+
+const { locale, periodId, topicId } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const period = getPeriod(periodId);
+const topic = getTopic(periodId, topicId);
+const content = getS1TopicContent(topicId);
+const figures = s1Figures.filter((figure) => figure.topicIds.includes(topicId));
+const quiz = getQuizSet(topicQuizId(topicId));
+---
+
+<Base locale={locale} current="s1" title={`${topic.name[locale]} · ${uiText('siteTitle', locale)}`} description={content.summary[locale]}>
+  <Crumbs locale={locale} items={[
+    { href: localeHref(locale, 's1', base), label: uiText('s1', locale) },
+    { href: localeHref(locale, `s1/${period.id}`, base), label: period.name[locale] },
+    { label: topic.name[locale] },
+  ]} />
+  <p class="kicker">{period.name[locale]} · {uiText('maxLessons', locale)} {topic.maxLessons} {uiText('lessons', locale)}</p>
+  <h1>{topic.number}. {topic.name[locale]}</h1>
+  {topic.kind === 'elective' && (
+    <p><span class="badge">{uiText('elective', locale)} · {topic.electiveChoose === 3 ? uiText('chooseOneOfThree', locale) : uiText('chooseOneOfTwo', locale)}</span></p>
+  )}
+  <p class="lede">{content.summary[locale]}</p>
+  <p class="page-actions no-print">
+    <button type="button" data-print>{uiText('print', locale)}</button>
+    <a class="button secondary" href={localeHref(locale, `revision/${quiz.id}`, base)}>{uiText('topicQuiz', locale)}</a>
+  </p>
+
+  <section class="facts">
+    <h2>{uiText('expected', locale)}</h2>
+    <ul>{topic.expected.map((item) => <li>{item[locale]}</li>)}</ul>
+  </section>
+
+  {topic.hongKong && (
+    <div class="callout">
+      <span class="badge hk">{uiText('hongKong', locale)}</span>
+      <p>{topic.hongKong[locale]}</p>
+    </div>
+  )}
+
+  {topic.extended && (
+    <div class="extended">
+      <h2>{uiText('extended', locale)}</h2>
+      <p class="note">{uiText('extendedNote', locale)}</p>
+      <ul>{topic.extended.map((item) => <li>{item[locale]}</li>)}</ul>
+    </div>
+  )}
+
+  {topic.electives && (
+    <div class="elective">
+      <h2>{uiText('elective', locale)}</h2>
+      <ul>{topic.electives.map((item) => <li>{item.name[locale]}{item.hongKong ? ` · ${uiText('hongKong', locale)}` : ''}</li>)}</ul>
+    </div>
+  )}
+
+  <h2>{uiText('studyNotes', locale)}</h2>
+  {content.sections.map((section) => (
+    <section id={section.id}>
+      <h3>{section.heading[locale]}</h3>
+      {section.body.map((paragraph) => <p>{paragraph[locale]}</p>)}
+    </section>
+  ))}
+
+  <h2>{uiText('keyPoints', locale)}</h2>
+  <ul>{content.keyPoints.map((item) => <li>{item[locale]}</li>)}</ul>
+
+  {figures.length > 0 && (
+    <>
+      <h2>{uiText('relatedFigures', locale)}</h2>
+      <ul class="grid">
+        {figures.map((figure) => (
+          <li>
+            <a class="card" href={localeHref(locale, `figures/${figure.id}`, base)}>
+              <h3>{figure.name[locale]}</h3>
+              <p>{figure.role[locale]}</p>
+              {figure.extended && <span class="badge ext">{uiText('caseStudy', locale)}</span>}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </>
+  )}
+
+  <h2>{uiText('topicQuiz', locale)}</h2>
+  <QuizBlock locale={locale} questions={questionsForSet(quiz)} />
+</Base>
