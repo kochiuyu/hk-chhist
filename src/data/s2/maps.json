@@ -1,0 +1,169 @@
+{
+  "map-song-yuan": [
+    {
+      "topicId": "five-dynasties-song-unification",
+      "section": "five-ten",
+      "base": "empire",
+      "label": { "zh-HK": "各地政權", "zh-CN": "各地政权", "en": "Regional states" },
+      "era": { "zh-HK": "960 年前後", "zh-CN": "960 年前后", "en": "Around 960" },
+      "title": { "zh-HK": "宋初的多個政治中心", "zh-CN": "宋初的多个政治中心", "en": "Rival capitals at the start of the Song" },
+      "reading": { "zh-HK": "宋在開封建國時，後蜀據成都，南唐都金陵，南漢都廣州，北漢都太原。", "zh-CN": "宋在开封建国时，后蜀据成都，南唐都金陵，南汉都广州，北汉都太原。", "en": "When the Song began at Kaifeng, Later Shu ruled from Chengdu, Southern Tang from Jinling, Southern Han from Guangzhou and Northern Han from Taiyuan." },
+      "question": { "zh-HK": "為何不能把十國全部畫在南方？", "zh-CN": "为何不能把十国全部画在南方？", "en": "Why would placing all Ten Kingdoms in the south be misleading?" },
+      "answer": { "zh-HK": "北漢的都城太原在開封的西北方。宋到 979 年才滅北漢。", "zh-CN": "北汉的都城太原在开封的西北方。宋到 979 年才灭北汉。", "en": "Taiyuan, the Northern Han capital, lay northwest of Kaifeng. The Song conquered it in 979." },
+      "points": [
+        { "type": "capital", "x": 215, "y": 108, "dx": 11, "dy": 5, "label": {"zh-HK": "開封", "zh-CN": "开封", "en": "Kaifeng"} },
+        { "type": "capital", "x": 182, "y": 68, "dx": -11, "dy": 5, "label": {"zh-HK": "太原", "zh-CN": "太原", "en": "Taiyuan"} },
+        { "type": "capital", "x": 95, "y": 163, "dx": 0, "dy": 26, "label": {"zh-HK": "成都", "zh-CN": "成都", "en": "Chengdu"} },
+        { "type": "capital", "x": 268, "y": 145, "dx": 11, "dy": 6, "label": {"zh-HK": "金陵", "zh-CN": "金陵", "en": "Jinling"} },
+        { "type": "capital", "x": 203, "y": 262, "dx": -11, "dy": 5, "label": {"zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou"} }
+      ],
+      "paths": []
+    },
+    {
+      "topicId": "song-politics-economy",
+      "section": "southern-trade-hk",
+      "base": "empire",
+      "label": { "zh-HK": "南宋海貿", "zh-CN": "南宋海贸", "en": "Song ports" },
+      "era": { "zh-HK": "南宋（1127 至 1279 年）", "zh-CN": "南宋（1127 至 1279 年）", "en": "Southern Song, 1127–1279" },
+      "title": { "zh-HK": "從臨安到南海", "zh-CN": "从临安到南海", "en": "From Lin’an to the South China Sea" },
+      "reading": { "zh-HK": "臨安是政治中心。泉州、廣州設有市舶司，管理出海商船和進口貨物。虛線示意沿海商路。", "zh-CN": "临安是政治中心。泉州、广州设有市舶司，管理出海商船和进口货物。虚线示意沿海商路。", "en": "The court sat at Lin’an. Maritime trade offices at Quanzhou and Guangzhou supervised shipping and imports. The dashed line suggests coastal trade connections." },
+      "question": { "zh-HK": "從泉州往廣州，船隻大致朝哪個方向航行？", "zh-CN": "从泉州往广州，船只大致朝哪个方向航行？", "en": "In which direction would a ship sail from Quanzhou to Guangzhou?" },
+      "answer": { "zh-HK": "沿海岸向西南，繞過香港附近海域，進入珠江口。", "zh-CN": "沿海岸向西南，绕过香港附近海域，进入珠江口。", "en": "Southwest along the coast, past waters near Hong Kong and into the Pearl River estuary." },
+      "points": [
+        { "type": "capital", "x": 284, "y": 168, "dx": -11, "dy": 6, "label": {"zh-HK": "臨安", "zh-CN": "临安", "en": "Lin’an"} },
+        { "type": "site", "x": 274, "y": 223, "dx": -10, "dy": -6, "label": {"zh-HK": "福州", "zh-CN": "福州", "en": "Fuzhou"} },
+        { "type": "site", "x": 265, "y": 239, "dx": -10, "dy": 6, "label": {"zh-HK": "泉州", "zh-CN": "泉州", "en": "Quanzhou"} },
+        { "type": "site", "x": 203, "y": 262, "dx": -10, "dy": 4, "label": {"zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou"} },
+        { "type": "site", "x": 214, "y": 273, "dx": 10, "dy": 20, "label": {"zh-HK": "香港", "zh-CN": "香港", "en": "Hong Kong"} }
+      ],
+      "paths": [
+        { "type": "trade", "d": "M203 262 Q210 287 226 278 Q332 222 309 176 L284 168" }
+      ]
+    },
+    {
+      "topicId": "yuan-governance",
+      "section": "mongol-rise",
+      "base": "empire",
+      "label": { "zh-HK": "宋元更替", "zh-CN": "宋元更替", "en": "Song to Yuan" },
+      "era": { "zh-HK": "1271 至 1279 年", "zh-CN": "1271 至 1279 年", "en": "1271–1279" },
+      "title": { "zh-HK": "兩座都城與最後一戰", "zh-CN": "两座都城与最后一战", "en": "Two capitals and a final battle" },
+      "reading": { "zh-HK": "忽必烈以大都為統治中心。1276 年元軍進入臨安，宋室餘部繼續南走，最後在崖山海戰中戰敗。", "zh-CN": "忽必烈以大都为统治中心。1276 年元军进入临安，宋室余部继续南走，最后在崖山海战中战败。", "en": "Kublai ruled from Dadu. After Yuan forces entered Lin’an in 1276, remnants of the Song court continued south and suffered their final defeat at sea off Yamen." },
+      "question": { "zh-HK": "為甚麼不能以臨安的位置代表南宋最後抵抗的地方？", "zh-CN": "为什么不能以临安的位置代表南宋最后抵抗的地方？", "en": "Why does Lin’an alone give an incomplete picture of the last Song resistance?" },
+      "answer": { "zh-HK": "都城失守後，抵抗延續到遠在廣東沿岸的崖山。", "zh-CN": "都城失守后，抵抗延续到远在广东沿岸的崖山。", "en": "Resistance continued long after the capital fell, as far south as Yamen on the Guangdong coast." },
+      "points": [
+        { "type": "capital", "x": 240, "y": 41, "dx": -11, "dy": 6, "label": {"zh-HK": "大都", "zh-CN": "大都", "en": "Dadu"} },
+        { "type": "capital", "x": 284, "y": 168, "dx": -11, "dy": 6, "label": {"zh-HK": "臨安", "zh-CN": "临安", "en": "Lin’an"} },
+        { "type": "battle", "x": 201, "y": 277, "dx": -11, "dy": 6, "label": {"zh-HK": "崖山", "zh-CN": "崖山", "en": "Yamen"} },
+        { "type": "water", "x": 301, "y": 281, "dx": 0, "dy": 0, "label": {"zh-HK": "南海", "zh-CN": "南海", "en": "South China Sea"} }
+      ],
+      "paths": []
+    }
+  ],
+  "map-ming": [
+    {
+      "topicId": "ming-autocracy",
+      "section": "late-yuan-founding",
+      "base": "central",
+      "label": { "zh-HK": "明初兩京", "zh-CN": "明初两京", "en": "Ming capitals" },
+      "era": { "zh-HK": "1368 至 1421 年", "zh-CN": "1368 至 1421 年", "en": "1368–1421" },
+      "title": { "zh-HK": "從江南建都到北遷", "zh-CN": "从江南建都到北迁", "en": "A capital moves north" },
+      "reading": { "zh-HK": "朱元璋出身濠州一帶，在應天府（南京）稱帝。明成祖在 1421 年遷都北京，南京仍保留一套中央官署。", "zh-CN": "朱元璋出身濠州一带，在应天府（南京）称帝。明成祖在 1421 年迁都北京，南京仍保留一套中央官署。", "en": "Zhu Yuanzhang came from the Haozhou area and took the throne at Yingtian (Nanjing). The Yongle emperor moved the capital to Beijing in 1421. Nanjing retained a second set of ministries." },
+      "question": { "zh-HK": "遷都後，江南的稅糧要運往哪個方向？", "zh-CN": "迁都后，江南的税粮要运往哪个方向？", "en": "After the move, which way did tax grain from the lower Yangzi have to travel?" },
+      "answer": { "zh-HK": "向北運往北京。大運河是供應新都的重要通道。", "zh-CN": "向北运往北京。大运河是供应新都的重要通道。", "en": "North to Beijing. The Grand Canal became a vital supply line to the new capital." },
+      "points": [
+        { "type": "capital", "x": 246, "y": 51, "dx": -11, "dy": 6, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} },
+        { "type": "site", "x": 266, "y": 189, "dx": -11, "dy": 6, "label": {"zh-HK": "濠州", "zh-CN": "濠州", "en": "Haozhou"} },
+        { "type": "capital", "x": 285, "y": 200, "dx": 0, "dy": 26, "label": {"zh-HK": "南京", "zh-CN": "南京", "en": "Nanjing"} }
+      ],
+      "paths": [
+        { "type": "move", "d": "M286 191 Q310 120 252 61" }
+      ]
+    },
+    {
+      "topicId": "ming-rise-fall",
+      "section": "wall-beijing",
+      "base": "central",
+      "label": { "zh-HK": "長城與北京", "zh-CN": "长城与北京", "en": "Ming defences" },
+      "era": { "zh-HK": "明代", "zh-CN": "明代", "en": "Ming dynasty" },
+      "title": { "zh-HK": "都城以北的關口", "zh-CN": "都城以北的关口", "en": "Passes guarding Beijing" },
+      "reading": { "zh-HK": "居庸關扼守北京西北的山道，山海關則控制東北沿海通道。粗線只標示長城東段的大致走向。", "zh-CN": "居庸关扼守北京西北的山道，山海关则控制东北沿海通道。粗线只标示长城东段的大致走向。", "en": "Juyong guarded a mountain approach northwest of Beijing. Shanhai guarded the coastal approach from the northeast. The thick line sketches part of the eastern Great Wall." },
+      "question": { "zh-HK": "沿渤海岸從東北前往北京，要先經過哪個關口？", "zh-CN": "沿渤海岸从东北前往北京，要先经过哪个关口？", "en": "Which pass would travellers reach first coming down the Bohai coast from the northeast?" },
+      "answer": { "zh-HK": "山海關。山地與海岸之間的狹窄通道使這裏成為防守要點。", "zh-CN": "山海关。山地与海岸之间的狭窄通道使这里成为防守要点。", "en": "Shanhai. The narrow strip between mountains and sea made it a strategic crossing." },
+      "points": [
+        { "type": "site", "x": 238, "y": 44, "dx": -11, "dy": -5, "label": {"zh-HK": "居庸關", "zh-CN": "居庸关", "en": "Juyong"} },
+        { "type": "site", "x": 298, "y": 49, "dx": 0, "dy": -13, "label": {"zh-HK": "山海關", "zh-CN": "山海关", "en": "Shanhai"} },
+        { "type": "capital", "x": 246, "y": 51, "dx": -6, "dy": 25, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} },
+        { "type": "water", "x": 318, "y": 84, "dx": 0, "dy": 0, "label": {"zh-HK": "渤海", "zh-CN": "渤海", "en": "Bohai"} },
+        { "type": "capital", "x": 285, "y": 200, "dx": 0, "dy": 25, "label": {"zh-HK": "南京", "zh-CN": "南京", "en": "Nanjing"} }
+      ],
+      "paths": [
+        { "type": "wall", "d": "M187 45 L207 43 L219 58 L238 44 L251 37 L267 41 L276 35 L289 38 L298 49" }
+      ]
+    }
+  ],
+  "map-qing": [
+    {
+      "topicId": "qing-multiethnic",
+      "section": "coastal-evacuation",
+      "base": "estuary",
+      "label": { "zh-HK": "遷界與復界", "zh-CN": "迁界与复界", "en": "Coastal clearance" },
+      "era": { "zh-HK": "1660 年代", "zh-CN": "1660 年代", "en": "1660s" },
+      "title": { "zh-HK": "珠江口的沿岸村落", "zh-CN": "珠江口的沿岸村落", "en": "Villages along the Pearl River estuary" },
+      "reading": { "zh-HK": "清廷為截斷沿海居民對鄭氏勢力的接濟，強令居民內遷。箭頭表示離開海岸的方向，各村遷移距離不一。", "zh-CN": "清廷为截断沿海居民对郑氏势力的接济，强令居民内迁。箭头表示离开海岸的方向，各村迁移距离不一。", "en": "The Qing ordered residents inland to cut off supplies to the Zheng forces. Arrows suggest movement away from the coast. Distances varied by village." },
+      "question": { "zh-HK": "香港沿岸的漁民遷往內地後，謀生有何困難？", "zh-CN": "香港沿岸的渔民迁往内地后，谋生有何困难？", "en": "Why would moving inland affect fishing families on the Hong Kong coast?" },
+      "answer": { "zh-HK": "漁民遠離漁場和泊船處，復界後還要重建村落。", "zh-CN": "渔民远离渔场和泊船处，复界后还要重建村落。", "en": "Families lost access to fishing grounds and moorings. They also faced the work of rebuilding after the order was lifted." },
+      "points": [
+        { "type": "site", "x": 156, "y": 62, "dx": -10, "dy": 6, "label": {"zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou"} },
+        { "type": "site", "x": 249, "y": 81, "dx": 10, "dy": 5, "label": {"zh-HK": "東莞", "zh-CN": "东莞", "en": "Dongguan"} },
+        { "type": "site", "x": 219, "y": 131, "dx": -11, "dy": 5, "label": {"zh-HK": "虎門", "zh-CN": "虎门", "en": "Humen"} },
+        { "type": "site", "x": 290, "y": 218, "dx": 0, "dy": 25, "label": {"zh-HK": "屯門", "zh-CN": "屯门", "en": "Tuen Mun"} },
+        { "type": "water", "x": 150, "y": 206, "dx": 0, "dy": 0, "label": {"zh-HK": "珠江口", "zh-CN": "珠江口", "en": "Pearl estuary"} }
+      ],
+      "paths": [
+        { "type": "move", "d": "M289 209 Q294 182 326 152" },
+        { "type": "move", "d": "M184 184 L133 150" }
+      ]
+    },
+    {
+      "topicId": "qing-external-internal",
+      "section": "taiping",
+      "base": "empire",
+      "label": { "zh-HK": "太平天國", "zh-CN": "太平天国", "en": "Taiping advance" },
+      "era": { "zh-HK": "1851 至 1853 年", "zh-CN": "1851 至 1853 年", "en": "1851–1853" },
+      "title": { "zh-HK": "從廣西到長江下游", "zh-CN": "从广西到长江下游", "en": "From Guangxi to the lower Yangzi" },
+      "reading": { "zh-HK": "太平軍在廣西金田起事，經湖南北上，攻下武昌後沿長江東進，定都南京，改名天京。箭頭表示進軍的大方向。", "zh-CN": "太平军在广西金田起事，经湖南北上，攻下武昌后沿长江东进，定都南京，改名天京。箭头表示进军的大方向。", "en": "The Taiping rose at Jintian in Guangxi, advanced north through Hunan and captured Wuchang. They then followed the Yangzi east to Nanjing, renaming their capital Tianjing. Arrows show the general advance." },
+      "question": { "zh-HK": "哪座城市是由北上轉為東進的關鍵？", "zh-CN": "哪座城市是由北上转为东进的关键？", "en": "Where did the advance turn from north to east?" },
+      "answer": { "zh-HK": "武昌。從這裏可沿江順流前往南京。", "zh-CN": "武昌。从这里可沿江顺流前往南京。", "en": "Wuchang, where the army could travel downstream to Nanjing." },
+      "points": [
+        { "type": "site", "x": 165, "y": 256, "dx": -10, "dy": 6, "label": {"zh-HK": "金田", "zh-CN": "金田", "en": "Jintian"} },
+        { "type": "site", "x": 200, "y": 194, "dx": -11, "dy": 8, "label": {"zh-HK": "長沙", "zh-CN": "长沙", "en": "Changsha"} },
+        { "type": "site", "x": 216, "y": 177, "dx": -11, "dy": -9, "label": {"zh-HK": "武昌", "zh-CN": "武昌", "en": "Wuchang"} },
+        { "type": "capital", "x": 268, "y": 145, "dx": 11, "dy": 6, "label": {"zh-HK": "南京", "zh-CN": "南京", "en": "Nanjing"} },
+        { "type": "capital", "x": 240, "y": 41, "dx": 11, "dy": 6, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} }
+      ],
+      "paths": [
+        { "type": "move", "d": "M170 250 Q189 215 214 184" },
+        { "type": "move", "d": "M224 177 Q252 176 263 152" }
+      ]
+    },
+    {
+      "topicId": "late-qing-reforms",
+      "section": "self-strengthening",
+      "base": "empire",
+      "label": { "zh-HK": "自強運動", "zh-CN": "自强运动", "en": "Self-strengthening" },
+      "era": { "zh-HK": "1860 年代", "zh-CN": "1860 年代", "en": "1860s" },
+      "title": { "zh-HK": "江河與近代軍事工業", "zh-CN": "江河与近代军事工业", "en": "Arsenals by rivers and ports" },
+      "reading": { "zh-HK": "安慶內軍械所、上海江南製造局和福州船政局分別靠近長江或閩江，方便運送大型機器和原料。", "zh-CN": "安庆内军械所、上海江南制造局和福州船政局分别靠近长江或闽江，方便运送大型机器和原料。", "en": "The Anqing Arsenal, Jiangnan Arsenal in Shanghai and Fuzhou Navy Yard stood on or near the Yangzi or Min rivers. Waterways helped carry machinery and raw materials." },
+      "question": { "zh-HK": "若從上海沿長江西上，可到達哪個軍工據點？", "zh-CN": "若从上海沿长江西上，可到达哪个军工据点？", "en": "Which industrial centre could you reach by travelling up the Yangzi from Shanghai?" },
+      "answer": { "zh-HK": "安慶。福州靠近東南沿海的閩江口，屬另一水系。", "zh-CN": "安庆。福州靠近东南沿海的闽江口，属另一水系。", "en": "Anqing. Fuzhou lies near the mouth of the Min, in a separate river system." },
+      "points": [
+        { "type": "site", "x": 244, "y": 164, "dx": -10, "dy": 5, "label": {"zh-HK": "安慶", "zh-CN": "安庆", "en": "Anqing"} },
+        { "type": "site", "x": 300, "y": 155, "dx": 0, "dy": -12, "label": {"zh-HK": "上海", "zh-CN": "上海", "en": "Shanghai"} },
+        { "type": "site", "x": 274, "y": 223, "dx": -11, "dy": 6, "label": {"zh-HK": "福州", "zh-CN": "福州", "en": "Fuzhou"} },
+        { "type": "water", "x": 320, "y": 205, "dx": 0, "dy": 0, "label": {"zh-HK": "東海", "zh-CN": "东海", "en": "East China Sea"} },
+        { "type": "capital", "x": 240, "y": 41, "dx": 11, "dy": 6, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} }
+      ],
+      "paths": []
+    }
+  ]
+}

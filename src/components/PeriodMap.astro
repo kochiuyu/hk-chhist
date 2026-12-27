@@ -40,7 +40,7 @@ const labels: Record<string, Record<Locale, Record<string, string>>> = {
 const L = labels[mapId][locale];
 ---
 
-<figure id="map" class="map-figure">
+<figure class="map-figure">
   <p class="kicker">{uiText('schematicMap', locale)}</p>
   <h2>{L.title}</h2>
   {mapId === 'map-song-yuan' && (

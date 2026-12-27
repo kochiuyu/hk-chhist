@@ -15,7 +15,7 @@ The site follows the nine official periods and the three strands 政治演變 / 
 
 - S1 covers four periods and 13 topics. Each lesson links to its notes, map, key terms, related people and self-check.
 - The glossary entries across S1, S2 and S3 have short explanations, fuller definitions and examples. Select a dotted term in any lesson to read an explanation in place. Escape returns to the term. Without JavaScript the links open the full entries directly.
-- The 51 S1 questions include 13 source readings and 13 map questions. Each lesson, period and revision set refers to the same question IDs. The mixed quiz is a selection from this bank.
+- The 155 questions across S1 (77), S2 (43) and S3 (35) include 27 map questions, 27 picture studies and 13 S1 source readings. Each lesson, period and revision set refers to the same question IDs. The mixed quiz is a selection from this bank.
 - The timeline, figure directory and glossary support search across Traditional Chinese, Simplified Chinese and English. Hide dates, names or definitions to practise recall. The filter settings travel with a copied link.
 - Traditional Chinese starts at `/hk-chhist/`, Simplified Chinese at `/hk-chhist/zh-cn/` and English at `/hk-chhist/en/`. S2 covers eight topics across three periods and S3 covers six topics across two periods. Both include notes, period maps and revision sets.
 
@@ -45,9 +45,13 @@ Figure recordings live in `public/pronunciation/figures/` with the same file nam
 
 The initial readings were prepared with [ToJyutping](https://github.com/CanCLID/ToJyutping) and [pypinyin](https://github.com/mozillazg/python-pinyin), with contextual corrections informed by [Rime Cantonese](https://github.com/rime/rime-cantonese) and [CUHK’s Cantonese pronunciation database](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-can/). The synthesised examples use [VITS Cantonese](https://huggingface.co/xiaomaiiwn/vits-cantonese) and [MeloTTS](https://github.com/myshell-ai/MeloTTS) via [sherpa-onnx model exports](https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models). Check character readings in context, especially historical titles and names, before replacing audio.
 
+### Tables and picture studies
+
+Each lesson has a comparison or chronology in its grade’s `tables.json`. Its section ID controls where the table and explanation appear in the notes. The grade’s picture practice set brings together one visual source per topic. Each question in `quizzes.json` carries its own caption, image credit, Wikimedia Commons source URL and licence. Local JPEG copies in `public/history/` let students open the images at full size and print worksheets without contacting Commons.
+
 ### Maps
 
-The atlas and quiz share the overlays in `src/data/s1/maps.json`. They show approximate historical locations and routes. Modern coasts and selected rivers provide orientation. River courses and coastlines have shifted, and the diagrams do not reconstruct territorial boundaries. The present-day Tuen Mun marker identifies the general area. The exact site of the Tang garrison remains uncertain.
+The atlas and quiz share the overlays in each grade’s `maps.json`. They show approximate historical locations and routes. Modern coasts and selected rivers provide orientation. River courses and coastlines have shifted, and the diagrams do not reconstruct territorial boundaries. The present-day Tuen Mun marker identifies the general area. The exact site of the Tang garrison remains uncertain.
 
 The six local SVG backgrounds in `public/maps/` use simplified [Natural Earth public-domain data](https://www.naturalearthdata.com/about/terms-of-use/). They use [1:50m land](https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_land.zip) v4.1.0 and [rivers](https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip) v5.0.0, with [1:10m land](https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip) v5.1.1 for the estuary. The Pearl River approach and a short stretch of the lower Yangzi are schematic.
 

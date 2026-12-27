@@ -6,11 +6,12 @@ import { linkTerms } from '../lib/term-links.mjs';
 import LocalSources from '../components/LocalSources.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
+import StudyTable from '../components/StudyTable.astro';
 import QuizBlock from '../components/QuizBlock.astro';
 import { localeHref } from '../lib/i18n';
 import {
   getPeriod, getQuizSet, getTopicContent, getTopic, lessonLabel, periodLabel, periodsByGrade,
-  questionsForSet, allFigures, allGlossary, topicQuizId, uiText,
+  questionsForSet, allFigures, allGlossary, topicQuizId, tablesByTopic, uiText,
 } from '../lib/data';
 import type { Locale } from '../lib/types';
 
@@ -29,6 +30,7 @@ const figures = allFigures.filter((figure) => figure.topicIds.includes(topicId))
 const glossaryHref = localeHref(locale, 'glossary', base);
 const termIds = new Set(content.sections.flatMap((section) => Object.keys(section.terms)));
 const terms = allGlossary.filter((term) => termIds.has(term.id));
+const table = tablesByTopic.get(topicId);
 const quiz = getQuizSet(topicQuizId(topicId));
 const questions = questionsForSet(quiz);
 const sourceQuestion = questions.find((question) => question.source);
@@ -74,8 +76,9 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
         </div>
       </details>
       <div class="links shortcuts">
-        <a href={`${periodHref}#${period.grade === 's1' ? 'map-' + topicId : 'map'}`}>{uiText('periodMap', locale)} ↗</a>
+        <a href={`${periodHref}#map-${topicId}`}>{uiText('periodMap', locale)} ↗</a>
         <a href="#self-check">{uiText('topicQuiz', locale)} ({questions.length})</a>
+        <a href={`#q-photo-${topicId}`}>{uiText('pictureStudy', locale)}</a>
         {sourceQuestion && <a href={`#${sourceQuestion.id}`}>{uiText('sourcePractice', locale)}</a>}
       </div>
     </nav>
@@ -113,6 +116,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
                 ? <a id={`word-${section.id}-${id}`} data-term={id} href={`${glossaryHref}#term-${id}`}>{text}</a>
                 : text)}</p>
             ))}
+            {table?.section === section.id && <StudyTable table={table} locale={locale} />}
           </section>
           {section.comparison && (
             <aside class="compare" aria-labelledby={`compare-${section.id}`}>

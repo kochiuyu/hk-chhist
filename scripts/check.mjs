@@ -47,6 +47,8 @@ function loadGrade(grade) {
     figures: readJson(`src/data/${grade}/figures.json`),
     glossary: readJson(`src/data/${grade}/glossary.json`),
     timeline: readJson(`src/data/${grade}/timeline.json`),
+    tables: readJson(`src/data/${grade}/tables.json`),
+    maps: readJson(`src/data/${grade}/maps.json`),
     quizzes: readJson(`src/data/${grade}/quizzes.json`),
   };
 }
@@ -67,6 +69,8 @@ for (const grade of ['s1', 's2', 's3']) {
   walkLocalized(grades[grade].figures, `${grade}.figures`);
   walkLocalized(grades[grade].glossary, `${grade}.glossary`);
   walkLocalized(grades[grade].timeline, `${grade}.timeline`);
+  walkLocalized(grades[grade].tables, `${grade}.tables`);
+  walkLocalized(grades[grade].maps, `${grade}.maps`);
   walkLocalized(grades[grade].quizzes, `${grade}.quizzes`);
 }
 
@@ -299,6 +303,17 @@ function validateGrade(gradeId) {
     if (event.topicId && !curriculumTopicIds.has(event.topicId)) fail(`timeline ${event.id} unknown topic`);
   }
 
+  const tables = new Map(data.tables.map((table) => [table.topicId, table]));
+  if (data.tables.length !== expectedTopicCount) fail(`${gradeId} needs one table per topic`);
+  for (const id of curriculumTopicIds) {
+    const table = tables.get(id);
+    if (!table || !sectionIds.get(id)?.has(table.section) || !isLocalized(table.title) || !isLocalized(table.detail)
+      || table.headers.length !== 3 || !table.headers.every(isLocalized) || table.rows.length !== 3
+      || !table.rows.every((row) => row.length === table.headers.length && row.every(isLocalized))) {
+      fail(`invalid study table for ${id}`);
+    }
+  }
+
   const questions = new Map(data.quizzes.questions.map((question) => [question.id, question]));
   for (const question of data.quizzes.questions) {
     if (!curriculumTopicIds.has(question.topicId)) fail(`quiz ${question.id} unknown topicId`);
@@ -378,14 +393,19 @@ for (const topic of allTopics) {
   }
 }
 
-// S1 also has interactive maps, annotated readings and inline term references.
-const { periods, topics, figures, timeline, quizzes } = grades.s1;
+// Check shared maps, practice sets and S1 source studies.
+const { figures, timeline } = grades.s1;
+const periods = Object.values(grades).flatMap((grade) => grade.periods);
+const quizzes = {
+  questions: Object.values(grades).flatMap((grade) => grade.quizzes.questions),
+  sets: Object.values(grades).flatMap((grade) => grade.quizzes.sets),
+};
+const gradeForPeriod = new Map(curriculum.periods.map(({ id, grade }) => [id, grade]));
 const curriculumTopicIds = new Set(s1.flatMap((period) => period.topics.map((topic) => topic.id)));
 const localSources = readJson('src/data/s1/local-sources.json');
-const atlas = readJson('src/data/s1/maps.json');
+const atlas = Object.assign({}, ...Object.values(grades).map((grade) => grade.maps));
 walkLocalized(localSources, 's1.localSources');
-walkLocalized(atlas, 's1.maps');
-const sectionIds = new Map(topics.map((topic) => [topic.id, new Set(topic.sections.map((section) => section.id))]));
+const sectionIds = new Map(allTopics.map((topic) => [topic.id, new Set(topic.sections.map((section) => section.id))]));
 // A lesson and its map link to each other. Both ends must exist in every locale.
 const mapped = new Set();
 const pointTypes = ['capital', 'site', 'battle', 'region', 'water'];
@@ -400,7 +420,7 @@ for (const period of periods) {
     const { topicId, section, base, points, paths } = view;
     if (mapped.has(topicId)) fail(`multiple maps for ${topicId}`);
     mapped.add(topicId);
-    if (!topics.some((topic) => topic.id === topicId && topic.periodId === period.id)) fail(`map ${topicId} in wrong period`);
+    if (!allTopics.some((topic) => topic.id === topicId && topic.periodId === period.id)) fail(`map ${topicId} in wrong period`);
     if (!sectionIds.get(topicId)?.has(section)) fail(`map ${topicId} links to missing section ${section}`);
     if (!existsSync(`public/maps/${base}.svg`)) fail(`map ${topicId} missing base ${base}`);
     for (const key of ['label', 'title', 'era', 'reading', 'question', 'answer']) {
@@ -416,7 +436,7 @@ for (const period of periods) {
     }
   }
 }
-for (const id of curriculumTopicIds) {
+for (const { id } of allTopics) {
   if (!mapped.has(id)) fail(`missing map for ${id}`);
 }
 
@@ -469,18 +489,18 @@ for (const question of quizzes.questions) {
   }
   if (question.map) {
     if (!mapped.has(question.topicId)) fail(`missing quiz map for ${question.id}`);
-    required.push('s1-maps');
+    required.push(`${gradeForPeriod.get(question.periodId)}-maps`);
+  }
+  if (question.image) {
+    const { file, caption, credit, url, license, licenseUrl, width, height } = question.image;
+    if (!existsSync(`public/${file}`) || !isLocalized(caption) || !credit || !url?.startsWith('https://')
+      || !license || (license !== 'Public domain' && !licenseUrl?.startsWith('https://')) || !(width > 0 && height > 0)) {
+      fail(`invalid image or credit for ${question.id}`);
+    }
+    required.push(`${gradeForPeriod.get(question.periodId)}-pictures`);
   }
   for (const setId of required) {
     if (!quizSets.get(setId)?.questionIds.includes(question.id)) fail(`${question.id} missing from ${setId}`);
-  }
-  if (!curriculumTopicIds.has(question.topicId)) fail(`quiz ${question.id} unknown topicId`);
-  if (!periodIds.has(question.periodId)) fail(`quiz ${question.id} unknown periodId`);
-  if (!Number.isInteger(question.answer) || question.answer < 0 || question.answer >= question.options.length) {
-    fail(`quiz ${question.id} invalid answer index`);
-  }
-  if (!sectionIds.get(question.topicId)?.has(question.noteAnchor)) {
-    fail(`quiz ${question.id} noteAnchor ${question.noteAnchor} missing`);
   }
 }
 for (const set of quizzes.sets) {
@@ -493,8 +513,12 @@ for (const set of quizzes.sets) {
     }
   }
 }
-for (const topicId of curriculumTopicIds) {
+for (const { id: topicId } of allTopics) {
+  if (!questions.get(`q-photo-${topicId}`)?.image) fail(`missing picture question for ${topicId}`);
+  if (!questions.has(`q-evidence-${topicId}`)) fail(`missing evidence question for ${topicId}`);
   if (!questions.get(`q-map-${topicId}`)?.map) fail(`missing map question for ${topicId}`);
+}
+for (const topicId of curriculumTopicIds) {
   if (!timeline.some((event) => event.topicId === topicId)) fail(`missing timeline event for ${topicId}`);
   if (!quizzes.questions.some((q) => q.topicId === topicId && q.source)) fail(`missing source study for ${topicId}`);
   if (!quizzes.sets.some((set) => set.id === `topic-${topicId}`)) fail(`missing topic quiz ${topicId}`);

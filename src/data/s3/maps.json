@@ -1,0 +1,133 @@
+{
+  "map-roc": [
+    {
+      "topicId": "xinhai-early-republic",
+      "section": "revolution-hk",
+      "base": "empire",
+      "label": { "zh-HK": "辛亥革命", "zh-CN": "辛亥革命", "en": "1911 Revolution" },
+      "era": { "zh-HK": "1911 至 1912 年", "zh-CN": "1911 至 1912 年", "en": "1911–1912" },
+      "title": { "zh-HK": "起義、建政與退位", "zh-CN": "起义、建政与退位", "en": "Uprising, government and abdication" },
+      "reading": { "zh-HK": "香港曾是革命黨人籌款和聯絡的據點。武昌起義後，多省宣布獨立。南京成立臨時政府時，清廷仍在北京。", "zh-CN": "香港曾是革命党人筹款和联络的据点。武昌起义后，多省宣布独立。南京成立临时政府时，清廷仍在北京。", "en": "Revolutionaries used Hong Kong for fundraising and communications. Provinces declared independence after the Wuchang Uprising. The Qing court was still in Beijing when the provisional government formed in Nanjing." },
+      "question": { "zh-HK": "起義地和臨時政府所在地有何水路聯繫？", "zh-CN": "起义地和临时政府所在地有何水路联系？", "en": "What waterway linked the uprising and the provisional government?" },
+      "answer": { "zh-HK": "兩地都在長江沿岸，從武昌向東順流可到南京。", "zh-CN": "两地都在长江沿岸，从武昌向东顺流可到南京。", "en": "Both cities lie on the Yangzi. Nanjing is downstream to the east of Wuchang." },
+      "points": [
+        { "type": "site", "x": 214, "y": 273, "dx": -10, "dy": 6, "label": {"zh-HK": "香港", "zh-CN": "香港", "en": "Hong Kong"} },
+        { "type": "site", "x": 216, "y": 177, "dx": -11, "dy": 6, "label": {"zh-HK": "武昌", "zh-CN": "武昌", "en": "Wuchang"} },
+        { "type": "capital", "x": 268, "y": 145, "dx": 11, "dy": 6, "label": {"zh-HK": "南京", "zh-CN": "南京", "en": "Nanjing"} },
+        { "type": "capital", "x": 240, "y": 41, "dx": 11, "dy": 6, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} }
+      ],
+      "paths": []
+    },
+    {
+      "topicId": "kmt-cpc-relations",
+      "section": "united-fronts",
+      "base": "empire",
+      "label": { "zh-HK": "北伐", "zh-CN": "北伐", "en": "Northern Expedition" },
+      "era": { "zh-HK": "1926 至 1927 年", "zh-CN": "1926 至 1927 年", "en": "1926–1927" },
+      "title": { "zh-HK": "從廣州走向長江流域", "zh-CN": "从广州走向长江流域", "en": "From Guangzhou to the Yangzi" },
+      "reading": { "zh-HK": "國共第一次合作期間，國民革命軍從廣州出發。一路經湖南進入湖北，另一路經江西向長江下游推進。箭頭概括兩個方向。", "zh-CN": "国共第一次合作期间，国民革命军从广州出发。一路经湖南进入湖北，另一路经江西向长江下游推进。箭头概括两个方向。", "en": "During the first KMT–CPC alliance the National Revolutionary Army set out from Guangzhou. One advance passed through Hunan to Hubei, another through Jiangxi towards the lower Yangzi. Arrows summarise both directions." },
+      "question": { "zh-HK": "為何「北伐」在圖上也有向東北的箭頭？", "zh-CN": "为何「北伐」在图上也有向东北的箭头？", "en": "Why does a Northern Expedition map also have a northeast arrow?" },
+      "answer": { "zh-HK": "從廣州出發，武漢大致在北方，南京則在東北方。軍隊分路進攻各地軍閥。", "zh-CN": "从广州出发，武汉大致在北方，南京则在东北方。军队分路进攻各地军阀。", "en": "Wuhan lies roughly north of Guangzhou and Nanjing to the northeast. The armies advanced on different warlords." },
+      "points": [
+        { "type": "site", "x": 203, "y": 262, "dx": 0, "dy": 26, "label": {"zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou"} },
+        { "type": "site", "x": 200, "y": 194, "dx": -11, "dy": 8, "label": {"zh-HK": "長沙", "zh-CN": "长沙", "en": "Changsha"} },
+        { "type": "site", "x": 216, "y": 177, "dx": -10, "dy": -10, "label": {"zh-HK": "武漢", "zh-CN": "武汉", "en": "Wuhan"} },
+        { "type": "site", "x": 235, "y": 189, "dx": 10, "dy": 15, "label": {"zh-HK": "南昌", "zh-CN": "南昌", "en": "Nanchang"} },
+        { "type": "site", "x": 268, "y": 145, "dx": 11, "dy": 5, "label": {"zh-HK": "南京", "zh-CN": "南京", "en": "Nanjing"} }
+      ],
+      "paths": [
+        { "type": "move", "d": "M201 254 Q190 214 200 194 L211 183" },
+        { "type": "move", "d": "M209 257 L235 189 Q245 165 262 151" }
+      ]
+    },
+    {
+      "topicId": "anti-japanese-war",
+      "section": "invasion-course",
+      "base": "empire",
+      "label": { "zh-HK": "抗戰與內遷", "zh-CN": "抗战与内迁", "en": "Wartime relocation" },
+      "era": { "zh-HK": "1931 至 1938 年", "zh-CN": "1931 至 1938 年", "en": "1931–1938" },
+      "title": { "zh-HK": "從沿海遷往內陸", "zh-CN": "从沿海迁往内陆", "en": "Relocation from the coast" },
+      "reading": { "zh-HK": "1931 年九一八事變發生在瀋陽。1937 年盧溝橋事變後戰事擴大，上海、南京相繼失守。政府機關、工廠和學校分批內遷。箭頭概括西遷方向。", "zh-CN": "1931 年九一八事变发生在沈阳。1937 年卢沟桥事变后战事扩大，上海、南京相继失守。政府机关、工厂和学校分批内迁。箭头概括西迁方向。", "en": "The 1931 September 18 Incident took place in Shenyang. War spread after the Marco Polo Bridge Incident in 1937. Shanghai and Nanjing fell in succession. Government offices, factories and schools moved inland in stages. The arrow shows the general direction." },
+      "question": { "zh-HK": "與上海相比，重慶的位置有何利弊？", "zh-CN": "与上海相比，重庆的位置有何利弊？", "en": "What advantage and difficulty did Chongqing’s location present compared with Shanghai?" },
+      "answer": { "zh-HK": "重慶遠離東部沿海戰場，但機器和物資要長途運往上游。", "zh-CN": "重庆远离东部沿海战场，但机器和物资要长途运往上游。", "en": "Chongqing lay far from the eastern coastal fighting, but machinery and supplies had to travel a long way upstream." },
+      "points": [
+        { "type": "site", "x": 322, "y": 16, "dx": -11, "dy": 6, "label": {"zh-HK": "瀋陽", "zh-CN": "沈阳", "en": "Shenyang"} },
+        { "type": "site", "x": 240, "y": 41, "dx": -10, "dy": 6, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} },
+        { "type": "site", "x": 300, "y": 155, "dx": 0, "dy": 26, "label": {"zh-HK": "上海", "zh-CN": "上海", "en": "Shanghai"} },
+        { "type": "site", "x": 268, "y": 145, "dx": 0, "dy": -12, "label": {"zh-HK": "南京", "zh-CN": "南京", "en": "Nanjing"} },
+        { "type": "site", "x": 124, "y": 177, "dx": -10, "dy": 6, "label": {"zh-HK": "重慶", "zh-CN": "重庆", "en": "Chongqing"} },
+        { "type": "site", "x": 216, "y": 177, "dx": 0, "dy": 26, "label": {"zh-HK": "武漢", "zh-CN": "武汉", "en": "Wuhan"} }
+      ],
+      "paths": [
+        { "type": "move", "d": "M262 151 Q240 178 216 177 T133 177" }
+      ]
+    },
+    {
+      "topicId": "civil-war",
+      "section": "civil-war-overview",
+      "base": "empire",
+      "label": { "zh-HK": "內戰與政局", "zh-CN": "内战与政局", "en": "Civil war" },
+      "era": { "zh-HK": "1945 至 1949 年", "zh-CN": "1945 至 1949 年", "en": "1945–1949" },
+      "title": { "zh-HK": "從重慶談判到 1949 年", "zh-CN": "从重庆谈判到 1949 年", "en": "From the Chongqing talks to 1949" },
+      "reading": { "zh-HK": "1945 年國共在重慶談判。1949 年 4 月解放軍渡過長江，佔領南京。10 月中華人民共和國在北京成立，年底中華民國政府遷往台北。", "zh-CN": "1945 年国共在重庆谈判。1949 年 4 月解放军渡过长江，占领南京。10 月中华人民共和国在北京成立，年底中华民国政府迁往台北。", "en": "The KMT and CPC negotiated in Chongqing in 1945. In April 1949 the PLA crossed the Yangzi and took Nanjing. The PRC was founded in Beijing in October. By year’s end the ROC government had moved to Taipei." },
+      "question": { "zh-HK": "為何從北面進攻南京要先解決渡河問題？", "zh-CN": "为何从北面进攻南京要先解决渡河问题？", "en": "Why did an advance on Nanjing from the north require a river crossing?" },
+      "answer": { "zh-HK": "南京舊城在長江南岸，軍隊和補給要渡江才能進入城區。", "zh-CN": "南京旧城在长江南岸，军队和补给要渡江才能进入城区。", "en": "The old city stood on the southern bank of the Yangzi. Troops and supplies had to cross the river to enter it." },
+      "points": [
+        { "type": "site", "x": 124, "y": 177, "dx": -10, "dy": 6, "label": {"zh-HK": "重慶", "zh-CN": "重庆", "en": "Chongqing"} },
+        { "type": "site", "x": 216, "y": 177, "dx": 0, "dy": 26, "label": {"zh-HK": "武漢", "zh-CN": "武汉", "en": "Wuhan"} },
+        { "type": "site", "x": 268, "y": 145, "dx": 11, "dy": 6, "label": {"zh-HK": "南京", "zh-CN": "南京", "en": "Nanjing"} },
+        { "type": "site", "x": 240, "y": 41, "dx": 11, "dy": 6, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} },
+        { "type": "site", "x": 296, "y": 237, "dx": 10, "dy": 5, "label": {"zh-HK": "台北", "zh-CN": "台北", "en": "Taipei"} },
+        { "type": "water", "x": 258, "y": 298, "dx": 0, "dy": 0, "label": {"zh-HK": "台灣海峽", "zh-CN": "台湾海峡", "en": "Taiwan Strait"} }
+      ],
+      "paths": []
+    }
+  ],
+  "map-prc": [
+    {
+      "topicId": "prc-to-1978",
+      "section": "hk-since-1949",
+      "base": "estuary",
+      "label": { "zh-HK": "東江水", "zh-CN": "东江水", "en": "Dongjiang water" },
+      "era": { "zh-HK": "1965 年起", "zh-CN": "1965 年起", "en": "From 1965" },
+      "title": { "zh-HK": "東江水如何到達香港？", "zh-CN": "东江水如何到达香港？", "en": "How does Dongjiang water reach Hong Kong?" },
+      "reading": { "zh-HK": "東深供水工程從東江取水，經東莞輸往深圳水庫，再供應香港。箭頭表示調水方向，沿途要靠泵站提升水位。", "zh-CN": "东深供水工程从东江取水，经东莞输往深圳水库，再供应香港。箭头表示调水方向，沿途要靠泵站提升水位。", "en": "The Dongjiang–Shenzhen scheme transfers water from the East River through Dongguan to Shenzhen Reservoir and then to Hong Kong. Arrows indicate the transfer. Pumping stations lift water along the way." },
+      "question": { "zh-HK": "只靠香港本地的雨量，能否判斷供水量？", "zh-CN": "只靠香港本地的雨量，能否判断供水量？", "en": "Can Hong Kong’s rainfall alone tell us how much water is available?" },
+      "answer": { "zh-HK": "還要看東江流域的來水、輸水設施和水庫蓄水量。", "zh-CN": "还要看东江流域的来水、输水设施和水库蓄水量。", "en": "Supply also depends on the East River catchment, transfer facilities and reservoir storage." },
+      "points": [
+        { "type": "site", "x": 156, "y": 62, "dx": -10, "dy": 6, "label": {"zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou"} },
+        { "type": "site", "x": 249, "y": 81, "dx": -10, "dy": 7, "label": {"zh-HK": "東莞", "zh-CN": "东莞", "en": "Dongguan"} },
+        { "type": "water", "x": 306, "y": 54, "dx": 0, "dy": 0, "label": {"zh-HK": "東江", "zh-CN": "东江", "en": "East River"} },
+        { "type": "site", "x": 320, "y": 174, "dx": -11, "dy": -3, "label": {"zh-HK": "深圳水庫", "zh-CN": "深圳水库", "en": "Shenzhen Res."} },
+        { "type": "site", "x": 317, "y": 218, "dx": -10, "dy": 12, "label": {"zh-HK": "香港", "zh-CN": "香港", "en": "Hong Kong"} }
+      ],
+      "paths": [
+        { "type": "river", "d": "M389 70 Q340 63 314 82 T249 81" },
+        { "type": "move", "d": "M314 82 Q295 113 317 165" },
+        { "type": "move", "d": "M320 182 L317 211" }
+      ]
+    },
+    {
+      "topicId": "reform-opening",
+      "section": "hk-reform-role",
+      "base": "estuary",
+      "label": { "zh-HK": "珠三角分工", "zh-CN": "珠三角分工", "en": "Delta production" },
+      "era": { "zh-HK": "1980 至 1990 年代", "zh-CN": "1980 至 1990 年代", "en": "1980s–1990s" },
+      "title": { "zh-HK": "一張訂單跨越兩地", "zh-CN": "一张订单跨越两地", "en": "One order, two places" },
+      "reading": { "zh-HK": "部分香港廠商把生產工序遷到深圳或東莞，香港辦事處接單和安排出口。虛線表示貨物往來，實際運輸有多條路線。", "zh-CN": "部分香港厂商把生产工序迁到深圳或东莞，香港办事处接单和安排出口。虚线表示货物往来，实际运输有多条路线。", "en": "Some Hong Kong manufacturers moved production to Shenzhen or Dongguan. Their Hong Kong offices took orders and arranged exports. Dashed lines show trading links, which used a variety of routes." },
+      "question": { "zh-HK": "香港公司為何能與珠江口東岸的工廠密切聯繫？", "zh-CN": "香港公司为何能与珠江口东岸的工厂密切联系？", "en": "Why could Hong Kong firms stay in close contact with factories east of the estuary?" },
+      "answer": { "zh-HK": "深圳與香港相連，東莞在深圳以北，公路可連接工廠和香港港口。", "zh-CN": "深圳与香港相连，东莞在深圳以北，公路可连接工厂和香港港口。", "en": "Shenzhen adjoins Hong Kong and Dongguan lies to its north. Roads could connect factories to Hong Kong’s port." },
+      "points": [
+        { "type": "site", "x": 156, "y": 62, "dx": -10, "dy": 6, "label": {"zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou"} },
+        { "type": "site", "x": 249, "y": 81, "dx": 10, "dy": 5, "label": {"zh-HK": "東莞", "zh-CN": "东莞", "en": "Dongguan"} },
+        { "type": "site", "x": 306, "y": 184, "dx": -12, "dy": 6, "label": {"zh-HK": "深圳", "zh-CN": "深圳", "en": "Shenzhen"} },
+        { "type": "site", "x": 327, "y": 239, "dx": 0, "dy": 26, "label": {"zh-HK": "香港", "zh-CN": "香港", "en": "Hong Kong"} },
+        { "type": "site", "x": 208, "y": 252, "dx": -10, "dy": 6, "label": {"zh-HK": "澳門", "zh-CN": "澳门", "en": "Macao"} },
+        { "type": "water", "x": 151, "y": 191, "dx": 0, "dy": 0, "label": {"zh-HK": "珠江口", "zh-CN": "珠江口", "en": "Pearl estuary"} }
+      ],
+      "paths": [
+        { "type": "trade", "d": "M249 81 Q254 151 306 184 L327 239" }
+      ]
+    }
+  ]
+}

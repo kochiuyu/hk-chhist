@@ -1,4 +1,9 @@
-import atlas from '../data/s1/maps.json';
+import s1Maps from '../data/s1/maps.json';
+import s2Maps from '../data/s2/maps.json';
+import s3Maps from '../data/s3/maps.json';
+import s1Tables from '../data/s1/tables.json';
+import s2Tables from '../data/s2/tables.json';
+import s3Tables from '../data/s3/tables.json';
 import curriculumJson from '../data/curriculum.json';
 import uiJson from '../data/ui.json';
 import s1PeriodsJson from '../data/s1/periods.json';
@@ -27,6 +32,7 @@ import type {
   GlossaryTerm,
   GradeId,
   Locale,
+  LessonTable,
   PeriodContent,
   QuizQuestion,
   QuizSet,
@@ -39,7 +45,9 @@ import type {
 export const curriculum = curriculumJson as CurriculumFile;
 export const ui = uiJson as Record<string, Record<Locale, string>>;
 
-export const studyMaps = atlas as Record<string, StudyMap[]>;
+const tables: LessonTable[] = [...s1Tables, ...s2Tables, ...s3Tables];
+export const tablesByTopic = new Map(tables.map((table) => [table.topicId, table]));
+export const studyMaps = { ...s1Maps, ...s2Maps, ...s3Maps } as Record<string, StudyMap[]>;
 export const mapsByTopic = new Map(Object.values(studyMaps).flat().map((map) => [map.topicId, map]));
 export const s1Periods = s1PeriodsJson as PeriodContent[];
 export const s1Topics = s1TopicsJson as TopicContent[];

@@ -2,7 +2,7 @@
 import MapDrawing from './MapDrawing.astro';
 import QuizProgress from './QuizProgress.astro';
 import { localeHref } from '../lib/i18n';
-import { topicPath, lessonLabel, mapsByTopic, uiText } from '../lib/data';
+import { getPeriod, topicPath, lessonLabel, mapsByTopic, uiText } from '../lib/data';
 import type { Locale, QuizQuestion } from '../lib/types';
 
 interface Props {
@@ -41,12 +41,30 @@ const base = import.meta.env.BASE_URL;
   )}
   <div id="questions">
     {questions.map((question, index) => {
+      const { image } = question;
       const map = question.map && mapsByTopic.get(question.topicId);
       const answer = question.options[question.answer][locale];
       const noteHref = `${localeHref(locale, topicPath(question.periodId, question.topicId), base)}#${question.noteAnchor}`;
       return (
         <fieldset id={question.id} class="quiz-q" tabindex="-1" hidden={review} data-quiz-q data-qid={question.id} data-answer={String(question.answer)} data-choose={uiText('chooseFirst', locale)} data-correct-text={uiText('correct', locale)} data-incorrect-text={uiText('incorrect', locale)}>
           <legend><span data-number>{index + 1}</span>. {question.stem[locale]}</legend>
+          {image && (
+            <figure class="quiz-picture">
+              <a href={base + image.file} title={uiText('openPicture', locale)}>
+                <img src={base + image.file} width={image.width} height={image.height} loading="lazy"
+                  alt={image.caption[locale]} />
+                <span class="no-print">{uiText('openPicture', locale)} ↗</span>
+              </a>
+              <figcaption>
+                <span aria-hidden="true">{image.caption[locale]}</span>
+                <small>
+                  <a href={image.url}>{image.credit}</a> · {image.licenseUrl
+                    ? <a href={image.licenseUrl}>{image.license}</a>
+                    : uiText('publicDomain', locale)}
+                </small>
+              </figcaption>
+            </figure>
+          )}
           {map && (
             <figure class="quiz-map">
               <figcaption id={`${question.id}-title`}>
@@ -91,7 +109,7 @@ const base = import.meta.env.BASE_URL;
           <div class="quiz-explain" data-explain hidden>
             <div class="right-answer"><strong>{uiText('rightAnswer', locale)}</strong> · <span class="choice-letter">{String.fromCharCode(65 + question.answer)}. </span>{answer}</div>
             <p>{question.explanation[locale]}</p>
-            {map && <a href={`${localeHref(locale, `s1/${question.periodId}`, base)}#map-${question.topicId}`}>{uiText('atlasTopic', locale)} →</a>}
+            {map && <a href={`${localeHref(locale, `${getPeriod(question.periodId).grade}/${question.periodId}`, base)}#map-${question.topicId}`}>{uiText('atlasTopic', locale)} →</a>}
             <p class="no-print"><a href={noteHref}>{uiText('seeNotes', locale)}</a> · {lessonLabel(question.topicId, locale)}</p>
             <a class="continue no-print" href="#quiz-results" data-continue
               data-next={uiText('nextQuestion', locale)} data-results={uiText('viewResults', locale)}></a>
@@ -133,6 +151,12 @@ const base = import.meta.env.BASE_URL;
   .quiz-explain a { font-weight: 600; }
   .quiz-q { min-inline-size: 0; scroll-margin-top: 2rem; }
   .quiz-q:target { border-color: var(--brick); }
+  .quiz-picture { max-width: 33rem; margin: 0.5rem auto 1.25rem; }
+  .quiz-picture > a { display: block; text-align: end; }
+  .quiz-picture img { display: block; width: 100%; height: auto; max-height: 22rem; object-fit: contain; background: #eee8db; }
+  .quiz-picture > a span { font-size: 0.92rem; font-weight: 600; }
+  .quiz-picture figcaption { margin-top: 0.45rem; line-height: 1.5; }
+  .quiz-picture small { display: block; margin-top: 0.2rem; overflow-wrap: anywhere; }
   .quiz-map { max-width: 31rem; margin: 0.35rem auto 1rem; }
   .quiz-map figcaption { margin-bottom: 0.35rem; color: var(--teal); font-size: 0.95rem; }
   .source {
@@ -168,6 +192,7 @@ const base = import.meta.env.BASE_URL;
     :global([data-print-mode]) .quiz-feedback,
     :global([data-print-mode="worksheet"]) .quiz-explain,
     :global([data-print-mode="answers"]) .source,
+    :global([data-print-mode="answers"]) .quiz-picture,
     :global([data-print-mode="answers"]) .quiz-map,
     :global([data-print-mode="answers"]) .quiz-options,
     :global([data-print-mode="answers"]) .quiz-explain a { display: none; }
@@ -177,7 +202,9 @@ const base = import.meta.env.BASE_URL;
     :global([data-print-mode="answers"]) .quiz-explain,
     :global([data-print-mode="answers"]) .right-answer { display: block !important; }
     :global([data-print-mode="answers"]) .quiz-explain { padding: 0 0.45rem; background: white; margin: 0; }
-    .quiz-map { float: left; width: 46%; margin: 0 1rem 0 0; }
+    .quiz-picture img { max-height: 45mm; }
+    .quiz-picture figcaption { font-size: 9pt; }
+    .quiz-picture, .quiz-map { float: left; width: 46%; margin: 0 1rem 0 0; }
     .quiz-map figcaption { font-size: 9pt; }
     .quiz-map + .quiz-options { padding-top: 1.5rem; }
     .source { margin: 0.2rem 0 0.5rem; padding: 0.35rem 0.65rem; }

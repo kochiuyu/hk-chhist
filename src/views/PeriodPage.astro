@@ -62,9 +62,13 @@ const quiz = getQuizSet(periodQuizId(periodId));
     <button type="button" data-print>{uiText('print', locale)}</button>
   </nav>
 
-  {period.grade === 's1'
-    ? <MapFigure locale={locale} periodId={period.id} mapId={content.mapId} />
-    : <PeriodMap locale={locale} mapId={content.mapId} />}
+  <MapFigure locale={locale} periodId={period.id} mapId={content.mapId} />
+  {period.grade !== 's1' && (
+    <details data-print-expand>
+      <summary>{uiText('schematicMap', locale)}</summary>
+      <PeriodMap locale={locale} mapId={content.mapId} />
+    </details>
+  )}
 
   <h2 id="topics">{uiText('topics', locale)}</h2>
   <ul class="grid">

@@ -1,6 +1,6 @@
 ---
 import MapDrawing from './MapDrawing.astro';
-import { studyMaps, uiText } from '../lib/data';
+import { getPeriod, studyMaps, uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
 import type { Locale } from '../lib/types';
 
@@ -12,6 +12,7 @@ interface Props {
 
 const { locale, periodId, mapId } = Astro.props;
 const base = import.meta.env.BASE_URL;
+const { grade } = getPeriod(periodId);
 const maps = studyMaps[mapId];
 ---
 <section id="map" class="atlas" aria-labelledby="atlas-title">
@@ -23,7 +24,7 @@ const maps = studyMaps[mapId];
   </nav>
   {maps.map((map) => {
     const id = `map-${map.topicId}`;
-    const lesson = localeHref(locale, `s1/${periodId}/${map.topicId}`, base);
+    const lesson = localeHref(locale, `${grade}/${periodId}/${map.topicId}`, base);
     const places = map.points.filter((point) => ['site', 'capital', 'battle'].includes(point.type));
     return (
       <figure id={id} class="map-view" data-map-view aria-labelledby={`${id}-title`}>

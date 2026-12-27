@@ -122,7 +122,26 @@ export interface TimelineEvent {
   noteAnchor?: string;
 }
 
+export interface LessonTable {
+  topicId: string;
+  section: string;
+  title: Localized;
+  headers: Localized[];
+  rows: Localized[][];
+  detail: Localized;
+}
+
 export interface QuizQuestion {
+  image?: {
+    file: string;
+    width: number;
+    height: number;
+    caption: Localized;
+    credit: string;
+    url: string;
+    license: string;
+    licenseUrl?: string;
+  };
   map?: boolean;
   source?: {
     citation: Localized;

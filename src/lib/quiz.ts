@@ -125,7 +125,15 @@ function quiz(root: HTMLElement) {
   if (printing) {
     printing.hidden = false;
     printing.querySelectorAll<HTMLButtonElement>('[data-print-quiz]').forEach((button) => {
-      button.addEventListener('click', () => {
+      button.addEventListener('click', async () => {
+        // Offscreen pictures may still be waiting for a scroll when a worksheet is requested.
+        if (button.dataset.printQuiz === 'worksheet') {
+          const images = root.querySelectorAll<HTMLImageElement>('[data-quiz-q]:not([hidden]) img');
+          await Promise.allSettled(Array.from(images, (image) => {
+            image.loading = 'eager';
+            return image.decode();
+          }));
+        }
         document.documentElement.dataset.printMode = button.dataset.printQuiz;
         window.print();
       });

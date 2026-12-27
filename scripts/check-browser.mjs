@@ -8,8 +8,8 @@ import { chromium } from 'playwright-core';
 
 const executablePath = process.env.CHROMIUM_PATH || ['/usr/bin/chromium', '/usr/bin/google-chrome'].find(existsSync);
 const data = (name, grade = 's1') => JSON.parse(readFileSync(`src/data/${grade}/${name}.json`, 'utf8'));
-const periods = data('periods');
 const grades = ['s1', 's2', 's3'];
+const periods = grades.flatMap((grade) => data('periods', grade).map((period) => ({ ...period, grade })));
 const topics = grades.flatMap((grade) => data('topics', grade).map((topic) => ({ ...topic, grade })));
 const figures = grades.flatMap((grade) => data('figures', grade));
 const glossary = grades.flatMap((grade) => data('glossary', grade));
@@ -18,7 +18,7 @@ const lookupExamples = [
   ['s2/qing/qing-external-internal/', 'jiawu-nt', 'new-territories-lease'],
   ['s3/prc/reform-opening/', 'handover-basic-law', 'basic-law'],
 ];
-const atlas = data('maps');
+const atlas = Object.assign({}, ...grades.map((grade) => data('maps', grade)));
 const { questions } = data('quizzes');
 const errors = [];
 // Astro can report the requested port even if it falls back to another one.
@@ -48,7 +48,7 @@ async function checkWidth(page) {
 
 async function checkMaps(page, root) {
   for (const period of periods) {
-    await page.goto(`${root}s1/${period.id}/`);
+    await page.goto(`${root}${period.grade}/${period.id}/`);
     for (const map of atlas[period.mapId]) {
       const id = 'map-' + map.topicId;
       await page.locator(`[data-map-switch][href="#${id}"]`).press('Enter');
@@ -81,6 +81,11 @@ async function checkTermLinks(page, root, width) {
     for (const topic of topics) {
       await page.goto(`${root}${topic.grade}/${topic.periodId}/${topic.id}/`);
       await checkWidth(page);
+      assert.equal(await page.locator('.study-table tbody tr').count(), 3);
+      const image = page.locator(`#q-photo-${topic.id} img`);
+      await image.evaluate((img) => { img.loading = 'eager'; return img.decode(); });
+      assert(await image.evaluate((img) => img.naturalWidth === Number(img.getAttribute('width'))));
+      assert(await page.locator(`#q-map-${topic.id} .quiz-map`).isVisible());
       const links = await page.locator('a[data-term]').evaluateAll((nodes) => nodes.map((node) => {
         const dialog = document.getElementById(node.getAttribute('aria-controls'));
         return {
@@ -169,7 +174,7 @@ async function checkGradeNavigation(page, root) {
     assert(page.url().endsWith(`/${grade}/${first.periodId}/${first.topicId}/#${first.noteAnchor}`));
     await checkWidth(page);
     await page.locator('.shortcuts a').first().click();
-    assert(await page.locator('#map svg').isVisible());
+    assert(await page.locator(`#map-${first.topicId} svg`).isVisible());
     await checkWidth(page);
     for (const name of ['timeline', 'figures', 'glossary']) {
       await page.goto(root + name + '/');
@@ -287,6 +292,20 @@ async function checkPrinting(page, root) {
   await page.emulateMedia({ media: 'screen' });
   assert(await first.locator('input').first().isChecked());
   assert(await first.locator('[data-explain]').isVisible());
+
+  await page.goto(root + 'revision/s2-pictures/');
+  await page.evaluate(() => { window.print = () => {}; });
+  await page.locator('[data-print-quiz=worksheet]').click();
+  await page.waitForSelector('html[data-print-mode=worksheet]');
+  await page.emulateMedia({ media: 'print' });
+  const images = page.locator('.quiz-picture img:visible');
+  assert.equal(await images.count(), data('topics', 's2').length);
+  assert(await images.evaluateAll((nodes) => nodes.every((img) => img.naturalWidth > 0)));
+  await page.emulateMedia({ media: 'screen' });
+  await page.locator('[data-print-quiz=answers]').click();
+  await page.emulateMedia({ media: 'print' });
+  assert.equal(await images.count(), 0);
+  await page.emulateMedia({ media: 'screen' });
 }
 
 async function checkReview(page, root) {

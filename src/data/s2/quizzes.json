@@ -284,20 +284,467 @@
       ],
       "answer": 0,
       "explanation": { "zh-HK": "1898 年百日維新被慈禧政變中止，說明制度變革受到守舊勢力阻撓。", "zh-CN": "1898 年百日维新被慈禧政变中止，说明制度变革受到守旧势力阻挠。", "en": "The 1898 reform was ended by Cixi’s coup, showing conservative obstruction of institutional change." }
+    },
+    {
+      "id": "q-evidence-five-dynasties-song-unification",
+      "topicId": "five-dynasties-song-unification",
+      "periodId": "song-yuan",
+      "noteAnchor": "song-founding-policies",
+      "stem": { "zh-HK": "地方守將仍可自行留用全州稅收，將直接削弱哪一項安排？", "zh-CN": "地方守将仍可自行留用全州税收，将直接削弱哪一项安排？", "en": "A commander retains all prefectural taxes. Which policy is most directly weakened?" },
+      "options": [
+        { "zh-HK": "增加科舉名額", "zh-CN": "增加科举名额", "en": "Increasing examination places" },
+        { "zh-HK": "輪換中央官員", "zh-CN": "轮换中央官员", "en": "Rotating court officials" },
+        { "zh-HK": "集中財權", "zh-CN": "集中财权", "en": "Centralising revenue" },
+        { "zh-HK": "改革軍隊訓練", "zh-CN": "改革军队训练", "en": "Reforming military drills" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "控制地方餘財，可限制將領自行供養大批軍隊的能力。", "zh-CN": "控制地方余财，可限制将领自行供养大批军队的能力。", "en": "Control over surplus revenue limited a commander’s ability to finance a private force." }
+    },
+    {
+      "id": "q-photo-five-dynasties-song-unification",
+      "topicId": "five-dynasties-song-unification",
+      "periodId": "song-yuan",
+      "noteAnchor": "song-founding-policies",
+      "stem": { "zh-HK": "學生說塔名證明整座塔以鐵鑄造。應如何檢驗？", "zh-CN": "学生说塔名证明整座塔以铁铸造。应如何检验？", "en": "A student assumes its name proves it was cast in iron. How could we check?" },
+      "options": [
+        { "zh-HK": "只量度塔影長度", "zh-CN": "只量度塔影长度", "en": "Measure its shadow alone" },
+        { "zh-HK": "查考磚材和建築紀錄", "zh-CN": "查考砖材和建筑纪录", "en": "Examine materials and building records" },
+        { "zh-HK": "查宋初禁軍名冊", "zh-CN": "查宋初禁军名册", "en": "Consult guard registers" },
+        { "zh-HK": "只核對塔的樓層", "zh-CN": "只核对塔的楼层", "en": "Count storeys alone" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "開封即北宋都城汴京。琉璃磚色澤似鐵，俗稱容易使人誤解建材。", "zh-CN": "开封即北宋都城汴京。琉璃砖色泽似铁，俗称容易使人误解建材。", "en": "Kaifeng was the Song capital Bianjing. The iron-like colour of its glazed bricks gave the pagoda its popular name." },
+      "image": {
+        "file": "history/five-dynasties-song-unification.jpg",
+        "width": 960,
+        "height": 1440,
+        "caption": { "zh-HK": "開封鐵塔，北宋 1049 年建成，塔身由多層琉璃磚構成。", "zh-CN": "开封铁塔，北宋 1049 年建成，塔身由多层琉璃砖构成。", "en": "The Iron Pagoda of Kaifeng, built in 1049 under the Northern Song, is faced with glazed bricks." },
+        "credit": "Gary Todd",
+        "url": "https://commons.wikimedia.org/wiki/File:1049_AD_Iron_Pagoda,_Northern_Song_Dynasty,_Kaifeng_03.jpg",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    },
+    {
+      "id": "q-map-five-dynasties-song-unification",
+      "topicId": "five-dynasties-song-unification",
+      "periodId": "song-yuan",
+      "noteAnchor": "five-ten",
+      "stem": { "zh-HK": "從開封向西南進軍，越過山地進入四川盆地，目標是哪座都城？", "zh-CN": "从开封向西南进军，越过山地进入四川盆地，目标是哪座都城？", "en": "Which capital would an army reach by heading southwest from Kaifeng across the mountains into the Sichuan Basin?" },
+      "options": [
+        { "zh-HK": "太原", "zh-CN": "太原", "en": "Taiyuan" },
+        { "zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou" },
+        { "zh-HK": "金陵", "zh-CN": "金陵", "en": "Jinling" },
+        { "zh-HK": "成都", "zh-CN": "成都", "en": "Chengdu" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "成都在開封西南，金陵在東南，太原在西北，廣州則遠在南部海岸附近。", "zh-CN": "成都在开封西南，金陵在东南，太原在西北，广州则远在南部海岸附近。", "en": "Chengdu lies southwest, Jinling southeast and Taiyuan northwest. Guangzhou lies far to the south near the coast." },
+      "map": true
+    },
+    {
+      "id": "q-evidence-song-politics-economy",
+      "topicId": "song-politics-economy",
+      "periodId": "song-yuan",
+      "noteAnchor": "commerce-cities",
+      "stem": { "zh-HK": "哪項變化最可能令商人拒收紙幣？", "zh-CN": "哪项变化最可能令商人拒收纸币？", "en": "Which change would most likely make merchants refuse notes?" },
+      "options": [
+        { "zh-HK": "發行者屢次未能兌付", "zh-CN": "发行者屡次未能兑付", "en": "Repeated failure to redeem notes" },
+        { "zh-HK": "紙幣面額更易辨認", "zh-CN": "纸币面额更易辨认", "en": "Clearer denominations" },
+        { "zh-HK": "更多店舖接受紙幣", "zh-CN": "更多店舖接受纸币", "en": "More shops accepting notes" },
+        { "zh-HK": "運送鐵錢成本上升", "zh-CN": "运送铁钱成本上升", "en": "Higher costs of hauling iron coins" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "若不能換回承諾的價值，持有人便要承受損失，下一位商人也會猶豫。", "zh-CN": "若不能换回承诺的价值，持有人便要承受损失，下一位商人也会犹豫。", "en": "A holder could lose money if redemption failed. The next merchant would hesitate too." }
+    },
+    {
+      "id": "q-photo-song-politics-economy",
+      "topicId": "song-politics-economy",
+      "periodId": "song-yuan",
+      "noteAnchor": "commerce-cities",
+      "stem": { "zh-HK": "同學把它標作「北宋四川交子原件」。哪項修正最準確？", "zh-CN": "同学把它标作「北宋四川交子原件」。哪项修正最准确？", "en": "A label calls this an original Northern Song jiaozi from Sichuan. Which correction is sound?" },
+      "options": [
+        { "zh-HK": "票面有字便是金屬錢", "zh-CN": "票面有字便是金属钱", "en": "Writing makes it a metal coin" },
+        { "zh-HK": "交子和會子是同一張鈔票", "zh-CN": "交子和会子是同一张钞票", "en": "Jiaozi and huizi were the same note" },
+        { "zh-HK": "這是南宋會子的圖樣", "zh-CN": "这是南宋会子的图样", "en": "It depicts Southern Song huizi" },
+        { "zh-HK": "宋代從未使用紙幣", "zh-CN": "宋代从未使用纸币", "en": "The Song never used paper money" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "兩者都屬紙幣，但名稱、年代和流通背景有別。圖樣也不等同出土原件。", "zh-CN": "两者都属纸币，但名称、年代和流通背景有别。图样也不等同出土原件。", "en": "Both were paper money. They differed in date and use, and an illustration is distinct from a surviving original." },
+      "image": {
+        "file": "history/song-politics-economy.jpg",
+        "width": 318,
+        "height": 512,
+        "caption": { "zh-HK": "南宋會子圖樣，票面有邊框和多行文字。", "zh-CN": "南宋会子图样，票面有边框和多行文字。", "en": "An illustration of Southern Song huizi with a printed border and several lines of text." },
+        "credit": "John E. Sandrock",
+        "url": "https://commons.wikimedia.org/wiki/File:Hue-tzu_(Song_Dynasty_government_issue),_1023_-_John_E._Sandrock.jpg",
+        "license": "Public domain"
+      }
+    },
+    {
+      "id": "q-map-song-politics-economy",
+      "topicId": "song-politics-economy",
+      "periodId": "song-yuan",
+      "noteAnchor": "southern-trade-hk",
+      "stem": { "zh-HK": "哪個地點最適合觀察經珠江口前往廣州的商船？", "zh-CN": "哪个地点最适合观察经珠江口前往广州的商船？", "en": "Which place was best positioned to observe ships entering the Pearl River estuary for Guangzhou?" },
+      "options": [
+        { "zh-HK": "臨安", "zh-CN": "临安", "en": "Lin’an" },
+        { "zh-HK": "香港", "zh-CN": "香港", "en": "Hong Kong" },
+        { "zh-HK": "泉州", "zh-CN": "泉州", "en": "Quanzhou" },
+        { "zh-HK": "福州", "zh-CN": "福州", "en": "Fuzhou" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "香港位於珠江口東側。其餘三地都在更東北的海岸或附近。", "zh-CN": "香港位于珠江口东侧。其余三地都在更东北的海岸或附近。", "en": "Hong Kong lies on the eastern side of the estuary. The other places lie farther northeast along the coast." },
+      "map": true
+    },
+    {
+      "id": "q-evidence-yuan-governance",
+      "topicId": "yuan-governance",
+      "periodId": "song-yuan",
+      "noteAnchor": "mongol-rise",
+      "stem": { "zh-HK": "一份 1274 年的文書同時提到元朝和南宋，這是否矛盾？", "zh-CN": "一份 1274 年的文书同时提到元朝和南宋，这是否矛盾？", "en": "Could a document from 1274 refer to both Yuan and Southern Song?" },
+      "options": [
+        { "zh-HK": "可以，兩個政權當時並存", "zh-CN": "可以，两个政权当时并存", "en": "Yes, both powers existed" },
+        { "zh-HK": "不可以，當時明朝已建立", "zh-CN": "不可以，当时明朝已建立", "en": "No, Ming already ruled" },
+        { "zh-HK": "不可以，當時元朝尚未建立", "zh-CN": "不可以，当时元朝尚未建立", "en": "No, Yuan had yet to be founded" },
+        { "zh-HK": "不可以，南宋已在 1206 年滅亡", "zh-CN": "不可以，南宋已在 1206 年灭亡", "en": "No, Southern Song fell in 1206" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "1274 年在改國號與崖山海戰之間。", "zh-CN": "1274 年在改国号与崖山海战之间。", "en": "The date falls between the adoption of the Yuan title and the battle at Yamen." }
+    },
+    {
+      "id": "q-photo-yuan-governance",
+      "topicId": "yuan-governance",
+      "periodId": "song-yuan",
+      "noteAnchor": "yuan-ethnic",
+      "stem": { "zh-HK": "要比較元代不同文字怎樣表達同一內容，應取得甚麼？", "zh-CN": "要比较元代不同文字怎样表达同一内容，应取得什么？", "en": "What would help compare how different scripts conveyed the same text?" },
+      "options": [
+        { "zh-HK": "附近山脈的等高線", "zh-CN": "附近山脉的等高线", "en": "Contours of nearby mountains" },
+        { "zh-HK": "現代遊客的國籍統計", "zh-CN": "现代游客的国籍统计", "en": "Nationalities of current visitors" },
+        { "zh-HK": "只有台基的高度", "zh-CN": "只有台基的高度", "en": "Height of the platform alone" },
+        { "zh-HK": "門洞內各版本的拓本和譯文", "zh-CN": "门洞内各版本的拓本和译文", "en": "Rubbings and translations of each version" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "雲臺刻文包括漢文、藏文等。對讀內容有助研究文化交流，外觀照片則主要交代位置。", "zh-CN": "云台刻文包括汉文、藏文等。对读内容有助研究文化交流，外观照片则主要交代位置。", "en": "The inscriptions include Chinese and Tibetan. Comparing their texts reveals cultural exchange. The exterior view mainly shows the setting." },
+      "image": {
+        "file": "history/yuan-governance.jpg",
+        "width": 960,
+        "height": 582,
+        "caption": { "zh-HK": "北京居庸關的元代雲臺，台基中有拱門，門洞內留有多種文字的刻文。", "zh-CN": "北京居庸关的元代云台，台基中有拱门，门洞内留有多种文字的刻文。", "en": "The Yuan Cloud Platform at Juyongguan near Beijing has an arched passage with inscriptions in several scripts." },
+        "credit": "BabelStone",
+        "url": "https://commons.wikimedia.org/wiki/File:Yuntai_north_side.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "id": "q-map-yuan-governance",
+      "topicId": "yuan-governance",
+      "periodId": "song-yuan",
+      "noteAnchor": "mongol-rise",
+      "stem": { "zh-HK": "按圖中所示，由北至南應如何排列？", "zh-CN": "按图中所示，由北至南应如何排列？", "en": "Which sequence runs from north to south?" },
+      "options": [
+        { "zh-HK": "大都、崖山、臨安", "zh-CN": "大都、崖山、临安", "en": "Dadu, Yamen, Lin’an" },
+        { "zh-HK": "臨安、大都、崖山", "zh-CN": "临安、大都、崖山", "en": "Lin’an, Dadu, Yamen" },
+        { "zh-HK": "大都、臨安、崖山", "zh-CN": "大都、临安、崖山", "en": "Dadu, Lin’an, Yamen" },
+        { "zh-HK": "崖山、臨安、大都", "zh-CN": "崖山、临安、大都", "en": "Yamen, Lin’an, Dadu" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "大都在今天北京，臨安在今天杭州，崖山在珠江口以西。", "zh-CN": "大都在今天北京，临安在今天杭州，崖山在珠江口以西。", "en": "Dadu was at modern Beijing, Lin’an at Hangzhou and Yamen west of the Pearl River estuary." },
+      "map": true
+    },
+    {
+      "id": "q-evidence-ming-autocracy",
+      "topicId": "ming-autocracy",
+      "periodId": "ming",
+      "noteAnchor": "autocratic-measures",
+      "stem": { "zh-HK": "大學士擬了答覆，皇帝另作決定。哪項解釋最合理？", "zh-CN": "大学士拟了答复，皇帝另作决定。哪项解释最合理？", "en": "A grand secretary drafts a reply and the emperor changes it. What follows?" },
+      "options": [
+        { "zh-HK": "丞相一職已經恢復", "zh-CN": "丞相一职已经恢复", "en": "The chancellorship was restored" },
+        { "zh-HK": "草擬建議與作最後決定有別", "zh-CN": "草拟建议与作最后决定有别", "en": "Drafting advice differs from deciding" },
+        { "zh-HK": "大學士已取代皇帝", "zh-CN": "大学士已取代皇帝", "en": "The secretary replaced the emperor" },
+        { "zh-HK": "六部不再辦事", "zh-CN": "六部不再办事", "en": "The ministries ceased work" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "票擬為皇帝提供處理方案，建議本身未必成為命令。", "zh-CN": "票拟为皇帝提供处理方案，建议本身未必成为命令。", "en": "A draft supplied an option. It did not automatically become an order." }
+    },
+    {
+      "id": "q-photo-ming-autocracy",
+      "topicId": "ming-autocracy",
+      "periodId": "ming",
+      "noteAnchor": "late-yuan-founding",
+      "stem": { "zh-HK": "這張照片最適合配合哪項研究？", "zh-CN": "这张照片最适合配合哪项研究？", "en": "Which investigation best uses this photograph?" },
+      "options": [
+        { "zh-HK": "六部官員的俸祿", "zh-CN": "六部官员的俸禄", "en": "Ministry salaries" },
+        { "zh-HK": "丞相被廢的直接原因", "zh-CN": "丞相被废的直接原因", "en": "Why the chancellorship ended" },
+        { "zh-HK": "明太祖每天批閱多少奏章", "zh-CN": "明太祖每天批阅多少奏章", "en": "The number of memorials read each day" },
+        { "zh-HK": "城門如何集中管理出入", "zh-CN": "城门如何集中管理出入", "en": "How a gateway channels movement" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "門洞讓人車集中通過，便於查驗。今天所見有重建部分，研究明初原貌仍要查舊圖。", "zh-CN": "门洞让人车集中通过，便于查验。今天所见有重建部分，研究明初原貌仍要查旧图。", "en": "The gateway channels traffic for inspection. Reconstruction means that early plans are needed to establish its Ming appearance." },
+      "image": {
+        "file": "history/ming-autocracy.jpg",
+        "width": 960,
+        "height": 640,
+        "caption": { "zh-HK": "南京儀鳳門現貌，城牆中央有門洞，上方有城樓。", "zh-CN": "南京仪凤门现貌，城墙中央有门洞，上方有城楼。", "en": "The present Yifeng Gate in Nanjing has an opening through the wall and a tower above." },
+        "credit": "Farm",
+        "url": "https://commons.wikimedia.org/wiki/File:YiFeng_Gate_Nanjing.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
+    },
+    {
+      "id": "q-map-ming-autocracy",
+      "topicId": "ming-autocracy",
+      "periodId": "ming",
+      "noteAnchor": "late-yuan-founding",
+      "stem": { "zh-HK": "按圖推斷，遷都令哪一項工作更重要？", "zh-CN": "按图推断，迁都令哪一项工作更重要？", "en": "Which task grew more important after the move shown here?" },
+      "options": [
+        { "zh-HK": "維護南糧北運的水道", "zh-CN": "维护南粮北运的水道", "en": "Maintaining waterways for grain from the south" },
+        { "zh-HK": "把糧倉移到海外", "zh-CN": "把粮仓移到海外", "en": "Moving granaries overseas" },
+        { "zh-HK": "由海船直航濠州", "zh-CN": "由海船直航濠州", "en": "Sailing ocean ships directly to Haozhou" },
+        { "zh-HK": "把北方軍糧都運往南京", "zh-CN": "把北方军粮都运往南京", "en": "Sending all northern army supplies to Nanjing" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "新都遠離江南產糧區，確保長途水運暢通便更重要。", "zh-CN": "新都远离江南产粮区，确保长途水运畅通便更重要。", "en": "The new capital was far from southern grain fields, increasing the need for dependable long-distance transport." },
+      "map": true
+    },
+    {
+      "id": "q-evidence-ming-rise-fall",
+      "topicId": "ming-rise-fall",
+      "periodId": "ming",
+      "noteAnchor": "late-ming",
+      "stem": { "zh-HK": "災年減免部分賦稅，最直接能打斷哪一環？", "zh-CN": "灾年减免部分赋税，最直接能打断哪一环？", "en": "Which link could tax relief most directly weaken in a famine?" },
+      "options": [
+        { "zh-HK": "遠航需要造船", "zh-CN": "远航需要造船", "en": "Voyages requiring ships" },
+        { "zh-HK": "欠稅令農戶被迫逃亡", "zh-CN": "欠税令农户被迫逃亡", "en": "Arrears driving families to flee" },
+        { "zh-HK": "邊境戰事引起軍費上升", "zh-CN": "边境战事引起军费上升", "en": "War raising defence costs" },
+        { "zh-HK": "修城需要石料", "zh-CN": "修城需要石料", "en": "Walls requiring stone" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "減免可讓農戶留下更多口糧，並不會直接消除邊患。", "zh-CN": "减免可让农户留下更多口粮，并不会直接消除边患。", "en": "Relief leaves more food with households. Frontier dangers still require separate action." }
+    },
+    {
+      "id": "q-photo-ming-rise-fall",
+      "topicId": "ming-rise-fall",
+      "periodId": "ming",
+      "noteAnchor": "wall-beijing",
+      "stem": { "zh-HK": "選讀長城時，圖中哪項最有利守軍及早察覺敵情？", "zh-CN": "选读长城时，图中哪项最有利守军及早察觉敌情？", "en": "For the Great Wall elective, which visible feature helped early warning?" },
+      "options": [
+        { "zh-HK": "宮城內的朝會空間", "zh-CN": "宫城内的朝会空间", "en": "Palace assembly space" },
+        { "zh-HK": "低窪處的農田", "zh-CN": "低洼处的农田", "en": "Lowland fields" },
+        { "zh-HK": "山脊上的瞭望位置", "zh-CN": "山脊上的瞭望位置", "en": "Lookouts on high ridges" },
+        { "zh-HK": "遠洋船隻的航道", "zh-CN": "远洋船只的航道", "en": "Ocean shipping lanes" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "高地視野較遠，沿線塔樓可接力傳訊，但防守仍需要駐軍和糧餉。", "zh-CN": "高地视野较远，沿线塔楼可接力传讯，但防守仍需要驻军和粮饷。", "en": "Elevation improved sight lines and towers could relay signals. Defence still required troops and provisions." },
+      "image": {
+        "file": "history/ming-rise-fall.jpg",
+        "width": 960,
+        "height": 638,
+        "caption": { "zh-HK": "金山嶺長城沿山脊起伏，沿線分布多座敵樓。", "zh-CN": "金山岭长城沿山脊起伏，沿线分布多座敌楼。", "en": "The Great Wall at Jinshanling follows ridges with towers at intervals." },
+        "credit": "Severin.stalder",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "id": "q-map-ming-rise-fall",
+      "topicId": "ming-rise-fall",
+      "periodId": "ming",
+      "noteAnchor": "wall-beijing",
+      "stem": { "zh-HK": "哪一項最能解釋明朝為何要在北京附近重點設防？", "zh-CN": "哪一项最能解释明朝为何要在北京附近重点设防？", "en": "What best explains the concentration of defences near Beijing?" },
+      "options": [
+        { "zh-HK": "南京在長城以北", "zh-CN": "南京在长城以北", "en": "Nanjing lay north of the wall" },
+        { "zh-HK": "長城環繞整段海岸", "zh-CN": "长城环绕整段海岸", "en": "The wall enclosed the whole coast" },
+        { "zh-HK": "都城接近北方山口", "zh-CN": "都城接近北方山口", "en": "The capital was close to northern passes" },
+        { "zh-HK": "兩京之間只有海路", "zh-CN": "两京之间只有海路", "en": "The capitals were linked only by sea" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "北京和北面山口距離較短，守住關口有助阻止敵軍逼近都城。", "zh-CN": "北京和北面山口距离较短，守住关口有助阻止敌军逼近都城。", "en": "Beijing lay a short distance from the passes. Holding them helped keep hostile forces away from the capital." },
+      "map": true
+    },
+    {
+      "id": "q-evidence-qing-multiethnic",
+      "topicId": "qing-multiethnic",
+      "periodId": "qing",
+      "noteAnchor": "ethnic-policies",
+      "stem": { "zh-HK": "一地首領去世後，朝廷派外地官員接任，取消家族世襲。這最符合甚麼政策？", "zh-CN": "一地首领去世后，朝廷派外地官员接任，取消家族世袭。这最符合什么政策？", "en": "A chief dies and the court ends hereditary succession by sending an outside official. Which policy fits?" },
+      "options": [
+        { "zh-HK": "攤丁入畝", "zh-CN": "摊丁入亩", "en": "Merging poll and land taxes" },
+        { "zh-HK": "改土歸流", "zh-CN": "改土归流", "en": "Replacing hereditary chiefs" },
+        { "zh-HK": "遷界", "zh-CN": "迁界", "en": "Coastal evacuation" },
+        { "zh-HK": "文字獄", "zh-CN": "文字狱", "en": "Literary inquisitions" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "關鍵在任命權和職位能否世襲，其他三項分別涉及稅制、海防和思想控制。", "zh-CN": "关键在任命权和职位能否世袭，其他三项分别涉及税制、海防和思想控制。", "en": "Appointment and succession are decisive. The other policies concern tax, coastal defence and control of ideas." }
+    },
+    {
+      "id": "q-photo-qing-multiethnic",
+      "topicId": "qing-multiethnic",
+      "periodId": "qing",
+      "noteAnchor": "ethnic-policies",
+      "stem": { "zh-HK": "要查證皇帝在承德接見蒙古王公，應配合哪項資料？", "zh-CN": "要查证皇帝在承德接见蒙古王公，应配合哪项资料？", "en": "Which evidence could confirm meetings with Mongol princes at Chengde?" },
+      "options": [
+        { "zh-HK": "湖面的面積", "zh-CN": "湖面的面积", "en": "Lake area" },
+        { "zh-HK": "橋梁的石材成分", "zh-CN": "桥梁的石材成分", "en": "Stone composition" },
+        { "zh-HK": "記有日期和出席者的宮廷檔案", "zh-CN": "记有日期和出席者的宫廷档案", "en": "Dated court records naming visitors" },
+        { "zh-HK": "園內樹木的高度", "zh-CN": "园内树木的高度", "en": "Tree heights" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "園林照片能顯示環境。接見對象和議事內容則要從行程、奏摺等記錄查證。", "zh-CN": "园林照片能显示环境。接见对象和议事内容则要从行程、奏折等记录查证。", "en": "The grounds show the setting. Itineraries and memorials can identify visitors and business discussed." },
+      "image": {
+        "file": "history/qing-multiethnic.jpg",
+        "width": 960,
+        "height": 607,
+        "caption": { "zh-HK": "承德避暑山莊的湖面、橋梁和殿宇。", "zh-CN": "承德避暑山庄的湖面、桥梁和殿宇。", "en": "A lake, bridge and buildings at the Mountain Resort in Chengde." },
+        "credit": "xiquinhosilva",
+        "url": "https://commons.wikimedia.org/wiki/File:Chengde_Mountain_Resort_22944-Chengde_(44830038471).jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    },
+    {
+      "id": "q-map-qing-multiethnic",
+      "topicId": "qing-multiethnic",
+      "periodId": "qing",
+      "noteAnchor": "coastal-evacuation",
+      "stem": { "zh-HK": "哪種遷移最符合圖中政策？", "zh-CN": "哪种迁移最符合图中政策？", "en": "Which movement best fits this policy?" },
+      "options": [
+        { "zh-HK": "從沿海村落搬往內陸", "zh-CN": "从沿海村落搬往内陆", "en": "From a coastal village inland" },
+        { "zh-HK": "由內陸遷到海港", "zh-CN": "由内陆迁到海港", "en": "From inland to a harbour" },
+        { "zh-HK": "從香港乘船移居海外", "zh-CN": "从香港乘船移居海外", "en": "From Hong Kong overseas by ship" },
+        { "zh-HK": "從廣州搬到離島", "zh-CN": "从广州搬到离岛", "en": "From Guangzhou to an island" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "遷界令要求沿岸居民離開海邊，目的是隔斷陸地和海上勢力的聯繫。", "zh-CN": "迁界令要求沿岸居民离开海边，目的是隔断陆地和海上势力的联系。", "en": "The order moved residents away from the shore to separate land communities from forces at sea." },
+      "map": true
+    },
+    {
+      "id": "q-evidence-qing-external-internal",
+      "topicId": "qing-external-internal",
+      "periodId": "qing",
+      "noteAnchor": "opium-wars-hk",
+      "stem": { "zh-HK": "某村位於界限街以北、深圳河以南，哪份文件最直接影響它？", "zh-CN": "某村位于界限街以北、深圳河以南，哪份文件最直接影响它？", "en": "Which document most directly affected a village north of Boundary Street and south of the Shenzhen River?" },
+      "options": [
+        { "zh-HK": "《南京條約》", "zh-CN": "《南京条约》", "en": "Treaty of Nanjing" },
+        { "zh-HK": "《馬關條約》", "zh-CN": "《马关条约》", "en": "Treaty of Shimonoseki" },
+        { "zh-HK": "1860 年《北京條約》", "zh-CN": "1860 年《北京条约》", "en": "The 1860 Convention of Beijing" },
+        { "zh-HK": "1898 年專條", "zh-CN": "1898 年专条", "en": "The 1898 convention" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "村落在 1860 年割讓範圍以北，屬於後來租借的地區。", "zh-CN": "村落在 1860 年割让范围以北，属于后来租借的地区。", "en": "The village lay beyond the 1860 cession in the area subsequently leased." }
+    },
+    {
+      "id": "q-photo-qing-external-internal",
+      "topicId": "qing-external-internal",
+      "periodId": "qing",
+      "noteAnchor": "opium-wars-hk",
+      "stem": { "zh-HK": "要檢驗畫中的繁忙景象能否代表全年，應查甚麼？", "zh-CN": "要检验画中的繁忙景象能否代表全年，应查什么？", "en": "How could we test whether the busy scene was typical throughout the year?" },
+      "options": [
+        { "zh-HK": "畫家使用的顏料", "zh-CN": "画家使用的颜料", "en": "Pigments used" },
+        { "zh-HK": "各月船舶進出港紀錄", "zh-CN": "各月船舶进出港纪录", "en": "Monthly shipping returns" },
+        { "zh-HK": "畫框的尺寸", "zh-CN": "画框的尺寸", "en": "Frame dimensions" },
+        { "zh-HK": "同一幅畫的多張複製品", "zh-CN": "同一幅画的多张复制品", "en": "Copies of the same painting" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "畫家會選擇構圖和時刻。按月比較船數，可判斷有沒有季節差異。", "zh-CN": "画家会选择构图和时刻。按月比较船数，可判断有没有季节差异。", "en": "The artist selected a scene. Monthly vessel counts can reveal seasonal differences." },
+      "image": {
+        "file": "history/qing-external-internal.jpg",
+        "width": 955,
+        "height": 402,
+        "caption": { "zh-HK": "十九世紀描繪香港島維多利亞城的畫作，港內有多艘帆船。", "zh-CN": "十九世纪描绘香港岛维多利亚城的画作，港内有多艘帆船。", "en": "A nineteenth-century view of Victoria on Hong Kong Island shows sailing vessels in the harbour." },
+        "credit": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:City_of_Victoria.jpg",
+        "license": "Public domain"
+      }
+    },
+    {
+      "id": "q-map-qing-external-internal",
+      "topicId": "qing-external-internal",
+      "periodId": "qing",
+      "noteAnchor": "taiping",
+      "stem": { "zh-HK": "從武昌出發的船隊順長江而下，最接近哪一個目標？", "zh-CN": "从武昌出发的船队顺长江而下，最接近哪一个目标？", "en": "Which target could a fleet reach by sailing downstream from Wuchang?" },
+      "options": [
+        { "zh-HK": "北京", "zh-CN": "北京", "en": "Beijing" },
+        { "zh-HK": "長沙", "zh-CN": "长沙", "en": "Changsha" },
+        { "zh-HK": "金田", "zh-CN": "金田", "en": "Jintian" },
+        { "zh-HK": "南京", "zh-CN": "南京", "en": "Nanjing" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "南京位於武昌下游。長沙在湖南，金田在廣西，北京則遠離長江流域。", "zh-CN": "南京位于武昌下游。长沙在湖南，金田在广西，北京则远离长江流域。", "en": "Nanjing lies downstream. Changsha is in Hunan, Jintian in Guangxi and Beijing well outside the Yangzi basin." },
+      "map": true
+    },
+    {
+      "id": "q-evidence-late-qing-reforms",
+      "topicId": "late-qing-reforms",
+      "periodId": "qing",
+      "noteAnchor": "self-strengthening",
+      "stem": { "zh-HK": "一名 1906 年的青年無法再循舊科舉取得功名，直接原因是甚麼？", "zh-CN": "一名 1906 年的青年无法再循旧科举取得功名，直接原因是什么？", "en": "Why could a student in 1906 no longer gain a degree through the old examinations?" },
+      "options": [
+        { "zh-HK": "新政廢除科舉", "zh-CN": "新政废除科举", "en": "Abolition under the New Policies" },
+        { "zh-HK": "船政局開始造船", "zh-CN": "船政局开始造船", "en": "Shipbuilding at Fuzhou" },
+        { "zh-HK": "甲午海戰爆發", "zh-CN": "甲午海战爆发", "en": "The outbreak of the Sino-Japanese War" },
+        { "zh-HK": "戊戌政變恢復舊制", "zh-CN": "戊戌政变恢复旧制", "en": "The coup of 1898" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "科舉在 1905 年廢除，傳統考試途徑因而中斷，新式學堂的重要性上升。", "zh-CN": "科举在 1905 年废除，传统考试途径因而中断，新式学堂的重要性上升。", "en": "The 1905 abolition closed the old examination route and gave modern schools greater importance." }
+    },
+    {
+      "id": "q-photo-late-qing-reforms",
+      "topicId": "late-qing-reforms",
+      "periodId": "qing",
+      "noteAnchor": "self-strengthening",
+      "stem": { "zh-HK": "船廠靠近可通航河道有何便利？", "zh-CN": "船厂靠近可通航河道有何便利？", "en": "What practical advantage did a navigable river offer the shipyard?" },
+      "options": [
+        { "zh-HK": "船體不用維修", "zh-CN": "船体不用维修", "en": "Preventing all repairs" },
+        { "zh-HK": "可以省去所有機器", "zh-CN": "可以省去所有机器", "en": "Eliminating machinery" },
+        { "zh-HK": "無須培訓造船工人", "zh-CN": "无须培训造船工人", "en": "Avoiding worker training" },
+        { "zh-HK": "便於運入重型物料和新船下水", "zh-CN": "便于运入重型物料和新船下水", "en": "Moving heavy supplies and launching vessels" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "水路便於大件貨物進出，船舶可由船廠駛往海口。", "zh-CN": "水路便于大件货物进出，船舶可由船厂驶往海口。", "en": "The river carried bulky supplies and connected newly launched vessels to the sea." },
+      "image": {
+        "file": "history/late-qing-reforms.jpg",
+        "width": 690,
+        "height": 474,
+        "caption": { "zh-HK": "約 1880 年的福州馬尾船政局，廠房和煙囪靠近河岸。", "zh-CN": "约 1880 年的福州马尾船政局，厂房和烟囱靠近河岸。", "en": "The Mawei shipyard near Fuzhou around 1880, with workshops and a chimney near the bank." },
+        "credit": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Foochow_arsenal_in_Mawei.jpg",
+        "license": "Public domain"
+      }
+    },
+    {
+      "id": "q-map-late-qing-reforms",
+      "topicId": "late-qing-reforms",
+      "periodId": "qing",
+      "noteAnchor": "self-strengthening",
+      "stem": { "zh-HK": "哪項地理條件尤其有利於福州船政局試航新船？", "zh-CN": "哪项地理条件尤其有利于福州船政局试航新船？", "en": "Which feature particularly helped Fuzhou Navy Yard test new ships?" },
+      "options": [
+        { "zh-HK": "沿閩江可出海", "zh-CN": "沿闽江可出海", "en": "Access to the sea via the Min" },
+        { "zh-HK": "位於北京城內", "zh-CN": "位于北京城内", "en": "A site inside Beijing" },
+        { "zh-HK": "位處長江上游", "zh-CN": "位处长江上游", "en": "A site on the upper Yangzi" },
+        { "zh-HK": "緊接北方草原", "zh-CN": "紧接北方草原", "en": "Proximity to northern grasslands" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "船廠在福州馬尾，船隻可沿閩江駛往海上試航。", "zh-CN": "船厂在福州马尾，船只可沿闽江驶往海上试航。", "en": "Ships built at Mawei in Fuzhou could sail down the Min for sea trials." },
+      "map": true
     }
   ],
   "sets": [
     { "id": "s2-mixed", "kind": "s2", "title": { "zh-HK": "中二綜合自測", "zh-CN": "中二综合自测", "en": "S2 mixed self-check" }, "questionIds": ["q-five-2", "q-song-1", "q-song-3", "q-yuan-1", "q-mingauto-2", "q-mingrise-1", "q-qingmulti-2", "q-qingext-1", "q-qingext-3", "q-reform-1"] },
-    { "id": "period-song-yuan", "kind": "period", "periodId": "song-yuan", "title": { "zh-HK": "宋元自測", "zh-CN": "宋元自测", "en": "Song-Yuan self-check" }, "questionIds": ["q-five-1", "q-five-2", "q-song-1", "q-song-2", "q-song-3", "q-yuan-1", "q-yuan-2"] },
-    { "id": "period-ming", "kind": "period", "periodId": "ming", "title": { "zh-HK": "明自測", "zh-CN": "明自测", "en": "Ming self-check" }, "questionIds": ["q-mingauto-1", "q-mingauto-2", "q-mingrise-1", "q-mingrise-2", "q-mingrise-3"] },
-    { "id": "period-qing", "kind": "period", "periodId": "qing", "title": { "zh-HK": "清自測", "zh-CN": "清自测", "en": "Qing self-check" }, "questionIds": ["q-qingmulti-1", "q-qingmulti-2", "q-qingext-1", "q-qingext-2", "q-qingext-3", "q-reform-1", "q-reform-2"] },
-    { "id": "topic-five-dynasties-song-unification", "kind": "topic", "periodId": "song-yuan", "topicId": "five-dynasties-song-unification", "title": { "zh-HK": "五代的興替與宋的統一", "zh-CN": "五代的兴替与宋的统一", "en": "Five Dynasties and Song unification" }, "questionIds": ["q-five-1", "q-five-2"] },
-    { "id": "topic-song-politics-economy", "kind": "topic", "periodId": "song-yuan", "topicId": "song-politics-economy", "title": { "zh-HK": "兩宋政治及經濟的發展", "zh-CN": "两宋政治及经济的发展", "en": "Song politics and economy" }, "questionIds": ["q-song-1", "q-song-2", "q-song-3"] },
-    { "id": "topic-yuan-governance", "kind": "topic", "periodId": "song-yuan", "topicId": "yuan-governance", "title": { "zh-HK": "元朝的統治", "zh-CN": "元朝的统治", "en": "Yuan governance" }, "questionIds": ["q-yuan-1", "q-yuan-2"] },
-    { "id": "topic-ming-autocracy", "kind": "topic", "periodId": "ming", "topicId": "ming-autocracy", "title": { "zh-HK": "明代的君主集權政治", "zh-CN": "明代的君主集权政治", "en": "Ming autocracy" }, "questionIds": ["q-mingauto-1", "q-mingauto-2"] },
-    { "id": "topic-ming-rise-fall", "kind": "topic", "periodId": "ming", "topicId": "ming-rise-fall", "title": { "zh-HK": "明代國勢的張弛", "zh-CN": "明代国势的张弛", "en": "Ming rise and fall" }, "questionIds": ["q-mingrise-1", "q-mingrise-2", "q-mingrise-3"] },
-    { "id": "topic-qing-multiethnic", "kind": "topic", "periodId": "qing", "topicId": "qing-multiethnic", "title": { "zh-HK": "清朝與統一多民族國家的鞏固與發展", "zh-CN": "清朝与统一多民族国家的巩固与发展", "en": "Qing multi-ethnic state" }, "questionIds": ["q-qingmulti-1", "q-qingmulti-2"] },
-    { "id": "topic-qing-external-internal", "kind": "topic", "periodId": "qing", "topicId": "qing-external-internal", "title": { "zh-HK": "外力衝擊與內憂", "zh-CN": "外力冲击与内忧", "en": "External threats and internal problems" }, "questionIds": ["q-qingext-1", "q-qingext-2", "q-qingext-3"] },
-    { "id": "topic-late-qing-reforms", "kind": "topic", "periodId": "qing", "topicId": "late-qing-reforms", "title": { "zh-HK": "清廷的圖強", "zh-CN": "清廷的图强", "en": "Late Qing reforms" }, "questionIds": ["q-reform-1", "q-reform-2"] }
+    { "id": "s2-maps", "kind": "s2", "title": { "zh-HK": "中二讀圖練習", "zh-CN": "中二读图练习", "en": "S2 Map practice" }, "questionIds": ["q-map-five-dynasties-song-unification", "q-map-song-politics-economy", "q-map-yuan-governance", "q-map-ming-autocracy", "q-map-ming-rise-fall", "q-map-qing-multiethnic", "q-map-qing-external-internal", "q-map-late-qing-reforms"] },
+    { "id": "s2-pictures", "kind": "s2", "title": { "zh-HK": "中二圖像研習", "zh-CN": "中二图像研习", "en": "S2 Picture study" }, "questionIds": ["q-photo-five-dynasties-song-unification", "q-photo-song-politics-economy", "q-photo-yuan-governance", "q-photo-ming-autocracy", "q-photo-ming-rise-fall", "q-photo-qing-multiethnic", "q-photo-qing-external-internal", "q-photo-late-qing-reforms"] },
+    { "id": "period-song-yuan", "kind": "period", "periodId": "song-yuan", "title": { "zh-HK": "宋元自測", "zh-CN": "宋元自测", "en": "Song-Yuan self-check" }, "questionIds": ["q-five-1", "q-five-2", "q-song-1", "q-song-2", "q-song-3", "q-yuan-1", "q-yuan-2", "q-evidence-five-dynasties-song-unification", "q-photo-five-dynasties-song-unification", "q-map-five-dynasties-song-unification", "q-evidence-song-politics-economy", "q-photo-song-politics-economy", "q-map-song-politics-economy", "q-evidence-yuan-governance", "q-photo-yuan-governance", "q-map-yuan-governance"] },
+    { "id": "period-ming", "kind": "period", "periodId": "ming", "title": { "zh-HK": "明自測", "zh-CN": "明自测", "en": "Ming self-check" }, "questionIds": ["q-mingauto-1", "q-mingauto-2", "q-mingrise-1", "q-mingrise-2", "q-mingrise-3", "q-evidence-ming-autocracy", "q-photo-ming-autocracy", "q-map-ming-autocracy", "q-evidence-ming-rise-fall", "q-photo-ming-rise-fall", "q-map-ming-rise-fall"] },
+    { "id": "period-qing", "kind": "period", "periodId": "qing", "title": { "zh-HK": "清自測", "zh-CN": "清自测", "en": "Qing self-check" }, "questionIds": ["q-qingmulti-1", "q-qingmulti-2", "q-qingext-1", "q-qingext-2", "q-qingext-3", "q-reform-1", "q-reform-2", "q-evidence-qing-multiethnic", "q-photo-qing-multiethnic", "q-map-qing-multiethnic", "q-evidence-qing-external-internal", "q-photo-qing-external-internal", "q-map-qing-external-internal", "q-evidence-late-qing-reforms", "q-photo-late-qing-reforms", "q-map-late-qing-reforms"] },
+    { "id": "topic-five-dynasties-song-unification", "kind": "topic", "periodId": "song-yuan", "topicId": "five-dynasties-song-unification", "title": { "zh-HK": "五代的興替與宋的統一", "zh-CN": "五代的兴替与宋的统一", "en": "Five Dynasties and Song unification" }, "questionIds": ["q-five-1", "q-five-2", "q-evidence-five-dynasties-song-unification", "q-photo-five-dynasties-song-unification", "q-map-five-dynasties-song-unification"] },
+    { "id": "topic-song-politics-economy", "kind": "topic", "periodId": "song-yuan", "topicId": "song-politics-economy", "title": { "zh-HK": "兩宋政治及經濟的發展", "zh-CN": "两宋政治及经济的发展", "en": "Song politics and economy" }, "questionIds": ["q-song-1", "q-song-2", "q-song-3", "q-evidence-song-politics-economy", "q-photo-song-politics-economy", "q-map-song-politics-economy"] },
+    { "id": "topic-yuan-governance", "kind": "topic", "periodId": "song-yuan", "topicId": "yuan-governance", "title": { "zh-HK": "元朝的統治", "zh-CN": "元朝的统治", "en": "Yuan governance" }, "questionIds": ["q-yuan-1", "q-yuan-2", "q-evidence-yuan-governance", "q-photo-yuan-governance", "q-map-yuan-governance"] },
+    { "id": "topic-ming-autocracy", "kind": "topic", "periodId": "ming", "topicId": "ming-autocracy", "title": { "zh-HK": "明代的君主集權政治", "zh-CN": "明代的君主集权政治", "en": "Ming autocracy" }, "questionIds": ["q-mingauto-1", "q-mingauto-2", "q-evidence-ming-autocracy", "q-photo-ming-autocracy", "q-map-ming-autocracy"] },
+    { "id": "topic-ming-rise-fall", "kind": "topic", "periodId": "ming", "topicId": "ming-rise-fall", "title": { "zh-HK": "明代國勢的張弛", "zh-CN": "明代国势的张弛", "en": "Ming rise and fall" }, "questionIds": ["q-mingrise-1", "q-mingrise-2", "q-mingrise-3", "q-evidence-ming-rise-fall", "q-photo-ming-rise-fall", "q-map-ming-rise-fall"] },
+    { "id": "topic-qing-multiethnic", "kind": "topic", "periodId": "qing", "topicId": "qing-multiethnic", "title": { "zh-HK": "清朝與統一多民族國家的鞏固與發展", "zh-CN": "清朝与统一多民族国家的巩固与发展", "en": "Qing multi-ethnic state" }, "questionIds": ["q-qingmulti-1", "q-qingmulti-2", "q-evidence-qing-multiethnic", "q-photo-qing-multiethnic", "q-map-qing-multiethnic"] },
+    { "id": "topic-qing-external-internal", "kind": "topic", "periodId": "qing", "topicId": "qing-external-internal", "title": { "zh-HK": "外力衝擊與內憂", "zh-CN": "外力冲击与内忧", "en": "External threats and internal problems" }, "questionIds": ["q-qingext-1", "q-qingext-2", "q-qingext-3", "q-evidence-qing-external-internal", "q-photo-qing-external-internal", "q-map-qing-external-internal"] },
+    { "id": "topic-late-qing-reforms", "kind": "topic", "periodId": "qing", "topicId": "late-qing-reforms", "title": { "zh-HK": "清廷的圖強", "zh-CN": "清廷的图强", "en": "Late Qing reforms" }, "questionIds": ["q-reform-1", "q-reform-2", "q-evidence-late-qing-reforms", "q-photo-late-qing-reforms", "q-map-late-qing-reforms"] }
   ]
 }
