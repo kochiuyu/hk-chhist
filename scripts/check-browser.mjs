@@ -345,6 +345,26 @@ async function checkEventPractice(page, root) {
   }
 }
 
+async function checkReasoningPractice(page, root) {
+  for (const grade of grades) {
+    const { sets, questions } = data('quizzes', grade);
+    for (const kind of ['comparisons', 'causes']) {
+      const set = sets.find((s) => s.id === `${grade}-${kind}`);
+      await page.goto(root + grade + '/');
+      await page.locator(`.practice a[href$="/revision/${set.id}/"]`).click();
+      await page.waitForURL(root + 'revision/' + set.id + '/');
+      assert.equal(await page.locator('[data-quiz-q]').count(), set.questionIds.length);
+      const last = questions.find((q) => q.id === set.questionIds.at(-1));
+      await answer(page, last, false);
+      await answer(page, last, true);
+      await checkWidth(page);
+      await page.locator(`#${last.id} [data-explain] a`).first().click();
+      await page.waitForURL(`${root}${grade}/${last.periodId}/${last.topicId}/#${last.noteAnchor}`);
+      assert(await page.locator('[data-quiz-q]').count() >= 20);
+    }
+  }
+}
+
 async function checkPrinting(page, root) {
   await page.goto(root + 'revision/s1-sources/');
   await page.evaluate(() => { window.print = () => {}; });
@@ -449,6 +469,7 @@ try {
     await checkPrinting(page, root);
     await checkGradeNavigation(page, root);
     await checkEventPractice(page, root);
+    await checkReasoningPractice(page, root);
     await page.close();
     console.log(`Checked ${prefix || 'zh-HK'} at ${width}px`);
   }

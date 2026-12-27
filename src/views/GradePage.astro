@@ -22,6 +22,8 @@ const practice = [
   { set: getQuizSet(`${grade}-maps`), lead: grade === 's1' ? 'mapQuizLead' : 'mapLead' },
   { set: getQuizSet(`${grade}-pictures`), lead: 'pictureLead' },
   { set: getQuizSet(`${grade}-timeline`), lead: 'timelineQuizLead' },
+  { set: getQuizSet(`${grade}-comparisons`), lead: 'comparisonLead' },
+  { set: getQuizSet(`${grade}-causes`), lead: 'causesLead' },
 ];
 const upcoming = gradeInfo.status === 'upcoming';
 ---
@@ -124,7 +126,7 @@ const upcoming = gradeInfo.status === 'upcoming';
   details { border-top: 1px solid var(--line); margin-top: 0.35rem; }
   .lessons details { margin-bottom: -0.7rem; }
   .lessons details[open] { padding-bottom: 0.75rem; }
-  .practice { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); gap: 1rem; margin: 1.25rem 0 2rem; }
+  .practice { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr)); gap: 1rem; margin: 1.25rem 0 2rem; }
   .practice a {
     --accent: var(--brick);
     display: flex;
@@ -136,7 +138,7 @@ const upcoming = gradeInfo.status === 'upcoming';
     text-decoration: none;
     color: inherit;
   }
-  .practice a:last-child { --accent: var(--teal); }
+  .practice a:nth-child(n+4) { --accent: var(--teal); }
   .practice a:hover { border-color: var(--accent); }
   .practice h2 { margin: 0; color: var(--accent); font-size: 1.45rem; }
   .practice p { margin: 0.4rem 0 0.75rem; }

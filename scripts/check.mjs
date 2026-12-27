@@ -572,11 +572,22 @@ for (const set of quizzes.sets) {
     }
   }
 }
+const practiceSkills = { comparisons: ['compare', 'contrast'], causes: ['cause', 'effect'] };
+for (const [grade, data] of Object.entries(grades)) {
+  for (const [kind, skills] of Object.entries(practiceSkills)) {
+    const set = quizSets.get(`${grade}-${kind}`);
+    const expected = data.topics.flatMap((topic) => skills.map((skill) => `q-${skill}-${topic.id}`));
+    if (set?.kind !== grade || set.questionIds.length !== expected.length ||
+        expected.some((id) => !set.questionIds.includes(id))) {
+      fail(`incomplete ${grade} ${kind} practice set`);
+    }
+  }
+}
 for (const { id: topicId } of allTopics) {
   const ids = quizSets.get(`topic-${topicId}`)?.questionIds ?? [];
   const lesson = ids.map((id) => questions.get(id)).filter(Boolean);
-  if (lesson.length < 12 || lesson.some((q) => q.options.length !== 4)) {
-    fail(`${topicId} needs at least twelve four-choice questions`);
+  if (lesson.length < 20 || lesson.some((q) => q.options.length !== 4)) {
+    fail(`${topicId} needs at least twenty four-choice questions`);
   }
   for (const locale of LOCALES) {
     const stems = lesson.map((q) => q.stem[locale].trim());
@@ -584,6 +595,12 @@ for (const { id: topicId } of allTopics) {
   }
   for (const skill of ['sequence', 'connection']) {
     if (!lesson.some((q) => q.timeline?.skill === skill)) fail(`missing ${skill} practice for ${topicId}`);
+  }
+  for (const skill of Object.values(practiceSkills).flat()) {
+    if (!ids.includes(`q-${skill}-${topicId}`)) fail(`missing ${skill} question for ${topicId}`);
+  }
+  if (curriculumTopicIds.has(topicId) && !ids.includes(`q-test-claim-${topicId}`)) {
+    fail(`missing S1 evidence question for ${topicId}`);
   }
   const passages = lesson.flatMap((q) => q.source ? [q.source] : []);
   const originals = passages.map((s) => s.original.replace(/[\s\p{P}]/gu, ''));
