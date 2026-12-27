@@ -15,7 +15,7 @@ The site follows the nine official periods and the three strands 政治演變 / 
 
 - S1 covers four periods and 13 topics. Each lesson links to its notes, maps, key terms, related people and self-check.
 - The glossary entries across S1, S2 and S3 have short explanations, fuller definitions and examples. Select a dotted term in any lesson to read an explanation in place. Escape returns to the term. Without JavaScript the links open the full entries directly.
-- Each of the 27 lessons offers 12 multiple-choice questions. The 324 questions across S1 (156), S2 (96) and S3 (72) include 81 map questions, 81 picture questions and 40 written source studies. Each lesson, period and revision set refers to the same question IDs. The mixed quiz is a selection from this bank.
+- Each S1 lesson offers 13 multiple-choice questions and each S2 and S3 lesson offers 14. The 365 questions across S1 (169), S2 (112) and S3 (84) include 81 map questions, 81 picture questions and 81 written source studies. Each lesson, period and revision set refers to the same question IDs. The mixed quiz is a selection from this bank.
 - The timeline, figure directory and glossary support search across Traditional Chinese, Simplified Chinese and English. Hide dates, names or definitions to practise recall. The filter settings travel with a copied link.
 - Traditional Chinese starts at `/hk-chhist/`, Simplified Chinese at `/hk-chhist/zh-cn/` and English at `/hk-chhist/en/`. S2 covers eight topics across three periods and S3 covers six topics across two periods. Both include notes, period maps and revision sets.
 
@@ -31,7 +31,7 @@ On a shared computer, other users of the same browser profile can see those resu
 
 ## Content and attribution
 
-The three grades’ `quizzes.json` files include 40 written source questions. S1 also has four passages in `src/data/s1/local-sources.json`. Each citation links to the relevant [Chinese Wikisource](https://zh.wikisource.org/) text. Translations, vocabulary notes, interpretations and quiz choices are study aids. The Hong Kong comparisons use the *Records of the Grand Historian* (vols. 6 and 113) and the *New Book of Tang* (vols. 43A and 43B).
+The three grades’ `quizzes.json` files include three written source questions per lesson. The numbered links in the lesson guide follow the order of the passages in the quiz. Each grade’s source revision set includes all its written source questions. S1 also has four passages in `src/data/s1/local-sources.json`. Each citation links to the relevant [Chinese Wikisource](https://zh.wikisource.org/) text. Original passages retain their Chinese script in every language. Punctuation and spacing may be adjusted for reading. Translations, vocabulary notes, interpretations and quiz choices are study aids. Distinguish contemporary voices from later recollections and quotations preserved in compiled histories. The Hong Kong comparisons use the *Records of the Grand Historian* (vols. 6 and 113) and the *New Book of Tang* (vols. 43A and 43B).
 
 In each grade’s `topics.json` file, a section’s `terms` object maps glossary IDs to the exact phrase to link in each language. Only the first occurrence in the section body is linked. Keep the source text and quiz choices separate. For a new entry in `glossary.json`, supply `term`, `short`, `definition` and `example` in all three languages and set `noteAnchor` to the main section teaching it. The glossary also links to other lessons using the term, including those in other grades. Keep IDs unique across grades.
 

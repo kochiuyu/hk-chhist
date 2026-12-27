@@ -537,7 +537,11 @@ for (const { id: topicId } of allTopics) {
     const stems = lesson.map((q) => q.stem[locale].trim());
     if (new Set(stems).size !== lesson.length) fail(`duplicate ${locale} question in ${topicId}`);
   }
-  if (!lesson.some((q) => q.source)) fail(`missing source study for ${topicId}`);
+  const passages = lesson.flatMap((q) => q.source ? [q.source] : []);
+  const originals = passages.map((s) => s.original.replace(/[\s\p{P}]/gu, ''));
+  if (new Set(originals).size < 3 || new Set(passages.map((s) => s.url)).size < 2) {
+    fail(`needs three different passages from at least two texts in ${topicId}`);
+  }
   const pictures = lesson.flatMap((q) => q.image ? [q.image] : []);
   if (new Set(pictures.map((p) => p.file)).size < 2 || new Set(pictures.map((p) => p.url)).size < 2) {
     fail(`needs two different pictures in ${topicId}`);

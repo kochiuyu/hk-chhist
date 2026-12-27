@@ -86,7 +86,11 @@ async function checkTermLinks(page, root, width) {
       await checkWidth(page);
       assert.equal(await page.locator('.study-table tbody tr').count(), 3);
       assert((await page.locator('[data-quiz-q]').count()) >= 12);
-      assert(await page.locator(`#q-reading-${topic.id} blockquote`).isVisible());
+      const passages = await page.locator('[data-quiz-q] .source blockquote').evaluateAll((nodes) =>
+        nodes.map((node) => '#' + node.closest('[data-quiz-q]').id));
+      assert(passages.length >= 3);
+      assert.deepEqual(await page.locator('.shortcuts .source-link').evaluateAll((links) =>
+        links.map((link) => link.hash)), passages);
       assert(await page.locator(`#q-route-${topic.id} .quiz-map`).isVisible());
       const image = page.locator(`#q-photo-${topic.id} img`);
       assert.equal(await page.locator(`#q-look-${topic.id} img`).getAttribute('src'), await image.getAttribute('src'));

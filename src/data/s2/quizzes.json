@@ -1690,23 +1690,391 @@
       "answer": 0,
       "explanation": { "zh-HK": "沿海岸找出相對的兩個半島。威海衞在南面，旅順在北面，兩處可監察進入渤海的海路。", "zh-CN": "沿海岸找出相对的两个半岛。威海卫在南面，旅顺在北面，两处可监察进入渤海的海路。", "en": "Look for the facing peninsulas. Weihaiwei in the south and Lüshun in the north could watch shipping approaching the Bohai." },
       "map": "detail-late-qing-reforms"
+    },
+    {
+      "id": "q-document-five-dynasties-song-unification",
+      "topicId": "five-dynasties-song-unification",
+      "periodId": "song-yuan",
+      "noteAnchor": "five-ten",
+      "stem": { "zh-HK": "若把這首詞和宋軍攻下金陵的記錄並讀，哪個問題最適合用這首詞回答？", "zh-CN": "若把这首词和宋军攻下金陵的记录并读，哪个问题最适合用这首词回答？", "en": "Read alongside a record of the Song capture of Jinling, which question is this lyric best suited to answer?" },
+      "options": [
+        { "zh-HK": "宋軍用多少天渡過長江", "zh-CN": "宋军用多少天渡过长江", "en": "How many days did the Song river crossing take?" },
+        { "zh-HK": "南唐邊界的準確長度是多少", "zh-CN": "南唐边界的准确长度是多少", "en": "How long was Southern Tang’s border?" },
+        { "zh-HK": "南唐後主怎樣感受身分的突變", "zh-CN": "南唐后主怎样感受身份的突变", "en": "How did the last ruler experience his change in status?" },
+        { "zh-HK": "金陵平民怎樣迎接宋軍", "zh-CN": "金陵平民怎样迎接宋军", "en": "How did ordinary residents receive the Song troops?" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "宮殿的華美與「臣虜」的憔悴形成對照。「三千里」服務於抒情，量度疆域還須地理資料。", "zh-CN": "宫殿的华美与「臣虏」的憔悴形成对照。「三千里」服务于抒情，量度疆域还须地理资料。", "en": "The splendour of the palace contrasts with the captive’s decline. The poetic “three thousand li” would need geographical evidence before it could be used as a measurement." },
+      "source": {
+        "citation": { "zh-HK": "南唐後主李煜《破陣子》，亡國後回憶", "zh-CN": "南唐后主李煜《破阵子》，亡国后回忆", "en": "Li Yu, last ruler of Southern Tang, “Po Zhen Zi”, looking back after defeat" },
+        "url": "https://zh.wikisource.org/wiki/破陣子_(李煜)",
+        "original": "四十年來家國，三千里地山河。鳳閣龍樓連霄漢，玉樹瓊枝作烟蘿。幾曾識干戈？一旦歸為臣虜，沈腰潘鬢銷磨。",
+        "reading": { "zh-HK": "回望數十年基業、遼闊山河和華美宮殿，我何曾懂得戰爭？一朝成為俘虜，身體日漸瘦弱，頭髮也白了。", "zh-CN": "回望数十年基业、辽阔山河和华美宫殿，我何曾懂得战争？一朝成为俘虏，身体日渐瘦弱，头发也白了。", "en": "I recall decades of rule, vast lands and magnificent palaces. What did I know of war? Suddenly a captive, I grow thin and grey." },
+        "phrase": "干戈",
+        "hint": { "zh-HK": "盾和戈，這裏借指戰爭。", "zh-CN": "盾和戈，这里借指战争。", "en": "Shield and spear, standing for war." }
+      }
+    },
+    {
+      "id": "q-testimony-five-dynasties-song-unification",
+      "topicId": "five-dynasties-song-unification",
+      "periodId": "song-yuan",
+      "noteAnchor": "song-founding-policies",
+      "stem": { "zh-HK": "同學打算把書中的酒宴對話標成「當晚逐字記錄」。李燾自己的說明怎樣影響這個標題？", "zh-CN": "同学打算把书中的酒宴对话标成「当晚逐字记录」。李焘自己的说明怎样影响这个标题？", "en": "A caption calls the banquet dialogue “a transcript made that night”. What does Li Tao’s note suggest?" },
+      "options": [
+        { "zh-HK": "可保留，因李燾自稱親自出席", "zh-CN": "可保留，因李焘自称亲自出席", "en": "Keep it because Li Tao says he attended" },
+        { "zh-HK": "應改稱史家參照多種筆記整理的對話", "zh-CN": "应改称史家参照多种笔记整理的对话", "en": "Call it a historian’s reconstruction from several accounts" },
+        { "zh-HK": "可保留，因三份筆記的用字完全相同", "zh-CN": "可保留，因三份笔记的用字完全相同", "en": "Keep it because all three accounts use identical wording" },
+        { "zh-HK": "應改稱王曾一人記下的全部原話", "zh-CN": "应改称王曾一人记下的全部原话", "en": "Attribute every word to Wang Zeng alone" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "「多取」和「增益」交代編寫過程。這段自述可直接說明李燾如何用材料，卻無法保證宴上每個字都如此說過。", "zh-CN": "「多取」和「增益」交代编写过程。这段自述可直接说明李焘如何用材料，却无法保证宴上每个字都如此说过。", "en": "“Much of the wording” and “additions” describe an editorial process. Li Tao directly explains his method, leaving the exact words spoken at the banquet uncertain." },
+      "source": {
+        "citation": { "zh-HK": "南宋李燾《續資治通鑑長編》卷二，論宋太祖收兵權的記述", "zh-CN": "南宋李焘《续资治通鉴长编》卷二，论宋太祖收兵权的记述", "en": "Li Tao, Extended Continuation of the Comprehensive Mirror, vol. 2, note on compiling the account of Taizu’s removal of military commands" },
+        "url": "https://zh.wikisource.org/wiki/續資治通鑑長編/卷002",
+        "original": "王曾《筆錄》皆得其實，今從之。文辭則多取《記聞》，稍增益以丁謂《談錄》。",
+        "reading": { "zh-HK": "我認為王曾《筆錄》記得準確，所以採用它的記述。措辭多取自《記聞》，又用丁謂《談錄》略加補充。", "zh-CN": "我认为王曾《笔录》记得准确，所以采用它的记述。措辞多取自《记闻》，又用丁谓《谈录》略加补充。", "en": "I follow Wang Zeng’s notes as accurate. Much of the wording comes from the Jiwen, with some additions from Ding Wei’s Tanlu." },
+        "phrase": "文辭",
+        "hint": { "zh-HK": "記述事情時所用的字句。", "zh-CN": "记述事情时所用的字句。", "en": "The words chosen to tell the story." }
+      }
+    },
+    {
+      "id": "q-document-song-politics-economy",
+      "topicId": "song-politics-economy",
+      "periodId": "song-yuan",
+      "noteAnchor": "literati-reform",
+      "stem": { "zh-HK": "王安石列出「受命、議法、授之」三步，主要想用甚麼理由為自己辯護？", "zh-CN": "王安石列出「受命、议法、授之」三步，主要想用什么理由为自己辩护？", "en": "Why does Wang describe receiving instructions, debating laws and handing them over?" },
+      "options": [
+        { "zh-HK": "反對者也同意每一條新法", "zh-CN": "反对者也同意每一条新法", "en": "To claim critics agreed with every provision" },
+        { "zh-HK": "農民的收成已經增加", "zh-CN": "农民的收成已经增加", "en": "To show farm yields had risen" },
+        { "zh-HK": "新法讓地方官自行決定是否遵行", "zh-CN": "新法让地方官自行决定是否遵行", "en": "To let local officials choose whether to comply" },
+        { "zh-HK": "決策有授權，執行有分工", "zh-CN": "决策有授权，执行有分工", "en": "To show authority and a division of duties" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "他交代誰授權、在哪裏議法和誰執行，以回應越權的指責。若要評論成效，仍要查實施後的資料。", "zh-CN": "他交代谁授权、在哪里议法和谁执行，以回应越权的指责。若要评论成效，仍要查实施后的资料。", "en": "He identifies who authorised, discussed and implemented the laws to answer a charge of overstepping his role. Results would require evidence from implementation." },
+      "source": {
+        "citation": { "zh-HK": "王安石《答司馬諫議書》，北宋變法期間", "zh-CN": "王安石《答司马谏议书》，北宋变法期间", "en": "Wang Anshi, Reply to Sima Guang, during the Northern Song reforms" },
+        "url": "https://zh.wikisource.org/wiki/答司馬諫議書",
+        "original": "某則以謂受命於人主，議法度而修之於朝廷，以授之於有司，不為侵官。",
+        "reading": { "zh-HK": "我認為奉君主命令，在朝廷商議、修改法令，再交主管官員執行，算不上侵犯別人的職權。", "zh-CN": "我认为奉君主命令，在朝廷商议、修改法令，再交主管官员执行，算不上侵犯别人的职权。", "en": "I received the ruler’s instructions, debated and revised laws at court and handed them to the responsible officials. I see no usurpation of office in this." },
+        "phrase": "有司",
+        "hint": { "zh-HK": "專責處理某項事務的官員。", "zh-CN": "专责处理某项事务的官员。", "en": "Officials assigned to a particular duty." }
+      }
+    },
+    {
+      "id": "q-testimony-song-politics-economy",
+      "topicId": "song-politics-economy",
+      "periodId": "song-yuan",
+      "noteAnchor": "commerce-cities",
+      "stem": { "zh-HK": "宋代書坊同時接到幾張訂單。依沈括的觀察，哪張最能發揮這種方法的優點？", "zh-CN": "宋代书坊同时接到几张订单。依沈括的观察，哪张最能发挥这种方法的优点？", "en": "Which order would make the best use of the method Shen describes?" },
+      "options": [
+        { "zh-HK": "三份內容不同的家書各印一本", "zh-CN": "三份内容不同的家书各印一本", "en": "One copy each of three different family letters" },
+        { "zh-HK": "每人題辭不同的兩張請帖", "zh-CN": "每人题辞不同的两张请帖", "en": "Two invitations with different dedications" },
+        { "zh-HK": "同一部書印五百本", "zh-CN": "同一部书印五百本", "en": "Five hundred copies of one book" },
+        { "zh-HK": "只需一本的手繪城圖", "zh-CN": "只需一本的手绘城图", "en": "A single hand-drawn city plan" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "同一版排好後可反覆用，另一版同時準備。相同內容印得越多，排版時間便可分攤到越多本書上。", "zh-CN": "同一版排好后可反复用，另一版同时准备。相同内容印得越多，排版时间便可分摊到越多本书上。", "en": "One setting of type can be reused while the next plate is prepared. A large run spreads the time spent setting type over many identical copies." },
+      "source": {
+        "citation": { "zh-HK": "沈括《夢溪筆談》卷十八，記畢昇活字印刷", "zh-CN": "沈括《梦溪笔谈》卷十八，记毕昇活字印刷", "en": "Shen Kuo, Dream Pool Essays, vol. 18, on Bi Sheng’s movable type" },
+        "url": "https://zh.wikisource.org/wiki/夢溪筆談/卷18",
+        "original": "若止印三、二本，未為簡易；若印數十百千本，則極為神速。常作二鐵板，一板印刷，一板已自布字。",
+        "reading": { "zh-HK": "只印兩三本不算方便，大量印刷就很快。通常用兩塊鐵板，一塊正在印，另一塊已在排字。", "zh-CN": "只印两三本不算方便，大量印刷就很快。通常用两块铁板，一块正在印，另一块已在排字。", "en": "For just two or three copies this is hardly convenient. For dozens, hundreds or thousands it is very fast. While one iron plate prints, type is set on another." },
+        "phrase": "布字",
+        "hint": { "zh-HK": "把單個活字按文句順序排好。", "zh-CN": "把单个活字按文句顺序排好。", "en": "Arrange separate pieces of type in reading order." }
+      }
+    },
+    {
+      "id": "q-document-yuan-governance",
+      "topicId": "yuan-governance",
+      "periodId": "song-yuan",
+      "noteAnchor": "yuan-ethnic",
+      "stem": { "zh-HK": "只看這兩句，一般公務使者到站時，驛官怎樣做才可同時避免兩種過失？", "zh-CN": "只看这两句，一般公务使者到站时，驿官怎样做才可同时避免两种过失？", "en": "Under these clauses, what should an officer do for a routine official journey to avoid both offences?" },
+      "options": [
+        { "zh-HK": "只要自稱使者便供馬", "zh-CN": "只要自称使者便供马", "en": "Supply horses to anyone claiming to be an envoy" },
+        { "zh-HK": "查驗憑證後按資格供馬", "zh-CN": "查验凭证后按资格供马", "en": "Check credentials and issue horses to eligible envoys" },
+        { "zh-HK": "只按衣着判斷官階再供馬", "zh-CN": "只按衣着判断官阶再供马", "en": "Judge rank by clothing alone" },
+        { "zh-HK": "一律留起馬匹等候上級", "zh-CN": "一律留起马匹等候上级", "en": "Withhold all horses pending further orders" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "既要防止冒領，又要讓有憑證者通行，所以查驗是關鍵。諭令下文另列緊急軍情等例外。", "zh-CN": "既要防止冒领，又要让有凭证者通行，所以查验是关键。谕令下文另列紧急军情等例外。", "en": "The station must prevent unauthorised use and keep documented envoys moving. The order goes on to give exceptions for emergencies such as urgent military business." },
+      "source": {
+        "citation": { "zh-HK": "蒙古太宗四年驛站諭令，載《元史·兵志》卷一〇一", "zh-CN": "蒙古太宗四年驿站谕令，载《元史·兵志》卷一〇一", "en": "Order on relay stations, fourth year of Ögedei, recorded in the History of Yuan, vol. 101" },
+        "url": "https://zh.wikisource.org/wiki/元史/卷101",
+        "original": "使臣無牌面文字，始給馬之驛官及元差官，皆罪之。有文字牌面，而不給驛馬者，亦論罪。",
+        "reading": { "zh-HK": "使者沒有憑證便獲給馬，最初供馬的驛官和原派遣的官員都要受罰。有憑證而不給驛馬，也要受罰。", "zh-CN": "使者没有凭证便获给马，最初供马的驿官和原派遣的官员都要受罚。有凭证而不给驿马，也要受罚。", "en": "If an envoy without credentials receives horses, the first station officer to issue them and the dispatching official face punishment. Refusing horses to a documented envoy is also punishable." },
+        "phrase": "牌面文字",
+        "hint": { "zh-HK": "證明使者身分和用馬資格的憑證。", "zh-CN": "证明使者身份和用马资格的凭证。", "en": "Credentials showing an envoy’s authority to obtain horses." }
+      }
+    },
+    {
+      "id": "q-testimony-yuan-governance",
+      "topicId": "yuan-governance",
+      "periodId": "song-yuan",
+      "noteAnchor": "yuan-ethnic",
+      "stem": { "zh-HK": "兩名考生品行相若。甲精通經典，行文平實。乙辭采出眾，卻常曲解經義。按詔書的取向應怎樣評價？", "zh-CN": "两名考生品行相若。甲精通经典，行文平实。乙辞采出众，却常曲解经义。按诏书的取向应怎样评价？", "en": "Two candidates have similar conduct. A explains classics accurately in plain prose. B writes elegantly but misreads them. Which judgement fits the edict?" },
+      "options": [
+        { "zh-HK": "乙較合要求，因辭采排在經術之前", "zh-CN": "乙较合要求，因辞采排在经术之前", "en": "Prefer B because style comes first" },
+        { "zh-HK": "兩人同分，因考試只看品行", "zh-CN": "两人同分，因考试只看品行", "en": "Tie them because only conduct counts in the exam" },
+        { "zh-HK": "甲必須落選，因文章不夠華麗", "zh-CN": "甲必须落选，因文章不够华丽", "en": "Reject A because plain prose is disqualifying" },
+        { "zh-HK": "甲較合要求，因考試首重經術", "zh-CN": "甲较合要求，因考试首重经术", "en": "Prefer A for stronger classical understanding" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "詔書區分推薦與考試。「經術為先，詞章次之」給出比較兩份試卷的次序，並未取消文章評分。", "zh-CN": "诏书区分推荐与考试。「经术为先，词章次之」给出比较两份试卷的次序，并未取消文章评分。", "en": "The edict distinguishes nomination from examination. It ranks classical learning ahead of style while still allowing style to count." },
+      "source": {
+        "citation": { "zh-HK": "元仁宗恢復科舉的詔書，載《元史·選舉志》卷八十一", "zh-CN": "元仁宗恢复科举的诏书，载《元史·选举志》卷八十一", "en": "Emperor Renzong’s edict on civil examinations, History of Yuan, vol. 81" },
+        "url": "https://zh.wikisource.org/wiki/元史/卷081",
+        "original": "舉人宜以德行為首，試藝則以經術為先，詞章次之。浮華過實，朕所不取。",
+        "reading": { "zh-HK": "推薦人才要先看品德。考試先看對經典的理解，其次才是文章辭采。我不取只有華麗外表、缺乏實質的人。", "zh-CN": "推荐人才要先看品德。考试先看对经典的理解，其次才是文章辞采。我不取只有华丽外表、缺乏实质的人。", "en": "Recommendations should put conduct first. Examinations should give knowledge of the classics priority over literary style. I reject show without substance." },
+        "phrase": "經術",
+        "hint": { "zh-HK": "研習和理解儒家經典的學問。", "zh-CN": "研习和理解儒家经典的学问。", "en": "Learning and interpreting the Confucian classics." }
+      }
+    },
+    {
+      "id": "q-document-ming-autocracy",
+      "topicId": "ming-autocracy",
+      "periodId": "ming",
+      "noteAnchor": "autocratic-measures",
+      "stem": { "zh-HK": "哪幅組織圖最能同時表達「分理」和「總之」？", "zh-CN": "哪幅组织图最能同时表达「分理」和「总之」？", "en": "Which organisation chart best captures both division and overall control?" },
+      "options": [
+        { "zh-HK": "各部輪流充當最高決策者", "zh-CN": "各部轮流充当最高决策者", "en": "Ministries taking turns as the highest authority" },
+        { "zh-HK": "多個官署並列，各自向皇帝負責", "zh-CN": "多个官署并列，各自向皇帝负责", "en": "Parallel offices each reporting to the emperor" },
+        { "zh-HK": "地方官署各自獨立，互不隸屬", "zh-CN": "地方官署各自独立，互不隶属", "en": "Independent regional offices without a central superior" },
+        { "zh-HK": "一名丞相統領各部，代皇帝決定政務", "zh-CN": "一名丞相统领各部，代皇帝决定政务", "en": "A chancellor deciding policy in the emperor’s place" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "「分理」把工作分給多個機構，「總之」把統籌權集中在朝廷。分工和集權可以同時存在。", "zh-CN": "「分理」把工作分给多个机构，「总之」把统筹权集中在朝廷。分工和集权可以同时存在。", "en": "The work is divided across offices while the court keeps overall direction. Specialisation and concentrated authority can coexist." },
+      "source": {
+        "citation": { "zh-HK": "明太祖《皇明祖訓》，論廢丞相後的安排", "zh-CN": "明太祖《皇明祖训》，论废丞相后的安排", "en": "The Hongwu Emperor, Ancestral Instructions, on government after abolishing the chancellorship" },
+        "url": "https://zh.wikisource.org/wiki/皇明祖訓",
+        "original": "分理天下庶務，彼此頡頏，不敢相壓，事皆朝廷總之，所以穩當。",
+        "reading": { "zh-HK": "各官署分別管理政務，彼此制衡，不敢壓倒對方，所有事情由朝廷統管，所以我認為穩妥。", "zh-CN": "各官署分别管理政务，彼此制衡，不敢压倒对方，所有事情由朝廷统管，所以我认为稳妥。", "en": "Offices divide public business and check each other so none dominates. The court directs all affairs, which I consider a secure arrangement." },
+        "phrase": "頡頏",
+        "hint": { "zh-HK": "原指鳥上下飛，這裏指彼此抗衡。", "zh-CN": "原指鸟上下飞，这里指彼此抗衡。", "en": "Originally birds rising and dipping in flight, here a balance between offices." }
+      }
+    },
+    {
+      "id": "q-testimony-ming-autocracy",
+      "topicId": "ming-autocracy",
+      "periodId": "ming",
+      "noteAnchor": "autocratic-measures",
+      "stem": { "zh-HK": "明太祖說廢相後「事皆朝廷總之，所以穩當」。黃宗羲最會質疑這個推論的哪一步？", "zh-CN": "明太祖说废相后「事皆朝廷总之，所以稳当」。黄宗羲最会质疑这个推论的哪一步？", "en": "The Ming founder called the new arrangement secure because the court directed everything. Which assumption would Huang challenge?" },
+      "options": [
+        { "zh-HK": "明朝曾經設有丞相", "zh-CN": "明朝曾经设有丞相", "en": "The Ming once had a chancellor" },
+        { "zh-HK": "政務需要有人處理", "zh-CN": "政务需要有人处理", "en": "Public affairs require administration" },
+        { "zh-HK": "由皇帝統籌就足以保證善治", "zh-CN": "由皇帝统筹就足以保证善治", "en": "Overall imperial direction alone guarantees good government" },
+        { "zh-HK": "明太祖曾改動官制", "zh-CN": "明太祖曾改动官制", "en": "The founder changed the structure of government" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "兩人都承認廢相這件事。黃宗羲強調一人治理的限制，挑戰的是太祖對制度成效的判斷。", "zh-CN": "两人都承认废相这件事。黄宗羲强调一人治理的限制，挑战的是太祖对制度成效的判断。", "en": "Both accept that the post was abolished. Huang stresses the limits of individual rule, disputing the founder’s assessment of its consequences." },
+      "source": {
+        "citation": { "zh-HK": "黃宗羲《明夷待訪錄·置相》，明亡後的反思", "zh-CN": "黄宗羲《明夷待访录·置相》，明亡后的反思", "en": "Huang Zongxi, Waiting for the Dawn, “Appointing a Chancellor”, a reflection after the Ming fall" },
+        "url": "https://zh.wikisource.org/wiki/明夷待訪錄",
+        "original": "有明之無善治，自高皇帝罷丞相始也。原夫作君之意，所以治天下也。天下不能一人而治，則設官以治之。",
+        "reading": { "zh-HK": "我認為明朝治理不善始於太祖廢丞相。設立君主是為了治理天下，一人無法獨力完成，所以要設官分擔。", "zh-CN": "我认为明朝治理不善始于太祖废丞相。设立君主是为了治理天下，一人无法独力完成，所以要设官分担。", "en": "I trace poor government in the Ming to its founder’s abolition of the chancellorship. A ruler exists to govern, and one person cannot govern alone, so officials must share the task." },
+        "phrase": "高皇帝",
+        "hint": { "zh-HK": "這裏指明太祖朱元璋。", "zh-CN": "这里指明太祖朱元璋。", "en": "Here a title of Zhu Yuanzhang, founder of the Ming." }
+      }
+    },
+    {
+      "id": "q-document-ming-rise-fall",
+      "topicId": "ming-rise-fall",
+      "periodId": "ming",
+      "noteAnchor": "zheng-he",
+      "stem": { "zh-HK": "這段碑文用「狂瀾」與「通衢」對比，最有助於達到甚麼目的？", "zh-CN": "这段碑文用「狂澜」与「通衢」对比，最有助于达到什么目的？", "en": "Why contrast raging waves with a broad road in this inscription?" },
+      "options": [
+        { "zh-HK": "計算船隊每晝夜的平均航速", "zh-CN": "计算船队每昼夜的平均航速", "en": "Calculate the fleet’s average speed per day" },
+        { "zh-HK": "說明船隊沿海岸步行而非乘船", "zh-CN": "说明船队沿海岸步行而非乘船", "en": "Show the crews travelled on foot along the shore" },
+        { "zh-HK": "記下每次出航的風向和浪高", "zh-CN": "记下每次出航的风向和浪高", "en": "Record wind direction and wave height on each voyage" },
+        { "zh-HK": "突出航行的危險，襯托作者感謝護佑的心情", "zh-CN": "突出航行的危险，衬托作者感谢护佑的心情", "en": "Heighten the danger to express gratitude for protection" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "大浪本來難行，作者卻說像走大路，隨即致謝。這種寫法讓我們了解立碑者怎樣解釋平安航行。", "zh-CN": "大浪本来难行，作者却说像走大路，随即致谢。这种写法让我们了解立碑者怎样解释平安航行。", "en": "Dangerous waters become as easy as a road in the telling. The thanks that follow show how the authors understood safe passage." },
+      "source": {
+        "citation": { "zh-HK": "鄭和等《天妃之神靈應記》碑，1431年", "zh-CN": "郑和等《天妃之神灵应记》碑，1431年", "en": "Zheng He and companions, inscription commemorating Tianfei’s protection, 1431" },
+        "url": "https://zh.wikisource.org/wiki/天妃之神靈應記",
+        "original": "而我之雲帆高張，晝夜星馳，涉彼狂瀾，若履通衢者，誠荷朝廷威福之致，尤賴天妃之神護佑之德也。",
+        "reading": { "zh-HK": "我們高掛船帆，日夜疾駛，渡過巨浪如走大路。這要感謝朝廷的威福，尤其感謝天妃護佑。", "zh-CN": "我们高挂船帆，日夜疾驶，渡过巨浪如走大路。这要感谢朝廷的威福，尤其感谢天妃护佑。", "en": "With sails raised we sped day and night, crossing rough waves as if on a broad road. We thank the court for its support and especially Tianfei for her protection." },
+        "phrase": "天妃",
+        "hint": { "zh-HK": "海上航行者敬奉的女神媽祖。", "zh-CN": "海上航行者敬奉的女神妈祖。", "en": "A title of Mazu, a goddess worshipped by seafarers." }
+      }
+    },
+    {
+      "id": "q-testimony-ming-rise-fall",
+      "topicId": "ming-rise-fall",
+      "periodId": "ming",
+      "noteAnchor": "christianity-extended",
+      "stem": { "zh-HK": "若發現三份用詞略有不同的中文草稿，哪項研究最能呼應序中描述的翻譯過程？", "zh-CN": "若发现三份用词略有不同的中文草稿，哪项研究最能呼应序中描述的翻译过程？", "en": "If three Chinese drafts with small differences surfaced, which study would best follow up this account?" },
+      "options": [
+        { "zh-HK": "按紙張大小推算讀者人數", "zh-CN": "按纸张大小推算读者人数", "en": "Estimate readership from sheet size" },
+        { "zh-HK": "只用最後一稿判斷口述者的筆跡", "zh-CN": "只用最后一稿判断口述者的笔迹", "en": "Identify the speaker’s handwriting from the final copy alone" },
+        { "zh-HK": "統計各稿記載的船舶數量", "zh-CN": "统计各稿记载的船舶数量", "en": "Count ships mentioned in each draft" },
+        { "zh-HK": "比較同一數學概念在各稿的譯法", "zh-CN": "比较同一数学概念在各稿的译法", "en": "Compare how each draft renders the same mathematical idea" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "「口傳」和「筆受」交代分工，「三易稿」則提示我們比較修訂痕跡，看譯者怎樣求準確。", "zh-CN": "「口传」和「笔受」交代分工，「三易稿」则提示我们比较修订痕迹，看译者怎样求准确。", "en": "Oral explanation and writing show the division of labour. Repeated drafting gives a reason to compare wording and see how the translators sought precision." },
+      "source": {
+        "citation": { "zh-HK": "利瑪竇《幾何原本》原序，記與徐光啓合作譯書", "zh-CN": "利玛窦《几何原本》原序，记与徐光启合作译书", "en": "Matteo Ricci, original preface to the Chinese Elements, on translating with Xu Guangqi" },
+        "url": "https://zh.wikisource.org/wiki/幾何原本/原序",
+        "original": "先生就功，命余口傳，自以筆受焉。反覆展轉，求合本書之意，以中夏之文重復訂政，凡三易稿。",
+        "reading": { "zh-HK": "徐先生開始工作，請我口述，自己筆錄。我們反覆推敲原意，修訂中文表達，前後改稿三次。", "zh-CN": "徐先生开始工作，请我口述，自己笔录。我们反复推敲原意，修订中文表达，前后改稿三次。", "en": "Mr Xu asked me to explain orally while he wrote. We worked through the meaning repeatedly, revising the Chinese through three changes of draft." },
+        "phrase": "筆受",
+        "hint": { "zh-HK": "把別人口述的內容寫下來。", "zh-CN": "把别人口述的内容写下来。", "en": "To put another person’s oral explanation into writing." }
+      }
+    },
+    {
+      "id": "q-document-qing-multiethnic",
+      "topicId": "qing-multiethnic",
+      "periodId": "qing",
+      "noteAnchor": "mid-decline",
+      "stem": { "zh-HK": "某縣日後人口增加一成，若只按這道詔令推算，哪項預測最穩妥？", "zh-CN": "某县日后人口增加一成，若只按这道诏令推算，哪项预测最稳妥？", "en": "A county’s population later rises by a tenth. What is the safest prediction from this edict alone?" },
+      "options": [
+        { "zh-HK": "該縣從此無須繳交任何丁錢", "zh-CN": "该县从此无须缴交任何丁钱", "en": "The county will owe no head tax at all" },
+        { "zh-HK": "丁錢定額不會因這次人口增長而自動上升", "zh-CN": "丁钱定额不会因这次人口增长而自动上升", "en": "Its head-tax quota will not rise automatically with this increase" },
+        { "zh-HK": "人口從此會停止增長", "zh-CN": "人口从此会停止增长", "en": "Population growth will stop" },
+        { "zh-HK": "所有田賦都會減少一成", "zh-CN": "所有田赋都会减少一成", "en": "All land taxes will fall by a tenth" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "「本年丁數為定額」固定了計算基準。原有丁錢仍在，田賦和生育趨勢另須資料判斷。", "zh-CN": "「本年丁数为定额」固定了计算基准。原有丁钱仍在，田赋和生育趋势另须资料判断。", "en": "The fixed reference count leaves the existing quota in place. Land taxes and future population trends need other evidence." },
+      "source": {
+        "citation": { "zh-HK": "康熙帝關於丁錢的詔書，1712年，載《清史稿》卷八", "zh-CN": "康熙帝关于丁钱的诏书，1712年，载《清史稿》卷八", "en": "Kangxi Emperor’s edict on the head tax, 1712, recorded in the Draft History of Qing, vol. 8" },
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷8",
+        "original": "承平日久，生齒日繁。嗣後滋生戶口，勿庸更出丁錢，即以本年丁數為定額，著為令。",
+        "reading": { "zh-HK": "太平日久，人口漸多。以後新增的人口不用再多繳丁錢，就用本年的納丁人口數作固定基準。", "zh-CN": "太平日久，人口渐多。以后新增的人口不用再多缴丁钱，就用本年的纳丁人口数作固定基准。", "en": "The population has grown during years of peace. Additional people will incur no extra head tax. This year’s count will be the fixed basis." },
+        "phrase": "丁錢",
+        "hint": { "zh-HK": "按登記人丁徵收的稅款。", "zh-CN": "按登记人丁征收的税款。", "en": "A tax based on the registered count of taxable persons." }
+      }
+    },
+    {
+      "id": "q-testimony-qing-multiethnic",
+      "topicId": "qing-multiethnic",
+      "periodId": "qing",
+      "noteAnchor": "unification-golden",
+      "stem": { "zh-HK": "研究康熙時期的地方管治，這道諭令能直接證明甚麼？", "zh-CN": "研究康熙时期的地方管治，这道谕令能直接证明什么？", "en": "What can this address directly establish about local government under Kangxi?" },
+      "options": [
+        { "zh-HK": "官員苛索是地震的自然成因", "zh-CN": "官员苛索是地震的自然成因", "en": "Extortion was the physical cause of the earthquake" },
+        { "zh-HK": "地方上從未發生過苛索", "zh-CN": "地方上从未发生过苛索", "en": "Extortion had never occurred locally" },
+        { "zh-HK": "每個地方官都因苛索而被定罪", "zh-CN": "每个地方官都因苛索而被定罪", "en": "Every local official was convicted of extortion" },
+        { "zh-HK": "皇帝借災害提出地方官可能苛索的問題", "zh-CN": "皇帝借灾害提出地方官可能苛索的问题", "en": "The emperor raised possible abuses by officials in response to a disaster" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "「豈……歟」以疑問提出憂慮。若要證實哪些地方真的有苛索，須再看奏摺、訴狀或賬冊。", "zh-CN": "「岂……欤」以疑问提出忧虑。若要证实哪些地方真的有苛索，须再看奏折、诉状或账册。", "en": "The emperor asks a question, showing concern. Memorials, petitions or accounts could help establish where abuses actually occurred." },
+      "source": {
+        "citation": { "zh-HK": "康熙帝地震後諭廷臣，載《清史稿》卷六", "zh-CN": "康熙帝地震后谕廷臣，载《清史稿》卷六", "en": "Kangxi Emperor addressing ministers after an earthquake, Draft History of Qing, vol. 6" },
+        "url": "https://zh.wikisource.org/wiki/清史稿/卷6",
+        "original": "朕躬不德，政治未協，致茲地震示警。悚息靡寧，勤求致災之由。豈牧民之官苛取以行媚歟？",
+        "reading": { "zh-HK": "我德行不足，政事失當，地震出現以示警告。我恐懼不安，努力尋找原因。莫非地方官為討好上級而苛索百姓？", "zh-CN": "我德行不足，政事失当，地震出现以示警告。我恐惧不安，努力寻找原因。莫非地方官为讨好上级而苛索百姓？", "en": "I lack virtue and have governed poorly. This earthquake comes as a warning. Disturbed, I seek its cause. Could local officials be squeezing the people to please their superiors?" },
+        "phrase": "牧民之官",
+        "hint": { "zh-HK": "負責治理地方百姓的官員。", "zh-CN": "负责治理地方百姓的官员。", "en": "Local officials responsible for governing the people." }
+      }
+    },
+    {
+      "id": "q-document-qing-external-internal",
+      "topicId": "qing-external-internal",
+      "periodId": "qing",
+      "noteAnchor": "jiawu-nt",
+      "stem": { "zh-HK": "博物館展出條約附圖，圖說寫着「這張圖已確定每條村的精確界線」。應怎樣修訂？", "zh-CN": "博物馆展出条约附图，图说写着「这张图已确定每条村的精确界线」。应怎样修订？", "en": "A caption says the attached map fixed the exact boundary at every village. How should it be revised?" },
+      "options": [
+        { "zh-HK": "附圖示意租借範圍，詳細界線要待兩國勘察", "zh-CN": "附图示意租借范围，详细界线要待两国勘察", "en": "It outlines the lease area, with details to follow a joint survey" },
+        { "zh-HK": "附圖記錄永久割讓的全部細節", "zh-CN": "附图记录永久割让的全部细节", "en": "It records every detail of a permanent cession" },
+        { "zh-HK": "附圖只定租期，沒有顯示地區", "zh-CN": "附图只定租期，没有显示地区", "en": "It gives only the term and shows no area" },
+        { "zh-HK": "九十九年期滿後才開始勘界", "zh-CN": "九十九年期满后才开始勘界", "en": "The survey would begin after 99 years" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "「按照粘附地圖」說明附圖有用，「勘明後再行畫定」則限制它的精確程度。九十九年是租期。", "zh-CN": "「按照粘附地图」说明附图有用，「勘明后再行画定」则限制它的精确程度。九十九年是租期。", "en": "The map guides the extension, while the survey clause leaves detailed lines open. The 99 years refer to the lease." },
+      "source": {
+        "citation": { "zh-HK": "中英《展拓香港界址專條》，1898年", "zh-CN": "中英《展拓香港界址专条》，1898年", "en": "Convention for the Extension of Hong Kong Territory, 1898" },
+        "url": "https://zh.wikisource.org/wiki/展拓香港界址專條",
+        "original": "按照粘附地圖，展擴英界作為新租之地。其所定詳細界線，應俟兩國派員勘明後再行畫定。以九十九年為限期。",
+        "reading": { "zh-HK": "依照附圖擴展英方管治的範圍，作為新租地。詳細邊界要等兩國派員實地勘察後再劃定，租期九十九年。", "zh-CN": "依照附图扩展英方管治的范围，作为新租地。详细边界要等两国派员实地勘察后再划定，租期九十九年。", "en": "The attached map shows the extension to be leased. The two countries will send officials to survey the ground before fixing the detailed boundary. The term is 99 years." },
+        "phrase": "勘明",
+        "hint": { "zh-HK": "到現場調查，弄清實際情況。", "zh-CN": "到现场调查，弄清实际情况。", "en": "To establish the facts by surveying the site." }
+      }
+    },
+    {
+      "id": "q-testimony-qing-external-internal",
+      "topicId": "qing-external-internal",
+      "periodId": "qing",
+      "noteAnchor": "jiawu-nt",
+      "stem": { "zh-HK": "哪種商業計劃同時用到這兩項權利？", "zh-CN": "哪种商业计划同时用到这两项权利？", "en": "Which plan by a Japanese merchant uses both permissions?" },
+      "options": [
+        { "zh-HK": "日本商人只在港口租倉存放茶葉", "zh-CN": "日本商人只在港口租仓存放茶叶", "en": "Rent a port warehouse just to store tea" },
+        { "zh-HK": "日本商人在本國開廠，向中國出售棉布", "zh-CN": "日本商人在本国开厂，向中国出售棉布", "en": "Make cloth in Japan for sale in China" },
+        { "zh-HK": "日本商人在通商口岸設紗廠，繳稅運入紡紗機", "zh-CN": "日本商人在通商口岸设纱厂，缴税运入纺纱机", "en": "Set up a mill in a treaty port and pay duty on imported spinning machines" },
+        { "zh-HK": "日本商人免稅輸入整批成衣轉售", "zh-CN": "日本商人免税输入整批成衣转售", "en": "Import finished clothes duty-free for resale" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "設廠對應製造權，運入紡紗機對應機器進口權。「只交所訂進口稅」仍要求繳付指定稅款。", "zh-CN": "设厂对应制造权，运入纺纱机对应机器进口权。「只交所订进口税」仍要求缴付指定税款。", "en": "The mill uses the manufacturing right and the machinery uses the import right. The clause still requires the specified duty." },
+      "source": {
+        "citation": { "zh-HK": "《馬關條約》第六款，1895年", "zh-CN": "《马关条约》第六款，1895年", "en": "Treaty of Shimonoseki, Article VI, 1895" },
+        "url": "https://zh.wikisource.org/wiki/馬關條約",
+        "original": "日本臣民得在中國通商口岸、城邑任便從事各項工藝製造；又得將各項機器任便裝運進口，只交所訂進口稅。",
+        "reading": { "zh-HK": "日本臣民可以在中國通商口岸和城邑從事製造，並可運入機器，按規定繳納進口稅。", "zh-CN": "日本臣民可以在中国通商口岸和城邑从事制造，并可运入机器，按规定缴纳进口税。", "en": "Japanese subjects may engage in manufacturing in Chinese trading ports and towns and import machinery on payment of the stipulated import duty." },
+        "phrase": "工藝製造",
+        "hint": { "zh-HK": "利用技術把原料加工成產品。", "zh-CN": "利用技术把原料加工成产品。", "en": "Processing materials into goods through skilled or industrial production." }
+      }
+    },
+    {
+      "id": "q-document-late-qing-reforms",
+      "topicId": "late-qing-reforms",
+      "periodId": "qing",
+      "noteAnchor": "new-policies",
+      "stem": { "zh-HK": "奏摺為何把讀書人的選擇和民間辦學放在一起談？", "zh-CN": "奏折为何把读书人的选择和民间办学放在一起谈？", "en": "Why link students’ choices with the founding of private schools?" },
+      "options": [
+        { "zh-HK": "新學堂已招滿學生，所以無須再辦", "zh-CN": "新学堂已招满学生，所以无须再办", "en": "New schools were already full and no more were needed" },
+        { "zh-HK": "辦學者必先考取功名才可開校", "zh-CN": "办学者必先考取功名才可开校", "en": "School founders were legally required to pass first" },
+        { "zh-HK": "舊有出路仍吸引學生，辦學者也會猶豫", "zh-CN": "旧有出路仍吸引学生，办学者也会犹豫", "en": "An attractive old career path could also make potential school founders hesitate" },
+        { "zh-HK": "讀書人只可在私立學堂應考", "zh-CN": "读书人只可在私立学堂应考", "en": "Only private schools could host the exams" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "作者把考取功名的吸引力與辦學觀望連起來，藉此主張立即停科舉。「皆」是勸說語氣，個別學生的想法仍須查證。", "zh-CN": "作者把考取功名的吸引力与办学观望连起来，借此主张立即停科举。「皆」是劝说语气，个别学生的想法仍须查证。", "en": "The authors connect the lure of examination success to hesitation over schools to argue for immediate abolition. Individual students’ motives would need separate evidence." },
+      "source": {
+        "citation": { "zh-HK": "袁世凱等《奏請立停科舉推廣學校摺》，1905年", "zh-CN": "袁世凯等《奏请立停科举推广学校折》，1905年", "en": "Yuan Shikai and others, memorial on ending the examinations and expanding schools, 1905" },
+        "url": "https://zh.wikisource.org/wiki/奏請立停科舉推廣學校摺",
+        "original": "科舉一日不停，士人皆有僥倖得第之心，以分其砥礪實修之志。民間更相率觀望，私立學堂者絕少",
+        "reading": { "zh-HK": "只要科舉還在，讀書人就盼望考中，分散了專心實學的志向。民間也多在觀望，很少人自辦學堂。", "zh-CN": "只要科举还在，读书人就盼望考中，分散了专心实学的志向。民间也多在观望，很少人自办学堂。", "en": "While the examinations remain, scholars hope to pass and divide their efforts. People wait to see what happens, and few establish private schools." },
+        "phrase": "得第",
+        "hint": { "zh-HK": "在科舉中取得功名。", "zh-CN": "在科举中取得功名。", "en": "To succeed in the civil service examinations." }
+      }
+    },
+    {
+      "id": "q-testimony-late-qing-reforms",
+      "topicId": "late-qing-reforms",
+      "periodId": "qing",
+      "noteAnchor": "new-policies",
+      "stem": { "zh-HK": "按這份大綱的設計，一項法案在議院全票通過，皇帝卻沒有批准。結果會怎樣？", "zh-CN": "按这份大纲的设计，一项法案在议院全票通过，皇帝却没有批准。结果会怎样？", "en": "Under this proposed system a bill passes unanimously but receives no imperial approval. What follows?" },
+      "options": [
+        { "zh-HK": "各省可自行選擇實施", "zh-CN": "各省可自行选择实施", "en": "Provinces may choose to implement it" },
+        { "zh-HK": "法案仍不能生效", "zh-CN": "法案仍不能生效", "en": "The bill still cannot take effect" },
+        { "zh-HK": "全票通過即可代替詔命", "zh-CN": "全票通过即可代替诏命", "en": "Unanimity replaces an imperial order" },
+        { "zh-HK": "由議院議長直接頒布", "zh-CN": "由议院议长直接颁布", "en": "The assembly chair can issue the law directly" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "「雖經議院議決」連全票通過也包括在內。這顯示憲政方案仍保留皇帝在立法上的最後批准權。", "zh-CN": "「虽经议院议决」连全票通过也包括在内。这显示宪政方案仍保留皇帝在立法上的最后批准权。", "en": "Even a unanimous vote counts as an assembly decision. The proposed arrangement leaves final approval with the emperor." },
+      "source": {
+        "citation": { "zh-HK": "《欽定憲法大綱》「君上大權」第三項，1908年", "zh-CN": "《钦定宪法大纲》「君上大权」第三项，1908年", "en": "Outline of the Imperial Constitution, powers of the monarch, item 3, 1908" },
+        "url": "https://zh.wikisource.org/wiki/欽定憲法大綱",
+        "original": "凡法律雖經議院議決，而未奉詔命批准頒佈者，不能見諸施行",
+        "reading": { "zh-HK": "法律即使已經議院通過，若未經皇帝下詔批准頒布，仍不能施行。", "zh-CN": "法律即使已经议院通过，若未经皇帝下诏批准颁布，仍不能施行。", "en": "Even a law passed by the assembly cannot take effect until approved and promulgated by imperial order." },
+        "phrase": "頒佈",
+        "hint": { "zh-HK": "正式公布法令。", "zh-CN": "正式公布法令。", "en": "To issue a law officially." }
+      }
     }
   ],
   "sets": [
     { "id": "s2-mixed", "kind": "s2", "title": { "zh-HK": "中二綜合自測", "zh-CN": "中二综合自测", "en": "S2 mixed self-check" }, "questionIds": ["q-five-2", "q-song-1", "q-song-3", "q-yuan-1", "q-mingauto-2", "q-mingrise-1", "q-qingmulti-2", "q-qingext-1", "q-qingext-3", "q-reform-1"] },
-    { "id": "s2-sources", "kind": "s2", "title": { "zh-HK": "中二史料研習", "zh-CN": "中二史料研习", "en": "S2 source study" }, "questionIds": ["q-reading-five-dynasties-song-unification", "q-reading-song-politics-economy", "q-reading-yuan-governance", "q-reading-ming-autocracy", "q-reading-ming-rise-fall", "q-reading-qing-multiethnic", "q-reading-qing-external-internal", "q-reading-late-qing-reforms"] },
+    { "id": "s2-sources", "kind": "s2", "title": { "zh-HK": "中二史料研習", "zh-CN": "中二史料研习", "en": "S2 source study" }, "questionIds": ["q-reading-five-dynasties-song-unification", "q-reading-song-politics-economy", "q-reading-yuan-governance", "q-reading-ming-autocracy", "q-reading-ming-rise-fall", "q-reading-qing-multiethnic", "q-reading-qing-external-internal", "q-reading-late-qing-reforms", "q-document-five-dynasties-song-unification", "q-testimony-five-dynasties-song-unification", "q-document-song-politics-economy", "q-testimony-song-politics-economy", "q-document-yuan-governance", "q-testimony-yuan-governance", "q-document-ming-autocracy", "q-testimony-ming-autocracy", "q-document-ming-rise-fall", "q-testimony-ming-rise-fall", "q-document-qing-multiethnic", "q-testimony-qing-multiethnic", "q-document-qing-external-internal", "q-testimony-qing-external-internal", "q-document-late-qing-reforms", "q-testimony-late-qing-reforms"] },
     { "id": "s2-maps", "kind": "s2", "title": { "zh-HK": "中二讀圖練習", "zh-CN": "中二读图练习", "en": "S2 Map practice" }, "questionIds": ["q-map-five-dynasties-song-unification", "q-map-detail-five-dynasties-song-unification", "q-map-song-politics-economy", "q-map-detail-song-politics-economy", "q-map-yuan-governance", "q-map-detail-yuan-governance", "q-map-ming-autocracy", "q-map-detail-ming-autocracy", "q-map-ming-rise-fall", "q-map-detail-ming-rise-fall", "q-map-qing-multiethnic", "q-map-detail-qing-multiethnic", "q-map-qing-external-internal", "q-map-detail-qing-external-internal", "q-map-late-qing-reforms", "q-map-detail-late-qing-reforms", "q-route-five-dynasties-song-unification", "q-route-song-politics-economy", "q-route-yuan-governance", "q-route-ming-autocracy", "q-route-ming-rise-fall", "q-route-qing-multiethnic", "q-route-qing-external-internal", "q-route-late-qing-reforms"] },
     { "id": "s2-pictures", "kind": "s2", "title": { "zh-HK": "中二圖像研習", "zh-CN": "中二图像研习", "en": "S2 Picture study" }, "questionIds": ["q-photo-five-dynasties-song-unification", "q-scene-five-dynasties-song-unification", "q-photo-song-politics-economy", "q-scene-song-politics-economy", "q-photo-yuan-governance", "q-scene-yuan-governance", "q-photo-ming-autocracy", "q-scene-ming-autocracy", "q-photo-ming-rise-fall", "q-scene-ming-rise-fall", "q-photo-qing-multiethnic", "q-scene-qing-multiethnic", "q-photo-qing-external-internal", "q-scene-qing-external-internal", "q-photo-late-qing-reforms", "q-scene-late-qing-reforms", "q-look-five-dynasties-song-unification", "q-look-song-politics-economy", "q-look-yuan-governance", "q-look-ming-autocracy", "q-look-ming-rise-fall", "q-look-qing-multiethnic", "q-look-qing-external-internal", "q-look-late-qing-reforms"] },
-    { "id": "period-song-yuan", "kind": "period", "periodId": "song-yuan", "title": { "zh-HK": "宋元自測", "zh-CN": "宋元自测", "en": "Song-Yuan self-check" }, "questionIds": ["q-five-1", "q-five-2", "q-song-1", "q-song-2", "q-song-3", "q-yuan-1", "q-yuan-2", "q-evidence-five-dynasties-song-unification", "q-photo-five-dynasties-song-unification", "q-scene-five-dynasties-song-unification", "q-map-five-dynasties-song-unification", "q-map-detail-five-dynasties-song-unification", "q-evidence-song-politics-economy", "q-photo-song-politics-economy", "q-scene-song-politics-economy", "q-map-song-politics-economy", "q-map-detail-song-politics-economy", "q-evidence-yuan-governance", "q-photo-yuan-governance", "q-scene-yuan-governance", "q-map-yuan-governance", "q-map-detail-yuan-governance", "q-reading-five-dynasties-song-unification", "q-case-five-dynasties-song-unification", "q-look-five-dynasties-song-unification", "q-apply-five-dynasties-song-unification", "q-route-five-dynasties-song-unification", "q-case-song-politics-economy", "q-reading-song-politics-economy", "q-look-song-politics-economy", "q-route-song-politics-economy", "q-apply-yuan-governance", "q-look-yuan-governance", "q-case-yuan-governance", "q-reading-yuan-governance", "q-route-yuan-governance"] },
-    { "id": "period-ming", "kind": "period", "periodId": "ming", "title": { "zh-HK": "明自測", "zh-CN": "明自测", "en": "Ming self-check" }, "questionIds": ["q-mingauto-1", "q-mingauto-2", "q-mingrise-1", "q-mingrise-2", "q-mingrise-3", "q-evidence-ming-autocracy", "q-photo-ming-autocracy", "q-scene-ming-autocracy", "q-map-ming-autocracy", "q-map-detail-ming-autocracy", "q-evidence-ming-rise-fall", "q-photo-ming-rise-fall", "q-scene-ming-rise-fall", "q-map-ming-rise-fall", "q-map-detail-ming-rise-fall", "q-reading-ming-autocracy", "q-apply-ming-autocracy", "q-route-ming-autocracy", "q-look-ming-autocracy", "q-case-ming-autocracy", "q-route-ming-rise-fall", "q-look-ming-rise-fall", "q-case-ming-rise-fall", "q-reading-ming-rise-fall"] },
-    { "id": "period-qing", "kind": "period", "periodId": "qing", "title": { "zh-HK": "清自測", "zh-CN": "清自测", "en": "Qing self-check" }, "questionIds": ["q-qingmulti-1", "q-qingmulti-2", "q-qingext-1", "q-qingext-2", "q-qingext-3", "q-reform-1", "q-reform-2", "q-evidence-qing-multiethnic", "q-photo-qing-multiethnic", "q-scene-qing-multiethnic", "q-map-qing-multiethnic", "q-map-detail-qing-multiethnic", "q-evidence-qing-external-internal", "q-photo-qing-external-internal", "q-scene-qing-external-internal", "q-map-qing-external-internal", "q-map-detail-qing-external-internal", "q-evidence-late-qing-reforms", "q-photo-late-qing-reforms", "q-scene-late-qing-reforms", "q-map-late-qing-reforms", "q-map-detail-late-qing-reforms", "q-look-qing-multiethnic", "q-case-qing-multiethnic", "q-apply-qing-multiethnic", "q-reading-qing-multiethnic", "q-route-qing-multiethnic", "q-look-qing-external-internal", "q-reading-qing-external-internal", "q-case-qing-external-internal", "q-route-qing-external-internal", "q-case-late-qing-reforms", "q-reading-late-qing-reforms", "q-route-late-qing-reforms", "q-apply-late-qing-reforms", "q-look-late-qing-reforms"] },
-    { "id": "topic-five-dynasties-song-unification", "kind": "topic", "periodId": "song-yuan", "topicId": "five-dynasties-song-unification", "title": { "zh-HK": "五代的興替與宋的統一", "zh-CN": "五代的兴替与宋的统一", "en": "Five Dynasties and Song unification" }, "questionIds": ["q-five-1", "q-five-2", "q-evidence-five-dynasties-song-unification", "q-photo-five-dynasties-song-unification", "q-scene-five-dynasties-song-unification", "q-map-five-dynasties-song-unification", "q-map-detail-five-dynasties-song-unification", "q-reading-five-dynasties-song-unification", "q-case-five-dynasties-song-unification", "q-look-five-dynasties-song-unification", "q-apply-five-dynasties-song-unification", "q-route-five-dynasties-song-unification"] },
-    { "id": "topic-song-politics-economy", "kind": "topic", "periodId": "song-yuan", "topicId": "song-politics-economy", "title": { "zh-HK": "兩宋政治及經濟的發展", "zh-CN": "两宋政治及经济的发展", "en": "Song politics and economy" }, "questionIds": ["q-song-1", "q-song-2", "q-song-3", "q-evidence-song-politics-economy", "q-photo-song-politics-economy", "q-scene-song-politics-economy", "q-map-song-politics-economy", "q-map-detail-song-politics-economy", "q-case-song-politics-economy", "q-reading-song-politics-economy", "q-look-song-politics-economy", "q-route-song-politics-economy"] },
-    { "id": "topic-yuan-governance", "kind": "topic", "periodId": "song-yuan", "topicId": "yuan-governance", "title": { "zh-HK": "元朝的統治", "zh-CN": "元朝的统治", "en": "Yuan governance" }, "questionIds": ["q-yuan-1", "q-yuan-2", "q-evidence-yuan-governance", "q-photo-yuan-governance", "q-scene-yuan-governance", "q-map-yuan-governance", "q-map-detail-yuan-governance", "q-apply-yuan-governance", "q-look-yuan-governance", "q-case-yuan-governance", "q-reading-yuan-governance", "q-route-yuan-governance"] },
-    { "id": "topic-ming-autocracy", "kind": "topic", "periodId": "ming", "topicId": "ming-autocracy", "title": { "zh-HK": "明代的君主集權政治", "zh-CN": "明代的君主集权政治", "en": "Ming autocracy" }, "questionIds": ["q-mingauto-1", "q-mingauto-2", "q-evidence-ming-autocracy", "q-photo-ming-autocracy", "q-scene-ming-autocracy", "q-map-ming-autocracy", "q-map-detail-ming-autocracy", "q-reading-ming-autocracy", "q-apply-ming-autocracy", "q-route-ming-autocracy", "q-look-ming-autocracy", "q-case-ming-autocracy"] },
-    { "id": "topic-ming-rise-fall", "kind": "topic", "periodId": "ming", "topicId": "ming-rise-fall", "title": { "zh-HK": "明代國勢的張弛", "zh-CN": "明代国势的张弛", "en": "Ming rise and fall" }, "questionIds": ["q-mingrise-1", "q-mingrise-2", "q-mingrise-3", "q-evidence-ming-rise-fall", "q-photo-ming-rise-fall", "q-scene-ming-rise-fall", "q-map-ming-rise-fall", "q-map-detail-ming-rise-fall", "q-route-ming-rise-fall", "q-look-ming-rise-fall", "q-case-ming-rise-fall", "q-reading-ming-rise-fall"] },
-    { "id": "topic-qing-multiethnic", "kind": "topic", "periodId": "qing", "topicId": "qing-multiethnic", "title": { "zh-HK": "清朝與統一多民族國家的鞏固與發展", "zh-CN": "清朝与统一多民族国家的巩固与发展", "en": "Qing multi-ethnic state" }, "questionIds": ["q-qingmulti-1", "q-qingmulti-2", "q-evidence-qing-multiethnic", "q-photo-qing-multiethnic", "q-scene-qing-multiethnic", "q-map-qing-multiethnic", "q-map-detail-qing-multiethnic", "q-look-qing-multiethnic", "q-case-qing-multiethnic", "q-apply-qing-multiethnic", "q-reading-qing-multiethnic", "q-route-qing-multiethnic"] },
-    { "id": "topic-qing-external-internal", "kind": "topic", "periodId": "qing", "topicId": "qing-external-internal", "title": { "zh-HK": "外力衝擊與內憂", "zh-CN": "外力冲击与内忧", "en": "External threats and internal problems" }, "questionIds": ["q-qingext-1", "q-qingext-2", "q-qingext-3", "q-evidence-qing-external-internal", "q-photo-qing-external-internal", "q-scene-qing-external-internal", "q-map-qing-external-internal", "q-map-detail-qing-external-internal", "q-look-qing-external-internal", "q-reading-qing-external-internal", "q-case-qing-external-internal", "q-route-qing-external-internal"] },
-    { "id": "topic-late-qing-reforms", "kind": "topic", "periodId": "qing", "topicId": "late-qing-reforms", "title": { "zh-HK": "清廷的圖強", "zh-CN": "清廷的图强", "en": "Late Qing reforms" }, "questionIds": ["q-reform-1", "q-reform-2", "q-evidence-late-qing-reforms", "q-photo-late-qing-reforms", "q-scene-late-qing-reforms", "q-map-late-qing-reforms", "q-map-detail-late-qing-reforms", "q-case-late-qing-reforms", "q-reading-late-qing-reforms", "q-route-late-qing-reforms", "q-apply-late-qing-reforms", "q-look-late-qing-reforms"] }
+    { "id": "period-song-yuan", "kind": "period", "periodId": "song-yuan", "title": { "zh-HK": "宋元自測", "zh-CN": "宋元自测", "en": "Song-Yuan self-check" }, "questionIds": ["q-five-1", "q-five-2", "q-song-1", "q-song-2", "q-song-3", "q-yuan-1", "q-yuan-2", "q-evidence-five-dynasties-song-unification", "q-photo-five-dynasties-song-unification", "q-scene-five-dynasties-song-unification", "q-map-five-dynasties-song-unification", "q-map-detail-five-dynasties-song-unification", "q-evidence-song-politics-economy", "q-photo-song-politics-economy", "q-scene-song-politics-economy", "q-map-song-politics-economy", "q-map-detail-song-politics-economy", "q-evidence-yuan-governance", "q-photo-yuan-governance", "q-scene-yuan-governance", "q-map-yuan-governance", "q-map-detail-yuan-governance", "q-reading-five-dynasties-song-unification", "q-case-five-dynasties-song-unification", "q-look-five-dynasties-song-unification", "q-apply-five-dynasties-song-unification", "q-route-five-dynasties-song-unification", "q-case-song-politics-economy", "q-reading-song-politics-economy", "q-look-song-politics-economy", "q-route-song-politics-economy", "q-apply-yuan-governance", "q-look-yuan-governance", "q-case-yuan-governance", "q-reading-yuan-governance", "q-route-yuan-governance", "q-document-five-dynasties-song-unification", "q-testimony-five-dynasties-song-unification", "q-document-song-politics-economy", "q-testimony-song-politics-economy", "q-document-yuan-governance", "q-testimony-yuan-governance"] },
+    { "id": "period-ming", "kind": "period", "periodId": "ming", "title": { "zh-HK": "明自測", "zh-CN": "明自测", "en": "Ming self-check" }, "questionIds": ["q-mingauto-1", "q-mingauto-2", "q-mingrise-1", "q-mingrise-2", "q-mingrise-3", "q-evidence-ming-autocracy", "q-photo-ming-autocracy", "q-scene-ming-autocracy", "q-map-ming-autocracy", "q-map-detail-ming-autocracy", "q-evidence-ming-rise-fall", "q-photo-ming-rise-fall", "q-scene-ming-rise-fall", "q-map-ming-rise-fall", "q-map-detail-ming-rise-fall", "q-reading-ming-autocracy", "q-apply-ming-autocracy", "q-route-ming-autocracy", "q-look-ming-autocracy", "q-case-ming-autocracy", "q-route-ming-rise-fall", "q-look-ming-rise-fall", "q-case-ming-rise-fall", "q-reading-ming-rise-fall", "q-document-ming-autocracy", "q-testimony-ming-autocracy", "q-document-ming-rise-fall", "q-testimony-ming-rise-fall"] },
+    { "id": "period-qing", "kind": "period", "periodId": "qing", "title": { "zh-HK": "清自測", "zh-CN": "清自测", "en": "Qing self-check" }, "questionIds": ["q-qingmulti-1", "q-qingmulti-2", "q-qingext-1", "q-qingext-2", "q-qingext-3", "q-reform-1", "q-reform-2", "q-evidence-qing-multiethnic", "q-photo-qing-multiethnic", "q-scene-qing-multiethnic", "q-map-qing-multiethnic", "q-map-detail-qing-multiethnic", "q-evidence-qing-external-internal", "q-photo-qing-external-internal", "q-scene-qing-external-internal", "q-map-qing-external-internal", "q-map-detail-qing-external-internal", "q-evidence-late-qing-reforms", "q-photo-late-qing-reforms", "q-scene-late-qing-reforms", "q-map-late-qing-reforms", "q-map-detail-late-qing-reforms", "q-look-qing-multiethnic", "q-case-qing-multiethnic", "q-apply-qing-multiethnic", "q-reading-qing-multiethnic", "q-route-qing-multiethnic", "q-look-qing-external-internal", "q-reading-qing-external-internal", "q-case-qing-external-internal", "q-route-qing-external-internal", "q-case-late-qing-reforms", "q-reading-late-qing-reforms", "q-route-late-qing-reforms", "q-apply-late-qing-reforms", "q-look-late-qing-reforms", "q-document-qing-multiethnic", "q-testimony-qing-multiethnic", "q-document-qing-external-internal", "q-testimony-qing-external-internal", "q-document-late-qing-reforms", "q-testimony-late-qing-reforms"] },
+    { "id": "topic-five-dynasties-song-unification", "kind": "topic", "periodId": "song-yuan", "topicId": "five-dynasties-song-unification", "title": { "zh-HK": "五代的興替與宋的統一", "zh-CN": "五代的兴替与宋的统一", "en": "Five Dynasties and Song unification" }, "questionIds": ["q-five-1", "q-five-2", "q-evidence-five-dynasties-song-unification", "q-photo-five-dynasties-song-unification", "q-scene-five-dynasties-song-unification", "q-map-five-dynasties-song-unification", "q-map-detail-five-dynasties-song-unification", "q-reading-five-dynasties-song-unification", "q-case-five-dynasties-song-unification", "q-look-five-dynasties-song-unification", "q-apply-five-dynasties-song-unification", "q-route-five-dynasties-song-unification", "q-document-five-dynasties-song-unification", "q-testimony-five-dynasties-song-unification"] },
+    { "id": "topic-song-politics-economy", "kind": "topic", "periodId": "song-yuan", "topicId": "song-politics-economy", "title": { "zh-HK": "兩宋政治及經濟的發展", "zh-CN": "两宋政治及经济的发展", "en": "Song politics and economy" }, "questionIds": ["q-song-1", "q-song-2", "q-song-3", "q-evidence-song-politics-economy", "q-photo-song-politics-economy", "q-scene-song-politics-economy", "q-map-song-politics-economy", "q-map-detail-song-politics-economy", "q-case-song-politics-economy", "q-reading-song-politics-economy", "q-look-song-politics-economy", "q-route-song-politics-economy", "q-document-song-politics-economy", "q-testimony-song-politics-economy"] },
+    { "id": "topic-yuan-governance", "kind": "topic", "periodId": "song-yuan", "topicId": "yuan-governance", "title": { "zh-HK": "元朝的統治", "zh-CN": "元朝的统治", "en": "Yuan governance" }, "questionIds": ["q-yuan-1", "q-yuan-2", "q-evidence-yuan-governance", "q-photo-yuan-governance", "q-scene-yuan-governance", "q-map-yuan-governance", "q-map-detail-yuan-governance", "q-apply-yuan-governance", "q-look-yuan-governance", "q-case-yuan-governance", "q-reading-yuan-governance", "q-route-yuan-governance", "q-document-yuan-governance", "q-testimony-yuan-governance"] },
+    { "id": "topic-ming-autocracy", "kind": "topic", "periodId": "ming", "topicId": "ming-autocracy", "title": { "zh-HK": "明代的君主集權政治", "zh-CN": "明代的君主集权政治", "en": "Ming autocracy" }, "questionIds": ["q-mingauto-1", "q-mingauto-2", "q-evidence-ming-autocracy", "q-photo-ming-autocracy", "q-scene-ming-autocracy", "q-map-ming-autocracy", "q-map-detail-ming-autocracy", "q-reading-ming-autocracy", "q-apply-ming-autocracy", "q-route-ming-autocracy", "q-look-ming-autocracy", "q-case-ming-autocracy", "q-document-ming-autocracy", "q-testimony-ming-autocracy"] },
+    { "id": "topic-ming-rise-fall", "kind": "topic", "periodId": "ming", "topicId": "ming-rise-fall", "title": { "zh-HK": "明代國勢的張弛", "zh-CN": "明代国势的张弛", "en": "Ming rise and fall" }, "questionIds": ["q-mingrise-1", "q-mingrise-2", "q-mingrise-3", "q-evidence-ming-rise-fall", "q-photo-ming-rise-fall", "q-scene-ming-rise-fall", "q-map-ming-rise-fall", "q-map-detail-ming-rise-fall", "q-route-ming-rise-fall", "q-look-ming-rise-fall", "q-case-ming-rise-fall", "q-reading-ming-rise-fall", "q-document-ming-rise-fall", "q-testimony-ming-rise-fall"] },
+    { "id": "topic-qing-multiethnic", "kind": "topic", "periodId": "qing", "topicId": "qing-multiethnic", "title": { "zh-HK": "清朝與統一多民族國家的鞏固與發展", "zh-CN": "清朝与统一多民族国家的巩固与发展", "en": "Qing multi-ethnic state" }, "questionIds": ["q-qingmulti-1", "q-qingmulti-2", "q-evidence-qing-multiethnic", "q-photo-qing-multiethnic", "q-scene-qing-multiethnic", "q-map-qing-multiethnic", "q-map-detail-qing-multiethnic", "q-look-qing-multiethnic", "q-case-qing-multiethnic", "q-apply-qing-multiethnic", "q-reading-qing-multiethnic", "q-route-qing-multiethnic", "q-document-qing-multiethnic", "q-testimony-qing-multiethnic"] },
+    { "id": "topic-qing-external-internal", "kind": "topic", "periodId": "qing", "topicId": "qing-external-internal", "title": { "zh-HK": "外力衝擊與內憂", "zh-CN": "外力冲击与内忧", "en": "External threats and internal problems" }, "questionIds": ["q-qingext-1", "q-qingext-2", "q-qingext-3", "q-evidence-qing-external-internal", "q-photo-qing-external-internal", "q-scene-qing-external-internal", "q-map-qing-external-internal", "q-map-detail-qing-external-internal", "q-look-qing-external-internal", "q-reading-qing-external-internal", "q-case-qing-external-internal", "q-route-qing-external-internal", "q-document-qing-external-internal", "q-testimony-qing-external-internal"] },
+    { "id": "topic-late-qing-reforms", "kind": "topic", "periodId": "qing", "topicId": "late-qing-reforms", "title": { "zh-HK": "清廷的圖強", "zh-CN": "清廷的图强", "en": "Late Qing reforms" }, "questionIds": ["q-reform-1", "q-reform-2", "q-evidence-late-qing-reforms", "q-photo-late-qing-reforms", "q-scene-late-qing-reforms", "q-map-late-qing-reforms", "q-map-detail-late-qing-reforms", "q-case-late-qing-reforms", "q-reading-late-qing-reforms", "q-route-late-qing-reforms", "q-apply-late-qing-reforms", "q-look-late-qing-reforms", "q-document-late-qing-reforms", "q-testimony-late-qing-reforms"] }
   ]
 }

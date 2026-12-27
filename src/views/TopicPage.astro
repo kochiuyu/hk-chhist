@@ -33,7 +33,7 @@ const terms = allGlossary.filter((term) => termIds.has(term.id));
 const table = tablesByTopic.get(topicId);
 const quiz = getQuizSet(topicQuizId(topicId));
 const questions = questionsForSet(quiz);
-const sourceQuestion = questions.find((question) => question.source);
+const sourceQuestions = questions.filter((question) => question.source);
 const lessons = periodsByGrade(period.grade).flatMap((period) => period.topics.map((topic) => ({
   id: topic.id, label: lessonLabel(topic.id, locale), href: localeHref(locale, `${period.grade}/${period.id}/${topic.id}`, base),
 })));
@@ -81,7 +81,11 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
         <a href="#self-check">{uiText('topicQuiz', locale)} ({questions.length})</a>
         <a href={`#q-photo-${topicId}`}>{uiText('pictureStudy', locale)} 1</a>
         <a href={`#q-scene-${topicId}`}>{uiText('pictureStudy', locale)} 2</a>
-        {sourceQuestion && <a href={`#${sourceQuestion.id}`}>{uiText('sourcePractice', locale)}</a>}
+        {sourceQuestions.map((question, i) => (
+          <a class="source-link" href={`#${question.id}`} title={question.source?.citation[locale]}>
+            {uiText('sourcePractice', locale)} {i + 1}
+          </a>
+        ))}
       </div>
     </nav>
 
@@ -250,7 +254,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
   .lesson-guide a:hover { text-decoration-color: currentColor; }
   .links { display: flex; flex-wrap: wrap; gap: 0 1.1rem; padding-top: 0.2rem; border-top: 1px solid var(--line); }
   .shortcuts { font-weight: 600; }
-  .shortcuts a:last-child { color: var(--brick); }
+  .shortcuts .source-link { color: var(--brick); }
   summary { color: var(--teal); min-height: 44px; font-weight: 600; cursor: pointer; padding: 0.6rem 0; }
   .outline { font-size: 1rem; border-block: 1px solid var(--line); }
   .outline h2 { font-size: 1.18rem; margin-top: 0.5rem; }
