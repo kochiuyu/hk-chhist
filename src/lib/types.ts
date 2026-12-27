@@ -52,14 +52,17 @@ export interface CurriculumFile {
   periods: CurriculumPeriod[];
 }
 
+interface LessonReading {
+  title: Localized;
+  paragraphs: Localized[];
+}
+
 export interface StudySection {
   id: string;
   heading: Localized;
   body: Localized[];
-  caseStudy: {
-    title: Localized;
-    paragraphs: Localized[];
-  };
+  explanation: LessonReading;
+  caseStudy: LessonReading;
   terms: Partial<Record<string, Localized>>;
   comparison?: {
     title: Localized;

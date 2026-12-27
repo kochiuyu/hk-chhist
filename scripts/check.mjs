@@ -406,10 +406,12 @@ for (const topic of allTopics) {
         fail(error.message);
       }
     }
-    const study = section.caseStudy;
-    if (!isLocalized(study?.title) || !Array.isArray(study.paragraphs)
-      || study.paragraphs.length < 2 || !study.paragraphs.every(isLocalized)) {
-      fail(`incomplete case study in ${section.id}`);
+    for (const key of ['explanation', 'caseStudy']) {
+      const reading = section[key];
+      if (!isLocalized(reading?.title) || !Array.isArray(reading.paragraphs)
+        || reading.paragraphs.length < 2 || !reading.paragraphs.every(isLocalized)) {
+        fail(`incomplete ${key} in ${section.id}`);
+      }
     }
     const pair = section.comparison;
     if (pair && (!isLocalized(pair.title) || pair.items.length !== 2

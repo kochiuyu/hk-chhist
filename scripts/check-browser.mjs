@@ -20,6 +20,7 @@ const lookupExamples = [
 ];
 const atlas = Object.assign({}, ...grades.map((grade) => data('maps', grade)));
 const { questions } = data('quizzes');
+const lessonSources = grades.flatMap((grade) => data('quizzes', grade).questions.filter((q) => q.source));
 const errors = [];
 // Astro can report the requested port even if it falls back to another one.
 // Ask the OS for a free loopback port so a running dev server stays separate.
@@ -125,6 +126,14 @@ async function checkTermLinks(page, root, width) {
         assert.equal(link.short, term.short[locale]);
         assert.equal(link.example, term.example[locale]);
       }
+      assert.deepEqual(await page.locator('.explanation h4:visible').allTextContents(),
+        topic.sections.map((s) => s.explanation.title[locale]));
+      assert.deepEqual(await page.locator('.explanation p:visible').allTextContents(),
+        topic.sections.flatMap((s) => s.explanation.paragraphs.map((p) => p[locale])));
+      const readingLinks = await page.locator('.reading-source').evaluateAll((links) =>
+        links.map((link) => [link.closest('section').id, link.hash]));
+      const sources = lessonSources.filter((q) => q.topicId === topic.id);
+      assert.deepEqual(readingLinks.sort(), sources.map((q) => [q.noteAnchor, '#' + q.id]).sort());
       assert.equal(await page.locator('.case-study h4:visible').count(), topic.sections.length);
       assert.equal(await page.locator('.section-dates:has(a) summary').count(), topic.sections.length);
       assert.equal(await page.locator('.compare').count(), topic.sections.filter((s) => s.comparison).length);

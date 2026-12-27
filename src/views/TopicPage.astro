@@ -124,10 +124,20 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
                 ? <a id={`word-${section.id}-${id}`} data-term={id} href={`${glossaryHref}#term-${id}`}>{text}</a>
                 : text)}</p>
             ))}
+            <div class="explanation">
+              <h4 id={`explain-${section.id}`}>{section.explanation.title[locale]}</h4>
+              {section.explanation.paragraphs.map((paragraph) => <p>{paragraph[locale]}</p>)}
+            </div>
             <div class="case-study">
               <h4 id={`case-${section.id}`}>{section.caseStudy.title[locale]}</h4>
               {section.caseStudy.paragraphs.map((paragraph) => <p>{paragraph[locale]}</p>)}
             </div>
+            {sourceQuestions.map((question, i) => question.noteAnchor === section.id && (
+              <a class="reading-source no-print" href={`#${question.id}`}>
+                <strong>{uiText('sourcePractice', locale)} {i + 1}</strong>
+                <span>{question.source?.citation[locale]} ↓</span>
+              </a>
+            ))}
             <SectionDates locale={locale} events={events.filter((event) => event.noteAnchor === section.id)} />
             {table?.section === section.id && <StudyTable table={table} locale={locale} />}
           </section>
@@ -270,14 +280,28 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
   section h3 { display: flex; gap: 0.65rem; align-items: baseline; font-size: clamp(1.28rem, 2.4vw, 1.55rem); color: var(--teal); }
   section h3 span { font: italic 1.16rem var(--serif); color: var(--brick); }
   section p { max-width: var(--measure); margin: 0.8rem 0; font-size: 1.125rem; line-height: 1.8; }
-  .case-study h4 {
+  section h4 {
     margin: 1.45rem 0 0;
     padding-inline-start: 0.65rem;
-    border-inline-start: 0.2rem solid var(--brick);
+    border-inline-start: 0.2rem solid currentColor;
     font: bold 1.23rem/1.45 var(--serif);
-    color: var(--brick);
+    color: var(--teal);
     break-after: avoid;
   }
+  .case-study h4 { color: var(--brick); }
+  .reading-source {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0 0.75rem;
+    padding: 0.55rem 0.8rem;
+    background: var(--sheet);
+    text-decoration: none;
+  }
+  .reading-source + .reading-source { border-top: 1px dotted var(--line); }
+  .reading-source strong { color: var(--brick); }
+  .reading-source span { flex: 1 1 15rem; text-decoration: underline; overflow-wrap: anywhere; }
+  .reading-source:hover span { text-decoration-thickness: 0.13em; }
   section:target h3, h2:target { color: var(--brick); text-decoration: underline var(--sand) 0.16em; text-underline-offset: 0.18em; }
   .term-hint { font-size: 0.98rem; margin-block: 0.2rem 1.2rem; color: var(--muted); }
   a[data-term] { text-decoration: underline dotted 0.1em; text-underline-offset: 0.2em; }
@@ -334,7 +358,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
     section { margin-bottom: 1rem; }
     a[data-term] { color: inherit; text-decoration: none; }
     section h3 { font-size: 13pt; }
-    .case-study h4 { font-size: 12pt; margin-top: 0.8rem; }
+    section h4 { font-size: 12pt; margin-top: 0.8rem; }
     .check-header { display: block; break-after: avoid; }
     .points { padding: 0.6rem; border: 1px solid var(--line); }
     .outline { border-top: 1px solid var(--line); }
