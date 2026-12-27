@@ -393,7 +393,7 @@ for (const topic of allTopics) {
   }
 }
 
-// Check shared maps, practice sets and S1 source studies.
+// Check shared maps, practice sets and source studies.
 const { figures, timeline } = grades.s1;
 const periods = Object.values(grades).flatMap((grade) => grade.periods);
 const quizzes = {
@@ -485,11 +485,18 @@ for (const question of quizzes.questions) {
     checkSource(question.source, question.id);
     const { phrase, original, hint } = question.source;
     if (!phrase || !original?.includes(phrase) || !isLocalized(hint)) fail(`invalid word note for ${question.id}`);
-    required.push('s1-sources');
+    required.push(`${gradeForPeriod.get(question.periodId)}-sources`);
   }
   if (question.map) {
     if (!mapped.has(question.topicId)) fail(`missing quiz map for ${question.id}`);
     required.push(`${gradeForPeriod.get(question.periodId)}-maps`);
+  }
+  if (question.imageFrom) {
+    const companion = questions.get(question.imageFrom);
+    if (question.image || !companion?.image || companion.topicId !== question.topicId) {
+      fail(`invalid companion image for ${question.id}`);
+    }
+    required.push(`${gradeForPeriod.get(question.periodId)}-pictures`);
   }
   if (question.image) {
     const { file, caption, credit, url, license, licenseUrl, width, height } = question.image;
@@ -514,13 +521,24 @@ for (const set of quizzes.sets) {
   }
 }
 for (const { id: topicId } of allTopics) {
+  const ids = quizSets.get(`topic-${topicId}`)?.questionIds ?? [];
+  const lesson = ids.map((id) => questions.get(id)).filter(Boolean);
+  if (lesson.length < 10 || lesson.some((q) => q.options.length !== 4)) {
+    fail(`${topicId} needs at least ten four-choice questions`);
+  }
+  for (const locale of LOCALES) {
+    const stems = lesson.map((q) => q.stem[locale].trim());
+    if (new Set(stems).size !== lesson.length) fail(`duplicate ${locale} question in ${topicId}`);
+  }
+  if (!lesson.some((q) => q.source)) fail(`missing source study for ${topicId}`);
+  if (lesson.filter((q) => q.image || q.imageFrom).length < 2) fail(`needs two picture questions in ${topicId}`);
+  if (lesson.filter((q) => q.map).length < 2) fail(`needs two map questions in ${topicId}`);
   if (!questions.get(`q-photo-${topicId}`)?.image) fail(`missing picture question for ${topicId}`);
   if (!questions.has(`q-evidence-${topicId}`)) fail(`missing evidence question for ${topicId}`);
   if (!questions.get(`q-map-${topicId}`)?.map) fail(`missing map question for ${topicId}`);
 }
 for (const topicId of curriculumTopicIds) {
   if (!timeline.some((event) => event.topicId === topicId)) fail(`missing timeline event for ${topicId}`);
-  if (!quizzes.questions.some((q) => q.topicId === topicId && q.source)) fail(`missing source study for ${topicId}`);
   if (!quizzes.sets.some((set) => set.id === `topic-${topicId}`)) fail(`missing topic quiz ${topicId}`);
 }
 

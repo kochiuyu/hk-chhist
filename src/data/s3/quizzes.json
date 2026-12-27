@@ -587,19 +587,456 @@
       "answer": 2,
       "explanation": { "zh-HK": "深圳在東莞與香港之間。澳門和珠海在珠江口另一側，廣州則在東莞西北。", "zh-CN": "深圳在东莞与香港之间。澳门和珠海在珠江口另一侧，广州则在东莞西北。", "en": "Shenzhen lies between Dongguan and Hong Kong. Macao and Zhuhai sit across the estuary, while Guangzhou is northwest of Dongguan." },
       "map": true
+    },
+    {
+      "id": "q-reading-xinhai-early-republic",
+      "topicId": "xinhai-early-republic",
+      "periodId": "republic-of-china",
+      "noteAnchor": "revolution-hk",
+      "stem": { "zh-HK": "哪項結論還需要另查當時的選舉法？", "zh-CN": "哪项结论还需要另查当时的选举法？", "en": "Which claim requires checking the electoral law of the time?" },
+      "options": [
+        { "zh-HK": "條文沒有把主權交給一個家族", "zh-CN": "条文没有把主权交给一个家族", "en": "The article assigns sovereignty to no dynasty" },
+        { "zh-HK": "每名成年國民都有投票權", "zh-CN": "每名成年国民都有投票权", "en": "Every adult citizen could vote" },
+        { "zh-HK": "國民全體是主權的擁有者", "zh-CN": "国民全体是主权的拥有者", "en": "The people collectively hold sovereignty" },
+        { "zh-HK": "條文討論主權歸屬", "zh-CN": "条文讨论主权归属", "en": "The article addresses sovereignty" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "主權原則和投票資格是兩個問題。年齡、性別等限制要查選舉法。", "zh-CN": "主权原则和投票资格是两个问题。年龄、性别等限制要查选举法。", "en": "The principle of sovereignty leaves voting qualifications open. An electoral law can reveal age or sex restrictions." },
+      "source": {
+        "citation": { "zh-HK": "《中華民國臨時約法》第二條，1912 年", "zh-CN": "《中华民国临时约法》第二条，1912 年", "en": "Provisional Constitution of the Republic of China, Article 2, 1912" },
+        "url": "https://zh.wikisource.org/wiki/中華民國臨時約法",
+        "original": "中華民國之主權屬於國民全體。",
+        "reading": { "zh-HK": "國家最高權力屬於全體國民。", "zh-CN": "国家最高权力属于全体国民。", "en": "Sovereignty belongs to the people as a whole." },
+        "phrase": "主權",
+        "hint": { "zh-HK": "國家最高權力。", "zh-CN": "国家最高权力。", "en": "The supreme authority of a state." }
+      }
+    },
+    {
+      "id": "q-route-xinhai-early-republic",
+      "topicId": "xinhai-early-republic",
+      "periodId": "republic-of-china",
+      "noteAnchor": "revolution-hk",
+      "stem": { "zh-HK": "革命黨人在香港聯絡，武昌起義後南京成立臨時政府。按次序連線，哪個轉向合適？", "zh-CN": "革命党人在香港联络，武昌起义后南京成立临时政府。按次序连线，哪个转向合适？", "en": "Link Hong Kong, Wuchang and Nanjing in the order of organising, uprising and provisional government. Which turn fits?" },
+      "options": [
+        { "zh-HK": "一直向正西", "zh-CN": "一直向正西", "en": "Due west throughout" },
+        { "zh-HK": "先東行出海，再向南", "zh-CN": "先东行出海，再向南", "en": "East out to sea then south" },
+        { "zh-HK": "先北上，再向東北", "zh-CN": "先北上，再向东北", "en": "North then northeast" },
+        { "zh-HK": "先向南，再向西", "zh-CN": "先向南，再向西", "en": "South then west" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "武昌在香港以北，南京在武昌東北。連線表示事件的空間關係。", "zh-CN": "武昌在香港以北，南京在武昌东北。连线表示事件的空间关系。", "en": "Wuchang lies north of Hong Kong. Nanjing lies northeast of Wuchang. The line connects events geographically." },
+      "map": true
+    },
+    {
+      "id": "q-look-xinhai-early-republic",
+      "topicId": "xinhai-early-republic",
+      "periodId": "republic-of-china",
+      "noteAnchor": "revolution-hk",
+      "stem": { "zh-HK": "兩面大旗置於合照中央，對研究革命者有甚麼價值？", "zh-CN": "两面大旗置于合照中央，对研究革命者有什么价值？", "en": "What can the central placement of two flags help us study?" },
+      "options": [
+        { "zh-HK": "證明全省居民的政治立場", "zh-CN": "证明全省居民的政治立场", "en": "The political views of the entire province" },
+        { "zh-HK": "參與者的公開形象", "zh-CN": "参与者的公开形象", "en": "Their public identity" },
+        { "zh-HK": "確定全國支持者人數", "zh-CN": "确定全国支持者人数", "en": "The national number of supporters" },
+        { "zh-HK": "證明各省同日宣告獨立", "zh-CN": "证明各省同日宣告独立", "en": "Whether all provinces declared independence together" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "刻意安排的構圖有助分析公開形象。合照中的人只是當時社會的一部分。", "zh-CN": "刻意安排的构图有助分析公开形象。合照中的人只是当时社会的一部分。", "en": "A posed composition helps us study public image. The participants represent only part of society." },
+      "imageFrom": "q-photo-xinhai-early-republic"
+    },
+    {
+      "id": "q-reading-kmt-cpc-relations",
+      "topicId": "kmt-cpc-relations",
+      "periodId": "republic-of-china",
+      "noteAnchor": "united-fronts",
+      "stem": { "zh-HK": "哪項材料最能檢驗宣言中的主張在某縣有否實行？", "zh-CN": "哪项材料最能检验宣言中的主张在某县有否实行？", "en": "Which evidence would best test implementation in one county?" },
+      "options": [
+        { "zh-HK": "代表大會的合照", "zh-CN": "代表大会的合照", "en": "A congress photograph" },
+        { "zh-HK": "宣言的印刷數量", "zh-CN": "宣言的印刷数量", "en": "The print run of the manifesto" },
+        { "zh-HK": "該縣佃戶獲地的登記冊", "zh-CN": "该县佃户获地的登记册", "en": "A register of tenants receiving land" },
+        { "zh-HK": "北伐軍的行軍時間表", "zh-CN": "北伐军的行军时间表", "en": "An army marching schedule" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "「當」表示政策主張。受地人的登記紀錄有助核實執行情況。", "zh-CN": "「当」表示政策主张。受地人的登记纪录有助核实执行情况。", "en": "“Should” expresses a proposal. A register could identify tenants who actually received land." },
+      "source": {
+        "citation": { "zh-HK": "《中國國民黨第一次全國代表大會宣言》，1924 年", "zh-CN": "《中国国民党第一次全国代表大会宣言》，1924 年", "en": "Manifesto of the First National Congress of the KMT, 1924" },
+        "url": "https://zh.wikisource.org/wiki/中國國民黨第一次全國代表大會宣言",
+        "original": "農民之缺乏田地淪為佃戶者，國家當給以土地，資其耕作",
+        "reading": { "zh-HK": "對於因缺地而成為佃戶的農民，國家應給他們土地耕種。", "zh-CN": "对于因缺地而成为佃户的农民，国家应给他们土地耕种。", "en": "The state should give land to farmers who became tenants for lack of land." },
+        "phrase": "當",
+        "hint": { "zh-HK": "在這裏解作應當。", "zh-CN": "在这里解作应当。", "en": "Here it expresses what ought to happen." }
+      }
+    },
+    {
+      "id": "q-route-kmt-cpc-relations",
+      "topicId": "kmt-cpc-relations",
+      "periodId": "republic-of-china",
+      "noteAnchor": "united-fronts",
+      "stem": { "zh-HK": "若一份戰報提到北伐軍經江西推進，應沿圖中哪條路線追查？", "zh-CN": "若一份战报提到北伐军经江西推进，应沿图中哪条路线追查？", "en": "Which line should we follow for a report on the expedition’s advance through Jiangxi?" },
+      "options": [
+        { "zh-HK": "經長沙往武漢", "zh-CN": "经长沙往武汉", "en": "Via Changsha towards Wuhan" },
+        { "zh-HK": "由南京南下廣州", "zh-CN": "由南京南下广州", "en": "South from Nanjing to Guangzhou" },
+        { "zh-HK": "由武漢退往長沙", "zh-CN": "由武汉退往长沙", "en": "From Wuhan back to Changsha" },
+        { "zh-HK": "經南昌往南京", "zh-CN": "经南昌往南京", "en": "Via Nanchang towards Nanjing" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "南昌位於江西，在通往長江下游的一支箭頭旁。長沙一路經湖南。", "zh-CN": "南昌位于江西，在通往长江下游的一支箭头旁。长沙一路经湖南。", "en": "Nanchang in Jiangxi lies on the advance towards the lower Yangzi. The Changsha route passed through Hunan." },
+      "map": true
+    },
+    {
+      "id": "q-case-kmt-cpc-relations",
+      "topicId": "kmt-cpc-relations",
+      "periodId": "republic-of-china",
+      "noteAnchor": "hk-1920s",
+      "stem": { "zh-HK": "省港大罷工期間，碼頭人手減少。哪一對紀錄最能追查對貨運的影響？", "zh-CN": "省港大罢工期间，码头人手减少。哪一对纪录最能追查对货运的影响？", "en": "During the Canton–Hong Kong strike, which records could link labour shortages to port activity?" },
+      "options": [
+        { "zh-HK": "報館地址與印刷字體", "zh-CN": "报馆地址与印刷字体", "en": "Newspaper addresses and typefaces" },
+        { "zh-HK": "出勤表與貨量表", "zh-CN": "出勤表与货量表", "en": "Attendance and cargo records" },
+        { "zh-HK": "戲院座位與票價", "zh-CN": "戏院座位与票价", "en": "Cinema seats and ticket prices" },
+        { "zh-HK": "學生名冊與課本價格", "zh-CN": "学生名册与课本价格", "en": "School rolls and textbook prices" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "把同一時期的人手與裝卸量對照，再跟罷工前比較，可檢驗港口運作的變化。", "zh-CN": "把同一时期的人手与装卸量对照，再跟罢工前比较，可检验港口运作的变化。", "en": "Compare staffing and freight on the same dates and against pre-strike figures to test the link." }
+    },
+    {
+      "id": "q-look-kmt-cpc-relations",
+      "topicId": "kmt-cpc-relations",
+      "periodId": "republic-of-china",
+      "noteAnchor": "united-fronts",
+      "stem": { "zh-HK": "哪項課程內容最難單靠這次操練的照片來判斷？", "zh-CN": "哪项课程内容最难单靠这次操练的照片来判断？", "en": "Which aspect of training is hardest to judge from this drill photograph?" },
+      "options": [
+        { "zh-HK": "學員穿着是否相近", "zh-CN": "学员穿着是否相近", "en": "Similarities in clothing" },
+        { "zh-HK": "學員是否持槍", "zh-CN": "学员是否持枪", "en": "Whether cadets carried rifles" },
+        { "zh-HK": "隊列是否整齊", "zh-CN": "队列是否整齐", "en": "Alignment of ranks" },
+        { "zh-HK": "政治課講授的主張", "zh-CN": "政治课讲授的主张", "en": "Ideas taught in political classes" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "照片顯示隊形與裝備，課堂內容則需要講義或筆記。", "zh-CN": "照片显示队形与装备，课堂内容则需要讲义或笔记。", "en": "The image records formation and equipment. Lesson notes could reveal what instructors taught." },
+      "imageFrom": "q-photo-kmt-cpc-relations"
+    },
+    {
+      "id": "q-case-anti-japanese-war",
+      "topicId": "anti-japanese-war",
+      "periodId": "republic-of-china",
+      "noteAnchor": "invasion-course",
+      "stem": { "zh-HK": "紀念館設「1931 年局部侵略」和「1937 年全面抗戰」兩展區。應分別放入哪組事件？", "zh-CN": "纪念馆设「1931 年局部侵略」和「1937 年全面抗战」两展区。应分别放入哪组事件？", "en": "Which events fit displays on regional invasion in 1931 and full-scale resistance in 1937 respectively?" },
+      "options": [
+        { "zh-HK": "盧溝橋事變、九一八事變", "zh-CN": "卢沟桥事变、九一八事变", "en": "Marco Polo Bridge then September 18" },
+        { "zh-HK": "香港淪陷、日本投降", "zh-CN": "香港沦陷、日本投降", "en": "Fall of Hong Kong then Japanese surrender" },
+        { "zh-HK": "西安事變、香港重光", "zh-CN": "西安事变、香港重光", "en": "Xi’an Incident then liberation of Hong Kong" },
+        { "zh-HK": "九一八事變、盧溝橋事變", "zh-CN": "九一八事变、卢沟桥事变", "en": "September 18 then Marco Polo Bridge" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "九一八事變後日本侵佔東北，盧溝橋事變後戰火擴大，進入全面抗戰。", "zh-CN": "九一八事变后日本侵占东北，卢沟桥事变后战火扩大，进入全面抗战。", "en": "Japan occupied the northeast following the September 18 Incident. The Marco Polo Bridge Incident brought a wider war." }
+    },
+    {
+      "id": "q-apply-anti-japanese-war",
+      "topicId": "anti-japanese-war",
+      "periodId": "republic-of-china",
+      "noteAnchor": "hk-occupation",
+      "stem": { "zh-HK": "日佔時期香港報章稱供應充足，私人日記卻說購物困難。下一步最合理的是甚麼？", "zh-CN": "日占时期香港报章称供应充足，私人日记却说购物困难。下一步最合理的是什么？", "en": "An occupation newspaper claims ample supplies while a diary reports shortages. What should a historian do next?" },
+      "options": [
+        { "zh-HK": "因日記較私人而只採用這位居民的說法", "zh-CN": "因日记较私人而只采用这位居民的说法", "en": "Rely on the diary alone because it was private" },
+        { "zh-HK": "因兩者互相矛盾就放棄研究供應情況", "zh-CN": "因两者互相矛盾就放弃研究供应情况", "en": "Abandon the question because the accounts conflict" },
+        { "zh-HK": "比對同期物價和配給紀錄", "zh-CN": "比对同期物价和配给纪录", "en": "Compare local prices and ration records" },
+        { "zh-HK": "因報章讀者較多而只採用報章的說法", "zh-CN": "因报章读者较多而只采用报章的说法", "en": "Accept the newspaper alone because more people read it" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "報章可能受審查，個人見聞也有限。獨立材料有助檢驗兩者的範圍。", "zh-CN": "报章可能受审查，个人见闻也有限。独立材料有助检验两者的范围。", "en": "Censorship can affect reporting and one diary has limited reach. Independent local records can test both claims." }
+    },
+    {
+      "id": "q-look-anti-japanese-war",
+      "topicId": "anti-japanese-war",
+      "periodId": "republic-of-china",
+      "noteAnchor": "hk-occupation",
+      "stem": { "zh-HK": "若把今天的樹木當作 1941 年守軍視線受阻的證據，問題在哪裏？", "zh-CN": "若把今天的树木当作 1941 年守军视线受阻的证据，问题在哪里？", "en": "Why hesitate to use the trees here as evidence that defenders had a blocked view in 1941?" },
+      "options": [
+        { "zh-HK": "照片只顯示海面", "zh-CN": "照片只显示海面", "en": "Only the sea is visible" },
+        { "zh-HK": "樹木從來不會遮擋視線", "zh-CN": "树木从来不会遮挡视线", "en": "Trees never obstruct sight lines" },
+        { "zh-HK": "植被在戰後可能改變", "zh-CN": "植被在战后可能改变", "en": "Vegetation may have changed since the war" },
+        { "zh-HK": "混凝土無法保存多年", "zh-CN": "混凝土无法保存多年", "en": "Concrete cannot survive for decades" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "現場環境會變。要重建戰時視野，宜比較同期照片或航空影像。", "zh-CN": "现场环境会变。要重建战时视野，宜比较同期照片或航空影像。", "en": "A landscape changes over time. Wartime photographs or aerial views can help reconstruct visibility." },
+      "imageFrom": "q-photo-anti-japanese-war"
+    },
+    {
+      "id": "q-route-anti-japanese-war",
+      "topicId": "anti-japanese-war",
+      "periodId": "republic-of-china",
+      "noteAnchor": "invasion-course",
+      "stem": { "zh-HK": "若有人把西遷箭頭解讀為日軍進攻次序，哪項資料最能糾正讀法？", "zh-CN": "若有人把西迁箭头解读为日军进攻次序，哪项资料最能纠正读法？", "en": "What corrects a reading of the westward arrow as the sequence of Japanese attacks?" },
+      "options": [
+        { "zh-HK": "瀋陽位於北京東北的內陸地區", "zh-CN": "沈阳位于北京东北的内陆地区", "en": "Shenyang lies inland to the northeast of Beijing" },
+        { "zh-HK": "武漢在長江中游", "zh-CN": "武汉在长江中游", "en": "Wuhan lies on the middle Yangzi" },
+        { "zh-HK": "上海靠近海岸", "zh-CN": "上海靠近海岸", "en": "Shanghai is near the coast" },
+        { "zh-HK": "箭頭表示向內陸撤遷", "zh-CN": "箭头表示向内陆撤迁", "en": "It shows inland relocation" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "同一地圖可呈現不同事件。這條箭頭追蹤撤往內陸的方向，並非日軍行軍路線。", "zh-CN": "同一地图可呈现不同事件。这条箭头追踪撤往内陆的方向，并非日军行军路线。", "en": "A wartime map can show several events. Here the arrow follows institutions relocating inland, so it cannot establish an invasion sequence." },
+      "map": true
+    },
+    {
+      "id": "q-reading-anti-japanese-war",
+      "topicId": "anti-japanese-war",
+      "periodId": "republic-of-china",
+      "noteAnchor": "invasion-course",
+      "stem": { "zh-HK": "反覆說「無分」對聽眾有甚麼作用？", "zh-CN": "反复说「无分」对听众有什么作用？", "en": "What does the repetition of “regardless” do for the audience?" },
+      "options": [
+        { "zh-HK": "報告各地實際兵力", "zh-CN": "报告各地实际兵力", "en": "Reports actual troop numbers" },
+        { "zh-HK": "號召各群體參與", "zh-CN": "号召各群体参与", "en": "To broaden the appeal" },
+        { "zh-HK": "把戰事限制在北方", "zh-CN": "把战事限制在北方", "en": "Limits the conflict to the north" },
+        { "zh-HK": "指定只有青年可以參與", "zh-CN": "指定只有青年可以参与", "en": "Restricts participation to the young" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "南北和老幼兩組對照把各地各年齡的人納入呼籲之中。", "zh-CN": "南北和老幼两组对照把各地各年龄的人纳入呼吁之中。", "en": "The paired contrasts of region and age draw a wide public into the appeal." },
+      "source": {
+        "citation": { "zh-HK": "蔣介石《廬山聲明》，1937 年", "zh-CN": "蒋介石《庐山声明》，1937 年", "en": "Chiang Kai-shek, Lushan Statement, 1937" },
+        "url": "https://zh.wikisource.org/wiki/廬山聲明",
+        "original": "如果戰端一開，那就是地無分南北，年無分老幼，無論何人，皆有守土抗戰之責任",
+        "reading": { "zh-HK": "一旦開戰，無論地域、年齡，人人都有保衞國土的責任。", "zh-CN": "一旦开战，无论地域、年龄，人人都有保卫国土的责任。", "en": "If war breaks out, everyone has a duty to defend the country, regardless of region or age." },
+        "phrase": "戰端",
+        "hint": { "zh-HK": "戰爭的開端。", "zh-CN": "战争的开端。", "en": "The outbreak of war." }
+      }
+    },
+    {
+      "id": "q-case-civil-war",
+      "topicId": "civil-war",
+      "periodId": "republic-of-china",
+      "noteAnchor": "civil-war-overview",
+      "stem": { "zh-HK": "一封家書提到「日本已投降，重慶談判剛結束，全面內戰還未爆發」。最可能寫於何時？", "zh-CN": "一封家书提到「日本已投降，重庆谈判刚结束，全面内战还未爆发」。最可能写于何时？", "en": "A letter says Japan has surrendered, the Chongqing talks just ended and full-scale civil war has yet to break out. When does it most likely date from?" },
+      "options": [
+        { "zh-HK": "1941 年末", "zh-CN": "1941 年末", "en": "Late 1941" },
+        { "zh-HK": "1945 年末", "zh-CN": "1945 年末", "en": "Late 1945" },
+        { "zh-HK": "1949 年末", "zh-CN": "1949 年末", "en": "Late 1949" },
+        { "zh-HK": "1937 年初", "zh-CN": "1937 年初", "en": "Early 1937" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "談判在 1945 年秋結束，全面內戰在 1946 年爆發，兩個線索縮窄了日期。", "zh-CN": "谈判在 1945 年秋结束，全面内战在 1946 年爆发，两个线索缩窄了日期。", "en": "The talks ended in autumn 1945. Full-scale civil war broke out in 1946. The clues bracket the date." }
+    },
+    {
+      "id": "q-reading-civil-war",
+      "topicId": "civil-war",
+      "periodId": "republic-of-china",
+      "noteAnchor": "civil-war-overview",
+      "stem": { "zh-HK": "哪個標題最準確反映這段話的協商進度？", "zh-CN": "哪个标题最准确反映这段话的协商进度？", "en": "Which headline best reflects the stage of negotiation here?" },
+      "options": [
+        { "zh-HK": "雙方完成軍隊整編", "zh-CN": "双方完成军队整编", "en": "Both sides complete reorganisation" },
+        { "zh-HK": "雙方公布相同裁軍人數", "zh-CN": "双方公布相同裁军人数", "en": "Both announce identical troop cuts" },
+        { "zh-HK": "中共提出分期整軍方案", "zh-CN": "中共提出分期整军方案", "en": "CPC proposes phased army reorganisation" },
+        { "zh-HK": "政府宣布取消全國軍隊", "zh-CN": "政府宣布取消全国军队", "en": "Government abolishes all armed forces" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "「中共方面提出」只標明一方建議。要判斷共識程度，還要讀另一方的回應。", "zh-CN": "「中共方面提出」只标明一方建议。要判断共识程度，还要读另一方的回应。", "en": "The text identifies one side’s proposal. We need the other side’s response to assess agreement." },
+      "source": {
+        "citation": { "zh-HK": "《政府與中共代表會談紀要》第九項，1945 年", "zh-CN": "《政府与中共代表会谈纪要》第九项，1945 年", "en": "Summary of Talks between the Government and CPC Representatives, section 9, 1945" },
+        "url": "https://zh.wikisource.org/wiki/政府與中共代表會談紀要",
+        "original": "中共方面提出：政府應公平合理地整編全國軍隊，確定分期實施計劃",
+        "reading": { "zh-HK": "中共提出，政府應公平合理地整編全國軍隊，訂出分階段執行的計劃。", "zh-CN": "中共提出，政府应公平合理地整编全国军队，订出分阶段执行的计划。", "en": "The CPC proposed that the government reorganise the country’s armed forces fairly and agree on a phased plan." },
+        "phrase": "提出",
+        "hint": { "zh-HK": "在談判中提出建議。", "zh-CN": "在谈判中提出建议。", "en": "To put forward a proposal in negotiations." }
+      }
+    },
+    {
+      "id": "q-look-civil-war",
+      "topicId": "civil-war",
+      "periodId": "republic-of-china",
+      "noteAnchor": "civil-war-overview",
+      "stem": { "zh-HK": "編輯若把照片裁成兩幅單人肖像，會失去哪項原有的直接證據？", "zh-CN": "编辑若把照片裁成两幅单人肖像，会失去哪项原有的直接证据？", "en": "If an editor made two separate portraits, what direct evidence would be lost?" },
+      "options": [
+        { "zh-HK": "兩人私下是否互信", "zh-CN": "两人私下是否互信", "en": "Whether they trusted each other" },
+        { "zh-HK": "兩人曾並肩面向鏡頭", "zh-CN": "两人曾并肩面向镜头", "en": "The two leaders posed side by side" },
+        { "zh-HK": "兩人同意的整軍細節", "zh-CN": "两人同意的整军细节", "en": "Terms of military reorganisation" },
+        { "zh-HK": "兩人談話的內容", "zh-CN": "两人谈话的内容", "en": "What they said to each other" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "原圖能呈現兩人的相對位置。私人想法和談判條款都要另找資料。", "zh-CN": "原图能呈现两人的相对位置。私人想法和谈判条款都要另找资料。", "en": "The original preserves their relative positions. Private thoughts and negotiated terms require other sources." },
+      "imageFrom": "q-photo-civil-war"
+    },
+    {
+      "id": "q-apply-civil-war",
+      "topicId": "civil-war",
+      "periodId": "republic-of-china",
+      "noteAnchor": "civil-war-overview",
+      "stem": { "zh-HK": "若要解釋一支軍隊為何在戰役中失利，只有戰後控制區地圖還缺少甚麼？", "zh-CN": "若要解释一支军队为何在战役中失利，只有战后控制区地图还缺少什么？", "en": "What would help explain a defeat alongside a map of control after a campaign?" },
+      "options": [
+        { "zh-HK": "戰後控制區地圖的發行量和售價", "zh-CN": "战后控制区地图的发行量和售价", "en": "Sales and circulation of the postwar control map" },
+        { "zh-HK": "戰後各地更改的行政區名稱", "zh-CN": "战后各地更改的行政区名称", "en": "Names of districts renamed after the campaign" },
+        { "zh-HK": "戰時兵力和補給紀錄", "zh-CN": "战时兵力和补给纪录", "en": "Wartime troop and supply records" },
+        { "zh-HK": "戰後各城市紀念碑的落成日期", "zh-CN": "战后各城市纪念碑的落成日期", "en": "Completion dates of war memorials in each city" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "控制區顯示結果。兵力和補給如何變化，才有助檢驗失利原因。", "zh-CN": "控制区显示结果。兵力和补给如何变化，才有助检验失利原因。", "en": "Territorial control shows an outcome. Changes in forces and supplies can help explain how it came about." }
+    },
+    {
+      "id": "q-route-civil-war",
+      "topicId": "civil-war",
+      "periodId": "republic-of-china",
+      "noteAnchor": "civil-war-overview",
+      "stem": { "zh-HK": "一張照片題為「1945 年重慶談判」。地圖編輯把它放在南京附近，應往哪邊移動？", "zh-CN": "一张照片题为「1945 年重庆谈判」。地图编辑把它放在南京附近，应往哪边移动？", "en": "A photo of the 1945 Chongqing talks is placed beside Nanjing. Which way should the editor move it?" },
+      "options": [
+        { "zh-HK": "向東移到海岸", "zh-CN": "向东移到海岸", "en": "East to the coast" },
+        { "zh-HK": "向東南移到台北", "zh-CN": "向东南移到台北", "en": "Southeast to Taipei" },
+        { "zh-HK": "向北移到北京", "zh-CN": "向北移到北京", "en": "North to Beijing" },
+        { "zh-HK": "向西溯江而上", "zh-CN": "向西溯江而上", "en": "West upstream" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "重慶在南京以西、武漢上游。談判地和後來渡江戰役的重要地點不同。", "zh-CN": "重庆在南京以西、武汉上游。谈判地和后来渡江战役的重要地点不同。", "en": "Chongqing lies west of Nanjing and upstream of Wuhan. The talks and the later river crossing belong at different locations." },
+      "map": true
+    },
+    {
+      "id": "q-case-prc-to-1978",
+      "topicId": "prc-to-1978",
+      "periodId": "prc",
+      "noteAnchor": "foreign-policy",
+      "stem": { "zh-HK": "把 1971 年聯合國中國代表權變化與 1972 年尼克遜訪華放在一起，最能研究甚麼？", "zh-CN": "把 1971 年联合国中国代表权变化与 1972 年尼克逊访华放在一起，最能研究什么？", "en": "What can we study by pairing the 1971 change in China’s UN representation with Nixon’s 1972 visit?" },
+      "options": [
+        { "zh-HK": "工廠內部的工資制度", "zh-CN": "工厂内部的工资制度", "en": "Factory wage scales" },
+        { "zh-HK": "香港制水的時數", "zh-CN": "香港制水的时数", "en": "Water rationing hours in Hong Kong" },
+        { "zh-HK": "農業合作社的產量", "zh-CN": "农业合作社的产量", "en": "Farm cooperative output" },
+        { "zh-HK": "中國對外關係的變化", "zh-CN": "中国对外关系的变化", "en": "Changes in China’s foreign relations" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "前者涉及國際組織的代表權，後者反映中美接觸，兩者都屬外交層面。", "zh-CN": "前者涉及国际组织的代表权，后者反映中美接触，两者都属外交层面。", "en": "One event concerns international representation, the other contact with the United States. Together they illuminate diplomacy." }
+    },
+    {
+      "id": "q-reading-prc-to-1978",
+      "topicId": "prc-to-1978",
+      "periodId": "prc",
+      "noteAnchor": "founding-socialism",
+      "stem": { "zh-HK": "要檢驗某村實際上有否遵守「自願」原則，應優先追問甚麼？", "zh-CN": "要检验某村实际上有否遵守「自愿」原则，应优先追问什么？", "en": "What would best test whether joining was voluntary in one village?" },
+      "options": [
+        { "zh-HK": "村內農戶收成後共用多少件農具", "zh-CN": "村内农户收成后共用多少件农具", "en": "How many tools villagers shared after harvest" },
+        { "zh-HK": "拒絕入社的後果", "zh-CN": "拒绝入社的后果", "en": "Consequences of refusing" },
+        { "zh-HK": "村莊距縣城多遠", "zh-CN": "村庄距县城多远", "en": "How far the village was from town" },
+        { "zh-HK": "合作社種哪種稻米", "zh-CN": "合作社种哪种稻米", "en": "Which rice variety the cooperative grew" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "農戶能否拒絕及拒絕的後果，直接反映他們有多少選擇。", "zh-CN": "农户能否拒绝及拒绝的后果，直接反映他们有多少选择。", "en": "The ability to decline and the consequences of doing so reveal the choices families had in practice." },
+      "source": {
+        "citation": { "zh-HK": "《中華人民共和國憲法》第八條，1954 年", "zh-CN": "《中华人民共和国宪法》第八条，1954 年", "en": "Constitution of the PRC, Article 8, 1954" },
+        "url": "https://zh.wikisource.org/wiki/中華人民共和國憲法_(1954年)",
+        "original": "國家指導和幫助個體農民增加生產，並且鼓勵他們根據自願的原則組織生產合作、供銷合作和信用合作。",
+        "reading": { "zh-HK": "國家協助農戶增產，鼓勵他們自願合作生產、買賣和借貸。", "zh-CN": "国家协助农户增产，鼓励他们自愿合作生产、买卖和借贷。", "en": "The state helps individual farmers raise output and encourages voluntary cooperation in production, marketing and credit." },
+        "phrase": "信用合作",
+        "hint": { "zh-HK": "社員在存款、借貸等方面互助。", "zh-CN": "社员在存款、借贷等方面互助。", "en": "Cooperation in savings and lending." }
+      }
+    },
+    {
+      "id": "q-look-prc-to-1978",
+      "topicId": "prc-to-1978",
+      "periodId": "prc",
+      "noteAnchor": "hk-since-1949",
+      "stem": { "zh-HK": "若想從河面寬度推算可供港水量，還欠缺哪組關鍵數據？", "zh-CN": "若想从河面宽度推算可供港水量，还欠缺哪组关键数据？", "en": "What else is needed to estimate water available to Hong Kong from this view of the river’s width?" },
+      "options": [
+        { "zh-HK": "不同時段航行的船隻種類和數目", "zh-CN": "不同时段航行的船只种类和数目", "en": "Types and numbers of vessels at different hours" },
+        { "zh-HK": "日落時間和方向", "zh-CN": "日落时间和方向", "en": "Time and direction of sunset" },
+        { "zh-HK": "水深、流速和取水量", "zh-CN": "水深、流速和取水量", "en": "Depth, velocity and withdrawals" },
+        { "zh-HK": "河岸樓宇的層數", "zh-CN": "河岸楼宇的层数", "en": "Storeys in riverside buildings" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "河流流量與橫切面及流速有關，實際取水量還要查供水紀錄。", "zh-CN": "河流流量与横切面及流速有关，实际取水量还要查供水纪录。", "en": "Flow depends on cross-section and velocity. Supply records show how much was actually drawn." },
+      "imageFrom": "q-photo-prc-to-1978"
+    },
+    {
+      "id": "q-route-prc-to-1978",
+      "topicId": "prc-to-1978",
+      "periodId": "prc",
+      "noteAnchor": "hk-since-1949",
+      "stem": { "zh-HK": "把調水箭頭當成天然河道會有甚麼誤解？", "zh-CN": "把调水箭头当成天然河道会有什么误解？", "en": "What mistake follows from treating the transfer arrows as a natural channel?" },
+      "options": [
+        { "zh-HK": "以為東莞位於廣州市中心以東的地區", "zh-CN": "以为东莞位于广州市中心以东的地区", "en": "Assuming Dongguan lies to the east of central Guangzhou" },
+        { "zh-HK": "以為深圳在香港以北", "zh-CN": "以为深圳在香港以北", "en": "Placing Shenzhen north of Hong Kong" },
+        { "zh-HK": "以為東江是淡水來源", "zh-CN": "以为东江是淡水来源", "en": "Identifying the East River as a freshwater source" },
+        { "zh-HK": "東江天然流入香港", "zh-CN": "东江天然流入香港", "en": "That the river naturally flows into Hong Kong" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "藍線示意河流，箭頭表示工程調水，途中需要泵站。", "zh-CN": "蓝线示意河流，箭头表示工程调水，途中需要泵站。", "en": "The blue line indicates the river. Arrows show a managed transfer that uses pumps." },
+      "map": true
+    },
+    {
+      "id": "q-case-reform-opening",
+      "topicId": "reform-opening",
+      "periodId": "prc",
+      "noteAnchor": "reform-measures",
+      "stem": { "zh-HK": "農戶完成承包責任後可保留更多增產所得。哪個變化最能解釋他們更願意投入勞力？", "zh-CN": "农户完成承包责任后可保留更多增产所得。哪个变化最能解释他们更愿意投入劳力？", "en": "A household can retain more of its extra output after meeting contractual duties. What could encourage greater effort?" },
+      "options": [
+        { "zh-HK": "農產品一律不得出售", "zh-CN": "农产品一律不得出售", "en": "All produce sales were banned" },
+        { "zh-HK": "土地全部變成可自由買賣的私產", "zh-CN": "土地全部变成可自由买卖的私产", "en": "All land became freely tradable private property" },
+        { "zh-HK": "每戶收入與收成完全無關", "zh-CN": "每户收入与收成完全无关", "en": "Income became independent of harvests" },
+        { "zh-HK": "家庭收益與產量的關係更直接", "zh-CN": "家庭收益与产量的关系更直接", "en": "A closer link between output and family income" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "多生產可令家庭多得收益，形成增產誘因。承包經營與土地所有權要分開看。", "zh-CN": "多生产可令家庭多得收益，形成增产诱因。承包经营与土地所有权要分开看。", "en": "Extra output could bring extra income. Contracting production and owning land are separate issues." }
+    },
+    {
+      "id": "q-route-reform-opening",
+      "topicId": "reform-opening",
+      "periodId": "prc",
+      "noteAnchor": "hk-reform-role",
+      "stem": { "zh-HK": "按圖中虛線規劃東莞到香港的貨運，跟繞道澳門相比有何地理優勢？", "zh-CN": "按图中虚线规划东莞到香港的货运，跟绕道澳门相比有何地理优势？", "en": "What geographic advantage does the dashed route from Dongguan to Hong Kong have over a detour via Macao?" },
+      "options": [
+        { "zh-HK": "必須北上經廣州", "zh-CN": "必须北上经广州", "en": "It must first head north to Guangzhou" },
+        { "zh-HK": "可留在珠江口東側", "zh-CN": "可留在珠江口东侧", "en": "It stays on the eastern side of the estuary" },
+        { "zh-HK": "必須先向西渡海", "zh-CN": "必须先向西渡海", "en": "It requires a westward sea crossing" },
+        { "zh-HK": "全程都在島上", "zh-CN": "全程都在岛上", "en": "It runs entirely on islands" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "東莞、深圳和香港同在河口東側，澳門則在西側。", "zh-CN": "东莞、深圳和香港同在河口东侧，澳门则在西侧。", "en": "Dongguan, Shenzhen and Hong Kong lie on the eastern side. Macao lies across the estuary to the west." },
+      "map": true
+    },
+    {
+      "id": "q-reading-reform-opening",
+      "topicId": "reform-opening",
+      "periodId": "prc",
+      "noteAnchor": "handover-basic-law",
+      "stem": { "zh-HK": "單按第五條，哪個研究題目最切合條文所說的延續？", "zh-CN": "单按第五条，哪个研究题目最切合条文所说的延续？", "en": "Which study most directly examines the continuity described in Article 5?" },
+      "options": [
+        { "zh-HK": "每年香港各上市公司的股票價格", "zh-CN": "每年香港各上市公司的股票价格", "en": "Annual share prices of Hong Kong listed companies" },
+        { "zh-HK": "每家企業的僱員數目", "zh-CN": "每家企业的雇员数目", "en": "Staff numbers in each firm" },
+        { "zh-HK": "每日進出口貨量", "zh-CN": "每日进出口货量", "en": "Daily freight volumes" },
+        { "zh-HK": "回歸前後的經濟制度", "zh-CN": "回归前后的经济制度", "en": "Economic systems across 1997" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "條文說明制度與生活方式的延續，個別市場數字仍可隨時間變動。", "zh-CN": "条文说明制度与生活方式的延续，个别市场数字仍可随时间变动。", "en": "The article addresses the system and way of life. Individual market figures can still change." },
+      "source": {
+        "citation": { "zh-HK": "《香港特別行政區基本法》第五條", "zh-CN": "《香港特别行政区基本法》第五条", "en": "Hong Kong Basic Law, Article 5" },
+        "url": "https://zh.wikisource.org/wiki/香港特別行政區基本法",
+        "original": "香港特别行政区不实行社会主义制度和政策，保持原有的资本主义制度和生活方式，五十年不变。",
+        "reading": { "zh-HK": "香港特區原有的資本主義制度和生活方式維持五十年不變。", "zh-CN": "香港特区原有的资本主义制度和生活方式维持五十年不变。", "en": "Hong Kong’s existing capitalist system and way of life are to remain unchanged for fifty years." },
+        "phrase": "原有",
+        "hint": { "zh-HK": "在特區成立前已經存在的。", "zh-CN": "在特区成立前已经存在的。", "en": "Already in place before the SAR was established." },
+        "lang": "zh-Hans"
+      }
+    },
+    {
+      "id": "q-look-reform-opening",
+      "topicId": "reform-opening",
+      "periodId": "prc",
+      "noteAnchor": "hk-reform-role",
+      "stem": { "zh-HK": "照片中的樓宇、工地和管道可以支持哪個尺度的結論？", "zh-CN": "照片中的楼宇、工地和管道可以支持哪个尺度的结论？", "en": "What scale of conclusion fits the buildings, works and pipes shown here?" },
+      "options": [
+        { "zh-HK": "深圳各區工程同時完成", "zh-CN": "深圳各区工程同时完成", "en": "All Shenzhen districts finished work together" },
+        { "zh-HK": "全國城市以相同速度發展", "zh-CN": "全国城市以相同速度发展", "en": "Every Chinese city grew at the same rate" },
+        { "zh-HK": "拍攝地點附近正在施工", "zh-CN": "拍摄地点附近正在施工", "en": "Construction was under way near this spot" },
+        { "zh-HK": "珠三角工廠都由港商投資", "zh-CN": "珠三角工厂都由港商投资", "en": "Hong Kong firms funded every delta factory" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "一張街景記錄某時某地。推論整個城市的變化還須比較各區資料。", "zh-CN": "一张街景记录某时某地。推论整个城市的变化还须比较各区资料。", "en": "A street view records one place and time. Citywide conclusions require evidence from other districts." },
+      "imageFrom": "q-photo-reform-opening"
     }
   ],
   "sets": [
     { "id": "s3-mixed", "kind": "s3", "title": { "zh-HK": "中三綜合自測", "zh-CN": "中三综合自测", "en": "S3 mixed self-check" }, "questionIds": ["q-xinhai-1", "q-xinhai-2", "q-kmt-2", "q-kmt-3", "q-war-2", "q-civil-2", "q-prc-1", "q-prc-3", "q-reformprc-2", "q-reformprc-3"] },
-    { "id": "s3-maps", "kind": "s3", "title": { "zh-HK": "中三讀圖練習", "zh-CN": "中三读图练习", "en": "S3 Map practice" }, "questionIds": ["q-map-xinhai-early-republic", "q-map-kmt-cpc-relations", "q-map-anti-japanese-war", "q-map-civil-war", "q-map-prc-to-1978", "q-map-reform-opening"] },
-    { "id": "s3-pictures", "kind": "s3", "title": { "zh-HK": "中三圖像研習", "zh-CN": "中三图像研习", "en": "S3 Picture study" }, "questionIds": ["q-photo-xinhai-early-republic", "q-photo-kmt-cpc-relations", "q-photo-anti-japanese-war", "q-photo-civil-war", "q-photo-prc-to-1978", "q-photo-reform-opening"] },
-    { "id": "period-republic-of-china", "kind": "period", "periodId": "republic-of-china", "title": { "zh-HK": "中華民國自測", "zh-CN": "中华民国自测", "en": "Republic of China self-check" }, "questionIds": ["q-xinhai-1", "q-xinhai-2", "q-xinhai-3", "q-xinhai-4", "q-kmt-1", "q-kmt-2", "q-kmt-3", "q-war-1", "q-war-2", "q-civil-1", "q-civil-2", "q-evidence-xinhai-early-republic", "q-photo-xinhai-early-republic", "q-map-xinhai-early-republic", "q-evidence-kmt-cpc-relations", "q-photo-kmt-cpc-relations", "q-map-kmt-cpc-relations", "q-evidence-anti-japanese-war", "q-photo-anti-japanese-war", "q-map-anti-japanese-war", "q-evidence-civil-war", "q-photo-civil-war", "q-map-civil-war"] },
-    { "id": "period-prc", "kind": "period", "periodId": "prc", "title": { "zh-HK": "中華人民共和國自測", "zh-CN": "中华人民共和国自测", "en": "PRC self-check" }, "questionIds": ["q-prc-1", "q-prc-2", "q-prc-3", "q-reformprc-1", "q-reformprc-2", "q-reformprc-3", "q-evidence-prc-to-1978", "q-photo-prc-to-1978", "q-map-prc-to-1978", "q-evidence-reform-opening", "q-photo-reform-opening", "q-map-reform-opening"] },
-    { "id": "topic-xinhai-early-republic", "kind": "topic", "periodId": "republic-of-china", "topicId": "xinhai-early-republic", "title": { "zh-HK": "辛亥革命與民初政局", "zh-CN": "辛亥革命与民初政局", "en": "1911 Revolution and early Republic" }, "questionIds": ["q-xinhai-1", "q-xinhai-2", "q-xinhai-3", "q-xinhai-4", "q-evidence-xinhai-early-republic", "q-photo-xinhai-early-republic", "q-map-xinhai-early-republic"] },
-    { "id": "topic-kmt-cpc-relations", "kind": "topic", "periodId": "republic-of-china", "topicId": "kmt-cpc-relations", "title": { "zh-HK": "國共合作與分裂", "zh-CN": "国共合作与分裂", "en": "KMT-CPC cooperation and split" }, "questionIds": ["q-kmt-1", "q-kmt-2", "q-kmt-3", "q-evidence-kmt-cpc-relations", "q-photo-kmt-cpc-relations", "q-map-kmt-cpc-relations"] },
-    { "id": "topic-anti-japanese-war", "kind": "topic", "periodId": "republic-of-china", "topicId": "anti-japanese-war", "title": { "zh-HK": "日本侵華與抗日戰爭", "zh-CN": "日本侵华与抗日战争", "en": "Japanese invasion and Anti-Japanese War" }, "questionIds": ["q-war-1", "q-war-2", "q-evidence-anti-japanese-war", "q-photo-anti-japanese-war", "q-map-anti-japanese-war"] },
-    { "id": "topic-civil-war", "kind": "topic", "periodId": "republic-of-china", "topicId": "civil-war", "title": { "zh-HK": "國共內戰", "zh-CN": "国共内战", "en": "Chinese Civil War" }, "questionIds": ["q-civil-1", "q-civil-2", "q-evidence-civil-war", "q-photo-civil-war", "q-map-civil-war"] },
-    { "id": "topic-prc-to-1978", "kind": "topic", "periodId": "prc", "topicId": "prc-to-1978", "title": { "zh-HK": "建國至 1978 年間的內政與外交", "zh-CN": "建国至 1978 年间的内政与外交", "en": "PRC domestic affairs and diplomacy to 1978" }, "questionIds": ["q-prc-1", "q-prc-2", "q-prc-3", "q-evidence-prc-to-1978", "q-photo-prc-to-1978", "q-map-prc-to-1978"] },
-    { "id": "topic-reform-opening", "kind": "topic", "periodId": "prc", "topicId": "reform-opening", "title": { "zh-HK": "改革開放政策", "zh-CN": "改革开放政策", "en": "Reform and opening" }, "questionIds": ["q-reformprc-1", "q-reformprc-2", "q-reformprc-3", "q-evidence-reform-opening", "q-photo-reform-opening", "q-map-reform-opening"] }
+    { "id": "s3-sources", "kind": "s3", "title": { "zh-HK": "中三史料研習", "zh-CN": "中三史料研习", "en": "S3 source study" }, "questionIds": ["q-reading-xinhai-early-republic", "q-reading-kmt-cpc-relations", "q-reading-anti-japanese-war", "q-reading-civil-war", "q-reading-prc-to-1978", "q-reading-reform-opening"] },
+    { "id": "s3-maps", "kind": "s3", "title": { "zh-HK": "中三讀圖練習", "zh-CN": "中三读图练习", "en": "S3 Map practice" }, "questionIds": ["q-map-xinhai-early-republic", "q-map-kmt-cpc-relations", "q-map-anti-japanese-war", "q-map-civil-war", "q-map-prc-to-1978", "q-map-reform-opening", "q-route-xinhai-early-republic", "q-route-kmt-cpc-relations", "q-route-anti-japanese-war", "q-route-civil-war", "q-route-prc-to-1978", "q-route-reform-opening"] },
+    { "id": "s3-pictures", "kind": "s3", "title": { "zh-HK": "中三圖像研習", "zh-CN": "中三图像研习", "en": "S3 Picture study" }, "questionIds": ["q-photo-xinhai-early-republic", "q-photo-kmt-cpc-relations", "q-photo-anti-japanese-war", "q-photo-civil-war", "q-photo-prc-to-1978", "q-photo-reform-opening", "q-look-xinhai-early-republic", "q-look-kmt-cpc-relations", "q-look-anti-japanese-war", "q-look-civil-war", "q-look-prc-to-1978", "q-look-reform-opening"] },
+    { "id": "period-republic-of-china", "kind": "period", "periodId": "republic-of-china", "title": { "zh-HK": "中華民國自測", "zh-CN": "中华民国自测", "en": "Republic of China self-check" }, "questionIds": ["q-xinhai-1", "q-xinhai-2", "q-xinhai-3", "q-xinhai-4", "q-kmt-1", "q-kmt-2", "q-kmt-3", "q-war-1", "q-war-2", "q-civil-1", "q-civil-2", "q-evidence-xinhai-early-republic", "q-photo-xinhai-early-republic", "q-map-xinhai-early-republic", "q-evidence-kmt-cpc-relations", "q-photo-kmt-cpc-relations", "q-map-kmt-cpc-relations", "q-evidence-anti-japanese-war", "q-photo-anti-japanese-war", "q-map-anti-japanese-war", "q-evidence-civil-war", "q-photo-civil-war", "q-map-civil-war", "q-reading-xinhai-early-republic", "q-route-xinhai-early-republic", "q-look-xinhai-early-republic", "q-reading-kmt-cpc-relations", "q-route-kmt-cpc-relations", "q-case-kmt-cpc-relations", "q-look-kmt-cpc-relations", "q-case-anti-japanese-war", "q-apply-anti-japanese-war", "q-look-anti-japanese-war", "q-route-anti-japanese-war", "q-reading-anti-japanese-war", "q-case-civil-war", "q-reading-civil-war", "q-look-civil-war", "q-apply-civil-war", "q-route-civil-war"] },
+    { "id": "period-prc", "kind": "period", "periodId": "prc", "title": { "zh-HK": "中華人民共和國自測", "zh-CN": "中华人民共和国自测", "en": "PRC self-check" }, "questionIds": ["q-prc-1", "q-prc-2", "q-prc-3", "q-reformprc-1", "q-reformprc-2", "q-reformprc-3", "q-evidence-prc-to-1978", "q-photo-prc-to-1978", "q-map-prc-to-1978", "q-evidence-reform-opening", "q-photo-reform-opening", "q-map-reform-opening", "q-case-prc-to-1978", "q-reading-prc-to-1978", "q-look-prc-to-1978", "q-route-prc-to-1978", "q-case-reform-opening", "q-route-reform-opening", "q-reading-reform-opening", "q-look-reform-opening"] },
+    { "id": "topic-xinhai-early-republic", "kind": "topic", "periodId": "republic-of-china", "topicId": "xinhai-early-republic", "title": { "zh-HK": "辛亥革命與民初政局", "zh-CN": "辛亥革命与民初政局", "en": "1911 Revolution and early Republic" }, "questionIds": ["q-xinhai-1", "q-xinhai-2", "q-xinhai-3", "q-xinhai-4", "q-evidence-xinhai-early-republic", "q-photo-xinhai-early-republic", "q-map-xinhai-early-republic", "q-reading-xinhai-early-republic", "q-route-xinhai-early-republic", "q-look-xinhai-early-republic"] },
+    { "id": "topic-kmt-cpc-relations", "kind": "topic", "periodId": "republic-of-china", "topicId": "kmt-cpc-relations", "title": { "zh-HK": "國共合作與分裂", "zh-CN": "国共合作与分裂", "en": "KMT-CPC cooperation and split" }, "questionIds": ["q-kmt-1", "q-kmt-2", "q-kmt-3", "q-evidence-kmt-cpc-relations", "q-photo-kmt-cpc-relations", "q-map-kmt-cpc-relations", "q-reading-kmt-cpc-relations", "q-route-kmt-cpc-relations", "q-case-kmt-cpc-relations", "q-look-kmt-cpc-relations"] },
+    { "id": "topic-anti-japanese-war", "kind": "topic", "periodId": "republic-of-china", "topicId": "anti-japanese-war", "title": { "zh-HK": "日本侵華與抗日戰爭", "zh-CN": "日本侵华与抗日战争", "en": "Japanese invasion and Anti-Japanese War" }, "questionIds": ["q-war-1", "q-war-2", "q-evidence-anti-japanese-war", "q-photo-anti-japanese-war", "q-map-anti-japanese-war", "q-case-anti-japanese-war", "q-apply-anti-japanese-war", "q-look-anti-japanese-war", "q-route-anti-japanese-war", "q-reading-anti-japanese-war"] },
+    { "id": "topic-civil-war", "kind": "topic", "periodId": "republic-of-china", "topicId": "civil-war", "title": { "zh-HK": "國共內戰", "zh-CN": "国共内战", "en": "Chinese Civil War" }, "questionIds": ["q-civil-1", "q-civil-2", "q-evidence-civil-war", "q-photo-civil-war", "q-map-civil-war", "q-case-civil-war", "q-reading-civil-war", "q-look-civil-war", "q-apply-civil-war", "q-route-civil-war"] },
+    { "id": "topic-prc-to-1978", "kind": "topic", "periodId": "prc", "topicId": "prc-to-1978", "title": { "zh-HK": "建國至 1978 年間的內政與外交", "zh-CN": "建国至 1978 年间的内政与外交", "en": "PRC domestic affairs and diplomacy to 1978" }, "questionIds": ["q-prc-1", "q-prc-2", "q-prc-3", "q-evidence-prc-to-1978", "q-photo-prc-to-1978", "q-map-prc-to-1978", "q-case-prc-to-1978", "q-reading-prc-to-1978", "q-look-prc-to-1978", "q-route-prc-to-1978"] },
+    { "id": "topic-reform-opening", "kind": "topic", "periodId": "prc", "topicId": "reform-opening", "title": { "zh-HK": "改革開放政策", "zh-CN": "改革开放政策", "en": "Reform and opening" }, "questionIds": ["q-reformprc-1", "q-reformprc-2", "q-reformprc-3", "q-evidence-reform-opening", "q-photo-reform-opening", "q-map-reform-opening", "q-case-reform-opening", "q-route-reform-opening", "q-reading-reform-opening", "q-look-reform-opening"] }
   ]
 }

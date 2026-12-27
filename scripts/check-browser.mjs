@@ -82,7 +82,11 @@ async function checkTermLinks(page, root, width) {
       await page.goto(`${root}${topic.grade}/${topic.periodId}/${topic.id}/`);
       await checkWidth(page);
       assert.equal(await page.locator('.study-table tbody tr').count(), 3);
+      assert((await page.locator('[data-quiz-q]').count()) >= 10);
+      assert(await page.locator(`#q-reading-${topic.id} blockquote`).isVisible());
+      assert(await page.locator(`#q-route-${topic.id} .quiz-map`).isVisible());
       const image = page.locator(`#q-photo-${topic.id} img`);
+      assert.equal(await page.locator(`#q-look-${topic.id} img`).getAttribute('src'), await image.getAttribute('src'));
       await image.evaluate((img) => { img.loading = 'eager'; return img.decode(); });
       assert(await image.evaluate((img) => img.naturalWidth === Number(img.getAttribute('width'))));
       assert(await page.locator(`#q-map-${topic.id} .quiz-map`).isVisible());
@@ -299,7 +303,7 @@ async function checkPrinting(page, root) {
   await page.waitForSelector('html[data-print-mode=worksheet]');
   await page.emulateMedia({ media: 'print' });
   const images = page.locator('.quiz-picture img:visible');
-  assert.equal(await images.count(), data('topics', 's2').length);
+  assert.equal(await images.count(), data('quizzes', 's2').sets.find((s) => s.id === 's2-pictures').questionIds.length);
   assert(await images.evaluateAll((nodes) => nodes.every((img) => img.naturalWidth > 0)));
   await page.emulateMedia({ media: 'screen' });
   await page.locator('[data-print-quiz=answers]').click();
@@ -324,11 +328,15 @@ async function checkReview(page, root) {
   await page.goto(root + 'revision/');
   assert.equal(await page.locator('[data-progress-missed]').innerText(), '2');
   await page.locator('[data-review-link]').click();
+  // The review page starts with every question hidden until saved results load.
+  await page.locator('#' + source.id).waitFor({ state: 'visible' });
+  await page.locator('#' + map.id).waitFor({ state: 'visible' });
   assert.equal(await page.locator('[data-quiz-q]:visible').count(), 2);
   await answer(page, source, true);
   await page.locator(`#${source.id} [data-continue]`).click();
   assert(page.url().endsWith('#' + map.id));
   await page.reload();
+  await page.locator('#' + map.id).waitFor({ state: 'visible' });
   assert.equal(await page.locator('[data-quiz-q]:visible').count(), 1);
   await answer(page, map, true);
   assert(await page.locator('[data-review-done]').isVisible());

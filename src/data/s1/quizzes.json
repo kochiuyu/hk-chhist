@@ -1711,29 +1711,954 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
       }
+    },
+    {
+      "id": "q-route-origin-of-chinese-ethnicities",
+      "topicId": "origin-of-chinese-ethnicities",
+      "periodId": "prehistoric-xia-shang-zhou",
+      "noteAnchor": "plural-unity",
+      "stem": { "zh-HK": "學生畫一直線連接半坡和良渚，標作「人群遷徙路線」。還欠甚麼證據？", "zh-CN": "学生画一直线连接半坡和良渚，标作「人群迁徙路线」。还欠什么证据？", "en": "A student draws a migration arrow from Banpo to Liangzhu. What evidence is still needed?" },
+      "options": [
+        { "zh-HK": "地圖上指北針與兩地的相對位置", "zh-CN": "地图上指北针与两地的相对位置", "en": "The compass bearing between the two sites" },
+        { "zh-HK": "兩地現時所屬省份的人口密度", "zh-CN": "两地现时所属省份的人口密度", "en": "Present population densities in both provinces" },
+        { "zh-HK": "沿途相關遺物的年代", "zh-CN": "沿途相关遗物的年代", "en": "Dated finds along the route" },
+        { "zh-HK": "兩地到海岸的距離", "zh-CN": "两地到海岸的距离", "en": "Distances to the coast" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "地圖給出兩個位置。沿途具年代的相關遺存才有助追查移動方向。", "zh-CN": "地图给出两个位置。沿途具年代的相关遗存才有助追查移动方向。", "en": "Two points show locations. A sequence of dated finds could help trace movement between them." },
+      "map": true
+    },
+    {
+      "id": "q-reading-origin-of-chinese-ethnicities",
+      "topicId": "origin-of-chinese-ethnicities",
+      "periodId": "prehistoric-xia-shang-zhou",
+      "noteAnchor": "xia-shang-zhou",
+      "stem": { "zh-HK": "《詩經》也用玄鳥解釋商的起源。兩篇相似，最能說明甚麼？", "zh-CN": "《诗经》也用玄鸟解释商的起源。两篇相似，最能说明什么？", "en": "The Book of Songs also links Shang origins to a dark bird. What does the parallel suggest?" },
+      "options": [
+        { "zh-HK": "兩文在同一年寫成", "zh-CN": "两文在同一年写成", "en": "Both texts date to the same year" },
+        { "zh-HK": "兩書共享玄鳥傳說", "zh-CN": "两书共享玄鸟传说", "en": "The texts share a bird legend" },
+        { "zh-HK": "兩位作者都目睹契出生", "zh-CN": "两位作者都目睹契出生", "en": "Both authors witnessed Xie’s birth" },
+        { "zh-HK": "兩文都列明商都的位置", "zh-CN": "两文都列明商都的位置", "en": "Both locate the Shang capital" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "相同的意象可顯示傳說流傳。兩書也可能沿用同一傳統。", "zh-CN": "相同的意象可显示传说流传。两书也可能沿用同一传统。", "en": "The shared image shows a tradition in circulation. Both texts could draw on the same story." },
+      "source": {
+        "citation": { "zh-HK": "《史記·殷本紀》", "zh-CN": "《史记·殷本纪》", "en": "Records of the Grand Historian, Annals of Yin" },
+        "url": "https://zh.wikisource.org/wiki/史記/卷003",
+        "original": "見玄鳥墮其卵，簡狄取吞之，因孕生契。",
+        "reading": { "zh-HK": "簡狄看見玄鳥掉下一枚蛋，拾起吞下，因而懷孕生下契。", "zh-CN": "简狄看见玄鸟掉下一枚蛋，拾起吞下，因而怀孕生下契。", "en": "Jiandi saw a dark bird drop an egg. She swallowed it, conceived and gave birth to Xie." },
+        "phrase": "契",
+        "hint": { "zh-HK": "傳說中商人的祖先。", "zh-CN": "传说中商人的祖先。", "en": "Xie is an ancestor of the Shang in this tradition." }
+      }
+    },
+    {
+      "id": "q-look-origin-of-chinese-ethnicities",
+      "topicId": "origin-of-chinese-ethnicities",
+      "periodId": "prehistoric-xia-shang-zhou",
+      "noteAnchor": "plural-unity",
+      "stem": { "zh-HK": "從圖案在陶盆上的位置推斷，哪種情況最容易看清全貌？", "zh-CN": "从图案在陶盆上的位置推断，哪种情况最容易看清全貌？", "en": "When would the whole design be easiest to see?" },
+      "options": [
+        { "zh-HK": "只看盆底外側", "zh-CN": "只看盆底外侧", "en": "Examining only the outer base" },
+        { "zh-HK": "把盆倒扣桌上", "zh-CN": "把盆倒扣桌上", "en": "Turning it upside down" },
+        { "zh-HK": "從上方看空盆", "zh-CN": "从上方看空盆", "en": "Looking down into the empty bowl" },
+        { "zh-HK": "從側面看滿盆", "zh-CN": "从侧面看满盆", "en": "Viewing a full bowl from the side" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "圖案沿內壁展開，盛滿物品時會被遮擋。這是觀察位置的推斷，用途仍待考證。", "zh-CN": "图案沿内壁展开，盛满物品时会被遮挡。这是观察位置的推断，用途仍待考证。", "en": "Contents would obscure the inner wall. This tells us how to view the design but leaves the bowl’s purpose open." },
+      "imageFrom": "q-photo-origin-of-chinese-ethnicities"
+    },
+    {
+      "id": "q-case-origin-of-chinese-ethnicities",
+      "topicId": "origin-of-chinese-ethnicities",
+      "periodId": "prehistoric-xia-shang-zhou",
+      "noteAnchor": "xia-shang-zhou",
+      "stem": { "zh-HK": "殷墟出土的甲骨上反覆出現求雨和收成的卜辭。哪個推論最穩妥？", "zh-CN": "殷墟出土的甲骨上反复出现求雨和收成的卜辞。哪个推论最稳妥？", "en": "Oracle bones at Yinxu repeatedly ask about rain and harvests. What is the safest inference?" },
+      "options": [
+        { "zh-HK": "商代從未有旱災", "zh-CN": "商代从未有旱灾", "en": "The Shang never experienced drought" },
+        { "zh-HK": "所有農民都會刻字", "zh-CN": "所有农民都会刻字", "en": "All farmers could write" },
+        { "zh-HK": "每次占卜都準確", "zh-CN": "每次占卜都准确", "en": "Every prediction came true" },
+        { "zh-HK": "王室關心農業生產", "zh-CN": "王室关心农业生产", "en": "The court cared about farming" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "反覆詢問收成反映關注的事情，至於占卜是否準確還須核對結果。", "zh-CN": "反复询问收成反映关注的事情，至于占卜是否准确还须核对结果。", "en": "Repeated questions reveal priorities. Testing accuracy requires records of outcomes." }
+    },
+    {
+      "id": "q-case-western-zhou-feudal",
+      "topicId": "western-zhou-feudal",
+      "periodId": "prehistoric-xia-shang-zhou",
+      "noteAnchor": "feudal-effects",
+      "stem": { "zh-HK": "假設王室遇襲，遠方諸侯雖已答應出兵，援軍仍姍姍來遲。哪個因素最能解釋延誤？", "zh-CN": "假设王室遇袭，远方诸侯虽已答应出兵，援军仍姗姗来迟。哪个因素最能解释延误？", "en": "Lords promise aid but arrive late when the king is attacked. What could explain the delay?" },
+      "options": [
+        { "zh-HK": "各國軍隊平日都住在王都", "zh-CN": "各国军队平日都住在王都", "en": "All forces lived at court" },
+        { "zh-HK": "諸侯完全沒有軍事義務", "zh-CN": "诸侯完全没有军事义务", "en": "Lords had no military duties" },
+        { "zh-HK": "王室已直接統領全部地方軍", "zh-CN": "王室已直接统领全部地方军", "en": "The king directly commanded all local troops" },
+        { "zh-HK": "傳令集兵需時", "zh-CN": "传令集兵需时", "en": "Orders and musters take time" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "諸侯各管一地，王室遇急時要先傳令，再等各地出兵。", "zh-CN": "诸侯各管一地，王室遇急时要先传令，再等各地出兵。", "en": "Separate domains needed time to receive the summons and gather troops before marching." }
+    },
+    {
+      "id": "q-look-western-zhou-feudal",
+      "topicId": "western-zhou-feudal",
+      "periodId": "prehistoric-xia-shang-zhou",
+      "noteAnchor": "feudal-content",
+      "stem": { "zh-HK": "若展櫃只容觀眾平視器物外側，最容易漏掉哪類史料？", "zh-CN": "若展柜只容观众平视器物外侧，最容易漏掉哪类史料？", "en": "What evidence would a side view of the outside most easily miss?" },
+      "options": [
+        { "zh-HK": "盤口離地面有多高", "zh-CN": "盘口离地面有多高", "en": "The height of the rim above the base" },
+        { "zh-HK": "盤內的家族記述", "zh-CN": "盘内的家族记述", "en": "The family record inside" },
+        { "zh-HK": "兩側把手的形狀", "zh-CN": "两侧把手的形状", "en": "The shape of the handles" },
+        { "zh-HK": "外壁的弧度", "zh-CN": "外壁的弧度", "en": "The curve of the exterior" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "銘文在盤內，俯拍或拓本有助讀者研讀這些記載。", "zh-CN": "铭文在盘内，俯拍或拓本有助读者研读这些记载。", "en": "The writing lies inside the basin. An overhead photograph or rubbing would make it accessible." },
+      "imageFrom": "q-photo-western-zhou-feudal"
+    },
+    {
+      "id": "q-route-western-zhou-feudal",
+      "topicId": "western-zhou-feudal",
+      "periodId": "prehistoric-xia-shang-zhou",
+      "noteAnchor": "feudal-effects",
+      "stem": { "zh-HK": "圖例中的虛線能支持哪項結論？", "zh-CN": "图例中的虚线能支持哪项结论？", "en": "What do the dotted lines in the key support?" },
+      "options": [
+        { "zh-HK": "封國與王室的聯繫跨越各地", "zh-CN": "封国与王室的联系跨越各地", "en": "Royal ties spanned regions" },
+        { "zh-HK": "每個封國都有直路通往王都", "zh-CN": "每个封国都有直路通往王都", "en": "Direct roads connected every state to the royal capital" },
+        { "zh-HK": "每條線代表一條國界", "zh-CN": "每条线代表一条国界", "en": "Each line marked a frontier" },
+        { "zh-HK": "諸侯沿線開鑿運河", "zh-CN": "诸侯沿线开凿运河", "en": "Lords dug canals along the lines" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "虛線表示政治聯繫。要復原交通路線，還需道路遺址等資料。", "zh-CN": "虚线表示政治联系。要复原交通路线，还需道路遗址等资料。", "en": "The key identifies political ties. Locating actual roads would require evidence such as surviving roadbeds." },
+      "map": true
+    },
+    {
+      "id": "q-reading-western-zhou-feudal",
+      "topicId": "western-zhou-feudal",
+      "periodId": "prehistoric-xia-shang-zhou",
+      "noteAnchor": "feudal-content",
+      "stem": { "zh-HK": "這段記載最能修正哪項說法？", "zh-CN": "这段记载最能修正哪项说法？", "en": "Which claim does the passage most directly challenge?" },
+      "options": [
+        { "zh-HK": "封地可以有國號", "zh-CN": "封地可以有国号", "en": "A domain could have a state name" },
+        { "zh-HK": "周王曾分封親屬", "zh-CN": "周王曾分封亲属", "en": "The king granted land to relatives" },
+        { "zh-HK": "諸侯各有封地", "zh-CN": "诸侯各有封地", "en": "Lords had separate domains" },
+        { "zh-HK": "只有王弟才可受封", "zh-CN": "只有王弟才可受封", "en": "Only brothers of the king received grants" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "尚父以功臣身分受封，周公旦則是王弟。兩例顯示受封者的身分有別。", "zh-CN": "尚父以功臣身分受封，周公旦则是王弟。两例显示受封者的身分有别。", "en": "Shangfu appears among those rewarded for service, while the Duke was the king’s brother. The grants had different grounds." },
+      "source": {
+        "citation": { "zh-HK": "《史記·周本紀》", "zh-CN": "《史记·周本纪》", "en": "Records of the Grand Historian, Annals of Zhou" },
+        "url": "https://zh.wikisource.org/wiki/史記/卷004",
+        "original": "於是封功臣謀士，而師尚父為首封。封尚父於營丘，曰齊。封弟周公旦於曲阜，曰魯。",
+        "reading": { "zh-HK": "武王分封功臣和謀士，先封尚父於營丘，國號齊，又封弟弟周公旦於曲阜，國號魯。", "zh-CN": "武王分封功臣和谋士，先封尚父于营丘，国号齐，又封弟弟周公旦于曲阜，国号鲁。", "en": "King Wu rewarded advisers and men of merit. He granted Yingqiu to Shangfu as Qi and Qufu to his brother the Duke of Zhou as Lu." },
+        "phrase": "首封",
+        "hint": { "zh-HK": "首先獲得封地。", "zh-CN": "首先获得封地。", "en": "The first to receive a grant of land." }
+      }
+    },
+    {
+      "id": "q-case-spring-autumn-warring-states",
+      "topicId": "spring-autumn-warring-states",
+      "periodId": "prehistoric-xia-shang-zhou",
+      "noteAnchor": "wars",
+      "stem": { "zh-HK": "春秋時一次會盟仍尊周王，戰國時一國滅鄰國後直接設縣。兩例顯示甚麼變化？", "zh-CN": "春秋时一次会盟仍尊周王，战国时一国灭邻国后直接设县。两例显示什么变化？", "en": "One Spring and Autumn alliance honours the Zhou king. A Warring States victor annexes a neighbour and sets up counties. What shift do the examples suggest?" },
+      "options": [
+        { "zh-HK": "由爭霸走向兼併", "zh-CN": "由争霸走向兼并", "en": "From hegemony to annexation" },
+        { "zh-HK": "周王逐步收回各國土地", "zh-CN": "周王逐步收回各国土地", "en": "Royal recovery of all lands" },
+        { "zh-HK": "會盟逐漸取代佔領土地", "zh-CN": "会盟逐渐取代占领土地", "en": "Alliances replacing conquest" },
+        { "zh-HK": "各國逐漸停止以武力爭奪土地", "zh-CN": "各国逐渐停止以武力争夺土地", "en": "States gradually stopped using force to gain territory" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "會盟意在取得領導地位，滅國設縣則直接取得治理權。", "zh-CN": "会盟意在取得领导地位，灭国设县则直接取得治理权。", "en": "Leading an alliance secured influence. Installing counties gave the victor direct rule over territory." }
+    },
+    {
+      "id": "q-route-spring-autumn-warring-states",
+      "topicId": "spring-autumn-warring-states",
+      "periodId": "prehistoric-xia-shang-zhou",
+      "noteAnchor": "wars",
+      "stem": { "zh-HK": "有同學以圖中的圓點量度楚國面積。這方法有何問題？", "zh-CN": "有同学以图中的圆点量度楚国面积。这方法有何问题？", "en": "Why can we not measure the area of Chu from its dot?" },
+      "options": [
+        { "zh-HK": "各國都以相同面積立國", "zh-CN": "各国都以相同面积立国", "en": "All states began with equal areas" },
+        { "zh-HK": "長江是所有國家的邊界", "zh-CN": "长江是所有国家的边界", "en": "The Yangzi bounded every state" },
+        { "zh-HK": "圓點只標出勢力中心", "zh-CN": "圆点只标出势力中心", "en": "The dot marks a heartland" },
+        { "zh-HK": "圖中完全沒有楚國", "zh-CN": "图中完全没有楚国", "en": "Chu is missing entirely" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "計算面積要有特定年份的疆界。戰國時各國邊界屢有變動。", "zh-CN": "计算面积要有特定年份的疆界。战国时各国边界屡有变动。", "en": "Area requires boundaries for a particular date. Frontiers repeatedly shifted during the Warring States period." },
+      "map": true
+    },
+    {
+      "id": "q-look-spring-autumn-warring-states",
+      "topicId": "spring-autumn-warring-states",
+      "periodId": "prehistoric-xia-shang-zhou",
+      "noteAnchor": "wars",
+      "stem": { "zh-HK": "為何不能按展櫃中的二比一，推算戰國軍隊使用青銅劍和鐵劍的比例？", "zh-CN": "为何不能按展柜中的二比一，推算战国军队使用青铜剑和铁剑的比例？", "en": "Why is the two-to-one display ratio a poor estimate of bronze and iron sword use in armies?" },
+      "options": [
+        { "zh-HK": "博物館把三件兵器放在同一展櫃", "zh-CN": "博物馆把三件兵器放在同一展柜", "en": "The museum placed the three weapons in one case" },
+        { "zh-HK": "展品是選出來的樣本", "zh-CN": "展品是选出来的样本", "en": "The display is a selected sample" },
+        { "zh-HK": "三把劍的長度有一定差異", "zh-CN": "三把剑的长度有一定差异", "en": "The three blades differ somewhat in length" },
+        { "zh-HK": "其中一把缺少劍柄", "zh-CN": "其中一把缺少剑柄", "en": "One sword lacks a hilt" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "要估算普及程度，須比較不同地區同期墓葬或兵器庫的大批樣本。", "zh-CN": "要估算普及程度，须比较不同地区同期墓葬或兵器库的大批样本。", "en": "A selected display can distort proportions. Compare many contemporary finds from different burial sites or armouries." },
+      "imageFrom": "q-photo-spring-autumn-warring-states"
+    },
+    {
+      "id": "q-reading-spring-autumn-warring-states",
+      "topicId": "spring-autumn-warring-states",
+      "periodId": "prehistoric-xia-shang-zhou",
+      "noteAnchor": "hundred-schools",
+      "stem": { "zh-HK": "孔子以北辰比喻君主，眾星的動向說明甚麼？", "zh-CN": "孔子以北辰比喻君主，众星的动向说明什么？", "en": "What do the other stars illustrate in Confucius’ comparison?" },
+      "options": [
+        { "zh-HK": "君主須親自巡視各地", "zh-CN": "君主须亲自巡视各地", "en": "A ruler must tour each district" },
+        { "zh-HK": "君主應依星象定刑罰", "zh-CN": "君主应依星象定刑罚", "en": "Stars determine criminal penalties" },
+        { "zh-HK": "百姓應輪流做君主", "zh-CN": "百姓应轮流做君主", "en": "People should take turns as ruler" },
+        { "zh-HK": "德行使人歸附", "zh-CN": "德行使人归附", "en": "Virtue draws followers" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "北辰居其所，眾星卻環繞它，突出德行的感召力。", "zh-CN": "北辰居其所，众星却环绕它，突出德行的感召力。", "en": "The pole star stays still while the others gather around it. The image stresses moral influence." },
+      "source": {
+        "citation": { "zh-HK": "《論語·為政》第二篇第一章", "zh-CN": "《论语·为政》第二篇第一章", "en": "Analects 2.1" },
+        "url": "https://zh.wikisource.org/wiki/論語/為政第二",
+        "original": "爲政以德，譬如北辰，居其所，而眾星共之。",
+        "reading": { "zh-HK": "以德行治國，就像北極星居於原位，眾星環繞着它。", "zh-CN": "以德行治国，就像北极星居于原位，众星环绕着它。", "en": "Governing through virtue is like the pole star staying in place while the other stars gather round it." },
+        "phrase": "共",
+        "hint": { "zh-HK": "此處讀作「拱」，指環繞、擁戴。", "zh-CN": "此处读作「拱」，指环绕、拥戴。", "en": "Here it means to surround or rally around." }
+      }
+    },
+    {
+      "id": "q-reading-qin-unification",
+      "topicId": "qin-unification",
+      "periodId": "qin-han",
+      "noteAnchor": "qin-measures",
+      "stem": { "zh-HK": "若要進一步證明這些官職由中央任命，哪項證據最有用？", "zh-CN": "若要进一步证明这些官职由中央任命，哪项证据最有用？", "en": "What would best show that the central court appointed these officials?" },
+      "options": [
+        { "zh-HK": "三十六郡的地名表", "zh-CN": "三十六郡的地名表", "en": "A list of the 36 place names" },
+        { "zh-HK": "一郡每年徵收的稅糧總數", "zh-CN": "一郡每年征收的税粮总数", "en": "A commandery’s annual total of grain taxes" },
+        { "zh-HK": "郡守委任狀", "zh-CN": "郡守委任状", "en": "A governor’s appointment order" },
+        { "zh-HK": "郡城城牆的長度", "zh-CN": "郡城城墙的长度", "en": "The length of a city wall" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "引文交代郡內有哪些官職，委任文書才能直接顯示任命權歸誰。", "zh-CN": "引文交代郡内有哪些官职，委任文书才能直接显示任命权归谁。", "en": "The extract lists offices. An appointment order identifies who had the power to fill them." },
+      "source": {
+        "citation": { "zh-HK": "《史記·秦始皇本紀》二十六年", "zh-CN": "《史记·秦始皇本纪》二十六年", "en": "Records of the Grand Historian, First Emperor, year 26" },
+        "url": "https://zh.wikisource.org/wiki/史記/卷006",
+        "original": "分天下以為三十六郡，郡置守、尉、監。",
+        "reading": { "zh-HK": "把全國分為三十六郡，每郡設郡守、郡尉及監察官。", "zh-CN": "把全国分为三十六郡，每郡设郡守、郡尉及监察官。", "en": "The realm was divided into 36 commanderies, each with a governor, a military officer and an inspector." },
+        "phrase": "置",
+        "hint": { "zh-HK": "在這裏指設立官職。", "zh-CN": "在这里指设立官职。", "en": "Here it means to establish posts." }
+      }
+    },
+    {
+      "id": "q-look-qin-unification",
+      "topicId": "qin-unification",
+      "periodId": "qin-han",
+      "noteAnchor": "qin-measures",
+      "stem": { "zh-HK": "圖中的排列方式最支持哪個復原方案？", "zh-CN": "图中的排列方式最支持哪个复原方案？", "en": "Which reconstruction best fits the layout in the pit?" },
+      "options": [
+        { "zh-HK": "兵俑列於平行通道中", "zh-CN": "兵俑列于平行通道中", "en": "Ranks in parallel passages" },
+        { "zh-HK": "所有兵俑放在一條橫線上", "zh-CN": "所有兵俑放在一条横线上", "en": "A single line across the pit" },
+        { "zh-HK": "兵俑環繞中央祭壇", "zh-CN": "兵俑环绕中央祭坛", "en": "Figures circling a central altar" },
+        { "zh-HK": "每個小室只放一俑", "zh-CN": "每个小室只放一俑", "en": "One figure per chamber" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "從近至遠可追蹤多道土牆，牆間各有成排的俑。", "zh-CN": "从近至远可追踪多道土墙，墙间各有成排的俑。", "en": "Several earthen partitions run into the distance, with ranks of figures between them." },
+      "imageFrom": "q-photo-qin-unification"
+    },
+    {
+      "id": "q-route-qin-unification",
+      "topicId": "qin-unification",
+      "periodId": "qin-han",
+      "noteAnchor": "qin-measures",
+      "stem": { "zh-HK": "秦廷要同時應付長城與南海郡的補給，圖中哪項最能說明運輸壓力？", "zh-CN": "秦廷要同时应付长城与南海郡的补给，图中哪项最能说明运输压力？", "en": "What feature helps explain the burden of supplying both the wall and Nanhai?" },
+      "options": [
+        { "zh-HK": "兩處防區都在珠江口兩岸", "zh-CN": "两处防区都在珠江口两岸", "en": "Both fronts lie on the Pearl River estuary" },
+        { "zh-HK": "咸陽緊靠番禺", "zh-CN": "咸阳紧靠番禺", "en": "Xianyang adjoined Panyu" },
+        { "zh-HK": "兩地遠隔於都城南北", "zh-CN": "两地远隔于都城南北", "en": "Distant fronts north and south" },
+        { "zh-HK": "南嶺就在長城以北", "zh-CN": "南岭就在长城以北", "en": "Nanling lay north of the wall" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "從咸陽向北和向南要走不同長途路線，糧草調配因而複雜。", "zh-CN": "从咸阳向北和向南要走不同长途路线，粮草调配因而复杂。", "en": "Long supply lines ran in different directions from the capital, complicating the movement of provisions." },
+      "map": true
+    },
+    {
+      "id": "q-case-qin-unification",
+      "topicId": "qin-unification",
+      "periodId": "qin-han",
+      "noteAnchor": "qin-fall",
+      "stem": { "zh-HK": "一戶人家在播種季被徵調築路，秋後仍要如數納糧。哪一環最可能加深民怨？", "zh-CN": "一户人家在播种季被征调筑路，秋后仍要如数纳粮。哪一环最可能加深民怨？", "en": "A household must build roads at sowing time and still pay its usual grain tax. Why might resentment grow?" },
+      "options": [
+        { "zh-HK": "失去農時，難以納糧", "zh-CN": "失去农时，难以纳粮", "en": "Less planting, harder tax payments" },
+        { "zh-HK": "修路令稅糧自動減半", "zh-CN": "修路令税粮自动减半", "en": "Road building automatically halves taxes" },
+        { "zh-HK": "各縣改用不同的量器徵收稅糧", "zh-CN": "各县改用不同的量器征收税粮", "en": "Each county adopts different grain measures" },
+        { "zh-HK": "徭役增加家中耕作人手", "zh-CN": "徭役增加家中耕作人手", "en": "Labour service adds farm workers" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "農時有限，服役與耕作爭用人手，固定的稅額就更難負擔。", "zh-CN": "农时有限，服役与耕作争用人手，固定的税额就更难负担。", "en": "Work on roads competes with planting for scarce labour. A smaller harvest makes a fixed demand heavier." }
+    },
+    {
+      "id": "q-route-han-politics-exchange",
+      "topicId": "han-politics-exchange",
+      "periodId": "qin-han",
+      "noteAnchor": "western-regions",
+      "stem": { "zh-HK": "若塔里木盆地北面的綠洲缺水，按虛線，商隊可怎樣繼續西行？", "zh-CN": "若塔里木盆地北面的绿洲缺水，按虚线，商队可怎样继续西行？", "en": "If northern oases ran dry, how could a caravan keep moving west along the dashed routes?" },
+      "options": [
+        { "zh-HK": "改走盆地南緣的路線", "zh-CN": "改走盆地南缘的路线", "en": "Follow the southern rim of the basin" },
+        { "zh-HK": "由蜀地直接向北到長安", "zh-CN": "由蜀地直接向北到长安", "en": "Head north from Shu to Chang’an" },
+        { "zh-HK": "從敦煌折返長安", "zh-CN": "从敦煌折返长安", "en": "Return to Chang’an from Dunhuang" },
+        { "zh-HK": "從喀什向東走到敦煌", "zh-CN": "从喀什向东走到敦煌", "en": "Travel east from Kashgar to Dunhuang" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "南北兩路繞過盆地後在西端重合，可比較不同綠洲的供水再選路。", "zh-CN": "南北两路绕过盆地后在西端重合，可比较不同绿洲的供水再选路。", "en": "The routes rejoin in the west. Travellers could compare water supplies on either side of the basin." },
+      "map": true
+    },
+    {
+      "id": "q-reading-han-politics-exchange",
+      "topicId": "han-politics-exchange",
+      "periodId": "qin-han",
+      "noteAnchor": "western-regions",
+      "stem": { "zh-HK": "作者用「然」字突出甚麼反差？", "zh-CN": "作者用「然」字突出什么反差？", "en": "What contrast does “yet” emphasise?" },
+      "options": [
+        { "zh-HK": "久留異地仍持漢節", "zh-CN": "久留异地仍持汉节", "en": "Long detention, yet loyalty" },
+        { "zh-HK": "漢商富有而使者貧窮", "zh-CN": "汉商富有而使者贫穷", "en": "Merchants were rich and envoys poor" },
+        { "zh-HK": "去程漫長而回程短促", "zh-CN": "去程漫长而回程短促", "en": "His return was quicker than his outward trip" },
+        { "zh-HK": "沿途有沙漠也有綠洲", "zh-CN": "沿途有沙漠也有绿洲", "en": "The route crossed deserts and oases" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "「然」把成家和持節連在一起，刻畫張騫仍記着使命。", "zh-CN": "「然」把成家和持节连在一起，刻画张骞仍记着使命。", "en": "Keeping the staff despite starting a family abroad presents Zhang as mindful of his mission." },
+      "source": {
+        "citation": { "zh-HK": "《史記·大宛列傳》張騫出使", "zh-CN": "《史记·大宛列传》张骞出使", "en": "Records of the Grand Historian, Account of Dayuan" },
+        "url": "https://zh.wikisource.org/wiki/史記/卷123",
+        "original": "留騫十餘歲，與妻，有子，然騫持漢節不失。",
+        "reading": { "zh-HK": "匈奴扣留張騫十多年，為他娶妻，他有了孩子，仍保留着漢朝的符節。", "zh-CN": "匈奴扣留张骞十多年，为他娶妻，他有了孩子，仍保留着汉朝的符节。", "en": "The Xiongnu detained Zhang Qian for over ten years. He was given a wife and had a son, yet kept his Han envoy’s staff." },
+        "phrase": "節",
+        "hint": { "zh-HK": "使者代表朝廷的憑證。", "zh-CN": "使者代表朝廷的凭证。", "en": "A token of authority carried by an envoy." }
+      }
+    },
+    {
+      "id": "q-look-han-politics-exchange",
+      "topicId": "han-politics-exchange",
+      "periodId": "qin-han",
+      "noteAnchor": "western-regions",
+      "stem": { "zh-HK": "為何要把印面左右反轉再跟釋文比對？", "zh-CN": "为何要把印面左右反转再跟释文比对？", "en": "Why reverse the seal face before comparing it with the transcription?" },
+      "options": [
+        { "zh-HK": "推算印章重量", "zh-CN": "推算印章重量", "en": "To estimate the seal’s weight" },
+        { "zh-HK": "辨別青銅的成分", "zh-CN": "辨别青铜的成分", "en": "To identify the alloy" },
+        { "zh-HK": "模擬蓋印後的字向", "zh-CN": "模拟盖印后的字向", "en": "To reproduce the orientation of an impression" },
+        { "zh-HK": "把漢字翻譯成匈奴語", "zh-CN": "把汉字翻译成匈奴语", "en": "To translate Chinese into Xiongnu speech" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "印面壓在物件上會留下鏡像，反轉可幫助辨讀刻字。", "zh-CN": "印面压在物件上会留下镜像，反转可帮助辨读刻字。", "en": "Pressing the seal onto a surface reverses the lettering. A mirrored view helps readers decipher it." },
+      "imageFrom": "q-photo-han-politics-exchange"
+    },
+    {
+      "id": "q-look-wei-jin-division",
+      "topicId": "wei-jin-division",
+      "periodId": "three-kingdoms-jin-nb",
+      "noteAnchor": "three-kingdoms",
+      "stem": { "zh-HK": "把崖上的紅字當作後人紀念赤壁之戰的材料，最適合研究甚麼？", "zh-CN": "把崖上的红字当作后人纪念赤壁之战的材料，最适合研究什么？", "en": "As evidence of later commemoration, what can the red lettering help us study?" },
+      "options": [
+        { "zh-HK": "曹軍戰船的準確數量", "zh-CN": "曹军战船的准确数量", "en": "Cao Cao’s exact fleet size" },
+        { "zh-HK": "孫劉聯軍的傷亡數字", "zh-CN": "孙刘联军的伤亡数字", "en": "Allied casualties" },
+        { "zh-HK": "當日的風速", "zh-CN": "当日的风速", "en": "Wind speed that day" },
+        { "zh-HK": "地方如何紀念戰役", "zh-CN": "地方如何纪念战役", "en": "Local memory of the battle" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "地名題字把戰役記憶附於景觀。軍力和傷亡需要另外的記錄。", "zh-CN": "地名题字把战役记忆附于景观。军力和伤亡需要另外的记录。", "en": "The inscription connects memory with a landscape. Force sizes and losses require other records." },
+      "imageFrom": "q-photo-wei-jin-division"
+    },
+    {
+      "id": "q-reading-wei-jin-division",
+      "topicId": "wei-jin-division",
+      "periodId": "three-kingdoms-jin-nb",
+      "noteAnchor": "three-kingdoms",
+      "stem": { "zh-HK": "諸葛亮向後主並列兩個朝代的興衰，最可能想影響哪項決定？", "zh-CN": "诸葛亮向后主并列两个朝代的兴衰，最可能想影响哪项决定？", "en": "Which decision was Zhuge Liang most likely trying to influence through this comparison?" },
+      "options": [
+        { "zh-HK": "如何分配農田", "zh-CN": "如何分配农田", "en": "How to distribute farmland" },
+        { "zh-HK": "如何劃定魏吳疆界", "zh-CN": "如何划定魏吴疆界", "en": "How to draw the Wei–Wu border" },
+        { "zh-HK": "君主該信任誰", "zh-CN": "君主该信任谁", "en": "Whom to trust" },
+        { "zh-HK": "應否遷都洛陽", "zh-CN": "应否迁都洛阳", "en": "Whether to move to Luoyang" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "他以興衰作正反例，希望後主在他離開後慎選身邊的臣子。", "zh-CN": "他以兴衰作正反例，希望后主在他离开后慎选身边的臣子。", "en": "The two examples urge the ruler to choose advisers carefully while Zhuge Liang is away." },
+      "source": {
+        "citation": { "zh-HK": "諸葛亮《前出師表》，227 年", "zh-CN": "诸葛亮《前出师表》，227 年", "en": "Zhuge Liang, First Memorial on Dispatching the Army, 227" },
+        "url": "https://zh.wikisource.org/wiki/前出師表",
+        "original": "親賢臣，遠小人，此先漢所以興隆也；親小人，遠賢臣，此後漢所以傾頹也。",
+        "reading": { "zh-HK": "親近賢臣、疏遠小人使西漢興盛。反過來做使東漢衰落。", "zh-CN": "亲近贤臣、疏远小人使西汉兴盛。反过来做使东汉衰落。", "en": "Zhuge Liang credits Western Han success to favouring worthy ministers and blames Eastern Han decline on doing the reverse." },
+        "phrase": "親",
+        "hint": { "zh-HK": "在這裏作動詞，指親近、信任。", "zh-CN": "在这里作动词，指亲近、信任。", "en": "Here a verb meaning to keep close or trust." }
+      }
+    },
+    {
+      "id": "q-case-wei-jin-division",
+      "topicId": "wei-jin-division",
+      "periodId": "three-kingdoms-jin-nb",
+      "noteAnchor": "jin-nanbeichao",
+      "stem": { "zh-HK": "年表寫着「280 年西晉滅吳，從此南北長期統一」。哪件事最能修正後半句？", "zh-CN": "年表写着「280 年西晋灭吴，从此南北长期统一」。哪件事最能修正后半句？", "en": "A timeline claims lasting unity after Western Jin defeated Wu in 280. Which event challenges that claim?" },
+      "options": [
+        { "zh-HK": "劉備在成都稱帝，建立蜀漢政權", "zh-CN": "刘备在成都称帝，建立蜀汉政权", "en": "Liu Bei became emperor and established Shu Han in Chengdu" },
+        { "zh-HK": "東晉與北方諸國並存", "zh-CN": "东晋与北方诸国并存", "en": "Eastern Jin coexisted with northern states" },
+        { "zh-HK": "孫權在長江下游建立吳國政權", "zh-CN": "孙权在长江下游建立吴国政权", "en": "Sun Quan established Wu on the lower Yangzi" },
+        { "zh-HK": "曹操在官渡取勝", "zh-CN": "曹操在官渡取胜", "en": "Cao Cao won at Guandu" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "東晉與北方政權並存，顯示西晉統一相當短暫。其餘事件在統一之前。", "zh-CN": "东晋与北方政权并存，显示西晋统一相当短暂。其余事件在统一之前。", "en": "The later coexistence of Eastern Jin and northern states shows how brief unity was. The other events predate 280." }
+    },
+    {
+      "id": "q-route-wei-jin-division",
+      "topicId": "wei-jin-division",
+      "periodId": "three-kingdoms-jin-nb",
+      "noteAnchor": "three-kingdoms",
+      "stem": { "zh-HK": "若在赤壁會合，從成都和建業來的兩支隊伍沿長江各走哪個方向？", "zh-CN": "若在赤壁会合，从成都和建业来的两支队伍沿长江各走哪个方向？", "en": "Imagine two groups meeting at Red Cliffs. How would each travel along the Yangzi?" },
+      "options": [
+        { "zh-HK": "成都順流，建業逆流", "zh-CN": "成都顺流，建业逆流", "en": "Downstream from Chengdu’s region and upstream from Jianye" },
+        { "zh-HK": "成都逆流，建業順流", "zh-CN": "成都逆流，建业顺流", "en": "Upstream from Chengdu’s region and downstream from Jianye" },
+        { "zh-HK": "兩支都順流", "zh-CN": "两支都顺流", "en": "Both downstream" },
+        { "zh-HK": "兩支都逆流", "zh-CN": "两支都逆流", "en": "Both upstream" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "成都在上游地區，建業在下游，赤壁在兩者之間。這是假設路線，三國都城形成於戰後。", "zh-CN": "成都在上游地区，建业在下游，赤壁在两者之间。这是假设路线，三国都城形成于战后。", "en": "Red Cliffs lies between the upper basin and Jianye. This is a hypothetical journey using the later capitals as landmarks." },
+      "map": true
+    },
+    {
+      "id": "q-case-north-politics-jiangnan",
+      "topicId": "north-politics-jiangnan",
+      "periodId": "three-kingdoms-jin-nb",
+      "noteAnchor": "xiaowen",
+      "stem": { "zh-HK": "某家族墓誌較早一代使用拓跋姓，遷洛後改用元姓。最適合用來研究哪項改革？", "zh-CN": "某家族墓志较早一代使用拓跋姓，迁洛后改用元姓。最适合用来研究哪项改革？", "en": "An epitaph records the surname Tuoba in an older generation and Yuan after the move to Luoyang. Which reform could it illuminate?" },
+      "options": [
+        { "zh-HK": "推行均田", "zh-CN": "推行均田", "en": "Land allocation" },
+        { "zh-HK": "裁減地方軍", "zh-CN": "裁减地方军", "en": "Reduction of local armies" },
+        { "zh-HK": "興修水利", "zh-CN": "兴修水利", "en": "Irrigation works" },
+        { "zh-HK": "改用漢姓", "zh-CN": "改用汉姓", "en": "Adoption of Han surnames" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "墓誌把姓氏與世代相連，能追查改姓在一個家族中的實行時間。", "zh-CN": "墓志把姓氏与世代相连，能追查改姓在一个家族中的实行时间。", "en": "A dated family record connects surnames to generations, helping trace the timing of a change." }
+    },
+    {
+      "id": "q-look-north-politics-jiangnan",
+      "topicId": "north-politics-jiangnan",
+      "periodId": "three-kingdoms-jin-nb",
+      "noteAnchor": "xiaowen",
+      "stem": { "zh-HK": "若博物館要重建畫中武士的防護裝備，哪項資料可直接取自壁畫？", "zh-CN": "若博物馆要重建画中武士的防护装备，哪项资料可直接取自壁画？", "en": "Which detail could a museum reconstruct directly from the painted warrior?" },
+      "options": [
+        { "zh-HK": "整套裝備的價格", "zh-CN": "整套装备的价格", "en": "The cost of the equipment" },
+        { "zh-HK": "甲片在身上的排列", "zh-CN": "甲片在身上的排列", "en": "The arrangement of armour plates" },
+        { "zh-HK": "盾牌的實際重量", "zh-CN": "盾牌的实际重量", "en": "The shield’s actual weight" },
+        { "zh-HK": "金屬的含碳量", "zh-CN": "金属的含碳量", "en": "Carbon content of the metal" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "畫家描繪了甲片的層次。重量、成分與價格要另查實物或帳冊。", "zh-CN": "画家描绘了甲片的层次。重量、成分与价格要另查实物或帐册。", "en": "The painter shows how plates overlap. Physical measurements and accounts would be needed for the other claims." },
+      "imageFrom": "q-photo-north-politics-jiangnan"
+    },
+    {
+      "id": "q-route-north-politics-jiangnan",
+      "topicId": "north-politics-jiangnan",
+      "periodId": "three-kingdoms-jin-nb",
+      "noteAnchor": "jiangnan",
+      "stem": { "zh-HK": "若把兩支箭頭連成同一批人的旅程，哪項資料最能指出錯誤？", "zh-CN": "若把两支箭头连成同一批人的旅程，哪项资料最能指出错误？", "en": "What most clearly challenges treating the arrows as one group’s continuous journey?" },
+      "options": [
+        { "zh-HK": "箭頭所示的移動方向都大致向南", "zh-CN": "箭头所示的移动方向都大致向南", "en": "Both arrows indicate movement in a southerly direction" },
+        { "zh-HK": "建康靠近長江", "zh-CN": "建康靠近长江", "en": "Jiankang lies near the Yangzi" },
+        { "zh-HK": "洛陽在平城以南", "zh-CN": "洛阳在平城以南", "en": "Luoyang lies south of Pingcheng" },
+        { "zh-HK": "年份相隔近兩世紀", "zh-CN": "年份相隔近两世纪", "en": "Nearly two centuries separate them" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "311 年後的南遷和 494 年的遷都是兩次不同事件，方向相近也要核對年代。", "zh-CN": "311 年后的南迁和 494 年的迁都是两次不同事件，方向相近也要核对年代。", "en": "The migration after 311 and the court move in 494 were separate events. Similar directions can mask different dates." },
+      "map": true
+    },
+    {
+      "id": "q-reading-north-politics-jiangnan",
+      "topicId": "north-politics-jiangnan",
+      "periodId": "three-kingdoms-jin-nb",
+      "noteAnchor": "jiangnan",
+      "stem": { "zh-HK": "只引用「覆衣天下」會漏掉哪個重要觀點？", "zh-CN": "只引用「覆衣天下」会漏掉哪个重要观点？", "en": "What would a quotation ending at “clothe the realm” leave out?" },
+      "options": [
+        { "zh-HK": "農戶紛紛改種桑樹而放棄種糧", "zh-CN": "农户纷纷改种桑树而放弃种粮", "en": "Farmers abandoned grain to grow mulberries" },
+        { "zh-HK": "物產豐富，農戶仍苦", "zh-CN": "物产丰富，农户仍苦", "en": "Prosperity alongside hardship" },
+        { "zh-HK": "各地都停止紡織", "zh-CN": "各地都停止纺织", "en": "Weaving ceased elsewhere" },
+        { "zh-HK": "布帛主要用於軍隊", "zh-CN": "布帛主要用于军队", "en": "The army took most cloth" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "「而」字轉向農戶的處境，提醒讀者分開考慮總產量和家庭收益。", "zh-CN": "「而」字转向农户的处境，提醒读者分开考虑总产量和家庭收益。", "en": "The author turns from production to living conditions. High output and household income are different measures." },
+      "source": {
+        "citation": { "zh-HK": "《宋書》卷五十四，史家評論", "zh-CN": "《宋书》卷五十四，史家评论", "en": "Book of Song, vol. 54, historian’s commentary" },
+        "url": "https://zh.wikisource.org/wiki/宋書/卷54",
+        "original": "絲綿布帛之饒，覆衣天下。而田家作苦，役難利薄",
+        "reading": { "zh-HK": "絲綿布帛豐富，足以供各地穿用。農家卻勞作辛苦，負擔重而收益薄。", "zh-CN": "丝绵布帛丰富，足以供各地穿用。农家却劳作辛苦，负担重而收益薄。", "en": "Silk and cloth were plentiful enough to clothe the realm. Yet farming families worked hard under heavy burdens for little gain." },
+        "phrase": "利薄",
+        "hint": { "zh-HK": "所得的好處或收入很少。", "zh-CN": "所得的好处或收入很少。", "en": "The return on work was small." }
+      }
+    },
+    {
+      "id": "q-case-wei-jin-culture",
+      "topicId": "wei-jin-culture",
+      "periodId": "three-kingdoms-jin-nb",
+      "noteAnchor": "gentry-life",
+      "stem": { "zh-HK": "兩名才學相近者，出身名門的一位評級較高。要檢驗門第有否長期影響選官，下一步應怎樣做？", "zh-CN": "两名才学相近者，出身名门的一位评级较高。要检验门第有否长期影响选官，下一步应怎样做？", "en": "Two candidates have similar learning. The better-born one receives a higher grade. How could we test a persistent family advantage?" },
+      "options": [
+        { "zh-HK": "統計一年內各地可供填補的官缺", "zh-CN": "统计一年内各地可供填补的官缺", "en": "Count vacancies across regions in one year" },
+        { "zh-HK": "跨代比較家世與評級", "zh-CN": "跨代比较家世与评级", "en": "Track family and rank over time" },
+        { "zh-HK": "把歷代高官按任職年期排列", "zh-CN": "把历代高官按任职年期排列", "en": "List senior officials by length of service" },
+        { "zh-HK": "比較官員的衣服顏色", "zh-CN": "比较官员的衣服颜色", "en": "Compare robe colours" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "跨代比較能看出家世和評級是否反覆相關，一對個案仍可能是巧合。", "zh-CN": "跨代比较能看出家世和评级是否反复相关，一对个案仍可能是巧合。", "en": "A recurring link across generations is stronger evidence than a single pair of candidates." }
+    },
+    {
+      "id": "q-look-wei-jin-culture",
+      "topicId": "wei-jin-culture",
+      "periodId": "three-kingdoms-jin-nb",
+      "noteAnchor": "grotto-art",
+      "stem": { "zh-HK": "若要研究各洞窟入口與山崖的關係，保留遠景有甚麼好處？", "zh-CN": "若要研究各洞窟入口与山崖的关系，保留远景有什么好处？", "en": "Why keep the wide view when studying the cave entrances?" },
+      "options": [
+        { "zh-HK": "能讀清每一篇題記", "zh-CN": "能读清每一篇题记", "en": "It makes every inscription legible" },
+        { "zh-HK": "看入口沿崖的分布", "zh-CN": "看入口沿崖的分布", "en": "It shows entrance spacing" },
+        { "zh-HK": "可確定每尊佛像的年代", "zh-CN": "可确定每尊佛像的年代", "en": "It dates each statue" },
+        { "zh-HK": "能辨出每件工具的材質", "zh-CN": "能辨出每件工具的材质", "en": "It identifies the tools’ materials" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "遠景保留洞窟之間的空間關係，研究刻字則需要近照。", "zh-CN": "远景保留洞窟之间的空间关系，研究刻字则需要近照。", "en": "A wide view preserves the spatial relationship between caves. Inscriptions require close-ups." },
+      "imageFrom": "q-photo-wei-jin-culture"
+    },
+    {
+      "id": "q-route-wei-jin-culture",
+      "topicId": "wei-jin-culture",
+      "periodId": "three-kingdoms-jin-nb",
+      "noteAnchor": "grotto-art",
+      "stem": { "zh-HK": "北魏朝廷由平城遷往洛陽。若研究都城附近石窟的變化，應先後比較哪兩處？", "zh-CN": "北魏朝廷由平城迁往洛阳。若研究都城附近石窟的变化，应先后比较哪两处？", "en": "The Northern Wei court moved from Pingcheng to Luoyang. Which caves should be compared in that order?" },
+      "options": [
+        { "zh-HK": "雲岡、莫高", "zh-CN": "云冈、莫高", "en": "Yungang then Mogao" },
+        { "zh-HK": "龍門、雲岡", "zh-CN": "龙门、云冈", "en": "Longmen then Yungang" },
+        { "zh-HK": "雲岡、龍門", "zh-CN": "云冈、龙门", "en": "Yungang then Longmen" },
+        { "zh-HK": "莫高、龍門", "zh-CN": "莫高、龙门", "en": "Mogao then Longmen" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "雲岡在較北的平城附近，龍門在較南的洛陽附近，可按遷都次序比較。", "zh-CN": "云冈在较北的平城附近，龙门在较南的洛阳附近，可按迁都次序比较。", "en": "Yungang stood near the northern capital of Pingcheng. Longmen lay near Luoyang farther south." },
+      "map": true
+    },
+    {
+      "id": "q-reading-wei-jin-culture",
+      "topicId": "wei-jin-culture",
+      "periodId": "three-kingdoms-jin-nb",
+      "noteAnchor": "gentry-life",
+      "stem": { "zh-HK": "哪一項描述同時有關於人物和環境的文字支持？", "zh-CN": "哪一项描述同时有关于人物和环境的文字支持？", "en": "Which account fits both the guests and the setting?" },
+      "options": [
+        { "zh-HK": "同齡青年官員在宮殿內參加考試", "zh-CN": "同龄青年官员在宫殿内参加考试", "en": "Young officials of one age sat an exam at the palace" },
+        { "zh-HK": "老少文士相聚山林", "zh-CN": "老少文士相聚山林", "en": "Literati of varied ages in wooded hills" },
+        { "zh-HK": "同輩武將在城內議事", "zh-CN": "同辈武将在城内议事", "en": "Officers of one generation met in a city" },
+        { "zh-HK": "老年僧人在洞窟講經", "zh-CN": "老年僧人在洞窟讲经", "en": "Older monks taught in a cave" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "「少長」點明年齡有別，「崇山」「茂林」則交代環境。", "zh-CN": "「少长」点明年龄有别，「崇山」「茂林」则交代环境。", "en": "“Young and old” describes the company. The ridges and woods place the gathering outdoors." },
+      "source": {
+        "citation": { "zh-HK": "王羲之《蘭亭集序》，353 年", "zh-CN": "王羲之《兰亭集序》，353 年", "en": "Wang Xizhi, Preface to the Orchid Pavilion Collection, 353" },
+        "url": "https://zh.wikisource.org/wiki/蘭亭集序",
+        "original": "羣賢畢至，少長咸集。此地有崇山峻岭，茂林脩竹",
+        "reading": { "zh-HK": "有才德的人都來了，年輕和年長的聚在一起。這裏山嶺高峻，樹林茂密，竹子修長。", "zh-CN": "有才德的人都来了，年轻和年长的聚在一起。这里山岭高峻，树林茂密，竹子修长。", "en": "The distinguished guests gathered, young and old, among high ridges, dense woods and tall bamboo." },
+        "phrase": "少長",
+        "hint": { "zh-HK": "年輕和年長的人。", "zh-CN": "年轻和年长的人。", "en": "Younger and older people." }
+      }
+    },
+    {
+      "id": "q-reading-sui-kaihuang",
+      "topicId": "sui-kaihuang",
+      "periodId": "sui-tang",
+      "noteAnchor": "kaihuang",
+      "stem": { "zh-HK": "哪份收糧辦法最符合「隨其所得」？", "zh-CN": "哪份收粮办法最符合「随其所得」？", "en": "Which collection rule best fits “according to their yield”?" },
+      "options": [
+        { "zh-HK": "只按離京遠近交糧", "zh-CN": "只按离京远近交粮", "en": "Use distance from the capital alone" },
+        { "zh-HK": "只按家中人數交糧", "zh-CN": "只按家中人数交粮", "en": "Count household members alone" },
+        { "zh-HK": "按各戶收成多少交糧", "zh-CN": "按各户收成多少交粮", "en": "Vary the contribution with each harvest" },
+        { "zh-HK": "每戶一律交十斗", "zh-CN": "每户一律交十斗", "en": "Take ten measures from every family" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "「所得」指收穫量。豐收與歉收的農戶負擔可有不同。", "zh-CN": "「所得」指收获量。丰收与歉收的农户负担可有不同。", "en": "Yield refers to grain harvested. Families with good and poor harvests could contribute different amounts." },
+      "source": {
+        "citation": { "zh-HK": "《隋書·食貨志》論義倉", "zh-CN": "《隋书·食货志》论义仓", "en": "Book of Sui, Treatise on Food and Money" },
+        "url": "https://zh.wikisource.org/wiki/隋書/卷24",
+        "original": "收穫之日，隨其所得，勸課出粟及麥，於當社造倉窖貯之。",
+        "reading": { "zh-HK": "收成時按各戶所得，勸他們交出粟麥，在本地建倉窖儲存。", "zh-CN": "收成时按各户所得，劝他们交出粟麦，在本地建仓窖储存。", "en": "At harvest, households were urged to contribute grain according to their yield for storage in local granaries." },
+        "phrase": "社",
+        "hint": { "zh-HK": "這裏指地方基層組織。", "zh-CN": "这里指地方基层组织。", "en": "Here a local community." }
+      }
+    },
+    {
+      "id": "q-case-sui-kaihuang",
+      "topicId": "sui-kaihuang",
+      "periodId": "sui-tang",
+      "noteAnchor": "sui-unify",
+      "stem": { "zh-HK": "陳朝滅亡後，哪項措施最能顯示隋把軍事勝利轉為日常管治？", "zh-CN": "陈朝灭亡后，哪项措施最能显示隋把军事胜利转为日常管治？", "en": "After Chen fell, what would best demonstrate the transition from conquest to regular rule?" },
+      "options": [
+        { "zh-HK": "任官和登記戶籍", "zh-CN": "任官和登记户籍", "en": "Appointments and a census" },
+        { "zh-HK": "刻碑記錄渡江日期", "zh-CN": "刻碑记录渡江日期", "en": "Carving the crossing date on stone" },
+        { "zh-HK": "把繳獲的陳軍旗幟收藏在京師", "zh-CN": "把缴获的陈军旗帜收藏在京师", "en": "Keeping captured Chen banners in the capital" },
+        { "zh-HK": "為勝仗作詩", "zh-CN": "为胜仗作诗", "en": "Writing a victory poem" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "任命官員和掌握戶籍讓朝廷持續處理地方行政。", "zh-CN": "任命官员和掌握户籍让朝廷持续处理地方行政。", "en": "Officials and household records allowed routine administration to continue in the conquered area." }
+    },
+    {
+      "id": "q-look-sui-kaihuang",
+      "topicId": "sui-kaihuang",
+      "periodId": "sui-tang",
+      "noteAnchor": "kaihuang",
+      "stem": { "zh-HK": "與把主拱兩端完全填實相比，圖中的小拱還有甚麼結構上的好處？", "zh-CN": "与把主拱两端完全填实相比，图中的小拱还有什么结构上的好处？", "en": "Compared with solid masonry above both ends of the main arch, what advantage do the openings offer?" },
+      "options": [
+        { "zh-HK": "免除建造兩端橋基的需要", "zh-CN": "免除建造两端桥基的需要", "en": "Removing the need for foundations" },
+        { "zh-HK": "減輕橋身重量", "zh-CN": "减轻桥身重量", "en": "Lower structural weight" },
+        { "zh-HK": "令橋面完全水平", "zh-CN": "令桥面完全水平", "en": "A perfectly level deck" },
+        { "zh-HK": "縮短河道", "zh-CN": "缩短河道", "en": "A shorter river" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "小拱以空間代替部分石料，減輕主拱承受的重量。", "zh-CN": "小拱以空间代替部分石料，减轻主拱承受的重量。", "en": "Openings replace some of the stonework, reducing the load on the main arch." },
+      "imageFrom": "q-photo-sui-kaihuang"
+    },
+    {
+      "id": "q-route-sui-kaihuang",
+      "topicId": "sui-kaihuang",
+      "periodId": "sui-tang",
+      "noteAnchor": "sui-unify",
+      "stem": { "zh-HK": "圖中兩支渡江箭頭相隔一段距離。對陳軍來說，這可能造成甚麼困難？", "zh-CN": "图中两支渡江箭头相隔一段距离。对陈军来说，这可能造成什么困难？", "en": "What difficulty might the separated crossing arrows pose for Chen defenders?" },
+      "options": [
+        { "zh-HK": "須渡海保護大興", "zh-CN": "须渡海保护大兴", "en": "Crossing the sea to defend Daxing" },
+        { "zh-HK": "所有敵軍集中在一座橋上", "zh-CN": "所有敌军集中在一座桥上", "en": "Facing everyone on one bridge" },
+        { "zh-HK": "只能防守黃河上游", "zh-CN": "只能防守黄河上游", "en": "Guarding only the upper Yellow River" },
+        { "zh-HK": "要分兵防守多處渡口", "zh-CN": "要分兵防守多处渡口", "en": "Dividing troops among several crossings" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "多處渡江會分散守軍注意力。箭頭只表示方向，無法讀出實際兵力。", "zh-CN": "多处渡江会分散守军注意力。箭头只表示方向，无法读出实际兵力。", "en": "Several crossings could divide defenders’ attention. The arrows give directions without troop numbers." },
+      "map": true
+    },
+    {
+      "id": "q-apply-sui-kaihuang",
+      "topicId": "sui-kaihuang",
+      "periodId": "sui-tang",
+      "noteAnchor": "kaihuang",
+      "stem": { "zh-HK": "清查戶籍後，登記戶數一年內大增。為何不能直接斷定人口同樣急升？", "zh-CN": "清查户籍后，登记户数一年内大增。为何不能直接断定人口同样急升？", "en": "Registered households jump after a census. Why hesitate to infer equally rapid population growth?" },
+      "options": [
+        { "zh-HK": "漏報戶補辦登記", "zh-CN": "漏报户补办登记", "en": "Omitted families registered" },
+        { "zh-HK": "清查只會減少登記戶數", "zh-CN": "清查只会减少登记户数", "en": "Censuses always reduce totals" },
+        { "zh-HK": "每戶必定只有一人", "zh-CN": "每户必定只有一人", "en": "Each household had only one person" },
+        { "zh-HK": "戶籍只記載土地面積", "zh-CN": "户籍只记载土地面积", "en": "Registers listed only land area" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "統計變化可以來自登記較完整，而且戶數與人數的單位不同。", "zh-CN": "统计变化可以来自登记较完整，而且户数与人数的单位不同。", "en": "Improved coverage raises recorded totals. Households and individuals are also different units." }
+    },
+    {
+      "id": "q-case-sui-grand-canal",
+      "topicId": "sui-grand-canal",
+      "periodId": "sui-tang",
+      "noteAnchor": "canal-role",
+      "stem": { "zh-HK": "隋代一戶人家因開河失去勞力，唐代商人卻因通航節省運費。兩項記錄能否並存？", "zh-CN": "隋代一户人家因开河失去劳力，唐代商人却因通航节省运费。两项记录能否并存？", "en": "A Sui family loses labour to canal construction. A Tang merchant saves on freight. Can both accounts be sound?" },
+      "options": [
+        { "zh-HK": "可以，代價和利益分屬不同群體", "zh-CN": "可以，代价和利益分属不同群体", "en": "Yes, different groups bore costs and gained" },
+        { "zh-HK": "不可以，工程只能有一種影響", "zh-CN": "不可以，工程只能有一种影响", "en": "No, a project has only one effect" },
+        { "zh-HK": "不可以，因為隋朝滅亡時運河已停止通航", "zh-CN": "不可以，因为隋朝灭亡时运河已停止通航", "en": "No, navigation ended with the fall of the Sui dynasty" },
+        { "zh-HK": "可以，因兩者都是隋代商人", "zh-CN": "可以，因两者都是隋代商人", "en": "Yes, both were Sui merchants" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "興建期的徭役和後來的航運利益要分開考察。", "zh-CN": "兴建期的徭役和后来的航运利益要分开考察。", "en": "Construction labour and later transport savings affected people in different circumstances." }
+    },
+    {
+      "id": "q-apply-sui-grand-canal",
+      "topicId": "sui-grand-canal",
+      "periodId": "sui-tang",
+      "noteAnchor": "canal-route",
+      "stem": { "zh-HK": "糧船要從一個水系進入另一個水系。哪種工程最能解決兩河之間缺乏水路的問題？", "zh-CN": "粮船要从一个水系进入另一个水系。哪种工程最能解决两河之间缺乏水路的问题？", "en": "Which work would most directly bridge a gap between two river systems for grain boats?" },
+      "options": [
+        { "zh-HK": "開鑿聯絡水道", "zh-CN": "开凿联络水道", "en": "Dig a connecting canal" },
+        { "zh-HK": "在兩河的碼頭加建糧倉", "zh-CN": "在两河的码头加建粮仓", "en": "Build extra granaries at both river ports" },
+        { "zh-HK": "統一沿岸地名", "zh-CN": "统一沿岸地名", "en": "Standardise place names" },
+        { "zh-HK": "增加終點的守軍", "zh-CN": "增加终点的守军", "en": "Add guards at the destination" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "水系之間有了通道，糧船才有機會減少中途卸貨改走陸路。", "zh-CN": "水系之间有了通道，粮船才有机会减少中途卸货改走陆路。", "en": "A navigable link could reduce the need to unload grain and carry it overland between rivers." }
+    },
+    {
+      "id": "q-look-sui-grand-canal",
+      "topicId": "sui-grand-canal",
+      "periodId": "sui-tang",
+      "noteAnchor": "canal-route",
+      "stem": { "zh-HK": "哪個可見細節最能提醒我們這是現代河道景象？", "zh-CN": "哪个可见细节最能提醒我们这是现代河道景象？", "en": "Which visible clue most clearly dates the scene to modern times?" },
+      "options": [
+        { "zh-HK": "遠處的水霧", "zh-CN": "远处的水雾", "en": "Haze in the distance" },
+        { "zh-HK": "岸邊的泥土", "zh-CN": "岸边的泥土", "en": "Soil along the bank" },
+        { "zh-HK": "河面上的倒影", "zh-CN": "河面上的倒影", "en": "Reflections on the water" },
+        { "zh-HK": "高壓電塔", "zh-CN": "高压电塔", "en": "Power pylons" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "電力輸送設施是現代線索。單靠水流和霧氣很難判斷年代。", "zh-CN": "电力输送设施是现代线索。单靠水流和雾气很难判断年代。", "en": "Power transmission structures date the scene. Water and haze give few clues to its period." },
+      "imageFrom": "q-photo-sui-grand-canal"
+    },
+    {
+      "id": "q-reading-sui-grand-canal",
+      "topicId": "sui-grand-canal",
+      "periodId": "sui-tang",
+      "noteAnchor": "canal-role",
+      "stem": { "zh-HK": "詩人為何把龍舟和大禹並列？", "zh-CN": "诗人为何把龙舟和大禹并列？", "en": "Why put dragon boats and Yu in the same couplet?" },
+      "options": [
+        { "zh-HK": "比較大禹治水與隋朝巡遊的船隻大小", "zh-CN": "比较大禹治水与隋朝巡游的船只大小", "en": "To compare the boats used by Yu and the Sui court" },
+        { "zh-HK": "對照巡遊之奢與開河之功", "zh-CN": "对照巡游之奢与开河之功", "en": "To weigh luxury against public works" },
+        { "zh-HK": "證明大禹曾乘隋朝龍舟", "zh-CN": "证明大禹曾乘隋朝龙舟", "en": "To show Yu rode a Sui boat" },
+        { "zh-HK": "指出大禹開鑿汴河", "zh-CN": "指出大禹开凿汴河", "en": "To credit Yu with digging the Bian Canal" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "「若無」抽走巡遊這項因素，再衡量開河的功勞。", "zh-CN": "「若无」抽走巡游这项因素，再衡量开河的功劳。", "en": "Imagining the pleasure trips away lets the poet judge the waterway’s benefits separately." },
+      "source": {
+        "citation": { "zh-HK": "皮日休《汴河懷古》其二，晚唐", "zh-CN": "皮日休《汴河怀古》其二，晚唐", "en": "Pi Rixiu, Reflections on the Bian Canal, poem 2, late Tang" },
+        "url": "https://zh.wikisource.org/wiki/汴河懷古",
+        "original": "若無水殿龍舟事，共禹論功不較多。",
+        "reading": { "zh-HK": "假如沒有水上宮殿和龍舟巡遊，開河的功勞與大禹治水相比也相差無幾。", "zh-CN": "假如没有水上宫殿和龙舟巡游，开河的功劳与大禹治水相比也相差无几。", "en": "Without the floating palaces and dragon boats, the canal builder’s achievement might stand close to that of Yu, the flood tamer." },
+        "phrase": "若無",
+        "hint": { "zh-HK": "假設某件事沒有發生。", "zh-CN": "假设某件事没有发生。", "en": "A way of imagining events otherwise." }
+      }
+    },
+    {
+      "id": "q-route-sui-grand-canal",
+      "topicId": "sui-grand-canal",
+      "periodId": "sui-tang",
+      "noteAnchor": "canal-route",
+      "stem": { "zh-HK": "圖中通往涿郡的北段若停航，哪段運輸仍可全程使用圖示南方水道？", "zh-CN": "图中通往涿郡的北段若停航，哪段运输仍可全程使用图示南方水道？", "en": "If the northern section to Zhuojun closed, which shipment could still use the southern waterways throughout?" },
+      "options": [
+        { "zh-HK": "餘杭至江都", "zh-CN": "余杭至江都", "en": "Yuhang to Jiangdu" },
+        { "zh-HK": "江都至涿郡", "zh-CN": "江都至涿郡", "en": "Jiangdu to Zhuojun" },
+        { "zh-HK": "涿郡至餘杭", "zh-CN": "涿郡至余杭", "en": "Zhuojun to Yuhang" },
+        { "zh-HK": "洛陽至涿郡", "zh-CN": "洛阳至涿郡", "en": "Luoyang to Zhuojun" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "餘杭和江都都在受阻河段以南，連接兩地的水道毋須經過涿郡。", "zh-CN": "余杭和江都都在受阻河段以南，连接两地的水道毋须经过涿郡。", "en": "Yuhang and Jiangdu lie south of the closure. Their connection does not require the section to Zhuojun." },
+      "map": true
+    },
+    {
+      "id": "q-look-tang-founding-prosperity",
+      "topicId": "tang-founding-prosperity",
+      "periodId": "sui-tang",
+      "noteAnchor": "zhenguan",
+      "stem": { "zh-HK": "模型中哪項安排最能說明進入主要殿堂要經過多重空間？", "zh-CN": "模型中哪项安排最能说明进入主要殿堂要经过多重空间？", "en": "Which feature of the model suggests a staged approach to the main halls?" },
+      "options": [
+        { "zh-HK": "各座建築都沒有圍牆", "zh-CN": "各座建筑都没有围墙", "en": "No walls around any building" },
+        { "zh-HK": "所有建築並排在街邊", "zh-CN": "所有建筑并排在街边", "en": "All buildings lining a street" },
+        { "zh-HK": "主殿直接面向城外", "zh-CN": "主殿直接面向城外", "en": "The main hall opening straight outside the city" },
+        { "zh-HK": "門牆之後還有庭院", "zh-CN": "门墙之后还有庭院", "en": "Courts beyond a walled gate" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "沿前景的門向後看，可分辨圍牆內外和多層建築。", "zh-CN": "沿前景的门向后看，可分辨围墙内外和多层建筑。", "en": "Look beyond the foreground gate. Walls and successive buildings divide the approach into spaces." },
+      "imageFrom": "q-photo-tang-founding-prosperity"
+    },
+    {
+      "id": "q-case-tang-founding-prosperity",
+      "topicId": "tang-founding-prosperity",
+      "periodId": "sui-tang",
+      "noteAnchor": "wu-kaiyuan",
+      "stem": { "zh-HK": "一張開元年間的糧價表顯示米價低。還要查哪項資料才能判斷工匠家庭是否容易買米？", "zh-CN": "一张开元年间的粮价表显示米价低。还要查哪项资料才能判断工匠家庭是否容易买米？", "en": "A Kaiyuan price list shows cheap rice. What else is needed to judge affordability for artisans?" },
+      "options": [
+        { "zh-HK": "同期工匠的工資", "zh-CN": "同期工匠的工资", "en": "Their wages at the time" },
+        { "zh-HK": "宮城的面積", "zh-CN": "宫城的面积", "en": "The size of the palace" },
+        { "zh-HK": "科舉考場數目", "zh-CN": "科举考场数目", "en": "The number of examination halls" },
+        { "zh-HK": "皇帝的年齡", "zh-CN": "皇帝的年龄", "en": "The emperor’s age" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "把工資除以米價才能估算一天收入可購買的米量。", "zh-CN": "把工资除以米价才能估算一天收入可购买的米量。", "en": "Dividing a day’s wages by the rice price estimates how much a worker could buy." }
+    },
+    {
+      "id": "q-route-tang-founding-prosperity",
+      "topicId": "tang-founding-prosperity",
+      "periodId": "sui-tang",
+      "noteAnchor": "tang-founding",
+      "stem": { "zh-HK": "若按圖為「李淵進入關中」加註終點，標記應放在哪裏？", "zh-CN": "若按图为「李渊进入关中」加注终点，标记应放在哪里？", "en": "Where should a label marking Li Yuan’s arrival in Guanzhong go?" },
+      "options": [
+        { "zh-HK": "長安以北的太原", "zh-CN": "长安以北的太原", "en": "At Taiyuan north of Chang’an" },
+        { "zh-HK": "長江以南的平原", "zh-CN": "长江以南的平原", "en": "On the plain south of the Yangzi" },
+        { "zh-HK": "太原以東的洛陽", "zh-CN": "太原以东的洛阳", "en": "At Luoyang east of Taiyuan" },
+        { "zh-HK": "洛陽以西的長安", "zh-CN": "洛阳以西的长安", "en": "At Chang’an west of Luoyang" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "箭頭終點在關中，與洛陽大致同緯度但更偏西，即長安所在。", "zh-CN": "箭头终点在关中，与洛阳大致同纬度但更偏西，即长安所在。", "en": "The arrow ends in Guanzhong, roughly level with Luoyang but farther west, at the site of Chang’an." },
+      "map": true
+    },
+    {
+      "id": "q-reading-tang-founding-prosperity",
+      "topicId": "tang-founding-prosperity",
+      "periodId": "sui-tang",
+      "noteAnchor": "zhenguan",
+      "stem": { "zh-HK": "比喻中的「身斃」相當於哪種政治後果？", "zh-CN": "比喻中的「身毙」相当于哪种政治后果？", "en": "What political consequence corresponds to the death of the body?" },
+      "options": [
+        { "zh-HK": "宮廷膳食得到改善", "zh-CN": "宫廷膳食得到改善", "en": "Palace meals improve" },
+        { "zh-HK": "濫徵危及政權", "zh-CN": "滥征危及政权", "en": "A weakened state" },
+        { "zh-HK": "國庫收入暫時增加", "zh-CN": "国库收入暂时增加", "en": "Revenue rises briefly" },
+        { "zh-HK": "地方官員得到升遷", "zh-CN": "地方官员得到升迁", "en": "Local officials gain promotion" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "君主依靠百姓維持統治。短期滿足私欲，長遠可能危及政權。", "zh-CN": "君主依靠百姓维持统治。短期满足私欲，长远可能危及政权。", "en": "The ruler depends on the people. A short-term gain at their expense can endanger the whole government." },
+      "source": {
+        "citation": { "zh-HK": "《貞觀政要·君道》唐太宗語", "zh-CN": "《贞观政要·君道》唐太宗语", "en": "Essentials of Government in the Zhenguan Era, Taizong on rulership" },
+        "url": "https://zh.wikisource.org/wiki/貞觀政要/卷01",
+        "original": "若損百姓以奉其身，猶割股以啖腹，腹飽而身斃。",
+        "reading": { "zh-HK": "損害百姓來供養自己，好比割下大腿的肉填肚，肚子飽了，身體卻死了。", "zh-CN": "损害百姓来供养自己，好比割下大腿的肉填肚，肚子饱了，身体却死了。", "en": "Harming the people to provide for oneself is like cutting flesh from one’s thigh to eat. The stomach is full but the body dies." },
+        "phrase": "股",
+        "hint": { "zh-HK": "大腿。", "zh-CN": "大腿。", "en": "The thigh." }
+      }
+    },
+    {
+      "id": "q-route-an-lushan-tang-decline",
+      "topicId": "an-lushan-tang-decline",
+      "periodId": "sui-tang",
+      "noteAnchor": "rebellion",
+      "stem": { "zh-HK": "把范陽到長安的進軍分成兩段，叛軍在哪裏轉為主要向西推進？", "zh-CN": "把范阳到长安的进军分成两段，叛军在哪里转为主要向西推进？", "en": "Where did the advance from Fanyang turn mainly westward on its way to Chang’an?" },
+      "options": [
+        { "zh-HK": "靈武", "zh-CN": "灵武", "en": "Lingwu" },
+        { "zh-HK": "范陽", "zh-CN": "范阳", "en": "Fanyang" },
+        { "zh-HK": "成都", "zh-CN": "成都", "en": "Chengdu" },
+        { "zh-HK": "洛陽", "zh-CN": "洛阳", "en": "Luoyang" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "從范陽先往西南至洛陽，第二段則大致向西至長安。要追蹤同一類箭頭。", "zh-CN": "从范阳先往西南至洛阳，第二段则大致向西至长安。要追踪同一类箭头。", "en": "Follow the same arrow type. The first leg runs southwest to Luoyang, the next roughly west to Chang’an." },
+      "map": true
+    },
+    {
+      "id": "q-reading-an-lushan-tang-decline",
+      "topicId": "an-lushan-tang-decline",
+      "periodId": "sui-tang",
+      "noteAnchor": "rebellion",
+      "stem": { "zh-HK": "花和鳥聲在這裏有甚麼作用？", "zh-CN": "花和鸟声在这里有什么作用？", "en": "What work do the flowers and birdsong do here?" },
+      "options": [
+        { "zh-HK": "預測春季糧食收成", "zh-CN": "预测春季粮食收成", "en": "They predict the grain harvest" },
+        { "zh-HK": "分辨長安城內各種鳥類的習性", "zh-CN": "分辨长安城内各种鸟类的习性", "en": "To describe the habits of birds in Chang’an" },
+        { "zh-HK": "以春景反襯不安", "zh-CN": "以春景反衬不安", "en": "Spring scenes convey distress" },
+        { "zh-HK": "交代軍隊進城路線", "zh-CN": "交代军队进城路线", "en": "They trace an army’s entry" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "「淚」與「驚」把春天的景物連到戰時的悲痛和恐懼。", "zh-CN": "「泪」与「惊」把春天的景物连到战时的悲痛和恐惧。", "en": "Tears and alarm colour familiar signs of spring with grief and fear." },
+      "source": {
+        "citation": { "zh-HK": "杜甫《春望》，757 年", "zh-CN": "杜甫《春望》，757 年", "en": "Du Fu, Spring View, 757" },
+        "url": "https://zh.wikisource.org/wiki/春望",
+        "original": "感時花濺淚，恨別鳥驚心。",
+        "reading": { "zh-HK": "感傷時局，見花落淚，恨與親人分離，聽到鳥聲也心驚。", "zh-CN": "感伤时局，见花落泪，恨与亲人分离，听到鸟声也心惊。", "en": "Grieving over the times, I weep at flowers. Pained by separation, I start at birdsong." },
+        "phrase": "恨別",
+        "hint": { "zh-HK": "為離別感到痛苦。", "zh-CN": "为离别感到痛苦。", "en": "Distress at separation." }
+      }
+    },
+    {
+      "id": "q-case-an-lushan-tang-decline",
+      "topicId": "an-lushan-tang-decline",
+      "periodId": "sui-tang",
+      "noteAnchor": "late-tang",
+      "stem": { "zh-HK": "中央下令調任某節度使，當地軍隊拒絕接受繼任者。這最能反映哪個問題？", "zh-CN": "中央下令调任某节度使，当地军队拒绝接受继任者。这最能反映哪个问题？", "en": "A garrison rejects the replacement appointed for its military governor. What does this reveal?" },
+      "options": [
+        { "zh-HK": "科舉成績成為任命節度使的唯一依據", "zh-CN": "科举成绩成为任命节度使的唯一依据", "en": "Exam scores alone determined military appointments" },
+        { "zh-HK": "中央已撤銷全部軍隊", "zh-CN": "中央已撤销全部军队", "en": "All armies had been disbanded" },
+        { "zh-HK": "地方完全停止徵稅", "zh-CN": "地方完全停止征税", "en": "All local taxation stopped" },
+        { "zh-HK": "朝廷任命受阻", "zh-CN": "朝廷任命受阻", "en": "Court appointments met resistance" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "有任命的名義權力，仍須地方軍隊服從才能真正換人。", "zh-CN": "有任命的名义权力，仍须地方军队服从才能真正换人。", "en": "Formal appointment powers depended on the garrison accepting the replacement." }
+    },
+    {
+      "id": "q-look-an-lushan-tang-decline",
+      "topicId": "an-lushan-tang-decline",
+      "periodId": "sui-tang",
+      "noteAnchor": "rebellion",
+      "stem": { "zh-HK": "製作者最可能用哪個細節表現騎者正在活動？", "zh-CN": "制作者最可能用哪个细节表现骑者正在活动？", "en": "Which detail gives the rider a sense of movement?" },
+      "options": [
+        { "zh-HK": "雙腳站在馬的前方", "zh-CN": "双脚站在马的前方", "en": "Feet planted in front of the horse" },
+        { "zh-HK": "雙手平放膝上", "zh-CN": "双手平放膝上", "en": "Hands resting on both knees" },
+        { "zh-HK": "上身扭轉，一臂舉起", "zh-CN": "上身扭转，一臂举起", "en": "A twisted torso and raised arm" },
+        { "zh-HK": "身體平躺馬背", "zh-CN": "身体平躺马背", "en": "A body lying flat along the horse" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "騎者轉身舉臂，姿勢富動感。單件陶俑很難顯示整支軍隊的訓練程度。", "zh-CN": "骑者转身举臂，姿势富动感。单件陶俑很难显示整支军队的训练程度。", "en": "The turn and lifted arm suggest action. One figure gives little evidence about an entire army’s training." },
+      "imageFrom": "q-photo-an-lushan-tang-decline"
+    },
+    {
+      "id": "q-look-tang-open-society",
+      "topicId": "tang-open-society",
+      "periodId": "sui-tang",
+      "noteAnchor": "xuanzang",
+      "stem": { "zh-HK": "要用照片估算塔每層的實際寬度，最欠缺甚麼？", "zh-CN": "要用照片估算塔每层的实际宽度，最欠缺什么？", "en": "What is missing if we want the actual width of each storey?" },
+      "options": [
+        { "zh-HK": "香客到訪的次數", "zh-CN": "香客到访的次数", "en": "A visitor count" },
+        { "zh-HK": "比例和視角", "zh-CN": "比例和视角", "en": "Scale and angle" },
+        { "zh-HK": "玄奘譯經的篇數", "zh-CN": "玄奘译经的篇数", "en": "The number of texts translated" },
+        { "zh-HK": "建塔時的年號", "zh-CN": "建塔时的年号", "en": "The reign when building began" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "從下向上拍攝，較遠的高層看來更小。準確量度需要校正透視。", "zh-CN": "从下向上拍摄，较远的高层看来更小。准确量度需要校正透视。", "en": "Looking up makes distant upper levels appear smaller. Accurate measurement requires correcting for perspective." },
+      "imageFrom": "q-photo-tang-open-society"
+    },
+    {
+      "id": "q-case-tang-open-society",
+      "topicId": "tang-open-society",
+      "periodId": "sui-tang",
+      "noteAnchor": "tang-women",
+      "stem": { "zh-HK": "墓室壁畫描繪女子騎馬。若要知道這項活動是否跨越階層，應怎樣選取比較材料？", "zh-CN": "墓室壁画描绘女子骑马。若要知道这项活动是否跨越阶层，应怎样选取比较材料？", "en": "A tomb painting shows women riding. How could we test whether riding crossed social classes?" },
+      "options": [
+        { "zh-HK": "比較同期不同階層的材料", "zh-CN": "比较同期不同阶层的材料", "en": "Compare records across classes" },
+        { "zh-HK": "仔細比較同一家族墓中的其他騎馬圖", "zh-CN": "仔细比较同一家族墓中的其他骑马图", "en": "Compare other riding scenes in the same family’s tomb" },
+        { "zh-HK": "比較幾幅壁畫的顏料", "zh-CN": "比较几幅壁画的颜料", "en": "Compare pigments alone" },
+        { "zh-HK": "只量度畫中馬匹高度", "zh-CN": "只量度画中马匹高度", "en": "Measure the horses’ height" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "問題涉及階層，樣本須包括不同社會背景，並要考慮墓葬圖像的理想化成分。", "zh-CN": "问题涉及阶层，样本须包括不同社会背景，并要考虑墓葬图像的理想化成分。", "en": "A class comparison needs varied social backgrounds. Tomb scenes may also idealise life." }
+    },
+    {
+      "id": "q-route-tang-open-society",
+      "topicId": "tang-open-society",
+      "periodId": "sui-tang",
+      "noteAnchor": "maritime-tuen-mun",
+      "stem": { "zh-HK": "若以圖中屯門一帶設防，哪類活動最容易受到監察？", "zh-CN": "若以图中屯门一带设防，哪类活动最容易受到监察？", "en": "What traffic could a post in the Tuen Mun area most readily monitor?" },
+      "options": [
+        { "zh-HK": "從長安往西域的商隊", "zh-CN": "从长安往西域的商队", "en": "Caravans west from Chang’an" },
+        { "zh-HK": "黃河上游的渡船", "zh-CN": "黄河上游的渡船", "en": "Upper Yellow River ferries" },
+        { "zh-HK": "沿長城行軍的部隊", "zh-CN": "沿长城行军的部队", "en": "Troops along the Great Wall" },
+        { "zh-HK": "從南海駛向廣州的船隻", "zh-CN": "从南海驶向广州的船只", "en": "Ships heading from the South China Sea to Guangzhou" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "屯門鄰近珠江口航道。圖示今天的地區，唐代駐軍確址仍有待考證。", "zh-CN": "屯门邻近珠江口航道。图示今天的地区，唐代驻军确址仍有待考证。", "en": "Tuen Mun lies close to the estuary route. The marker locates the modern area. The precise Tang post remains uncertain." },
+      "map": true
+    },
+    {
+      "id": "q-reading-tang-open-society",
+      "topicId": "tang-open-society",
+      "periodId": "sui-tang",
+      "noteAnchor": "xuanzang",
+      "stem": { "zh-HK": "哪種發現最符合玄奘所記的文化交流方式？", "zh-CN": "哪种发现最符合玄奘所记的文化交流方式？", "en": "Which discovery would best fit the cultural exchange described here?" },
+      "options": [
+        { "zh-HK": "當地完全沒有文字", "zh-CN": "当地完全没有文字", "en": "No local writing at all" },
+        { "zh-HK": "所有字形和用法完全相同", "zh-CN": "所有字形和用法完全相同", "en": "Every form and use exactly alike" },
+        { "zh-HK": "字形相近，略有改動", "zh-CN": "字形相近，略有改动", "en": "Similar forms with local changes" },
+        { "zh-HK": "兩套文字毫無相似之處", "zh-CN": "两套文字毫无相似之处", "en": "Two scripts with no resemblance" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "「取則」說明借用，「增損」則指出使用者作了調整。", "zh-CN": "「取则」说明借用，「增损」则指出使用者作了调整。", "en": "The Indian model indicates borrowing. Small changes show local adaptation." },
+      "source": {
+        "citation": { "zh-HK": "《大唐西域記》卷一，阿耆尼國", "zh-CN": "《大唐西域记》卷一，阿耆尼国", "en": "Great Tang Records on the Western Regions, vol. 1, Agni" },
+        "url": "https://zh.wikisource.org/wiki/大唐西域記/01",
+        "original": "文字取則印度，微有增損。",
+        "reading": { "zh-HK": "當地文字以印度文字為範本，略有增減。", "zh-CN": "当地文字以印度文字为范本，略有增减。", "en": "The local script took an Indian model and made small changes." },
+        "phrase": "取則",
+        "hint": { "zh-HK": "以某事物作範本。", "zh-CN": "以某事物作范本。", "en": "To use something as a model." }
+      }
     }
   ],
   "sets": [
     { "id": "s1-mixed", "kind": "s1", "title": { "zh-HK": "中一綜合自測", "zh-CN": "中一综合自测", "en": "S1 mixed self-check" }, "questionIds": ["q-origin-1", "q-feudal-1", "q-sa-1", "q-qin-1", "q-han-1", "q-han-3", "q-wei-1", "q-north-1", "q-culture-2", "q-sui-1", "q-canal-1", "q-tang-1", "q-an-1", "q-open-2"] },
-    { "id": "s1-sources", "kind": "s1", "title": { "zh-HK": "中一史料研習", "zh-CN": "中一史料研习", "en": "S1 source study" }, "questionIds": ["q-source-xia-shang-zhou", "q-source-feudal-effects", "q-source-hundred-schools", "q-source-qin-measures", "q-source-western-regions", "q-source-three-kingdoms", "q-source-jiangnan", "q-source-gentry-life", "q-source-sui-unify", "q-source-canal-role", "q-source-zhenguan", "q-source-rebellion", "q-source-xuanzang"] },
-    { "id": "s1-maps", "kind": "s1", "title": { "zh-HK": "中一讀圖練習", "zh-CN": "中一读图练习", "en": "S1 map reading" }, "questionIds": ["q-map-origin-of-chinese-ethnicities", "q-map-western-zhou-feudal", "q-map-spring-autumn-warring-states", "q-map-qin-unification", "q-map-han-politics-exchange", "q-map-wei-jin-division", "q-map-north-politics-jiangnan", "q-map-wei-jin-culture", "q-map-sui-kaihuang", "q-map-sui-grand-canal", "q-map-tang-founding-prosperity", "q-map-an-lushan-tang-decline", "q-map-tang-open-society"] },
-    { "id": "s1-pictures", "kind": "s1", "title": { "zh-HK": "中一圖像研習", "zh-CN": "中一图像研习", "en": "S1 Picture study" }, "questionIds": ["q-photo-origin-of-chinese-ethnicities", "q-photo-western-zhou-feudal", "q-photo-spring-autumn-warring-states", "q-photo-qin-unification", "q-photo-han-politics-exchange", "q-photo-wei-jin-division", "q-photo-north-politics-jiangnan", "q-photo-wei-jin-culture", "q-photo-sui-kaihuang", "q-photo-sui-grand-canal", "q-photo-tang-founding-prosperity", "q-photo-an-lushan-tang-decline", "q-photo-tang-open-society"] },
-    { "id": "period-prehistoric-xia-shang-zhou", "kind": "period", "periodId": "prehistoric-xia-shang-zhou", "title": { "zh-HK": "史前至夏商周自測", "zh-CN": "史前至夏商周自测", "en": "Prehistoric to Xia-Shang-Zhou self-check" }, "questionIds": ["q-origin-1", "q-origin-2", "q-feudal-1", "q-feudal-2", "q-sa-1", "q-sa-2", "q-source-xia-shang-zhou", "q-source-feudal-effects", "q-source-hundred-schools", "q-map-origin-of-chinese-ethnicities", "q-map-western-zhou-feudal", "q-map-spring-autumn-warring-states", "q-evidence-origin-of-chinese-ethnicities", "q-photo-origin-of-chinese-ethnicities", "q-evidence-western-zhou-feudal", "q-photo-western-zhou-feudal", "q-evidence-spring-autumn-warring-states", "q-photo-spring-autumn-warring-states"] },
-    { "id": "period-qin-han", "kind": "period", "periodId": "qin-han", "title": { "zh-HK": "秦漢自測", "zh-CN": "秦汉自测", "en": "Qin-Han self-check" }, "questionIds": ["q-qin-1", "q-qin-2", "q-han-1", "q-han-2", "q-han-3", "q-source-qin-measures", "q-source-western-regions", "q-map-qin-unification", "q-map-han-politics-exchange", "q-evidence-qin-unification", "q-photo-qin-unification", "q-evidence-han-politics-exchange", "q-photo-han-politics-exchange"] },
-    { "id": "period-three-kingdoms-jin-nb", "kind": "period", "periodId": "three-kingdoms-jin-nb", "title": { "zh-HK": "三國兩晉南北朝自測", "zh-CN": "三国两晋南北朝自测", "en": "Three Kingdoms to Northern and Southern Dynasties self-check" }, "questionIds": ["q-wei-1", "q-wei-2", "q-north-1", "q-north-2", "q-culture-1", "q-culture-2", "q-source-three-kingdoms", "q-source-jiangnan", "q-source-gentry-life", "q-map-wei-jin-division", "q-map-north-politics-jiangnan", "q-map-wei-jin-culture", "q-evidence-wei-jin-division", "q-photo-wei-jin-division", "q-evidence-north-politics-jiangnan", "q-photo-north-politics-jiangnan", "q-evidence-wei-jin-culture", "q-photo-wei-jin-culture"] },
-    { "id": "period-sui-tang", "kind": "period", "periodId": "sui-tang", "title": { "zh-HK": "隋唐自測", "zh-CN": "隋唐自测", "en": "Sui-Tang self-check" }, "questionIds": ["q-sui-1", "q-canal-1", "q-tang-1", "q-tang-2", "q-an-1", "q-an-2", "q-open-1", "q-open-2", "q-source-sui-unify", "q-source-canal-role", "q-source-zhenguan", "q-source-rebellion", "q-source-xuanzang", "q-map-sui-kaihuang", "q-map-sui-grand-canal", "q-map-tang-founding-prosperity", "q-map-an-lushan-tang-decline", "q-map-tang-open-society", "q-evidence-sui-kaihuang", "q-photo-sui-kaihuang", "q-evidence-sui-grand-canal", "q-photo-sui-grand-canal", "q-evidence-tang-founding-prosperity", "q-photo-tang-founding-prosperity", "q-evidence-an-lushan-tang-decline", "q-photo-an-lushan-tang-decline", "q-evidence-tang-open-society", "q-photo-tang-open-society"] },
-    { "id": "topic-origin-of-chinese-ethnicities", "kind": "topic", "periodId": "prehistoric-xia-shang-zhou", "topicId": "origin-of-chinese-ethnicities", "title": { "zh-HK": "中華民族與早期國家的起源", "zh-CN": "中华民族与早期国家的起源", "en": "Origin of Chinese ethnicities" }, "questionIds": ["q-origin-1", "q-origin-2", "q-source-xia-shang-zhou", "q-map-origin-of-chinese-ethnicities", "q-evidence-origin-of-chinese-ethnicities", "q-photo-origin-of-chinese-ethnicities"] },
-    { "id": "topic-western-zhou-feudal", "kind": "topic", "periodId": "prehistoric-xia-shang-zhou", "topicId": "western-zhou-feudal", "title": { "zh-HK": "西周的封建", "zh-CN": "西周的封建", "en": "Western Zhou enfeoffment" }, "questionIds": ["q-feudal-1", "q-feudal-2", "q-source-feudal-effects", "q-map-western-zhou-feudal", "q-evidence-western-zhou-feudal", "q-photo-western-zhou-feudal"] },
-    { "id": "topic-spring-autumn-warring-states", "kind": "topic", "periodId": "prehistoric-xia-shang-zhou", "topicId": "spring-autumn-warring-states", "title": { "zh-HK": "春秋戰國時期的變局", "zh-CN": "春秋战国时期的变局", "en": "Spring and Autumn and Warring States" }, "questionIds": ["q-sa-1", "q-sa-2", "q-source-hundred-schools", "q-map-spring-autumn-warring-states", "q-evidence-spring-autumn-warring-states", "q-photo-spring-autumn-warring-states"] },
-    { "id": "topic-qin-unification", "kind": "topic", "periodId": "qin-han", "topicId": "qin-unification", "title": { "zh-HK": "秦朝的統一、統治措施及衰亡", "zh-CN": "秦朝的统一、统治措施及衰亡", "en": "Qin unification and collapse" }, "questionIds": ["q-qin-1", "q-qin-2", "q-source-qin-measures", "q-map-qin-unification", "q-evidence-qin-unification", "q-photo-qin-unification"] },
-    { "id": "topic-han-politics-exchange", "kind": "topic", "periodId": "qin-han", "topicId": "han-politics-exchange", "title": { "zh-HK": "兩漢的政治發展與中外文化交流", "zh-CN": "两汉的政治发展与中外文化交流", "en": "Han politics and exchange" }, "questionIds": ["q-han-1", "q-han-2", "q-han-3", "q-source-western-regions", "q-map-han-politics-exchange", "q-evidence-han-politics-exchange", "q-photo-han-politics-exchange"] },
-    { "id": "topic-wei-jin-division", "kind": "topic", "periodId": "three-kingdoms-jin-nb", "topicId": "wei-jin-division", "title": { "zh-HK": "魏晉南北朝的分裂與政權的更替", "zh-CN": "魏晋南北朝的分裂与政权的更替", "en": "Wei-Jin division" }, "questionIds": ["q-wei-1", "q-wei-2", "q-source-three-kingdoms", "q-map-wei-jin-division", "q-evidence-wei-jin-division", "q-photo-wei-jin-division"] },
-    { "id": "topic-north-politics-jiangnan", "kind": "topic", "periodId": "three-kingdoms-jin-nb", "topicId": "north-politics-jiangnan", "title": { "zh-HK": "北方政局與江南地區的開發", "zh-CN": "北方政局与江南地区的开发", "en": "Northern politics and Jiangnan" }, "questionIds": ["q-north-1", "q-north-2", "q-source-jiangnan", "q-map-north-politics-jiangnan", "q-evidence-north-politics-jiangnan", "q-photo-north-politics-jiangnan"] },
-    { "id": "topic-wei-jin-culture", "kind": "topic", "periodId": "three-kingdoms-jin-nb", "topicId": "wei-jin-culture", "title": { "zh-HK": "魏晉南北朝的社會文化發展", "zh-CN": "魏晋南北朝的社会文化发展", "en": "Wei-Jin culture" }, "questionIds": ["q-culture-1", "q-culture-2", "q-source-gentry-life", "q-map-wei-jin-culture", "q-evidence-wei-jin-culture", "q-photo-wei-jin-culture"] },
-    { "id": "topic-sui-kaihuang", "kind": "topic", "periodId": "sui-tang", "topicId": "sui-kaihuang", "title": { "zh-HK": "隋朝的統一與開皇之治", "zh-CN": "隋朝的统一与开皇之治", "en": "Sui unification and Kaihuang" }, "questionIds": ["q-sui-1", "q-source-sui-unify", "q-map-sui-kaihuang", "q-evidence-sui-kaihuang", "q-photo-sui-kaihuang"] },
-    { "id": "topic-sui-grand-canal", "kind": "topic", "periodId": "sui-tang", "topicId": "sui-grand-canal", "title": { "zh-HK": "隋代大運河的開通與作用", "zh-CN": "隋代大运河的开通与作用", "en": "Sui Grand Canal" }, "questionIds": ["q-canal-1", "q-source-canal-role", "q-map-sui-grand-canal", "q-evidence-sui-grand-canal", "q-photo-sui-grand-canal"] },
-    { "id": "topic-tang-founding-prosperity", "kind": "topic", "periodId": "sui-tang", "topicId": "tang-founding-prosperity", "title": { "zh-HK": "唐的建國與盛世", "zh-CN": "唐的建国与盛世", "en": "Tang founding and prosperity" }, "questionIds": ["q-tang-1", "q-tang-2", "q-source-zhenguan", "q-map-tang-founding-prosperity", "q-evidence-tang-founding-prosperity", "q-photo-tang-founding-prosperity"] },
-    { "id": "topic-an-lushan-tang-decline", "kind": "topic", "periodId": "sui-tang", "topicId": "an-lushan-tang-decline", "title": { "zh-HK": "安史之亂與唐的衰亡", "zh-CN": "安史之乱与唐的衰亡", "en": "An Lushan and Tang decline" }, "questionIds": ["q-an-1", "q-an-2", "q-source-rebellion", "q-map-an-lushan-tang-decline", "q-evidence-an-lushan-tang-decline", "q-photo-an-lushan-tang-decline"] },
-    { "id": "topic-tang-open-society", "kind": "topic", "periodId": "sui-tang", "topicId": "tang-open-society", "title": { "zh-HK": "開放的唐朝社會", "zh-CN": "开放的唐朝社会", "en": "Open Tang society" }, "questionIds": ["q-open-1", "q-open-2", "q-source-xuanzang", "q-map-tang-open-society", "q-evidence-tang-open-society", "q-photo-tang-open-society"] }
+    { "id": "s1-sources", "kind": "s1", "title": { "zh-HK": "中一史料研習", "zh-CN": "中一史料研习", "en": "S1 source study" }, "questionIds": ["q-source-xia-shang-zhou", "q-source-feudal-effects", "q-source-hundred-schools", "q-source-qin-measures", "q-source-western-regions", "q-source-three-kingdoms", "q-source-jiangnan", "q-source-gentry-life", "q-source-sui-unify", "q-source-canal-role", "q-source-zhenguan", "q-source-rebellion", "q-source-xuanzang", "q-reading-origin-of-chinese-ethnicities", "q-reading-western-zhou-feudal", "q-reading-spring-autumn-warring-states", "q-reading-qin-unification", "q-reading-han-politics-exchange", "q-reading-wei-jin-division", "q-reading-north-politics-jiangnan", "q-reading-wei-jin-culture", "q-reading-sui-kaihuang", "q-reading-sui-grand-canal", "q-reading-tang-founding-prosperity", "q-reading-an-lushan-tang-decline", "q-reading-tang-open-society"] },
+    { "id": "s1-maps", "kind": "s1", "title": { "zh-HK": "中一讀圖練習", "zh-CN": "中一读图练习", "en": "S1 map reading" }, "questionIds": ["q-map-origin-of-chinese-ethnicities", "q-map-western-zhou-feudal", "q-map-spring-autumn-warring-states", "q-map-qin-unification", "q-map-han-politics-exchange", "q-map-wei-jin-division", "q-map-north-politics-jiangnan", "q-map-wei-jin-culture", "q-map-sui-kaihuang", "q-map-sui-grand-canal", "q-map-tang-founding-prosperity", "q-map-an-lushan-tang-decline", "q-map-tang-open-society", "q-route-origin-of-chinese-ethnicities", "q-route-western-zhou-feudal", "q-route-spring-autumn-warring-states", "q-route-qin-unification", "q-route-han-politics-exchange", "q-route-wei-jin-division", "q-route-north-politics-jiangnan", "q-route-wei-jin-culture", "q-route-sui-kaihuang", "q-route-sui-grand-canal", "q-route-tang-founding-prosperity", "q-route-an-lushan-tang-decline", "q-route-tang-open-society"] },
+    { "id": "s1-pictures", "kind": "s1", "title": { "zh-HK": "中一圖像研習", "zh-CN": "中一图像研习", "en": "S1 Picture study" }, "questionIds": ["q-photo-origin-of-chinese-ethnicities", "q-photo-western-zhou-feudal", "q-photo-spring-autumn-warring-states", "q-photo-qin-unification", "q-photo-han-politics-exchange", "q-photo-wei-jin-division", "q-photo-north-politics-jiangnan", "q-photo-wei-jin-culture", "q-photo-sui-kaihuang", "q-photo-sui-grand-canal", "q-photo-tang-founding-prosperity", "q-photo-an-lushan-tang-decline", "q-photo-tang-open-society", "q-look-origin-of-chinese-ethnicities", "q-look-western-zhou-feudal", "q-look-spring-autumn-warring-states", "q-look-qin-unification", "q-look-han-politics-exchange", "q-look-wei-jin-division", "q-look-north-politics-jiangnan", "q-look-wei-jin-culture", "q-look-sui-kaihuang", "q-look-sui-grand-canal", "q-look-tang-founding-prosperity", "q-look-an-lushan-tang-decline", "q-look-tang-open-society"] },
+    { "id": "period-prehistoric-xia-shang-zhou", "kind": "period", "periodId": "prehistoric-xia-shang-zhou", "title": { "zh-HK": "史前至夏商周自測", "zh-CN": "史前至夏商周自测", "en": "Prehistoric to Xia-Shang-Zhou self-check" }, "questionIds": ["q-origin-1", "q-origin-2", "q-feudal-1", "q-feudal-2", "q-sa-1", "q-sa-2", "q-source-xia-shang-zhou", "q-source-feudal-effects", "q-source-hundred-schools", "q-map-origin-of-chinese-ethnicities", "q-map-western-zhou-feudal", "q-map-spring-autumn-warring-states", "q-evidence-origin-of-chinese-ethnicities", "q-photo-origin-of-chinese-ethnicities", "q-evidence-western-zhou-feudal", "q-photo-western-zhou-feudal", "q-evidence-spring-autumn-warring-states", "q-photo-spring-autumn-warring-states", "q-route-origin-of-chinese-ethnicities", "q-reading-origin-of-chinese-ethnicities", "q-look-origin-of-chinese-ethnicities", "q-case-origin-of-chinese-ethnicities", "q-case-western-zhou-feudal", "q-look-western-zhou-feudal", "q-route-western-zhou-feudal", "q-reading-western-zhou-feudal", "q-case-spring-autumn-warring-states", "q-route-spring-autumn-warring-states", "q-look-spring-autumn-warring-states", "q-reading-spring-autumn-warring-states"] },
+    { "id": "period-qin-han", "kind": "period", "periodId": "qin-han", "title": { "zh-HK": "秦漢自測", "zh-CN": "秦汉自测", "en": "Qin-Han self-check" }, "questionIds": ["q-qin-1", "q-qin-2", "q-han-1", "q-han-2", "q-han-3", "q-source-qin-measures", "q-source-western-regions", "q-map-qin-unification", "q-map-han-politics-exchange", "q-evidence-qin-unification", "q-photo-qin-unification", "q-evidence-han-politics-exchange", "q-photo-han-politics-exchange", "q-reading-qin-unification", "q-look-qin-unification", "q-route-qin-unification", "q-case-qin-unification", "q-route-han-politics-exchange", "q-reading-han-politics-exchange", "q-look-han-politics-exchange"] },
+    { "id": "period-three-kingdoms-jin-nb", "kind": "period", "periodId": "three-kingdoms-jin-nb", "title": { "zh-HK": "三國兩晉南北朝自測", "zh-CN": "三国两晋南北朝自测", "en": "Three Kingdoms to Northern and Southern Dynasties self-check" }, "questionIds": ["q-wei-1", "q-wei-2", "q-north-1", "q-north-2", "q-culture-1", "q-culture-2", "q-source-three-kingdoms", "q-source-jiangnan", "q-source-gentry-life", "q-map-wei-jin-division", "q-map-north-politics-jiangnan", "q-map-wei-jin-culture", "q-evidence-wei-jin-division", "q-photo-wei-jin-division", "q-evidence-north-politics-jiangnan", "q-photo-north-politics-jiangnan", "q-evidence-wei-jin-culture", "q-photo-wei-jin-culture", "q-look-wei-jin-division", "q-reading-wei-jin-division", "q-case-wei-jin-division", "q-route-wei-jin-division", "q-case-north-politics-jiangnan", "q-look-north-politics-jiangnan", "q-route-north-politics-jiangnan", "q-reading-north-politics-jiangnan", "q-case-wei-jin-culture", "q-look-wei-jin-culture", "q-route-wei-jin-culture", "q-reading-wei-jin-culture"] },
+    { "id": "period-sui-tang", "kind": "period", "periodId": "sui-tang", "title": { "zh-HK": "隋唐自測", "zh-CN": "隋唐自测", "en": "Sui-Tang self-check" }, "questionIds": ["q-sui-1", "q-canal-1", "q-tang-1", "q-tang-2", "q-an-1", "q-an-2", "q-open-1", "q-open-2", "q-source-sui-unify", "q-source-canal-role", "q-source-zhenguan", "q-source-rebellion", "q-source-xuanzang", "q-map-sui-kaihuang", "q-map-sui-grand-canal", "q-map-tang-founding-prosperity", "q-map-an-lushan-tang-decline", "q-map-tang-open-society", "q-evidence-sui-kaihuang", "q-photo-sui-kaihuang", "q-evidence-sui-grand-canal", "q-photo-sui-grand-canal", "q-evidence-tang-founding-prosperity", "q-photo-tang-founding-prosperity", "q-evidence-an-lushan-tang-decline", "q-photo-an-lushan-tang-decline", "q-evidence-tang-open-society", "q-photo-tang-open-society", "q-reading-sui-kaihuang", "q-case-sui-kaihuang", "q-look-sui-kaihuang", "q-route-sui-kaihuang", "q-apply-sui-kaihuang", "q-case-sui-grand-canal", "q-apply-sui-grand-canal", "q-look-sui-grand-canal", "q-reading-sui-grand-canal", "q-route-sui-grand-canal", "q-look-tang-founding-prosperity", "q-case-tang-founding-prosperity", "q-route-tang-founding-prosperity", "q-reading-tang-founding-prosperity", "q-route-an-lushan-tang-decline", "q-reading-an-lushan-tang-decline", "q-case-an-lushan-tang-decline", "q-look-an-lushan-tang-decline", "q-look-tang-open-society", "q-case-tang-open-society", "q-route-tang-open-society", "q-reading-tang-open-society"] },
+    { "id": "topic-origin-of-chinese-ethnicities", "kind": "topic", "periodId": "prehistoric-xia-shang-zhou", "topicId": "origin-of-chinese-ethnicities", "title": { "zh-HK": "中華民族與早期國家的起源", "zh-CN": "中华民族与早期国家的起源", "en": "Origin of Chinese ethnicities" }, "questionIds": ["q-origin-1", "q-origin-2", "q-source-xia-shang-zhou", "q-map-origin-of-chinese-ethnicities", "q-evidence-origin-of-chinese-ethnicities", "q-photo-origin-of-chinese-ethnicities", "q-route-origin-of-chinese-ethnicities", "q-reading-origin-of-chinese-ethnicities", "q-look-origin-of-chinese-ethnicities", "q-case-origin-of-chinese-ethnicities"] },
+    { "id": "topic-western-zhou-feudal", "kind": "topic", "periodId": "prehistoric-xia-shang-zhou", "topicId": "western-zhou-feudal", "title": { "zh-HK": "西周的封建", "zh-CN": "西周的封建", "en": "Western Zhou enfeoffment" }, "questionIds": ["q-feudal-1", "q-feudal-2", "q-source-feudal-effects", "q-map-western-zhou-feudal", "q-evidence-western-zhou-feudal", "q-photo-western-zhou-feudal", "q-case-western-zhou-feudal", "q-look-western-zhou-feudal", "q-route-western-zhou-feudal", "q-reading-western-zhou-feudal"] },
+    { "id": "topic-spring-autumn-warring-states", "kind": "topic", "periodId": "prehistoric-xia-shang-zhou", "topicId": "spring-autumn-warring-states", "title": { "zh-HK": "春秋戰國時期的變局", "zh-CN": "春秋战国时期的变局", "en": "Spring and Autumn and Warring States" }, "questionIds": ["q-sa-1", "q-sa-2", "q-source-hundred-schools", "q-map-spring-autumn-warring-states", "q-evidence-spring-autumn-warring-states", "q-photo-spring-autumn-warring-states", "q-case-spring-autumn-warring-states", "q-route-spring-autumn-warring-states", "q-look-spring-autumn-warring-states", "q-reading-spring-autumn-warring-states"] },
+    { "id": "topic-qin-unification", "kind": "topic", "periodId": "qin-han", "topicId": "qin-unification", "title": { "zh-HK": "秦朝的統一、統治措施及衰亡", "zh-CN": "秦朝的统一、统治措施及衰亡", "en": "Qin unification and collapse" }, "questionIds": ["q-qin-1", "q-qin-2", "q-source-qin-measures", "q-map-qin-unification", "q-evidence-qin-unification", "q-photo-qin-unification", "q-reading-qin-unification", "q-look-qin-unification", "q-route-qin-unification", "q-case-qin-unification"] },
+    { "id": "topic-han-politics-exchange", "kind": "topic", "periodId": "qin-han", "topicId": "han-politics-exchange", "title": { "zh-HK": "兩漢的政治發展與中外文化交流", "zh-CN": "两汉的政治发展与中外文化交流", "en": "Han politics and exchange" }, "questionIds": ["q-han-1", "q-han-2", "q-han-3", "q-source-western-regions", "q-map-han-politics-exchange", "q-evidence-han-politics-exchange", "q-photo-han-politics-exchange", "q-route-han-politics-exchange", "q-reading-han-politics-exchange", "q-look-han-politics-exchange"] },
+    { "id": "topic-wei-jin-division", "kind": "topic", "periodId": "three-kingdoms-jin-nb", "topicId": "wei-jin-division", "title": { "zh-HK": "魏晉南北朝的分裂與政權的更替", "zh-CN": "魏晋南北朝的分裂与政权的更替", "en": "Wei-Jin division" }, "questionIds": ["q-wei-1", "q-wei-2", "q-source-three-kingdoms", "q-map-wei-jin-division", "q-evidence-wei-jin-division", "q-photo-wei-jin-division", "q-look-wei-jin-division", "q-reading-wei-jin-division", "q-case-wei-jin-division", "q-route-wei-jin-division"] },
+    { "id": "topic-north-politics-jiangnan", "kind": "topic", "periodId": "three-kingdoms-jin-nb", "topicId": "north-politics-jiangnan", "title": { "zh-HK": "北方政局與江南地區的開發", "zh-CN": "北方政局与江南地区的开发", "en": "Northern politics and Jiangnan" }, "questionIds": ["q-north-1", "q-north-2", "q-source-jiangnan", "q-map-north-politics-jiangnan", "q-evidence-north-politics-jiangnan", "q-photo-north-politics-jiangnan", "q-case-north-politics-jiangnan", "q-look-north-politics-jiangnan", "q-route-north-politics-jiangnan", "q-reading-north-politics-jiangnan"] },
+    { "id": "topic-wei-jin-culture", "kind": "topic", "periodId": "three-kingdoms-jin-nb", "topicId": "wei-jin-culture", "title": { "zh-HK": "魏晉南北朝的社會文化發展", "zh-CN": "魏晋南北朝的社会文化发展", "en": "Wei-Jin culture" }, "questionIds": ["q-culture-1", "q-culture-2", "q-source-gentry-life", "q-map-wei-jin-culture", "q-evidence-wei-jin-culture", "q-photo-wei-jin-culture", "q-case-wei-jin-culture", "q-look-wei-jin-culture", "q-route-wei-jin-culture", "q-reading-wei-jin-culture"] },
+    { "id": "topic-sui-kaihuang", "kind": "topic", "periodId": "sui-tang", "topicId": "sui-kaihuang", "title": { "zh-HK": "隋朝的統一與開皇之治", "zh-CN": "隋朝的统一与开皇之治", "en": "Sui unification and Kaihuang" }, "questionIds": ["q-sui-1", "q-source-sui-unify", "q-map-sui-kaihuang", "q-evidence-sui-kaihuang", "q-photo-sui-kaihuang", "q-reading-sui-kaihuang", "q-case-sui-kaihuang", "q-look-sui-kaihuang", "q-route-sui-kaihuang", "q-apply-sui-kaihuang"] },
+    { "id": "topic-sui-grand-canal", "kind": "topic", "periodId": "sui-tang", "topicId": "sui-grand-canal", "title": { "zh-HK": "隋代大運河的開通與作用", "zh-CN": "隋代大运河的开通与作用", "en": "Sui Grand Canal" }, "questionIds": ["q-canal-1", "q-source-canal-role", "q-map-sui-grand-canal", "q-evidence-sui-grand-canal", "q-photo-sui-grand-canal", "q-case-sui-grand-canal", "q-apply-sui-grand-canal", "q-look-sui-grand-canal", "q-reading-sui-grand-canal", "q-route-sui-grand-canal"] },
+    { "id": "topic-tang-founding-prosperity", "kind": "topic", "periodId": "sui-tang", "topicId": "tang-founding-prosperity", "title": { "zh-HK": "唐的建國與盛世", "zh-CN": "唐的建国与盛世", "en": "Tang founding and prosperity" }, "questionIds": ["q-tang-1", "q-tang-2", "q-source-zhenguan", "q-map-tang-founding-prosperity", "q-evidence-tang-founding-prosperity", "q-photo-tang-founding-prosperity", "q-look-tang-founding-prosperity", "q-case-tang-founding-prosperity", "q-route-tang-founding-prosperity", "q-reading-tang-founding-prosperity"] },
+    { "id": "topic-an-lushan-tang-decline", "kind": "topic", "periodId": "sui-tang", "topicId": "an-lushan-tang-decline", "title": { "zh-HK": "安史之亂與唐的衰亡", "zh-CN": "安史之乱与唐的衰亡", "en": "An Lushan and Tang decline" }, "questionIds": ["q-an-1", "q-an-2", "q-source-rebellion", "q-map-an-lushan-tang-decline", "q-evidence-an-lushan-tang-decline", "q-photo-an-lushan-tang-decline", "q-route-an-lushan-tang-decline", "q-reading-an-lushan-tang-decline", "q-case-an-lushan-tang-decline", "q-look-an-lushan-tang-decline"] },
+    { "id": "topic-tang-open-society", "kind": "topic", "periodId": "sui-tang", "topicId": "tang-open-society", "title": { "zh-HK": "開放的唐朝社會", "zh-CN": "开放的唐朝社会", "en": "Open Tang society" }, "questionIds": ["q-open-1", "q-open-2", "q-source-xuanzang", "q-map-tang-open-society", "q-evidence-tang-open-society", "q-photo-tang-open-society", "q-look-tang-open-society", "q-case-tang-open-society", "q-route-tang-open-society", "q-reading-tang-open-society"] }
   ]
 }

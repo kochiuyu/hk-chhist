@@ -17,6 +17,7 @@ const set = setId === 'missed' ? null : getQuizSet(setId);
 const title = set ? set.title[locale] : uiText('allMissed', locale);
 const introductions: Record<string, string> = {
   missed: 'missedIntro', 's1-sources': 'sourceIntro',
+  's2-sources': 'readSourceLead', 's3-sources': 'readSourceLead',
   's1-maps': 'mapQuizIntro', 's2-maps': 'mapQuizIntro', 's3-maps': 'mapQuizIntro',
   's1-pictures': 'pictureLead', 's2-pictures': 'pictureLead', 's3-pictures': 'pictureLead',
 };

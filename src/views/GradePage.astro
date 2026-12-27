@@ -18,7 +18,7 @@ const gradeInfo = curriculum.grades.find((item) => item.id === grade)!;
 const periods = periodsByGrade(grade);
 const available = gradeInfo.status === 'available';
 const practice = [
-  ...(grade === 's1' ? [{ set: getQuizSet('s1-sources'), lead: 'sourceLead' }] : []),
+  { set: getQuizSet(`${grade}-sources`), lead: grade === 's1' ? 'sourceLead' : 'readSourceLead' },
   { set: getQuizSet(`${grade}-maps`), lead: grade === 's1' ? 'mapQuizLead' : 'mapLead' },
   { set: getQuizSet(`${grade}-pictures`), lead: 'pictureLead' },
 ];

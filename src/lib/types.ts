@@ -132,6 +132,8 @@ export interface LessonTable {
 }
 
 export interface QuizQuestion {
+  /** Reuse a credited image from a companion question in the same lesson. */
+  imageFrom?: string;
   image?: {
     file: string;
     width: number;
@@ -144,6 +146,7 @@ export interface QuizQuestion {
   };
   map?: boolean;
   source?: {
+    lang?: 'zh-Hant' | 'zh-Hans';
     citation: Localized;
     reading: Localized;
     original: string;

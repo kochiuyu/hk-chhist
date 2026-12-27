@@ -2,7 +2,7 @@
 import MapDrawing from './MapDrawing.astro';
 import QuizProgress from './QuizProgress.astro';
 import { localeHref } from '../lib/i18n';
-import { getPeriod, topicPath, lessonLabel, mapsByTopic, uiText } from '../lib/data';
+import { getPeriod, topicPath, lessonLabel, imagesByQuestion, mapsByTopic, uiText } from '../lib/data';
 import type { Locale, QuizQuestion } from '../lib/types';
 
 interface Props {
@@ -41,7 +41,7 @@ const base = import.meta.env.BASE_URL;
   )}
   <div id="questions">
     {questions.map((question, index) => {
-      const { image } = question;
+      const image = question.imageFrom ? imagesByQuestion.get(question.imageFrom) : question.image;
       const map = question.map && mapsByTopic.get(question.topicId);
       const answer = question.options[question.answer][locale];
       const noteHref = `${localeHref(locale, topicPath(question.periodId, question.topicId), base)}#${question.noteAnchor}`;
@@ -79,13 +79,13 @@ const base = import.meta.env.BASE_URL;
                 <span class="kicker">{uiText('sourcePractice', locale)}</span>
                 <cite><a href={question.source.url}>{question.source.citation[locale]}</a></cite>
               </figcaption>
-              <blockquote lang="zh-Hant" cite={question.source.url}>{question.source.original}</blockquote>
+              <blockquote lang={question.source.lang ?? 'zh-Hant'} cite={question.source.url}>{question.source.original}</blockquote>
               <p>
                 <strong>{uiText('sourceReading', locale)}</strong>
                 {question.source.reading[locale]}
               </p>
               <details>
-                <summary>{uiText('wordNote', locale)} · <span lang="zh-Hant">{question.source.phrase}</span></summary>
+                <summary>{uiText('wordNote', locale)} · <span lang={question.source.lang ?? 'zh-Hant'}>{question.source.phrase}</span></summary>
                 <p>{question.source.hint[locale]}</p>
               </details>
             </figure>

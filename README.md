@@ -15,7 +15,7 @@ The site follows the nine official periods and the three strands 政治演變 / 
 
 - S1 covers four periods and 13 topics. Each lesson links to its notes, map, key terms, related people and self-check.
 - The glossary entries across S1, S2 and S3 have short explanations, fuller definitions and examples. Select a dotted term in any lesson to read an explanation in place. Escape returns to the term. Without JavaScript the links open the full entries directly.
-- The 155 questions across S1 (77), S2 (43) and S3 (35) include 27 map questions, 27 picture studies and 13 S1 source readings. Each lesson, period and revision set refers to the same question IDs. The mixed quiz is a selection from this bank.
+- Each of the 27 lessons offers ten multiple-choice questions. The 270 questions across S1 (130), S2 (80) and S3 (60) include 54 map questions, 54 picture questions and 40 written source studies. Each lesson, period and revision set refers to the same question IDs. The mixed quiz is a selection from this bank.
 - The timeline, figure directory and glossary support search across Traditional Chinese, Simplified Chinese and English. Hide dates, names or definitions to practise recall. The filter settings travel with a copied link.
 - Traditional Chinese starts at `/hk-chhist/`, Simplified Chinese at `/hk-chhist/zh-cn/` and English at `/hk-chhist/en/`. S2 covers eight topics across three periods and S3 covers six topics across two periods. Both include notes, period maps and revision sets.
 
@@ -31,7 +31,7 @@ On a shared computer, other users of the same browser profile can see those resu
 
 ## Content and attribution
 
-`src/data/s1/quizzes.json` and `src/data/s1/local-sources.json` include 17 classical Chinese quotations. Each citation links to the relevant [Chinese Wikisource](https://zh.wikisource.org/) text. Translations, vocabulary notes, interpretations and quiz choices are study aids. The Hong Kong comparisons use the *Records of the Grand Historian* (vols. 6 and 113) and the *New Book of Tang* (vols. 43A and 43B).
+The three grades’ `quizzes.json` files include 40 written source questions. S1 also has four passages in `src/data/s1/local-sources.json`. Each citation links to the relevant [Chinese Wikisource](https://zh.wikisource.org/) text. Translations, vocabulary notes, interpretations and quiz choices are study aids. The Hong Kong comparisons use the *Records of the Grand Historian* (vols. 6 and 113) and the *New Book of Tang* (vols. 43A and 43B).
 
 In each grade’s `topics.json` file, a section’s `terms` object maps glossary IDs to the exact phrase to link in each language. Only the first occurrence in the section body is linked. Keep the source text and quiz choices separate. For a new entry in `glossary.json`, supply `term`, `short`, `definition` and `example` in all three languages and set `noteAnchor` to the main section teaching it. The glossary also links to other lessons using the term, including those in other grades. Keep IDs unique across grades.
 
@@ -47,7 +47,7 @@ The initial readings were prepared with [ToJyutping](https://github.com/CanCLID/
 
 ### Tables and picture studies
 
-Each lesson has a comparison or chronology in its grade’s `tables.json`. Its section ID controls where the table and explanation appear in the notes. The grade’s picture practice set brings together one visual source per topic. Each question in `quizzes.json` carries its own caption, image credit, Wikimedia Commons source URL and licence. Local JPEG copies in `public/history/` let students open the images at full size and print worksheets without contacting Commons.
+Each lesson has a comparison or chronology in its grade’s `tables.json`. Its section ID controls where the table and explanation appear in the notes. Each grade’s picture set pairs two questions with each visual source. The first question stores the caption, credit, Wikimedia Commons URL and licence in `quizzes.json`. A second question references it by ID in `imageFrom` so both questions work independently in review and print. Local JPEG copies in `public/history/` let students open the images at full size and print worksheets without contacting Commons.
 
 ### Maps
 

@@ -79,6 +79,7 @@ export const allFigures = [...s1Figures, ...s2Figures, ...s3Figures];
 export const allGlossary = [...s1Glossary, ...s2Glossary, ...s3Glossary];
 export const allTimeline = [...s1Timeline, ...s2Timeline, ...s3Timeline];
 export const allQuestions = [...s1Questions, ...s2Questions, ...s3Questions];
+export const imagesByQuestion = new Map(allQuestions.filter((q) => q.image).map((q) => [q.id, q.image]));
 export const allQuizSets = [...s1QuizSets, ...s2QuizSets, ...s3QuizSets];
 
 // Search already folds tone marks. Include joined spellings and unnumbered Jyutping too.
