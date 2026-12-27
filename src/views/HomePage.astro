@@ -28,14 +28,18 @@ const base = import.meta.env.BASE_URL;
   </div>
 
   <ResumeLesson locale={locale} />
-  <div class="period-heading">
-    <div>
-      <h2>{uiText('periodPicker', locale)}</h2>
-      <p class="note">{uiText('periodIntro', locale)}</p>
-    </div>
-    <a href="#curriculum">{uiText('viewCurriculum', locale)} ↓</a>
-  </div>
-  <PeriodGuide locale={locale} />
+  {curriculum.grades.map(({ id }, index) => (
+    <section id={`periods-${id}`}>
+      <div class="period-heading">
+        <div>
+          <h2>{uiText(`${id}PeriodPicker`, locale)}</h2>
+          {index === 0 && <p class="note">{uiText('periodIntro', locale)}</p>}
+        </div>
+        {index === 0 && <a href="#curriculum">{uiText('viewCurriculum', locale)} ↓</a>}
+      </div>
+      <PeriodGuide {locale} grade={id} />
+    </section>
+  ))}
 
   <section id="curriculum">
     <p class="kicker">{uiText('homeKicker', locale)}</p>

@@ -40,7 +40,7 @@ const upcoming = gradeInfo.status === 'upcoming';
   {upcoming && <p><span class="badge soon">{uiText('comingSoon', locale)}</span></p>}
   <p class="lede">{upcoming ? uiText('upcomingIntro', locale) : uiText(`${grade}Intro`, locale)}</p>
   {available && <ResumeLesson locale={locale} />}
-  {grade === 's1' && <div class="no-print"><PeriodGuide locale={locale} jump /></div>}
+  {available && <div class="no-print"><PeriodGuide {locale} {grade} jump /></div>}
   <p class="note">
     {uiText('suggestedLessons', locale)} {gradeInfo.lessons} {uiText('lessons', locale)}
     · {uiText('political', locale)} {gradeInfo.strandLessons.political}

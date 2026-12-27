@@ -48,6 +48,35 @@ async function checkWidth(page) {
   assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `Overflow on ${page.url()}`);
 }
 
+async function checkPeriodGuides(page, root) {
+  for (const grade of grades) {
+    const guide = page.locator(`#periods-${grade}`);
+    const heading = await guide.locator('h2').innerText();
+    assert.equal(await guide.locator('nav').getAttribute('aria-label'), heading);
+    const expected = periods.filter((period) => period.grade === grade);
+    assert.equal(await guide.locator('.period:has(svg path)').count(), expected.length);
+    assert.deepEqual(await guide.locator('.period').evaluateAll((links) => links.map((link) => link.href)),
+      expected.map((period) => `${root}${grade}/${period.id}/`));
+    for (const [index, period] of expected.entries()) {
+      const card = guide.locator('.guide > li').nth(index);
+      await card.locator('summary').press('Space');
+      assert.equal(await guide.locator('details[open]').count(), 1);
+      assert.deepEqual(await card.locator('.topic-list a:visible').evaluateAll((links) => links.map((link) => link.href)),
+        topics.filter((topic) => topic.periodId === period.id).map((topic) => `${root}${grade}/${period.id}/${topic.id}/`));
+      await checkWidth(page);
+    }
+  }
+  for (const grade of grades) {
+    await page.goto(root + grade + '/');
+    assert.deepEqual(await page.locator('.guide.jump a').evaluateAll((links) => links.map((link) => link.hash)),
+      periods.filter((period) => period.grade === grade).map((period) => '#' + period.id));
+    await page.locator('.guide.jump a').last().click();
+    assert(await page.locator('section:target').isVisible());
+    await checkWidth(page);
+  }
+  await page.goto(root);
+}
+
 async function checkMaps(page, root) {
   for (const period of periods) {
     await page.goto(`${root}${period.grade}/${period.id}/`);
@@ -506,6 +535,7 @@ try {
       await page.keyboard.press('Escape');
       assert(await page.locator('#main-menu').isHidden());
     }
+    await checkPeriodGuides(page, root);
     await page.locator('.guide summary').first().press('Space');
     await page.locator('.topic-list a').first().click();
     await checkWidth(page);

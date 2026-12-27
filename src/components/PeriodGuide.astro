@@ -1,21 +1,23 @@
 ---
 import { localeHref } from '../lib/i18n';
 import { periodsByGrade, periodLabel, lessonLabel, uiText } from '../lib/data';
-import type { Locale } from '../lib/types';
+import type { GradeId, Locale } from '../lib/types';
 import PeriodSymbol from './PeriodSymbol.astro';
 
 interface Props {
   locale: Locale;
+  grade: GradeId;
   jump?: boolean;
 }
-const { locale, jump = false } = Astro.props;
+const { locale, grade, jump = false } = Astro.props;
+const periods = periodsByGrade(grade);
 const base = import.meta.env.BASE_URL;
 ---
-<nav aria-label={uiText('periodPicker', locale)}>
-  <ol class:list={['guide', { jump }]}>
-    {periodsByGrade('s1').map((period, i) => (
+<nav aria-label={uiText(`${grade}PeriodPicker`, locale)}>
+  <ol class:list={['guide', { jump }]} style={`--periods: ${periods.length}`}>
+    {periods.map((period, i) => (
       <li>
-        <a class="period" href={jump ? `#${period.id}` : localeHref(locale, `s1/${period.id}`, base)}>
+        <a class="period" href={jump ? `#${period.id}` : localeHref(locale, `${grade}/${period.id}`, base)}>
           <div class="motif">
             <PeriodSymbol period={period.id}/>
             <span class="number" aria-hidden="true">0{i + 1}</span>
@@ -26,14 +28,14 @@ const base = import.meta.env.BASE_URL;
           <span class="arrow" aria-hidden="true">{jump ? '↓' : '→'}</span>
         </a>
         {!jump && (
-          <details name="topic-menu">
+          <details name={`topic-menu-${grade}`}>
             <summary>
               <span class="sr-only">{period.name[locale]} · </span>
               {uiText('topics', locale)} ({period.topics.length})
             </summary>
             <ol class="topic-list">
               {period.topics.map((topic) => (
-                <li><a href={localeHref(locale, `s1/${period.id}/${topic.id}`, base)}>{lessonLabel(topic.id, locale)}</a></li>
+                <li><a href={localeHref(locale, `${grade}/${period.id}/${topic.id}`, base)}>{lessonLabel(topic.id, locale)}</a></li>
               ))}
             </ol>
           </details>
@@ -46,7 +48,7 @@ const base = import.meta.env.BASE_URL;
 <style>
   .guide {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(var(--periods), minmax(0, 1fr));
     list-style: none;
     margin: 0;
     padding: 0;
@@ -93,6 +95,7 @@ const base = import.meta.env.BASE_URL;
   .jump .number { font-size: 1.12rem; }
   @media (max-width: 62rem) {
     .guide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .guide > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
   }
   @media (max-width: 40rem) {
     .guide { gap: 0.55rem; }
