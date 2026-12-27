@@ -2,13 +2,12 @@
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
-import { getPeriod, getTopic, periodsByGrade, s1Glossary, uiText } from '../lib/data';
+import { allGlossary, curriculum, getPeriod, getTopic, inferStrand, topicPath, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const periods = periodsByGrade('s1');
 ---
 
 <Base locale={locale} current="glossary" title={`${uiText('navGlossary', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('glossaryIntro', locale)}>
@@ -22,27 +21,47 @@ const periods = periodsByGrade('s1');
         <input id="glossary-query" type="search" data-filter="query" />
       </div>
       <div>
+        <label for="glossary-grade">{uiText('filterGrade', locale)}</label>
+        <select id="glossary-grade" data-filter="grade">
+          <option value="all">{uiText('filterAll', locale)}</option>
+          {curriculum.grades.map((grade) => <option value={grade.id}>{grade.name[locale]}</option>)}
+        </select>
+      </div>
+      <div>
         <label for="glossary-period">{uiText('filterPeriod', locale)}</label>
         <select id="glossary-period" data-filter="period">
           <option value="all">{uiText('filterAll', locale)}</option>
-          {periods.map((period) => <option value={period.id}>{period.name[locale]}</option>)}
+          {curriculum.periods.map((period) => <option value={period.id}>{period.name[locale]}</option>)}
         </select>
       </div>
-      <p class="note">{uiText('resultCount', locale)}: <span data-count>{s1Glossary.length}</span></p>
+      <div>
+        <label for="glossary-strand">{uiText('filterStrand', locale)}</label>
+        <select id="glossary-strand" data-filter="strand">
+          <option value="all">{uiText('filterAll', locale)}</option>
+          <option value="political">{uiText('political', locale)}</option>
+          <option value="cultural">{uiText('cultural', locale)}</option>
+          <option value="hongkong">{uiText('hongKong', locale)}</option>
+        </select>
+      </div>
+      <p class="note">{uiText('resultCount', locale)}: <span data-count>{allGlossary.length}</span></p>
     </form>
     <ul class="grid">
-      {s1Glossary.map((term) => (
-        <li class="card" data-item data-period={term.periodId} data-search={`${term.term['zh-HK']} ${term.term['zh-CN']} ${term.term.en} ${term.definition[locale]}`}>
-          <h2>{term.term[locale]}</h2>
-          <p>{term.definition[locale]}</p>
-          <p class="note">{getPeriod(term.periodId).name[locale]}</p>
-          <p>
-            {term.topicIds.map((topicId) => (
-              <a href={localeHref(locale, `s1/${term.periodId}/${topicId}`, base)}>{getTopic(term.periodId, topicId).name[locale]}</a>
-            ))}
-          </p>
-        </li>
-      ))}
+      {allGlossary.map((term) => {
+        const period = getPeriod(term.periodId);
+        const strand = inferStrand(term.topicIds, term.strand);
+        return (
+          <li class="card" data-item data-grade={period.grade} data-period={term.periodId} data-strand={strand} data-search={`${term.term['zh-HK']} ${term.term['zh-CN']} ${term.term.en} ${term.definition[locale]}`}>
+            <h2>{term.term[locale]}</h2>
+            <p>{term.definition[locale]}</p>
+            <p class="note">{uiText(period.grade, locale)} · {period.name[locale]} · {uiText(strand === 'hongkong' ? 'hongKong' : strand, locale)}</p>
+            <p>
+              {term.topicIds.map((topicId) => (
+                <a href={localeHref(locale, topicPath(term.periodId, topicId), base)}>{getTopic(term.periodId, topicId).name[locale]}</a>
+              ))}
+            </p>
+          </li>
+        );
+      })}
     </ul>
     <p data-empty hidden>{uiText('noResults', locale)}</p>
   </div>

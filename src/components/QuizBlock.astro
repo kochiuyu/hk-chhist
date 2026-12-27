@@ -1,6 +1,6 @@
 ---
 import { localeHref } from '../lib/i18n';
-import { getPeriod, uiText } from '../lib/data';
+import { getPeriod, topicPath, uiText } from '../lib/data';
 import type { Locale, QuizQuestion } from '../lib/types';
 
 interface Props {
@@ -21,7 +21,7 @@ const base = import.meta.env.BASE_URL;
   )}
   {questions.map((question, index) => {
     const period = getPeriod(question.periodId);
-    const noteHref = `${localeHref(locale, `s1/${question.periodId}/${question.topicId}`, base)}#${question.noteAnchor}`;
+    const noteHref = `${localeHref(locale, topicPath(question.periodId, question.topicId), base)}#${question.noteAnchor}`;
     return (
       <fieldset class="quiz-q" data-quiz-q data-qid={question.id} data-answer={String(question.answer)} data-choose={uiText('chooseFirst', locale)} data-correct-text={uiText('correct', locale)} data-incorrect-text={uiText('incorrect', locale)}>
         <legend>{index + 1}. {question.stem[locale]}</legend>

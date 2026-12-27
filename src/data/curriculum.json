@@ -7,37 +7,82 @@
     "lessonsPerYear": 50,
     "lessonsTotal": 150,
     "strands": {
-      "political": { "lessons": 114, "percent": 76 },
-      "cultural": { "lessons": 21, "percent": 14 },
-      "hongkong": { "lessons": 15, "percent": 10 }
+      "political": {
+        "lessons": 114,
+        "percent": 76
+      },
+      "cultural": {
+        "lessons": 21,
+        "percent": 14
+      },
+      "hongkong": {
+        "lessons": 15,
+        "percent": 10
+      }
     }
   },
   "strands": {
-    "political": { "zh-HK": "政治演變", "zh-CN": "政治演变", "en": "Political change" },
-    "cultural": { "zh-HK": "文化特色", "zh-CN": "文化特色", "en": "Cultural features" },
-    "hongkong": { "zh-HK": "香港發展", "zh-CN": "香港发展", "en": "Hong Kong development" }
+    "political": {
+      "zh-HK": "政治演變",
+      "zh-CN": "政治演变",
+      "en": "Political change"
+    },
+    "cultural": {
+      "zh-HK": "文化特色",
+      "zh-CN": "文化特色",
+      "en": "Cultural features"
+    },
+    "hongkong": {
+      "zh-HK": "香港發展",
+      "zh-CN": "香港发展",
+      "en": "Hong Kong development"
+    }
   },
   "grades": [
     {
       "id": "s1",
-      "name": { "zh-HK": "中一", "zh-CN": "中一", "en": "S1" },
+      "name": {
+        "zh-HK": "中一",
+        "zh-CN": "中一",
+        "en": "S1"
+      },
       "lessons": 50,
-      "strandLessons": { "political": 38, "cultural": 11, "hongkong": 1 },
+      "strandLessons": {
+        "political": 38,
+        "cultural": 11,
+        "hongkong": 1
+      },
       "status": "available"
     },
     {
       "id": "s2",
-      "name": { "zh-HK": "中二", "zh-CN": "中二", "en": "S2" },
+      "name": {
+        "zh-HK": "中二",
+        "zh-CN": "中二",
+        "en": "S2"
+      },
       "lessons": 50,
-      "strandLessons": { "political": 38, "cultural": 7, "hongkong": 5 },
-      "status": "upcoming"
+      "strandLessons": {
+        "political": 38,
+        "cultural": 7,
+        "hongkong": 5
+      },
+      "status": "available"
     },
     {
       "id": "s3",
-      "name": { "zh-HK": "中三", "zh-CN": "中三", "en": "S3" },
+      "name": {
+        "zh-HK": "中三",
+        "zh-CN": "中三",
+        "en": "S3"
+      },
       "lessons": 50,
-      "strandLessons": { "political": 38, "cultural": 3, "hongkong": 9 },
-      "status": "upcoming"
+      "strandLessons": {
+        "political": 38,
+        "cultural": 3,
+        "hongkong": 9
+      },
+      "status": "available"
     }
   ],
   "periods": [
@@ -130,7 +175,11 @@
       "grade": "s1",
       "lessons": 14,
       "status": "available",
-      "name": { "zh-HK": "秦漢", "zh-CN": "秦汉", "en": "Qin and Han Dynasties" },
+      "name": {
+        "zh-HK": "秦漢",
+        "zh-CN": "秦汉",
+        "en": "Qin and Han Dynasties"
+      },
       "focus": {
         "zh-HK": "統一國家的形成與中外文化交流",
         "zh-CN": "统一国家的形成与中外文化交流",
@@ -287,7 +336,11 @@
           "electives": [
             {
               "id": "gentry-life",
-              "name": { "zh-HK": "士族的生活面貌", "zh-CN": "士族的生活面貌", "en": "Daily Life of the Gentry Class" }
+              "name": {
+                "zh-HK": "士族的生活面貌",
+                "zh-CN": "士族的生活面貌",
+                "en": "Daily Life of the Gentry Class"
+              }
             },
             {
               "id": "grotto-art",
@@ -306,7 +359,11 @@
       "grade": "s1",
       "lessons": 16,
       "status": "available",
-      "name": { "zh-HK": "隋唐", "zh-CN": "隋唐", "en": "Sui and Tang Dynasties" },
+      "name": {
+        "zh-HK": "隋唐",
+        "zh-CN": "隋唐",
+        "en": "Sui and Tang Dynasties"
+      },
       "focus": {
         "zh-HK": "隋唐的統一、發展與開放的社會",
         "zh-CN": "隋唐的统一、发展与开放的社会",
@@ -449,8 +506,12 @@
       "id": "song-yuan",
       "grade": "s2",
       "lessons": 15,
-      "status": "upcoming",
-      "name": { "zh-HK": "宋元", "zh-CN": "宋元", "en": "Song and Yuan Dynasties" },
+      "status": "available",
+      "name": {
+        "zh-HK": "宋元",
+        "zh-CN": "宋元",
+        "en": "Song and Yuan Dynasties"
+      },
       "focus": {
         "zh-HK": "經濟蓬勃與民族關係發展的時代",
         "zh-CN": "经济蓬勃与民族关系发展的时代",
@@ -469,9 +530,9 @@
           },
           "expected": [
             {
-              "zh-HK": "五代十國政權的特色與宋初國策（強幹弱枝、重文輕武）的制定。",
-              "zh-CN": "五代十国政权的特色与宋初国策（强干弱枝、重文轻武）的制定。",
-              "en": "Characteristics of the Regimes of the Five Dynasties and Ten Kingdoms; Fundamental State Policies of the Early Song Dynasty."
+              "zh-HK": "五代十國政權的特色與宋初國策（強榦弱枝、重文輕武）的制定。",
+              "zh-CN": "五代十国政权的特色与宋初国策（强榦弱枝、重文轻武）的制定。",
+              "en": "Characteristics of the Regimes of the Five Dynasties and Ten Kingdoms; Fundamental State Policies of the Early Song Dynasty (Centralization of Power and Appointment of High Officials without Military Background)."
             }
           ]
         },
@@ -489,19 +550,19 @@
             {
               "zh-HK": "宋代的文人政治、改革（如王安石變法）與黨爭（如新舊黨爭）。",
               "zh-CN": "宋代的文人政治、改革（如王安石变法）与党争（如新旧党争）。",
-              "en": "Bureaucracy, Reforms (e.g. Reform under Wang Anshi) and Factional Struggles in the Song Dynasty."
+              "en": "Bureaucracy, Reforms (e.g. Reform under Wang Anshi) and Factional Struggles (e.g. Struggles between the Old Clique and the New Clique) in the Song Dynasty."
             },
             {
               "zh-HK": "北宋的商業（貨幣經濟）與城市（汴京）發展；宋室南遷後南方經濟與海外貿易（如茶葉、絲綢、陶瓷）。",
               "zh-CN": "北宋的商业（货币经济）与城市（汴京）发展；宋室南迁后南方经济与海外贸易（如茶叶、丝绸、陶瓷）。",
-              "en": "Commerce and Urban Development during the Northern Song; Economy and Maritime Trade in Southern China after the Removal of the Song Court."
+              "en": "Commerce (Monetary Economy) and Urban (Bianjing) Development during the Northern Song; Economy and Maritime Trade (e.g. Tea, Silk, Ceramics) in Southern China after the Removal of the Song Court to the Yangzi Valley."
             }
           ],
           "extended": [
             {
               "zh-HK": "邊疆民族政權（如遼、夏、金、蒙古）與宋室和戰的概況。",
               "zh-CN": "边疆民族政权（如辽、夏、金、蒙古）与宋室和战的概况。",
-              "en": "War and Peace between Song China and its surrounding frontier ethnic regimes."
+              "en": "War and Peace between Song China and its surrounding frontier ethnic regimes (e.g. Liao, Xia, Jin, Mongols)."
             }
           ],
           "hongKong": {
@@ -536,7 +597,7 @@
             {
               "zh-HK": "重要發明西傳及其對世界文明發展的貢獻。",
               "zh-CN": "重要发明西传及其对世界文明发展的贡献。",
-              "en": "Spread of Important Chinese Inventions to the West and their Contributions to World Civilization."
+              "en": "Spread of Important Chinese Inventions to the West and their Contributions to the World Civilization."
             }
           ]
         }
@@ -546,8 +607,12 @@
       "id": "ming",
       "grade": "s2",
       "lessons": 10,
-      "status": "upcoming",
-      "name": { "zh-HK": "明", "zh-CN": "明", "en": "The Ming Dynasty" },
+      "status": "available",
+      "name": {
+        "zh-HK": "明",
+        "zh-CN": "明",
+        "en": "The Ming Dynasty"
+      },
       "focus": {
         "zh-HK": "君主集權國家的建立與國勢的張弛",
         "zh-CN": "君主集权国家的建立与国势的张弛",
@@ -596,7 +661,7 @@
             {
               "zh-HK": "明代的國防建設與都城建築（二選一）：國防建設：明長城；都城建築：北京城。",
               "zh-CN": "明代的国防建设与都城建筑（二选一）：国防建设：明长城；都城建筑：北京城。",
-              "en": "National Defense and Imperial Capital (select one): Great Wall of Ming Dynasty; Capital Beijing."
+              "en": "National Defense and Imperial Capital (select one from the following two topics): National Defense: Great Wall of Ming Dynasty; Construction of Imperial Capital: Capital Beijing."
             },
             {
               "zh-HK": "晚明政局與明朝滅亡。",
@@ -615,11 +680,19 @@
           "electives": [
             {
               "id": "ming-great-wall",
-              "name": { "zh-HK": "國防建設：明長城", "zh-CN": "国防建设：明长城", "en": "National Defense: Great Wall of Ming Dynasty" }
+              "name": {
+                "zh-HK": "國防建設：明長城",
+                "zh-CN": "国防建设：明长城",
+                "en": "National Defense: Great Wall of Ming Dynasty"
+              }
             },
             {
               "id": "ming-beijing",
-              "name": { "zh-HK": "都城建築：北京城", "zh-CN": "都城建筑：北京城", "en": "Construction of Imperial Capital: Capital Beijing" }
+              "name": {
+                "zh-HK": "都城建築：北京城",
+                "zh-CN": "都城建筑：北京城",
+                "en": "Construction of Imperial Capital: Capital Beijing"
+              }
             }
           ]
         }
@@ -629,8 +702,12 @@
       "id": "qing",
       "grade": "s2",
       "lessons": 25,
-      "status": "upcoming",
-      "name": { "zh-HK": "清", "zh-CN": "清", "en": "Qing Dynasty" },
+      "status": "available",
+      "name": {
+        "zh-HK": "清",
+        "zh-CN": "清",
+        "en": "Qing Dynasty"
+      },
       "focus": {
         "zh-HK": "統一多民族國家的發展與外力的衝擊",
         "zh-CN": "统一多民族国家的发展与外力的冲击",
@@ -694,7 +771,7 @@
             {
               "zh-HK": "甲午戰爭的背景、《馬關條約》對中國政治、外交及經濟的影響（包括列強在華劃分勢力範圍及英國租借新界）。",
               "zh-CN": "甲午战争的背景、《马关条约》对中国政治、外交及经济的影响（包括列强在华划分势力范围及英国租借新界）。",
-              "en": "Background of the First Sino-Japanese War and the Effects of the Treaty of Shimonoseki, including the Lease of the New Territories by Britain."
+              "en": "Background of the First Sino-Japanese War and the Effects of the Treaty of Shimonoseki on China’s Politics, Diplomacy and Economy (including the Scramble for Concession and the Lease of the New Territories by Britain)."
             },
             {
               "zh-HK": "八國聯軍侵華的背景、《辛丑條約》對中國政局的影響。",
@@ -732,8 +809,12 @@
       "id": "republic-of-china",
       "grade": "s3",
       "lessons": 27,
-      "status": "upcoming",
-      "name": { "zh-HK": "中華民國", "zh-CN": "中华民国", "en": "Republic of China" },
+      "status": "available",
+      "name": {
+        "zh-HK": "中華民國",
+        "zh-CN": "中华民国",
+        "en": "Republic of China"
+      },
       "focus": {
         "zh-HK": "中華民國的建立及面對的困難",
         "zh-CN": "中华民国的建立及面对的困难",
@@ -769,7 +850,7 @@
             {
               "zh-HK": "民國時期的社會文化發展（白話文的應用／女權興起／消閒娛樂）。",
               "zh-CN": "民国时期的社会文化发展（白话文的应用／女权兴起／消闲娱乐）。",
-              "en": "Social and Cultural Development in Republican Era."
+              "en": "Social and Cultural Development in Republican Era (The Use of Modern Chinese Writing [Writing Vernacular Chinese] / Rise of Feminism, Leisures and Entertainments)."
             }
           ],
           "hongKong": {
@@ -792,7 +873,7 @@
             {
               "zh-HK": "國共於 1924 至 1937 年由合作到分裂（聯俄容共、清黨、圍剿與長征）到再合作（西安事變）的歷程，兩黨關係轉變的原因及對當時政局發展的影響。",
               "zh-CN": "国共于 1924 至 1937 年由合作到分裂（联俄容共、清党、围剿与长征）到再合作（西安事变）的历程，两党关系转变的原因及对当时政局发展的影响。",
-              "en": "From the First to the Second United Front: KMT–CPC relations from 1924 to 1937."
+              "en": "From the First to the Second United Front: The Relations between KMT and CPC from 1924 to 1937 (Policy of Making Alliance with the Soviet Unions and the Chinese Communists, Purging members of the CPC; Encircling and Suppressing the Communists, the Long March and the Xi’an Incident); Causes and Political Effects of the Changing Relation between KMT and CPC."
             },
             {
               "zh-HK": "1920 年代內地與香港的關係。",
@@ -839,7 +920,11 @@
           "number": 4,
           "maxLessons": 2,
           "kind": "core",
-          "name": { "zh-HK": "國共內戰", "zh-CN": "国共内战", "en": "Chinese Civil War" },
+          "name": {
+            "zh-HK": "國共內戰",
+            "zh-CN": "国共内战",
+            "en": "Chinese Civil War"
+          },
           "expected": [
             {
               "zh-HK": "國共再次分裂、內戰的概況及結果。",
@@ -854,8 +939,12 @@
       "id": "prc",
       "grade": "s3",
       "lessons": 23,
-      "status": "upcoming",
-      "name": { "zh-HK": "中華人民共和國", "zh-CN": "中华人民共和国", "en": "People’s Republic of China (PRC)" },
+      "status": "available",
+      "name": {
+        "zh-HK": "中華人民共和國",
+        "zh-CN": "中华人民共和国",
+        "en": "People’s Republic of China (PRC)"
+      },
       "focus": {
         "zh-HK": "共和國的成立、發展及改革開放",
         "zh-CN": "共和国的成立、发展及改革开放",
@@ -876,7 +965,7 @@
             {
               "zh-HK": "中華人民共和國的成立；1950 至 1953 年間的政治運動；第一個五年計劃的實施；社會主義建設的背景、推行及影響。",
               "zh-CN": "中华人民共和国的成立；1950 至 1953 年间的政治运动；第一个五年计划的实施；社会主义建设的背景、推行及影响。",
-              "en": "Establishment of the PRC; political movements from 1950 to 1953; the First Five-year Plan; Chinese Socialism."
+              "en": "Establishment of the PRC; The Political Movements from 1950 to 1953; The Implementation of the First Five-year Plan; Background, Measures and Consequences of the Chinese Socialism."
             },
             {
               "zh-HK": "「文化大革命」的成因、經過及影響。",
@@ -914,7 +1003,7 @@
             {
               "zh-HK": "改革開放政策的目標、重要措施（農工商業改革、成立經濟特區）、成效及其面對的困難。",
               "zh-CN": "改革开放政策的目标、重要措施（农工商业改革、成立经济特区）、成效及其面对的困难。",
-              "en": "Objectives, Important Measures of the Chinese Economic Reform and its Effectiveness and Difficulties encountered."
+              "en": "Objectives, Important Measures of the Chinese Economic Reform (Agricultural, Industrial and Commercial Reforms, Establishment of the Special Economic Zones) and its Effectiveness and Difficulties encountered."
             },
             {
               "zh-HK": "改革開放以來中國在國際上的角色及地位。",
@@ -929,20 +1018,20 @@
             {
               "zh-HK": "中國與英國就香港前途問題談判的歷程；《基本法》的制定；香港回歸及香港特別行政區的成立和發展概況。",
               "zh-CN": "中国与英国就香港前途问题谈判的历程；《基本法》的制定；香港回归及香港特别行政区的成立和发展概况。",
-              "en": "Negotiation on the Future of Hong Kong, the Enactment of the Basic Law, Handover of Hong Kong, Development of the HKSAR."
+              "en": "Negotiation between China and the United Kingdom on the Future of Hong Kong, the Enactment of the Basic Law, Handover of Hong Kong, Development of the HKSAR."
             }
           ],
           "extended": [
             {
               "zh-HK": "比較改革開放前後人民生活的轉變（衣、食、住、行）。",
               "zh-CN": "比较改革开放前后人民生活的转变（衣、食、住、行）。",
-              "en": "Changes in People’s Livelihood Before and After the Reform and Opening-up."
+              "en": "Changes in People’s Livelihood (Clothing, Food, Living Conditions and Transports) Before and After the Reform and Opening-up."
             }
           ],
           "hongKong": {
             "zh-HK": "改革開放中香港發揮的作用；香港前途談判、《基本法》、回歸及特區發展。",
             "zh-CN": "改革开放中香港发挥的作用；香港前途谈判、《基本法》、回归及特区发展。",
-            "en": "Hong Kong’s role in the Economic Reform; negotiations, the Basic Law, the handover, and HKSAR development."
+            "en": "Hong Kong’s role in the Economic Reform; negotiations on Hong Kong’s future, the Basic Law, the handover, and HKSAR development."
           }
         }
       ]

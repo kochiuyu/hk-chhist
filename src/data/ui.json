@@ -15,8 +15,8 @@
     "en": "Skip to content"
   },
   "navS1": { "zh-HK": "中一", "zh-CN": "中一", "en": "S1" },
-  "navS2": { "zh-HK": "中二（即將推出）", "zh-CN": "中二（即将推出）", "en": "S2 (Coming Soon)" },
-  "navS3": { "zh-HK": "中三（即將推出）", "zh-CN": "中三（即将推出）", "en": "S3 (Coming Soon)" },
+  "navS2": { "zh-HK": "中二", "zh-CN": "中二", "en": "S2" },
+  "navS3": { "zh-HK": "中三", "zh-CN": "中三", "en": "S3" },
   "navTimeline": { "zh-HK": "年表", "zh-CN": "年表", "en": "Timeline" },
   "navFigures": { "zh-HK": "人物", "zh-CN": "人物", "en": "Figures" },
   "navGlossary": { "zh-HK": "詞彙", "zh-CN": "词汇", "en": "Glossary" },
@@ -33,11 +33,13 @@
     "en": "Chinese History (S1–S3)"
   },
   "homeLede": {
-    "zh-HK": "本網站按教育局《中國歷史科課程大綱（中一至中三）(2019)》及《課程指引》編寫，以九個歷史時期為經，並從政治演變、文化特色、香港發展三個學習層面整理初中中國歷史。現已推出中一完整溫習內容。",
-    "zh-CN": "本网站按教育局《中国历史科课程大纲（中一至中三）(2019)》及《课程指引》编写，以九个历史时期为经，并从政治演变、文化特色、香港发展三个学习层面整理初中中国历史。现已推出中一完整温习内容。",
-    "en": "This site follows the EDB Chinese History Curriculum Framework (S1–S3) (2019) and the Curriculum Guide. Content is organised by nine historical periods and the three strands of political change, cultural features, and Hong Kong development. The full S1 track is now available."
+    "zh-HK": "本網站按教育局《中國歷史科課程大綱（中一至中三）(2019)》及《課程指引》編寫，以九個歷史時期為經，並從政治演變、文化特色、香港發展三個學習層面整理初中中國歷史。中一、中二、中三完整溫習內容均已推出。",
+    "zh-CN": "本网站按教育局《中国历史科课程大纲（中一至中三）(2019)》及《课程指引》编写，以九个历史时期为经，并从政治演变、文化特色、香港发展三个学习层面整理初中中国历史。中一、中二、中三完整温习内容均已推出。",
+    "en": "This site follows the EDB Chinese History Curriculum Framework (S1–S3) (2019) and the Curriculum Guide. Content is organised by nine historical periods and the three strands of political change, cultural features, and Hong Kong development. The full S1, S2 and S3 tracks are now available."
   },
   "startS1": { "zh-HK": "開始中一溫習", "zh-CN": "开始中一温习", "en": "Start S1 revision" },
+  "startS2": { "zh-HK": "開始中二溫習", "zh-CN": "开始中二温习", "en": "Start S2 revision" },
+  "startS3": { "zh-HK": "開始中三溫習", "zh-CN": "开始中三温习", "en": "Start S3 revision" },
   "viewCurriculum": { "zh-HK": "查看課程架構", "zh-CN": "查看课程架构", "en": "View the curriculum outline" },
   "ninePeriods": { "zh-HK": "九個歷史時期", "zh-CN": "九个历史时期", "en": "Nine historical periods" },
   "threeStrands": { "zh-HK": "三個學習層面", "zh-CN": "三个学习层面", "en": "Three learning strands" },
@@ -79,6 +81,7 @@
     "zh-CN": "此图为温习用示意图，只标示课题相关的方位与路线，并非按比例绘制的历史疆界图。",
     "en": "This is a schematic study diagram. It marks places and routes relevant to the topic and is not a to-scale map of historical borders."
   },
+  "filterGrade": { "zh-HK": "年級", "zh-CN": "年级", "en": "Grade" },
   "filterPeriod": { "zh-HK": "歷史時期", "zh-CN": "历史时期", "en": "Period" },
   "filterStrand": { "zh-HK": "學習層面", "zh-CN": "学习层面", "en": "Strand" },
   "filterAll": { "zh-HK": "全部", "zh-CN": "全部", "en": "All" },
@@ -101,6 +104,16 @@
     "zh-HK": "中一包括四個歷史時期、十三個課題，建議課節共 50 節。以下筆記對應教育局預期學習內容，並標示延伸部分、選教課題及香港發展。",
     "zh-CN": "中一包括四个历史时期、十三个课题，建议课节共 50 节。以下笔记对应教育局预期学习内容，并标示延伸部分、选教课题及香港发展。",
     "en": "S1 covers four historical periods and thirteen topics, with 50 suggested lessons. These notes follow the EDB expected learning content and label the Extended Part, elective topics, and Hong Kong development."
+  },
+  "s2Intro": {
+    "zh-HK": "中二包括宋元、明、清三個歷史時期、八個課題，建議課節共 50 節。以下筆記對應教育局預期學習內容，並標示延伸部分、選教課題及香港發展。",
+    "zh-CN": "中二包括宋元、明、清三个历史时期、八个课题，建议课节共 50 节。以下笔记对应教育局预期学习内容，并标示延伸部分、选教课题及香港发展。",
+    "en": "S2 covers the Song-Yuan, Ming and Qing periods and eight topics, with 50 suggested lessons. These notes follow the EDB expected learning content and label the Extended Part, elective topics, and Hong Kong development."
+  },
+  "s3Intro": {
+    "zh-HK": "中三包括中華民國、中華人民共和國兩個歷史時期、六個課題，建議課節共 50 節。以下筆記對應教育局預期學習內容，並標示延伸部分及香港發展。",
+    "zh-CN": "中三包括中华民国、中华人民共和国两个历史时期、六个课题，建议课节共 50 节。以下笔记对应教育局预期学习内容，并标示延伸部分及香港发展。",
+    "en": "S3 covers the Republic of China and the People’s Republic of China, with six topics and 50 suggested lessons. These notes follow the EDB expected learning content and label the Extended Part and Hong Kong development."
   },
   "upcomingIntro": {
     "zh-HK": "以下列出教育局課程大綱的官方時期、課題、課節上限及香港發展主題。完整溫習筆記與自測即將推出。",
@@ -132,25 +145,27 @@
   "topics": { "zh-HK": "課題", "zh-CN": "课题", "en": "Topics" },
   "openPeriod": { "zh-HK": "進入時期", "zh-CN": "进入时期", "en": "Open period" },
   "allS1Quiz": { "zh-HK": "中一綜合自測", "zh-CN": "中一综合自测", "en": "S1 mixed self-check" },
+  "allS2Quiz": { "zh-HK": "中二綜合自測", "zh-CN": "中二综合自测", "en": "S2 mixed self-check" },
+  "allS3Quiz": { "zh-HK": "中三綜合自測", "zh-CN": "中三综合自测", "en": "S3 mixed self-check" },
   "revisionIntro": {
-    "zh-HK": "選擇課題或時期自測。每題先選答案，再按「核對答案」。說明會連回相關溫習筆記。錯題可稍後重溫。",
-    "zh-CN": "选择课题或时期自测。每题先选答案，再按「核对答案」。说明会连回相关温习笔记。错题可稍后重温。",
-    "en": "Choose a topic or period self-check. Select an option, then Check Answer. Each explanation links back to the related study notes. Missed questions can be retried later."
+    "zh-HK": "選擇年級、課題或時期自測。每題先選答案，再按「核對答案」。說明會連回相關溫習筆記。錯題可稍後重溫，進度保存在此裝置。",
+    "zh-CN": "选择年级、课题或时期自测。每题先选答案，再按「核对答案」。说明会连回相关温习笔记。错题可稍后重温，进度保存在此装置。",
+    "en": "Choose a grade, topic or period self-check. Select an option, then Check Answer. Each explanation links back to the related study notes. Missed questions can be retried later, and progress stays on this device."
   },
   "timelineIntro": {
-    "zh-HK": "中一總年表可按歷史時期及學習層面篩選。年份採用通行教科書的常用紀年，並以「約」標示史前及早期國家的約略年代。",
-    "zh-CN": "中一总年表可按历史时期及学习层面筛选。年份采用通行教科书的常用纪年，并以「约」标示史前及早期国家的约略年代。",
-    "en": "The S1 master timeline can be filtered by period and strand. Dates follow commonly used textbook chronology, with “c.” for prehistoric and early-state approximations."
+    "zh-HK": "中一至中三總年表可按年級、歷史時期及學習層面篩選。年份採用通行教科書的常用紀年，並以「約」標示約略年代。",
+    "zh-CN": "中一至中三总年表可按年级、历史时期及学习层面筛选。年份采用通行教科书的常用纪年，并以「约」标示约略年代。",
+    "en": "The S1–S3 master timeline can be filtered by grade, period and strand. Dates follow commonly used textbook chronology, with “c.” for approximate years."
   },
   "figuresIntro": {
-    "zh-HK": "人物目錄收錄課程大綱點名的中一歷史人物，包括延伸部分的人物個案。可按時期篩選。",
-    "zh-CN": "人物目录收录课程大纲点名的中一历史人物，包括延伸部分的人物个案。可按时期筛选。",
-    "en": "The directory lists S1 historical figures named in the syllabus, including Extended Part case studies. Filter by period."
+    "zh-HK": "人物目錄收錄課程大綱點名或課題核心的中一至中三歷史人物，包括延伸部分。可按年級、時期及學習層面篩選。",
+    "zh-CN": "人物目录收录课程大纲点名或课题核心的中一至中三历史人物，包括延伸部分。可按年级、时期及学习层面筛选。",
+    "en": "The directory lists S1–S3 historical figures named in the syllabus or central to a topic, including the Extended Part. Filter by grade, period and strand."
   },
   "glossaryIntro": {
-    "zh-HK": "詞彙表收錄中一常用歷史詞語，可搜尋及按時期篩選。",
-    "zh-CN": "词汇表收录中一常用历史词语，可搜索并按时期筛选。",
-    "en": "The glossary lists standard S1 Chinese History terms. Search and filter by period."
+    "zh-HK": "詞彙表收錄中一至中三常用歷史詞語，可搜尋，並按年級、時期及學習層面篩選。",
+    "zh-CN": "词汇表收录中一至中三常用历史词语，可搜索，并按年级、时期及学习层面筛选。",
+    "en": "The glossary lists standard S1–S3 Chinese History terms. Search and filter by grade, period and strand."
   },
   "breadcrumbHome": { "zh-HK": "首頁", "zh-CN": "首页", "en": "Home" },
   "s1": { "zh-HK": "中一", "zh-CN": "中一", "en": "S1" },
@@ -161,5 +176,6 @@
     "zh-CN": "每年约 50 节，三年共 150 节。",
     "en": "About 50 lessons each year; 150 lessons across three years."
   },
-  "resultCount": { "zh-HK": "顯示項目", "zh-CN": "显示项目", "en": "Items shown" }
+  "resultCount": { "zh-HK": "顯示項目", "zh-CN": "显示项目", "en": "Items shown" },
+  "questions": { "zh-HK": "題", "zh-CN": "题", "en": "questions" }
 }

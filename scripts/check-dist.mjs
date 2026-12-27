@@ -24,9 +24,18 @@ if (!existsSync(DIST)) {
 }
 
 const curriculum = JSON.parse(readFileSync('src/data/curriculum.json', 'utf8'));
-const figures = JSON.parse(readFileSync('src/data/s1/figures.json', 'utf8'));
-const quizzes = JSON.parse(readFileSync('src/data/s1/quizzes.json', 'utf8'));
-const s1 = curriculum.periods.filter((period) => period.grade === 's1');
+const figures = [
+  ...JSON.parse(readFileSync('src/data/s1/figures.json', 'utf8')),
+  ...JSON.parse(readFileSync('src/data/s2/figures.json', 'utf8')),
+  ...JSON.parse(readFileSync('src/data/s3/figures.json', 'utf8')),
+];
+const quizzes = {
+  sets: [
+    ...JSON.parse(readFileSync('src/data/s1/quizzes.json', 'utf8')).sets,
+    ...JSON.parse(readFileSync('src/data/s2/quizzes.json', 'utf8')).sets,
+    ...JSON.parse(readFileSync('src/data/s3/quizzes.json', 'utf8')).sets,
+  ],
+};
 
 const localePrefixes = ['', 'zh-cn/', 'en/'];
 const expected = [];
@@ -39,9 +48,9 @@ for (const prefix of localePrefixes) {
   expected.push(`${prefix}figures/`);
   expected.push(`${prefix}glossary/`);
   expected.push(`${prefix}revision/`);
-  for (const period of s1) {
-    expected.push(`${prefix}s1/${period.id}/`);
-    for (const topic of period.topics) expected.push(`${prefix}s1/${period.id}/${topic.id}/`);
+  for (const period of curriculum.periods) {
+    expected.push(`${prefix}${period.grade}/${period.id}/`);
+    for (const topic of period.topics) expected.push(`${prefix}${period.grade}/${period.id}/${topic.id}/`);
   }
   for (const figure of figures) expected.push(`${prefix}figures/${figure.id}/`);
   for (const set of quizzes.sets) expected.push(`${prefix}revision/${set.id}/`);

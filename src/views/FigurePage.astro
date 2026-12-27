@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
-import { getFigure, getPeriod, getTopic, uiText } from '../lib/data';
+import { getFigure, getPeriod, getTopic, topicPath, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
 interface Props {
@@ -21,7 +21,7 @@ const period = getPeriod(figure.periodId);
     { href: localeHref(locale, 'figures', base), label: uiText('navFigures', locale) },
     { label: figure.name[locale] },
   ]} />
-  <p class="kicker">{period.name[locale]}</p>
+  <p class="kicker">{uiText(period.grade, locale)} · {period.name[locale]}</p>
   <h1>{figure.name[locale]}</h1>
   {figure.extended && <p><span class="badge ext">{uiText('extended', locale)} · {uiText('caseStudy', locale)}</span></p>}
   <div class="facts">
@@ -33,7 +33,7 @@ const period = getPeriod(figure.periodId);
   <ul>
     {figure.topicIds.map((topicId) => {
       const topic = getTopic(figure.periodId, topicId);
-      return <li><a href={localeHref(locale, `s1/${figure.periodId}/${topicId}`, base)}>{topic.name[locale]}</a></li>;
+      return <li><a href={localeHref(locale, topicPath(figure.periodId, topicId), base)}>{topic.name[locale]}</a></li>;
     })}
   </ul>
 </Base>

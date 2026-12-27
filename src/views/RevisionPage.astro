@@ -2,12 +2,18 @@
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
-import { s1QuizSets, uiText } from '../lib/data';
+import { allQuizSets, curriculum, getPeriod, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const base = import.meta.env.BASE_URL;
+
+function setGrade(set: (typeof allQuizSets)[number]): string {
+  if (set.kind === 's1' || set.kind === 's2' || set.kind === 's3') return set.kind;
+  if (set.periodId) return getPeriod(set.periodId).grade;
+  return 'all';
+}
 ---
 
 <Base locale={locale} current="revision" title={`${uiText('navRevision', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('revisionIntro', locale)}>
@@ -22,14 +28,34 @@ const base = import.meta.env.BASE_URL;
       <button type="button" class="secondary" data-clear-progress>{uiText('clearProgress', locale)}</button>
     </p>
   </div>
-  <ul class="grid">
-    {s1QuizSets.map((set) => (
-      <li>
-        <a class="card" href={localeHref(locale, `revision/${set.id}`, base)}>
-          <h2>{set.title[locale]}</h2>
-          <p>{set.questionIds.length}</p>
-        </a>
-      </li>
-    ))}
-  </ul>
+  <div data-filter-root>
+    <form class="filters no-print">
+      <div>
+        <label for="revision-grade">{uiText('filterGrade', locale)}</label>
+        <select id="revision-grade" data-filter="grade">
+          <option value="all">{uiText('filterAll', locale)}</option>
+          {curriculum.grades.map((grade) => <option value={grade.id}>{grade.name[locale]}</option>)}
+        </select>
+      </div>
+      <div>
+        <label for="revision-period">{uiText('filterPeriod', locale)}</label>
+        <select id="revision-period" data-filter="period">
+          <option value="all">{uiText('filterAll', locale)}</option>
+          {curriculum.periods.map((period) => <option value={period.id}>{period.name[locale]}</option>)}
+        </select>
+      </div>
+      <p class="note">{uiText('resultCount', locale)}: <span data-count>{allQuizSets.length}</span></p>
+    </form>
+    <ul class="grid">
+      {allQuizSets.map((set) => (
+        <li data-item data-grade={setGrade(set)} data-period={set.periodId || 'all'} data-search={set.title[locale]}>
+          <a class="card" href={localeHref(locale, `revision/${set.id}`, base)}>
+            <h2>{set.title[locale]}</h2>
+            <p>{set.questionIds.length} {uiText('questions', locale)}</p>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p data-empty hidden>{uiText('noResults', locale)}</p>
+  </div>
 </Base>

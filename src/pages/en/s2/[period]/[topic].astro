@@ -1,0 +1,13 @@
+---
+import TopicPage from '../../../../views/TopicPage.astro';
+import { periodsByGrade } from '../../../../lib/data';
+
+export function getStaticPaths() {
+  return periodsByGrade('s2').flatMap((period) =>
+    period.topics.map((topic) => ({ params: { period: period.id, topic: topic.id } })),
+  );
+}
+
+const { period, topic } = Astro.params;
+---
+<TopicPage locale="en" periodId={period!} topicId={topic!} />

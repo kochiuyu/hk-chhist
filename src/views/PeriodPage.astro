@@ -6,13 +6,13 @@ import TimelineList from '../components/TimelineList.astro';
 import QuizBlock from '../components/QuizBlock.astro';
 import { localeHref } from '../lib/i18n';
 import {
+  allFigures,
+  allTimeline,
   getPeriod,
+  getPeriodContent,
   getQuizSet,
-  getS1PeriodContent,
   periodQuizId,
   questionsForSet,
-  s1Figures,
-  s1Timeline,
   uiText,
 } from '../lib/data';
 import type { Locale } from '../lib/types';
@@ -25,18 +25,19 @@ interface Props {
 const { locale, periodId } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const period = getPeriod(periodId);
-const content = getS1PeriodContent(periodId);
-const events = s1Timeline.filter((event) => event.periodId === periodId);
-const figures = s1Figures.filter((figure) => figure.periodId === periodId);
+const content = getPeriodContent(periodId);
+const events = allTimeline.filter((event) => event.periodId === periodId).sort((a, b) => a.year - b.year);
+const figures = allFigures.filter((figure) => figure.periodId === periodId);
 const quiz = getQuizSet(periodQuizId(periodId));
+const gradeLabel = uiText(period.grade, locale);
 ---
 
-<Base locale={locale} current="s1" title={`${period.name[locale]} · ${uiText('siteTitle', locale)}`} description={content.overview[locale]}>
+<Base locale={locale} current={period.grade} title={`${period.name[locale]} · ${uiText('siteTitle', locale)}`} description={content.overview[locale]}>
   <Crumbs locale={locale} items={[
-    { href: localeHref(locale, 's1', base), label: uiText('s1', locale) },
+    { href: localeHref(locale, period.grade, base), label: gradeLabel },
     { label: period.name[locale] },
   ]} />
-  <p class="kicker">{uiText('s1', locale)} · {period.lessons} {uiText('lessons', locale)}</p>
+  <p class="kicker">{gradeLabel} · {period.lessons} {uiText('lessons', locale)}</p>
   <h1>{period.name[locale]}</h1>
   <p class="lede">{content.overview[locale]}</p>
   <p class="note">{uiText('learningFocus', locale)}：{period.focus[locale]}</p>
@@ -51,10 +52,10 @@ const quiz = getQuizSet(periodQuizId(periodId));
   <ul class="grid">
     {period.topics.map((topic) => (
       <li>
-        <a class="card" href={localeHref(locale, `s1/${period.id}/${topic.id}`, base)}>
+        <a class="card" href={localeHref(locale, `${period.grade}/${period.id}/${topic.id}`, base)}>
           <h3>{topic.number}. {topic.name[locale]}</h3>
           <p>{uiText('maxLessons', locale)} {topic.maxLessons} {uiText('lessons', locale)}</p>
-          {topic.kind === 'elective' && <span class="badge">{uiText('elective', locale)}</span>}
+          {(topic.kind === 'elective' || topic.electives) && <span class="badge">{uiText('elective', locale)}</span>}
           {topic.extended && <span class="badge ext">{uiText('extended', locale)}</span>}
           {topic.hongKong && <span class="badge hk">{uiText('hongKong', locale)}</span>}
         </a>

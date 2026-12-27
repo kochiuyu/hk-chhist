@@ -2,12 +2,12 @@
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import TimelineList from '../components/TimelineList.astro';
-import { s1Timeline, uiText } from '../lib/data';
+import { allTimeline, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
-const events = [...s1Timeline].sort((a, b) => a.year - b.year);
+const events = [...allTimeline].sort((a, b) => a.year - b.year);
 ---
 
 <Base locale={locale} current="timeline" title={`${uiText('navTimeline', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('timelineIntro', locale)}>
