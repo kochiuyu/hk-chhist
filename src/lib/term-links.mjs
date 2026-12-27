@@ -5,7 +5,7 @@
  * @param {import('./types').Locale} locale
  */
 export function linkTerms(section, locale) {
-  const remaining = new Map(Object.entries(section.terms));
+  const remaining = new Map(Object.entries(section.terms ?? {}));
   const paragraphs = section.body.map((paragraph) => {
     const text = paragraph[locale];
     const matches = [];

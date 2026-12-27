@@ -1,6 +1,6 @@
+import { linkTerms } from '../src/lib/term-links.mjs';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { linkTerms } from '../src/lib/term-links.mjs';
 
 const LOCALES = ['zh-HK', 'zh-CN', 'en'];
 const errors = [];
@@ -40,27 +40,35 @@ function walkFiles(dir, acc = []) {
   return acc;
 }
 
+function loadGrade(grade) {
+  return {
+    periods: readJson(`src/data/${grade}/periods.json`),
+    topics: readJson(`src/data/${grade}/topics.json`),
+    figures: readJson(`src/data/${grade}/figures.json`),
+    glossary: readJson(`src/data/${grade}/glossary.json`),
+    timeline: readJson(`src/data/${grade}/timeline.json`),
+    quizzes: readJson(`src/data/${grade}/quizzes.json`),
+  };
+}
+
 const curriculum = readJson('src/data/curriculum.json');
 const ui = readJson('src/data/ui.json');
-const periods = readJson('src/data/s1/periods.json');
-const topics = readJson('src/data/s1/topics.json');
-const figures = readJson('src/data/s1/figures.json');
-const glossary = readJson('src/data/s1/glossary.json');
-const timeline = readJson('src/data/s1/timeline.json');
-const localSources = readJson('src/data/s1/local-sources.json');
-const atlas = readJson('src/data/s1/maps.json');
-const quizzes = readJson('src/data/s1/quizzes.json');
+const grades = {
+  s1: loadGrade('s1'),
+  s2: loadGrade('s2'),
+  s3: loadGrade('s3'),
+};
 
 walkLocalized(curriculum, 'curriculum');
 walkLocalized(ui, 'ui');
-walkLocalized(periods, 's1.periods');
-walkLocalized(topics, 's1.topics');
-walkLocalized(figures, 's1.figures');
-walkLocalized(glossary, 's1.glossary');
-walkLocalized(timeline, 's1.timeline');
-walkLocalized(localSources, 's1.local-sources');
-walkLocalized(atlas, 's1.maps');
-walkLocalized(quizzes, 's1.quizzes');
+for (const grade of ['s1', 's2', 's3']) {
+  walkLocalized(grades[grade].periods, `${grade}.periods`);
+  walkLocalized(grades[grade].topics, `${grade}.topics`);
+  walkLocalized(grades[grade].figures, `${grade}.figures`);
+  walkLocalized(grades[grade].glossary, `${grade}.glossary`);
+  walkLocalized(grades[grade].timeline, `${grade}.timeline`);
+  walkLocalized(grades[grade].quizzes, `${grade}.quizzes`);
+}
 
 if (curriculum.sources.frameworkBilingual !== 'https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/references-and-resources/chinese-history/chinese_history_framework_bilingual_r.pdf') {
   fail('curriculum framework URL mismatch');
@@ -78,6 +86,7 @@ const expectedStrands = {
 };
 for (const grade of curriculum.grades) {
   if (grade.lessons !== 50) fail(`${grade.id} lessons must be 50`);
+  if (grade.status !== 'available') fail(`${grade.id} should be available`);
   for (const strand of ['political', 'cultural', 'hongkong']) {
     if (grade.strandLessons[strand] !== expectedStrands[grade.id][strand]) {
       fail(`${grade.id} ${strand} lessons mismatch`);
@@ -85,26 +94,83 @@ for (const grade of curriculum.grades) {
   }
 }
 
-const s1 = curriculum.periods.filter((period) => period.grade === 's1');
-if (s1.length !== 4) fail(`S1 must have 4 periods, got ${s1.length}`);
-const s1TopicCount = s1.reduce((sum, period) => sum + period.topics.length, 0);
-if (s1TopicCount !== 13) fail(`S1 must have 13 topics, got ${s1TopicCount}`);
-
-const expectedS1 = {
-  'prehistoric-xia-shang-zhou': { lessons: 10, topics: 3 },
-  'qin-han': { lessons: 14, topics: 2 },
-  'three-kingdoms-jin-nb': { lessons: 10, topics: 3 },
-  'sui-tang': { lessons: 16, topics: 5 },
+const expectedPeriods = {
+  s1: {
+    'prehistoric-xia-shang-zhou': { lessons: 10, topics: 3 },
+    'qin-han': { lessons: 14, topics: 2 },
+    'three-kingdoms-jin-nb': { lessons: 10, topics: 3 },
+    'sui-tang': { lessons: 16, topics: 5 },
+  },
+  s2: {
+    'song-yuan': { lessons: 15, topics: 3 },
+    ming: { lessons: 10, topics: 2 },
+    qing: { lessons: 25, topics: 3 },
+  },
+  s3: {
+    'republic-of-china': { lessons: 27, topics: 4 },
+    prc: { lessons: 23, topics: 2 },
+  },
 };
-for (const period of s1) {
-  const spec = expectedS1[period.id];
-  if (!spec) fail(`unexpected S1 period ${period.id}`);
-  else {
-    if (period.lessons !== spec.lessons) fail(`${period.id} lesson cap ${period.lessons} != ${spec.lessons}`);
-    if (period.topics.length !== spec.topics) fail(`${period.id} topic count mismatch`);
+
+const expectedTopics = {
+  'origin-of-chinese-ethnicities': { maxLessons: 3, name: '中華民族與早期國家的起源' },
+  'western-zhou-feudal': { maxLessons: 3, name: '西周的封建' },
+  'spring-autumn-warring-states': { maxLessons: 4, name: '春秋戰國時期的變局' },
+  'qin-unification': { maxLessons: 5, name: '秦朝的統一、統治措施及衰亡' },
+  'han-politics-exchange': { maxLessons: 9, name: '兩漢的政治發展與中外文化交流' },
+  'wei-jin-division': { maxLessons: 4, name: '魏晉南北朝的分裂與政權的更替' },
+  'north-politics-jiangnan': { maxLessons: 4, name: '北方政局與江南地區的開發' },
+  'wei-jin-culture': { maxLessons: 2, name: '魏晉南北朝的社會文化發展' },
+  'sui-kaihuang': { maxLessons: 3, name: '隋朝的統一與開皇之治' },
+  'sui-grand-canal': { maxLessons: 2, name: '隋代大運河的開通與作用' },
+  'tang-founding-prosperity': { maxLessons: 3, name: '唐的建國與盛世' },
+  'an-lushan-tang-decline': { maxLessons: 5, name: '安史之亂與唐的衰亡' },
+  'tang-open-society': { maxLessons: 3, name: '開放的唐朝社會' },
+  'five-dynasties-song-unification': { maxLessons: 3, name: '五代的興替與宋的統一' },
+  'song-politics-economy': { maxLessons: 8, name: '兩宋政治及經濟的發展' },
+  'yuan-governance': { maxLessons: 4, name: '元朝的統治' },
+  'ming-autocracy': { maxLessons: 4, name: '明代的君主集權政治' },
+  'ming-rise-fall': { maxLessons: 6, name: '明代國勢的張弛' },
+  'qing-multiethnic': { maxLessons: 7, name: '清朝與統一多民族國家的鞏固與發展' },
+  'qing-external-internal': { maxLessons: 13, name: '外力衝擊與內憂' },
+  'late-qing-reforms': { maxLessons: 5, name: '清廷的圖強' },
+  'xinhai-early-republic': { maxLessons: 13, name: '辛亥革命與民初政局' },
+  'kmt-cpc-relations': { maxLessons: 5, name: '國共合作與分裂' },
+  'anti-japanese-war': { maxLessons: 7, name: '日本侵華與抗日戰爭' },
+  'civil-war': { maxLessons: 2, name: '國共內戰' },
+  'prc-to-1978': { maxLessons: 13, name: '建國至 1978 年間的內政與外交' },
+  'reform-opening': { maxLessons: 10, name: '改革開放政策' },
+};
+
+for (const gradeId of ['s1', 's2', 's3']) {
+  const periods = curriculum.periods.filter((period) => period.grade === gradeId);
+  const spec = expectedPeriods[gradeId];
+  if (periods.length !== Object.keys(spec).length) fail(`${gradeId} period count mismatch`);
+  for (const period of periods) {
+    const periodSpec = spec[period.id];
+    if (!periodSpec) fail(`unexpected ${gradeId} period ${period.id}`);
+    else {
+      if (period.lessons !== periodSpec.lessons) fail(`${period.id} lesson cap ${period.lessons} != ${periodSpec.lessons}`);
+      if (period.topics.length !== periodSpec.topics) fail(`${period.id} topic count mismatch`);
+    }
+    if (period.status !== 'available') fail(`${period.id} should be available`);
+    for (const topic of period.topics) {
+      const topicSpec = expectedTopics[topic.id];
+      if (!topicSpec) fail(`unexpected topic ${topic.id}`);
+      else {
+        if (topic.maxLessons !== topicSpec.maxLessons) fail(`${topic.id} maxLessons mismatch`);
+        if (topic.name['zh-HK'] !== topicSpec.name) fail(`${topic.id} official zh-HK title mismatch`);
+      }
+    }
   }
-  if (period.status !== 'available') fail(`${period.id} should be available`);
 }
+
+const s1 = curriculum.periods.filter((period) => period.grade === 's1');
+const s2 = curriculum.periods.filter((period) => period.grade === 's2');
+const s3 = curriculum.periods.filter((period) => period.grade === 's3');
+if (s1.reduce((sum, period) => sum + period.topics.length, 0) !== 13) fail('S1 must have 13 topics');
+if (s2.reduce((sum, period) => sum + period.topics.length, 0) !== 8) fail('S2 must have 8 topics');
+if (s3.reduce((sum, period) => sum + period.topics.length, 0) !== 6) fail('S3 must have 6 topics');
 
 const culture = s1.find((period) => period.id === 'three-kingdoms-jin-nb')?.topics.find((topic) => topic.id === 'wei-jin-culture');
 if (!culture || culture.kind !== 'elective' || culture.electiveChoose !== 2 || culture.electives?.length !== 2) {
@@ -114,15 +180,23 @@ const openTang = s1.find((period) => period.id === 'sui-tang')?.topics.find((top
 if (!openTang || openTang.kind !== 'elective' || openTang.electiveChoose !== 3 || openTang.electives?.length !== 3) {
   fail('Tang open society must be 三選一 with three electives');
 }
+const mingRise = s2.find((period) => period.id === 'ming')?.topics.find((topic) => topic.id === 'ming-rise-fall');
+if (!mingRise || mingRise.electiveChoose !== 2 || mingRise.electives?.length !== 2) {
+  fail('Ming rise and fall must offer 二選一 Great Wall / Beijing');
+}
 
 const extendedIds = [
   ['spring-autumn-warring-states', '人物個案研習'],
   ['han-politics-exchange', '道教的形成'],
   ['wei-jin-division', '南方水軍與北方騎兵'],
   ['tang-founding-prosperity', '武后施政'],
+  ['song-politics-economy', '邊疆民族政權'],
+  ['yuan-governance', '重要發明西傳'],
+  ['ming-rise-fall', '基督宗教再度來華'],
+  ['reform-opening', '衣、食、住、行'],
 ];
 for (const [topicId, needle] of extendedIds) {
-  const topic = s1.flatMap((period) => period.topics).find((item) => item.id === topicId);
+  const topic = curriculum.periods.flatMap((period) => period.topics).find((item) => item.id === topicId);
   if (!topic?.extended?.some((item) => item['zh-HK'].includes(needle))) {
     fail(`extended label missing for ${topicId}: ${needle}`);
   }
@@ -132,23 +206,119 @@ const qin = s1.find((period) => period.id === 'qin-han')?.topics.find((topic) =>
 if (!qin?.hongKong?.['zh-HK']?.includes('香港正式成為中國版圖的一部分')) fail('Qin Hong Kong development label missing');
 if (!openTang?.hongKong) fail('Tang open society Hong Kong callout missing');
 
-for (const period of curriculum.periods.filter((item) => item.grade !== 's1')) {
-  if (period.status !== 'upcoming') fail(`${period.id} should be upcoming`);
+const hkNeedles = [
+  ['song-politics-economy', '製鹽業'],
+  ['qing-multiethnic', '遷界'],
+  ['qing-external-internal', '香港島'],
+  ['qing-external-internal', '新界'],
+  ['xinhai-early-republic', '香港在革命運動中的角色'],
+  ['kmt-cpc-relations', '1920 年代內地與香港的關係'],
+  ['anti-japanese-war', '香港的淪陷'],
+  ['prc-to-1978', '建國以來內地與香港的關係'],
+  ['reform-opening', '改革開放中香港發揮的作用'],
+  ['reform-opening', '基本法'],
+];
+for (const [topicId, needle] of hkNeedles) {
+  const topic = curriculum.periods.flatMap((period) => period.topics).find((item) => item.id === topicId);
+  const hay = `${topic?.hongKong?.['zh-HK'] || ''} ${topic?.expected?.map((item) => item['zh-HK']).join(' ') || ''}`;
+  if (!hay.includes(needle)) fail(`Hong Kong development label missing for ${topicId}: ${needle}`);
 }
 
-if (periods.length !== 4) fail('s1/periods.json must have 4 periods');
-if (topics.length !== 13) fail('s1/topics.json must have 13 topics');
+const songPolicy = s2.find((period) => period.id === 'song-yuan')?.topics.find((topic) => topic.id === 'five-dynasties-song-unification');
+if (!songPolicy?.expected?.some((item) => item['zh-HK'].includes('強幹弱枝') || item['zh-HK'].includes('強榦弱枝'))) {
+  fail('Song founding policy label missing');
+}
 
+function validateGrade(gradeId) {
+  const data = grades[gradeId];
+  const periods = curriculum.periods.filter((period) => period.grade === gradeId);
+  const expectedPeriodCount = Object.keys(expectedPeriods[gradeId]).length;
+  const expectedTopicCount = periods.reduce((sum, period) => sum + period.topics.length, 0);
+  if (data.periods.length !== expectedPeriodCount) fail(`${gradeId}/periods.json must have ${expectedPeriodCount} periods`);
+  if (data.topics.length !== expectedTopicCount) fail(`${gradeId}/topics.json must have ${expectedTopicCount} topics`);
+
+  const curriculumTopicIds = new Set(periods.flatMap((period) => period.topics.map((topic) => topic.id)));
+  for (const topic of data.topics) {
+    if (!curriculumTopicIds.has(topic.id)) fail(`topic content ${topic.id} not in curriculum`);
+    const period = periods.find((item) => item.id === topic.periodId);
+    if (!period?.topics.some((item) => item.id === topic.id)) fail(`topic ${topic.id} period mismatch`);
+    if (!topic.sections?.length) fail(`topic ${topic.id} has no study sections`);
+    if (!topic.keyPoints?.length) fail(`topic ${topic.id} has no key points`);
+  }
+  for (const id of curriculumTopicIds) {
+    if (!data.topics.some((topic) => topic.id === id)) fail(`missing study notes for ${id}`);
+  }
+  for (const period of periods) {
+    const content = data.periods.find((item) => item.id === period.id);
+    if (!content) fail(`missing period content for ${period.id}`);
+    else if (!content.mapId) fail(`period ${period.id} missing mapId`);
+  }
+
+  const sectionIds = new Map(data.topics.map((topic) => [topic.id, new Set(topic.sections.map((section) => section.id))]));
+  const periodIds = new Set(periods.map((period) => period.id));
+
+  for (const figure of data.figures) {
+    if (!periodIds.has(figure.periodId)) fail(`figure ${figure.id} unknown period`);
+    for (const topicId of figure.topicIds) {
+      if (!curriculumTopicIds.has(topicId)) fail(`figure ${figure.id} unknown topic ${topicId}`);
+    }
+  }
+  for (const term of data.glossary) {
+    if (!periodIds.has(term.periodId)) fail(`glossary ${term.id} unknown period`);
+    for (const topicId of term.topicIds || []) {
+      if (!curriculumTopicIds.has(topicId)) fail(`glossary ${term.id} unknown topic ${topicId}`);
+    }
+  }
+  for (const event of data.timeline) {
+    if (!periodIds.has(event.periodId)) fail(`timeline ${event.id} unknown period`);
+    if (!['political', 'cultural', 'hongkong'].includes(event.strand)) fail(`timeline ${event.id} bad strand`);
+    if (event.topicId && !curriculumTopicIds.has(event.topicId)) fail(`timeline ${event.id} unknown topic`);
+  }
+
+  const questions = new Map(data.quizzes.questions.map((question) => [question.id, question]));
+  for (const question of data.quizzes.questions) {
+    if (!curriculumTopicIds.has(question.topicId)) fail(`quiz ${question.id} unknown topicId`);
+    if (!periodIds.has(question.periodId)) fail(`quiz ${question.id} unknown periodId`);
+    if (!Number.isInteger(question.answer) || question.answer < 0 || question.answer >= question.options.length) {
+      fail(`quiz ${question.id} invalid answer index`);
+    }
+    if (!sectionIds.get(question.topicId)?.has(question.noteAnchor)) {
+      fail(`quiz ${question.id} noteAnchor ${question.noteAnchor} missing`);
+    }
+  }
+  for (const set of data.quizzes.sets) {
+    for (const id of set.questionIds) {
+      if (!questions.has(id)) fail(`quiz set ${set.id} unknown question ${id}`);
+    }
+  }
+  for (const topicId of curriculumTopicIds) {
+    if (!data.quizzes.sets.some((set) => set.id === `topic-${topicId}`)) fail(`missing topic quiz ${topicId}`);
+  }
+  for (const period of periods) {
+    if (!data.quizzes.sets.some((set) => set.id === `period-${period.id}`)) fail(`missing period quiz ${period.id}`);
+  }
+  if (!data.quizzes.sets.some((set) => set.id === `${gradeId}-mixed` && set.kind === gradeId)) {
+    fail(`missing mixed quiz ${gradeId}-mixed`);
+  }
+}
+
+validateGrade('s1');
+validateGrade('s2');
+validateGrade('s3');
+
+for (const name of ['孔子', '勾踐', '蘇秦', '荊軻']) {
+  if (!grades.s1.figures.some((figure) => figure.name['zh-HK'] === name && figure.extended)) {
+    fail(`extended case-study figure missing: ${name}`);
+  }
+}
+
+// S1 also has interactive maps, annotated readings and inline term references.
+const { periods, topics, figures, glossary, timeline, quizzes } = grades.s1;
 const curriculumTopicIds = new Set(s1.flatMap((period) => period.topics.map((topic) => topic.id)));
-for (const topic of topics) {
-  if (!curriculumTopicIds.has(topic.id)) fail(`topic content ${topic.id} not in curriculum`);
-  const period = s1.find((item) => item.id === topic.periodId);
-  if (!period?.topics.some((item) => item.id === topic.id)) fail(`topic ${topic.id} period mismatch`);
-}
-for (const id of curriculumTopicIds) {
-  if (!topics.some((topic) => topic.id === id)) fail(`missing study notes for ${id}`);
-}
-
+const localSources = readJson('src/data/s1/local-sources.json');
+const atlas = readJson('src/data/s1/maps.json');
+walkLocalized(localSources, 's1.localSources');
+walkLocalized(atlas, 's1.maps');
 const sectionIds = new Map(topics.map((topic) => [topic.id, new Set(topic.sections.map((section) => section.id))]));
 // A lesson and its map link to each other. Both ends must exist in every locale.
 const mapped = new Set();
@@ -194,12 +364,6 @@ for (const figure of figures) {
     if (!curriculumTopicIds.has(topicId)) fail(`figure ${figure.id} unknown topic ${topicId}`);
   }
 }
-for (const name of ['孔子', '勾踐', '蘇秦', '荊軻']) {
-  if (!figures.some((figure) => figure.name['zh-HK'] === name && figure.extended)) {
-    fail(`extended case-study figure missing: ${name}`);
-  }
-}
-
 const glossaryIds = new Set(glossary.map((term) => term.id));
 if (glossaryIds.size !== glossary.length) fail('duplicate glossary ID');
 for (const term of glossary) {
@@ -307,9 +471,12 @@ for (const topicId of curriculumTopicIds) {
   if (!quizzes.sets.some((set) => set.id === `topic-${topicId}`)) fail(`missing topic quiz ${topicId}`);
 }
 
-const requiredUi = ['navS1', 'navS2', 'navS3', 'navTimeline', 'navFigures', 'navGlossary', 'navRevision', 'checkAnswer', 'reset', 'retryMissed', 'clearProgress'];
+const requiredUi = ['navS1', 'navS2', 'navS3', 'navTimeline', 'navFigures', 'navGlossary', 'navRevision', 'checkAnswer', 'reset', 'retryMissed', 'clearProgress', 'filterGrade', 'startS2', 'startS3'];
 for (const key of requiredUi) {
   if (!isLocalized(ui[key])) fail(`UI key ${key} incomplete`);
+}
+if (ui.navS2['zh-HK'].includes('即將推出') || ui.navS3['en'].includes('Coming Soon')) {
+  fail('S2/S3 nav must not be marked coming soon');
 }
 
 const astroFiles = walkFiles('src').filter((path) => path.endsWith('.astro') || path.endsWith('.ts'));
@@ -327,4 +494,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log('check: curriculum, S1 data, locales, maps, and quizzes look consistent.');
+console.log('check: curriculum, S1–S3 data, locales, and quizzes look consistent.');

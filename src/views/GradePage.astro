@@ -16,7 +16,7 @@ const { locale, grade } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const gradeInfo = curriculum.grades.find((item) => item.id === grade)!;
 const periods = periodsByGrade(grade);
-const available = grade === 's1';
+const available = gradeInfo.status === 'available';
 const practice = [getQuizSet('s1-sources'), getQuizSet('s1-maps')];
 const upcoming = gradeInfo.status === 'upcoming';
 ---
@@ -25,15 +25,15 @@ const upcoming = gradeInfo.status === 'upcoming';
   locale={locale}
   current={grade}
   title={`${gradeInfo.name[locale]} · ${uiText('siteTitle', locale)}`}
-  description={upcoming ? uiText('upcomingIntro', locale) : uiText('s1Intro', locale)}
+  description={upcoming ? uiText('upcomingIntro', locale) : uiText(`${grade}Intro`, locale)}
 >
   <Crumbs locale={locale} items={[{ label: gradeInfo.name[locale] }]} />
   <p class="kicker">{uiText('homeKicker', locale)}</p>
   <h1>{gradeInfo.name[locale]}</h1>
   {upcoming && <p><span class="badge soon">{uiText('comingSoon', locale)}</span></p>}
-  <p class="lede">{upcoming ? uiText('upcomingIntro', locale) : uiText('s1Intro', locale)}</p>
+  <p class="lede">{upcoming ? uiText('upcomingIntro', locale) : uiText(`${grade}Intro`, locale)}</p>
   {available && <ResumeLesson locale={locale} />}
-  {available && <div class="no-print"><PeriodGuide locale={locale} jump /></div>}
+  {grade === 's1' && <div class="no-print"><PeriodGuide locale={locale} jump /></div>}
   <p class="note">
     {uiText('suggestedLessons', locale)} {gradeInfo.lessons} {uiText('lessons', locale)}
     · {uiText('political', locale)} {gradeInfo.strandLessons.political}
@@ -41,7 +41,7 @@ const upcoming = gradeInfo.status === 'upcoming';
     · {uiText('hongKong', locale)} {gradeInfo.strandLessons.hongkong}
   </p>
 
-  {available && (
+  {grade === 's1' && (
     <aside class="practice no-print" aria-label={uiText('quizGroups', locale)}>
       {practice.map((set) => (
         <a href={localeHref(locale, `revision/${set.id}`, base)}>
@@ -56,22 +56,22 @@ const upcoming = gradeInfo.status === 'upcoming';
   {periods.map((period) => (
     <section id={period.id}>
       <h2>
-        {grade === 's1' ? <a href={localeHref(locale, `s1/${period.id}`, base)}>{period.name[locale]}</a> : period.name[locale]}
+        {available ? <a href={localeHref(locale, `${grade}/${period.id}`, base)}>{period.name[locale]}</a> : period.name[locale]}
       </h2>
       <p class="period-meta">
         <span>{period.focus[locale]} · {period.lessons} {uiText('lessons', locale)}</span>
-        {available && <a href={`${localeHref(locale, `s1/${period.id}`, base)}#map`}>{uiText('periodMap', locale)} →</a>}
+        {available && <a href={`${localeHref(locale, `${grade}/${period.id}`, base)}#map`}>{uiText('periodMap', locale)} →</a>}
       </p>
       <ul class:list={["grid", { lessons: available }]}>
         {period.topics.map((topic) => (
           <li class="card">
             <h3>
-              {grade === 's1'
-                ? <a href={localeHref(locale, `s1/${period.id}/${topic.id}`, base)}>{topic.number}. {topic.name[locale]}</a>
+              {available
+                ? <a href={localeHref(locale, `${grade}/${period.id}/${topic.id}`, base)}>{topic.number}. {topic.name[locale]}</a>
                 : `${topic.number}. ${topic.name[locale]}`}
             </h3>
             <p>{uiText('maxLessons', locale)} {topic.maxLessons} {uiText('lessons', locale)}</p>
-            {topic.kind === 'elective' && (
+            {(topic.kind === 'elective' || topic.electives) && (
               <p><span class="badge">{uiText('elective', locale)} · {topic.electiveChoose === 3 ? uiText('chooseOneOfThree', locale) : uiText('chooseOneOfTwo', locale)}</span></p>
             )}
             {topic.extended && <p><span class="badge ext">{uiText('extended', locale)}</span></p>}

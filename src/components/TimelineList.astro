@@ -1,6 +1,6 @@
 ---
 import { localeHref } from '../lib/i18n';
-import { getPeriod, lessonLabel, periodLabel, uiText } from '../lib/data';
+import { topicPath, getPeriod, lessonLabel, periodLabel, uiText } from '../lib/data';
 import type { Locale, TimelineEvent } from '../lib/types';
 import StudyFilters from './StudyFilters.astro';
 
@@ -18,7 +18,7 @@ const base = import.meta.env.BASE_URL;
   {filterable && <StudyFilters locale={locale} kind="timeline" count={events.length} />}
   <ol class="timeline">
     {events.map((event) => (
-      <li id={`event-${event.id}`} data-item data-period={event.periodId} data-strand={event.strand}
+      <li id={`event-${event.id}`} data-item data-grade={getPeriod(event.periodId).grade} data-period={event.periodId} data-strand={event.strand}
         data-search={filterable ? [...Object.values(event.title), ...Object.values(event.detail), ...Object.values(event.yearLabel)].join(' ') : undefined}>
         <div class="year">
           <span data-memory id={`date-${event.id}`}>{event.yearLabel[locale]}</span>
@@ -32,7 +32,7 @@ const base = import.meta.env.BASE_URL;
           </div>
           <strong>{event.title[locale]}</strong>
           <p>{event.detail[locale]}</p>
-          <a class="no-print" href={`${localeHref(locale, `s1/${event.periodId}/${event.topicId}`, base)}#${event.noteAnchor}`}>
+          <a class="no-print" href={`${localeHref(locale, topicPath(event.periodId, event.topicId), base)}${event.noteAnchor ? '#' + event.noteAnchor : ''}`}>
             {lessonLabel(event.topicId, locale)} →
           </a>
         </div>

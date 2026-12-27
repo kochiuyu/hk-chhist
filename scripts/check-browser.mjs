@@ -7,7 +7,7 @@ import { preview } from 'astro';
 import { chromium } from 'playwright-core';
 
 const executablePath = process.env.CHROMIUM_PATH || ['/usr/bin/chromium', '/usr/bin/google-chrome'].find(existsSync);
-const data = (name) => JSON.parse(readFileSync(`src/data/s1/${name}.json`, 'utf8'));
+const data = (name, grade = 's1') => JSON.parse(readFileSync(`src/data/${grade}/${name}.json`, 'utf8'));
 const periods = data('periods');
 const topics = data('topics');
 const glossary = data('glossary');
@@ -135,6 +135,31 @@ async function checkTermLinks(page, root, width) {
   assert.equal(await page.locator('.terms details[open]').count(), 0);
 }
 
+async function checkGradeNavigation(page, root) {
+  for (const grade of ['s2', 's3']) {
+    const { questions, sets } = data('quizzes', grade);
+    const first = questions[0];
+    await page.goto(root + 'revision/');
+    await page.locator('[data-filter=grade]').selectOption(grade);
+    assert.equal(await page.locator('[data-item]:visible').count(), sets.length);
+    await page.locator('[data-filter=period]').selectOption(first.periodId);
+    assert.equal(await page.locator('[data-item]:visible').count(), sets.filter((s) => s.periodId === first.periodId).length);
+    await page.locator(`[data-item] a[href$="/revision/topic-${first.topicId}/"]`).click();
+    await answer(page, first, true);
+    await page.locator(`#${first.id} [data-explain] a`).first().click();
+    assert(page.url().endsWith(`/${grade}/${first.periodId}/${first.topicId}/#${first.noteAnchor}`));
+    await checkWidth(page);
+    await page.locator('.shortcuts a').first().click();
+    assert(await page.locator('#map svg').isVisible());
+    await checkWidth(page);
+    for (const name of ['timeline', 'figures', 'glossary']) {
+      await page.goto(root + name + '/');
+      await page.locator('[data-filter=grade]').selectOption(grade);
+      assert.equal(await page.locator('[data-item]:visible').count(), data(name, grade).length);
+    }
+  }
+}
+
 async function checkFilters(page, root) {
   for (const [path, query] of [['timeline', '757'], ['figures', '孔子'], ['glossary', '造纸']]) {
     await page.goto(root + path + '/');
@@ -244,6 +269,7 @@ try {
     await checkTermLinks(page, root, width);
     await checkReview(page, root);
     await checkPrinting(page, root);
+    await checkGradeNavigation(page, root);
     await page.close();
     console.log(`Checked ${prefix || 'zh-HK'} at ${width}px`);
   }

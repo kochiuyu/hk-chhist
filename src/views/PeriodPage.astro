@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import PeriodSymbol from '../components/PeriodSymbol.astro';
+import PeriodMap from '../components/PeriodMap.astro';
 import MapFigure from '../components/MapFigure.astro';
 import TimelineList from '../components/TimelineList.astro';
 import QuizBlock from '../components/QuizBlock.astro';
@@ -9,12 +10,12 @@ import { localeHref } from '../lib/i18n';
 import {
   getPeriod,
   getQuizSet,
-  getS1PeriodContent,
+  getPeriodContent,
   periodLabel,
   periodQuizId,
   questionsForSet,
-  s1Figures,
-  s1Timeline,
+  allFigures,
+  allTimeline,
   uiText,
 } from '../lib/data';
 import type { Locale } from '../lib/types';
@@ -27,15 +28,15 @@ interface Props {
 const { locale, periodId } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const period = getPeriod(periodId);
-const content = getS1PeriodContent(periodId);
-const events = s1Timeline.filter((event) => event.periodId === periodId);
-const figures = s1Figures.filter((figure) => figure.periodId === periodId);
+const content = getPeriodContent(periodId);
+const events = allTimeline.filter((event) => event.periodId === periodId);
+const figures = allFigures.filter((figure) => figure.periodId === periodId);
 const quiz = getQuizSet(periodQuizId(periodId));
 ---
 
-<Base locale={locale} current="s1" title={`${period.name[locale]} · ${uiText('siteTitle', locale)}`} description={content.overview[locale]}>
+<Base locale={locale} current={period.grade} title={`${period.name[locale]} · ${uiText('siteTitle', locale)}`} description={content.overview[locale]}>
   <Crumbs locale={locale} items={[
-    { href: localeHref(locale, 's1', base), label: uiText('s1', locale) },
+    { href: localeHref(locale, period.grade, base), label: uiText(period.grade, locale) },
     { label: periodLabel(period, locale) },
   ]} />
   <header class="period-head">
@@ -44,7 +45,7 @@ const quiz = getQuizSet(periodQuizId(periodId));
       <p class="lede">{content.overview[locale]}</p>
     </div>
     <div class="focus">
-      <PeriodSymbol period={periodId} />
+      {period.grade === 's1' && <PeriodSymbol period={periodId} />}
       <div>
         <p class="kicker">{uiText('learningFocus', locale)} · {period.lessons} {uiText('lessons', locale)}</p>
         <p>{period.focus[locale]}</p>
@@ -60,16 +61,18 @@ const quiz = getQuizSet(periodQuizId(periodId));
     <button type="button" data-print>{uiText('print', locale)}</button>
   </nav>
 
-  <MapFigure locale={locale} periodId={period.id} mapId={content.mapId} />
+  {period.grade === 's1'
+    ? <MapFigure locale={locale} periodId={period.id} mapId={content.mapId} />
+    : <PeriodMap locale={locale} mapId={content.mapId} />}
 
   <h2 id="topics">{uiText('topics', locale)}</h2>
   <ul class="grid">
     {period.topics.map((topic) => (
       <li>
-        <a class="card" href={localeHref(locale, `s1/${period.id}/${topic.id}`, base)}>
+        <a class="card" href={localeHref(locale, `${period.grade}/${period.id}/${topic.id}`, base)}>
           <h3>{topic.number}. {topic.name[locale]}</h3>
           <p>{uiText('maxLessons', locale)} {topic.maxLessons} {uiText('lessons', locale)}</p>
-          {topic.kind === 'elective' && <span class="badge">{uiText('elective', locale)}</span>}
+          {(topic.kind === 'elective' || topic.electives) && <span class="badge">{uiText('elective', locale)}</span>}
           {topic.extended && <span class="badge ext">{uiText('extended', locale)}</span>}
           {topic.hongKong && <span class="badge hk">{uiText('hongKong', locale)}</span>}
         </a>
@@ -83,7 +86,7 @@ const quiz = getQuizSet(periodQuizId(periodId));
       {period.topics.filter((topic) => topic.hongKong).map((topic) => (
         <>
           <p>{topic.hongKong![locale]}</p>
-          <a class="no-print" href={`${localeHref(locale, `s1/${period.id}/${topic.id}`, base)}#local-sources`}>{uiText('localHistory', locale)} →</a>
+          {period.grade === 's1' && <a class="no-print" href={`${localeHref(locale, `${period.grade}/${period.id}/${topic.id}`, base)}#local-sources`}>{uiText('localHistory', locale)} →</a>}
         </>
       ))}
     </div>

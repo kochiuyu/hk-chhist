@@ -4,6 +4,7 @@ export type Locale = (typeof LOCALES)[number];
 export type Localized = Record<Locale, string>;
 
 export type StrandId = 'political' | 'cultural' | 'hongkong';
+export type GradeId = 's1' | 's2' | 's3';
 
 export type TopicKind = 'core' | 'elective';
 
@@ -22,7 +23,7 @@ export interface CurriculumTopic {
 
 export interface CurriculumPeriod {
   id: string;
-  grade: 's1' | 's2' | 's3';
+  grade: GradeId;
   lessons: number;
   status: 'available' | 'upcoming';
   name: Localized;
@@ -42,7 +43,7 @@ export interface CurriculumFile {
   };
   strands: Record<StrandId, Localized>;
   grades: {
-    id: 's1' | 's2' | 's3';
+    id: GradeId;
     name: Localized;
     lessons: number;
     strandLessons: Record<StrandId, number>;
@@ -55,7 +56,7 @@ export interface StudySection {
   id: string;
   heading: Localized;
   body: Localized[];
-  terms: Record<string, Localized>;
+  terms?: Record<string, Localized>;
   comparison?: {
     title: Localized;
     items: { label: Localized; text: Localized }[];
@@ -80,13 +81,14 @@ export interface FigureRecord {
   id: string;
   periodId: string;
   topicIds: string[];
+  strand?: StrandId;
   name: Localized;
   dates: Localized;
   role: Localized;
   significance: Localized;
-  question: Localized;
-  answer: Localized;
-  noteAnchor: string;
+  question?: Localized;
+  answer?: Localized;
+  noteAnchor?: string;
   extended?: boolean;
 }
 
@@ -94,11 +96,12 @@ export interface GlossaryTerm {
   id: string;
   periodId: string;
   topicIds: string[];
+  strand?: StrandId;
   term: Localized;
-  short: Localized;
+  short?: Localized;
   definition: Localized;
-  example: Localized;
-  noteAnchor: string;
+  example?: Localized;
+  noteAnchor?: string;
 }
 
 export interface TimelineEvent {
@@ -110,7 +113,7 @@ export interface TimelineEvent {
   title: Localized;
   detail: Localized;
   topicId: string;
-  noteAnchor: string;
+  noteAnchor?: string;
 }
 
 export interface QuizQuestion {
@@ -135,7 +138,7 @@ export interface QuizQuestion {
 
 export interface QuizSet {
   id: string;
-  kind: 'topic' | 'period' | 's1';
+  kind: 'topic' | 'period' | 's1' | 's2' | 's3';
   periodId?: string;
   topicId?: string;
   title: Localized;

@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import QuizBlock from '../components/QuizBlock.astro';
 import { localeHref } from '../lib/i18n';
-import { getQuizSet, questionsForSet, s1Questions, uiText } from '../lib/data';
+import { getQuizSet, questionsForSet, allQuestions, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
 interface Props {
@@ -42,7 +42,7 @@ const revision = localeHref(locale, 'revision', base);
         <p class="paper-heading answers"><strong>{uiText('answerSheet', locale)}</strong></p>
       </div>
     )}
-    <QuizBlock locale={locale} questions={set ? questionsForSet(set) : s1Questions} review={!set} />
+    <QuizBlock locale={locale} questions={set ? questionsForSet(set) : allQuestions} review={!set} />
     <nav class="page-actions no-print" aria-label={uiText('navRevision', locale)}>
       <a href="#content">{uiText('toTop', locale)} ↑</a>
       <a class="button secondary" href={revision}>{uiText('practiceAgain', locale)} →</a>

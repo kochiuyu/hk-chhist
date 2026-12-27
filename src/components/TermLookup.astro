@@ -1,10 +1,10 @@
 ---
-import { uiText } from '../lib/data';
-import type { GlossaryTerm, Locale } from '../lib/types';
+import { uiText, type s1Glossary } from '../lib/data';
+import type { Locale } from '../lib/types';
 
 interface Props {
   locale: Locale;
-  terms: GlossaryTerm[];
+  terms: typeof s1Glossary;
   glossaryHref: string;
 }
 

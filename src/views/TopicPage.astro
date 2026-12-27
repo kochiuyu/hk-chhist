@@ -7,8 +7,8 @@ import Crumbs from '../components/Crumbs.astro';
 import QuizBlock from '../components/QuizBlock.astro';
 import { localeHref } from '../lib/i18n';
 import {
-  getPeriod, getQuizSet, getS1TopicContent, getTopic, lessonLabel, periodLabel, periodsByGrade,
-  questionsForSet, s1Figures, s1Glossary, topicQuizId, uiText,
+  getPeriod, getQuizSet, getTopicContent, getTopic, lessonLabel, periodLabel, periodsByGrade,
+  questionsForSet, allFigures, allGlossary, s1Glossary, topicQuizId, uiText,
 } from '../lib/data';
 import type { Locale } from '../lib/types';
 
@@ -22,27 +22,28 @@ const { locale, periodId, topicId } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const period = getPeriod(periodId);
 const topic = getTopic(periodId, topicId);
-const content = getS1TopicContent(topicId);
-const figures = s1Figures.filter((figure) => figure.topicIds.includes(topicId));
+const content = getTopicContent(topicId);
+const figures = allFigures.filter((figure) => figure.topicIds.includes(topicId));
 const glossaryHref = localeHref(locale, 'glossary', base);
-const termIds = new Set(content.sections.flatMap((section) => Object.keys(section.terms)));
-const terms = s1Glossary.filter((term) => termIds.has(term.id));
+const termIds = new Set(content.sections.flatMap((section) => Object.keys(section.terms ?? {})));
+const lookups = s1Glossary.filter((term) => termIds.has(term.id));
+const terms = period.grade === 's1' ? lookups : allGlossary.filter((term) => term.topicIds.includes(topicId));
 const quiz = getQuizSet(topicQuizId(topicId));
 const questions = questionsForSet(quiz);
 const sourceQuestion = questions.find((question) => question.source);
-const lessons = periodsByGrade('s1').flatMap((period) => period.topics.map((topic) => ({
-  id: topic.id, label: lessonLabel(topic.id, locale), href: localeHref(locale, `s1/${period.id}/${topic.id}`, base),
+const lessons = periodsByGrade(period.grade).flatMap((period) => period.topics.map((topic) => ({
+  id: topic.id, label: lessonLabel(topic.id, locale), href: localeHref(locale, `${period.grade}/${period.id}/${topic.id}`, base),
 })));
 const index = lessons.findIndex((lesson) => lesson.id === topicId);
 const previous = lessons[index - 1];
 const next = lessons[index + 1];
 const localTopic = topicId === 'qin-unification' || topicId === 'tang-open-society' ? topicId : null;
-const periodHref = localeHref(locale, `s1/${periodId}`, base);
+const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
 ---
 
-<Base locale={locale} current="s1" title={`${topic.name[locale]} · ${uiText('siteTitle', locale)}`} description={content.summary[locale]}>
+<Base locale={locale} current={period.grade} title={`${topic.name[locale]} · ${uiText('siteTitle', locale)}`} description={content.summary[locale]}>
   <Crumbs locale={locale} items={[
-    { href: localeHref(locale, 's1', base), label: uiText('s1', locale) },
+    { href: localeHref(locale, period.grade, base), label: uiText(period.grade, locale) },
     { href: periodHref, label: periodLabel(period, locale) },
     { label: `${uiText('currentTopic', locale)} ${topic.number}` },
   ]} />
@@ -50,7 +51,7 @@ const periodHref = localeHref(locale, `s1/${periodId}`, base);
   <div class="lesson" data-lesson={topicId}>
     <header>
       <h1>{topic.name[locale]}</h1>
-      {topic.kind === 'elective' && (
+      {(topic.kind === 'elective' || topic.electives) && (
         <p><span class="badge">{uiText('elective', locale)} · {topic.electiveChoose === 3 ? uiText('chooseOneOfThree', locale) : uiText('chooseOneOfTwo', locale)}</span></p>
       )}
       <p class="lede">{content.summary[locale]}</p>
@@ -72,7 +73,7 @@ const periodHref = localeHref(locale, `s1/${periodId}`, base);
         </div>
       </details>
       <div class="links shortcuts">
-        <a href={`${periodHref}#map-${topicId}`}>{uiText('atlasTopic', locale)} ↗</a>
+        <a href={`${periodHref}#${period.grade === 's1' ? 'map-' + topicId : 'map'}`}>{uiText('periodMap', locale)} ↗</a>
         <a href="#self-check">{uiText('topicQuiz', locale)} ({questions.length})</a>
         {sourceQuestion && <a href={`#${sourceQuestion.id}`}>{uiText('sourcePractice', locale)}</a>}
       </div>
@@ -101,7 +102,7 @@ const periodHref = localeHref(locale, `s1/${periodId}`, base);
       </details>
 
       <h2 id="notes">{uiText('studyNotes', locale)}</h2>
-      <p class="term-hint no-print">{uiText('termHint', locale)}</p>
+      {lookups.length > 0 && <p class="term-hint no-print">{uiText('termHint', locale)}</p>}
       {content.sections.map((section, i) => (
         <>
           <section id={section.id}>
@@ -145,7 +146,7 @@ const periodHref = localeHref(locale, `s1/${periodId}`, base);
           {terms.map((term) => (
             <details data-print-expand>
               <summary>{term.term[locale]}</summary>
-              <p>{term.short[locale]}</p>
+              {term.short && <p>{term.short[locale]}</p>}
               <p>{term.definition[locale]}</p>
               <a class="no-print" href={`${glossaryHref}#term-${term.id}`}>{uiText('termFull', locale)} →</a>
             </details>
@@ -182,7 +183,7 @@ const periodHref = localeHref(locale, `s1/${periodId}`, base);
     </div>
   </div>
 
-  <TermLookup {locale} {terms} {glossaryHref} />
+  <TermLookup {locale} terms={lookups} {glossaryHref} />
   <nav class="more no-print" aria-label={uiText('topicNav', locale)}>
     {previous && (
       <a href={previous.href} rel="prev">
@@ -190,7 +191,7 @@ const periodHref = localeHref(locale, `s1/${periodId}`, base);
         {previous.label}
       </a>
     )}
-    <a href={`${localeHref(locale, 's1', base)}#${period.id}`}>{uiText('periodNav', locale)}</a>
+    <a href={`${localeHref(locale, period.grade, base)}#${period.id}`}>{uiText('periodNav', locale)}</a>
     {next && (
       <a href={next.href} rel="next">
         <span>{uiText('nextTopic', locale)} →</span>

@@ -1,0 +1,11 @@
+---
+import PeriodPage from '../../../../views/PeriodPage.astro';
+import { periodsByGrade } from '../../../../lib/data';
+
+export function getStaticPaths() {
+  return periodsByGrade('s2').map((period) => ({ params: { period: period.id } }));
+}
+
+const { period } = Astro.params;
+---
+<PeriodPage locale="en" periodId={period!} />

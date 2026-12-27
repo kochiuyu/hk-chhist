@@ -1,0 +1,115 @@
+---
+import type { Locale } from '../lib/types';
+import { uiText } from '../lib/data';
+
+interface Props {
+  locale: Locale;
+  mapId: string;
+}
+
+const { locale, mapId } = Astro.props;
+
+const labels: Record<string, Record<Locale, Record<string, string>>> = {
+  'map-song-yuan': {
+    'zh-HK': { title: '宋元並立、南遷與香港沿海示意', bianjing: '汴京', linan: '臨安', liao: '遼', xia: '西夏', jin: '金', dadu: '大都', guangzhou: '廣州', hk: '香港', sea: '海外貿易', note: '北宋都汴京，南宋都臨安。遼、夏、金、蒙古先後與宋並立。香港沿海在宋元時期有製鹽、採珠等經濟活動。' },
+    'zh-CN': { title: '宋元并立、南迁与香港沿海示意', bianjing: '汴京', linan: '临安', liao: '辽', xia: '西夏', jin: '金', dadu: '大都', guangzhou: '广州', hk: '香港', sea: '海外贸易', note: '北宋都汴京，南宋都临安。辽、夏、金、蒙古先后与宋并立。香港沿海在宋元时期有制盐、采珠等经济活动。' },
+    en: { title: 'Song-Yuan coexistence, southward move and the Hong Kong coast', bianjing: 'Bianjing', linan: 'Lin’an', liao: 'Liao', xia: 'Western Xia', jin: 'Jin', dadu: 'Dadu', guangzhou: 'Guangzhou', hk: 'Hong Kong', sea: 'Maritime trade', note: 'Northern Song ruled from Bianjing and Southern Song from Lin’an. Liao, Xia, Jin and the Mongols stood beside Song in turn. The Hong Kong coast had salt-making and pearl collecting.' },
+  },
+  'map-ming': {
+    'zh-HK': { title: '明代兩京、長城與鄭和航路示意', nanjing: '南京', beijing: '北京', wall: '明長城', sea: '西洋航路', hk: '香港沿海', note: '明初都南京，永樂以後以北京為京師。長城與北京城是選教課題。鄭和船隊由東南沿海出發遠航西洋。' },
+    'zh-CN': { title: '明代两京、长城与郑和航路示意', nanjing: '南京', beijing: '北京', wall: '明长城', sea: '西洋航路', hk: '香港沿海', note: '明初都南京，永乐以后以北京为京师。长城与北京城是选教课题。郑和船队由东南沿海出发远航西洋。' },
+    en: { title: 'Ming twin capitals, Great Wall and Zheng He’s routes', nanjing: 'Nanjing', beijing: 'Beijing', wall: 'Ming Great Wall', sea: 'Western Ocean routes', hk: 'Hong Kong coast', note: 'Early Ming used Nanjing; after Yongle, Beijing was the capital. The Wall and Beijing are elective topics. Zheng He’s fleets sailed from the southeast coast into the Western Oceans.' },
+  },
+  'map-qing': {
+    'zh-HK': { title: '清疆域要地與香港割讓租借示意', beijing: '北京', guangzhou: '廣州', hk: '香港島', kln: '九龍半島', nt: '新界', note: '此圖只標示清廷統治中心、廣州口岸，以及香港島、九龍半島、新界的相對位置，並非精確疆界。' },
+    'zh-CN': { title: '清疆域要地与香港割让租借示意', beijing: '北京', guangzhou: '广州', hk: '香港岛', kln: '九龙半岛', nt: '新界', note: '此图只标示清廷统治中心、广州口岸，以及香港岛、九龙半岛、新界的相对位置，并非精确疆界。' },
+    en: { title: 'Qing centres and the cession or lease of Hong Kong', beijing: 'Beijing', guangzhou: 'Guangzhou', hk: 'Hong Kong Island', kln: 'Kowloon Peninsula', nt: 'New Territories', note: 'The diagram marks the Qing capital, Guangzhou, and the relative positions of Hong Kong Island, Kowloon and the New Territories. It is not a precise border map.' },
+  },
+  'map-roc': {
+    'zh-HK': { title: '民國革命、抗戰與香港角色示意', guangzhou: '廣州', hk: '香港', wuhan: '武漢', nanjing: '南京', chongqing: '重慶', yanan: '延安', note: '香港在革命運動、1920 年代內地關係及抗戰時期都扮演重要角色。地名只標示課題相關方位。' },
+    'zh-CN': { title: '民国革命、抗战与香港角色示意', guangzhou: '广州', hk: '香港', wuhan: '武汉', nanjing: '南京', chongqing: '重庆', yanan: '延安', note: '香港在革命运动、1920 年代内地关系及抗战时期都扮演重要角色。地名只标示课题相关方位。' },
+    en: { title: 'Republican revolution, war and Hong Kong’s role', guangzhou: 'Guangzhou', hk: 'Hong Kong', wuhan: 'Wuhan', nanjing: 'Nanjing', chongqing: 'Chongqing', yanan: 'Yan’an', note: 'Hong Kong mattered in the revolutionary movement, 1920s mainland relations and the war years. Place names mark topic-related positions only.' },
+  },
+  'map-prc': {
+    'zh-HK': { title: '建國後內地與香港及經濟特區示意', beijing: '北京', shenzhen: '深圳', hk: '香港', zhuhai: '珠海', note: '改革開放後深圳等經濟特區鄰近香港。香港在資金、管理與對外聯繫上發揮作用，其後經歷前途談判、回歸與特區發展。' },
+    'zh-CN': { title: '建国后内地与香港及经济特区示意', beijing: '北京', shenzhen: '深圳', hk: '香港', zhuhai: '珠海', note: '改革开放后深圳等经济特区邻近香港。香港在资金、管理与对外联系上发挥作用，其后经历前途谈判、回归与特区发展。' },
+    en: { title: 'Mainland-Hong Kong links and special economic zones', beijing: 'Beijing', shenzhen: 'Shenzhen', hk: 'Hong Kong', zhuhai: 'Zhuhai', note: 'After reform and opening, Shenzhen and other special economic zones stood next to Hong Kong. Hong Kong supplied capital, management and external links, then passed through future talks, the handover and HKSAR development.' },
+  },
+};
+
+const L = labels[mapId][locale];
+---
+
+<figure id="map" class="map-figure">
+  <p class="kicker">{uiText('schematicMap', locale)}</p>
+  <h2>{L.title}</h2>
+  {mapId === 'map-song-yuan' && (
+    <svg viewBox="0 0 640 360" role="img" aria-label={L.title}>
+      <rect width="640" height="360" fill="#f3efe6" />
+      <circle cx="360" cy="110" r="7" fill="#7a2e24" /><text x="368" y="106" font-size="14">{L.bianjing}</text>
+      <circle cx="430" cy="210" r="7" fill="#0e3d4a" /><text x="438" y="206" font-size="14">{L.linan}</text>
+      <circle cx="430" cy="60" r="6" fill="#0e3d4a" /><text x="438" y="56" font-size="13">{L.liao}</text>
+      <circle cx="180" cy="90" r="6" fill="#0e3d4a" /><text x="140" y="86" font-size="13">{L.xia}</text>
+      <circle cx="455" cy="78" r="5" fill="#7a2e24" /><text x="463" y="82" font-size="13">{L.jin}</text>
+      <circle cx="340" cy="62" r="5" fill="#0e3d4a" /><text x="348" y="58" font-size="13">{L.dadu}</text>
+      <path d="M360 110 L430 210" fill="none" stroke="#7a2e24" stroke-dasharray="4 4" />
+      <circle cx="390" cy="290" r="6" fill="#0e3d4a" /><text x="330" y="286" font-size="13">{L.guangzhou}</text>
+      <circle cx="450" cy="318" r="6" fill="#7a2e24" /><text x="458" y="322" font-size="13">{L.hk}</text>
+      <path d="M430 210 C450 250, 430 280, 390 290" fill="none" stroke="#0e3d4a" stroke-width="2" />
+      <text x="470" y="270" font-size="12">{L.sea}</text>
+    </svg>
+  )}
+  {mapId === 'map-ming' && (
+    <svg viewBox="0 0 640 360" role="img" aria-label={L.title}>
+      <rect width="640" height="360" fill="#f3efe6" />
+      <path d="M80 70 H500" fill="none" stroke="#7a2e24" stroke-width="3" />
+      <text x="510" y="74" font-size="13">{L.wall}</text>
+      <circle cx="390" cy="95" r="7" fill="#7a2e24" /><text x="398" y="91" font-size="14">{L.beijing}</text>
+      <circle cx="430" cy="200" r="7" fill="#0e3d4a" /><text x="438" y="196" font-size="14">{L.nanjing}</text>
+      <path d="M430 200 C500 230, 540 270, 500 320" fill="none" stroke="#0e3d4a" stroke-width="2" />
+      <text x="510" y="250" font-size="12">{L.sea}</text>
+      <circle cx="450" cy="322" r="6" fill="#7a2e24" /><text x="458" y="326" font-size="13">{L.hk}</text>
+    </svg>
+  )}
+  {mapId === 'map-qing' && (
+    <svg viewBox="0 0 640 360" role="img" aria-label={L.title}>
+      <rect width="640" height="360" fill="#f3efe6" />
+      <circle cx="390" cy="90" r="7" fill="#7a2e24" /><text x="398" y="86" font-size="14">{L.beijing}</text>
+      <circle cx="390" cy="230" r="6" fill="#0e3d4a" /><text x="318" y="226" font-size="13">{L.guangzhou}</text>
+      <path d="M390 90 C400 140, 400 190, 390 230" fill="none" stroke="#0e3d4a" stroke-dasharray="4 4" />
+      <circle cx="455" cy="248" r="5" fill="#0e3d4a" /><text x="463" y="244" font-size="13">{L.nt}</text>
+      <circle cx="468" cy="278" r="5" fill="#0e3d4a" /><text x="476" y="274" font-size="13">{L.kln}</text>
+      <circle cx="478" cy="312" r="6" fill="#7a2e24" /><text x="486" y="316" font-size="13">{L.hk}</text>
+    </svg>
+  )}
+  {mapId === 'map-roc' && (
+    <svg viewBox="0 0 640 360" role="img" aria-label={L.title}>
+      <rect width="640" height="360" fill="#f3efe6" />
+      <circle cx="400" cy="250" r="6" fill="#0e3d4a" /><text x="330" y="246" font-size="13">{L.guangzhou}</text>
+      <circle cx="460" cy="300" r="7" fill="#7a2e24" /><text x="468" y="296" font-size="14">{L.hk}</text>
+      <circle cx="360" cy="200" r="6" fill="#0e3d4a" /><text x="368" y="196" font-size="13">{L.wuhan}</text>
+      <circle cx="450" cy="175" r="6" fill="#0e3d4a" /><text x="458" y="171" font-size="13">{L.nanjing}</text>
+      <circle cx="250" cy="210" r="6" fill="#0e3d4a" /><text x="180" y="206" font-size="13">{L.chongqing}</text>
+      <circle cx="300" cy="120" r="6" fill="#0e3d4a" /><text x="308" y="116" font-size="13">{L.yanan}</text>
+      <path d="M400 250 L460 300" fill="none" stroke="#7a2e24" stroke-width="2" />
+    </svg>
+  )}
+  {mapId === 'map-prc' && (
+    <svg viewBox="0 0 640 360" role="img" aria-label={L.title}>
+      <rect width="640" height="360" fill="#f3efe6" />
+      <circle cx="390" cy="90" r="7" fill="#7a2e24" /><text x="398" y="86" font-size="14">{L.beijing}</text>
+      <circle cx="430" cy="270" r="6" fill="#0e3d4a" /><text x="360" y="266" font-size="13">{L.shenzhen}</text>
+      <circle cx="470" cy="300" r="7" fill="#7a2e24" /><text x="478" y="296" font-size="14">{L.hk}</text>
+      <circle cx="390" cy="290" r="5" fill="#0e3d4a" /><text x="320" y="294" font-size="13">{L.zhuhai}</text>
+      <path d="M430 270 L470 300" fill="none" stroke="#7a2e24" stroke-width="2" />
+      <path d="M390 90 C410 160, 430 220, 430 270" fill="none" stroke="#0e3d4a" stroke-dasharray="4 4" />
+    </svg>
+  )}
+  <figcaption>{L.note} {uiText('schematicNote', locale)}</figcaption>
+</figure>
+
+<style>
+  figure { margin: 1.5rem 0; break-inside: avoid; }
+  svg { display: block; width: 100%; max-width: 54rem; margin: auto; }
+  figcaption { color: var(--muted); font-size: 1rem; }
+</style>

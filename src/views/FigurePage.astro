@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
-import { getFigure, getPeriod, getTopic, periodLabel, s1Figures, uiText } from '../lib/data';
+import { getFigure, getPeriod, getTopic, periodLabel, allFigures, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale; figureId: string }
@@ -10,7 +10,7 @@ const { locale, figureId } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const figure = getFigure(figureId);
 const period = getPeriod(figure.periodId);
-const related = s1Figures.filter((person) => person.id !== figureId && person.topicIds.some((id) => figure.topicIds.includes(id)));
+const related = allFigures.filter((person) => person.id !== figureId && person.topicIds.some((id) => figure.topicIds.includes(id)));
 const alt = locale === 'en' ? 'zh-HK' : 'en';
 const profile = (id: string) => localeHref(locale, `figures/${id}`, base);
 ---
@@ -32,20 +32,20 @@ const profile = (id: string) => localeHref(locale, `figures/${id}`, base);
     </dl>
     <h2>{uiText('significance', locale)}</h2>
     <p class="lede">{figure.significance[locale]}</p>
-    <div class="callout">
+    {figure.question && figure.answer && <div class="callout">
       <p class="kicker">{uiText('evidenceHint', locale)}</p>
       <h2>{figure.question[locale]}</h2>
       <details>
         <summary>{uiText('atlasAnswer', locale)}</summary>
         <p>{figure.answer[locale]}</p>
       </details>
-    </div>
+    </div>}
     <h2>{uiText('relatedTopics', locale)}</h2>
     <ul>
       {figure.topicIds.map((topicId, i) => {
         const topic = getTopic(figure.periodId, topicId);
-        const href = localeHref(locale, `s1/${figure.periodId}/${topicId}`, base);
-        return <li><a href={i === 0 ? `${href}#${figure.noteAnchor}` : href}>{topic.name[locale]} →</a></li>;
+        const href = localeHref(locale, `${period.grade}/${figure.periodId}/${topicId}`, base);
+        return <li><a href={i === 0 && figure.noteAnchor ? `${href}#${figure.noteAnchor}` : href}>{topic.name[locale]} →</a></li>;
       })}
     </ul>
     {related.length > 0 && (

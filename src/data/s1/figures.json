@@ -1,6 +1,7 @@
 [
   {
     "id": "confucius",
+    "strand": "cultural",
     "periodId": "prehistoric-xia-shang-zhou",
     "topicIds": ["spring-autumn-warring-states"],
     "extended": true,
@@ -14,6 +15,7 @@
   },
   {
     "id": "goujian",
+    "strand": "political",
     "periodId": "prehistoric-xia-shang-zhou",
     "topicIds": ["spring-autumn-warring-states"],
     "extended": true,
@@ -27,6 +29,7 @@
   },
   {
     "id": "su-qin",
+    "strand": "political",
     "periodId": "prehistoric-xia-shang-zhou",
     "topicIds": ["spring-autumn-warring-states"],
     "extended": true,
@@ -40,6 +43,7 @@
   },
   {
     "id": "jing-ke",
+    "strand": "political",
     "periodId": "prehistoric-xia-shang-zhou",
     "topicIds": ["spring-autumn-warring-states"],
     "extended": true,
@@ -53,6 +57,7 @@
   },
   {
     "id": "shang-yang",
+    "strand": "political",
     "periodId": "prehistoric-xia-shang-zhou",
     "topicIds": ["spring-autumn-warring-states"],
     "name": { "zh-HK": "商鞅", "zh-CN": "商鞅", "en": "Shang Yang" },
@@ -65,6 +70,7 @@
   },
   {
     "id": "qin-shi-huang",
+    "strand": "political",
     "periodId": "qin-han",
     "topicIds": ["qin-unification"],
     "name": { "zh-HK": "秦始皇", "zh-CN": "秦始皇", "en": "First Emperor of Qin" },
@@ -77,6 +83,7 @@
   },
   {
     "id": "liu-bang",
+    "strand": "political",
     "periodId": "qin-han",
     "topicIds": ["han-politics-exchange", "qin-unification"],
     "name": { "zh-HK": "劉邦（漢高祖）", "zh-CN": "刘邦（汉高祖）", "en": "Liu Bang (Emperor Gaozu of Han)" },
@@ -89,6 +96,7 @@
   },
   {
     "id": "emperor-wu",
+    "strand": "political",
     "periodId": "qin-han",
     "topicIds": ["han-politics-exchange"],
     "name": { "zh-HK": "漢武帝", "zh-CN": "汉武帝", "en": "Emperor Wu of Han" },
@@ -101,6 +109,7 @@
   },
   {
     "id": "zhang-qian",
+    "strand": "cultural",
     "periodId": "qin-han",
     "topicIds": ["han-politics-exchange"],
     "name": { "zh-HK": "張騫", "zh-CN": "张骞", "en": "Zhang Qian" },
@@ -113,6 +122,7 @@
   },
   {
     "id": "cai-lun",
+    "strand": "cultural",
     "periodId": "qin-han",
     "topicIds": ["han-politics-exchange"],
     "extended": true,
@@ -126,6 +136,7 @@
   },
   {
     "id": "zhang-heng",
+    "strand": "cultural",
     "periodId": "qin-han",
     "topicIds": ["han-politics-exchange"],
     "extended": true,
@@ -139,6 +150,7 @@
   },
   {
     "id": "cao-cao",
+    "strand": "political",
     "periodId": "three-kingdoms-jin-nb",
     "topicIds": ["wei-jin-division"],
     "name": { "zh-HK": "曹操", "zh-CN": "曹操", "en": "Cao Cao" },
@@ -151,6 +163,7 @@
   },
   {
     "id": "emperor-xiaowen",
+    "strand": "political",
     "periodId": "three-kingdoms-jin-nb",
     "topicIds": ["north-politics-jiangnan"],
     "name": { "zh-HK": "北魏孝文帝", "zh-CN": "北魏孝文帝", "en": "Emperor Xiaowen of Northern Wei" },
@@ -163,6 +176,7 @@
   },
   {
     "id": "emperor-wen-sui",
+    "strand": "political",
     "periodId": "sui-tang",
     "topicIds": ["sui-kaihuang"],
     "name": { "zh-HK": "隋文帝", "zh-CN": "隋文帝", "en": "Emperor Wen of Sui" },
@@ -175,6 +189,7 @@
   },
   {
     "id": "emperor-yang-sui",
+    "strand": "political",
     "periodId": "sui-tang",
     "topicIds": ["sui-grand-canal"],
     "name": { "zh-HK": "隋煬帝", "zh-CN": "隋炀帝", "en": "Emperor Yang of Sui" },
@@ -187,6 +202,7 @@
   },
   {
     "id": "tang-taizong",
+    "strand": "political",
     "periodId": "sui-tang",
     "topicIds": ["tang-founding-prosperity"],
     "name": { "zh-HK": "唐太宗", "zh-CN": "唐太宗", "en": "Emperor Taizong of Tang" },
@@ -199,6 +215,7 @@
   },
   {
     "id": "wu-zetian",
+    "strand": "political",
     "periodId": "sui-tang",
     "topicIds": ["tang-founding-prosperity", "tang-open-society"],
     "extended": true,
@@ -212,6 +229,7 @@
   },
   {
     "id": "tang-xuanzong",
+    "strand": "political",
     "periodId": "sui-tang",
     "topicIds": ["tang-founding-prosperity", "an-lushan-tang-decline"],
     "name": { "zh-HK": "唐玄宗", "zh-CN": "唐玄宗", "en": "Emperor Xuanzong of Tang" },
@@ -224,6 +242,7 @@
   },
   {
     "id": "an-lushan",
+    "strand": "political",
     "periodId": "sui-tang",
     "topicIds": ["an-lushan-tang-decline"],
     "name": { "zh-HK": "安祿山", "zh-CN": "安禄山", "en": "An Lushan" },
@@ -236,6 +255,7 @@
   },
   {
     "id": "xuanzang",
+    "strand": "cultural",
     "periodId": "sui-tang",
     "topicIds": ["tang-open-society"],
     "name": { "zh-HK": "玄奘", "zh-CN": "玄奘", "en": "Xuanzang" },

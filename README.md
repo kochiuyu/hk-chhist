@@ -14,10 +14,10 @@ The site follows the nine official periods and the three strands 政治演變 / 
 ## Study materials
 
 - S1 covers four periods and 13 topics. Each lesson links to its notes, map, key terms, related people and self-check.
-- The 62 glossary entries have short explanations, fuller definitions and examples. Select a dotted term in any S1 lesson to read an explanation in place. Escape returns to the term. Without JavaScript the links open the full entries directly.
-- The 51 questions include 13 source readings and 13 map questions. Each lesson, period and revision set refers to the same question IDs. The mixed quiz is a selection from this bank.
+- The 62 S1 glossary entries have short explanations, fuller definitions and examples. Select a dotted term in any S1 lesson to read an explanation in place. Escape returns to the term. Without JavaScript the links open the full entries directly.
+- The 51 S1 questions include 13 source readings and 13 map questions. Each lesson, period and revision set refers to the same question IDs. The mixed quiz is a selection from this bank.
 - The timeline, figure directory and glossary support search across Traditional Chinese, Simplified Chinese and English. Hide dates, names or definitions to practise recall. The filter settings travel with a copied link.
-- Traditional Chinese starts at `/hk-chhist/`, Simplified Chinese at `/hk-chhist/zh-cn/` and English at `/hk-chhist/en/`. The S2 and S3 outlines retain the official periods, topics, lesson caps and Hong Kong development themes.
+- Traditional Chinese starts at `/hk-chhist/`, Simplified Chinese at `/hk-chhist/zh-cn/` and English at `/hk-chhist/en/`. S2 covers eight topics across three periods and S3 covers six topics across two periods. Both include notes, period maps and revision sets.
 
 ### Classroom use
 
@@ -67,7 +67,7 @@ npm run build
 npm run check:dist
 ```
 
-`npm run check` validates curriculum and S1 data, locale completeness, quiz integrity, and TypeScript. `npm run check:dist` confirms the built locale routes and internal links under the `/hk-chhist` base path, including fragment targets. It also checks each document’s language, main heading, duplicate IDs and links between controls and their labels.
+`npm run check` validates curriculum and S1–S3 data, locale completeness, quiz integrity, and TypeScript. `npm run check:dist` confirms the built locale routes and internal links under the `/hk-chhist` base path, including fragment targets. It also checks each document’s language, main heading, duplicate IDs and links between controls and their labels.
 
 After building, run `npm run check:browser` for the optional local Chromium checks. They start and stop an Astro preview on the loopback interface, exercise navigation, term lookups, map recall, filters, quiz retries and print modes, and check glossary links and manual answers with JavaScript disabled. The development dependency `playwright-core` uses an existing browser. Set `CHROMIUM_PATH` if Chromium or Chrome is installed outside the usual Linux paths.
 

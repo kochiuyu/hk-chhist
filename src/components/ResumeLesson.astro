@@ -1,5 +1,5 @@
 ---
-import { s1Topics, lessonLabel, uiText } from '../lib/data';
+import { topicPath, allTopics, lessonLabel, uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
 import type { Locale } from '../lib/types';
 
@@ -9,8 +9,8 @@ const base = import.meta.env.BASE_URL;
 ---
 <aside class="no-print" data-resume hidden>
   <strong>{uiText('resume', locale)}</strong>
-  {s1Topics.map((topic) => (
-    <a data-topic={topic.id} hidden href={localeHref(locale, `s1/${topic.periodId}/${topic.id}`, base)}>
+  {allTopics.map((topic) => (
+    <a data-topic={topic.id} hidden href={localeHref(locale, topicPath(topic.periodId, topic.id), base)}>
       {lessonLabel(topic.id, locale)} →
     </a>
   ))}

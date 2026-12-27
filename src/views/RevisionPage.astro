@@ -1,17 +1,18 @@
 ---
+import StudyFilters from '../components/StudyFilters.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import PeriodSymbol from '../components/PeriodSymbol.astro';
 import QuizProgress from '../components/QuizProgress.astro';
 import { localeHref } from '../lib/i18n';
-import { getPeriod, periodLabel, s1Questions, s1QuizSets, uiText } from '../lib/data';
+import { getPeriod, periodLabel, allQuestions, allQuizSets, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const groups = [
-  { kind: 's1', title: 'quizGroups' },
+  { kind: 'mixed', title: 'quizGroups' },
   { kind: 'period', title: 'quizPeriods' },
   { kind: 'topic', title: 'quizTopics' },
 ];
@@ -29,7 +30,7 @@ const groups = [
     </div>
     <section class="progress-box no-print" data-dashboard>
       <h2>{uiText('progressSummary', locale)}</h2>
-      <QuizProgress locale={locale} ids={s1Questions.map((q) => q.id)} />
+      <QuizProgress locale={locale} ids={allQuestions.map((q) => q.id)} />
       <p class="note">{uiText('progressNote', locale)}</p>
       <div class="page-actions">
         <a class="button" href={localeHref(locale, 'revision/missed', base)} data-review-link hidden>{uiText('allMissed', locale)} →</a>
@@ -45,14 +46,16 @@ const groups = [
       <p data-cleared role="status" tabindex="-1" hidden>{uiText('cleared', locale)}</p>
     </section>
   </div>
+  <div data-filter-root>
+    <StudyFilters locale={locale} kind="revision" count={allQuizSets.length} />
   {groups.map(({ kind, title }) => (
-    <section id={`quiz-${kind}`}>
+    <section data-set-group id={`quiz-${kind}`}>
       <h2>{uiText(title, locale)}</h2>
       <ul class:list={['grid', kind]}>
-        {s1QuizSets.filter((set) => set.kind === kind).map((set) => (
-          <li>
+        {allQuizSets.filter((set) => (kind === 'mixed' ? !set.periodId : set.kind === kind)).map((set) => (
+          <li data-item data-grade={set.periodId ? getPeriod(set.periodId).grade : set.kind} data-period={set.periodId}>
             <a class="card" href={localeHref(locale, `revision/${set.id}`, base)} data-set={set.questionIds.join(' ')}>
-              {kind === 'period' && set.periodId && <PeriodSymbol period={set.periodId} />}
+              {kind === 'period' && set.periodId && getPeriod(set.periodId).grade === 's1' && <PeriodSymbol period={set.periodId} />}
               {kind === 'topic' && set.periodId && <p class="kicker">{periodLabel(getPeriod(set.periodId), locale)}</p>}
               <h3>{set.title[locale]}</h3>
               <div class="total">
@@ -69,6 +72,8 @@ const groups = [
       </ul>
     </section>
   ))}
+    <p data-empty hidden>{uiText('noResults', locale)}</p>
+  </div>
 </Base>
 
 <style>
@@ -83,9 +88,9 @@ const groups = [
   [data-clear-progress] { border: none; font-size: 0.95rem; background: transparent; color: var(--brick); padding-inline: 0; text-decoration: underline; }
   [data-erase] { background: var(--brick); border-color: var(--brick); }
   [data-missed-count] { color: var(--brick); }
-  .s1 { grid-template-columns: repeat(3, 1fr); }
-  .s1 h3 { font-size: 1.45rem; }
-  .s1 .card { background: #e3ebe7; }
+  .mixed { grid-template-columns: repeat(3, 1fr); }
+  .mixed h3 { font-size: 1.45rem; }
+  .mixed .card { background: #e3ebe7; }
   .card :global(svg) { color: var(--teal); }
   .card .kicker { font-size: 0.78rem; letter-spacing: 0.04em; }
   .total { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; margin-top: auto; color: var(--teal); }
@@ -96,6 +101,6 @@ const groups = [
     .progress-box { padding: 0.85rem; }
   }
   @media (max-width: 36rem) {
-    .s1 { grid-template-columns: 1fr; }
+    .mixed { grid-template-columns: 1fr; }
   }
 </style>

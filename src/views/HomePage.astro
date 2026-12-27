@@ -19,6 +19,8 @@ const base = import.meta.env.BASE_URL;
       <p class="lede">{uiText('homeLede', locale)}</p>
       <div class="page-actions">
         <a class="button" href={localeHref(locale, 's1', base)}>{uiText('startS1', locale)} →</a>
+        <a class="button secondary" href={localeHref(locale, 's2', base)}>{uiText('startS2', locale)}</a>
+        <a class="button secondary" href={localeHref(locale, 's3', base)}>{uiText('startS3', locale)}</a>
         <a class="button secondary" href={localeHref(locale, 'revision/s1-sources', base)}>{uiText('sourcePractice', locale)}</a>
       </div>
     </div>
@@ -69,7 +71,7 @@ const base = import.meta.env.BASE_URL;
       <ul class="grid">
         {curriculum.periods.filter((period) => period.grade === grade.id).map((period) => (
           <li>
-            <a class="card" href={grade.id === 's1' ? localeHref(locale, `s1/${period.id}`, base) : localeHref(locale, grade.id, base)}>
+            <a class="card" href={localeHref(locale, `${grade.id}/${period.id}`, base)}>
               <h3>{period.name[locale]}</h3>
               <p>{period.focus[locale]}</p>
               <p>{period.lessons} {uiText('lessons', locale)}</p>

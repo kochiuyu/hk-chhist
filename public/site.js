@@ -102,9 +102,13 @@
     const fields = Array.from(form.querySelectorAll('[data-filter]'));
     const clear = form.querySelector('[data-clear-filters]');
     const toggle = form.querySelector('[data-recall]');
-    const hideLabel = toggle.textContent;
+    const hideLabel = toggle?.textContent;
+    const grade = form.querySelector('[data-filter="grade"]');
+    const period = form.querySelector('[data-filter="period"]');
     const entries = Array.from(root.querySelectorAll('[data-item]'), (item) => {
       const answer = item.querySelector('[data-memory]');
+      const search = normalizeSearch(item.dataset.search || '');
+      if (!answer) return { item, search };
       const reveal = document.createElement('button');
       reveal.type = 'button';
       reveal.className = 'secondary no-print';
@@ -119,10 +123,10 @@
         answer.tabIndex = -1;
         answer.focus({ preventScroll: true });
       });
-      return { item, answer, reveal, search: normalizeSearch(item.dataset.search) };
+      return { item, answer, reveal, search };
     });
     let practice = false;
-    toggle.addEventListener('click', () => {
+    toggle?.addEventListener('click', () => {
       practice = !practice;
       toggle.textContent = practice ? toggle.dataset.show : hideLabel;
       entries.forEach(({ answer, reveal }) => {
@@ -132,11 +136,16 @@
     });
 
     function apply(updateUrl) {
+      for (const option of period.options) {
+        option.hidden = grade.value !== 'all' && option.dataset.grade && option.dataset.grade !== grade.value;
+        if (option.hidden && option.selected) period.value = 'all';
+      }
       const values = Object.fromEntries(fields.map((field) => [field.dataset.filter, field.value]));
-      const terms = normalizeSearch(values.query).trim().split(/\s+/);
+      const terms = normalizeSearch(values.query || '').trim().split(/\s+/);
       let shown = 0;
       entries.forEach(({ item, search }) => {
-        const match = (values.period === 'all' || item.dataset.period === values.period)
+        const match = (values.grade === 'all' || item.dataset.grade === values.grade)
+          && (values.period === 'all' || item.dataset.period === values.period)
           && (!values.strand || values.strand === 'all' || item.dataset.strand === values.strand)
           && terms.every((term) => search.includes(term));
         item.hidden = !match;
@@ -146,7 +155,10 @@
       root.querySelector('[data-empty]').hidden = shown > 0;
       const filters = Object.entries(values).filter(([key, value]) => key === 'query' ? value.trim() : value !== 'all');
       clear.disabled = !filters.length;
-      toggle.disabled = !shown;
+      if (toggle) toggle.disabled = !shown;
+      root.querySelectorAll('[data-set-group]').forEach((group) => {
+        group.hidden = !group.querySelector('[data-item]:not([hidden])');
+      });
       if (updateUrl) {
         const url = new URL(location.href);
         url.search = new URLSearchParams(filters).toString();
