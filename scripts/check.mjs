@@ -322,6 +322,19 @@ for (const term of glossary) {
   for (const key of ['term', 'short', 'definition', 'example']) {
     if (!isLocalized(term[key])) fail(`missing ${key} for ${term.id}`);
   }
+  // The resolution number in 第 2758 號決議 is spoken in full.
+  const syllables = term.term['zh-HK'].replace('2758', '二千七百五十八').match(/\p{Script=Han}/gu)?.length;
+  for (const [code, reading, pattern] of [
+    ['yue', term.jyutping, /^[a-z]+[1-6]$/],
+    ['cmn', term.pinyin, /^[a-züāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]+$/],
+  ]) {
+    const parts = reading?.split(' ').filter((part) => part !== '/');
+    if (!parts || parts.length !== syllables || !parts.every((part) => pattern.test(part))) {
+      fail(`invalid ${code} pronunciation for ${term.id}`);
+    }
+    const file = `public/pronunciation/${term.id}-${code}.mp3`;
+    if (!existsSync(file) || statSync(file).size < 1000) fail(`missing or empty audio: ${file}`);
+  }
   for (const id of term.topicIds) {
     const topic = allTopics.find((topic) => topic.id === id);
     const section = topic?.sections.find((section) => section.id === term.noteAnchor);

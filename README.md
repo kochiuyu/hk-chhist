@@ -35,6 +35,16 @@ On a shared computer, other users of the same browser profile can see those resu
 
 In each grade’s `topics.json` file, a section’s `terms` object maps glossary IDs to the exact phrase to link in each language. Only the first occurrence in the section body is linked. Keep the source text and quiz choices separate. For a new entry in `glossary.json`, supply `term`, `short`, `definition` and `example` in all three languages and set `noteAnchor` to the main section teaching it. The glossary also links to other lessons using the term, including those in other grades. Keep IDs unique across grades.
 
+### Pronunciation
+
+Each glossary entry has a `jyutping` reading with Cantonese tone numbers and a `pinyin` reading with Mandarin tone marks. Use spaces between syllables and ` / ` between alternative names. The glossary search accepts either reading with or without tones. For example, try `gwan6 jyun6 zai3` or `junxianzhi` for 郡縣制.
+
+Add two short MP3s per entry under `public/pronunciation/`, named `<id>-yue.mp3` and `<id>-cmn.mp3`. Glossary cards, lesson dialogs and lesson term lists use the same files. Readers download only the clips they select. With JavaScript disabled, each reading opens its MP3 directly. The printed pages keep the written readings.
+
+The initial readings were prepared with [ToJyutping](https://github.com/CanCLID/ToJyutping) and [pypinyin](https://github.com/mozillazg/python-pinyin), with contextual corrections informed by [Rime Cantonese](https://github.com/rime/rime-cantonese) and [CUHK’s Cantonese pronunciation database](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-can/). The synthesised examples use [VITS Cantonese](https://huggingface.co/xiaomaiiwn/vits-cantonese) and [MeloTTS](https://github.com/myshell-ai/MeloTTS) via [sherpa-onnx model exports](https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models). Check character readings in context, especially historical titles and names, before replacing audio.
+
+### Maps
+
 The atlas and quiz share the overlays in `src/data/s1/maps.json`. They show approximate historical locations and routes. Modern coasts and selected rivers provide orientation. River courses and coastlines have shifted, and the diagrams do not reconstruct territorial boundaries. The present-day Tuen Mun marker identifies the general area. The exact site of the Tang garrison remains uncertain.
 
 The six local SVG backgrounds in `public/maps/` use simplified [Natural Earth public-domain data](https://www.naturalearthdata.com/about/terms-of-use/). They use [1:50m land](https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_land.zip) v4.1.0 and [rivers](https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip) v5.0.0, with [1:10m land](https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip) v5.1.1 for the estuary. The Pearl River approach and a short stretch of the lower Yangzi are schematic.

@@ -98,6 +98,8 @@ export interface GlossaryTerm {
   topicIds: string[];
   strand?: StrandId;
   term: Localized;
+  jyutping: string;
+  pinyin: string;
   short: Localized;
   definition: Localized;
   example: Localized;

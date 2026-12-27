@@ -87,7 +87,7 @@ async function checkTermLinks(page, root, width) {
           id: node.dataset.term,
           label: node.textContent,
           href: node.href,
-          dialogHref: dialog.querySelector('a').href,
+          dialogHref: dialog.querySelector('.full-entry').href,
           short: dialog.querySelector('p').textContent,
           example: dialog.querySelector('.example p').textContent,
         };
@@ -120,7 +120,11 @@ async function checkLookup(page, root, width, path, section, id) {
   const position = await page.evaluate(() => scrollY);
   await term.press('Enter');
   assert(await dialog.locator('button').evaluate((el) => document.activeElement === el));
+  const pronunciation = dialog.locator('[data-pronunciation=yue]');
+  await pronunciation.press('Enter');
+  assert.equal(await pronunciation.getAttribute('aria-pressed'), 'true');
   await page.keyboard.press('Escape');
+  await page.waitForSelector('dialog [aria-pressed=true]', { state: 'detached' });
   assert(await term.evaluate((el) => document.activeElement === el));
   assert.equal(await page.evaluate(() => scrollY), position);
   if (width < 800) await term.tap();
@@ -128,7 +132,7 @@ async function checkLookup(page, root, width, path, section, id) {
   await dialog.locator('button').click();
   assert(await term.evaluate((el) => document.activeElement === el));
   await term.press('Enter');
-  await dialog.locator('a').press('Enter');
+  await dialog.locator('.full-entry').press('Enter');
   await page.waitForURL(root + 'glossary/#term-' + id);
   const entry = page.locator('#term-' + id);
   assert.equal(await entry.locator('.more a').first().evaluate((a) => a.href), root + path + '#' + section);
@@ -172,6 +176,26 @@ async function checkGradeNavigation(page, root) {
       assert.equal(await page.locator('[data-item]:visible').count(), data(name, grade).length);
     }
   }
+}
+
+async function checkPronunciation(page, root) {
+  await page.goto(root + 'glossary/');
+  assert.equal(await page.locator('[data-pronunciation]').count(), glossary.length * 2);
+  assert(!await page.evaluate(() => performance.getEntriesByType('resource').some((r) => r.name.endsWith('.mp3'))));
+  const term = page.locator('#term-commanderies');
+  for (const query of ['jùn xiàn zhì', 'junxianzhi', 'gwan6 jyun6 zai3', 'gwanjyunzai']) {
+    await page.locator('[data-filter=query]').fill(query);
+    assert(await term.isVisible());
+  }
+  for (const lang of ['yue', 'cmn']) {
+    const link = term.locator('[data-pronunciation=' + lang + ']');
+    const request = page.waitForResponse((res) => res.url().endsWith('commanderies-' + lang + '.mp3'));
+    await link.press('Space');
+    assert((await request).ok());
+    assert.equal(await term.locator('[aria-pressed=true]').count(), 1);
+  }
+  await page.waitForSelector('#term-commanderies [aria-pressed=true]', { state: 'detached' });
+  assert(await term.locator('[role=alert]').isHidden());
 }
 
 async function checkFilters(page, root) {
@@ -280,6 +304,7 @@ try {
     assert(await page.locator('[data-resume]').isVisible());
     await checkMaps(page, root);
     await checkFilters(page, root);
+    await checkPronunciation(page, root);
     await checkTermLinks(page, root, width);
     await checkReview(page, root);
     await checkPrinting(page, root);
@@ -298,6 +323,10 @@ try {
     await offline.locator(`#${section} [data-term="${id}"]`).click();
     await offline.waitForURL(base + 'en/glossary/#term-' + id);
     assert(await offline.locator(`#term-${id} .example`).isVisible());
+    for (const code of ['yue', 'cmn']) {
+      const audio = offline.locator(`#term-${id} [data-pronunciation=${code}]`);
+      assert((await audio.getAttribute('href')).endsWith(`/pronunciation/${id}-${code}.mp3`));
+    }
   }
   await offline.close();
   assert.deepEqual(errors, []);

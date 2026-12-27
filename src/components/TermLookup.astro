@@ -1,4 +1,5 @@
 ---
+import Pronunciation from './Pronunciation.astro';
 import { uiText } from '../lib/data';
 import type { GlossaryTerm, Locale } from '../lib/types';
 
@@ -21,12 +22,13 @@ const second = locale === 'en' ? 'zh-HK' : 'en';
       </form>
       <h2 id={`title-${term.id}`}>{term.term[locale]}</h2>
       <span lang={second}>{term.term[second]}</span>
+      <Pronunciation {term} {locale} />
       <p id={`short-${term.id}`}>{term.short[locale]}</p>
       <div class="example">
         <strong>{uiText('termExample', locale)}</strong>
         <p>{term.example[locale]}</p>
       </div>
-      <a href={`${glossaryHref}#term-${term.id}`}>{uiText('termFull', locale)} →</a>
+      <a class="full-entry" href={`${glossaryHref}#term-${term.id}`}>{uiText('termFull', locale)} →</a>
     </div>
   </dialog>
 ))}
@@ -51,7 +53,7 @@ const second = locale === 'en' ? 'zh-HK' : 'en';
       dialog.addEventListener('click', (event) => {
         if (event.target === dialog) dialog.close();
       });
-      dialog.querySelector('a')?.addEventListener('click', (event) => {
+      dialog.querySelector<HTMLAnchorElement>('.full-entry')?.addEventListener('click', (event) => {
         if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         dialog.close();
         // Keep the return point on this history entry only.

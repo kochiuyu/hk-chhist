@@ -1,4 +1,5 @@
 ---
+import Pronunciation from '../components/Pronunciation.astro';
 import TermLookup from '../components/TermLookup.astro';
 import { linkTerms } from '../lib/term-links.mjs';
 import LocalSources from '../components/LocalSources.astro';
@@ -144,7 +145,8 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
           <h2 id="terms">{uiText('terms', locale)}</h2>
           {terms.map((term) => (
             <details data-print-expand>
-              <summary>{term.term[locale]}</summary>
+              <summary>{term.term[locale]}{locale === 'en' && <span lang="zh-HK"> · {term.term['zh-HK']}</span>}</summary>
+              <Pronunciation {term} {locale} />
               <p>{term.short[locale]}</p>
               <p>{term.definition[locale]}</p>
               <a class="no-print" href={`${glossaryHref}#term-${term.id}`}>{uiText('termFull', locale)} →</a>
@@ -282,7 +284,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
   .points ul { margin: 0.5rem 0 0; padding-left: 1.25rem; }
   .points li + li { margin-top: 0.45rem; }
   .terms details { border-bottom: 1px solid var(--line); }
-  .terms a { display: inline-block; margin-bottom: 0.8rem; }
+  .terms details > a { display: inline-block; margin-bottom: 0.8rem; }
   .terms p { margin: 0 0 0.85rem; }
   .page-actions, .check-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; margin-top: 1.6rem; }
   .check-header h2 { margin: 0; }
