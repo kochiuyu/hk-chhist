@@ -447,7 +447,7 @@ async function checkEventPractice(page, root) {
     const target = await link.evaluate((a) => a.hash);
     await link.click();
     await page.waitForURL(root + 'timeline/' + target);
-    await page.locator('.timeline li' + target + ':target').waitFor({ state: 'visible' });
+    await page.locator('.timeline li' + target + ':target details[open]').waitFor({ state: 'visible' });
   }
 }
 

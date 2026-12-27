@@ -16,7 +16,7 @@ const letters = 'notes' in map ? ['A', 'B'] : [];
 const labels = map.points.map((point, index) => [letters[index], point.label[locale]].filter(Boolean).join(' '));
 const legend = {
   capital: 'atlasCapital', site: keys.has('ceded') ? 'atlasPorts' : 'atlasPlace', ceded: 'atlasCeded', battle: 'atlasBattle', ties: 'atlasTies',
-  trade: 'atlasTrade', move: 'atlasMove', flight: 'atlasFlight', canal: 'atlasCanal', wall: 'atlasWall', rail: 'atlasRail', bridge: 'atlasBridge', equator: 'atlasEquator',
+  trade: 'atlasTrade', move: 'atlasMove', flight: 'atlasFlight', canal: 'atlasCanal', wall: 'atlasWall', rail: 'atlasRail', road: 'atlasRoad', bridge: 'atlasBridge', equator: 'atlasEquator',
 };
 ---
 <svg viewBox="0 0 400 310" role="img" aria-labelledby={`${id}-title`} aria-describedby={`${id}-description`}>
@@ -78,6 +78,7 @@ const legend = {
   svg .flight { stroke: #28467c; stroke-dasharray: 6 3; }
   svg .equator { stroke: #455e66; stroke-width: 2px; stroke-dasharray: 4 4; }
   svg .bridge { stroke: #8e3423; stroke-width: 4px; }
+  svg .road { stroke: #7f4718; stroke-width: 3px; stroke-linejoin: round; }
   svg .rail { stroke: #53265e; stroke-width: 4px; stroke-dasharray: 9 2 2 2; }
   svg .wall { stroke: #4f493b; stroke-dasharray: 5 1; stroke-width: 5px; }
   .legend { list-style: none; margin: 0.7rem 0 0; padding: 0; display: flex; gap: 0.35rem 1rem; flex-wrap: wrap; font-size: 0.9rem; }
@@ -95,6 +96,7 @@ const legend = {
   i.ties { border-top: 2px dotted var(--brick); }
   i.equator { border-top: 2px dashed #455e66; }
   i.bridge { border-top: 4px solid #8e3423; }
+  i.road { border-top: 3px solid #7f4718; }
   i.rail { border-top: 4px dashed #53265e; }
   i.wall { border-top: 4px dashed #4f493b; }
   .pin { display: none; }

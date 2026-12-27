@@ -129,6 +129,14 @@
     if (expand) {
       const label = expand.textContent;
       const panels = root.querySelectorAll('.timeline details');
+      // A profile or atlas link points to one entry, even on a very long timeline.
+      function openTarget() {
+        const target = document.getElementById(location.hash.slice(1));
+        if (!target || !root.contains(target) || !target.matches('.timeline [data-item]')) return;
+        target.querySelector('details').open = true;
+      }
+      openTarget();
+      window.addEventListener('hashchange', openTarget);
       let open = false;
       expand.addEventListener('click', () => {
         open = !open;

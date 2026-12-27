@@ -392,6 +392,48 @@
       ]
     },
     {
+      "id": "focus-qin-unification",
+      "topicId": "qin-unification",
+      "section": "qin-effects",
+      "base": "zhounorth",
+      "label": { "zh-HK": "北上直道", "zh-CN": "北上直道", "en": "Straight Road" },
+      "era": { "zh-HK": "秦始皇時期｜關中與河套", "zh-CN": "秦始皇时期｜关中与河套", "en": "First Emperor of Qin · Guanzhong and the Ordos" },
+      "title": { "zh-HK": "直道把哪兩個地區連起來？", "zh-CN": "直道把哪两个地区连起来？", "en": "Which regions did the Straight Road connect?" },
+      "reading": { "zh-HK": "以咸陽為起點向北找雲陽甘泉宮一帶，再沿直道往北看九原。道路穿越黃土高原，接近黃河向東流的一段。圖示大致走向，各段確切路線仍有爭議。", "zh-CN": "以咸阳为起点向北找云阳甘泉宫一带，再沿直道往北看九原。道路穿越黄土高原，接近黄河向东流的一段。图示大致走向，各段确切路线仍有争议。", "en": "Look north from Xianyang to the Ganquan palace area in ancient Yunyang. The road crossed the Loess Plateau towards Jiuyuan near the eastward bend of the Yellow River. Its exact alignment is debated." },
+      "question": { "zh-HK": "「直道」這個名字是否表示工程很簡單？", "zh-CN": "「直道」这个名字是否表示工程很简单？", "en": "Does the name “Straight Road” suggest that construction was easy?" },
+      "answer": { "zh-HK": "方向直接，沿途卻起伏不平。《史記》說工程要削山填谷。要縮短旅程，反而可能要投入更多人力整平路面。", "zh-CN": "方向直接，沿途却起伏不平。《史记》说工程要削山填谷。要缩短旅程，反而可能要投入更多人力整平路面。", "en": "The direct line crossed uneven ground. The Records of the Grand Historian describe cutting hills and filling valleys. Shorter journeys could require more labour to prepare the road." },
+      "reference": { "label": {"zh-HK": "《史記》〈蒙恬列傳〉", "zh-CN": "《史记》〈蒙恬列传〉", "en": "Records of the Grand Historian, Biography of Meng Tian"}, "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7088" },
+      "paths": [{ "type": "road", "d": "M78 211 L78 193 L73 169 L86 141 L87 110 L97 88 L114 47 L119 16" }],
+      "points": [
+        { "type": "capital", "x": 83, "y": 229, "dx": 12, "dy": 6, "label": {"zh-HK": "咸陽", "zh-CN": "咸阳", "en": "Xianyang"} },
+        { "type": "site", "x": 78, "y": 211, "dx": 10, "dy": -10, "label": {"zh-HK": "甘泉", "zh-CN": "甘泉", "en": "Ganquan"} },
+        { "type": "site", "x": 119, "y": 16, "dx": 12, "dy": 6, "label": {"zh-HK": "九原", "zh-CN": "九原", "en": "Jiuyuan"} },
+        { "type": "water", "x": 194, "y": 100, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow R."} },
+        { "type": "region", "x": 152, "y": 161, "dx": 0, "dy": 0, "label": {"zh-HK": "黃土高原", "zh-CN": "黄土高原", "en": "Loess Plateau"} }
+      ]
+    },
+    {
+      "id": "context-qin-unification",
+      "topicId": "qin-unification",
+      "section": "qin-fall",
+      "base": "huai",
+      "label": { "zh-HK": "楚漢戰局", "zh-CN": "楚汉战局", "en": "Chu and Han" },
+      "era": { "zh-HK": "公元前205至前202年", "zh-CN": "公元前205至前202年", "en": "205–202 BCE" },
+      "title": { "zh-HK": "從彭城、滎陽到垓下", "zh-CN": "从彭城、荥阳到垓下", "en": "From Pengcheng to Xingyang and Gaixia" },
+      "reading": { "zh-HK": "公元前205年漢軍在彭城大敗，戰線向西移至滎陽一帶。楚漢一度相約以鴻溝為界。後來戰局逆轉，項羽在垓下被圍。圖中垓下採用今安徽固鎮一帶的常見說法。", "zh-CN": "公元前205年汉军在彭城大败，战线向西移至荥阳一带。楚汉一度相约以鸿沟为界。后来战局逆转，项羽在垓下被围。图中垓下采用今安徽固镇一带的常见说法。", "en": "The Han defeat at Pengcheng in 205 BCE shifted fighting west towards Xingyang. The rivals briefly accepted a division at the Hong Canal. The tide turned and Xiang Yu was surrounded at Gaixia, shown near modern Guzhen in Anhui, a commonly proposed location." },
+      "question": { "zh-HK": "若只在圖上標出彭城大捷，會怎樣誤解項羽的處境？", "zh-CN": "若只在图上标出彭城大捷，会怎样误解项羽的处境？", "en": "What impression might we get by marking only Xiang Yu’s victory at Pengcheng?" },
+      "answer": { "zh-HK": "容易以為他一直佔優。加入西面的長期對峙和東南方的最後包圍，才能看見戰線和雙方力量怎樣改變。", "zh-CN": "容易以为他一直占优。加入西面的长期对峙和东南方的最后包围，才能看见战线和双方力量怎样改变。", "en": "He might seem to have held the advantage throughout. The stalemate farther west and the final encirclement to its southeast show how the balance changed." },
+      "reference": { "label": {"zh-HK": "《史記》〈項羽本紀〉", "zh-CN": "《史记》〈项羽本纪〉", "en": "Records of the Grand Historian, Annals of Xiang Yu"}, "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7007" },
+      "paths": [{ "type": "river", "d": "M88 178 L128 174 L167 176 L205 166 L223 168 L243 153 L271 140 L282 140" }],
+      "points": [
+        { "type": "battle", "x": 236, "y": 96, "dx": 12, "dy": 6, "label": {"zh-HK": "彭城", "zh-CN": "彭城", "en": "Pengcheng"} },
+        { "type": "site", "x": 91, "y": 71, "dx": 12, "dy": 6, "label": {"zh-HK": "滎陽", "zh-CN": "荥阳", "en": "Xingyang"} },
+        { "type": "battle", "x": 252, "y": 136, "dx": -12, "dy": 6, "label": {"zh-HK": "垓下", "zh-CN": "垓下", "en": "Gaixia"} },
+        { "type": "site", "x": 55, "y": 79, "dx": 0, "dy": 28, "label": {"zh-HK": "洛陽", "zh-CN": "洛阳", "en": "Luoyang"} },
+        { "type": "water", "x": 154, "y": 180, "dx": 0, "dy": 18, "label": {"zh-HK": "淮河", "zh-CN": "淮河", "en": "Huai River"} }
+      ]
+    },
+    {
       "topicId": "han-politics-exchange",
       "section": "western-regions",
       "base": "west",
@@ -456,6 +498,52 @@
         { "type": "site", "x": 281, "y": 115, "dx": 12, "dy": 6, "label": {"zh-HK": "臨淄（齊）", "zh-CN": "临淄（齐）", "en": "Linzi (Qi)"} },
         { "type": "water", "x": 105, "y": 89, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow R."} },
         { "type": "water", "x": 168, "y": 272, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ]
+    },
+    {
+      "id": "focus-han-politics-exchange",
+      "topicId": "han-politics-exchange",
+      "section": "han-founding-wu",
+      "base": "lingnan",
+      "label": { "zh-HK": "南越與漢", "zh-CN": "南越与汉", "en": "Nanyue" },
+      "era": { "zh-HK": "公元前112至前111年｜嶺南", "zh-CN": "公元前112至前111年｜岭南", "en": "112–111 BCE · Lingnan" },
+      "title": { "zh-HK": "為何漢軍分頭南下，目標同是番禺？", "zh-CN": "为何汉军分头南下，目标同是番禺？", "en": "Why did several Han columns converge on Panyu?" },
+      "reading": { "zh-HK": "《史記》記載漢軍分道進入嶺南，相約在南越都城番禺會合。圖中箭頭表示從桂陽郡和零陵一帶進軍的大方向。今香港位於番禺東南，接近珠江口。", "zh-CN": "《史记》记载汉军分道进入岭南，相约在南越都城番禺会合。图中箭头表示从桂阳郡和零陵一带进军的大方向。今香港位于番禺东南，接近珠江口。", "en": "Han forces entered Lingnan by several approaches and planned to meet at Panyu, the capital of Nanyue. Arrows show general approaches from Guiyang Commandery and Lingling. Present-day Hong Kong lies southeast of Panyu near the Pearl River estuary." },
+      "question": { "zh-HK": "為何要把今天的香港位置標在漢代地圖上？", "zh-CN": "为何要把今天的香港位置标在汉代地图上？", "en": "Why mark present-day Hong Kong on a Han map?" },
+      "answer": { "zh-HK": "它讓我們看到本地與番禺及珠江口的關係。現代地名只幫助定位，不能把今天的市界或地名直接套回漢代。", "zh-CN": "它让我们看到本地与番禺及珠江口的关系。现代地名只帮助定位，不能把今天的市界或地名直接套回汉代。", "en": "The marker helps relate the area to Panyu and the estuary. Modern boundaries and place names cannot simply be projected back onto Han administration." },
+      "reference": { "label": {"zh-HK": "《史記》〈南越列傳〉", "zh-CN": "《史记》〈南越列传〉", "en": "Records of the Grand Historian, Account of Nanyue"}, "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7113" },
+      "paths": [{ "type": "move", "d": "M250 135 L233 155 L231 171 L256 192 L261 205" }, { "type": "move", "d": "M187 133 L187 145 L200 173 L194 193" }, { "type": "move", "d": "M199 204 L236 215 L255 214" }],
+      "points": [
+        { "type": "capital", "x": 264, "y": 213, "dx": 12, "dy": 6, "label": {"zh-HK": "番禺", "zh-CN": "番禺", "en": "Panyu"} },
+        { "type": "site", "x": 255, "y": 130, "dx": 12, "dy": 6, "label": {"zh-HK": "桂陽郡", "zh-CN": "桂阳郡", "en": "Guiyang"} },
+        { "type": "site", "x": 187, "y": 126, "dx": -12, "dy": 6, "label": {"zh-HK": "零陵", "zh-CN": "零陵", "en": "Lingling"} },
+        { "type": "site", "x": 192, "y": 202, "dx": -12, "dy": 6, "label": {"zh-HK": "蒼梧", "zh-CN": "苍梧", "en": "Cangwu"} },
+        { "type": "site", "x": 297, "y": 238, "dx": 0, "dy": 28, "label": {"zh-HK": "今香港", "zh-CN": "今香港", "en": "Hong Kong today"} },
+        { "type": "region", "x": 143, "y": 152, "dx": 0, "dy": 10, "label": {"zh-HK": "南嶺", "zh-CN": "南岭", "en": "Nanling"} }
+      ]
+    },
+    {
+      "id": "context-han-politics-exchange",
+      "topicId": "han-politics-exchange",
+      "section": "western-regions",
+      "base": "tarim",
+      "label": { "zh-HK": "綠洲南北道", "zh-CN": "绿洲南北道", "en": "Oasis routes" },
+      "era": { "zh-HK": "兩漢｜塔里木盆地", "zh-CN": "两汉｜塔里木盆地", "en": "Han dynasties · Tarim basin" },
+      "title": { "zh-HK": "穿越沙漠，還是沿着綠洲走？", "zh-CN": "穿越沙漠，还是沿着绿洲走？", "en": "Across the desert or around its edges?" },
+      "reading": { "zh-HK": "從東方的敦煌往西，商旅可沿盆地北緣經龜茲到疏勒，也可循南緣經于闐到莎車。水源集中在山前綠洲，路線會隨河道、季節和政局變動。", "zh-CN": "从东方的敦煌往西，商旅可沿盆地北缘经龟兹到疏勒，也可循南缘经于阗到莎车。水源集中在山前绿洲，路线会随河道、季节和政局变动。", "en": "West of Dunhuang, travellers could follow the northern rim through Kucha to Shule or the southern rim through Khotan to Yarkand. Water gathered in foothill oases. Rivers, seasons and politics could change routes." },
+      "question": { "zh-HK": "為何沿沙漠邊緣繞行，有時比直接橫越更可行？", "zh-CN": "为何沿沙漠边缘绕行，有时比直接横越更可行？", "en": "Why could a longer route around the desert be more practical?" },
+      "answer": { "zh-HK": "商隊要定期補水、補糧和更換牲畜。沿途若有綠洲，便可把長途旅程分成幾段，不必一次運載全程所需的水。", "zh-CN": "商队要定期补水、补粮和更换牲畜。沿途若有绿洲，便可把长途旅程分成几段，不必一次运载全程所需的水。", "en": "Caravans needed water, food and fresh animals. Oasis stops broke a journey into stages, reducing the water that had to be carried at once." },
+      "reference": { "label": {"zh-HK": "《漢書》〈西域傳上〉", "zh-CN": "《汉书》〈西域传上〉", "en": "Book of Han, Western Regions, part one"}, "url": "https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7096%E4%B8%8A" },
+      "paths": [{ "type": "trade", "d": "M349 137 L312 133 L282 128 L249 89 L218 92 L169 93 L127 108 L101 147 L61 156" }, { "type": "trade", "d": "M349 137 L312 133 L284 167 L248 169 L208 194 L165 224 L122 222 L81 185" }],
+      "points": [
+        { "type": "site", "x": 349, "y": 137, "dx": 0, "dy": 28, "label": {"zh-HK": "敦煌", "zh-CN": "敦煌", "en": "Dunhuang"} },
+        { "type": "site", "x": 169, "y": 93, "dx": 0, "dy": 28, "label": {"zh-HK": "龜茲", "zh-CN": "龟兹", "en": "Kucha"} },
+        { "type": "site", "x": 61, "y": 156, "dx": 12, "dy": 6, "label": {"zh-HK": "疏勒", "zh-CN": "疏勒", "en": "Shule"} },
+        { "type": "site", "x": 122, "y": 222, "dx": -12, "dy": 6, "label": {"zh-HK": "于闐", "zh-CN": "于阗", "en": "Khotan"} },
+        { "type": "site", "x": 81, "y": 185, "dx": 12, "dy": 6, "label": {"zh-HK": "莎車", "zh-CN": "莎车", "en": "Yarkand"} },
+        { "type": "region", "x": 205, "y": 161, "dx": 0, "dy": 0, "label": {"zh-HK": "塔克拉瑪干沙漠", "zh-CN": "塔克拉玛干沙漠", "en": "Taklamakan Desert"} },
+        { "type": "region", "x": 192, "y": 41, "dx": 0, "dy": 0, "label": {"zh-HK": "天山", "zh-CN": "天山", "en": "Tian Shan"} },
+        { "type": "region", "x": 205, "y": 256, "dx": 0, "dy": 0, "label": {"zh-HK": "崑崙山", "zh-CN": "昆仑山", "en": "Kunlun"} }
       ]
     }
   ],
