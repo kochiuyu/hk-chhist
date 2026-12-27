@@ -1,6 +1,6 @@
 # 香港初中中國歷史 · Hong Kong Junior Secondary Chinese History
 
-Prof. Chiu Yu KO (`kochiuyu`) study and revision site for Hong Kong Junior Secondary Chinese History (S1–S3 / 中一至中三), aligned with the Education Bureau 2019 revised curriculum.
+A study and revision site for Hong Kong Junior Secondary Chinese History (S1–S3 / 中一至中三), aligned with the Education Bureau 2019 revised curriculum.
 
 Live site: [https://kochiuyu.github.io/hk-chhist/](https://kochiuyu.github.io/hk-chhist/)
 
@@ -17,7 +17,7 @@ The site follows the nine official periods and the three strands 政治演變 / 
 - The glossary entries across S1, S2 and S3 have short explanations, fuller definitions and examples. Select a dotted term in any lesson to read an explanation in place. Escape returns to the term. Without JavaScript the links open the full entries directly.
 - All 79 sections include a historical explanation and a case study. See the [comparison with Hong Kong textbook samples](docs/textbook-comparison.md) for the scope and examples. Source study links lead from the notes to the corresponding questions. Each section’s expandable chronology links to events in the full timeline. Keep the `explanation` and `caseStudy` titles and paragraphs in each grade’s `topics.json` in all three languages. Events are matched by `topicId` and `noteAnchor`.
 - All 27 lessons include a map and photograph alongside the relevant passage. Match A and B on the map and 1 and 2 on the photograph to the notes. Open the photo to inspect details without markers, then use the question to check your interpretation.
-- Each of the 27 lessons offers 20 four-choice questions. The 540 questions across S1 (260), S2 (160) and S3 (120) include 54 comparisons, 27 cause questions, 27 consequence questions, 13 additional S1 questions on testing historical claims, 81 map questions, 81 picture questions, 81 written source studies, 27 event sequences and 27 questions about historical connections. Each grade page links to dedicated sets for historical comparisons and for causes and consequences. Each grade’s chronology and causation set is also available from the timeline. Students choose the earliest-to-latest order of three numbered events and can check dated timeline entries after answering. Each lesson, period and revision set refers to the same question IDs. The mixed quiz is a selection from this bank.
+- Each of the 27 lessons offers 21 four-choice questions. The 567 questions across S1 (273), S2 (168) and S3 (126) include 54 comparisons, 27 cause questions, 27 consequence questions, 13 additional S1 questions on testing historical claims, 108 map questions, 81 picture questions, 81 written source studies, 27 event sequences and 27 questions about historical connections. Each grade page links to dedicated sets for historical comparisons and for causes and consequences. Each grade’s chronology and causation set is also available from the timeline. Students choose the earliest-to-latest order of three numbered events and can check dated timeline entries after answering. Each lesson, period and revision set refers to the same question IDs. The mixed quiz is a selection from this bank.
 - The [timeline](https://kochiuyu.github.io/hk-chhist/timeline/) has 300 entries across all 27 lessons (119 in S1, 96 in S2 and 85 in S3). Open an event for its context, consequences and links to lesson materials. Period pages show the same entries. Core, supplementary and extension labels are editorial revision guidance. The EDB curriculum sets the scope of study without prescribing a list of 300 dates.
 - The timeline, figure directory and glossary support search across Traditional Chinese, Simplified Chinese and English. Hide dates, names or definitions to practise recall. The filter settings travel with a copied link.
 - Traditional Chinese starts at `/hk-chhist/`, Simplified Chinese at `/hk-chhist/zh-cn/` and English at `/hk-chhist/en/`. S2 covers eight topics across three periods and S3 covers six topics across two periods. Both include notes, period maps and revision sets.
@@ -58,14 +58,22 @@ Each grade’s `visuals.json` supplies a separate map and photograph for the les
 
 The atlas and quiz share the overlays in each grade’s `maps.json`. They show approximate historical locations and routes. Modern coasts and selected rivers provide orientation. River courses and coastlines have shifted, and the diagrams do not reconstruct territorial boundaries. The present-day Tuen Mun marker identifies the general area. The exact site of the Tang garrison remains uncertain.
 
-Each lesson has two atlas maps and three map questions in addition to its in-lesson study. In `quizzes.json`, use `"map": true` for the original map keyed by the topic ID. For an additional map, use its unique `id` as the value of `map` and name its practice question `q-map-<id>`. The atlas uses `#map-<id>` for the corresponding figure.
+Each lesson has three atlas maps and four map questions in addition to its in-lesson study. In `quizzes.json`, use `"map": true` for the original map keyed by the topic ID. For an additional map, use its unique `id` as the value of `map` and name its practice question `q-map-<id>`. The atlas uses `#map-<id>` for the corresponding figure.
 
-The 22 local SVG backgrounds in `public/maps/` use simplified [Natural Earth public-domain data](https://www.naturalearthdata.com/about/terms-of-use/). They use [1:50m land](https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_land.zip) v4.1.0 and [rivers](https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip) v5.0.0, with [1:10m land](https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip) v5.1.1 for the estuary, Jiangnan, Hong Kong, Victoria Harbour and the southeast coast. Some waterways, including stretches of the Huai and lower Yangzi, are schematic.
+The 30 local SVG backgrounds in `public/maps/` use simplified [Natural Earth public-domain data](https://www.naturalearthdata.com/about/terms-of-use/). They use [1:50m land](https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_land.zip) v4.1.0 and [rivers](https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip) v5.0.0, with [1:10m land](https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip) v5.1.1 for the estuary, Jiangnan, Hong Kong, Victoria Harbour and the southeast coast. Some waterways, including stretches of the Huai and lower Yangzi, are schematic.
 
 For a new place marker, linearly map longitude from west to east onto 0–400 and latitude from north to south onto 0–310. The label offsets `dx` and `dy` use the same units. Check all three languages for overlapping labels.
 
 | Background | West (°E) | East (°E) | North (°N) | South (°N) |
 | --- | ---: | ---: | ---: | ---: |
+| hebei | 110 | 119 | 41 | 33.5 |
+| huai | 111 | 121.5 | 36.5 | 29.3 |
+| passes | 110 | 121 | 43 | 36 |
+| southsea | 94 | 124 | 29 | -10 |
+| taiwan | 116 | 123 | 26.5 | 21 |
+| dongbei | 116 | 133 | 48.8 | 36.5 |
+| jiang | 113 | 123 | 34 | 27.5 |
+| crossings | 117 | 120.4 | 33.4 | 30.7 |
 | liao | 103 | 128 | 46 | 27 |
 | hulao | 111 | 115 | 36 | 33 |
 | nara | 108 | 144 | 43 | 20 |

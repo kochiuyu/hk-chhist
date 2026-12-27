@@ -12,7 +12,7 @@ import StudyTable from '../components/StudyTable.astro';
 import QuizBlock from '../components/QuizBlock.astro';
 import { localeHref } from '../lib/i18n';
 import {
-  getPeriod, getQuizSet, getTopicContent, getTopic, lessonLabel, periodLabel, periodsByGrade,
+  getPeriod, getPeriodContent, mapKey, studyMaps, getQuizSet, getTopicContent, getTopic, lessonLabel, periodLabel, periodsByGrade,
   questionsForSet, allFigures, allGlossary, allTimeline, topicQuizId, tablesByTopic, visualsByTopic, uiText,
 } from '../lib/data';
 import type { Locale } from '../lib/types';
@@ -34,6 +34,7 @@ const glossaryHref = localeHref(locale, 'glossary', base);
 const termIds = new Set(content.sections.flatMap((section) => Object.keys(section.terms)));
 const terms = allGlossary.filter((term) => termIds.has(term.id));
 const visual = visualsByTopic.get(topicId);
+const maps = studyMaps[getPeriodContent(periodId).mapId].filter((map) => map.topicId === topicId);
 const table = tablesByTopic.get(topicId);
 const quiz = getQuizSet(topicQuizId(topicId));
 const questions = questionsForSet(quiz);
@@ -81,8 +82,11 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
       </details>
       <div class="links shortcuts">
         {visual && <a href={`#visual-${topicId}`}>{uiText('visualStudy', locale)} ↓</a>}
-        <a href={`${periodHref}#map-${topicId}`}>{uiText('lessonMap', locale)} 1 ↗</a>
-        <a href={`${periodHref}#map-detail-${topicId}`}>{uiText('lessonMap', locale)} 2 ↗</a>
+        {maps.map((map) => (
+          <a class="map-link" href={`${periodHref}#map-${mapKey(map)}`} title={map.title[locale]}>
+            {uiText('lessonMap', locale)} · {map.label[locale]} ↗
+          </a>
+        ))}
         <a href="#self-check">{uiText('topicQuiz', locale)} ({questions.length})</a>
         <a href={`#q-photo-${topicId}`}>{uiText('pictureStudy', locale)} 1</a>
         <a href={`#q-scene-${topicId}`}>{uiText('pictureStudy', locale)} 2</a>

@@ -200,11 +200,11 @@ export interface StudyMap {
   question: Localized;
   answer: Localized;
   paths: {
-    type: 'ties' | 'canal' | 'trade' | 'move' | 'flight' | 'wall' | 'rail' | 'bridge' | 'river' | 'lake' | 'mountain';
+    type: 'ties' | 'canal' | 'trade' | 'move' | 'flight' | 'wall' | 'rail' | 'bridge' | 'equator' | 'river' | 'lake' | 'mountain';
     d: string;
   }[];
   points: {
-    type: 'capital' | 'site' | 'battle' | 'region' | 'water';
+    type: 'capital' | 'site' | 'ceded' | 'battle' | 'region' | 'water';
     x: number;
     y: number;
     dx: number;

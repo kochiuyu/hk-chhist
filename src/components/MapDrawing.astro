@@ -11,12 +11,12 @@ interface Props {
 const { locale, map, id, recall = false } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const keys = new Set([...map.points, ...map.paths].map((item) => String(item.type)));
-const places = map.points.filter((point) => ['site', 'capital', 'battle'].includes(point.type));
+const places = map.points.filter((point) => ['site', 'capital', 'battle', 'ceded'].includes(point.type));
 const letters = 'notes' in map ? ['A', 'B'] : [];
 const labels = map.points.map((point, index) => [letters[index], point.label[locale]].filter(Boolean).join(' '));
 const legend = {
-  capital: 'atlasCapital', site: 'atlasPlace', battle: 'atlasBattle', ties: 'atlasTies',
-  trade: 'atlasTrade', move: 'atlasMove', flight: 'atlasFlight', canal: 'atlasCanal', wall: 'atlasWall', rail: 'atlasRail', bridge: 'atlasBridge',
+  capital: 'atlasCapital', site: keys.has('ceded') ? 'atlasPorts' : 'atlasPlace', ceded: 'atlasCeded', battle: 'atlasBattle', ties: 'atlasTies',
+  trade: 'atlasTrade', move: 'atlasMove', flight: 'atlasFlight', canal: 'atlasCanal', wall: 'atlasWall', rail: 'atlasRail', bridge: 'atlasBridge', equator: 'atlasEquator',
 };
 ---
 <svg viewBox="0 0 400 310" role="img" aria-labelledby={`${id}-title`} aria-describedby={`${id}-description`}>
@@ -42,7 +42,7 @@ const legend = {
       {point.type === 'site' && (letters[index]
         ? <><circle r="11.5" /><text class="letter" text-anchor="middle" y="5">{letters[index]}</text></>
         : <circle r="5" />)}
-      {point.type === 'capital' && <rect x="-6" y="-6" width="12" height="12" />}
+      {(point.type === 'capital' || point.type === 'ceded') && <rect x="-6" y="-6" width="12" height="12" />}
       {point.type === 'battle' && <path d="M-6 -6L6 6M-6 6L6 -6" />}
       <text x={point.dx} y={point.dy} text-anchor={point.dx < 0 ? 'end' : point.dx > 0 ? 'start' : 'middle'}>
         <tspan>{point.label[locale]}</tspan>
@@ -65,8 +65,8 @@ const legend = {
   .capital text { fill: var(--brick); }
   .region text { font: 600 16px var(--serif); fill: #664923; }
   .water text { font: italic 600 16px var(--serif); fill: #125169; }
-  .site circle, .capital rect { stroke: white; stroke-width: 2px; fill: var(--teal); }
-  .capital rect { fill: #a23827; }
+  .site circle, .capital rect, .ceded rect { stroke: white; stroke-width: 2px; fill: var(--teal); }
+  .capital rect, .ceded rect { fill: #a23827; }
   svg .battle path { stroke: #a23827; stroke-width: 4px; }
   svg .lake { fill: #c4dfe0; }
   svg .river, svg .lake { stroke: #5d939f; stroke-width: 2px; }
@@ -76,13 +76,14 @@ const legend = {
   svg .trade, svg .move, svg .flight { stroke: #a23827; stroke-width: 3.4px; stroke-linejoin: round; }
   svg .trade { stroke-dasharray: 8 4; }
   svg .flight { stroke: #28467c; stroke-dasharray: 6 3; }
+  svg .equator { stroke: #455e66; stroke-width: 2px; stroke-dasharray: 4 4; }
   svg .bridge { stroke: #8e3423; stroke-width: 4px; }
   svg .rail { stroke: #53265e; stroke-width: 4px; stroke-dasharray: 9 2 2 2; }
   svg .wall { stroke: #4f493b; stroke-dasharray: 5 1; stroke-width: 5px; }
   .legend { list-style: none; margin: 0.7rem 0 0; padding: 0; display: flex; gap: 0.35rem 1rem; flex-wrap: wrap; font-size: 0.9rem; }
   .legend li { display: flex; align-items: center; gap: 0.35rem; }
   i { display: inline-block; width: 1.4rem; }
-  i.site, i.capital { width: 0.7rem; height: 0.7rem; background: #a23827; }
+  i.site, i.capital, i.ceded { width: 0.7rem; height: 0.7rem; background: #a23827; }
   i.site { background: var(--teal); border-radius: 50%; }
   i.move, i.flight, i.battle { color: #a23827; font: bold 1.3rem/1 var(--sans); }
   i.move::before, i.flight::before { content: '→'; }
@@ -92,6 +93,7 @@ const legend = {
   i.trade { border-top: 3px dashed #a23827; }
   i.canal { border-top: 4px solid #233f94; }
   i.ties { border-top: 2px dotted var(--brick); }
+  i.equator { border-top: 2px dashed #455e66; }
   i.bridge { border-top: 4px solid #8e3423; }
   i.rail { border-top: 4px dashed #53265e; }
   i.wall { border-top: 4px dashed #4f493b; }
@@ -102,6 +104,6 @@ const legend = {
   }
   @media print {
     .legend { font-size: 8.5pt; }
-    i.capital, i.site { print-color-adjust: exact; border: 1px solid currentColor; }
+    i.capital, i.site, i.ceded { print-color-adjust: exact; border: 1px solid currentColor; }
   }
 </style>

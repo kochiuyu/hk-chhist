@@ -1407,6 +1407,22 @@
       "map": "detail-five-dynasties-song-unification"
     },
     {
+      "id": "q-map-explore-five-dynasties-song-unification",
+      "topicId": "five-dynasties-song-unification",
+      "periodId": "song-yuan",
+      "noteAnchor": "five-ten",
+      "stem": { "zh-HK": "從北面接近幽州，哪個關口最靠近城的西北面？", "zh-CN": "从北面接近幽州，哪个关口最靠近城的西北面？", "en": "Which pass lies just northwest of Youzhou?" },
+      "options": [
+        { "zh-HK": "雁門關", "zh-CN": "雁门关", "en": "Yanmen Pass" },
+        { "zh-HK": "居庸關", "zh-CN": "居庸关", "en": "Juyong Pass" },
+        { "zh-HK": "真定", "zh-CN": "真定", "en": "Zhending" },
+        { "zh-HK": "雲州", "zh-CN": "云州", "en": "Yunzhou" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "幽州西北方不遠是居庸關。雁門關較接近西面的雲州。", "zh-CN": "幽州西北方不远是居庸关。雁门关较接近西面的云州。", "en": "Juyong lies a short way northwest of Youzhou. Yanmen lies farther west near Yunzhou." },
+      "map": "explore-five-dynasties-song-unification"
+    },
+    {
       "id": "q-scene-song-politics-economy",
       "topicId": "song-politics-economy",
       "periodId": "song-yuan",
@@ -1446,6 +1462,22 @@
       "answer": 1,
       "explanation": { "zh-HK": "先找九龍沿岸的鹽場，再找上方的大埔海。這是相對方位，沿海道路會有轉折。", "zh-CN": "先找九龙沿岸的盐场，再找上方的大埔海。这是相对方位，沿海道路会有转折。", "en": "Find the saltworks on the Kowloon coast and then the Tai Po Sea above it. This is a bearing. A coastal journey would involve turns." },
       "map": "detail-song-politics-economy"
+    },
+    {
+      "id": "q-map-explore-song-politics-economy",
+      "topicId": "song-politics-economy",
+      "periodId": "song-yuan",
+      "noteAnchor": "frontier-extended",
+      "stem": { "zh-HK": "從澶州繼續向南，最先威脅圖中哪個宋朝政治中心？", "zh-CN": "从澶州继续向南，最先威胁图中哪个宋朝政治中心？", "en": "Which Song political centre lay immediately south of Chanzhou?" },
+      "options": [
+        { "zh-HK": "真定", "zh-CN": "真定", "en": "Zhending" },
+        { "zh-HK": "太原", "zh-CN": "太原", "en": "Taiyuan" },
+        { "zh-HK": "幽州", "zh-CN": "幽州", "en": "Youzhou" },
+        { "zh-HK": "汴京", "zh-CN": "汴京", "en": "Bianjing" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "澶州和汴京南北相近。真定位於澶州以北，太原遠在西北。", "zh-CN": "澶州和汴京南北相近。真定位于澶州以北，太原远在西北。", "en": "Bianjing lies just south of Chanzhou. Zhending is to its north and Taiyuan far to the northwest." },
+      "map": "explore-song-politics-economy"
     },
     {
       "id": "q-scene-yuan-governance",
@@ -1489,6 +1521,22 @@
       "map": "detail-yuan-governance"
     },
     {
+      "id": "q-map-explore-yuan-governance",
+      "topicId": "yuan-governance",
+      "periodId": "song-yuan",
+      "noteAnchor": "mongol-rise",
+      "stem": { "zh-HK": "沿漢水從襄樊南下，在哪一帶轉入長江？", "zh-CN": "沿汉水从襄樊南下，在哪一带转入长江？", "en": "Where would boats from Xiangyang reach the Yangzi?" },
+      "options": [
+        { "zh-HK": "建康一帶", "zh-CN": "建康一带", "en": "Jiankang area" },
+        { "zh-HK": "臨安一帶", "zh-CN": "临安一带", "en": "Lin’an area" },
+        { "zh-HK": "鄂州一帶（今武漢）", "zh-CN": "鄂州一带（今武汉）", "en": "Ezhou area (Wuhan today)" },
+        { "zh-HK": "大都一帶", "zh-CN": "大都一带", "en": "Dadu area" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "順漢水下行，兩河在今武漢一帶交會。建康位於更下游。", "zh-CN": "顺汉水下行，两河在今武汉一带交会。建康位于更下游。", "en": "The rivers meet around modern Wuhan. Jiankang lies farther downstream." },
+      "map": "explore-yuan-governance"
+    },
+    {
       "id": "q-scene-ming-autocracy",
       "topicId": "ming-autocracy",
       "periodId": "ming",
@@ -1528,6 +1576,22 @@
       "answer": 1,
       "explanation": { "zh-HK": "濠州接近淮河，應天在其右下方的長江南岸。兩個標記呈現政治重心的轉移。", "zh-CN": "濠州接近淮河，应天在其右下方的长江南岸。两个标记呈现政治重心的转移。", "en": "Haozhou is near the Huai. Yingtian lies below and to its right on the south bank of the Yangzi. The shift linked two river basins." },
       "map": "detail-ming-autocracy"
+    },
+    {
+      "id": "q-map-explore-ming-autocracy",
+      "topicId": "ming-autocracy",
+      "periodId": "ming",
+      "noteAnchor": "late-yuan-founding",
+      "stem": { "zh-HK": "按箭頭看，從濟南轉向開封時，明軍大致朝哪個方向？", "zh-CN": "按箭头看，从济南转向开封时，明军大致朝哪个方向？", "en": "Which way did the army turn from Jinan towards Kaifeng?" },
+      "options": [
+        { "zh-HK": "東南", "zh-CN": "东南", "en": "Southeast" },
+        { "zh-HK": "西北", "zh-CN": "西北", "en": "Northwest" },
+        { "zh-HK": "東北", "zh-CN": "东北", "en": "Northeast" },
+        { "zh-HK": "西南", "zh-CN": "西南", "en": "Southwest" }
+      ],
+      "answer": 3,
+      "explanation": { "zh-HK": "開封在濟南左下方。明軍進入河南後才再向北推進。", "zh-CN": "开封在济南左下方。明军进入河南后才再向北推进。", "en": "Kaifeng is below and left of Jinan. The advance turned north again after entering Henan." },
+      "map": "explore-ming-autocracy"
     },
     {
       "id": "q-scene-ming-rise-fall",
@@ -1571,6 +1635,22 @@
       "map": "detail-ming-rise-fall"
     },
     {
+      "id": "q-map-explore-ming-rise-fall",
+      "topicId": "ming-rise-fall",
+      "periodId": "ming",
+      "noteAnchor": "christianity-extended",
+      "stem": { "zh-HK": "在圖中各站，哪一站最靠近長江下游？", "zh-CN": "在图中各站，哪一站最靠近长江下游？", "en": "Which stop is closest to the lower Yangzi?" },
+      "options": [
+        { "zh-HK": "南京", "zh-CN": "南京", "en": "Nanjing" },
+        { "zh-HK": "肇慶", "zh-CN": "肇庆", "en": "Zhaoqing" },
+        { "zh-HK": "澳門", "zh-CN": "澳门", "en": "Macao" },
+        { "zh-HK": "北京", "zh-CN": "北京", "en": "Beijing" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "南京緊靠長江下游。澳門、肇慶在南方，北京則遠在北方。", "zh-CN": "南京紧靠长江下游。澳门、肇庆在南方，北京则远在北方。", "en": "Nanjing stands beside the lower Yangzi. Macao and Zhaoqing are in the south and Beijing far to the north." },
+      "map": "explore-ming-rise-fall"
+    },
+    {
       "id": "q-scene-qing-multiethnic",
       "topicId": "qing-multiethnic",
       "periodId": "qing",
@@ -1610,6 +1690,22 @@
       "answer": 2,
       "explanation": { "zh-HK": "先看兩地都在北京左方，再比較緯度。拉薩比北京偏南，伊犁偏北。", "zh-CN": "先看两地都在北京左方，再比较纬度。拉萨比北京偏南，伊犁偏北。", "en": "Both destinations lie to the left of Beijing. Lhasa is farther south and Ili farther north." },
       "map": "detail-qing-multiethnic"
+    },
+    {
+      "id": "q-map-explore-qing-multiethnic",
+      "topicId": "qing-multiethnic",
+      "periodId": "qing",
+      "noteAnchor": "unification-golden",
+      "stem": { "zh-HK": "從銅山往臺灣西南部航行，哪一處是海峽中的中途據點？", "zh-CN": "从铜山往台湾西南部航行，哪一处是海峡中的中途据点？", "en": "Which position lay in the strait between Tongshan and southwestern Taiwan?" },
+      "options": [
+        { "zh-HK": "澎湖", "zh-CN": "澎湖", "en": "Penghu" },
+        { "zh-HK": "臺灣府城", "zh-CN": "台湾府城", "en": "Taiwan prefectural seat" },
+        { "zh-HK": "廈門", "zh-CN": "厦门", "en": "Xiamen" },
+        { "zh-HK": "福州", "zh-CN": "福州", "en": "Fuzhou" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "澎湖位於福建沿海與臺灣本島之間，能為船隊提供停泊和補給地點。", "zh-CN": "澎湖位于福建沿海与台湾本岛之间，能为船队提供停泊和补给地点。", "en": "Penghu lies between the Fujian coast and Taiwan, offering anchorages and supplies." },
+      "map": "explore-qing-multiethnic"
     },
     {
       "id": "q-scene-qing-external-internal",
@@ -1652,6 +1748,22 @@
       "map": "detail-qing-external-internal"
     },
     {
+      "id": "q-map-explore-qing-external-internal",
+      "topicId": "qing-external-internal",
+      "periodId": "qing",
+      "noteAnchor": "opium-wars-hk",
+      "stem": { "zh-HK": "船隻要從五口中最北的一站進入長江流域，應選哪裏？", "zh-CN": "船只要从五口中最北的一站进入长江流域，应选哪里？", "en": "Which of the five ports was farthest north and gave access to the Yangzi basin?" },
+      "options": [
+        { "zh-HK": "寧波", "zh-CN": "宁波", "en": "Ningbo" },
+        { "zh-HK": "上海", "zh-CN": "上海", "en": "Shanghai" },
+        { "zh-HK": "福州", "zh-CN": "福州", "en": "Fuzhou" },
+        { "zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "上海位於長江口附近，比寧波更北。香港島另以方形標記，並非五口之一。", "zh-CN": "上海位于长江口附近，比宁波更北。香港岛另以方形标记，并非五口之一。", "en": "Shanghai is near the Yangzi mouth, north of Ningbo. The square marks Hong Kong Island, separate from the five ports." },
+      "map": "explore-qing-external-internal"
+    },
+    {
       "id": "q-scene-late-qing-reforms",
       "topicId": "late-qing-reforms",
       "periodId": "qing",
@@ -1690,6 +1802,22 @@
       "answer": 0,
       "explanation": { "zh-HK": "沿海岸找出相對的兩個半島。威海衞在南面，旅順在北面，兩處可監察進入渤海的海路。", "zh-CN": "沿海岸找出相对的两个半岛。威海卫在南面，旅顺在北面，两处可监察进入渤海的海路。", "en": "Look for the facing peninsulas. Weihaiwei in the south and Lüshun in the north could watch shipping approaching the Bohai." },
       "map": "detail-late-qing-reforms"
+    },
+    {
+      "id": "q-map-explore-late-qing-reforms",
+      "topicId": "late-qing-reforms",
+      "periodId": "qing",
+      "noteAnchor": "new-policies",
+      "stem": { "zh-HK": "從上海向東渡過東海，先抵達圖中哪一個日本港口？", "zh-CN": "从上海向东渡过东海，先抵达图中哪一个日本港口？", "en": "Which Japanese port does the route from Shanghai reach first across the East China Sea?" },
+      "options": [
+        { "zh-HK": "橫濱", "zh-CN": "横滨", "en": "Yokohama" },
+        { "zh-HK": "大阪", "zh-CN": "大阪", "en": "Osaka" },
+        { "zh-HK": "長崎", "zh-CN": "长崎", "en": "Nagasaki" },
+        { "zh-HK": "東京", "zh-CN": "东京", "en": "Tokyo" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "箭頭從上海附近伸向九州西面的長崎，東京在更東面。", "zh-CN": "箭头从上海附近伸向九州西面的长崎，东京在更东面。", "en": "The arrow leads to Nagasaki on western Kyushu. Tokyo lies farther east." },
+      "map": "explore-late-qing-reforms"
     },
     {
       "id": "q-document-five-dynasties-song-unification",
@@ -2799,21 +2927,21 @@
   "sets": [
     { "id": "s2-mixed", "kind": "s2", "title": { "zh-HK": "中二綜合自測", "zh-CN": "中二综合自测", "en": "S2 mixed self-check" }, "questionIds": ["q-five-2", "q-song-1", "q-song-3", "q-yuan-1", "q-mingauto-2", "q-mingrise-1", "q-qingmulti-2", "q-qingext-1", "q-qingext-3", "q-reform-1"] },
     { "id": "s2-sources", "kind": "s2", "title": { "zh-HK": "中二史料研習", "zh-CN": "中二史料研习", "en": "S2 source study" }, "questionIds": ["q-reading-five-dynasties-song-unification", "q-reading-song-politics-economy", "q-reading-yuan-governance", "q-reading-ming-autocracy", "q-reading-ming-rise-fall", "q-reading-qing-multiethnic", "q-reading-qing-external-internal", "q-reading-late-qing-reforms", "q-document-five-dynasties-song-unification", "q-testimony-five-dynasties-song-unification", "q-document-song-politics-economy", "q-testimony-song-politics-economy", "q-document-yuan-governance", "q-testimony-yuan-governance", "q-document-ming-autocracy", "q-testimony-ming-autocracy", "q-document-ming-rise-fall", "q-testimony-ming-rise-fall", "q-document-qing-multiethnic", "q-testimony-qing-multiethnic", "q-document-qing-external-internal", "q-testimony-qing-external-internal", "q-document-late-qing-reforms", "q-testimony-late-qing-reforms"] },
-    { "id": "s2-maps", "kind": "s2", "title": { "zh-HK": "中二讀圖練習", "zh-CN": "中二读图练习", "en": "S2 Map practice" }, "questionIds": ["q-map-five-dynasties-song-unification", "q-map-detail-five-dynasties-song-unification", "q-map-song-politics-economy", "q-map-detail-song-politics-economy", "q-map-yuan-governance", "q-map-detail-yuan-governance", "q-map-ming-autocracy", "q-map-detail-ming-autocracy", "q-map-ming-rise-fall", "q-map-detail-ming-rise-fall", "q-map-qing-multiethnic", "q-map-detail-qing-multiethnic", "q-map-qing-external-internal", "q-map-detail-qing-external-internal", "q-map-late-qing-reforms", "q-map-detail-late-qing-reforms", "q-route-five-dynasties-song-unification", "q-route-song-politics-economy", "q-route-yuan-governance", "q-route-ming-autocracy", "q-route-ming-rise-fall", "q-route-qing-multiethnic", "q-route-qing-external-internal", "q-route-late-qing-reforms"] },
+    { "id": "s2-maps", "kind": "s2", "title": { "zh-HK": "中二讀圖練習", "zh-CN": "中二读图练习", "en": "S2 Map practice" }, "questionIds": ["q-map-five-dynasties-song-unification", "q-map-detail-five-dynasties-song-unification", "q-map-explore-five-dynasties-song-unification", "q-map-song-politics-economy", "q-map-detail-song-politics-economy", "q-map-explore-song-politics-economy", "q-map-yuan-governance", "q-map-detail-yuan-governance", "q-map-explore-yuan-governance", "q-map-ming-autocracy", "q-map-detail-ming-autocracy", "q-map-explore-ming-autocracy", "q-map-ming-rise-fall", "q-map-detail-ming-rise-fall", "q-map-explore-ming-rise-fall", "q-map-qing-multiethnic", "q-map-detail-qing-multiethnic", "q-map-explore-qing-multiethnic", "q-map-qing-external-internal", "q-map-detail-qing-external-internal", "q-map-explore-qing-external-internal", "q-map-late-qing-reforms", "q-map-detail-late-qing-reforms", "q-map-explore-late-qing-reforms", "q-route-five-dynasties-song-unification", "q-route-song-politics-economy", "q-route-yuan-governance", "q-route-ming-autocracy", "q-route-ming-rise-fall", "q-route-qing-multiethnic", "q-route-qing-external-internal", "q-route-late-qing-reforms"] },
     { "id": "s2-pictures", "kind": "s2", "title": { "zh-HK": "中二圖像研習", "zh-CN": "中二图像研习", "en": "S2 Picture study" }, "questionIds": ["q-photo-five-dynasties-song-unification", "q-scene-five-dynasties-song-unification", "q-photo-song-politics-economy", "q-scene-song-politics-economy", "q-photo-yuan-governance", "q-scene-yuan-governance", "q-photo-ming-autocracy", "q-scene-ming-autocracy", "q-photo-ming-rise-fall", "q-scene-ming-rise-fall", "q-photo-qing-multiethnic", "q-scene-qing-multiethnic", "q-photo-qing-external-internal", "q-scene-qing-external-internal", "q-photo-late-qing-reforms", "q-scene-late-qing-reforms", "q-look-five-dynasties-song-unification", "q-look-song-politics-economy", "q-look-yuan-governance", "q-look-ming-autocracy", "q-look-ming-rise-fall", "q-look-qing-multiethnic", "q-look-qing-external-internal", "q-look-late-qing-reforms"] },
     { "id": "s2-timeline", "kind": "s2", "title": { "zh-HK": "中二時序與因果", "zh-CN": "中二时序与因果", "en": "S2 chronology and causation" }, "questionIds": ["q-sequence-five-dynasties-song-unification", "q-connection-five-dynasties-song-unification", "q-sequence-song-politics-economy", "q-connection-song-politics-economy", "q-sequence-yuan-governance", "q-connection-yuan-governance", "q-sequence-ming-autocracy", "q-connection-ming-autocracy", "q-sequence-ming-rise-fall", "q-connection-ming-rise-fall", "q-sequence-qing-multiethnic", "q-connection-qing-multiethnic", "q-sequence-qing-external-internal", "q-connection-qing-external-internal", "q-sequence-late-qing-reforms", "q-connection-late-qing-reforms"] },
     { "id": "s2-comparisons", "kind": "s2", "title": { "zh-HK": "中二歷史比較", "zh-CN": "中二历史比较", "en": "S2 historical comparisons" }, "questionIds": ["q-compare-five-dynasties-song-unification", "q-contrast-five-dynasties-song-unification", "q-compare-song-politics-economy", "q-contrast-song-politics-economy", "q-compare-yuan-governance", "q-contrast-yuan-governance", "q-compare-ming-autocracy", "q-contrast-ming-autocracy", "q-compare-ming-rise-fall", "q-contrast-ming-rise-fall", "q-compare-qing-multiethnic", "q-contrast-qing-multiethnic", "q-compare-qing-external-internal", "q-contrast-qing-external-internal", "q-compare-late-qing-reforms", "q-contrast-late-qing-reforms"] },
     { "id": "s2-causes", "kind": "s2", "title": { "zh-HK": "中二成因與影響", "zh-CN": "中二成因与影响", "en": "S2 causes and consequences" }, "questionIds": ["q-cause-five-dynasties-song-unification", "q-effect-five-dynasties-song-unification", "q-cause-song-politics-economy", "q-effect-song-politics-economy", "q-cause-yuan-governance", "q-effect-yuan-governance", "q-cause-ming-autocracy", "q-effect-ming-autocracy", "q-cause-ming-rise-fall", "q-effect-ming-rise-fall", "q-cause-qing-multiethnic", "q-effect-qing-multiethnic", "q-cause-qing-external-internal", "q-effect-qing-external-internal", "q-cause-late-qing-reforms", "q-effect-late-qing-reforms"] },
-    { "id": "period-song-yuan", "kind": "period", "periodId": "song-yuan", "title": { "zh-HK": "宋元自測", "zh-CN": "宋元自测", "en": "Song-Yuan self-check" }, "questionIds": ["q-five-1", "q-five-2", "q-song-1", "q-song-2", "q-song-3", "q-yuan-1", "q-yuan-2", "q-evidence-five-dynasties-song-unification", "q-photo-five-dynasties-song-unification", "q-scene-five-dynasties-song-unification", "q-map-five-dynasties-song-unification", "q-map-detail-five-dynasties-song-unification", "q-evidence-song-politics-economy", "q-photo-song-politics-economy", "q-scene-song-politics-economy", "q-map-song-politics-economy", "q-map-detail-song-politics-economy", "q-evidence-yuan-governance", "q-photo-yuan-governance", "q-scene-yuan-governance", "q-map-yuan-governance", "q-map-detail-yuan-governance", "q-reading-five-dynasties-song-unification", "q-case-five-dynasties-song-unification", "q-look-five-dynasties-song-unification", "q-apply-five-dynasties-song-unification", "q-route-five-dynasties-song-unification", "q-case-song-politics-economy", "q-reading-song-politics-economy", "q-look-song-politics-economy", "q-route-song-politics-economy", "q-apply-yuan-governance", "q-look-yuan-governance", "q-case-yuan-governance", "q-reading-yuan-governance", "q-route-yuan-governance", "q-document-five-dynasties-song-unification", "q-testimony-five-dynasties-song-unification", "q-document-song-politics-economy", "q-testimony-song-politics-economy", "q-document-yuan-governance", "q-testimony-yuan-governance", "q-sequence-five-dynasties-song-unification", "q-connection-five-dynasties-song-unification", "q-sequence-song-politics-economy", "q-connection-song-politics-economy", "q-sequence-yuan-governance", "q-connection-yuan-governance", "q-compare-five-dynasties-song-unification", "q-contrast-five-dynasties-song-unification", "q-cause-five-dynasties-song-unification", "q-effect-five-dynasties-song-unification", "q-compare-song-politics-economy", "q-contrast-song-politics-economy", "q-cause-song-politics-economy", "q-effect-song-politics-economy", "q-compare-yuan-governance", "q-contrast-yuan-governance", "q-cause-yuan-governance", "q-effect-yuan-governance"] },
-    { "id": "period-ming", "kind": "period", "periodId": "ming", "title": { "zh-HK": "明自測", "zh-CN": "明自测", "en": "Ming self-check" }, "questionIds": ["q-mingauto-1", "q-mingauto-2", "q-mingrise-1", "q-mingrise-2", "q-mingrise-3", "q-evidence-ming-autocracy", "q-photo-ming-autocracy", "q-scene-ming-autocracy", "q-map-ming-autocracy", "q-map-detail-ming-autocracy", "q-evidence-ming-rise-fall", "q-photo-ming-rise-fall", "q-scene-ming-rise-fall", "q-map-ming-rise-fall", "q-map-detail-ming-rise-fall", "q-reading-ming-autocracy", "q-apply-ming-autocracy", "q-route-ming-autocracy", "q-look-ming-autocracy", "q-case-ming-autocracy", "q-route-ming-rise-fall", "q-look-ming-rise-fall", "q-case-ming-rise-fall", "q-reading-ming-rise-fall", "q-document-ming-autocracy", "q-testimony-ming-autocracy", "q-document-ming-rise-fall", "q-testimony-ming-rise-fall", "q-sequence-ming-autocracy", "q-connection-ming-autocracy", "q-sequence-ming-rise-fall", "q-connection-ming-rise-fall", "q-compare-ming-autocracy", "q-contrast-ming-autocracy", "q-cause-ming-autocracy", "q-effect-ming-autocracy", "q-compare-ming-rise-fall", "q-contrast-ming-rise-fall", "q-cause-ming-rise-fall", "q-effect-ming-rise-fall"] },
-    { "id": "period-qing", "kind": "period", "periodId": "qing", "title": { "zh-HK": "清自測", "zh-CN": "清自测", "en": "Qing self-check" }, "questionIds": ["q-qingmulti-1", "q-qingmulti-2", "q-qingext-1", "q-qingext-2", "q-qingext-3", "q-reform-1", "q-reform-2", "q-evidence-qing-multiethnic", "q-photo-qing-multiethnic", "q-scene-qing-multiethnic", "q-map-qing-multiethnic", "q-map-detail-qing-multiethnic", "q-evidence-qing-external-internal", "q-photo-qing-external-internal", "q-scene-qing-external-internal", "q-map-qing-external-internal", "q-map-detail-qing-external-internal", "q-evidence-late-qing-reforms", "q-photo-late-qing-reforms", "q-scene-late-qing-reforms", "q-map-late-qing-reforms", "q-map-detail-late-qing-reforms", "q-look-qing-multiethnic", "q-case-qing-multiethnic", "q-apply-qing-multiethnic", "q-reading-qing-multiethnic", "q-route-qing-multiethnic", "q-look-qing-external-internal", "q-reading-qing-external-internal", "q-case-qing-external-internal", "q-route-qing-external-internal", "q-case-late-qing-reforms", "q-reading-late-qing-reforms", "q-route-late-qing-reforms", "q-apply-late-qing-reforms", "q-look-late-qing-reforms", "q-document-qing-multiethnic", "q-testimony-qing-multiethnic", "q-document-qing-external-internal", "q-testimony-qing-external-internal", "q-document-late-qing-reforms", "q-testimony-late-qing-reforms", "q-sequence-qing-multiethnic", "q-connection-qing-multiethnic", "q-sequence-qing-external-internal", "q-connection-qing-external-internal", "q-sequence-late-qing-reforms", "q-connection-late-qing-reforms", "q-compare-qing-multiethnic", "q-contrast-qing-multiethnic", "q-cause-qing-multiethnic", "q-effect-qing-multiethnic", "q-compare-qing-external-internal", "q-contrast-qing-external-internal", "q-cause-qing-external-internal", "q-effect-qing-external-internal", "q-compare-late-qing-reforms", "q-contrast-late-qing-reforms", "q-cause-late-qing-reforms", "q-effect-late-qing-reforms"] },
-    { "id": "topic-five-dynasties-song-unification", "kind": "topic", "periodId": "song-yuan", "topicId": "five-dynasties-song-unification", "title": { "zh-HK": "五代的興替與宋的統一", "zh-CN": "五代的兴替与宋的统一", "en": "Five Dynasties and Song unification" }, "questionIds": ["q-five-1", "q-five-2", "q-evidence-five-dynasties-song-unification", "q-photo-five-dynasties-song-unification", "q-scene-five-dynasties-song-unification", "q-map-five-dynasties-song-unification", "q-map-detail-five-dynasties-song-unification", "q-reading-five-dynasties-song-unification", "q-case-five-dynasties-song-unification", "q-look-five-dynasties-song-unification", "q-apply-five-dynasties-song-unification", "q-route-five-dynasties-song-unification", "q-document-five-dynasties-song-unification", "q-testimony-five-dynasties-song-unification", "q-sequence-five-dynasties-song-unification", "q-connection-five-dynasties-song-unification", "q-compare-five-dynasties-song-unification", "q-contrast-five-dynasties-song-unification", "q-cause-five-dynasties-song-unification", "q-effect-five-dynasties-song-unification"] },
-    { "id": "topic-song-politics-economy", "kind": "topic", "periodId": "song-yuan", "topicId": "song-politics-economy", "title": { "zh-HK": "兩宋政治及經濟的發展", "zh-CN": "两宋政治及经济的发展", "en": "Song politics and economy" }, "questionIds": ["q-song-1", "q-song-2", "q-song-3", "q-evidence-song-politics-economy", "q-photo-song-politics-economy", "q-scene-song-politics-economy", "q-map-song-politics-economy", "q-map-detail-song-politics-economy", "q-case-song-politics-economy", "q-reading-song-politics-economy", "q-look-song-politics-economy", "q-route-song-politics-economy", "q-document-song-politics-economy", "q-testimony-song-politics-economy", "q-sequence-song-politics-economy", "q-connection-song-politics-economy", "q-compare-song-politics-economy", "q-contrast-song-politics-economy", "q-cause-song-politics-economy", "q-effect-song-politics-economy"] },
-    { "id": "topic-yuan-governance", "kind": "topic", "periodId": "song-yuan", "topicId": "yuan-governance", "title": { "zh-HK": "元朝的統治", "zh-CN": "元朝的统治", "en": "Yuan governance" }, "questionIds": ["q-yuan-1", "q-yuan-2", "q-evidence-yuan-governance", "q-photo-yuan-governance", "q-scene-yuan-governance", "q-map-yuan-governance", "q-map-detail-yuan-governance", "q-apply-yuan-governance", "q-look-yuan-governance", "q-case-yuan-governance", "q-reading-yuan-governance", "q-route-yuan-governance", "q-document-yuan-governance", "q-testimony-yuan-governance", "q-sequence-yuan-governance", "q-connection-yuan-governance", "q-compare-yuan-governance", "q-contrast-yuan-governance", "q-cause-yuan-governance", "q-effect-yuan-governance"] },
-    { "id": "topic-ming-autocracy", "kind": "topic", "periodId": "ming", "topicId": "ming-autocracy", "title": { "zh-HK": "明代的君主集權政治", "zh-CN": "明代的君主集权政治", "en": "Ming autocracy" }, "questionIds": ["q-mingauto-1", "q-mingauto-2", "q-evidence-ming-autocracy", "q-photo-ming-autocracy", "q-scene-ming-autocracy", "q-map-ming-autocracy", "q-map-detail-ming-autocracy", "q-reading-ming-autocracy", "q-apply-ming-autocracy", "q-route-ming-autocracy", "q-look-ming-autocracy", "q-case-ming-autocracy", "q-document-ming-autocracy", "q-testimony-ming-autocracy", "q-sequence-ming-autocracy", "q-connection-ming-autocracy", "q-compare-ming-autocracy", "q-contrast-ming-autocracy", "q-cause-ming-autocracy", "q-effect-ming-autocracy"] },
-    { "id": "topic-ming-rise-fall", "kind": "topic", "periodId": "ming", "topicId": "ming-rise-fall", "title": { "zh-HK": "明代國勢的張弛", "zh-CN": "明代国势的张弛", "en": "Ming rise and fall" }, "questionIds": ["q-mingrise-1", "q-mingrise-2", "q-mingrise-3", "q-evidence-ming-rise-fall", "q-photo-ming-rise-fall", "q-scene-ming-rise-fall", "q-map-ming-rise-fall", "q-map-detail-ming-rise-fall", "q-route-ming-rise-fall", "q-look-ming-rise-fall", "q-case-ming-rise-fall", "q-reading-ming-rise-fall", "q-document-ming-rise-fall", "q-testimony-ming-rise-fall", "q-sequence-ming-rise-fall", "q-connection-ming-rise-fall", "q-compare-ming-rise-fall", "q-contrast-ming-rise-fall", "q-cause-ming-rise-fall", "q-effect-ming-rise-fall"] },
-    { "id": "topic-qing-multiethnic", "kind": "topic", "periodId": "qing", "topicId": "qing-multiethnic", "title": { "zh-HK": "清朝與統一多民族國家的鞏固與發展", "zh-CN": "清朝与统一多民族国家的巩固与发展", "en": "Qing multi-ethnic state" }, "questionIds": ["q-qingmulti-1", "q-qingmulti-2", "q-evidence-qing-multiethnic", "q-photo-qing-multiethnic", "q-scene-qing-multiethnic", "q-map-qing-multiethnic", "q-map-detail-qing-multiethnic", "q-look-qing-multiethnic", "q-case-qing-multiethnic", "q-apply-qing-multiethnic", "q-reading-qing-multiethnic", "q-route-qing-multiethnic", "q-document-qing-multiethnic", "q-testimony-qing-multiethnic", "q-sequence-qing-multiethnic", "q-connection-qing-multiethnic", "q-compare-qing-multiethnic", "q-contrast-qing-multiethnic", "q-cause-qing-multiethnic", "q-effect-qing-multiethnic"] },
-    { "id": "topic-qing-external-internal", "kind": "topic", "periodId": "qing", "topicId": "qing-external-internal", "title": { "zh-HK": "外力衝擊與內憂", "zh-CN": "外力冲击与内忧", "en": "External threats and internal problems" }, "questionIds": ["q-qingext-1", "q-qingext-2", "q-qingext-3", "q-evidence-qing-external-internal", "q-photo-qing-external-internal", "q-scene-qing-external-internal", "q-map-qing-external-internal", "q-map-detail-qing-external-internal", "q-look-qing-external-internal", "q-reading-qing-external-internal", "q-case-qing-external-internal", "q-route-qing-external-internal", "q-document-qing-external-internal", "q-testimony-qing-external-internal", "q-sequence-qing-external-internal", "q-connection-qing-external-internal", "q-compare-qing-external-internal", "q-contrast-qing-external-internal", "q-cause-qing-external-internal", "q-effect-qing-external-internal"] },
-    { "id": "topic-late-qing-reforms", "kind": "topic", "periodId": "qing", "topicId": "late-qing-reforms", "title": { "zh-HK": "清廷的圖強", "zh-CN": "清廷的图强", "en": "Late Qing reforms" }, "questionIds": ["q-reform-1", "q-reform-2", "q-evidence-late-qing-reforms", "q-photo-late-qing-reforms", "q-scene-late-qing-reforms", "q-map-late-qing-reforms", "q-map-detail-late-qing-reforms", "q-case-late-qing-reforms", "q-reading-late-qing-reforms", "q-route-late-qing-reforms", "q-apply-late-qing-reforms", "q-look-late-qing-reforms", "q-document-late-qing-reforms", "q-testimony-late-qing-reforms", "q-sequence-late-qing-reforms", "q-connection-late-qing-reforms", "q-compare-late-qing-reforms", "q-contrast-late-qing-reforms", "q-cause-late-qing-reforms", "q-effect-late-qing-reforms"] }
+    { "id": "period-song-yuan", "kind": "period", "periodId": "song-yuan", "title": { "zh-HK": "宋元自測", "zh-CN": "宋元自测", "en": "Song-Yuan self-check" }, "questionIds": ["q-five-1", "q-five-2", "q-song-1", "q-song-2", "q-song-3", "q-yuan-1", "q-yuan-2", "q-evidence-five-dynasties-song-unification", "q-photo-five-dynasties-song-unification", "q-scene-five-dynasties-song-unification", "q-map-five-dynasties-song-unification", "q-map-detail-five-dynasties-song-unification", "q-map-explore-five-dynasties-song-unification", "q-evidence-song-politics-economy", "q-photo-song-politics-economy", "q-scene-song-politics-economy", "q-map-song-politics-economy", "q-map-detail-song-politics-economy", "q-map-explore-song-politics-economy", "q-evidence-yuan-governance", "q-photo-yuan-governance", "q-scene-yuan-governance", "q-map-yuan-governance", "q-map-detail-yuan-governance", "q-map-explore-yuan-governance", "q-reading-five-dynasties-song-unification", "q-case-five-dynasties-song-unification", "q-look-five-dynasties-song-unification", "q-apply-five-dynasties-song-unification", "q-route-five-dynasties-song-unification", "q-case-song-politics-economy", "q-reading-song-politics-economy", "q-look-song-politics-economy", "q-route-song-politics-economy", "q-apply-yuan-governance", "q-look-yuan-governance", "q-case-yuan-governance", "q-reading-yuan-governance", "q-route-yuan-governance", "q-document-five-dynasties-song-unification", "q-testimony-five-dynasties-song-unification", "q-document-song-politics-economy", "q-testimony-song-politics-economy", "q-document-yuan-governance", "q-testimony-yuan-governance", "q-sequence-five-dynasties-song-unification", "q-connection-five-dynasties-song-unification", "q-sequence-song-politics-economy", "q-connection-song-politics-economy", "q-sequence-yuan-governance", "q-connection-yuan-governance", "q-compare-five-dynasties-song-unification", "q-contrast-five-dynasties-song-unification", "q-cause-five-dynasties-song-unification", "q-effect-five-dynasties-song-unification", "q-compare-song-politics-economy", "q-contrast-song-politics-economy", "q-cause-song-politics-economy", "q-effect-song-politics-economy", "q-compare-yuan-governance", "q-contrast-yuan-governance", "q-cause-yuan-governance", "q-effect-yuan-governance"] },
+    { "id": "period-ming", "kind": "period", "periodId": "ming", "title": { "zh-HK": "明自測", "zh-CN": "明自测", "en": "Ming self-check" }, "questionIds": ["q-mingauto-1", "q-mingauto-2", "q-mingrise-1", "q-mingrise-2", "q-mingrise-3", "q-evidence-ming-autocracy", "q-photo-ming-autocracy", "q-scene-ming-autocracy", "q-map-ming-autocracy", "q-map-detail-ming-autocracy", "q-map-explore-ming-autocracy", "q-evidence-ming-rise-fall", "q-photo-ming-rise-fall", "q-scene-ming-rise-fall", "q-map-ming-rise-fall", "q-map-detail-ming-rise-fall", "q-map-explore-ming-rise-fall", "q-reading-ming-autocracy", "q-apply-ming-autocracy", "q-route-ming-autocracy", "q-look-ming-autocracy", "q-case-ming-autocracy", "q-route-ming-rise-fall", "q-look-ming-rise-fall", "q-case-ming-rise-fall", "q-reading-ming-rise-fall", "q-document-ming-autocracy", "q-testimony-ming-autocracy", "q-document-ming-rise-fall", "q-testimony-ming-rise-fall", "q-sequence-ming-autocracy", "q-connection-ming-autocracy", "q-sequence-ming-rise-fall", "q-connection-ming-rise-fall", "q-compare-ming-autocracy", "q-contrast-ming-autocracy", "q-cause-ming-autocracy", "q-effect-ming-autocracy", "q-compare-ming-rise-fall", "q-contrast-ming-rise-fall", "q-cause-ming-rise-fall", "q-effect-ming-rise-fall"] },
+    { "id": "period-qing", "kind": "period", "periodId": "qing", "title": { "zh-HK": "清自測", "zh-CN": "清自测", "en": "Qing self-check" }, "questionIds": ["q-qingmulti-1", "q-qingmulti-2", "q-qingext-1", "q-qingext-2", "q-qingext-3", "q-reform-1", "q-reform-2", "q-evidence-qing-multiethnic", "q-photo-qing-multiethnic", "q-scene-qing-multiethnic", "q-map-qing-multiethnic", "q-map-detail-qing-multiethnic", "q-map-explore-qing-multiethnic", "q-evidence-qing-external-internal", "q-photo-qing-external-internal", "q-scene-qing-external-internal", "q-map-qing-external-internal", "q-map-detail-qing-external-internal", "q-map-explore-qing-external-internal", "q-evidence-late-qing-reforms", "q-photo-late-qing-reforms", "q-scene-late-qing-reforms", "q-map-late-qing-reforms", "q-map-detail-late-qing-reforms", "q-map-explore-late-qing-reforms", "q-look-qing-multiethnic", "q-case-qing-multiethnic", "q-apply-qing-multiethnic", "q-reading-qing-multiethnic", "q-route-qing-multiethnic", "q-look-qing-external-internal", "q-reading-qing-external-internal", "q-case-qing-external-internal", "q-route-qing-external-internal", "q-case-late-qing-reforms", "q-reading-late-qing-reforms", "q-route-late-qing-reforms", "q-apply-late-qing-reforms", "q-look-late-qing-reforms", "q-document-qing-multiethnic", "q-testimony-qing-multiethnic", "q-document-qing-external-internal", "q-testimony-qing-external-internal", "q-document-late-qing-reforms", "q-testimony-late-qing-reforms", "q-sequence-qing-multiethnic", "q-connection-qing-multiethnic", "q-sequence-qing-external-internal", "q-connection-qing-external-internal", "q-sequence-late-qing-reforms", "q-connection-late-qing-reforms", "q-compare-qing-multiethnic", "q-contrast-qing-multiethnic", "q-cause-qing-multiethnic", "q-effect-qing-multiethnic", "q-compare-qing-external-internal", "q-contrast-qing-external-internal", "q-cause-qing-external-internal", "q-effect-qing-external-internal", "q-compare-late-qing-reforms", "q-contrast-late-qing-reforms", "q-cause-late-qing-reforms", "q-effect-late-qing-reforms"] },
+    { "id": "topic-five-dynasties-song-unification", "kind": "topic", "periodId": "song-yuan", "topicId": "five-dynasties-song-unification", "title": { "zh-HK": "五代的興替與宋的統一", "zh-CN": "五代的兴替与宋的统一", "en": "Five Dynasties and Song unification" }, "questionIds": ["q-five-1", "q-five-2", "q-evidence-five-dynasties-song-unification", "q-photo-five-dynasties-song-unification", "q-scene-five-dynasties-song-unification", "q-map-five-dynasties-song-unification", "q-map-detail-five-dynasties-song-unification", "q-map-explore-five-dynasties-song-unification", "q-reading-five-dynasties-song-unification", "q-case-five-dynasties-song-unification", "q-look-five-dynasties-song-unification", "q-apply-five-dynasties-song-unification", "q-route-five-dynasties-song-unification", "q-document-five-dynasties-song-unification", "q-testimony-five-dynasties-song-unification", "q-sequence-five-dynasties-song-unification", "q-connection-five-dynasties-song-unification", "q-compare-five-dynasties-song-unification", "q-contrast-five-dynasties-song-unification", "q-cause-five-dynasties-song-unification", "q-effect-five-dynasties-song-unification"] },
+    { "id": "topic-song-politics-economy", "kind": "topic", "periodId": "song-yuan", "topicId": "song-politics-economy", "title": { "zh-HK": "兩宋政治及經濟的發展", "zh-CN": "两宋政治及经济的发展", "en": "Song politics and economy" }, "questionIds": ["q-song-1", "q-song-2", "q-song-3", "q-evidence-song-politics-economy", "q-photo-song-politics-economy", "q-scene-song-politics-economy", "q-map-song-politics-economy", "q-map-detail-song-politics-economy", "q-map-explore-song-politics-economy", "q-case-song-politics-economy", "q-reading-song-politics-economy", "q-look-song-politics-economy", "q-route-song-politics-economy", "q-document-song-politics-economy", "q-testimony-song-politics-economy", "q-sequence-song-politics-economy", "q-connection-song-politics-economy", "q-compare-song-politics-economy", "q-contrast-song-politics-economy", "q-cause-song-politics-economy", "q-effect-song-politics-economy"] },
+    { "id": "topic-yuan-governance", "kind": "topic", "periodId": "song-yuan", "topicId": "yuan-governance", "title": { "zh-HK": "元朝的統治", "zh-CN": "元朝的统治", "en": "Yuan governance" }, "questionIds": ["q-yuan-1", "q-yuan-2", "q-evidence-yuan-governance", "q-photo-yuan-governance", "q-scene-yuan-governance", "q-map-yuan-governance", "q-map-detail-yuan-governance", "q-map-explore-yuan-governance", "q-apply-yuan-governance", "q-look-yuan-governance", "q-case-yuan-governance", "q-reading-yuan-governance", "q-route-yuan-governance", "q-document-yuan-governance", "q-testimony-yuan-governance", "q-sequence-yuan-governance", "q-connection-yuan-governance", "q-compare-yuan-governance", "q-contrast-yuan-governance", "q-cause-yuan-governance", "q-effect-yuan-governance"] },
+    { "id": "topic-ming-autocracy", "kind": "topic", "periodId": "ming", "topicId": "ming-autocracy", "title": { "zh-HK": "明代的君主集權政治", "zh-CN": "明代的君主集权政治", "en": "Ming autocracy" }, "questionIds": ["q-mingauto-1", "q-mingauto-2", "q-evidence-ming-autocracy", "q-photo-ming-autocracy", "q-scene-ming-autocracy", "q-map-ming-autocracy", "q-map-detail-ming-autocracy", "q-map-explore-ming-autocracy", "q-reading-ming-autocracy", "q-apply-ming-autocracy", "q-route-ming-autocracy", "q-look-ming-autocracy", "q-case-ming-autocracy", "q-document-ming-autocracy", "q-testimony-ming-autocracy", "q-sequence-ming-autocracy", "q-connection-ming-autocracy", "q-compare-ming-autocracy", "q-contrast-ming-autocracy", "q-cause-ming-autocracy", "q-effect-ming-autocracy"] },
+    { "id": "topic-ming-rise-fall", "kind": "topic", "periodId": "ming", "topicId": "ming-rise-fall", "title": { "zh-HK": "明代國勢的張弛", "zh-CN": "明代国势的张弛", "en": "Ming rise and fall" }, "questionIds": ["q-mingrise-1", "q-mingrise-2", "q-mingrise-3", "q-evidence-ming-rise-fall", "q-photo-ming-rise-fall", "q-scene-ming-rise-fall", "q-map-ming-rise-fall", "q-map-detail-ming-rise-fall", "q-map-explore-ming-rise-fall", "q-route-ming-rise-fall", "q-look-ming-rise-fall", "q-case-ming-rise-fall", "q-reading-ming-rise-fall", "q-document-ming-rise-fall", "q-testimony-ming-rise-fall", "q-sequence-ming-rise-fall", "q-connection-ming-rise-fall", "q-compare-ming-rise-fall", "q-contrast-ming-rise-fall", "q-cause-ming-rise-fall", "q-effect-ming-rise-fall"] },
+    { "id": "topic-qing-multiethnic", "kind": "topic", "periodId": "qing", "topicId": "qing-multiethnic", "title": { "zh-HK": "清朝與統一多民族國家的鞏固與發展", "zh-CN": "清朝与统一多民族国家的巩固与发展", "en": "Qing multi-ethnic state" }, "questionIds": ["q-qingmulti-1", "q-qingmulti-2", "q-evidence-qing-multiethnic", "q-photo-qing-multiethnic", "q-scene-qing-multiethnic", "q-map-qing-multiethnic", "q-map-detail-qing-multiethnic", "q-map-explore-qing-multiethnic", "q-look-qing-multiethnic", "q-case-qing-multiethnic", "q-apply-qing-multiethnic", "q-reading-qing-multiethnic", "q-route-qing-multiethnic", "q-document-qing-multiethnic", "q-testimony-qing-multiethnic", "q-sequence-qing-multiethnic", "q-connection-qing-multiethnic", "q-compare-qing-multiethnic", "q-contrast-qing-multiethnic", "q-cause-qing-multiethnic", "q-effect-qing-multiethnic"] },
+    { "id": "topic-qing-external-internal", "kind": "topic", "periodId": "qing", "topicId": "qing-external-internal", "title": { "zh-HK": "外力衝擊與內憂", "zh-CN": "外力冲击与内忧", "en": "External threats and internal problems" }, "questionIds": ["q-qingext-1", "q-qingext-2", "q-qingext-3", "q-evidence-qing-external-internal", "q-photo-qing-external-internal", "q-scene-qing-external-internal", "q-map-qing-external-internal", "q-map-detail-qing-external-internal", "q-map-explore-qing-external-internal", "q-look-qing-external-internal", "q-reading-qing-external-internal", "q-case-qing-external-internal", "q-route-qing-external-internal", "q-document-qing-external-internal", "q-testimony-qing-external-internal", "q-sequence-qing-external-internal", "q-connection-qing-external-internal", "q-compare-qing-external-internal", "q-contrast-qing-external-internal", "q-cause-qing-external-internal", "q-effect-qing-external-internal"] },
+    { "id": "topic-late-qing-reforms", "kind": "topic", "periodId": "qing", "topicId": "late-qing-reforms", "title": { "zh-HK": "清廷的圖強", "zh-CN": "清廷的图强", "en": "Late Qing reforms" }, "questionIds": ["q-reform-1", "q-reform-2", "q-evidence-late-qing-reforms", "q-photo-late-qing-reforms", "q-scene-late-qing-reforms", "q-map-late-qing-reforms", "q-map-detail-late-qing-reforms", "q-map-explore-late-qing-reforms", "q-case-late-qing-reforms", "q-reading-late-qing-reforms", "q-route-late-qing-reforms", "q-apply-late-qing-reforms", "q-look-late-qing-reforms", "q-document-late-qing-reforms", "q-testimony-late-qing-reforms", "q-sequence-late-qing-reforms", "q-connection-late-qing-reforms", "q-compare-late-qing-reforms", "q-contrast-late-qing-reforms", "q-cause-late-qing-reforms", "q-effect-late-qing-reforms"] }
   ]
 }

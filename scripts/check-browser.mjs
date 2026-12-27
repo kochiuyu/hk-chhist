@@ -151,7 +151,11 @@ async function checkTermLinks(page, root, width) {
       await checkWidth(page);
       await checkLessonVisual(page, topic, locale);
       assert.equal(await page.locator('.study-table tbody tr').count(), 3);
-      assert((await page.locator('[data-quiz-q]').count()) >= 12);
+      assert((await page.locator('[data-quiz-q]').count()) >= 21);
+      const lessonMaps = Object.values(atlas).flat().filter((map) => map.topicId === topic.id);
+      assert.deepEqual(await page.locator('.shortcuts .map-link').evaluateAll((links) => links.map((a) => a.href)),
+        lessonMaps.map((map) => `${root}${topic.grade}/${topic.periodId}/#map-${map.id ?? topic.id}`));
+      assert(await page.locator(`#q-map-explore-${topic.id} .quiz-map`).isVisible());
       const passages = await page.locator('[data-quiz-q] .source blockquote').evaluateAll((nodes) =>
         nodes.map((node) => '#' + node.closest('[data-quiz-q]').id));
       assert(passages.length >= 3);

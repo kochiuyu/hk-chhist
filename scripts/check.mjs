@@ -446,8 +446,8 @@ walkLocalized(localSources, 's1.localSources');
 const sectionIds = new Map(allTopics.map((topic) => [topic.id, new Set(topic.sections.map((section) => section.id))]));
 // A lesson and its map link to each other. Both ends must exist in every locale.
 const mapped = new Map();
-const pointTypes = ['capital', 'site', 'battle', 'region', 'water'];
-const pathTypes = ['ties', 'canal', 'trade', 'move', 'flight', 'wall', 'rail', 'bridge', 'river', 'lake', 'mountain'];
+const pointTypes = ['capital', 'site', 'ceded', 'battle', 'region', 'water'];
+const pathTypes = ['ties', 'canal', 'trade', 'move', 'flight', 'wall', 'rail', 'bridge', 'equator', 'river', 'lake', 'mountain'];
 function checkDrawing({ base, points, paths }, topicId) {
   if (!existsSync(`public/maps/${base}.svg`)) fail(`map ${topicId} missing base ${base}`);
   if (!points.some((p) => ['capital', 'site', 'battle'].includes(p.type))) fail(`map ${topicId} needs a place to identify`);
@@ -507,10 +507,9 @@ for (const period of periods) {
   }
 }
 for (const { id } of allTopics) {
-  const first = mapped.get(id);
-  const second = mapped.get(`detail-${id}`);
-  if (!first || !second || first.topicId !== id || second.topicId !== id) fail(`missing map for ${id}`);
-  else if (first.base === second.base && JSON.stringify(first.points) === JSON.stringify(second.points)) {
+  const views = [id, `detail-${id}`, `explore-${id}`].map((key) => mapped.get(key));
+  if (views.some((view) => view?.topicId !== id)) fail(`missing map for ${id}`);
+  else if (new Set(views.map((view) => JSON.stringify([view.base, view.points]))).size !== views.length) {
     fail(`duplicate atlas views for ${id}`);
   }
 }
@@ -631,8 +630,8 @@ for (const [grade, data] of Object.entries(grades)) {
 for (const { id: topicId } of allTopics) {
   const ids = quizSets.get(`topic-${topicId}`)?.questionIds ?? [];
   const lesson = ids.map((id) => questions.get(id)).filter(Boolean);
-  if (lesson.length < 20 || lesson.some((q) => q.options.length !== 4)) {
-    fail(`${topicId} needs at least twenty four-choice questions`);
+  if (lesson.length < 21 || lesson.some((q) => q.options.length !== 4)) {
+    fail(`${topicId} needs at least 21 four-choice questions`);
   }
   for (const locale of LOCALES) {
     const stems = lesson.map((q) => q.stem[locale].trim());
@@ -658,6 +657,7 @@ for (const { id: topicId } of allTopics) {
   }
   if (!questions.get(`q-scene-${topicId}`)?.image) fail(`missing second picture for ${topicId}`);
   if (questions.get(`q-map-detail-${topicId}`)?.map !== `detail-${topicId}`) fail(`missing second map question for ${topicId}`);
+  if (questions.get(`q-map-explore-${topicId}`)?.map !== `explore-${topicId}`) fail(`missing third map question for ${topicId}`);
   if (!questions.get(`q-photo-${topicId}`)?.image) fail(`missing picture question for ${topicId}`);
   if (!questions.has(`q-evidence-${topicId}`)) fail(`missing evidence question for ${topicId}`);
   if (!questions.get(`q-map-${topicId}`)?.map) fail(`missing map question for ${topicId}`);

@@ -41,6 +41,27 @@
       "paths": []
     },
     {
+      "id": "explore-five-dynasties-song-unification",
+      "topicId": "five-dynasties-song-unification",
+      "section": "five-ten",
+      "base": "passes",
+      "label": { "zh-HK": "燕雲十六州", "zh-CN": "燕云十六州", "en": "Sixteen Prefectures" },
+      "era": { "zh-HK": "936 年起", "zh-CN": "936 年起", "en": "From 936 CE" },
+      "title": { "zh-HK": "失去北方關口的影響", "zh-CN": "失去北方关口的影响", "en": "Losing the northern passes" },
+      "reading": { "zh-HK": "石敬瑭借契丹兵力建立後晉，割讓燕雲十六州。圖中以幽州、雲州和兩處關口，說明這片地區的防守作用。", "zh-CN": "石敬瑭借契丹兵力建立后晋，割让燕云十六州。图中以幽州、云州和两处关口，说明这片地区的防守作用。", "en": "Shi Jingtang founded Later Jin with Khitan aid and ceded the Sixteen Prefectures. Youzhou, Yunzhou and two passes illustrate the region’s defensive importance." },
+      "question": { "zh-HK": "宋朝後來要守衞河北平原，為何會重視這些關口？", "zh-CN": "宋朝后来要守卫河北平原，为何会重视这些关口？", "en": "Why did these passes matter to the Song defence of the Hebei plain?" },
+      "answer": { "zh-HK": "控制山口可監察南下道路。失去關口後，北面的軍隊較易進入平原，宋軍要在更南面設防。", "zh-CN": "控制山口可监察南下道路。失去关口后，北面的军队较易进入平原，宋军要在更南面设防。", "en": "Holding the passes helped control routes south. Without them the Song had to defend the plains farther south." },
+      "paths": [],
+      "points": [
+        { "type": "site", "x": 231, "y": 137, "dx": 12, "dy": 6, "label": {"zh-HK": "幽州", "zh-CN": "幽州", "en": "Youzhou"} },
+        { "type": "site", "x": 120, "y": 129, "dx": 12, "dy": 6, "label": {"zh-HK": "雲州", "zh-CN": "云州", "en": "Yunzhou"} },
+        { "type": "site", "x": 221, "y": 120, "dx": 10, "dy": -10, "label": {"zh-HK": "居庸關", "zh-CN": "居庸关", "en": "Juyong Pass"} },
+        { "type": "site", "x": 105, "y": 169, "dx": 12, "dy": 6, "label": {"zh-HK": "雁門關", "zh-CN": "雁门关", "en": "Yanmen Pass"} },
+        { "type": "site", "x": 166, "y": 215, "dx": 12, "dy": 6, "label": {"zh-HK": "真定", "zh-CN": "真定", "en": "Zhending"} },
+        { "type": "region", "x": 224, "y": 247, "dx": 0, "dy": 0, "label": {"zh-HK": "河北平原", "zh-CN": "河北平原", "en": "Hebei plain"} }
+      ]
+    },
+    {
       "topicId": "song-politics-economy",
       "section": "southern-trade-hk",
       "base": "empire",
@@ -82,6 +103,26 @@
       "paths": []
     },
     {
+      "id": "explore-song-politics-economy",
+      "topicId": "song-politics-economy",
+      "section": "frontier-extended",
+      "base": "hebei",
+      "label": { "zh-HK": "澶淵之盟", "zh-CN": "澶渊之盟", "en": "Chanyuan" },
+      "era": { "zh-HK": "1004–1005 年", "zh-CN": "1004–1005 年", "en": "1004–1005 CE" },
+      "title": { "zh-HK": "遼軍離汴京有多近？", "zh-CN": "辽军离汴京有多近？", "en": "How close did Liao troops come to Bianjing?" },
+      "reading": { "zh-HK": "遼軍深入宋境，進抵澶州。宋真宗從汴京北上督師。雙方議和後，宋每年向遼交付銀和絹。", "zh-CN": "辽军深入宋境，进抵澶州。宋真宗从汴京北上督师。双方议和后，宋每年向辽交付银和绢。", "en": "Liao forces advanced deep into Song territory to Chanzhou. Emperor Zhenzong came north from Bianjing. The settlement provided for annual Song payments of silver and silk." },
+      "question": { "zh-HK": "遼軍深入宋境，兩方各有甚麼顧慮？", "zh-CN": "辽军深入宋境，两方各有什么顾虑？", "en": "What risks did the advance pose to each side?" },
+      "answer": { "zh-HK": "宋擔心首都受威脅，遼軍則遠離北方基地，補給線愈拉愈長。議和可減少雙方的風險。", "zh-CN": "宋担心首都受威胁，辽军则远离北方基地，补给线愈拉愈长。议和可减少双方的风险。", "en": "The Song capital was at risk. Liao troops faced lengthening supply lines from the north. A settlement reduced both risks." },
+      "paths": [{ "type": "move", "d": "M283 60 L280 124 L275 168 L229 213" }, { "type": "move", "d": "M196 251 L217 226" }],
+      "points": [
+        { "type": "site", "x": 223, "y": 219, "dx": 12, "dy": 6, "label": {"zh-HK": "澶州", "zh-CN": "澶州", "en": "Chanzhou"} },
+        { "type": "capital", "x": 192, "y": 256, "dx": 12, "dy": 6, "label": {"zh-HK": "汴京", "zh-CN": "汴京", "en": "Bianjing"} },
+        { "type": "site", "x": 203, "y": 118, "dx": -12, "dy": -10, "label": {"zh-HK": "真定", "zh-CN": "真定", "en": "Zhending"} },
+        { "type": "site", "x": 283, "y": 45, "dx": -12, "dy": 6, "label": {"zh-HK": "幽州", "zh-CN": "幽州", "en": "Youzhou"} },
+        { "type": "site", "x": 113, "y": 129, "dx": -12, "dy": 6, "label": {"zh-HK": "太原", "zh-CN": "太原", "en": "Taiyuan"} }
+      ]
+    },
+    {
       "topicId": "yuan-governance",
       "section": "mongol-rise",
       "base": "empire",
@@ -119,6 +160,28 @@
       "paths": [
         { "type": "move", "d": "M137 134 Q115 111 133 82" },
         { "type": "move", "d": "M145 82 Q168 107 149 135" }
+      ]
+    },
+    {
+      "id": "explore-yuan-governance",
+      "topicId": "yuan-governance",
+      "section": "mongol-rise",
+      "base": "central",
+      "label": { "zh-HK": "襄樊之戰", "zh-CN": "襄樊之战", "en": "Xiangyang" },
+      "era": { "zh-HK": "1268–1273 年", "zh-CN": "1268–1273 年", "en": "1268–1273 CE" },
+      "title": { "zh-HK": "由漢水進入長江", "zh-CN": "由汉水进入长江", "en": "From the Han River to the Yangzi" },
+      "reading": { "zh-HK": "襄陽和樊城夾漢水相望。蒙古軍長期圍攻，兩城失守後，元軍可從漢水南下，再沿長江東進。", "zh-CN": "襄阳和樊城夹汉水相望。蒙古军长期围攻，两城失守后，元军可从汉水南下，再沿长江东进。", "en": "Xiangyang and Fancheng faced each other across the Han. After a long Mongol siege the cities fell, opening a route south for Yuan forces and then east along the Yangzi." },
+      "question": { "zh-HK": "為何要同時控制兩岸？", "zh-CN": "为何要同时控制两岸？", "en": "Why did control of both banks matter?" },
+      "answer": { "zh-HK": "只佔一岸，對岸守軍仍可威脅船隊，接應援軍。控制兩岸才較容易運送士兵和物資。", "zh-CN": "只占一岸，对岸守军仍可威胁船队，接应援军。控制两岸才较容易运送士兵和物资。", "en": "A garrison on the opposite bank could threaten shipping and receive reinforcements. Holding both banks eased troop and supply movements." },
+      "paths": [{ "type": "river", "d": "M96 180 L128 188 L157 190 L178 200 L179 221 L200 230 L213 228" }, { "type": "move", "d": "M178 207 L179 221 L200 230 L204 229" }],
+      "points": [
+        { "type": "battle", "x": 178, "y": 200, "dx": -10, "dy": 24, "label": {"zh-HK": "襄樊", "zh-CN": "襄樊", "en": "Xiangyang"} },
+        { "type": "site", "x": 213, "y": 228, "dx": 12, "dy": 6, "label": {"zh-HK": "鄂州", "zh-CN": "鄂州", "en": "Ezhou"} },
+        { "type": "site", "x": 285, "y": 200, "dx": 12, "dy": 6, "label": {"zh-HK": "建康", "zh-CN": "建康", "en": "Jiankang"} },
+        { "type": "capital", "x": 307, "y": 233, "dx": 12, "dy": 6, "label": {"zh-HK": "臨安", "zh-CN": "临安", "en": "Lin’an"} },
+        { "type": "capital", "x": 246, "y": 51, "dx": 12, "dy": 6, "label": {"zh-HK": "大都", "zh-CN": "大都", "en": "Dadu"} },
+        { "type": "water", "x": 150, "y": 183, "dx": 0, "dy": -8, "label": {"zh-HK": "漢水", "zh-CN": "汉水", "en": "Han River"} },
+        { "type": "water", "x": 251, "y": 274, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
       ]
     }
   ],
@@ -165,6 +228,26 @@
       ]
     },
     {
+      "id": "explore-ming-autocracy",
+      "topicId": "ming-autocracy",
+      "section": "late-yuan-founding",
+      "base": "states",
+      "label": { "zh-HK": "明軍北伐", "zh-CN": "明军北伐", "en": "Ming northern campaign" },
+      "era": { "zh-HK": "1367–1368 年", "zh-CN": "1367–1368 年", "en": "1367–1368" },
+      "title": { "zh-HK": "從江南到元大都", "zh-CN": "从江南到元大都", "en": "From Jiangnan to Yuan Dadu" },
+      "reading": { "zh-HK": "朱元璋以應天為基地，派徐達、常遇春北伐。明軍先取山東，再向河南進軍，然後北上攻入大都。", "zh-CN": "朱元璋以应天为基地，派徐达、常遇春北伐。明军先取山东，再向河南进军，然后北上攻入大都。", "en": "From his base at Yingtian, Zhu Yuanzhang sent Xu Da and Chang Yuchun north. Their forces took Shandong, turned into Henan and then advanced on Dadu." },
+      "question": { "zh-HK": "為何不能只畫一條由應天直達大都的直線？", "zh-CN": "为何不能只画一条由应天直达大都的直线？", "en": "Why would a straight line from Yingtian to Dadu mislead?" },
+      "answer": { "zh-HK": "明軍先奪取大都東南和南面的據點，逐步削弱元軍的支援。直線會隱去這些步驟。", "zh-CN": "明军先夺取大都东南和南面的据点，逐步削弱元军的支援。直线会隐去这些步骤。", "en": "The army first secured positions southeast and south of Dadu, weakening Yuan support. A straight line would hide those stages." },
+      "paths": [{ "type": "move", "d": "M290 214 L280 164 L258 126" }, { "type": "move", "d": "M247 122 L203 154" }, { "type": "move", "d": "M200 153 L219 122 L251 75 L243 54" }],
+      "points": [
+        { "type": "capital", "x": 291, "y": 221, "dx": 12, "dy": 6, "label": {"zh-HK": "應天", "zh-CN": "应天", "en": "Yingtian"} },
+        { "type": "site", "x": 253, "y": 118, "dx": 12, "dy": 6, "label": {"zh-HK": "濟南", "zh-CN": "济南", "en": "Jinan"} },
+        { "type": "site", "x": 196, "y": 159, "dx": -12, "dy": 6, "label": {"zh-HK": "開封", "zh-CN": "开封", "en": "Kaifeng"} },
+        { "type": "capital", "x": 240, "y": 46, "dx": -12, "dy": 6, "label": {"zh-HK": "大都", "zh-CN": "大都", "en": "Dadu"} },
+        { "type": "site", "x": 257, "y": 64, "dx": 12, "dy": 6, "label": {"zh-HK": "今天津", "zh-CN": "今天津", "en": "Tianjin today"} }
+      ]
+    },
+    {
       "topicId": "ming-rise-fall",
       "section": "wall-beijing",
       "base": "central",
@@ -205,6 +288,27 @@
       ],
       "paths": [
         { "type": "trade", "d": "M347 63 Q366 85 330 126 L302 164 L252 218 L239 211 L222 201 L201 176 Q152 186 102 188 Q69 192 74 155" }
+      ]
+    },
+    {
+      "id": "explore-ming-rise-fall",
+      "topicId": "ming-rise-fall",
+      "section": "christianity-extended",
+      "base": "empire",
+      "label": { "zh-HK": "利瑪竇北上", "zh-CN": "利玛窦北上", "en": "Matteo Ricci" },
+      "era": { "zh-HK": "1582–1601 年", "zh-CN": "1582–1601 年", "en": "1582–1601" },
+      "title": { "zh-HK": "從澳門到北京的傳教路程", "zh-CN": "从澳门到北京的传教路程", "en": "From Macao to Beijing" },
+      "reading": { "zh-HK": "利瑪竇從澳門進入內地，曾在肇慶、南昌和南京等地居住，1601 年在北京定居。圖中只選取部分停留地。", "zh-CN": "利玛窦从澳门进入内地，曾在肇庆、南昌和南京等地居住，1601 年在北京定居。图中只选取部分停留地。", "en": "Matteo Ricci entered the mainland from Macao. He lived in Zhaoqing, Nanchang and Nanjing among other places before settling in Beijing in 1601. The map shows selected stops." },
+      "question": { "zh-HK": "要查西方數學怎樣傳入中國，除了路線還要看甚麼？", "zh-CN": "要查西方数学怎样传入中国，除了路线还要看什么？", "en": "What evidence besides the route helps trace the spread of Western mathematics?" },
+      "answer": { "zh-HK": "可查利瑪竇和徐光啟合譯的《幾何原本》。譯本記錄兩人怎樣用中文表達幾何概念。", "zh-CN": "可查利玛窦和徐光启合译的《几何原本》。译本记录两人怎样用中文表达几何概念。", "en": "Consult the Chinese translation of Euclid’s Elements by Ricci and Xu Guangqi. It shows how they expressed geometrical ideas in Chinese." },
+      "paths": [{ "type": "move", "d": "M201 269 L194 263 L234 189 L268 145 L242 50" }],
+      "points": [
+        { "type": "site", "x": 206, "y": 274, "dx": 12, "dy": 6, "label": {"zh-HK": "澳門", "zh-CN": "澳门", "en": "Macao"} },
+        { "type": "site", "x": 194, "y": 263, "dx": -12, "dy": 6, "label": {"zh-HK": "肇慶", "zh-CN": "肇庆", "en": "Zhaoqing"} },
+        { "type": "site", "x": 234, "y": 189, "dx": 12, "dy": 6, "label": {"zh-HK": "南昌", "zh-CN": "南昌", "en": "Nanchang"} },
+        { "type": "site", "x": 268, "y": 145, "dx": 12, "dy": 6, "label": {"zh-HK": "南京", "zh-CN": "南京", "en": "Nanjing"} },
+        { "type": "capital", "x": 240, "y": 41, "dx": 12, "dy": 6, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} },
+        { "type": "water", "x": 153, "y": 183, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
       ]
     }
   ],
@@ -251,6 +355,27 @@
       "paths": []
     },
     {
+      "id": "explore-qing-multiethnic",
+      "topicId": "qing-multiethnic",
+      "section": "unification-golden",
+      "base": "taiwan",
+      "label": { "zh-HK": "澎湖海戰", "zh-CN": "澎湖海战", "en": "Penghu" },
+      "era": { "zh-HK": "1683–1684 年", "zh-CN": "1683–1684 年", "en": "1683–1684" },
+      "title": { "zh-HK": "從福建渡海到臺灣", "zh-CN": "从福建渡海到台湾", "en": "Crossing from Fujian to Taiwan" },
+      "reading": { "zh-HK": "施琅率清軍從福建銅山出發，在澎湖擊敗鄭氏水師。鄭克塽降清。翌年清廷設臺灣府，隸屬福建省。", "zh-CN": "施琅率清军从福建铜山出发，在澎湖击败郑氏水师。郑克塽降清。翌年清廷设台湾府，隶属福建省。", "en": "Shi Lang sailed from Tongshan in Fujian and defeated the Zheng fleet at Penghu. Zheng Keshuang surrendered. The next year the Qing established Taiwan Prefecture under Fujian." },
+      "question": { "zh-HK": "為何臺灣府要和福建保持穩定的海上聯絡？", "zh-CN": "为何台湾府要和福建保持稳定的海上联络？", "en": "Why did Taiwan Prefecture need reliable shipping links with Fujian?" },
+      "answer": { "zh-HK": "兩地隔海。傳送公文、官員赴任和調派援軍，都要靠船隻在海峽往來。", "zh-CN": "两地隔海。传送公文、官员赴任和调派援军，都要靠船只在海峡往来。", "en": "The strait separated them. Dispatches, officials taking up posts and reinforcements all had to travel by sea." },
+      "paths": [{ "type": "move", "d": "M94 157 L195 164" }],
+      "points": [
+        { "type": "site", "x": 87, "y": 156, "dx": 0, "dy": 28, "label": {"zh-HK": "銅山", "zh-CN": "铜山", "en": "Tongshan"} },
+        { "type": "battle", "x": 204, "y": 165, "dx": 12, "dy": 6, "label": {"zh-HK": "澎湖", "zh-CN": "澎湖", "en": "Penghu"} },
+        { "type": "site", "x": 240, "y": 198, "dx": 12, "dy": 6, "label": {"zh-HK": "臺灣府城", "zh-CN": "台湾府城", "en": "Tainan"} },
+        { "type": "site", "x": 119, "y": 114, "dx": 12, "dy": 6, "label": {"zh-HK": "廈門", "zh-CN": "厦门", "en": "Xiamen"} },
+        { "type": "site", "x": 189, "y": 24, "dx": 12, "dy": 6, "label": {"zh-HK": "福州", "zh-CN": "福州", "en": "Fuzhou"} },
+        { "type": "region", "x": 291, "y": 130, "dx": 0, "dy": 0, "label": {"zh-HK": "臺灣", "zh-CN": "台湾", "en": "Taiwan"} }
+      ]
+    },
+    {
       "topicId": "qing-external-internal",
       "section": "taiping",
       "base": "empire",
@@ -293,6 +418,28 @@
       "paths": []
     },
     {
+      "id": "explore-qing-external-internal",
+      "topicId": "qing-external-internal",
+      "section": "opium-wars-hk",
+      "base": "empire",
+      "label": { "zh-HK": "五口通商", "zh-CN": "五口通商", "en": "Five treaty ports" },
+      "era": { "zh-HK": "1842 年", "zh-CN": "1842 年", "en": "1842" },
+      "title": { "zh-HK": "《南京條約》開放的五個口岸", "zh-CN": "《南京条约》开放的五个口岸", "en": "Five ports named in the Treaty of Nanking" },
+      "reading": { "zh-HK": "條約規定開放廣州、廈門、福州、寧波和上海。香港島則割讓給英國。留意圖中兩種標記的分別。", "zh-CN": "条约规定开放广州、厦门、福州、宁波和上海。香港岛则割让给英国。留意图中两种标记的分别。", "en": "The treaty opened Guangzhou, Xiamen, Fuzhou, Ningbo and Shanghai. Hong Kong Island was ceded to Britain. Compare the two symbols." },
+      "question": { "zh-HK": "五個通商口岸在地理上有甚麼共同點？", "zh-CN": "五个通商口岸在地理上有什么共同点？", "en": "What geographical feature did all five ports share?" },
+      "answer": { "zh-HK": "它們都在東南沿海或通海的河道旁，外國商船可從海上接駁內地市場。開放通商和割讓領土有不同法律後果。", "zh-CN": "它们都在东南沿海或通海的河道旁，外国商船可从海上接驳内地市场。开放通商和割让领土有不同法律后果。", "en": "All lay on the coast or along rivers accessible from the sea. Ships could reach inland markets. Opening a port and ceding territory had different legal consequences." },
+      "paths": [],
+      "points": [
+        { "type": "site", "x": 203, "y": 262, "dx": -12, "dy": 6, "label": {"zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou"} },
+        { "type": "site", "x": 260, "y": 244, "dx": 12, "dy": 6, "label": {"zh-HK": "廈門", "zh-CN": "厦门", "en": "Xiamen"} },
+        { "type": "site", "x": 274, "y": 223, "dx": 10, "dy": -10, "label": {"zh-HK": "福州", "zh-CN": "福州", "en": "Fuzhou"} },
+        { "type": "site", "x": 301, "y": 173, "dx": 12, "dy": 6, "label": {"zh-HK": "寧波", "zh-CN": "宁波", "en": "Ningbo"} },
+        { "type": "site", "x": 300, "y": 155, "dx": -12, "dy": 6, "label": {"zh-HK": "上海", "zh-CN": "上海", "en": "Shanghai"} },
+        { "type": "ceded", "x": 214, "y": 273, "dx": 12, "dy": 6, "label": {"zh-HK": "香港島", "zh-CN": "香港岛", "en": "Hong Kong I."} },
+        { "type": "water", "x": 192, "y": 182, "dx": 0, "dy": 10, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ]
+    },
+    {
       "topicId": "late-qing-reforms",
       "section": "self-strengthening",
       "base": "empire",
@@ -331,6 +478,26 @@
         { "type": "water", "x": 320, "y": 278, "dx": 0, "dy": 0, "label": {"zh-HK": "黃海", "zh-CN": "黄海", "en": "Yellow Sea"} }
       ],
       "paths": []
+    },
+    {
+      "id": "explore-late-qing-reforms",
+      "topicId": "late-qing-reforms",
+      "section": "new-policies",
+      "base": "nara",
+      "label": { "zh-HK": "東渡留學", "zh-CN": "东渡留学", "en": "Study in Japan" },
+      "era": { "zh-HK": "清末新政時期", "zh-CN": "清末新政时期", "en": "Late Qing reforms" },
+      "title": { "zh-HK": "從中國沿海到日本學堂", "zh-CN": "从中国沿海到日本学堂", "en": "From Chinese ports to Japanese schools" },
+      "reading": { "zh-HK": "清末不少學生乘輪船赴日留學。上海和長崎之間有定期航線，學生抵日後可轉往東京等地求學。", "zh-CN": "清末不少学生乘轮船赴日留学。上海和长崎之间有定期航线，学生抵日后可转往东京等地求学。", "en": "Many late Qing students travelled to Japan by steamship. Regular services linked Shanghai and Nagasaki. Students could continue to Tokyo or other cities." },
+      "question": { "zh-HK": "航程較短，對留學生帶回新知識有甚麼幫助？", "zh-CN": "航程较短，对留学生带回新知识有什么帮助？", "en": "How could a relatively short voyage help students share new knowledge?" },
+      "answer": { "zh-HK": "學生較方便往返，也可把書刊寄回國內。要知道書刊的影響，還要查銷量和讀者反應。", "zh-CN": "学生较方便往返，也可把书刊寄回国内。要知道书刊的影响，还要查销量和读者反应。", "en": "Students could return home or send publications back more easily. Sales and readers’ responses would help measure their impact." },
+      "paths": [{ "type": "move", "d": "M156 156 L157 155 L234 140" }],
+      "points": [
+        { "type": "site", "x": 150, "y": 159, "dx": -12, "dy": 6, "label": {"zh-HK": "上海", "zh-CN": "上海", "en": "Shanghai"} },
+        { "type": "site", "x": 243, "y": 138, "dx": 12, "dy": 6, "label": {"zh-HK": "長崎", "zh-CN": "长崎", "en": "Nagasaki"} },
+        { "type": "site", "x": 352, "y": 99, "dx": -10, "dy": -10, "label": {"zh-HK": "東京", "zh-CN": "东京", "en": "Tokyo"} },
+        { "type": "site", "x": 306, "y": 112, "dx": -12, "dy": 6, "label": {"zh-HK": "大阪", "zh-CN": "大阪", "en": "Osaka"} },
+        { "type": "water", "x": 198, "y": 193, "dx": 0, "dy": 0, "label": {"zh-HK": "東海", "zh-CN": "东海", "en": "East China Sea"} }
+      ]
     }
   ]
 }

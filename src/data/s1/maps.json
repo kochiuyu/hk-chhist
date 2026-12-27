@@ -44,6 +44,27 @@
       "paths": []
     },
     {
+      "id": "explore-origin-of-chinese-ethnicities",
+      "topicId": "origin-of-chinese-ethnicities",
+      "section": "plural-unity",
+      "base": "empire",
+      "label": { "zh-HK": "青銅遺址", "zh-CN": "青铜遗址", "en": "Bronze finds" },
+      "era": { "zh-HK": "商代前後", "zh-CN": "商代前后", "en": "Around the Shang period" },
+      "title": { "zh-HK": "從殷墟到長江流域的青銅器", "zh-CN": "从殷墟到长江流域的青铜器", "en": "Bronzes beyond the Shang heartland" },
+      "reading": { "zh-HK": "殷墟出土大量禮器。沿長江流域往西看，三星堆出土青銅面具和神樹，器物的造型和用途各有特色。", "zh-CN": "殷墟出土大量礼器。沿长江流域往西看，三星堆出土青铜面具和神树，器物的造型和用途各有特色。", "en": "Yinxu yielded many ritual vessels. Farther west in the Yangzi basin, the bronze masks and sacred trees of Sanxingdui show a different range of forms and uses." },
+      "question": { "zh-HK": "為何不能把出土青銅器的地點連成商朝的疆界？", "zh-CN": "为何不能把出土青铜器的地点连成商朝的疆界？", "en": "Why can’t we draw Shang borders by joining up the bronze finds?" },
+      "answer": { "zh-HK": "原料、技術和成品都可跨區流通。要證明某地受商王管治，還要查文字記錄和城址。", "zh-CN": "原料、技术和成品都可跨区流通。要证明某地受商王管治，还要查文字记录和城址。", "en": "Materials, skills and finished goods could travel. Inscriptions and settlement evidence can help establish where Shang kings exercised power." },
+      "paths": [],
+      "points": [
+        { "type": "site", "x": 96, "y": 158, "dx": 12, "dy": 6, "label": {"zh-HK": "三星堆", "zh-CN": "三星堆", "en": "Sanxingdui"} },
+        { "type": "site", "x": 216, "y": 91, "dx": 12, "dy": 6, "label": {"zh-HK": "殷墟", "zh-CN": "殷墟", "en": "Yinxu"} },
+        { "type": "site", "x": 215, "y": 162, "dx": 12, "dy": 6, "label": {"zh-HK": "盤龍城", "zh-CN": "盘龙城", "en": "Panlongcheng"} },
+        { "type": "site", "x": 228, "y": 201, "dx": 12, "dy": 6, "label": {"zh-HK": "新干大洋洲", "zh-CN": "新干大洋洲", "en": "Dayangzhou"} },
+        { "type": "water", "x": 141, "y": 189, "dx": 0, "dy": 10, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} },
+        { "type": "water", "x": 141, "y": 79, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow R."} }
+      ]
+    },
+    {
       "topicId": "western-zhou-feudal",
       "section": "feudal-effects",
       "base": "central",
@@ -84,6 +105,27 @@
         { "type": "site", "x": 280, "y": 115, "dx": 0, "dy": -13, "label": {"zh-HK": "營丘（齊）", "zh-CN": "营丘（齐）", "en": "Yingqiu (Qi)"} }
       ],
       "paths": []
+    },
+    {
+      "id": "explore-western-zhou-feudal",
+      "topicId": "western-zhou-feudal",
+      "section": "feudal-effects",
+      "base": "plains",
+      "label": { "zh-HK": "平王東遷", "zh-CN": "平王东迁", "en": "Zhou moves east" },
+      "era": { "zh-HK": "約公元前 770 年", "zh-CN": "约公元前 770 年", "en": "c. 770 BCE" },
+      "title": { "zh-HK": "遷都後的王室與諸侯", "zh-CN": "迁都后的王室与诸侯", "en": "The Zhou court and its neighbours" },
+      "reading": { "zh-HK": "周平王離開渭河流域，東遷洛邑。秦人協助護送，後來逐步向周人原居的關中發展。", "zh-CN": "周平王离开渭河流域，东迁洛邑。秦人协助护送，后来逐步向周人原居的关中发展。", "en": "King Ping moved east from the Wei valley to Luoyi. Qin helped escort him and later expanded into the old Zhou homeland in Guanzhong." },
+      "question": { "zh-HK": "王室遷都後，哪一帶的土地給秦留下發展機會？", "zh-CN": "王室迁都后，哪一带的土地给秦留下发展机会？", "en": "Where could Qin expand after the move?" },
+      "answer": { "zh-HK": "鎬京周圍的舊王畿。秦仍須與當地其他勢力爭奪土地，遷都只提供了機會。", "zh-CN": "镐京周围的旧王畿。秦仍须与当地其他势力争夺土地，迁都只提供了机会。", "en": "The former royal domain around Haojing offered an opening. Qin still had to contest the land with other groups." },
+      "paths": [{ "type": "move", "d": "M127 178 L202 166" }],
+      "points": [
+        { "type": "capital", "x": 120, "y": 179, "dx": 0, "dy": 28, "label": {"zh-HK": "鎬京", "zh-CN": "镐京", "en": "Haojing"} },
+        { "type": "capital", "x": 211, "y": 165, "dx": 12, "dy": 6, "label": {"zh-HK": "洛邑", "zh-CN": "洛邑", "en": "Luoyi"} },
+        { "type": "site", "x": 85, "y": 167, "dx": -12, "dy": 6, "label": {"zh-HK": "岐山", "zh-CN": "岐山", "en": "Qishan"} },
+        { "type": "site", "x": 257, "y": 120, "dx": -12, "dy": 6, "label": {"zh-HK": "殷墟", "zh-CN": "殷墟", "en": "Yinxu"} },
+        { "type": "site", "x": 325, "y": 136, "dx": 12, "dy": 6, "label": {"zh-HK": "曲阜", "zh-CN": "曲阜", "en": "Qufu"} },
+        { "type": "water", "x": 162, "y": 78, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow R."} }
+      ]
     },
     {
       "topicId": "spring-autumn-warring-states",
@@ -127,6 +169,27 @@
         { "type": "capital", "x": 280, "y": 115, "dx": 11, "dy": 6, "label": {"zh-HK": "臨淄", "zh-CN": "临淄", "en": "Linzi"} }
       ],
       "paths": []
+    },
+    {
+      "id": "explore-spring-autumn-warring-states",
+      "topicId": "spring-autumn-warring-states",
+      "section": "wars",
+      "base": "plains",
+      "label": { "zh-HK": "長平之戰", "zh-CN": "长平之战", "en": "Changping" },
+      "era": { "zh-HK": "公元前 260 年", "zh-CN": "公元前 260 年", "en": "260 BCE" },
+      "title": { "zh-HK": "上黨高地與趙都邯鄲", "zh-CN": "上党高地与赵都邯郸", "en": "The Shangdang uplands and Handan" },
+      "reading": { "zh-HK": "秦、趙爭奪上黨，趙軍在長平大敗。由長平往東，越過太行山區便是邯鄲所在的平原。", "zh-CN": "秦、赵争夺上党，赵军在长平大败。由长平往东，越过太行山区便是邯郸所在的平原。", "en": "Qin and Zhao fought for Shangdang. Zhao suffered a major defeat at Changping. East of the battlefield, beyond the Taihang mountains, lay the plain around Handan." },
+      "question": { "zh-HK": "秦軍為何不能在長平取勝後立即控制邯鄲？", "zh-CN": "秦军为何不能在长平取胜后立即控制邯郸？", "en": "Why did winning at Changping leave Qin short of taking Handan?" },
+      "answer": { "zh-HK": "軍隊還要翻越山區、補給糧草和攻城。魏、楚也可以出兵救趙。", "zh-CN": "军队还要翻越山区、补给粮草和攻城。魏、楚也可以出兵救赵。", "en": "The army still faced mountain crossings, supply problems and a siege. Wei and Chu could send relief forces." },
+      "paths": [{ "type": "mountain", "d": "M254 53 L241 82 L243 115 L235 133 L227 146" }],
+      "points": [
+        { "type": "battle", "x": 223, "y": 130, "dx": -12, "dy": 6, "label": {"zh-HK": "長平", "zh-CN": "长平", "en": "Changping"} },
+        { "type": "capital", "x": 262, "y": 105, "dx": 12, "dy": 6, "label": {"zh-HK": "邯鄲", "zh-CN": "邯郸", "en": "Handan"} },
+        { "type": "capital", "x": 118, "y": 175, "dx": 12, "dy": 6, "label": {"zh-HK": "咸陽", "zh-CN": "咸阳", "en": "Xianyang"} },
+        { "type": "capital", "x": 258, "y": 161, "dx": 12, "dy": 6, "label": {"zh-HK": "大梁", "zh-CN": "大梁", "en": "Daliang"} },
+        { "type": "capital", "x": 359, "y": 99, "dx": 0, "dy": -15, "label": {"zh-HK": "臨淄", "zh-CN": "临淄", "en": "Linzi"} },
+        { "type": "region", "x": 234, "y": 45, "dx": 0, "dy": 0, "label": {"zh-HK": "太行山", "zh-CN": "太行山", "en": "Taihang"} }
+      ]
     }
   ],
   "map-qin-han": [
@@ -182,6 +245,27 @@
       ]
     },
     {
+      "id": "explore-qin-unification",
+      "topicId": "qin-unification",
+      "section": "qin-fall",
+      "base": "states",
+      "label": { "zh-HK": "秦末起事", "zh-CN": "秦末起事", "en": "Revolt against Qin" },
+      "era": { "zh-HK": "公元前 209 年", "zh-CN": "公元前 209 年", "en": "209 BCE" },
+      "title": { "zh-HK": "從大澤鄉到陳縣", "zh-CN": "从大泽乡到陈县", "en": "From Dazexiang to Chen" },
+      "reading": { "zh-HK": "陳勝、吳廣等人原要北上戍守漁陽，在大澤鄉起事後向西北推進。陳勝在陳縣稱王，建立張楚政權。", "zh-CN": "陈胜、吴广等人原要北上戍守渔阳，在大泽乡起事后向西北推进。陈胜在陈县称王，建立张楚政权。", "en": "Chen Sheng and Wu Guang were bound for garrison duty at Yuyang in the north. After the uprising at Dazexiang they turned northwest. Chen declared himself king at Chen." },
+      "question": { "zh-HK": "起事地點與秦都相距甚遠，這對秦廷有何影響？", "zh-CN": "起事地点与秦都相距甚远，这对秦廷有何影响？", "en": "How might the distance from the Qin capital affect its response?" },
+      "answer": { "zh-HK": "消息和援軍都要長途跋涉。秦廷須依靠沿途地方官員傳令和調兵。", "zh-CN": "消息和援军都要长途跋涉。秦廷须依靠沿途地方官员传令和调兵。", "en": "News and reinforcements had a long way to travel. The court relied on local officers to relay orders and mobilise troops." },
+      "paths": [{ "type": "move", "d": "M247 188 L217 184" }],
+      "points": [
+        { "type": "site", "x": 254, "y": 189, "dx": 12, "dy": 6, "label": {"zh-HK": "大澤鄉", "zh-CN": "大泽乡", "en": "Dazexiang"} },
+        { "type": "site", "x": 208, "y": 183, "dx": -12, "dy": 6, "label": {"zh-HK": "陳縣", "zh-CN": "陈县", "en": "Chen"} },
+        { "type": "site", "x": 252, "y": 41, "dx": 12, "dy": 6, "label": {"zh-HK": "漁陽", "zh-CN": "渔阳", "en": "Yuyang"} },
+        { "type": "capital", "x": 78, "y": 169, "dx": 0, "dy": 28, "label": {"zh-HK": "咸陽", "zh-CN": "咸阳", "en": "Xianyang"} },
+        { "type": "water", "x": 105, "y": 89, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow R."} },
+        { "type": "water", "x": 232, "y": 279, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ]
+    },
+    {
       "topicId": "han-politics-exchange",
       "section": "western-regions",
       "base": "west",
@@ -225,6 +309,27 @@
       ],
       "paths": [
         { "type": "trade", "d": "M236 157 L188 126 L144 101 L59 89" }
+      ]
+    },
+    {
+      "id": "explore-han-politics-exchange",
+      "topicId": "han-politics-exchange",
+      "section": "han-founding-wu",
+      "base": "states",
+      "label": { "zh-HK": "漢初封國", "zh-CN": "汉初封国", "en": "Han kingdoms" },
+      "era": { "zh-HK": "西漢初年", "zh-CN": "西汉初年", "en": "Early Western Han" },
+      "title": { "zh-HK": "長安以東的諸侯國", "zh-CN": "长安以东的诸侯国", "en": "Kingdoms east of Chang’an" },
+      "reading": { "zh-HK": "漢初實行郡國並行。圖中標出吳、楚、齊三國的都城。吳都廣陵靠近長江，吳王可利用鹽、銅資源積聚財富。", "zh-CN": "汉初实行郡国并行。图中标出吴、楚、齐三国的都城。吴都广陵靠近长江，吴王可利用盐、铜资源积聚财富。", "en": "The early Han combined commanderies and kingdoms. Find the seats of Wu, Chu and Qi. At Guangling near the Yangzi, the king of Wu could draw on salt and copper resources." },
+      "question": { "zh-HK": "朝廷從長安調兵平定吳楚等國的叛亂，會遇到甚麼地理困難？", "zh-CN": "朝廷从长安调兵平定吴楚等国的叛乱，会遇到什么地理困难？", "en": "What geographical challenge faced troops sent from Chang’an against Wu and Chu?" },
+      "answer": { "zh-HK": "兩國都在東方，遠離關中。朝廷要安排長途行軍的糧運，還要防止叛軍會合。", "zh-CN": "两国都在东方，远离关中。朝廷要安排长途行军的粮运，还要防止叛军会合。", "en": "Both kingdoms were far to the east. The court needed supplies for a long march and had to keep rebel forces apart." },
+      "paths": [],
+      "points": [
+        { "type": "capital", "x": 83, "y": 171, "dx": 12, "dy": 6, "label": {"zh-HK": "長安", "zh-CN": "长安", "en": "Chang’an"} },
+        { "type": "site", "x": 304, "y": 213, "dx": -12, "dy": 6, "label": {"zh-HK": "廣陵（吳）", "zh-CN": "广陵（吴）", "en": "Guangling (Wu)"} },
+        { "type": "site", "x": 256, "y": 171, "dx": 0, "dy": -15, "label": {"zh-HK": "彭城（楚）", "zh-CN": "彭城（楚）", "en": "Pengcheng (Chu)"} },
+        { "type": "site", "x": 281, "y": 115, "dx": 12, "dy": 6, "label": {"zh-HK": "臨淄（齊）", "zh-CN": "临淄（齐）", "en": "Linzi (Qi)"} },
+        { "type": "water", "x": 105, "y": 89, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow R."} },
+        { "type": "water", "x": 168, "y": 272, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
       ]
     }
   ],
@@ -274,6 +379,27 @@
       ]
     },
     {
+      "id": "explore-wei-jin-division",
+      "topicId": "wei-jin-division",
+      "section": "jin-nanbeichao",
+      "base": "huai",
+      "label": { "zh-HK": "淝水之戰", "zh-CN": "淝水之战", "en": "Fei River" },
+      "era": { "zh-HK": "383 年", "zh-CN": "383 年", "en": "383 CE" },
+      "title": { "zh-HK": "東晉在長江以北迎戰", "zh-CN": "东晋在长江以北迎战", "en": "Defending Eastern Jin north of the Yangzi" },
+      "reading": { "zh-HK": "前秦軍南下攻佔壽陽，東晉軍在附近的淝水擊敗前秦。找出壽陽與建康之間的長江。", "zh-CN": "前秦军南下攻占寿阳，东晋军在附近的淝水击败前秦。找出寿阳与建康之间的长江。", "en": "Former Qin troops seized Shouyang on their southern campaign. Eastern Jin defeated them at the nearby Fei River. Locate the Yangzi between Shouyang and Jiankang." },
+      "question": { "zh-HK": "在淮河一帶迎戰，對保衞建康有何作用？", "zh-CN": "在淮河一带迎战，对保卫建康有何作用？", "en": "How could fighting near the Huai help defend Jiankang?" },
+      "answer": { "zh-HK": "在敵軍到達長江之前阻截，能在都城與戰場之間保留一道大河屏障。", "zh-CN": "在敌军到达长江之前阻截，能在都城与战场之间保留一道大河屏障。", "en": "Intercepting the enemy before it reached the Yangzi kept a major river between the battlefield and the capital." },
+      "paths": [{ "type": "river", "d": "M226 197 L222 181 L220 169" }, { "type": "river", "d": "M95 176 L133 174 L168 174 L189 179 L220 167 L243 152 L282 145 L316 127 L350 104" }],
+      "points": [
+        { "type": "battle", "x": 220, "y": 169, "dx": 12, "dy": 6, "label": {"zh-HK": "壽陽、淝水", "zh-CN": "寿阳、淝水", "en": "Shouyang (Fei)"} },
+        { "type": "capital", "x": 297, "y": 192, "dx": 0, "dy": 28, "label": {"zh-HK": "建康", "zh-CN": "建康", "en": "Jiankang"} },
+        { "type": "site", "x": 235, "y": 96, "dx": 12, "dy": 6, "label": {"zh-HK": "彭城", "zh-CN": "彭城", "en": "Pengcheng"} },
+        { "type": "site", "x": 126, "y": 256, "dx": 12, "dy": 6, "label": {"zh-HK": "武昌", "zh-CN": "武昌", "en": "Wuchang"} },
+        { "type": "water", "x": 160, "y": 157, "dx": 0, "dy": 0, "label": {"zh-HK": "淮河", "zh-CN": "淮河", "en": "Huai"} },
+        { "type": "water", "x": 211, "y": 272, "dx": 0, "dy": 18, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ]
+    },
+    {
       "topicId": "north-politics-jiangnan",
       "section": "jiangnan",
       "base": "central",
@@ -320,6 +446,26 @@
       ]
     },
     {
+      "id": "explore-north-politics-jiangnan",
+      "topicId": "north-politics-jiangnan",
+      "section": "northern-politics",
+      "base": "liao",
+      "label": { "zh-HK": "北魏分裂", "zh-CN": "北魏分裂", "en": "Northern Wei divides" },
+      "era": { "zh-HK": "534–535 年", "zh-CN": "534–535 年", "en": "534–535 CE" },
+      "title": { "zh-HK": "一個都城變成兩個政治中心", "zh-CN": "一个都城变成两个政治中心", "en": "Two centres after Northern Wei" },
+      "reading": { "zh-HK": "北魏末年，孝武帝從洛陽西奔長安。高歡另立皇帝，遷都鄴。東魏與西魏先後成立。", "zh-CN": "北魏末年，孝武帝从洛阳西奔长安。高欢另立皇帝，迁都邺。东魏与西魏先后成立。", "en": "Near the end of Northern Wei, Emperor Xiaowu fled west from Luoyang to Chang’an. Gao Huan installed another emperor and moved the court to Ye. Eastern and Western Wei emerged." },
+      "question": { "zh-HK": "「東魏」的「東」是相對哪個地方而言？", "zh-CN": "「东魏」的「东」是相对哪个地方而言？", "en": "What makes Eastern Wei “eastern”?" },
+      "answer": { "zh-HK": "東魏都鄴，在西魏都城長安以東。名稱比較的是兩個政權的位置。", "zh-CN": "东魏都邺，在西魏都城长安以东。名称比较的是两个政权的位置。", "en": "Ye, the Eastern Wei capital, lay east of Chang’an, the seat of Western Wei. The names compare the two states." },
+      "paths": [{ "type": "flight", "d": "M144 186 L104 190" }, { "type": "move", "d": "M157 181 L179 164" }],
+      "points": [
+        { "type": "site", "x": 151, "y": 185, "dx": 0, "dy": 28, "label": {"zh-HK": "洛陽", "zh-CN": "洛阳", "en": "Luoyang"} },
+        { "type": "capital", "x": 186, "y": 159, "dx": 12, "dy": 6, "label": {"zh-HK": "鄴", "zh-CN": "邺", "en": "Ye"} },
+        { "type": "capital", "x": 95, "y": 191, "dx": -12, "dy": 6, "label": {"zh-HK": "長安", "zh-CN": "长安", "en": "Chang’an"} },
+        { "type": "site", "x": 165, "y": 96, "dx": 12, "dy": 6, "label": {"zh-HK": "平城", "zh-CN": "平城", "en": "Pingcheng"} },
+        { "type": "site", "x": 253, "y": 228, "dx": 12, "dy": 6, "label": {"zh-HK": "建康", "zh-CN": "建康", "en": "Jiankang"} }
+      ]
+    },
+    {
       "topicId": "wei-jin-culture",
       "section": "grotto-art",
       "base": "grottoes",
@@ -359,6 +505,27 @@
         { "type": "water", "x": 300, "y": 180, "dx": 0, "dy": 0, "label": {"zh-HK": "杭州灣", "zh-CN": "杭州湾", "en": "Hangzhou Bay"} }
       ],
       "paths": []
+    },
+    {
+      "id": "explore-wei-jin-culture",
+      "topicId": "wei-jin-culture",
+      "section": "grotto-art",
+      "base": "grottoes",
+      "label": { "zh-HK": "隴右石窟", "zh-CN": "陇右石窟", "en": "Caves of Longyou" },
+      "era": { "zh-HK": "十六國至北朝", "zh-CN": "十六国至北朝", "en": "Sixteen Kingdoms to Northern Dynasties" },
+      "title": { "zh-HK": "走出河西走廊後的石窟", "zh-CN": "走出河西走廊后的石窟", "en": "Cave temples east of the Hexi Corridor" },
+      "reading": { "zh-HK": "炳靈寺石窟靠近黃河，麥積山石窟在天水附近。兩處都在敦煌與長安之間，讓我們追查佛教藝術在內陸的傳播。", "zh-CN": "炳灵寺石窟靠近黄河，麦积山石窟在天水附近。两处都在敦煌与长安之间，让我们追查佛教艺术在内陆的传播。", "en": "Bingling Temple stands near the Yellow River and Maijishan near Tianshui. Both lie between Dunhuang and Chang’an, offering clues to the spread of Buddhist art inland." },
+      "question": { "zh-HK": "石窟位置相近，怎樣判斷哪一處較早出現某種造像？", "zh-CN": "石窟位置相近，怎样判断哪一处较早出现某种造像？", "en": "How could we tell where a style of sculpture appeared first?" },
+      "answer": { "zh-HK": "先比較題記的年代，再對照衣紋和姿態。地圖只能指出值得比較的地點。", "zh-CN": "先比较题记的年代，再对照衣纹和姿态。地图只能指出值得比较的地点。", "en": "Compare dated inscriptions, then the folds of robes and poses. The map identifies sites worth comparing." },
+      "paths": [],
+      "points": [
+        { "type": "site", "x": 70, "y": 85, "dx": 12, "dy": 6, "label": {"zh-HK": "敦煌", "zh-CN": "敦煌", "en": "Dunhuang"} },
+        { "type": "site", "x": 158, "y": 139, "dx": -12, "dy": 6, "label": {"zh-HK": "炳靈寺", "zh-CN": "炳灵寺", "en": "Bingling"} },
+        { "type": "site", "x": 189, "y": 157, "dx": 0, "dy": 30, "label": {"zh-HK": "麥積山", "zh-CN": "麦积山", "en": "Maijishan"} },
+        { "type": "site", "x": 220, "y": 158, "dx": 0, "dy": -17, "label": {"zh-HK": "長安", "zh-CN": "长安", "en": "Chang’an"} },
+        { "type": "site", "x": 258, "y": 154, "dx": 12, "dy": 6, "label": {"zh-HK": "龍門", "zh-CN": "龙门", "en": "Longmen"} },
+        { "type": "water", "x": 235, "y": 95, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow R."} }
+      ]
     }
   ],
   "map-sui-tang": [
@@ -403,6 +570,26 @@
       ],
       "paths": [
         { "type": "canal", "d": "M147 142 Q183 130 215 124" }
+      ]
+    },
+    {
+      "id": "explore-sui-kaihuang",
+      "topicId": "sui-kaihuang",
+      "section": "sui-unify",
+      "base": "crossings",
+      "label": { "zh-HK": "渡江滅陳", "zh-CN": "渡江灭陈", "en": "Crossing into Chen" },
+      "era": { "zh-HK": "589 年", "zh-CN": "589 年", "en": "589 CE" },
+      "title": { "zh-HK": "從兩處渡江逼近建康", "zh-CN": "从两处渡江逼近建康", "en": "Two crossings towards Jiankang" },
+      "reading": { "zh-HK": "隋將韓擒虎從橫江渡到采石，賀若弼從廣陵方向渡江攻取京口。兩軍從不同方向逼近陳都。", "zh-CN": "隋将韩擒虎从横江渡到采石，贺若弼从广陵方向渡江攻取京口。两军从不同方向逼近陈都。", "en": "Han Qinhu crossed from Hengjiang to Caishi. He Ruobi crossed from the Guangling area and took Jingkou. The Sui forces approached the Chen capital from different directions." },
+      "question": { "zh-HK": "陳軍只把兵力集中在京口會有甚麼風險？", "zh-CN": "陈军只把兵力集中在京口会有什么风险？", "en": "What risk would Chen take by concentrating its troops at Jingkou?" },
+      "answer": { "zh-HK": "京口在建康下游。隋軍仍可從上游的采石方向進攻，迫使守軍分兵。", "zh-CN": "京口在建康下游。隋军仍可从上游的采石方向进攻，迫使守军分兵。", "en": "Jingkou lay downstream. The upstream approach through Caishi would remain open and force the defenders to divide their troops." },
+      "paths": [{ "type": "move", "d": "M49 88 L164 191" }, { "type": "move", "d": "M334 57 L326 111 L296 133" }],
+      "points": [
+        { "type": "site", "x": 171, "y": 197, "dx": 12, "dy": 6, "label": {"zh-HK": "采石", "zh-CN": "采石", "en": "Caishi"} },
+        { "type": "capital", "x": 212, "y": 156, "dx": -10, "dy": -10, "label": {"zh-HK": "建康", "zh-CN": "建康", "en": "Jiankang"} },
+        { "type": "site", "x": 289, "y": 138, "dx": 0, "dy": 28, "label": {"zh-HK": "京口", "zh-CN": "京口", "en": "Jingkou"} },
+        { "type": "site", "x": 286, "y": 115, "dx": -10, "dy": -10, "label": {"zh-HK": "廣陵", "zh-CN": "广陵", "en": "Guangling"} },
+        { "type": "water", "x": 82, "y": 281, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
       ]
     },
     {
@@ -454,6 +641,26 @@
       ]
     },
     {
+      "id": "explore-sui-grand-canal",
+      "topicId": "sui-grand-canal",
+      "section": "canal-role",
+      "base": "states",
+      "label": { "zh-HK": "永濟渠", "zh-CN": "永济渠", "en": "Yongji Canal" },
+      "era": { "zh-HK": "608 年起", "zh-CN": "608 年起", "en": "From 608 CE" },
+      "title": { "zh-HK": "運糧到北方的最後一段", "zh-CN": "运粮到北方的最后一段", "en": "Supplying the northern frontier" },
+      "reading": { "zh-HK": "永濟渠從黃河以北通往涿郡，部分河段利用原有水道。隋廷向遼東用兵時，在涿郡集結兵員和物資。", "zh-CN": "永济渠从黄河以北通往涿郡，部分河段利用原有水道。隋廷向辽东用兵时，在涿郡集结兵员和物资。", "en": "The Yongji Canal ran from north of the Yellow River to Zhuo, using existing waterways in places. The Sui assembled troops and supplies at Zhuo for campaigns in Liaodong." },
+      "question": { "zh-HK": "糧船抵達涿郡，是否已經完成全程運輸？", "zh-CN": "粮船抵达涿郡，是否已经完成全程运输？", "en": "Did the supply journey end when the boats reached Zhuo?" },
+      "answer": { "zh-HK": "涿郡與遼東前線仍有一段距離。軍糧還須轉運，沿途需要人力和牲畜。", "zh-CN": "涿郡与辽东前线仍有一段距离。军粮还须转运，沿途需要人力和牲畜。", "en": "The front in Liaodong lay farther on. Grain had to be transferred and carried onward with labourers and pack animals." },
+      "paths": [{ "type": "canal", "d": "M178 155 L199 145 L203 128 L223 114 L239 100 L252 77 L257 64 L239 47" }],
+      "points": [
+        { "type": "site", "x": 239, "y": 47, "dx": -12, "dy": 6, "label": {"zh-HK": "涿郡", "zh-CN": "涿郡", "en": "Zhuo"} },
+        { "type": "capital", "x": 157, "y": 162, "dx": -12, "dy": 6, "label": {"zh-HK": "洛陽", "zh-CN": "洛阳", "en": "Luoyang"} },
+        { "type": "site", "x": 197, "y": 131, "dx": -12, "dy": 6, "label": {"zh-HK": "安陽", "zh-CN": "安阳", "en": "Anyang"} },
+        { "type": "site", "x": 257, "y": 64, "dx": 12, "dy": 6, "label": {"zh-HK": "今天津", "zh-CN": "今天津", "en": "Tianjin today"} },
+        { "type": "water", "x": 109, "y": 97, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow R."} }
+      ]
+    },
+    {
       "topicId": "tang-founding-prosperity",
       "section": "tang-founding",
       "base": "central",
@@ -497,6 +704,27 @@
       "paths": [
         { "type": "move", "d": "M249 144 L205 128" },
         { "type": "move", "d": "M193 130 Q150 160 117 188" }
+      ]
+    },
+    {
+      "id": "explore-tang-founding-prosperity",
+      "topicId": "tang-founding-prosperity",
+      "section": "wu-kaiyuan",
+      "base": "capital",
+      "label": { "zh-HK": "武周神都", "zh-CN": "武周神都", "en": "Wu Zhou capital" },
+      "era": { "zh-HK": "690–705 年", "zh-CN": "690–705 年", "en": "690–705 CE" },
+      "title": { "zh-HK": "長安與洛陽之間的山河", "zh-CN": "长安与洛阳之间的山河", "en": "Between Chang’an and Luoyang" },
+      "reading": { "zh-HK": "武則天以洛陽為神都。從關中東行，沿渭河到黃河轉彎處，再經潼關前往洛陽。", "zh-CN": "武则天以洛阳为神都。从关中东行，沿渭河到黄河转弯处，再经潼关前往洛阳。", "en": "Wu Zetian ruled from Luoyang, the Divine Capital. Travellers east from Guanzhong followed the Wei to the bend of the Yellow River and passed Tong Pass on the way to Luoyang." },
+      "question": { "zh-HK": "洛陽為何較易取得東方運來的糧食？", "zh-CN": "洛阳为何较易取得东方运来的粮食？", "en": "Why was Luoyang easier to supply from the east?" },
+      "answer": { "zh-HK": "由東面運往洛陽的糧食可少走潼關以西的一段，也可避開黃河三門峽一帶的險灘。", "zh-CN": "由东面运往洛阳的粮食可少走潼关以西的一段，也可避开黄河三门峡一带的险滩。", "en": "Grain from the east could avoid the leg west of Tong Pass and the dangerous Yellow River rapids near Sanmenxia." },
+      "paths": [{ "type": "river", "d": "M10 133 L77 138 L147 134 L215 123" }],
+      "points": [
+        { "type": "capital", "x": 147, "y": 141, "dx": 0, "dy": 28, "label": {"zh-HK": "長安", "zh-CN": "长安", "en": "Chang’an"} },
+        { "type": "site", "x": 215, "y": 124, "dx": -12, "dy": -11, "label": {"zh-HK": "潼關", "zh-CN": "潼关", "en": "Tong Pass"} },
+        { "type": "capital", "x": 323, "y": 120, "dx": 0, "dy": -17, "label": {"zh-HK": "洛陽", "zh-CN": "洛阳", "en": "Luoyang"} },
+        { "type": "site", "x": 260, "y": 115, "dx": 0, "dy": 36, "label": {"zh-HK": "三門峽", "zh-CN": "三门峡", "en": "Sanmenxia"} },
+        { "type": "water", "x": 70, "y": 107, "dx": 0, "dy": 0, "label": {"zh-HK": "渭河", "zh-CN": "渭河", "en": "Wei"} },
+        { "type": "water", "x": 185, "y": 43, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow R."} }
       ]
     },
     {
@@ -544,6 +772,26 @@
       "paths": []
     },
     {
+      "id": "explore-an-lushan-tang-decline",
+      "topicId": "an-lushan-tang-decline",
+      "section": "late-tang",
+      "base": "empire",
+      "label": { "zh-HK": "黃巢北上", "zh-CN": "黄巢北上", "en": "Huang Chao" },
+      "era": { "zh-HK": "879–881 年", "zh-CN": "879–881 年", "en": "879–881 CE" },
+      "title": { "zh-HK": "從廣州北上攻入兩京", "zh-CN": "从广州北上攻入两京", "en": "From Guangzhou to the two capitals" },
+      "reading": { "zh-HK": "黃巢軍攻陷廣州後折返北上，經湖南、渡長江，先後攻入洛陽和長安。箭頭只標出其中幾個階段。", "zh-CN": "黄巢军攻陷广州后折返北上，经湖南、渡长江，先后攻入洛阳和长安。箭头只标出其中几个阶段。", "en": "After capturing Guangzhou, Huang Chao turned north through Hunan and crossed the Yangzi. His forces took Luoyang and then Chang’an. Arrows show selected stages." },
+      "question": { "zh-HK": "為何地方上的戰亂會威脅遠方的朝廷？", "zh-CN": "为何地方上的战乱会威胁远方的朝廷？", "en": "How could a regional uprising threaten a distant court?" },
+      "answer": { "zh-HK": "起事軍隊跨越多個地區。沿途各鎮若未能協同阻截，戰火就能蔓延到都城。", "zh-CN": "起事军队跨越多个地区。沿途各镇若未能协同阻截，战火就能蔓延到都城。", "en": "The rebels crossed several military jurisdictions. Without coordinated resistance, they could reach the capitals." },
+      "paths": [{ "type": "move", "d": "M203 255 L200 204" }, { "type": "move", "d": "M206 192 L239 176 L264 149 L244 128 L202 113" }, { "type": "move", "d": "M187 111 L161 114" }],
+      "points": [
+        { "type": "site", "x": 203, "y": 262, "dx": 12, "dy": 6, "label": {"zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou"} },
+        { "type": "site", "x": 200, "y": 195, "dx": -12, "dy": 6, "label": {"zh-HK": "潭州", "zh-CN": "潭州", "en": "Tanzhou"} },
+        { "type": "capital", "x": 194, "y": 110, "dx": 10, "dy": -10, "label": {"zh-HK": "洛陽", "zh-CN": "洛阳", "en": "Luoyang"} },
+        { "type": "capital", "x": 152, "y": 115, "dx": -12, "dy": 6, "label": {"zh-HK": "長安", "zh-CN": "长安", "en": "Chang’an"} },
+        { "type": "water", "x": 129, "y": 183, "dx": 0, "dy": -8, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ]
+    },
+    {
       "topicId": "tang-open-society",
       "section": "maritime-tuen-mun",
       "base": "estuary",
@@ -585,6 +833,27 @@
         { "type": "move", "d": "M313 154 Q245 107 198 83" },
         { "type": "move", "d": "M183 80 Q112 68 47 105" },
         { "type": "move", "d": "M43 117 Q54 192 156 235" }
+      ]
+    },
+    {
+      "id": "explore-tang-open-society",
+      "topicId": "tang-open-society",
+      "section": "maritime-tuen-mun",
+      "base": "southsea",
+      "label": { "zh-HK": "南海航路", "zh-CN": "南海航路", "en": "South China Sea" },
+      "era": { "zh-HK": "唐代", "zh-CN": "唐代", "en": "Tang dynasty" },
+      "title": { "zh-HK": "從廣州駛往南洋", "zh-CN": "从广州驶往南洋", "en": "Sailing south from Guangzhou" },
+      "reading": { "zh-HK": "唐代商船從廣州出海，沿中南半島東岸南下。船隻可在東南亞港口轉運貨物，再經海峽通往印度洋。", "zh-CN": "唐代商船从广州出海，沿中南半岛东岸南下。船只可在东南亚港口转运货物，再经海峡通往印度洋。", "en": "Tang merchant ships sailed south from Guangzhou along the eastern coast of mainland Southeast Asia. Cargo could change ships at regional ports before passing through the straits towards the Indian Ocean." },
+      "question": { "zh-HK": "為何船隊要在沿途港口等候？", "zh-CN": "为何船队要在沿途港口等候？", "en": "Why might a fleet wait in port?" },
+      "answer": { "zh-HK": "季風方向隨季節轉變。等候順風時，船員可補充淡水和糧食，也可交換貨物。", "zh-CN": "季风方向随季节转变。等候顺风时，船员可补充淡水和粮食，也可交换货物。", "en": "Monsoon winds reverse seasonally. While waiting for favourable winds, crews could take on fresh water, provisions and new cargo." },
+      "paths": [{ "type": "trade", "d": "M257 47 L265 58 L240 91 L200 104 L213 140 L160 199 L139 220 L128 221 L95 208 L58 184 L13 179" }],
+      "points": [
+        { "type": "site", "x": 257, "y": 47, "dx": 12, "dy": 6, "label": {"zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou"} },
+        { "type": "site", "x": 191, "y": 104, "dx": -12, "dy": 6, "label": {"zh-HK": "今會安", "zh-CN": "今会安", "en": "Hoi An today"} },
+        { "type": "site", "x": 143, "y": 254, "dx": 12, "dy": 6, "label": {"zh-HK": "今巨港", "zh-CN": "今巨港", "en": "Palembang"} },
+        { "type": "water", "x": 307, "y": 135, "dx": 0, "dy": 0, "label": {"zh-HK": "南海", "zh-CN": "南海", "en": "South China Sea"} },
+        { "type": "water", "x": 79, "y": 189, "dx": 0, "dy": 18, "label": {"zh-HK": "馬六甲海峽", "zh-CN": "马六甲海峡", "en": "Malacca Strait"} },
+        { "type": "region", "x": 104, "y": 149, "dx": 0, "dy": 0, "label": {"zh-HK": "馬來半島", "zh-CN": "马来半岛", "en": "Malay Peninsula"} }
       ]
     }
   ]

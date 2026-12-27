@@ -1065,6 +1065,22 @@
       "map": "detail-xinhai-early-republic"
     },
     {
+      "id": "q-map-explore-xinhai-early-republic",
+      "topicId": "xinhai-early-republic",
+      "periodId": "republic-of-china",
+      "noteAnchor": "revolution-hk",
+      "stem": { "zh-HK": "從武昌沿長江進入四川，應怎樣走？", "zh-CN": "从武昌沿长江进入四川，应怎样走？", "en": "How would troops from Wuchang follow the Yangzi into Sichuan?" },
+      "options": [
+        { "zh-HK": "向西溯江而上", "zh-CN": "向西溯江而上", "en": "West, upstream" },
+        { "zh-HK": "向北渡黃河", "zh-CN": "向北渡黄河", "en": "North across the Yellow River" },
+        { "zh-HK": "向東南到沿海", "zh-CN": "向东南到沿海", "en": "Southeast to the coast" },
+        { "zh-HK": "向東順流而下", "zh-CN": "向东顺流而下", "en": "East, downstream" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "四川位於湖北以西的長江上游。箭頭標示調兵方向，並非鐵路線。", "zh-CN": "四川位于湖北以西的长江上游。箭头标示调兵方向，并非铁路线。", "en": "Sichuan lies upstream, west of Hubei. The arrow shows the troop transfer direction, separate from the proposed railway." },
+      "map": "explore-xinhai-early-republic"
+    },
+    {
       "id": "q-scene-kmt-cpc-relations",
       "topicId": "kmt-cpc-relations",
       "periodId": "republic-of-china",
@@ -1103,6 +1119,22 @@
       "answer": 0,
       "explanation": { "zh-HK": "從瑞金出發，箭頭經遵義向西北至瀘定，再轉往陝北。這幅圖只追蹤中央紅軍。", "zh-CN": "从瑞金出发，箭头经遵义向西北至泸定，再转往陕北。这幅图只追踪中央红军。", "en": "From Ruijin the arrows lead via Zunyi to Luding and then north towards Shaanxi. The route shown is that of the Central Red Army." },
       "map": "detail-kmt-cpc-relations"
+    },
+    {
+      "id": "q-map-explore-kmt-cpc-relations",
+      "topicId": "kmt-cpc-relations",
+      "periodId": "republic-of-china",
+      "noteAnchor": "united-fronts",
+      "stem": { "zh-HK": "從國民政府首都出發前往事變地點，要選哪一條路線？", "zh-CN": "从国民政府首都出发前往事变地点，要选哪一条路线？", "en": "Which journey goes from the Nationalist capital to the site of the incident?" },
+      "options": [
+        { "zh-HK": "南京至西安", "zh-CN": "南京至西安", "en": "Nanjing to Xi’an" },
+        { "zh-HK": "南京至保安", "zh-CN": "南京至保安", "en": "Nanjing to Bao’an" },
+        { "zh-HK": "保安至西安", "zh-CN": "保安至西安", "en": "Bao’an to Xi’an" },
+        { "zh-HK": "西安至南京", "zh-CN": "西安至南京", "en": "Xi’an to Nanjing" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "南京是當時國民政府首都。向西北看，事變發生在西安，保安在更北面。", "zh-CN": "南京是当时国民政府首都。向西北看，事变发生在西安，保安在更北面。", "en": "From the capital at Nanjing, look northwest to Xi’an. Bao’an was farther north." },
+      "map": "explore-kmt-cpc-relations"
     },
     {
       "id": "q-scene-anti-japanese-war",
@@ -1145,6 +1177,22 @@
       "map": "detail-anti-japanese-war"
     },
     {
+      "id": "q-map-explore-anti-japanese-war",
+      "topicId": "anti-japanese-war",
+      "periodId": "republic-of-china",
+      "noteAnchor": "invasion-course",
+      "stem": { "zh-HK": "從大連經瀋陽乘火車到哈爾濱，中途還要經過哪座城市？", "zh-CN": "从大连经沈阳乘火车到哈尔滨，中途还要经过哪座城市？", "en": "Which other city lies on the railway from Dalian through Shenyang to Harbin?" },
+      "options": [
+        { "zh-HK": "長春", "zh-CN": "长春", "en": "Changchun" },
+        { "zh-HK": "北平", "zh-CN": "北平", "en": "Beiping" },
+        { "zh-HK": "錦州", "zh-CN": "锦州", "en": "Jinzhou" },
+        { "zh-HK": "山海關", "zh-CN": "山海关", "en": "Shanhai Pass" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "沿鐵路線從瀋陽向北追蹤，先遇長春才到哈爾濱。錦州在另一條線上。", "zh-CN": "沿铁路线从沈阳向北追踪，先遇长春才到哈尔滨。锦州在另一条线上。", "en": "Follow the line north from Shenyang through Changchun to Harbin. Jinzhou is on the southwestern branch." },
+      "map": "explore-anti-japanese-war"
+    },
+    {
       "id": "q-scene-civil-war",
       "topicId": "civil-war",
       "periodId": "republic-of-china",
@@ -1183,6 +1231,22 @@
       "answer": 1,
       "explanation": { "zh-HK": "先找東北的錦州，再沿圖向下找天津和徐州。南北次序不能代替戰役的起訖日期。", "zh-CN": "先找东北的锦州，再沿图向下找天津和徐州。南北次序不能代替战役的起讫日期。", "en": "Read down from Jinzhou in the northeast to Tianjin and Xuzhou. Geographic order alone does not establish campaign dates." },
       "map": "detail-civil-war"
+    },
+    {
+      "id": "q-map-explore-civil-war",
+      "topicId": "civil-war",
+      "periodId": "republic-of-china",
+      "noteAnchor": "civil-war-overview",
+      "stem": { "zh-HK": "沿長江從南京向下游到上海，沿途哪一座圖中城市位於南京以東？", "zh-CN": "沿长江从南京向下游到上海，沿途哪一座图中城市位于南京以东？", "en": "Which marked city lies east of Nanjing on the river towards Shanghai?" },
+      "options": [
+        { "zh-HK": "鎮江", "zh-CN": "镇江", "en": "Zhenjiang" },
+        { "zh-HK": "安慶", "zh-CN": "安庆", "en": "Anqing" },
+        { "zh-HK": "九江", "zh-CN": "九江", "en": "Jiujiang" },
+        { "zh-HK": "蕪湖", "zh-CN": "芜湖", "en": "Wuhu" }
+      ],
+      "answer": 0,
+      "explanation": { "zh-HK": "鎮江位於南京與上海之間，另三座城市都在南京上游。", "zh-CN": "镇江位于南京与上海之间，另三座城市都在南京上游。", "en": "Zhenjiang lies between Nanjing and Shanghai. The other three cities are upstream from Nanjing." },
+      "map": "explore-civil-war"
     },
     {
       "id": "q-scene-prc-to-1978",
@@ -1225,6 +1289,22 @@
       "map": "detail-prc-to-1978"
     },
     {
+      "id": "q-map-explore-prc-to-1978",
+      "topicId": "prc-to-1978",
+      "periodId": "prc",
+      "noteAnchor": "foreign-policy",
+      "stem": { "zh-HK": "從曼谷向南尋找會址，要到哪一個島？", "zh-CN": "从曼谷向南寻找会址，要到哪一个岛？", "en": "Looking south from Bangkok, on which island would you find the conference?" },
+      "options": [
+        { "zh-HK": "呂宋島", "zh-CN": "吕宋岛", "en": "Luzon" },
+        { "zh-HK": "爪哇島", "zh-CN": "爪哇岛", "en": "Java" },
+        { "zh-HK": "蘇門答臘島", "zh-CN": "苏门答腊岛", "en": "Sumatra" },
+        { "zh-HK": "海南島", "zh-CN": "海南岛", "en": "Hainan" }
+      ],
+      "answer": 1,
+      "explanation": { "zh-HK": "萬隆在赤道以南的爪哇島西部，與北面的蘇門答臘島隔海相望。", "zh-CN": "万隆在赤道以南的爪哇岛西部，与北面的苏门答腊岛隔海相望。", "en": "Bandung is in western Java, south of the equator. The Sunda Strait separates Java from Sumatra to the northwest." },
+      "map": "explore-prc-to-1978"
+    },
+    {
       "id": "q-scene-reform-opening",
       "topicId": "reform-opening",
       "periodId": "prc",
@@ -1264,6 +1344,22 @@
       "answer": 0,
       "explanation": { "zh-HK": "在珠江口東側，深圳緊鄰香港。在西側，珠海與澳門相鄰。兩對地點有陸路聯繫。", "zh-CN": "在珠江口东侧，深圳紧邻香港。在西侧，珠海与澳门相邻。两对地点有陆路联系。", "en": "Shenzhen borders Hong Kong east of the estuary. Zhuhai borders Macao to the west. Both pairs have overland connections." },
       "map": "detail-reform-opening"
+    },
+    {
+      "id": "q-map-explore-reform-opening",
+      "topicId": "reform-opening",
+      "periodId": "prc",
+      "noteAnchor": "reform-measures",
+      "stem": { "zh-HK": "哪一組地點最能說明農村改革和沿海開放同時在不同地區展開？", "zh-CN": "哪一组地点最能说明农村改革和沿海开放同时在不同地区展开？", "en": "Which pair best illustrates rural reform inland alongside opening on the coast?" },
+      "options": [
+        { "zh-HK": "北京與上海", "zh-CN": "北京与上海", "en": "Beijing and Shanghai" },
+        { "zh-HK": "深圳與香港", "zh-CN": "深圳与香港", "en": "Shenzhen and Hong Kong" },
+        { "zh-HK": "小崗村與深圳", "zh-CN": "小岗村与深圳", "en": "Xiaogang and Shenzhen" },
+        { "zh-HK": "廣州與深圳", "zh-CN": "广州与深圳", "en": "Guangzhou and Shenzhen" }
+      ],
+      "answer": 2,
+      "explanation": { "zh-HK": "小崗村在長江以北的內陸，深圳在廣東沿海。兩地試驗處理不同的經濟問題。", "zh-CN": "小岗村在长江以北的内陆，深圳在广东沿海。两地试验处理不同的经济问题。", "en": "Xiaogang lies inland north of the Yangzi. Shenzhen lies on the Guangdong coast. Their experiments addressed different economic problems." },
+      "map": "explore-reform-opening"
     },
     {
       "id": "q-document-xinhai-early-republic",
@@ -2100,18 +2196,18 @@
   "sets": [
     { "id": "s3-mixed", "kind": "s3", "title": { "zh-HK": "中三綜合自測", "zh-CN": "中三综合自测", "en": "S3 mixed self-check" }, "questionIds": ["q-xinhai-1", "q-xinhai-2", "q-kmt-2", "q-kmt-3", "q-war-2", "q-civil-2", "q-prc-1", "q-prc-3", "q-reformprc-2", "q-reformprc-3"] },
     { "id": "s3-sources", "kind": "s3", "title": { "zh-HK": "中三史料研習", "zh-CN": "中三史料研习", "en": "S3 source study" }, "questionIds": ["q-reading-xinhai-early-republic", "q-reading-kmt-cpc-relations", "q-reading-anti-japanese-war", "q-reading-civil-war", "q-reading-prc-to-1978", "q-reading-reform-opening", "q-document-xinhai-early-republic", "q-testimony-xinhai-early-republic", "q-document-kmt-cpc-relations", "q-testimony-kmt-cpc-relations", "q-document-anti-japanese-war", "q-testimony-anti-japanese-war", "q-document-civil-war", "q-testimony-civil-war", "q-document-prc-to-1978", "q-testimony-prc-to-1978", "q-document-reform-opening", "q-testimony-reform-opening"] },
-    { "id": "s3-maps", "kind": "s3", "title": { "zh-HK": "中三讀圖練習", "zh-CN": "中三读图练习", "en": "S3 Map practice" }, "questionIds": ["q-map-xinhai-early-republic", "q-map-detail-xinhai-early-republic", "q-map-kmt-cpc-relations", "q-map-detail-kmt-cpc-relations", "q-map-anti-japanese-war", "q-map-detail-anti-japanese-war", "q-map-civil-war", "q-map-detail-civil-war", "q-map-prc-to-1978", "q-map-detail-prc-to-1978", "q-map-reform-opening", "q-map-detail-reform-opening", "q-route-xinhai-early-republic", "q-route-kmt-cpc-relations", "q-route-anti-japanese-war", "q-route-civil-war", "q-route-prc-to-1978", "q-route-reform-opening"] },
+    { "id": "s3-maps", "kind": "s3", "title": { "zh-HK": "中三讀圖練習", "zh-CN": "中三读图练习", "en": "S3 Map practice" }, "questionIds": ["q-map-xinhai-early-republic", "q-map-detail-xinhai-early-republic", "q-map-explore-xinhai-early-republic", "q-map-kmt-cpc-relations", "q-map-detail-kmt-cpc-relations", "q-map-explore-kmt-cpc-relations", "q-map-anti-japanese-war", "q-map-detail-anti-japanese-war", "q-map-explore-anti-japanese-war", "q-map-civil-war", "q-map-detail-civil-war", "q-map-explore-civil-war", "q-map-prc-to-1978", "q-map-detail-prc-to-1978", "q-map-explore-prc-to-1978", "q-map-reform-opening", "q-map-detail-reform-opening", "q-map-explore-reform-opening", "q-route-xinhai-early-republic", "q-route-kmt-cpc-relations", "q-route-anti-japanese-war", "q-route-civil-war", "q-route-prc-to-1978", "q-route-reform-opening"] },
     { "id": "s3-pictures", "kind": "s3", "title": { "zh-HK": "中三圖像研習", "zh-CN": "中三图像研习", "en": "S3 Picture study" }, "questionIds": ["q-photo-xinhai-early-republic", "q-scene-xinhai-early-republic", "q-photo-kmt-cpc-relations", "q-scene-kmt-cpc-relations", "q-photo-anti-japanese-war", "q-scene-anti-japanese-war", "q-photo-civil-war", "q-scene-civil-war", "q-photo-prc-to-1978", "q-scene-prc-to-1978", "q-photo-reform-opening", "q-scene-reform-opening", "q-look-xinhai-early-republic", "q-look-kmt-cpc-relations", "q-look-anti-japanese-war", "q-look-civil-war", "q-look-prc-to-1978", "q-look-reform-opening"] },
     { "id": "s3-timeline", "kind": "s3", "title": { "zh-HK": "中三時序與因果", "zh-CN": "中三时序与因果", "en": "S3 chronology and causation" }, "questionIds": ["q-sequence-xinhai-early-republic", "q-connection-xinhai-early-republic", "q-sequence-kmt-cpc-relations", "q-connection-kmt-cpc-relations", "q-sequence-anti-japanese-war", "q-connection-anti-japanese-war", "q-sequence-civil-war", "q-connection-civil-war", "q-sequence-prc-to-1978", "q-connection-prc-to-1978", "q-sequence-reform-opening", "q-connection-reform-opening"] },
     { "id": "s3-comparisons", "kind": "s3", "title": { "zh-HK": "中三歷史比較", "zh-CN": "中三历史比较", "en": "S3 historical comparisons" }, "questionIds": ["q-compare-xinhai-early-republic", "q-contrast-xinhai-early-republic", "q-compare-kmt-cpc-relations", "q-contrast-kmt-cpc-relations", "q-compare-anti-japanese-war", "q-contrast-anti-japanese-war", "q-compare-civil-war", "q-contrast-civil-war", "q-compare-prc-to-1978", "q-contrast-prc-to-1978", "q-compare-reform-opening", "q-contrast-reform-opening"] },
     { "id": "s3-causes", "kind": "s3", "title": { "zh-HK": "中三成因與影響", "zh-CN": "中三成因与影响", "en": "S3 causes and consequences" }, "questionIds": ["q-cause-xinhai-early-republic", "q-effect-xinhai-early-republic", "q-cause-kmt-cpc-relations", "q-effect-kmt-cpc-relations", "q-cause-anti-japanese-war", "q-effect-anti-japanese-war", "q-cause-civil-war", "q-effect-civil-war", "q-cause-prc-to-1978", "q-effect-prc-to-1978", "q-cause-reform-opening", "q-effect-reform-opening"] },
-    { "id": "period-republic-of-china", "kind": "period", "periodId": "republic-of-china", "title": { "zh-HK": "中華民國自測", "zh-CN": "中华民国自测", "en": "Republic of China self-check" }, "questionIds": ["q-xinhai-1", "q-xinhai-2", "q-xinhai-3", "q-xinhai-4", "q-kmt-1", "q-kmt-2", "q-kmt-3", "q-war-1", "q-war-2", "q-civil-1", "q-civil-2", "q-evidence-xinhai-early-republic", "q-photo-xinhai-early-republic", "q-scene-xinhai-early-republic", "q-map-xinhai-early-republic", "q-map-detail-xinhai-early-republic", "q-evidence-kmt-cpc-relations", "q-photo-kmt-cpc-relations", "q-scene-kmt-cpc-relations", "q-map-kmt-cpc-relations", "q-map-detail-kmt-cpc-relations", "q-evidence-anti-japanese-war", "q-photo-anti-japanese-war", "q-scene-anti-japanese-war", "q-map-anti-japanese-war", "q-map-detail-anti-japanese-war", "q-evidence-civil-war", "q-photo-civil-war", "q-scene-civil-war", "q-map-civil-war", "q-map-detail-civil-war", "q-reading-xinhai-early-republic", "q-route-xinhai-early-republic", "q-look-xinhai-early-republic", "q-reading-kmt-cpc-relations", "q-route-kmt-cpc-relations", "q-case-kmt-cpc-relations", "q-look-kmt-cpc-relations", "q-case-anti-japanese-war", "q-apply-anti-japanese-war", "q-look-anti-japanese-war", "q-route-anti-japanese-war", "q-reading-anti-japanese-war", "q-case-civil-war", "q-reading-civil-war", "q-look-civil-war", "q-apply-civil-war", "q-route-civil-war", "q-document-xinhai-early-republic", "q-testimony-xinhai-early-republic", "q-document-kmt-cpc-relations", "q-testimony-kmt-cpc-relations", "q-document-anti-japanese-war", "q-testimony-anti-japanese-war", "q-document-civil-war", "q-testimony-civil-war", "q-sequence-xinhai-early-republic", "q-connection-xinhai-early-republic", "q-sequence-kmt-cpc-relations", "q-connection-kmt-cpc-relations", "q-sequence-anti-japanese-war", "q-connection-anti-japanese-war", "q-sequence-civil-war", "q-connection-civil-war", "q-compare-xinhai-early-republic", "q-contrast-xinhai-early-republic", "q-cause-xinhai-early-republic", "q-effect-xinhai-early-republic", "q-compare-kmt-cpc-relations", "q-contrast-kmt-cpc-relations", "q-cause-kmt-cpc-relations", "q-effect-kmt-cpc-relations", "q-compare-anti-japanese-war", "q-contrast-anti-japanese-war", "q-cause-anti-japanese-war", "q-effect-anti-japanese-war", "q-compare-civil-war", "q-contrast-civil-war", "q-cause-civil-war", "q-effect-civil-war"] },
-    { "id": "period-prc", "kind": "period", "periodId": "prc", "title": { "zh-HK": "中華人民共和國自測", "zh-CN": "中华人民共和国自测", "en": "PRC self-check" }, "questionIds": ["q-prc-1", "q-prc-2", "q-prc-3", "q-reformprc-1", "q-reformprc-2", "q-reformprc-3", "q-evidence-prc-to-1978", "q-photo-prc-to-1978", "q-scene-prc-to-1978", "q-map-prc-to-1978", "q-map-detail-prc-to-1978", "q-evidence-reform-opening", "q-photo-reform-opening", "q-scene-reform-opening", "q-map-reform-opening", "q-map-detail-reform-opening", "q-case-prc-to-1978", "q-reading-prc-to-1978", "q-look-prc-to-1978", "q-route-prc-to-1978", "q-case-reform-opening", "q-route-reform-opening", "q-reading-reform-opening", "q-look-reform-opening", "q-document-prc-to-1978", "q-testimony-prc-to-1978", "q-document-reform-opening", "q-testimony-reform-opening", "q-sequence-prc-to-1978", "q-connection-prc-to-1978", "q-sequence-reform-opening", "q-connection-reform-opening", "q-compare-prc-to-1978", "q-contrast-prc-to-1978", "q-cause-prc-to-1978", "q-effect-prc-to-1978", "q-compare-reform-opening", "q-contrast-reform-opening", "q-cause-reform-opening", "q-effect-reform-opening"] },
-    { "id": "topic-xinhai-early-republic", "kind": "topic", "periodId": "republic-of-china", "topicId": "xinhai-early-republic", "title": { "zh-HK": "辛亥革命與民初政局", "zh-CN": "辛亥革命与民初政局", "en": "1911 Revolution and early Republic" }, "questionIds": ["q-xinhai-1", "q-xinhai-2", "q-xinhai-3", "q-xinhai-4", "q-evidence-xinhai-early-republic", "q-photo-xinhai-early-republic", "q-scene-xinhai-early-republic", "q-map-xinhai-early-republic", "q-map-detail-xinhai-early-republic", "q-reading-xinhai-early-republic", "q-route-xinhai-early-republic", "q-look-xinhai-early-republic", "q-document-xinhai-early-republic", "q-testimony-xinhai-early-republic", "q-sequence-xinhai-early-republic", "q-connection-xinhai-early-republic", "q-compare-xinhai-early-republic", "q-contrast-xinhai-early-republic", "q-cause-xinhai-early-republic", "q-effect-xinhai-early-republic"] },
-    { "id": "topic-kmt-cpc-relations", "kind": "topic", "periodId": "republic-of-china", "topicId": "kmt-cpc-relations", "title": { "zh-HK": "國共合作與分裂", "zh-CN": "国共合作与分裂", "en": "KMT-CPC cooperation and split" }, "questionIds": ["q-kmt-1", "q-kmt-2", "q-kmt-3", "q-evidence-kmt-cpc-relations", "q-photo-kmt-cpc-relations", "q-scene-kmt-cpc-relations", "q-map-kmt-cpc-relations", "q-map-detail-kmt-cpc-relations", "q-reading-kmt-cpc-relations", "q-route-kmt-cpc-relations", "q-case-kmt-cpc-relations", "q-look-kmt-cpc-relations", "q-document-kmt-cpc-relations", "q-testimony-kmt-cpc-relations", "q-sequence-kmt-cpc-relations", "q-connection-kmt-cpc-relations", "q-compare-kmt-cpc-relations", "q-contrast-kmt-cpc-relations", "q-cause-kmt-cpc-relations", "q-effect-kmt-cpc-relations"] },
-    { "id": "topic-anti-japanese-war", "kind": "topic", "periodId": "republic-of-china", "topicId": "anti-japanese-war", "title": { "zh-HK": "日本侵華與抗日戰爭", "zh-CN": "日本侵华与抗日战争", "en": "Japanese invasion and Anti-Japanese War" }, "questionIds": ["q-war-1", "q-war-2", "q-evidence-anti-japanese-war", "q-photo-anti-japanese-war", "q-scene-anti-japanese-war", "q-map-anti-japanese-war", "q-map-detail-anti-japanese-war", "q-case-anti-japanese-war", "q-apply-anti-japanese-war", "q-look-anti-japanese-war", "q-route-anti-japanese-war", "q-reading-anti-japanese-war", "q-document-anti-japanese-war", "q-testimony-anti-japanese-war", "q-sequence-anti-japanese-war", "q-connection-anti-japanese-war", "q-compare-anti-japanese-war", "q-contrast-anti-japanese-war", "q-cause-anti-japanese-war", "q-effect-anti-japanese-war"] },
-    { "id": "topic-civil-war", "kind": "topic", "periodId": "republic-of-china", "topicId": "civil-war", "title": { "zh-HK": "國共內戰", "zh-CN": "国共内战", "en": "Chinese Civil War" }, "questionIds": ["q-civil-1", "q-civil-2", "q-evidence-civil-war", "q-photo-civil-war", "q-scene-civil-war", "q-map-civil-war", "q-map-detail-civil-war", "q-case-civil-war", "q-reading-civil-war", "q-look-civil-war", "q-apply-civil-war", "q-route-civil-war", "q-document-civil-war", "q-testimony-civil-war", "q-sequence-civil-war", "q-connection-civil-war", "q-compare-civil-war", "q-contrast-civil-war", "q-cause-civil-war", "q-effect-civil-war"] },
-    { "id": "topic-prc-to-1978", "kind": "topic", "periodId": "prc", "topicId": "prc-to-1978", "title": { "zh-HK": "建國至 1978 年間的內政與外交", "zh-CN": "建国至 1978 年间的内政与外交", "en": "PRC domestic affairs and diplomacy to 1978" }, "questionIds": ["q-prc-1", "q-prc-2", "q-prc-3", "q-evidence-prc-to-1978", "q-photo-prc-to-1978", "q-scene-prc-to-1978", "q-map-prc-to-1978", "q-map-detail-prc-to-1978", "q-case-prc-to-1978", "q-reading-prc-to-1978", "q-look-prc-to-1978", "q-route-prc-to-1978", "q-document-prc-to-1978", "q-testimony-prc-to-1978", "q-sequence-prc-to-1978", "q-connection-prc-to-1978", "q-compare-prc-to-1978", "q-contrast-prc-to-1978", "q-cause-prc-to-1978", "q-effect-prc-to-1978"] },
-    { "id": "topic-reform-opening", "kind": "topic", "periodId": "prc", "topicId": "reform-opening", "title": { "zh-HK": "改革開放政策", "zh-CN": "改革开放政策", "en": "Reform and opening" }, "questionIds": ["q-reformprc-1", "q-reformprc-2", "q-reformprc-3", "q-evidence-reform-opening", "q-photo-reform-opening", "q-scene-reform-opening", "q-map-reform-opening", "q-map-detail-reform-opening", "q-case-reform-opening", "q-route-reform-opening", "q-reading-reform-opening", "q-look-reform-opening", "q-document-reform-opening", "q-testimony-reform-opening", "q-sequence-reform-opening", "q-connection-reform-opening", "q-compare-reform-opening", "q-contrast-reform-opening", "q-cause-reform-opening", "q-effect-reform-opening"] }
+    { "id": "period-republic-of-china", "kind": "period", "periodId": "republic-of-china", "title": { "zh-HK": "中華民國自測", "zh-CN": "中华民国自测", "en": "Republic of China self-check" }, "questionIds": ["q-xinhai-1", "q-xinhai-2", "q-xinhai-3", "q-xinhai-4", "q-kmt-1", "q-kmt-2", "q-kmt-3", "q-war-1", "q-war-2", "q-civil-1", "q-civil-2", "q-evidence-xinhai-early-republic", "q-photo-xinhai-early-republic", "q-scene-xinhai-early-republic", "q-map-xinhai-early-republic", "q-map-detail-xinhai-early-republic", "q-map-explore-xinhai-early-republic", "q-evidence-kmt-cpc-relations", "q-photo-kmt-cpc-relations", "q-scene-kmt-cpc-relations", "q-map-kmt-cpc-relations", "q-map-detail-kmt-cpc-relations", "q-map-explore-kmt-cpc-relations", "q-evidence-anti-japanese-war", "q-photo-anti-japanese-war", "q-scene-anti-japanese-war", "q-map-anti-japanese-war", "q-map-detail-anti-japanese-war", "q-map-explore-anti-japanese-war", "q-evidence-civil-war", "q-photo-civil-war", "q-scene-civil-war", "q-map-civil-war", "q-map-detail-civil-war", "q-map-explore-civil-war", "q-reading-xinhai-early-republic", "q-route-xinhai-early-republic", "q-look-xinhai-early-republic", "q-reading-kmt-cpc-relations", "q-route-kmt-cpc-relations", "q-case-kmt-cpc-relations", "q-look-kmt-cpc-relations", "q-case-anti-japanese-war", "q-apply-anti-japanese-war", "q-look-anti-japanese-war", "q-route-anti-japanese-war", "q-reading-anti-japanese-war", "q-case-civil-war", "q-reading-civil-war", "q-look-civil-war", "q-apply-civil-war", "q-route-civil-war", "q-document-xinhai-early-republic", "q-testimony-xinhai-early-republic", "q-document-kmt-cpc-relations", "q-testimony-kmt-cpc-relations", "q-document-anti-japanese-war", "q-testimony-anti-japanese-war", "q-document-civil-war", "q-testimony-civil-war", "q-sequence-xinhai-early-republic", "q-connection-xinhai-early-republic", "q-sequence-kmt-cpc-relations", "q-connection-kmt-cpc-relations", "q-sequence-anti-japanese-war", "q-connection-anti-japanese-war", "q-sequence-civil-war", "q-connection-civil-war", "q-compare-xinhai-early-republic", "q-contrast-xinhai-early-republic", "q-cause-xinhai-early-republic", "q-effect-xinhai-early-republic", "q-compare-kmt-cpc-relations", "q-contrast-kmt-cpc-relations", "q-cause-kmt-cpc-relations", "q-effect-kmt-cpc-relations", "q-compare-anti-japanese-war", "q-contrast-anti-japanese-war", "q-cause-anti-japanese-war", "q-effect-anti-japanese-war", "q-compare-civil-war", "q-contrast-civil-war", "q-cause-civil-war", "q-effect-civil-war"] },
+    { "id": "period-prc", "kind": "period", "periodId": "prc", "title": { "zh-HK": "中華人民共和國自測", "zh-CN": "中华人民共和国自测", "en": "PRC self-check" }, "questionIds": ["q-prc-1", "q-prc-2", "q-prc-3", "q-reformprc-1", "q-reformprc-2", "q-reformprc-3", "q-evidence-prc-to-1978", "q-photo-prc-to-1978", "q-scene-prc-to-1978", "q-map-prc-to-1978", "q-map-detail-prc-to-1978", "q-map-explore-prc-to-1978", "q-evidence-reform-opening", "q-photo-reform-opening", "q-scene-reform-opening", "q-map-reform-opening", "q-map-detail-reform-opening", "q-map-explore-reform-opening", "q-case-prc-to-1978", "q-reading-prc-to-1978", "q-look-prc-to-1978", "q-route-prc-to-1978", "q-case-reform-opening", "q-route-reform-opening", "q-reading-reform-opening", "q-look-reform-opening", "q-document-prc-to-1978", "q-testimony-prc-to-1978", "q-document-reform-opening", "q-testimony-reform-opening", "q-sequence-prc-to-1978", "q-connection-prc-to-1978", "q-sequence-reform-opening", "q-connection-reform-opening", "q-compare-prc-to-1978", "q-contrast-prc-to-1978", "q-cause-prc-to-1978", "q-effect-prc-to-1978", "q-compare-reform-opening", "q-contrast-reform-opening", "q-cause-reform-opening", "q-effect-reform-opening"] },
+    { "id": "topic-xinhai-early-republic", "kind": "topic", "periodId": "republic-of-china", "topicId": "xinhai-early-republic", "title": { "zh-HK": "辛亥革命與民初政局", "zh-CN": "辛亥革命与民初政局", "en": "1911 Revolution and early Republic" }, "questionIds": ["q-xinhai-1", "q-xinhai-2", "q-xinhai-3", "q-xinhai-4", "q-evidence-xinhai-early-republic", "q-photo-xinhai-early-republic", "q-scene-xinhai-early-republic", "q-map-xinhai-early-republic", "q-map-detail-xinhai-early-republic", "q-map-explore-xinhai-early-republic", "q-reading-xinhai-early-republic", "q-route-xinhai-early-republic", "q-look-xinhai-early-republic", "q-document-xinhai-early-republic", "q-testimony-xinhai-early-republic", "q-sequence-xinhai-early-republic", "q-connection-xinhai-early-republic", "q-compare-xinhai-early-republic", "q-contrast-xinhai-early-republic", "q-cause-xinhai-early-republic", "q-effect-xinhai-early-republic"] },
+    { "id": "topic-kmt-cpc-relations", "kind": "topic", "periodId": "republic-of-china", "topicId": "kmt-cpc-relations", "title": { "zh-HK": "國共合作與分裂", "zh-CN": "国共合作与分裂", "en": "KMT-CPC cooperation and split" }, "questionIds": ["q-kmt-1", "q-kmt-2", "q-kmt-3", "q-evidence-kmt-cpc-relations", "q-photo-kmt-cpc-relations", "q-scene-kmt-cpc-relations", "q-map-kmt-cpc-relations", "q-map-detail-kmt-cpc-relations", "q-map-explore-kmt-cpc-relations", "q-reading-kmt-cpc-relations", "q-route-kmt-cpc-relations", "q-case-kmt-cpc-relations", "q-look-kmt-cpc-relations", "q-document-kmt-cpc-relations", "q-testimony-kmt-cpc-relations", "q-sequence-kmt-cpc-relations", "q-connection-kmt-cpc-relations", "q-compare-kmt-cpc-relations", "q-contrast-kmt-cpc-relations", "q-cause-kmt-cpc-relations", "q-effect-kmt-cpc-relations"] },
+    { "id": "topic-anti-japanese-war", "kind": "topic", "periodId": "republic-of-china", "topicId": "anti-japanese-war", "title": { "zh-HK": "日本侵華與抗日戰爭", "zh-CN": "日本侵华与抗日战争", "en": "Japanese invasion and Anti-Japanese War" }, "questionIds": ["q-war-1", "q-war-2", "q-evidence-anti-japanese-war", "q-photo-anti-japanese-war", "q-scene-anti-japanese-war", "q-map-anti-japanese-war", "q-map-detail-anti-japanese-war", "q-map-explore-anti-japanese-war", "q-case-anti-japanese-war", "q-apply-anti-japanese-war", "q-look-anti-japanese-war", "q-route-anti-japanese-war", "q-reading-anti-japanese-war", "q-document-anti-japanese-war", "q-testimony-anti-japanese-war", "q-sequence-anti-japanese-war", "q-connection-anti-japanese-war", "q-compare-anti-japanese-war", "q-contrast-anti-japanese-war", "q-cause-anti-japanese-war", "q-effect-anti-japanese-war"] },
+    { "id": "topic-civil-war", "kind": "topic", "periodId": "republic-of-china", "topicId": "civil-war", "title": { "zh-HK": "國共內戰", "zh-CN": "国共内战", "en": "Chinese Civil War" }, "questionIds": ["q-civil-1", "q-civil-2", "q-evidence-civil-war", "q-photo-civil-war", "q-scene-civil-war", "q-map-civil-war", "q-map-detail-civil-war", "q-map-explore-civil-war", "q-case-civil-war", "q-reading-civil-war", "q-look-civil-war", "q-apply-civil-war", "q-route-civil-war", "q-document-civil-war", "q-testimony-civil-war", "q-sequence-civil-war", "q-connection-civil-war", "q-compare-civil-war", "q-contrast-civil-war", "q-cause-civil-war", "q-effect-civil-war"] },
+    { "id": "topic-prc-to-1978", "kind": "topic", "periodId": "prc", "topicId": "prc-to-1978", "title": { "zh-HK": "建國至 1978 年間的內政與外交", "zh-CN": "建国至 1978 年间的内政与外交", "en": "PRC domestic affairs and diplomacy to 1978" }, "questionIds": ["q-prc-1", "q-prc-2", "q-prc-3", "q-evidence-prc-to-1978", "q-photo-prc-to-1978", "q-scene-prc-to-1978", "q-map-prc-to-1978", "q-map-detail-prc-to-1978", "q-map-explore-prc-to-1978", "q-case-prc-to-1978", "q-reading-prc-to-1978", "q-look-prc-to-1978", "q-route-prc-to-1978", "q-document-prc-to-1978", "q-testimony-prc-to-1978", "q-sequence-prc-to-1978", "q-connection-prc-to-1978", "q-compare-prc-to-1978", "q-contrast-prc-to-1978", "q-cause-prc-to-1978", "q-effect-prc-to-1978"] },
+    { "id": "topic-reform-opening", "kind": "topic", "periodId": "prc", "topicId": "reform-opening", "title": { "zh-HK": "改革開放政策", "zh-CN": "改革开放政策", "en": "Reform and opening" }, "questionIds": ["q-reformprc-1", "q-reformprc-2", "q-reformprc-3", "q-evidence-reform-opening", "q-photo-reform-opening", "q-scene-reform-opening", "q-map-reform-opening", "q-map-detail-reform-opening", "q-map-explore-reform-opening", "q-case-reform-opening", "q-route-reform-opening", "q-reading-reform-opening", "q-look-reform-opening", "q-document-reform-opening", "q-testimony-reform-opening", "q-sequence-reform-opening", "q-connection-reform-opening", "q-compare-reform-opening", "q-contrast-reform-opening", "q-cause-reform-opening", "q-effect-reform-opening"] }
   ]
 }

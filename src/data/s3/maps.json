@@ -40,6 +40,28 @@
       ]
     },
     {
+      "id": "explore-xinhai-early-republic",
+      "topicId": "xinhai-early-republic",
+      "section": "revolution-hk",
+      "base": "central",
+      "label": { "zh-HK": "保路運動", "zh-CN": "保路运动", "en": "Railway protests" },
+      "era": { "zh-HK": "1911 年", "zh-CN": "1911 年", "en": "1911" },
+      "title": { "zh-HK": "四川的抗爭與武昌的兵力", "zh-CN": "四川的抗争与武昌的兵力", "en": "Sichuan protests and troops at Wuchang" },
+      "reading": { "zh-HK": "清廷宣佈鐵路幹線國有，四川紳商和民眾發起保路運動。清廷從湖北調部分新軍入川，武昌一帶的防務因而出現空隙。", "zh-CN": "清廷宣布铁路干线国有，四川绅商和民众发起保路运动。清廷从湖北调部分新军入川，武昌一带的防务因而出现空隙。", "en": "Plans to nationalise major railways provoked protests in Sichuan. The Qing sent some New Army troops from Hubei to Sichuan, leaving a gap in the defences around Wuchang." },
+      "question": { "zh-HK": "為何遠在四川的運動會給湖北革命黨人提供機會？", "zh-CN": "为何远在四川的运动会给湖北革命党人提供机会？", "en": "How could events in Sichuan create an opportunity for revolutionaries in Hubei?" },
+      "answer": { "zh-HK": "調兵改變了湖北的兵力部署。革命黨人在新軍中的組織工作，也是武昌起義得以發動的重要條件。", "zh-CN": "调兵改变了湖北的兵力部署。革命党人在新军中的组织工作，也是武昌起义得以发动的重要条件。", "en": "Troop transfers changed the local balance of forces. Revolutionary organising inside the New Army also helped make the Wuchang Uprising possible." },
+      "paths": [{ "type": "move", "d": "M206 229 L183 234 L165 225 L137 219 L105 240" }],
+      "points": [
+        { "type": "site", "x": 213, "y": 228, "dx": 12, "dy": 6, "label": {"zh-HK": "武昌", "zh-CN": "武昌", "en": "Wuchang"} },
+        { "type": "site", "x": 165, "y": 225, "dx": 0, "dy": 28, "label": {"zh-HK": "宜昌", "zh-CN": "宜昌", "en": "Yichang"} },
+        { "type": "site", "x": 89, "y": 246, "dx": 0, "dy": 30, "label": {"zh-HK": "重慶", "zh-CN": "重庆", "en": "Chongqing"} },
+        { "type": "site", "x": 49, "y": 226, "dx": 0, "dy": -14, "label": {"zh-HK": "成都", "zh-CN": "成都", "en": "Chengdu"} },
+        { "type": "region", "x": 67, "y": 199, "dx": 0, "dy": -8, "label": {"zh-HK": "四川", "zh-CN": "四川", "en": "Sichuan"} },
+        { "type": "region", "x": 200, "y": 200, "dx": 0, "dy": -10, "label": {"zh-HK": "湖北", "zh-CN": "湖北", "en": "Hubei"} },
+        { "type": "water", "x": 250, "y": 259, "dx": 0, "dy": 10, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ]
+    },
+    {
       "topicId": "kmt-cpc-relations",
       "section": "united-fronts",
       "base": "empire",
@@ -87,6 +109,26 @@
       ]
     },
     {
+      "id": "explore-kmt-cpc-relations",
+      "topicId": "kmt-cpc-relations",
+      "section": "united-fronts",
+      "base": "central",
+      "label": { "zh-HK": "西安事變", "zh-CN": "西安事变", "en": "Xi’an Incident" },
+      "era": { "zh-HK": "1936 年 12 月", "zh-CN": "1936 年 12 月", "en": "December 1936" },
+      "title": { "zh-HK": "從南京到西安的軍事決策", "zh-CN": "从南京到西安的军事决策", "en": "Military decisions in Xi’an" },
+      "reading": { "zh-HK": "蔣介石到西安督促張學良、楊虎城進攻紅軍。兩人在西安扣留蔣介石，要求停止內戰、一致抗日。中共中央當時在陝北保安。", "zh-CN": "蒋介石到西安督促张学良、杨虎城进攻红军。两人在西安扣留蒋介石，要求停止内战、一致抗日。中共中央当时在陕北保安。", "en": "Chiang Kai-shek went to Xi’an to press Zhang Xueliang and Yang Hucheng to attack the Red Army. They detained him and demanded a united resistance to Japan. Communist leaders were then at Bao’an in northern Shaanxi." },
+      "question": { "zh-HK": "周恩來從保安到西安談判，大致往哪個方向？", "zh-CN": "周恩来从保安到西安谈判，大致往哪个方向？", "en": "In which direction did Zhou Enlai travel from Bao’an for negotiations?" },
+      "answer": { "zh-HK": "西安在保安以南。事變和平解決，有助國共雙方逐步停止內戰。", "zh-CN": "西安在保安以南。事变和平解决，有助国共双方逐步停止内战。", "en": "Xi’an lies south of Bao’an. The peaceful resolution helped the two parties move towards a halt in the civil war." },
+      "paths": [{ "type": "move", "d": "M278 198 L136 159" }, { "type": "move", "d": "M124 116 L126 148" }],
+      "points": [
+        { "type": "capital", "x": 285, "y": 200, "dx": 12, "dy": 6, "label": {"zh-HK": "南京", "zh-CN": "南京", "en": "Nanjing"} },
+        { "type": "site", "x": 127, "y": 157, "dx": -12, "dy": 6, "label": {"zh-HK": "西安", "zh-CN": "西安", "en": "Xi’an"} },
+        { "type": "site", "x": 124, "y": 109, "dx": 12, "dy": 6, "label": {"zh-HK": "保安", "zh-CN": "保安", "en": "Bao’an"} },
+        { "type": "site", "x": 183, "y": 150, "dx": 12, "dy": 6, "label": {"zh-HK": "洛陽", "zh-CN": "洛阳", "en": "Luoyang"} },
+        { "type": "water", "x": 146, "y": 76, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow R."} }
+      ]
+    },
+    {
       "topicId": "anti-japanese-war",
       "section": "invasion-course",
       "base": "empire",
@@ -131,6 +173,28 @@
       ]
     },
     {
+      "id": "explore-anti-japanese-war",
+      "topicId": "anti-japanese-war",
+      "section": "invasion-course",
+      "base": "dongbei",
+      "label": { "zh-HK": "東北鐵路", "zh-CN": "东北铁路", "en": "Railways in the northeast" },
+      "era": { "zh-HK": "1931–1932 年", "zh-CN": "1931–1932 年", "en": "1931–1932" },
+      "title": { "zh-HK": "九一八事變與鐵路樞紐", "zh-CN": "九一八事变与铁路枢纽", "en": "The September 18 Incident and railway junctions" },
+      "reading": { "zh-HK": "日軍以瀋陽附近柳條湖的南滿鐵路爆炸為藉口，攻佔瀋陽，繼而擴大侵略。圖中只畫出東北部分鐵路。", "zh-CN": "日军以沈阳附近柳条湖的南满铁路爆炸为借口，攻占沈阳，继而扩大侵略。图中只画出东北部分铁路。", "en": "Japanese forces used the railway explosion at Liutiaohu near Shenyang as a pretext to seize the city and expand their offensive. Only selected railways are shown." },
+      "question": { "zh-HK": "控制瀋陽對日軍調動兵力有甚麼好處？", "zh-CN": "控制沈阳对日军调动兵力有什么好处？", "en": "How did holding Shenyang assist troop movements?" },
+      "answer": { "zh-HK": "鐵路由此向北通往長春，向南連接大連港，向西南可到錦州。控制交會點有助轉運兵員和物資。", "zh-CN": "铁路由此向北通往长春，向南连接大连港，向西南可到锦州。控制交会点有助转运兵员和物资。", "en": "Routes ran north to Changchun, south to Dalian port and southwest to Jinzhou. The junction helped move troops and supplies." },
+      "paths": [{ "type": "rail", "d": "M132 249 L155 217 L164 194 L175 176 L219 126 L250 77" }, { "type": "rail", "d": "M175 176 L121 194 L88 222" }],
+      "points": [
+        { "type": "site", "x": 175, "y": 176, "dx": 12, "dy": 6, "label": {"zh-HK": "瀋陽", "zh-CN": "沈阳", "en": "Shenyang"} },
+        { "type": "site", "x": 219, "y": 126, "dx": 12, "dy": 6, "label": {"zh-HK": "長春", "zh-CN": "长春", "en": "Changchun"} },
+        { "type": "site", "x": 250, "y": 77, "dx": 12, "dy": 6, "label": {"zh-HK": "哈爾濱", "zh-CN": "哈尔滨", "en": "Harbin"} },
+        { "type": "site", "x": 132, "y": 249, "dx": 12, "dy": 6, "label": {"zh-HK": "大連", "zh-CN": "大连", "en": "Dalian"} },
+        { "type": "site", "x": 121, "y": 194, "dx": -12, "dy": 6, "label": {"zh-HK": "錦州", "zh-CN": "锦州", "en": "Jinzhou"} },
+        { "type": "site", "x": 88, "y": 222, "dx": -12, "dy": 8, "label": {"zh-HK": "山海關", "zh-CN": "山海关", "en": "Shanhai"} },
+        { "type": "water", "x": 71, "y": 258, "dx": 0, "dy": 23, "label": {"zh-HK": "渤海", "zh-CN": "渤海", "en": "Bohai"} }
+      ]
+    },
+    {
       "topicId": "civil-war",
       "section": "civil-war-overview",
       "base": "empire",
@@ -169,6 +233,27 @@
         { "type": "water", "x": 304, "y": 79, "dx": 0, "dy": 0, "label": {"zh-HK": "渤海", "zh-CN": "渤海", "en": "Bohai"} }
       ],
       "paths": []
+    },
+    {
+      "id": "explore-civil-war",
+      "topicId": "civil-war",
+      "section": "civil-war-overview",
+      "base": "jiang",
+      "label": { "zh-HK": "渡江戰役", "zh-CN": "渡江战役", "en": "Yangzi crossing" },
+      "era": { "zh-HK": "1949 年 4–5 月", "zh-CN": "1949 年 4–5 月", "en": "April–May 1949" },
+      "title": { "zh-HK": "長江防線與南京、上海", "zh-CN": "长江防线与南京、上海", "en": "The Yangzi line, Nanjing and Shanghai" },
+      "reading": { "zh-HK": "人民解放軍在長江多處渡江，4 月 23 日進入南京，5 月下旬佔領上海。圖中箭頭標出部分渡江方向。", "zh-CN": "人民解放军在长江多处渡江，4 月 23 日进入南京，5 月下旬占领上海。图中箭头标出部分渡江方向。", "en": "The People’s Liberation Army crossed at multiple points. It entered Nanjing on 23 April and took Shanghai in late May. The arrows show selected crossings." },
+      "question": { "zh-HK": "為何防守南京不能只看城對岸的渡口？", "zh-CN": "为何防守南京不能只看城对岸的渡口？", "en": "Why did the defence of Nanjing depend on more than the crossing opposite the city?" },
+      "answer": { "zh-HK": "軍隊可從上游或下游渡江，再沿南岸推進，威脅南京通往其他城市的道路。", "zh-CN": "军队可从上游或下游渡江，再沿南岸推进，威胁南京通往其他城市的道路。", "en": "Troops could cross upstream or downstream and advance along the southern bank to threaten roads linking Nanjing with other cities." },
+      "paths": [{ "type": "move", "d": "M180 139 L198 167" }, { "type": "move", "d": "M279 56 L284 111" }],
+      "points": [
+        { "type": "site", "x": 232, "y": 93, "dx": -12, "dy": 6, "label": {"zh-HK": "南京", "zh-CN": "南京", "en": "Nanjing"} },
+        { "type": "site", "x": 339, "y": 132, "dx": -12, "dy": 6, "label": {"zh-HK": "上海", "zh-CN": "上海", "en": "Shanghai"} },
+        { "type": "site", "x": 258, "y": 86, "dx": -9, "dy": -19, "label": {"zh-HK": "鎮江", "zh-CN": "镇江", "en": "Zhenjiang"} },
+        { "type": "site", "x": 215, "y": 127, "dx": -12, "dy": 5, "label": {"zh-HK": "蕪湖", "zh-CN": "芜湖", "en": "Wuhu"} },
+        { "type": "site", "x": 162, "y": 165, "dx": -12, "dy": 6, "label": {"zh-HK": "安慶", "zh-CN": "安庆", "en": "Anqing"} },
+        { "type": "site", "x": 120, "y": 205, "dx": 12, "dy": 6, "label": {"zh-HK": "九江", "zh-CN": "九江", "en": "Jiujiang"} }
+      ]
     }
   ],
   "map-prc": [
@@ -218,6 +303,29 @@
       ]
     },
     {
+      "id": "explore-prc-to-1978",
+      "topicId": "prc-to-1978",
+      "section": "foreign-policy",
+      "base": "southsea",
+      "label": { "zh-HK": "萬隆會議", "zh-CN": "万隆会议", "en": "Bandung" },
+      "era": { "zh-HK": "1955 年", "zh-CN": "1955 年", "en": "1955" },
+      "title": { "zh-HK": "從東南亞看亞非會議", "zh-CN": "从东南亚看亚非会议", "en": "The Asian-African Conference in Southeast Asia" },
+      "reading": { "zh-HK": "周恩來率團到印度尼西亞萬隆出席亞非會議，提出「求同存異」。圖中選出幾個與會國的首都和會址。", "zh-CN": "周恩来率团到印度尼西亚万隆出席亚非会议，提出「求同存异」。图中选出几个与会国的首都和会址。", "en": "Zhou Enlai led the Chinese delegation to Bandung in Indonesia and urged participants to seek common ground while reserving differences. The map locates the venue and selected national capitals." },
+      "question": { "zh-HK": "為甚麼只看這張地圖會低估會議的規模？", "zh-CN": "为什么只看这张地图会低估会议的规模？", "en": "Why would this map alone understate the scale of the conference?" },
+      "answer": { "zh-HK": "圖幅只包括亞洲部分地區。埃及等非洲國家也有代表出席，須參考與會名單才可掌握全貌。", "zh-CN": "图幅只包括亚洲部分地区。埃及等非洲国家也有代表出席，须参考与会名单才可掌握全貌。", "en": "The map covers only part of Asia. African countries including Egypt sent delegates too. The attendance list gives a fuller picture." },
+      "paths": [{ "type": "equator", "d": "M0 231 L400 231" }],
+      "points": [
+        { "type": "site", "x": 182, "y": 286, "dx": -12, "dy": 6, "label": {"zh-HK": "萬隆", "zh-CN": "万隆", "en": "Bandung"} },
+        { "type": "capital", "x": 87, "y": 121, "dx": 12, "dy": 6, "label": {"zh-HK": "曼谷", "zh-CN": "曼谷", "en": "Bangkok"} },
+        { "type": "capital", "x": 360, "y": 114, "dx": -12, "dy": 6, "label": {"zh-HK": "馬尼拉", "zh-CN": "马尼拉", "en": "Manila"} },
+        { "type": "capital", "x": 29, "y": 97, "dx": 10, "dy": -10, "label": {"zh-HK": "仰光", "zh-CN": "仰光", "en": "Rangoon"} },
+        { "type": "region", "x": 248, "y": 288, "dx": 0, "dy": 0, "label": {"zh-HK": "爪哇島", "zh-CN": "爪哇岛", "en": "Java"} },
+        { "type": "region", "x": 89, "y": 244, "dx": 0, "dy": 10, "label": {"zh-HK": "蘇門答臘島", "zh-CN": "苏门答腊岛", "en": "Sumatra"} },
+        { "type": "region", "x": 363, "y": 91, "dx": 0, "dy": -13, "label": {"zh-HK": "呂宋島", "zh-CN": "吕宋岛", "en": "Luzon"} },
+        { "type": "region", "x": 208, "y": 78, "dx": 0, "dy": 0, "label": {"zh-HK": "海南島", "zh-CN": "海南岛", "en": "Hainan"} }
+      ]
+    },
+    {
       "topicId": "reform-opening",
       "section": "hk-reform-role",
       "base": "estuary",
@@ -260,6 +368,26 @@
         { "type": "region", "x": 356, "y": 124, "dx": 0, "dy": 0, "label": {"zh-HK": "台灣", "zh-CN": "台湾", "en": "Taiwan"} }
       ],
       "paths": []
+    },
+    {
+      "id": "explore-reform-opening",
+      "topicId": "reform-opening",
+      "section": "reform-measures",
+      "base": "empire",
+      "label": { "zh-HK": "農村與沿海", "zh-CN": "农村与沿海", "en": "Farm and coast" },
+      "era": { "zh-HK": "1978–1980 年", "zh-CN": "1978–1980 年", "en": "1978–1980" },
+      "title": { "zh-HK": "小崗村與深圳的兩種試驗", "zh-CN": "小岗村与深圳的两种试验", "en": "Different experiments in Xiaogang and Shenzhen" },
+      "reading": { "zh-HK": "安徽鳳陽小崗村農戶把土地分包到戶，按約交足集體和國家應得的部分。南方沿海的深圳則設立經濟特區，吸引外來投資。", "zh-CN": "安徽凤阳小岗村农户把土地分包到户，按约交足集体和国家应得的部分。南方沿海的深圳则设立经济特区，吸引外来投资。", "en": "In Xiaogang, Fengyang, Anhui, families took responsibility for plots and agreed to meet collective and state obligations. Shenzhen became a special economic zone to attract outside investment." },
+      "question": { "zh-HK": "兩地的改革各自需要甚麼條件？", "zh-CN": "两地的改革各自需要什么条件？", "en": "What conditions mattered to each experiment?" },
+      "answer": { "zh-HK": "小崗村要約定各戶的責任和收益。深圳毗鄰香港，便於接觸境外資金、技術和市場。", "zh-CN": "小岗村要约定各户的责任和收益。深圳毗邻香港，便于接触境外资金、技术和市场。", "en": "Xiaogang needed agreement on household obligations and rewards. Proximity to Hong Kong gave Shenzhen access to outside capital, technology and markets." },
+      "paths": [],
+      "points": [
+        { "type": "site", "x": 255, "y": 134, "dx": -12, "dy": 6, "label": {"zh-HK": "小崗村", "zh-CN": "小岗村", "en": "Xiaogang"} },
+        { "type": "site", "x": 212, "y": 270, "dx": 12, "dy": 6, "label": {"zh-HK": "深圳", "zh-CN": "深圳", "en": "Shenzhen"} },
+        { "type": "site", "x": 300, "y": 155, "dx": 12, "dy": 6, "label": {"zh-HK": "上海", "zh-CN": "上海", "en": "Shanghai"} },
+        { "type": "capital", "x": 240, "y": 41, "dx": 12, "dy": 6, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} },
+        { "type": "water", "x": 162, "y": 186, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ]
     }
   ]
 }
