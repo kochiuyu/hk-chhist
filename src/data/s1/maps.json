@@ -938,6 +938,53 @@
       ]
     },
     {
+      "id": "focus-sui-kaihuang",
+      "topicId": "sui-kaihuang",
+      "section": "sui-unify",
+      "base": "middle",
+      "label": { "zh-HK": "伐陳部署", "zh-CN": "伐陈部署", "en": "Against Chen" },
+      "era": { "zh-HK": "588至589年｜長江多線進軍", "zh-CN": "588至589年｜长江多线进军", "en": "588–589 · Several Yangzi fronts" },
+      "title": { "zh-HK": "陳軍為何難以集中在建康附近防守？", "zh-CN": "陈军为何难以集中在建康附近防守？", "en": "Why was it hard for Chen to concentrate its defence at Jiankang?" },
+      "reading": { "zh-HK": "《隋書》列出隋軍多個出發地。圖中選取上游信州、中游江陵和下游六合，箭頭只表示各路威脅的大方向。先找建康，再沿江往西看。", "zh-CN": "《隋书》列出隋军多个出发地。图中选取上游信州、中游江陵和下游六合，箭头只表示各路威胁的大方向。先找建康，再沿江往西看。", "en": "The Book of Sui lists several starting points. Here Xinzhou lies upstream, Jiangling in the middle reaches and Liuhe downstream. Arrows indicate the broad directions of attack. Start at Jiankang and look west along the river." },
+      "question": { "zh-HK": "若陳軍從西面撤兵回援建康，沿途會面對甚麼危險？", "zh-CN": "若陈军从西面撤兵回援建康，沿途会面对什么危险？", "en": "If Chen troops in the west withdrew to help Jiankang, what dangers might they face?" },
+      "answer": { "zh-HK": "上游有隋朝水軍東下，中游又有軍隊牽制。陳軍要防備追兵，還要確保下游航道暢通，未必能及時回援。", "zh-CN": "上游有隋朝水军东下，中游又有军队牵制。陈军要防备追兵，还要确保下游航道畅通，未必能及时回援。", "en": "Sui ships were advancing from upstream and other forces threatened the middle reaches. Chen had to guard against pursuit and keep its route open, risking a delay in reaching the capital." },
+      "reference": { "label": {"zh-HK": "《隋書》〈高祖紀下〉開皇八年", "zh-CN": "《隋书》〈高祖纪下〉开皇八年", "en": "Book of Sui, Annals of Emperor Wen, Kaihuang 8"}, "url": "https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B702" },
+      "paths": [{ "type": "move", "d": "M89 188 L102 186 L129 202" }, { "type": "move", "d": "M158 221 L168 227 L179 243" }, { "type": "move", "d": "M338 70 L329 120" }],
+      "points": [
+        { "type": "site", "x": 82, "y": 189, "dx": 0, "dy": 28, "label": {"zh-HK": "信州", "zh-CN": "信州", "en": "Xinzhou"} },
+        { "type": "site", "x": 152, "y": 217, "dx": 10, "dy": -10, "label": {"zh-HK": "江陵", "zh-CN": "江陵", "en": "Jiangling"} },
+        { "type": "site", "x": 327, "y": 129, "dx": 12, "dy": 6, "label": {"zh-HK": "六合", "zh-CN": "六合", "en": "Liuhe"} },
+        { "type": "capital", "x": 326, "y": 145, "dx": -12, "dy": 6, "label": {"zh-HK": "建康", "zh-CN": "建康", "en": "Jiankang"} },
+        { "type": "water", "x": 245, "y": 260, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} },
+        { "type": "region", "x": 135, "y": 47, "dx": 0, "dy": 0, "label": {"zh-HK": "隋", "zh-CN": "隋", "en": "Sui"} },
+        { "type": "region", "x": 289, "y": 276, "dx": 0, "dy": 10, "label": {"zh-HK": "陳", "zh-CN": "陈", "en": "Chen"} }
+      ]
+    },
+    {
+      "id": "context-sui-kaihuang",
+      "topicId": "sui-kaihuang",
+      "section": "kaihuang",
+      "base": "store",
+      "label": { "zh-HK": "糧倉接力", "zh-CN": "粮仓接力", "en": "Grain depots" },
+      "era": { "zh-HK": "開皇年間｜黃河與關中", "zh-CN": "开皇年间｜黄河与关中", "en": "Kaihuang era · Yellow River and Guanzhong" },
+      "title": { "zh-HK": "糧船為何要沿途停靠糧倉？", "zh-CN": "粮船为何要沿途停靠粮仓？", "en": "Why did grain boats stop at a chain of depots?" },
+      "reading": { "zh-HK": "《隋書》記載黎陽、河陽、常平和廣通四倉。由東向西找出它們，再看潼關附近通往大興的廣通渠。倉名標在所屬地區附近。", "zh-CN": "《隋书》记载黎阳、河阳、常平和广通四仓。由东向西找出它们，再看潼关附近通往大兴的广通渠。仓名标在所属地区附近。", "en": "The Book of Sui names four depots. Find Liyang, Heyang, Changping and Guangtong from east to west. Then locate the Guangtong Canal approaching Daxing from near Tong Pass. Markers give approximate areas." },
+      "question": { "zh-HK": "若黃河某段水位太低，上游的糧倉有何用處？", "zh-CN": "若黄河某段水位太低，上游的粮仓有何用处？", "en": "If water fell too low on one stretch, how could depots farther upstream help?" },
+      "answer": { "zh-HK": "上游可先動用已儲存的糧食，等水位回升再補充。各段船隻也可以分頭運輸，減少一起停工的風險。", "zh-CN": "上游可先动用已储存的粮食，等水位回升再补充。各段船只也可以分头运输，减少一起停工的风险。", "en": "Upstream stores could release grain until deliveries resumed. Boats on other stretches could still operate, reducing the risk that the entire supply line would stop." },
+      "reference": { "label": {"zh-HK": "《隋書》〈食貨志〉", "zh-CN": "《隋书》〈食货志〉", "en": "Book of Sui, Treatise on Food and Money"}, "url": "https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B724" },
+      "paths": [{ "type": "canal", "d": "M88 163 L113 150 L135 145 L145 141 L150 137" }],
+      "points": [
+        { "type": "capital", "x": 88, "y": 163, "dx": -12, "dy": 6, "label": {"zh-HK": "大興", "zh-CN": "大兴", "en": "Daxing"} },
+        { "type": "site", "x": 343, "y": 65, "dx": -12, "dy": 6, "label": {"zh-HK": "黎陽倉", "zh-CN": "黎阳仓", "en": "Liyang"} },
+        { "type": "site", "x": 262, "y": 114, "dx": 12, "dy": 6, "label": {"zh-HK": "河陽倉", "zh-CN": "河阳仓", "en": "Heyang"} },
+        { "type": "site", "x": 189, "y": 126, "dx": -10, "dy": -10, "label": {"zh-HK": "常平倉", "zh-CN": "常平仓", "en": "Changping"} },
+        { "type": "site", "x": 145, "y": 141, "dx": 10, "dy": 24, "label": {"zh-HK": "廣通倉", "zh-CN": "广通仓", "en": "Guangtong"} },
+        { "type": "site", "x": 249, "y": 134, "dx": 10, "dy": 24, "label": {"zh-HK": "洛陽", "zh-CN": "洛阳", "en": "Luoyang"} },
+        { "type": "water", "x": 172, "y": 64, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow River"} },
+        { "type": "water", "x": 95, "y": 209, "dx": 0, "dy": 0, "label": {"zh-HK": "廣通渠", "zh-CN": "广通渠", "en": "Guangtong Canal"} }
+      ]
+    },
+    {
       "topicId": "sui-grand-canal",
       "section": "canal-route",
       "base": "canal",
@@ -1003,6 +1050,51 @@
         { "type": "site", "x": 197, "y": 131, "dx": -12, "dy": 6, "label": {"zh-HK": "安陽", "zh-CN": "安阳", "en": "Anyang"} },
         { "type": "site", "x": 257, "y": 64, "dx": 12, "dy": 6, "label": {"zh-HK": "今天津", "zh-CN": "今天津", "en": "Tianjin today"} },
         { "type": "water", "x": 109, "y": 97, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow R."} }
+      ]
+    },
+    {
+      "id": "focus-sui-grand-canal",
+      "topicId": "sui-grand-canal",
+      "section": "canal-route",
+      "base": "bian",
+      "label": { "zh-HK": "通濟渠", "zh-CN": "通济渠", "en": "Tongji Canal" },
+      "era": { "zh-HK": "605年起｜洛陽至淮河", "zh-CN": "605年起｜洛阳至淮河", "en": "From 605 · Luoyang to the Huai" },
+      "title": { "zh-HK": "通濟渠為何分成兩段來讀？", "zh-CN": "通济渠为何分成两段来读？", "en": "Why read the Tongji Canal in two sections?" },
+      "reading": { "zh-HK": "西段利用穀水、洛水通往黃河，東段從板渚附近引黃河水，經汴州、宋州一帶向東南通淮河。兩段之間的短程要利用黃河。", "zh-CN": "西段利用谷水、洛水通往黄河，东段从板渚附近引黄河水，经汴州、宋州一带向东南通淮河。两段之间的短程要利用黄河。", "en": "The west section used the Gu and Luo rivers to reach the Yellow River. The east section drew water near Banzhu and passed Bianzhou and Songzhou on its way southeast to the Huai. A short stretch of the Yellow River linked the sections." },
+      "question": { "zh-HK": "北上的船由淮河轉入通濟渠後，是否一直向正北行？", "zh-CN": "北上的船由淮河转入通济渠后，是否一直向正北行？", "en": "Did boats from the Huai head due north all the way up the Tongji Canal?" },
+      "answer": { "zh-HK": "從淮河到板渚要大致往西北航行，途中接近宋州和汴州。若前往洛陽，還要再向西。", "zh-CN": "从淮河到板渚要大致往西北航行，途中接近宋州和汴州。若前往洛阳，还要再向西。", "en": "Boats went broadly northwest towards Banzhu, passing Songzhou and Bianzhou. Boats bound for Luoyang then turned farther west." },
+      "reference": { "label": {"zh-HK": "《隋書》〈煬帝紀上〉", "zh-CN": "《隋书》〈炀帝纪上〉", "en": "Book of Sui, Annals of Emperor Yang, part one"}, "url": "https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B703" },
+      "paths": [{ "type": "canal", "d": "M78 100 L90 96 L104 85" }, { "type": "canal", "d": "M110 80 L127 86 L159 89 L182 90 L216 120 L247 152 L275 174 L316 188 L342 187" }, { "type": "river", "d": "M32 264 L118 270 L175 254 L231 258 L291 224 L332 213 L342 187 L369 179 L399 157" }],
+      "points": [
+        { "type": "capital", "x": 78, "y": 100, "dx": 0, "dy": 28, "label": {"zh-HK": "洛陽", "zh-CN": "洛阳", "en": "Luoyang"} },
+        { "type": "site", "x": 110, "y": 80, "dx": 10, "dy": -10, "label": {"zh-HK": "板渚", "zh-CN": "板渚", "en": "Banzhu"} },
+        { "type": "site", "x": 159, "y": 89, "dx": 0, "dy": 28, "label": {"zh-HK": "汴州", "zh-CN": "汴州", "en": "Bianzhou"} },
+        { "type": "site", "x": 216, "y": 120, "dx": 12, "dy": 6, "label": {"zh-HK": "宋州", "zh-CN": "宋州", "en": "Songzhou"} },
+        { "type": "site", "x": 342, "y": 187, "dx": -10, "dy": 24, "label": {"zh-HK": "入淮處", "zh-CN": "入淮处", "en": "To the Huai"} },
+        { "type": "water", "x": 127, "y": 41, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow River"} },
+        { "type": "water", "x": 292, "y": 247, "dx": 0, "dy": 10, "label": {"zh-HK": "淮河", "zh-CN": "淮河", "en": "Huai"} }
+      ]
+    },
+    {
+      "id": "context-sui-grand-canal",
+      "topicId": "sui-grand-canal",
+      "section": "canal-role",
+      "base": "hulao",
+      "label": { "zh-HK": "糧倉與起兵", "zh-CN": "粮仓与起兵", "en": "Grain and revolt" },
+      "era": { "zh-HK": "613及617年｜洛陽東面", "zh-CN": "613及617年｜洛阳东面", "en": "613 and 617 · East of Luoyang" },
+      "title": { "zh-HK": "兩支反隋力量為何都與糧倉有關？", "zh-CN": "两支反隋力量为何都与粮仓有关？", "en": "Why did two uprisings against Sui involve granaries?" },
+      "reading": { "zh-HK": "先找613年楊玄感督運的黎陽，再找617年李密主張攻取的興洛倉。兩地都在東都洛陽以東，靠近當時的黃河要道。黃河後來多次改道。箭頭表示楊玄感進逼東都的大方向。", "zh-CN": "先找613年杨玄感督运的黎阳，再找617年李密主张攻取的兴洛仓。两地都在东都洛阳以东，靠近当时的黄河要道。黄河后来多次改道。箭头表示杨玄感进逼东都的大方向。", "en": "Find Liyang where Yang Xuangan supervised supplies in 613, then Xingluo Granary, targeted by Li Mi in 617. Both were east of Luoyang near the Yellow River transport routes of the time. The river has since shifted course. The arrow shows Yang’s general advance towards the eastern capital." },
+      "question": { "zh-HK": "楊玄感和李密取得糧食的方式有甚麼不同？", "zh-CN": "杨玄感和李密取得粮食的方式有什么不同？", "en": "How did Yang Xuangan and Li Mi gain access to supplies in different ways?" },
+      "answer": { "zh-HK": "楊玄感本來就奉命管理運糧。李密則向瓦崗軍建議攻取朝廷的糧倉，再分糧給百姓。", "zh-CN": "杨玄感本来就奉命管理运粮。李密则向瓦岗军建议攻取朝廷的粮仓，再分粮给百姓。", "en": "Yang had an official assignment to manage deliveries. Li advised the Wagang army to capture a government granary and distribute its stores." },
+      "reference": { "label": {"zh-HK": "《隋書》〈楊玄感傳〉及〈李密傳〉", "zh-CN": "《隋书》〈杨玄感传〉及〈李密传〉", "en": "Book of Sui, Biographies of Yang Xuangan and Li Mi"}, "url": "https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B770" },
+      "paths": [{ "type": "move", "d": "M349 39 L307 66 L271 97 L232 133 L184 149 L155 141" }],
+      "points": [
+        { "type": "capital", "x": 146, "y": 138, "dx": -12, "dy": 6, "label": {"zh-HK": "洛陽", "zh-CN": "洛阳", "en": "Luoyang"} },
+        { "type": "site", "x": 355, "y": 35, "dx": -10, "dy": -10, "label": {"zh-HK": "黎陽", "zh-CN": "黎阳", "en": "Liyang"} },
+        { "type": "site", "x": 201, "y": 123, "dx": -10, "dy": -10, "label": {"zh-HK": "興洛倉", "zh-CN": "兴洛仓", "en": "Xingluo"} },
+        { "type": "site", "x": 239, "y": 118, "dx": 0, "dy": -27, "label": {"zh-HK": "滎陽", "zh-CN": "荥阳", "en": "Xingyang"} },
+        { "type": "site", "x": 331, "y": 125, "dx": 0, "dy": 28, "label": {"zh-HK": "汴州", "zh-CN": "汴州", "en": "Bianzhou"} },
+        { "type": "water", "x": 91, "y": 83, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow R."} }
       ]
     },
     {
@@ -1073,6 +1165,49 @@
       ]
     },
     {
+      "id": "focus-tang-founding-prosperity",
+      "topicId": "tang-founding-prosperity",
+      "section": "tang-founding",
+      "base": "middle",
+      "label": { "zh-HK": "長江戰局", "zh-CN": "长江战局", "en": "Yangzi campaigns" },
+      "era": { "zh-HK": "621至624年｜唐初統一戰爭", "zh-CN": "621至624年｜唐初统一战争", "en": "621–624 · Early Tang wars" },
+      "title": { "zh-HK": "攻下江陵後，唐軍還要向哪裏進軍？", "zh-CN": "攻下江陵后，唐军还要向哪里进军？", "en": "Where did Tang armies have to go after taking Jiangling?" },
+      "reading": { "zh-HK": "唐軍621年從夔州沿江東下，攻取蕭銑的江陵。數年後，李靖等又在下游對付以丹陽為中心的輔公祏。箭頭分別表示兩次作戰的大方向。", "zh-CN": "唐军621年从夔州沿江东下，攻取萧铣的江陵。数年后，李靖等又在下游对付以丹阳为中心的辅公祏。箭头分别表示两次作战的大方向。", "en": "In 621 Tang forces sailed downstream from Kuizhou against Xiao Xian at Jiangling. A few years later Li Jing and others fought Fu Gongshi, based at Danyang downstream. Arrows show the two campaigns separately." },
+      "question": { "zh-HK": "在長江中游取得據點，對後來在下游作戰有何好處？", "zh-CN": "在长江中游取得据点，对后来在下游作战有何好处？", "en": "How could holding a middle Yangzi base help a later campaign downstream?" },
+      "answer": { "zh-HK": "上游運來的兵糧可以在中途補充，人員和船隻可以分段集結，較少受到敵軍從後截擊的威脅。", "zh-CN": "上游运来的兵粮可以在中途补充，人员和船只可以分段集结，较少受到敌军从后截击的威胁。", "en": "Troops and grain sent downstream could be replenished on the way. Ships and soldiers could gather in stages with less danger of attack from behind." },
+      "reference": { "label": {"zh-HK": "《舊唐書》〈李靖傳〉", "zh-CN": "《旧唐书》〈李靖传〉", "en": "Old Book of Tang, Biography of Li Jing"}, "url": "https://zh.wikisource.org/wiki/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B767" },
+      "paths": [{ "type": "move", "d": "M89 189 L102 188 L128 203 L144 212" }, { "type": "move", "d": "M284 214 L301 193 L316 171 L323 153" }],
+      "points": [
+        { "type": "site", "x": 82, "y": 189, "dx": 0, "dy": 28, "label": {"zh-HK": "夔州", "zh-CN": "夔州", "en": "Kuizhou"} },
+        { "type": "battle", "x": 152, "y": 217, "dx": 0, "dy": 28, "label": {"zh-HK": "江陵 621", "zh-CN": "江陵 621", "en": "Jiangling 621"} },
+        { "type": "battle", "x": 326, "y": 145, "dx": -12, "dy": 6, "label": {"zh-HK": "丹陽 624", "zh-CN": "丹阳 624", "en": "Danyang 624"} },
+        { "type": "site", "x": 267, "y": 212, "dx": 0, "dy": -15, "label": {"zh-HK": "舒州", "zh-CN": "舒州", "en": "Shuzhou"} },
+        { "type": "water", "x": 221, "y": 266, "dx": 0, "dy": 10, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ]
+    },
+    {
+      "id": "context-tang-founding-prosperity",
+      "topicId": "tang-founding-prosperity",
+      "section": "wu-kaiyuan",
+      "base": "middle",
+      "label": { "zh-HK": "武周與立儲", "zh-CN": "武周与立储", "en": "Wu’s successor" },
+      "era": { "zh-HK": "692至698年｜朝廷與外任", "zh-CN": "692至698年｜朝廷与外任", "en": "692–698 · Court and provinces" },
+      "title": { "zh-HK": "遠離朝廷的兩人怎樣再度參與政事？", "zh-CN": "远离朝廷的两人怎样再度参与政事？", "en": "How did two people far from court return to politics?" },
+      "reading": { "zh-HK": "武則天在神都洛陽執政。狄仁傑遭貶時出任彭澤令。李顯被廢後曾居房陵，直至698年才獲召回朝。圖中只標示相關地點。", "zh-CN": "武则天在神都洛阳执政。狄仁杰遭贬时出任彭泽令。李显被废后曾居房陵，直至698年才获召回朝。图中只标示相关地点。", "en": "Wu Zetian ruled from Luoyang, known as the Divine Capital. Di Renjie was sent to govern Pengze after his demotion. Li Xian lived at Fangling after losing the throne and was recalled in 698. The map marks the places involved." },
+      "question": { "zh-HK": "相隔很遠的兩地，為何會在同一個繼承故事中出現？", "zh-CN": "相隔很远的两地，为何会在同一个继承故事中出现？", "en": "Why do two distant places appear in one succession story?" },
+      "answer": { "zh-HK": "狄仁傑曾在彭澤任職，復任宰相後勸武則天立兒子為繼承人。房陵是李顯被召回前的居所。兩人的聯繫要靠史料說明。", "zh-CN": "狄仁杰曾在彭泽任职，复任宰相后劝武则天立儿子为继承人。房陵是李显被召回前的居所。两人的联系要靠史料说明。", "en": "Di had served in Pengze. Back as chancellor he urged Wu to choose her son, Li Xian, then living in Fangling. The historical record supplies the connection between them." },
+      "reference": { "label": {"zh-HK": "《舊唐書》〈狄仁傑傳〉", "zh-CN": "《旧唐书》〈狄仁杰传〉", "en": "Old Book of Tang, Biography of Di Renjie"}, "url": "https://zh.wikisource.org/wiki/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B789" },
+      "paths": [],
+      "points": [
+        { "type": "capital", "x": 160, "y": 36, "dx": 12, "dy": 6, "label": {"zh-HK": "洛陽", "zh-CN": "洛阳", "en": "Luoyang"} },
+        { "type": "site", "x": 114, "y": 145, "dx": 12, "dy": 6, "label": {"zh-HK": "房陵", "zh-CN": "房陵", "en": "Fangling"} },
+        { "type": "site", "x": 264, "y": 239, "dx": 12, "dy": 6, "label": {"zh-HK": "彭澤", "zh-CN": "彭泽", "en": "Pengze"} },
+        { "type": "site", "x": 67, "y": 53, "dx": 0, "dy": 28, "label": {"zh-HK": "長安", "zh-CN": "长安", "en": "Chang’an"} },
+        { "type": "water", "x": 207, "y": 19, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow River"} },
+        { "type": "water", "x": 219, "y": 201, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ]
+    },
+    {
       "topicId": "an-lushan-tang-decline",
       "section": "rebellion",
       "base": "central",
@@ -1134,6 +1269,49 @@
         { "type": "capital", "x": 194, "y": 110, "dx": 10, "dy": -10, "label": {"zh-HK": "洛陽", "zh-CN": "洛阳", "en": "Luoyang"} },
         { "type": "capital", "x": 152, "y": 115, "dx": -12, "dy": 6, "label": {"zh-HK": "長安", "zh-CN": "长安", "en": "Chang’an"} },
         { "type": "water", "x": 129, "y": 183, "dx": 0, "dy": -8, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ]
+    },
+    {
+      "id": "focus-an-lushan-tang-decline",
+      "topicId": "an-lushan-tang-decline",
+      "section": "rebellion",
+      "base": "bian",
+      "label": { "zh-HK": "江淮屏障", "zh-CN": "江淮屏障", "en": "Guarding the Bian" },
+      "era": { "zh-HK": "756至757年｜河南與江淮", "zh-CN": "756至757年｜河南与江淮", "en": "756–757 · Henan and the Huai" },
+      "title": { "zh-HK": "為何張巡先後守衞雍丘和睢陽？", "zh-CN": "为何张巡先后守卫雍丘和睢阳？", "en": "Why did Zhang Xun defend first Yongqiu and then Suiyang?" },
+      "reading": { "zh-HK": "從洛陽往東找汴州。沿汴水東南行，便會先後接近雍丘、睢陽，再往東南可到淮河。圖中水道表示唐代漕運的大致走向。", "zh-CN": "从洛阳往东找汴州。沿汴水东南行，便会先后接近雍丘、睢阳，再往东南可到淮河。图中水道表示唐代漕运的大致走向。", "en": "Look east from Luoyang to Bianzhou. The Bian waterway ran southeast past Yongqiu and Suiyang towards the Huai. The line gives the approximate course of the Tang grain route." },
+      "question": { "zh-HK": "睢陽失守，是否表示守軍沒有發揮作用？", "zh-CN": "睢阳失守，是否表示守军没有发挥作用？", "en": "Did the fall of Suiyang mean its defence achieved nothing?" },
+      "answer": { "zh-HK": "要查叛軍在城下逗留了多久、其他地方是否得到準備時間，也要看居民承受的飢荒和傷亡。地圖能指出通道的位置，不能單獨回答這些問題。", "zh-CN": "要查叛军在城下逗留了多久、其他地方是否得到准备时间，也要看居民承受的饥荒和伤亡。地图能指出通道的位置，不能单独回答这些问题。", "en": "Ask how long the rebels were delayed and whether others gained time to prepare. Weigh these effects against famine and deaths among residents. The map locates the corridor but cannot settle these questions alone." },
+      "reference": { "label": {"zh-HK": "《舊唐書》〈張巡傳〉", "zh-CN": "《旧唐书》〈张巡传〉", "en": "Old Book of Tang, Biography of Zhang Xun"}, "url": "https://zh.wikisource.org/wiki/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7187%E4%B8%8B" },
+      "paths": [{ "type": "canal", "d": "M112 82 L159 89 L178 100 L216 120 L247 152 L275 174 L316 188 L342 187" }, { "type": "river", "d": "M32 264 L118 270 L175 254 L231 258 L291 224 L332 213 L342 187 L369 179 L399 157" }],
+      "points": [
+        { "type": "capital", "x": 77, "y": 99, "dx": 0, "dy": 28, "label": {"zh-HK": "洛陽", "zh-CN": "洛阳", "en": "Luoyang"} },
+        { "type": "site", "x": 159, "y": 89, "dx": 0, "dy": -26, "label": {"zh-HK": "汴州", "zh-CN": "汴州", "en": "Bianzhou"} },
+        { "type": "battle", "x": 179, "y": 107, "dx": 0, "dy": 42, "label": {"zh-HK": "雍丘", "zh-CN": "雍丘", "en": "Yongqiu"} },
+        { "type": "battle", "x": 216, "y": 120, "dx": 12, "dy": 6, "label": {"zh-HK": "睢陽", "zh-CN": "睢阳", "en": "Suiyang"} },
+        { "type": "water", "x": 275, "y": 145, "dx": 0, "dy": 10, "label": {"zh-HK": "汴水", "zh-CN": "汴水", "en": "Bian"} },
+        { "type": "water", "x": 280, "y": 250, "dx": 0, "dy": 10, "label": {"zh-HK": "淮河", "zh-CN": "淮河", "en": "Huai"} }
+      ]
+    },
+    {
+      "id": "context-an-lushan-tang-decline",
+      "topicId": "an-lushan-tang-decline",
+      "section": "late-tang",
+      "base": "huaixi",
+      "label": { "zh-HK": "奇襲蔡州", "zh-CN": "奇袭蔡州", "en": "Taking Caizhou" },
+      "era": { "zh-HK": "817年｜淮西地區", "zh-CN": "817年｜淮西地区", "en": "817 · Huaixi" },
+      "title": { "zh-HK": "外圍有城鎮把守，蔡州為何仍會失守？", "zh-CN": "外围有城镇把守，蔡州为何仍会失守？", "en": "How could Caizhou fall with nearby towns guarding its approaches?" },
+      "reading": { "zh-HK": "《舊唐書》記載，蔡州守軍倚仗吳房和朗山的防守。先在圖中找出兩地，再看它們和蔡州城的相對位置。地名標示大致方位，圖上沒有推測雪夜的逐段行軍路線。", "zh-CN": "《旧唐书》记载，蔡州守军倚仗吴房和朗山的防守。先在图中找出两地，再看它们和蔡州城的相对位置。地名标示大致方位，图上没有推测雪夜的逐段行军路线。", "en": "The Old Book of Tang says Caizhou’s defenders relied on Wufang and Langshan. Compare the towns’ approximate positions with the city. The exact track taken through the snow is uncertain." },
+      "question": { "zh-HK": "要判斷外圍守軍能否及時回援，還應找哪些資料？", "zh-CN": "要判断外围守军能否及时回援，还应找哪些资料？", "en": "What else would help decide whether outlying troops could return in time?" },
+      "answer": { "zh-HK": "要知道軍隊實際駐地、道路和橋樑是否暢通、消息何時送到。《舊唐書》提到李愬分兵截斷道路，令距離近的守軍也難以回援。", "zh-CN": "要知道军队实际驻地、道路和桥梁是否畅通、消息何时送到。《旧唐书》提到李愬分兵截断道路，令距离近的守军也难以回援。", "en": "We need troop positions, road and bridge conditions, and the time messages arrived. The Old Book of Tang describes Li Su cutting roads, making relief harder even from nearby positions." },
+      "reference": { "label": {"zh-HK": "《舊唐書》〈李愬傳〉", "zh-CN": "《旧唐书》〈李愬传〉", "en": "Old Book of Tang, Biography of Li Su"}, "url": "https://zh.wikisource.org/wiki/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7133" },
+      "paths": [{ "type": "river", "d": "M3 186 L76 191 L133 193 L197 175 L259 185 L335 188 L397 174" }],
+      "points": [
+        { "type": "battle", "x": 227, "y": 118, "dx": 12, "dy": 6, "label": {"zh-HK": "蔡州城", "zh-CN": "蔡州城", "en": "Caizhou"} },
+        { "type": "site", "x": 179, "y": 101, "dx": -12, "dy": 6, "label": {"zh-HK": "吳房", "zh-CN": "吴房", "en": "Wufang"} },
+        { "type": "site", "x": 183, "y": 143, "dx": -12, "dy": 6, "label": {"zh-HK": "朗山", "zh-CN": "朗山", "en": "Langshan"} },
+        { "type": "site", "x": 308, "y": 149, "dx": 12, "dy": 6, "label": {"zh-HK": "新蔡", "zh-CN": "新蔡", "en": "Xincai"} },
+        { "type": "water", "x": 265, "y": 219, "dx": 0, "dy": 0, "label": {"zh-HK": "淮河", "zh-CN": "淮河", "en": "Huai River"} }
       ]
     },
     {
@@ -1199,6 +1377,51 @@
         { "type": "water", "x": 307, "y": 135, "dx": 0, "dy": 0, "label": {"zh-HK": "南海", "zh-CN": "南海", "en": "South China Sea"} },
         { "type": "water", "x": 79, "y": 189, "dx": 0, "dy": 18, "label": {"zh-HK": "馬六甲海峽", "zh-CN": "马六甲海峡", "en": "Malacca Strait"} },
         { "type": "region", "x": 104, "y": 149, "dx": 0, "dy": 0, "label": {"zh-HK": "馬來半島", "zh-CN": "马来半岛", "en": "Malay Peninsula"} }
+      ]
+    },
+    {
+      "id": "focus-tang-open-society",
+      "topicId": "tang-open-society",
+      "section": "tang-women",
+      "base": "guanzhong",
+      "label": { "zh-HK": "公主募兵", "zh-CN": "公主募兵", "en": "Raising troops" },
+      "era": { "zh-HK": "617年｜長安以西", "zh-CN": "617年｜长安以西", "en": "617 · West of Chang’an" },
+      "title": { "zh-HK": "平陽公主如何在關中響應李淵？", "zh-CN": "平阳公主如何在关中响应李渊？", "en": "How did Princess Pingyang support Li Yuan in Guanzhong?" },
+      "reading": { "zh-HK": "公主由長安前往鄠縣募兵。《新唐書》又列出她聯同各部取得的盩厔、武功、始平。圖中地點用來看各縣分布，未必反映攻取先後。", "zh-CN": "公主由长安前往鄠县募兵。《新唐书》又列出她联同各部取得的盩厔、武功、始平。图中地点用来看各县分布，未必反映攻取先后。", "en": "The princess left Chang’an to recruit at Hu. The New Book of Tang also names Zhouzhi, Wugong and Shiping among the counties her forces took. Their positions give a distribution rather than a sequence of capture." },
+      "question": { "zh-HK": "若要證明她先到武功，再到始平，地圖夠用嗎？", "zh-CN": "若要证明她先到武功，再到始平，地图够用吗？", "en": "Does the map establish that the princess reached Wugong before Shiping?" },
+      "answer": { "zh-HK": "地圖只顯示兩地的位置。不同部隊可以同時在幾處行動，還要有日期和明確記載才能確定她本人所走的路。", "zh-CN": "地图只显示两地的位置。不同部队可以同时在几处行动，还要有日期和明确记载才能确定她本人所走的路。", "en": "The map locates both places. Separate units could operate at the same time. Dates and an explicit account would be needed to establish her personal route." },
+      "reference": { "label": {"zh-HK": "《新唐書》〈諸帝公主傳〉平陽昭公主條", "zh-CN": "《新唐书》〈诸帝公主传〉平阳昭公主条", "en": "New Book of Tang, Imperial Princesses, entry on Pingyang"}, "url": "https://zh.wikisource.org/wiki/%E6%96%B0%E5%94%90%E6%9B%B8/%E5%8D%B7083" },
+      "paths": [{ "type": "river", "d": "M2 130 L65 141 L135 141 L198 147 L238 118 L284 107 L398 73" }, { "type": "mountain", "d": "M2 203 L93 200 L156 217 L225 206 L291 214 L392 189" }, { "type": "move", "d": "M275 146 L248 155 L218 175" }],
+      "points": [
+        { "type": "capital", "x": 282, "y": 144, "dx": 12, "dy": 6, "label": {"zh-HK": "長安", "zh-CN": "长安", "en": "Chang’an"} },
+        { "type": "site", "x": 211, "y": 180, "dx": -12, "dy": 6, "label": {"zh-HK": "鄠縣", "zh-CN": "鄠县", "en": "Hu"} },
+        { "type": "site", "x": 131, "y": 166, "dx": 0, "dy": 23, "label": {"zh-HK": "盩厔", "zh-CN": "盩厔", "en": "Zhouzhi"} },
+        { "type": "site", "x": 101, "y": 116, "dx": -12, "dy": 6, "label": {"zh-HK": "武功", "zh-CN": "武功", "en": "Wugong"} },
+        { "type": "site", "x": 185, "y": 127, "dx": -10, "dy": -10, "label": {"zh-HK": "始平", "zh-CN": "始平", "en": "Shiping"} },
+        { "type": "water", "x": 291, "y": 76, "dx": 0, "dy": 0, "label": {"zh-HK": "渭水", "zh-CN": "渭水", "en": "Wei River"} },
+        { "type": "region", "x": 217, "y": 231, "dx": 0, "dy": 0, "label": {"zh-HK": "秦嶺", "zh-CN": "秦岭", "en": "Qinling"} }
+      ]
+    },
+    {
+      "id": "context-tang-open-society",
+      "topicId": "tang-open-society",
+      "section": "maritime-tuen-mun",
+      "base": "indian",
+      "label": { "zh-HK": "廣州通海", "zh-CN": "广州通海", "en": "From Guangzhou" },
+      "era": { "zh-HK": "唐代｜南海至波斯灣", "zh-CN": "唐代｜南海至波斯湾", "en": "Tang · South China Sea to Persian Gulf" },
+      "title": { "zh-HK": "屯門以外，海船能往哪裏去？", "zh-CN": "屯门以外，海船能往哪里去？", "en": "Where could ships sail beyond Tuen Mun?" },
+      "reading": { "zh-HK": "《新唐書》記下從廣州經屯門山出海的航程。圖中以今地名標示馬來半島、斯里蘭卡和波斯灣等地區。虛線概括多段航路，最後一段到巴格達要換乘其他交通工具。", "zh-CN": "《新唐书》记下从广州经屯门山出海的航程。图中以今地名标示马来半岛、斯里兰卡和波斯湾等地区。虚线概括多段航路，最后一段到巴格达要换乘其他交通工具。", "en": "The New Book of Tang traces a voyage from Guangzhou past Tuen Mun Shan. Modern names locate the Malay Peninsula, Sri Lanka and the Persian Gulf. Dashes summarise several sea passages. Reaching Baghdad required changing transport for the final stages." },
+      "question": { "zh-HK": "沿線有人經商，是否表示一艘唐代船隻一定走完全程？", "zh-CN": "沿线有人经商，是否表示一艘唐代船只一定走完全程？", "en": "Does trade along this route mean one Tang ship necessarily travelled its full length?" },
+      "answer": { "zh-HK": "貨物可在港口轉手，也可換船。史書更記下旅客改乘小船逆流而上、再循陸路到達內陸城市的行程。", "zh-CN": "货物可在港口转手，也可换船。史书更记下旅客改乘小船逆流而上、再循陆路到达内陆城市的行程。", "en": "Goods could change owners or ships at ports. The text even describes taking smaller boats upriver and travelling overland to an inland city." },
+      "reference": { "label": {"zh-HK": "《新唐書》〈地理志〉廣州通海夷道", "zh-CN": "《新唐书》〈地理志〉广州通海夷道", "en": "New Book of Tang, Geography, sea route from Guangzhou"}, "url": "https://zh.wikisource.org/wiki/%E6%96%B0%E5%94%90%E6%9B%B8/%E5%8D%B7043%E4%B8%8B" },
+      "paths": [{ "type": "trade", "d": "M341 100 L344 108 L337 146 L327 175 L313 204 L300 238 L297 239 L279 213 L258 207 L245 197 L196 207 L189 211 L181 209 L161 188 L151 148 L116 111 L93 108 L77 79 L61 79 L47 72 L40 58" }],
+      "points": [
+        { "type": "site", "x": 341, "y": 100, "dx": -12, "dy": 6, "label": {"zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou"} },
+        { "type": "region", "x": 263, "y": 204, "dx": 0, "dy": -12, "label": {"zh-HK": "馬來半島", "zh-CN": "马来半岛", "en": "Malay Peninsula"} },
+        { "type": "site", "x": 189, "y": 201, "dx": 0, "dy": 28, "label": {"zh-HK": "斯里蘭卡", "zh-CN": "斯里兰卡", "en": "Sri Lanka"} },
+        { "type": "water", "x": 103, "y": 155, "dx": 0, "dy": 9, "label": {"zh-HK": "阿拉伯海", "zh-CN": "阿拉伯海", "en": "Arabian Sea"} },
+        { "type": "water", "x": 53, "y": 77, "dx": 12, "dy": -11, "label": {"zh-HK": "波斯灣", "zh-CN": "波斯湾", "en": "Persian Gulf"} },
+        { "type": "site", "x": 20, "y": 36, "dx": 10, "dy": -10, "label": {"zh-HK": "巴格達", "zh-CN": "巴格达", "en": "Baghdad"} }
       ]
     }
   ]
