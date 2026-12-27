@@ -1,14 +1,14 @@
 ---
+import StudyFilters from '../components/StudyFilters.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
-import { getPeriod, periodsByGrade, s1Figures, uiText } from '../lib/data';
+import { getPeriod, periodLabel, s1Figures, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const periods = periodsByGrade('s1');
 ---
 
 <Base locale={locale} current="figures" title={`${uiText('navFigures', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('figuresIntro', locale)}>
@@ -16,30 +16,28 @@ const periods = periodsByGrade('s1');
   <h1>{uiText('navFigures', locale)}</h1>
   <p class="lede">{uiText('figuresIntro', locale)}</p>
   <div data-filter-root>
-    <form class="filters no-print">
-      <div>
-        <label for="figure-period">{uiText('filterPeriod', locale)}</label>
-        <select id="figure-period" data-filter="period">
-          <option value="all">{uiText('filterAll', locale)}</option>
-          {periods.map((period) => <option value={period.id}>{period.name[locale]}</option>)}
-        </select>
-      </div>
-      <p class="note">{uiText('resultCount', locale)}: <span data-count>{s1Figures.length}</span></p>
-    </form>
-    <ul class="grid">
+    <StudyFilters locale={locale} kind="figure" count={s1Figures.length} />
+    <ul class="grid directory">
       {s1Figures.map((figure) => (
-        <li data-item data-period={figure.periodId} data-search={`${figure.name[locale]} ${figure.role[locale]} ${figure.significance[locale]}`}>
-          <a class="card" href={localeHref(locale, `figures/${figure.id}`, base)}>
-            <h2>{figure.name[locale]}</h2>
-            <p>{uiText('dates', locale)}：{figure.dates[locale]}</p>
-            <p>{uiText('role', locale)}：{figure.role[locale]}</p>
-            <p>{figure.significance[locale]}</p>
-            <p class="note">{getPeriod(figure.periodId).name[locale]}</p>
-            {figure.extended && <span class="badge ext">{uiText('extended', locale)}</span>}
-          </a>
+        <li class="card" id={`person-${figure.id}`} data-item data-period={figure.periodId}
+          data-search={[figure.name, figure.role, figure.significance, figure.dates].flatMap((field) => Object.values(field)).join(' ')}>
+          <p class="kicker">{periodLabel(getPeriod(figure.periodId), locale)}</p>
+          <h2 data-memory id={`name-${figure.id}`}>
+            {figure.name[locale]}
+            <small lang={locale === 'en' ? 'zh-HK' : 'en'}>{figure.name[locale === 'en' ? 'zh-HK' : 'en']}</small>
+          </h2>
+          <p class="date">{figure.dates[locale]}</p>
+          <p id={`role-${figure.id}`}>{figure.role[locale]}</p>
+          <p>{figure.significance[locale]}</p>
+          {figure.extended && <span class="badge ext">{uiText('extended', locale)}</span>}
+          <a class="more no-print" aria-describedby={`role-${figure.id}`} href={localeHref(locale, `figures/${figure.id}`, base)}>{uiText('profile', locale)} →</a>
         </li>
       ))}
     </ul>
     <p data-empty hidden>{uiText('noResults', locale)}</p>
   </div>
 </Base>
+
+<style>
+  .date { font-weight: 600; color: var(--brick); }
+</style>

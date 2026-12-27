@@ -1,0 +1,97 @@
+---
+import { uiText } from '../lib/data';
+import type { Locale, StudyMap } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  map: StudyMap;
+  id: string;
+  recall?: boolean;
+}
+const { locale, map, id, recall = false } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const keys = new Set([...map.points, ...map.paths].map((item) => String(item.type)));
+const places = map.points.filter((point) => ['site', 'capital', 'battle'].includes(point.type));
+const legend = {
+  capital: 'atlasCapital', site: 'atlasPlace', battle: 'atlasBattle', ties: 'atlasTies',
+  trade: 'atlasTrade', move: 'atlasMove', flight: 'atlasFlight', canal: 'atlasCanal', wall: 'atlasWall',
+};
+---
+<svg viewBox="0 0 400 310" role="img" aria-labelledby={`${id}-title`} aria-describedby={`${id}-description`}>
+  <desc id={`${id}-description`}>{map.points.map((point) => point.label[locale]).join(' · ')} {map.reading[locale]}</desc>
+  <defs>
+    {['move', 'flight'].map((kind) => (
+      <marker id={`${id}-${kind}`} viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+        <path d="M0 0L10 5L0 10L2 5Z" fill={kind === 'move' ? '#a23827' : '#28467c'} />
+      </marker>
+    ))}
+  </defs>
+  <image href={`${base}maps/${map.base}.svg`} width="400" height="310" />
+  <g transform="translate(376 33)" fill="var(--teal-deep)">
+    <text class="north" text-anchor="middle" y="-11">{uiText('atlasNorth', locale)}</text>
+    <path d="M0 -7L-7 15L0 10L7 15Z" />
+  </g>
+  {map.paths.map((path) => (
+    <path d={path.d} class={path.type} fill="none"
+      marker-end={path.type === 'move' || path.type === 'flight' ? `url(#${id}-${path.type})` : undefined} />
+  ))}
+  {map.points.map((point) => (
+    <g class={point.type} transform={`translate(${point.x} ${point.y})`}>
+      {point.type === 'site' && <circle r="5" />}
+      {point.type === 'capital' && <rect x="-6" y="-6" width="12" height="12" />}
+      {point.type === 'battle' && <path d="M-6 -6L6 6M-6 6L6 -6" />}
+      <text x={point.dx} y={point.dy} text-anchor={point.dx < 0 ? 'end' : point.dx > 0 ? 'start' : 'middle'}>
+        <tspan>{point.label[locale]}</tspan>
+        {recall && places.includes(point) && <tspan class="pin">{places.indexOf(point) + 1}</tspan>}
+      </text>
+    </g>
+  ))}
+</svg>
+<ul class="legend">
+  {Object.entries(legend).filter(([key]) => keys.has(key)).map(([key, label]) => (
+    <li><i class={key} aria-hidden="true"></i>{uiText(label, locale)}</li>
+  ))}
+</ul>
+
+<style>
+  svg { display: block; width: 100%; height: auto; background: #f6efdb; }
+  svg text { font: 600 17px var(--sans); fill: var(--ink); paint-order: stroke; stroke: var(--sheet); stroke-width: 3.2px; stroke-linejoin: round; }
+  svg .north { font-size: 15px; }
+  .capital text { fill: var(--brick); }
+  .region text { font: 600 16px var(--serif); fill: #664923; }
+  .water text { font: italic 600 16px var(--serif); fill: #125169; }
+  .site circle, .capital rect { stroke: white; stroke-width: 2px; fill: var(--teal); }
+  .capital rect { fill: #a23827; }
+  svg .battle path { stroke: #a23827; stroke-width: 4px; }
+  svg .river { stroke: #5d939f; stroke-width: 2px; }
+  svg .mountain { stroke: #866b4d; stroke-width: 1.6px; }
+  svg .ties { stroke: var(--brick); stroke-width: 2px; stroke-dasharray: 3 4; }
+  svg .canal { stroke: #233f94; stroke-width: 4px; stroke-linejoin: round; }
+  svg .trade, svg .move, svg .flight { stroke: #a23827; stroke-width: 3.4px; stroke-linejoin: round; }
+  svg .trade { stroke-dasharray: 8 4; }
+  svg .flight { stroke: #28467c; stroke-dasharray: 6 3; }
+  svg .wall { stroke: #4f493b; stroke-dasharray: 5 1; stroke-width: 5px; }
+  .legend { list-style: none; margin: 0.7rem 0 0; padding: 0; display: flex; gap: 0.35rem 1rem; flex-wrap: wrap; font-size: 0.9rem; }
+  .legend li { display: flex; align-items: center; gap: 0.35rem; }
+  i { display: inline-block; width: 1.4rem; }
+  i.site, i.capital { width: 0.7rem; height: 0.7rem; background: #a23827; }
+  i.site { background: var(--teal); border-radius: 50%; }
+  i.move, i.flight, i.battle { color: #a23827; font: bold 1.3rem/1 var(--sans); }
+  i.move::before, i.flight::before { content: '→'; }
+  i.flight { color: #28467c; }
+  i.battle { width: auto; }
+  i.battle::before { content: '×'; }
+  i.trade { border-top: 3px dashed #a23827; }
+  i.canal { border-top: 4px solid #233f94; }
+  i.ties { border-top: 2px dotted var(--brick); }
+  i.wall { border-top: 4px dashed #4f493b; }
+  .pin { display: none; }
+  @media screen {
+    .masked tspan:first-child { display: none; }
+    .masked .pin { display: inline; }
+  }
+  @media print {
+    .legend { font-size: 8.5pt; }
+    i.capital, i.site { print-color-adjust: exact; border: 1px solid currentColor; }
+  }
+</style>

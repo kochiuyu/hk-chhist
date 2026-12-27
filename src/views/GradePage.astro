@@ -1,8 +1,10 @@
 ---
+import ResumeLesson from '../components/ResumeLesson.astro';
+import PeriodGuide from '../components/PeriodGuide.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
-import { curriculum, periodsByGrade, uiText } from '../lib/data';
+import { curriculum, getQuizSet, periodsByGrade, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
 interface Props {
@@ -14,6 +16,8 @@ const { locale, grade } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const gradeInfo = curriculum.grades.find((item) => item.id === grade)!;
 const periods = periodsByGrade(grade);
+const available = grade === 's1';
+const practice = [getQuizSet('s1-sources'), getQuizSet('s1-maps')];
 const upcoming = gradeInfo.status === 'upcoming';
 ---
 
@@ -28,6 +32,8 @@ const upcoming = gradeInfo.status === 'upcoming';
   <h1>{gradeInfo.name[locale]}</h1>
   {upcoming && <p><span class="badge soon">{uiText('comingSoon', locale)}</span></p>}
   <p class="lede">{upcoming ? uiText('upcomingIntro', locale) : uiText('s1Intro', locale)}</p>
+  {available && <ResumeLesson locale={locale} />}
+  {available && <div class="no-print"><PeriodGuide locale={locale} jump /></div>}
   <p class="note">
     {uiText('suggestedLessons', locale)} {gradeInfo.lessons} {uiText('lessons', locale)}
     · {uiText('political', locale)} {gradeInfo.strandLessons.political}
@@ -35,13 +41,28 @@ const upcoming = gradeInfo.status === 'upcoming';
     · {uiText('hongKong', locale)} {gradeInfo.strandLessons.hongkong}
   </p>
 
+  {available && (
+    <aside class="practice no-print" aria-label={uiText('quizGroups', locale)}>
+      {practice.map((set) => (
+        <a href={localeHref(locale, `revision/${set.id}`, base)}>
+          <h2>{set.title[locale]}</h2>
+          <p>{uiText(set.id === 's1-maps' ? 'mapQuizLead' : 'sourceLead', locale)}</p>
+          <strong>{uiText('studySources', locale)} ({set.questionIds.length}) →</strong>
+        </a>
+      ))}
+    </aside>
+  )}
+
   {periods.map((period) => (
-    <section>
+    <section id={period.id}>
       <h2>
         {grade === 's1' ? <a href={localeHref(locale, `s1/${period.id}`, base)}>{period.name[locale]}</a> : period.name[locale]}
       </h2>
-      <p class="note">{uiText('learningFocus', locale)}：{period.focus[locale]} · {period.lessons} {uiText('lessons', locale)}</p>
-      <ul class="grid">
+      <p class="period-meta">
+        <span>{period.focus[locale]} · {period.lessons} {uiText('lessons', locale)}</span>
+        {available && <a href={`${localeHref(locale, `s1/${period.id}`, base)}#map`}>{uiText('periodMap', locale)} →</a>}
+      </p>
+      <ul class:list={["grid", { lessons: available }]}>
         {period.topics.map((topic) => (
           <li class="card">
             <h3>
@@ -54,32 +75,69 @@ const upcoming = gradeInfo.status === 'upcoming';
               <p><span class="badge">{uiText('elective', locale)} · {topic.electiveChoose === 3 ? uiText('chooseOneOfThree', locale) : uiText('chooseOneOfTwo', locale)}</span></p>
             )}
             {topic.extended && <p><span class="badge ext">{uiText('extended', locale)}</span></p>}
-            {topic.hongKong && (
-              <div class="callout">
-                <span class="badge hk">{uiText('hongKong', locale)}</span>
-                <p>{topic.hongKong[locale]}</p>
-              </div>
-            )}
-            <p>{uiText('expected', locale)}</p>
-            <ul>
-              {topic.expected.map((item) => <li>{item[locale]}</li>)}
-            </ul>
-            {topic.extended && (
-              <div class="extended">
-                <strong>{uiText('extended', locale)}</strong>
-                <p class="note">{uiText('extendedNote', locale)}</p>
-                <ul>{topic.extended.map((item) => <li>{item[locale]}</li>)}</ul>
-              </div>
-            )}
-            {topic.electives && (
-              <div class="elective">
-                <strong>{uiText('elective', locale)}</strong>
-                <ul>{topic.electives.map((item) => <li>{item.name[locale]}{item.hongKong ? ` · ${uiText('hongKong', locale)}` : ''}</li>)}</ul>
-              </div>
-            )}
+            {available && topic.hongKong && <p><span class="badge hk">{uiText('hongKong', locale)}</span></p>}
+            <details open={!available} data-print-expand>
+              <summary>{uiText('outline', locale)}</summary>
+              {topic.hongKong && (
+                <div class="callout">
+                  <span class="badge hk">{uiText('hongKong', locale)}</span>
+                  <p>{topic.hongKong[locale]}</p>
+                </div>
+              )}
+              <p>{uiText('expected', locale)}</p>
+              <ul>
+                {topic.expected.map((item) => <li>{item[locale]}</li>)}
+              </ul>
+              {topic.extended && (
+                <div class="extended">
+                  <strong>{uiText('extended', locale)}</strong>
+                  <p class="note">{uiText('extendedNote', locale)}</p>
+                  <ul>{topic.extended.map((item) => <li>{item[locale]}</li>)}</ul>
+                </div>
+              )}
+              {topic.electives && (
+                <div class="elective">
+                  <strong>{uiText('elective', locale)}</strong>
+                  <ul>{topic.electives.map((item) => <li>{item.name[locale]}{item.hongKong ? ` · ${uiText('hongKong', locale)}` : ''}</li>)}</ul>
+                </div>
+              )}
+            </details>
           </li>
         ))}
       </ul>
     </section>
   ))}
 </Base>
+
+<style>
+  .period-meta { display: flex; flex-wrap: wrap; gap: 0.25rem 1.2rem; justify-content: space-between; align-items: baseline; }
+  .period-meta a { font-weight: 600; }
+  section { scroll-margin-top: 1rem; }
+  .lessons { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); align-items: start; }
+  .lessons .card { height: auto; }
+  summary { cursor: pointer; min-height: 44px; padding: 0.55rem 0; font-weight: 600; color: var(--teal); }
+  details { border-top: 1px solid var(--line); margin-top: 0.35rem; }
+  .lessons details { margin-bottom: -0.7rem; }
+  .lessons details[open] { padding-bottom: 0.75rem; }
+  .practice { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.25rem 0 2rem; }
+  .practice a {
+    --accent: var(--brick);
+    display: flex;
+    flex-direction: column;
+    background: var(--sheet);
+    padding: 1.15rem 1.35rem;
+    border: 1px solid var(--line);
+    border-inline-start: 4px solid var(--accent);
+    text-decoration: none;
+    color: inherit;
+  }
+  .practice a:last-child { --accent: var(--teal); }
+  .practice a:hover { border-color: var(--accent); }
+  .practice h2 { margin: 0; color: var(--accent); font-size: 1.45rem; }
+  .practice p { margin: 0.4rem 0 0.75rem; }
+  .practice strong { color: var(--teal); text-decoration: underline; margin-top: auto; }
+  @media (max-width: 39rem) {
+    .practice { grid-template-columns: 1fr; }
+    .practice a { padding: 0.85rem 1rem; }
+  }
+</style>

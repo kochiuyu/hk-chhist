@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import QuizBlock from '../components/QuizBlock.astro';
 import { localeHref } from '../lib/i18n';
-import { getQuizSet, questionsForSet, uiText } from '../lib/data';
+import { getQuizSet, questionsForSet, s1Questions, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
 interface Props {
@@ -13,20 +13,59 @@ interface Props {
 
 const { locale, setId } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const set = getQuizSet(setId);
+const set = setId === 'missed' ? null : getQuizSet(setId);
+const title = set ? set.title[locale] : uiText('allMissed', locale);
+const introductions: Record<string, string> = {
+  missed: 'missedIntro', 's1-sources': 'sourceIntro', 's1-maps': 'mapQuizIntro',
+};
+const intro = uiText(introductions[setId] ?? 'checkedHint', locale);
+const revision = localeHref(locale, 'revision', base);
 ---
 
-<Base locale={locale} current="revision" title={`${set.title[locale]} · ${uiText('siteTitle', locale)}`} description={uiText('revisionIntro', locale)}>
-  <Crumbs locale={locale} items={[
-    { href: localeHref(locale, 'revision', base), label: uiText('navRevision', locale) },
-    { label: set.title[locale] },
-  ]} />
-  <h1>{set.title[locale]}</h1>
-  <div class="progress-box no-print" data-progress>
-    <p>{uiText('answered', locale)}：<span data-progress-checked>0</span> · {uiText('missed', locale)}：<span data-progress-missed>0</span></p>
-    <p class="page-actions">
-      <button type="button" class="secondary" data-clear-progress>{uiText('clearProgress', locale)}</button>
-    </p>
+<Base locale={locale} current="revision" title={`${title} · ${uiText('siteTitle', locale)}`} description={intro}>
+  <div class="practice">
+    <Crumbs locale={locale} items={[{ href: revision, label: uiText('navRevision', locale) }]} />
+    <h1>{title}</h1>
+    <p class="lede no-print" data-review-intro={set ? undefined : ''} hidden={!set}>{intro}</p>
+    {set && (
+      <div class="printing">
+        <div class="page-actions" data-print-options hidden>
+          <button class="secondary" type="button" data-print-quiz="worksheet">{uiText('printWorksheet', locale)}</button>
+          <button class="secondary" type="button" data-print-quiz="answers">{uiText('printKey', locale)}</button>
+          <span data-print-scope hidden>{uiText('printScope', locale)}</span>
+        </div>
+        <p class="paper-heading worksheet">
+          <strong>{uiText('worksheet', locale)}</strong>
+          <span>{uiText('studentName', locale)} ____________________</span>
+          <span>{uiText('className', locale)} __________</span>
+        </p>
+        <p class="paper-heading answers"><strong>{uiText('answerSheet', locale)}</strong></p>
+      </div>
+    )}
+    <QuizBlock locale={locale} questions={set ? questionsForSet(set) : s1Questions} review={!set} />
+    <nav class="page-actions no-print" aria-label={uiText('navRevision', locale)}>
+      <a href="#content">{uiText('toTop', locale)} ↑</a>
+      <a class="button secondary" href={revision}>{uiText('practiceAgain', locale)} →</a>
+    </nav>
   </div>
-  <QuizBlock locale={locale} questions={questionsForSet(set)} />
 </Base>
+
+<style>
+  .practice { max-width: 54rem; margin-inline: auto; }
+  .page-actions { justify-content: space-between; }
+  .printing .page-actions { justify-content: start; font-size: 0.95rem; }
+  .printing button { border-width: 1px; }
+  .paper-heading { display: none; }
+  @media (max-width: 36rem) {
+    .printing button { padding: 0.35rem 0.6rem; }
+  }
+  @media print {
+    :global([data-print-mode="worksheet"]) .worksheet,
+    :global([data-print-mode="answers"]) .answers {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      margin: 0.85rem 0 1.35rem;
+    }
+  }
+</style>

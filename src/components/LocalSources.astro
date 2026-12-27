@@ -1,0 +1,47 @@
+---
+import { uiText } from '../lib/data';
+import type { Locale } from '../lib/types';
+import localSources from '../data/s1/local-sources.json';
+
+interface Props {
+  locale: Locale;
+  topicId: keyof typeof localSources;
+  mapHref: string;
+}
+const { locale, topicId, mapHref } = Astro.props;
+const study = localSources[topicId];
+---
+<aside id="local-sources" aria-labelledby="local-title">
+  <p class="kicker">{uiText('localHistory', locale)}</p>
+  <h2 id="local-title">{study.title[locale]}</h2>
+  <p>{study.intro[locale]}</p>
+  <a class="no-print" href={mapHref}>{uiText('atlasTopic', locale)} ↗</a>
+  {study.passages.map((text, i) => (
+    <figure>
+      <figcaption>
+        <span>{i + 1}</span>
+        <cite><a href={text.url}>{text.citation[locale]}</a></cite>
+      </figcaption>
+      <blockquote lang="zh-Hant" cite={text.url}>{text.original}</blockquote>
+      <p><strong>{uiText('sourceReading', locale)}</strong> · {text.reading[locale]}</p>
+    </figure>
+  ))}
+  <strong>{uiText('evidenceHint', locale)}</strong>
+  <p>{study.question[locale]}</p>
+  <details>
+    <summary>{uiText('atlasAnswer', locale)}</summary>
+    <p>{study.answer[locale]}</p>
+  </details>
+</aside>
+
+<style>
+  aside { margin: 1.5rem 0; background: var(--sheet); padding: clamp(1rem, 2.2vw, 1.75rem); border-block: 2px solid var(--teal); }
+  aside h2 { margin-top: 0.25rem; }
+  p { margin: 0.5rem 0; }
+  figure { break-inside: avoid; margin: 1rem 0; padding-block: 1rem; border-top: 1px solid var(--line); }
+  figcaption { display: flex; align-items: baseline; gap: 0.6rem; font-size: 1rem; }
+  figcaption span { font-weight: 700; color: var(--brick); }
+  blockquote { margin: 0.8rem 0; padding: 0.75rem 1rem; background: var(--paper); font: 600 1.25rem/1.8 var(--serif); color: var(--teal); }
+  strong { color: var(--brick); }
+  summary { color: var(--teal); cursor: pointer; padding-block: 0.6rem; min-height: 44px; font-weight: bold; }
+</style>

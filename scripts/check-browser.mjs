@@ -1,0 +1,266 @@
+// Optional end-to-end checks against the production build, served at its Pages base.
+import assert from 'node:assert/strict';
+import { existsSync, readFileSync } from 'node:fs';
+import { createServer } from 'node:net';
+import { once } from 'node:events';
+import { preview } from 'astro';
+import { chromium } from 'playwright-core';
+
+const executablePath = process.env.CHROMIUM_PATH || ['/usr/bin/chromium', '/usr/bin/google-chrome'].find(existsSync);
+const data = (name) => JSON.parse(readFileSync(`src/data/s1/${name}.json`, 'utf8'));
+const periods = data('periods');
+const topics = data('topics');
+const glossary = data('glossary');
+const atlas = data('maps');
+const { questions } = data('quizzes');
+const errors = [];
+// Astro can report the requested port even if it falls back to another one.
+// Ask the OS for a free loopback port so a running dev server stays separate.
+const probe = createServer().listen(0, '127.0.0.1');
+await once(probe, 'listening');
+const { port } = probe.address();
+probe.close();
+await once(probe, 'close');
+const server = await preview({ logLevel: 'silent', server: { host: '127.0.0.1', port } });
+const base = `http://127.0.0.1:${server.port}/hk-chhist/`;
+let browser;
+
+async function openPage(width, options = {}) {
+  const page = await browser.newPage({ viewport: { width, height: 830 }, ...options });
+  page.setDefaultTimeout(5000);
+  page.on('pageerror', (error) => errors.push(error.message));
+  page.on('response', (response) => {
+    if (response.status() >= 400) errors.push(`${response.status()}: ${response.url()}`);
+  });
+  return page;
+}
+
+async function checkWidth(page) {
+  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `Overflow on ${page.url()}`);
+}
+
+async function checkMaps(page, root) {
+  for (const period of periods) {
+    await page.goto(`${root}s1/${period.id}/`);
+    for (const map of atlas[period.mapId]) {
+      const id = 'map-' + map.topicId;
+      await page.locator(`[data-map-switch][href="#${id}"]`).press('Enter');
+      const active = page.locator('[data-map-view]:visible');
+      assert.equal(await active.getAttribute('id'), id);
+      await checkWidth(page);
+      assert((await active.locator('.study-links a').first().getAttribute('href')).endsWith('#' + map.section));
+      await active.locator('[data-toggle-labels]').click();
+      const count = await active.locator('[data-place]').count();
+      assert.equal(await active.locator('.pin:visible').count(), count);
+      await active.locator('[data-place]').first().press('Space');
+      assert.equal(await active.locator('.pin:visible').count(), count - 1);
+      await active.locator('[data-toggle-labels]').click();
+    }
+
+    // A same-page fragment may initially target a hidden map.
+    const first = 'map-' + atlas[period.mapId][0].topicId;
+    await page.evaluate((id) => { location.hash = id; }, first);
+    await page.waitForFunction((id) => {
+      const box = document.getElementById(id).getBoundingClientRect();
+      return box.height > 0 && box.top >= -1 && box.top < innerHeight / 2;
+    }, first);
+  }
+}
+
+async function checkTermLinks(page, root, width) {
+  const locale = await page.locator('html').getAttribute('lang');
+  for (const size of [width, width < 800 ? 1200 : 320]) {
+    await page.setViewportSize({ width: size, height: 830 });
+    for (const topic of topics) {
+      await page.goto(`${root}s1/${topic.periodId}/${topic.id}/`);
+      await checkWidth(page);
+      const links = await page.locator('a[data-term]').evaluateAll((nodes) => nodes.map((node) => {
+        const dialog = document.getElementById(node.getAttribute('aria-controls'));
+        return {
+          section: node.closest('section').id,
+          id: node.dataset.term,
+          label: node.textContent,
+          href: node.href,
+          dialogHref: dialog.querySelector('a').href,
+          short: dialog.querySelector('p').textContent,
+          example: dialog.querySelector('.example p').textContent,
+        };
+      }));
+      assert.equal(links.length, topic.sections.reduce((n, s) => n + Object.keys(s.terms).length, 0));
+      for (const link of links) {
+        const term = glossary.find((term) => term.id === link.id);
+        const section = topic.sections.find((s) => s.id === link.section);
+        assert.equal(link.label, section.terms[term.id][locale]);
+        assert.equal(link.href, root + 'glossary/#term-' + term.id);
+        assert.equal(link.dialogHref, link.href);
+        assert.equal(link.short, term.short[locale]);
+        assert.equal(link.example, term.example[locale]);
+      }
+      assert.equal(await page.locator('.compare').count(), topic.sections.filter((s) => s.comparison).length);
+    }
+  }
+  await page.setViewportSize({ width, height: 830 });
+  await page.goto(root + 's1/qin-han/qin-unification/#qin-measures');
+  const term = page.locator('#qin-measures [data-term=commanderies]');
+  const dialog = page.getByRole('dialog');
+  await term.focus();
+  const position = await page.evaluate(() => scrollY);
+  await term.press('Enter');
+  assert(await dialog.locator('button').evaluate((el) => document.activeElement === el));
+  await page.keyboard.press('Escape');
+  assert(await term.evaluate((el) => document.activeElement === el));
+  assert.equal(await page.evaluate(() => scrollY), position);
+  if (width < 800) await term.tap();
+  else await term.click();
+  await dialog.locator('button').click();
+  assert(await term.evaluate((el) => document.activeElement === el));
+  await term.press('Enter');
+  await dialog.locator('a').press('Enter');
+  await page.waitForURL(root + 'glossary/#term-commanderies');
+  const entry = page.locator('#term-commanderies');
+  assert(await entry.evaluate((el) => el.matches(':target') && el.getBoundingClientRect().top < innerHeight));
+  await page.locator('[data-recall]').click();
+  assert(await entry.locator('.example').isHidden());
+  await entry.locator('[data-reveal-memory]').click();
+  assert(await entry.locator('.example').isVisible());
+  await page.goBack();
+  await page.waitForFunction((y) => document.activeElement.dataset.term === 'commanderies' && scrollY === y, position);
+  await page.emulateMedia({ media: 'print' });
+  await page.evaluate(() => window.dispatchEvent(new Event('beforeprint')));
+  assert.equal(await page.locator('.terms details:not([open])').count(), 0);
+  assert.equal(await term.evaluate((el) => getComputedStyle(el).textDecorationLine), 'none');
+  assert(await page.locator('.compare').isVisible());
+  await page.evaluate(() => window.dispatchEvent(new Event('afterprint')));
+  await page.emulateMedia({ media: 'screen' });
+  assert.equal(await page.locator('.terms details[open]').count(), 0);
+}
+
+async function checkFilters(page, root) {
+  for (const [path, query] of [['timeline', '757'], ['figures', '孔子'], ['glossary', '造纸']]) {
+    await page.goto(root + path + '/');
+    await checkWidth(page);
+    const visible = page.locator('[data-item]:visible');
+    const total = await visible.count();
+    await page.locator('[data-filter=query]').fill(query);
+    await page.reload();
+    const found = await visible.count();
+    assert(found > 0 && found < total);
+    await page.locator('[data-recall]').click();
+    assert.equal(await page.locator('[data-memory]:visible').count(), 0);
+    await page.locator('[data-reveal-memory]:visible').first().press('Space');
+    assert.equal(await page.locator('[data-memory]:visible').count(), 1);
+    await page.locator('[data-clear-filters]').click();
+    assert.equal(await visible.count(), total);
+  }
+}
+
+async function answer(page, question, correct) {
+  const field = page.locator('#' + question.id);
+  const index = correct ? question.answer : (question.answer + 1) % question.options.length;
+  await field.locator('input').nth(index).check();
+  await field.locator('[data-check]').click();
+  assert(await field.locator('[data-explain]').isVisible());
+  assert.equal(await field.evaluate((node) => node.classList.contains('is-correct')), correct);
+}
+
+async function checkPrinting(page, root) {
+  await page.goto(root + 'revision/s1-sources/');
+  await page.evaluate(() => { window.print = () => {}; });
+  const first = page.locator('[data-quiz-q]').first();
+  await first.locator('input').first().check();
+  await first.locator('[data-check]').click();
+  await page.locator('[data-print-quiz=worksheet]').click();
+  await page.emulateMedia({ media: 'print' });
+  assert.equal(await page.locator('[data-explain]:visible').count(), 0);
+  const styles = await first.locator('label').evaluateAll((options) => options.map((option) => {
+    const style = getComputedStyle(option);
+    return style.backgroundColor + style.borderColor;
+  }));
+  assert.equal(new Set(styles).size, 1, 'Blank sheet must not show a previous choice');
+  await page.emulateMedia({ media: 'screen' });
+  await page.locator('[data-print-quiz=answers]').click();
+  await page.emulateMedia({ media: 'print' });
+  assert.equal(await page.locator('.right-answer:visible').count(), questions.filter((q) => q.source).length);
+  assert.equal(await page.locator('.quiz-options:visible').count(), 0);
+  await page.evaluate(() => window.dispatchEvent(new Event('afterprint')));
+  await page.emulateMedia({ media: 'screen' });
+  assert(await first.locator('input').first().isChecked());
+  assert(await first.locator('[data-explain]').isVisible());
+}
+
+async function checkReview(page, root) {
+  const source = questions.find((q) => q.source);
+  const map = questions.find((q) => q.map && q.periodId !== source.periodId);
+  await page.goto(`${root}s1/${source.periodId}/${source.topicId}/#${source.id}`);
+  await answer(page, source, false);
+  await page.locator('[data-retry-missed]').click();
+  assert.equal(await page.locator('[data-quiz-q]:visible').count(), 1);
+  assert.equal(await page.locator('input:checked').count(), 0);
+  assert.equal(await page.locator('[data-explain]:visible').count(), 0);
+
+  await page.goto(root + 'revision/s1-maps/');
+  assert.equal(await page.locator('[data-progress-checked]').innerText(), '0');
+  await answer(page, map, false);
+  await page.goto(root + 'revision/');
+  assert.equal(await page.locator('[data-progress-missed]').innerText(), '2');
+  await page.locator('[data-review-link]').click();
+  assert.equal(await page.locator('[data-quiz-q]:visible').count(), 2);
+  await answer(page, source, true);
+  await page.locator(`#${source.id} [data-continue]`).click();
+  assert(page.url().endsWith('#' + map.id));
+  await page.reload();
+  assert.equal(await page.locator('[data-quiz-q]:visible').count(), 1);
+  await answer(page, map, true);
+  assert(await page.locator('[data-review-done]').isVisible());
+  await page.goto(root + 'revision/');
+  await page.locator('[data-clear-progress]').click();
+  await page.keyboard.press('Escape');
+  assert.equal(await page.locator('[data-progress-right]').innerText(), '2');
+  await page.locator('[data-clear-progress]').click();
+  await page.locator('[data-erase]').click();
+  await page.reload();
+  assert.equal(await page.locator('[data-progress-checked]').innerText(), '0');
+}
+
+try {
+  browser = await chromium.launch({ executablePath });
+  for (const [prefix, width] of [['', 375], ['zh-cn/', 320], ['en/', 1200]]) {
+    const root = base + prefix;
+    const page = await openPage(width, { hasTouch: width < 800 });
+    await page.goto(root);
+    if (width < 800) {
+      await page.locator('.menu-toggle').press('Enter');
+      assert(await page.locator('#main-menu').isVisible());
+      await page.keyboard.press('Escape');
+      assert(await page.locator('#main-menu').isHidden());
+    }
+    await page.locator('.guide summary').first().press('Space');
+    await page.locator('.topic-list a').first().click();
+    await checkWidth(page);
+    await page.locator('.wordmark').click();
+    assert(await page.locator('[data-resume]').isVisible());
+    await checkMaps(page, root);
+    await checkFilters(page, root);
+    await checkTermLinks(page, root, width);
+    await checkReview(page, root);
+    await checkPrinting(page, root);
+    await page.close();
+    console.log(`Checked ${prefix || 'zh-HK'} at ${width}px`);
+  }
+
+  const offline = await openPage(375, { javaScriptEnabled: false });
+  await offline.goto(base + 'en/s1/qin-han/');
+  assert.equal(await offline.locator('[data-map-view]:visible').count(), atlas['map-qin-han'].length);
+  await offline.locator('.quiz-q summary').first().click();
+  assert(await offline.locator('.quiz-q details[open] strong').first().isVisible());
+  await offline.goto(base + 'en/s1/qin-han/qin-unification/');
+  await offline.locator('#qin-measures [data-term=commanderies]').click();
+  await offline.waitForURL(base + 'en/glossary/#term-commanderies');
+  assert(await offline.locator('#term-commanderies .example').isVisible());
+  await offline.close();
+  assert.deepEqual(errors, []);
+  console.log('Browser checks passed.');
+} finally {
+  await browser?.close();
+  await server.stop();
+}

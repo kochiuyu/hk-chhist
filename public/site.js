@@ -1,6 +1,23 @@
 (function () {
-  var STORAGE_KEY = 'hk-chhist-locale';
-  var PROGRESS_KEY = 'hk-chhist-quiz-progress';
+  const STORAGE_KEY = 'hk-chhist-locale';
+
+  const toggle = document.querySelector('.menu-toggle');
+  if (toggle) {
+    const header = toggle.closest('.masthead');
+    toggle.hidden = false;
+    function setMenu(open) {
+      header.classList.toggle('menu-open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+    }
+    header.classList.add('has-toggle');
+    toggle.addEventListener('click', function () { setMenu(!header.classList.contains('menu-open')); });
+    header.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && header.classList.contains('menu-open')) {
+        setMenu(false);
+        toggle.focus();
+      }
+    });
+  }
 
   function saveLocale(locale) {
     try { localStorage.setItem(STORAGE_KEY, locale); } catch (e) {}
@@ -8,145 +25,154 @@
 
   document.querySelectorAll('.lang-switch a[data-locale]').forEach(function (link) {
     link.addEventListener('click', function () {
+      link.hash = location.hash;
+      if (document.querySelector('[data-filter-root]')) link.search = location.search;
       saveLocale(link.getAttribute('data-locale') || 'zh-HK');
     });
   });
 
   try {
-    var stored = localStorage.getItem(STORAGE_KEY);
-    var path = location.pathname.replace(/\/+$/, '') || '/';
-    var base = '/hk-chhist';
-    if (stored && (path === base || path === base + '/')) {
-      if (stored === 'zh-CN') location.replace(base + '/zh-cn/');
-      if (stored === 'en') location.replace(base + '/en/');
+    const stored = localStorage.getItem(STORAGE_KEY);
+    const path = location.pathname.replace(/\/+$/, '') || '/';
+    const base = new URL('.', document.currentScript.src).pathname.replace(/\/$/, '');
+    if (stored && path === base) {
+      if (stored === 'zh-CN') location.replace(base + '/zh-cn/' + location.hash);
+      if (stored === 'en') location.replace(base + '/en/' + location.hash);
     }
   } catch (e) {}
+
+  // Store only a known lesson and an optional local section, never a URL.
+  const LESSON_KEY = 'hk-chhist-last-lesson';
+  const lesson = document.querySelector('[data-lesson]');
+  if (lesson) {
+    function rememberLesson() {
+      const hash = location.hash.slice(1);
+      const target = hash && document.getElementById(hash);
+      const section = target && lesson.contains(target) ? '#' + hash : '';
+      try { localStorage.setItem(LESSON_KEY, lesson.dataset.lesson + section); } catch {}
+    }
+    rememberLesson();
+    window.addEventListener('hashchange', rememberLesson);
+    window.addEventListener('pageshow', (event) => { if (event.persisted) rememberLesson(); });
+  }
+  const resume = document.querySelector('[data-resume]');
+  if (resume) {
+    function updateResume() {
+      let saved;
+      try { saved = localStorage.getItem(LESSON_KEY); } catch {}
+      const [topic, section] = (saved || '').split('#');
+      resume.hidden = true;
+      resume.querySelectorAll('a').forEach((link) => {
+        link.hidden = link.dataset.topic !== topic;
+        if (link.hidden) return;
+        link.hash = section || '';
+        resume.hidden = false;
+      });
+    }
+    updateResume();
+    window.addEventListener('pageshow', updateResume);
+    window.addEventListener('storage', updateResume);
+    resume.querySelector('button').addEventListener('click', () => {
+      try { localStorage.removeItem(LESSON_KEY); } catch {}
+      resume.hidden = true;
+      document.querySelector('.guide .period')?.focus({ preventScroll: true });
+    });
+  }
+
+  // Print the entire curriculum and definitions without changing the reading state.
+  let collapsed = [];
+  window.addEventListener('beforeprint', () => {
+    collapsed = Array.from(document.querySelectorAll('details[data-print-expand]:not([open])'));
+    collapsed.forEach((details) => { details.open = true; });
+  });
+  window.addEventListener('afterprint', () => {
+    collapsed.forEach((details) => { details.open = false; });
+  });
 
   document.querySelectorAll('[data-print]').forEach(function (btn) {
     btn.addEventListener('click', function () { window.print(); });
   });
 
-  function applyFilters(root) {
-    var period = (root.querySelector('[data-filter="period"]') || {}).value || 'all';
-    var strand = (root.querySelector('[data-filter="strand"]') || {}).value || 'all';
-    var query = ((root.querySelector('[data-filter="query"]') || {}).value || '').trim().toLowerCase();
-    var items = root.querySelectorAll('[data-item]');
-    var shown = 0;
-    items.forEach(function (item) {
-      var okPeriod = period === 'all' || item.getAttribute('data-period') === period;
-      var okStrand = strand === 'all' || item.getAttribute('data-strand') === strand;
-      var hay = (item.getAttribute('data-search') || item.textContent || '').toLowerCase();
-      var okQuery = !query || hay.indexOf(query) !== -1;
-      var show = okPeriod && okStrand && okQuery;
-      item.hidden = !show;
-      if (show) shown += 1;
-    });
-    var count = root.querySelector('[data-count]');
-    if (count) count.textContent = String(shown);
-    var empty = root.querySelector('[data-empty]');
-    if (empty) empty.hidden = shown !== 0;
+  function normalizeSearch(text) {
+    return text.normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f’'‘]/g, '').replace(/[-–—]/g, ' ');
   }
 
-  document.querySelectorAll('[data-filter-root]').forEach(function (root) {
-    root.querySelectorAll('[data-filter]').forEach(function (field) {
-      field.addEventListener('input', function () { applyFilters(root); });
-      field.addEventListener('change', function () { applyFilters(root); });
+  document.querySelectorAll('[data-filter-root]').forEach((root) => {
+    const form = root.querySelector('.filters');
+    const fields = Array.from(form.querySelectorAll('[data-filter]'));
+    const clear = form.querySelector('[data-clear-filters]');
+    const toggle = form.querySelector('[data-recall]');
+    const hideLabel = toggle.textContent;
+    const entries = Array.from(root.querySelectorAll('[data-item]'), (item) => {
+      const answer = item.querySelector('[data-memory]');
+      const reveal = document.createElement('button');
+      reveal.type = 'button';
+      reveal.className = 'secondary no-print';
+      reveal.setAttribute('data-reveal-memory', '');
+      reveal.setAttribute('aria-controls', answer.id);
+      reveal.textContent = toggle.dataset.reveal;
+      reveal.hidden = true;
+      answer.before(reveal);
+      reveal.addEventListener('click', () => {
+        answer.hidden = false;
+        reveal.hidden = true;
+        answer.tabIndex = -1;
+        answer.focus({ preventScroll: true });
+      });
+      return { item, answer, reveal, search: normalizeSearch(item.dataset.search) };
     });
-    applyFilters(root);
+    let practice = false;
+    toggle.addEventListener('click', () => {
+      practice = !practice;
+      toggle.textContent = practice ? toggle.dataset.show : hideLabel;
+      entries.forEach(({ answer, reveal }) => {
+        answer.hidden = practice;
+        reveal.hidden = !practice;
+      });
+    });
+
+    function apply(updateUrl) {
+      const values = Object.fromEntries(fields.map((field) => [field.dataset.filter, field.value]));
+      const terms = normalizeSearch(values.query).trim().split(/\s+/);
+      let shown = 0;
+      entries.forEach(({ item, search }) => {
+        const match = (values.period === 'all' || item.dataset.period === values.period)
+          && (!values.strand || values.strand === 'all' || item.dataset.strand === values.strand)
+          && terms.every((term) => search.includes(term));
+        item.hidden = !match;
+        if (match) shown++;
+      });
+      form.querySelector('[data-count]').textContent = String(shown);
+      root.querySelector('[data-empty]').hidden = shown > 0;
+      const filters = Object.entries(values).filter(([key, value]) => key === 'query' ? value.trim() : value !== 'all');
+      clear.disabled = !filters.length;
+      toggle.disabled = !shown;
+      if (updateUrl) {
+        const url = new URL(location.href);
+        url.search = new URLSearchParams(filters).toString();
+        url.hash = '';
+        history.replaceState(history.state, '', url);
+      }
+    }
+    function restore() {
+      const params = new URLSearchParams(location.search);
+      fields.forEach((field) => {
+        const value = params.get(field.dataset.filter) || '';
+        if (field.type === 'search') field.value = value;
+        else field.value = Array.from(field.options).some((option) => option.value === value) ? value : 'all';
+      });
+      apply(false);
+    }
+
+    form.addEventListener('submit', (event) => event.preventDefault());
+    form.addEventListener('input', () => apply(true));
+    clear.addEventListener('click', () => {
+      form.reset();
+      apply(true);
+      fields[0].focus();
+    });
+    restore();
+    form.hidden = false;
+    window.addEventListener('popstate', restore);
   });
-
-  function readProgress() {
-    try { return JSON.parse(localStorage.getItem(PROGRESS_KEY) || '{}'); } catch (e) { return {}; }
-  }
-  function writeProgress(data) {
-    try { localStorage.setItem(PROGRESS_KEY, JSON.stringify(data)); } catch (e) {}
-  }
-
-  function renderProgress() {
-    var box = document.querySelector('[data-progress]');
-    if (!box) return;
-    var data = readProgress();
-    var ids = Object.keys(data);
-    var missed = ids.filter(function (id) { return data[id] === 'missed'; });
-    var checked = box.querySelector('[data-progress-checked]');
-    var missedEl = box.querySelector('[data-progress-missed]');
-    var empty = box.querySelector('[data-progress-empty]');
-    if (checked) checked.textContent = String(ids.length);
-    if (missedEl) missedEl.textContent = String(missed.length);
-    if (empty) empty.hidden = ids.length !== 0;
-  }
-
-  function bindQuiz(q) {
-    if (q.dataset.bound === '1') return;
-    q.dataset.bound = '1';
-    var checkBtn = q.querySelector('[data-check]');
-    var resetBtn = q.querySelector('[data-reset]');
-    var feedback = q.querySelector('[data-feedback]');
-    var explain = q.querySelector('[data-explain]');
-    function clear() {
-      q.classList.remove('is-correct', 'is-incorrect');
-      if (feedback) { feedback.hidden = true; feedback.textContent = ''; }
-      if (explain) explain.hidden = true;
-    }
-    q.addEventListener('change', clear);
-    if (checkBtn) {
-      checkBtn.addEventListener('click', function () {
-        var selected = q.querySelector('input[type="radio"]:checked');
-        var correct = q.getAttribute('data-answer');
-        var qid = q.getAttribute('data-qid');
-        if (!selected) {
-          if (feedback) {
-            feedback.hidden = false;
-            feedback.textContent = q.getAttribute('data-choose') || '';
-          }
-          return;
-        }
-        var ok = selected.value === correct;
-        q.classList.toggle('is-correct', ok);
-        q.classList.toggle('is-incorrect', !ok);
-        if (feedback) {
-          feedback.hidden = false;
-          feedback.textContent = ok ? (q.getAttribute('data-correct-text') || '') : (q.getAttribute('data-incorrect-text') || '');
-        }
-        if (explain) explain.hidden = false;
-        if (qid) {
-          var data = readProgress();
-          data[qid] = ok ? 'correct' : 'missed';
-          writeProgress(data);
-          renderProgress();
-        }
-      });
-    }
-    if (resetBtn) {
-      resetBtn.addEventListener('click', function () {
-        q.querySelectorAll('input[type="radio"]').forEach(function (r) { r.checked = false; });
-        clear();
-      });
-    }
-  }
-
-  document.querySelectorAll('[data-quiz-q]').forEach(bindQuiz);
-
-  var retry = document.querySelector('[data-retry-missed]');
-  if (retry) {
-    retry.addEventListener('click', function () {
-      var data = readProgress();
-      var missed = Object.keys(data).filter(function (id) { return data[id] === 'missed'; });
-      document.querySelectorAll('[data-quiz-q]').forEach(function (q) {
-        var id = q.getAttribute('data-qid');
-        q.hidden = missed.length > 0 && missed.indexOf(id) === -1;
-      });
-    });
-  }
-
-  var clearBtn = document.querySelector('[data-clear-progress]');
-  if (clearBtn) {
-    clearBtn.addEventListener('click', function () {
-      writeProgress({});
-      renderProgress();
-      document.querySelectorAll('[data-quiz-q]').forEach(function (q) { q.hidden = false; });
-    });
-  }
-
-  renderProgress();
 })();

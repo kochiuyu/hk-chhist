@@ -1,0 +1,29 @@
+---
+interface Props { period: string }
+const { period } = Astro.props;
+---
+<svg viewBox="0 0 72 64" width="68" height="60" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  {period === 'prehistoric-xia-shang-zhou' && (
+    <g>
+      <path d="M18 16V5H26V16M46 16V5H54V16M9 16H63V21H9ZM13 21L15 34Q18 46 36 46T57 34L59 21M22 44L20 58H25L28 46M50 44L52 58H47L44 46M34 46V54H38V46" />
+      <path d="M16 26H56M19 37Q36 45 53 37M33 31H22L26 35H33V30M39 31H50L46 35H39V30M36 27V40" />
+    </g>
+  )}
+  {period === 'qin-han' && (
+    <g>
+      <path d="M20 16H52L55 47H17ZM18 10H25V15H32V10H40V15H47V10H54V16H18ZM18 22H54M22 47V34A4 4 0 0 1 30 34V47M42 47V34A4 4 0 0 1 50 34V47M36 23V47M16 47H56L60 54H12ZM6 57H66" />
+      <path d="M18 28L3 37V49L17 39M54 30L69 21V34L55 43M4 41L17 33M55 35L69 26"/>
+    </g>
+  )}
+  {period === 'three-kingdoms-jin-nb' && (
+    <g>
+      <path d="M3 39L14 22 22 29 34 8 47 32 53 24 68 42M33 11L31 28M6 43H55C64 43 61 48 51 48H23Q7 49 10 53T54 56M54 52H65M4 60H37" />
+      <path d="M14 38L18 35 32 37 30 40H18ZM23 34V23L30 33H23M45 37H58L55 40H48Z" fill="currentColor"/>
+    </g>
+  )}
+  {period === 'sui-tang' && (
+    <g>
+      <path d="M36 4V11Q28 20 13 18L20 22H52L59 18Q44 20 36 11M24 22V29M48 22V29M26 26Q21 32 10 31L16 35H56L62 31Q51 32 46 26M22 35V41M50 35V41M25 39Q19 45 7 44L14 48H58L65 44Q53 45 47 39M18 48V57H54V48M12 58H60M32 57V54A4 4 0 0 1 40 54V57M30 23V28M42 23V28M29 36V41M43 36V41" />
+    </g>
+  )}
+</svg>

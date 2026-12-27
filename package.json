@@ -10,7 +10,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "node scripts/check.mjs && astro check",
-    "check:dist": "node scripts/check-dist.mjs"
+    "check:dist": "node scripts/check-dist.mjs",
+    "check:browser": "node scripts/check-browser.mjs"
   },
   "engines": {
     "node": ">=22"
@@ -20,6 +21,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.4",
+    "playwright-core": "^1.66.1",
     "typescript": "^5.9.2"
   }
 }

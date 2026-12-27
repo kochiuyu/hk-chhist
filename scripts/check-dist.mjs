@@ -1,5 +1,5 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
-import { dirname, join, normalize } from 'node:path';
+import { join } from 'node:path';
 
 const BASE = '/hk-chhist';
 const DIST = 'dist';
@@ -39,6 +39,7 @@ for (const prefix of localePrefixes) {
   expected.push(`${prefix}figures/`);
   expected.push(`${prefix}glossary/`);
   expected.push(`${prefix}revision/`);
+  expected.push(`${prefix}revision/missed/`);
   for (const period of s1) {
     expected.push(`${prefix}s1/${period.id}/`);
     for (const topic of period.topics) expected.push(`${prefix}s1/${period.id}/${topic.id}/`);
@@ -54,38 +55,48 @@ for (const route of expected) {
 
 const htmlFiles = walk(DIST).filter((path) => path.endsWith('.html'));
 const hrefs = [];
+const anchors = new Map();
 for (const file of htmlFiles) {
   const html = readFileSync(file, 'utf8');
+  const ids = new Set();
+  for (const [, id] of html.matchAll(/\sid="([^"]+)"/g)) {
+    if (ids.has(id)) fail(`${file} duplicate id: ${id}`);
+    ids.add(id);
+  }
+  // Check accessible names and keyboard controls in the generated HTML too.
+  for (const [, attribute, refs] of html.matchAll(/\s(aria-controls|aria-labelledby|aria-describedby|for)="([^"]+)"/g)) {
+    for (const id of refs.trim().split(/\s+/)) {
+      if (!ids.has(id)) fail(`${file} ${attribute} points to missing id: ${id}`);
+    }
+  }
+  if ((html.match(/<h1\b/g) ?? []).length !== 1) fail(`${file} must have one main heading`);
+  const directory = file.split(/[\\/]/)[1];
+  const language = directory === 'en' ? 'en' : directory === 'zh-cn' ? 'zh-CN' : 'zh-HK';
+  if (!html.includes(`<html lang="${language}"`)) fail(`${file} expected document language ${language}`);
+  anchors.set(file, ids);
   for (const match of html.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
     hrefs.push({ file, href: match[1] });
   }
 }
 
-function routeToFile(urlPath) {
-  let path = urlPath.split('#')[0].split('?')[0];
-  if (path.startsWith(BASE)) path = path.slice(BASE.length);
-  if (!path.startsWith('/')) return null;
-  const relative = path.replace(/^\/+/, '');
-  if (!relative) return join(DIST, 'index.html');
-  if (relative.endsWith('/')) return join(DIST, relative, 'index.html');
-  const asFile = join(DIST, relative);
-  if (existsSync(asFile) && statSync(asFile).isFile()) return asFile;
-  return join(DIST, relative, 'index.html');
-}
-
+const origin = 'https://example.org';
+let fragments = 0;
 for (const { file, href } of hrefs) {
-  if (!href || href.startsWith('mailto:') || href.startsWith('http://') || href.startsWith('https://') || href.startsWith('#')) continue;
-  if (href.startsWith('//')) continue;
-  const fromDir = dirname(file);
-  let resolved;
-  if (href.startsWith('/')) resolved = href;
-  else resolved = `/${normalize(join(fromDir.replace(/^dist/, ''), href)).replace(/\\/g, '/')}`;
-  if (!resolved.startsWith(BASE) && href.startsWith('/')) {
+  const page = `${origin}${BASE}/${file.slice(DIST.length + 1).replaceAll('\\', '/')}`;
+  const url = new URL(href, page);
+  if (url.origin !== origin) continue;
+  if (!url.pathname.startsWith(BASE + '/')) {
     fail(`${file} has root link outside base: ${href}`);
     continue;
   }
-  const target = routeToFile(href.startsWith('/') ? href : `${BASE}/${normalize(join(fromDir.replace(/^dist\/?/, ''), href)).replace(/\\/g, '/')}`);
-  if (!target || !existsSync(target)) fail(`${file} broken internal link: ${href}`);
+  const relative = decodeURIComponent(url.pathname.slice(BASE.length + 1));
+  const target = join(DIST, relative, relative.endsWith('/') || !relative ? 'index.html' : '');
+  if (!existsSync(target) || !statSync(target).isFile()) {
+    fail(`${file} broken internal link: ${href}`);
+  } else if (url.hash && anchors.has(target)) {
+    fragments++;
+    if (!anchors.get(target).has(decodeURIComponent(url.hash.slice(1)))) fail(`${file} missing anchor: ${href}`);
+  }
 }
 
 if (errors.length) {
@@ -94,4 +105,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`check:dist: ${expected.length} locale routes present; ${htmlFiles.length} HTML files scanned.`);
+console.log(`check:dist: ${expected.length} locale routes present; ${htmlFiles.length} HTML files scanned; ${fragments} fragment links checked.`);

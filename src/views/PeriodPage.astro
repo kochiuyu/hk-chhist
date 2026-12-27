@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
+import PeriodSymbol from '../components/PeriodSymbol.astro';
 import MapFigure from '../components/MapFigure.astro';
 import TimelineList from '../components/TimelineList.astro';
 import QuizBlock from '../components/QuizBlock.astro';
@@ -9,6 +10,7 @@ import {
   getPeriod,
   getQuizSet,
   getS1PeriodContent,
+  periodLabel,
   periodQuizId,
   questionsForSet,
   s1Figures,
@@ -34,20 +36,33 @@ const quiz = getQuizSet(periodQuizId(periodId));
 <Base locale={locale} current="s1" title={`${period.name[locale]} · ${uiText('siteTitle', locale)}`} description={content.overview[locale]}>
   <Crumbs locale={locale} items={[
     { href: localeHref(locale, 's1', base), label: uiText('s1', locale) },
-    { label: period.name[locale] },
+    { label: periodLabel(period, locale) },
   ]} />
-  <p class="kicker">{uiText('s1', locale)} · {period.lessons} {uiText('lessons', locale)}</p>
-  <h1>{period.name[locale]}</h1>
-  <p class="lede">{content.overview[locale]}</p>
-  <p class="note">{uiText('learningFocus', locale)}：{period.focus[locale]}</p>
-  <p class="page-actions no-print">
+  <header class="period-head">
+    <div>
+      <h1>{period.name[locale]}</h1>
+      <p class="lede">{content.overview[locale]}</p>
+    </div>
+    <div class="focus">
+      <PeriodSymbol period={periodId} />
+      <div>
+        <p class="kicker">{uiText('learningFocus', locale)} · {period.lessons} {uiText('lessons', locale)}</p>
+        <p>{period.focus[locale]}</p>
+      </div>
+    </div>
+  </header>
+  <nav class="jump no-print" aria-label={uiText('periodSections', locale)}>
+    <a href="#map">{uiText('mapShort', locale)}</a>
+    <a href="#topics">{uiText('topics', locale)}</a>
+    <a href="#timeline">{uiText('navTimeline', locale)}</a>
+    <a href="#people">{uiText('navFigures', locale)}</a>
+    <a href="#self-check">{uiText('practiceShort', locale)} ({quiz.questionIds.length})</a>
     <button type="button" data-print>{uiText('print', locale)}</button>
-    <a class="button secondary" href={localeHref(locale, `revision/${quiz.id}`, base)}>{uiText('periodQuiz', locale)}</a>
-  </p>
+  </nav>
 
-  <MapFigure locale={locale} mapId={content.mapId} />
+  <MapFigure locale={locale} periodId={period.id} mapId={content.mapId} />
 
-  <h2>{uiText('topics', locale)}</h2>
+  <h2 id="topics">{uiText('topics', locale)}</h2>
   <ul class="grid">
     {period.topics.map((topic) => (
       <li>
@@ -65,14 +80,25 @@ const quiz = getQuizSet(periodQuizId(periodId));
   {period.topics.some((topic) => topic.hongKong) && (
     <div class="callout">
       <span class="badge hk">{uiText('hongKong', locale)}</span>
-      {period.topics.filter((topic) => topic.hongKong).map((topic) => <p>{topic.hongKong![locale]}</p>)}
+      {period.topics.filter((topic) => topic.hongKong).map((topic) => (
+        <>
+          <p>{topic.hongKong![locale]}</p>
+          <a class="no-print" href={`${localeHref(locale, `s1/${period.id}/${topic.id}`, base)}#local-sources`}>{uiText('localHistory', locale)} →</a>
+        </>
+      ))}
     </div>
   )}
 
-  <h2>{uiText('periodTimeline', locale)}</h2>
+  <div class="section-title">
+    <h2 id="timeline">{uiText('periodTimeline', locale)}</h2>
+    <a class="no-print" href="#content">{uiText('toTop', locale)} ↑</a>
+  </div>
   <TimelineList locale={locale} events={events} filterable={false} />
 
-  <h2>{uiText('relatedFigures', locale)}</h2>
+  <div class="section-title">
+    <h2 id="people">{uiText('relatedFigures', locale)}</h2>
+    <a class="no-print" href="#content">{uiText('toTop', locale)} ↑</a>
+  </div>
   <ul class="grid">
     {figures.map((figure) => (
       <li>
@@ -85,6 +111,37 @@ const quiz = getQuizSet(periodQuizId(periodId));
     ))}
   </ul>
 
-  <h2>{uiText('periodQuiz', locale)}</h2>
+  <div class="section-title">
+    <h2 id="self-check">{uiText('periodQuiz', locale)}</h2>
+    <a class="no-print" href={localeHref(locale, `revision/${quiz.id}`, base)}>{uiText('quizOnly', locale)} ↗</a>
+  </div>
   <QuizBlock locale={locale} questions={questionsForSet(quiz)} />
 </Base>
+
+<style>
+  .period-head { display: grid; grid-template-columns: 2.15fr 1fr; gap: 2rem; align-items: start; }
+  .period-head .lede { margin: 0.55rem 0 0; }
+  .focus { color: var(--teal); padding: 1.25rem; border-inline-start: 1px solid var(--line); }
+  .focus p { margin: 0; }
+  .focus .kicker { margin: 0.25rem 0; }
+  .jump, .section-title { display: flex; align-items: center; flex-wrap: wrap; gap: 0 1.5rem; margin-top: 1.35rem; }
+  .jump { border-block: 1px solid var(--line); font-weight: 600; }
+  .jump a, .section-title a { display: inline-block; padding-block: 0.6rem; }
+  .jump button { margin: 0.4rem 0 0.4rem auto; font-size: 0.95rem; }
+  .section-title { justify-content: space-between; margin-bottom: 0.6rem; }
+  .section-title h2 { margin: 0; }
+  h2 { scroll-margin-top: 1.25rem; }
+  @media (max-width: 54rem) {
+    .period-head { display: block; }
+    .focus { margin-top: 0.85rem; padding: 0; border: none; font-size: 1rem; display: flex; gap: 0.75rem; align-items: center; }
+    .focus :global(svg) { flex-shrink: 0; width: 3rem; height: auto; }
+    .jump { gap: 0 0.95rem; font-size: 1rem; }
+    .jump button { background: transparent; padding: 0; border: 0; margin: 0; color: var(--teal); text-decoration: underline; }
+  }
+  @media print {
+    .period-head, .section-title { display: block; }
+    .focus :global(svg) { display: none; }
+    .focus { padding: 0; border: none; }
+    .section-title { break-after: avoid; }
+  }
+</style>

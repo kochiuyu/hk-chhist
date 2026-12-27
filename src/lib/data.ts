@@ -1,3 +1,4 @@
+import atlas from '../data/s1/maps.json';
 import curriculumJson from '../data/curriculum.json';
 import uiJson from '../data/ui.json';
 import periodsJson from '../data/s1/periods.json';
@@ -16,12 +17,15 @@ import type {
   PeriodContent,
   QuizQuestion,
   QuizSet,
+  StudyMap,
   TimelineEvent,
   TopicContent,
 } from './types';
 
 export const curriculum = curriculumJson as CurriculumFile;
 export const ui = uiJson as Record<string, Record<Locale, string>>;
+export const studyMaps = atlas as Record<string, StudyMap[]>;
+export const mapsByTopic = new Map(Object.values(studyMaps).flat().map((map) => [map.topicId, map]));
 export const s1Periods = periodsJson as PeriodContent[];
 export const s1Topics = topicsJson as TopicContent[];
 export const s1Figures = figuresJson as FigureRecord[];
@@ -90,4 +94,19 @@ export function topicQuizId(topicId: string): string {
 
 export function periodQuizId(periodId: string): string {
   return `period-${periodId}`;
+}
+
+const shortPeriods: Record<string, string> = {
+  'prehistoric-xia-shang-zhou': 'Prehistory to Zhou',
+  'qin-han': 'Qin and Han',
+  'three-kingdoms-jin-nb': 'Three Kingdoms to Northern and Southern Dynasties',
+  'sui-tang': 'Sui and Tang',
+};
+
+export function periodLabel(period: CurriculumPeriod, locale: Locale): string {
+  return locale === 'en' ? shortPeriods[period.id] ?? period.name.en : period.name[locale];
+}
+
+export function lessonLabel(topicId: string, locale: Locale): string {
+  return getQuizSet(topicQuizId(topicId)).title[locale];
 }

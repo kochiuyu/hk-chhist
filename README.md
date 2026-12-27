@@ -11,13 +11,48 @@ Live site: [https://kochiuyu.github.io/hk-chhist/](https://kochiuyu.github.io/hk
 
 The site follows the nine official periods and the three strands 政治演變 / 文化特色 / 香港發展. Suggested allocation is 50 lessons a year and 150 lessons across S1–S3. Suggested lessons exclude the 延伸部分.
 
-## What this release includes
+## Study materials
 
-- Thorough S1 notes, timelines, figures, glossary, schematic study maps, and self-check quizzes for all four S1 periods and 13 official topics
-- S2 and S3 pages that list the official periods, topics, lesson caps, and Hong Kong development themes, marked 即將推出 / Coming Soon
-- Trilingual routes: Traditional Chinese at `/hk-chhist/`, Simplified Chinese at `/hk-chhist/zh-cn/`, English at `/hk-chhist/en/`
+- S1 covers four periods and 13 topics. Each lesson links to its notes, map, key terms, related people and self-check.
+- The 62 glossary entries have short explanations, fuller definitions and examples. Select a dotted term in any S1 lesson to read an explanation in place. Escape returns to the term. Without JavaScript the links open the full entries directly.
+- The 51 questions include 13 source readings and 13 map questions. Each lesson, period and revision set refers to the same question IDs. The mixed quiz is a selection from this bank.
+- The timeline, figure directory and glossary support search across Traditional Chinese, Simplified Chinese and English. Hide dates, names or definitions to practise recall. The filter settings travel with a copied link.
+- Traditional Chinese starts at `/hk-chhist/`, Simplified Chinese at `/hk-chhist/zh-cn/` and English at `/hk-chhist/en/`. The S2 and S3 outlines retain the official periods, topics, lesson caps and Hong Kong development themes.
+
+### Classroom use
+
+From **Revision & Quizzes**, open a topic, period or whole-grade set. **Print blank quiz** omits selected choices and feedback. **Print answer key** includes the correct choices and explanations. When practising missed questions, both buttons use the visible subset. On lesson pages, **Print study notes** includes the curriculum outline and term definitions. On period pages the printed copy includes every map.
+
+### Local results
+
+The site keeps three values in browser local storage. The language preference is `hk-chhist-locale`. The last lesson shortcut uses `hk-chhist-last-lesson` and can be dismissed on the homepage or S1 page. The latest checked result per question is stored in `hk-chhist-quiz-progress`. A question counts once even if it appears in several sets or languages. **Clear choice** resets the form for one question. **Clear quiz results** on the revision page erases the saved results after confirmation.
+
+On a shared computer, other users of the same browser profile can see those results. If storage is unavailable, the current page can still mark answers. Without JavaScript, readers can use the notes, maps and manual answer disclosures.
+
+## Content and attribution
+
+`src/data/s1/quizzes.json` and `src/data/s1/local-sources.json` include 17 classical Chinese quotations. Each citation links to the relevant [Chinese Wikisource](https://zh.wikisource.org/) text. Translations, vocabulary notes, interpretations and quiz choices are study aids. The Hong Kong comparisons use the *Records of the Grand Historian* (vols. 6 and 113) and the *New Book of Tang* (vols. 43A and 43B).
+
+In `src/data/s1/topics.json`, a section’s `terms` object maps glossary IDs to the exact phrase to link in each language. Only the first occurrence in the section body is linked. Keep the source text and quiz choices separate. For a new entry in `glossary.json`, supply `term`, `short`, `definition` and `example` in all three languages and set `noteAnchor` to the main section teaching it. The glossary also links to other lessons using the term.
+
+The atlas and quiz share the overlays in `src/data/s1/maps.json`. They show approximate historical locations and routes. Modern coasts and selected rivers provide orientation. River courses and coastlines have shifted, and the diagrams do not reconstruct territorial boundaries. The present-day Tuen Mun marker identifies the general area. The exact site of the Tang garrison remains uncertain.
+
+The six local SVG backgrounds in `public/maps/` use simplified [Natural Earth public-domain data](https://www.naturalearthdata.com/about/terms-of-use/). They use [1:50m land](https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_land.zip) v4.1.0 and [rivers](https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip) v5.0.0, with [1:10m land](https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip) v5.1.1 for the estuary. The Pearl River approach and a short stretch of the lower Yangzi are schematic.
+
+For a new place marker, linearly map longitude from west to east onto 0–400 and latitude from north to south onto 0–310. The label offsets `dx` and `dy` use the same units. Check all three languages for overlapping labels.
+
+| Background | West (°E) | East (°E) | North (°N) | South (°N) |
+| --- | ---: | ---: | ---: | ---: |
+| central | 101 | 126 | 42.6 | 26.2 |
+| empire | 96 | 130 | 43 | 19.5 |
+| west | 61 | 121 | 52 | 17 |
+| grottoes | 88 | 126 | 47 | 22 |
+| canal | 105 | 125 | 42 | 29 |
+| estuary | 112.45 | 114.55 | 23.43 | 21.94 |
 
 ## Local development
+
+Use Node.js 22 or later.
 
 ```bash
 npm ci
@@ -32,7 +67,15 @@ npm run build
 npm run check:dist
 ```
 
-`npm run check` validates curriculum and S1 data, locale completeness, quiz integrity, and TypeScript. `npm run check:dist` confirms the built locale routes and internal links under the `/hk-chhist` base path.
+`npm run check` validates curriculum and S1 data, locale completeness, quiz integrity, and TypeScript. `npm run check:dist` confirms the built locale routes and internal links under the `/hk-chhist` base path, including fragment targets. It also checks each document’s language, main heading, duplicate IDs and links between controls and their labels.
+
+After building, run `npm run check:browser` for the optional local Chromium checks. They start and stop an Astro preview on the loopback interface, exercise navigation, term lookups, map recall, filters, quiz retries and print modes, and check glossary links and manual answers with JavaScript disabled. The development dependency `playwright-core` uses an existing browser. Set `CHROMIUM_PATH` if Chromium or Chrome is installed outside the usual Linux paths.
+
+```bash
+CHROMIUM_PATH=/usr/bin/chromium npm run check:browser
+```
+
+The automated checks run locally. For changes to an excerpt, follow the citation to verify its wording, numbering and section against the linked edition. Check the context on both sides of the quotation before editing a translation.
 
 ## Deployment
 

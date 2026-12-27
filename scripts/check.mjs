@@ -1,5 +1,6 @@
-import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
+import { linkTerms } from '../src/lib/term-links.mjs';
 
 const LOCALES = ['zh-HK', 'zh-CN', 'en'];
 const errors = [];
@@ -46,6 +47,8 @@ const topics = readJson('src/data/s1/topics.json');
 const figures = readJson('src/data/s1/figures.json');
 const glossary = readJson('src/data/s1/glossary.json');
 const timeline = readJson('src/data/s1/timeline.json');
+const localSources = readJson('src/data/s1/local-sources.json');
+const atlas = readJson('src/data/s1/maps.json');
 const quizzes = readJson('src/data/s1/quizzes.json');
 
 walkLocalized(curriculum, 'curriculum');
@@ -55,6 +58,8 @@ walkLocalized(topics, 's1.topics');
 walkLocalized(figures, 's1.figures');
 walkLocalized(glossary, 's1.glossary');
 walkLocalized(timeline, 's1.timeline');
+walkLocalized(localSources, 's1.local-sources');
+walkLocalized(atlas, 's1.maps');
 walkLocalized(quizzes, 's1.quizzes');
 
 if (curriculum.sources.frameworkBilingual !== 'https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/references-and-resources/chinese-history/chinese_history_framework_bilingual_r.pdf') {
@@ -145,9 +150,45 @@ for (const id of curriculumTopicIds) {
 }
 
 const sectionIds = new Map(topics.map((topic) => [topic.id, new Set(topic.sections.map((section) => section.id))]));
+// A lesson and its map link to each other. Both ends must exist in every locale.
+const mapped = new Set();
+const pointTypes = ['capital', 'site', 'battle', 'region', 'water'];
+const pathTypes = ['ties', 'canal', 'trade', 'move', 'flight', 'wall', 'river', 'mountain'];
+for (const period of periods) {
+  const views = atlas[period.mapId];
+  if (!views?.length) {
+    fail(`missing atlas for ${period.id}`);
+    continue;
+  }
+  for (const view of views) {
+    const { topicId, section, base, points, paths } = view;
+    if (mapped.has(topicId)) fail(`multiple maps for ${topicId}`);
+    mapped.add(topicId);
+    if (!topics.some((topic) => topic.id === topicId && topic.periodId === period.id)) fail(`map ${topicId} in wrong period`);
+    if (!sectionIds.get(topicId)?.has(section)) fail(`map ${topicId} links to missing section ${section}`);
+    if (!existsSync(`public/maps/${base}.svg`)) fail(`map ${topicId} missing base ${base}`);
+    for (const key of ['label', 'title', 'era', 'reading', 'question', 'answer']) {
+      if (!isLocalized(view[key])) fail(`map ${topicId} missing ${key}`);
+    }
+    if (!points.some((p) => ['capital', 'site', 'battle'].includes(p.type))) fail(`map ${topicId} needs a place to identify`);
+    for (const { type, x, y, dx, dy, label } of points) {
+      if (!isLocalized(label) || !pointTypes.includes(type)) fail(`map ${topicId} invalid point ${type}`);
+      if (![x, y, dx, dy].every(Number.isFinite) || x < 0 || x > 400 || y < 0 || y > 310) fail(`map ${topicId} invalid coordinates`);
+    }
+    for (const { type, d } of paths) {
+      if (!pathTypes.includes(type) || !d?.startsWith('M')) fail(`map ${topicId} invalid path ${type}`);
+    }
+  }
+}
+for (const id of curriculumTopicIds) {
+  if (!mapped.has(id)) fail(`missing map for ${id}`);
+}
+
 const periodIds = new Set(s1.map((period) => period.id));
 
 for (const figure of figures) {
+  if (!sectionIds.get(figure.topicIds[0])?.has(figure.noteAnchor)) fail(`invalid figure note for ${figure.id}`);
+  if (!isLocalized(figure.question) || !isLocalized(figure.answer)) fail(`missing figure question for ${figure.id}`);
   if (!periodIds.has(figure.periodId)) fail(`figure ${figure.id} unknown period`);
   for (const topicId of figure.topicIds) {
     if (!curriculumTopicIds.has(topicId)) fail(`figure ${figure.id} unknown topic ${topicId}`);
@@ -159,16 +200,87 @@ for (const name of ['孔子', '勾踐', '蘇秦', '荊軻']) {
   }
 }
 
+const glossaryIds = new Set(glossary.map((term) => term.id));
+if (glossaryIds.size !== glossary.length) fail('duplicate glossary ID');
 for (const term of glossary) {
+  if (!/^[a-z0-9-]+$/.test(term.id) || !term.topicIds.length) fail(`invalid glossary entry ${term.id}`);
+  for (const key of ['term', 'short', 'definition', 'example']) {
+    if (!isLocalized(term[key])) fail(`missing ${key} for ${term.id}`);
+  }
+  for (const id of term.topicIds) {
+    const topic = topics.find((topic) => topic.id === id);
+    const section = topic?.sections.find((section) => section.id === term.noteAnchor);
+    if (topic?.periodId !== term.periodId || !section?.terms?.[term.id]) {
+      fail(`glossary entry ${term.id} must link back to a section explaining it in ${id}`);
+    }
+  }
   if (!periodIds.has(term.periodId)) fail(`glossary ${term.id} unknown period`);
 }
-for (const event of timeline) {
+for (const topic of topics) {
+  for (const section of topic.sections) {
+    const refs = Object.entries(section.terms ?? {});
+    if (!refs.length) fail(`missing glossary links in ${section.id}`);
+    for (const [id, phrase] of refs) {
+      if (!glossaryIds.has(id) || !isLocalized(phrase)) fail(`invalid term link ${id} in ${section.id}`);
+    }
+    for (const locale of LOCALES) {
+      try {
+        linkTerms(section, locale);
+      } catch (error) {
+        fail(error.message);
+      }
+    }
+    const pair = section.comparison;
+    if (pair && (!isLocalized(pair.title) || pair.items.length !== 2
+      || pair.items.some((item) => !isLocalized(item.label) || !isLocalized(item.text)))) {
+      fail(`incomplete comparison in ${section.id}`);
+    }
+  }
+}
+for (const [index, event] of timeline.entries()) {
+  if (index && timeline[index - 1].year > event.year) fail(`timeline out of order at ${event.id}`);
+  if (!sectionIds.get(event.topicId)?.has(event.noteAnchor)) fail(`invalid timeline note for ${event.id}`);
   if (!periodIds.has(event.periodId)) fail(`timeline ${event.id} unknown period`);
   if (!['political', 'cultural', 'hongkong'].includes(event.strand)) fail(`timeline ${event.id} bad strand`);
 }
 
+function checkSource(source, id) {
+  if (!isLocalized(source.citation) || !isLocalized(source.reading)) fail(`${id} missing citation or reading`);
+  if (!source.original?.trim() || !URL.canParse(source.url) || new URL(source.url).protocol !== 'https:') {
+    fail(`${id} missing original text or HTTPS source link`);
+  }
+}
+for (const [id, study] of Object.entries(localSources)) {
+  if (!curriculumTopicIds.has(id) || study.passages.length < 2) fail(`invalid source comparison for ${id}`);
+  for (const source of study.passages) checkSource(source, id);
+}
+
 const questions = new Map(quizzes.questions.map((question) => [question.id, question]));
+if (questions.size !== quizzes.questions.length) fail('duplicate quiz question ids');
+const quizSets = new Map(quizzes.sets.map((set) => [set.id, set]));
+if (quizSets.size !== quizzes.sets.length || quizSets.has('missed')) fail('duplicate or reserved quiz set id');
 for (const question of quizzes.questions) {
+  const required = [`topic-${question.topicId}`, `period-${question.periodId}`];
+  if (!isLocalized(question.stem) || !isLocalized(question.explanation)) fail(`incomplete question ${question.id}`);
+  if (question.options.length < 2 || !question.options.every(isLocalized)) fail(`invalid choices for ${question.id}`);
+  for (const locale of LOCALES) {
+    if (new Set(question.options.map((option) => option[locale])).size !== question.options.length) {
+      fail(`duplicate ${locale} choice in ${question.id}`);
+    }
+  }
+  if (question.source) {
+    checkSource(question.source, question.id);
+    const { phrase, original, hint } = question.source;
+    if (!phrase || !original?.includes(phrase) || !isLocalized(hint)) fail(`invalid word note for ${question.id}`);
+    required.push('s1-sources');
+  }
+  if (question.map) {
+    if (!mapped.has(question.topicId)) fail(`missing quiz map for ${question.id}`);
+    required.push('s1-maps');
+  }
+  for (const setId of required) {
+    if (!quizSets.get(setId)?.questionIds.includes(question.id)) fail(`${question.id} missing from ${setId}`);
+  }
   if (!curriculumTopicIds.has(question.topicId)) fail(`quiz ${question.id} unknown topicId`);
   if (!periodIds.has(question.periodId)) fail(`quiz ${question.id} unknown periodId`);
   if (!Number.isInteger(question.answer) || question.answer < 0 || question.answer >= question.options.length) {
@@ -179,11 +291,19 @@ for (const question of quizzes.questions) {
   }
 }
 for (const set of quizzes.sets) {
+  if (!set.questionIds.length || new Set(set.questionIds).size !== set.questionIds.length) fail(`invalid question list for ${set.id}`);
   for (const id of set.questionIds) {
-    if (!questions.has(id)) fail(`quiz set ${set.id} unknown question ${id}`);
+    const question = questions.get(id);
+    if (!question) fail(`quiz set ${set.id} unknown question ${id}`);
+    else if ((set.periodId && set.periodId !== question.periodId) || (set.topicId && set.topicId !== question.topicId)) {
+      fail(`question ${id} does not belong in ${set.id}`);
+    }
   }
 }
 for (const topicId of curriculumTopicIds) {
+  if (!questions.get(`q-map-${topicId}`)?.map) fail(`missing map question for ${topicId}`);
+  if (!timeline.some((event) => event.topicId === topicId)) fail(`missing timeline event for ${topicId}`);
+  if (!quizzes.questions.some((q) => q.topicId === topicId && q.source)) fail(`missing source study for ${topicId}`);
   if (!quizzes.sets.some((set) => set.id === `topic-${topicId}`)) fail(`missing topic quiz ${topicId}`);
 }
 
@@ -207,4 +327,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log('check: curriculum, S1 data, locales, and quizzes look consistent.');
+console.log('check: curriculum, S1 data, locales, maps, and quizzes look consistent.');

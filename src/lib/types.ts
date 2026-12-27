@@ -55,6 +55,11 @@ export interface StudySection {
   id: string;
   heading: Localized;
   body: Localized[];
+  terms: Record<string, Localized>;
+  comparison?: {
+    title: Localized;
+    items: { label: Localized; text: Localized }[];
+  };
 }
 
 export interface TopicContent {
@@ -79,6 +84,9 @@ export interface FigureRecord {
   dates: Localized;
   role: Localized;
   significance: Localized;
+  question: Localized;
+  answer: Localized;
+  noteAnchor: string;
   extended?: boolean;
 }
 
@@ -87,7 +95,10 @@ export interface GlossaryTerm {
   periodId: string;
   topicIds: string[];
   term: Localized;
+  short: Localized;
   definition: Localized;
+  example: Localized;
+  noteAnchor: string;
 }
 
 export interface TimelineEvent {
@@ -98,10 +109,20 @@ export interface TimelineEvent {
   yearLabel: Localized;
   title: Localized;
   detail: Localized;
-  topicId?: string;
+  topicId: string;
+  noteAnchor: string;
 }
 
 export interface QuizQuestion {
+  map?: boolean;
+  source?: {
+    citation: Localized;
+    reading: Localized;
+    original: string;
+    url: string;
+    phrase: string;
+    hint: Localized;
+  };
   id: string;
   topicId: string;
   periodId: string;
@@ -119,4 +140,28 @@ export interface QuizSet {
   topicId?: string;
   title: Localized;
   questionIds: string[];
+}
+
+export interface StudyMap {
+  topicId: string;
+  section: string;
+  base: string;
+  label: Localized;
+  era: Localized;
+  title: Localized;
+  reading: Localized;
+  question: Localized;
+  answer: Localized;
+  paths: {
+    type: 'ties' | 'canal' | 'trade' | 'move' | 'flight' | 'wall' | 'river' | 'mountain';
+    d: string;
+  }[];
+  points: {
+    type: 'capital' | 'site' | 'battle' | 'region' | 'water';
+    x: number;
+    y: number;
+    dx: number;
+    dy: number;
+    label: Localized;
+  }[];
 }

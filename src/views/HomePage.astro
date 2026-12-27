@@ -1,4 +1,6 @@
 ---
+import ResumeLesson from '../components/ResumeLesson.astro';
+import PeriodGuide from '../components/PeriodGuide.astro';
 import Base from '../layouts/Base.astro';
 import { localeHref } from '../lib/i18n';
 import { curriculum, uiText } from '../lib/data';
@@ -10,26 +12,45 @@ const base = import.meta.env.BASE_URL;
 ---
 
 <Base locale={locale} title={`${uiText('homeTitle', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('homeLede', locale)}>
-  <p class="kicker">{uiText('homeKicker', locale)}</p>
-  <h1>{uiText('homeTitle', locale)}</h1>
-  <p class="lede">{uiText('homeLede', locale)}</p>
-  <p class="page-actions">
-    <a class="button" href={localeHref(locale, 's1', base)}>{uiText('startS1', locale)}</a>
-    <a class="button secondary" href="#curriculum">{uiText('viewCurriculum', locale)}</a>
-  </p>
+  <div class="intro">
+    <div>
+      <p class="kicker">{uiText('levels', locale)} · {uiText('homeKicker', locale)}</p>
+      <h1>{uiText('subject', locale)}</h1>
+      <p class="lede">{uiText('homeLede', locale)}</p>
+      <div class="page-actions">
+        <a class="button" href={localeHref(locale, 's1', base)}>{uiText('startS1', locale)} →</a>
+        <a class="button secondary" href={localeHref(locale, 'revision/s1-sources', base)}>{uiText('sourcePractice', locale)}</a>
+      </div>
+    </div>
+    <img src={`${base}river.svg`} alt="" width="720" height="400" fetchpriority="high" />
+  </div>
 
-  <h2>{uiText('threeStrands', locale)}</h2>
-  <p class="note">{uiText('strandNote', locale)} {uiText('yearAllocation', locale)}</p>
-  <ul class="grid">
-    {(['political', 'cultural', 'hongkong'] as const).map((id) => (
-      <li class="card">
-        <h3>{curriculum.strands[id][locale]}</h3>
-        <p>{curriculum.totals.strands[id].lessons} {uiText('lessons', locale)} · {curriculum.totals.strands[id].percent}%</p>
-      </li>
-    ))}
-  </ul>
+  <ResumeLesson locale={locale} />
+  <div class="period-heading">
+    <div>
+      <h2>{uiText('periodPicker', locale)}</h2>
+      <p class="note">{uiText('periodIntro', locale)}</p>
+    </div>
+    <a href="#curriculum">{uiText('viewCurriculum', locale)} ↓</a>
+  </div>
+  <PeriodGuide locale={locale} />
 
-  <h2 id="curriculum">{uiText('ninePeriods', locale)}</h2>
+  <section id="curriculum">
+    <p class="kicker">{uiText('homeKicker', locale)}</p>
+    <h2>{uiText('threeStrands', locale)}</h2>
+    <p class="note">{uiText('strandNote', locale)} {uiText('yearAllocation', locale)}</p>
+    <ul class="grid strands">
+      {(['political', 'cultural', 'hongkong'] as const).map((id) => (
+        <li class="card">
+          <h3>{curriculum.strands[id][locale]}</h3>
+          <p>{curriculum.totals.strands[id].lessons} {uiText('lessons', locale)} · {curriculum.totals.strands[id].percent}%</p>
+        </li>
+      ))}
+    </ul>
+
+  </section>
+
+  <h2>{uiText('ninePeriods', locale)}</h2>
   {curriculum.grades.map((grade) => (
     <section>
       <h3>
@@ -59,10 +80,33 @@ const base = import.meta.env.BASE_URL;
     </section>
   ))}
 
-  <h2>{uiText('sources', locale)}</h2>
-  <p>
-    <a href={curriculum.sources.frameworkBilingual}>{uiText('frameworkLink', locale)}</a>
-    ·
-    <a href={curriculum.sources.curriculumGuide}>{uiText('guideLink', locale)}</a>
-  </p>
 </Base>
+
+<style>
+  .intro {
+    display: grid;
+    grid-template-columns: 46% 54%;
+    align-items: center;
+    border-bottom: 1px solid var(--line);
+  }
+  .intro > div { position: relative; z-index: 1; padding: 1.6rem 0 2rem; }
+  .intro img { display: block; width: 110%; height: auto; margin-left: -10%; align-self: end; }
+  h1 { font-size: clamp(2.35rem, 4.8vw, 3.75rem); color: var(--teal-deep); }
+  .intro .lede { margin: 1rem 0 1.35rem; max-width: 42ch; }
+  .period-heading { display: flex; justify-content: space-between; gap: 0.5rem 1rem; flex-wrap: wrap; align-items: center; margin: 1.65rem 0 1rem; }
+  .period-heading h2, .period-heading .note { margin: 0; }
+  .period-heading a { font-size: 0.95rem; }
+  #curriculum { margin-top: 2.5rem; border-top: 1px solid var(--line); padding-top: 2rem; }
+  #curriculum h2 { margin-top: 0; }
+  .strands { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .strands .card { background: none; border-width: 0 0 0 3px; border-color: var(--teal); }
+  @media (max-width: 48rem) {
+    .intro { grid-template-columns: 1fr; }
+    .intro > div { padding: 0.65rem 0 0; }
+    .intro img { width: min(100%, 27rem); margin-left: auto; }
+    .intro .lede { margin: 0.6rem 0 1rem; }
+    .intro a { font-size: 0.96rem; padding-inline: 0.7rem; }
+    .strands { grid-template-columns: 1fr; }
+  }
+  @media print { .intro img { display: none; } .intro { display: block; } }
+</style>

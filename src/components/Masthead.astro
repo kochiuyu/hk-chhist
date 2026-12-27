@@ -24,13 +24,24 @@ const items = [
 
 <header class="masthead">
   <div class="masthead-inner">
-    <div>
-      <a class="wordmark" href={localeHref(locale, '', base)}>{uiText('siteTitle', locale)}</a>
+    <div class="brand">
+      <a class="wordmark" href={localeHref(locale, '', base)}>
+        <span class="seal" aria-hidden="true">史</span>
+        {uiText('siteTitle', locale)}
+      </a>
       <p class="byline">{uiText('siteByline', locale)}</p>
     </div>
-    <LangSwitch locale={locale} />
+    <div class="header-controls">
+      <LangSwitch locale={locale} />
+      <button type="button" class="menu-toggle" hidden aria-expanded="false" aria-controls="main-menu">
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M2 4h16M2 10h16M2 16h16" />
+        </svg>
+        {uiText('menu', locale)}
+      </button>
+    </div>
   </div>
-  <nav class="nav-inner" aria-label={uiText('siteTitle', locale)}>
+  <nav id="main-menu" class="nav-inner" aria-label={uiText('siteTitle', locale)}>
     <ul class="nav-list">
       {items.map((item) => (
         <li>

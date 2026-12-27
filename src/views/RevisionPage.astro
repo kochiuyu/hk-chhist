@@ -1,35 +1,101 @@
 ---
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
+import PeriodSymbol from '../components/PeriodSymbol.astro';
+import QuizProgress from '../components/QuizProgress.astro';
 import { localeHref } from '../lib/i18n';
-import { s1QuizSets, uiText } from '../lib/data';
+import { getPeriod, periodLabel, s1Questions, s1QuizSets, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const base = import.meta.env.BASE_URL;
+const groups = [
+  { kind: 's1', title: 'quizGroups' },
+  { kind: 'period', title: 'quizPeriods' },
+  { kind: 'topic', title: 'quizTopics' },
+];
 ---
 
 <Base locale={locale} current="revision" title={`${uiText('navRevision', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('revisionIntro', locale)}>
   <Crumbs locale={locale} items={[{ label: uiText('navRevision', locale) }]} />
-  <h1>{uiText('navRevision', locale)}</h1>
-  <p class="lede">{uiText('revisionIntro', locale)}</p>
-  <div class="progress-box" data-progress>
-    <h2>{uiText('progressSummary', locale)}</h2>
-    <p data-progress-empty>{uiText('progressEmpty', locale)}</p>
-    <p>{uiText('answered', locale)}：<span data-progress-checked>0</span> · {uiText('missed', locale)}：<span data-progress-missed>0</span></p>
-    <p class="page-actions no-print">
-      <button type="button" class="secondary" data-clear-progress>{uiText('clearProgress', locale)}</button>
-    </p>
+  <div class="overview">
+    <div>
+      <h1>{uiText('navRevision', locale)}</h1>
+      <p class="lede">{uiText('revisionIntro', locale)}</p>
+      <nav class="no-print" aria-label={uiText('navRevision', locale)}>
+        {groups.map((group) => <a href={`#quiz-${group.kind}`}>{uiText(group.title, locale)} ↓</a>)}
+      </nav>
+    </div>
+    <section class="progress-box no-print" data-dashboard>
+      <h2>{uiText('progressSummary', locale)}</h2>
+      <QuizProgress locale={locale} ids={s1Questions.map((q) => q.id)} />
+      <p class="note">{uiText('progressNote', locale)}</p>
+      <div class="page-actions">
+        <a class="button" href={localeHref(locale, 'revision/missed', base)} data-review-link hidden>{uiText('allMissed', locale)} →</a>
+        <button type="button" data-clear-progress hidden>{uiText('clearProgress', locale)}</button>
+      </div>
+      <div data-confirm hidden>
+        <p>{uiText('clearPrompt', locale)}</p>
+        <div class="page-actions">
+          <button type="button" class="secondary" data-cancel>{uiText('cancel', locale)}</button>
+          <button type="button" data-erase>{uiText('clearYes', locale)}</button>
+        </div>
+      </div>
+      <p data-cleared role="status" tabindex="-1" hidden>{uiText('cleared', locale)}</p>
+    </section>
   </div>
-  <ul class="grid">
-    {s1QuizSets.map((set) => (
-      <li>
-        <a class="card" href={localeHref(locale, `revision/${set.id}`, base)}>
-          <h2>{set.title[locale]}</h2>
-          <p>{set.questionIds.length}</p>
-        </a>
-      </li>
-    ))}
-  </ul>
+  {groups.map(({ kind, title }) => (
+    <section id={`quiz-${kind}`}>
+      <h2>{uiText(title, locale)}</h2>
+      <ul class:list={['grid', kind]}>
+        {s1QuizSets.filter((set) => set.kind === kind).map((set) => (
+          <li>
+            <a class="card" href={localeHref(locale, `revision/${set.id}`, base)} data-set={set.questionIds.join(' ')}>
+              {kind === 'period' && set.periodId && <PeriodSymbol period={set.periodId} />}
+              {kind === 'topic' && set.periodId && <p class="kicker">{periodLabel(getPeriod(set.periodId), locale)}</p>}
+              <h3>{set.title[locale]}</h3>
+              <div class="total">
+                <span>{set.questionIds.length} {uiText('questions', locale)}</span>
+                <span aria-hidden="true">→</span>
+              </div>
+              <p data-set-progress hidden>
+                {uiText('correctCount', locale)} <b data-right></b> / {set.questionIds.length}
+                <span data-missed-count> · {uiText('missed', locale)} <b></b></span>
+              </p>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
 </Base>
+
+<style>
+  .overview { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
+  nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+  nav a { font-weight: 600; padding: 0.6rem 0; }
+  section { scroll-margin-top: 1rem; }
+  .progress-box { margin: 0; border-top: 3px solid var(--brick); padding: 1rem 1.25rem; }
+  .progress-box h2 { margin-top: 0; font-size: 1.35rem; }
+  .progress-box .note { font-size: 0.95rem; margin: 0.75rem 0 0; }
+  .page-actions { justify-content: space-between; margin-top: 0.6rem; }
+  [data-clear-progress] { border: none; font-size: 0.95rem; background: transparent; color: var(--brick); padding-inline: 0; text-decoration: underline; }
+  [data-erase] { background: var(--brick); border-color: var(--brick); }
+  [data-missed-count] { color: var(--brick); }
+  .s1 { grid-template-columns: repeat(3, 1fr); }
+  .s1 h3 { font-size: 1.45rem; }
+  .s1 .card { background: #e3ebe7; }
+  .card :global(svg) { color: var(--teal); }
+  .card .kicker { font-size: 0.78rem; letter-spacing: 0.04em; }
+  .total { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; margin-top: auto; color: var(--teal); }
+  .total span:last-child { font-size: 1.3rem; }
+  .card [data-set-progress] { border-top: 1px solid var(--line); padding-top: 0.45rem; font-size: 0.95rem; }
+  @media (max-width: 54rem) {
+    .overview { grid-template-columns: 1fr; gap: 1rem; }
+    .progress-box { padding: 0.85rem; }
+  }
+  @media (max-width: 36rem) {
+    .s1 { grid-template-columns: 1fr; }
+  }
+</style>

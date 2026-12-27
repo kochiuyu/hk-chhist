@@ -2,18 +2,17 @@
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
-import { getFigure, getPeriod, getTopic, uiText } from '../lib/data';
+import { getFigure, getPeriod, getTopic, periodLabel, s1Figures, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
-interface Props {
-  locale: Locale;
-  figureId: string;
-}
-
+interface Props { locale: Locale; figureId: string }
 const { locale, figureId } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const figure = getFigure(figureId);
 const period = getPeriod(figure.periodId);
+const related = s1Figures.filter((person) => person.id !== figureId && person.topicIds.some((id) => figure.topicIds.includes(id)));
+const alt = locale === 'en' ? 'zh-HK' : 'en';
+const profile = (id: string) => localeHref(locale, `figures/${id}`, base);
 ---
 
 <Base locale={locale} current="figures" title={`${figure.name[locale]} · ${uiText('siteTitle', locale)}`} description={figure.significance[locale]}>
@@ -21,19 +20,55 @@ const period = getPeriod(figure.periodId);
     { href: localeHref(locale, 'figures', base), label: uiText('navFigures', locale) },
     { label: figure.name[locale] },
   ]} />
-  <p class="kicker">{period.name[locale]}</p>
-  <h1>{figure.name[locale]}</h1>
-  {figure.extended && <p><span class="badge ext">{uiText('extended', locale)} · {uiText('caseStudy', locale)}</span></p>}
-  <div class="facts">
-    <p><strong>{uiText('dates', locale)}</strong>：{figure.dates[locale]}</p>
-    <p><strong>{uiText('role', locale)}</strong>：{figure.role[locale]}</p>
-    <p><strong>{uiText('significance', locale)}</strong>：{figure.significance[locale]}</p>
-  </div>
-  <h2>{uiText('relatedTopics', locale)}</h2>
-  <ul>
-    {figure.topicIds.map((topicId) => {
-      const topic = getTopic(figure.periodId, topicId);
-      return <li><a href={localeHref(locale, `s1/${figure.periodId}/${topicId}`, base)}>{topic.name[locale]}</a></li>;
-    })}
-  </ul>
+  <article>
+    <p class="kicker">{periodLabel(period, locale)}</p>
+    <h1>{figure.name[locale]} <small lang={alt}>{figure.name[alt]}</small></h1>
+    {figure.extended && <p><span class="badge ext">{uiText('extended', locale)} · {uiText('caseStudy', locale)}</span></p>}
+    <dl>
+      <dt>{uiText('dates', locale)}</dt>
+      <dd>{figure.dates[locale]}</dd>
+      <dt>{uiText('role', locale)}</dt>
+      <dd>{figure.role[locale]}</dd>
+    </dl>
+    <h2>{uiText('significance', locale)}</h2>
+    <p class="lede">{figure.significance[locale]}</p>
+    <div class="callout">
+      <p class="kicker">{uiText('evidenceHint', locale)}</p>
+      <h2>{figure.question[locale]}</h2>
+      <details>
+        <summary>{uiText('atlasAnswer', locale)}</summary>
+        <p>{figure.answer[locale]}</p>
+      </details>
+    </div>
+    <h2>{uiText('relatedTopics', locale)}</h2>
+    <ul>
+      {figure.topicIds.map((topicId, i) => {
+        const topic = getTopic(figure.periodId, topicId);
+        const href = localeHref(locale, `s1/${figure.periodId}/${topicId}`, base);
+        return <li><a href={i === 0 ? `${href}#${figure.noteAnchor}` : href}>{topic.name[locale]} →</a></li>;
+      })}
+    </ul>
+    {related.length > 0 && (
+      <nav class="no-print" aria-label={uiText('relatedFigures', locale)}>
+        <h2>{uiText('relatedFigures', locale)}</h2>
+        <ul class="related">
+          {related.map((person) => <li><a href={profile(person.id)}>{person.name[locale]}</a></li>)}
+        </ul>
+      </nav>
+    )}
+  </article>
 </Base>
+
+<style>
+  article { max-width: 48rem; }
+  h1 small { display: inline-block; font-size: 0.6em; color: var(--teal); }
+  dl { display: grid; grid-template-columns: auto 1fr; gap: 0.5rem 1.5rem; padding: 1rem 0; border-block: 1px solid var(--line); }
+  dt { font-weight: 600; color: var(--teal); }
+  dd { margin: 0; }
+  .callout { margin-top: 1.5rem; padding: 1.2rem; border-left-color: var(--brick); }
+  .callout h2 { margin: 0.35rem 0; font-size: 1.4rem; }
+  summary { color: var(--teal); font-weight: 600; cursor: pointer; padding: 0.55rem 0; min-height: 44px; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li a { display: inline-block; min-height: 44px; padding: 0.5rem 0; }
+  .related { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+</style>
