@@ -1,9 +1,9 @@
 ---
-import { periodLabel, curriculum, uiText } from '../lib/data';
+import { periodLabel, curriculum, timelineLevels, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
-interface Props { locale: Locale; kind: 'timeline' | 'figure' | 'glossary' | 'revision'; count: number }
-const { locale, kind, count } = Astro.props;
+interface Props { locale: Locale; kind: 'timeline' | 'figure' | 'glossary' | 'revision'; count: number; periodOnly?: boolean }
+const { locale, kind, count, periodOnly } = Astro.props;
 const [search, conceal, show, reveal] = {
   revision: ['', '', '', ''],
   timeline: ['searchEvents', 'hideDates', 'showDates', 'showDate'],
@@ -11,25 +11,25 @@ const [search, conceal, show, reveal] = {
   glossary: ['searchGlossary', 'hideDefinitions', 'showDefinitions', 'showDefinition'],
 }[kind];
 ---
-<form class="filters no-print" hidden>
-  <div>
+<form class:list={["filters no-print", { fullTimeline: kind === "timeline" && !periodOnly, periodOnly }]} hidden>
+  {!periodOnly && <div>
     <label for={`${kind}-grade`}>{uiText('filterGrade', locale)}</label>
     <select id={`${kind}-grade`} data-filter="grade">
       <option value="all">{uiText('filterAll', locale)}</option>
       {curriculum.grades.map((grade) => <option value={grade.id}>{grade.name[locale]}</option>)}
     </select>
-  </div>
+  </div>}
   {search && <div class="query">
     <label for={`${kind}-query`}>{uiText(search, locale)}</label>
     <input id={`${kind}-query`} type="search" data-filter="query" placeholder={uiText('filterHelp', locale)} />
   </div>}
-  <div>
+  {!periodOnly && <div>
     <label for={`${kind}-period`}>{uiText('filterPeriod', locale)}</label>
     <select id={`${kind}-period`} data-filter="period">
       <option value="all">{uiText('filterAll', locale)}</option>
       {curriculum.periods.map((period) => <option data-grade={period.grade} value={period.id}>{periodLabel(period, locale)}</option>)}
     </select>
-  </div>
+  </div>}
   {kind !== 'revision' && (
     <div>
       <label for={`${kind}-strand`}>{uiText('filterStrand', locale)}</label>
@@ -41,9 +41,19 @@ const [search, conceal, show, reveal] = {
       </select>
     </div>
   )}
+  {kind === 'timeline' && <div>
+    <label for="timeline-level">{uiText('timelineLevel', locale)}</label>
+    <select id="timeline-level" data-filter="level">
+      <option value="all">{uiText('filterAll', locale)}</option>
+      {Object.entries(timelineLevels).map(([value, label]) =>
+        <option value={value}>{uiText(label, locale)}</option>)}
+    </select>
+  </div>}
   <div class="actions">
     <span role="status" aria-atomic="true">{uiText('resultCount', locale)} <b data-count>{count}</b></span>
     <button type="button" class="secondary" data-clear-filters disabled>{uiText('filterClear', locale)}</button>
+    {kind === 'timeline' && <button type="button" class="secondary" data-expand-timeline
+      data-compact={uiText('timelineCollapse', locale)}>{uiText('timelineExpand', locale)}</button>}
     {conceal && <button type="button" data-recall data-show={uiText(show, locale)} data-reveal={uiText(reveal, locale)}>{uiText(conceal, locale)}</button>}
   </div>
 </form>
@@ -51,6 +61,10 @@ const [search, conceal, show, reveal] = {
 <style>
   .filters { grid-template-columns: 1.25fr 1fr; align-items: end; }
   .filters:has(.query) { grid-template-columns: 0.8fr 1.35fr 1.2fr 1fr; }
+  @media (min-width: 48.01rem) {
+    .filters.fullTimeline:has(.query) { grid-template-columns: 0.75fr 1.4fr 1.2fr 1fr 1fr; }
+    .filters.periodOnly:has(.query) { grid-template-columns: 1.5fr 1fr 1fr; }
+  }
   .filters > div { min-width: 0; }
   .actions { display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap; grid-column: 1 / -1; }
   .actions span { margin-right: auto; }

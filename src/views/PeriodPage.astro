@@ -101,7 +101,7 @@ const quiz = getQuizSet(periodQuizId(periodId));
     <h2 id="timeline">{uiText('periodTimeline', locale)}</h2>
     <a class="no-print" href="#content">{uiText('toTop', locale)} ↑</a>
   </div>
-  <TimelineList locale={locale} events={events} filterable={false} />
+  <TimelineList locale={locale} events={events} periodOnly />
 
   <div class="section-title">
     <h2 id="people">{uiText('relatedFigures', locale)}</h2>

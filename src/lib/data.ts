@@ -78,7 +78,10 @@ export const allPeriods = [...s1Periods, ...s2Periods, ...s3Periods];
 export const allTopics = [...s1Topics, ...s2Topics, ...s3Topics];
 export const allFigures = [...s1Figures, ...s2Figures, ...s3Figures];
 export const allGlossary = [...s1Glossary, ...s2Glossary, ...s3Glossary];
-export const allTimeline = [...s1Timeline, ...s2Timeline, ...s3Timeline];
+export const allTimeline = [...s1Timeline, ...s2Timeline, ...s3Timeline].sort((a, b) => a.year - b.year || (a.month ?? 0) - (b.month ?? 0));
+export const timelineLevels = {
+  core: 'timelineCore', supplement: 'timelineSupplement', extension: 'timelineExtension',
+};
 export const allQuestions = [...s1Questions, ...s2Questions, ...s3Questions];
 export const imagesByQuestion = new Map(allQuestions.filter((q) => q.image).map((q) => [q.id, q.image]));
 export const allQuizSets = [...s1QuizSets, ...s2QuizSets, ...s3QuizSets];

@@ -125,6 +125,18 @@
       });
       return { item, answer, reveal, search };
     });
+    const expand = form.querySelector('[data-expand-timeline]');
+    if (expand) {
+      const label = expand.textContent;
+      const panels = root.querySelectorAll('.timeline details');
+      let open = false;
+      expand.addEventListener('click', () => {
+        open = !open;
+        panels.forEach((panel) => { panel.open = open; });
+        expand.textContent = open ? expand.dataset.compact : label;
+      });
+    }
+
     let practice = false;
     toggle?.addEventListener('click', () => {
       practice = !practice;
@@ -136,7 +148,7 @@
     });
 
     function apply(updateUrl) {
-      for (const option of period.options) {
+      for (const option of period?.options ?? []) {
         option.hidden = grade.value !== 'all' && option.dataset.grade && option.dataset.grade !== grade.value;
         if (option.hidden && option.selected) period.value = 'all';
       }
@@ -144,9 +156,10 @@
       const terms = normalizeSearch(values.query || '').trim().split(/\s+/);
       let shown = 0;
       entries.forEach(({ item, search }) => {
-        const match = (values.grade === 'all' || item.dataset.grade === values.grade)
-          && (values.period === 'all' || item.dataset.period === values.period)
+        const match = (!values.grade || values.grade === 'all' || item.dataset.grade === values.grade)
+          && (!values.period || values.period === 'all' || item.dataset.period === values.period)
           && (!values.strand || values.strand === 'all' || item.dataset.strand === values.strand)
+          && (!values.level || values.level === 'all' || item.dataset.level === values.level)
           && terms.every((term) => search.includes(term));
         item.hidden = !match;
         if (match) shown++;
@@ -156,13 +169,14 @@
       const filters = Object.entries(values).filter(([key, value]) => key === 'query' ? value.trim() : value !== 'all');
       clear.disabled = !filters.length;
       if (toggle) toggle.disabled = !shown;
+      if (expand) expand.disabled = !shown;
       root.querySelectorAll('[data-set-group]').forEach((group) => {
         group.hidden = !group.querySelector('[data-item]:not([hidden])');
       });
       if (updateUrl) {
         const url = new URL(location.href);
         url.search = new URLSearchParams(filters).toString();
-        url.hash = '';
+        url.hash = expand && !period ? 'timeline' : '';
         history.replaceState(history.state, '', url);
       }
     }

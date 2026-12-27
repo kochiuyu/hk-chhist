@@ -297,10 +297,27 @@ function validateGrade(gradeId) {
       if (!curriculumTopicIds.has(topicId)) fail(`glossary ${term.id} unknown topic ${topicId}`);
     }
   }
-  for (const event of data.timeline) {
+  for (const [index, event] of data.timeline.entries()) {
+    const previous = data.timeline[index - 1];
+    if (!Number.isInteger(event.year) || (event.month !== undefined &&
+        (!Number.isInteger(event.month) || event.month < 1 || event.month > 12))) fail(`invalid date for ${event.id}`);
+    if (previous && (previous.year > event.year ||
+        (previous.year === event.year && (previous.month ?? 0) > (event.month ?? 0)))) {
+      fail(`timeline out of order at ${event.id}`);
+    }
+    for (const key of ['yearLabel', 'era', 'title', 'background', 'detail']) {
+      if (!isLocalized(event[key])) fail(`missing ${key} for ${event.id}`);
+    }
+    if (!['core', 'supplement', 'extension'].includes(event.level)) fail(`invalid study level for ${event.id}`);
+    if (!sectionIds.get(event.topicId)?.has(event.noteAnchor)
+        || !data.topics.some((t) => t.id === event.topicId && t.periodId === event.periodId)) {
+      fail(`invalid timeline lesson link for ${event.id}`);
+    }
     if (!periodIds.has(event.periodId)) fail(`timeline ${event.id} unknown period`);
     if (!['political', 'cultural', 'hongkong'].includes(event.strand)) fail(`timeline ${event.id} bad strand`);
-    if (event.topicId && !curriculumTopicIds.has(event.topicId)) fail(`timeline ${event.id} unknown topic`);
+  }
+  for (const id of curriculumTopicIds) {
+    if (!data.timeline.some((event) => event.topicId === id)) fail(`missing timeline event for ${id}`);
   }
 
   const tables = new Map(data.tables.map((table) => [table.topicId, table]));
@@ -394,7 +411,10 @@ for (const topic of allTopics) {
 }
 
 // Check shared maps, practice sets and source studies.
-const { figures, timeline } = grades.s1;
+const { figures } = grades.s1;
+const timeline = Object.values(grades).flatMap((grade) => grade.timeline);
+if (new Set(timeline.map((event) => event.id)).size !== timeline.length) fail('duplicate timeline ID');
+if (timeline.length < 300) fail('incomplete S1–S3 timeline');
 const periods = Object.values(grades).flatMap((grade) => grade.periods);
 const quizzes = {
   questions: Object.values(grades).flatMap((grade) => grade.quizzes.questions),
@@ -456,13 +476,6 @@ for (const figure of figures) {
     if (!curriculumTopicIds.has(topicId)) fail(`figure ${figure.id} unknown topic ${topicId}`);
   }
 }
-for (const [index, event] of timeline.entries()) {
-  if (index && timeline[index - 1].year > event.year) fail(`timeline out of order at ${event.id}`);
-  if (!sectionIds.get(event.topicId)?.has(event.noteAnchor)) fail(`invalid timeline note for ${event.id}`);
-  if (!periodIds.has(event.periodId)) fail(`timeline ${event.id} unknown period`);
-  if (!['political', 'cultural', 'hongkong'].includes(event.strand)) fail(`timeline ${event.id} bad strand`);
-}
-
 function checkSource(source, id) {
   if (!isLocalized(source.citation) || !isLocalized(source.reading)) fail(`${id} missing citation or reading`);
   if (!source.original?.trim() || !URL.canParse(source.url) || new URL(source.url).protocol !== 'https:') {
@@ -553,7 +566,6 @@ for (const { id: topicId } of allTopics) {
   if (!questions.get(`q-map-${topicId}`)?.map) fail(`missing map question for ${topicId}`);
 }
 for (const topicId of curriculumTopicIds) {
-  if (!timeline.some((event) => event.topicId === topicId)) fail(`missing timeline event for ${topicId}`);
   if (!quizzes.sets.some((set) => set.id === `topic-${topicId}`)) fail(`missing topic quiz ${topicId}`);
 }
 

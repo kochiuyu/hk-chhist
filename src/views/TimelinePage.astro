@@ -7,12 +7,11 @@ import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
-const events = [...allTimeline].sort((a, b) => a.year - b.year);
 ---
 
 <Base locale={locale} current="timeline" title={`${uiText('navTimeline', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('timelineIntro', locale)}>
   <Crumbs locale={locale} items={[{ label: uiText('navTimeline', locale) }]} />
   <h1>{uiText('navTimeline', locale)}</h1>
   <p class="lede">{uiText('timelineIntro', locale)}</p>
-  <TimelineList locale={locale} events={events} />
+  <TimelineList locale={locale} events={allTimeline} />
 </Base>

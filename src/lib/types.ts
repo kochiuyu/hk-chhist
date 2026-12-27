@@ -115,11 +115,15 @@ export interface TimelineEvent {
   periodId: string;
   strand: StrandId;
   year: number;
+  month?: number;
   yearLabel: Localized;
+  era: Localized;
+  level: 'core' | 'supplement' | 'extension';
+  background: Localized;
   title: Localized;
   detail: Localized;
   topicId: string;
-  noteAnchor?: string;
+  noteAnchor: string;
 }
 
 export interface LessonTable {

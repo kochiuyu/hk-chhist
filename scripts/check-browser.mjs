@@ -277,6 +277,37 @@ async function checkFilters(page, root) {
   }
 }
 
+async function checkTimeline(page, root) {
+  const events = grades.flatMap((grade) => data('timeline', grade))
+    .sort((a, b) => a.year - b.year || (a.month ?? 0) - (b.month ?? 0));
+  await page.goto(root + 'timeline/');
+  const rows = page.locator('.timeline [data-item]');
+  assert.deepEqual(await rows.evaluateAll((items) => items.map((item) => item.id)),
+    events.map((event) => 'event-' + event.id));
+  await page.locator('#timeline-level').selectOption('supplement');
+  await page.reload();
+  assert.equal(await page.locator('.timeline [data-item]:visible').count(),
+    events.filter((event) => event.level === 'supplement').length);
+  await page.goto(root + 's3/republic-of-china/#timeline');
+  const ids = await rows.evaluateAll((items) => items.map((item) => item.id));
+  assert(ids.includes('event-demands-1915') && ids.indexOf('event-demands-1915') < ids.indexOf('event-yuan-death-1916'));
+  const first = rows.first();
+  await first.locator('summary').press('Enter');
+  assert(await first.locator('.explanation').isVisible());
+  assert.equal(await first.locator('.study a').count(), 4);
+  const expand = page.locator('[data-expand-timeline]');
+  await expand.click();
+  assert.equal(await page.locator('.timeline details[open]').count(), ids.length);
+  await checkWidth(page);
+  await expand.click();
+  assert.equal(await page.locator('.timeline details[open]').count(), 0);
+  await page.locator('#timeline-query').fill('1915');
+  await page.reload();
+  assert.equal(new URL(page.url()).hash, '#timeline');
+  assert(await page.locator('#event-demands-1915').isVisible());
+  assert(await page.locator('#event-yuan-death-1916').isHidden());
+}
+
 async function answer(page, question, correct) {
   const field = page.locator('#' + question.id);
   const index = correct ? question.answer : (question.answer + 1) % question.options.length;
@@ -382,6 +413,7 @@ try {
     assert(await page.locator('[data-resume]').isVisible());
     await checkMaps(page, root);
     await checkFilters(page, root);
+    await checkTimeline(page, root);
     await checkPronunciation(page, root);
     await checkFigureReadings(page, root);
     await checkTermLinks(page, root, width);
