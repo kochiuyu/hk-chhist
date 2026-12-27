@@ -65,6 +65,46 @@
       ]
     },
     {
+      "id": "focus-origin-of-chinese-ethnicities",
+      "topicId": "origin-of-chinese-ethnicities",
+      "section": "plural-unity",
+      "base": "plains",
+      "label": { "zh-HK": "北方古城", "zh-CN": "北方古城", "en": "Walled towns" },
+      "era": { "zh-HK": "約公元前2300至前1900年", "zh-CN": "约公元前2300至前1900年", "en": "c. 2300–1900 BCE" },
+      "title": { "zh-HK": "石峁和陶寺都在黃河的同一邊嗎？", "zh-CN": "石峁和陶寺都在黄河的同一边吗？", "en": "Did Shimao and Taosi stand on the same side of the Yellow River?" },
+      "reading": { "zh-HK": "找出黃河向南流的一段。西面的石峁用石塊築牆，東面的陶寺則有夯土牆。沿河再往南找，河道在潼關一帶轉向東流。", "zh-CN": "找出黄河向南流的一段。西面的石峁用石块筑墙，东面的陶寺则有夯土墙。沿河再往南找，河道在潼关一带转向东流。", "en": "Find the south-flowing stretch of the Yellow River. Shimao to its west had stone walls. Taosi to its east had walls of packed earth. Farther south the river bends east near present-day Tongguan." },
+      "question": { "zh-HK": "兩地的居民都有能力興建城牆，能否因此推斷兩地受同一位君主統治？", "zh-CN": "两地的居民都有能力兴建城墙，能否因此推断两地受同一位君主统治？", "en": "Does the ability to build walls prove that a single ruler governed both communities?" },
+      "answer": { "zh-HK": "兩地都能動員人手，但也可能各自組織施工。若要證明統屬關係，要找能顯示兩地如何發號施令或調配資源的證據。", "zh-CN": "两地都能动员人手，但也可能各自组织施工。若要证明统属关系，要找能显示两地如何发号施令或调配资源的证据。", "en": "Both could mobilise workers, possibly independently. Evidence of who issued orders or distributed resources between the sites would help establish political control." },
+      "reference": { "label": {"zh-HK": "《Antiquity》期刊的石峁考古研究", "zh-CN": "《Antiquity》期刊的石峁考古研究", "en": "Shimao archaeology in Antiquity"}, "url": "https://doi.org/10.15184/aqy.2018.31" },
+      "paths": [],
+      "points": [
+        { "type": "site", "x": 158, "y": 45, "dx": -12, "dy": 6, "label": {"zh-HK": "石峁", "zh-CN": "石峁", "en": "Shimao"} },
+        { "type": "site", "x": 188, "y": 128, "dx": 12, "dy": 6, "label": {"zh-HK": "陶寺", "zh-CN": "陶寺", "en": "Taosi"} },
+        { "type": "region", "x": 157, "y": 174, "dx": 0, "dy": 9, "label": {"zh-HK": "今潼關", "zh-CN": "今潼关", "en": "Tongguan today"} },
+        { "type": "water", "x": 194, "y": 70, "dx": 0, "dy": 10, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow R."} }
+      ]
+    },
+    {
+      "id": "context-origin-of-chinese-ethnicities",
+      "topicId": "origin-of-chinese-ethnicities",
+      "section": "xia-shang-zhou",
+      "base": "yinxu",
+      "label": { "zh-HK": "洹水兩岸", "zh-CN": "洹水两岸", "en": "Along the Huan" },
+      "era": { "zh-HK": "商代中晚期｜安陽一帶", "zh-CN": "商代中晚期｜安阳一带", "en": "Middle and late Shang · Anyang" },
+      "title": { "zh-HK": "洹河兩岸的城、宮殿和王陵", "zh-CN": "洹河两岸的城、宫殿和王陵", "en": "City, palaces and royal burials along the Huan" },
+      "reading": { "zh-HK": "圖中河道只示意兩岸關係。洹北商城在北岸，殷墟小屯的宮殿宗廟區在南岸，王陵區在更西北的位置。這幾處遺址的使用年代並不完全相同。", "zh-CN": "图中河道只示意两岸关系。洹北商城在北岸，殷墟小屯的宫殿宗庙区在南岸，王陵区在更西北的位置。这几处遗址的使用年代并不完全相同。", "en": "The schematic river separates the earlier walled city of Huanbei on the north bank from the Yinxu palace and shrine area at Xiaotun on the south. The royal cemetery lies farther northwest. The sites span different phases." },
+      "question": { "zh-HK": "為何不宜把三個地點都畫進一幅同一年的都城復原圖？", "zh-CN": "为何不宜把三个地点都画进一幅同一年的都城复原图？", "en": "Why should a reconstruction for a single year treat these sites with care?" },
+      "answer": { "zh-HK": "位置接近並不等於同時使用。先看地層先後和出土器物年代，才能判斷哪些建築曾經並存。", "zh-CN": "位置接近并不等于同时使用。先看地层先后和出土器物年代，才能判断哪些建筑曾经并存。", "en": "Nearby sites may have flourished at different times. Soil layers and dated finds help establish which structures stood together." },
+      "reference": { "label": {"zh-HK": "聯合國教科文組織殷墟遺址圖錄", "zh-CN": "联合国教科文组织殷墟遗址图录", "en": "UNESCO’s Yinxu site register"}, "url": "https://whc.unesco.org/en/list/1114/maps/" },
+      "paths": [{ "type": "river", "d": "M0 123 L57 136 L114 161 L143 155 L166 174 L200 181 L211 207 L257 220 L286 232 L320 258 L400 245" }],
+      "points": [
+        { "type": "site", "x": 110, "y": 71, "dx": 12, "dy": 6, "label": {"zh-HK": "王陵區", "zh-CN": "王陵区", "en": "Royal cemetery"} },
+        { "type": "site", "x": 286, "y": 116, "dx": 12, "dy": 6, "label": {"zh-HK": "洹北商城", "zh-CN": "洹北商城", "en": "Huanbei"} },
+        { "type": "site", "x": 189, "y": 207, "dx": -12, "dy": 6, "label": {"zh-HK": "小屯", "zh-CN": "小屯", "en": "Xiaotun"} },
+        { "type": "water", "x": 343, "y": 220, "dx": 0, "dy": 0, "label": {"zh-HK": "洹河", "zh-CN": "洹河", "en": "Huan"} }
+      ]
+    },
+    {
       "topicId": "western-zhou-feudal",
       "section": "feudal-effects",
       "base": "central",
@@ -125,6 +165,48 @@
         { "type": "site", "x": 257, "y": 120, "dx": -12, "dy": 6, "label": {"zh-HK": "殷墟", "zh-CN": "殷墟", "en": "Yinxu"} },
         { "type": "site", "x": 325, "y": 136, "dx": 12, "dy": 6, "label": {"zh-HK": "曲阜", "zh-CN": "曲阜", "en": "Qufu"} },
         { "type": "water", "x": 162, "y": 78, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow R."} }
+      ]
+    },
+    {
+      "id": "focus-western-zhou-feudal",
+      "topicId": "western-zhou-feudal",
+      "section": "feudal-content",
+      "base": "zhounorth",
+      "label": { "zh-HK": "北方封國", "zh-CN": "北方封国", "en": "Northern lords" },
+      "era": { "zh-HK": "西周｜北方的城址與墓地", "zh-CN": "西周｜北方的城址与墓地", "en": "Western Zhou · Northern settlements and burials" },
+      "title": { "zh-HK": "從琉璃河和曲村看周人的北方據點", "zh-CN": "从琉璃河和曲村看周人的北方据点", "en": "Northern centres at Liulihe and Qucun" },
+      "reading": { "zh-HK": "琉璃河的燕國遺存接近今天的北京。曲村一帶的晉侯墓地在山西南部。線段表示周王室和封國的關係，墓地的位置也可用來追查受封者的活動範圍。", "zh-CN": "琉璃河的燕国遗存接近今天的北京。曲村一带的晋侯墓地在山西南部。线段表示周王室和封国的关系，墓地的位置也可用来追查受封者的活动范围。", "en": "Remains of Yan at Liulihe lie near present-day Beijing. Burials of the lords of Jin at Qucun are in southern Shanxi. Lines show ties to the Zhou court. Cemeteries help locate the communities of these lords." },
+      "question": { "zh-HK": "若在琉璃河發現刻有王命的青銅器，地點和銘文可以怎樣互相補充？", "zh-CN": "若在琉璃河发现刻有王命的青铜器，地点和铭文可以怎样互相补充？", "en": "How could the location and a royal command on a bronze found at Liulihe complement each other?" },
+      "answer": { "zh-HK": "銘文可說明受命者和職責，出土地則把這段關係放在具體地方。若同類器物和城址並存，更有助判斷當地是否長期有人駐守。", "zh-CN": "铭文可说明受命者和职责，出土地则把这段关系放在具体地方。若同类器物和城址并存，更有助判断当地是否长期有人驻守。", "en": "The text may identify a recipient and duties. The find spot places that relationship on the ground. Similar bronzes alongside a settlement would help establish a sustained presence." },
+      "reference": { "label": {"zh-HK": "《史記》〈周本紀〉", "zh-CN": "《史记》〈周本纪〉", "en": "Records of the Grand Historian, Annals of Zhou"}, "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7004" },
+      "paths": [{ "type": "ties", "d": "M86 234 L309 48" }, { "type": "ties", "d": "M86 234 L171 185" }],
+      "points": [
+        { "type": "capital", "x": 86, "y": 234, "dx": -12, "dy": 6, "label": {"zh-HK": "鎬京", "zh-CN": "镐京", "en": "Haojing"} },
+        { "type": "capital", "x": 198, "y": 218, "dx": 12, "dy": 6, "label": {"zh-HK": "洛邑", "zh-CN": "洛邑", "en": "Luoyi"} },
+        { "type": "site", "x": 309, "y": 48, "dx": -12, "dy": 6, "label": {"zh-HK": "琉璃河（燕）", "zh-CN": "琉璃河（燕）", "en": "Liulihe (Yan)"} },
+        { "type": "site", "x": 171, "y": 185, "dx": 12, "dy": 6, "label": {"zh-HK": "曲村（晉）", "zh-CN": "曲村（晋）", "en": "Qucun (Jin)"} },
+        { "type": "water", "x": 109, "y": 131, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow R."} }
+      ]
+    },
+    {
+      "id": "context-western-zhou-feudal",
+      "topicId": "western-zhou-feudal",
+      "section": "feudal-effects",
+      "base": "plains",
+      "label": { "zh-HK": "南方屏障", "zh-CN": "南方屏障", "en": "Southern frontier" },
+      "era": { "zh-HK": "西周｜漢水流域", "zh-CN": "西周｜汉水流域", "en": "Western Zhou · Han River basin" },
+      "title": { "zh-HK": "從王都到漢水，曾國在何處？", "zh-CN": "从王都到汉水，曾国在何处？", "en": "From the royal capital to the Han River and Zeng" },
+      "reading": { "zh-HK": "由鎬京南望，先是秦嶺，山南是漢水流域。隨州的曾國遺址在漢水以東。秦嶺和漢水走向均為示意，昭王南征的確切行軍路線仍有爭議。", "zh-CN": "由镐京南望，先是秦岭，山南是汉水流域。随州的曾国遗址在汉水以东。秦岭和汉水走向均为示意，昭王南征的确切行军路线仍有争议。", "en": "South of Haojing lie the Qinling mountains and then the Han River basin. Remains of Zeng at Suizhou lie east of the Han. The range and river are schematic. King Zhao’s exact route remains debated." },
+      "question": { "zh-HK": "為何南方封國可協助周王，卻未必能保證周軍平安往返？", "zh-CN": "为何南方封国可协助周王，却未必能保证周军平安往返？", "en": "Why might a southern lord’s support still leave a royal expedition at risk?" },
+      "answer": { "zh-HK": "地方可供應人手、糧食和嚮導，但軍隊仍要過山道和渡河。若遇大水，補給與撤退都可能受阻。", "zh-CN": "地方可供应人手、粮食和向导，但军队仍要过山道和渡河。若遇大水，补给与撤退都可能受阻。", "en": "Local rulers could supply labour, grain and guides. Troops still faced passes and river crossings where floods could block supplies or retreat." },
+      "reference": { "label": {"zh-HK": "《左傳》僖公四年，齊楚論昭王南征", "zh-CN": "《左传》僖公四年，齐楚论昭王南征", "en": "Zuo Commentary, Duke Xi, year 4, on King Zhao"}, "url": "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E5%83%96%E5%85%AC" },
+      "paths": [{ "type": "mountain", "d": "M25 200 L50 195 L68 199 L88 191 L109 198 L138 192 L156 197 L189 192 L205 201" }, { "type": "river", "d": "M54 221 L70 213 L82 213 L109 223 L125 227 L145 223 L168 219 L188 231 L204 247 L204 276 L213 287 L227 296 L257 292" }],
+      "points": [
+        { "type": "capital", "x": 120, "y": 179, "dx": 12, "dy": 6, "label": {"zh-HK": "鎬京", "zh-CN": "镐京", "en": "Haojing"} },
+        { "type": "capital", "x": 211, "y": 165, "dx": 12, "dy": 6, "label": {"zh-HK": "洛邑", "zh-CN": "洛邑", "en": "Luoyi"} },
+        { "type": "site", "x": 235, "y": 255, "dx": 12, "dy": 6, "label": {"zh-HK": "隨州（曾）", "zh-CN": "随州（曾）", "en": "Suizhou (Zeng)"} },
+        { "type": "region", "x": 68, "y": 188, "dx": 0, "dy": 0, "label": {"zh-HK": "秦嶺", "zh-CN": "秦岭", "en": "Qinling"} },
+        { "type": "water", "x": 178, "y": 268, "dx": 0, "dy": 0, "label": {"zh-HK": "漢水", "zh-CN": "汉水", "en": "Han River"} }
       ]
     },
     {
@@ -189,6 +271,50 @@
         { "type": "capital", "x": 258, "y": 161, "dx": 12, "dy": 6, "label": {"zh-HK": "大梁", "zh-CN": "大梁", "en": "Daliang"} },
         { "type": "capital", "x": 359, "y": 99, "dx": 0, "dy": -15, "label": {"zh-HK": "臨淄", "zh-CN": "临淄", "en": "Linzi"} },
         { "type": "region", "x": 234, "y": 45, "dx": 0, "dy": 0, "label": {"zh-HK": "太行山", "zh-CN": "太行山", "en": "Taihang"} }
+      ]
+    },
+    {
+      "id": "focus-spring-autumn-warring-states",
+      "topicId": "spring-autumn-warring-states",
+      "section": "wars",
+      "base": "states",
+      "label": { "zh-HK": "中原會盟", "zh-CN": "中原会盟", "en": "Alliance meetings" },
+      "era": { "zh-HK": "春秋中期｜晉、楚與宋", "zh-CN": "春秋中期｜晋、楚与宋", "en": "Mid-Spring and Autumn · Jin, Chu and Song" },
+      "title": { "zh-HK": "小國為何熱心促成停戰？", "zh-CN": "小国为何热心促成停战？", "en": "Why would a smaller state work for a truce?" },
+      "reading": { "zh-HK": "圖中以新田、郢和商丘分別標示公元前六世紀晉、楚、宋的都城。宋位於兩大勢力之間偏東，還接近東方的齊。沿途諸侯要考慮借道、供糧和選擇盟友的壓力。", "zh-CN": "图中以新田、郢和商丘分别标示公元前六世纪晋、楚、宋的都城。宋位于两大势力之间偏东，还接近东方的齐。沿途诸侯要考虑借道、供粮和选择盟友的压力。", "en": "Xintian, Ying and Shangqiu mark the capitals of Jin, Chu and Song in the sixth century BCE. Song lay east of the space between its big rivals, close to Qi. States in the region faced demands for passage, supplies and alliances." },
+      "question": { "zh-HK": "若只看會盟地點，能否判斷是哪個國家最強？", "zh-CN": "若只看会盟地点，能否判断是哪个国家最强？", "en": "Does the meeting place tell us which state was strongest?" },
+      "answer": { "zh-HK": "宋可利用位置和外交關係促成會談。要判斷實力，還要看誰能動員大軍、提出條件和要求他國履行盟約。", "zh-CN": "宋可利用位置和外交关系促成会谈。要判断实力，还要看谁能动员大军、提出条件和要求他国履行盟约。", "en": "Song used its position and contacts to bring rivals together. Military resources and the power to set and enforce terms give other measures of strength." },
+      "reference": { "label": {"zh-HK": "《史記》〈齊太公世家〉", "zh-CN": "《史记》〈齐太公世家〉", "en": "Records of the Grand Historian, House of Qi"}, "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7032" },
+      "paths": [],
+      "points": [
+        { "type": "capital", "x": 134, "y": 141, "dx": 12, "dy": -11, "label": {"zh-HK": "新田（晉）", "zh-CN": "新田（晋）", "en": "Xintian (Jin)"} },
+        { "type": "capital", "x": 151, "y": 256, "dx": 13, "dy": -15, "label": {"zh-HK": "郢（楚）", "zh-CN": "郢（楚）", "en": "Ying (Chu)"} },
+        { "type": "capital", "x": 224, "y": 169, "dx": 0, "dy": 28, "label": {"zh-HK": "商丘（宋）", "zh-CN": "商丘（宋）", "en": "Shangqiu (Song)"} },
+        { "type": "capital", "x": 280, "y": 114, "dx": 0, "dy": -18, "label": {"zh-HK": "臨淄（齊）", "zh-CN": "临淄（齐）", "en": "Linzi (Qi)"} },
+        { "type": "water", "x": 86, "y": 94, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow R."} }
+      ]
+    },
+    {
+      "id": "context-spring-autumn-warring-states",
+      "topicId": "spring-autumn-warring-states",
+      "section": "reforms",
+      "base": "shu",
+      "label": { "zh-HK": "秦與蜀地", "zh-CN": "秦与蜀地", "en": "Qin and Shu" },
+      "era": { "zh-HK": "戰國後期｜關中至成都平原", "zh-CN": "战国后期｜关中至成都平原", "en": "Late Warring States · Guanzhong to Chengdu" },
+      "title": { "zh-HK": "秦國如何把新佔領的土地變成糧源？", "zh-CN": "秦国如何把新占领的土地变成粮源？", "en": "How did Qin turn conquered land into a grain supply?" },
+      "reading": { "zh-HK": "秦都咸陽與蜀地之間隔着秦嶺。找到漢中，再往西南找岷江流出山區的都江堰。分水工程把河水引向地勢較低的成都平原。", "zh-CN": "秦都咸阳与蜀地之间隔着秦岭。找到汉中，再往西南找岷江流出山区的都江堰。分水工程把河水引向地势较低的成都平原。", "en": "The Qinling mountains separated Qin’s capital Xianyang from Shu. From Hanzhong look southwest to Dujiangyan, where the Min emerges from the hills. Diversion works fed water onto the lower Chengdu plain." },
+      "question": { "zh-HK": "佔領蜀地與取得穩定糧源之間，還要解決哪兩個不同的問題？", "zh-CN": "占领蜀地与取得稳定粮源之间，还要解决哪两个不同的问题？", "en": "What two challenges separated conquest from a reliable grain supply?" },
+      "answer": { "zh-HK": "當地要調節水量，讓農田能穩定生產。若要把糧食送往關中，還要維持穿越山區的道路和轉運站。", "zh-CN": "当地要调节水量，让农田能稳定生产。若要把粮食送往关中，还要维持穿越山区的道路和转运站。", "en": "Farmers needed water control for reliable crops. Getting grain to Guanzhong also required roads and transfer points through mountain country." },
+      "reference": { "label": {"zh-HK": "聯合國教科文組織都江堰資料", "zh-CN": "联合国教科文组织都江堰资料", "en": "UNESCO on the Dujiangyan irrigation system"}, "url": "https://whc.unesco.org/en/list/1001/" },
+      "paths": [{ "type": "mountain", "d": "M162 103 L210 96 L243 101 L281 89 L321 99 L376 91 L400 96" }, { "type": "river", "d": "M95 128 L100 169 L108 187 L94 197 L96 219 L106 232 L105 254 L103 283 L111 310" }, { "type": "river", "d": "M218 134 L248 122 L271 122 L323 137 L352 142 L390 136 L400 134" }],
+      "points": [
+        { "type": "capital", "x": 338, "y": 66, "dx": -12, "dy": 6, "label": {"zh-HK": "咸陽", "zh-CN": "咸阳", "en": "Xianyang"} },
+        { "type": "site", "x": 259, "y": 124, "dx": 0, "dy": 28, "label": {"zh-HK": "漢中", "zh-CN": "汉中", "en": "Hanzhong"} },
+        { "type": "site", "x": 96, "y": 219, "dx": 10, "dy": -10, "label": {"zh-HK": "都江堰", "zh-CN": "都江堰", "en": "Dujiangyan"} },
+        { "type": "site", "x": 117, "y": 234, "dx": 12, "dy": 6, "label": {"zh-HK": "成都", "zh-CN": "成都", "en": "Chengdu"} },
+        { "type": "region", "x": 212, "y": 76, "dx": 0, "dy": 0, "label": {"zh-HK": "秦嶺", "zh-CN": "秦岭", "en": "Qinling"} },
+        { "type": "water", "x": 52, "y": 180, "dx": 0, "dy": 0, "label": {"zh-HK": "岷江", "zh-CN": "岷江", "en": "Min"} },
+        { "type": "water", "x": 337, "y": 162, "dx": 0, "dy": 0, "label": {"zh-HK": "漢水", "zh-CN": "汉水", "en": "Han"} }
       ]
     }
   ],

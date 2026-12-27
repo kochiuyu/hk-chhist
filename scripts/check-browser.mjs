@@ -86,6 +86,10 @@ async function checkMaps(page, root) {
       await page.locator(`[data-map-switch][href="#${id}"]`).press('Enter');
       const active = page.locator('[data-map-view]:visible');
       assert.equal(await active.getAttribute('id'), id);
+      if (map.reference) {
+        assert.equal(await active.locator('.reference').getAttribute('href'), map.reference.url);
+        assert(await active.locator('.events a').count() > 0);
+      }
       assert.equal(await active.locator('.study-links a').last().getAttribute('href'), '#q-' + id);
       assert.equal(await page.locator('#q-' + id + ' .quiz-map image').getAttribute('href'),
         await active.locator('svg image').getAttribute('href'));

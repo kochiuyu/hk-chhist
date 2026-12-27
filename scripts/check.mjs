@@ -505,19 +505,39 @@ for (const period of periods) {
     if (!allTopics.some((topic) => topic.id === topicId && topic.periodId === period.id)) fail(`map ${topicId} in wrong period`);
     if (!sectionIds.get(topicId)?.has(section)) fail(`map ${topicId} links to missing section ${section}`);
     checkDrawing(view, key);
+    if (view.reference && (!isLocalized(view.reference.label) || !view.reference.url?.startsWith('https://'))) {
+      fail(`invalid map reference for ${key}`);
+    }
     for (const key of ['label', 'title', 'era', 'reading', 'question', 'answer']) {
       if (!isLocalized(view[key])) fail(`map ${topicId} missing ${key}`);
     }
   }
 }
 for (const { id } of allTopics) {
-  const views = [id, `detail-${id}`, `explore-${id}`].map((key) => mapped.get(key));
-  if (views.some((view) => view?.topicId !== id)) fail(`missing map for ${id}`);
-  else if (new Set(views.map((view) => JSON.stringify([view.base, view.points]))).size !== views.length) {
+  const views = [...mapped.values()].filter((view) => view.topicId === id);
+  for (const key of [id, `detail-${id}`, `explore-${id}`]) {
+    if (mapped.get(key)?.topicId !== id) fail(`missing map ${key}`);
+  }
+  if (new Set(views.map((view) => JSON.stringify([view.base, view.points]))).size !== views.length) {
     fail(`duplicate atlas views for ${id}`);
   }
 }
 
+for (const event of timeline) {
+  if (event.mapId !== undefined && mapped.get(event.mapId)?.topicId !== event.topicId) {
+    fail(`unrelated map for event ${event.id}`);
+  }
+}
+const profiles = Object.values(grades).flatMap((g) => g.figures);
+if (new Set(profiles.map((f) => f.id)).size !== profiles.length) fail('duplicate figure ID');
+for (const figure of profiles) {
+  if (figure.noteAnchor && !sectionIds.get(figure.topicIds[0])?.has(figure.noteAnchor)) {
+    fail(`unrelated section for ${figure.id}`);
+  }
+  if ((figure.question || figure.answer) && ![figure.question, figure.answer].every(isLocalized)) {
+    fail(`incomplete profile question for ${figure.id}`);
+  }
+}
 const periodIds = new Set(s1.map((period) => period.id));
 
 for (const figure of figures) {
@@ -566,6 +586,12 @@ function checkTimelineQuestion(question) {
 
 const questions = new Map(quizzes.questions.map((question) => [question.id, question]));
 if (questions.size !== quizzes.questions.length) fail('duplicate quiz question ids');
+for (const [key, view] of mapped) {
+  const question = questions.get(`q-map-${key}`);
+  if (question?.map !== (view.id ?? true) || question?.topicId !== view.topicId) {
+    fail(`missing matching atlas question for ${key}`);
+  }
+}
 const quizSets = new Map(quizzes.sets.map((set) => [set.id, set]));
 if (quizSets.size !== quizzes.sets.length || quizSets.has('missed')) fail('duplicate or reserved quiz set id');
 for (const question of quizzes.questions) {

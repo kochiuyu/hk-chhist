@@ -118,6 +118,8 @@ export interface GlossaryTerm extends Reading {
 }
 
 export interface TimelineEvent {
+  /** A specific atlas view for this event, ahead of the usual section fallback. */
+  mapId?: string;
   id: string;
   periodId: string;
   strand: StrandId;
@@ -196,6 +198,7 @@ export interface QuizSet {
 }
 
 export interface StudyMap {
+  reference?: { label: Localized; url: string };
   /** The original map uses its topic ID for stable links. */
   id?: string;
   topicId: string;

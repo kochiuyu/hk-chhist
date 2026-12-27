@@ -1,6 +1,6 @@
 ---
 import MapDrawing from './MapDrawing.astro';
-import { getPeriod, mapKey, studyMaps, uiText } from '../lib/data';
+import { allTimeline, getPeriod, lessonLabel, mapKey, studyMaps, uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
 import type { Locale } from '../lib/types';
 
@@ -12,19 +12,28 @@ interface Props {
 
 const { locale, periodId, mapId } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const { grade } = getPeriod(periodId);
+const { grade, topics } = getPeriod(periodId);
+const timeline = localeHref(locale, 'timeline', base);
 const maps = studyMaps[mapId];
 ---
 <section id="map" class="atlas" aria-labelledby="atlas-title">
   <h2 id="atlas-title">{uiText('atlasTitle', locale)}</h2>
   <nav aria-label={uiText('atlasTitle', locale)} class="switches no-print">
-    {maps.map((map) => (
-      <a href={`#map-${mapKey(map)}`} data-map-switch>{map.label[locale]}</a>
+    {topics.map((topic) => (
+      <div class="map-group">
+        <span>{lessonLabel(topic.id, locale)}</span>
+        <div class="map-options">
+          {maps.filter((map) => map.topicId === topic.id).map((map) => (
+            <a href={`#map-${mapKey(map)}`} data-map-switch>{map.label[locale]}</a>
+          ))}
+        </div>
+      </div>
     ))}
   </nav>
   {maps.map((map) => {
     const id = `map-${mapKey(map)}`;
     const lesson = localeHref(locale, `${grade}/${periodId}/${map.topicId}`, base);
+    const events = allTimeline.filter((event) => event.mapId === mapKey(map));
     const places = map.points.filter((point) => ['site', 'capital', 'battle', 'ceded'].includes(point.type));
     return (
       <figure id={id} class="map-view" data-map-view aria-labelledby={`${id}-title`}>
@@ -58,6 +67,19 @@ const maps = studyMaps[mapId];
               <p>{map.answer[locale]}</p>
             </details>
           </div>
+          {map.reference && (
+            <a class="reference" href={map.reference.url}>
+              {uiText('furtherReading', locale)} · {map.reference.label[locale]} ↗
+            </a>
+          )}
+          {events.length > 0 && (
+            <details class="events no-print">
+              <summary>{uiText('relatedEvents', locale)} ({events.length})</summary>
+              {events.map((event) => (
+                <a href={`${timeline}#event-${event.id}`}>{event.yearLabel[locale]} · {event.title[locale]} →</a>
+              ))}
+            </details>
+          )}
           <div class="study-links no-print">
             <a href={`${lesson}#${map.section}`}>{uiText('atlasStudy', locale)} →</a>
             <a href={`#q-map-${mapKey(map)}`}>{uiText('tryMap', locale)} ↓</a>
@@ -91,6 +113,10 @@ const maps = studyMaps[mapId];
       event.preventDefault();
       history.replaceState(history.state, '', a.hash);
       selectMap(a.hash);
+      const view = document.getElementById(a.hash.slice(1));
+      if (view && view.getBoundingClientRect().top > innerHeight * 0.55) {
+        view.scrollIntoView({ block: 'start' });
+      }
     }));
     maps.forEach((map) => {
       const controls = map.querySelector<HTMLElement>('.recall')!;
@@ -131,7 +157,13 @@ const maps = studyMaps[mapId];
 
 <style>
   .atlas { scroll-margin-top: 1rem; margin: 2rem 0; }
-  .switches { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.4rem; margin-bottom: 0.85rem; }
+  .switches { margin-bottom: 0.85rem; }
+  .map-group { display: grid; grid-template-columns: 12rem 1fr; align-items: center; gap: 0.55rem; padding-block: 0.4rem; border-top: 1px solid var(--line); }
+  .map-group span { color: var(--brick); font-weight: 600; }
+  .map-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(8rem, 100%), 1fr)); gap: 0.4rem; }
+  .reference { font-size: 0.93rem; }
+  .events a { display: block; }
+  .events { border-bottom: 1px solid var(--line); }
   .switches a {
     display: flex;
     align-items: center;
@@ -140,7 +172,8 @@ const maps = studyMaps[mapId];
     background: var(--sheet);
     border: 1px solid var(--line);
     min-height: 44px;
-    padding: 0.45rem 1rem;
+    padding: 0.45rem 0.4rem;
+    overflow-wrap: anywhere;
     text-decoration: none;
     font-size: 1rem;
     font-weight: 600;
@@ -182,11 +215,13 @@ const maps = studyMaps[mapId];
     .map-view { display: block; scroll-margin-top: 8rem; }
     .drawing { max-width: 36rem; margin: 0 auto; padding: 0; }
     .legend, .recall { padding: 0 0.85rem; }
-    .switches a { padding-inline: 0.65rem; font-size: 0.95rem; }
+    .map-group { grid-template-columns: 1fr; }
+    .switches a { font-size: 0.95rem; }
   }
   @media screen and (max-width: 36rem) {
     .switches a { font-size: 0.93rem; padding: 0.35rem 0.15rem; line-height: 1.35; text-wrap: balance; }
-    .switches:lang(en) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .map-options { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .map-options:lang(en) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   @media print {
     .map-view { grid-template-columns: 1fr 1fr; break-inside: avoid; font-size: 10pt; }

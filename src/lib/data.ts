@@ -85,6 +85,13 @@ export const allTopics = [...s1Topics, ...s2Topics, ...s3Topics];
 export const allFigures = [...s1Figures, ...s2Figures, ...s3Figures];
 export const allGlossary = [...s1Glossary, ...s2Glossary, ...s3Glossary];
 export const allTimeline = [...s1Timeline, ...s2Timeline, ...s3Timeline].sort((a, b) => a.year - b.year || (a.month ?? 0) - (b.month ?? 0));
+// Use the same names and aliases in both directions, in every locale.
+export function figuresForEvent(event: TimelineEvent) {
+  const text = [event.title, event.background, event.detail].map((s) => s['zh-HK']).join(' ');
+  return allFigures.filter((f) => f.periodId === event.periodId &&
+    f.name['zh-HK'].split(/[（）]/).some((name) => name && name !== '建國後' && text.includes(name)));
+}
+
 export const timelineLevels = {
   core: 'timelineCore', supplement: 'timelineSupplement', extension: 'timelineExtension',
 };

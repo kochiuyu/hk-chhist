@@ -1,7 +1,7 @@
 ---
 import { localeHref } from '../lib/i18n';
 import {
-  allFigures, allGlossary, allQuestions, getPeriod, lessonLabel, mapKey, periodLabel,
+  figuresForEvent, allGlossary, allQuestions, getPeriod, lessonLabel, mapKey, periodLabel,
   periodPath, studyMaps, timelineLevels, topicPath, uiText, getPeriodContent,
 } from '../lib/data';
 import type { Locale, TimelineEvent } from '../lib/types';
@@ -21,15 +21,15 @@ function resources(event: TimelineEvent) {
   const { periodId, topicId, noteAnchor } = event;
   const lesson = href(topicPath(periodId, topicId));
   const maps = studyMaps[getPeriodContent(periodId).mapId].filter((map) => map.topicId === topicId);
-  const map = maps.find((m) => m.section === noteAnchor) ?? maps[0];
+  const map = maps.find((m) => mapKey(m) === event.mapId)
+    ?? maps.find((m) => m.section === noteAnchor) ?? maps[0];
   const sources = allQuestions.filter((q) => q.topicId === topicId && q.source);
   const text = [event.title, event.background, event.detail].map((s) => s['zh-HK']).join(' ');
   const source = sources.find(({ source }) => {
     const work = source?.citation['zh-HK'].match(/《([^》]+)》/)?.[1];
     return work && text.includes(work);
   }) ?? sources.find((q) => q.noteAnchor === noteAnchor) ?? sources[0];
-  const figures = allFigures.filter((f) => f.periodId === periodId &&
-    f.name['zh-HK'].split(/[（）]/).some((name) => name && name !== '建國後' && text.includes(name)));
+  const figures = figuresForEvent(event);
   const terms = allGlossary.filter((t) => t.topicIds.includes(topicId) && text.includes(t.term['zh-HK']));
   return { lesson, map, source, figures, terms };
 }
@@ -73,7 +73,9 @@ function resources(event: TimelineEvent) {
                 </div>}
               <div class="related study no-print">
                 <a href={`${lesson}#${event.noteAnchor}`}>{lessonLabel(event.topicId, locale)} →</a>
-                <a href={`${href(periodPath(period.id))}#map-${mapKey(map)}`} title={map.title[locale]}>{uiText('lessonMap', locale)}</a>
+                <a href={`${href(periodPath(period.id))}#map-${mapKey(map)}`} title={map.title[locale]}>
+                  {uiText('lessonMap', locale)} · {map.label[locale]}
+                </a>
                 <a href={`${lesson}#${source.id}`} title={source.source?.citation[locale]}>{uiText('lessonSource', locale)}</a>
                 <a href={`${lesson}#self-check`}>{uiText('topicQuiz', locale)}</a>
               </div>
