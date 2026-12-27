@@ -1,4 +1,5 @@
 ---
+import FigureCard from '../components/FigureCard.astro';
 import Pronunciation from '../components/Pronunciation.astro';
 import TermLookup from '../components/TermLookup.astro';
 import { linkTerms } from '../lib/term-links.mjs';
@@ -146,7 +147,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
           {terms.map((term) => (
             <details data-print-expand>
               <summary>{term.term[locale]}{locale === 'en' && <span lang="zh-HK"> · {term.term['zh-HK']}</span>}</summary>
-              <Pronunciation {term} {locale} />
+              <Pronunciation entry={term} {locale} />
               <p>{term.short[locale]}</p>
               <p>{term.definition[locale]}</p>
               <a class="no-print" href={`${glossaryHref}#term-${term.id}`}>{uiText('termFull', locale)} →</a>
@@ -160,13 +161,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
           <h2 id="people">{uiText('relatedFigures', locale)}</h2>
           <ul class="grid">
             {figures.map((figure) => (
-              <li>
-                <a class="card" href={localeHref(locale, `figures/${figure.id}`, base)}>
-                  <h3>{figure.name[locale]}</h3>
-                  <p>{figure.role[locale]}</p>
-                  {figure.extended && <span class="badge ext">{uiText('caseStudy', locale)}</span>}
-                </a>
-              </li>
+              <FigureCard {figure} {locale} caption="role" />
             ))}
           </ul>
         </>

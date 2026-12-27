@@ -229,6 +229,22 @@ if (!songPolicy?.expected?.some((item) => item['zh-HK'].includes('強幹弱枝')
   fail('Song founding policy label missing');
 }
 
+function validateReading(entry, chinese, path) {
+  const syllables = chinese.split('（').map((name) => name.match(/\p{Script=Han}/gu)?.length);
+  for (const [code, reading, pattern] of [
+    ['yue', entry.jyutping, /^[a-z]+[1-6]$/],
+    ['cmn', entry.pinyin, /^[a-züāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]+$/],
+  ]) {
+    const names = reading?.split(' / ');
+    if (names?.length !== syllables.length || names.some((name, index) => {
+      const parts = name.split(' ');
+      return parts.length !== syllables[index] || !parts.every((part) => pattern.test(part));
+    })) fail(`invalid ${code} pronunciation for ${entry.id}`);
+    const file = `public/pronunciation/${path}-${code}.mp3`;
+    if (!existsSync(file) || statSync(file).size < 1000) fail(`missing or empty audio: ${file}`);
+  }
+}
+
 function validateGrade(gradeId) {
   const data = grades[gradeId];
   const periods = curriculum.periods.filter((period) => period.grade === gradeId);
@@ -258,6 +274,14 @@ function validateGrade(gradeId) {
   const periodIds = new Set(periods.map((period) => period.id));
 
   for (const figure of data.figures) {
+    // A second profile for the same person can reuse the name without its period label.
+    const source = figure.audioId ? data.figures.find((f) => f.id === figure.audioId) : figure;
+    if (!source || source.audioId || source.jyutping !== figure.jyutping || source.pinyin !== figure.pinyin
+        || !figure.name['zh-HK'].startsWith(source.name['zh-HK'])) {
+      fail(`invalid shared pronunciation for ${figure.id}`);
+    } else {
+      validateReading(figure, source.name['zh-HK'], `figures/${source.id}`);
+    }
     if (!periodIds.has(figure.periodId)) fail(`figure ${figure.id} unknown period`);
     for (const topicId of figure.topicIds) {
       if (!curriculumTopicIds.has(topicId)) fail(`figure ${figure.id} unknown topic ${topicId}`);
@@ -322,19 +346,8 @@ for (const term of glossary) {
   for (const key of ['term', 'short', 'definition', 'example']) {
     if (!isLocalized(term[key])) fail(`missing ${key} for ${term.id}`);
   }
-  // The resolution number in 第 2758 號決議 is spoken in full.
-  const syllables = term.term['zh-HK'].replace('2758', '二千七百五十八').match(/\p{Script=Han}/gu)?.length;
-  for (const [code, reading, pattern] of [
-    ['yue', term.jyutping, /^[a-z]+[1-6]$/],
-    ['cmn', term.pinyin, /^[a-züāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]+$/],
-  ]) {
-    const parts = reading?.split(' ').filter((part) => part !== '/');
-    if (!parts || parts.length !== syllables || !parts.every((part) => pattern.test(part))) {
-      fail(`invalid ${code} pronunciation for ${term.id}`);
-    }
-    const file = `public/pronunciation/${term.id}-${code}.mp3`;
-    if (!existsSync(file) || statSync(file).size < 1000) fail(`missing or empty audio: ${file}`);
-  }
+  // Read the resolution number in 第 2758 號決議 in full.
+  validateReading(term, term.term['zh-HK'].replace('2758', '二千七百五十八'), term.id);
   for (const id of term.topicIds) {
     const topic = allTopics.find((topic) => topic.id === id);
     const section = topic?.sections.find((section) => section.id === term.noteAnchor);

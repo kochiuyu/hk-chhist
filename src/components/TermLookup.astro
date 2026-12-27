@@ -22,7 +22,7 @@ const second = locale === 'en' ? 'zh-HK' : 'en';
       </form>
       <h2 id={`title-${term.id}`}>{term.term[locale]}</h2>
       <span lang={second}>{term.term[second]}</span>
-      <Pronunciation {term} {locale} />
+      <Pronunciation entry={term} {locale} />
       <p id={`short-${term.id}`}>{term.short[locale]}</p>
       <div class="example">
         <strong>{uiText('termExample', locale)}</strong>

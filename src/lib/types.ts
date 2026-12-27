@@ -77,7 +77,13 @@ export interface PeriodContent {
   mapId: string;
 }
 
-export interface FigureRecord {
+export interface Reading {
+  jyutping: string;
+  pinyin: string;
+}
+
+export interface FigureRecord extends Reading {
+  audioId?: string;
   id: string;
   periodId: string;
   topicIds: string[];
@@ -92,14 +98,12 @@ export interface FigureRecord {
   extended?: boolean;
 }
 
-export interface GlossaryTerm {
+export interface GlossaryTerm extends Reading {
   id: string;
   periodId: string;
   topicIds: string[];
   strand?: StrandId;
   term: Localized;
-  jyutping: string;
-  pinyin: string;
   short: Localized;
   definition: Localized;
   example: Localized;

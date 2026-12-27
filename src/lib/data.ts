@@ -30,6 +30,7 @@ import type {
   PeriodContent,
   QuizQuestion,
   QuizSet,
+  Reading,
   StudyMap,
   TimelineEvent,
   TopicContent,
@@ -71,6 +72,12 @@ export const allGlossary = [...s1Glossary, ...s2Glossary, ...s3Glossary];
 export const allTimeline = [...s1Timeline, ...s2Timeline, ...s3Timeline];
 export const allQuestions = [...s1Questions, ...s2Questions, ...s3Questions];
 export const allQuizSets = [...s1QuizSets, ...s2QuizSets, ...s3QuizSets];
+
+// Search already folds tone marks. Include joined spellings and unnumbered Jyutping too.
+export function pronunciationSearch({ jyutping, pinyin }: Reading) {
+  const plain = jyutping.replace(/[1-6]/g, '');
+  return [jyutping, plain, pinyin].flatMap((text) => [text, text.replaceAll(' ', '')]).join(' ');
+}
 
 export function uiText(key: string, locale: Locale): string {
   const entry = ui[key];

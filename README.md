@@ -37,9 +37,11 @@ In each grade’s `topics.json` file, a section’s `terms` object maps glossary
 
 ### Pronunciation
 
-Each glossary entry has a `jyutping` reading with Cantonese tone numbers and a `pinyin` reading with Mandarin tone marks. Use spaces between syllables and ` / ` between alternative names. The glossary search accepts either reading with or without tones. For example, try `gwan6 jyun6 zai3` or `junxianzhi` for 郡縣制.
+Each figure and glossary entry has a `jyutping` reading with Cantonese tone numbers and a `pinyin` reading with Mandarin tone marks. Use spaces between syllables and ` / ` between alternative names. Search in both directories accepts either reading with or without tones. For example, try `gwan6 jyun6 zai3` or `junxianzhi` for 郡縣制.
 
 Add two short MP3s per entry under `public/pronunciation/`, named `<id>-yue.mp3` and `<id>-cmn.mp3`. Glossary cards, lesson dialogs and lesson term lists use the same files. Readers download only the clips they select. With JavaScript disabled, each reading opens its MP3 directly. The printed pages keep the written readings.
+
+Figure recordings live in `public/pronunciation/figures/` with the same file naming convention. The figure directory, profiles, lesson cards and period cards share these clips. Include both names for aliases and imperial titles, with a short pause between them. If two profiles cover the same person in different periods, set `audioId` on the second profile to the first profile’s ID and use the same readings. The date qualifier stays silent. Hiding names during recall practice also hides the readings and playback controls.
 
 The initial readings were prepared with [ToJyutping](https://github.com/CanCLID/ToJyutping) and [pypinyin](https://github.com/mozillazg/python-pinyin), with contextual corrections informed by [Rime Cantonese](https://github.com/rime/rime-cantonese) and [CUHK’s Cantonese pronunciation database](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-can/). The synthesised examples use [VITS Cantonese](https://huggingface.co/xiaomaiiwn/vits-cantonese) and [MeloTTS](https://github.com/myshell-ai/MeloTTS) via [sherpa-onnx model exports](https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models). Check character readings in context, especially historical titles and names, before replacing audio.
 

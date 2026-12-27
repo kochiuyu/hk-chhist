@@ -4,7 +4,7 @@ import StudyFilters from '../components/StudyFilters.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
-import { topicPath, getPeriod, lessonLabel, periodLabel, allGlossary, allTopics, uiText } from '../lib/data';
+import { topicPath, getPeriod, lessonLabel, periodLabel, pronunciationSearch, allGlossary, allTopics, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
@@ -34,14 +34,14 @@ const entries = allGlossary.map((term) => {
         <li class="card" tabindex="-1" id={`term-${term.id}`} data-item data-grade={getPeriod(term.periodId).grade} data-strand={term.strand} data-period={term.periodId}
           data-search={[
             ...[term.term, term.short, term.definition, term.example].flatMap((field) => Object.values(field)),
-            term.jyutping, term.jyutping.replace(/[1-6 ]/g, ''), term.pinyin, term.pinyin.replaceAll(' ', ''),
+            pronunciationSearch(term),
           ].join(' ')}>
           <p class="kicker">{periodLabel(getPeriod(term.periodId), locale)}</p>
           <h2>
             {term.term[locale]}
             <small lang={locale === 'en' ? 'zh-HK' : 'en'}>{term.term[locale === 'en' ? 'zh-HK' : 'en']}</small>
           </h2>
-          <Pronunciation {term} {locale} />
+          <Pronunciation entry={term} {locale} />
           <div data-memory id={`definition-${term.id}`}>
             <p><strong>{term.short[locale]}</strong></p>
             <p>{term.definition[locale]}</p>

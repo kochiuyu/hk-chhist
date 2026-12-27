@@ -1,4 +1,5 @@
 ---
+import FigureCard from '../components/FigureCard.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import PeriodSymbol from '../components/PeriodSymbol.astro';
@@ -104,13 +105,7 @@ const quiz = getQuizSet(periodQuizId(periodId));
   </div>
   <ul class="grid">
     {figures.map((figure) => (
-      <li>
-        <a class="card" href={localeHref(locale, `figures/${figure.id}`, base)}>
-          <h3>{figure.name[locale]}</h3>
-          <p>{figure.dates[locale]}</p>
-          {figure.extended && <span class="badge ext">{uiText('extended', locale)}</span>}
-        </a>
-      </li>
+      <FigureCard {figure} {locale} caption="dates" />
     ))}
   </ul>
 

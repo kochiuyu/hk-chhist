@@ -1,4 +1,5 @@
 ---
+import Pronunciation from '../components/Pronunciation.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
@@ -23,6 +24,7 @@ const profile = (id: string) => localeHref(locale, `figures/${id}`, base);
   <article>
     <p class="kicker">{periodLabel(period, locale)}</p>
     <h1>{figure.name[locale]} <small lang={alt}>{figure.name[alt]}</small></h1>
+    <Pronunciation entry={figure} {locale} />
     {figure.extended && <p><span class="badge ext">{uiText('extended', locale)} · {uiText('caseStudy', locale)}</span></p>}
     <dl>
       <dt>{uiText('dates', locale)}</dt>

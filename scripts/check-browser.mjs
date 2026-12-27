@@ -11,6 +11,7 @@ const data = (name, grade = 's1') => JSON.parse(readFileSync(`src/data/${grade}/
 const periods = data('periods');
 const grades = ['s1', 's2', 's3'];
 const topics = grades.flatMap((grade) => data('topics', grade).map((topic) => ({ ...topic, grade })));
+const figures = grades.flatMap((grade) => data('figures', grade));
 const glossary = grades.flatMap((grade) => data('glossary', grade));
 const lookupExamples = [
   ['s1/qin-han/qin-unification/', 'qin-measures', 'commanderies'],
@@ -198,6 +199,43 @@ async function checkPronunciation(page, root) {
   assert(await term.locator('[role=alert]').isHidden());
 }
 
+async function checkFigureReadings(page, root) {
+  await page.goto(root + 'figures/');
+  assert.equal(await page.locator('[data-pronunciation]').count(), figures.length * 2);
+  const names = await page.locator('[data-memory]').evaluateAll((entries) => entries.map((row) => ({
+    id: row.id,
+    readings: Array.from(row.querySelectorAll('[data-pronunciation]'), (el) =>
+      [el.getAttribute('href'), el.querySelector('[lang]').textContent]),
+  })));
+  for (const { id, readings } of names) {
+    const figure = figures.find((f) => id === 'name-' + f.id);
+    const path = new URL(base).pathname + 'pronunciation/figures/' + (figure.audioId ?? figure.id);
+    assert.deepEqual(readings, [[path + '-yue.mp3', figure.jyutping], [path + '-cmn.mp3', figure.pinyin]]);
+  }
+
+  const card = page.locator('#person-confucius');
+  for (const query of ['kǒng zǐ', 'kongzi', 'hung2 zi2', 'hungzi']) {
+    await page.locator('[data-filter=query]').fill(query);
+    assert(await card.isVisible());
+  }
+  const cantonese = card.locator('[data-pronunciation=yue]');
+  await cantonese.press('Enter');
+  assert.equal(await cantonese.getAttribute('aria-pressed'), 'true');
+  await page.locator('[data-recall]').click();
+  assert(await cantonese.isHidden());
+  assert.equal(await cantonese.getAttribute('aria-pressed'), 'false');
+  await card.locator('[data-reveal-memory]').click();
+  assert(await cantonese.isVisible());
+  await card.locator('a.more').click();
+  await page.waitForURL(root + 'figures/confucius/');
+  const mandarin = page.locator('[data-pronunciation=cmn]');
+  await mandarin.press('Space');
+  assert.equal(await mandarin.getAttribute('aria-pressed'), 'true');
+  await page.waitForSelector('[data-pronunciation][aria-pressed=true]', { state: 'detached' });
+  assert(await page.locator('.readings [role=alert]').isHidden());
+  await checkWidth(page);
+}
+
 async function checkFilters(page, root) {
   for (const [path, query] of [['timeline', '757'], ['figures', '孔子'], ['glossary', '造纸']]) {
     await page.goto(root + path + '/');
@@ -305,6 +343,7 @@ try {
     await checkMaps(page, root);
     await checkFilters(page, root);
     await checkPronunciation(page, root);
+    await checkFigureReadings(page, root);
     await checkTermLinks(page, root, width);
     await checkReview(page, root);
     await checkPrinting(page, root);
@@ -328,6 +367,9 @@ try {
       assert((await audio.getAttribute('href')).endsWith(`/pronunciation/${id}-${code}.mp3`));
     }
   }
+  await offline.goto(base + 'figures/mao-zedong-prc/');
+  assert.equal(await offline.locator('[data-pronunciation=yue]').getAttribute('href'),
+    '/hk-chhist/pronunciation/figures/mao-zedong-yue.mp3');
   await offline.close();
   assert.deepEqual(errors, []);
   console.log('Browser checks passed.');
