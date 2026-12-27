@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import { localeHref } from '../lib/i18n';
+import { s1QuizSets, uiText } from '../lib/data';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<Base locale={locale} current="revision" title={`${uiText('navRevision', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('revisionIntro', locale)}>
+  <Crumbs locale={locale} items={[{ label: uiText('navRevision', locale) }]} />
+  <h1>{uiText('navRevision', locale)}</h1>
+  <p class="lede">{uiText('revisionIntro', locale)}</p>
+  <div class="progress-box" data-progress>
+    <h2>{uiText('progressSummary', locale)}</h2>
+    <p data-progress-empty>{uiText('progressEmpty', locale)}</p>
+    <p>{uiText('answered', locale)}：<span data-progress-checked>0</span> · {uiText('missed', locale)}：<span data-progress-missed>0</span></p>
+    <p class="page-actions no-print">
+      <button type="button" class="secondary" data-clear-progress>{uiText('clearProgress', locale)}</button>
+    </p>
+  </div>
+  <ul class="grid">
+    {s1QuizSets.map((set) => (
+      <li>
+        <a class="card" href={localeHref(locale, `revision/${set.id}`, base)}>
+          <h2>{set.title[locale]}</h2>
+          <p>{set.questionIds.length}</p>
+        </a>
+      </li>
+    ))}
+  </ul>
+</Base>

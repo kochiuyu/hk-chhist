@@ -1,0 +1,42 @@
+---
+import { localeHref } from '../lib/i18n';
+import { uiText } from '../lib/data';
+import type { Locale } from '../lib/types';
+import LangSwitch from './LangSwitch.astro';
+
+interface Props {
+  locale: Locale;
+  current?: string;
+}
+
+const { locale, current } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const items = [
+  { id: 's1', href: localeHref(locale, 's1', base), label: uiText('navS1', locale) },
+  { id: 's2', href: localeHref(locale, 's2', base), label: uiText('navS2', locale) },
+  { id: 's3', href: localeHref(locale, 's3', base), label: uiText('navS3', locale) },
+  { id: 'timeline', href: localeHref(locale, 'timeline', base), label: uiText('navTimeline', locale) },
+  { id: 'figures', href: localeHref(locale, 'figures', base), label: uiText('navFigures', locale) },
+  { id: 'glossary', href: localeHref(locale, 'glossary', base), label: uiText('navGlossary', locale) },
+  { id: 'revision', href: localeHref(locale, 'revision', base), label: uiText('navRevision', locale) },
+];
+---
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <div>
+      <a class="wordmark" href={localeHref(locale, '', base)}>{uiText('siteTitle', locale)}</a>
+      <p class="byline">{uiText('siteByline', locale)}</p>
+    </div>
+    <LangSwitch locale={locale} />
+  </div>
+  <nav class="nav-inner" aria-label={uiText('siteTitle', locale)}>
+    <ul class="nav-list">
+      {items.map((item) => (
+        <li>
+          <a href={item.href} aria-current={current === item.id ? 'page' : undefined}>{item.label}</a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+</header>

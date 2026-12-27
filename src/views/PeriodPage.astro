@@ -1,0 +1,90 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import MapFigure from '../components/MapFigure.astro';
+import TimelineList from '../components/TimelineList.astro';
+import QuizBlock from '../components/QuizBlock.astro';
+import { localeHref } from '../lib/i18n';
+import {
+  getPeriod,
+  getQuizSet,
+  getS1PeriodContent,
+  periodQuizId,
+  questionsForSet,
+  s1Figures,
+  s1Timeline,
+  uiText,
+} from '../lib/data';
+import type { Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  periodId: string;
+}
+
+const { locale, periodId } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const period = getPeriod(periodId);
+const content = getS1PeriodContent(periodId);
+const events = s1Timeline.filter((event) => event.periodId === periodId);
+const figures = s1Figures.filter((figure) => figure.periodId === periodId);
+const quiz = getQuizSet(periodQuizId(periodId));
+---
+
+<Base locale={locale} current="s1" title={`${period.name[locale]} · ${uiText('siteTitle', locale)}`} description={content.overview[locale]}>
+  <Crumbs locale={locale} items={[
+    { href: localeHref(locale, 's1', base), label: uiText('s1', locale) },
+    { label: period.name[locale] },
+  ]} />
+  <p class="kicker">{uiText('s1', locale)} · {period.lessons} {uiText('lessons', locale)}</p>
+  <h1>{period.name[locale]}</h1>
+  <p class="lede">{content.overview[locale]}</p>
+  <p class="note">{uiText('learningFocus', locale)}：{period.focus[locale]}</p>
+  <p class="page-actions no-print">
+    <button type="button" data-print>{uiText('print', locale)}</button>
+    <a class="button secondary" href={localeHref(locale, `revision/${quiz.id}`, base)}>{uiText('periodQuiz', locale)}</a>
+  </p>
+
+  <MapFigure locale={locale} mapId={content.mapId} />
+
+  <h2>{uiText('topics', locale)}</h2>
+  <ul class="grid">
+    {period.topics.map((topic) => (
+      <li>
+        <a class="card" href={localeHref(locale, `s1/${period.id}/${topic.id}`, base)}>
+          <h3>{topic.number}. {topic.name[locale]}</h3>
+          <p>{uiText('maxLessons', locale)} {topic.maxLessons} {uiText('lessons', locale)}</p>
+          {topic.kind === 'elective' && <span class="badge">{uiText('elective', locale)}</span>}
+          {topic.extended && <span class="badge ext">{uiText('extended', locale)}</span>}
+          {topic.hongKong && <span class="badge hk">{uiText('hongKong', locale)}</span>}
+        </a>
+      </li>
+    ))}
+  </ul>
+
+  {period.topics.some((topic) => topic.hongKong) && (
+    <div class="callout">
+      <span class="badge hk">{uiText('hongKong', locale)}</span>
+      {period.topics.filter((topic) => topic.hongKong).map((topic) => <p>{topic.hongKong![locale]}</p>)}
+    </div>
+  )}
+
+  <h2>{uiText('periodTimeline', locale)}</h2>
+  <TimelineList locale={locale} events={events} filterable={false} />
+
+  <h2>{uiText('relatedFigures', locale)}</h2>
+  <ul class="grid">
+    {figures.map((figure) => (
+      <li>
+        <a class="card" href={localeHref(locale, `figures/${figure.id}`, base)}>
+          <h3>{figure.name[locale]}</h3>
+          <p>{figure.dates[locale]}</p>
+          {figure.extended && <span class="badge ext">{uiText('extended', locale)}</span>}
+        </a>
+      </li>
+    ))}
+  </ul>
+
+  <h2>{uiText('periodQuiz', locale)}</h2>
+  <QuizBlock locale={locale} questions={questionsForSet(quiz)} />
+</Base>

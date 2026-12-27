@@ -1,0 +1,11 @@
+---
+import QuizPage from '../../../views/QuizPage.astro';
+import { s1QuizSets } from '../../../lib/data';
+
+export function getStaticPaths() {
+  return s1QuizSets.map((set) => ({ params: { set: set.id } }));
+}
+
+const { set } = Astro.params;
+---
+<QuizPage locale="en" setId={set!} />
