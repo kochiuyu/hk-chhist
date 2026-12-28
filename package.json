@@ -11,7 +11,8 @@
     "preview": "astro preview",
     "check": "node scripts/check.mjs && astro check",
     "check:dist": "node scripts/check-dist.mjs",
-    "check:browser": "node scripts/check-browser.mjs"
+    "check:browser": "node scripts/check-browser.mjs",
+    "check:nameplates": "node scripts/check-nameplates.mjs"
   },
   "engines": {
     "node": ">=22"

@@ -373,11 +373,15 @@ function zhColumns(line: string, cut: number) {
   .bubble[data-tail="bottom"] .tail { bottom: -0.7em; left: 38%; transform: rotate(90deg); }
   .nameplate {
     pointer-events: auto;
-    display: grid;
-    justify-items: center;
-    gap: 0.15em;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.18em;
+    box-sizing: border-box;
+    width: max-content;
+    height: auto;
     margin: 0;
-    padding: 0.4em 0.35em;
+    padding: 0.5em 0.42em;
     background: #1a1814;
     color: #f6e7c1;
     border: 2px solid #c4a15a;
@@ -389,14 +393,22 @@ function zhColumns(line: string, cut: number) {
   .plate-zh {
     writing-mode: vertical-rl;
     text-orientation: mixed;
-    min-height: 6.4em;
+    flex-direction: column;
+    min-height: 6.6em;
+    height: auto;
+    padding: 0.72em 0.46em;
+    font-family: "PingFang HK", "PingFang TC", "Noto Sans CJK TC", "Noto Sans TC", "Droid Sans Fallback", sans-serif;
   }
+  .plate-zh .role,
+  .plate-zh .name { white-space: nowrap; }
   .plate-zh .role { color: #e2b15a; font-size: 0.72em; letter-spacing: 0.12em; }
   .plate-zh .name { font-size: 1.15em; font-weight: 800; letter-spacing: 0.18em; }
   .plate-en {
     writing-mode: horizontal-tb;
-    padding: 0.35em 0.55em;
+    flex-direction: column;
+    padding: 0.4em 0.6em;
     min-width: 6.5em;
+    height: auto;
   }
   .plate-en .name { font-size: 0.92em; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
   .plate-en .role { color: #e2b15a; font-size: 0.72em; border-top: 1px solid #c4a15a; padding-top: 0.15em; width: 100%; text-align: center; }

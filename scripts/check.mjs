@@ -902,6 +902,14 @@ if (!comicStrip.includes('centerComicPunctuation') || !/\.bubble-zh \.zh-punct\s
 if (!/\.plate-zh\s*\{[^}]*writing-mode:\s*vertical-rl;[^}]*text-orientation:\s*mixed;/s.test(comicStrip)) {
   fail('Chinese comic nameplates must use vertical-rl with mixed text orientation');
 }
+if (!/\.nameplate\s*\{[^}]*display:\s*inline-flex;[^}]*height:\s*auto;/s.test(comicStrip)
+    || !/\.plate-zh\s*\{[^}]*height:\s*auto;/s.test(comicStrip)) {
+  fail('Comic nameplates must grow with their text instead of clipping longer names');
+}
+if (!/\.plate-zh\s*\{[^}]*font-family:[^}]*Droid Sans Fallback/s.test(comicStrip)
+    || !/\.plate-zh\s*\{[^}]*font-family:[^}]*PingFang HK/s.test(comicStrip)) {
+  fail('Chinese comic nameplates must use a CJK font stack that keeps vertical glyphs centered');
+}
 if (/\.bubble-zh\s*\{[^}]*text-orientation:\s*upright;/s.test(comicStrip) || /\.plate-zh\s*\{[^}]*text-orientation:\s*upright;/s.test(comicStrip)) {
   fail('Chinese comic overlays must not use text-orientation: upright');
 }
@@ -938,6 +946,18 @@ if (wuchao && (wuchao.topicId !== 'wei-jin-division' || wuchao.periodId !== 'thr
 if (grades.s1.comics.findIndex((comic) => comic.id === 'wuchao-night-raid')
     > grades.s1.comics.findIndex((comic) => comic.id === 'chibi-red-cliffs')) {
   fail('Wuchao comic series should appear before Red Cliffs');
+}
+if (![...comicIds].includes('jingke-assassination')) fail('missing Jing Ke comic series');
+const jingke = grades.s1.comics.find((comic) => comic.id === 'jingke-assassination');
+if (jingke && (jingke.topicId !== 'spring-autumn-warring-states' || jingke.periodId !== 'prehistoric-xia-shang-zhou'
+    || jingke.section !== 'case-studies' || jingke.timelineEventId !== 'jing-ke-227' || jingke.panels.length !== 5
+    || jingke.title['zh-HK'] !== '荊軻刺秦（公元前 227 年）'
+    || jingke.title.en !== 'Jing Ke Assassinates the King of Qin (227 BCE)')) {
+  fail('Jing Ke comic series metadata mismatch');
+}
+if (grades.s1.comics.findIndex((comic) => comic.id === 'jingke-assassination')
+    > grades.s1.comics.findIndex((comic) => comic.id === 'qin-unification-standards')) {
+  fail('Jing Ke comic series should appear before Qin unification');
 }
 if (![...comicIds].includes('qin-unification-standards')) fail('missing Qin unification comic series');
 const qinStandards = grades.s1.comics.find((comic) => comic.id === 'qin-unification-standards');
@@ -981,6 +1001,9 @@ for (const id of ['cao-cao', 'xu-you', 'yuan-shao']) {
 }
 for (const id of ['qin-shi-huang', 'li-si']) {
   if (!comicFigureIds.has(id)) fail(`Qin unification comic is missing nameplate figure ${id}`);
+}
+for (const id of ['jing-ke', 'yan-taizi-dan', 'qin-wu-yang', 'gao-jian-li', 'qin-shi-huang']) {
+  if (!comicFigureIds.has(id)) fail(`Jing Ke comic is missing nameplate figure ${id}`);
 }
 for (const id of ['qin-shi-huang', 'shi-lu', 'ren-xiao', 'zhao-tuo']) {
   if (!comicFigureIds.has(id)) fail(`Lingqu and Lingnan comic is missing nameplate figure ${id}`);
