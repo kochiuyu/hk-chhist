@@ -52,13 +52,82 @@ const payload = {
   ),
 };
 
-function quadPath(from: [number, number], control: [number, number], to: [number, number]) {
-  return `M${from[0]} ${from[1]} Q${control[0]} ${control[1]} ${to[0]} ${to[1]}`;
+function quadPoint(from: [number, number], control: [number, number], to: [number, number], t: number) {
+  const mt = 1 - t;
+  return [
+    mt * mt * from[0] + 2 * mt * t * control[0] + t * t * to[0],
+    mt * mt * from[1] + 2 * mt * t * control[1] + t * t * to[1],
+  ] as [number, number];
 }
 
-const gridLines: string[] = [];
-for (let x = map.grid.step; x < map.width; x += map.grid.step) gridLines.push(`M${x} 0V${map.height}`);
-for (let y = map.grid.step; y < map.height; y += map.grid.step) gridLines.push(`M0 ${y}H${map.width}`);
+function curveLength(from: [number, number], control: [number, number], to: [number, number]) {
+  let length = 0;
+  let prev = from;
+  for (let i = 1; i <= 16; i++) {
+    const point = quadPoint(from, control, to, i / 16);
+    length += Math.hypot(point[0] - prev[0], point[1] - prev[1]);
+    prev = point;
+  }
+  return length;
+}
+
+function taperedStem(from: [number, number], control: [number, number], to: [number, number]) {
+  const samples = 24;
+  const length = curveLength(from, control, to);
+  const maxHalf = Math.min(2.45, Math.max(1.35, length / 54));
+  const minHalf = Math.max(0.52, maxHalf * 0.28);
+  const left: string[] = [];
+  const right: string[] = [];
+  for (let i = 0; i <= samples; i++) {
+    const t = (i / samples) * 0.86;
+    const point = quadPoint(from, control, to, t);
+    const next = quadPoint(from, control, to, Math.min(0.9, t + 0.025));
+    const dx = next[0] - point[0];
+    const dy = next[1] - point[1];
+    const len = Math.hypot(dx, dy) || 1;
+    const width = minHalf + t * (maxHalf - minHalf);
+    const nx = (-dy / len) * width;
+    const ny = (dx / len) * width;
+    left.push(`${(point[0] + nx).toFixed(1)} ${(point[1] + ny).toFixed(1)}`);
+    right.push(`${(point[0] - nx).toFixed(1)} ${(point[1] - ny).toFixed(1)}`);
+  }
+  return `M${left[0]}L${left.slice(1).join('L')}L${right.reverse().join('L')}Z`;
+}
+
+function arrowHead(from: [number, number], control: [number, number], to: [number, number]) {
+  const tip = to;
+  const neck = quadPoint(from, control, to, 0.86);
+  const dx = tip[0] - neck[0];
+  const dy = tip[1] - neck[1];
+  const len = Math.hypot(dx, dy) || 1;
+  const ux = dx / len;
+  const uy = dy / len;
+  const px = -uy;
+  const py = ux;
+  const headLen = Math.min(15.2, Math.max(9.4, curveLength(from, control, to) / 11));
+  const headHalf = headLen * 0.42;
+  const base = [tip[0] - ux * headLen, tip[1] - uy * headLen];
+  return `M${tip[0].toFixed(1)} ${tip[1].toFixed(1)}L${(base[0] + px * headHalf).toFixed(1)} ${(base[1] + py * headHalf).toFixed(1)}L${(base[0] - px * headHalf).toFixed(1)} ${(base[1] - py * headHalf).toFixed(1)}Z`;
+}
+
+function stemCurve(from: [number, number], control: [number, number], to: [number, number]) {
+  const points: string[] = [];
+  for (let i = 0; i <= 16; i++) {
+    const point = quadPoint(from, control, to, (i / 16) * 0.86);
+    points.push(`${point[0].toFixed(1)} ${point[1].toFixed(1)}`);
+  }
+  return `M${points[0]}L${points.slice(1).join('L')}`;
+}
+
+function arrowLabelOffset(arrow: { labelOffset?: { x: number; y: number }; labelOffsetEn?: { x: number; y: number } }, loc: typeof locale) {
+  return loc === 'en' && arrow.labelOffsetEn ? arrow.labelOffsetEn : (arrow.labelOffset ?? { x: 0, y: -16 });
+}
+
+function mapLabel<T extends { label: unknown; labelEn?: unknown }>(item: T, loc: typeof locale) {
+  return loc === 'en' && item.labelEn ? item.labelEn : item.label;
+}
+
+const coast = map.land.coast ?? map.land.d;
 ---
 
 <section
@@ -86,22 +155,28 @@ for (let y = map.grid.step; y < map.height; y += map.grid.step) gridLines.push(`
         <title id={`${uid}-map-title`}>{simulation.title[locale]}</title>
         <desc id={`${uid}-map-desc`}>{map.disclaimer[locale]}</desc>
         <defs>
-          <pattern id={`${uid}-parchment`} width="18" height="18" patternUnits="userSpaceOnUse">
-            <rect width="18" height="18" fill="#efe4c8"></rect>
-            <circle cx="3" cy="5" r="0.6" fill="#e2d3b0" opacity="0.55"></circle>
-            <circle cx="12" cy="13" r="0.5" fill="#e7d8b8" opacity="0.45"></circle>
+          <pattern id={`${uid}-parchment`} width="22" height="22" patternUnits="userSpaceOnUse">
+            <rect width="22" height="22" fill="#f4efe4"></rect>
+            <circle cx="4" cy="6" r="0.55" fill="#e7dcc6" opacity="0.55"></circle>
+            <circle cx="15" cy="16" r="0.45" fill="#eadfcb" opacity="0.4"></circle>
           </pattern>
-          <marker id={`${uid}-arrow`} viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-            <path d="M0 0L10 5L0 10L2 5Z" fill="#6d1c16"></path>
-          </marker>
+          <filter id={`${uid}-halo`} x="-20%" y="-20%" width="140%" height="140%">
+            <feDropShadow dx="0" dy="0.4" stdDeviation="1.1" flood-color="#f7f1e4" flood-opacity="0.9"></feDropShadow>
+          </filter>
           <clipPath id={`${uid}-land`}>
             <path d={map.land.d}></path>
           </clipPath>
+          <clipPath id={`${uid}-frame`}>
+            <rect width={map.width} height={map.height}></rect>
+          </clipPath>
         </defs>
 
+        <g clip-path={`url(#${uid}-frame)`}>
         <rect width={map.width} height={map.height} fill={map.sea.fill}></rect>
-        <path d={map.land.d} fill={`url(#${uid}-parchment)`} stroke={map.land.stroke} stroke-width={map.land.strokeWidth}></path>
-        <path d={gridLines.join('')} fill="none" stroke={map.grid.stroke} stroke-opacity={map.grid.opacity} stroke-width="1"></path>
+        <path class="shallow-outer" d={coast} fill="none" stroke="#d4e0e6" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"></path>
+        <path class="shallow" d={coast} fill="none" stroke={map.sea.shallow ?? '#c5d5de'} stroke-width="9" stroke-linecap="round" stroke-linejoin="round"></path>
+        <path d={map.land.d} fill={`url(#${uid}-parchment)`}></path>
+        {map.grid.d && <path d={map.grid.d} fill="none" stroke={map.grid.stroke} stroke-opacity={map.grid.opacity} stroke-width="0.8"></path>}
 
         <g class="territories" clip-path={`url(#${uid}-land)`}>
           {simulation.territories.map((territory) => {
@@ -120,39 +195,77 @@ for (let y = map.grid.step; y < map.height; y += map.grid.step) gridLines.push(`
               ></path>
             );
           })}
+          {simulation.territories.map((territory) => (
+            <path class="territory-ink" data-territory-ink={territory.id} d={territory.d}></path>
+          ))}
         </g>
 
-        <g class="territory-labels" clip-path={`url(#${uid}-land)`} aria-hidden="true">
-          {simulation.territories.map((territory) => (
-            <text class="state-label" data-territory-label={territory.id} x={territory.label.x} y={territory.label.y} text-anchor="middle" font-size="22">
-              {factions.get(first.ownership[territory.id])!.name[locale]}
-            </text>
+        <path class="coast-ink" d={coast} fill="none" stroke={map.land.stroke} stroke-width={map.land.strokeWidth} stroke-linecap="round" stroke-linejoin="round"></path>
+
+        {(map.lakes ?? []).map((lake) => (
+          <path class="lake" d={lake.d}></path>
+        ))}
+        <g class="lake-labels" aria-hidden="true">
+          {(map.lakes ?? []).filter((lake) => lake.name && lake.label).map((lake) => (
+            <text x={lake.label!.x} y={lake.label!.y + 3} text-anchor="middle" font-size="10">{lake.name![locale]}</text>
+          ))}
+        </g>
+
+        <g class="terrain" clip-path={`url(#${uid}-land)`}>
+          {map.terrain.map((item) => (
+            <>
+              <path class="ridge" d={item.d}></path>
+              {item.ticks && <path class="peaks" d={item.ticks}></path>}
+              <text
+                x={(mapLabel(item, locale) as { x: number; y: number; angle?: number }).x}
+                y={(mapLabel(item, locale) as { x: number; y: number; angle?: number }).y}
+                font-size={locale === 'en' ? 11 : 13}
+                transform={(mapLabel(item, locale) as { angle?: number }).angle ? `rotate(${(mapLabel(item, locale) as { x: number; y: number; angle?: number }).angle} ${(mapLabel(item, locale) as { x: number; y: number }).x} ${(mapLabel(item, locale) as { x: number; y: number }).y})` : undefined}
+              >{item.name[locale]}</text>
+            </>
           ))}
         </g>
 
         <g class="rivers">
           {map.rivers.map((river) => (
             <>
-              <path d={river.d}></path>
-              <text x={river.label.x} y={river.label.y} font-size="16">{river.name[locale]}</text>
+              {(river.segments ?? [{ d: river.d, strokeWidth: 2.4 }]).map((segment) => (
+                <path d={segment.d} stroke-width={segment.strokeWidth}></path>
+              ))}
+              <text
+                x={(mapLabel(river, locale) as { x: number; y: number; angle?: number }).x}
+                y={(mapLabel(river, locale) as { x: number; y: number; angle?: number }).y}
+                font-size={locale === 'en' ? 11 : 13}
+                transform={(mapLabel(river, locale) as { angle?: number }).angle ? `rotate(${(mapLabel(river, locale) as { x: number; y: number; angle?: number }).angle} ${(mapLabel(river, locale) as { x: number; y: number }).x} ${(mapLabel(river, locale) as { x: number; y: number }).y})` : undefined}
+              >{river.name[locale]}</text>
             </>
           ))}
         </g>
 
-        <g class="terrain">
-          {map.terrain.map((item) => (
-            <>
-              <path d={item.d}></path>
-              <text x={item.label.x} y={item.label.y} font-size="15">{item.name[locale]}</text>
-            </>
+        <g class="waters" aria-hidden="true">
+          {(map.waters ?? []).map((water) => (
+            <text x={water.x} y={water.y} text-anchor="middle" font-size="13">{water.name[locale]}</text>
+          ))}
+        </g>
+
+        <g class="territory-labels" clip-path={`url(#${uid}-land)`} aria-hidden="true">
+          {simulation.territories.map((territory) => (
+            <text class="state-label" data-territory-label={territory.id} x={territory.label.x} y={territory.label.y} text-anchor="middle" font-size={locale === 'en' ? 20 : 26}>
+              {factions.get(first.ownership[territory.id])!.name[locale]}
+            </text>
           ))}
         </g>
 
         <g class="passes">
           {map.passes.map((pass) => (
             <g transform={`translate(${pass.x} ${pass.y})`}>
-              <path d="M-7 6 L0 -7 L7 6 Z"></path>
-              <text x={pass.label.dx} y={pass.label.dy} font-size="14" text-anchor="end">{pass.name[locale]}</text>
+              <path d="M-6 5.5 L0 -6.5 L6 5.5 Z"></path>
+              <text
+                x={(mapLabel(pass, locale) as { dx: number; dy: number }).dx}
+                y={(mapLabel(pass, locale) as { dx: number; dy: number }).dy}
+                font-size={locale === 'en' ? 11 : 13}
+                text-anchor={(mapLabel(pass, locale) as { dx: number }).dx < 0 ? 'end' : (mapLabel(pass, locale) as { dx: number }).dx > 0 ? 'start' : 'middle'}
+              >{pass.name[locale]}</text>
             </g>
           ))}
         </g>
@@ -160,8 +273,15 @@ for (let y = map.grid.step; y < map.height; y += map.grid.step) gridLines.push(`
         <g class="arrows" data-arrows>
           {first.arrows.map((arrow) => (
             <g class="campaign-arrow" data-arrow={arrow.id}>
-              <path d={quadPath(arrow.from, arrow.controlPoint, arrow.to)} marker-end={`url(#${uid}-arrow)`}></path>
-              <text x={arrow.controlPoint[0]} y={arrow.controlPoint[1] - 12} text-anchor="middle" font-size="15">{arrow.label[locale]}</text>
+              <path class="arrow-halo" d={stemCurve(arrow.from, arrow.controlPoint, arrow.to)}></path>
+              <path class="arrow-stem" d={taperedStem(arrow.from, arrow.controlPoint, arrow.to)}></path>
+              <path class="arrow-head" d={arrowHead(arrow.from, arrow.controlPoint, arrow.to)}></path>
+              <text
+                x={arrow.controlPoint[0] + arrowLabelOffset(arrow, locale).x}
+                y={arrow.controlPoint[1] + arrowLabelOffset(arrow, locale).y}
+                text-anchor="middle"
+                font-size={locale === 'en' ? 12 : 14}
+              >{arrow.label[locale]}</text>
             </g>
           ))}
         </g>
@@ -176,22 +296,29 @@ for (let y = map.grid.step; y < map.height; y += map.grid.step) gridLines.push(`
               role="button"
               aria-label={`${capital.name[locale]}`}
             >
-              <rect x="-6" y="-6" width="12" height="12"></rect>
-              <text x={capital.label.dx} y={capital.label.dy} font-size="15" text-anchor={capital.label.dx < 0 ? 'end' : capital.label.dx > 0 ? 'start' : 'middle'}>
+              <circle r="5.2"></circle>
+              <text
+                x={(mapLabel(capital, locale) as { dx: number; dy: number }).dx}
+                y={(mapLabel(capital, locale) as { dx: number; dy: number }).dy}
+                font-size={locale === 'en' ? 11 : 13}
+                text-anchor={(mapLabel(capital, locale) as { dx: number }).dx < 0 ? 'end' : (mapLabel(capital, locale) as { dx: number }).dx > 0 ? 'start' : 'middle'}
+              >
                 {capital.name[locale]}
               </text>
             </g>
           ))}
         </g>
 
-        <g class="north" transform={`translate(${map.north.x} ${map.north.y})`} aria-hidden="true">
-          <path d="M0 -12 L-7 10 L0 5 L7 10 Z"></path>
-          <text text-anchor="middle" y="-16" font-size="16">{map.north.label[locale]}</text>
+        <g class="north" transform={`translate(${map.north.x} ${Math.max(28, map.north.y)})`} aria-hidden="true">
+          <path d="M0 -11 L-6 9 L0 4.5 L6 9 Z"></path>
+          <text text-anchor="middle" y="-15" font-size="14">{map.north.label[locale]}</text>
         </g>
 
-        <g class="badge-mark" transform="translate(18 22)">
-          <rect width={locale === 'en' ? 214 : 148} height="28" rx="2"></rect>
-          <text x={locale === 'en' ? 107 : 74} y="19" text-anchor="middle" font-size="14">{map.badge[locale]}</text>
+        <g class="badge-mark" transform="translate(16 18)">
+          <rect width={locale === 'en' ? 214 : 148} height="26" rx="2"></rect>
+          <text x={locale === 'en' ? 107 : 74} y="18" text-anchor="middle" font-size="13">{map.badge[locale]}</text>
+        </g>
+        <rect class="neatline" x="1.2" y="1.2" width={map.width - 2.4} height={map.height - 2.4}></rect>
         </g>
       </svg>
       <figcaption>{map.disclaimer[locale]}</figcaption>
@@ -273,7 +400,7 @@ for (let y = map.grid.step; y < map.height; y += map.grid.step) gridLines.push(`
     summary: Record<string, string>;
     keyTakeaway: Record<string, string>;
     ownership: Record<string, string>;
-    arrows: { id: string; from: [number, number]; to: [number, number]; controlPoint: [number, number]; label: Record<string, string> }[];
+    arrows: { id: string; from: [number, number]; to: [number, number]; controlPoint: [number, number]; label: Record<string, string>; labelOffset?: { x: number; y: number }; labelOffsetEn?: { x: number; y: number } }[];
     highlightCapitals: string[];
     relatedFigures: string[];
     relatedComics: string[];
@@ -292,8 +419,75 @@ for (let y = map.grid.step; y < map.height; y += map.grid.step) gridLines.push(`
     comics: Record<string, { title: string; href: string } | null>;
   };
 
-  function quadPath(from: [number, number], control: [number, number], to: [number, number]) {
-    return `M${from[0]} ${from[1]} Q${control[0]} ${control[1]} ${to[0]} ${to[1]}`;
+  function quadPoint(from: [number, number], control: [number, number], to: [number, number], t: number) {
+    const mt = 1 - t;
+    return [
+      mt * mt * from[0] + 2 * mt * t * control[0] + t * t * to[0],
+      mt * mt * from[1] + 2 * mt * t * control[1] + t * t * to[1],
+    ] as [number, number];
+  }
+
+  function curveLength(from: [number, number], control: [number, number], to: [number, number]) {
+    let length = 0;
+    let prev = from;
+    for (let i = 1; i <= 16; i++) {
+      const point = quadPoint(from, control, to, i / 16);
+      length += Math.hypot(point[0] - prev[0], point[1] - prev[1]);
+      prev = point;
+    }
+    return length;
+  }
+
+  function taperedStem(from: [number, number], control: [number, number], to: [number, number]) {
+    const samples = 24;
+    const length = curveLength(from, control, to);
+    const maxHalf = Math.min(2.45, Math.max(1.35, length / 54));
+    const minHalf = Math.max(0.52, maxHalf * 0.28);
+    const left: string[] = [];
+    const right: string[] = [];
+    for (let i = 0; i <= samples; i++) {
+      const t = (i / samples) * 0.86;
+      const point = quadPoint(from, control, to, t);
+      const next = quadPoint(from, control, to, Math.min(0.9, t + 0.025));
+      const dx = next[0] - point[0];
+      const dy = next[1] - point[1];
+      const len = Math.hypot(dx, dy) || 1;
+      const width = minHalf + t * (maxHalf - minHalf);
+      const nx = (-dy / len) * width;
+      const ny = (dx / len) * width;
+      left.push(`${(point[0] + nx).toFixed(1)} ${(point[1] + ny).toFixed(1)}`);
+      right.push(`${(point[0] - nx).toFixed(1)} ${(point[1] - ny).toFixed(1)}`);
+    }
+    return `M${left[0]}L${left.slice(1).join('L')}L${right.reverse().join('L')}Z`;
+  }
+
+  function arrowHead(from: [number, number], control: [number, number], to: [number, number]) {
+    const tip = to;
+    const neck = quadPoint(from, control, to, 0.86);
+    const dx = tip[0] - neck[0];
+    const dy = tip[1] - neck[1];
+    const len = Math.hypot(dx, dy) || 1;
+    const ux = dx / len;
+    const uy = dy / len;
+    const px = -uy;
+    const py = ux;
+    const headLen = Math.min(15.2, Math.max(9.4, curveLength(from, control, to) / 11));
+    const headHalf = headLen * 0.42;
+    const base = [tip[0] - ux * headLen, tip[1] - uy * headLen];
+    return `M${tip[0].toFixed(1)} ${tip[1].toFixed(1)}L${(base[0] + px * headHalf).toFixed(1)} ${(base[1] + py * headHalf).toFixed(1)}L${(base[0] - px * headHalf).toFixed(1)} ${(base[1] - py * headHalf).toFixed(1)}Z`;
+  }
+
+  function stemCurve(from: [number, number], control: [number, number], to: [number, number]) {
+    const points: string[] = [];
+    for (let i = 0; i <= 16; i++) {
+      const point = quadPoint(from, control, to, (i / 16) * 0.86);
+      points.push(`${point[0].toFixed(1)} ${point[1].toFixed(1)}`);
+    }
+    return `M${points[0]}L${points.slice(1).join('L')}`;
+  }
+
+  function arrowLabelOffset(arrow: { labelOffset?: { x: number; y: number }; labelOffsetEn?: { x: number; y: number } }, loc: string) {
+    return loc === 'en' && arrow.labelOffsetEn ? arrow.labelOffsetEn : (arrow.labelOffset ?? { x: 0, y: -16 });
   }
 
   function boot(root: HTMLElement) {
@@ -306,7 +500,25 @@ for (let y = map.grid.step; y < map.height; y += map.grid.step) gridLines.push(`
     const capitals = new Map(simulation.capitals.map((capital) => [capital.id, capital]));
     const playBtn = root.querySelector<HTMLButtonElement>('[data-sim-play]')!;
     const arrowsGroup = root.querySelector<SVGGElement>('[data-arrows]')!;
-    const markerId = root.querySelector('marker')?.id ?? '';
+    const svg = root.querySelector('svg')!;
+    const scopeAttr = [...root.attributes, ...svg.attributes]
+      .map((attr) => attr.name)
+      .find((name) => name.startsWith('data-astro-cid-'));
+    function svgEl<K extends keyof SVGElementTagNameMap>(name: K) {
+      const node = document.createElementNS('http://www.w3.org/2000/svg', name);
+      if (scopeAttr) node.setAttribute(scopeAttr, '');
+      return node;
+    }
+    const fullViewBox = svg.getAttribute('viewBox') || '0 0 960 640';
+    const mobileQuery = matchMedia('(max-width: 28rem)');
+    const badge = svg.querySelector<SVGGElement>('.badge-mark');
+    function syncViewBox() {
+      const mobile = mobileQuery.matches;
+      svg.setAttribute('viewBox', mobile ? '148 0 710 585' : fullViewBox);
+      badge?.setAttribute('transform', mobile ? 'translate(160 22)' : 'translate(16 18)');
+    }
+    syncViewBox();
+    mobileQuery.addEventListener('change', syncViewBox);
     let index = 0;
     let timer: number | undefined;
     const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -325,19 +537,26 @@ for (let y = map.grid.step; y < map.height; y += map.grid.step) gridLines.push(`
     function renderArrows(phase: LocalizedPhase) {
       arrowsGroup.replaceChildren();
       for (const arrow of phase.arrows) {
-        const group = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+        const group = svgEl('g');
         group.setAttribute('class', 'campaign-arrow');
         group.setAttribute('data-arrow', arrow.id);
-        const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
-        path.setAttribute('d', quadPath(arrow.from, arrow.controlPoint, arrow.to));
-        path.setAttribute('marker-end', `url(#${markerId})`);
-        const text = document.createElementNS('http://www.w3.org/2000/svg', 'text');
-        text.setAttribute('x', String(arrow.controlPoint[0]));
-        text.setAttribute('y', String(arrow.controlPoint[1] - 10));
+        const halo = svgEl('path');
+        halo.setAttribute('class', 'arrow-halo');
+        halo.setAttribute('d', stemCurve(arrow.from, arrow.controlPoint, arrow.to));
+        const path = svgEl('path');
+        path.setAttribute('class', 'arrow-stem');
+        path.setAttribute('d', taperedStem(arrow.from, arrow.controlPoint, arrow.to));
+        const head = svgEl('path');
+        head.setAttribute('class', 'arrow-head');
+        head.setAttribute('d', arrowHead(arrow.from, arrow.controlPoint, arrow.to));
+        const text = svgEl('text');
+        const offset = arrowLabelOffset(arrow, locale);
+        text.setAttribute('x', String(arrow.controlPoint[0] + offset.x));
+        text.setAttribute('y', String(arrow.controlPoint[1] + offset.y));
         text.setAttribute('text-anchor', 'middle');
-        text.setAttribute('font-size', '15');
+        text.setAttribute('font-size', locale === 'en' ? '12' : '14');
         text.textContent = arrow.label[locale];
-        group.append(path, text);
+        group.append(halo, path, head, text);
         arrowsGroup.append(group);
       }
     }
@@ -394,7 +613,11 @@ for (let y = map.grid.step; y < map.height; y += map.grid.step) gridLines.push(`
         path.dataset.owner = ownerId;
         path.setAttribute('fill', owner.color);
         const label = root.querySelector(`[data-territory-label="${territory.id}"]`);
-        if (label) label.textContent = owner.name[locale];
+        if (label) {
+          const independent = ownerId === territory.faction;
+          label.textContent = independent ? owner.name[locale] : '';
+          label.toggleAttribute('hidden', !independent);
+        }
       }
 
       for (const capital of simulation.capitals) {
@@ -510,10 +733,12 @@ for (let y = map.grid.step; y < map.height; y += map.grid.step) gridLines.push(`
     border: 1px solid var(--line);
     border-top: 4px solid var(--brick);
   }
-  .war-sim-head h2, .war-sim-head h3 { margin-bottom: 0.35rem; }
+  .war-sim-head { margin-bottom: 0.7rem; }
+  .war-sim-head h2, .war-sim-head h3 { margin-bottom: 0.28rem; }
+  .war-sim-head .lede, .war-sim-head .note { margin: 0.28rem 0; }
   .war-sim-layout {
     display: grid;
-    grid-template-columns: minmax(0, 1.45fr) minmax(16rem, 0.9fr);
+    grid-template-columns: minmax(0, 1.88fr) minmax(14.5rem, 0.74fr);
     gap: 1rem 1.2rem;
     align-items: start;
   }
@@ -522,55 +747,85 @@ for (let y = map.grid.step; y < map.height; y += map.grid.step) gridLines.push(`
     display: block;
     width: 100%;
     height: auto;
-    background: #c5d8dc;
-    border: 1px solid var(--line);
+    background: #dde7ec;
+    border: 1px solid #b7aa94;
+    box-shadow: inset 0 0 0 8px #f4efe4, 0 0 0 1px #efe6d4;
   }
   .war-sim-map figcaption { margin-top: 0.45rem; color: var(--muted); font-size: 0.92rem; }
+  .neatline { fill: none; stroke: #8e8575; stroke-width: 1.4; }
   .territory {
     fill-opacity: 0.78;
-    stroke: #f7f0de;
+    stroke: #f4efe4;
     stroke-width: 2.2;
     cursor: pointer;
     transition: fill 0.55s ease, fill-opacity 0.2s ease;
   }
-  .territory:hover, .territory:focus-visible { fill-opacity: 0.95; }
+  .territory:hover, .territory:focus-visible { fill-opacity: 0.9; }
+  .territory-ink {
+    fill: none;
+    stroke: #2c261e;
+    stroke-width: 0.85;
+    stroke-dasharray: 3.4 2.1;
+    pointer-events: none;
+  }
   .state-label {
     font-family: var(--serif);
     font-weight: 700;
     fill: #fffdf8;
     paint-order: stroke;
-    stroke: #1a1814;
-    stroke-width: 3px;
+    stroke: #2a241c;
+    stroke-width: 3.4px;
     pointer-events: none;
   }
-  .rivers path { fill: none; stroke: #2f6f86; stroke-width: 3.2; stroke-linecap: round; }
-  .rivers text, .terrain text, .passes text, .capital text, .campaign-arrow text, .north text, .badge-mark text {
-    font-family: var(--sans);
+  .lake { fill: #c5d7de; stroke: #7a9aa6; stroke-width: 0.7; }
+  .lake-labels text {
+    font-family: var(--serif);
+    font-style: italic;
+    fill: #3d6270;
+    paint-order: stroke;
+    stroke: #d7e4ea;
+    stroke-width: 2.6px;
+  }
+  .rivers path { fill: none; stroke: #3b7388; stroke-linecap: round; stroke-linejoin: round; }
+  .rivers text, .terrain text, .passes text, .capital text, .campaign-arrow text, .north text, .badge-mark text, .waters text {
+    font-family: var(--serif);
     font-weight: 650;
     fill: #1a3d4a;
     paint-order: stroke;
-    stroke: #fffdf8;
-    stroke-width: 3.4px;
+    stroke: #f7f1e4;
+    stroke-width: 3.2px;
     stroke-linejoin: round;
   }
-  .terrain path { fill: none; stroke: #866b4d; stroke-width: 2.2; stroke-linecap: round; }
-  .terrain text { fill: #664923; font-family: var(--serif); }
-  .passes path { fill: #7a2e24; stroke: #fffdf8; stroke-width: 1.4; }
+  .waters text { fill: #4d6d78; font-style: italic; font-weight: 600; letter-spacing: 0.08em; }
+  .terrain .ridge { fill: none; stroke: #c4ae8c; stroke-width: 4.4; stroke-linecap: round; opacity: 0.34; }
+  .terrain .peaks { fill: none; stroke: #8a7050; stroke-width: 0.95; stroke-linecap: round; stroke-linejoin: round; opacity: 0.72; }
+  .terrain text { fill: #664923; }
+  .passes path { fill: #7a2e24; stroke: #f7f1e4; stroke-width: 1.3; }
   .capital { cursor: pointer; }
-  .capital rect { fill: #7a2e24; stroke: #fffdf8; stroke-width: 2; }
-  .capital.is-hot rect { fill: #a43e30; stroke: #f3e2b8; stroke-width: 3; }
-  .capital text { fill: #7a2e24; font-weight: 700; }
-  .campaign-arrow path {
+  .capital circle { fill: #7a2e24; stroke: #f7f1e4; stroke-width: 1.6; }
+  .capital.is-hot circle { fill: #a43e30; stroke: #f3e2b8; stroke-width: 2.4; }
+  .capital text { fill: #6d2a22; font-weight: 700; }
+  .campaign-arrow .arrow-halo,
+  :global(.campaign-arrow .arrow-halo) {
     fill: none;
-    stroke: #6d1c16;
-    stroke-width: 3.4;
-    stroke-dasharray: 10 8;
+    stroke: #f7f1e4;
+    stroke-width: 5.4;
     stroke-linecap: round;
-    animation: dash 1.1s linear infinite;
+    opacity: 0.96;
   }
-  .campaign-arrow text { fill: #6d1c16; }
+  .campaign-arrow .arrow-stem,
+  .campaign-arrow .arrow-head,
+  :global(.campaign-arrow .arrow-stem),
+  :global(.campaign-arrow .arrow-head) {
+    fill: #8a241c;
+    stroke: #f7f1e4;
+    stroke-width: 0.55;
+    stroke-linejoin: round;
+  }
+  .campaign-arrow text,
+  :global(.campaign-arrow text) { fill: #6d1c16; }
   .north path { fill: #0a303b; }
-  .badge-mark rect { fill: #f3e2b8; stroke: #7a2e24; stroke-width: 1.2; }
+  .badge-mark rect { fill: #f3e2b8; stroke: #7a2e24; stroke-width: 1.1; }
   .badge-mark text { fill: #1a1814; stroke: none; }
   .phase-year { margin: 0; color: var(--brick); font-weight: 700; letter-spacing: 0.04em; }
   .phase-copy h3 { margin: 0.15rem 0 0.45rem; color: var(--teal); }
@@ -634,18 +889,24 @@ for (let y = map.grid.step; y < map.height; y += map.grid.step) gridLines.push(`
     color: var(--on-teal);
   }
   .phase-step-year { font-weight: 700; }
-  @keyframes dash { to { stroke-dashoffset: -36; } }
   @media (max-width: 58rem) {
+    .war-sim { padding: 0.75rem 0.7rem 0.9rem; }
     .war-sim-layout { grid-template-columns: 1fr; }
     .phase-scrubber { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .balance-bar { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   }
   @media (max-width: 28rem) {
+    .war-sim-head .lede, .war-sim-head .note { font-size: 0.92rem; }
     .phase-scrubber { grid-template-columns: 1fr 1fr; }
-    .war-sim-map svg { min-height: 14rem; }
+    .war-sim-map svg { min-height: 16.5rem; }
+    .state-label { font-size: 26px; stroke-width: 3.2px; }
+    .capital text, .passes text { font-size: 12px; stroke-width: 2.6px; }
+    :global(html[lang="en"]) .state-label { font-size: 22px; }
+    :global(html[lang="en"]) .capital text,
+    :global(html[lang="en"]) .passes text { font-size: 11px; stroke-width: 2.4px; }
+    .campaign-arrow text, .rivers text, .terrain text, .lake-labels, .lake-labels text, .waters text { display: none !important; }
   }
   @media (prefers-reduced-motion: reduce) {
-    .campaign-arrow path { animation: none; }
     .territory, .balance-bar li { transition: none; }
   }
 </style>

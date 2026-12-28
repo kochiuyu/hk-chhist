@@ -313,6 +313,10 @@ export interface SimulationLabelOffset {
   dy: number;
 }
 
+export interface SimulationMapLabel extends SimulationPoint {
+  angle?: number;
+}
+
 export interface SimulationBaseMap {
   id: string;
   kind: string;
@@ -322,27 +326,34 @@ export interface SimulationBaseMap {
   schematic: boolean;
   disclaimer: Localized;
   badge: Localized;
-  sea: { fill: string };
-  land: { d: string; fill: string; stroke: string; strokeWidth: number };
-  grid: { step: number; stroke: string; opacity: number };
+  sea: { fill: string; shallow?: string };
+  land: { d: string; coast?: string; fill: string; stroke: string; strokeWidth: number };
+  lakes?: { id: string; d: string; label?: SimulationPoint; name?: Localized }[];
+  grid: { d?: string; step?: number; stroke: string; opacity: number };
   rivers: {
     id: string;
     name: Localized;
     d: string;
-    label: SimulationPoint;
+    segments?: { d: string; strokeWidth: number }[];
+    label: SimulationMapLabel;
+    labelEn?: SimulationMapLabel;
   }[];
   terrain: {
     id: string;
     name: Localized;
     d: string;
-    label: SimulationPoint;
+    ticks?: string;
+    label: SimulationMapLabel;
+    labelEn?: SimulationMapLabel;
   }[];
+  waters?: { id: string; name: Localized; x: number; y: number }[];
   passes: {
     id: string;
     name: Localized;
     x: number;
     y: number;
     label: SimulationLabelOffset;
+    labelEn?: SimulationLabelOffset;
   }[];
   north: {
     x: number;
@@ -374,6 +385,7 @@ export interface SimulationCapital {
   x: number;
   y: number;
   label: SimulationLabelOffset;
+  labelEn?: SimulationLabelOffset;
   note: Localized;
 }
 
@@ -383,6 +395,8 @@ export interface SimulationArrow {
   to: [number, number];
   controlPoint: [number, number];
   label: Localized;
+  labelOffset?: SimulationPoint;
+  labelOffsetEn?: SimulationPoint;
 }
 
 export interface SimulationPhase {
