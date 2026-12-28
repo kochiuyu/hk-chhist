@@ -25,25 +25,28 @@ The five existing S1 comics keep their current panel filenames rather than the `
 
 ## Spec index
 
-| Kind | File | Covers |
-| --- | --- | --- |
-| Portrait spec | [`portraits/s1-portraits-spec.md`](./portraits/s1-portraits-spec.md) | 36 S1 portraits merged in PR #12 |
-| Portrait prompt log | [`portraits/s1-prompts-log.md`](./portraits/s1-prompts-log.md) | Verbatim prompts for those 36 portraits |
-| Portrait spec | [`portraits/s1-existing-14-portraits-spec.md`](./portraits/s1-existing-14-portraits-spec.md) | Refresh of the 14 earlier S1 portraits |
-| Portrait prompt log | `portraits/s1-existing-14-prompts-log.md` | To be written by Antigravity on `art/s1-refresh-14-portraits` |
-| Comic spec | [`comics/jingke-assassination.md`](./comics/jingke-assassination.md) | 荊軻刺秦, 5 panels |
-| Comic spec | [`comics/qin-unification-standards.md`](./comics/qin-unification-standards.md) | 書同文、統一度量衡, 5 panels |
-| Comic spec | [`comics/lingqu-lingnan.md`](./comics/lingqu-lingnan.md) | 靈渠與嶺南, 5 panels |
-| Comic spec | [`comics/wuchao-night-raid.md`](./comics/wuchao-night-raid.md) | 官渡・烏巢, 5 panels |
-| Comic spec | [`comics/chibi-red-cliffs.md`](./comics/chibi-red-cliffs.md) | 赤壁火攻, 5 panels |
-| Comic prompt logs | `comics/<comic-id>-prompts-log.md` | To be written by Antigravity on `art/s1-refresh-5-comics` |
+| Kind | File | Covers | Target branch | Output paths | Status |
+| --- | --- | --- | --- | --- | --- |
+| Portrait spec | [`portraits/s1-portraits-spec.md`](./portraits/s1-portraits-spec.md) | 36 S1 portraits merged in PR #12 | `art/s1-portraits` | `public/images/figures/<id>.jpg` | Merged |
+| Portrait prompt log | [`portraits/s1-prompts-log.md`](./portraits/s1-prompts-log.md) | Verbatim prompts for those 36 portraits | `art/s1-portraits` | `docs/art-prompts/portraits/s1-prompts-log.md` | Merged |
+| Portrait spec | [`portraits/s1-existing-14-portraits-spec.md`](./portraits/s1-existing-14-portraits-spec.md) | Refresh of the 14 earlier S1 portraits | `art/s1-refresh-14-portraits` | `public/images/figures/<id>.jpg` | Spec ready |
+| Portrait prompt log | `portraits/s1-existing-14-prompts-log.md` | To be written by Antigravity on `art/s1-refresh-14-portraits` | `art/s1-refresh-14-portraits` | `docs/art-prompts/portraits/s1-existing-14-prompts-log.md` | Pending Antigravity |
+| Portrait spec | [`portraits/s1-wave2-portraits-spec.md`](./portraits/s1-wave2-portraits-spec.md) | 30 Wave 2 S1 portraits: 20 existing portraitless figures plus 10 new S1 figures | `art/s1-wave2-portraits` | `public/images/figures/<id>.jpg` | Spec ready |
+| Portrait prompt log | `portraits/s1-wave2-prompts-log.md` | To be written by Antigravity on `art/s1-wave2-portraits` | `art/s1-wave2-portraits` | `docs/art-prompts/portraits/s1-wave2-prompts-log.md` | Pending Antigravity |
+| Comic spec | [`comics/jingke-assassination.md`](./comics/jingke-assassination.md) | 荊軻刺秦, 5 panels | `art/s1-refresh-5-comics` | `public/images/comics/<comic-id>/` | Spec ready |
+| Comic spec | [`comics/qin-unification-standards.md`](./comics/qin-unification-standards.md) | 書同文、統一度量衡, 5 panels | `art/s1-refresh-5-comics` | `public/images/comics/<comic-id>/` | Spec ready |
+| Comic spec | [`comics/lingqu-lingnan.md`](./comics/lingqu-lingnan.md) | 靈渠與嶺南, 5 panels | `art/s1-refresh-5-comics` | `public/images/comics/<comic-id>/` | Spec ready |
+| Comic spec | [`comics/wuchao-night-raid.md`](./comics/wuchao-night-raid.md) | 官渡・烏巢, 5 panels | `art/s1-refresh-5-comics` | `public/images/comics/<comic-id>/` | Spec ready |
+| Comic spec | [`comics/chibi-red-cliffs.md`](./comics/chibi-red-cliffs.md) | 赤壁火攻, 5 panels | `art/s1-refresh-5-comics` | `public/images/comics/<comic-id>/` | Spec ready |
+| Comic prompt logs | `comics/<comic-id>-prompts-log.md` | To be written by Antigravity on `art/s1-refresh-5-comics` | `art/s1-refresh-5-comics` | `docs/art-prompts/comics/<comic-id>-prompts-log.md` | Pending Antigravity |
 
 ## Recommended regeneration order
 
 1. Refresh the 14 earlier portraits first on branch `art/s1-refresh-14-portraits`, using [`portraits/s1-existing-14-portraits-spec.md`](./portraits/s1-existing-14-portraits-spec.md).
 2. Then refresh the 5 comics’ raw panels on branch `art/s1-refresh-5-comics`, using the comic specs above and the canonical portraits in `public/images/figures/<id>.jpg` (the 36 from PR #12 plus the 14 refreshed portraits) as character references.
+3. Generate the 30 Wave 2 S1 portraits on branch `art/s1-wave2-portraits`, using [`portraits/s1-wave2-portraits-spec.md`](./portraits/s1-wave2-portraits-spec.md). Save files to `public/images/figures/<id>.jpg` and log prompts in `docs/art-prompts/portraits/s1-wave2-prompts-log.md`.
 
-Never push either refresh directly to `main`.
+Never push either refresh or the Wave 2 portraits directly to `main`.
 
 ## Prompt log format
 
@@ -57,7 +60,7 @@ Every generated image committed by Antigravity must have a matching entry in its
 
 ## Branch naming
 
-Use feature branches such as `art/s1-portraits` (or `art/s1-portraits-batch1`) and `art/comic-<comic-id>`. For this S1 refresh, use `art/s1-refresh-14-portraits` and `art/s1-refresh-5-comics`. Never push directly to `main`.
+Use feature branches such as `art/s1-portraits` (or `art/s1-portraits-batch1`) and `art/comic-<comic-id>`. For this S1 refresh, use `art/s1-refresh-14-portraits` and `art/s1-refresh-5-comics`. For Wave 2 S1 portraits, use `art/s1-wave2-portraits`. Never push directly to `main`.
 
 ## Visual consistency and distinction
 
