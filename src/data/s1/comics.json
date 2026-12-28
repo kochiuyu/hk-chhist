@@ -1,5 +1,449 @@
 [
   {
+    "id": "wuchao-night-raid",
+    "grade": "s1",
+    "periodId": "three-kingdoms-jin-nb",
+    "topicId": "wei-jin-division",
+    "section": "three-kingdoms",
+    "timelineEventId": "three-kingdoms-200",
+    "title": {
+      "zh-HK": "官渡之戰：夜襲烏巢（公元 200 年）",
+      "zh-CN": "官渡之战：夜袭乌巢（公元 200 年）",
+      "en": "Battle of Guandu: Night Raid on Wuchao (200 CE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，按事件次序重溫官渡相持、許攸夜奔、銜枚夜襲、火燒烏巢與袁軍北走。圖中對白是溫習用的敘事；烏巢守備與偽裝行軍的細節，兼採裴松之注所引《曹瞞傳》。",
+      "zh-CN": "五格港漫，按事件次序重温官渡相持、许攸夜奔、衔枚夜袭、火烧乌巢与袁军北走。图中对白是温习用的叙事；乌巢守备与伪装行军的细节，兼采裴松之注所引《曹瞒传》。",
+      "en": "Five comic panels retell the Guandu stalemate, Xu You’s night defection, the silent disguised march, the burning of Wuchao and Yuan Shao’s flight north. The dialogue is a study narrative. Details of the lightly guarded depot and the disguised march also draw on the Cao Man zhuan cited by Pei Songzhi."
+    },
+    "panels": [
+      {
+        "id": "guandu-standoff",
+        "image": "images/comics/wuchao-01-guandu-standoff.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "曹操在官渡營壘前按着糧袋，後方壕溝與袁軍旗幟對峙。",
+          "zh-CN": "曹操在官渡营垒前按着粮袋，后方壕沟与袁军旗帜对峙。",
+          "en": "Cao Cao rests his hands on grain sacks in the Guandu earthworks, with trenches and Yuan Shao’s banners beyond."
+        },
+        "narration": {
+          "zh-HK": "建安五年（公元200年）冬十月，曹操與袁紹在官渡相持連月，曹軍兵少糧盡。",
+          "zh-CN": "建安五年（公元200年）冬十月，曹操与袁绍在官渡相持连月，曹军兵少粮尽。",
+          "en": "Winter, 200 CE: after months at Guandu, Cao Cao's smaller army is nearly out of grain."
+        },
+        "nameplates": [
+          {
+            "figureId": "cao-cao",
+            "name": {
+              "zh-HK": "曹操",
+              "zh-CN": "曹操",
+              "en": "Cao Cao"
+            },
+            "role": {
+              "zh-HK": "漢司空",
+              "zh-CN": "汉司空",
+              "en": "Minister of Works"
+            }
+          }
+        ],
+        "bubbles": [
+          {
+            "speaker": "cao-cao",
+            "text": {
+              "zh-HK": "再過十五日，我替你們破袁紹！",
+              "zh-CN": "再过十五日，我替你们破袁绍！",
+              "en": "Fifteen days—and I will break Yuan Shao for you!"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "官渡對峙・糧草告急",
+            "zh-CN": "官渡对峙・粮草告急",
+            "en": "Standoff at Guandu"
+          },
+          "text": {
+            "zh-HK": "官渡對峙，曹軍糧草告急。",
+            "zh-CN": "官渡对峙，曹军粮草告急。",
+            "en": "Standoff at Guandu: Cao Cao's grain runs low."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 20
+            },
+            "nameplates": [
+              {
+                "x": 2.2,
+                "y": 58
+              }
+            ],
+            "bubbles": [
+              {
+                "x": 70,
+                "y": 5.5,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 6
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 2.2,
+              "w": 28
+            },
+            "nameplates": [
+              {
+                "x": 2.2,
+                "y": 70
+              }
+            ],
+            "bubbles": [
+              {
+                "x": 60,
+                "y": 7,
+                "w": 36,
+                "tail": "left"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "xuyou-defects",
+        "image": "images/comics/wuchao-02-xuyou-defects.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "夜營中，曹操向剛來投奔的許攸攤開雙手；許攸手持地圖，帳外火炬照明。",
+          "zh-CN": "夜营中，曹操向刚来投奔的许攸摊开双手；许攸手持地图，帐外火炬照明。",
+          "en": "In a night camp, Cao Cao opens his hands toward Xu You, who holds a map beside a torch."
+        },
+        "narration": {
+          "zh-HK": "袁紹謀臣許攸夜投曹操；《曹瞞傳》載曹操聞訊跣足出迎。",
+          "zh-CN": "袁绍谋臣许攸夜投曹操；《曹瞒传》载曹操闻讯跣足出迎。",
+          "en": "Yuan Shao's adviser Xu You defects by night; Cao Man zhuan says Cao Cao ran out barefoot to greet him."
+        },
+        "nameplates": [
+          {
+            "figureId": "cao-cao",
+            "name": {
+              "zh-HK": "曹操",
+              "zh-CN": "曹操",
+              "en": "Cao Cao"
+            },
+            "role": {
+              "zh-HK": "漢司空",
+              "zh-CN": "汉司空",
+              "en": "Minister of Works"
+            }
+          },
+          {
+            "figureId": "xu-you",
+            "name": {
+              "zh-HK": "許攸",
+              "zh-CN": "许攸",
+              "en": "Xu You"
+            },
+            "role": {
+              "zh-HK": "謀士",
+              "zh-CN": "谋士",
+              "en": "Adviser"
+            }
+          }
+        ],
+        "bubbles": [
+          {
+            "speaker": "xu-you",
+            "text": {
+              "zh-HK": "袁軍輜重屯在烏巢，守備不嚴，燒其糧草，三日自敗！",
+              "zh-CN": "袁军辎重屯在乌巢，守备不严，烧其粮草，三日自败！",
+              "en": "Yuan's grain lies lightly guarded at Wuchao—burn it, and he collapses in three days!"
+            }
+          },
+          {
+            "speaker": "cao-cao",
+            "text": {
+              "zh-HK": "子遠遠來，吾事濟矣！",
+              "zh-CN": "子远远来，吾事济矣！",
+              "en": "Ziyuan, you have come—my cause is saved!"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "許攸夜奔・獻計烏巢",
+            "zh-CN": "许攸夜奔・献计乌巢",
+            "en": "Xu You Defects"
+          },
+          "text": {
+            "zh-HK": "許攸夜奔，獻計奇襲烏巢。",
+            "zh-CN": "许攸夜奔，献计奇袭乌巢。",
+            "en": "Xu You defects by night and proposes the raid on Wuchao."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 36
+            },
+            "nameplates": [
+              {
+                "x": 1.8,
+                "y": 52
+              },
+              {
+                "x": 90.4,
+                "y": 48
+              }
+            ],
+            "bubbles": [
+              {
+                "x": 51.2,
+                "y": 1.6,
+                "w": 13,
+                "tail": "right",
+                "breakAt": 12
+              },
+              {
+                "x": 37.5,
+                "y": 52,
+                "w": 12,
+                "tail": "left",
+                "breakAt": 5
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 30
+            },
+            "nameplates": [
+              {
+                "x": 1.6,
+                "y": 78
+              },
+              {
+                "x": 80,
+                "y": 64
+              }
+            ],
+            "bubbles": [
+              {
+                "x": 36,
+                "y": 2.2,
+                "w": 36,
+                "tail": "right"
+              },
+              {
+                "x": 28,
+                "y": 46,
+                "w": 28,
+                "tail": "left"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "disguised-march",
+        "image": "images/comics/wuchao-03-disguised-march.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "月夜中曹操率騎兵疾行，士卒背負柴束，隊伍中可見袁軍旗幟。",
+          "zh-CN": "月夜中曹操率骑兵疾行，士卒背负柴束，队伍中可见袁军旗帜。",
+          "en": "Under a full moon, Cao Cao leads cavalry on a night march; troops carry firewood and Yuan banners."
+        },
+        "narration": {
+          "zh-HK": "曹操率步騎五千夜赴烏巢；《曹瞞傳》載其假借袁軍旗幟，銜枚縛馬口，人抱束薪。",
+          "zh-CN": "曹操率步骑五千夜赴乌巢；《曹瞒传》载其假借袁军旗帜，衔枚缚马口，人抱束薪。",
+          "en": "Cao Cao leads 5,000 troops by night—carrying Yuan banners, gagged horses, and bundles of firewood (Cao Man zhuan)."
+        },
+        "nameplates": [
+          {
+            "figureId": "cao-cao",
+            "name": {
+              "zh-HK": "曹操",
+              "zh-CN": "曹操",
+              "en": "Cao Cao"
+            },
+            "role": {
+              "zh-HK": "漢司空",
+              "zh-CN": "汉司空",
+              "en": "Minister of Works"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "銜枚疾走・偽裝奇襲",
+            "zh-CN": "衔枚疾走・伪装奇袭",
+            "en": "Silent Night March"
+          },
+          "text": {
+            "zh-HK": "銜枚夜行，偽裝奇襲烏巢。",
+            "zh-CN": "衔枚夜行，伪装奇袭乌巢。",
+            "en": "A silent night march disguised as Yuan Shao's troops."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 52,
+              "y": 2.2,
+              "w": 45
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 56
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 50,
+              "y": 2.2,
+              "w": 47
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 70
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "wuchao-ablaze",
+        "image": "images/comics/wuchao-04-wuchao-ablaze.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "烏巢糧屯陷入火海，曹軍在營寨外圍攻，前景士卒持械混戰。",
+          "zh-CN": "乌巢粮屯陷入火海，曹军在营寨外围攻，前景士卒持械混战。",
+          "en": "The Wuchao grain depot burns as Cao Cao’s raiders attack the camp and soldiers fight in the foreground."
+        },
+        "narration": {
+          "zh-HK": "曹軍圍攻烏巢，大舉放火，盡燒袁軍糧穀，大破守將淳于瓊。",
+          "zh-CN": "曹军围攻乌巢，大举放火，尽烧袁军粮谷，大破守将淳于琼。",
+          "en": "Reaching Wuchao, Cao Cao's raiders surround the depot, burn the grain stores, and defeat Chunyu Qiong."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "火燒烏巢・糧屯沖天",
+            "zh-CN": "火烧乌巢・粮屯冲天",
+            "en": "Wuchao Ablaze"
+          },
+          "text": {
+            "zh-HK": "火燒烏巢，袁軍糧屯被毀。",
+            "zh-CN": "火烧乌巢，袁军粮屯被毁。",
+            "en": "Wuchao burns, destroying Yuan Shao's grain supply."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 2.2,
+              "w": 40
+            }
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 2.2,
+              "w": 42
+            }
+          }
+        }
+      },
+      {
+        "id": "yuanshao-collapse",
+        "image": "images/comics/wuchao-05-yuanshao-collapse.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "袁紹騎馬沿河岸撤退，後方營寨起火，殘兵隨行。",
+          "zh-CN": "袁绍骑马沿河岸撤退，后方营寨起火，残兵随行。",
+          "en": "Yuan Shao rides along the riverbank in retreat, with burning camps and remaining troops behind him."
+        },
+        "narration": {
+          "zh-HK": "袁將張郃、高覽來降，袁軍大潰；袁紹與子袁譚棄軍渡河北走。",
+          "zh-CN": "袁将张郃、高览来降，袁军大溃；袁绍与子袁谭弃军渡河北走。",
+          "en": "Yuan generals Zhang He and Gao Lan defect; Yuan Shao's army collapses and he flees across the Yellow River with his son Yuan Tan."
+        },
+        "nameplates": [
+          {
+            "figureId": "yuan-shao",
+            "name": {
+              "zh-HK": "袁紹",
+              "zh-CN": "袁绍",
+              "en": "Yuan Shao"
+            },
+            "role": {
+              "zh-HK": "冀州牧",
+              "zh-CN": "冀州牧",
+              "en": "Governor of Ji"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "袁軍潰敗・渡河北走",
+            "zh-CN": "袁军溃败・渡河北走",
+            "en": "Yuan Shao's Collapse"
+          },
+          "text": {
+            "zh-HK": "袁軍潰敗，袁紹與袁譚渡河北走。",
+            "zh-CN": "袁军溃败，袁绍与袁谭渡河北走。",
+            "en": "Yuan's army collapses; Yuan Shao and Yuan Tan flee north across the Yellow River."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 28
+            },
+            "nameplates": [
+              {
+                "x": 2.2,
+                "y": 62
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 30
+            },
+            "nameplates": [
+              {
+                "x": 2.2,
+                "y": 72
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
     "id": "chibi-red-cliffs",
     "grade": "s1",
     "periodId": "three-kingdoms-jin-nb",
