@@ -381,6 +381,50 @@
       ]
     },
     {
+      "id": "focus-ming-autocracy",
+      "topicId": "ming-autocracy",
+      "section": "late-yuan-founding",
+      "base": "jiangnan",
+      "label": { "zh-HK": "爭奪太湖", "zh-CN": "争夺太湖", "en": "Lake Tai" },
+      "era": { "zh-HK": "1354至1367年｜元末江南", "zh-CN": "1354至1367年｜元末江南", "en": "1354–1367 · Jiangnan under late Yuan" },
+      "title": { "zh-HK": "張士誠由高郵向哪裏擴張？", "zh-CN": "张士诚由高邮向哪里扩张？", "en": "Where did Zhang Shicheng expand from Gaoyou?" },
+      "reading": { "zh-HK": "先找運河旁的高郵，再渡過長江找平江。1356年張士誠控制平江，朱元璋取得集慶，後來改稱應天。兩人同在江南建立據點。", "zh-CN": "先找运河旁的高邮，再渡过长江找平江。1356年张士诚控制平江，朱元璋取得集庆，后来改称应天。两人同在江南建立据点。", "en": "Find Gaoyou on the canal, then look across the Yangzi for Pingjiang. In 1356 Zhang took Pingjiang and Zhu Yuanzhang captured Jiqing, later renamed Yingtian. Both had bases south of the river." },
+      "question": { "zh-HK": "朱元璋若由應天北伐，平江的張士誠能威脅哪一方？", "zh-CN": "朱元璋若由应天北伐，平江的张士诚能威胁哪一方？", "en": "If Zhu marched north from Yingtian, from which side could Zhang threaten his base?" },
+      "answer": { "zh-HK": "平江在應天東南。若主力北上，留守應天的軍隊仍要防備張士誠沿江南水陸交通線進攻。", "zh-CN": "平江在应天东南。若主力北上，留守应天的军队仍要防备张士诚沿江南水陆交通线进攻。", "en": "Pingjiang lay southeast of Yingtian. If the main army marched north, those left behind still had to guard against attack along the roads and waterways of Jiangnan." },
+      "reference": { "label": {"zh-HK": "《明史》〈張士誠傳〉", "zh-CN": "《明史》〈张士诚传〉", "en": "History of Ming, Biography of Zhang Shicheng"}, "url": "https://zh.wikisource.org/wiki/%E6%98%8E%E5%8F%B2/%E5%8D%B7123" },
+      "paths": [{ "type": "canal", "d": "M178 3 L179 16 L178 40 L179 52 L180 58 L214 87 L237 102 L259 121" }],
+      "points": [
+        { "type": "site", "x": 179, "y": 16, "dx": 12, "dy": 6, "label": {"zh-HK": "高郵", "zh-CN": "高邮", "en": "Gaoyou"} },
+        { "type": "site", "x": 134, "y": 67, "dx": -12, "dy": 6, "label": {"zh-HK": "應天", "zh-CN": "应天", "en": "Yingtian"} },
+        { "type": "battle", "x": 259, "y": 121, "dx": 12, "dy": 6, "label": {"zh-HK": "平江", "zh-CN": "平江", "en": "Pingjiang"} },
+        { "type": "site", "x": 223, "y": 152, "dx": 12, "dy": 6, "label": {"zh-HK": "湖州", "zh-CN": "湖州", "en": "Huzhou"} },
+        { "type": "water", "x": 212, "y": 110, "dx": 0, "dy": 18, "label": {"zh-HK": "太湖", "zh-CN": "太湖", "en": "Lake Tai"} },
+        { "type": "water", "x": 87, "y": 125, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ]
+    },
+    {
+      "id": "context-ming-autocracy",
+      "topicId": "ming-autocracy",
+      "section": "autocratic-measures",
+      "base": "canal",
+      "label": { "zh-HK": "燕軍南下", "zh-CN": "燕军南下", "en": "Yan advances" },
+      "era": { "zh-HK": "1399至1402年｜靖難之役", "zh-CN": "1399至1402年｜靖难之役", "en": "1399–1402 · Jingnan campaign" },
+      "title": { "zh-HK": "燕王為甚麼可以繞城南下？", "zh-CN": "燕王为什么可以绕城南下？", "en": "How could the Prince of Yan bypass cities?" },
+      "reading": { "zh-HK": "由北平往南找德州、濟南，再看長江南岸的南京。圖示幾處戰事和政治中心的位置。燕軍曾圍攻濟南不克，後來選擇直趨南京。", "zh-CN": "由北平往南找德州、济南，再看长江南岸的南京。图示几处战事和政治中心的位置。燕军曾围攻济南不克，后来选择直趋南京。", "en": "Look south from Beiping to Dezhou and Jinan, then Nanjing on the south bank of the Yangzi. These are selected centres. The Yan army failed to take Jinan in a siege and later made directly for Nanjing." },
+      "question": { "zh-HK": "繞過城鎮可節省甚麼，又會增加甚麼風險？", "zh-CN": "绕过城镇可节省什么，又会增加什么风险？", "en": "What might bypassing towns save, and what risk would it create?" },
+      "answer": { "zh-HK": "可少花時間攻城，讓南京守軍來不及準備。留在後方的敵軍卻可能截斷運糧和退路。", "zh-CN": "可少花时间攻城，让南京守军来不及准备。留在后方的敌军却可能截断运粮和退路。", "en": "Avoiding sieges could leave Nanjing less time to prepare. Enemy troops left behind could threaten supplies and retreat." },
+      "reference": { "label": {"zh-HK": "《明史》〈恭閔帝本紀〉", "zh-CN": "《明史》〈恭闵帝本纪〉", "en": "History of Ming, Annals of the Jianwen Emperor"}, "url": "https://zh.wikisource.org/wiki/%E6%98%8E%E5%8F%B2/%E5%8D%B74" },
+      "paths": [],
+      "points": [
+        { "type": "site", "x": 228, "y": 50, "dx": 12, "dy": 6, "label": {"zh-HK": "北平", "zh-CN": "北平", "en": "Beiping"} },
+        { "type": "battle", "x": 226, "y": 108, "dx": -12, "dy": 6, "label": {"zh-HK": "德州", "zh-CN": "德州", "en": "Dezhou"} },
+        { "type": "battle", "x": 240, "y": 127, "dx": 12, "dy": 6, "label": {"zh-HK": "濟南", "zh-CN": "济南", "en": "Jinan"} },
+        { "type": "capital", "x": 276, "y": 237, "dx": 12, "dy": 6, "label": {"zh-HK": "南京", "zh-CN": "南京", "en": "Nanjing"} },
+        { "type": "site", "x": 244, "y": 185, "dx": 12, "dy": 6, "label": {"zh-HK": "徐州", "zh-CN": "徐州", "en": "Xuzhou"} },
+        { "type": "water", "x": 233, "y": 271, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ]
+    },
+    {
       "topicId": "ming-rise-fall",
       "section": "wall-beijing",
       "base": "central",
@@ -442,6 +486,49 @@
         { "type": "site", "x": 268, "y": 145, "dx": 12, "dy": 6, "label": {"zh-HK": "南京", "zh-CN": "南京", "en": "Nanjing"} },
         { "type": "capital", "x": 240, "y": 41, "dx": 12, "dy": 6, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} },
         { "type": "water", "x": 153, "y": 183, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ]
+    },
+    {
+      "id": "focus-ming-rise-fall",
+      "topicId": "ming-rise-fall",
+      "section": "wall-beijing",
+      "base": "mingnorth",
+      "label": { "zh-HK": "京城屏障", "zh-CN": "京城屏障", "en": "Defending Beijing" },
+      "era": { "zh-HK": "1449與1550年｜北京北部", "zh-CN": "1449与1550年｜北京北部", "en": "1449 and 1550 · North of Beijing" },
+      "title": { "zh-HK": "北京面對的威脅是否每次都來自西北？", "zh-CN": "北京面对的威胁是否每次都来自西北？", "en": "Did threats to Beijing always come from the northwest?" },
+      "reading": { "zh-HK": "1449年英宗在土木堡被俘。看看它與居庸關、北京的位置。再找1550年俺答汗軍隊入境的古北口。兩次事件相隔一百零一年。", "zh-CN": "1449年英宗在土木堡被俘。看看它与居庸关、北京的位置。再找1550年俺答汗军队入境的古北口。两次事件相隔一百零一年。", "en": "Yingzong was captured at Tumu in 1449. Compare it with Juyong Pass and Beijing, then locate Gubeikou, used by Altan Khan’s army in 1550. The episodes were 101 years apart." },
+      "question": { "zh-HK": "如果只在居庸關駐重兵，會有甚麼弱點？", "zh-CN": "如果只在居庸关驻重兵，会有什么弱点？", "en": "What weakness would arise if most troops guarded only Juyong Pass?" },
+      "answer": { "zh-HK": "居庸關控制北京西北的一條要道，東北仍有其他山口。守軍需要偵察不同方向，並能在各段調動。", "zh-CN": "居庸关控制北京西北的一条要道，东北仍有其他山口。守军需要侦察不同方向，并能在各段调动。", "en": "Juyong controls a northwestern approach. Other passes lie northeast. Defenders needed reconnaissance in several directions and the ability to move troops between sectors." },
+      "reference": { "label": {"zh-HK": "《明史》〈于謙傳〉", "zh-CN": "《明史》〈于谦传〉", "en": "History of Ming, Biography of Yu Qian"}, "url": "https://zh.wikisource.org/wiki/%E6%98%8E%E5%8F%B2/%E5%8D%B7170" },
+      "paths": [],
+      "points": [
+        { "type": "capital", "x": 145, "y": 183, "dx": 12, "dy": 6, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} },
+        { "type": "battle", "x": 99, "y": 137, "dx": -12, "dy": 6, "label": {"zh-HK": "土木堡", "zh-CN": "土木堡", "en": "Tumu"} },
+        { "type": "site", "x": 125, "y": 146, "dx": 12, "dy": 6, "label": {"zh-HK": "居庸關", "zh-CN": "居庸关", "en": "Juyong"} },
+        { "type": "site", "x": 192, "y": 108, "dx": 12, "dy": 6, "label": {"zh-HK": "古北口", "zh-CN": "古北口", "en": "Gubeikou"} },
+        { "type": "site", "x": 53, "y": 115, "dx": 10, "dy": -10, "label": {"zh-HK": "宣府", "zh-CN": "宣府", "en": "Xuanfu"} },
+        { "type": "water", "x": 340, "y": 239, "dx": 0, "dy": 0, "label": {"zh-HK": "渤海", "zh-CN": "渤海", "en": "Bohai"} }
+      ]
+    },
+    {
+      "id": "context-ming-rise-fall",
+      "topicId": "ming-rise-fall",
+      "section": "wall-beijing",
+      "base": "taizhou",
+      "label": { "zh-HK": "浙江海防", "zh-CN": "浙江海防", "en": "Zhejiang coast" },
+      "era": { "zh-HK": "16世紀中葉｜台州一帶", "zh-CN": "16世纪中叶｜台州一带", "en": "Mid-sixteenth century · Taizhou" },
+      "title": { "zh-HK": "海岸線如何影響守軍部署？", "zh-CN": "海岸线如何影响守军部署？", "en": "How did the shape of the coast affect defence?" },
+      "reading": { "zh-HK": "台州府治在臨海，較靠內陸。桃渚和新河較近海岸，北面還有寧海。海灣和島嶼很多，沿海守軍要把消息傳給不同方向的援兵。", "zh-CN": "台州府治在临海，较靠内陆。桃渚和新河较近海岸，北面还有宁海。海湾和岛屿很多，沿海守军要把消息传给不同方向的援兵。", "en": "Linhai, the seat of Taizhou Prefecture, lay inland. Taozhu and Xinhe were closer to the coast, with Ninghai farther north. Bays and islands meant coastal troops needed to alert reinforcements in several directions." },
+      "question": { "zh-HK": "從現代岸線能否找出1561年船隻停靠的海灘？", "zh-CN": "从现代岸线能否找出1561年船只停靠的海滩？", "en": "Could a modern coastline identify the beach where ships landed in 1561?" },
+      "answer": { "zh-HK": "泥沙淤積和圍墾改變了岸線。地圖適合比較城鎮方向，要確認登岸點則須核對當時的方志和軍事紀錄。", "zh-CN": "泥沙淤积和围垦改变了岸线。地图适合比较城镇方向，要确认登岸点则须核对当时的方志和军事纪录。", "en": "Sedimentation and reclamation have altered the shore. Use the map to compare towns. Local gazetteers and military accounts would help identify landing places." },
+      "reference": { "label": {"zh-HK": "《明史》〈戚繼光傳〉", "zh-CN": "《明史》〈戚继光传〉", "en": "History of Ming, Biography of Qi Jiguang"}, "url": "https://zh.wikisource.org/wiki/%E6%98%8E%E5%8F%B2/%E5%8D%B7212" },
+      "paths": [],
+      "points": [
+        { "type": "site", "x": 162, "y": 160, "dx": -12, "dy": 6, "label": {"zh-HK": "臨海", "zh-CN": "临海", "en": "Linhai"} },
+        { "type": "site", "x": 228, "y": 159, "dx": 12, "dy": 6, "label": {"zh-HK": "桃渚", "zh-CN": "桃渚", "en": "Taozhu"} },
+        { "type": "site", "x": 211, "y": 214, "dx": 12, "dy": 6, "label": {"zh-HK": "新河", "zh-CN": "新河", "en": "Xinhe"} },
+        { "type": "site", "x": 208, "y": 96, "dx": 12, "dy": 6, "label": {"zh-HK": "寧海", "zh-CN": "宁海", "en": "Ninghai"} },
+        { "type": "water", "x": 315, "y": 237, "dx": 0, "dy": 10, "label": {"zh-HK": "東海", "zh-CN": "东海", "en": "East China Sea"} }
       ]
     }
   ],
@@ -506,6 +593,52 @@
         { "type": "site", "x": 119, "y": 114, "dx": 12, "dy": 6, "label": {"zh-HK": "廈門", "zh-CN": "厦门", "en": "Xiamen"} },
         { "type": "site", "x": 189, "y": 24, "dx": 12, "dy": 6, "label": {"zh-HK": "福州", "zh-CN": "福州", "en": "Fuzhou"} },
         { "type": "region", "x": 291, "y": 130, "dx": 0, "dy": 0, "label": {"zh-HK": "臺灣", "zh-CN": "台湾", "en": "Taiwan"} }
+      ]
+    },
+    {
+      "id": "focus-qing-multiethnic",
+      "topicId": "qing-multiethnic",
+      "section": "unification-golden",
+      "base": "threeprinces",
+      "label": { "zh-HK": "三藩之亂", "zh-CN": "三藩之乱", "en": "Three Feudatories" },
+      "era": { "zh-HK": "1673至1681年｜南方各省", "zh-CN": "1673至1681年｜南方各省", "en": "1673–1681 · Southern provinces" },
+      "title": { "zh-HK": "從雲南到湖南，戰火怎樣擴大？", "zh-CN": "从云南到湖南，战火怎样扩大？", "en": "How did fighting spread from Yunnan towards Hunan?" },
+      "reading": { "zh-HK": "在昆明找吳三桂起兵的基地，再看衡州和岳州。箭頭概括其軍隊由西南進入湖南的方向。廣州、福州分別是另兩藩的重要駐地。", "zh-CN": "在昆明找吴三桂起兵的基地，再看衡州和岳州。箭头概括其军队由西南进入湖南的方向。广州、福州分别是另两藩的重要驻地。", "en": "Start at Wu Sangui’s base in Kunming and locate Hengzhou and Yuezhou. The arrow shows the general advance from the southwest towards Hunan. Guangzhou and Fuzhou were major bases of the other two feudatories." },
+      "question": { "zh-HK": "三藩分處不同省份，對合作有甚麼影響？", "zh-CN": "三藩分处不同省份，对合作有什么影响？", "en": "How could the separation of the three bases affect cooperation?" },
+      "answer": { "zh-HK": "多地起兵能分散清軍，但相距遙遠也令傳令和互相增援更費時。各藩是否願意一致行動，要查考往來文書。", "zh-CN": "多地起兵能分散清军，但相距遥远也令传令和互相增援更费时。各藩是否愿意一致行动，要查考往来文书。", "en": "Several fronts could divide Qing forces. Distance also delayed messages and relief. Correspondence would help establish how willing the princes were to coordinate." },
+      "reference": { "label": {"zh-HK": "《清史稿》〈吳三桂傳〉", "zh-CN": "《清史稿》〈吴三桂传〉", "en": "Draft History of Qing, Biography of Wu Sangui"}, "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7474" },
+      "paths": [{ "type": "move", "d": "M56 176 L123 137 L177 114 L222 127" }],
+      "points": [
+        { "type": "site", "x": 50, "y": 179, "dx": 0, "dy": 28, "label": {"zh-HK": "昆明", "zh-CN": "昆明", "en": "Kunming"} },
+        { "type": "site", "x": 231, "y": 129, "dx": 12, "dy": 6, "label": {"zh-HK": "衡州", "zh-CN": "衡州", "en": "Hengzhou"} },
+        { "type": "site", "x": 241, "y": 63, "dx": 12, "dy": 6, "label": {"zh-HK": "岳州", "zh-CN": "岳州", "en": "Yuezhou"} },
+        { "type": "site", "x": 243, "y": 230, "dx": 12, "dy": 6, "label": {"zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou"} },
+        { "type": "site", "x": 354, "y": 151, "dx": 0, "dy": 28, "label": {"zh-HK": "福州", "zh-CN": "福州", "en": "Fuzhou"} },
+        { "type": "region", "x": 76, "y": 217, "dx": 0, "dy": 18, "label": {"zh-HK": "雲南", "zh-CN": "云南", "en": "Yunnan"} },
+        { "type": "region", "x": 198, "y": 89, "dx": 0, "dy": 0, "label": {"zh-HK": "湖南", "zh-CN": "湖南", "en": "Hunan"} }
+      ]
+    },
+    {
+      "id": "context-qing-multiethnic",
+      "topicId": "qing-multiethnic",
+      "section": "ethnic-policies",
+      "base": "plateau",
+      "label": { "zh-HK": "兩路入藏", "zh-CN": "两路入藏", "en": "Two approaches" },
+      "era": { "zh-HK": "1720年｜青海、四川和西藏", "zh-CN": "1720年｜青海、四川和西藏", "en": "1720 · Qinghai, Sichuan and Tibet" },
+      "title": { "zh-HK": "兩支隊伍怎樣從不同方向接近拉薩？", "zh-CN": "两支队伍怎样从不同方向接近拉萨？", "en": "How could two armies approach Lhasa from different directions?" },
+      "reading": { "zh-HK": "《清史稿》分別記載延信從青海、噶爾弼從四川進軍。從西寧和打箭爐（今康定）看向拉薩。箭頭表示兩個方向，沒有逐一標出山口和營站。", "zh-CN": "《清史稿》分别记载延信从青海、噶尔弼从四川进军。从西宁和打箭炉（今康定）看向拉萨。箭头表示两个方向，没有逐一标出山口和营站。", "en": "The Draft History of Qing records Yanxin advancing from Qinghai and Garbi from Sichuan. Look from Xining and Dajianlu, now Kangding, towards Lhasa. Arrows show approaches without plotting individual passes or camps." },
+      "question": { "zh-HK": "為甚麼不能只量兩條箭頭，便判斷哪支軍隊先到？", "zh-CN": "为什么不能只量两条箭头，便判断哪支军队先到？", "en": "Why can’t measuring the two arrows tell us which force arrived first?" },
+      "answer": { "zh-HK": "箭頭不計山路迂迴、積雪和河谷阻隔，也沒有交代出發日期和補給。要比較行程，還要查各軍的軍報。", "zh-CN": "箭头不计山路迂回、积雪和河谷阻隔，也没有交代出发日期和补给。要比较行程，还要查各军的军报。", "en": "The arrows leave out winding roads, snow and river valleys. They give no departure dates or supply details. Army reports would help compare journey times." },
+      "reference": { "label": {"zh-HK": "《清史稿》〈西藏傳〉", "zh-CN": "《清史稿》〈西藏传〉", "en": "Draft History of Qing, Account of Tibet"}, "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7525" },
+      "paths": [{ "type": "move", "d": "M281 63 L202 102 L139 174 L98 227" }, { "type": "move", "d": "M283 224 L231 224 L203 208 L145 228 L102 233" }],
+      "points": [
+        { "type": "site", "x": 287, "y": 60, "dx": 12, "dy": 6, "label": {"zh-HK": "西寧", "zh-CN": "西宁", "en": "Xining"} },
+        { "type": "site", "x": 290, "y": 224, "dx": 0, "dy": 28, "label": {"zh-HK": "打箭爐", "zh-CN": "打箭炉", "en": "Dajianlu"} },
+        { "type": "site", "x": 93, "y": 234, "dx": -12, "dy": 6, "label": {"zh-HK": "拉薩", "zh-CN": "拉萨", "en": "Lhasa"} },
+        { "type": "site", "x": 329, "y": 209, "dx": -10, "dy": -10, "label": {"zh-HK": "成都", "zh-CN": "成都", "en": "Chengdu"} },
+        { "type": "region", "x": 189, "y": 53, "dx": 0, "dy": 0, "label": {"zh-HK": "青海", "zh-CN": "青海", "en": "Qinghai"} },
+        { "type": "region", "x": 325, "y": 173, "dx": 0, "dy": 0, "label": {"zh-HK": "四川", "zh-CN": "四川", "en": "Sichuan"} },
+        { "type": "region", "x": 100, "y": 171, "dx": 0, "dy": 0, "label": {"zh-HK": "西藏", "zh-CN": "西藏", "en": "Tibet"} }
       ]
     },
     {
