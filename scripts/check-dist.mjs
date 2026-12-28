@@ -36,6 +36,11 @@ const quizzes = {
     ...JSON.parse(readFileSync('src/data/s3/quizzes.json', 'utf8')).sets,
   ],
 };
+const comics = [
+  ...JSON.parse(readFileSync('src/data/s1/comics.json', 'utf8')),
+  ...JSON.parse(readFileSync('src/data/s2/comics.json', 'utf8')),
+  ...JSON.parse(readFileSync('src/data/s3/comics.json', 'utf8')),
+];
 
 const localePrefixes = ['', 'zh-cn/', 'en/'];
 const courses = ['s4', 's5', 's6'].flatMap((grade) =>
@@ -67,6 +72,9 @@ for (const prefix of localePrefixes) {
     if (existsSync(file) && !readFileSync(file, 'utf8').includes(`href="${BASE}/${prefix}timeline/#event-`)) {
       fail(`profile has no timeline links at ${route}`);
     }
+    if (figure.portrait && existsSync(file) && !readFileSync(file, 'utf8').includes(`src="${BASE}/${figure.portrait.file}"`)) {
+      fail(`profile missing portrait at ${route}`);
+    }
   }
   for (const set of quizzes.sets) expected.push(`${prefix}revision/${set.id}/`);
 }
@@ -74,6 +82,60 @@ for (const prefix of localePrefixes) {
 for (const route of expected) {
   const file = join(DIST, route, 'index.html');
   if (!existsSync(file)) fail(`missing route ${BASE}/${route}`);
+}
+
+const localeMeta = [
+  ['', 'zh-HK'],
+  ['zh-cn/', 'zh-CN'],
+  ['en/', 'en'],
+];
+for (const figure of figures) {
+  if (!figure.portrait) continue;
+  const image = join(DIST, figure.portrait.file);
+  if (!existsSync(image) || !statSync(image).isFile()) fail(`missing built figure portrait ${figure.portrait.file}`);
+}
+
+for (const comic of comics) {
+  for (const panel of comic.panels) {
+    const image = join(DIST, panel.image);
+    if (!existsSync(image) || !statSync(image).isFile()) fail(`missing built comic image ${panel.image}`);
+  }
+  for (const [prefix, locale] of localeMeta) {
+    const route = `${prefix}${comic.grade}/${comic.periodId}/${comic.topicId}/`;
+    const file = join(DIST, route, 'index.html');
+    if (!existsSync(file)) {
+      fail(`missing comic lesson route ${BASE}/${route}`);
+      continue;
+    }
+    const html = readFileSync(file, 'utf8');
+    const text = html.replaceAll('&#39;', "'").replaceAll('&apos;', "'").replaceAll('&quot;', '"').replaceAll('&amp;', '&');
+    if (!html.includes(`id="comic-${comic.id}"`) || !text.includes(comic.title[locale])) {
+      fail(`${file} does not render comic ${comic.id}`);
+    }
+    for (const panel of comic.panels) {
+      const src = `${BASE}/${panel.image}`;
+      if (!html.includes(`src="${src}"`)) fail(`${file} missing comic image ${src}`);
+      if (!text.includes(panel.caption.title[locale]) || !text.includes(panel.narration[locale])) {
+        fail(`${file} missing ${locale} comic text for ${panel.id}`);
+      }
+      for (const plate of panel.nameplates ?? []) {
+        if (!plate.figureId) continue;
+        const href = `${BASE}/${prefix}figures/#person-${plate.figureId}`;
+        if (!html.includes(`href="${href}"`)) fail(`${file} missing nameplate link ${href}`);
+      }
+    }
+  }
+}
+
+for (const [prefix] of localeMeta) {
+  const directory = join(DIST, `${prefix}figures/index.html`);
+  if (!existsSync(directory)) continue;
+  const html = readFileSync(directory, 'utf8');
+  for (const figure of figures) {
+    if (!figure.portrait) continue;
+    if (!html.includes(`id="person-${figure.id}"`)) fail(`${directory} missing figure card ${figure.id}`);
+    if (!html.includes(`src="${BASE}/${figure.portrait.file}"`)) fail(`${directory} missing portrait ${figure.portrait.file}`);
+  }
 }
 
 const htmlFiles = walk(DIST).filter((path) => path.endsWith('.html'));

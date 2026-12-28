@@ -408,7 +408,13 @@
     "significance": { "zh-HK": "他控制東漢朝廷，逐步統一北方。赤壁之戰受挫後，孫權和劉備得以在南方維持勢力。", "zh-CN": "他控制东汉朝廷，逐步统一北方。赤壁之战受挫后，孙权和刘备得以在南方维持势力。", "en": "He took control of the Han court and united much of the north. Defeat at Red Cliffs left Sun Quan and Liu Bei with bases in the south." },
     "question": { "zh-HK": "他在北方佔優勢，為何到了長江邊便遇上困難？", "zh-CN": "他在北方占优势，为何到了长江边便遇上困难？", "en": "Why did an advantage in the north become harder to exploit at the Yangzi?" },
     "answer": { "zh-HK": "在平原上可以快速調動騎兵。渡江卻要船隻、水軍和穩定的補給，還要應付熟悉水道的對手。", "zh-CN": "在平原上可以快速调动骑兵。渡江却要船只、水军和稳定的补给，还要应付熟悉水道的对手。", "en": "Cavalry could move quickly on open plains. Crossing a major river called for boats, trained crews and reliable supplies against opponents familiar with the waterways." },
-    "noteAnchor": "three-kingdoms"
+    "noteAnchor": "three-kingdoms",
+    "portrait": {
+      "file": "images/figures/cao-cao.jpg",
+      "width": 480,
+      "height": 600,
+      "alt": { "zh-HK": "港漫畫像：曹操立於旗艦船頭，眺望長江。", "zh-CN": "港漫画像：曹操立于旗舰船头，眺望长江。", "en": "Comic portrait of Cao Cao on his flagship, looking out over the Yangzi." }
+    }
   },
   {
     "id": "liu-bei",
@@ -439,6 +445,48 @@
     "question": { "zh-HK": "孫權何時需要與劉備合作，何時又把他視為對手？", "zh-CN": "孙权何时需要与刘备合作，何时又把他视为对手？", "en": "When did Sun Quan need Liu Bei as an ally, and when did he see him as a rival?" },
     "answer": { "zh-HK": "曹操大軍南下時，兩人需要合力抵抗。曹軍退後，雙方都想掌握荊州的港口和水道，利益便出現衝突。", "zh-CN": "曹操大军南下时，两人需要合力抵抗。曹军退后，双方都想掌握荆州的港口和水道，利益便出现冲突。", "en": "Cao Cao’s advance south gave them a reason to unite. After Cao withdrew, both wanted the ports and waterways of Jing Province." },
     "noteAnchor": "three-kingdoms"
+  },
+  {
+    "id": "zhou-yu",
+    "periodId": "three-kingdoms-jin-nb",
+    "topicIds": ["wei-jin-division"],
+    "strand": "political",
+    "name": { "zh-HK": "周瑜", "zh-CN": "周瑜", "en": "Zhou Yu" },
+    "jyutping": "zau1 jyu4",
+    "pinyin": "zhōu yú",
+    "dates": { "zh-HK": "公元 175–210 年", "zh-CN": "公元 175–210 年", "en": "175–210 CE" },
+    "role": { "zh-HK": "孫吳都督，赤壁之戰主將", "zh-CN": "孙吴都督，赤壁之战主将", "en": "Wu commander who led the allied stand at Red Cliffs" },
+    "significance": { "zh-HK": "《三國志》記周瑜與程普為左右督。曹操南下時，周瑜主張抵抗，並與劉備聯軍在赤壁迎戰。他接納黃蓋的火攻之計，曹軍敗退後，孫權得以保住江東。", "zh-CN": "《三国志》记周瑜与程普为左右督。曹操南下时，周瑜主张抵抗，并与刘备联军在赤壁迎战。他接纳黄盖的火攻之计，曹军败退后，孙权得以保住江东。", "en": "The Records of the Three Kingdoms name Zhou Yu and Cheng Pu as the left and right commanders. When Cao Cao marched south, Zhou Yu urged resistance and fought with Liu Bei’s forces at Red Cliffs. He accepted Huang Gai’s fire attack, and after Cao Cao withdrew Sun Quan kept Jiangdong." },
+    "question": { "zh-HK": "周瑜為何能在兵力較少時仍主張迎戰曹操？", "zh-CN": "周瑜为何能在兵力较少时仍主张迎战曹操？", "en": "Why did Zhou Yu argue for battle even though Cao Cao had the larger army?" },
+    "answer": { "zh-HK": "曹軍遠來，不習水戰，又遇疾病。周瑜認為只要守住長江，並利用對方船陣的弱點，南方仍有機會取勝。", "zh-CN": "曹军远来，不习水战，又遇疾病。周瑜认为只要守住长江，并利用对方船阵的弱点，南方仍有机会取胜。", "en": "Cao Cao’s troops had marched far, were unused to river fighting and were hit by sickness. Zhou Yu judged that holding the Yangzi and striking the chained fleet still gave the south a chance." },
+    "noteAnchor": "three-kingdoms",
+    "portrait": {
+      "file": "images/figures/zhou-yu.jpg",
+      "width": 480,
+      "height": 600,
+      "alt": { "zh-HK": "港漫畫像：周瑜在南岸營帳內俯看長江地圖。", "zh-CN": "港漫画像：周瑜在南岸营帐内俯看长江地图。", "en": "Comic portrait of Zhou Yu studying a Yangzi map in the southern camp." }
+    }
+  },
+  {
+    "id": "huang-gai",
+    "periodId": "three-kingdoms-jin-nb",
+    "topicIds": ["wei-jin-division"],
+    "strand": "political",
+    "name": { "zh-HK": "黃蓋", "zh-CN": "黄盖", "en": "Huang Gai" },
+    "jyutping": "wong4 goi3",
+    "pinyin": "huáng gài",
+    "dates": { "zh-HK": "生卒年不詳 · 赤壁之戰時已為東吳老將", "zh-CN": "生卒年不详 · 赤壁之战时已为东吴老将", "en": "Dates uncertain · veteran Wu general at Red Cliffs" },
+    "role": { "zh-HK": "東吳老將，獻詐降火攻之計", "zh-CN": "东吴老将，献诈降火攻之计", "en": "Veteran Wu general who proposed the feigned surrender and fire attack" },
+    "significance": { "zh-HK": "黃蓋先後事孫堅、孫策與孫權。《三國志》記他見曹軍船艦首尾相接，向周瑜提出可用火攻。他準備蒙衝鬥艦，載薪草膏油，並預備走舸；又先寫信詐降，待船靠近曹營時縱火。", "zh-CN": "黄盖先后事孙坚、孙策与孙权。《三国志》记他见曹军船舰首尾相接，向周瑜提出可用火攻。他准备蒙冲斗舰，载薪草膏油，并预备走舸；又先写信诈降，待船靠近曹营时纵火。", "en": "Huang Gai served Sun Jian, Sun Ce and Sun Quan. The Records of the Three Kingdoms say that, seeing Cao Cao’s ships linked bow to stern, he told Zhou Yu the fleet could be burned. He prepared warships loaded with reeds and oil, kept escape boats ready, sent a letter feigning surrender, and set the ships alight as they closed on Cao Cao’s camp." },
+    "question": { "zh-HK": "黃蓋的詐降為何能接近曹軍船陣？", "zh-CN": "黄盖的诈降为何能接近曹军船阵？", "en": "Why could Huang Gai’s feigned surrender bring the fire ships close to Cao Cao’s fleet?" },
+    "answer": { "zh-HK": "曹軍若相信來船投降，便不會及早攔截。船艦首尾相連，一旦起火便難以分散，火勢容易延燒。", "zh-CN": "曹军若相信来船投降，便不会及早拦截。船舰首尾相连，一旦起火便难以分散，火势容易延烧。", "en": "If Cao Cao’s men believed the ships were surrendering, they would not stop them early. Once the chained vessels caught fire, they could not scatter, so the flames spread quickly." },
+    "noteAnchor": "three-kingdoms",
+    "portrait": {
+      "file": "images/figures/huang-gai.jpg",
+      "width": 480,
+      "height": 600,
+      "alt": { "zh-HK": "港漫畫像：老將黃蓋在營帳內按着長江地圖。", "zh-CN": "港漫画像：老将黄盖在营帐内按着长江地图。", "en": "Comic portrait of veteran general Huang Gai leaning over a Yangzi map in the camp." }
+    }
   },
   {
     "id": "zhuge-liang",

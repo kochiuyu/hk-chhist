@@ -1,0 +1,308 @@
+---
+import { allFigures, uiText } from '../lib/data';
+import { localeHref } from '../lib/i18n';
+import type { ComicLayout, ComicSeries, Locale } from '../lib/types';
+
+interface Props {
+  comic: ComicSeries;
+  locale: Locale;
+}
+
+const { comic, locale } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const figures = new Map(allFigures.map((figure) => [figure.id, figure]));
+const script = locale === 'en' ? 'english' : 'chinese';
+const panelLabel = (n: number) => uiText('comicPanel', locale).replace('{n}', String(n));
+
+function layoutOf(panel: ComicSeries['panels'][number]): ComicLayout {
+  return panel.layout[script];
+}
+
+function boxStyle(place?: { x: number; y: number; w?: number }) {
+  if (!place) return undefined;
+  const width = place.w != null ? `max-width:${place.w}%;` : '';
+  return `left:${place.x}%;top:${place.y}%;${width}`;
+}
+---
+
+<section class="comic-strip" id={`comic-${comic.id}`} data-comic={comic.id} data-overlays="on" aria-labelledby={`comic-${comic.id}-title`}>
+  <header class="comic-head">
+    <p class="kicker">{uiText('comicStrip', locale)}</p>
+    <h3 id={`comic-${comic.id}-title`}>{comic.title[locale]}</h3>
+    {comic.lead && <p class="lead">{comic.lead[locale]}</p>}
+    <div class="comic-tools no-print">
+      <button
+        type="button"
+        class="secondary"
+        data-comic-toggle
+        data-hide={uiText('comicHideOverlays', locale)}
+        data-show={uiText('comicShowOverlays', locale)}
+        aria-pressed="true"
+      >
+        {uiText('comicHideOverlays', locale)}
+      </button>
+    </div>
+  </header>
+
+  <ol class="comic-panels">
+    {comic.panels.map((panel, index) => {
+      const layout = layoutOf(panel);
+      const src = `${base}${panel.image}`;
+      return (
+        <li>
+          <figure class="comic-panel" id={`comic-${comic.id}-${panel.id}`}>
+            <div class="stage">
+              <img
+                src={src}
+                width={panel.width}
+                height={panel.height}
+                alt={panel.alt[locale]}
+                loading={index === 0 ? 'eager' : 'lazy'}
+              />
+              <div class="overlays">
+                {panel.narration && layout.narration && (
+                  <p class="narration" style={boxStyle(layout.narration)}>{panel.narration[locale]}</p>
+                )}
+                {panel.bubbles?.map((bubble, bubbleIndex) => {
+                  const place = layout.bubbles?.[bubbleIndex];
+                  if (!place) return null;
+                  const line = bubble.text[locale];
+                  const cut = locale !== 'en' && place.breakAt ? place.breakAt : 0;
+                  return (
+                    <div
+                      class:list={['bubble', locale === 'en' ? 'bubble-en' : 'bubble-zh', cut > 0 && 'bubble-split']}
+                      data-tail={place.tail}
+                      style={boxStyle(place)}
+                    >
+                      <p>{cut > 0 && cut < line.length ? <>{line.slice(0, cut)}<br />{line.slice(cut)}</> : line}</p>
+                      <svg class="tail" viewBox="0 0 22 16" aria-hidden="true">
+                        <path d="M1 1.2 20.2 8 1 14.8Z" />
+                      </svg>
+                    </div>
+                  );
+                })}
+                {panel.nameplates?.map((plate, plateIndex) => {
+                  const place = layout.nameplates?.[plateIndex];
+                  if (!place) return null;
+                  const figure = plate.figureId ? figures.get(plate.figureId) : undefined;
+                  const href = figure ? `${localeHref(locale, 'figures', base)}#person-${figure.id}` : undefined;
+                  const inner = locale === 'en' ? (
+                    <>
+                      <span class="name">{plate.name[locale]}</span>
+                      <span class="role">{plate.role[locale]}</span>
+                    </>
+                  ) : (
+                    <>
+                      <span class="role">{plate.role[locale]}</span>
+                      <span class="name">{plate.name[locale]}</span>
+                    </>
+                  );
+                  return href ? (
+                    <a class:list={['nameplate', locale === 'en' ? 'plate-en' : 'plate-zh']} href={href} style={boxStyle(place)}>
+                      {inner}
+                    </a>
+                  ) : (
+                    <p class:list={['nameplate', locale === 'en' ? 'plate-en' : 'plate-zh']} style={boxStyle(place)}>
+                      {inner}
+                    </p>
+                  );
+                })}
+              </div>
+            </div>
+            <div class="comic-script">
+              <p><b>{uiText('comicNarration', locale)}</b>{panel.narration[locale]}</p>
+              {panel.bubbles?.map((bubble) => <p>{bubble.text[locale]}</p>)}
+            </div>
+            <figcaption class="caption-bar">
+              <span class="panel-badge">{panelLabel(index + 1)}</span>
+              <p>
+                <strong>{panel.caption.title[locale]}</strong>
+                {locale === 'en' ? ': ' : '：'}
+                {panel.caption.text[locale]}
+              </p>
+            </figcaption>
+          </figure>
+        </li>
+      );
+    })}
+  </ol>
+</section>
+
+<script>
+  const strips = document.querySelectorAll<HTMLElement>('[data-comic]');
+  for (const strip of strips) {
+    const button = strip.querySelector<HTMLButtonElement>('[data-comic-toggle]');
+    if (!button) continue;
+    const hide = button.dataset.hide ?? '';
+    const show = button.dataset.show ?? hide;
+    const apply = (on: boolean) => {
+      strip.dataset.overlays = on ? 'on' : 'off';
+      button.setAttribute('aria-pressed', String(on));
+      button.textContent = on ? hide : show;
+    };
+    button.addEventListener('click', () => {
+      strip.dataset.userOverlays = '1';
+      apply(strip.dataset.overlays !== 'on');
+    });
+    const narrow = matchMedia('(max-width: 40rem)');
+    const syncNarrow = () => {
+      if (strip.dataset.userOverlays === '1') return;
+      apply(!narrow.matches);
+    };
+    syncNarrow();
+    narrow.addEventListener('change', syncNarrow);
+  }
+</script>
+
+<style>
+  .comic-strip {
+    margin: 1.8rem 0 2.2rem;
+    padding-top: 0.7rem;
+    border-block: 2px solid var(--teal);
+    scroll-margin-top: 1rem;
+  }
+  .kicker { color: var(--brick); font: 700 0.9rem var(--sans); letter-spacing: 0.05em; margin: 0; }
+  .comic-head h3 { color: var(--teal); font: bold 1.35rem/1.4 var(--serif); margin: 0.25rem 0 0.55rem; }
+  .lead { max-width: var(--measure); margin: 0 0 0.8rem; }
+  .comic-tools { margin: 0 0 1rem; }
+  .comic-tools button { min-height: 44px; }
+  .comic-panels { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.4rem; }
+  .comic-panel { margin: 0; }
+  .stage {
+    position: relative;
+    container-type: inline-size;
+    border: 3px solid #1a1814;
+    background: #1a1814;
+    box-shadow: 4px 4px 0 #1a1814;
+  }
+  .stage img { display: block; width: 100%; height: auto; }
+  .overlays { position: absolute; inset: 0; pointer-events: none; font-size: clamp(0.72rem, 2.35cqw, 1.02rem); }
+  .narration, .bubble, .nameplate { position: absolute; z-index: 1; }
+  .narration {
+    margin: 0;
+    padding: 0.45em 0.7em;
+    background: linear-gradient(#fffaf0, #f5e6c8);
+    border: 2.5px solid #1a1814;
+    box-shadow: 3px 3px 0 #1a1814;
+    color: #1a1814;
+    font-weight: 700;
+    line-height: 1.35;
+  }
+  .bubble {
+    margin: 0;
+    background: #fff;
+    border: 2.5px solid #1a1814;
+    color: #1a1814;
+    box-shadow: 2px 2px 0 #1a181488;
+  }
+  .bubble p { margin: 0; font-weight: 700; }
+  .bubble-zh {
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+    border-radius: 50%;
+    padding: 0.85em 0.55em;
+    letter-spacing: 0.08em;
+    line-height: 1.15;
+  }
+  .bubble-zh.bubble-split {
+    border-radius: 1.5em;
+    padding: 0.7em 0.62em;
+  }
+  .bubble-en {
+    border-radius: 999px;
+    padding: 0.7em 1.05em;
+    text-align: center;
+    line-height: 1.25;
+  }
+  .bubble-en p { text-transform: uppercase; letter-spacing: 0.02em; }
+  .tail {
+    position: absolute;
+    width: 1.15em;
+    height: 0.85em;
+    overflow: visible;
+    fill: #fff;
+    stroke: #1a1814;
+    stroke-width: 2.2;
+    stroke-linejoin: round;
+  }
+  .bubble[data-tail="left"] .tail { left: -0.85em; top: 42%; transform: scaleX(-1); }
+  .bubble[data-tail="right"] .tail { right: -0.85em; top: 42%; }
+  .bubble[data-tail="top"] .tail { top: -0.7em; left: 42%; transform: rotate(-90deg); }
+  .bubble[data-tail="bottom"] .tail { bottom: -0.7em; left: 38%; transform: rotate(90deg); }
+  .nameplate {
+    pointer-events: auto;
+    display: grid;
+    justify-items: center;
+    gap: 0.15em;
+    margin: 0;
+    padding: 0.4em 0.35em;
+    background: #1a1814;
+    color: #f6e7c1;
+    border: 2px solid #c4a15a;
+    box-shadow: 3px 3px 0 #1a1814;
+    text-decoration: none;
+    line-height: 1.15;
+  }
+  a.nameplate:hover, a.nameplate:focus-visible { color: #fff8e4; }
+  .plate-zh {
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+    min-height: 6.4em;
+  }
+  .plate-zh .role { color: #e2b15a; font-size: 0.72em; letter-spacing: 0.12em; }
+  .plate-zh .name { font-size: 1.15em; font-weight: 800; letter-spacing: 0.18em; }
+  .plate-en {
+    writing-mode: horizontal-tb;
+    padding: 0.35em 0.55em;
+    min-width: 6.5em;
+  }
+  .plate-en .name { font-size: 0.92em; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
+  .plate-en .role { color: #e2b15a; font-size: 0.72em; border-top: 1px solid #c4a15a; padding-top: 0.15em; width: 100%; text-align: center; }
+  .comic-script { display: none; margin: 0.7rem 0 0; padding: 0.7rem 0.85rem; background: var(--sheet); border: 1px solid var(--line); }
+  .comic-script p { margin: 0.25rem 0; }
+  .comic-strip[data-overlays="off"] .overlays { display: none; }
+  .comic-strip[data-overlays="off"] .comic-script { display: block; }
+  .caption-bar {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 0.7rem;
+    align-items: start;
+    margin: 0;
+    padding: 0.7rem 0.85rem;
+    background: #fffdf8;
+    border: 2px solid #1a1814;
+    border-top: 0;
+  }
+  .panel-badge {
+    display: inline-flex;
+    align-items: center;
+    min-height: 1.7rem;
+    padding: 0.15rem 0.5rem;
+    background: #7a2e24;
+    color: #fffdf8;
+    font-weight: 800;
+    font-size: 0.86rem;
+    white-space: nowrap;
+  }
+  :global(html[lang="en"]) .panel-badge { background: #0e3d4a; }
+  .caption-bar p { margin: 0; line-height: 1.5; }
+  .caption-bar strong { color: #7a2e24; }
+  :global(html[lang="en"]) .caption-bar strong { color: #0e3d4a; }
+  @container (max-width: 28rem) {
+    .overlays { font-size: clamp(0.62rem, 2.9cqw, 0.78rem); }
+    .narration { padding: 0.32em 0.45em; }
+    .bubble-en { padding: 0.48em 0.7em; }
+    .bubble-zh { padding: 0.7em 0.42em; }
+  }
+  @media (max-width: 40rem) {
+    .caption-bar { grid-template-columns: 1fr; gap: 0.4rem; }
+    .comic-strip:not([data-user-overlays="1"]) .overlays { display: none; }
+    .comic-strip:not([data-user-overlays="1"]) .comic-script { display: block; }
+  }
+  @media print {
+    .comic-strip { break-inside: auto; }
+    .comic-panel { break-inside: avoid; }
+    .comic-tools { display: none; }
+    .overlays { font-size: 8.5pt; }
+  }
+</style>

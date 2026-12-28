@@ -1,7 +1,7 @@
 ---
 import { localeHref } from '../lib/i18n';
 import {
-  figuresForEvent, allGlossary, allQuestions, getPeriod, lessonLabel, mapKey, periodLabel,
+  figuresForEvent, allGlossary, allQuestions, comicsByEvent, getPeriod, lessonLabel, mapKey, periodLabel,
   periodPath, studyMaps, timelineLevels, topicPath, uiText, getPeriodContent,
 } from '../lib/data';
 import type { Locale, TimelineEvent } from '../lib/types';
@@ -31,7 +31,8 @@ function resources(event: TimelineEvent) {
   }) ?? sources.find((q) => q.noteAnchor === noteAnchor) ?? sources[0];
   const figures = figuresForEvent(event);
   const terms = allGlossary.filter((t) => t.topicIds.includes(topicId) && text.includes(t.term['zh-HK']));
-  return { lesson, map, source, figures, terms };
+  const comic = comicsByEvent.get(event.id);
+  return { lesson, map, source, figures, terms, comic };
 }
 ---
 
@@ -40,7 +41,7 @@ function resources(event: TimelineEvent) {
   <StudyFilters locale={locale} kind="timeline" count={events.length} periodOnly={periodOnly} />
   <ol class="timeline">
     {events.map((event) => {
-      const { lesson, map, source, figures, terms } = resources(event);
+      const { lesson, map, source, figures, terms, comic } = resources(event);
       const period = getPeriod(event.periodId);
       return (
         <li id={`event-${event.id}`} data-item data-grade={period.grade} data-period={event.periodId}
@@ -78,6 +79,7 @@ function resources(event: TimelineEvent) {
                 </a>
                 <a href={`${lesson}#${source.id}`} title={source.source?.citation[locale]}>{uiText('lessonSource', locale)}</a>
                 <a href={`${lesson}#self-check`}>{uiText('topicQuiz', locale)}</a>
+                {comic && <a href={`${lesson}#comic-${comic.id}`}>{uiText('comicLink', locale)} · {comic.title[locale]}</a>}
               </div>
             </div>
           </details>

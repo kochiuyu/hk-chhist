@@ -10,12 +10,13 @@ import Crumbs from '../components/Crumbs.astro';
 import SectionDates from '../components/SectionDates.astro';
 import AnnotatedPhoto from '../components/AnnotatedPhoto.astro';
 import LessonVisual from '../components/LessonVisual.astro';
+import ComicStrip from '../components/ComicStrip.astro';
 import StudyTable from '../components/StudyTable.astro';
 import QuizBlock from '../components/QuizBlock.astro';
 import { localeHref } from '../lib/i18n';
 import {
   getPeriod, getPeriodContent, mapKey, studyMaps, getQuizSet, getTopicContent, getTopic, lessonLabel, periodLabel, periodsByGrade,
-  questionsForSet, allFigures, allGlossary, allTimeline, topicQuizId, tablesByTopic, visualsByTopic, uiText,
+  questionsForSet, allFigures, allGlossary, allTimeline, topicQuizId, tablesByTopic, visualsByTopic, comicsByTopic, uiText,
 } from '../lib/data';
 import type { Locale } from '../lib/types';
 
@@ -36,6 +37,7 @@ const glossaryHref = localeHref(locale, 'glossary', base);
 const termIds = new Set(content.sections.flatMap((section) => Object.keys(section.terms)));
 const terms = allGlossary.filter((term) => termIds.has(term.id));
 const visual = visualsByTopic.get(topicId);
+const comics = comicsByTopic.get(topicId) ?? [];
 const maps = studyMaps[getPeriodContent(periodId).mapId].filter((map) => map.topicId === topicId);
 const table = tablesByTopic.get(topicId);
 const quiz = getQuizSet(topicQuizId(topicId));
@@ -87,6 +89,9 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
       </details>
       <div class="links shortcuts">
         {visual && <a href={`#visual-${topicId}`}>{uiText('visualStudy', locale)} ↓</a>}
+        {comics.map((comic) => (
+          <a href={`#comic-${comic.id}`}>{comic.title[locale]} ↓</a>
+        ))}
         <a href="#photos">{uiText('photoGallery', locale)} ↓</a>
         {maps.map((map) => (
           <a class="map-link" href={`${periodHref}#map-${mapKey(map)}`} title={map.title[locale]}>
@@ -144,6 +149,9 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
               {section.explanation.paragraphs.map((paragraph) => <p>{paragraph[locale]}</p>)}
             </div>
             {visual?.section === section.id && <LessonVisual {visual} {locale} />}
+            {comics.filter((comic) => comic.section === section.id).map((comic) => (
+              <ComicStrip {comic} {locale} />
+            ))}
             <div class="case-study">
               <h4 id={`case-${section.id}`}>{section.caseStudy.title[locale]}</h4>
               {section.caseStudy.paragraphs.map((paragraph) => <p>{paragraph[locale]}</p>)}

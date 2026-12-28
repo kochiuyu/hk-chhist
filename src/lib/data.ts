@@ -2,6 +2,9 @@ import { compareDates } from './chronology.mjs';
 import s1Visuals from '../data/s1/visuals.json';
 import s2Visuals from '../data/s2/visuals.json';
 import s3Visuals from '../data/s3/visuals.json';
+import s1Comics from '../data/s1/comics.json';
+import s2Comics from '../data/s2/comics.json';
+import s3Comics from '../data/s3/comics.json';
 import s1Maps from '../data/s1/maps.json';
 import s2Maps from '../data/s2/maps.json';
 import s3Maps from '../data/s3/maps.json';
@@ -36,6 +39,7 @@ import type {
   GlossaryTerm,
   GradeId,
   Locale,
+  ComicSeries,
   LessonTable,
   LessonVisual,
   PeriodContent,
@@ -52,6 +56,19 @@ export const ui = uiJson as Record<string, Record<Locale, string>>;
 
 const visuals = [...s1Visuals, ...s2Visuals, ...s3Visuals] as LessonVisual[];
 export const visualsByTopic = new Map(visuals.map((visual) => [visual.topicId, visual]));
+export const allComics = [...s1Comics, ...s2Comics, ...s3Comics] as ComicSeries[];
+export const comicsByTopic = new Map<string, ComicSeries[]>();
+for (const comic of allComics) {
+  const list = comicsByTopic.get(comic.topicId) ?? [];
+  list.push(comic);
+  comicsByTopic.set(comic.topicId, list);
+}
+export const comicsByEvent = new Map(
+  allComics.filter((comic) => comic.timelineEventId).map((comic) => [comic.timelineEventId!, comic]),
+);
+export function comicsForFigure(figureId: string) {
+  return allComics.filter((comic) => comic.panels.some((panel) => panel.nameplates?.some((plate) => plate.figureId === figureId)));
+}
 const tables: LessonTable[] = [...s1Tables, ...s2Tables, ...s3Tables];
 export const tablesByTopic = new Map(tables.map((table) => [table.topicId, table]));
 export const studyMaps = { ...s1Maps, ...s2Maps, ...s3Maps } as Record<string, StudyMap[]>;

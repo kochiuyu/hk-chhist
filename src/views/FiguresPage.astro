@@ -1,10 +1,11 @@
 ---
 import Pronunciation from '../components/Pronunciation.astro';
+import FigurePortrait from '../components/FigurePortrait.astro';
 import StudyFilters from '../components/StudyFilters.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
-import { getPeriod, periodLabel, pronunciationSearch, allFigures, uiText } from '../lib/data';
+import { getPeriod, periodLabel, pronunciationSearch, allFigures, comicsForFigure, topicPath, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
@@ -27,6 +28,7 @@ const base = import.meta.env.BASE_URL;
             pronunciationSearch(figure),
           ].join(' ')}>
           <p class="kicker">{periodLabel(getPeriod(figure.periodId), locale)}</p>
+          <FigurePortrait {figure} {locale} />
           <div data-memory id={`name-${figure.id}`}>
             <h2>
               {figure.name[locale]}
@@ -39,6 +41,9 @@ const base = import.meta.env.BASE_URL;
           <p>{figure.significance[locale]}</p>
           {figure.extended && <span class="badge ext">{uiText('extended', locale)}</span>}
           <a class="more no-print" aria-describedby={`role-${figure.id}`} href={localeHref(locale, `figures/${figure.id}`, base)}>{uiText('profile', locale)} →</a>
+          {comicsForFigure(figure.id).map((comic) => (
+            <a class="more no-print" href={`${localeHref(locale, topicPath(comic.periodId, comic.topicId), base)}#comic-${comic.id}`}>{uiText('comicLink', locale)} · {comic.title[locale]} →</a>
+          ))}
         </li>
       ))}
     </ul>
@@ -48,4 +53,5 @@ const base = import.meta.env.BASE_URL;
 
 <style>
   .date { font-weight: 600; color: var(--brick); }
+  .directory { align-items: start; }
 </style>

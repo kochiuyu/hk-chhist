@@ -1,0 +1,297 @@
+[
+  {
+    "id": "chibi-red-cliffs",
+    "grade": "s1",
+    "periodId": "three-kingdoms-jin-nb",
+    "topicId": "wei-jin-division",
+    "section": "three-kingdoms",
+    "timelineEventId": "red-cliffs-208",
+    "title": {
+      "zh-HK": "赤壁火攻（公元 208 年）",
+      "zh-CN": "赤壁火攻（公元 208 年）",
+      "en": "Fire Attack at Red Cliffs (208 CE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，按事件次序重溫曹軍連船、黃蓋獻策、東南風火攻與曹軍北撤。圖中對白是溫習用的敘事，並非當時的原始紀錄。",
+      "zh-CN": "五格港漫，按事件次序重温曹军连船、黄盖献策、东南风火攻与曹军北撤。图中对白是温习用的叙事，并非当时的原始记录。",
+      "en": "Five comic panels retell the chained fleet, Huang Gai’s plan, the southeast-wind fire attack and Cao Cao’s retreat. The dialogue is a study narrative, not a contemporary record."
+    },
+    "panels": [
+      {
+        "id": "chained-fleet",
+        "image": "images/comics/chibi/chibi-01-chained-fleet.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "曹操立於旗艦船頭，眺望長江上以鐵鎖相連的北方船隊。",
+          "zh-CN": "曹操立于旗舰船头，眺望长江上以铁锁相连的北方船队。",
+          "en": "Cao Cao stands on his flagship and surveys the chained northern fleet on the Yangzi."
+        },
+        "narration": {
+          "zh-HK": "公元 208 年冬，曹操率北方大軍南下長江。",
+          "zh-CN": "公元 208 年冬，曹操率北方大军南下长江。",
+          "en": "Winter 208 CE: Cao Cao's northern fleet reaches the Yangtze."
+        },
+        "nameplates": [
+          {
+            "figureId": "cao-cao",
+            "name": { "zh-HK": "曹操", "zh-CN": "曹操", "en": "Cao Cao" },
+            "role": { "zh-HK": "北方丞相", "zh-CN": "北方丞相", "en": "Northern Chancellor" }
+          }
+        ],
+        "bubbles": [
+          {
+            "speaker": "cao-cao",
+            "text": {
+              "zh-HK": "鐵鎖連船，士卒便不畏風浪！",
+              "zh-CN": "铁锁连船，士卒便不畏风浪！",
+              "en": "Chain the ships together—the waves won't slow us!"
+            }
+          }
+        ],
+        "caption": {
+          "title": { "zh-HK": "曹軍連船", "zh-CN": "曹军连船", "en": "Chained Northern Fleet" },
+          "text": {
+            "zh-HK": "曹操率北方大軍南下，因士卒不習水戰，將戰船首尾以鐵鎖相連以減晃動。",
+            "zh-CN": "曹操率北方大军南下，因士卒不习水战，将战船首尾以铁锁相连以减晃动。",
+            "en": "Heading south with troops unaccustomed to river warfare, Cao Cao chains his warships bow-to-stern to steady them against the Yangtze waves."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": { "x": 48, "y": 3.2, "w": 48 },
+            "nameplates": [{ "x": 2.2, "y": 62 }],
+            "bubbles": [{ "x": 49, "y": 23, "w": 18, "tail": "left", "breakAt": 5 }]
+          },
+          "english": {
+            "narration": { "x": 47, "y": 3.2, "w": 49 },
+            "nameplates": [{ "x": 2.2, "y": 78 }],
+            "bubbles": [{ "x": 52, "y": 28, "w": 34, "tail": "left" }]
+          }
+        }
+      },
+      {
+        "id": "huanggai-plan",
+        "image": "images/comics/chibi/chibi-02-huanggai-plan.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "周瑜與老將黃蓋在南岸營帳內，俯看長江地圖商議破敵。",
+          "zh-CN": "周瑜与老将黄盖在南岸营帐内，俯看长江地图商议破敌。",
+          "en": "Zhou Yu and veteran general Huang Gai plan over a Yangzi map in the southern camp."
+        },
+        "narration": {
+          "zh-HK": "南岸大營，周瑜與老將黃蓋商議破敵之策。",
+          "zh-CN": "南岸大营，周瑜与老将黄盖商议破敌之策。",
+          "en": "Southern camp: Zhou Yu and veteran general Huang Gai plan their counterstrike."
+        },
+        "nameplates": [
+          {
+            "figureId": "zhou-yu",
+            "name": { "zh-HK": "周瑜", "zh-CN": "周瑜", "en": "Zhou Yu" },
+            "role": { "zh-HK": "孫吳都督", "zh-CN": "孙吴都督", "en": "Wu Commander" }
+          },
+          {
+            "figureId": "huang-gai",
+            "name": { "zh-HK": "黃蓋", "zh-CN": "黄盖", "en": "Huang Gai" },
+            "role": { "zh-HK": "東吳老將", "zh-CN": "东吴老将", "en": "Veteran General" }
+          }
+        ],
+        "bubbles": [
+          {
+            "speaker": "huang-gai",
+            "text": {
+              "zh-HK": "曹船相連，正好詐降火攻！",
+              "zh-CN": "曹船相连，正好诈降火攻！",
+              "en": "Their ships are chained—let me feign surrender and strike with fire!"
+            }
+          },
+          {
+            "speaker": "zhou-yu",
+            "text": {
+              "zh-HK": "妙計！全賴老將軍！",
+              "zh-CN": "妙计！全赖老将军！",
+              "en": "Brilliant! This battle rests with you!"
+            }
+          }
+        ],
+        "caption": {
+          "title": { "zh-HK": "黃蓋獻策", "zh-CN": "黄盖献策", "en": "Huang Gai's Plan" },
+          "text": {
+            "zh-HK": "針對曹軍戰船首尾相連的弱點，老將黃蓋向周瑜提出詐降與火攻之計。",
+            "zh-CN": "针对曹军战船首尾相连的弱点，老将黄盖向周瑜提出诈降与火攻之计。",
+            "en": "Spotting the weakness of Cao Cao's chained fleet, veteran general Huang Gai proposes a fake surrender and fire-ship attack to Zhou Yu."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": { "x": 2, "y": 2.4, "w": 38 },
+            "nameplates": [{ "x": 1.8, "y": 46 }, { "x": 90.2, "y": 44 }],
+            "bubbles": [
+              { "x": 41.5, "y": 5.5, "w": 15, "tail": "right" },
+              { "x": 29.5, "y": 27, "w": 12, "tail": "left" }
+            ]
+          },
+          "english": {
+            "narration": { "x": 2, "y": 2.4, "w": 30 },
+            "nameplates": [{ "x": 2, "y": 62 }, { "x": 78, "y": 58 }],
+            "bubbles": [
+              { "x": 36, "y": 2.4, "w": 32, "tail": "right" },
+              { "x": 36, "y": 40, "w": 28, "tail": "left" }
+            ]
+          }
+        }
+      },
+      {
+        "id": "fire-ships-advance",
+        "image": "images/comics/chibi/chibi-03-fire-ships-advance.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "黃蓋在先鋒船船頭高舉火把，十艘裝滿乾柴與油脂的戰船乘東南風北上，船尾拖着小艇。",
+          "zh-CN": "黄盖在先锋船船头高举火把，十艘装满干柴与油脂的战船乘东南风北上，船尾拖着小艇。",
+          "en": "Huang Gai raises a torch at the prow as ten reed-and-oil vanguard ships surge north under a southeast wind, towing escape skiffs."
+        },
+        "narration": {
+          "zh-HK": "是夜東南風起，十艘裝滿乾柴油脂的先鋒船疾駛北岸。",
+          "zh-CN": "是夜东南风起，十艘装满干柴油脂的先锋船疾驶北岸。",
+          "en": "That night a southeast wind rises; ten reed-and-oil vanguard ships race north."
+        },
+        "nameplates": [
+          {
+            "figureId": "huang-gai",
+            "name": { "zh-HK": "黃蓋", "zh-CN": "黄盖", "en": "Huang Gai" },
+            "role": { "zh-HK": "東吳先鋒", "zh-CN": "东吴先锋", "en": "Vanguard" }
+          }
+        ],
+        "bubbles": [
+          {
+            "speaker": "huang-gai",
+            "text": {
+              "zh-HK": "風勢正好，全速逼近！準備點火！",
+              "zh-CN": "风势正好，全速逼近！准备点火！",
+              "en": "The wind is with us—full speed, ready the torches!"
+            }
+          }
+        ],
+        "caption": {
+          "title": { "zh-HK": "乘風進襲", "zh-CN": "乘风进袭", "en": "Advancing on the Southeast Wind" },
+          "text": {
+            "zh-HK": "黃蓋率十艘裝滿乾柴、枯草與油脂的先鋒船，船尾繫上小艇，乘東南風直逼曹營。",
+            "zh-CN": "黄盖率十艘装满干柴、枯草与油脂的先锋船，船尾系上小艇，乘东南风直逼曹营。",
+            "en": "Huang Gai leads ten vanguard ships packed with dry reeds and oil—towing escape skiffs behind—straight toward Cao Cao's fleet."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": { "x": 2, "y": 2.4, "w": 42 },
+            "nameplates": [{ "x": 2, "y": 58 }],
+            "bubbles": [{ "x": 48, "y": 6, "w": 13, "tail": "left" }]
+          },
+          "english": {
+            "narration": { "x": 2, "y": 2.4, "w": 46 },
+            "nameplates": [{ "x": 2, "y": 70 }],
+            "bubbles": [{ "x": 50, "y": 8, "w": 34, "tail": "left" }]
+          }
+        }
+      },
+      {
+        "id": "blazing-yangtze",
+        "image": "images/comics/chibi/chibi-04-blazing-yangtze.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "火船衝入曹軍連船陣，烈焰延燒北岸營寨；前景吳軍水兵乘小艇撤離。",
+          "zh-CN": "火船冲入曹军连船阵，烈焰延烧北岸营寨；前景吴军水兵乘小艇撤离。",
+          "en": "Fire ships slam into Cao Cao's chained fleet and ignite the northern camps while Wu sailors row away in an escape skiff."
+        },
+        "narration": {
+          "zh-HK": "火船撞入連船陣，烈焰順風延燒北岸營寨。",
+          "zh-CN": "火船撞入连船阵，烈焰顺风延烧北岸营寨。",
+          "en": "Blazing ships slam into the locked fleet and ignite the northern camps."
+        },
+        "bubbles": [
+          {
+            "speaker": "wu-sailors",
+            "text": {
+              "zh-HK": "火勢已起，快登小艇撤離！",
+              "zh-CN": "火势已起，快登小艇撤离！",
+              "en": "They're ablaze—row clear!"
+            }
+          }
+        ],
+        "caption": {
+          "title": { "zh-HK": "火燒連船", "zh-CN": "火烧连船", "en": "The Fleet Ablaze" },
+          "text": {
+            "zh-HK": "火船抵近點燃衝入曹軍船陣，連船無法分散，大火延燒至北岸營寨，吳軍水兵乘小艇撤離。",
+            "zh-CN": "火船抵近点燃冲入曹军船阵，连船无法分散，大火延烧至北岸营寨，吴军水兵乘小艇撤离。",
+            "en": "Ignited at close range, the fire ships crash into the chained warships; unable to separate, the fleet and northern shore camps erupt in flames as the crews row away."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": { "x": 2, "y": 2.4, "w": 46 },
+            "bubbles": [{ "x": 3.5, "y": 38, "w": 13, "tail": "bottom" }]
+          },
+          "english": {
+            "narration": { "x": 2, "y": 2.4, "w": 48 },
+            "bubbles": [{ "x": 3, "y": 50, "w": 30, "tail": "bottom" }]
+          }
+        }
+      },
+      {
+        "id": "northern-retreat",
+        "image": "images/comics/chibi/chibi-05-northern-retreat.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "黎明時曹操騎馬率疲憊北兵沿泥路撤退，江面殘骸仍冒煙，對岸孫劉營寨完好。",
+          "zh-CN": "黎明时曹操骑马率疲惫北兵沿泥路撤退，江面残骸仍冒烟，对岸孙刘营寨完好。",
+          "en": "At dawn Cao Cao leads weary northern troops north on horseback, with smouldering wrecks on the river and intact Sun–Liu camps across the water."
+        },
+        "narration": {
+          "zh-HK": "曹軍大敗北撤，孫劉穩守江南。",
+          "zh-CN": "曹军大败北撤，孙刘稳守江南。",
+          "en": "Cao Cao retreats north; the Sun–Liu allies hold the south."
+        },
+        "nameplates": [
+          {
+            "figureId": "cao-cao",
+            "name": { "zh-HK": "曹操", "zh-CN": "曹操", "en": "Cao Cao" },
+            "role": { "zh-HK": "北方丞相", "zh-CN": "北方丞相", "en": "Northern Chancellor" }
+          }
+        ],
+        "bubbles": [
+          {
+            "speaker": "cao-cao",
+            "text": {
+              "zh-HK": "撤軍北還……江南未可輕取。",
+              "zh-CN": "撤军北还……江南未可轻取。",
+              "en": "Fall back north… the south won't fall easily."
+            }
+          }
+        ],
+        "caption": {
+          "title": { "zh-HK": "曹軍北撤", "zh-CN": "曹军北撤", "en": "Northern Retreat" },
+          "text": {
+            "zh-HK": "戰後曹軍沿泥濘北道撤退，江面殘骸猶冒濃煙，孫劉聯軍穩守江南，奠定三國鼎立基礎。",
+            "zh-CN": "战后曹军沿泥泞北道撤退，江面残骸犹冒浓烟，孙刘联军稳守江南，奠定三国鼎立基础。",
+            "en": "Cao Cao leads his battered troops north along muddy roads at dawn while the Sun–Liu camps stand firm across the river, laying the foundation for the Three Kingdoms."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": { "x": 42, "y": 2.6, "w": 36 },
+            "nameplates": [{ "x": 2, "y": 58 }],
+            "bubbles": [{ "x": 33, "y": 22, "w": 13, "tail": "left" }]
+          },
+          "english": {
+            "narration": { "x": 48, "y": 2.6, "w": 36 },
+            "nameplates": [{ "x": 2, "y": 72 }],
+            "bubbles": [{ "x": 40, "y": 28, "w": 32, "tail": "left" }]
+          }
+        }
+      }
+    ]
+  }
+]
