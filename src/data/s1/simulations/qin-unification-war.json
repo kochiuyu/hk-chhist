@@ -1,0 +1,461 @@
+{
+  "id": "qin-unification-war",
+  "grade": "s1",
+  "topicId": "qin-unification",
+  "periodId": "qin-han",
+  "baseMapId": "china-warring-states",
+  "title": {
+    "zh-HK": "秦滅六國、統一天下",
+    "zh-CN": "秦灭六国、统一天下",
+    "en": "Qin conquers the six states and unifies the realm"
+  },
+  "subtitle": {
+    "zh-HK": "公元前 230–221 年｜由七雄並立到秦王政稱始皇帝",
+    "zh-CN": "公元前 230–221 年｜由七雄并立到秦王政称始皇帝",
+    "en": "230–221 BCE · From seven rival states to the First Emperor"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖，只顯示戰國末年各國相對位置與秦軍進軍方向，並非精確疆界或現代地圖。",
+    "zh-CN": "此图为历史示意图，只显示战国末年各国相对位置与秦军进军方向，并非精确疆界或现代地图。",
+    "en": "This schematic historical map shows the relative positions of the late Warring States and Qin’s campaigns. It is not a precise border map or a modern atlas."
+  },
+  "factions": [
+    {
+      "id": "qin",
+      "name": { "zh-HK": "秦", "zh-CN": "秦", "en": "Qin" },
+      "color": "#8f241c",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "han",
+      "name": { "zh-HK": "韓", "zh-CN": "韩", "en": "Han" },
+      "color": "#c9842a",
+      "ink": "#1a1814"
+    },
+    {
+      "id": "zhao",
+      "name": { "zh-HK": "趙", "zh-CN": "赵", "en": "Zhao" },
+      "color": "#1f6f78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "wei",
+      "name": { "zh-HK": "魏", "zh-CN": "魏", "en": "Wei" },
+      "color": "#3f7a3a",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "chu",
+      "name": { "zh-HK": "楚", "zh-CN": "楚", "en": "Chu" },
+      "color": "#5b3d86",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "yan",
+      "name": { "zh-HK": "燕", "zh-CN": "燕", "en": "Yan" },
+      "color": "#2c4f86",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "qi",
+      "name": { "zh-HK": "齊", "zh-CN": "齐", "en": "Qi" },
+      "color": "#1f7a62",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "qin",
+      "faction": "qin",
+      "annexedYear": null,
+      "d": "M118 332 L128 246 L148 176 L168 118 L250 78 L348 68 L378 112 L386 198 L392 252 L378 300 L348 356 L292 412 L198 438 L142 418 Z",
+      "label": { "x": 228, "y": 188 },
+      "note": {
+        "zh-HK": "秦據關中，東有函谷關；又已取得巴、蜀，糧源較穩。",
+        "zh-CN": "秦据关中，东有函谷关；又已取得巴、蜀，粮源较稳。",
+        "en": "Qin held Guanzhong, with Hangu Pass on the east, and had already taken Ba and Shu, which strengthened its grain supply."
+      }
+    },
+    {
+      "id": "han",
+      "faction": "han",
+      "annexedYear": -230,
+      "d": "M392 252 L438 238 L486 252 L500 298 L472 340 L404 346 L378 300 Z",
+      "label": { "x": 418, "y": 268 },
+      "note": {
+        "zh-HK": "韓國地近秦東出之路。前 230 年韓王安降，秦設潁川郡。",
+        "zh-CN": "韩国地近秦东出之路。前 230 年韩王安降，秦设颍川郡。",
+        "en": "Han lay on Qin’s eastern road. In 230 BCE King An surrendered and Qin set up Yingchuan commandery."
+      }
+    },
+    {
+      "id": "zhao",
+      "faction": "zhao",
+      "annexedYear": -228,
+      "d": "M378 112 L438 84 L538 78 L612 104 L638 148 L620 198 L596 238 L538 230 L486 252 L438 238 L392 252 L386 198 Z",
+      "label": { "x": 492, "y": 132 },
+      "note": {
+        "zh-HK": "趙都邯鄲。前 228 年秦軍破邯鄲，趙王遷降；代地至前 222 年始平。",
+        "zh-CN": "赵都邯郸。前 228 年秦军破邯郸，赵王迁降；代地至前 222 年始平。",
+        "en": "Zhao’s capital was Handan. In 228 BCE Qin took the city and King Qian surrendered. Dai was pacified in 222 BCE."
+      }
+    },
+    {
+      "id": "wei",
+      "faction": "wei",
+      "annexedYear": -225,
+      "d": "M486 252 L538 230 L596 238 L622 282 L594 328 L536 346 L500 298 Z",
+      "label": { "x": 558, "y": 304 },
+      "note": {
+        "zh-HK": "魏都大梁。前 225 年秦將王賁引水灌城，魏王假降。",
+        "zh-CN": "魏都大梁。前 225 年秦将王贲引水灌城，魏王假降。",
+        "en": "Wei’s capital was Daliang. In 225 BCE the Qin general Wang Ben flooded the city and King Jia surrendered."
+      }
+    },
+    {
+      "id": "chu",
+      "faction": "chu",
+      "annexedYear": -223,
+      "d": "M292 412 L348 356 L378 300 L404 346 L472 340 L500 298 L536 346 L594 328 L622 282 L688 272 L768 282 L828 272 L808 312 L832 358 L808 412 L772 468 L712 522 L628 562 L512 588 L392 582 L286 548 L198 492 L198 438 Z",
+      "label": { "x": 510, "y": 478 },
+      "note": {
+        "zh-HK": "楚地廣闊，後期都壽春。前 223 年秦將王翦攻克壽春，楚亡。",
+        "zh-CN": "楚地广阔，后期都寿春。前 223 年秦将王翦攻克寿春，楚亡。",
+        "en": "Chu was large; its later capital was Shouchun. In 223 BCE Wang Jian took Shouchun and Chu fell."
+      }
+    },
+    {
+      "id": "yan",
+      "faction": "yan",
+      "annexedYear": -222,
+      "d": "M612 104 L648 60 L728 68 L798 116 L832 150 L814 180 L762 172 L702 162 L638 148 Z",
+      "label": { "x": 728, "y": 128 },
+      "note": {
+        "zh-HK": "燕都薊。趙亡後燕國危急，前 227 年荊軻刺秦失敗。前 222 年秦克遼東，俘燕王喜。",
+        "zh-CN": "燕都蓟。赵亡后燕国危急，前 227 年荆轲刺秦失败。前 222 年秦克辽东，俘燕王喜。",
+        "en": "Yan’s capital was Ji. After Zhao fell, Yan was exposed; Jing Ke’s attempt failed in 227 BCE. In 222 BCE Qin took Liaodong and captured King Xi."
+      }
+    },
+    {
+      "id": "qi",
+      "faction": "qi",
+      "annexedYear": -221,
+      "d": "M620 198 L702 162 L762 172 L814 180 L872 200 L896 230 L860 256 L828 272 L768 282 L688 272 L622 282 L596 238 Z",
+      "label": { "x": 748, "y": 236 },
+      "note": {
+        "zh-HK": "齊都臨淄，遠在東方海濱。前 221 年秦軍入臨淄，齊王建降，六國皆亡。",
+        "zh-CN": "齐都临淄，远在东方海滨。前 221 年秦军入临淄，齐王建降，六国皆亡。",
+        "en": "Qi’s capital Linzi lay far to the east by the sea. In 221 BCE Qin entered Linzi, King Jian surrendered, and the six states were gone."
+      }
+    }
+  ],
+  "capitals": [
+    {
+      "id": "xianyang",
+      "faction": "qin",
+      "name": { "zh-HK": "咸陽", "zh-CN": "咸阳", "en": "Xianyang" },
+      "x": 268,
+      "y": 248,
+      "label": { "dx": -14, "dy": 20 },
+      "note": {
+        "zh-HK": "秦都咸陽，在渭水北岸、關中盆地。",
+        "zh-CN": "秦都咸阳，在渭水北岸、关中盆地。",
+        "en": "Qin’s capital Xianyang stood on the north bank of the Wei in Guanzhong."
+      }
+    },
+    {
+      "id": "xinzheng",
+      "faction": "han",
+      "name": { "zh-HK": "新鄭", "zh-CN": "新郑", "en": "Xinzheng" },
+      "x": 448,
+      "y": 300,
+      "label": { "dx": 14, "dy": 20 },
+      "note": {
+        "zh-HK": "韓都新鄭，位於秦向東進軍的要道附近。",
+        "zh-CN": "韩都新郑，位于秦向东进军的要道附近。",
+        "en": "Han’s capital Xinzheng lay near the route Qin used to march east."
+      }
+    },
+    {
+      "id": "handan",
+      "faction": "zhao",
+      "name": { "zh-HK": "邯鄲", "zh-CN": "邯郸", "en": "Handan" },
+      "x": 548,
+      "y": 188,
+      "label": { "dx": 16, "dy": -10 },
+      "note": {
+        "zh-HK": "趙都邯鄲，在太行山以東的平原。",
+        "zh-CN": "赵都邯郸，在太行山以东的平原。",
+        "en": "Zhao’s capital Handan lay on the plain east of the Taihang mountains."
+      }
+    },
+    {
+      "id": "daliang",
+      "faction": "wei",
+      "name": { "zh-HK": "大梁", "zh-CN": "大梁", "en": "Daliang" },
+      "x": 530,
+      "y": 268,
+      "label": { "dx": 18, "dy": -14 },
+      "note": {
+        "zh-HK": "魏都大梁，近黃河，前 225 年被秦軍水灌。",
+        "zh-CN": "魏都大梁，近黄河，前 225 年被秦军水灌。",
+        "en": "Wei’s capital Daliang stood near the Yellow River and was flooded by Qin in 225 BCE."
+      }
+    },
+    {
+      "id": "shouchun",
+      "faction": "chu",
+      "name": { "zh-HK": "壽春", "zh-CN": "寿春", "en": "Shouchun" },
+      "x": 668,
+      "y": 388,
+      "label": { "dx": 12, "dy": 18 },
+      "note": {
+        "zh-HK": "楚後期都壽春，在淮河流域。",
+        "zh-CN": "楚后期都寿春，在淮河流域。",
+        "en": "Chu’s later capital Shouchun stood in the Huai River basin."
+      }
+    },
+    {
+      "id": "ji",
+      "faction": "yan",
+      "name": { "zh-HK": "薊", "zh-CN": "蓟", "en": "Ji" },
+      "x": 700,
+      "y": 108,
+      "label": { "dx": 14, "dy": 6 },
+      "note": {
+        "zh-HK": "燕都薊，在北方。趙都失守後，燕國直接面對秦軍。",
+        "zh-CN": "燕都蓟，在北方。赵都失守后，燕国直接面对秦军。",
+        "en": "Yan’s capital Ji lay in the north. After Handan fell, Yan faced Qin more directly."
+      }
+    },
+    {
+      "id": "linzi",
+      "faction": "qi",
+      "name": { "zh-HK": "臨淄", "zh-CN": "临淄", "en": "Linzi" },
+      "x": 790,
+      "y": 198,
+      "label": { "dx": 12, "dy": 20 },
+      "note": {
+        "zh-HK": "齊都臨淄，在山東半島西側，是六國中最後滅亡的都城。",
+        "zh-CN": "齐都临淄，在山东半岛西侧，是六国中最后灭亡的都城。",
+        "en": "Qi’s capital Linzi stood on the west of the Shandong peninsula and was the last of the six capitals to fall."
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "seven-states",
+      "year": -230,
+      "yearLabel": { "zh-HK": "前 230 年前", "zh-CN": "前 230 年前", "en": "Before 230 BCE" },
+      "fallen": null,
+      "label": {
+        "zh-HK": "戰國七雄並立",
+        "zh-CN": "战国七雄并立",
+        "en": "Seven states stand together"
+      },
+      "summary": {
+        "zh-HK": "前 230 年前，秦、韓、趙、魏、楚、燕、齊並立。秦據關中與巴蜀，東出函谷關，並用遠交近攻：先穩住遠方國家，集中兵力攻打近鄰。",
+        "zh-CN": "前 230 年前，秦、韩、赵、魏、楚、燕、齐并立。秦据关中与巴蜀，东出函谷关，并用远交近攻：先稳住远方国家，集中兵力攻打近邻。",
+        "en": "Before 230 BCE, Qin, Han, Zhao, Wei, Chu, Yan and Qi still stood as rivals. Qin held Guanzhong and Ba-Shu, looked east through Hangu Pass, and used distant alliances while attacking nearer states."
+      },
+      "keyTakeaway": {
+        "zh-HK": "韓位處秦向東進軍的要道，齊遠在東方海濱。六國滅亡次序有助理解外交如何配合用兵。",
+        "zh-CN": "韩位处秦向东进军的要道，齐远在东方海滨。六国灭亡次序有助理解外交如何配合用兵。",
+        "en": "Han lay on Qin’s eastern approach; Qi was far away on the coast. The order of conquest shows how diplomacy supported the campaigns."
+      },
+      "ownership": { "qin": "qin", "han": "han", "zhao": "zhao", "wei": "wei", "chu": "chu", "yan": "yan", "qi": "qi" },
+      "arrows": [
+        {
+          "id": "qin-east-hangu",
+          "from": [268, 248],
+          "to": [372, 250],
+          "controlPoint": [320, 228],
+          "label": { "zh-HK": "東出函谷關", "zh-CN": "东出函谷关", "en": "East through Hangu Pass" }
+        }
+      ],
+      "highlightCapitals": ["xianyang"],
+      "relatedFigures": ["qin-shi-huang", "li-si"],
+      "relatedComics": []
+    },
+    {
+      "id": "conquer-han",
+      "year": -230,
+      "yearLabel": { "zh-HK": "前 230 年", "zh-CN": "前 230 年", "en": "230 BCE" },
+      "fallen": "han",
+      "label": { "zh-HK": "滅韓", "zh-CN": "灭韩", "en": "Han falls" },
+      "summary": {
+        "zh-HK": "前 230 年，秦軍首取近鄰韓國。韓王安降，秦在其地設潁川郡。",
+        "zh-CN": "前 230 年，秦军首取近邻韩国。韩王安降，秦在其地设颍川郡。",
+        "en": "In 230 BCE Qin first took neighbouring Han. King An of Han surrendered, and Qin set up Yingchuan commandery on former Han land."
+      },
+      "keyTakeaway": {
+        "zh-HK": "先滅韓，符合先攻近鄰、把新得土地與本土連成一片的做法。",
+        "zh-CN": "先灭韩，符合先攻近邻、把新得土地与本土连成一片的做法。",
+        "en": "Taking Han first matched the policy of attacking neighbours so newly won land could join Qin’s own territory."
+      },
+      "ownership": { "qin": "qin", "han": "qin", "zhao": "zhao", "wei": "wei", "chu": "chu", "yan": "yan", "qi": "qi" },
+      "arrows": [
+        {
+          "id": "qin-to-xinzheng",
+          "from": [268, 248],
+          "to": [448, 300],
+          "controlPoint": [348, 268],
+          "label": { "zh-HK": "秦軍攻韓", "zh-CN": "秦军攻韩", "en": "Qin attacks Han" }
+        }
+      ],
+      "highlightCapitals": ["xinzheng"],
+      "relatedFigures": ["qin-shi-huang"],
+      "relatedComics": []
+    },
+    {
+      "id": "conquer-zhao",
+      "year": -228,
+      "yearLabel": { "zh-HK": "前 228 年", "zh-CN": "前 228 年", "en": "228 BCE" },
+      "fallen": "zhao",
+      "label": { "zh-HK": "滅趙", "zh-CN": "灭赵", "en": "Zhao falls" },
+      "summary": {
+        "zh-HK": "前 228 年，秦軍破邯鄲，趙王遷降。燕國危急，促成前 227 年荊軻刺秦。事敗後，秦加緊攻燕。",
+        "zh-CN": "前 228 年，秦军破邯郸，赵王迁降。燕国危急，促成前 227 年荆轲刺秦。事败后，秦加紧攻燕。",
+        "en": "In 228 BCE Qin took Handan and King Qian of Zhao surrendered. Yan was then in danger, which led to Jing Ke’s failed attempt in 227 BCE. After the failure, Qin pressed the attack on Yan."
+      },
+      "keyTakeaway": {
+        "zh-HK": "趙都失守後，北方的燕國再難依靠趙國作屏障。刺秦是危機下的選擇，並不能單憑此判斷秦軍會否撤退。",
+        "zh-CN": "赵都失守后，北方的燕国再难依靠赵国作屏障。刺秦是危机下的选择，并不能单凭此判断秦军会否撤退。",
+        "en": "After Handan fell, Yan could no longer rely on Zhao as a shield. The assassination plot shows the crisis; it does not by itself prove that Qin’s army would have withdrawn."
+      },
+      "ownership": { "qin": "qin", "han": "qin", "zhao": "qin", "wei": "wei", "chu": "chu", "yan": "yan", "qi": "qi" },
+      "arrows": [
+        {
+          "id": "qin-to-handan",
+          "from": [300, 230],
+          "to": [548, 188],
+          "controlPoint": [420, 168],
+          "label": { "zh-HK": "秦軍破邯鄲", "zh-CN": "秦军破邯郸", "en": "Qin takes Handan" }
+        }
+      ],
+      "highlightCapitals": ["handan", "ji"],
+      "relatedFigures": ["qin-shi-huang", "jing-ke", "yan-taizi-dan"],
+      "relatedComics": ["jingke-assassination"]
+    },
+    {
+      "id": "conquer-wei",
+      "year": -225,
+      "yearLabel": { "zh-HK": "前 225 年", "zh-CN": "前 225 年", "en": "225 BCE" },
+      "fallen": "wei",
+      "label": { "zh-HK": "滅魏", "zh-CN": "灭魏", "en": "Wei falls" },
+      "summary": {
+        "zh-HK": "前 225 年，秦將王賁引水灌大梁，魏王假降，魏亡。",
+        "zh-CN": "前 225 年，秦将王贲引水灌大梁，魏王假降，魏亡。",
+        "en": "In 225 BCE the Qin general Wang Ben flooded Daliang. King Jia of Wei surrendered and Wei fell."
+      },
+      "keyTakeaway": {
+        "zh-HK": "大梁近黃河，秦軍利用水道攻城。韓、趙、魏相繼失守後，中原門戶更難阻擋秦軍。",
+        "zh-CN": "大梁近黄河，秦军利用水道攻城。韩、赵、魏相继失守后，中原门户更难阻挡秦军。",
+        "en": "Daliang stood near the Yellow River, and Qin used water against the city. After Han, Zhao and Wei fell, the central plain could no longer hold Qin back."
+      },
+      "ownership": { "qin": "qin", "han": "qin", "zhao": "qin", "wei": "qin", "chu": "chu", "yan": "yan", "qi": "qi" },
+      "arrows": [
+        {
+          "id": "qin-to-daliang",
+          "from": [448, 280],
+          "to": [530, 268],
+          "controlPoint": [490, 248],
+          "label": { "zh-HK": "水灌大梁", "zh-CN": "水灌大梁", "en": "Flooding of Daliang" }
+        }
+      ],
+      "highlightCapitals": ["daliang"],
+      "relatedFigures": ["qin-shi-huang"],
+      "relatedComics": []
+    },
+    {
+      "id": "conquer-chu",
+      "year": -223,
+      "yearLabel": { "zh-HK": "前 223 年", "zh-CN": "前 223 年", "en": "223 BCE" },
+      "fallen": "chu",
+      "label": { "zh-HK": "滅楚", "zh-CN": "灭楚", "en": "Chu falls" },
+      "summary": {
+        "zh-HK": "前 223 年，秦將王翦率大軍攻克壽春，楚亡，南方大定。",
+        "zh-CN": "前 223 年，秦将王翦率大军攻克寿春，楚亡，南方大定。",
+        "en": "In 223 BCE Wang Jian led a large Qin army, took Shouchun, and Chu fell. The south was then largely secured."
+      },
+      "keyTakeaway": {
+        "zh-HK": "楚地廣闊，秦須以大軍南下。壽春失守後，淮河與長江一帶不再有獨立的楚國朝廷。",
+        "zh-CN": "楚地广阔，秦须以大军南下。寿春失守后，淮河与长江一带不再有独立的楚国朝廷。",
+        "en": "Chu’s territory was wide, so Qin sent a large army south. After Shouchun fell, no independent Chu court remained in the Huai and Yangtze region."
+      },
+      "ownership": { "qin": "qin", "han": "qin", "zhao": "qin", "wei": "qin", "chu": "qin", "yan": "yan", "qi": "qi" },
+      "arrows": [
+        {
+          "id": "qin-to-shouchun",
+          "from": [530, 300],
+          "to": [668, 388],
+          "controlPoint": [600, 330],
+          "label": { "zh-HK": "王翦攻壽春", "zh-CN": "王翦攻寿春", "en": "Wang Jian attacks Shouchun" }
+        }
+      ],
+      "highlightCapitals": ["shouchun"],
+      "relatedFigures": ["qin-shi-huang"],
+      "relatedComics": []
+    },
+    {
+      "id": "conquer-yan",
+      "year": -222,
+      "yearLabel": { "zh-HK": "前 222 年", "zh-CN": "前 222 年", "en": "222 BCE" },
+      "fallen": "yan",
+      "label": { "zh-HK": "滅燕", "zh-CN": "灭燕", "en": "Yan falls" },
+      "summary": {
+        "zh-HK": "前 222 年，秦軍北克遼東，俘燕王喜，並平定代地。",
+        "zh-CN": "前 222 年，秦军北克辽东，俘燕王喜，并平定代地。",
+        "en": "In 222 BCE Qin took Liaodong in the north, captured King Xi of Yan, and pacified Dai."
+      },
+      "keyTakeaway": {
+        "zh-HK": "燕、代平定後，北方再無獨立諸侯。東方只餘齊國未亡。",
+        "zh-CN": "燕、代平定后，北方再无独立诸侯。东方只余齐国未亡。",
+        "en": "After Yan and Dai were taken, no independent northern rival remained. Only Qi in the east still stood."
+      },
+      "ownership": { "qin": "qin", "han": "qin", "zhao": "qin", "wei": "qin", "chu": "qin", "yan": "qin", "qi": "qi" },
+      "arrows": [
+        {
+          "id": "qin-to-ji",
+          "from": [548, 188],
+          "to": [700, 108],
+          "controlPoint": [620, 128],
+          "label": { "zh-HK": "秦軍北上滅燕", "zh-CN": "秦军北上灭燕", "en": "Qin marches north against Yan" }
+        }
+      ],
+      "highlightCapitals": ["ji"],
+      "relatedFigures": ["qin-shi-huang", "jing-ke", "yan-taizi-dan"],
+      "relatedComics": ["jingke-assassination"]
+    },
+    {
+      "id": "conquer-qi",
+      "year": -221,
+      "yearLabel": { "zh-HK": "前 221 年", "zh-CN": "前 221 年", "en": "221 BCE" },
+      "fallen": "qi",
+      "label": { "zh-HK": "滅齊統一", "zh-CN": "灭齐统一", "en": "Qi falls; Qin unifies" },
+      "summary": {
+        "zh-HK": "前 221 年，秦軍直入臨淄，齊王建降。秦王嬴政統一六國，稱始皇帝。",
+        "zh-CN": "前 221 年，秦军直入临淄，齐王建降。秦王嬴政统一六国，称始皇帝。",
+        "en": "In 221 BCE Qin entered Linzi and King Jian of Qi surrendered. King Zheng of Qin had unified the six states and took the title First Emperor."
+      },
+      "keyTakeaway": {
+        "zh-HK": "齊最後滅亡。統一之後，朝廷再以郡縣官員、文字和度量衡等措施管治各地。",
+        "zh-CN": "齐最后灭亡。统一之后，朝廷再以郡县官员、文字和度量衡等措施管治各地。",
+        "en": "Qi fell last. After unification, the court governed through appointed local officials and common standards of writing, weights and measures."
+      },
+      "ownership": { "qin": "qin", "han": "qin", "zhao": "qin", "wei": "qin", "chu": "qin", "yan": "qin", "qi": "qin" },
+      "arrows": [
+        {
+          "id": "qin-to-linzi",
+          "from": [612, 230],
+          "to": [790, 198],
+          "controlPoint": [700, 188],
+          "label": { "zh-HK": "秦軍入臨淄", "zh-CN": "秦军入临淄", "en": "Qin enters Linzi" }
+        }
+      ],
+      "highlightCapitals": ["linzi", "xianyang"],
+      "relatedFigures": ["qin-shi-huang", "li-si"],
+      "relatedComics": ["qin-unification-standards"]
+    }
+  ]
+}

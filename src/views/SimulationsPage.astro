@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import WarSimulation from '../components/WarSimulation.astro';
+import { localeHref } from '../lib/i18n';
+import { uiText } from '../lib/data';
+import { warSimulations } from '../lib/simulations';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const featured = warSimulations[0];
+---
+
+<Base
+  locale={locale}
+  title={`${uiText('simHubTitle', locale)} · ${uiText('siteTitle', locale)}`}
+  description={uiText('simHubLede', locale)}
+>
+  <Crumbs locale={locale} items={[{ label: uiText('simHubTitle', locale) }]} />
+  <p class="kicker">{uiText('simKicker', locale)}</p>
+  <h1>{uiText('simHubTitle', locale)}</h1>
+  <p class="lede">{uiText('simHubLede', locale)}</p>
+  <p class="note">{uiText('schematicNote', locale)}</p>
+
+  <ul class="grid">
+    {warSimulations.map((simulation) => (
+      <li class="card">
+        <p class="kicker">{uiText(simulation.grade, locale)}</p>
+        <h2>{simulation.title[locale]}</h2>
+        <p>{simulation.subtitle[locale]}</p>
+        <p>
+          <a href={localeHref(locale, `${simulation.grade}/${simulation.periodId}/${simulation.topicId}`, base)}>
+            {uiText('simOpenLesson', locale)} →
+          </a>
+        </p>
+      </li>
+    ))}
+    <li class="card">
+      <p class="kicker">{uiText('s2', locale)} · {uiText('s3', locale)}</p>
+      <h2>{uiText('simFutureTitle', locale)}</h2>
+      <p>{uiText('simFutureBody', locale)}</p>
+    </li>
+  </ul>
+
+  {featured && <WarSimulation locale={locale} simulation={featured} />}
+</Base>

@@ -80,6 +80,32 @@ for (const grade of ['s1', 's2', 's3']) {
   walkLocalized(grades[grade].comics, `${grade}.comics`);
 }
 
+walkLocalized(readJson('src/data/simulations/china-base-map.json'), 'simulations.baseMap');
+const qinWar = readJson('src/data/s1/simulations/qin-unification-war.json');
+walkLocalized(qinWar, 's1.simulations.qin-unification-war');
+{
+  const figureIds = new Set(grades.s1.figures.map((figure) => figure.id));
+  const comicIds = new Set(grades.s1.comics.map((comic) => comic.id));
+  const factionIds = qinWar.factions.map((faction) => faction.id);
+  const territoryIds = qinWar.territories.map((territory) => territory.id);
+  if (qinWar.id !== 'qin-unification-war') fail('qin-unification-war id mismatch');
+  if (qinWar.baseMapId !== 'china-warring-states') fail('qin-unification-war base map mismatch');
+  if (qinWar.phases.length !== 7) fail('qin-unification-war must have 7 phases');
+  if (factionIds.join() !== 'qin,han,zhao,wei,chu,yan,qi') fail('qin-unification-war faction order mismatch');
+  if (territoryIds.join() !== factionIds.join()) fail('qin-unification-war territories must match factions');
+  for (const phase of qinWar.phases) {
+    for (const id of territoryIds) {
+      if (!factionIds.includes(phase.ownership[id])) fail(`qin-unification-war ${phase.id} ownership missing ${id}`);
+    }
+    for (const id of phase.relatedFigures) {
+      if (!figureIds.has(id)) fail(`qin-unification-war unknown figure ${id}`);
+    }
+    for (const id of phase.relatedComics) {
+      if (!comicIds.has(id)) fail(`qin-unification-war unknown comic ${id}`);
+    }
+  }
+}
+
 if (curriculum.sources.frameworkBilingual !== 'https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/references-and-resources/chinese-history/chinese_history_framework_bilingual_r.pdf') {
   fail('curriculum framework URL mismatch');
 }

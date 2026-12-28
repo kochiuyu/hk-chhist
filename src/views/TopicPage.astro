@@ -11,6 +11,8 @@ import SectionDates from '../components/SectionDates.astro';
 import AnnotatedPhoto from '../components/AnnotatedPhoto.astro';
 import LessonVisual from '../components/LessonVisual.astro';
 import ComicStrip from '../components/ComicStrip.astro';
+import WarSimulation from '../components/WarSimulation.astro';
+import { simulationsByTopic } from '../lib/simulations';
 import StudyTable from '../components/StudyTable.astro';
 import QuizBlock from '../components/QuizBlock.astro';
 import { localeHref } from '../lib/i18n';
@@ -38,6 +40,7 @@ const termIds = new Set(content.sections.flatMap((section) => Object.keys(sectio
 const terms = allGlossary.filter((term) => termIds.has(term.id));
 const visual = visualsByTopic.get(topicId);
 const comics = comicsByTopic.get(topicId) ?? [];
+const simulations = simulationsByTopic.get(topicId) ?? [];
 const maps = studyMaps[getPeriodContent(periodId).mapId].filter((map) => map.topicId === topicId);
 const table = tablesByTopic.get(topicId);
 const quiz = getQuizSet(topicQuizId(topicId));
@@ -88,6 +91,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
         </div>
       </details>
       <div class="links shortcuts">
+        {simulations.length > 0 && <a href="#war-simulation">{uiText('simLessonLink', locale)} ↓</a>}
         {visual && <a href={`#visual-${topicId}`}>{uiText('visualStudy', locale)} ↓</a>}
         {comics.map((comic) => (
           <a href={`#comic-${comic.id}`}>{comic.title[locale]} ↓</a>
@@ -132,6 +136,17 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
           </div>
         )}
       </details>
+
+      {simulations.length > 0 && (
+        <div id="war-simulation">
+          {simulations.map((simulation) => (
+            <WarSimulation {locale} {simulation} />
+          ))}
+          <p class="note no-print">
+            <a href={localeHref(locale, 'simulations', base)}>{uiText('simHubLink', locale)} →</a>
+          </p>
+        </div>
+      )}
 
       <h2 id="notes">{uiText('studyNotes', locale)}</h2>
       {terms.length > 0 && <p class="term-hint no-print">{uiText('termHint', locale)}</p>}

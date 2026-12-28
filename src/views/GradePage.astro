@@ -41,6 +41,13 @@ const upcoming = gradeInfo.status === 'upcoming';
   <p class="lede">{upcoming ? uiText('upcomingIntro', locale) : uiText(`${grade}Intro`, locale)}</p>
   {available && <ResumeLesson locale={locale} />}
   {available && <div class="no-print"><PeriodGuide {locale} {grade} jump /></div>}
+  {available && grade === 's1' && (
+    <p class="note no-print">
+      <a href={localeHref(locale, 'simulations', base)}>{uiText('simHubLink', locale)}</a>
+      {' · '}
+      {uiText('simHubLede', locale)}
+    </p>
+  )}
   <p class="note">
     {uiText('suggestedLessons', locale)} {gradeInfo.lessons} {uiText('lessons', locale)}
     · {uiText('political', locale)} {gradeInfo.strandLessons.political}

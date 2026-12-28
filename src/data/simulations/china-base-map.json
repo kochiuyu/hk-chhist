@@ -1,0 +1,86 @@
+{
+  "id": "china-warring-states",
+  "kind": "schematic-historical-map",
+  "viewBox": "0 0 960 640",
+  "width": 960,
+  "height": 640,
+  "schematic": true,
+  "disclaimer": {
+    "zh-HK": "歷史示意圖：海岸、河流與疆域只標示相對方位，並非按現代經緯度或比例繪製。",
+    "zh-CN": "历史示意图：海岸、河流与疆域只标示相对方位，并非按现代经纬度或比例绘制。",
+    "en": "Schematic historical map: coasts, rivers and territories show relative positions only. They are not drawn to modern coordinates or scale."
+  },
+  "badge": {
+    "zh-HK": "歷史示意圖",
+    "zh-CN": "历史示意图",
+    "en": "Schematic Historical Map"
+  },
+  "sea": {
+    "fill": "#c5d8dc"
+  },
+  "land": {
+    "d": "M168 118 C210 70 280 52 360 48 C460 42 560 50 640 62 C710 72 760 88 792 118 L828 148 L812 176 L868 198 L892 228 L858 252 L824 268 L808 312 L832 358 L808 412 L772 468 L712 522 L628 562 L512 588 L392 582 L286 548 L198 492 L142 418 L118 332 L128 246 L148 176 Z",
+    "fill": "#efe4c8",
+    "stroke": "#8a7a62",
+    "strokeWidth": 1.6
+  },
+  "grid": {
+    "step": 80,
+    "stroke": "#8a7a62",
+    "opacity": 0.12
+  },
+  "rivers": [
+    {
+      "id": "yellow-river",
+      "name": { "zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow River" },
+      "d": "M148 268 C168 220 188 150 230 108 C280 78 360 72 430 88 C470 98 488 140 478 188 C470 230 500 248 560 242 C640 234 720 220 790 208",
+      "label": { "x": 248, "y": 96 }
+    },
+    {
+      "id": "wei-river",
+      "name": { "zh-HK": "渭水", "zh-CN": "渭水", "en": "Wei River" },
+      "d": "M188 278 C230 272 280 262 340 256 L392 252",
+      "label": { "x": 214, "y": 292 }
+    },
+    {
+      "id": "huai-river",
+      "name": { "zh-HK": "淮河", "zh-CN": "淮河", "en": "Huai River" },
+      "d": "M470 348 C540 342 620 350 700 358 C750 364 790 372 818 368",
+      "label": { "x": 612, "y": 338 }
+    },
+    {
+      "id": "yangtze-river",
+      "name": { "zh-HK": "長江", "zh-CN": "长江", "en": "Yangtze River" },
+      "d": "M168 448 C240 430 320 412 400 418 C490 426 560 448 640 442 C720 436 780 448 830 462",
+      "label": { "x": 430, "y": 438 }
+    }
+  ],
+  "terrain": [
+    {
+      "id": "qinling",
+      "name": { "zh-HK": "秦嶺", "zh-CN": "秦岭", "en": "Qinling" },
+      "d": "M196 318 L248 308 L302 322 L348 312",
+      "label": { "x": 268, "y": 334 }
+    },
+    {
+      "id": "taihang",
+      "name": { "zh-HK": "太行山", "zh-CN": "太行山", "en": "Taihang" },
+      "d": "M468 118 L482 156 L476 198 L488 228",
+      "label": { "x": 508, "y": 168 }
+    }
+  ],
+  "passes": [
+    {
+      "id": "hangu-pass",
+      "name": { "zh-HK": "函谷關", "zh-CN": "函谷关", "en": "Hangu Pass" },
+      "x": 372,
+      "y": 250,
+      "label": { "dx": -18, "dy": -20 }
+    }
+  ],
+  "north": {
+    "x": 910,
+    "y": 48,
+    "label": { "zh-HK": "北", "zh-CN": "北", "en": "N" }
+  }
+}
