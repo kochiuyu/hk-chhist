@@ -302,3 +302,115 @@ export interface ComicSeries {
   lead?: Localized;
   panels: ComicPanel[];
 }
+
+export interface SimulationPoint {
+  x: number;
+  y: number;
+}
+
+export interface SimulationLabelOffset {
+  dx: number;
+  dy: number;
+}
+
+export interface SimulationBaseMap {
+  id: string;
+  kind: string;
+  viewBox: string;
+  width: number;
+  height: number;
+  schematic: boolean;
+  disclaimer: Localized;
+  badge: Localized;
+  sea: { fill: string };
+  land: { d: string; fill: string; stroke: string; strokeWidth: number };
+  grid: { step: number; stroke: string; opacity: number };
+  rivers: {
+    id: string;
+    name: Localized;
+    d: string;
+    label: SimulationPoint;
+  }[];
+  terrain: {
+    id: string;
+    name: Localized;
+    d: string;
+    label: SimulationPoint;
+  }[];
+  passes: {
+    id: string;
+    name: Localized;
+    x: number;
+    y: number;
+    label: SimulationLabelOffset;
+  }[];
+  north: {
+    x: number;
+    y: number;
+    label: Localized;
+  };
+}
+
+export interface SimulationFaction {
+  id: string;
+  name: Localized;
+  color: string;
+  ink: string;
+}
+
+export interface SimulationTerritory {
+  id: string;
+  faction: string;
+  annexedYear: number | null;
+  d: string;
+  label: SimulationPoint;
+  note: Localized;
+}
+
+export interface SimulationCapital {
+  id: string;
+  faction: string;
+  name: Localized;
+  x: number;
+  y: number;
+  label: SimulationLabelOffset;
+  note: Localized;
+}
+
+export interface SimulationArrow {
+  id: string;
+  from: [number, number];
+  to: [number, number];
+  controlPoint: [number, number];
+  label: Localized;
+}
+
+export interface SimulationPhase {
+  id: string;
+  year: number;
+  yearLabel: Localized;
+  fallen: string | null;
+  label: Localized;
+  summary: Localized;
+  keyTakeaway: Localized;
+  ownership: Record<string, string>;
+  arrows: SimulationArrow[];
+  highlightCapitals: string[];
+  relatedFigures: string[];
+  relatedComics: string[];
+}
+
+export interface WarSimulationData {
+  id: string;
+  grade: GradeId;
+  topicId: string;
+  periodId: string;
+  baseMapId: string;
+  title: Localized;
+  subtitle: Localized;
+  schematicDisclaimer: Localized;
+  factions: SimulationFaction[];
+  territories: SimulationTerritory[];
+  capitals: SimulationCapital[];
+  phases: SimulationPhase[];
+}

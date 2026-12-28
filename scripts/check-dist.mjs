@@ -60,6 +60,7 @@ for (const prefix of localePrefixes) {
   expected.push(`${prefix}glossary/`);
   expected.push(`${prefix}revision/`);
   expected.push(`${prefix}revision/missed/`);
+  expected.push(`${prefix}simulations/`);
   for (const path of ['', 'paper/', 'exams/', 's4/', 's5/', 's6/']) expected.push(prefix + 'studies/' + path);
   for (const period of curriculum.periods) {
     expected.push(`${prefix}${period.grade}/${period.id}/`);
