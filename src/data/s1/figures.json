@@ -87,6 +87,36 @@
     }
   },
   {
+    "id": "king-zhou-shang",
+    "periodId": "prehistoric-xia-shang-zhou",
+    "topicIds": ["origin-of-chinese-ethnicities"],
+    "strand": "political",
+    "name": { "zh-HK": "商紂王", "zh-CN": "商纣王", "en": "King Zhou of Shang" },
+    "jyutping": "soeng1 zau6 wong4",
+    "pinyin": "shāng zhòu wáng",
+    "dates": { "zh-HK": "生年不詳 · 約公元前 1046 年牧野戰敗", "zh-CN": "生年不详 · 约公元前 1046 年牧野战败", "en": "Birth year uncertain · defeated at Muye c. 1046 BCE" },
+    "role": { "zh-HK": "商朝末代君主", "zh-CN": "商朝末代君主", "en": "Last king of the Shang dynasty" },
+    "significance": { "zh-HK": "傳世史書把商紂王寫成商朝最後一位君主。約公元前 1046 年，周武王聯軍在牧野擊敗商軍，商朝滅亡。後世常以紂王失政解釋商亡，細節仍要與殷墟甲骨和考古材料分開查證。", "zh-CN": "传世史书把商纣王写成商朝最后一位君主。约公元前 1046 年，周武王联军在牧野击败商军，商朝灭亡。后世常以纣王失政解释商亡，细节仍要与殷墟甲骨和考古材料分开查证。", "en": "Later histories name King Zhou as the last Shang ruler. Around 1046 BCE King Wu of Zhou and his allies defeated Shang at Muye, and the dynasty fell. Later writers often explained the fall through the king’s misrule. Those details still need checking against Yinxu bones and archaeology." },
+    "question": { "zh-HK": "只憑後世對紂王的批評，能否完整解釋商朝滅亡？", "zh-CN": "只凭后世对纣王的批评，能否完整解释商朝灭亡？", "en": "Can later criticism of King Zhou fully explain the fall of Shang?" },
+    "answer": { "zh-HK": "後世記載保存了周人對前朝的評價。要討論牧野之戰，還要看周人如何聯合盟友、調動軍隊，以及商朝晚期的政治形勢。", "zh-CN": "后世记载保存了周人对前朝的评价。要讨论牧野之战，还要看周人如何联合盟友、调动军队，以及商朝晚期的政治形势。", "en": "Later texts preserve Zhou judgements of the fallen dynasty. The battle at Muye also requires evidence on Zhou alliances, mobilisation and late Shang politics." },
+    "noteAnchor": "xia-shang-zhou"
+  },
+  {
+    "id": "jiang-ziya",
+    "periodId": "prehistoric-xia-shang-zhou",
+    "topicIds": ["western-zhou-feudal"],
+    "strand": "political",
+    "name": { "zh-HK": "姜子牙（姜尚）", "zh-CN": "姜子牙（姜尚）", "en": "Jiang Ziya (Jiang Shang)" },
+    "jyutping": "goeng1 zi2 ngaa4 / goeng1 soeng1",
+    "pinyin": "jiāng zǐ yá / jiāng shàng",
+    "dates": { "zh-HK": "生卒年不詳 · 約公元前11世紀", "zh-CN": "生卒年不详 · 约公元前11世纪", "en": "Dates uncertain · c. 11th century BCE" },
+    "role": { "zh-HK": "輔佐周文王、周武王的功臣，後來受封於齊", "zh-CN": "辅佐周文王、周武王的功臣，后来受封于齐", "en": "Ally of Kings Wen and Wu of Zhou, later enfeoffed in Qi" },
+    "significance": { "zh-HK": "姜子牙又名姜尚，後世也稱姜太公。傳世記載說他輔佐周文王和周武王。克商後，他因功受封於齊，封地在今天山東一帶。王室既靠同姓親族，也借助異姓功臣經營東方。", "zh-CN": "姜子牙又名姜尚，后世也称姜太公。传世记载说他辅佐周文王和周武王。克商后，他因功受封于齐，封地在今天山东一带。王室既靠同姓亲族，也借助异姓功臣经营东方。", "en": "Jiang Ziya is also called Jiang Shang and, in later tradition, Jiang Taigong. Texts say he assisted Kings Wen and Wu. After the conquest he received Qi, in present-day Shandong. The court relied on royal relatives and on allies from other lineages to hold the east." },
+    "question": { "zh-HK": "周初分封為何既封親族，也封姜太公這類異姓功臣？", "zh-CN": "周初分封为何既封亲族，也封姜太公这类异姓功臣？", "en": "Why did early Zhou grants go both to royal kin and to allies such as Jiang Taigong?" },
+    "answer": { "zh-HK": "克商後東方仍有許多原有聚落。異姓功臣能在遠方建國、出兵和維持秩序，與同姓諸侯一起成為王室屏障。", "zh-CN": "克商后东方仍有许多原有聚落。异姓功臣能在远方建国、出兵和维持秩序，与同姓诸侯一起成为王室屏障。", "en": "Many older communities remained in the east after the conquest. Allies from other lineages could found states, send troops and keep order, forming a royal screen together with kin lords." },
+    "noteAnchor": "feudal-content"
+  },
+  {
     "id": "king-wu-zhou",
     "periodId": "prehistoric-xia-shang-zhou",
     "topicIds": ["western-zhou-feudal"],
@@ -279,6 +309,67 @@
     "noteAnchor": "case-studies"
   },
   {
+    "id": "lin-xiangru",
+    "periodId": "prehistoric-xia-shang-zhou",
+    "topicIds": ["spring-autumn-warring-states"],
+    "strand": "political",
+    "extended": true,
+    "name": { "zh-HK": "藺相如", "zh-CN": "蔺相如", "en": "Lin Xiangru" },
+    "jyutping": "leon6 soeng1 jyu4",
+    "pinyin": "lìn xiàng rú",
+    "dates": { "zh-HK": "生卒年不詳 · 活動於趙惠文王時期", "zh-CN": "生卒年不详 · 活动于赵惠文王时期", "en": "Dates uncertain · active under King Huiwen of Zhao" },
+    "role": { "zh-HK": "趙國上卿，以完璧歸趙、澠池之會和將相和見稱", "zh-CN": "赵国上卿，以完璧归赵、渑池之会和将相和见称", "en": "Senior Zhao minister known for the jade, the Mianchi meeting and reconciliation with Lian Po" },
+    "significance": { "zh-HK": "《史記》記藺相如在趙惠文王時出使秦國，保住和氏璧；後來又在澠池之會上維護趙王的地位。回國後他位在廉頗之上，兩人其後和解。這些故事說明弱國使臣如何在強秦壓力下周旋，細節仍要分開查證。", "zh-CN": "《史记》记蔺相如在赵惠文王时出使秦国，保住和氏璧；后来又在渑池之会上维护赵王的地位。回国后他位在廉颇之上，两人其后和解。这些故事说明弱国使臣如何在强秦压力下周旋，细节仍要分开查证。", "en": "The Records of the Grand Historian say Lin Xiangru kept the He jade on a mission to Qin under King Huiwen of Zhao, then defended Zhao’s standing at Mianchi. After returning he ranked above Lian Po, and the two later reconciled. The stories show a weaker state’s envoy under Qin pressure. Details still need separate checking." },
+    "question": { "zh-HK": "《史記》寫成於漢代，能否把完璧歸趙的對話逐字當作當時記錄？", "zh-CN": "《史记》写成于汉代，能否把完璧归赵的对话逐字当作当时记录？", "en": "The Records were written under the Han. Can the jade dialogue be read as a word-for-word contemporary record?" },
+    "answer": { "zh-HK": "年代和出使可以與戰國紀年比對。私人談話很難逐字核實，要先分清事件和後來寫成的敘事。", "zh-CN": "年代和出使可以与战国纪年比对。私人谈话很难逐字核实，要先分清事件和后来写成的叙事。", "en": "Dates and missions can be checked against Warring States chronologies. Private speech is much harder to verify word for word. Separate the event from the later narrative." },
+    "noteAnchor": "case-studies"
+  },
+  {
+    "id": "lian-po",
+    "periodId": "prehistoric-xia-shang-zhou",
+    "topicIds": ["spring-autumn-warring-states"],
+    "strand": "political",
+    "name": { "zh-HK": "廉頗", "zh-CN": "廉颇", "en": "Lian Po" },
+    "jyutping": "lim4 po2",
+    "pinyin": "lián pō",
+    "dates": { "zh-HK": "生卒年不詳 · 活動於戰國後期", "zh-CN": "生卒年不详 · 活动于战国后期", "en": "Dates uncertain · active in the late Warring States" },
+    "role": { "zh-HK": "趙國名將，長平初戰堅守，並與藺相如和解", "zh-CN": "赵国名将，长平初战坚守，并与蔺相如和解", "en": "Zhao general who held the line early at Changping and reconciled with Lin Xiangru" },
+    "significance": { "zh-HK": "廉頗是趙國名將。長平之戰初期，他採取堅守，避免與秦軍硬拼。後來趙王改用趙括，趙軍慘敗。傳世記載又記他與藺相如由不和到和解，後世稱為將相和。", "zh-CN": "廉颇是赵国名将。长平之战初期，他采取坚守，避免与秦军硬拼。后来赵王改用赵括，赵军惨败。传世记载又记他与蔺相如由不和到和解，后世称为将相和。", "en": "Lian Po was a leading Zhao general. Early at Changping he held a defensive line rather than rushing into battle with Qin. Zhao later replaced him with Zhao Kuo, and the army was crushed. Traditional accounts also say he moved from conflict with Lin Xiangru to reconciliation." },
+    "question": { "zh-HK": "長平初戰廉頗堅守，能否單靠這一點解釋後來的慘敗？", "zh-CN": "长平初战廉颇坚守，能否单靠这一点解释后来的惨败？", "en": "Can Lian Po’s early defence alone explain Zhao’s later disaster at Changping?" },
+    "answer": { "zh-HK": "堅守說明趙軍一度避免決戰。後來換將、糧道被截和秦軍部署，都要一起看，才能討論趙軍為何慘敗。", "zh-CN": "坚守说明赵军一度避免决战。后来换将、粮道被截和秦军部署，都要一起看，才能讨论赵军为何惨败。", "en": "The defence shows that Zhao at first avoided a decisive battle. The later change of command, the cutting of supplies and Qin’s dispositions all belong in the explanation." },
+    "noteAnchor": "wars"
+  },
+  {
+    "id": "bai-qi",
+    "periodId": "prehistoric-xia-shang-zhou",
+    "topicIds": ["spring-autumn-warring-states"],
+    "strand": "political",
+    "name": { "zh-HK": "白起", "zh-CN": "白起", "en": "Bai Qi" },
+    "jyutping": "baak6 hei2",
+    "pinyin": "bái qǐ",
+    "dates": { "zh-HK": "生年不詳 · 卒於公元前 257 年", "zh-CN": "生年不详 · 卒于公元前 257 年", "en": "Birth year uncertain · died 257 BCE" },
+    "role": { "zh-HK": "秦國名將，長平之戰的秦軍主將", "zh-CN": "秦国名将，长平之战的秦军主将", "en": "Qin general who commanded at Changping" },
+    "significance": { "zh-HK": "公元前 260 年，秦趙在長平決戰。秦軍由白起指揮，截斷趙軍糧道，趙軍慘敗。東方抗秦的一支主力受到重創。秦國既可削弱對手，又可把取得的土地、人口編入本國。", "zh-CN": "公元前 260 年，秦赵在长平决战。秦军由白起指挥，截断赵军粮道，赵军惨败。东方抗秦的一支主力受到重创。秦国既可削弱对手，又可把取得的土地、人口编入本国。", "en": "In 260 BCE Qin and Zhao fought at Changping. Bai Qi commanded the Qin army, which cut Zhao’s supplies and inflicted a crushing defeat. A major eastern opponent was badly weakened. Qin could then take land and households into its own system." },
+    "question": { "zh-HK": "長平之戰為何不只是兩軍在戰場上的一次勝敗？", "zh-CN": "长平之战为何不只是两军在战场上的一次胜败？", "en": "Why was Changping more than a single battlefield result?" },
+    "answer": { "zh-HK": "趙軍糧道被截後慘敗，東方抗秦力量受重創。秦國還能把土地和人口納入本國，加強下一輪兼併。", "zh-CN": "赵军粮道被截后惨败，东方抗秦力量受重创。秦国还能把土地和人口纳入本国，加强下一轮兼并。", "en": "Once Zhao’s supplies were cut, the army collapsed and eastern resistance suffered. Qin could also absorb land and people for further campaigns." },
+    "noteAnchor": "wars"
+  },
+  {
+    "id": "zhao-kuo",
+    "periodId": "prehistoric-xia-shang-zhou",
+    "topicIds": ["spring-autumn-warring-states"],
+    "strand": "political",
+    "name": { "zh-HK": "趙括", "zh-CN": "赵括", "en": "Zhao Kuo" },
+    "jyutping": "ziu6 kut3",
+    "pinyin": "zhào kuò",
+    "dates": { "zh-HK": "生年不詳 · 卒於公元前 260 年", "zh-CN": "生年不详 · 卒于公元前 260 年", "en": "Birth year uncertain · died 260 BCE" },
+    "role": { "zh-HK": "趙國將領，長平之戰後期取代廉頗", "zh-CN": "赵国将领，长平之战后期取代廉颇", "en": "Zhao commander who replaced Lian Po late in the Changping campaign" },
+    "significance": { "zh-HK": "長平對峙後期，趙王以趙括取代廉頗。趙括改變堅守策略，出兵與秦軍交戰，其後趙軍被截斷糧道，慘敗於長平。後世用「紙上談兵」批評只憑兵書而不顧戰場形勢，這是後人的概括，不是當時的公文用語。", "zh-CN": "长平对峙后期，赵王以赵括取代廉颇。赵括改变坚守策略，出兵与秦军交战，其后赵军被截断粮道，惨败于长平。后世用「纸上谈兵」批评只凭兵书而不顾战场形势，这是后人的概括，不是当时的公文用语。", "en": "Late in the Changping stalemate, the Zhao king replaced Lian Po with Zhao Kuo. Zhao Kuo left the defensive line and fought Qin. Zhao’s supplies were then cut and the army was crushed. Later writers used the phrase “talking war on paper” for relying on texts while ignoring the field. That is a later summary, not a contemporary official term." },
+    "question": { "zh-HK": "把長平慘敗只歸咎於趙括一人，會遺漏甚麼？", "zh-CN": "把长平惨败只归咎于赵括一人，会遗漏什么？", "en": "What is missed if Changping is blamed on Zhao Kuo alone?" },
+    "answer": { "zh-HK": "換將是趙國的決定。還要看秦軍如何截斷糧道、兩軍對峙多久，以及趙國能否繼續供應前線。", "zh-CN": "换将是赵国的决定。还要看秦军如何截断粮道、两军对峙多久，以及赵国能否继续供应前线。", "en": "The change of command was a Zhao decision. Qin’s cutting of supplies, the length of the stalemate and Zhao’s ability to feed the front also matter." },
+    "noteAnchor": "wars"
+  },
+  {
     "id": "jing-ke",
     "strand": "political",
     "periodId": "prehistoric-xia-shang-zhou",
@@ -426,6 +517,36 @@
       "height": 600,
       "alt": { "zh-HK": "港漫畫像：齊桓公戴冠，着絳袍，立於石欄前。", "zh-CN": "港漫画像：齐桓公戴冠，着绛袍，立于石栏前。", "en": "Comic portrait of Duke Huan of Qi in a crown and crimson robes before a stone balustrade." }
     }
+  },
+  {
+    "id": "duke-wen-jin",
+    "periodId": "prehistoric-xia-shang-zhou",
+    "topicIds": ["spring-autumn-warring-states"],
+    "strand": "political",
+    "name": { "zh-HK": "晉文公（重耳）", "zh-CN": "晋文公（重耳）", "en": "Duke Wen of Jin (Chong’er)" },
+    "jyutping": "zeon3 man4 gung1 / cung4 ji5",
+    "pinyin": "jìn wén gōng / chóng ěr",
+    "dates": { "zh-HK": "公元前 697–前 628 年 · 前 636–前 628 年在位", "zh-CN": "公元前 697–前 628 年 · 前 636–前 628 年在位", "en": "697–628 BCE · reigned 636–628 BCE" },
+    "role": { "zh-HK": "春秋晉國君主，城濮之戰後成為霸主", "zh-CN": "春秋晋国君主，城濮之战后成为霸主", "en": "Spring and Autumn ruler of Jin who became hegemon after Chengpu" },
+    "significance": { "zh-HK": "重耳流亡多年後回國即位，是為晉文公。公元前 632 年，晉軍在城濮擊敗楚軍。晉隨後召集諸侯會盟，晉文公取得領導地位。霸主仍要使其他國家願意或不得不跟隨。", "zh-CN": "重耳流亡多年后回国即位，是为晋文公。公元前 632 年，晋军在城濮击败楚军。晋随后召集诸侯会盟，晋文公取得领导地位。霸主仍要使其他国家愿意或不得不跟随。", "en": "Chong’er returned from long exile and became Duke Wen of Jin. In 632 BCE Jin defeated Chu at Chengpu. He then assembled the lords and claimed leadership. A hegemon still needed other states to follow, willingly or under pressure." },
+    "question": { "zh-HK": "城濮戰勝之後，晉國是否已能單獨號令所有諸侯？", "zh-CN": "城濮战胜之后，晋国是否已能单独号令所有诸侯？", "en": "After victory at Chengpu, could Jin command every lord on its own?" },
+    "answer": { "zh-HK": "戰勝讓晉國取得會盟的領導地位。楚國仍有國君和軍隊，盟國的支持也可能隨形勢改變。", "zh-CN": "战胜让晋国取得会盟的领导地位。楚国仍有国君和军队，盟国的支持也可能随形势改变。", "en": "Victory gave Jin leadership at the interstate meeting. Chu kept its ruler and armies, and allied support could still shift." },
+    "noteAnchor": "wars"
+  },
+  {
+    "id": "king-cheng-chu",
+    "periodId": "prehistoric-xia-shang-zhou",
+    "topicIds": ["spring-autumn-warring-states"],
+    "strand": "political",
+    "name": { "zh-HK": "楚成王", "zh-CN": "楚成王", "en": "King Cheng of Chu" },
+    "jyutping": "co2 sing4 wong4",
+    "pinyin": "chǔ chéng wáng",
+    "dates": { "zh-HK": "公元前 671–前 626 年在位", "zh-CN": "公元前 671–前 626 年在位", "en": "Reigned 671–626 BCE" },
+    "role": { "zh-HK": "春秋楚國君主，北上與中原諸侯爭霸", "zh-CN": "春秋楚国君主，北上与中原诸侯争霸", "en": "Spring and Autumn ruler of Chu who pressed north into the Central Plains" },
+    "significance": { "zh-HK": "楚成王在位期間，楚國向北擴張，與齊、晉等國爭奪諸侯。公元前 632 年城濮之戰，楚軍敗於晉。楚雖戰敗，仍保有國君、土地和軍隊，並未因此退出爭霸。", "zh-CN": "楚成王在位期间，楚国向北扩张，与齐、晋等国争夺诸侯。公元前 632 年城濮之战，楚军败于晋。楚虽战败，仍保有国君、土地和军队，并未因此退出争霸。", "en": "Under King Cheng, Chu expanded north and competed with Qi and Jin for allies. Chu lost to Jin at Chengpu in 632 BCE. Defeat did not remove Chu’s ruler, lands or armies, and Chu remained a rival." },
+    "question": { "zh-HK": "楚國在城濮戰敗，為何仍能繼續與中原諸侯周旋？", "zh-CN": "楚国在城濮战败，为何仍能继续与中原诸侯周旋？", "en": "Chu lost at Chengpu. Why could it still deal with the Central Plains states?" },
+    "answer": { "zh-HK": "一次戰役決定當下的勝負。楚國仍有自己的國君和軍隊，北方霸主也未能把楚國吞併。", "zh-CN": "一次战役决定当下的胜负。楚国仍有自己的国君和军队，北方霸主也未能把楚国吞并。", "en": "One battle settled that campaign. Chu retained its king and forces, and the northern hegemon did not annex Chu." },
+    "noteAnchor": "wars"
   },
   {
     "id": "mencius",
@@ -728,6 +849,21 @@
     }
   },
   {
+    "id": "han-xin",
+    "periodId": "qin-han",
+    "topicIds": ["qin-unification"],
+    "strand": "political",
+    "name": { "zh-HK": "韓信", "zh-CN": "韩信", "en": "Han Xin" },
+    "jyutping": "hon4 seon3",
+    "pinyin": "hán xìn",
+    "dates": { "zh-HK": "生年不詳 · 卒於公元前 196 年", "zh-CN": "生年不详 · 卒于公元前 196 年", "en": "Birth year uncertain · died 196 BCE" },
+    "role": { "zh-HK": "漢初三傑之一，楚漢相爭時的漢軍將領", "zh-CN": "汉初三杰之一，楚汉相争时的汉军将领", "en": "One of the three heroes of early Han and a Han commander in the Chu–Han war" },
+    "significance": { "zh-HK": "劉邦正面牽制項羽時，韓信向北攻魏、趙，再向東取齊。傳世記載記他在井陘背水列陣取勝。到垓下決戰，劉邦能會合韓信等多路軍隊，楚軍卻糧少援絕。漢初又把他列為異姓諸侯王，後來被殺。", "zh-CN": "刘邦正面牵制项羽时，韩信向北攻魏、赵，再向东取齐。传世记载记他在井陉背水列阵取胜。到垓下决战，刘邦能会合韩信等多路军队，楚军却粮少援绝。汉初又把他列为异姓诸侯王，后来被杀。", "en": "While Liu Bang held Xiang Yu on the main front, Han Xin campaigned north against Wei and Zhao and then east into Qi. Traditional accounts describe his back-to-the-river deployment at Jingxing. At Gaixia Liu Bang could combine several armies, including Han Xin’s, while Chu ran short of food and relief. Early Han also made him a king outside the imperial clan; he was later killed." },
+    "question": { "zh-HK": "垓下合圍為何要同時看韓信等將領的進軍路線？", "zh-CN": "垓下合围为何要同时看韩信等将领的进军路线？", "en": "Why study Han Xin’s routes as well as the encirclement at Gaixia?" },
+    "answer": { "zh-HK": "劉邦在正面牽制項羽。韓信等向北、向東取地，項羽既要保衞後方，又要應付正面，最後才會糧少援絕。", "zh-CN": "刘邦在正面牵制项羽。韩信等向北、向东取地，项羽既要保卫后方，又要应付正面，最后才会粮少援绝。", "en": "Liu Bang tied Xiang Yu down in front. Han Xin and others took ground to the north and east, so Xiang Yu had to defend his rear as well as his front and finally ran out of food and relief." },
+    "noteAnchor": "qin-fall"
+  },
+  {
     "id": "emperor-wen-han",
     "periodId": "qin-han",
     "topicIds": ["han-politics-exchange"],
@@ -777,6 +913,36 @@
       "height": 600,
       "alt": { "zh-HK": "港漫畫像：漢武帝戴冕旒，着玄衣絳緣，立於殿中。", "zh-CN": "港漫画像：汉武帝戴冕旒，着玄衣绛缘，立于殿中。", "en": "Comic portrait of Emperor Wu of Han in a tasselled crown and black-and-crimson robes in a hall." }
     }
+  },
+  {
+    "id": "dong-zhongshu",
+    "periodId": "qin-han",
+    "topicIds": ["han-politics-exchange"],
+    "strand": "cultural",
+    "name": { "zh-HK": "董仲舒", "zh-CN": "董仲舒", "en": "Dong Zhongshu" },
+    "jyutping": "dung2 zung6 syu1",
+    "pinyin": "dǒng zhòng shū",
+    "dates": { "zh-HK": "約公元前 179–前 104 年", "zh-CN": "约公元前 179–前 104 年", "en": "c. 179–104 BCE" },
+    "role": { "zh-HK": "西漢儒學學者，主張以儒家經典教育官員", "zh-CN": "西汉儒学学者，主张以儒家经典教育官员", "en": "Western Han Confucian scholar who urged classical training for officials" },
+    "significance": { "zh-HK": "漢武帝採納董仲舒等人的建議，把儒學放在官學的首要位置，史稱獨尊儒術。其後朝廷設太學，學生研讀儒家經典，通過考核後有機會做官。這並不表示其他學說立刻消失，而是官學選才的重心改變。", "zh-CN": "汉武帝采纳董仲舒等人的建议，把儒学放在官学的首要位置，史称独尊儒术。其后朝廷设太学，学生研读儒家经典，通过考核后有机会做官。这并不表示其他学说立刻消失，而是官学选才的重心改变。", "en": "Emperor Wu took advice from Dong Zhongshu and other scholars and made Confucian teachings the core of state education. The court later set up the Imperial Academy, where students of the classics could qualify for office. Other teachings did not vanish overnight. The change was in how the state trained and chose officials." },
+    "question": { "zh-HK": "獨尊儒術是否等於當時民間只准閱讀儒家經典？", "zh-CN": "独尊儒术是否等于当时民间只准阅读儒家经典？", "en": "Did the promotion of Confucian study mean that ordinary people could read only the classics?" },
+    "answer": { "zh-HK": "這項政策首先改變官學和入仕途徑。要了解民間信仰和其他學說，還要看地方祠祀、墓葬和後來的記載。", "zh-CN": "这项政策首先改变官学和入仕途径。要了解民间信仰和其他学说，还要看地方祠祀、墓葬和后来的记载。", "en": "The policy first changed state schools and routes into office. Local cults, tombs and later records are needed to study popular belief and other teachings." },
+    "noteAnchor": "han-founding-wu"
+  },
+  {
+    "id": "sima-qian",
+    "periodId": "qin-han",
+    "topicIds": ["han-politics-exchange"],
+    "strand": "cultural",
+    "name": { "zh-HK": "司馬遷", "zh-CN": "司马迁", "en": "Sima Qian" },
+    "jyutping": "si1 maa5 cin1",
+    "pinyin": "sī mǎ qiān",
+    "dates": { "zh-HK": "約公元前 145 或前 135–前 86 年", "zh-CN": "约公元前 145 或前 135–前 86 年", "en": "c. 145 or 135–86 BCE" },
+    "role": { "zh-HK": "西漢太史令，《史記》的主要作者", "zh-CN": "西汉太史令，《史记》的主要作者", "en": "Western Han court historian and principal author of the Records of the Grand Historian" },
+    "significance": { "zh-HK": "司馬遷繼父親司馬談之職，任太史令，後來寫成《史記》。這部書上起傳說時代，下至漢武帝時期，用本紀、世家、列傳等體裁記述帝王、諸侯和人物。後人研究先秦和漢初史事，常要讀《史記》，也要把它與其他文獻和考古材料對讀。", "zh-CN": "司马迁继父亲司马谈之职，任太史令，后来写成《史记》。这部书上起传说时代，下至汉武帝时期，用本纪、世家、列传等体裁记述帝王、诸侯和人物。后人研究先秦和汉初史事，常要读《史记》，也要把它与其他文献和考古材料对读。", "en": "Sima Qian succeeded his father Sima Tan as court historian and later completed the Records of the Grand Historian. The work runs from legendary times to Emperor Wu’s reign and uses annals, hereditary houses and biographies. Later study of the pre-Qin and early Han often begins with this book, which still needs comparison with other texts and archaeology." },
+    "question": { "zh-HK": "《史記》成書於漢武帝以後，讀戰國人物對話時要注意甚麼？", "zh-CN": "《史记》成书于汉武帝以后，读战国人物对话时要注意什么？", "en": "The Records were completed after Emperor Wu. What should readers watch for in Warring States dialogues?" },
+    "answer": { "zh-HK": "事件年代或可與其他紀年比對。私人談話很難逐字核實，要分清史事和史家的敘事安排。", "zh-CN": "事件年代或可与其他纪年比对。私人谈话很难逐字核实，要分清史事和史家的叙事安排。", "en": "Dates of events can sometimes be checked against other chronologies. Private speech is hard to verify word for word. Separate the event from the historian’s narrative." },
+    "noteAnchor": "han-founding-wu"
   },
   {
     "id": "wei-qing",
@@ -932,6 +1098,36 @@
     "question": { "zh-HK": "後世詩歌寫昭君思鄉，可否當作她本人的日記來讀？", "zh-CN": "后世诗歌写昭君思乡，可否当作她本人的日记来读？", "en": "Can later poems about Zhaojun’s homesickness be read as her diary?" },
     "answer": { "zh-HK": "詩歌能顯示後人怎樣理解和親。要了解她本人的感受，還要查作品年代、作者和資料來源。", "zh-CN": "诗歌能显示后人怎样理解和亲。要了解她本人的感受，还要查作品年代、作者和资料来源。", "en": "Poems reveal how later generations understood marriage alliances. Judging what she herself felt requires attention to authorship, date and sources." },
     "noteAnchor": "western-regions"
+  },
+  {
+    "id": "wang-mang",
+    "periodId": "qin-han",
+    "topicIds": ["han-politics-exchange"],
+    "strand": "political",
+    "name": { "zh-HK": "王莽", "zh-CN": "王莽", "en": "Wang Mang" },
+    "jyutping": "wong4 mong5",
+    "pinyin": "wáng mǎng",
+    "dates": { "zh-HK": "公元前 45–公元 23 年 · 公元 9 年建新", "zh-CN": "公元前 45–公元 23 年 · 公元 9 年建新", "en": "45 BCE–23 CE · founded Xin in 9 CE" },
+    "role": { "zh-HK": "西漢外戚，後來取代漢朝建立新朝", "zh-CN": "西汉外戚，后来取代汉朝建立新朝", "en": "Western Han consort relative who replaced Han with the Xin dynasty" },
+    "significance": { "zh-HK": "王莽是王政君太后的侄兒。西漢末年幼主在位，他以外戚身分掌握朝政，公元 9 年建立新朝。他推行土地、幣制等改革，遇到阻力；災荒與綠林、赤眉等民變加劇危機，新朝在公元 23 年滅亡。", "zh-CN": "王莽是王政君太后的侄儿。西汉末年幼主在位，他以外戚身分掌握朝政，公元 9 年建立新朝。他推行土地、币制等改革，遇到阻力；灾荒与绿林、赤眉等民变加剧危机，新朝在公元 23 年灭亡。", "en": "Wang Mang was a nephew of Empress Dowager Wang. Late Western Han rulers were young, and he gained power as a consort relative. In 9 CE he founded Xin. His land and currency reforms met resistance. Famine and uprisings such as the Lulin and Red Eyebrows deepened the crisis, and Xin fell in 23 CE." },
+    "question": { "zh-HK": "王莽改制失敗，是否只因他個人野心？", "zh-CN": "王莽改制失败，是否只因他个人野心？", "en": "Did Wang Mang’s reforms fail only because of personal ambition?" },
+    "answer": { "zh-HK": "外戚掌權是西漢末年的政治背景。改革內容、執行阻力和災荒民變，都要一起看，才能解釋新朝為何短促。", "zh-CN": "外戚掌权是西汉末年的政治背景。改革内容、执行阻力和灾荒民变，都要一起看，才能解释新朝为何短促。", "en": "Consort power was the late Western Han setting. The content of the reforms, resistance to them, famine and rebellion all help explain why Xin was short-lived." },
+    "noteAnchor": "consort-eunuch"
+  },
+  {
+    "id": "emperor-guangwu-han",
+    "periodId": "qin-han",
+    "topicIds": ["han-politics-exchange"],
+    "strand": "political",
+    "name": { "zh-HK": "漢光武帝（劉秀）", "zh-CN": "汉光武帝（刘秀）", "en": "Emperor Guangwu of Han (Liu Xiu)" },
+    "jyutping": "hon3 gwong1 mou5 dai3 / lau4 sau3",
+    "pinyin": "hàn guāng wǔ dì / liú xiù",
+    "dates": { "zh-HK": "公元前 5–公元 57 年 · 公元 25–57 年在位", "zh-CN": "公元前 5–公元 57 年 · 公元 25–57 年在位", "en": "5 BCE–57 CE · reigned 25–57 CE" },
+    "role": { "zh-HK": "重建漢室的東漢開國皇帝", "zh-CN": "重建汉室的东汉开国皇帝", "en": "Founding Eastern Han emperor who restored the Han house" },
+    "significance": { "zh-HK": "新莽末年民變擴大，各地豪強爭奪政權。劉秀在公元 25 年稱帝，重建漢朝，定都洛陽。洛陽在西漢都城長安以東，故稱東漢。他逐步削平群雄，史稱光武中興。", "zh-CN": "新莽末年民变扩大，各地豪强争夺政权。刘秀在公元 25 年称帝，重建汉朝，定都洛阳。洛阳在西汉都城长安以东，故称东汉。他逐步削平群雄，史称光武中兴。", "en": "Late in Xin, uprisings spread and regional leaders fought for power. Liu Xiu took the imperial title in 25 CE, restored Han and made Luoyang the capital. Luoyang lay east of former Chang’an, hence Eastern Han. He gradually defeated rival leaders in what historians call the Guangwu restoration." },
+    "question": { "zh-HK": "劉秀重建漢朝，為何仍要把都城從長安改到洛陽？", "zh-CN": "刘秀重建汉朝，为何仍要把都城从长安改到洛阳？", "en": "Liu Xiu restored Han. Why move the capital from Chang’an to Luoyang?" },
+    "answer": { "zh-HK": "長安一帶經過戰亂，洛陽較接近東方的糧食和人口。定都東方，也改變了此後東漢的政治地理。", "zh-CN": "长安一带经过战乱，洛阳较接近东方的粮食和人口。定都东方，也改变了此后东汉的政治地理。", "en": "The Chang’an region had suffered war. Luoyang lay closer to eastern grain and population. The eastern capital also reshaped Eastern Han political geography." },
+    "noteAnchor": "consort-eunuch"
   },
   {
     "id": "ban-chao",
@@ -1225,6 +1421,21 @@
     }
   },
   {
+    "id": "jia-sixie",
+    "periodId": "three-kingdoms-jin-nb",
+    "topicIds": ["north-politics-jiangnan"],
+    "strand": "cultural",
+    "name": { "zh-HK": "賈思勰", "zh-CN": "贾思勰", "en": "Jia Sixie" },
+    "jyutping": "gaa2 si1 hip6",
+    "pinyin": "jiǎ sī xié",
+    "dates": { "zh-HK": "生卒年不詳 · 《齊民要術》約成於公元 533–544 年", "zh-CN": "生卒年不详 · 《齐民要术》约成于公元 533–544 年", "en": "Dates uncertain · Qimin Yaoshu compiled c. 533–544 CE" },
+    "role": { "zh-HK": "北魏至東魏時期的農學家", "zh-CN": "北魏至东魏时期的农学家", "en": "Agronomist of the late Northern Wei and Eastern Wei" },
+    "significance": { "zh-HK": "賈思勰寫成《齊民要術》，記述北方的耕種、畜牧、食品加工和經營方法。這部書讓我們看到北朝農戶怎樣安排一年的農活，也可與孝文帝以後北方的農業社會對讀。作者生平細節不多，研究時應以書中內容為主。", "zh-CN": "贾思勰写成《齐民要术》，记述北方的耕种、畜牧、食品加工和经营方法。这部书让我们看到北朝农户怎样安排一年的农活，也可与孝文帝以后北方的农业社会对读。作者生平细节不多，研究时应从书中内容入手。", "en": "Jia Sixie wrote the Qimin Yaoshu on northern farming, herding, food processing and estate management. The book shows how northern households organised a year’s work and can be read beside northern farming society after Xiaowen. Few details of his life survive, so study should start from the text." },
+    "question": { "zh-HK": "《齊民要術》能否直接代表所有北朝農民的生活？", "zh-CN": "《齐民要术》能否直接代表所有北朝农民的生活？", "en": "Can the Qimin Yaoshu stand for the lives of all northern farmers?" },
+    "answer": { "zh-HK": "書中保存了許多農事方法。它由士人整理寫成，反映的是作者所見和所收的經驗，還要與考古和其他文獻對讀。", "zh-CN": "书中保存了许多农事方法。它由士人整理写成，反映的是作者所见和所收的经验，还要与考古和其他文献对读。", "en": "The book preserves many farming methods. A scholar compiled it from what he saw and collected. Archaeology and other texts are still needed." },
+    "noteAnchor": "xiaowen"
+  },
+  {
     "id": "wang-dao",
     "periodId": "three-kingdoms-jin-nb",
     "topicIds": ["north-politics-jiangnan"],
@@ -1252,6 +1463,21 @@
     "significance": { "zh-HK": "西晉滅亡後，司馬睿在建康稱晉王，次年稱帝，史稱東晉。他要同時取得南渡士族和江南大族支持。時人有「王與馬，共天下」的說法，點出皇室對琅邪王氏等家族的倚重。", "zh-CN": "西晋灭亡后，司马睿在建康称晋王，次年称帝，史称东晋。他要同时取得南渡士族和江南大族支持。时人有「王与马，共天下」的说法，点出皇室对琅邪王氏等家族的倚重。", "en": "After Western Jin fell, Sima Rui became king of Jin at Jiankang and emperor the next year. This court is called Eastern Jin. He needed support from both migrant families and southern great families. A saying that the Wang and Sima houses shared the realm points to that dependence." },
     "question": { "zh-HK": "司馬睿已稱帝，為何仍要倚靠王導等士族？", "zh-CN": "司马睿已称帝，为何仍要倚靠王导等士族？", "en": "Sima Rui held the imperial title. Why did he still rely on Wang Dao and other great families?" },
     "answer": { "zh-HK": "名號不等於地方實力。南來政權要在江南立足，仍須士族的人脈、兵員和地方承認。", "zh-CN": "名号不等于地方实力。南来政权要在江南立足，仍须士族的人脉、兵员和地方承认。", "en": "A title was not the same as local power. A court newly arrived in the south still needed elite networks, recruits and local recognition." },
+    "noteAnchor": "jin-nanbeichao"
+  },
+  {
+    "id": "zu-ti",
+    "periodId": "three-kingdoms-jin-nb",
+    "topicIds": ["wei-jin-division"],
+    "strand": "political",
+    "name": { "zh-HK": "祖逖", "zh-CN": "祖逖", "en": "Zu Ti" },
+    "jyutping": "zou2 dik6",
+    "pinyin": "zǔ tì",
+    "dates": { "zh-HK": "266–321年", "zh-CN": "266–321年", "en": "266–321" },
+    "role": { "zh-HK": "東晉初年主張北伐的將領", "zh-CN": "东晋初年主张北伐的将领", "en": "Early Eastern Jin commander who pressed for a northern expedition" },
+    "significance": { "zh-HK": "西晉末年北方大亂，許多人南渡。祖逖後來率部北上，收復黃河以南部分地區。傳世記載寫他年輕時聞雞起舞，渡江時中流擊楫，表明北伐之志。這些故事說明東晉初年仍有人主張收復北方，細節要與當時兵力分開看。", "zh-CN": "西晋末年北方大乱，许多人南渡。祖逖后来率部北上，收复黄河以南部分地区。传世记载写他年轻时闻鸡起舞，渡江时中流击楫，表明北伐之志。这些故事说明东晋初年仍有人主张收复北方，细节要与当时兵力分开看。", "en": "The north fell into disorder at the end of Western Jin, and many people moved south. Zu Ti later led troops north and recovered some lands south of the Yellow River. Traditional accounts say he rose at cockcrow to practise and struck the boat’s oar midstream to vow a northern campaign. The stories show that some Eastern Jin leaders still hoped to recover the north. Details need checking against the forces then available." },
+    "question": { "zh-HK": "祖逖一度收復河南，為何東晉仍未能重返中原？", "zh-CN": "祖逖一度收复河南，为何东晋仍未能重返中原？", "en": "Zu Ti recovered parts of Henan. Why could Eastern Jin still not return to the Central Plains?" },
+    "answer": { "zh-HK": "局部收復不等於北方已經平定。朝廷內部的支持、兵糧和北方政權的力量，都會限制北伐能走多遠。", "zh-CN": "局部收复不等于北方已经平定。朝廷内部的支持、兵粮和北方政权的力量，都会限制北伐能走多远。", "en": "A local recovery did not mean the north was settled. Court support, supplies and the strength of northern regimes all limited how far an expedition could go." },
     "noteAnchor": "jin-nanbeichao"
   },
   {
@@ -1364,6 +1590,21 @@
     "question": { "zh-HK": "石窟的規模為何能幫助我們理解僧人和朝廷的關係？", "zh-CN": "石窟的规模为何能帮助我们理解僧人和朝廷的关系？", "en": "How does the scale of the caves help us understand relations between monks and the court?" },
     "answer": { "zh-HK": "雕造巨像需要工匠、糧食和長時間施工。《魏書》記載曇曜先向皇帝提出建議，說明大型工程如何獲得政治支持。", "zh-CN": "雕造巨像需要工匠、粮食和长时间施工。《魏书》记载昙曜先向皇帝提出建议，说明大型工程如何获得政治支持。", "en": "Colossal figures required craftsmen, provisions and sustained work. The Book of Wei describes Tanyao’s proposal to the emperor, showing how such work gained political support." },
     "noteAnchor": "grotto-art"
+  },
+  {
+    "id": "zu-chongzhi",
+    "periodId": "three-kingdoms-jin-nb",
+    "topicIds": ["wei-jin-culture"],
+    "strand": "cultural",
+    "name": { "zh-HK": "祖沖之", "zh-CN": "祖冲之", "en": "Zu Chongzhi" },
+    "jyutping": "zou2 cung1 zi1",
+    "pinyin": "zǔ chōng zhī",
+    "dates": { "zh-HK": "429–500年", "zh-CN": "429–500年", "en": "429–500" },
+    "role": { "zh-HK": "南朝數學家和天文學家", "zh-CN": "南朝数学家和天文学家", "en": "Southern Dynasties mathematician and astronomer" },
+    "significance": { "zh-HK": "祖沖之生活在南朝宋、齊時期。他精算圓周率，把數值推到當時很精密的程度，又參與曆法修訂。他的工作說明魏晉南北朝雖然分裂，南方仍有人整理天文和數學知識。", "zh-CN": "祖冲之生活在南朝宋、齐时期。他精算圆周率，把数值推到当时很精密的程度，又参与历法修订。他的工作说明魏晋南北朝虽然分裂，南方仍有人整理天文和数学知识。", "en": "Zu Chongzhi lived under the Liu Song and Southern Qi. He calculated pi to a very precise value for his time and worked on calendar reform. His work shows that, despite political division, southern scholars still organised astronomical and mathematical knowledge." },
+    "question": { "zh-HK": "只記圓周率的數值，能否說明祖沖之怎樣做研究？", "zh-CN": "只记圆周率的数值，能否说明祖冲之怎样做研究？", "en": "Can the value of pi alone show how Zu Chongzhi worked?" },
+    "answer": { "zh-HK": "數值顯示計算結果。還要看他使用的方法、曆法需要，以及當時的觀測和計算條件。", "zh-CN": "数值显示计算结果。还要看他使用的方法、历法需要，以及当时的观测和计算条件。", "en": "The number records a result. The method, the needs of the calendar, and the observing and calculating conditions of the time also matter." },
+    "noteAnchor": "gentry-life"
   },
   {
     "id": "emperor-wen-sui",
@@ -1498,6 +1739,21 @@
     "noteAnchor": "canal-role"
   },
   {
+    "id": "li-yuan",
+    "periodId": "sui-tang",
+    "topicIds": ["tang-founding-prosperity"],
+    "strand": "political",
+    "name": { "zh-HK": "唐高祖（李淵）", "zh-CN": "唐高祖（李渊）", "en": "Emperor Gaozu of Tang (Li Yuan)" },
+    "jyutping": "tong4 gou1 zou2 / lei5 jyun1",
+    "pinyin": "táng gāo zǔ / lǐ yuān",
+    "dates": { "zh-HK": "公元 566–635 年 · 618–626 年在位", "zh-CN": "公元 566–635 年 · 618–626 年在位", "en": "566–635 CE · reigned 618–626 CE" },
+    "role": { "zh-HK": "太原起兵、建立唐朝的開國皇帝", "zh-CN": "太原起兵、建立唐朝的开国皇帝", "en": "Founding Tang emperor who rose at Taiyuan" },
+    "significance": { "zh-HK": "617 年，太原留守李淵起兵，進入關中，攻取隋都大興城。翌年隋煬帝遇害，李淵稱帝，建立唐朝，定都長安。建唐只是取得一個政治中心，各地仍有多支軍隊爭奪天下。626 年玄武門之變後，他傳位給李世民。", "zh-CN": "617 年，太原留守李渊起兵，进入关中，攻取隋都大兴城。翌年隋炀帝遇害，李渊称帝，建立唐朝，定都长安。建唐只是取得一个政治中心，各地仍有多支军队争夺天下。626 年玄武门之变后，他传位给李世民。", "en": "In 617 Li Yuan, then defender of Taiyuan, raised troops, entered Guanzhong and took the Sui capital Daxing. After Emperor Yang was killed the next year, Li Yuan became emperor, founded Tang and ruled from Chang’an. Founding the dynasty secured a political centre while rival armies still fought elsewhere. After the Xuanwu Gate Incident in 626 he passed the throne to Li Shimin." },
+    "question": { "zh-HK": "618 年李淵稱帝，為何仍不能說唐朝已經統一全國？", "zh-CN": "618 年李渊称帝，为何仍不能说唐朝已经统一全国？", "en": "Li Yuan took the throne in 618. Why was Tang not yet master of the whole country?" },
+    "answer": { "zh-HK": "稱帝表示唐朝取得都城和名號。各地仍有割據勢力，統一還要經過其後多年的戰事。", "zh-CN": "称帝表示唐朝取得都城和名号。各地仍有割据势力，统一还要经过其后多年的战事。", "en": "The imperial title meant Tang held a capital and a dynastic name. Regional powers remained, and unification took further years of war." },
+    "noteAnchor": "tang-founding"
+  },
+  {
     "id": "tang-taizong",
     "strand": "political",
     "periodId": "sui-tang",
@@ -1613,6 +1869,21 @@
     "noteAnchor": "wu-kaiyuan"
   },
   {
+    "id": "li-bai",
+    "periodId": "sui-tang",
+    "topicIds": ["tang-founding-prosperity"],
+    "strand": "cultural",
+    "name": { "zh-HK": "李白", "zh-CN": "李白", "en": "Li Bai" },
+    "jyutping": "lei5 baak6",
+    "pinyin": "lǐ bái",
+    "dates": { "zh-HK": "701–762年", "zh-CN": "701–762年", "en": "701–762" },
+    "role": { "zh-HK": "盛唐詩人，後世稱為詩仙", "zh-CN": "盛唐诗人，后世称为诗仙", "en": "High Tang poet later called the Immortal of Poetry" },
+    "significance": { "zh-HK": "李白生活在唐玄宗開元、天寶年間，也經歷安史之亂。他的詩想像奔放，常寫山水、行旅和個人懷抱，後世稱為詩仙。讀盛唐氣象，可以把他的作品與開元、天寶的城市生活和後來的戰亂對照。", "zh-CN": "李白生活在唐玄宗开元、天宝年间，也经历安史之乱。他的诗想象奔放，常写山水、行旅和个人怀抱，后世称为诗仙。读盛唐气象，可以把他的作品与开元、天宝的城市生活和后来的战乱对照。", "en": "Li Bai lived through Xuanzong’s Kaiyuan and Tianbao eras and into the An Lushan Rebellion. His poems are known for bold imagination, landscape, travel and personal feeling. Later readers called him the Immortal of Poetry. High Tang culture can be read by setting his work beside Kaiyuan–Tianbao city life and the later wars." },
+    "question": { "zh-HK": "只讀李白的豪放詩句，能否完整看到盛唐社會？", "zh-CN": "只读李白的豪放诗句，能否完整看到盛唐社会？", "en": "Can Li Bai’s bold lines alone give a full picture of High Tang society?" },
+    "answer": { "zh-HK": "詩歌能顯示一位文人的感受和想像。城市管理、戶口和後來的戰亂，還要對照其他文獻。", "zh-CN": "诗歌能显示一位文人的感受和想象。城市管理、户口和后来的战乱，还要对照其他文献。", "en": "Poems show one writer’s feeling and imagination. City administration, registers and the later wars still need other sources." },
+    "noteAnchor": "wu-kaiyuan"
+  },
+  {
     "id": "li-jing",
     "periodId": "sui-tang",
     "topicIds": ["tang-founding-prosperity"],
@@ -1649,6 +1920,36 @@
     }
   },
   {
+    "id": "fang-xuanling",
+    "periodId": "sui-tang",
+    "topicIds": ["tang-founding-prosperity"],
+    "strand": "political",
+    "name": { "zh-HK": "房玄齡", "zh-CN": "房玄龄", "en": "Fang Xuanling" },
+    "jyutping": "fong4 jyun4 ling4",
+    "pinyin": "fáng xuán líng",
+    "dates": { "zh-HK": "579–648年", "zh-CN": "579–648年", "en": "579–648" },
+    "role": { "zh-HK": "唐太宗時的宰相，以謀劃見稱", "zh-CN": "唐太宗时的宰相，以谋划见称", "en": "Chancellor under Emperor Taizong, known for planning" },
+    "significance": { "zh-HK": "唐太宗任用房玄齡、杜如晦等人。後世用「房謀杜斷」概括兩人：房玄齡長於籌劃，杜如晦能作出決斷。貞觀年間的政務，是多人分工的結果，不能只記一位宰相。", "zh-CN": "唐太宗任用房玄龄、杜如晦等人。后世用「房谋杜断」概括两人：房玄龄长于筹划，杜如晦能作出决断。贞观年间的政务，是多人分工的结果，不能只记一位宰相。", "en": "Emperor Taizong employed Fang Xuanling, Du Ruhui and others. Later writers summed the pair up as Fang planning and Du deciding. Zhenguan government was shared work, not the record of one chancellor alone." },
+    "question": { "zh-HK": "「房謀杜斷」能否說明貞觀年間只有兩位大臣辦事？", "zh-CN": "「房谋杜断」能否说明贞观年间只有两位大臣办事？", "en": "Does the phrase about Fang and Du mean that only two ministers ran Zhenguan government?" },
+    "answer": { "zh-HK": "這是後世對兩人特長的概括。太宗還任用魏徵等大臣，三省也分別草擬、審議和執行政令。", "zh-CN": "这是后世对两人特长的概括。太宗还任用魏征等大臣，三省也分别草拟、审议和执行政令。", "en": "The phrase is a later summary of two men’s strengths. Taizong also used Wei Zheng and others, and the Three Departments drafted, reviewed and carried out orders." },
+    "noteAnchor": "zhenguan"
+  },
+  {
+    "id": "du-ruhui",
+    "periodId": "sui-tang",
+    "topicIds": ["tang-founding-prosperity"],
+    "strand": "political",
+    "name": { "zh-HK": "杜如晦", "zh-CN": "杜如晦", "en": "Du Ruhui" },
+    "jyutping": "dou6 jyu4 fui3",
+    "pinyin": "dù rú huì",
+    "dates": { "zh-HK": "585–630年", "zh-CN": "585–630年", "en": "585–630" },
+    "role": { "zh-HK": "唐太宗時的宰相，以決斷見稱", "zh-CN": "唐太宗时的宰相，以决断见称", "en": "Chancellor under Emperor Taizong, known for decisive judgement" },
+    "significance": { "zh-HK": "杜如晦與房玄齡同為貞觀初年宰相。後世說房玄齡多謀，杜如晦能斷，兩人互相配合。杜如晦在 630 年去世，貞觀後期的政務便要看其他大臣如何繼續任事。", "zh-CN": "杜如晦与房玄龄同为贞观初年宰相。后世说房玄龄多谋，杜如晦能断，两人互相配合。杜如晦在 630 年去世，贞观后期的政务便要看其他大臣如何继续任事。", "en": "Du Ruhui and Fang Xuanling were both chancellors early in Zhenguan. Later accounts say Fang planned and Du decided, and that the two worked together. Du died in 630, so later Zhenguan government has to be traced through other ministers." },
+    "question": { "zh-HK": "杜如晦早逝，研究貞觀之治為何仍要提到他？", "zh-CN": "杜如晦早逝，研究贞观之治为何仍要提到他？", "en": "Du Ruhui died early. Why still mention him when studying the Zhenguan era?" },
+    "answer": { "zh-HK": "他參與貞觀初年的決策。要看整段貞觀，還要追蹤他去世後其他宰相和制度如何運作。", "zh-CN": "他参与贞观初年的决策。要看整段贞观，还要追踪他去世后其他宰相和制度如何运作。", "en": "He took part in early Zhenguan decisions. The whole era also requires the later chancellors and the working of the institutions after his death." },
+    "noteAnchor": "zhenguan"
+  },
+  {
     "id": "di-renjie",
     "periodId": "sui-tang",
     "topicIds": ["tang-founding-prosperity"],
@@ -1683,6 +1984,21 @@
       "height": 600,
       "alt": { "zh-HK": "港漫畫像：安祿山披裘甲，立於陰雲山前。", "zh-CN": "港漫画像：安禄山披裘甲，立于阴云山前。", "en": "Comic portrait of An Lushan in fur-collared armour before dark mountains." }
     }
+  },
+  {
+    "id": "du-fu",
+    "periodId": "sui-tang",
+    "topicIds": ["an-lushan-tang-decline"],
+    "strand": "cultural",
+    "name": { "zh-HK": "杜甫", "zh-CN": "杜甫", "en": "Du Fu" },
+    "jyutping": "dou6 fu2",
+    "pinyin": "dù fǔ",
+    "dates": { "zh-HK": "712–770年", "zh-CN": "712–770年", "en": "712–770" },
+    "role": { "zh-HK": "唐代詩人，後世稱為詩聖，作品多寫安史之亂", "zh-CN": "唐代诗人，后世称为诗圣，作品多写安史之乱", "en": "Tang poet later called the Sage of Poetry, whose work records the An Lushan years" },
+    "significance": { "zh-HK": "杜甫經歷安史之亂。他在長安寫下「家書抵萬金」，讓我們看到戰爭怎樣打斷一家人的聯繫。後人稱他為詩聖，並把他的一些作品當作詩史來讀。詩歌能保存戰亂中的見聞，仍要與紀年和其他記載對讀。", "zh-CN": "杜甫经历安史之乱。他在长安写下「家书抵万金」，让我们看到战争怎样打断一家人的联系。后人称他为诗圣，并把他的一些作品当作诗史来读。诗歌能保存战乱中的见闻，仍要与纪年和其他记载对读。", "en": "Du Fu lived through the An Lushan Rebellion. In Chang’an he wrote that a letter from home was worth ten thousand in gold, showing how war cut family ties. Later readers called him the Sage of Poetry and read some of his poems as a poetic history. Verse can preserve wartime experience, but it still needs dates and other records." },
+    "question": { "zh-HK": "杜甫的詩寫到戰亂，能否把每一句都當作官方軍報？", "zh-CN": "杜甫的诗写到战乱，能否把每一句都当作官方军报？", "en": "Du Fu wrote about the wars. Can every line be read as an official military report?" },
+    "answer": { "zh-HK": "詩能記下個人見聞和感受。軍隊調動和勝敗日期，還要查紀年和史書。", "zh-CN": "诗能记下个人见闻和感受。军队调动和胜败日期，还要查纪年和史书。", "en": "A poem can record personal observation and feeling. Troop movements and battle dates still need chronicles and histories." },
+    "noteAnchor": "rebellion"
   },
   {
     "id": "zhang-xun",
@@ -1806,6 +2122,21 @@
     "question": { "zh-HK": "途中停留數月，除了等候順風還有甚麼好處？", "zh-CN": "途中停留数月，除了等候顺风还有什么好处？", "en": "What could a stop of several months offer beyond waiting for favourable winds?" },
     "answer": { "zh-HK": "旅人可以學習語言，向熟悉下一段航程的人查問路線，並安排船隻和補給。義淨記下自己在佛逝學習的經過。", "zh-CN": "旅人可以学习语言，向熟悉下一段航程的人查问路线，并安排船只和补给。义净记下自己在佛逝学习的经过。", "en": "Travellers could learn languages, ask about the next leg and arrange ships and supplies. Yijing described his own studies in Srivijaya." },
     "noteAnchor": "xuanzang"
+  },
+  {
+    "id": "jianzhen",
+    "periodId": "sui-tang",
+    "topicIds": ["tang-open-society"],
+    "strand": "cultural",
+    "name": { "zh-HK": "鑑真", "zh-CN": "鉴真", "en": "Jianzhen" },
+    "jyutping": "gaam3 zan1",
+    "pinyin": "jiàn zhēn",
+    "dates": { "zh-HK": "688–763年 · 753 年抵達日本", "zh-CN": "688–763年 · 753 年抵达日本", "en": "688–763 · reached Japan in 753" },
+    "role": { "zh-HK": "唐代僧人，多次東渡日本弘法", "zh-CN": "唐代僧人，多次东渡日本弘法", "en": "Tang monk who crossed to Japan after repeated attempts" },
+    "significance": { "zh-HK": "日本僧人來唐邀請高僧傳授戒律。鑑真多次渡海失敗，753 年終於到達日本，754 年在奈良授戒。逆風、風暴和船隻損壞都可能令行程延誤多年。他的東渡說明海路也能傳播宗教、藝術和制度知識。", "zh-CN": "日本僧人来唐邀请高僧传授戒律。鉴真多次渡海失败，753 年终于到达日本，754 年在奈良授戒。逆风、风暴和船只损坏都可能令行程延误多年。他的东渡说明海路也能传播宗教、艺术和制度知识。", "en": "Japanese monks came to Tang China seeking a teacher of monastic rules. Jianzhen failed several crossings, reached Japan in 753 and ordained monks at Nara in 754. Adverse winds, storms and damaged ships could delay a voyage for years. His journey shows that sea routes also carried religion, art and institutional knowledge." },
+    "question": { "zh-HK": "鑑真多次未能成行，這對理解唐代東渡有何幫助？", "zh-CN": "鉴真多次未能成行，这对理解唐代东渡有何帮助？", "en": "Jianzhen failed several times. How does that help us understand Tang voyages east?" },
+    "answer": { "zh-HK": "失敗記錄說明渡海受季節、風向和船隻限制。成功抵達不是一次順利出航就能保證的。", "zh-CN": "失败记录说明渡海受季节、风向和船只限制。成功抵达不是一次顺利出航就能保证的。", "en": "The failed attempts show that season, wind and ships limited the crossing. Arrival was never guaranteed by one planned sailing." },
+    "noteAnchor": "maritime-tuen-mun"
   },
   {
     "id": "jia-dan",
