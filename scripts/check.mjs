@@ -1,5 +1,6 @@
 import { linkTerms } from '../src/lib/term-links.mjs';
 import { compareDates, datesAreDistinct } from '../src/lib/chronology.mjs';
+import { hasHorizontalEllipsis, splitVerticalComicSpeech, verticalizeComicSpeech, VERTICAL_DASH } from '../src/lib/comic-speech.mjs';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
@@ -835,6 +836,20 @@ for (const grade of ['s1', 's2', 's3']) {
       }
       for (const bubble of panel.bubbles ?? []) {
         if (!isLocalized(bubble.text)) fail(`comic ${path} incomplete speech bubble`);
+        for (const locale of ['zh-HK', 'zh-CN']) {
+          const source = bubble.text?.[locale] ?? '';
+          const display = verticalizeComicSpeech(source);
+          if (display.length !== source.length) fail(`comic ${path} ${locale} vertical speech mapping changed length`);
+          if (hasHorizontalEllipsis(source)) {
+            const ellipsis = splitVerticalComicSpeech(source).filter((part) => part.type === 'ellipsis');
+            if (!ellipsis.length || ellipsis.some((part) => part.dots !== 3 && part.dots !== 6)) {
+              fail(`comic ${path} ${locale} ellipsis was not split into 3-dot or 6-dot vertical marks`);
+            }
+            if (source.includes('……') && !ellipsis.some((part) => part.dots === 6)) {
+              fail(`comic ${path} ${locale} double ellipsis must render as six vertical dots`);
+            }
+          }
+        }
       }
       for (const script of ['chinese', 'english']) {
         const layout = panel.layout?.[script];
@@ -862,6 +877,46 @@ for (const grade of ['s1', 's2', 's3']) {
     }
   }
 }
+const comicStrip = readFileSync('src/components/ComicStrip.astro', 'utf8');
+if (!comicStrip.includes("from '../lib/comic-speech.mjs'") || !comicStrip.includes('splitVerticalComicSpeech')) {
+  fail('ComicStrip must split Chinese speech so vertical ellipsis can be drawn as dots');
+}
+if (!comicStrip.includes('class="v-ellipsis"') || !comicStrip.includes('data-dots')) {
+  fail('ComicStrip must draw vertical omission dots with the v-ellipsis mark');
+}
+if (comicStrip.includes('\uFE19') || comicStrip.includes('︙')) {
+  fail('ComicStrip must not substitute U+FE19 presentation ellipsis glyphs');
+}
+if (!/\.bubble-zh\s*\{[^}]*writing-mode:\s*horizontal-tb;/s.test(comicStrip)
+    || !comicStrip.includes('zh-glyph')
+    || !/\.bubble-zh p\s*\{[^}]*flex-direction:\s*row-reverse;/s.test(comicStrip)
+    || !/\.bubble-zh \.zh-col\s*\{[^}]*flex-direction:\s*column;/s.test(comicStrip)) {
+  fail('Chinese comic bubbles must stack horizontal glyphs in right-to-left columns');
+}
+if (/\.bubble-zh\s*\{[^}]*writing-mode:\s*vertical-rl;/s.test(comicStrip)) {
+  fail('Chinese comic bubbles must not use vertical-rl, which drops 一 and punctuation in Chromium fallback fonts');
+}
+if (!/\.plate-zh\s*\{[^}]*writing-mode:\s*vertical-rl;[^}]*text-orientation:\s*mixed;/s.test(comicStrip)) {
+  fail('Chinese comic nameplates must use vertical-rl with mixed text orientation');
+}
+if (/\.bubble-zh\s*\{[^}]*text-orientation:\s*upright;/s.test(comicStrip) || /\.plate-zh\s*\{[^}]*text-orientation:\s*upright;/s.test(comicStrip)) {
+  fail('Chinese comic overlays must not use text-orientation: upright');
+}
+if (splitVerticalComicSpeech('撤軍北還……江南未可輕取。').find((part) => part.type === 'ellipsis')?.dots !== 6) {
+  fail('vertical comic speech must treat …… as a six-dot omission mark');
+}
+if (verticalizeComicSpeech('甲——乙') !== `甲${VERTICAL_DASH}${VERTICAL_DASH}乙`) {
+  fail('vertical comic speech must map em dashes to U+FE31');
+}
+if (!comicStrip.includes('<svg class="v-ellipsis"') || !comicStrip.includes('<circle ')) {
+  fail('ComicStrip must draw vertical omission dots as SVG circles');
+}
+if (!/\.bubble-zh \.v-ellipsis\s*\{[^}]*height:\s*2\.4em;/s.test(comicStrip)
+    || !/\.bubble-zh \.v-ellipsis\s*\{[^}]*width:\s*1\.08em;/s.test(comicStrip)
+    || !/\.bubble-zh \.v-ellipsis\s*\{[^}]*line-height:\s*2\.4em;/s.test(comicStrip)) {
+  fail('vertical comic ellipsis must occupy a two-character column and stack dots top-to-bottom');
+}
+
 if (![...comicIds].includes('chibi-red-cliffs')) fail('missing Red Cliffs comic series');
 const redCliffs = grades.s1.comics.find((comic) => comic.id === 'chibi-red-cliffs');
 if (redCliffs && (redCliffs.topicId !== 'wei-jin-division' || redCliffs.periodId !== 'three-kingdoms-jin-nb'
@@ -916,6 +971,35 @@ const dse = (file) => readJson('src/data/dse/' + file + '.json');
 const texts = dse('sources');
 const charts = dse('maps');
 const challenges = dse('dbq');
+const chapters = dse('chapters');
+const papers = dse('papers');
+const furtherTexts = new Map(papers.flatMap((paper) => paper.sets.flatMap((set) => set.documents)
+  .map((doc, index) => ['paper-' + paper.id + '-' + (index + 1), doc])));
+const remainingChapters = new Set(Object.keys(chapters));
+function checkChapter(lesson) {
+  const { code } = lesson;
+  const chapter = chapters[code];
+  if (!remainingChapters.delete(code) || !chapter) return fail('missing chapter ' + code);
+  const { opening, inquiry, cases, prompt, plan, claim, worked, focus, related } = chapter;
+  if (!opening?.paragraphs.length || cases.length !== 3 || worked.length !== 2 || focus.length !== 4 ||
+      ![opening.title, ...opening.paragraphs, inquiry, prompt, plan, claim, ...worked, ...focus,
+        ...cases.flatMap(({ title, evidence, analysis }) => [title, evidence, analysis])].every(isLocalized) ||
+      related === code || !Object.hasOwn(chapters, related)) fail('incomplete chapter ' + code);
+  for (const [field, ids] of [['events', timelineIds], ['people', figureIds], ['terms', glossaryIds]]) {
+    const refs = chapter[field];
+    if (!refs.length || new Set(refs).size !== refs.length || refs.some((id) => !ids.has(id))) {
+      fail('invalid chapter ' + field + ' in ' + code);
+    }
+  }
+  const maps = [...lesson.maps, ...chapter.maps];
+  if (maps.length < 4 || new Set(maps).size !== maps.length ||
+      maps.some((id) => !mapped.has(id) && !Object.hasOwn(charts, id))) fail('invalid chapter maps ' + code);
+  const sources = [...lesson.sources, lesson.workshop.document, ...chapter.sources];
+  const extracts = sources.map((key) => (texts[key] ?? questions.get(key)?.source ?? furtherTexts.get(key))?.original);
+  if (chapter.sources.length !== 3 || extracts.includes(undefined) || new Set(extracts).size !== extracts.length) {
+    fail('missing or repeated chapter text ' + code);
+  }
+}
 const remainingChallenges = new Set(Object.keys(challenges));
 if (!Object.values(dse('labels')).every(isLocalized)) fail('missing senior course translation');
 for (const [key, doc] of Object.entries(texts)) {
@@ -945,6 +1029,7 @@ for (const [grade, prefix, sizes] of [
     if (lesson.grade !== grade || unit !== units[i] || code !== prefix + (i+1) ||
         !senior.some((u) => u.id === unit)) fail('incorrect course position ' + code);
     const { photo, readings, document, comparison, question: visualQ, answer: visualA } = lesson.workshop;
+    checkChapter(lesson);
     const challenge = challenges[code];
     if (!remainingChallenges.delete(code) || !maps.includes(challenge.map) ||
         !['photo', 'comparison'].includes(challenge.image) ||
@@ -979,7 +1064,7 @@ for (const [grade, prefix, sizes] of [
   });
 }
 
-const papers = dse('papers');
+if (remainingChapters.size) fail('orphan chapter ' + [...remainingChapters].join(', '));
 const paperIds = new Set();
 const paperImages = new Set(['s4', 's5', 's6'].flatMap((grade) => dse(grade).map((l) => l.code)));
 if (papers.length < 6) fail('expected six additional compulsory papers');

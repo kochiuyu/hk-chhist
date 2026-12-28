@@ -1,0 +1,208 @@
+---
+import { type chapterFor, courseLink, courseText, type Lesson } from '../lib/dse';
+import { localeHref } from '../lib/i18n';
+import type { Locale } from '../lib/types';
+import MapDrawing from './MapDrawing.astro';
+
+interface Props { locale: Locale; lesson: Lesson; chapter: ReturnType<typeof chapterFor> }
+const { locale, lesson, chapter } = Astro.props;
+const t = courseText(locale);
+const path = (part: string) => localeHref(locale, part, import.meta.env.BASE_URL);
+const { cases, events, people, terms, maps, sources, related } = chapter;
+---
+<section id="in-depth" aria-labelledby="chapter-title">
+  <div class="tools">
+    <p class="kicker">{lesson.code.toUpperCase()} · {t('deep')}</p>
+    <button class="no-print secondary" data-chapter-print type="button" hidden>{t('chapterPrint')}</button>
+  </div>
+  <h2 id="chapter-title">{chapter.inquiry[locale]}</h2>
+  <div class="opening">
+    <h3>{chapter.opening.title[locale]}</h3>
+    {chapter.opening.paragraphs.map((para) => <p>{para[locale]}</p>)}
+  </div>
+  <table class="argument">
+    <thead>
+      <tr><th scope="col">{t('compareCases')}</th><th scope="col">{t('evidenceLine')}</th><th scope="col">{t('meaningLine')}</th></tr>
+    </thead>
+    <tbody>
+      {cases.map((c, i) => <tr>
+        <th scope="row"><span>0{i+1}</span> {c.title[locale]}</th>
+        <td>{c.evidence[locale]}</td>
+        <td>{c.analysis[locale]}</td>
+      </tr>)}
+    </tbody>
+  </table>
+  <section class="claim">
+    <p class="kicker">{t('chapterTest')}</p>
+    <h3>{chapter.claim[locale]}</h3>
+    <details>
+      <summary>{t('chapterModel')}</summary>
+      {chapter.worked.map((para) => <p>{para[locale]}</p>)}
+    </details>
+  </section>
+  <p class="hint no-print">{t('readerTip')}</p>
+  <details id="chapter-dates">
+    <summary>{t('throughTime')} <small>{events.length}</small></summary>
+    <table class="steps">
+      <thead>
+        <tr><th scope="col">{t('dateLabel')}</th><th scope="col">{t('whyBefore')}</th><th scope="col">{t('whatChanged')}</th></tr>
+      </thead>
+      <tbody>
+        {events.map((e) => <tr>
+          <th scope="row"><a href={path('timeline')+'#event-'+e.id}>{e.yearLabel[locale]}</a> {e.title[locale]}</th>
+          <td>{e.background[locale]}</td>
+          <td>{e.detail[locale]}</td>
+        </tr>)}
+      </tbody>
+    </table>
+  </details>
+  <details id="chapter-people">
+    <summary>{t('biogs')} <small>{people.length}</small></summary>
+    <div class="grid">
+      {people.map((person) => <article>
+        <h3><a href={path('figures/'+person.id)}>{person.name[locale]}</a> <small>{person.dates[locale]}</small></h3>
+        <strong>{person.role[locale]}</strong>
+        <p>{person.significance[locale]}</p>
+        {person.question && person.answer && <details>
+          <summary>{person.question[locale]}</summary>
+          <p>{person.answer[locale]}</p>
+        </details>}
+      </article>)}
+    </div>
+  </details>
+  <details id="chapter-terms">
+    <summary>{t('concepts')} <small>{terms.length}</small></summary>
+    <div class="grid">
+      {terms.map((term) => <article>
+        <h3><a href={path('glossary')+'#term-'+term.id}>{term.term[locale]}</a></h3>
+        <p>{term.definition[locale]}</p>
+        <p class="example">{term.example[locale]}</p>
+      </article>)}
+    </div>
+  </details>
+  <details id="chapter-maps">
+    <summary>{t('extendMap')} <small>{maps.length}</small></summary>
+    <div class="grid">
+      {maps.map((map, i) => <figure>
+        <h3 id={'chapter-map-'+i+'-title'}>{map.title?.[locale] ?? map.era[locale]}</h3>
+        {map.title && <small>{map.era[locale]}</small>}
+        <MapDrawing {locale} id={'chapter-map-'+i} {map} />
+        <figcaption>
+          <b>{map.question[locale]}</b>
+          <p>{map.reading[locale]}</p>
+          <details>
+            <summary>{t('mapAnswer')}</summary>
+            <p>{map.answer[locale]}</p>
+          </details>
+          {map.reference && <a href={map.reference.url}>{map.reference.label[locale]} ↗</a>}
+        </figcaption>
+      </figure>)}
+    </div>
+    <p class="hint">{t('chapterSources')} <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a></p>
+  </details>
+  <section id="chapter-texts">
+    <h3>{t('extendText')}</h3>
+    <div class="extracts">
+      {sources.map((doc) => <figure>
+        <a href={doc.url}>{doc.citation[locale]} ↗</a>
+        <blockquote lang={doc.lang ?? 'zh-Hant'} cite={doc.url}>{doc.original}</blockquote>
+        <figcaption>{doc.reading[locale]}</figcaption>
+      </figure>)}
+    </div>
+    <div class="practice">
+      <p class="kicker">{t('extraEssay')}</p>
+      <h3>{chapter.prompt[locale]}</h3>
+      <details>
+        <summary>{t('guidePlan')}</summary>
+        <p>{chapter.plan[locale]}</p>
+      </details>
+    </div>
+  </section>
+  <nav class="tools no-print">
+    <a href={courseLink(related,locale)+'#in-depth'}>{t('relatedChapter')} · {related.title[locale]} →</a>
+    <a href="#essay">{t('nextTask')} ↓</a>
+  </nav>
+</section>
+<style>
+  #in-depth { margin-block: 1.75rem; border-bottom: 3px double var(--line); padding-bottom: 1.5rem; }
+  .tools { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .65rem; }
+  .tools p { margin: 0; }
+  button { font-size: .95rem; padding: .45rem .75rem; }
+  h2 { margin: .55rem 0 1.15rem; max-width: 42em; }
+  h3 { font-size: 1.24rem; line-height: 1.5; margin: .7rem 0; }
+  table { width: 100%; border-collapse: collapse; table-layout: fixed; line-height: 1.85; background: var(--sheet); }
+  th, td { border-bottom: 1px solid var(--line); padding: .85rem; text-align: start; vertical-align: top; }
+  th:first-child { width: 19%; }
+  thead th { background: var(--teal-deep); color: white; font: 600 .96rem/1.5 var(--sans); padding-block: .55rem; }
+  tbody th { background: #e4eeeb; color: var(--teal-deep); font: 650 1.08rem/1.55 var(--serif); }
+  td + td { border-left: 1px solid var(--line); }
+  th span, th a { display: block; color: var(--brick); }
+  .opening { max-width: 80ch; margin: 1.25rem auto 1.6rem; }
+  .opening h3 { color: var(--teal-deep); }
+  .opening p { line-height: 1.85; margin: .55rem 0; }
+  article details { margin-top: .6rem; }
+  .claim { background: var(--sheet); padding: .85rem 1.2rem; margin: 1.3rem 0; border-left: 3px solid var(--brick); }
+  .claim .kicker { margin: 0; }
+  .claim details p { line-height: 1.85; margin: .3rem auto .75rem; max-width: 74ch; }
+  .hint, small, figcaption { color: var(--muted); font: normal .94rem/1.65 var(--sans); }
+  summary { color: var(--teal); font-weight: 650; cursor: pointer; padding: .72rem 0; }
+  summary small { float: right; font-variant-numeric: tabular-nums; }
+  details { border-top: 1px solid var(--line); }
+  .steps { font-size: .96rem; line-height: 1.65; }
+  .steps th:first-child { width: 24%; font-size: 1rem; }
+  .grid, .extracts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(22rem,100%),1fr)); gap: .85rem; margin-bottom: 1.1rem; }
+  .extracts { grid-template-columns: repeat(auto-fit, minmax(min(17rem,100%),1fr)); }
+  figure, article, .practice { min-width: 0; background: var(--sheet); padding: 1rem; margin: 0; line-height: 1.72; border: 1px solid var(--line); }
+  .grid h3, .practice p { margin: 0 0 .55rem; }
+  article p, figcaption p { margin: .5rem 0 0; }
+  .example { border-left: 2px solid var(--brick); padding-left: .75rem; }
+  #chapter-texts { border-top: 2px solid var(--teal); }
+  .extracts a { font-size: .94rem; }
+  blockquote { font: 600 1.12rem/1.7 var(--serif); margin: .8rem 0; }
+  .practice { background: #e4eeeb; border-left: 3px solid var(--teal); margin-bottom: 1.4rem; }
+  @media screen and (max-width: 46rem) {
+    table, tbody, th, td, tr { display: block; }
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    th:first-child, .steps th:first-child { width: auto; }
+    th span, th a { display: inline; margin-right: .4rem; }
+    th, td { padding: .6rem .8rem; border: none; }
+    td + td { border: none; padding-top: .1rem; padding-bottom: 1rem; }
+  }
+  @media print {
+    :global(html:not([data-only-chapter])) #in-depth { display: none; }
+    .opening { max-width: none; margin-block: 2mm; }
+    .opening p { line-height: 1.4; font-size: 10pt; }
+    .claim { margin-block: 3mm; padding-block: 1mm; break-inside: avoid; }
+    .claim details p { max-width: none; font-size: 10pt; line-height: 1.4; }
+    #in-depth { margin: 0; padding: 0; border: none; }
+    .grid, .extracts { display: block; }
+    .grid, .extracts, .practice, h2, h3, blockquote { margin-block: 2mm; }
+    .grid, .extracts, .practice, table, th, .steps, .steps th:first-child, blockquote, .hint, small, figcaption, .extracts a { font-size: 10pt; line-height: 1.4; }
+    th, td, figure, article, summary, .practice { padding: 2mm; }
+    th, thead th { color: black; background: #eee; }
+    .steps thead { display: table-header-group; }
+    tr, figure, article, .practice { break-inside: avoid; }
+    h2, h3, summary { break-after: avoid; }
+    #chapter-maps figure { display: grid; grid-template-columns: 43% 1fr; gap: 1mm 4mm; }
+    #chapter-maps h3, #chapter-maps small { grid-column: 1/-1; }
+    #chapter-maps figcaption { grid-area: 2/2/5/3; }
+    #chapter-maps small { grid-column: 1; }
+    #chapter-maps :global(svg), #chapter-maps :global(.legend) { grid-column: 1; }
+  }
+</style>
+<script>
+  const printChapter = document.querySelector<HTMLButtonElement>('[data-chapter-print]');
+  if (printChapter) {
+    printChapter.hidden = false;
+    printChapter.addEventListener('click', () => {
+      const closed = document.querySelectorAll<HTMLDetailsElement>('#in-depth details:not([open])');
+      closed.forEach((item) => { item.open = true; });
+      document.documentElement.setAttribute('data-only-chapter', '');
+      window.addEventListener('afterprint', () => {
+        document.documentElement.removeAttribute('data-only-chapter');
+        closed.forEach((item) => { item.open = false; });
+      }, { once: true });
+      window.print();
+    });
+  }
+</script>

@@ -5,8 +5,9 @@ import dbqs from '../data/dse/dbq.json';
 import labels from '../data/dse/labels.json';
 import sources from '../data/dse/sources.json';
 import geography from '../data/dse/maps.json';
-import { allQuestions, allTopics, imagesByQuestion, visualsByTopic, mapsById } from './data';
-import { senior, studyHref } from './studies';
+import chapters from '../data/dse/chapters.json';
+import { allTimeline, allFigures, allGlossary, allQuestions, allTopics, imagesByQuestion, visualsByTopic, mapsById } from './data';
+import { fullPapers, senior, studyHref } from './studies';
 import type { Locale, QuizQuestion, StudyMap } from './types';
 
 export const lessons = [...a, ...b, ...c];
@@ -16,6 +17,12 @@ export type CourseMap = Pick<StudyMap, 'base' | 'era' | 'paths' | 'points' | 'qu
 const additionalMaps = new Map<string, CourseMap>(Object.entries(geography) as [string, CourseMap][]);
 const documents = new Map<string, Document>(Object.entries(sources));
 for (const q of allQuestions) if (q.source) documents.set(q.id, q.source);
+for (const paper of fullPapers) {
+  paper.sets.flatMap((s) => s.documents).forEach((doc, i) => {
+    documents.set(`paper-${paper.id}-${i + 1}`, doc);
+  });
+}
+
 export function mapFor(id: string): CourseMap {
   const item = additionalMaps.get(id) ?? mapsById.get(id);
   if (!item) throw new Error('Missing senior map ' + id);
@@ -72,4 +79,18 @@ export function workshopFor({ workshop }: Lesson) {
     return entry[kind];
   });
   return { comparison, readings, doc: sourceFor(workshop.document) };
+}
+
+export function chapterFor(lesson: Lesson) {
+  const chapter = chapters[lesson.code as keyof typeof chapters];
+  if (!chapter) throw new Error('Missing chapter for ' + lesson.code);
+  return {
+    ...chapter,
+    events: allTimeline.filter((e) => chapter.events.includes(e.id)),
+    people: chapter.people.map((id) => allFigures.find((f) => f.id === id)!),
+    terms: chapter.terms.map((id) => allGlossary.find((g) => g.id === id)!),
+    maps: chapter.maps.map(mapFor),
+    sources: chapter.sources.map(sourceFor),
+    related: lessons.find((other) => other.code === chapter.related)!,
+  };
 }

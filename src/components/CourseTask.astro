@@ -11,9 +11,10 @@ interface Props {
   response: string[];
   instruction?: string;
   alternative?: string;
+  focus?: string[];
   criteria?: readonly (readonly [string, number])[];
 }
-const { locale, kind, id, prompt, response, instruction, criteria, alternative } = Astro.props;
+const { locale, kind, id, prompt, response, instruction, criteria, alternative, focus } = Astro.props;
 const t = courseText(locale);
 const s = studyText(locale);
 const essay = kind === 'essay';
@@ -41,7 +42,9 @@ const total = scheme.reduce((sum, [, points]) => sum + points, 0);
       <h4>{t('marking')}</h4>
       {scheme.map(([criterion, limit], i) => (
         <div class="criterion">
-          <label for={id + '-score-' + i}>{criteria && (i+1) + '. '}{criterion} <b>({limit})</b></label>
+          <label for={id + '-score-' + i}>{criteria && (i+1) + '. '}{criterion} <b>({limit})</b>
+            {focus && <span class="focus">{focus[i]}</span>}
+          </label>
           <select class="no-print" data-course-mark hidden id={id + '-score-' + i}>
             <option value="">—</option>
             {Array.from({ length: limit + 1 }, (_, n) => <option value={n}>{n}</option>)}
@@ -69,6 +72,7 @@ const total = scheme.reduce((sum, [, points]) => sum + points, 0);
   }
   .response h4 { color: var(--brick); margin: .2rem 0; }
   .criterion { display: flex; gap: .5rem; justify-content: space-between; align-items: center; border-top: 1px solid #adc5bf; padding: .6rem 0; font-size: .96rem; }
+  .focus { display: block; color: var(--teal-deep); font-weight: 600; }
   select { flex: none; width: 4.5rem; }
   .paper-lines { display: none; }
   @media print {

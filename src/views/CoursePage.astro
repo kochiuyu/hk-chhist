@@ -3,10 +3,11 @@ import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import AnnotatedPhoto from '../components/AnnotatedPhoto.astro';
 import MapDrawing from '../components/MapDrawing.astro';
+import Chapter from '../components/Chapter.astro';
 import PaperList from '../components/PaperList.astro';
 import DataQuestion from '../components/DataQuestion.astro';
 import CourseTask from '../components/CourseTask.astro';
-import { assessments, choices, lessons, mapFor, sourceFor, courseLink, courseText, unitName, workshopFor } from '../lib/dse';
+import { assessments, chapterFor, choices, lessons, mapFor, sourceFor, courseLink, courseText, unitName, workshopFor } from '../lib/dse';
 import { studyText, studyHref, stages, frameworks } from '../lib/studies';
 import { uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
@@ -18,6 +19,7 @@ const index = lessons.findIndex((item) => item.code === code);
 if (index < 0 && code !== 'exams') throw new Error('Unknown lesson ' + code);
 const lesson = lessons[index];
 const lab = lesson && workshopFor(lesson);
+const chapter = lesson && chapterFor(lesson);
 const title = lesson?.title[locale] ?? t('paperHub');
 const grade = stages.find((id) => id === lesson?.grade);
 const stageName = grade ? s(grade) : '';
@@ -48,7 +50,8 @@ const assessment = elective ? t('paper2') : t('paper1');
       <p class="lede">{lesson ? lesson.essay[locale] : t('practiceNote')}</p>
       <nav class="jump no-print" aria-label={uiText('contents', locale)}>
         {lesson ? <>
-          <a href="#notes">{t('chapter')}</a>
+          <a href="#in-depth">{t('deep')}</a>
+          <a href="#notes">{t('quick')}</a>
           <a href="#maps">{t('map')} ({lesson.maps.length})</a>
           <a href="#cases">{t('case')}</a>
           <a href="#workshop">{t('workshop')}</a>
@@ -65,9 +68,10 @@ const assessment = elective ? t('paper2') : t('paper1');
     </header>
 
     {lesson ? <>
+      <Chapter {chapter} {lesson} {locale} />
       <div class="spread">
         <section id="notes">
-          <h2>{t('chapter')}</h2>
+          <h2>{t('quick')} · {t('chapter')}</h2>
           {lesson.paragraphs.map((p,i) => <div class="reading">
             <h3><span>{String(i+1).padStart(2,'0')}</span> {lesson.headings[i][locale]}</h3>
             <p>{p[locale]}</p>
@@ -139,7 +143,7 @@ const assessment = elective ? t('paper2') : t('paper1');
         <CourseTask {locale} id="analysis" kind="analyse" prompt={lesson.question[locale]} response={[lesson.answer[locale]]} />
       </section>
       <DataQuestion {locale} {lesson} />
-      <CourseTask {locale} id="essay" kind="essay" prompt={lesson.essay[locale]} response={lesson.model.map((p) => p[locale])} />
+      <CourseTask {locale} id="essay" kind="essay" focus={chapter.focus.map((item) => item[locale])} prompt={lesson.essay[locale]} response={lesson.model.map((p) => p[locale])} />
       <div class="page-actions">
         <button type="button" data-print>{t('blank')}</button>
         <button type="button" class="secondary" data-print-course hidden>{t('teacher')}</button>
@@ -244,6 +248,7 @@ const assessment = elective ? t('paper2') : t('paper1');
     .neighbours a { flex: auto; }
   }
   @media print {
+    :global([data-only-chapter]) .course > :global(:not(#in-depth)) { display: none !important; }
     :global([data-only-question]) .course > :global(:not(#dbq)) { display: none !important; }
     .spread, .sources { display: block; }
     .atlas, .option, .sources figure { break-inside: avoid; margin: 3mm 0; padding: 2mm; }
