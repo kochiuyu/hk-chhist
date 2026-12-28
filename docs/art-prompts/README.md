@@ -35,6 +35,8 @@ The five existing S1 comics keep their current panel filenames rather than the `
 | Portrait prompt log | `portraits/s1-wave2-prompts-log.md` | To be written by Antigravity on `art/s1-wave2-portraits` | `art/s1-wave2-portraits` | `docs/art-prompts/portraits/s1-wave2-prompts-log.md` | Pending Antigravity |
 | Portrait spec | [`portraits/s1-wave3-portraits-spec.md`](./portraits/s1-wave3-portraits-spec.md) | 21 Wave 3 S1 portraits: 9 remaining portraitless figures plus 12 new S1 figures | `art/s1-wave3-portraits` | `public/images/figures/<id>.jpg` | Spec ready |
 | Portrait prompt log | `portraits/s1-wave3-prompts-log.md` | To be written by Antigravity on `art/s1-wave3-portraits` | `art/s1-wave3-portraits` | `docs/art-prompts/portraits/s1-wave3-prompts-log.md` | Pending Antigravity |
+| Portrait spec | [`portraits/s1-wave4-portraits-spec.md`](./portraits/s1-wave4-portraits-spec.md) | 22 Wave 4 S1 portraits for the new S1 figures | `art/s1-wave4-portraits` | `public/images/figures/<id>.jpg` | Spec ready |
+| Portrait prompt log | `portraits/s1-wave4-prompts-log.md` | To be written by Antigravity on `art/s1-wave4-portraits` | `art/s1-wave4-portraits` | `docs/art-prompts/portraits/s1-wave4-prompts-log.md` | Pending Antigravity |
 | Comic prompt logs | `comics/<comic-id>-prompts-log.md` | To be written by Antigravity on `art/s1-refresh-5-comics` | `art/s1-refresh-5-comics` | `docs/art-prompts/comics/<comic-id>-prompts-log.md` | Pending Antigravity |
 
 ### Existing S1 comic regeneration specs (5)
@@ -117,7 +119,28 @@ Draw these only after the Wave 3 portraits exist at `public/images/figures/<id>.
 
 Wave 3 Antigravity branch: `art/s1-wave3-comics`, or `art/comic-<slug>` for a single strip. Prompt log: `docs/art-prompts/comics/s1-wave3-prompts-log.md`. These 12 strips contain 60 panels.
 
-## Antigravity quick start — S1 Wave 1, Wave 2, and Wave 3 comics
+### S1 Wave 4 comic specs (12 — ready after `art/s1-wave4-portraits` is merged)
+
+Draw these only after the Wave 4 portraits exist at `public/images/figures/<id>.jpg`. Several strips also reuse portraits already on `main`: `king-wu-zhou.jpg`, `liu-bang.jpg`, `xiang-yu.jpg`, `emperor-wu.jpg`, and `tang-taizong.jpg`.
+
+| # | Slug | Spec | Covers | Figures |
+| --- | --- | --- | --- | --- |
+| 42 | `muye-jiangziya` | [`comics/muye-jiangziya.md`](./comics/muye-jiangziya.md) | 牧野之戰與姜太公輔周 | `jiang-ziya`, `king-zhou-shang`, `king-wu-zhou` |
+| 43 | `chengpu-duke-wen` | [`comics/chengpu-duke-wen.md`](./comics/chengpu-duke-wen.md) | 城濮之戰：晉文公退避三舍 | `duke-wen-jin`, `king-cheng-chu` |
+| 44 | `linxiangru-lianpo` | [`comics/linxiangru-lianpo.md`](./comics/linxiangru-lianpo.md) | 藺相如完璧歸趙與負荊請罪 | `lin-xiangru`, `lian-po` |
+| 45 | `changping-battle` | [`comics/changping-battle.md`](./comics/changping-battle.md) | 長平之戰與紙上談兵 | `bai-qi`, `zhao-kuo`, `lian-po` |
+| 46 | `hanxin-gaixia` | [`comics/hanxin-gaixia.md`](./comics/hanxin-gaixia.md) | 韓信背水一戰與垓下之戰 | `han-xin`, `liu-bang`, `xiang-yu` |
+| 47 | `dongzhongshu-simaqian` | [`comics/dongzhongshu-simaqian.md`](./comics/dongzhongshu-simaqian.md) | 董仲舒獨尊儒術與司馬遷著《史記》 | `dong-zhongshu`, `sima-qian`, `emperor-wu` |
+| 48 | `wangmang-guangwu` | [`comics/wangmang-guangwu.md`](./comics/wangmang-guangwu.md) | 王莽改制與光武中興 | `wang-mang`, `emperor-guangwu-han` |
+| 49 | `zuti-northern-expedition` | [`comics/zuti-northern-expedition.md`](./comics/zuti-northern-expedition.md) | 祖逖聞雞起舞與中流擊楫 | `zu-ti` |
+| 50 | `zuchongzhi-jiasixie` | [`comics/zuchongzhi-jiasixie.md`](./comics/zuchongzhi-jiasixie.md) | 祖沖之圓周率與賈思勰《齊民要術》 | `zu-chongzhi`, `jia-sixie` |
+| 51 | `liyuan-fangdu` | [`comics/liyuan-fangdu.md`](./comics/liyuan-fangdu.md) | 唐高祖建唐與房謀杜斷 | `li-yuan`, `fang-xuanling`, `du-ruhui`, `tang-taizong` |
+| 52 | `jianzhen-eastward` | [`comics/jianzhen-eastward.md`](./comics/jianzhen-eastward.md) | 鑑真六次東渡日本 | `jianzhen` |
+| 53 | `libai-dufu-tang-poetry` | [`comics/libai-dufu-tang-poetry.md`](./comics/libai-dufu-tang-poetry.md) | 李白與杜甫：盛唐氣象與安史詩史 | `li-bai`, `du-fu` |
+
+Wave 4 Antigravity branch: `art/s1-wave4-comics`, or `art/comic-<slug>` for a single strip. Prompt log: `docs/art-prompts/comics/s1-wave4-prompts-log.md`. These 12 strips contain 60 panels.
+
+## Antigravity quick start — S1 Wave 1, Wave 2, Wave 3, and Wave 4 comics
 
 Copy one of the blocks below. Never push to `main`.
 
@@ -156,6 +179,18 @@ References: public/images/figures/<id>.jpg listed in that slug’s spec
 Log every verbatim prompt in docs/art-prompts/comics/s1-wave3-prompts-log.md
 ```
 
+**Whole Wave 4 (after Wave 4 portraits are merged):**
+
+```text
+Branch: art/s1-wave4-comics
+Prerequisite: public/images/figures/<id>.jpg from art/s1-wave4-portraits
+Read: docs/art-prompts/README.md and every file in the Wave 4 table above
+For each slug: generate public/images/comics/<slug>/panel-01.jpg … panel-05.jpg
+Size: 1152×864 RGB JPG, quality ~90, completely text-free
+References: public/images/figures/<id>.jpg listed in that slug’s spec
+Log every verbatim prompt in docs/art-prompts/comics/s1-wave4-prompts-log.md
+```
+
 **One comic by slug:**
 
 ```text
@@ -166,10 +201,11 @@ Output: public/images/comics/hongmen-banquet/panel-01.jpg … panel-05.jpg
 If the slug is in the Wave 1 table, portraits are already on main.
 If the slug is in the Wave 2 table, wait until those portrait files exist.
 If the slug is in the Wave 3 table, wait until those portrait files exist.
+If the slug is in the Wave 4 table, wait until those portrait files exist.
 Log prompts in the matching wave log, and name the slug in each log entry.
 ```
 
-Replace `hongmen-banquet` with any slug from the three tables. The spec filename always matches `docs/art-prompts/comics/<slug>.md`.
+Replace `hongmen-banquet` with any slug from the four tables. The spec filename always matches `docs/art-prompts/comics/<slug>.md`.
 
 ## Recommended regeneration order
 
@@ -180,8 +216,10 @@ Replace `hongmen-banquet` with any slug from the three tables. The spec filename
 5. After Wave 2 portraits are merged, generate the 14 Wave 2 S1 comics on `art/s1-wave2-comics` (or `art/comic-<slug>`).
 6. Generate the 21 Wave 3 S1 portraits on branch `art/s1-wave3-portraits`, using [`portraits/s1-wave3-portraits-spec.md`](./portraits/s1-wave3-portraits-spec.md). Save files to `public/images/figures/<id>.jpg` and log prompts in `docs/art-prompts/portraits/s1-wave3-prompts-log.md`.
 7. After Wave 3 portraits are merged, generate the 12 Wave 3 S1 comics on `art/s1-wave3-comics` (or `art/comic-<slug>`).
+8. Generate the 22 Wave 4 S1 portraits on branch `art/s1-wave4-portraits`, using [`portraits/s1-wave4-portraits-spec.md`](./portraits/s1-wave4-portraits-spec.md). Save files to `public/images/figures/<id>.jpg` and log prompts in `docs/art-prompts/portraits/s1-wave4-prompts-log.md`.
+9. After Wave 4 portraits are merged, generate the 12 Wave 4 S1 comics on `art/s1-wave4-comics` (or `art/comic-<slug>`).
 
-Never push either refresh, the Wave 2 or Wave 3 portraits, or the new comics directly to `main`.
+Never push either refresh, the Wave 2, Wave 3 or Wave 4 portraits, or the new comics directly to `main`.
 
 ## Prompt log format
 
@@ -195,7 +233,7 @@ Every generated image committed by Antigravity must have a matching entry in its
 
 ## Branch naming
 
-Use feature branches such as `art/s1-portraits` (or `art/s1-portraits-batch1`) and `art/comic-<comic-id>`. For this S1 refresh, use `art/s1-refresh-14-portraits` and `art/s1-refresh-5-comics`. For Wave 2 S1 portraits, use `art/s1-wave2-portraits`. For Wave 3 S1 portraits, use `art/s1-wave3-portraits`. For new S1 comics, use `art/s1-wave1-comics`, `art/s1-wave2-comics`, or `art/s1-wave3-comics`, or `art/comic-<slug>` for a single strip. Never push directly to `main`.
+Use feature branches such as `art/s1-portraits` (or `art/s1-portraits-batch1`) and `art/comic-<comic-id>`. For this S1 refresh, use `art/s1-refresh-14-portraits` and `art/s1-refresh-5-comics`. For Wave 2 S1 portraits, use `art/s1-wave2-portraits`. For Wave 3 S1 portraits, use `art/s1-wave3-portraits`. For Wave 4 S1 portraits, use `art/s1-wave4-portraits`. For new S1 comics, use `art/s1-wave1-comics`, `art/s1-wave2-comics`, `art/s1-wave3-comics`, or `art/s1-wave4-comics`, or `art/comic-<slug>` for a single strip. Never push directly to `main`.
 
 ## Visual consistency and distinction
 
