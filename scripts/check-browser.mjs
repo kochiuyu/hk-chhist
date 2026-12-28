@@ -20,6 +20,8 @@ const lookupExamples = [
   ['s3/prc/reform-opening/', 'handover-basic-law', 'basic-law'],
 ];
 const atlas = Object.assign({}, ...grades.map((grade) => data('maps', grade)));
+const timeline = grades.flatMap((grade) => data('timeline', grade))
+  .sort((a, b) => a.year - b.year || (a.month ?? 0) - (b.month ?? 0) || (a.day ?? 0) - (b.day ?? 0));
 const { questions } = data('quizzes');
 const photoStudies = grades.flatMap((grade) => data('quizzes', grade).questions.filter((q) => q.image?.notes));
 const lessonSources = grades.flatMap((grade) => data('quizzes', grade).questions.filter((q) => q.source));
@@ -88,8 +90,11 @@ async function checkMaps(page, root) {
       assert.equal(await active.getAttribute('id'), id);
       if (map.reference) {
         assert.equal(await active.locator('.reference').getAttribute('href'), map.reference.url);
-        assert(await active.locator('.events a').count() > 0);
       }
+      const links = await active.locator('.events a').evaluateAll((anchors) => anchors.map((a) => a.href));
+      assert(links.length > 0, id);
+      assert.deepEqual(links, timeline.filter((event) => event.mapId === (map.id ?? map.topicId))
+        .map((event) => root + 'timeline/#event-' + event.id));
       assert.equal(await active.locator('.study-links a').last().getAttribute('href'), '#q-' + id);
       assert.equal(await page.locator('#q-' + id + ' .quiz-map image').getAttribute('href'),
         await active.locator('svg image').getAttribute('href'));
@@ -381,16 +386,31 @@ async function checkFilters(page, root) {
 }
 
 async function checkTimeline(page, root) {
-  const events = grades.flatMap((grade) => data('timeline', grade))
-    .sort((a, b) => a.year - b.year || (a.month ?? 0) - (b.month ?? 0));
   await page.goto(root + 'timeline/');
   const rows = page.locator('.timeline [data-item]');
-  assert.deepEqual(await rows.evaluateAll((items) => items.map((item) => item.id)),
-    events.map((event) => 'event-' + event.id));
+  const ordered = await rows.evaluateAll((items) => items.map((item) => item.id));
+  assert.deepEqual(ordered, timeline.map((event) => 'event-' + event.id));
+  const maps = await rows.evaluateAll((items) => items.map((item) => [
+    item.id, item.querySelector('.study a[href*="#map-"]')?.hash,
+  ]));
+  const destinations = new Map(maps);
+  for (const event of timeline) {
+    if (event.mapId) assert.equal(destinations.get('event-' + event.id), '#map-' + event.mapId);
+  }
+  for (const [first, next] of [
+    ['weihai-fall', 'revolution-hk-1895'],
+    ['yuan-oath', 'warlords-1912-2'],
+    ['surrender-nanjing', 'hk-occupation-1945'],
+    ['tianjin-assault', 'beiping-agreement'],
+    ['peace-draft', 'civil-war-overview-1949'],
+  ]) {
+    const pos = ordered.indexOf('event-' + first);
+    assert(pos >= 0 && pos < ordered.indexOf('event-' + next), first + ' must precede ' + next);
+  }
   await page.locator('#timeline-level').selectOption('supplement');
   await page.reload();
   assert.equal(await page.locator('.timeline [data-item]:visible').count(),
-    events.filter((event) => event.level === 'supplement').length);
+    timeline.filter((event) => event.level === 'supplement').length);
   await page.goto(root + 's3/republic-of-china/#timeline');
   const ids = await rows.evaluateAll((items) => items.map((item) => item.id));
   assert(ids.includes('event-demands-1915') && ids.indexOf('event-demands-1915') < ids.indexOf('event-yuan-death-1916'));

@@ -53,7 +53,14 @@ for (const prefix of localePrefixes) {
     expected.push(`${prefix}${period.grade}/${period.id}/`);
     for (const topic of period.topics) expected.push(`${prefix}${period.grade}/${period.id}/${topic.id}/`);
   }
-  for (const figure of figures) expected.push(`${prefix}figures/${figure.id}/`);
+  for (const figure of figures) {
+    const route = `${prefix}figures/${figure.id}/`;
+    expected.push(route);
+    const file = join(DIST, route, 'index.html');
+    if (existsSync(file) && !readFileSync(file, 'utf8').includes(`href="${BASE}/${prefix}timeline/#event-`)) {
+      fail(`profile has no timeline links at ${route}`);
+    }
+  }
   for (const set of quizzes.sets) expected.push(`${prefix}revision/${set.id}/`);
 }
 

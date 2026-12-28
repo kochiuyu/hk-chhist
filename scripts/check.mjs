@@ -1,4 +1,5 @@
 import { linkTerms } from '../src/lib/term-links.mjs';
+import { compareDates, datesAreDistinct } from '../src/lib/chronology.mjs';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
@@ -303,8 +304,9 @@ function validateGrade(gradeId) {
     const previous = data.timeline[index - 1];
     if (!Number.isInteger(event.year) || (event.month !== undefined &&
         (!Number.isInteger(event.month) || event.month < 1 || event.month > 12))) fail(`invalid date for ${event.id}`);
-    if (previous && (previous.year > event.year ||
-        (previous.year === event.year && (previous.month ?? 0) > (event.month ?? 0)))) {
+    if (event.day !== undefined && (!event.month || !Number.isInteger(event.day) || event.day < 1 ||
+        event.day > new Date(Date.UTC(event.year, event.month, 0)).getUTCDate())) fail(`invalid day for ${event.id}`);
+    if (previous && compareDates(previous, event) > 0) {
       fail(`timeline out of order at ${event.id}`);
     }
     for (const key of ['yearLabel', 'era', 'title', 'background', 'detail']) {
@@ -432,7 +434,7 @@ for (const topic of allTopics) {
 const { figures } = grades.s1;
 const timeline = Object.values(grades).flatMap((grade) => grade.timeline);
 if (new Set(timeline.map((event) => event.id)).size !== timeline.length) fail('duplicate timeline ID');
-if (timeline.length < 300) fail('incomplete S1–S3 timeline');
+if (timeline.length < 505) fail('incomplete S1–S3 timeline');
 const periods = Object.values(grades).flatMap((grade) => grade.periods);
 const quizzes = {
   questions: Object.values(grades).flatMap((grade) => grade.quizzes.questions),
@@ -515,8 +517,11 @@ for (const period of periods) {
 }
 for (const { id } of allTopics) {
   const views = [...mapped.values()].filter((view) => view.topicId === id);
-  for (const key of [id, `detail-${id}`, `explore-${id}`]) {
+  for (const key of [id, `detail-${id}`, `explore-${id}`, `focus-${id}`, `context-${id}`]) {
     if (mapped.get(key)?.topicId !== id) fail(`missing map ${key}`);
+  }
+  for (const key of [`focus-${id}`, `context-${id}`]) {
+    if (!mapped.get(key)?.reference) fail(`missing historical reference for ${key}`);
   }
   if (new Set(views.map((view) => JSON.stringify([view.base, view.points]))).size !== views.length) {
     fail(`duplicate atlas views for ${id}`);
@@ -529,6 +534,9 @@ for (const event of timeline) {
   }
 }
 const profiles = Object.values(grades).flatMap((g) => g.figures);
+for (const { id } of allTopics) {
+  if (profiles.filter((person) => person.topicIds.includes(id)).length < 3) fail(`missing profiles for ${id}`);
+}
 if (new Set(profiles.map((f) => f.id)).size !== profiles.length) fail('duplicate figure ID');
 for (const figure of profiles) {
   if (figure.noteAnchor && !sectionIds.get(figure.topicIds[0])?.has(figure.noteAnchor)) {
@@ -570,10 +578,10 @@ function checkTimelineQuestion(question) {
     return;
   }
   if (skill !== 'sequence') return;
-  const ordered = [...events].sort((a, b) => a.year - b.year || (a.month ?? 0) - (b.month ?? 0));
+  const ordered = [...events].sort(compareDates);
   for (let i = 1; i < ordered.length; i++) {
     const a = ordered[i - 1], b = ordered[i];
-    if (a.year === b.year && (!a.month || !b.month || a.month === b.month)) fail(`ambiguous dates in ${question.id}`);
+    if (!datesAreDistinct(a, b)) fail(`ambiguous dates in ${question.id}`);
   }
   const correct = ordered.map((e) => events.indexOf(e) + 1).join(' → ');
   for (const locale of LOCALES) {
@@ -587,6 +595,9 @@ function checkTimelineQuestion(question) {
 const questions = new Map(quizzes.questions.map((question) => [question.id, question]));
 if (questions.size !== quizzes.questions.length) fail('duplicate quiz question ids');
 for (const [key, view] of mapped) {
+  if (!timeline.some((event) => event.mapId === key && event.topicId === view.topicId)) {
+    fail(`missing timeline connection for ${key}`);
+  }
   const question = questions.get(`q-map-${key}`);
   if (question?.map !== (view.id ?? true) || question?.topicId !== view.topicId) {
     fail(`missing matching atlas question for ${key}`);
@@ -661,8 +672,13 @@ for (const [grade, data] of Object.entries(grades)) {
 for (const { id: topicId } of allTopics) {
   const ids = quizSets.get(`topic-${topicId}`)?.questionIds ?? [];
   const lesson = ids.map((id) => questions.get(id)).filter(Boolean);
-  if (lesson.length < 23 || lesson.some((q) => q.options.length !== 4)) {
-    fail(`${topicId} needs at least 23 four-choice questions`);
+  if (lesson.length < 25 || lesson.some((q) => q.options.length !== 4)) {
+    fail(`${topicId} needs at least 25 four-choice questions`);
+  }
+  for (const view of mapped.values()) {
+    if (view.topicId === topicId && !ids.includes(`q-map-${view.id ?? topicId}`)) {
+      fail(`lesson quiz missing map ${view.id ?? topicId}`);
+    }
   }
   for (const locale of LOCALES) {
     const stems = lesson.map((q) => q.stem[locale].trim());

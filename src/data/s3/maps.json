@@ -279,6 +279,49 @@
       ]
     },
     {
+      "id": "focus-anti-japanese-war",
+      "topicId": "anti-japanese-war",
+      "section": "invasion-course",
+      "base": "taierzhuang",
+      "label": { "zh-HK": "徐州的門戶", "zh-CN": "徐州的门户", "en": "Xuzhou approaches" },
+      "era": { "zh-HK": "1938年春｜徐州會戰", "zh-CN": "1938年春｜徐州会战", "en": "Spring 1938 · Xuzhou campaign" },
+      "title": { "zh-HK": "打贏台兒莊一仗，為何仍難保徐州？", "zh-CN": "打赢台儿庄一仗，为何仍难保徐州？", "en": "Why was Xuzhou still at risk after the victory at Taierzhuang?" },
+      "reading": { "zh-HK": "找出津浦鐵路和隴海鐵路交會的徐州。台兒莊在它的東北面，是日軍從嶧縣南下的一條進路。再看津浦鐵路從滕縣經臨城南下的走向。", "zh-CN": "找出津浦铁路和陇海铁路交会的徐州。台儿庄在它的东北面，是日军从峄县南下的一条进路。再看津浦铁路从滕县经临城南下的走向。", "en": "Find Xuzhou where the north–south Jinpu and east–west Longhai lines meet. Taierzhuang lies northeast of the junction on an approach from Yixian. Now trace the Jinpu line south from Tengxian via Lincheng." },
+      "question": { "zh-HK": "一份戰報說台兒莊守軍擊退了日軍。為何還需閱讀其他地區的戰報？", "zh-CN": "一份战报说台儿庄守军击退了日军。为何还需阅读其他地区的战报？", "en": "A report describes defenders driving the Japanese out of Taierzhuang. Why read reports from other places?" },
+      "answer": { "zh-HK": "台兒莊在鐵路交會點以外。即使這條進路受阻，徐州北面和南面仍有其他進路。要知道有沒有被包圍的危險，還要查其他部隊的位置。", "zh-CN": "台儿庄在铁路交会点以外。即使这条进路受阻，徐州北面和南面仍有其他进路。要知道有没有被包围的危险，还要查其他部队的位置。", "en": "Taierzhuang lay away from the junction. Even with that approach blocked, others remained to the north and south. Reports on other units are needed to assess the risk of encirclement." },
+      "reference": { "label": {"zh-HK": "毛澤東〈論持久戰〉（1938年，英譯本，參看開首對台兒莊和徐州的評論）", "zh-CN": "毛泽东〈论持久战〉（1938年，英译本，参看开首对台儿庄和徐州的评论）", "en": "Mao Zedong, On Protracted War (1938), opening discussion of Taierzhuang and Xuzhou"}, "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-2/mswv2_09.htm" },
+      "paths": [{ "type": "rail", "d": "M96 9 L124 97 L141 139 L151 167 L132 216 L102 291" }, { "type": "rail", "d": "M4 196 L132 216 L195 211 L269 210 L382 200" }, { "type": "move", "d": "M206 148 L222 167" }],
+      "points": [
+        { "type": "site", "x": 132, "y": 216, "dx": 10, "dy": 24, "label": {"zh-HK": "徐州", "zh-CN": "徐州", "en": "Xuzhou"} },
+        { "type": "battle", "x": 228, "y": 174, "dx": 12, "dy": 6, "label": {"zh-HK": "台兒莊", "zh-CN": "台儿庄", "en": "Taierzhuang"} },
+        { "type": "site", "x": 124, "y": 97, "dx": 12, "dy": 6, "label": {"zh-HK": "滕縣", "zh-CN": "滕县", "en": "Tengxian"} },
+        { "type": "site", "x": 141, "y": 139, "dx": -12, "dy": 6, "label": {"zh-HK": "臨城", "zh-CN": "临城", "en": "Lincheng"} },
+        { "type": "site", "x": 202, "y": 143, "dx": 12, "dy": 6, "label": {"zh-HK": "嶧縣", "zh-CN": "峄县", "en": "Yixian"} }
+      ]
+    },
+    {
+      "id": "context-anti-japanese-war",
+      "topicId": "anti-japanese-war",
+      "section": "hk-occupation",
+      "base": "hk",
+      "label": { "zh-HK": "秘密大營救", "zh-CN": "秘密大营救", "en": "Secret rescue" },
+      "era": { "zh-HK": "1942年初｜營救文化人士的西線", "zh-CN": "1942年初｜营救文化人士的西线", "en": "Early 1942 · Western rescue route" },
+      "title": { "zh-HK": "茅盾離港途中，誰為他提供落腳點？", "zh-CN": "茅盾离港途中，谁为他提供落脚点？", "en": "Where did Mao Dun find shelter during his escape?" },
+      "reading": { "zh-HK": "從港島渡海到西九龍，經荃灣翻越大帽山，才到元朗楊家村的適廬。再向北經落馬洲離港。箭嘴按古物古蹟辦事處記載標示西線先後到達的地區，山徑只示大概方向。", "zh-CN": "从港岛渡海到西九龙，经荃湾翻越大帽山，才到元朗杨家村的适庐。再向北经落马洲离港。箭嘴按古物古迹办事处记载标示西线先后到达的地区，山径只示大概方向。", "en": "Trace the crossing from Hong Kong Island to West Kowloon, then the journey via Tsuen Wan and over Tai Mo Shan to Sik Lo in Yeung Ka Tsuen, Yuen Long. The group continued north through Lok Ma Chau. Arrows show the sequence of areas, with mountain paths approximated." },
+      "question": { "zh-HK": "茅盾的回憶提到在適廬借宿。把這段記載和地圖合讀，可以推斷民居有甚麼作用？", "zh-CN": "茅盾的回忆提到在适庐借宿。把这段记载和地图合读，可以推断民居有什么作用？", "en": "Mao Dun recalled staying at Sik Lo. What does the map suggest about the role of a private house?" },
+      "answer": { "zh-HK": "一行人渡海又翻山，未到邊界已走了很長的路。楊家讓他們在途中休息，也方便交通員分段接應。地圖本身無法證明他們在哪一夜到達。", "zh-CN": "一行人渡海又翻山，未到边界已走了很长的路。杨家让他们在途中休息，也方便交通员分段接应。地图本身无法证明他们在哪一夜到达。", "en": "The group crossed the harbour and a mountain before reaching the boundary. The Yeung family provided a place to rest where guides could take over. A map alone cannot date the overnight stay." },
+      "reference": { "label": {"zh-HK": "古物古蹟辦事處《大灣區東江縱隊歷史徑（香港段）》第二站「適廬」", "zh-CN": "古物古迹办事处《大湾区东江纵队历史径（香港段）》第二站「适庐」", "en": "Antiquities and Monuments Office, Dongjiang Column Heritage Trail, stop 2, Sik Lo"}, "url": "https://www.amo.gov.hk/en/heritage-trails/dongjiang-column-heritage-trail/index.html" },
+      "paths": [{ "type": "move", "d": "M195 211 L193 196" }, { "type": "move", "d": "M188 182 L164 153 L171 126 L125 115" }, { "type": "move", "d": "M118 106 L130 61" }],
+      "points": [
+        { "type": "site", "x": 196, "y": 218, "dx": 12, "dy": 6, "label": {"zh-HK": "香港島", "zh-CN": "香港岛", "en": "HK Island"} },
+        { "type": "site", "x": 192, "y": 187, "dx": 12, "dy": 6, "label": {"zh-HK": "西九龍", "zh-CN": "西九龙", "en": "West Kowloon"} },
+        { "type": "site", "x": 164, "y": 153, "dx": 12, "dy": 6, "label": {"zh-HK": "荃灣", "zh-CN": "荃湾", "en": "Tsuen Wan"} },
+        { "type": "site", "x": 171, "y": 126, "dx": 12, "dy": 6, "label": {"zh-HK": "大帽山", "zh-CN": "大帽山", "en": "Tai Mo Shan"} },
+        { "type": "site", "x": 116, "y": 113, "dx": -12, "dy": 6, "label": {"zh-HK": "適廬", "zh-CN": "适庐", "en": "Sik Lo"} },
+        { "type": "site", "x": 132, "y": 52, "dx": 12, "dy": 6, "label": {"zh-HK": "落馬洲", "zh-CN": "落马洲", "en": "Lok Ma Chau"} }
+      ]
+    },
+    {
       "topicId": "civil-war",
       "section": "civil-war-overview",
       "base": "empire",
@@ -337,6 +380,50 @@
         { "type": "site", "x": 215, "y": 127, "dx": -12, "dy": 5, "label": {"zh-HK": "蕪湖", "zh-CN": "芜湖", "en": "Wuhu"} },
         { "type": "site", "x": 162, "y": 165, "dx": -12, "dy": 6, "label": {"zh-HK": "安慶", "zh-CN": "安庆", "en": "Anqing"} },
         { "type": "site", "x": 120, "y": 205, "dx": 12, "dy": 6, "label": {"zh-HK": "九江", "zh-CN": "九江", "en": "Jiujiang"} }
+      ]
+    },
+    {
+      "id": "focus-civil-war",
+      "topicId": "civil-war",
+      "section": "civil-war-overview",
+      "base": "jinzhou",
+      "label": { "zh-HK": "錦州與鐵路", "zh-CN": "锦州与铁路", "en": "Jinzhou by rail" },
+      "era": { "zh-HK": "1948年秋｜遼瀋戰役", "zh-CN": "1948年秋｜辽沈战役", "en": "Autumn 1948 · Liaoshen campaign" },
+      "title": { "zh-HK": "為何先打錦州，會影響遠在瀋陽的守軍？", "zh-CN": "为何先打锦州，会影响远在沈阳的守军？", "en": "Why did a battle at Jinzhou matter to troops in distant Shenyang?" },
+      "reading": { "zh-HK": "從長春沿鐵路往南找瀋陽，再往西南經錦州到山海關。錦州以南的鐵路貼近渤海岸邊。留意葫蘆島港和錦州的相對位置。", "zh-CN": "从长春沿铁路往南找沈阳，再往西南经锦州到山海关。锦州以南的铁路贴近渤海岸边。留意葫芦岛港和锦州的相对位置。", "en": "Follow the railway south from Changchun to Shenyang and then southwest via Jinzhou to Shanhaiguan. South of Jinzhou it follows the Bohai coast. Locate the port of Huludao in relation to Jinzhou." },
+      "question": { "zh-HK": "電報要求部隊準備阻擊從葫蘆島和瀋陽來的援軍。這兩支部隊會從哪兩面接近錦州？", "zh-CN": "电报要求部队准备阻击从葫芦岛和沈阳来的援军。这两支部队会从哪两面接近锦州？", "en": "A telegram called for preparations against relief forces from Huludao and Shenyang. From which sides might they approach Jinzhou?" },
+      "answer": { "zh-HK": "葫蘆島在西南，瀋陽在東北。攻城部隊要同時留意兩面。電報記下的是作戰部署，援軍實際走了多遠，還要查戰鬥記錄。", "zh-CN": "葫芦岛在西南，沈阳在东北。攻城部队要同时留意两面。电报记下的是作战部署，援军实际走了多远，还要查战斗记录。", "en": "Huludao lies southwest and Shenyang northeast. The attackers had to watch both directions. The telegram records a plan. Combat reports are needed to see how far the relief forces got." },
+      "reference": { "label": {"zh-HK": "毛澤東〈關於遼瀋戰役的作戰方針〉（1948年9月至10月電報，英譯本）", "zh-CN": "毛泽东〈关于辽沈战役的作战方针〉（1948年9月至10月电报，英译本）", "en": "Mao Zedong, operational telegrams on the Liaoshen campaign, September–October 1948"}, "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_40.htm" },
+      "paths": [{ "type": "rail", "d": "M318 29 L274 67 L230 140 L204 130 L171 161 L126 176 L112 195 L89 217 L63 234" }],
+      "points": [
+        { "type": "site", "x": 318, "y": 29, "dx": -12, "dy": 6, "label": {"zh-HK": "長春", "zh-CN": "长春", "en": "Changchun"} },
+        { "type": "site", "x": 230, "y": 140, "dx": 12, "dy": 6, "label": {"zh-HK": "瀋陽", "zh-CN": "沈阳", "en": "Shenyang"} },
+        { "type": "battle", "x": 126, "y": 176, "dx": -10, "dy": -10, "label": {"zh-HK": "錦州", "zh-CN": "锦州", "en": "Jinzhou"} },
+        { "type": "site", "x": 119, "y": 197, "dx": 12, "dy": 6, "label": {"zh-HK": "葫蘆島港", "zh-CN": "葫芦岛港", "en": "Huludao port"} },
+        { "type": "site", "x": 63, "y": 234, "dx": 0, "dy": 28, "label": {"zh-HK": "山海關", "zh-CN": "山海关", "en": "Shanhaiguan"} },
+        { "type": "water", "x": 96, "y": 283, "dx": 0, "dy": 10, "label": {"zh-HK": "渤海", "zh-CN": "渤海", "en": "Bohai Sea"} }
+      ]
+    },
+    {
+      "id": "context-civil-war",
+      "topicId": "civil-war",
+      "section": "civil-war-overview",
+      "base": "pingjin",
+      "label": { "zh-HK": "平津與出海口", "zh-CN": "平津与出海口", "en": "Access to the sea" },
+      "era": { "zh-HK": "1948年底至1949年初｜平津戰役", "zh-CN": "1948年底至1949年初｜平津战役", "en": "Late 1948 to early 1949 · Pingjin campaign" },
+      "title": { "zh-HK": "從北平向東南走，沿鐵路怎樣到達海邊？", "zh-CN": "从北平向东南走，沿铁路怎样到达海边？", "en": "How did the railway southeast of Beiping reach the sea?" },
+      "reading": { "zh-HK": "北平即今北京。順着鐵路向西北可到張家口，向東南經天津可到塘沽。對照12月的作戰電報，想想為何要把這些據點分隔開來。", "zh-CN": "北平即今北京。顺着铁路向西北可到张家口，向东南经天津可到塘沽。对照12月的作战电报，想想为何要把这些据点分隔开来。", "en": "Beiping is today’s Beijing. The railway led northwest to Zhangjiakou and southeast through Tianjin to Tanggu. Read the December telegram and consider why a commander might want to separate these garrisons." },
+      "question": { "zh-HK": "天津被攻下，北平則由雙方議定交接。只靠鐵路圖能解釋這個分別嗎？", "zh-CN": "天津被攻下，北平则由双方议定交接。只靠铁路图能解释这个分别吗？", "en": "Tianjin fell by assault while Beiping changed hands by agreement. Can the railway alone explain the difference?" },
+      "answer": { "zh-HK": "地圖能顯示天津失守後北平通往塘沽的鐵路受阻。要了解傅作義為何接受協議，仍要看雙方談判、兵力和保護城內居民等考慮。", "zh-CN": "地图能显示天津失守后北平通往塘沽的铁路受阻。要了解傅作义为何接受协议，仍要看双方谈判、兵力和保护城内居民等考虑。", "en": "The map shows how the loss of Tianjin cut the rail link to Tanggu. To explain Fu Zuoyi’s decision we need evidence about negotiations, troop strength and concerns for civilians." },
+      "reference": { "label": {"zh-HK": "毛澤東〈關於平津戰役的作戰方針〉（1948年12月11日電報，英譯本）", "zh-CN": "毛泽东〈关于平津战役的作战方针〉（1948年12月11日电报，英译本）", "en": "Mao Zedong, operational telegram on the Pingjin campaign, 11 December 1948"}, "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_46.htm" },
+      "paths": [{ "type": "rail", "d": "M61 43 L112 86 L154 91 L166 106 L187 143 L212 187 L254 231 L292 243" }],
+      "points": [
+        { "type": "site", "x": 61, "y": 43, "dx": 12, "dy": 6, "label": {"zh-HK": "張家口", "zh-CN": "张家口", "en": "Zhangjiakou"} },
+        { "type": "site", "x": 166, "y": 106, "dx": 12, "dy": 6, "label": {"zh-HK": "南口", "zh-CN": "南口", "en": "Nankou"} },
+        { "type": "site", "x": 187, "y": 143, "dx": 12, "dy": 6, "label": {"zh-HK": "北平", "zh-CN": "北平", "en": "Beiping"} },
+        { "type": "battle", "x": 254, "y": 231, "dx": -12, "dy": 6, "label": {"zh-HK": "天津", "zh-CN": "天津", "en": "Tianjin"} },
+        { "type": "site", "x": 292, "y": 243, "dx": 12, "dy": 6, "label": {"zh-HK": "塘沽", "zh-CN": "塘沽", "en": "Tanggu"} },
+        { "type": "water", "x": 332, "y": 274, "dx": 0, "dy": 10, "label": {"zh-HK": "渤海", "zh-CN": "渤海", "en": "Bohai Sea"} }
       ]
     }
   ],
@@ -410,6 +497,51 @@
       ]
     },
     {
+      "id": "focus-prc-to-1978",
+      "topicId": "prc-to-1978",
+      "section": "founding-socialism",
+      "base": "songliao",
+      "label": { "zh-HK": "松嫩平原與石油", "zh-CN": "松嫩平原与石油", "en": "Oil on the plain" },
+      "era": { "zh-HK": "1959至1960年｜大慶油田", "zh-CN": "1959至1960年｜大庆油田", "en": "1959–1960 · Daqing oilfield" },
+      "title": { "zh-HK": "鐵路怎樣支援一個新油田？", "zh-CN": "铁路怎样支援一个新油田？", "en": "How could a railway support a new oilfield?" },
+      "reading": { "zh-HK": "找出哈爾濱和齊齊哈爾之間的鐵路。薩爾圖在大慶油區，安達在它的東南面。鑽井隊可先用火車把大型設備運到附近車站，再想辦法送到井場。", "zh-CN": "找出哈尔滨和齐齐哈尔之间的铁路。萨尔图在大庆油区，安达在它的东南面。钻井队可先用火车把大型设备运到附近车站，再想办法送到井场。", "en": "Find the railway between Harbin and Qiqihar. Sartu lies in the Daqing oil district, northwest of Anda. A drilling team could send heavy equipment by rail to a nearby station and then arrange transport to the well." },
+      "question": { "zh-HK": "若社論只稱讚工人刻苦，地圖能幫你提出哪個關於生產條件的問題？", "zh-CN": "若社论只称赞工人刻苦，地图能帮你提出哪个关于生产条件的问题？", "en": "If an editorial praises hard work, what question about working conditions could the map prompt?" },
+      "answer": { "zh-HK": "鐵路只通到沿線各站。鑽機卸車後，誰提供車輛或人力，把它送到未有道路的井場？這需要運輸記錄和工人回憶來回答。", "zh-CN": "铁路只通到沿线各站。钻机卸车后，谁提供车辆或人力，把它送到未有道路的井场？这需要运输记录和工人回忆来回答。", "en": "Tracks reach stations along the line. Who provided vehicles or labour to get a drilling rig from a wagon to a well without a road? Transport records and workers’ accounts could help." },
+      "reference": { "label": {"zh-HK": "《人民日報》社論〈工業學大慶〉（1971年，留意文中怎樣塑造榜樣）", "zh-CN": "《人民日报》社论〈工业学大庆〉（1971年，留意文中怎样塑造榜样）", "en": "People’s Daily editorial, Learn from Daqing in Industry (1971, in Chinese). Look for how it presents a model."}, "url": "https://zh.wikisource.org/wiki/%E5%B7%A5%E6%A5%AD%E5%AD%B8%E5%A4%A7%E6%85%B6" },
+      "paths": [{ "type": "rail", "d": "M247 214 L214 191 L179 166 L163 152 L154 149 L112 108 L108 95" }],
+      "points": [
+        { "type": "site", "x": 247, "y": 214, "dx": 12, "dy": 6, "label": {"zh-HK": "哈爾濱", "zh-CN": "哈尔滨", "en": "Harbin"} },
+        { "type": "site", "x": 214, "y": 191, "dx": 10, "dy": -10, "label": {"zh-HK": "肇東", "zh-CN": "肇东", "en": "Zhaodong"} },
+        { "type": "site", "x": 179, "y": 166, "dx": -10, "dy": 24, "label": {"zh-HK": "安達", "zh-CN": "安达", "en": "Anda"} },
+        { "type": "site", "x": 163, "y": 152, "dx": 10, "dy": -10, "label": {"zh-HK": "薩爾圖", "zh-CN": "萨尔图", "en": "Sartu"} },
+        { "type": "site", "x": 108, "y": 95, "dx": 12, "dy": 6, "label": {"zh-HK": "齊齊哈爾", "zh-CN": "齐齐哈尔", "en": "Qiqihar"} },
+        { "type": "region", "x": 144, "y": 206, "dx": 0, "dy": 10, "label": {"zh-HK": "大慶油區", "zh-CN": "大庆油区", "en": "Daqing field"} }
+      ]
+    },
+    {
+      "id": "context-prc-to-1978",
+      "topicId": "prc-to-1978",
+      "section": "hk-since-1949",
+      "base": "harbour",
+      "label": { "zh-HK": "從徙置到社區", "zh-CN": "从徙置到社区", "en": "Public housing" },
+      "era": { "zh-HK": "1954至1971年｜香港公共房屋", "zh-CN": "1954至1971年｜香港公共房屋", "en": "1954–1971 · Hong Kong public housing" },
+      "title": { "zh-HK": "隔着維港，三個屋邨怎樣回應不同住屋需要？", "zh-CN": "隔着维港，三个屋邨怎样回应不同住屋需要？", "en": "How did estates around Victoria Harbour meet different housing needs?" },
+      "reading": { "zh-HK": "從九龍的石硤尾徙置區，望向港島北岸的北角邨，再沿港島向西南找華富邨。圖中年份標示首批大廈建成或屋邨落成的時間。", "zh-CN": "从九龙的石硖尾徙置区，望向港岛北岸的北角邨，再沿港岛向西南找华富邨。图中年份标示首批大厦建成或屋邨落成的时间。", "en": "Start in the Shek Kip Mei resettlement area in Kowloon. Cross to North Point Estate on the north shore of Hong Kong Island, then look southwest for Wah Fu Estate. Dates mark the first blocks or the estate’s completion." },
+      "question": { "zh-HK": "石硤尾先要安置災民，北角邨有獨立廚廁，華富邨整體規劃還包括甚麼？", "zh-CN": "石硖尾先要安置灾民，北角邨有独立厨厕，华富邨整体规划还包括什么？", "en": "Shek Kip Mei sheltered fire victims and North Point provided private kitchens and toilets. What else did planners include at Wah Fu?" },
+      "answer": { "zh-HK": "華富邨設有學校、商場和巴士總站。從住宅到學校和車站的距離會影響每天的生活，所以研究房屋還要看社區設施。", "zh-CN": "华富邨设有学校、商场和巴士总站。从住宅到学校和车站的距离会影响每天的生活，所以研究房屋还要看社区设施。", "en": "Wah Fu had schools, shopping facilities and a bus terminus. The daily trip to school or to a bus stop makes neighbourhood facilities part of housing history." },
+      "reference": { "label": {"zh-HK": "香港房屋委員會〈公共房屋發展〉1950至1970年代", "zh-CN": "香港房屋委员会〈公共房屋发展〉1950至1970年代", "en": "Hong Kong Housing Authority, Public Housing Development, 1950s to 1970s"}, "url": "https://www.housingauthority.gov.hk/en/about-us/public-housing-heritage/public-housing-development/index.html" },
+      "paths": [],
+      "points": [
+        { "type": "site", "x": 187, "y": 136, "dx": 12, "dy": 6, "label": {"zh-HK": "石硤尾 1954", "zh-CN": "石硖尾 1954", "en": "Shek Kip Mei 1954"} },
+        { "type": "site", "x": 246, "y": 189, "dx": 16, "dy": -7, "label": {"zh-HK": "北角 1957", "zh-CN": "北角 1957", "en": "North Point 1957"} },
+        { "type": "site", "x": 150, "y": 244, "dx": 0, "dy": 26, "label": {"zh-HK": "華富 1971", "zh-CN": "华富 1971", "en": "Wah Fu 1971"} },
+        { "type": "site", "x": 183, "y": 205, "dx": -12, "dy": 6, "label": {"zh-HK": "中環", "zh-CN": "中环", "en": "Central"} },
+        { "type": "water", "x": 120, "y": 180, "dx": 0, "dy": 0, "label": {"zh-HK": "維港", "zh-CN": "维港", "en": "Harbour"} },
+        { "type": "region", "x": 236, "y": 93, "dx": 0, "dy": 0, "label": {"zh-HK": "九龍", "zh-CN": "九龙", "en": "Kowloon"} },
+        { "type": "region", "x": 266, "y": 218, "dx": 0, "dy": 0, "label": {"zh-HK": "香港島", "zh-CN": "香港岛", "en": "HK Island"} }
+      ]
+    },
+    {
       "topicId": "reform-opening",
       "section": "hk-reform-role",
       "base": "estuary",
@@ -471,6 +603,52 @@
         { "type": "site", "x": 300, "y": 155, "dx": 12, "dy": 6, "label": {"zh-HK": "上海", "zh-CN": "上海", "en": "Shanghai"} },
         { "type": "capital", "x": 240, "y": 41, "dx": 12, "dy": 6, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} },
         { "type": "water", "x": 162, "y": 186, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ]
+    },
+    {
+      "id": "focus-reform-opening",
+      "topicId": "reform-opening",
+      "section": "reform-measures",
+      "base": "hainan",
+      "label": { "zh-HK": "瓊州海峽兩岸", "zh-CN": "琼州海峡两岸", "en": "Qiongzhou Strait" },
+      "era": { "zh-HK": "1988年｜海南建省辦經濟特區", "zh-CN": "1988年｜海南建省办经济特区", "en": "1988 · Hainan province and special economic zone" },
+      "title": { "zh-HK": "設省和劃定經濟特區，分別改變了甚麼？", "zh-CN": "设省和划定经济特区，分别改变了什么？", "en": "How did creating a province differ from designating a special economic zone?" },
+      "reading": { "zh-HK": "先找雷州半島南端的海安，再越過瓊州海峽到海口。沿海南島往南可到三亞。讀全國人大的決議時，留意「劃定海南島」這幾個字。", "zh-CN": "先找雷州半岛南端的海安，再越过琼州海峡到海口。沿海南岛往南可到三亚。读全国人大的决议时，留意「划定海南岛」这几个字。", "en": "Find Hai’an at the southern tip of the Leizhou Peninsula, then cross the Qiongzhou Strait to Haikou. Sanya lies to the south on Hainan Island. Notice that the resolution specifies the island." },
+      "question": { "zh-HK": "海口是省政府所在地。海南經濟特區是否只包括海口市？", "zh-CN": "海口是省政府所在地。海南经济特区是否只包括海口市？", "en": "The provincial government sits in Haikou. Was the special economic zone limited to that city?" },
+      "answer": { "zh-HK": "設省的決定處理行政管轄和省政府駐地。另一次表決把整個海南島劃為經濟特區，連南面的三亞也包括在內。", "zh-CN": "设省的决定处理行政管辖和省政府驻地。另一次表决把整个海南岛划为经济特区，连南面的三亚也包括在内。", "en": "One decision dealt with provincial administration and its seat. A separate vote designated the whole island, including Sanya in the south, as the special economic zone." },
+      "reference": { "label": {"zh-HK": "《全國人民代表大會關於建立海南經濟特區的決議》（1988年）", "zh-CN": "《全国人民代表大会关于建立海南经济特区的决议》（1988年）", "en": "National People’s Congress resolution on establishing the Hainan Special Economic Zone, 1988 (in Chinese)"}, "url": "https://zh.wikisource.org/wiki/%E5%85%A8%E5%9C%8B%E4%BA%BA%E6%B0%91%E4%BB%A3%E8%A1%A8%E5%A4%A7%E6%9C%83%E9%97%9C%E6%96%BC%E5%BB%BA%E7%AB%8B%E6%B5%B7%E5%8D%97%E7%B6%93%E6%BF%9F%E7%89%B9%E5%8D%80%E7%9A%84%E6%B1%BA%E8%AD%B0" },
+      "paths": [{ "type": "shipping", "d": "M201 116 L210 135" }],
+      "points": [
+        { "type": "site", "x": 214, "y": 39, "dx": 12, "dy": 6, "label": {"zh-HK": "湛江", "zh-CN": "湛江", "en": "Zhanjiang"} },
+        { "type": "site", "x": 201, "y": 116, "dx": -12, "dy": 6, "label": {"zh-HK": "海安", "zh-CN": "海安", "en": "Hai’an"} },
+        { "type": "site", "x": 210, "y": 135, "dx": 12, "dy": 6, "label": {"zh-HK": "海口", "zh-CN": "海口", "en": "Haikou"} },
+        { "type": "site", "x": 141, "y": 272, "dx": 12, "dy": 6, "label": {"zh-HK": "三亞", "zh-CN": "三亚", "en": "Sanya"} },
+        { "type": "region", "x": 168, "y": 198, "dx": 0, "dy": 0, "label": {"zh-HK": "海南島", "zh-CN": "海南岛", "en": "Hainan Island"} },
+        { "type": "water", "x": 308, "y": 126, "dx": 0, "dy": -8, "label": {"zh-HK": "瓊州海峽", "zh-CN": "琼州海峡", "en": "Qiongzhou Strait"} },
+        { "type": "region", "x": 140, "y": 69, "dx": 0, "dy": 0, "label": {"zh-HK": "雷州半島", "zh-CN": "雷州半岛", "en": "Leizhou Peninsula"} }
+      ]
+    },
+    {
+      "id": "context-reform-opening",
+      "topicId": "reform-opening",
+      "section": "hk-reform-role",
+      "base": "estuary",
+      "label": { "zh-HK": "廣九直通車", "zh-CN": "广九直通车", "en": "Through trains" },
+      "era": { "zh-HK": "1979年｜廣九直通客車復駛", "zh-CN": "1979年｜广九直通客车复驶", "en": "1979 · Through passenger trains resume" },
+      "title": { "zh-HK": "不用轉車和不用過境，是否同一回事？", "zh-CN": "不用转车和不用过境，是否同一回事？", "en": "Does a through train remove the need for border checks?" },
+      "reading": { "zh-HK": "從紅磡沿鐵路北上，經沙田、羅湖，再經深圳、常平到廣州。圖中標出沿途地點，直通車未必逐站停靠。羅湖橋接通兩段鐵路。", "zh-CN": "从红磡沿铁路北上，经沙田、罗湖，再经深圳、常平到广州。图中标出沿途地点，直通车未必逐站停靠。罗湖桥接通两段铁路。", "en": "Trace the railway from Hung Hom north through Sha Tin and Lo Wu, then via Shenzhen and Changping to Guangzhou. Places along the route need not be scheduled stops. Lo Wu Bridge connects the two sections." },
+      "question": { "zh-HK": "為甚麼1950年有貨車跨境的照片，不能證明當時已有直通客車？", "zh-CN": "为什么1950年有货车跨境的照片，不能证明当时已有直通客车？", "en": "Why can a photograph of a freight train crossing in 1950 tell us little about through passenger services?" },
+      "answer": { "zh-HK": "同一條鐵路可以分別安排貨運和客運。貨運先恢復，旅客到1979年才可再乘直通客車。少了轉車手續，旅客仍須辦理出入境手續。", "zh-CN": "同一条铁路可以分别安排货运和客运。货运先恢复，旅客到1979年才可再乘直通客车。少了转车手续，旅客仍须办理出入境手续。", "en": "The same track can carry different services. Through freight resumed first. Through passenger service returned in 1979. Travellers could stay on one train but still had to clear immigration." },
+      "reference": { "label": {"zh-HK": "九廣鐵路公司〈歷史〉1949、1950及1979年", "zh-CN": "九广铁路公司〈历史〉1949、1950及1979年", "en": "Kowloon–Canton Railway Corporation, History, entries for 1949, 1950 and 1979"}, "url": "https://www.kcrc.com/en/about-kcrc/history.html" },
+      "paths": [{ "type": "rail", "d": "M330 234 L331 218 L328 204 L318 193 L317 187 L320 162 L312 130 L297 95 L267 70 L223 69 L166 58 L154 59" }],
+      "points": [
+        { "type": "site", "x": 330, "y": 234, "dx": 0, "dy": 28, "label": {"zh-HK": "紅磡", "zh-CN": "红磡", "en": "Hung Hom"} },
+        { "type": "site", "x": 331, "y": 218, "dx": -12, "dy": 5, "label": {"zh-HK": "沙田", "zh-CN": "沙田", "en": "Sha Tin"} },
+        { "type": "site", "x": 317, "y": 187, "dx": -12, "dy": 4, "label": {"zh-HK": "羅湖橋", "zh-CN": "罗湖桥", "en": "Lo Wu Bridge"} },
+        { "type": "region", "x": 359, "y": 161, "dx": 0, "dy": -8, "label": {"zh-HK": "深圳", "zh-CN": "深圳", "en": "Shenzhen"} },
+        { "type": "site", "x": 297, "y": 95, "dx": -12, "dy": 6, "label": {"zh-HK": "常平", "zh-CN": "常平", "en": "Changping"} },
+        { "type": "site", "x": 154, "y": 59, "dx": -12, "dy": 6, "label": {"zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou"} },
+        { "type": "water", "x": 239, "y": 242, "dx": 0, "dy": 10, "label": {"zh-HK": "珠江口", "zh-CN": "珠江口", "en": "Pearl estuary"} }
       ]
     }
   ]

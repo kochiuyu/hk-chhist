@@ -125,6 +125,7 @@ export interface TimelineEvent {
   strand: StrandId;
   year: number;
   month?: number;
+  day?: number;
   yearLabel: Localized;
   era: Localized;
   level: 'core' | 'supplement' | 'extension';
