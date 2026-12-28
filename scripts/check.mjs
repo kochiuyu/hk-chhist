@@ -902,6 +902,10 @@ if (!comicStrip.includes('centerComicPunctuation') || !/\.bubble-zh \.zh-punct\s
 if (!/\.plate-zh\s*\{[^}]*writing-mode:\s*vertical-rl;[^}]*text-orientation:\s*mixed;/s.test(comicStrip)) {
   fail('Chinese comic nameplates must use vertical-rl with mixed text orientation');
 }
+if (!/\.nameplate\s*\{[^}]*display:\s*inline-flex;[^}]*height:\s*auto;/s.test(comicStrip)
+    || !/\.plate-zh\s*\{[^}]*height:\s*auto;/s.test(comicStrip)) {
+  fail('Comic nameplates must grow with their text instead of clipping longer names');
+}
 if (/\.bubble-zh\s*\{[^}]*text-orientation:\s*upright;/s.test(comicStrip) || /\.plate-zh\s*\{[^}]*text-orientation:\s*upright;/s.test(comicStrip)) {
   fail('Chinese comic overlays must not use text-orientation: upright');
 }
