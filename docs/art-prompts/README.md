@@ -21,6 +21,30 @@ This folder is the GitHub record for historical figure portraits and comic-panel
 
 `<level>` is a grade slug such as `s1`. `<id>` matches the figure id in `figures.json`. `<comic-id>` matches the comic id in `comics.json`.
 
+The five existing S1 comics keep their current panel filenames rather than the `panel-01.jpg` pattern. Use the exact paths in each comic spec and in `src/data/s1/comics.json`. All 25 existing panels are `1152×864` px, 4:3 JPG.
+
+## Spec index
+
+| Kind | File | Covers |
+| --- | --- | --- |
+| Portrait spec | [`portraits/s1-portraits-spec.md`](./portraits/s1-portraits-spec.md) | 36 S1 portraits merged in PR #12 |
+| Portrait prompt log | [`portraits/s1-prompts-log.md`](./portraits/s1-prompts-log.md) | Verbatim prompts for those 36 portraits |
+| Portrait spec | [`portraits/s1-existing-14-portraits-spec.md`](./portraits/s1-existing-14-portraits-spec.md) | Refresh of the 14 earlier S1 portraits |
+| Portrait prompt log | `portraits/s1-existing-14-prompts-log.md` | To be written by Antigravity on `art/s1-refresh-14-portraits` |
+| Comic spec | [`comics/jingke-assassination.md`](./comics/jingke-assassination.md) | 荊軻刺秦, 5 panels |
+| Comic spec | [`comics/qin-unification-standards.md`](./comics/qin-unification-standards.md) | 書同文、統一度量衡, 5 panels |
+| Comic spec | [`comics/lingqu-lingnan.md`](./comics/lingqu-lingnan.md) | 靈渠與嶺南, 5 panels |
+| Comic spec | [`comics/wuchao-night-raid.md`](./comics/wuchao-night-raid.md) | 官渡・烏巢, 5 panels |
+| Comic spec | [`comics/chibi-red-cliffs.md`](./comics/chibi-red-cliffs.md) | 赤壁火攻, 5 panels |
+| Comic prompt logs | `comics/<comic-id>-prompts-log.md` | To be written by Antigravity on `art/s1-refresh-5-comics` |
+
+## Recommended regeneration order
+
+1. Refresh the 14 earlier portraits first on branch `art/s1-refresh-14-portraits`, using [`portraits/s1-existing-14-portraits-spec.md`](./portraits/s1-existing-14-portraits-spec.md).
+2. Then refresh the 5 comics’ raw panels on branch `art/s1-refresh-5-comics`, using the comic specs above and the canonical portraits in `public/images/figures/<id>.jpg` (the 36 from PR #12 plus the 14 refreshed portraits) as character references.
+
+Never push either refresh directly to `main`.
+
 ## Prompt log format
 
 Every generated image committed by Antigravity must have a matching entry in its `*-prompts-log.md`. Record:
@@ -33,7 +57,7 @@ Every generated image committed by Antigravity must have a matching entry in its
 
 ## Branch naming
 
-Use feature branches such as `art/s1-portraits` (or `art/s1-portraits-batch1`) and `art/comic-<comic-id>`. Never push directly to `main`.
+Use feature branches such as `art/s1-portraits` (or `art/s1-portraits-batch1`) and `art/comic-<comic-id>`. For this S1 refresh, use `art/s1-refresh-14-portraits` and `art/s1-refresh-5-comics`. Never push directly to `main`.
 
 ## Visual consistency and distinction
 
