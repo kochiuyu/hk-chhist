@@ -5,6 +5,7 @@ import { createServer } from 'node:net';
 import { once } from 'node:events';
 import { preview } from 'astro';
 import { chromium } from 'playwright-core';
+import { checkNameplates } from './check-nameplates.mjs';
 
 const executablePath = process.env.CHROMIUM_PATH || ['/usr/bin/chromium', '/usr/bin/google-chrome'].find(existsSync);
 const data = (name, grade = 's1') => JSON.parse(readFileSync(`src/data/${grade}/${name}.json`, 'utf8'));
@@ -1011,6 +1012,7 @@ try {
   assert.equal(await offline.locator('[data-pronunciation=yue]').getAttribute('href'),
     '/hk-chhist/pronunciation/figures/mao-zedong-yue.mp3');
   await offline.close();
+  await checkNameplates(browser, base);
   assert.deepEqual(errors, []);
   console.log('Browser checks passed.');
 } finally {
