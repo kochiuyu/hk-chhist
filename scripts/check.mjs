@@ -906,6 +906,10 @@ if (!/\.nameplate\s*\{[^}]*display:\s*inline-flex;[^}]*height:\s*auto;/s.test(co
     || !/\.plate-zh\s*\{[^}]*height:\s*auto;/s.test(comicStrip)) {
   fail('Comic nameplates must grow with their text instead of clipping longer names');
 }
+if (!/\.plate-zh\s*\{[^}]*font-family:[^}]*Droid Sans Fallback/s.test(comicStrip)
+    || !/\.plate-zh\s*\{[^}]*font-family:[^}]*PingFang HK/s.test(comicStrip)) {
+  fail('Chinese comic nameplates must use a CJK font stack that keeps vertical glyphs centered');
+}
 if (/\.bubble-zh\s*\{[^}]*text-orientation:\s*upright;/s.test(comicStrip) || /\.plate-zh\s*\{[^}]*text-orientation:\s*upright;/s.test(comicStrip)) {
   fail('Chinese comic overlays must not use text-orientation: upright');
 }

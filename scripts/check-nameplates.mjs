@@ -96,8 +96,9 @@ async function plateReport(page, comicId) {
   }, comicId);
 }
 
-async function inkFailures(page, comicId) {
+async function inkFailures(page, comicId, device) {
   const failures = [];
+  const minClear = device === 'mobile' ? 4 : 6;
   const plates = page.locator(`#comic-${comicId} .comic-panel .nameplate`);
   const count = await plates.count();
   for (let index = 0; index < count; index++) {
@@ -106,17 +107,9 @@ async function inkFailures(page, comicId) {
     await plate.scrollIntoViewIfNeeded();
     const label = (await plate.innerText()).replace(/\s+/g, ' ').trim();
     const panelId = await plate.evaluate((el) => el.closest('.comic-panel')?.id ?? '');
-    const box = await plate.boundingBox();
-    const pad = 8;
-    const shot = await page.screenshot({
-      clip: {
-        x: Math.max(0, box.x - pad),
-        y: Math.max(0, box.y - pad),
-        width: box.width + pad * 2,
-        height: box.height + pad * 2,
-      },
-    });
-    const overflow = await page.evaluate(async (b64) => {
+    const vertical = await plate.evaluate((el) => el.classList.contains('plate-zh'));
+    const shot = await plate.screenshot();
+    const measured = await page.evaluate(async ({ b64, minClear, vertical }) => {
       const img = new Image();
       img.src = `data:image/png;base64,${b64}`;
       await img.decode();
@@ -126,40 +119,65 @@ async function inkFailures(page, comicId) {
       const ctx = canvas.getContext('2d');
       ctx.drawImage(img, 0, 0);
       const { data, width, height } = ctx.getImageData(0, 0, canvas.width, canvas.height);
-      // Solid name ink is #f6e7c1. Nearby panel art is close, so the match stays tight.
-      const isNameInk = (r, g, b) => r >= 236 && r <= 250 && g >= 224 && g <= 238 && b >= 184 && b <= 202 && r - b >= 40;
-      const isGoldBorder = (r, g, b) => r > 170 && r < 210 && g > 130 && g < 180 && b > 60 && b < 115;
-      let top = height;
-      let bottom = -1;
-      let left = width;
-      let right = -1;
-      for (let y = 0; y < height; y++) {
+      const isGoldBorder = (r, g, b) => r > 170 && r < 215 && g > 130 && g < 185 && b > 55 && b < 120;
+      const isNameInk = (r, g, b) => r >= 220 && g >= 200 && b >= 165 && b <= 220 && r - b >= 25;
+      const isRoleInk = (r, g, b) => r >= 200 && r <= 245 && g >= 150 && g <= 205 && b >= 60 && b <= 130 && r - b >= 80;
+      const rowGold = Array.from({ length: height }, (_, y) => {
+        let n = 0;
         for (let x = 0; x < width; x++) {
           const i = (y * width + x) * 4;
-          if (!isGoldBorder(data[i], data[i + 1], data[i + 2])) continue;
-          if (y < top) top = y;
-          if (y > bottom) bottom = y;
-          if (x < left) left = x;
-          if (x > right) right = x;
+          if (isGoldBorder(data[i], data[i + 1], data[i + 2])) n++;
         }
-      }
-      let hits = 0;
-      for (let y = 0; y < height; y++) {
-        for (let x = 0; x < width; x++) {
+        return n;
+      });
+      const colGold = Array.from({ length: width }, (_, x) => {
+        let n = 0;
+        for (let y = 0; y < height; y++) {
+          const i = (y * width + x) * 4;
+          if (isGoldBorder(data[i], data[i + 1], data[i + 2])) n++;
+        }
+        return n;
+      });
+      const top = rowGold.findIndex((n) => n > width * 0.35);
+      const bottom = height - 1 - [...rowGold].reverse().findIndex((n) => n > width * 0.35);
+      const left = colGold.findIndex((n) => n > height * 0.35);
+      const right = width - 1 - [...colGold].reverse().findIndex((n) => n > height * 0.35);
+      if (top < 0 || left < 0 || bottom <= top || right <= left) return { error: 'gold border not found' };
+      let minY = height;
+      let maxY = -1;
+      let minX = width;
+      let maxX = -1;
+      for (let y = top + 2; y <= bottom - 2; y++) {
+        for (let x = left + 2; x <= right - 2; x++) {
           const i = (y * width + x) * 4;
           const r = data[i];
           const g = data[i + 1];
           const b = data[i + 2];
-          if (!isNameInk(r, g, b)) continue;
-          const inside = bottom >= 0 && x > left + 1 && x < right - 1 && y > top + 1 && y < bottom - 1;
-          const near = bottom >= 0 && x >= left - 6 && x <= right + 6 && y >= top - 6 && y <= bottom + 6;
-          if (!inside && near) hits++;
+          if (!isNameInk(r, g, b) && !isRoleInk(r, g, b)) continue;
+          if (y < minY) minY = y;
+          if (y > maxY) maxY = y;
+          if (x < minX) minX = x;
+          if (x > maxX) maxX = x;
         }
       }
-      if (bottom < 0) hits += 1;
-      return { hits, width, height };
-    }, shot.toString('base64'));
-    if (overflow.hits >= 4) failures.push(`${panelId} ${label} painted ink crosses the nameplate border (${overflow.hits} px)`);
+      if (maxY < 0) return { error: 'nameplate ink not found' };
+      const clear = {
+        top: minY - top - 1,
+        bottom: bottom - maxY - 1,
+        left: minX - left - 1,
+        right: right - maxX - 1,
+      };
+      const problems = [];
+      for (const side of ['top', 'bottom', 'left', 'right']) {
+        if (clear[side] < minClear) problems.push(`${side} clearance ${clear[side]}px`);
+      }
+      if (vertical && Math.abs(clear.top - clear.bottom) > Math.max(4, Math.min(clear.top, clear.bottom))) {
+        problems.push(`top/bottom clearance ${clear.top}/${clear.bottom}px is lopsided`);
+      }
+      return { clear, problems };
+    }, { b64: shot.toString('base64'), minClear, vertical });
+    if (measured.error) failures.push(`${panelId} ${label} ${measured.error}`);
+    else if (measured.problems.length) failures.push(`${panelId} ${label} ${measured.problems.join('; ')}`);
   }
   return failures;
 }
@@ -182,7 +200,7 @@ export async function checkNameplates(browser, base) {
         assert.equal(await root.count(), 1, `Missing comic ${comic.id} on ${page.url()}`);
         await root.scrollIntoViewIfNeeded();
         assert.deepEqual(await plateReport(page, comic.id), [], `${locale} ${device} ${comic.id} nameplate boxes`);
-        assert.deepEqual(await inkFailures(page, comic.id), [], `${locale} ${device} ${comic.id} nameplate ink`);
+        assert.deepEqual(await inkFailures(page, comic.id, device), [], `${locale} ${device} ${comic.id} nameplate ink`);
       }
       await page.close();
       console.log(`Nameplates contained for ${locale} ${device}`);
