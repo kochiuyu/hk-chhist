@@ -10,7 +10,9 @@ Choose **Build an argument** on any lesson to read three extracts and try the se
 
 Use **Review source** beside each answer to bring A, B or C into view. Select the same letter again to hide it. **Parts drafted** counts responses containing text. It does not assess correctness.
 
-**Download draft (.txt)** saves the essay question, three prompts, current responses and source links to a file on your device. Download or copy your draft before switching languages or leaving the page. On shared devices, take your file with you and remove the local copy.
+Written answers are saved automatically in the current browser. Changing the language keeps the same answers. Open [Written drafts](https://kochiuyu.github.io/hk-chhist/en/studies/#drafts) to return to the last answer edited in any exercise. If the browser reports a storage problem, copy the text before leaving. Marks are not saved.
+
+**Download draft (.txt)** saves the essay question, three prompts, current responses and source links to a separate file. On shared devices, use **Manage drafts** and **Clear all drafts** before leaving. Take your downloaded file with you and remove the local copy separately.
 
 **Print source worksheet** gives the extracts, essay question and writing space without the plan, models or typed drafts. Drafts stay on the current page during printing.
 

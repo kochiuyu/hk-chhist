@@ -1,4 +1,5 @@
 ---
+import DraftControls from '../components/DraftControls.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import AnnotatedPhoto from '../components/AnnotatedPhoto.astro';
@@ -69,6 +70,7 @@ const assessment = elective ? t('paper2') : t('paper1');
     </header>
 
     {lesson ? <>
+      <DraftControls {locale} />
       <Chapter {chapter} {lesson} {locale} />
       <div class="spread">
         <section id="notes">
@@ -284,6 +286,22 @@ const assessment = elective ? t('paper2') : t('paper1');
     });
     switcher.hidden = false;
     buttons.forEach((button,i) => button.addEventListener('click', () => show(i)));
+    // A saved map answer may belong to a panel that starts hidden.
+    const revealTarget = () => {
+      const target = document.getElementById(location.hash.slice(1));
+      const panel = target?.closest('.atlas');
+      if (!panel) return;
+      const index = Array.from(buttons).findIndex((b) => b.getAttribute('aria-controls') === panel.id);
+      if (index >= 0) {
+        show(index);
+        target?.scrollIntoView({ block: 'center' });
+      }
+    };
     show(0);
+    revealTarget();
+    window.addEventListener('hashchange', revealTarget);
+    document.querySelector<HTMLAnchorElement>('[data-resume-draft]')?.addEventListener('click', (event) => {
+      if ((event.currentTarget as HTMLAnchorElement).hash === location.hash) revealTarget();
+    });
   }
 </script>

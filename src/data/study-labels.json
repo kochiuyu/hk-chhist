@@ -100,9 +100,9 @@
     "en": "Locations and routes are approximate. Coastlines are modern."
   },
   "instructions": {
-    "zh-HK": "先自行作答，再展開各題的參考答案。作答內容及自評分數只保留在本頁，離開或重新載入前請自行複製。",
-    "zh-CN": "先自行作答，再展开各题的参考答案。作答内容及自评分数只保留在本页，离开或重新载入前请自行复制。",
-    "en": "Try each part before revealing the answers. Responses and self-assessment stay on this page. Copy your work before leaving or reloading."
+    "zh-HK": "先自行作答，再展開各題的參考答案。自評分數不會儲存。",
+    "zh-CN": "先自行作答，再展开各题的参考答案。自评分数不会保存。",
+    "en": "Try each part before revealing the answers. Self-assessment marks are not saved."
   },
   "guidance": {
     "zh-HK": "評分時，兩分項目須有具體證據及合理解釋，只做到其中一項給一分。一分項目須切題。同一論點不重複給分。其他有理據的答案亦可接受。",
@@ -473,5 +473,100 @@
     "zh-HK": "全部40分練習",
     "zh-CN": "全部40分练习",
     "en": "All 40-mark papers"
+  },
+  "drafts": {
+    "zh-HK": "作答草稿",
+    "zh-CN": "作答草稿",
+    "en": "Written drafts"
+  },
+  "draftList": {
+    "zh-HK": "查看所有草稿",
+    "zh-CN": "查看所有草稿",
+    "en": "View all drafts"
+  },
+  "draftEmpty": {
+    "zh-HK": "這個瀏覽器暫無作答草稿。",
+    "zh-CN": "这个浏览器暂无作答草稿。",
+    "en": "No written drafts in this browser yet."
+  },
+  "draftReady": {
+    "zh-HK": "自動儲存已開啟",
+    "zh-CN": "自动保存已开启",
+    "en": "Autosave on"
+  },
+  "draftSaved": {
+    "zh-HK": "已儲存在此瀏覽器",
+    "zh-CN": "已保存在此浏览器",
+    "en": "Saved in this browser"
+  },
+  "draftLoaded": {
+    "zh-HK": "已載入草稿",
+    "zh-CN": "已载入草稿",
+    "en": "Draft restored"
+  },
+  "draftPrivacy": {
+    "zh-HK": "答案只儲存在此瀏覽器，三種語言版本共用。其他使用者也能看到。使用公用電腦時，離開前請清除所有草稿。",
+    "zh-CN": "答案只保存在此浏览器，三种语言版本共用。其他使用者也能看到。使用公用电脑时，离开前请清除所有草稿。",
+    "en": "Drafts stay in this browser and follow you across languages. Others using this browser can read them. On a shared computer, clear all drafts before leaving."
+  },
+  "draftUnavailable": {
+    "zh-HK": "無法在此瀏覽器儲存或讀取草稿。請在離開前複製答案。",
+    "zh-CN": "无法在此浏览器保存或读取草稿。请在离开前复制答案。",
+    "en": "Draft storage unavailable. Copy your answers before leaving."
+  },
+  "draftNoScript": {
+    "zh-HK": "自動儲存需要 JavaScript。離開前請複製答案。",
+    "zh-CN": "自动保存需要 JavaScript。离开前请复制答案。",
+    "en": "Autosave requires JavaScript. Copy your answers before leaving."
+  },
+  "draftManage": {
+    "zh-HK": "管理草稿",
+    "zh-CN": "管理草稿",
+    "en": "Manage drafts"
+  },
+  "draftResume": {
+    "zh-HK": "繼續上次作答",
+    "zh-CN": "继续上次作答",
+    "en": "Resume writing"
+  },
+  "draftClearPage": {
+    "zh-HK": "清除此頁草稿",
+    "zh-CN": "清除此页草稿",
+    "en": "Clear this page’s drafts"
+  },
+  "draftClearAll": {
+    "zh-HK": "清除所有草稿",
+    "zh-CN": "清除所有草稿",
+    "en": "Clear all drafts"
+  },
+  "draftConfirmPage": {
+    "zh-HK": "確定刪除此頁的所有作答內容？三種語言版本的草稿都會清除，無法復原。",
+    "zh-CN": "确定删除此页的所有作答内容？三种语言版本的草稿都会清除，无法恢复。",
+    "en": "Erase your written answers on this page across all languages? This cannot be undone."
+  },
+  "draftConfirmAll": {
+    "zh-HK": "確定清除此瀏覽器內本站所有課題和試卷的作答草稿？三種語言版本都會清除，無法復原。測驗紀錄和已下載的檔案會保留。",
+    "zh-CN": "确定清除此浏览器内本站所有课题和试卷的作答草稿？三种语言版本都会清除，无法恢复。测验记录和已下载的文件会保留。",
+    "en": "Erase this site’s written drafts for every lesson and paper in this browser, in all languages? This cannot be undone. Quiz results and downloaded files will remain."
+  },
+  "draftErase": {
+    "zh-HK": "確認清除",
+    "zh-CN": "确认清除",
+    "en": "Confirm deletion"
+  },
+  "draftCleared": {
+    "zh-HK": "已清除此頁草稿。",
+    "zh-CN": "已清除此页草稿。",
+    "en": "Drafts cleared for this page."
+  },
+  "draftClearedAll": {
+    "zh-HK": "已清除此瀏覽器內本站的所有作答草稿。",
+    "zh-CN": "已清除此浏览器内本站的所有作答草稿。",
+    "en": "All written drafts for this site cleared from this browser."
+  },
+  "draftClearFailed": {
+    "zh-HK": "未能清除所有指定草稿。請檢查瀏覽器的網站資料設定。",
+    "zh-CN": "未能清除所有指定草稿。请检查浏览器的网站数据设置。",
+    "en": "Some drafts could not be removed. Check your browser’s site data settings."
   }
 }

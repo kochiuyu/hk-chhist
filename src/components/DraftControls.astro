@@ -1,0 +1,77 @@
+---
+import { uiText } from '../lib/data';
+import { lessons, pathFor } from '../lib/dse';
+import { stripLocalePrefix } from '../lib/i18n';
+import { enquiries, fullPapers, studyHref, studyText } from '../lib/studies';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale; library?: boolean }
+const { locale, library = false } = Astro.props;
+const t = studyText(locale);
+const page = library ? '' : stripLocalePrefix(Astro.url.pathname, import.meta.env.BASE_URL);
+const choices = library ? [
+  ...enquiries.map((q) => ({ path: 'question/' + q.topic, title: q.title[locale] })),
+  ...lessons.map((l) => ({ path: pathFor(l), title: l.code.toUpperCase() + ' · ' + l.title[locale] })),
+  { path: 'paper', title: t('paperTitle') },
+  ...fullPapers.map((p) => ({ path: 'paper/' + p.id, title: p.title[locale] })),
+] : [];
+---
+<aside class="no-print" id="drafts" data-draft-page={page} aria-label={t('drafts')} tabindex="-1" hidden
+  data-ready={t(library ? 'draftEmpty' : 'draftReady')} data-saved={t('draftSaved')} data-loaded={t('draftLoaded')}
+  data-failed={t('draftUnavailable')} data-clear-error={t('draftClearFailed')}
+  data-cleared-page={t('draftCleared')} data-cleared-all={t('draftClearedAll')}>
+  <div class="headline">
+    <strong>{t('drafts')}</strong>
+    <span role="status" data-draft-status></span>
+    {!library && <a data-resume-draft hidden>{t('draftResume')} ↓</a>}
+  </div>
+  <p>{t('draftPrivacy')}</p>
+  {library && <ul hidden>
+    {choices.map(({ path, title }) => <li hidden data-path={'studies/' + path}>
+      <a href={studyHref(locale, path)}>{title} →</a>
+    </li>)}
+  </ul>}
+  <div class="controls">
+    {!library && <>
+      <a href={studyHref(locale) + '#drafts'}>{t('draftList')}</a>
+      <button type="button" class="secondary" data-clear-drafts="page" hidden>{t('draftClearPage')}</button>
+    </>}
+    <button type="button" class="secondary" data-clear-drafts="all" hidden>{t('draftClearAll')}</button>
+  </div>
+  <dialog aria-labelledby="draft-prompt">
+    <p id="draft-prompt" data-page={t('draftConfirmPage')} data-all={t('draftConfirmAll')}></p>
+    <form method="dialog" class="controls">
+      <button type="submit" value="cancel" class="secondary" autofocus>{uiText('cancel', locale)}</button>
+      <button type="submit" value="erase">{t('draftErase')}</button>
+    </form>
+  </dialog>
+  {!library && <div data-note-template hidden>
+    <div class="field-note no-print">
+      <span role="status"></span>
+      <a href="#drafts">{t('draftManage')}</a>
+    </div>
+  </div>}
+</aside>
+{!library && <noscript><p class="no-print">{t('draftNoScript')}</p></noscript>}
+<script>
+  import '../lib/drafts';
+</script>
+<style>
+  :global(main textarea[id]) { scroll-margin-top: min(12rem, 32vh); }
+  aside { margin-block: 1rem 1.5rem; background: #e4eeeb; border-inline-start: 4px solid var(--teal); padding: .85rem 1rem; font-size: .96rem; }
+  .headline, .controls, .field-note { display: flex; flex-wrap: wrap; gap: .3rem 1rem; align-items: center; }
+  .headline { color: var(--teal-deep); }
+  .headline strong { font-size: 1.1rem; }
+  p { margin: .4rem 0; line-height: 1.55; }
+  button { font-size: inherit; padding: .3rem .65rem; }
+  [data-clear-drafts="all"] { border-color: var(--brick); color: var(--brick); }
+  [data-clear-drafts="all"]:hover, [value="erase"] { background: var(--brick); color: var(--sheet); border-color: var(--brick); }
+  dialog { width: min(28rem, calc(100% - 2rem)); padding: 1.2rem; background: var(--sheet); border: 2px solid var(--teal); color: var(--ink); }
+  dialog::backdrop { background: rgb(10 48 59 / 55%); }
+  dialog .controls { margin-top: 1rem; justify-content: end; }
+  .field-note { justify-content: space-between; font: .9rem/1.5 var(--sans); color: var(--muted); margin: .25rem 0 .6rem; }
+  .field-note a { padding-block: .2rem; }
+  .error { color: var(--brick); font-weight: 650; }
+  ul { padding: 0; margin-block: .55rem; list-style: none; max-height: 17rem; overflow: auto; }
+  li a { display: block; padding: .5rem .35rem; border-top: 1px solid var(--line); }
+</style>

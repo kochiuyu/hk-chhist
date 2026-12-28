@@ -13,7 +13,7 @@ The junior course follows the nine official periods and the three strands 政治
 
 ## Written source practice and senior course
 
-[Source practice](https://kochiuyu.github.io/hk-chhist/studies/) pairs each junior lesson with one 12-mark written exercise. The three parts develop observation and inference, comparison, and evaluation. The sources are credited images, teaching maps and document excerpts from the lesson bank. The [40-mark practice paper](https://kochiuyu.github.io/hk-chhist/studies/paper/) combines the Sui and late Qing sets with two 8-mark comparisons. Use the blank copy for students and the marking copy for model answers and suggested allocations. Self-marking is manual. The site does not save written responses or marks.
+[Source practice](https://kochiuyu.github.io/hk-chhist/studies/) pairs each junior lesson with one 12-mark written exercise. The three parts develop observation and inference, comparison, and evaluation. The sources are credited images, teaching maps and document excerpts from the lesson bank. The [40-mark practice paper](https://kochiuyu.github.io/hk-chhist/studies/paper/) combines the Sui and late Qing sets with two 8-mark comparisons. Use the blank copy for students and the marking copy for model answers and suggested allocations. Self-marking is manual. The browser saves written drafts. Self-assessment marks stay on the current page.
 
 - `src/data/enquiries.json` links lesson IDs to their three sources. Each model answer has one sentence or passage per criterion. The allocations in `src/lib/studies.ts` are 1+2, 2+2 and 1+2+2. The cross-period questions in `synthesis.json` use four two-mark criteria each.
 - The [40-mark paper bank](https://kochiuyu.github.io/hk-chhist/en/studies/exams/#papers) includes that paper and six more cross-period questions. Each entry in `src/data/dse/papers.json` contains two sets of sources and a comparison. `PaperSet.astro` resolves the map and image references. `WrittenPart.astro` pairs each model paragraph with a two-mark row, one mark per element. `PaperList.astro` lists all seven papers on the course and exam pages.
@@ -42,9 +42,13 @@ From **Revision & Quizzes**, open a topic, period or whole-grade set. **Print bl
 
 ### Local results
 
-The site keeps three values in browser local storage. The language preference is `hk-chhist-locale`. The last lesson shortcut uses `hk-chhist-last-lesson` and can be dismissed on the homepage or grade pages. The latest checked result per question is stored in `hk-chhist-quiz-progress`. A question counts once even if it appears in several sets or languages. **Clear choice** resets the form for one question. **Clear quiz results** on the revision page erases the saved results after confirmation.
+The site uses browser local storage for preferences, progress and written drafts. The language preference is `hk-chhist-locale`. The last lesson shortcut uses `hk-chhist-last-lesson` and can be dismissed on the homepage or grade pages. The latest checked result per question is stored in `hk-chhist-quiz-progress`. A question counts once even if it appears in several sets or languages. **Clear choice** resets the form for one question. **Clear quiz results** on the revision page erases the saved results after confirmation.
 
-On a shared computer, other users of the same browser profile can see those results. If storage is unavailable, the current page can still mark answers. Without JavaScript, readers can use the notes, maps and manual answer disclosures.
+Written practice automatically saves each non-blank answer in the current browser profile. Keys start with `hk-chhist-draft-v1:` and use the language-independent study path and textarea ID. Each record contains answer text and an edit time. Preserve field IDs when editing existing questions. Translation switches restore the same draft. The site sends no drafts to a server. A different browser, profile or device has its own storage.
+
+Use [Written drafts](https://kochiuyu.github.io/hk-chhist/en/studies/#drafts) on the practice or revision page to reopen work in order of recent edits. **Manage drafts** beside any answer leads to the controls for clearing that page or every written draft. Both actions ask for confirmation. Deleting the text in one answer removes that answer from storage. Clearing drafts leaves quiz results, preferences and downloaded files alone.
+
+On a shared computer, other users of the same browser profile can read saved drafts and quiz results. Clear all drafts before leaving. If JavaScript or storage is unavailable, copy answers before navigating away. If storage is unavailable, the current page can still mark answers. Without JavaScript, readers can use the notes, maps and manual answer disclosures.
 
 ## Content and attribution
 

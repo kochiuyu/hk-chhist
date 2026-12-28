@@ -671,6 +671,112 @@ async function checkWrittenPractice(page, root) {
 }
 
 
+async function checkWrittenDrafts(page, root) {
+  const path = 'studies/s6/c10/';
+  const panel = page.locator('#drafts');
+  const steps = page.locator('#chapter-texts textarea');
+  const clearPage = panel.locator('[data-clear-drafts="page"]');
+  const erase = panel.locator('dialog [value="erase"]');
+  // The preceding practice test left two drafts in this browser.
+  await page.goto(root + path);
+  assert.equal(await steps.first().inputValue(), 'My reasoning');
+  assert.equal(await steps.last().inputValue(), '史料互證\n第二行');
+  assert.equal(await page.locator('.draft b').textContent(), '2');
+  assert.equal(await page.locator('#dbq textarea').first().inputValue(), 'Practice draft');
+  assert(await page.locator('[data-draft]').isEnabled());
+  await page.locator('[data-switch]').nth(1).click();
+  const mapAnswer = page.locator('#map-question-1-entry');
+  await mapAnswer.fill('Map 2');
+  await page.reload();
+  await panel.locator('[data-resume-draft]').click();
+  await mapAnswer.waitFor({ state: 'visible' });
+  assert.equal(await mapAnswer.inputValue(), 'Map 2');
+  await clearPage.click();
+  await page.keyboard.press('Escape');
+  assert.equal(await mapAnswer.inputValue(), 'Map 2');
+  await clearPage.click();
+  await erase.click();
+  await clearPage.waitFor({ state: 'hidden' });
+  assert(await page.locator('[data-draft]').isDisabled());
+  assert.equal(await page.locator('.draft b').textContent(), '0');
+  await page.reload();
+  assert(await page.locator('textarea').evaluateAll((fields) => fields.every((field) => !field.value)));
+  await page.goto(root + 'studies/paper/');
+  await page.locator('textarea').last().fill('My comparison');
+  await page.goto(root + 'studies/#drafts');
+  const entries = panel.locator('li:visible a');
+  assert.equal(await entries.count(), 2);
+  await entries.first().click();
+  assert.equal(await page.locator('textarea').last().inputValue(), 'My comparison');
+  await page.goto(root + 'revision/#drafts');
+  await panel.locator('[data-clear-drafts="all"]').click();
+  await checkWidth(page);
+  await erase.click();
+  await panel.locator('ul').waitFor({ state: 'hidden' });
+  await page.goto(root + 'studies/question/qin-unification/');
+  assert.equal(await page.locator('textarea').first().inputValue(), '');
+}
+
+async function checkDraftPrivacy() {
+  const context = await browser.newContext({ viewport: { width: 375, height: 830 } });
+  context.setDefaultTimeout(5000);
+  context.on('weberror', (event) => errors.push(event.error().message));
+  const page = await context.newPage();
+  const route = 'studies/s4/a5/';
+  await page.goto(base + route);
+  const second = await context.newPage();
+  await second.goto(base + 'en/' + route);
+  const input = page.locator('#step-0');
+  // Even two input events within one clock tick must resume at the last edit.
+  await page.evaluate(() => {
+    const now = Date.now;
+    const tick = now();
+    Date.now = () => tick;
+    try {
+      for (const id of ['step-2', 'step-1', 'step-2']) {
+        const field = document.getElementById(id);
+        field.value += '字';
+        field.dispatchEvent(new Event('input', { bubbles: true }));
+      }
+    } finally {
+      Date.now = now;
+    }
+  });
+  await page.reload();
+  assert.equal(await page.locator('[data-resume-draft]').getAttribute('href'), '#step-2');
+  await input.fill('我認為…\nEvidence');
+  await second.waitForFunction(() => document.querySelector('#step-0').value === '我認為…\nEvidence');
+  await second.locator('#essay-entry').fill('Essay draft');
+  await page.goto(base + 'zh-cn/' + route);
+  assert.equal(await input.inputValue(), '我認為…\nEvidence');
+  assert.equal(await page.locator('#essay-entry').inputValue(), 'Essay draft');
+  await input.fill('');
+  await page.reload();
+  assert.equal(await input.inputValue(), '');
+  await page.evaluate(() => {
+    localStorage.setItem('hk-chhist-quiz-progress', '{}');
+    localStorage.setItem('hk-chhist-locale', 'zh-CN');
+  });
+  const all = page.locator('[data-clear-drafts="all"]');
+  await all.click();
+  await page.locator('#drafts [value="cancel"]').click();
+  assert.equal(await page.locator('#essay-entry').inputValue(), 'Essay draft');
+  await all.click();
+  await page.locator('#drafts [value="erase"]').click();
+  await second.waitForFunction(() => document.querySelector('#essay-entry').value === '');
+  assert.deepEqual(await page.evaluate(() => [localStorage.getItem('hk-chhist-quiz-progress'), localStorage.getItem('hk-chhist-locale')]), ['{}', 'zh-CN']);
+  await second.close();
+  await page.addInitScript(() => {
+    Storage.prototype.setItem = () => { throw new DOMException('Full', 'QuotaExceededError'); };
+  });
+  await page.reload();
+  await input.fill('Keep this answer');
+  assert.equal(await input.inputValue(), 'Keep this answer');
+  assert(await page.locator('[data-draft-status].error').isVisible());
+  assert(await page.locator('[data-draft]').isEnabled());
+  await context.close();
+}
+
 async function checkPrinting(page, root) {
   await page.goto(root + 'revision/s1-sources/');
   await page.evaluate(() => { window.print = () => {}; });
@@ -775,6 +881,7 @@ try {
     await checkReview(page, root);
     await checkPrinting(page, root);
     await checkWrittenPractice(page, root);
+    await checkWrittenDrafts(page, root);
     await checkGradeNavigation(page, root);
     await checkEventPractice(page, root);
     await checkReasoningPractice(page, root);
@@ -782,7 +889,12 @@ try {
     console.log(`Checked ${prefix || 'zh-HK'} at ${width}px`);
   }
 
+  await checkDraftPrivacy();
   const offline = await openPage(375, { javaScriptEnabled: false });
+  await offline.goto(base + 'en/studies/s4/a5/');
+  assert(await offline.locator('#drafts').isHidden());
+  assert(await offline.locator('noscript p').isVisible());
+  assert.match(await offline.locator('noscript p').innerText(), /Autosave requires JavaScript/);
   await offline.goto(base + 'en/s1/qin-han/');
   assert.equal(await offline.locator('[data-map-view]:visible').count(), atlas['map-qin-han'].length);
   await offline.locator('.quiz-q summary').first().click();

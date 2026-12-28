@@ -2,6 +2,7 @@
 import { courseText } from '../lib/dse';
 import { studyText, studyHref } from '../lib/studies';
 import StudyFilters from '../components/StudyFilters.astro';
+import DraftControls from '../components/DraftControls.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import PeriodSymbol from '../components/PeriodSymbol.astro';
@@ -53,6 +54,7 @@ const groups = [
       <p data-cleared role="status" tabindex="-1" hidden>{uiText('cleared', locale)}</p>
     </section>
   </div>
+  <DraftControls {locale} library />
   <div data-filter-root>
     <StudyFilters locale={locale} kind="revision" count={allQuizSets.length} />
   {groups.map(({ kind, title }) => (

@@ -276,6 +276,7 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
     }
     draft.hidden = false;
     exercise.addEventListener('input', updateCount);
+    exercise.addEventListener('draftchange', updateCount);
     window.addEventListener('pageshow', updateCount);
     updateCount();
     download.addEventListener('click', () => {
