@@ -1,5 +1,6 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
+import { hasHorizontalEllipsis } from '../src/lib/comic-speech.mjs';
 
 const BASE = '/hk-chhist';
 const DIST = 'dist';
@@ -125,8 +126,56 @@ for (const comic of comics) {
         const href = `${BASE}/${prefix}figures/#person-${plate.figureId}`;
         if (!html.includes(`href="${href}"`)) fail(`${file} missing nameplate link ${href}`);
       }
+      if (locale !== 'en') {
+        for (const bubble of panel.bubbles ?? []) {
+          const source = bubble.text[locale];
+          if (!text.includes(source)) fail(`${file} missing original ${locale} speech for ${panel.id}`);
+          if (html.includes('\uFE19') || html.includes('︙')) {
+            fail(`${file} vertical ${locale} speech for ${panel.id} still uses U+FE19 presentation ellipsis`);
+          }
+          if (hasHorizontalEllipsis(source) && !html.includes('class="v-ellipsis"')) {
+            fail(`${file} vertical ${locale} speech for ${panel.id} is missing the six-dot ellipsis mark`);
+          }
+          if (hasHorizontalEllipsis(source) && !html.includes('data-dots="6"')) {
+            fail(`${file} vertical ${locale} speech for ${panel.id} must draw six omission dots`);
+          }
+          if (hasHorizontalEllipsis(source) && (html.match(/<circle /g) ?? []).length < 6) {
+            fail(`${file} vertical ${locale} speech for ${panel.id} must paint six ellipsis circles`);
+          }
+        }
+      } else {
+        for (const bubble of panel.bubbles ?? []) {
+          if (bubble.text.en.includes('\uFE19') || bubble.text.en.includes('\uFE31') || bubble.text.en.includes('v-ellipsis')) {
+            fail(`${file} English speech for ${panel.id} should keep horizontal punctuation`);
+          }
+          if (!text.includes(bubble.text.en)) fail(`${file} missing English speech for ${panel.id}`);
+        }
+        if (html.includes('class="v-ellipsis"')) {
+          fail(`${file} English comic bubbles must not draw vertical ellipsis marks`);
+        }
+      }
     }
   }
+}
+
+const distFiles = walk(DIST);
+const comicCss = distFiles.filter((path) => path.endsWith('.css') || path.endsWith('.html'))
+  .map((path) => readFileSync(path, 'utf8'))
+  .join('\n');
+if (!/bubble-zh[^{]*\{[^}]*text-orientation:\s*mixed/.test(comicCss) && !/\.bubble-zh\{[^}]*text-orientation:mixed/.test(comicCss)) {
+  fail('built comic CSS must set mixed text orientation on vertical Chinese bubbles');
+}
+if (/bubble-zh[^{]*\{[^}]*text-orientation:\s*upright/.test(comicCss) || /\.bubble-zh\{[^}]*text-orientation:upright/.test(comicCss)) {
+  fail('built comic CSS still uses upright orientation on vertical Chinese bubbles');
+}
+if (!/v-ellipsis[^{]*\{[^}]*height:\s*2\.16em/.test(comicCss) && !/\.v-ellipsis\{[^}]*height:2\.16em/.test(comicCss)) {
+  fail('built comic CSS must give the six-dot ellipsis a two-character vertical advance');
+}
+if (!/v-ellipsis[^{]*\{[^}]*line-height:\s*2\.16em/.test(comicCss) && !/\.v-ellipsis\{[^}]*line-height:2\.16em/.test(comicCss)) {
+  fail('built comic CSS must keep the six-dot ellipsis line box tall enough to paint every dot');
+}
+if (!/v-ellipsis[^{]*\{[^}]*top:\s*0?\.82em/.test(comicCss)) {
+  fail('built comic CSS must shift the six-dot ellipsis onto the painted vertical text');
 }
 
 for (const [prefix] of localeMeta) {
