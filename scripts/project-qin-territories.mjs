@@ -34,105 +34,134 @@ function project(lon, lat) {
   return [round1(fit.ox + (x - fit.minX) * fit.scale), round1(fit.oy + (fit.maxY - y) * fit.scale)];
 }
 
+function densify(points, step = 0.28) {
+  const out = [points[0]];
+  for (let i = 1; i < points.length; i++) {
+    const [x0, y0] = points[i - 1];
+    const [x1, y1] = points[i];
+    const dist = Math.hypot(x1 - x0, y1 - y0);
+    const n = Math.max(1, Math.round(dist / step));
+    for (let k = 1; k <= n; k++) {
+      const t = k / n;
+      out.push([x0 + (x1 - x0) * t, y0 + (y1 - y0) * t]);
+    }
+  }
+  return out;
+}
+
 function pathFrom(points) {
-  const projected = points.map(([lon, lat]) => project(lon, lat));
-  return `M${projected[0][0]} ${projected[0][1]}${projected.slice(1).map(([x, y]) => `L${x} ${y}`).join('')}Z`;
+  const projected = densify(points.map(([lon, lat]) => project(lon, lat)), 7.5);
+  return `M${projected[0][0]} ${projected[0][1]}${projected.slice(1).map(([x, y]) => `L${round1(x)} ${round1(y)}`).join('')}Z`;
 }
 
 /**
- * Approximate late-Warring-States extents. Neighboring rings share vertices so
- * the fills abut, and coastal rings run into the sea so the land clip can cut a
- * sharp shore. Yan includes the Liaodong peninsula and the west shore of Bohai;
- * Korea stays outside the seven states.
+ * Late Warring States extents. Neighboring rings share vertices so fills abut.
+ * Coastal rings run into the sea so the land clip can cut a sharp shore.
+ * Outer frontiers stay inside the seven states, leaving parchment land beyond.
  */
+const QIN_ZHAO = [[110.62, 38.15], [110.78, 37.05], [110.88, 36.05], [111.22, 35.48]];
+const QIN_HAN = [[111.22, 35.48], [110.92, 34.63], [110.42, 33.68]];
+const QIN_CHU = [[110.42, 33.68], [109.58, 32.55], [108.92, 31.25], [108.48, 29.85], [107.95, 28.45]];
+const HAN_ZHAO = [[111.22, 35.48], [112.45, 35.42], [113.35, 35.52], [114.18, 35.32]];
+const HAN_WEI = [[114.18, 35.32], [114.22, 34.28], [113.58, 33.68]];
+const HAN_CHU = [[113.58, 33.68], [112.35, 33.42], [111.22, 33.58], [110.42, 33.68]];
+const WEI_ZHAO = [[114.18, 35.32], [114.85, 35.48], [116.08, 35.88]];
+const WEI_QI = [[116.08, 35.88], [116.62, 35.52], [117.05, 35.12]];
+const WEI_CHU = [[117.05, 35.12], [116.48, 34.42], [115.62, 34.02], [114.48, 33.85], [113.58, 33.68]];
+const ZHAO_YAN = [[116.52, 38.22], [116.38, 39.22], [115.95, 40.18], [115.35, 41.02]];
+const ZHAO_QI = [[116.08, 35.88], [116.58, 36.95], [116.52, 38.22]];
+const YAN_QI = [[116.52, 38.22], [117.42, 38.48], [118.55, 38.58]];
+const QI_CHU = [[117.05, 35.12], [118.05, 34.98], [119.25, 35.18], [120.45, 35.38], [121.55, 35.12]];
+
 const TERRITORIES = {
   qin: [
-    [98.4, 44.4], [111.55, 44.4], [111.42, 40.55], [111.22, 37.65],
-    [111.05, 35.55], [110.92, 34.62], [110.42, 33.62], [109.62, 32.55],
-    [108.85, 31.15], [108.15, 29.25], [107.45, 27.15], [106.7, 24.4],
-    [98.4, 24.4],
+    [104.05, 37.55], [105.15, 39.15], [106.55, 40.15], [108.05, 40.55],
+    [109.35, 40.45], [110.15, 39.55], [110.35, 38.45], ...QIN_ZHAO, ...QIN_HAN.slice(1), ...QIN_CHU.slice(1),
+    [106.85, 28.15], [105.45, 28.25], [104.25, 28.75], [103.55, 29.95],
+    [103.42, 31.55], [103.55, 33.45], [103.72, 35.55],
   ],
   zhao: [
-    [111.42, 40.55], [111.55, 44.4], [115.25, 44.4], [115.55, 41.15],
-    [116.15, 40.05], [116.45, 39.05], [116.55, 38.15], [116.62, 36.95],
-    [116.05, 35.85], [114.75, 35.42], [114.15, 35.28], [113.25, 35.48],
-    [111.05, 35.55], [111.18, 37.45], [111.32, 39.05],
+    ...QIN_ZHAO.slice().reverse(),
+    [110.35, 38.45], [110.15, 39.55], [110.55, 40.65], [111.55, 41.25],
+    [113.05, 41.45], [114.25, 41.42], [115.35, 41.02], ...ZHAO_YAN.slice(1).reverse(),
+    ...ZHAO_QI.slice().reverse().slice(1),
+    ...WEI_ZHAO.slice().reverse().slice(1),
+    ...HAN_ZHAO.slice().reverse().slice(1),
   ],
   yan: [
-    [115.25, 44.4], [125.15, 44.4], [125.15, 40.25], [123.85, 38.55],
-    [122.55, 38.05], [121.15, 38.02], [120.05, 38.72], [119.05, 39.02],
-    [118.05, 38.92], [117.25, 38.48], [116.55, 38.15], [116.45, 39.05],
-    [116.15, 40.05], [115.55, 41.15],
+    [115.35, 41.02], [116.55, 41.55], [118.15, 41.85], [119.85, 41.75],
+    [121.55, 41.35], [123.15, 40.55], [123.85, 39.55], [123.55, 38.55],
+    [122.45, 38.05], [121.15, 38.02], [120.05, 38.72], [119.05, 39.02],
+    [118.55, 38.58], ...YAN_QI.slice().reverse().slice(1),
+    ...ZHAO_YAN.slice().reverse().slice(1),
   ],
   qi: [
-    [116.55, 38.15], [117.25, 38.48], [118.55, 38.62], [120.15, 38.38],
-    [121.65, 38.12], [123.05, 37.48], [123.85, 36.45], [123.65, 35.22],
-    [122.45, 34.98], [121.25, 35.28], [120.15, 35.52], [119.05, 35.22],
-    [117.95, 35.02], [117.25, 35.15], [116.85, 35.55], [116.05, 35.85],
-    [116.62, 36.95],
+    ...YAN_QI,
+    [120.15, 38.42], [121.65, 38.12], [123.15, 37.42], [123.85, 36.35],
+    [123.55, 35.15], [122.35, 34.85], [121.55, 35.12], ...QI_CHU.slice().reverse().slice(1),
+    ...WEI_QI.slice().reverse().slice(1),
+    ...ZHAO_QI.slice(1),
   ],
   han: [
-    [111.05, 35.55], [113.25, 35.48], [114.15, 35.28], [114.18, 34.22],
-    [113.55, 33.62], [112.35, 33.42], [111.15, 33.72], [110.42, 33.62],
-    [110.92, 34.62],
+    ...HAN_ZHAO, ...HAN_WEI.slice(1), ...HAN_CHU.slice(1), ...QIN_HAN.slice().reverse().slice(1),
   ],
   wei: [
-    [114.15, 35.28], [114.75, 35.42], [116.05, 35.85], [116.85, 35.55],
-    [117.25, 35.15], [117.05, 34.55], [116.35, 34.15], [115.65, 34.05],
-    [114.45, 33.95], [113.55, 33.62], [114.18, 34.22],
+    ...WEI_ZHAO, ...WEI_QI.slice(1), ...WEI_CHU.slice(1), ...HAN_WEI.slice().reverse().slice(1),
   ],
   chu: [
-    [106.7, 24.4], [107.45, 27.15], [108.15, 29.25], [108.85, 31.15],
-    [109.62, 32.55], [110.42, 33.62], [111.15, 33.72], [112.35, 33.42],
-    [113.55, 33.62], [114.45, 33.95], [115.65, 34.05], [116.35, 34.15],
-    [117.05, 34.55], [117.25, 35.15], [117.95, 35.02], [119.05, 35.22],
-    [120.15, 35.52], [121.25, 35.28], [122.45, 34.98], [123.75, 34.35],
-    [123.85, 32.15], [123.55, 30.55], [123.25, 28.35], [122.35, 26.15],
-    [121.15, 24.4],
+    ...QIN_CHU.slice().reverse(),
+    ...HAN_CHU.slice().reverse().slice(1),
+    ...WEI_CHU.slice().reverse().slice(1),
+    ...QI_CHU.slice(1),
+    [123.55, 34.25], [123.75, 32.15], [123.45, 30.35], [123.05, 28.45],
+    [122.25, 27.35], [120.85, 26.75], [118.85, 26.55], [116.55, 26.65],
+    [114.15, 26.85], [111.75, 27.05], [109.55, 27.45], [108.15, 27.95],
+    [107.95, 28.45],
   ],
 };
 
 const LABELS = {
-  qin: { x: 168, y: 336 },
-  han: { x: 464, y: 350 },
-  zhao: { lon: 112.55, lat: 38.95 },
-  wei: { lon: 115.55, lat: 34.72 },
-  chu: { lon: 111.55, lat: 29.35 },
-  yan: { lon: 119.35, lat: 41.35 },
-  qi: { lon: 121.25, lat: 36.92 },
+  qin: { lon: 106.15, lat: 32.45 },
+  han: { lon: 112.75, lat: 34.22 },
+  zhao: { lon: 112.55, lat: 38.05 },
+  wei: { lon: 115.55, lat: 34.68 },
+  chu: { lon: 113.35, lat: 29.95 },
+  yan: { lon: 118.55, lat: 39.72 },
+  qi: { lon: 120.35, lat: 36.72 },
 };
 
 const CAPITAL_LABELS = {
-  xianyang: { dx: -18, dy: -14 },
-  xinzheng: { dx: -16, dy: 42 },
+  xianyang: { dx: 14, dy: -16 },
+  xinzheng: { dx: -18, dy: 36 },
   handan: { dx: -16, dy: -14 },
-  daliang: { dx: 28, dy: 28 },
-  shouchun: { dx: 16, dy: 20 },
-  ji: { dx: -18, dy: 20 },
-  linzi: { dx: 16, dy: 18 },
+  daliang: { dx: 22, dy: 26 },
+  shouchun: { dx: 14, dy: 20 },
+  ji: { dx: -16, dy: 20 },
+  linzi: { dx: 14, dy: 18 },
 };
 
 const CAPITAL_LABELS_EN = {
-  xianyang: { dx: -18, dy: 22 },
-  xinzheng: { dx: -24, dy: 42 },
-  handan: { dx: -18, dy: -14 },
-  daliang: { dx: 28, dy: 28 },
-  shouchun: { dx: -6, dy: 34 },
-  ji: { dx: -18, dy: 20 },
-  linzi: { dx: 16, dy: 20 },
+  xianyang: { dx: 18, dy: 18 },
+  xinzheng: { dx: -22, dy: 38 },
+  handan: { dx: -16, dy: -14 },
+  daliang: { dx: 22, dy: 26 },
+  shouchun: { dx: -8, dy: 32 },
+  ji: { dx: -16, dy: 20 },
+  linzi: { dx: 14, dy: 20 },
 };
 
 for (const territory of sim.territories) {
   const ring = TERRITORIES[territory.id];
   territory.d = pathFrom(ring);
   const label = LABELS[territory.id];
-  if (label.x != null && label.y != null) {
-    territory.label = { x: label.x, y: label.y };
-  } else {
-    const [x, y] = project(label.lon, label.lat);
-    territory.label = { x, y };
-  }
+  const [x, y] = project(label.lon, label.lat);
+  territory.label = { x, y };
 }
+
+sim.unifiedLabel = (() => {
+  const [x, y] = project(114.85, 31.55);
+  return { x, y };
+})();
 
 for (const capital of sim.capitals) {
   const place = MAP.places[capital.id];
@@ -159,13 +188,13 @@ function arrow(fromId, toId, bend = 28) {
 }
 
 const phaseArrows = {
-  'seven-states': { ...arrow('xianyang', 'hangu-pass', 18), labelOffset: { x: -62, y: 48 }, labelOffsetEn: { x: -108, y: 74 } },
-  'conquer-han': { ...arrow('xianyang', 'xinzheng', 24), labelOffset: { x: -48, y: 58 }, labelOffsetEn: { x: -78, y: 62 } },
-  'conquer-zhao': { ...arrow('hangu-pass', 'handan', 30), labelOffset: { x: -160, y: -88 }, labelOffsetEn: { x: -160, y: -88 } },
-  'conquer-wei': { ...arrow('hangu-pass', 'daliang', 22), labelOffset: { x: -36, y: 50 }, labelOffsetEn: { x: -72, y: 56 } },
-  'conquer-chu': { ...arrow('daliang', 'shouchun', 34), labelOffset: { x: -128, y: 18 }, labelOffsetEn: { x: -148, y: 22 } },
-  'conquer-yan': { ...arrow('handan', 'ji', 32), labelOffset: { x: 88, y: 18 }, labelOffsetEn: { x: 136, y: 6 } },
-  'conquer-qi': { ...arrow('daliang', 'linzi', 30), labelOffset: { x: -16, y: 70 }, labelOffsetEn: { x: -20, y: 74 } },
+  'seven-states': { ...arrow('xianyang', 'hangu-pass', 16), labelOffset: { x: -36, y: 64 }, labelOffsetEn: { x: -58, y: 86 } },
+  'conquer-han': { ...arrow('xianyang', 'xinzheng', 22), labelOffset: { x: -42, y: 54 }, labelOffsetEn: { x: -70, y: 58 } },
+  'conquer-zhao': { ...arrow('hangu-pass', 'handan', 28), labelOffset: { x: -148, y: -78 }, labelOffsetEn: { x: -176, y: -58 } },
+  'conquer-wei': { ...arrow('hangu-pass', 'daliang', 20), labelOffset: { x: -28, y: 48 }, labelOffsetEn: { x: -64, y: 54 } },
+  'conquer-chu': { ...arrow('daliang', 'shouchun', 32), labelOffset: { x: -118, y: 16 }, labelOffsetEn: { x: -138, y: 20 } },
+  'conquer-yan': { ...arrow('handan', 'ji', 30), labelOffset: { x: 82, y: 16 }, labelOffsetEn: { x: 124, y: 8 } },
+  'conquer-qi': { ...arrow('daliang', 'linzi', 28), labelOffset: { x: 36, y: 78 }, labelOffsetEn: { x: 42, y: 82 } },
 };
 
 for (const phase of sim.phases) {
@@ -187,5 +216,6 @@ sim.schematicDisclaimer = {
 writeFileSync(SIM_PATH, `${JSON.stringify(sim, null, 2)}\n`);
 console.log('Updated territories, capitals and arrows in', SIM_PATH);
 for (const territory of sim.territories) {
-  console.log(territory.id, territory.label, territory.d.slice(0, 48));
+  console.log(territory.id, territory.label, territory.d.slice(0, 56));
 }
+console.log('unifiedLabel', sim.unifiedLabel);

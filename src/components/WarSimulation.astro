@@ -148,6 +148,7 @@ const coast = map.land.coast ?? map.land.d;
     <figure class="war-sim-map">
       <svg
         viewBox={map.viewBox}
+        data-mobile-viewbox={map.mobileViewBox ?? '48 8 860 600'}
         role="img"
         aria-labelledby={`${uid}-map-title`}
         aria-describedby={`${uid}-map-desc`}
@@ -173,8 +174,8 @@ const coast = map.land.coast ?? map.land.d;
 
         <g clip-path={`url(#${uid}-frame)`}>
         <rect width={map.width} height={map.height} fill={map.sea.fill}></rect>
-        <path class="shallow-outer" d={coast} fill="none" stroke="#d4e0e6" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"></path>
-        <path class="shallow" d={coast} fill="none" stroke={map.sea.shallow ?? '#c5d5de'} stroke-width="9" stroke-linecap="round" stroke-linejoin="round"></path>
+        <path class="shallow-outer" d={coast} fill="none" stroke="#e4eef2" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"></path>
+        <path class="shallow" d={coast} fill="none" stroke={map.sea.shallow ?? '#c3d4dc'} stroke-width="11" stroke-linecap="round" stroke-linejoin="round"></path>
         <path d={map.land.d} fill={`url(#${uid}-parchment)`}></path>
         {map.grid.d && <path d={map.grid.d} fill="none" stroke={map.grid.stroke} stroke-opacity={map.grid.opacity} stroke-width="0.8"></path>}
 
@@ -230,6 +231,9 @@ const coast = map.land.coast ?? map.land.d;
           {map.rivers.map((river) => (
             <>
               {(river.segments ?? [{ d: river.d, strokeWidth: 2.4 }]).map((segment) => (
+                <path class="river-case" d={segment.d} stroke-width={segment.strokeWidth + 1.7}></path>
+              ))}
+              {(river.segments ?? [{ d: river.d, strokeWidth: 2.4 }]).map((segment) => (
                 <path d={segment.d} stroke-width={segment.strokeWidth}></path>
               ))}
               <text
@@ -250,7 +254,7 @@ const coast = map.land.coast ?? map.land.d;
 
         <g class="territory-labels" clip-path={`url(#${uid}-land)`} aria-hidden="true">
           {simulation.territories.map((territory) => (
-            <text class="state-label" data-territory-label={territory.id} x={territory.label.x} y={territory.label.y} text-anchor="middle" font-size={locale === 'en' ? 20 : 26}>
+            <text class="state-label" data-territory-label={territory.id} data-label-x={territory.label.x} data-label-y={territory.label.y} x={territory.label.x} y={territory.label.y} text-anchor="middle" font-size={locale === 'en' ? 20 : 26}>
               {factions.get(first.ownership[territory.id])!.name[locale]}
             </text>
           ))}
@@ -309,7 +313,7 @@ const coast = map.land.coast ?? map.land.d;
           ))}
         </g>
 
-        <g class="north" transform={`translate(${map.north.x} ${Math.max(28, map.north.y)})`} aria-hidden="true">
+        <g class="north" transform={`translate(${Math.min(map.width - 28, map.north.x)} ${Math.max(32, map.north.y)})`} aria-hidden="true">
           <path d="M0 -11 L-6 9 L0 4.5 L6 9 Z"></path>
           <text text-anchor="middle" y="-15" font-size="14">{map.north.label[locale]}</text>
         </g>
@@ -411,6 +415,7 @@ const coast = map.land.coast ?? map.land.d;
     simulation: {
       factions: { id: string; name: Record<string, string>; color: string; ink: string }[];
       territories: { id: string; faction: string; annexedYear: number | null; note: Record<string, string> }[];
+      unifiedLabel?: { x: number; y: number };
       capitals: { id: string; faction: string; name: Record<string, string>; note: Record<string, string> }[];
       phases: LocalizedPhase[];
     };
@@ -510,12 +515,13 @@ const coast = map.land.coast ?? map.land.d;
       return node;
     }
     const fullViewBox = svg.getAttribute('viewBox') || '0 0 960 640';
+    const mobileViewBox = svg.dataset.mobileViewbox || '48 8 860 600';
     const mobileQuery = matchMedia('(max-width: 28rem)');
     const badge = svg.querySelector<SVGGElement>('.badge-mark');
     function syncViewBox() {
       const mobile = mobileQuery.matches;
-      svg.setAttribute('viewBox', mobile ? '148 0 710 585' : fullViewBox);
-      badge?.setAttribute('transform', mobile ? 'translate(160 22)' : 'translate(16 18)');
+      svg.setAttribute('viewBox', mobile ? mobileViewBox : fullViewBox);
+      badge?.setAttribute('transform', mobile ? 'translate(62 24)' : 'translate(16 18)');
     }
     syncViewBox();
     mobileQuery.addEventListener('change', syncViewBox);
@@ -614,9 +620,18 @@ const coast = map.land.coast ?? map.land.d;
         path.setAttribute('fill', owner.color);
         const label = root.querySelector(`[data-territory-label="${territory.id}"]`);
         if (label) {
+          const remain = remainingCount(phase);
           const independent = ownerId === territory.faction;
-          label.textContent = independent ? owner.name[locale] : '';
-          label.toggleAttribute('hidden', !independent);
+          const showUnified = remain === 1 && territory.id === 'qin' && simulation.unifiedLabel;
+          label.textContent = independent || showUnified ? owner.name[locale] : '';
+          label.toggleAttribute('hidden', !(independent || showUnified));
+          if (showUnified && simulation.unifiedLabel) {
+            label.setAttribute('x', String(simulation.unifiedLabel.x));
+            label.setAttribute('y', String(simulation.unifiedLabel.y));
+          } else {
+            label.setAttribute('x', label.getAttribute('data-label-x') || label.getAttribute('x') || '0');
+            label.setAttribute('y', label.getAttribute('data-label-y') || label.getAttribute('y') || '0');
+          }
         }
       }
 
@@ -754,27 +769,28 @@ const coast = map.land.coast ?? map.land.d;
   .war-sim-map figcaption { margin-top: 0.45rem; color: var(--muted); font-size: 0.92rem; }
   .neatline { fill: none; stroke: #8e8575; stroke-width: 1.4; }
   .territory {
-    fill-opacity: 0.78;
-    stroke: #f4efe4;
-    stroke-width: 2.2;
+    fill-opacity: 0.74;
+    stroke: #efe6d4;
+    stroke-width: 1.7;
     cursor: pointer;
     transition: fill 0.55s ease, fill-opacity 0.2s ease;
   }
-  .territory:hover, .territory:focus-visible { fill-opacity: 0.9; }
+  .territory:hover, .territory:focus-visible { fill-opacity: 0.88; }
   .territory-ink {
     fill: none;
     stroke: #2c261e;
-    stroke-width: 0.85;
-    stroke-dasharray: 3.4 2.1;
+    stroke-width: 0.9;
+    stroke-dasharray: 3.6 2.2;
     pointer-events: none;
   }
   .state-label {
     font-family: var(--serif);
     font-weight: 700;
+    letter-spacing: 0.04em;
     fill: #fffdf8;
     paint-order: stroke;
     stroke: #2a241c;
-    stroke-width: 3.4px;
+    stroke-width: 3.1px;
     pointer-events: none;
   }
   .lake { fill: #c5d7de; stroke: #7a9aa6; stroke-width: 0.7; }
@@ -787,13 +803,14 @@ const coast = map.land.coast ?? map.land.d;
     stroke-width: 2.6px;
   }
   .rivers path { fill: none; stroke: #3b7388; stroke-linecap: round; stroke-linejoin: round; }
+  .rivers .river-case { stroke: #d7e6ec; stroke-linecap: round; stroke-linejoin: round; }
   .rivers text, .terrain text, .passes text, .capital text, .campaign-arrow text, .north text, .badge-mark text, .waters text {
     font-family: var(--serif);
     font-weight: 650;
     fill: #1a3d4a;
     paint-order: stroke;
     stroke: #f7f1e4;
-    stroke-width: 3.2px;
+    stroke-width: 2.7px;
     stroke-linejoin: round;
   }
   .waters text { fill: #4d6d78; font-style: italic; font-weight: 600; letter-spacing: 0.08em; }

@@ -17,9 +17,9 @@ Later S1/S2/S3 simulations should add another file under `src/data/s1/simulation
 
 - `id`: map key, currently `china-warring-states`.
 - `kind`: `projected-historical-atlas`.
-- `viewBox`: always `"0 0 960 640"`.
+- `viewBox`: always `"0 0 960 640"`. Optional `mobileViewBox` crops empty margins on narrow screens.
 - `schematic`: `true`. Ancient borders are approximate even though the geographic base is real.
-- `projection`: Albers parameters, geographic frame, fit constants, and Natural Earth source note.
+- `projection`: Albers parameters, geographic frame (`102.8°E–125.0°E`, `25.6°N–43.1°N`), fit constants, and Natural Earth source note.
 - `disclaimer` / `badge`: trilingual `zh-HK`, `zh-CN`, `en`. The badge text is `歷史示意圖` / `Schematic Historical Map`.
 - `land.d`: filled land polygons clipped to the viewBox.
 - `land.coast`: coastline stroke, separate from inland clip edges.

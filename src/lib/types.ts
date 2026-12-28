@@ -321,6 +321,7 @@ export interface SimulationBaseMap {
   id: string;
   kind: string;
   viewBox: string;
+  mobileViewBox?: string;
   width: number;
   height: number;
   schematic: boolean;
@@ -427,4 +428,5 @@ export interface WarSimulationData {
   territories: SimulationTerritory[];
   capitals: SimulationCapital[];
   phases: SimulationPhase[];
+  unifiedLabel?: SimulationPoint;
 }

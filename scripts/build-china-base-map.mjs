@@ -18,7 +18,7 @@ const OUT = join(ROOT, 'src/data/simulations/china-base-map.json');
 
 const WIDTH = 960;
 const HEIGHT = 640;
-const FRAME = { lon0: 99.4, lon1: 126.6, lat0: 25.2, lat1: 43.6 };
+const FRAME = { lon0: 102.8, lon1: 125.0, lat0: 25.6, lat1: 43.1 };
 const VIEW = { x0: 0, y0: 0, x1: WIDTH, y1: HEIGHT };
 
 const SOURCES = {
@@ -577,10 +577,10 @@ async function main() {
   const wei = collectRiver(rivers.features, ['Wei'])[0] ?? [];
 
   const riverDefs = [
-    { id: 'yellow-river', name: { 'zh-HK': '黃河', 'zh-CN': '黄河', en: 'Yellow River' }, points: huang, widths: [1.35, 1.9, 2.5, 3.15], labelT: 0.56, offset: [-18, -16], labelEnT: 0.58, labelEnOffset: [-8, -20], tolerance: 1.05 },
-    { id: 'yangtze-river', name: { 'zh-HK': '長江', 'zh-CN': '长江', en: 'Yangtze River' }, points: yangtze, widths: [1.6, 2.2, 2.85, 3.45], labelT: 0.8, offset: [10, 22], labelEnT: 0.24, labelEnOffset: [-18, 26], tolerance: 1.2 },
-    { id: 'huai-river', name: { 'zh-HK': '淮河', 'zh-CN': '淮河', en: 'Huai River' }, points: huai, widths: [1.2, 1.65, 2.15], labelT: 0.18, offset: [-10, 20], labelEnT: 0.08, labelEnOffset: [-18, 26], tolerance: 1.35 },
-    { id: 'wei-river', name: { 'zh-HK': '渭水', 'zh-CN': '渭水', en: 'Wei River' }, points: wei, widths: [1.15, 1.55, 2.05], labelT: 0.12, offset: [-22, 18], labelEnT: 0.42, labelEnOffset: [8, 28], tolerance: 0.95 },
+    { id: 'yellow-river', name: { 'zh-HK': '黃河', 'zh-CN': '黄河', en: 'Yellow River' }, points: huang, widths: [1.55, 2.15, 2.85, 3.55], labelT: 0.56, offset: [-18, -16], labelEnT: 0.58, labelEnOffset: [-8, -20], tolerance: 1.05 },
+    { id: 'yangtze-river', name: { 'zh-HK': '長江', 'zh-CN': '长江', en: 'Yangtze River' }, points: yangtze, widths: [1.85, 2.5, 3.2, 3.9], labelT: 0.8, offset: [10, 22], labelEnT: 0.24, labelEnOffset: [-18, 26], tolerance: 1.2 },
+    { id: 'huai-river', name: { 'zh-HK': '淮河', 'zh-CN': '淮河', en: 'Huai River' }, points: huai, widths: [1.35, 1.85, 2.4], labelT: 0.18, offset: [-10, 20], labelEnT: 0.42, labelEnOffset: [8, -18], tolerance: 1.35 },
+    { id: 'wei-river', name: { 'zh-HK': '渭水', 'zh-CN': '渭水', en: 'Wei River' }, points: wei, widths: [1.3, 1.75, 2.3], labelT: 0.12, offset: [-22, 18], labelEnT: 0.42, labelEnOffset: [8, 28], tolerance: 0.95 },
   ];
 
   const riverOut = riverDefs.map((river) => {
@@ -591,16 +591,24 @@ async function main() {
       name: river.name,
       d: built.d,
       segments: built.segments,
-      label: labelAlong(built.labelPoints, river.labelT, river.offset),
+      label: river.id === 'wei-river'
+        ? (() => { const [x, y] = projection.project(107.55, 34.42); return { x: round1(x), y: round1(y + 16), angle: 8 }; })()
+        : river.id === 'yellow-river'
+          ? (() => { const [x, y] = projection.project(108.15, 38.55); return { x: round1(x - 18), y: round1(y), angle: 68 }; })()
+          : labelAlong(built.labelPoints, river.labelT, river.offset),
       labelEn: river.id === 'wei-river'
-        ? { x: 255, y: 372, angle: 8 }
-        : labelAlong(built.labelPoints, river.labelEnT, river.labelEnOffset),
+        ? (() => { const [x, y] = projection.project(106.45, 34.22); return { x: round1(x - 8), y: round1(y + 18), angle: 4 }; })()
+        : river.id === 'yangtze-river'
+          ? (() => { const [x, y] = projection.project(117.55, 30.55); return { x: round1(x), y: round1(y + 18), angle: 18 }; })()
+          : river.id === 'yellow-river'
+            ? (() => { const [x, y] = projection.project(108.35, 38.15); return { x: round1(x + 26), y: round1(y + 6), angle: 74 }; })()
+            : labelAlong(built.labelPoints, river.labelEnT, river.labelEnOffset),
     };
   });
 
   const terrain = [
-    { id: 'qinling', name: { 'zh-HK': '秦嶺', 'zh-CN': '秦岭', en: 'Qinling' }, points: RIDGES.qinling, labelT: 0.08, offset: [0, 16], labelEnT: 0.06, labelEnOffset: [-4, 18], tickEvery: 5, tickScale: 3.1 },
-    { id: 'taihang', name: { 'zh-HK': '太行山', 'zh-CN': '太行山', en: 'Taihang' }, points: RIDGES.taihang, labelT: 0.42, offset: [22, 2], labelEnT: 0.40, labelEnOffset: [16, 0], tickEvery: 6, tickScale: 2.8 },
+    { id: 'qinling', name: { 'zh-HK': '秦嶺', 'zh-CN': '秦岭', en: 'Qinling' }, points: RIDGES.qinling, labelT: 0.34, offset: [0, 20], labelEnT: 0.30, labelEnOffset: [0, 22], tickEvery: 5, tickScale: 3.1 },
+    { id: 'taihang', name: { 'zh-HK': '太行山', 'zh-CN': '太行山', en: 'Taihang' }, points: RIDGES.taihang, labelT: 0.42, offset: [22, 2], labelEnT: 0.55, labelEnOffset: [26, 8], tickEvery: 6, tickScale: 2.8 },
     { id: 'yanshan', name: { 'zh-HK': '燕山', 'zh-CN': '燕山', en: 'Yanshan' }, points: RIDGES.yanshan, labelT: 0.62, offset: [0, -14], labelEnT: 0.68, labelEnOffset: [0, -15], tickEvery: 5, tickScale: 2.9 },
   ].map((item) => {
     const ridge = ridgeGeometry(item.points, projection, item.tickEvery, item.tickScale);
@@ -631,7 +639,7 @@ async function main() {
   });
 
   const hangu = projectedPlaces['hangu-pass'];
-  const north = projection.project(123.6, 41.55);
+  const north = projection.project(123.8, 39.6);
 
   const map = {
     id: 'china-warring-states',
@@ -659,7 +667,8 @@ async function main() {
       'zh-CN': '历史示意图',
       en: 'Schematic Historical Map',
     },
-    sea: { fill: '#dde7ec', shallow: '#cfdce3' },
+    sea: { fill: '#d4e2e8', shallow: '#c3d4dc' },
+    mobileViewBox: '48 8 860 600',
     land: {
       d: landPaths.join(''),
       coast: coastPaths.join(''),
