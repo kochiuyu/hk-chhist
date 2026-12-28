@@ -850,6 +850,13 @@ for (const grade of ['s1', 's2', 's3']) {
         for (const [i, place] of (layout.bubbles ?? []).entries()) {
           validPlace(place, `${path}.${script}.bubbles[${i}]`);
           if (!comicTails.has(place.tail)) fail(`comic ${path} ${script} bubble ${i} needs a tail direction`);
+          if (place.breakAt !== undefined) {
+            const text = panel.bubbles?.[i]?.text;
+            const lengths = ['zh-HK', 'zh-CN'].map((locale) => text?.[locale]?.length ?? 0);
+            if (script !== 'chinese' || !Number.isInteger(place.breakAt) || place.breakAt < 1 || lengths.some((length) => place.breakAt >= length) || lengths[0] !== lengths[1]) {
+              fail(`comic ${path} ${script} bubble ${i} has an invalid column break`);
+            }
+          }
         }
       }
     }

@@ -66,13 +66,15 @@ function boxStyle(place?: { x: number; y: number; w?: number }) {
                 {panel.bubbles?.map((bubble, bubbleIndex) => {
                   const place = layout.bubbles?.[bubbleIndex];
                   if (!place) return null;
+                  const line = bubble.text[locale];
+                  const cut = locale !== 'en' && place.breakAt ? place.breakAt : 0;
                   return (
                     <div
-                      class:list={['bubble', locale === 'en' ? 'bubble-en' : 'bubble-zh']}
+                      class:list={['bubble', locale === 'en' ? 'bubble-en' : 'bubble-zh', cut > 0 && 'bubble-split']}
                       data-tail={place.tail}
                       style={boxStyle(place)}
                     >
-                      <p>{bubble.text[locale]}</p>
+                      <p>{cut > 0 && cut < line.length ? <>{line.slice(0, cut)}<br />{line.slice(cut)}</> : line}</p>
                       <svg class="tail" viewBox="0 0 22 16" aria-hidden="true">
                         <path d="M1 1.2 20.2 8 1 14.8Z" />
                       </svg>
@@ -202,6 +204,10 @@ function boxStyle(place?: { x: number; y: number; w?: number }) {
     letter-spacing: 0.08em;
     line-height: 1.15;
   }
+  .bubble-zh.bubble-split {
+    border-radius: 1.5em;
+    padding: 0.7em 0.62em;
+  }
   .bubble-en {
     border-radius: 999px;
     padding: 0.7em 1.05em;
@@ -283,9 +289,10 @@ function boxStyle(place?: { x: number; y: number; w?: number }) {
   .caption-bar strong { color: #7a2e24; }
   :global(html[lang="en"]) .caption-bar strong { color: #0e3d4a; }
   @container (max-width: 28rem) {
-    .overlays { font-size: clamp(0.68rem, 3.3cqw, 0.86rem); }
-    .narration { padding: 0.35em 0.5em; }
-    .bubble-en { padding: 0.55em 0.8em; }
+    .overlays { font-size: clamp(0.62rem, 2.9cqw, 0.78rem); }
+    .narration { padding: 0.32em 0.45em; }
+    .bubble-en { padding: 0.48em 0.7em; }
+    .bubble-zh { padding: 0.7em 0.42em; }
   }
   @media (max-width: 40rem) {
     .caption-bar { grid-template-columns: 1fr; gap: 0.4rem; }

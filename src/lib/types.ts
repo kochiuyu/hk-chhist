@@ -258,7 +258,7 @@ export type ComicTail = 'left' | 'right' | 'top' | 'bottom';
 export interface ComicLayout {
   narration?: ComicPlace;
   nameplates?: ComicPlace[];
-  bubbles?: (ComicPlace & { tail: ComicTail })[];
+  bubbles?: (ComicPlace & { tail: ComicTail; breakAt?: number })[];
 }
 
 export interface ComicNameplate {
