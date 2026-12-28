@@ -1,4 +1,5 @@
 ---
+import { studyText, studyHref } from '../lib/studies';
 import { localeHref } from '../lib/i18n';
 import { uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
@@ -19,6 +20,7 @@ const items = [
   { id: 'figures', href: localeHref(locale, 'figures', base), label: uiText('navFigures', locale) },
   { id: 'glossary', href: localeHref(locale, 'glossary', base), label: uiText('navGlossary', locale) },
   { id: 'revision', href: localeHref(locale, 'revision', base), label: uiText('navRevision', locale) },
+  { id: 'studies', href: studyHref(locale), label: studyText(locale)('allSets') },
 ];
 ---
 

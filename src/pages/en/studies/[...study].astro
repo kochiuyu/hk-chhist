@@ -1,0 +1,8 @@
+---
+import StudyPage from '../../../views/StudyPage.astro';
+import { studyPaths } from '../../../lib/studies';
+export function getStaticPaths() {
+  return studyPaths();
+}
+---
+<StudyPage locale="en" {...Astro.props} />

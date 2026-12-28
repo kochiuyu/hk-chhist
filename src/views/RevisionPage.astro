@@ -1,4 +1,5 @@
 ---
+import { studyText, studyHref } from '../lib/studies';
 import StudyFilters from '../components/StudyFilters.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
@@ -27,6 +28,10 @@ const groups = [
       <nav class="no-print" aria-label={uiText('navRevision', locale)}>
         {groups.map((group) => <a href={`#quiz-${group.kind}`}>{uiText(group.title, locale)} ↓</a>)}
       </nav>
+      <div class="page-actions no-print">
+        <a class="button" href={studyHref(locale)}>{studyText(locale)('allSets')} →</a>
+        <a href={studyHref(locale,'paper')}>{studyText(locale)('seniorPaper')} ↗</a>
+      </div>
     </div>
     <section class="progress-box no-print" data-dashboard>
       <h2>{uiText('progressSummary', locale)}</h2>

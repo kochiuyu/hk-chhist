@@ -731,6 +731,45 @@ for (const file of astroFiles) {
   }
 }
 
+// Each written enquiry draws all three sources from its own lesson.
+const enquiries = readJson('src/data/enquiries.json');
+const senior = readJson('src/data/senior.json');
+const synthesis = readJson('src/data/synthesis.json');
+const studyLabels = readJson('src/data/study-labels.json');
+if (!Object.values(studyLabels).every(isLocalized)) fail('missing study translation');
+if (enquiries.length !== allTopics.length) fail('expected one written set per lesson');
+for (const { id } of allTopics) {
+  if (enquiries.filter((s) => s.topic === id).length !== 1) fail('missing or duplicate written set for ' + id);
+  if (senior.filter((u) => u.grade !== 's6' && u.topics.includes(id)).length !== 1) fail('missing or ambiguous senior link for ' + id);
+}
+function checkParts(parts, lengths, id) {
+  if (parts.length !== lengths.length) fail('incorrect number of parts in ' + id);
+  parts.forEach(({ prompt, points, criteria }, i) => {
+    if (points.length !== lengths[i] || criteria.length !== lengths[i] ||
+        ![prompt, ...points, ...criteria].every(isLocalized)) fail('incomplete answer or scheme for ' + id + '/' + i);
+  });
+}
+for (const { topic, title, caption, map, picture, text, parts } of enquiries) {
+  const a = questions.get(picture);
+  const c = questions.get(text);
+  if (!isLocalized(caption) || !isLocalized(title) || !a?.image || a.topicId !== topic || mapped.get(map)?.topicId !== topic ||
+      !c?.source || c.topicId !== topic) fail('invalid source set for ' + topic);
+  checkParts(parts, [2, 2, 3], topic);
+}
+checkParts(synthesis, [4, 4], 'cross-period paper');
+if (new Set(senior.map((u) => u.id)).size !== senior.length) fail('duplicate senior unit id');
+for (const [stage, count] of Object.entries({ s4: 4, s5: 3, s6: 6 })) {
+  if (senior.filter((u) => u.grade === stage).length !== count) fail('unexpected unit count for ' + stage);
+}
+for (const u of senior) {
+  if (!u.id.startsWith(u.grade + '-') || !u.topics.length || u.topics.some((t) => !enquiries.some((s) => s.topic === t))
+    || u.paragraphs.length < 2 || u.criteria.length !== 3
+    || ![u.title, u.question, ...u.paragraphs, u.task, u.guide, u.model, ...u.criteria].every(isLocalized)) {
+    fail('invalid senior reading ' + u.id);
+  }
+}
+
+
 if (errors.length) {
   console.error(`check failed with ${errors.length} error(s):`);
   for (const error of errors) console.error(`- ${error}`);

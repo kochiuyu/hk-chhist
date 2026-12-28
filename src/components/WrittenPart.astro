@@ -1,0 +1,95 @@
+---
+import { marking, studyText, type Part } from '../lib/studies';
+import type { Locale } from '../lib/types';
+interface Props {
+  locale: Locale;
+  part: Part;
+  index: number;
+  group: number;
+  cross?: boolean;
+}
+const { locale, part, index, group, cross = false } = Astro.props;
+const t = studyText(locale);
+const points = marking(part, index, cross, locale);
+const marks = points.reduce((n, p) => n + p.marks, 0);
+const id = 'part-' + group + '-' + index;
+const number = group + '(' + 'abc'[index] + ')';
+---
+<section class="part" id={id} data-part>
+  <h3>
+    <span>{number}</span>
+    <label for={id + '-response'}>{part.prompt[locale]}</label>
+    <small>{marks} {t('mark')}</small>
+  </h3>
+  <textarea class="no-print" rows={marks + 1} id={id + '-response'} placeholder={t('respond')} autocomplete="off"></textarea>
+  <div class="writing-space" aria-hidden="true">
+    {Array.from({ length: marks + 2 }, () => <div></div>)}
+  </div>
+  <details class="model">
+    <summary>{t('key')}</summary>
+    <div class="solution">
+      <h4>{t('sample')}</h4>
+      <p>{points.map((p) => p.sample).join(locale === 'en' ? ' ' : '')}</p>
+      <h4>{t('rubric')}</h4>
+      <ol>
+        {points.map(({ label, marks, criterion }) => (
+          <li>
+            <div>
+              <strong>{label} · {marks} {t(marks === 1 ? 'oneMark' : 'mark')}</strong>
+              <p>{criterion}</p>
+            </div>
+            <label class="no-print" data-interactive hidden>
+              {t('award')}
+              <select data-award aria-label={number + ' · ' + label + ' · ' + t('award')}>
+                <option value="">—</option>
+                {Array.from({ length: marks + 1 }, (_, value) => <option value={value}>{value}</option>)}
+              </select>
+            </label>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </details>
+</section>
+<style>
+  .part { margin-block: 1.75rem; scroll-margin-top: 1rem; }
+  h3 { display: flex; align-items: baseline; gap: .6rem; line-height: 1.55; font: 650 1.14rem/1.6 var(--sans); margin-bottom: .7rem; }
+  h3 span { flex: none; white-space: nowrap; color: var(--brick); font: bold 1.26rem var(--serif); }
+  h3 small { flex: none; margin-left: auto; white-space: nowrap; color: var(--teal); }
+  textarea { width: 100%; padding: .6rem .85rem; resize: vertical; background: var(--sheet); border: 1px solid #8c806b; font: inherit; line-height: 1.8; color: inherit; }
+  .model { border-left: 3px solid var(--teal); background: #e4eeeb; }
+  summary { color: var(--teal); padding: .6rem 1rem; cursor: pointer; font-weight: 650; }
+  .solution { padding: 0 1rem 1rem; }
+  h4 { font-size: 1.08rem; color: var(--brick); margin: .7rem 0 .3rem; }
+  ol, p { margin: 0; padding: 0; }
+  li { display: flex; align-items: start; gap: .75rem; justify-content: space-between; padding: .7rem 0; border-top: 1px solid #a5beb6; }
+  li p { font-size: .97rem; }
+  li label { flex: 0 0 5rem; color: var(--teal); font-size: .95rem; }
+  select { display: block; }
+  .writing-space { display: none; }
+  @media (max-width: 32rem) {
+    h3 { flex-wrap: wrap; font-size: 1.05rem; gap: .3rem; }
+    h3 label { order: 3; width: 100%; }
+    li { flex-direction: column; }
+    li label { flex: auto; }
+    select { display: inline; width: 5rem; margin-left: .6rem; }
+  }
+  @media print {
+    .part { margin-block: 5mm; break-inside: avoid; }
+    h3, h3 span, h4, li p { font-size: 10.5pt; }
+    .model { display: none !important; }
+    .writing-space { display: block; }
+    .writing-space div { height: 8mm; border-bottom: 1px dotted #aaa; }
+    :global([data-paper-mode="key"]) .part { margin-block: 3mm; }
+    :global([data-paper-mode="key"]) h3 { margin-block: 2mm; line-height: 1.2; }
+    .solution, .solution p, .solution li p, .solution h4 { font-size: 10pt; }
+    .solution h4 { margin-block: 1.2mm; }
+    .solution li strong { margin-right: 2mm; }
+    .solution li p { display: inline; }
+    :global([data-paper-mode="key"]) .model { display: block !important; }
+    :global([data-paper-mode="key"]) .writing-space, summary { display: none; }
+    .solution { padding: 0 2mm; }
+    .solution p, li { line-height: 1.35; }
+    li { padding: .85mm 0; break-inside: avoid; }
+  }
+</style>

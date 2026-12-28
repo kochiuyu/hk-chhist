@@ -1,4 +1,5 @@
 ---
+import { studyText, studyHref, furtherReading } from '../lib/studies';
 import FigureCard from '../components/FigureCard.astro';
 import Pronunciation from '../components/Pronunciation.astro';
 import TermLookup from '../components/TermLookup.astro';
@@ -48,6 +49,8 @@ const index = lessons.findIndex((lesson) => lesson.id === topicId);
 const previous = lessons[index - 1];
 const next = lessons[index + 1];
 const localTopic = topicId === 'qin-unification' || topicId === 'tang-open-society' ? topicId : null;
+const advanced = furtherReading(locale, topicId);
+const writtenTask = studyHref(locale, 'question/' + topicId);
 const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
 ---
 
@@ -90,6 +93,8 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
             {uiText('lessonMap', locale)} · {map.label[locale]} ↗
           </a>
         ))}
+        <a href={writtenTask}>{studyText(locale)('written')} ↗</a>
+        <a href={advanced.href}>{studyText(locale)('fromCourse')} ↗</a>
         <a href="#self-check">{uiText('topicQuiz', locale)} ({questions.length})</a>
         <a href={`#q-photo-${topicId}`}>{uiText('pictureStudy', locale)} 1</a>
         <a href={`#q-scene-${topicId}`}>{uiText('pictureStudy', locale)} 2</a>
@@ -214,6 +219,10 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
       <div class="page-actions no-print">
         <button type="button" class="secondary" data-print>{uiText('print', locale)}</button>
         <a href="#content">{uiText('toTop', locale)} ↑</a>
+      </div>
+      <div class="page-actions no-print">
+        <a class="button" href={writtenTask}>{studyText(locale)('written')} →</a>
+        <a href={advanced.href}>{studyText(locale)('seniorLink')} · {advanced.title} →</a>
       </div>
       <div class="check-header">
         <h2 id="self-check">{uiText('topicQuiz', locale)}</h2>

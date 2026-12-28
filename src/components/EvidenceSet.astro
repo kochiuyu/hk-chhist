@@ -1,0 +1,85 @@
+---
+import { allQuestions, mapsById, uiText } from '../lib/data';
+import { studyText, type Study } from '../lib/studies';
+import type { Locale } from '../lib/types';
+import MapDrawing from './MapDrawing.astro';
+import WrittenPart from './WrittenPart.astro';
+interface Props { locale: Locale; study: Study; number: number; paper: boolean }
+const { locale, study, number, paper } = Astro.props;
+const t = studyText(locale);
+const picture = allQuestions.find((q) => q.id === study.picture)!.image!;
+const source = allQuestions.find((q) => q.id === study.text)!.source!;
+const map = mapsById.get(study.map)!;
+const id = 'set-' + number;
+const src = import.meta.env.BASE_URL + picture.file;
+---
+<section class="source-set" id={id}>
+  {paper && <h2>{t(number === 1 ? 'setOne' : 'setTwo')} · {study.title[locale]}</h2>}
+  <div class="source-heading no-print">
+    <h2>{t('material')}</h2>
+    <a href={'#' + id + '-questions'}>{t('writeNow')} ↓</a>
+  </div>
+  <div class="materials">
+    <figure>
+      <h3><b>{t('a')}</b> {t('photo')}</h3>
+      <a class="image-frame" href={src} target="_blank" rel="noopener" title={uiText('openPicture', locale)}>
+        <img src={src} width={picture.width} height={picture.height} alt={picture.caption[locale]} />
+      </a>
+      <figcaption>
+        <p>{study.caption[locale]} <a class="no-print" href={src} target="_blank" rel="noopener">{uiText('openPicture', locale)} ↗</a></p>
+        <small><a href={picture.url}>{picture.credit}</a> · {picture.licenseUrl
+          ? <a href={picture.licenseUrl}>{picture.license}</a>
+          : uiText('publicDomain', locale)}</small>
+      </figcaption>
+    </figure>
+    <figure>
+      <h3 id={id + '-map-title'}><b>{t('b')}</b> {t('map')}</h3>
+      <MapDrawing locale={locale} map={map} id={id + '-map'} />
+      <figcaption>
+        <p>{map.era[locale]} · {map.label[locale]}</p>
+        <small>{t('mapNote')} <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a></small>
+      </figcaption>
+    </figure>
+    <figure class="document">
+      <h3><b>{t('c')}</b> {t('text')}</h3>
+      <blockquote lang={source.lang ?? 'zh-Hant'} cite={source.url}>{source.original}</blockquote>
+      <figcaption>
+        <p><cite><a href={source.url}>{source.citation[locale]} ↗</a></cite></p>
+        <p class="reading"><strong>{t('translation')}</strong> · {source.reading[locale]}</p>
+      </figcaption>
+    </figure>
+  </div>
+  <div class="source-heading" id={id + '-questions'}>
+    <h2>{t('tasks')} · 12 {t('mark')}</h2>
+    <a class="no-print" href={'#' + id}>{t('readFirst')} ↑</a>
+  </div>
+  {study.parts.map((part, index) => <WrittenPart {locale} {part} {index} group={number} />)}
+</section>
+<style>
+  .source-heading { display: flex; align-items: baseline; flex-wrap: wrap; justify-content: space-between; margin-block: 1.4rem .75rem; gap: .7rem; border-bottom: 1px solid var(--line); }
+  h2 { margin: .2rem 0 .55rem; }
+  .materials { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+  figure { margin: 0; background: var(--sheet); border: 1px solid var(--line); padding: clamp(.7rem,1.6vw,1.25rem); overflow-wrap: anywhere; }
+  h3 { display: flex; align-items: center; gap: .75rem; font: 650 1.1rem var(--sans); margin: 0 0 .9rem; color: var(--teal); }
+  h3 b { background: var(--teal); color: white; padding: .4rem .7rem; font-size: .98rem; }
+  figure:nth-child(2) b { background: var(--brick); }
+  .image-frame { display: grid; grid-template: minmax(0,1fr)/minmax(0,1fr); aspect-ratio: 400/310; background: #eee8da; cursor: zoom-in; }
+  img { object-fit: contain; width: 100%; height: 100%; min-height: 0; }
+  p { margin: .65rem 0 .25rem; }
+  small { display: block; color: var(--muted); font-size: .85rem; }
+  .document { grid-column: 1/-1; }
+  blockquote { font: 600 1.3rem/1.7 var(--serif); padding: .2rem 1rem; margin: 0; border-left: .24rem solid var(--brick); }
+  .reading { border-top: 1px dashed var(--line); padding-top: .7rem; }
+  @media screen and (max-width: 44rem) { .materials { grid-template-columns: minmax(0,1fr); } }
+  @media print {
+    .source-set + .source-set, .materials + .source-heading { break-before: page; }
+    :global([data-paper-mode="key"]) .materials + .source-heading { display: none; }
+    .materials { gap: 3mm; }
+    figure { padding: 2mm; font-size: 10pt; }
+    h3, h3 b { background: none !important; font: bold 10pt var(--sans); color: black; padding: 0; margin-bottom: 1mm; }
+    blockquote { font-size: 11pt; }
+    .source-heading { margin-block: 3mm; }
+    small { font-size: 8pt; }
+    :global([data-paper-mode="key"]) .materials { display: none; }
+  }
+</style>

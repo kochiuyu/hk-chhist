@@ -491,6 +491,47 @@ async function checkReasoningPractice(page, root) {
   }
 }
 
+async function checkWrittenPractice(page, root) {
+  await page.goto(root + 's1/qin-han/qin-unification/');
+  await page.locator('.shortcuts a[href*="/studies/question/"]').click();
+  await page.waitForURL(root + 'studies/question/qin-unification/');
+  assert.equal(await page.locator('.materials figure').count(), 3);
+  assert.equal(await page.locator('.model[open]').count(), 0);
+  await page.locator('textarea').first().fill('A student response');
+  await page.locator('.model summary').first().click();
+  await page.locator('[data-award]').first().selectOption('1');
+  assert.equal(await page.locator('output').first().textContent(), '1 / 12');
+  await checkWidth(page);
+  await page.evaluate(() => { window.print = () => {}; });
+  for (const mode of ['blank', 'key']) {
+    await page.locator('[data-print-paper="' + mode + '"]').click();
+    await page.emulateMedia({ media: 'print' });
+    assert.equal(await page.locator('.solution:visible').count(), mode === 'key' ? 3 : 0);
+    assert.equal(await page.locator('.writing-space:visible').count(), mode === 'blank' ? 3 : 0);
+    assert.equal(await page.locator('textarea:visible').count(), 0);
+    await page.evaluate(() => window.dispatchEvent(new Event('afterprint')));
+    await page.emulateMedia({ media: 'screen' });
+  }
+  assert.equal(await page.locator('.model[open]').count(), 1);
+  assert.equal(await page.locator('textarea').first().inputValue(), 'A student response');
+  await page.locator('.next a').last().click();
+  assert(await page.locator('.unit:target').isVisible());
+  await page.locator('.unit:target summary').click();
+  assert.equal(await page.locator('.unit:target details li').count(), 3);
+  await checkWidth(page);
+  await page.locator('.full-paper a').click();
+  await page.waitForURL(root + 'studies/paper/');
+  assert.equal(await page.locator('[data-part]').count(), 8);
+  assert.equal(await page.locator('[data-award]').count(), 22);
+  await page.locator('[data-award]').evaluateAll((selects) => {
+    for (const select of selects) select.selectedIndex = select.options.length - 1;
+    selects[0].dispatchEvent(new Event('change', { bubbles: true }));
+  });
+  assert.equal(await page.locator('output').last().textContent(), '40 / 40');
+  await checkWidth(page);
+}
+
+
 async function checkPrinting(page, root) {
   await page.goto(root + 'revision/s1-sources/');
   await page.evaluate(() => { window.print = () => {}; });
@@ -594,6 +635,7 @@ try {
     await checkTermLinks(page, root, width);
     await checkReview(page, root);
     await checkPrinting(page, root);
+    await checkWrittenPractice(page, root);
     await checkGradeNavigation(page, root);
     await checkEventPractice(page, root);
     await checkReasoningPractice(page, root);

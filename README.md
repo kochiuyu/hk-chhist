@@ -11,6 +11,14 @@ Live site: [https://kochiuyu.github.io/hk-chhist/](https://kochiuyu.github.io/hk
 
 The site follows the nine official periods and the three strands 政治演變 / 文化特色 / 香港發展. Suggested allocation is 50 lessons a year and 150 lessons across S1–S3. Suggested lessons exclude the 延伸部分.
 
+## Written source practice and senior readings
+
+[Source practice](https://kochiuyu.github.io/hk-chhist/studies/) pairs each junior lesson with one 12-mark written exercise. The three parts develop observation and inference, comparison, and evaluation. The sources are credited images, teaching maps and document excerpts from the lesson bank. The [40-mark practice paper](https://kochiuyu.github.io/hk-chhist/studies/paper/) combines the Sui and late Qing sets with two 8-mark comparisons. Use the blank copy for students and the marking copy for model answers and suggested allocations. Self-marking is manual. The site does not save written responses or marks.
+
+- `src/data/enquiries.json` links lesson IDs to their three sources. Each model answer has one sentence or passage per criterion. The allocations in `src/lib/studies.ts` are 1+2, 2+2 and 1+2+2. The cross-period questions in `synthesis.json` use four two-mark criteria each.
+- `src/data/senior.json` contains separate introductory units with a six-mark task, model argument and three criteria. S4 introduces Part A and S5 introduces Part B. S6 samples the six elective themes, of which students choose one. This is a suggested sequence and a starting collection. The school determines the teaching sequence.
+- See the [EDB S4–S6 curriculum and assessment guide](https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/CHistCAGuide_updated_c_20180108_clean.pdf) and the [2027 HKEAA assessment framework](https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subject_Information/chist/2027hkdse-c-chist.pdf). The practice paper takes its 40 marks and suggested 55 minutes from the compulsory question in Paper 1. All exercises and marking criteria are original, unofficial practice.
+
 ## Study materials
 
 - S1 covers four periods and 13 topics. Each lesson links to its notes, maps, key terms, related people and self-check.

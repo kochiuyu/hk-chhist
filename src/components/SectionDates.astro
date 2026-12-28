@@ -19,6 +19,7 @@ const timeline = localeHref(locale, 'timeline', import.meta.env.BASE_URL);
       <li>
         <b>{event.yearLabel[locale]}</b>
         <div>
+          {event.level === 'extension' && <small class="badge">{uiText('timelineExtension', locale)}</small>}
           <a href={`${timeline}#event-${event.id}`}>{event.title[locale]}</a>
           <span class="no-print">{event.detail[locale]}</span>
         </div>

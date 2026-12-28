@@ -49,9 +49,13 @@ for (const prefix of localePrefixes) {
   expected.push(`${prefix}glossary/`);
   expected.push(`${prefix}revision/`);
   expected.push(`${prefix}revision/missed/`);
+  for (const path of ['', 'paper/', 's4/', 's5/', 's6/']) expected.push(prefix + 'studies/' + path);
   for (const period of curriculum.periods) {
     expected.push(`${prefix}${period.grade}/${period.id}/`);
-    for (const topic of period.topics) expected.push(`${prefix}${period.grade}/${period.id}/${topic.id}/`);
+    for (const topic of period.topics) {
+      expected.push(`${prefix}${period.grade}/${period.id}/${topic.id}/`);
+      expected.push(`${prefix}studies/question/${topic.id}/`);
+    }
   }
   for (const figure of figures) {
     const route = `${prefix}figures/${figure.id}/`;
