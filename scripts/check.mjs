@@ -899,6 +899,8 @@ for (const id of ['cao-cao', 'xu-you', 'yuan-shao']) {
 const dse = (file) => readJson('src/data/dse/' + file + '.json');
 const texts = dse('sources');
 const charts = dse('maps');
+const challenges = dse('dbq');
+const remainingChallenges = new Set(Object.keys(challenges));
 if (!Object.values(dse('labels')).every(isLocalized)) fail('missing senior course translation');
 for (const [key, doc] of Object.entries(texts)) {
   if (questions.has(key) || !doc.original.trim() || !doc.url.startsWith('https://') ||
@@ -927,6 +929,15 @@ for (const [grade, prefix, sizes] of [
     if (lesson.grade !== grade || unit !== units[i] || code !== prefix + (i+1) ||
         !senior.some((u) => u.id === unit)) fail('incorrect course position ' + code);
     const { photo, readings, document, comparison, question: visualQ, answer: visualA } = lesson.workshop;
+    const challenge = challenges[code];
+    if (!remainingChallenges.delete(code) || !maps.includes(challenge.map) ||
+        !['photo', 'comparison'].includes(challenge.image) ||
+        !(Object.hasOwn(texts, challenge.source) || questions.get(challenge.source)?.source) ||
+        ![challenge.caption, challenge.gloss, challenge.alternative].every(isLocalized) ||
+        challenge.parts.length !== 3 || challenge.parts.some(({ question, model }, n) =>
+          !isLocalized(question) || model.length !== [2, 2, 3][n] || !model.every(isLocalized))) {
+      fail('incomplete senior data-based exercise ' + code);
+    }
     checkImage(photo, code);
     if (seniorImages.has(photo.file) || !comparisonImages.has(comparison)) fail('invalid image pair ' + code);
     seniorImages.add(photo.file);
@@ -951,6 +962,8 @@ for (const [grade, prefix, sizes] of [
         maps.some((key) => !Object.hasOwn(charts, key) && !mapped.has(key))) fail('invalid map set ' + code);
   });
 }
+
+if (remainingChallenges.size) fail('orphan data-based exercise ' + [...remainingChallenges].join(', '));
 
 if (errors.length) {
   console.error(`check failed with ${errors.length} error(s):`);

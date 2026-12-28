@@ -540,6 +540,38 @@ async function checkWrittenPractice(page, root) {
   await page.locator('#visual summary').click();
   await page.locator('#visual select').selectOption('3');
   assert.equal(await page.locator('#visual output').textContent(), '3 / 4');
+  await page.locator('.jump a[href="#dbq"]').click();
+  const exercise = page.locator('#dbq');
+  assert.equal(await exercise.locator('svg').count(), 1);
+  assert.equal(await exercise.locator('blockquote[cite]').count(), 1);
+  await exercise.locator('img').evaluate((img) => img.decode());
+  await exercise.locator('textarea').first().fill('Practice draft');
+  for (const summary of await exercise.locator('summary').all()) await summary.click();
+  const fields = exercise.locator('[data-course-mark]');
+  assert.equal(await fields.count(), 7);
+  await fields.first().selectOption('0');
+  assert.equal(await exercise.locator('.total output').textContent(), '0 / 16');
+  await fields.evaluateAll((items) => {
+    for (const item of items) item.selectedIndex = item.length - 1;
+    items[0].dispatchEvent(new Event('change', { bubbles: true }));
+  });
+  assert.equal(await exercise.locator('.total output').textContent(), '16 / 16');
+  await exercise.locator('summary').last().click();
+  await page.evaluate(() => { window.print = () => {}; });
+  for (const mode of ['print', 'key']) {
+    await exercise.locator('[data-question-' + mode + ']').click();
+    await page.emulateMedia({ media: 'print' });
+    assert.equal(await page.locator('.course > :visible').count(), 1);
+    assert.equal(await exercise.locator('.response:visible').count(), mode === 'key' ? 3 : 0);
+    assert.equal(await exercise.locator('.paper-lines:visible').count(), mode === 'key' ? 0 : 3);
+    assert.equal(await exercise.locator('textarea:visible').count(), 0);
+    await page.evaluate(() => window.dispatchEvent(new Event('afterprint')));
+    await page.emulateMedia({ media: 'screen' });
+  }
+  assert.equal(await exercise.locator('details[open]').count(), 2);
+  assert.equal(await exercise.locator('textarea').first().inputValue(), 'Practice draft');
+  assert.equal(await page.locator('[data-only-question],[data-solutions]').count(), 0);
+  await checkWidth(page);
   await page.locator('#essay summary').click();
   assert.equal(await page.locator('#essay .response p:not(.note)').count(), 5);
   await page.locator('#essay select').first().selectOption('4');
@@ -548,6 +580,7 @@ async function checkWrittenPractice(page, root) {
   await page.locator('.page-actions a[href$="/studies/exams/"]').click();
   assert.equal(await page.locator('#s6-3 li').count(), 3);
   assert.equal(await page.locator('.option li').count(), 24);
+  assert.equal(await page.locator('#questions a[href$="#dbq"]').count(), 45);
   await checkWidth(page);
 }
 

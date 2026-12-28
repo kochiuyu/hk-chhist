@@ -91,6 +91,20 @@ Use the language selector on a lesson to switch between Traditional Chinese, Sim
 | [C20](https://kochiuyu.github.io/hk-chhist/en/studies/s6/c20/) | Girls’ education, revolution and paid work | [女學、革命與職業女性](https://kochiuyu.github.io/hk-chhist/studies/s6/c20/) | 3 | 3 |
 | [C21](https://kochiuyu.github.io/hk-chhist/en/studies/s6/c21/) | Marriage, education, fertility and employment | [婚姻、教育、生育與勞動權利](https://kochiuyu.github.io/hk-chhist/studies/s6/c21/) | 3 | 3 |
 
+## Advanced data-based questions
+
+Use the [question index](https://kochiuyu.github.io/hk-chhist/en/studies/exams/#questions) or open **Advanced data-based question** in a lesson. All 45 sets are original classroom practice. They adapt the multi-source skills of Paper 1 to compulsory and elective topics. For Paper 2 use them to prepare evidence for an essay. The 16 marks and suggested 22 minutes apply to this exercise only.
+
+| Task | Marks | What to look for |
+|---|---:|---|
+| A and B | 4 | Read a map detail in context, then use a visual detail to extend or qualify the inference. |
+| C and another source | 4 | Explain specific wording and test it against the date, purpose or perspective of another source. |
+| Judgement | 8 | Connect sources (2), develop an additional fact to test an alternative (3), weigh all three sources and reach a reasoned conclusion (3). |
+
+Each numbered model paragraph corresponds to a scoring row. Award partial marks for the indicated steps. The alternative argument illustrates how a different conclusion can earn credit within the same allocation. The question-only and marking-copy buttons above the map print the set separately. Student responses and scores remain on the page only.
+
+The table counts the texts in the original workshop and comparison. The new exercises revisit that evidence with shorter captions and a fresh paraphrase. [C15](https://kochiuyu.github.io/hk-chhist/en/studies/s6/c15/#dbq) adds [Ge Hong’s account of meeting displaced practitioners](https://zh.wikisource.org/wiki/抱朴子/卷04). Distinguish the period described from the date of a later compilation, photograph or reconstruction.
+
 ## Using the practice papers
 
 The HKEAA frameworks for [2027](https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subject_Information/chist/2027hkdse-c-chist.pdf), [2028](https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subject_Information/chist/2028hkdse-c-chist-3c7.pdf) and [2029](https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subject_Information/chist/2029hkdse-c-chist-1ps.pdf) describe the same structure.
@@ -106,4 +120,4 @@ Each workshop pairs two images with an extract. Ask students to date the object,
 
 The 129 map placements draw on 109 distinct maps. The maps illustrate approximate positions and connections on modern [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) geography. They cannot establish historical shorelines, precise boundaries or the intensity of movement.
 
-The 141 document placements use 126 distinct extracts. They include primary documents and later accounts. Check the linked work and its context before treating a passage as contemporary testimony. The readings are study aids. The trilingual lesson files reference the shared atlas, images, readings and quiz documents by ID so corrections apply wherever the same material appears.
+The original 141 document placements use 126 distinct extracts. They include primary documents and later accounts. Check the linked work and its context before treating a passage as contemporary testimony. The readings are study aids. The trilingual lesson files reference the shared atlas, images, readings and quiz documents by ID so corrections apply wherever the same material appears.
