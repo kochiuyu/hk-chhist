@@ -1,0 +1,66 @@
+---
+import { mapFor, lessons } from '../lib/dse';
+import { imagesByQuestion } from '../lib/data';
+import { studyText, type PaperSet } from '../lib/studies';
+import type { Locale } from '../lib/types';
+import AnnotatedPhoto from './AnnotatedPhoto.astro';
+import MapDrawing from './MapDrawing.astro';
+import WrittenPart from './WrittenPart.astro';
+
+interface Props { locale: Locale; set: PaperSet; number: number }
+const { locale, set, number } = Astro.props;
+const t = studyText(locale);
+const id = 'set-' + number;
+const letters = number === 1 ? 'ABCD' : 'EFGH';
+const chart = mapFor(set.map);
+const picture = imagesByQuestion.get(set.picture) ?? lessons.find((l) => l.code === set.picture)?.workshop.photo;
+if (!picture) throw new Error('Unknown paper image ' + set.picture);
+const photo = { ...picture, caption: set.caption, notes: undefined };
+---
+<section class="paper-set" id={id}>
+  <h2>{t(number === 1 ? 'setOne' : 'setTwo')} · {set.title[locale]}</h2>
+  <a class="no-print" href={'#' + id + '-questions'}>{t('writeNow')} ↓</a>
+  <div class="visual-pair">
+    <figure>
+      <h3 id={id+'-map-title'}>{letters[0]} · {t('map')} · {chart.era[locale]}</h3>
+      <MapDrawing {locale} id={id+'-map'} map={{...chart, reading: chart.era}} />
+      <figcaption><small>{t('mapNote')} <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a>
+        {chart.reference && <a href={chart.reference.url}> · {chart.reference.label[locale]} ↗</a>}</small></figcaption>
+    </figure>
+    <div>
+      <h3>{letters[1]} · {t('photo')}</h3>
+      <AnnotatedPhoto {locale} {photo} eager />
+    </div>
+  </div>
+  {set.documents.map((source, index) => (
+    <figure class="document">
+      <h3>{letters[index + 2]} · <a href={source.url}>{source.citation[locale]} ↗</a></h3>
+      <blockquote lang={source.lang} cite={source.url}>{source.original}</blockquote>
+      <figcaption>{source.reading[locale]}</figcaption>
+    </figure>
+  ))}
+  <div class="questions" id={id + '-questions'}>
+    <h2>{number} · {set.title[locale]} · 12 {t('mark')}</h2>
+    <a href={'#'+id} class="no-print">↑ {t('readFirst')}</a>
+    {set.parts.map((part, index) => <WrittenPart {locale} {part} {index} group={number} paired />)}
+  </div>
+</section>
+<style>
+  .paper-set { margin-top: 2rem; border-top: 3px solid var(--teal); }
+  h2 { margin-bottom: .55rem; }
+  h3 { margin: 0 0 .7rem; font: 650 1.05rem/1.5 var(--sans); color: var(--teal); }
+  .visual-pair { margin-block: 1rem; }
+  .visual-pair > *, .document { min-width: 0; background: var(--sheet); border: 1px solid var(--line); padding: clamp(.65rem, 2vw, 1.1rem); }
+  .document { margin: 1rem 0; border-left: 3px solid var(--brick); }
+  blockquote { margin: 0 0 .6rem; font: 600 1.2rem/1.7 var(--serif); }
+  @media print {
+    .paper-set { margin-top: 2mm; }
+    .paper-set + .paper-set, .questions { break-before: page; }
+    .visual-pair, .document, h2, h3 { margin-block: 2mm; }
+    .visual-pair > *, .document { padding: 1.7mm; }
+    .visual-pair :global(svg), .visual-pair :global(.frame) { max-width: 100%; width: 75mm; margin: auto; }
+    .document { break-inside: avoid; }
+    h2 { font-size: 13pt; }
+    h3, figcaption, blockquote { font-size: 10.5pt; line-height: 1.4; margin-bottom: 1mm; }
+  }
+</style>

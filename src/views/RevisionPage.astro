@@ -32,7 +32,7 @@ const groups = [
       <div class="page-actions no-print">
         <a class="button" href={studyHref(locale)}>{studyText(locale)('allSets')} →</a>
         <a href={studyHref(locale,'exams')}>HKDSE · {courseText(locale)('practice')} ↗</a>
-        <a href={studyHref(locale,'paper')}>{studyText(locale)('seniorPaper')} ↗</a>
+        <a href={studyHref(locale,'exams') + '#papers'}>{studyText(locale)('paperLink')} ↗</a>
       </div>
     </div>
     <section class="progress-box no-print" data-dashboard>

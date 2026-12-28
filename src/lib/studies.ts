@@ -1,3 +1,4 @@
+import fullPapers from '../data/dse/papers.json';
 import labels from '../data/study-labels.json';
 import enquiries from '../data/enquiries.json';
 import senior from '../data/senior.json';
@@ -5,7 +6,8 @@ import synthesis from '../data/synthesis.json';
 import type { Locale, Localized } from './types';
 import { localeHref } from './i18n';
 
-export { enquiries, senior, synthesis };
+export type PaperSet = typeof fullPapers[number]['sets'][number];
+export { fullPapers, enquiries, senior, synthesis };
 export type Study = typeof enquiries[number];
 export type Part = Study['parts'][number];
 export type Stage = 's4' | 's5' | 's6';
@@ -30,6 +32,9 @@ export function studyPaths() {
     { params: { study: undefined }, props: { view: 'index' } },
     ...stages.map((grade) => ({ params: { study: grade }, props: { view: grade } })),
     { params: { study: 'paper' }, props: { view: 'paper' } },
+    ...fullPapers.map(({ id }) => ({
+      params: { study: 'paper/' + id }, props: { view: 'paper', topic: id },
+    })),
     ...enquiries.map(({ topic }) => ({
       params: { study: 'question/' + topic }, props: { view: 'question', topic },
     })),

@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import AnnotatedPhoto from '../components/AnnotatedPhoto.astro';
 import MapDrawing from '../components/MapDrawing.astro';
+import PaperList from '../components/PaperList.astro';
 import DataQuestion from '../components/DataQuestion.astro';
 import CourseTask from '../components/CourseTask.astro';
 import { assessments, choices, lessons, mapFor, sourceFor, courseLink, courseText, unitName, workshopFor } from '../lib/dse';
@@ -55,6 +56,7 @@ const assessment = elective ? t('paper2') : t('paper1');
           <a href="#dbq">{t('dbq')}</a>
           <a href="#essay">{t('essay')} ↓</a>
         </> : <>
+          <a href="#papers">{s('paperLink')}</a>
           <a href="#questions">{t('dbq')}</a>
           <a href="#paper1">{t('paper1')} ↓</a>
           <a href="#paper2">{t('paper2')} ↓</a>
@@ -149,6 +151,7 @@ const assessment = elective ? t('paper2') : t('paper1');
         {next && <a href={courseLink(next, locale)}>{t('next')} · {next.title[locale]} →</a>}
       </nav>
     </> : <>
+      <PaperList {locale} />
       <section class="no-print" id="questions">
         <h2>{t('dbqIndex')}</h2>
         <p>{t('dbqIntro')}</p>
@@ -163,7 +166,7 @@ const assessment = elective ? t('paper2') : t('paper1');
           <h2>{t(i === 0 ? 'paper1' : 'paper2')}</h2>
           <p>{t(i === 0 ? 'one' : 'two')}</p>
           {i === 0
-            ? <a class="button" href={studyHref(locale, 'paper')}>{t('start')} · 40 {s('mark')} →</a>
+            ? <a class="button no-print" href="#papers">{s('paperLink')} ↑</a>
             : <nav class="themes no-print">{examGroups.slice(2).map((k,n) =>
               <a href={'#' + k}>{n+1} · {unitName(k, locale)}</a>)}</nav>}
         </section>}

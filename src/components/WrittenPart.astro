@@ -7,10 +7,14 @@ interface Props {
   index: number;
   group: number;
   cross?: boolean;
+  paired?: boolean;
+  alternative?: string;
 }
-const { locale, part, index, group, cross = false } = Astro.props;
+const { locale, part, index, group, paired, alternative, cross = false } = Astro.props;
 const t = studyText(locale);
-const points = marking(part, index, cross, locale);
+const points = paired ? part.points.map((point, i) => ({
+  sample: point[locale], label: String(i + 1), marks: 2, criterion: part.criteria[i][locale],
+})) : marking(part, index, cross, locale);
 const marks = points.reduce((n, p) => n + p.marks, 0);
 const id = 'part-' + group + '-' + index;
 const number = group + '(' + 'abc'[index] + ')';
@@ -29,7 +33,8 @@ const number = group + '(' + 'abc'[index] + ')';
     <summary>{t('key')}</summary>
     <div class="solution">
       <h4>{t('sample')}</h4>
-      <p>{points.map((p) => p.sample).join(locale === 'en' ? ' ' : '')}</p>
+      {paired ? points.map((p) => <p class="step">{p.sample}</p>) :
+        <p>{points.map((p) => p.sample).join(locale === 'en' ? ' ' : '')}</p>}
       <h4>{t('rubric')}</h4>
       <ol>
         {points.map(({ label, marks, criterion }) => (
@@ -48,6 +53,7 @@ const number = group + '(' + 'abc'[index] + ')';
           </li>
         ))}
       </ol>
+      {alternative && <p class="step"><b>{t('paperAlternative')}</b> · {alternative}</p>}
     </div>
   </details>
 </section>
@@ -63,6 +69,7 @@ const number = group + '(' + 'abc'[index] + ')';
   h4 { font-size: 1.08rem; color: var(--brick); margin: .7rem 0 .3rem; }
   ol, p { margin: 0; padding: 0; }
   li { display: flex; align-items: start; gap: .75rem; justify-content: space-between; padding: .7rem 0; border-top: 1px solid #a5beb6; }
+  .step + .step, ol + .step { margin-top: .55rem; }
   li p { font-size: .97rem; }
   li label { flex: 0 0 5rem; color: var(--teal); font-size: .95rem; }
   select { display: block; }
@@ -83,6 +90,7 @@ const number = group + '(' + 'abc'[index] + ')';
     :global([data-paper-mode="key"]) .part { margin-block: 3mm; }
     :global([data-paper-mode="key"]) h3 { margin-block: 2mm; line-height: 1.2; }
     .solution, .solution p, .solution li p, .solution h4 { font-size: 10pt; }
+    .step + .step, ol + .step { margin-top: 1mm; }
     .solution h4 { margin-block: 1.2mm; }
     .solution li strong { margin-right: 2mm; }
     .solution li p { display: inline; }

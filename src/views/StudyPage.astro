@@ -2,10 +2,12 @@
 import { courseLink, courseText, unitLessons, unitName } from '../lib/dse';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
+import PaperSet from '../components/PaperSet.astro';
+import PaperList from '../components/PaperList.astro';
 import EvidenceSet from '../components/EvidenceSet.astro';
 import WrittenPart from '../components/WrittenPart.astro';
 import { curriculum, lessonLabel, topicPath, uiText } from '../lib/data';
-import { enquiries, senior, synthesis, stages, frameworks, furtherReading, studyHref, studyText } from '../lib/studies';
+import { fullPapers, enquiries, senior, synthesis, stages, frameworks, furtherReading, studyHref, studyText } from '../lib/studies';
 import { localeHref } from '../lib/i18n';
 import type { Locale } from '../lib/types';
 
@@ -20,11 +22,12 @@ const paper = view === 'paper';
 const stage = stages.find((s) => s === view);
 const units = senior.filter((s) => s.grade === stage);
 const byTopic = new Map(curriculum.periods.flatMap((period) => period.topics.map((item) => [item.id, period] as const)));
-const study = enquiries.find((s) => s.topic === topic);
-const selected = paper ? ['sui-grand-canal', 'late-qing-reforms'].map((id) => enquiries.find((s) => s.topic === id)!) : study ? [study] : [];
-const more = topic && furtherReading(locale, topic);
-const title = study?.title[locale] ?? (stage ? t(stage) + ' · ' + t(`${stage}title`) : paper ? t('paperTitle') : t('allSets'));
-const intro = stage ? t(`${stage}intro`) : paper ? t('paperIntro') : study ? t('instructions') : t('juniorIntro');
+const study = view === 'question' && topic ? enquiries.find((s) => s.topic === topic) : undefined;
+const exam = paper && topic ? fullPapers.find((p) => p.id === topic) : undefined;
+const selected = paper && !exam ? ['sui-grand-canal', 'late-qing-reforms'].map((id) => enquiries.find((s) => s.topic === id)!) : study ? [study] : [];
+const more = study && topic && furtherReading(locale, topic);
+const title = exam?.title[locale] ?? study?.title[locale] ?? (stage ? t(stage) + ' · ' + t(`${stage}title`) : paper ? t('paperTitle') : t('allSets'));
+const intro = exam ? exam.sets.map((set) => set.title[locale]).join(' · ') : stage ? t(`${stage}intro`) : paper ? t('paperIntro') : study ? t('instructions') : t('juniorIntro');
 const question = (id: string) => link('question/' + id);
 const lesson = (id: string) => localeHref(locale, topicPath(byTopic.get(id)!.id, id), base);
 const heading = (id: string) => lessonLabel(id, locale);
@@ -48,6 +51,7 @@ const first = study && byTopic.get(study.topic)!;
         <nav class="route-nav no-print" aria-label={t('allSets')}>
           {catalogue && curriculum.grades.map((g) => <a href={'#group-' + g.id}>{uiText(g.id, locale)} ↓</a>)}
           {stages.map((s) => <a href={link(s)} aria-current={s === stage ? 'page' : undefined}>{t(s)}</a>)}
+          <a href="#papers">{t('paperLink')} ↓</a>
           <a href={link('exams')}>{d('practice')} ↗</a>
         </nav>
       )}
@@ -135,16 +139,25 @@ const first = study && byTopic.get(study.topic)!;
         <button type="button" data-print-paper="blank">{t('worksheet')}</button>
         <button type="button" class="secondary" data-print-paper="key">{t('answers')}</button>
       </div>
-      <p class="guidance">{t('guidance')}</p>
+      {exam && <p class="directions">{t('paperGuide')}</p>}
+      <p class="guidance">{t(exam ? 'splitMark' : 'guidance')}</p>
       {paper && <nav class="text-links no-print">
         <a href="#set-1">{t('setOne')} ↓</a>
         <a href="#set-2">{t('setTwo')} ↓</a>
         <a href="#compare">{t('compare')} ↓</a>
+        <a href={link('exams') + '#papers'}>{t('paperOther')} →</a>
       </nav>}
+      {exam?.sets.map((set, i) => <PaperSet {locale} {set} number={i+1} />)}
       {selected.map((item, i) => <EvidenceSet {locale} study={item} number={i + 1} {paper} />)}
       {paper && <section id="compare">
         <h2>{t('compare')} · 16 {t('mark')}</h2>
-        {synthesis.map((part, index) => <WrittenPart {locale} {part} {index} group={3} cross />)}
+        {exam && <nav class="text-links no-print">
+          <a href="#set-1">↑ A–D · {exam.sets[0].title[locale]}</a>
+          <a href="#set-2">↑ E–H · {exam.sets[1].title[locale]}</a>
+        </nav>}
+        {(exam?.comparison ?? synthesis).map((part, index) =>
+          <WrittenPart {locale} {part} {index} group={3} cross paired={!!exam}
+            alternative={index === 1 ? exam?.alternative[locale] : undefined} />)}
       </section>}
       <footer class="marks-line no-print">
         <a href="#content">{uiText('toTop', locale)} ↑</a>
@@ -159,13 +172,7 @@ const first = study && byTopic.get(study.topic)!;
       <p class="note">{t('practice')}</p>
     </div>}
 
-    {(stage || catalogue) && (
-      <div class="full-paper">
-        <p class="kicker">{t('seniorPaper')} · 40 {t('mark')} · 55 {t('minutes')}</p>
-        <h2>{t('paperTitle')}</h2>
-        <a class="button" href={link('paper')}>{t('openPaper')} →</a>
-      </div>
-    )}
+    {(stage || catalogue) && <PaperList {locale} />}
     {!study && <footer class="refs">
       <p>{t('alignment')}</p>
       <a href={frameworks.guide}>{t('guide')} ↗</a>
@@ -214,7 +221,7 @@ const first = study && byTopic.get(study.topic)!;
   .route-nav, .next, .marks-line { justify-content: space-between; }
   .route-nav { border-block: 1px solid var(--line); padding-block: .7rem; font-weight: 650; }
   .route-nav [aria-current] { color: var(--brick); text-decoration-thickness: .22rem; }
-  .senior-box, .unit, .full-paper { padding: clamp(1rem,3vw,2rem); margin-block: 2rem; }
+  .senior-box, .unit { padding: clamp(1rem,3vw,2rem); margin-block: 2rem; }
   .senior-box { background: var(--teal); color: var(--sheet); }
   .senior-box h2 { color: inherit; margin: 0; }
   .stage-grid, .case-list { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .85rem; }
@@ -228,8 +235,8 @@ const first = study && byTopic.get(study.topic)!;
   .case-list a:hover strong, .stage-grid a:hover span { text-decoration: underline; }
   .ordinal { font: italic 1.2rem var(--serif); color: var(--brick); }
   .case-list small { display: block; color: var(--muted); margin-bottom: .25rem; }
-  .unit, .full-paper { border: 1px solid var(--line); border-top: .23rem solid var(--brick); background: var(--sheet); }
-  .unit h2, .full-paper h2 { margin-top: .5rem; }
+  .unit { border: 1px solid var(--line); border-top: .23rem solid var(--brick); background: var(--sheet); }
+  .unit h2 { margin-top: .5rem; }
   .unit p { max-width: 74ch; }
   .focus { color: var(--teal); font-weight: bold; font-size: 1.2rem; }
   aside { padding: 1rem; background: #e4eeeb; border-left: .24rem solid var(--teal); }
@@ -262,6 +269,7 @@ const first = study && byTopic.get(study.topic)!;
     .route-nav a:last-child { grid-column: 1/-1; }
   }
   @media print {
+    .directions { font-size: 10pt; margin: 2mm 0; }
     .study header, .study h1, .study .lede, .marks-line { margin-block: 1mm; }
     .study h1 { font-size: 17pt; }
     .marks-line, .study .lede, .guidance, .refs { background: none; padding: 0; color: black; font-size: 10pt; }
@@ -274,6 +282,6 @@ const first = study && byTopic.get(study.topic)!;
     :global(html:not([data-paper-mode="key"])) .guidance { display: none; }
     :global(.crumbs) { display: none; }
     .unit:first-of-type { break-before: auto; }
-    .full-paper, .next, .text-links { display: none; }
+    .next, .text-links { display: none; }
   }
 </style>

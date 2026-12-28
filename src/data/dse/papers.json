@@ -1,0 +1,2276 @@
+[
+  {
+    "id": "authority",
+    "title": {
+      "zh-HK": "王權、主權與地方效忠",
+      "zh-CN": "王权、主权与地方效忠",
+      "en": "Royal command, sovereignty and local allegiance"
+    },
+    "sets": [
+      {
+        "title": {
+          "zh-HK": "西周分封",
+          "zh-CN": "西周分封",
+          "en": "Western Zhou settlement"
+        },
+        "map": "focus-western-zhou-feudal",
+        "picture": "a1",
+        "caption": {
+          "zh-HK": "史牆盤銘文拓本。銘文先述周王，後述作器者家族。",
+          "zh-CN": "史墙盘铭文拓本。铭文先述周王，后述作器者家族。",
+          "en": "Rubbing of the Shi Qiang basin. The inscription recounts Zhou kings and then the maker’s family."
+        },
+        "documents": [
+          {
+            "original": "若保赤子，惟民其康乂。",
+            "citation": {
+              "zh-HK": "《尚書·康誥》傳世本，告誡康叔",
+              "zh-CN": "《尚书·康诰》传世本，告诫康叔",
+              "en": "Book of Documents, received text of the charge to Kang Shu"
+            },
+            "reading": {
+              "zh-HK": "像保護嬰兒般照顧百姓，人民才得安定。",
+              "zh-CN": "像保护婴儿般照顾百姓，人民才得安定。",
+              "en": "Care for the people like infants so that they may live in peace."
+            },
+            "url": "https://zh.wikisource.org/wiki/尚書/康誥",
+            "lang": "zh-Hant"
+          },
+          {
+            "original": "王親命之，纘戎祖考，無廢朕命，夙夜匪解，虔共爾位。",
+            "citation": {
+              "zh-HK": "《詩經·韓奕》，周王對韓侯的訓示",
+              "zh-CN": "《诗经·韩奕》，周王对韩侯的训示",
+              "en": "Book of Songs, Han Yi, the king addresses the lord of Han"
+            },
+            "reading": {
+              "zh-HK": "王親命韓侯繼承祖業，不可違令，日夜勤於職守。",
+              "zh-CN": "王亲命韩侯继承祖业，不可违令，日夜勤于职守。",
+              "en": "The king orders the lord of Han to continue ancestral service, obey royal commands and attend to duty day and night."
+            },
+            "url": "https://zh.wikisource.org/wiki/詩經/韓奕",
+            "lang": "zh-Hant"
+          }
+        ],
+        "parts": [
+          {
+            "prompt": {
+              "zh-HK": "據 A、B，指出周王要維持遠方聯繫的一項困難，並解釋宗族記憶怎樣有助克服它。",
+              "zh-CN": "据 A、B，指出周王要维持远方联系的一项困难，并解释宗族记忆怎样有助克服它。",
+              "en": "Use A and B to identify a difficulty in keeping distant communities connected to the Zhou king and explain how family memory might help."
+            },
+            "points": [
+              {
+                "zh-HK": "琉璃河在鎬京東北甚遠，曲村也在王都以外。即使有洛邑居中，王仍很難日常親自督察各地貴族。",
+                "zh-CN": "琉璃河在镐京东北甚远，曲村也在王都以外。即使有洛邑居中，王仍很难日常亲自督察各地贵族。",
+                "en": "Liulihe lay far northeast of Haojing and Qucun also lay outside the royal centre. Even with Luoyi as a second base, daily royal supervision of dispersed nobles was difficult."
+              },
+              {
+                "zh-HK": "史牆盤把周王與家族事蹟刻在同一器物上。後人在祭祖時可把祖先的地位與周王聯繫起來，使效忠的理由能在王不在場時延續。",
+                "zh-CN": "史墙盘把周王与家族事迹刻在同一器物上。后人在祭祖时可把祖先的地位与周王联系起来，使效忠的理由能在王不在场时延续。",
+                "en": "The basin placed kings and family history on one durable object. Recalling ancestors at sacrifices could link family standing to the kings, giving descendants a reason to remain loyal in the king’s absence."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "封國位置／督察成本",
+                "zh-CN": "封国位置／督察成本",
+                "en": "Location of a regional centre / cost of supervision"
+              },
+              {
+                "zh-HK": "銘文結構／代際效忠",
+                "zh-CN": "铭文结构／代际效忠",
+                "en": "Structure of the inscription / inherited loyalty"
+              }
+            ]
+          },
+          {
+            "prompt": {
+              "zh-HK": "「周王只要求受封者服從自己。」參考 C、D 及所學，評估這句話，並指出一項不能由兩篇文字確定的事。",
+              "zh-CN": "「周王只要求受封者服从自己。」参考 C、D 及所学，评估这句话，并指出一项不能由两篇文字确定的事。",
+              "en": "“The king required only obedience to himself.” Assess this claim using C, D and your knowledge. Identify one matter the texts cannot settle."
+            },
+            "points": [
+              {
+                "zh-HK": "D 中王親自向韓侯發令，要求日夜盡職，可見上下之間有明確的命令關係。",
+                "zh-CN": "D 中王亲自向韩侯发令，要求日夜尽职，可见上下之间有明确的命令关系。",
+                "en": "In D the king commands the lord of Han personally and demands diligence day and night. The relationship clearly involved obedience."
+              },
+              {
+                "zh-HK": "但「纘戎祖考」還要韓侯承接先人之職。受封者須維持家族世代的服務，責任超出個人一時的聽命。",
+                "zh-CN": "但「缵戎祖考」还要韩侯承接先人之职。受封者须维持家族世代的服务，责任超出个人一时的听命。",
+                "en": "But ancestral service also bound him to continue a family office. Obligations extended beyond a single personal act of compliance."
+              },
+              {
+                "zh-HK": "C 把百姓比作嬰兒，要求受命者安民。周初要管治原有商人聚居的地區，若只會上報王命而不能緩和地方不滿，統治便難以維持。",
+                "zh-CN": "C 把百姓比作婴儿，要求受命者安民。周初要管治原有商人聚居的地区，若只会上报王命而不能缓和地方不满，统治便难以维持。",
+                "en": "C likens the people to infants in need of care. Early Zhou rulers had to govern communities of former Shang subjects. A lord who transmitted orders while alienating residents endangered that settlement."
+              },
+              {
+                "zh-HK": "所以服從只是其中一環。誥命提出要求，詩篇表揚理想，兩者都沒有讓當地居民發言。要知道安民是否奏效，還須考查地方糾紛或刑罰的記錄。",
+                "zh-CN": "所以服从只是其中一环。诰命提出要求，诗篇表扬理想，两者都没有让当地居民发言。要知道安民是否奏效，还须考查地方纠纷或刑罚的记录。",
+                "en": "Obedience was one element only. A charge prescribes and a poem praises. Neither gives residents a voice. Local disputes or records of punishments would help test whether the people actually enjoyed security."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "D 的命令／上下關係",
+                "zh-CN": "D 的命令／上下关系",
+                "en": "Command in D / hierarchy"
+              },
+              {
+                "zh-HK": "繼承祖業／持續責任",
+                "zh-CN": "继承祖业／持续责任",
+                "en": "Ancestral office / continuing duties"
+              },
+              {
+                "zh-HK": "C 的比喻／商民處境",
+                "zh-CN": "C 的比喻／商民处境",
+                "en": "Metaphor in C / former Shang communities"
+              },
+              {
+                "zh-HK": "文體限制／合適旁證",
+                "zh-CN": "文体限制／合适旁证",
+                "en": "Genre limits / suitable further evidence"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh-HK": "清帝退位與民國初建",
+          "zh-CN": "清帝退位与民国初建",
+          "en": "Abdication and the early Republic"
+        },
+        "map": "xinhai-early-republic",
+        "picture": "b4",
+        "caption": {
+          "zh-HK": "袁世凱就任臨時大總統後與官員合照，北京，1912年3月10日。",
+          "zh-CN": "袁世凯就任临时大总统后与官员合照，北京，1912年3月10日。",
+          "en": "Yuan Shikai with officials after his inauguration as provisional president in Beijing, 10 March 1912."
+        },
+        "documents": [
+          {
+            "original": "即由袁世凱以全權組織臨時共和政府，與民軍協商統一辦法。總期人民安堵，海宇乂安，仍合滿、漢、蒙、回、藏五族完全領土為一大中華民國。",
+            "citation": {
+              "zh-HK": "《清帝遜位詔書》諭旨之一，1912年2月",
+              "zh-CN": "《清帝逊位诏书》谕旨之一，1912年2月",
+              "en": "Qing abdication edict, first decree, February 1912"
+            },
+            "reading": {
+              "zh-HK": "由袁組織臨時共和政府，與革命軍商議統一，安定人民，維持領土完整。",
+              "zh-CN": "由袁组织临时共和政府，与革命军商议统一，安定人民，维持领土完整。",
+              "en": "Yuan is to form a provisional republican government and negotiate unity with the revolutionary forces to secure peace and territorial integrity."
+            },
+            "url": "https://zh.wikisource.org/wiki/清帝遜位詔書",
+            "lang": "zh-Hant"
+          },
+          {
+            "original": "中華民國之主權屬於國民全體。",
+            "citation": {
+              "zh-HK": "《中華民國臨時約法》第二條，1912年3月",
+              "zh-CN": "《中华民国临时约法》第二条，1912年3月",
+              "en": "Provisional Constitution, Article 2, March 1912"
+            },
+            "reading": {
+              "zh-HK": "主權屬於全體國民。",
+              "zh-CN": "主权属于全体国民。",
+              "en": "Sovereignty belongs to the entire citizenry."
+            },
+            "url": "https://zh.wikisource.org/wiki/中華民國臨時約法",
+            "lang": "zh-Hant"
+          }
+        ],
+        "parts": [
+          {
+            "prompt": {
+              "zh-HK": "據 E、F 解釋北京就職照能補充地圖的甚麼資料，又有甚麼不能確定？",
+              "zh-CN": "据 E、F 解释北京就职照能补充地图的什么资料，又有什么不能确定？",
+              "en": "What does the Beijing inauguration photograph add to E? Use F to explain a remaining uncertainty."
+            },
+            "points": [
+              {
+                "zh-HK": "武昌、南京都遠在北京以南。武昌起義後，南京成立臨時政府，北京仍是清廷所在，政權交接須跨越兩個中心。",
+                "zh-CN": "武昌、南京都远在北京以南。武昌起义后，南京成立临时政府，北京仍是清廷所在，政权交接须跨越两个中心。",
+                "en": "Wuchang and Nanjing lie well south of Beijing. After the uprising, the provisional government in Nanjing and the Qing court in Beijing formed distinct centres that a transfer had to bridge."
+              },
+              {
+                "zh-HK": "F 把袁與官員置於北京的正式場合，顯示總統職位由南方轉到北方的公開結果。合影不會顯示南京方面接受的條件，更不能證明全國一致贊成。",
+                "zh-CN": "F 把袁与官员置于北京的正式场合，显示总统职位由南方转到北方的公开结果。合影不会显示南京方面接受的条件，更不能证明全国一致赞成。",
+                "en": "F shows Yuan formally surrounded by officials in Beijing, the visible outcome of a shift in presidential office northwards. A posed photograph cannot disclose Nanjing’s terms or establish unanimous support."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "南北兩中心／交接難題",
+                "zh-CN": "南北两中心／交接难题",
+                "en": "Two centres / transfer problem"
+              },
+              {
+                "zh-HK": "合影地點或安排／代表性限制",
+                "zh-CN": "合影地点或安排／代表性限制",
+                "en": "Setting or arrangement / limits of representation"
+              }
+            ]
+          },
+          {
+            "prompt": {
+              "zh-HK": "G 把全權交袁，H 卻把主權交給國民。兩者是否互相排斥？用 F 及一項所學史實判斷。",
+              "zh-CN": "G 把全权交袁，H 却把主权交给国民。两者是否互相排斥？用 F 及一项所学史实判断。",
+              "en": "G gives Yuan full powers while H vests sovereignty in the people. Are the two incompatible? Use F and a contextual fact to decide."
+            },
+            "points": [
+              {
+                "zh-HK": "G 要袁組織政府，還須與民軍協商。這是為結束南北對峙而授予的辦事權力，詔書仍以舊朝名義發言。",
+                "zh-CN": "G 要袁组织政府，还须与民军协商。这是为结束南北对峙而授予的办事权力，诏书仍以旧朝名义发言。",
+                "en": "G charges Yuan with forming a government and negotiating with the revolutionary forces. This is a mandate to end division, issued in the name of the outgoing dynasty."
+              },
+              {
+                "zh-HK": "H 所說的是權力最終屬於誰。由全體國民擁有主權，仍可由指定的人在特定期間主持政府。",
+                "zh-CN": "H 所说的是权力最终属于谁。由全体国民拥有主权，仍可由指定的人在特定期间主持政府。",
+                "en": "H addresses the ultimate holder of authority. Popular sovereignty allows an appointed or elected person to direct government for a defined term."
+              },
+              {
+                "zh-HK": "清帝退位後，南京臨時參議院選袁為臨時大總統，說明袁的職位還有共和機構的授權來源。",
+                "zh-CN": "清帝退位后，南京临时参议院选袁为临时大总统，说明袁的职位还有共和机构的授权来源。",
+                "en": "After abdication the provisional Senate in Nanjing elected Yuan provisional president. His office thus acquired authorisation from a republican institution too."
+              },
+              {
+                "zh-HK": "F 反映袁居中心，卻無法告訴我們他是否接受議會監督。兩文在權力來源上有張力，但組閣權與主權分屬不同層次，並非必然排斥。",
+                "zh-CN": "F 反映袁居中心，却无法告诉我们他是否接受议会监督。两文在权力来源上有张力，但组阁权与主权分属不同层次，并非必然排斥。",
+                "en": "Yuan’s prominence in F tells us little about legislative scrutiny. There is tension between the sources of authority, but forming a cabinet and possessing sovereignty are distinct powers and can coexist."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "G 的任務／發令者",
+                "zh-CN": "G 的任务／发令者",
+                "en": "Mandate in G / issuing authority"
+              },
+              {
+                "zh-HK": "H 的主權／代理關係",
+                "zh-CN": "H 的主权／代理关系",
+                "en": "Sovereignty in H / delegated action"
+              },
+              {
+                "zh-HK": "參議院或相關史實／授權意義",
+                "zh-CN": "参议院或相关史实／授权意义",
+                "en": "Senate or equivalent fact / authorisation"
+              },
+              {
+                "zh-HK": "F 的限制／調和兩文",
+                "zh-CN": "F 的限制／调和两文",
+                "en": "Limits of F / reconciliation"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "comparison": [
+      {
+        "prompt": {
+          "zh-HK": "比較 B 和 F 各如何使權威顯得正當。指出一項共同手法及一項重要差異。",
+          "zh-CN": "比较 B 和 F 各如何使权威显得正当。指出一项共同手法及一项重要差异。",
+          "en": "Compare how B and F make authority appear legitimate. Explain a shared technique and a significant difference."
+        },
+        "points": [
+          {
+            "zh-HK": "兩者都選擇把重要人物放在群體關係之中，使觀看者把地位看作得到他人承認。",
+            "zh-CN": "两者都选择把重要人物放在群体关系之中，使观看者把地位看作得到他人承认。",
+            "en": "Both place prominent people within a group, inviting viewers to see status as recognised by others."
+          },
+          {
+            "zh-HK": "B 以先王與先祖的時間次序強調服務久遠，後人可從過去取得身分。",
+            "zh-CN": "B 以先王与先祖的时间次序强调服务久远，后人可从过去取得身分。",
+            "en": "B uses a sequence of kings and ancestors to give service a long pedigree. Descendants could locate their standing in that past."
+          },
+          {
+            "zh-HK": "F 則把同時在場的官員集中於袁身旁，以當下的公開秩序表現交接。世代延續和當下認可是兩種不同的說服方式。",
+            "zh-CN": "F 则把同时在场的官员集中于袁身旁，以当下的公开秩序表现交接。世代延续和当下认可是两种不同的说服方式。",
+            "en": "F assembles contemporary officials around Yuan to display an orderly transfer in the present. Continuity over generations and recognition at a public moment persuade in different ways."
+          }
+        ],
+        "criteria": [
+          {
+            "zh-HK": "共同手法／正當性效果",
+            "zh-CN": "共同手法／正当性效果",
+            "en": "Shared technique / effect on legitimacy"
+          },
+          {
+            "zh-HK": "B 的時間安排／祖先權威",
+            "zh-CN": "B 的时间安排／祖先权威",
+            "en": "Time in B / ancestral authority"
+          },
+          {
+            "zh-HK": "F 的群體安排／直接對比",
+            "zh-CN": "F 的群体安排／直接对比",
+            "en": "Grouping in F / explicit contrast"
+          }
+        ]
+      },
+      {
+        "prompt": {
+          "zh-HK": "「兩個時期維持統一，地方合作都比中央命令更重要。」兩組各引至少兩項資料，加入所學史實，以同一準則衡量。",
+          "zh-CN": "「两个时期维持统一，地方合作都比中央命令更重要。」两组各引至少两项资料，加入所学史实，以同一准则衡量。",
+          "en": "“In both periods local cooperation mattered more to unity than central orders.” Use at least two sources per set and contextual knowledge. Apply a common test."
+        },
+        "points": [
+          {
+            "zh-HK": "我以中央一時不能親自干預時，各地能否仍按共同安排辦事為準。按這個準則，我大致同意。",
+            "zh-CN": "我以中央一时不能亲自干预时，各地能否仍按共同安排办事为准。按这个准则，我大致同意。",
+            "en": "My test is whether regions continue to follow a common arrangement when the centre cannot intervene personally. On that test I largely agree."
+          },
+          {
+            "zh-HK": "西周 A 的距離使 D 的命令須由受封家族代行，C 要求安民也有實際理由。統治者若不能取得原居民合作，封地便可能變成反抗據點。",
+            "zh-CN": "西周 A 的距离使 D 的命令须由受封家族代行，C 要求安民也有实际理由。统治者若不能取得原居民合作，封地便可能变成反抗据点。",
+            "en": "Distance in A made the Zhou commands in D dependent on enfeoffed families. C’s concern for residents was practical. Without cooperation a settlement could become a base for resistance."
+          },
+          {
+            "zh-HK": "不過三監之亂後周公東征顯示，軍事干預有時是恢復秩序的前提。合作更能解釋平日的維持，不能取代危機中的強制。",
+            "zh-CN": "不过三监之乱后周公东征显示，军事干预有时是恢复秩序的前提。合作更能解释平日的维持，不能取代危机中的强制。",
+            "en": "Yet the Duke of Zhou’s eastern campaign against the Three Guards shows that coercion could be necessary to restore order. Cooperation explains routine maintenance better than emergency recovery."
+          },
+          {
+            "zh-HK": "民初 E 的南北分隔使 G 必須提及協商。南京方面同意改選袁，才使北京的就職儀式具有跨區意義。H 的原則本身不能使各省軍隊服從。",
+            "zh-CN": "民初 E 的南北分隔使 G 必须提及协商。南京方面同意改选袁，才使北京的就职仪式具有跨区意义。H 的原则本身不能使各省军队服从。",
+            "en": "In the Republic the separation in E made negotiation explicit in G. Nanjing’s acceptance of Yuan’s election gave his Beijing inauguration significance beyond the north. H alone could not command provincial armies."
+          },
+          {
+            "zh-HK": "袁死後軍閥分據，反映一次交接沒有產生穩定的地方合作。兩例都說明命令可宣布秩序，持久統一卻須有人願意執行，尤其在中央軍力不足之時。",
+            "zh-CN": "袁死后军阀分据，反映一次交接没有产生稳定的地方合作。两例都说明命令可宣布秩序，持久统一却须有人愿意执行，尤其在中央军力不足之时。",
+            "en": "Warlord fragmentation after Yuan’s death shows that one transfer secured no lasting cooperation. In both cases commands announced an order, but unity depended on willing implementation, particularly where central military reach was weak."
+          }
+        ],
+        "criteria": [
+          {
+            "zh-HK": "判斷／共同準則",
+            "zh-CN": "判断／共同准则",
+            "en": "Position / common test"
+          },
+          {
+            "zh-HK": "西周兩證／執行機制",
+            "zh-CN": "西周两证／执行机制",
+            "en": "Two Zhou details / implementation"
+          },
+          {
+            "zh-HK": "周初反例／限定範圍",
+            "zh-CN": "周初反例／限定范围",
+            "en": "Zhou counterexample / qualification"
+          },
+          {
+            "zh-HK": "民初兩證／協商作用",
+            "zh-CN": "民初两证／协商作用",
+            "en": "Two republican details / negotiation"
+          },
+          {
+            "zh-HK": "後續史實／比較結論",
+            "zh-CN": "后续史实／比较结论",
+            "en": "Later event / comparative conclusion"
+          }
+        ]
+      }
+    ],
+    "alternative": {
+      "zh-HK": "亦可從平亂或軍權出發，論證中央強制力較關鍵，但須解釋何以兩種政權都爭取地方承認。",
+      "zh-CN": "亦可从平乱或军权出发，论证中央强制力较关键，但须解释何以两种政权都争取地方承认。",
+      "en": "A case for central coercion can earn full credit if it also explains why both regimes sought regional recognition."
+    }
+  },
+  {
+    "id": "provisions",
+    "title": {
+      "zh-HK": "從田地到前線和工廠",
+      "zh-CN": "从田地到前线和工厂",
+      "en": "From fields to frontiers and factories"
+    },
+    "sets": [
+      {
+        "title": {
+          "zh-HK": "西漢的糧食與邊防",
+          "zh-CN": "西汉的粮食与边防",
+          "en": "Food and frontier defence under Western Han"
+        },
+        "map": "detail-han-politics-exchange",
+        "picture": "c12",
+        "caption": {
+          "zh-HK": "敦煌與玉門關之間的漢代糧倉遺址。",
+          "zh-CN": "敦煌与玉门关之间的汉代粮仓遗址。",
+          "en": "Han granary remains between Dunhuang and the Jade Gate."
+        },
+        "documents": [
+          {
+            "original": "今募天下入粟縣官，得以拜爵，得以除罪。如此，富人有爵，農民有錢，粟有所渫。",
+            "citation": {
+              "zh-HK": "晁錯《論貴粟疏》，漢文帝時",
+              "zh-CN": "晁错《论贵粟疏》，汉文帝时",
+              "en": "Chao Cuo, memorial on valuing grain, reign of Emperor Wen"
+            },
+            "reading": {
+              "zh-HK": "建議交糧給政府可得爵位或免罪。富人可獲爵，農民能賣糧得錢。",
+              "zh-CN": "建议交粮给政府可得爵位或免罪。富人可获爵，农民能卖粮得钱。",
+              "en": "Chao proposes rank or remission of penalties for delivering grain. Wealthy buyers could gain rank and farmers sell their grain."
+            },
+            "url": "https://zh.wikisource.org/wiki/論貴粟疏",
+            "lang": "zh-Hant"
+          },
+          {
+            "original": "中國繕道餽糧，遠者三千，近者千餘里，皆仰給大農。",
+            "citation": {
+              "zh-HK": "司馬遷《史記·平準書》，記武帝時邊費",
+              "zh-CN": "司马迁《史记·平准书》，记武帝时边费",
+              "en": "Sima Qian, Shiji 30, frontier costs under Emperor Wu"
+            },
+            "reading": {
+              "zh-HK": "內地修路輸糧，運程遠達三千里，近的也逾千里，費用倚靠中央財政。",
+              "zh-CN": "内地修路输粮，运程远达三千里，近的也逾千里，费用倚靠中央财政。",
+              "en": "Roads and provisions from the interior depended on central funds. Distances reached 3,000 li and even shorter journeys exceeded 1,000 li."
+            },
+            "url": "https://zh.wikisource.org/wiki/史記/卷030",
+            "lang": "zh-Hant"
+          }
+        ],
+        "parts": [
+          {
+            "prompt": {
+              "zh-HK": "結合 A、B，為何漢廷還要在敦煌以西儲糧？說明遺址對這項推論的限制。",
+              "zh-CN": "结合 A、B，为何汉廷还要在敦煌以西储粮？说明遗址对这项推论的限制。",
+              "en": "Using A and B, why store grain west of Dunhuang? Explain a limit of the ruins as evidence."
+            },
+            "points": [
+              {
+                "zh-HK": "河西四郡沿祁連山以北伸向西北。若敦煌以西的駐軍每次都從武威取糧，沿途延誤便會迅速威脅前線。",
+                "zh-CN": "河西四郡沿祁连山以北伸向西北。若敦煌以西的驻军每次都从武威取粮，沿途延误便会迅速威胁前线。",
+                "en": "The four commanderies extend northwest along the northern side of the Qilian Mountains. If troops beyond Dunhuang drew every ration from Wuwei, any delay would threaten them."
+              },
+              {
+                "zh-HK": "遺址仍見成段土牆，符合在關口附近集中儲糧、分批補給的需要。但牆身保存不等於當年倉中常滿，還須庫存記錄。",
+                "zh-CN": "遗址仍见成段土墙，符合在关口附近集中储粮、分批补给的需要。但墙身保存不等于当年仓中常满，还须库存记录。",
+                "en": "Surviving stretches of earthen wall fit the need to store grain near the pass for staged distribution. Standing walls cannot establish full stores. Inventories would help."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "四郡排列／長途風險",
+                "zh-CN": "四郡排列／长途风险",
+                "en": "Line of commanderies / risk of delay"
+              },
+              {
+                "zh-HK": "遺址細節／庫存推論的界限",
+                "zh-CN": "遗址细节／库存推论的界限",
+                "en": "Physical detail / limits on inferring stocks"
+              }
+            ]
+          },
+          {
+            "prompt": {
+              "zh-HK": "有人以 D 證明 C 的建議失敗。參考時序、政策目的及 A，判斷這種用法是否合理。",
+              "zh-CN": "有人以 D 证明 C 的建议失败。参考时序、政策目的及 A，判断这种用法是否合理。",
+              "en": "A student uses D to prove that C’s proposal failed. Assess that use of evidence with reference to chronology, policy aims and A."
+            },
+            "points": [
+              {
+                "zh-HK": "文帝時晁錯希望富人為求爵位或免罪而購糧上交，讓農民取得現錢，政府也有實物可用。要衡量成效，應查實際交糧量和農民所得。",
+                "zh-CN": "文帝时晁错希望富人为求爵位或免罪而购粮上交，让农民取得现钱，政府也有实物可用。要衡量成效，应查实际交粮量和农民所得。",
+                "en": "Under Wen, Chao hoped wealthy people seeking rank or remission would buy grain for delivery. Farmers would obtain cash and the state supplies. Receipts and farm earnings would test these aims."
+              },
+              {
+                "zh-HK": "武帝時的記載顯示即使短程也要運千餘里，中央仍須負擔修路餽糧。這是運輸成本的證據，並沒有列出收糧數字。",
+                "zh-CN": "武帝时的记载显示即使短程也要运千余里，中央仍须负担修路餽粮。这是运输成本的证据，并没有列出收粮数字。",
+                "en": "Under Wu even shorter journeys exceeded a thousand li. The treasury paid for roads and provisions. These are transport costs, without totals of grain collected."
+              },
+              {
+                "zh-HK": "武帝經營河西，設郡駐兵使供應線延至敦煌。即使政府取得更多糧，新增運量和路程也足以增加開支。",
+                "zh-CN": "武帝经营河西，设郡驻兵使供应线延至敦煌。即使政府取得更多粮，新增运量和路程也足以增加开支。",
+                "en": "Wu’s establishment of garrisons in Hexi extended the line towards Dunhuang. Greater volume and distance could increase spending even if collections rose."
+              },
+              {
+                "zh-HK": "因此 D 可質疑單靠入粟能否解決整個補給問題。兩文相隔數十年，且 C 是奏議，連實行程度也不能由 D 確定，故不能據以宣告失敗。",
+                "zh-CN": "因此 D 可质疑单靠入粟能否解决整个补给问题。两文相隔数十年，且 C 是奏议，连实行程度也不能由 D 确定，故不能据以宣告失败。",
+                "en": "D challenges the adequacy of grain incentives alone for provisioning. Decades separate the texts and C is a proposal. D cannot even establish how fully it was implemented, much less prove failure."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "晁錯的誘因／預期受益者",
+                "zh-CN": "晁错的诱因／预期受益者",
+                "en": "Chao’s incentive / intended beneficiaries"
+              },
+              {
+                "zh-HK": "D 的里數／成本與收糧之別",
+                "zh-CN": "D 的里数／成本与收粮之别",
+                "en": "Distances in D / costs versus receipts"
+              },
+              {
+                "zh-HK": "武帝拓邊／需求改變",
+                "zh-CN": "武帝拓边／需求改变",
+                "en": "Wu’s expansion / changing demand"
+              },
+              {
+                "zh-HK": "奏議性質／有條件結論",
+                "zh-CN": "奏议性质／有条件结论",
+                "en": "Proposal status / qualified verdict"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh-HK": "1950年代的農業與工業化",
+          "zh-CN": "1950年代的农业与工业化",
+          "en": "Farming and industrialisation in the 1950s"
+        },
+        "map": "steel",
+        "picture": "b9",
+        "caption": {
+          "zh-HK": "大躍進時期的土高爐。照片未標出廠址。",
+          "zh-CN": "大跃进时期的土高炉。照片未标出厂址。",
+          "en": "Backyard furnaces during the Great Leap Forward. Their location is unspecified."
+        },
+        "documents": [
+          {
+            "original": "廢除地主階級封建剝削的土地所有制，實行農民的土地所有制，藉以解放農村生產力，發展農業生產，為新中國的工業化開辟道路。",
+            "citation": {
+              "zh-HK": "《土地改革法》第一條，1950年",
+              "zh-CN": "《土地改革法》第一条，1950年",
+              "en": "Land Reform Law, Article 1, 1950"
+            },
+            "reading": {
+              "zh-HK": "以農民土地所有制取代地主所有制，發展農業，為工業化創造條件。",
+              "zh-CN": "以农民土地所有制取代地主所有制，发展农业，为工业化创造条件。",
+              "en": "Replace landlord ownership with peasant ownership to develop agriculture and prepare for industrialisation."
+            },
+            "url": "https://zh.wikisource.org/wiki/中華人民共和國土地改革法",
+            "lang": "zh-Hant"
+          },
+          {
+            "original": "國家指導和幫助個體農民增加生產，並且鼓勵他們根據自願的原則組織生產合作、供銷合作和信用合作。",
+            "citation": {
+              "zh-HK": "《中華人民共和國憲法》第八條，1954年",
+              "zh-CN": "《中华人民共和国宪法》第八条，1954年",
+              "en": "Constitution of the People’s Republic of China, Article 8, 1954"
+            },
+            "reading": {
+              "zh-HK": "協助個體農民增產，鼓勵自願組織各類合作。",
+              "zh-CN": "协助个体农民增产，鼓励自愿组织各类合作。",
+              "en": "Help individual farmers increase output and encourage voluntary cooperation in production, marketing and credit."
+            },
+            "url": "https://zh.wikisource.org/wiki/中華人民共和國憲法_(1954年)",
+            "lang": "zh-Hant"
+          }
+        ],
+        "parts": [
+          {
+            "prompt": {
+              "zh-HK": "若大冶的礦運中斷一月，E、F 所示兩類生產會否受到相同影響？",
+              "zh-CN": "若大冶的矿运中断一月，E、F 所示两类生产会否受到相同影响？",
+              "en": "If shipments from Daye stopped for a month, would both types of production in E and F be affected alike?"
+            },
+            "points": [
+              {
+                "zh-HK": "大冶在青山東南，若武鋼依賴這條供料線，一次中斷便可能使集中在廠內的多座設備同時缺料。",
+                "zh-CN": "大冶在青山东南，若武钢依赖这条供料线，一次中断便可能使集中在厂内的多座设备同时缺料。",
+                "en": "Daye lies southeast of Qingshan. If Wuhan Iron and Steel relied on this link, one interruption could starve several installations at the complex at once."
+              },
+              {
+                "zh-HK": "F 顯示露天排列的多座小爐，可能分別就近取料。但相片沒有廠址或礦源，不能假定它們都靠大冶，也不能肯定完全不受影響。",
+                "zh-CN": "F 显示露天排列的多座小炉，可能分别就近取料。但相片没有厂址或矿源，不能假定它们都靠大冶，也不能肯定完全不受影响。",
+                "en": "F shows small furnaces in the open that might draw on local supplies. Without locations or input records one can neither assign them all to Daye nor assume complete immunity."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "礦廠位置／集中風險",
+                "zh-CN": "矿厂位置／集中风险",
+                "en": "Mine and plant / concentrated risk"
+              },
+              {
+                "zh-HK": "爐群特徵／來源不明",
+                "zh-CN": "炉群特征／来源不明",
+                "en": "Furnace layout / unknown supply origins"
+              }
+            ]
+          },
+          {
+            "prompt": {
+              "zh-HK": "參考 G、H 及所學，解釋為何不能把 F 視作1950年土地改革的必然結果。",
+              "zh-CN": "参考 G、H 及所学，解释为何不能把 F 视作1950年土地改革的必然结果。",
+              "en": "Use G, H and contextual knowledge to explain why F was not an inevitable result of the 1950 land reform."
+            },
+            "points": [
+              {
+                "zh-HK": "G 的確把工業化列為遠景，然而途徑是農民取得土地後增加農產，並沒有指定農戶煉鋼。",
+                "zh-CN": "G 的确把工业化列为远景，然而途径是农民取得土地后增加农产，并没有指定农户炼钢。",
+                "en": "G anticipates industrialisation, but through higher farm output after land transfer. It never directs households to smelt steel."
+              },
+              {
+                "zh-HK": "H 仍提到個體農民，提倡自願合作。供銷合作可降低農民購買工具的成本，完全可以在不設土爐的情況下推進。",
+                "zh-CN": "H 仍提到个体农民，提倡自愿合作。供销合作可降低农民购买工具的成本，完全可以在不设土炉的情况下推进。",
+                "en": "H still addresses individual farmers and voluntary cooperation. Joint purchasing could lower tool costs without a single furnace."
+              },
+              {
+                "zh-HK": "1950年代中期農業合作化加快，1958年人民公社化又提高統一調動勞力的能力。這是土地改革後另一次組織轉變。",
+                "zh-CN": "1950年代中期农业合作化加快，1958年人民公社化又提高统一调动劳力的能力。这是土地改革后另一次组织转变。",
+                "en": "Cooperativisation accelerated in the mid-1950s. Communes in 1958 increased the ability to mobilise labour centrally, a further organisational change after redistribution."
+              },
+              {
+                "zh-HK": "大躍進追求短期鋼產量，才有把勞力調往 F 這類爐群的誘因。若佔去農忙時間，甚至可能削弱 G 所設想的農業基礎。",
+                "zh-CN": "大跃进追求短期钢产量，才有把劳力调往 F 这类炉群的诱因。若占去农忙时间，甚至可能削弱 G 所设想的农业基础。",
+                "en": "Great Leap steel targets then encouraged transfers to furnaces like F. Diverting labour during harvest could even undermine the agricultural base envisaged in G."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "G 的長期目標／實現途徑",
+                "zh-CN": "G 的长期目标／实现途径",
+                "en": "Long-term aim in G / mechanism"
+              },
+              {
+                "zh-HK": "H 的自願原則／非煉鋼例子",
+                "zh-CN": "H 的自愿原则／非炼钢例子",
+                "en": "Voluntarism in H / other form of cooperation"
+              },
+              {
+                "zh-HK": "中間政策／調動勞力",
+                "zh-CN": "中间政策／调动劳力",
+                "en": "Intervening reform / labour mobilisation"
+              },
+              {
+                "zh-HK": "鋼產量指標／農業代價",
+                "zh-CN": "钢产量指标／农业代价",
+                "en": "Output targets / cost to farming"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "comparison": [
+      {
+        "prompt": {
+          "zh-HK": "比較 C 和 H 如何爭取農村參與。為何兩者都未能證明農民樂意參加？",
+          "zh-CN": "比较 C 和 H 如何争取农村参与。为何两者都未能证明农民乐意参加？",
+          "en": "Compare how C and H seek rural participation. Why does neither establish willing participation by farmers?"
+        },
+        "points": [
+          {
+            "zh-HK": "兩者都要農村增產，也都嘗試令參與者看見好處，減少單靠徵發所遇的阻力。",
+            "zh-CN": "两者都要农村增产，也都尝试令参与者看见好处，减少单靠征发所遇的阻力。",
+            "en": "Both seek increased output by offering benefits that could reduce resistance to mobilisation."
+          },
+          {
+            "zh-HK": "C 讓富人用糧換取身分利益，農民間接受惠於買家增多。H 則希望農民自己透過生產和信用合作取得資源。",
+            "zh-CN": "C 让富人用粮换取身分利益，农民间接受惠于买家增多。H 则希望农民自己透过生产和信用合作取得资源。",
+            "en": "C offers status to wealthy suppliers and benefits farmers indirectly through demand. H encourages farmers themselves to pool production or obtain credit together."
+          },
+          {
+            "zh-HK": "一份奏議預測買賣雙方行為，一項憲法條文規定原則。兩者都沒有記載農戶是否可以拒絕，也沒有列出實收價格或借款條件。",
+            "zh-CN": "一份奏议预测买卖双方行为，一项宪法条文规定原则。两者都没有记载农户是否可以拒绝，也没有列出实收价格或借款条件。",
+            "en": "A memorial predicts transactions and a constitution states principles. Neither records whether households could decline, prices actually received or credit terms."
+          }
+        ],
+        "criteria": [
+          {
+            "zh-HK": "共同誘因／作用",
+            "zh-CN": "共同诱因／作用",
+            "en": "Common incentive / function"
+          },
+          {
+            "zh-HK": "受益途徑對比／雙方例證",
+            "zh-CN": "受益途径对比／双方例证",
+            "en": "Contrast of beneficiaries / detail from each"
+          },
+          {
+            "zh-HK": "文類限制／缺少農戶證據",
+            "zh-CN": "文类限制／缺少农户证据",
+            "en": "Genre limits / missing household evidence"
+          }
+        ]
+      },
+      {
+        "prompt": {
+          "zh-HK": "「只要能增加產量，國家便能達成經濟目標。」結合兩組資料及所學，分別用邊防供應和工業化檢驗這一說法。",
+          "zh-CN": "「只要能增加产量，国家便能达成经济目标。」结合两组资料及所学，分别用边防供应和工业化检验这一说法。",
+          "en": "“Increasing output suffices to meet state economic goals.” Test this against frontier supply and industrialisation using both sets and your own knowledge."
+        },
+        "points": [
+          {
+            "zh-HK": "我以能否在需要的時間和地點取得合用物資衡量。產量是必要條件，但兩個時期都有產量以外的瓶頸。",
+            "zh-CN": "我以能否在需要的时间和地点取得合用物资衡量。产量是必要条件，但两个时期都有产量以外的瓶颈。",
+            "en": "My test is whether usable supplies reach the right place at the right time. Higher output helped but left bottlenecks in both periods."
+          },
+          {
+            "zh-HK": "漢廷即使靠 C 的辦法多收穀物，仍有 D 所說的長途費用。B 的倉庫有助提早儲備，卻須先有道路、牲畜和管理人手。",
+            "zh-CN": "汉廷即使靠 C 的办法多收谷物，仍有 D 所说的长途费用。B 的仓库有助提早储备，却须先有道路、牲畜和管理人手。",
+            "en": "Even if C increased receipts, the distances in D remained. The store in B allowed advance stockpiling only with roads, animals and staff."
+          },
+          {
+            "zh-HK": "漢代在邊地屯田，讓部分糧食在使用地附近生產，能在全國總產量不變時減少運輸耗損，說明位置也影響成效。",
+            "zh-CN": "汉代在边地屯田，让部分粮食在使用地附近生产，能在全国总产量不变时减少运输耗损，说明位置也影响成效。",
+            "en": "Han frontier cultivation produced some food near consumers. Even with unchanged aggregate output, shorter journeys could reduce losses, making location consequential."
+          },
+          {
+            "zh-HK": "1950年代，E 的大型鋼廠須把礦石、運輸和設備配合。F 即使交出大量爐產物，若含雜質過多，仍不能直接作為機器用鋼。",
+            "zh-CN": "1950年代，E 的大型钢厂须把矿石、运输和设备配合。F 即使交出大量炉产物，若含杂质过多，仍不能直接作为机器用钢。",
+            "en": "In the 1950s E required ore, transport and equipment to work together. Large quantities of furnace product from F could still be unsuitable for machinery if impurities remained high."
+          },
+          {
+            "zh-HK": "漢代的難處是把已有的糧交到士卒手中，工業化則還要把原料變為合規格的產品。故應比較到營糧額或可用鋼材，不能只計原產量。",
+            "zh-CN": "汉代的难处是把已有的粮交到士卒手中，工业化则还要把原料变为合规格的产品。故应比较到营粮额或可用钢材，不能只计原产量。",
+            "en": "Han supply depended on grain reaching troops. Industrialisation additionally required processing to specification. Rations delivered and usable steel are stronger measures than gross production."
+          }
+        ],
+        "criteria": [
+          {
+            "zh-HK": "判準／立場",
+            "zh-CN": "判准／立场",
+            "en": "Test / position"
+          },
+          {
+            "zh-HK": "漢代兩證／運送瓶頸",
+            "zh-CN": "汉代两证／运送瓶颈",
+            "en": "Two Han details / delivery constraint"
+          },
+          {
+            "zh-HK": "屯田等史實／效率解釋",
+            "zh-CN": "屯田等史实／效率解释",
+            "en": "Frontier farming or equivalent / efficiency"
+          },
+          {
+            "zh-HK": "兩類鋼鐵生產／品質問題",
+            "zh-CN": "两类钢铁生产／品质问题",
+            "en": "Two production settings / quality constraint"
+          },
+          {
+            "zh-HK": "比較兩種目標／合理指標",
+            "zh-CN": "比较两种目标／合理指标",
+            "en": "Comparison of goals / appropriate measures"
+          }
+        ]
+      }
+    ],
+    "alternative": {
+      "zh-HK": "可主張物資極端短缺時增產最迫切，須解釋在哪些運輸及技術條件下增產才能達標。",
+      "zh-CN": "可主张物资极端短缺时增产最迫切，须解释在哪些运输及技术条件下增产才能达标。",
+      "en": "Credit priority for output during acute scarcity if the transport and technical conditions for success are explained."
+    }
+  },
+  {
+    "id": "reform",
+    "title": {
+      "zh-HK": "改官場，改風俗？",
+      "zh-CN": "改官场，改风俗？",
+      "en": "Can reforming office change society?"
+    },
+    "sets": [
+      {
+        "title": {
+          "zh-HK": "北魏孝文帝遷都",
+          "zh-CN": "北魏孝文帝迁都",
+          "en": "Xiaowen’s move to Luoyang"
+        },
+        "map": "north-politics-jiangnan",
+        "picture": "q-photo-wei-jin-culture",
+        "caption": {
+          "zh-HK": "平城附近的雲岡石窟現貌，開鑿始於北魏。",
+          "zh-CN": "平城附近的云冈石窟现貌，开凿始于北魏。",
+          "en": "Yungang near Pingcheng today. Carving began under Northern Wei."
+        },
+        "documents": [
+          {
+            "original": "詔不得以北俗之語言於朝廷，若有違者，免所居官。",
+            "citation": {
+              "zh-HK": "《魏書·高祖紀下》所載太和十九年詔令",
+              "zh-CN": "《魏书·高祖纪下》所载太和十九年诏令",
+              "en": "Edict of 495 recorded in the Wei shu, annals of Xiaowen"
+            },
+            "reading": {
+              "zh-HK": "在朝廷使用北方舊語者免官。",
+              "zh-CN": "在朝廷使用北方旧语者免官。",
+              "en": "Officials using the old northern speech at court would lose office."
+            },
+            "url": "https://zh.wikisource.org/wiki/魏書/卷7下",
+            "lang": "zh-Hant"
+          },
+          {
+            "original": "詔遷洛之民，死葬河南，不得還北。",
+            "citation": {
+              "zh-HK": "《魏書·高祖紀下》同年另一詔令",
+              "zh-CN": "《魏书·高祖纪下》同年另一诏令",
+              "en": "Another edict of 495 in the same annals"
+            },
+            "reading": {
+              "zh-HK": "遷居洛陽者身後須葬於河南，不准歸葬北方。",
+              "zh-CN": "迁居洛阳者身后须葬于河南，不准归葬北方。",
+              "en": "Those moved to Luoyang must be buried in Henan instead of returning north for burial."
+            },
+            "url": "https://zh.wikisource.org/wiki/魏書/卷7下",
+            "lang": "zh-Hant"
+          }
+        ],
+        "parts": [
+          {
+            "prompt": {
+              "zh-HK": "據 A 分辨兩次南移，再用 B 解釋為何不能把兩次南移當作同一現象。",
+              "zh-CN": "据 A 分辨两次南移，再用 B 解释为何不能把两次南移当作同一现象。",
+              "en": "Distinguish the two southward movements in A. Use B to explain why they should not be treated as one process."
+            },
+            "points": [
+              {
+                "zh-HK": "311年後，部分人口從洛陽一帶往建康所在的江南避亂。494年北魏由平城遷都洛陽。洛陽一次是出發地，一次是目的地，兩事相隔近兩世紀。",
+                "zh-CN": "311年后，部分人口从洛阳一带往建康所在的江南避乱。494年北魏由平城迁都洛阳。洛阳一次是出发地，一次是目的地，两事相隔近两世纪。",
+                "en": "After 311 some residents fled the Luoyang region towards Jiangnan, where Jiankang lay. In 494 Northern Wei moved its capital from Pingcheng to Luoyang. Luoyang changed from origin to destination almost two centuries later."
+              },
+              {
+                "zh-HK": "雲岡崖面有大量窟口，反映平城附近曾集中資源開鑿。北魏朝廷要把政治重心從已有大規模建設的地方移走，有別於居民因戰事南逃。",
+                "zh-CN": "云冈崖面有大量窟口，反映平城附近曾集中资源开凿。北魏朝廷要把政治重心从已有大规模建设的地方移走，有别于居民因战事南逃。",
+                "en": "Many openings carved into the Yungang cliff suggest substantial investment near Pingcheng. The court shifted its political centre away from an established base, a different process from civilian flight."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "時序與方向／洛陽角色",
+                "zh-CN": "时序与方向／洛阳角色",
+                "en": "Dates and directions / role of Luoyang"
+              },
+              {
+                "zh-HK": "窟口細節／決策與避亂之別",
+                "zh-CN": "窟口细节／决策与避乱之别",
+                "en": "Cave openings / deliberate move versus flight"
+              }
+            ]
+          },
+          {
+            "prompt": {
+              "zh-HK": "比較 C 和 D 的對象、強制手段及預期影響。哪一道命令更有可能使遷都持久？",
+              "zh-CN": "比较 C 和 D 的对象、强制手段及预期影响。哪一道命令更有可能使迁都持久？",
+              "en": "Compare the targets, enforcement and likely effects of C and D. Which order was more likely to make relocation last?"
+            },
+            "points": [
+              {
+                "zh-HK": "C 要官員在朝廷改變說話方式，並以免官相威脅。保住官職的需要會促使官員迅速適應新的政治環境。",
+                "zh-CN": "C 要官员在朝廷改变说话方式，并以免官相威胁。保住官职的需要会促使官员迅速适应新的政治环境。",
+                "en": "C targets officials speaking at court. Dismissal threatened their livelihoods and encouraged quick adaptation to the new political setting."
+              },
+              {
+                "zh-HK": "D 的對象是遷洛之民，涉及家屬處理身後事。禁止歸葬把家族墓地留在新居一帶，掃墓祭祖也有機會在當地延續。",
+                "zh-CN": "D 的对象是迁洛之民，涉及家属处理身后事。禁止归葬把家族墓地留在新居一带，扫墓祭祖也有机会在当地延续。",
+                "en": "D concerns migrants and the relatives arranging their burials. By preventing return burial it could anchor graves and recurring ancestral rites around the new home."
+              },
+              {
+                "zh-HK": "孝文帝鼓勵鮮卑貴族與漢人士族通婚，與本地安葬相配合，能讓下一代在新都同時具有婚姻與祖先的聯繫。",
+                "zh-CN": "孝文帝鼓励鲜卑贵族与汉人士族通婚，与本地安葬相配合，能让下一代在新都同时具有婚姻与祖先的联系。",
+                "en": "Xiaowen also encouraged marriages between Xianbei nobles and established Han families. Local burial and marriage could give the next generation ties to both ancestors and relatives in the new capital."
+              },
+              {
+                "zh-HK": "若看短期，C 罰則較明確。若以第二代是否仍有理由留在洛陽為準，D 影響較深。不過兩文同出官方紀傳，要查執行情況仍須對照墓誌。",
+                "zh-CN": "若看短期，C 罚则较明确。若以第二代是否仍有理由留在洛阳为准，D 影响较深。不过两文同出官方纪传，要查执行情况仍须对照墓志。",
+                "en": "C had the clearer immediate sanction. For keeping a second generation in Luoyang, D reached further. Both orders survive through official annals, so inscriptions from actual graves would help test compliance."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "C 的對象／罰則效果",
+                "zh-CN": "C 的对象／罚则效果",
+                "en": "Target in C / effect of sanction"
+              },
+              {
+                "zh-HK": "D 的範圍／家族聯繫",
+                "zh-CN": "D 的范围／家族联系",
+                "en": "Scope of D / family ties"
+              },
+              {
+                "zh-HK": "配合措施／代際作用",
+                "zh-CN": "配合措施／代际作用",
+                "en": "Complementary measure / generational effect"
+              },
+              {
+                "zh-HK": "時間準則／證據局限",
+                "zh-CN": "时间准则／证据局限",
+                "en": "Time horizon / limits of evidence"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh-HK": "晚清的求學與入仕",
+          "zh-CN": "晚清的求学与入仕",
+          "en": "Studies and careers in the late Qing"
+        },
+        "map": "explore-late-qing-reforms",
+        "picture": "c14",
+        "caption": {
+          "zh-HK": "北京貢院號舍，照片於1899年出版。",
+          "zh-CN": "北京贡院号舍，照片于1899年出版。",
+          "en": "Cells at the Beijing examination compound, photograph published in 1899."
+        },
+        "documents": [
+          {
+            "original": "以聖賢義理之學植其根本又須博采西學之切於時務者",
+            "citation": {
+              "zh-HK": "光緒帝《定國是詔》，1898年",
+              "zh-CN": "光绪帝《定国是诏》，1898年",
+              "en": "Guangxu emperor’s reform edict, 1898"
+            },
+            "reading": {
+              "zh-HK": "以聖賢義理為根基，也要採用切合時務的西學。",
+              "zh-CN": "以圣贤义理为根基，也要采用切合时务的西学。",
+              "en": "Take the sages’ teaching as the foundation and draw widely on useful Western learning."
+            },
+            "url": "https://zh.wikisource.org/wiki/定國是詔",
+            "lang": "zh-Hant"
+          },
+          {
+            "original": "科舉一日不停，士人皆有僥倖得第之心，以分其砥礪實修之志。民間更相率觀望，私立學堂者絕少",
+            "citation": {
+              "zh-HK": "袁世凱等《奏請立停科舉推廣學校摺》，1905年",
+              "zh-CN": "袁世凯等《奏请立停科举推广学校折》，1905年",
+              "en": "Yuan Shikai and others, petition to end the examinations, 1905"
+            },
+            "reading": {
+              "zh-HK": "士人仍想考取功名，分散學習心力。民間則等待觀望，很少興辦私校。",
+              "zh-CN": "士人仍想考取功名，分散学习心力。民间则等待观望，很少兴办私校。",
+              "en": "Hopes of examination success divide scholars’ attention. Households hesitate and few private schools are founded."
+            },
+            "url": "https://zh.wikisource.org/wiki/奏請立停科舉推廣學校摺",
+            "lang": "zh-Hant"
+          }
+        ],
+        "parts": [
+          {
+            "prompt": {
+              "zh-HK": "利用 E、F 指出晚清士人的兩條求學途徑。為何不能由兩圖判斷哪一途徑較普遍？",
+              "zh-CN": "利用 E、F 指出晚清士人的两条求学途径。为何不能由两图判断哪一途径较普遍？",
+              "en": "Identify two educational paths open to late Qing scholars using E and F. Why can these sources not establish which was more common?"
+            },
+            "points": [
+              {
+                "zh-HK": "上海、長崎與東京之間有跨海求學的可能，學生可乘船赴日，再到當地學校就讀。圖上城市數目並非學生人數。",
+                "zh-CN": "上海、长崎与东京之间有跨海求学的可能，学生可乘船赴日，再到当地学校就读。图上城市数目并非学生人数。",
+                "en": "Shanghai, Nagasaki and Tokyo suggest a journey by sea to study in Japanese schools. The number of marked cities is no measure of enrolment."
+              },
+              {
+                "zh-HK": "北京貢院一列列號舍反映多人可同場應試。照片在1899年出版，沒有逐年報考數字，不能與新政期間的留學規模直接相比。",
+                "zh-CN": "北京贡院一列列号舍反映多人可同场应试。照片在1899年出版，没有逐年报考数字，不能与新政期间的留学规模直接相比。",
+                "en": "Rows of cells at Beijing show capacity for many examination candidates. A photograph published in 1899 gives no annual entry totals for comparison with overseas study during the New Policies."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "赴日路徑／欠人數",
+                "zh-CN": "赴日路径／欠人数",
+                "en": "Route to Japan / missing counts"
+              },
+              {
+                "zh-HK": "考場細節／時間或容量限制",
+                "zh-CN": "考场细节／时间或容量限制",
+                "en": "Exam setting / date or capacity limit"
+              }
+            ]
+          },
+          {
+            "prompt": {
+              "zh-HK": "「從1898年至1905年，改革者已放棄傳統學問。」用 G、H、F 及所學評議。",
+              "zh-CN": "「从1898年至1905年，改革者已放弃传统学问。」用 G、H、F 及所学评议。",
+              "en": "“Between 1898 and 1905 reformers abandoned traditional learning.” Evaluate with G, H, F and your own knowledge."
+            },
+            "points": [
+              {
+                "zh-HK": "G 以聖賢之學為根本，接受西學的準則是切合時務。這是為課程加添實用內容，同時保留道德根據。",
+                "zh-CN": "G 以圣贤之学为根本，接受西学的准则是切合时务。这是为课程加添实用内容，同时保留道德根据。",
+                "en": "G keeps the sages at the foundation and selects Western learning for practical relevance. Useful additions could coexist with an inherited moral framework."
+              },
+              {
+                "zh-HK": "H 批評士人盼望考中，以致民間不願辦學。它要切斷舊考試與功名的聯繫，所攻擊的是誘因，並沒有逐項否定經典。",
+                "zh-CN": "H 批评士人盼望考中，以致民间不愿办学。它要切断旧考试与功名的联系，所攻击的是诱因，并没有逐项否定经典。",
+                "en": "H blames examination hopes for deterring investment in schools. It attacks incentives attached to credentials without rejecting the classics one by one."
+              },
+              {
+                "zh-HK": "F 顯示既有考試設施相當可觀。1905年決定自翌年起停止鄉會試等，改變了讀書人獲取資格的出路，遠比添設少數課程徹底。",
+                "zh-CN": "F 显示既有考试设施相当可观。1905年决定自翌年起停止乡会试等，改变了读书人获取资格的出路，远比添设少数课程彻底。",
+                "en": "F indicates substantial facilities. The 1905 decision to discontinue provincial and metropolitan examinations from the following year altered access to qualifications more radically than adding a few courses."
+              },
+              {
+                "zh-HK": "清末新式學堂仍設讀經等科。兩份文獻的作者和目的不同，不能當作同一人轉變心意的自述。整體變化在於取士制度，放棄傳統學問的說法過強。",
+                "zh-CN": "清末新式学堂仍设读经等科。两份文献的作者和目的不同，不能当作同一人转变心意的自述。整体变化在于取士制度，放弃传统学问的说法过强。",
+                "en": "New schools still offered classical reading. The documents have different authors and purposes, so they cannot trace one person’s conversion. Recruitment changed profoundly while some traditional learning survived."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "G 的根本／採用準則",
+                "zh-CN": "G 的根本／采用准则",
+                "en": "Foundation in G / selection principle"
+              },
+              {
+                "zh-HK": "H 的病因／制度與知識",
+                "zh-CN": "H 的病因／制度与知识",
+                "en": "Problem in H / institution versus knowledge"
+              },
+              {
+                "zh-HK": "F 配合停科舉／出路變化",
+                "zh-CN": "F 配合停科举／出路变化",
+                "en": "F and abolition / career consequences"
+              },
+              {
+                "zh-HK": "課程例證／結論分寸",
+                "zh-CN": "课程例证／结论分寸",
+                "en": "Curriculum example / measured verdict"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "comparison": [
+      {
+        "prompt": {
+          "zh-HK": "若要研究改革者原意及實際成效，詔令和奏摺各有甚麼用處？兩組各舉一例，再提出一項可核實成效的資料。",
+          "zh-CN": "若要研究改革者原意及实际成效，诏令和奏折各有什么用处？两组各举一例，再提出一项可核实成效的资料。",
+          "en": "How useful are edicts and petitions for studying intention and results? Give an example from each set and propose a check on outcomes."
+        },
+        "points": [
+          {
+            "zh-HK": "C 列明免官，較能確定朝廷認可的行為界線。它沒有列出誰受罰，也沒有說官員私下改用甚麼語言。",
+            "zh-CN": "C 列明免官，较能确定朝廷认可的行为界线。它没有列出谁受罚，也没有说官员私下改用什么语言。",
+            "en": "C names dismissal, making the official boundary clear. It lists no punishments and says nothing of private speech."
+          },
+          {
+            "zh-HK": "H 力陳不停科舉的害處，可見奏請者想改變求學誘因。為說服皇帝，他們有理由強調民間觀望，不能把「絕少」當作統計。",
+            "zh-CN": "H 力陈不停科举的害处，可见奏请者想改变求学诱因。为说服皇帝，他们有理由强调民间观望，不能把「绝少」当作统计。",
+            "en": "H reveals a desire to change incentives. Petitioners seeking assent had reason to emphasise hesitation. “Few” is no statistical series."
+          },
+          {
+            "zh-HK": "可比較同一批縣在停科舉前後每年的私立學堂數、學生數和經費。若只校名增加，仍不能斷定就讀行為已變。",
+            "zh-CN": "可比较同一批县在停科举前后每年的私立学堂数、学生数和经费。若只校名增加，仍不能断定就读行为已变。",
+            "en": "Compare annual private school numbers, pupils and expenditure in the same counties before and after abolition. More registered schools without pupils would scarcely show changed behaviour."
+          }
+        ],
+        "criteria": [
+          {
+            "zh-HK": "詔令例子／執行疑問",
+            "zh-CN": "诏令例子／执行疑问",
+            "en": "Edict detail / enforcement gap"
+          },
+          {
+            "zh-HK": "奏摺目的／說服偏向",
+            "zh-CN": "奏折目的／说服偏向",
+            "en": "Petition purpose / persuasive bias"
+          },
+          {
+            "zh-HK": "可比史料／檢驗方法",
+            "zh-CN": "可比史料／检验方法",
+            "en": "Comparable records / method of testing"
+          }
+        ]
+      },
+      {
+        "prompt": {
+          "zh-HK": "「改變士人的前途，比改變他們的居住和求學環境更能推動改革。」參考兩組資料，加入所學史實，評估這兩種力量的相互作用。",
+          "zh-CN": "「改变士人的前途，比改变他们的居住和求学环境更能推动改革。」参考两组资料，加入所学史实，评估这两种力量的相互作用。",
+          "en": "“Changing career prospects advanced reform more than changing where people lived or learned.” Weigh the interaction of these forces in both sets using contextual knowledge."
+        },
+        "points": [
+          {
+            "zh-HK": "若把改革分為立即改變行為和使新習慣延續兩步，前途較能解釋第一步，環境則對第二步同樣重要。",
+            "zh-CN": "若把改革分为立即改变行为和使新习惯延续两步，前途较能解释第一步，环境则对第二步同样重要。",
+            "en": "Career incentives best explain immediate adjustment. For new habits to survive, settings mattered at least as much."
+          },
+          {
+            "zh-HK": "北魏 C 以失官為代價，官員很快便有理由轉用新語。但離開朝廷仍可照舊。A 的南遷和 D 的安葬限制使社會聯繫也移向洛陽。",
+            "zh-CN": "北魏 C 以失官为代价，官员很快便有理由转用新语。但离开朝廷仍可照旧。A 的南迁和 D 的安葬限制使社会联系也移向洛阳。",
+            "en": "Dismissal in C made changing speech urgent, yet private life could continue unchanged. The move in A and burial rule in D shifted social attachments towards Luoyang."
+          },
+          {
+            "zh-HK": "遷都後改姓和通婚把這種改變帶進親屬關係，讓孩子從小生活在新網絡中。免官的威脅本身沒有這種效果。",
+            "zh-CN": "迁都后改姓和通婚把这种改变带进亲属关系，让孩子从小生活在新网络中。免官的威胁本身没有这种效果。",
+            "en": "Changes of surname and intermarriage after relocation carried reform into kinship. Children grew up inside new networks, an effect dismissal alone could hardly achieve."
+          },
+          {
+            "zh-HK": "清末 H 所述功名吸引力有 F 的考場作實物背景。廢科舉改變了回報，京師大學堂和 E 所示赴日途徑才使求新者有可行選擇。",
+            "zh-CN": "清末 H 所述功名吸引力有 F 的考场作实物背景。废科举改变了回报，京师大学堂和 E 所示赴日途径才使求新者有可行选择。",
+            "en": "The compound in F gives physical context to the incentives in H. Abolition changed the rewards. The Imperial University in Beijing and opportunities in Japan in E gave learners alternatives."
+          },
+          {
+            "zh-HK": "兩朝都要同時處理去舊和立新。若以能否維持到下一代判斷，職業壓力可打開缺口，但家庭與學校能否延續新行為更關鍵。",
+            "zh-CN": "两朝都要同时处理去旧和立新。若以能否维持到下一代判断，职业压力可打开缺口，但家庭与学校能否延续新行为更关键。",
+            "en": "Both reforms required dismantling an old route and building another. By the test of persistence into a new generation, career pressure opened the way but households and schools sustained the change."
+          }
+        ],
+        "criteria": [
+          {
+            "zh-HK": "分兩步／判斷",
+            "zh-CN": "分两步／判断",
+            "en": "Two stages / judgement"
+          },
+          {
+            "zh-HK": "北魏兩證／公私差別",
+            "zh-CN": "北魏两证／公私差别",
+            "en": "Two Wei details / public and private conduct"
+          },
+          {
+            "zh-HK": "親屬史實／延續機制",
+            "zh-CN": "亲属史实／延续机制",
+            "en": "Kinship example / persistence"
+          },
+          {
+            "zh-HK": "晚清史實與兩證／替代途徑",
+            "zh-CN": "晚清史实与两证／替代途径",
+            "en": "Qing fact and sources / alternatives"
+          },
+          {
+            "zh-HK": "跨期比較／扣回準則",
+            "zh-CN": "跨期比较／扣回准则",
+            "en": "Cross-period comparison / return to test"
+          }
+        ]
+      }
+    ],
+    "alternative": {
+      "zh-HK": "可用士人報考和轉學行為作準則，主張前途更有力，但須交代無力遠行者面對的選擇。",
+      "zh-CN": "可用士人报考和转学行为作准则，主张前途更有力，但须交代无力远行者面对的选择。",
+      "en": "Career incentives may carry more weight if the test is switching educational routes. Consider learners unable to afford travel."
+    }
+  },
+  {
+    "id": "wartime",
+    "title": {
+      "zh-HK": "誰在支撐戰爭？",
+      "zh-CN": "谁在支撑战争？",
+      "en": "Who sustained the war effort?"
+    },
+    "sets": [
+      {
+        "title": {
+          "zh-HK": "安史之亂",
+          "zh-CN": "安史之乱",
+          "en": "The An Lushan Rebellion"
+        },
+        "map": "focus-an-lushan-tang-decline",
+        "picture": "q-photo-an-lushan-tang-decline",
+        "caption": {
+          "zh-HK": "唐代騎射俑。出土物的姿態並非某一場戰役的寫照。",
+          "zh-CN": "唐代骑射俑。出土物的姿态并非某一场战役的写照。",
+          "en": "Tang mounted archer figurine. Its pose is not a record of a particular battle."
+        },
+        "documents": [
+          {
+            "original": "聽婦前致詞：三男鄴城戍，一男附書至，二男新戰死。",
+            "citation": {
+              "zh-HK": "杜甫《石壕吏》，759年",
+              "zh-CN": "杜甫《石壕吏》，759年",
+              "en": "Du Fu, The Officer at Shihao, 759"
+            },
+            "reading": {
+              "zh-HK": "詩中老婦說三子守鄴城，其中一人來信說另外兩人剛戰死。",
+              "zh-CN": "诗中老妇说三子守邺城，其中一人来信说另外两人刚战死。",
+              "en": "An old woman tells of three sons serving at Ye. One writes that the other two have just died in battle."
+            },
+            "url": "https://zh.wikisource.org/wiki/石壕吏",
+            "lang": "zh-Hant"
+          },
+          {
+            "original": "孤城圍逼。父〈擒〉陷子死，巢傾卵覆。",
+            "citation": {
+              "zh-HK": "顏真卿《祭姪文稿》，758年，尖括號內為塗改字",
+              "zh-CN": "颜真卿《祭姪文稿》，758年，尖括号内为涂改字",
+              "en": "Yan Zhenqing, draft lament for his nephew, 758. Angle brackets mark a deletion."
+            },
+            "reading": {
+              "zh-HK": "孤城受圍，父親陷於敵手，兒子死去，如鳥巢傾覆，卵也破了。",
+              "zh-CN": "孤城受围，父亲陷于敌手，儿子死去，如鸟巢倾覆，卵也破了。",
+              "en": "The isolated city was surrounded. Father fell into enemy hands and son died, like eggs lost when a nest falls."
+            },
+            "url": "https://zh.wikisource.org/wiki/祭姪文稿",
+            "lang": "zh-Hant"
+          }
+        ],
+        "parts": [
+          {
+            "prompt": {
+              "zh-HK": "據 A、B，說明一支能迅速轉移的部隊為何仍須重視睢陽一帶。",
+              "zh-CN": "据 A、B，说明一支能迅速转移的部队为何仍须重视睢阳一带。",
+              "en": "Using A and B, explain why a highly mobile force would still value the area around Suiyang."
+            },
+            "points": [
+              {
+                "zh-HK": "騎俑在馬上轉身舉臂，呈現騎手可邊移動邊轉向攻擊的能力。戰馬和騎手卻都需要經常補充糧草。",
+                "zh-CN": "骑俑在马上转身举臂，呈现骑手可边移动边转向攻击的能力。战马和骑手却都需要经常补充粮草。",
+                "en": "The rider twists with an arm raised, suggesting an ability to attack while moving. Horse and rider nevertheless needed regular fodder and food."
+              },
+              {
+                "zh-HK": "睢陽靠近汴水通向淮河的路段。控制此處可保護己方舟運，亦可妨礙對方把大批物資調往洛陽方向。",
+                "zh-CN": "睢阳靠近汴水通向淮河的路段。控制此处可保护己方舟运，亦可妨碍对方把大批物资调往洛阳方向。",
+                "en": "Suiyang lay near the Bian waterway towards the Huai. Holding it could protect friendly shipping or interrupt bulk movement towards Luoyang."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "姿態／補給需要",
+                "zh-CN": "姿态／补给需要",
+                "en": "Pose / supply need"
+              },
+              {
+                "zh-HK": "水道位置／攻守作用",
+                "zh-CN": "水道位置／攻守作用",
+                "en": "Position on waterway / strategic use"
+              }
+            ]
+          },
+          {
+            "prompt": {
+              "zh-HK": "C 和 D 是否足以證明唐軍徵兵令普通家庭普遍破碎？比較作者位置、具體死因及資料範圍。",
+              "zh-CN": "C 和 D 是否足以证明唐军征兵令普通家庭普遍破碎？比较作者位置、具体死因及资料范围。",
+              "en": "Do C and D establish that Tang recruitment commonly broke up ordinary households? Compare perspective, causes of loss and scope."
+            },
+            "points": [
+              {
+                "zh-HK": "C 以老婦口吻寫三子同守鄴城、兩人戰死。把同一家庭多名成員送到前線會集中死亡風險，亦會失去勞力。",
+                "zh-CN": "C 以老妇口吻写三子同守邺城、两人战死。把同一家庭多名成员送到前线会集中死亡风险，亦会失去劳力。",
+                "en": "C gives an old woman three sons at Ye and two killed. Sending several members of one family concentrated the risk of death and loss of labour."
+              },
+              {
+                "zh-HK": "但這是杜甫選取的詩中場景，並無徵集名冊。詩句說明服役和死亡，不能判定三人各以甚麼方式入伍。",
+                "zh-CN": "但这是杜甫选取的诗中场景，并无征集名册。诗句说明服役和死亡，不能判定三人各以什么方式入伍。",
+                "en": "Yet Du Fu selected a scene for a poem. There is no muster roll. Service and death are reported without showing how each man entered the army."
+              },
+              {
+                "zh-HK": "D 由顏真卿哀悼姪兒，以父子同遭災難表現一家的損失。文中直接背景是孤城被圍，並無普通農戶被徵兵的記述。",
+                "zh-CN": "D 由颜真卿哀悼姪儿，以父子同遭灾难表现一家的损失。文中直接背景是孤城被围，并无普通农户被征兵的记述。",
+                "en": "D mourns Yan’s nephew and describes a father and son overtaken by disaster. The immediate setting is a siege. It supplies no account of recruiting ordinary farming households."
+              },
+              {
+                "zh-HK": "兩位作者從不同階層呈現戰禍，能互證家庭受創，不能把死因一律歸於徵兵。要判斷普遍性，須有多縣戰前戶籍和徵兵、傷亡記錄對照。",
+                "zh-CN": "两位作者从不同阶层呈现战祸，能互证家庭受创，不能把死因一律归于征兵。要判断普遍性，须有多县战前户籍和征兵、伤亡记录对照。",
+                "en": "Together they show harm across social settings but cannot attribute every loss to recruitment. Assessing prevalence requires pre-war registers and recruitment and casualty records across several counties."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "C 的人數／一家承受風險",
+                "zh-CN": "C 的人数／一家承受风险",
+                "en": "Numbers in C / concentrated risk"
+              },
+              {
+                "zh-HK": "詩人取材／入伍方式不明",
+                "zh-CN": "诗人取材／入伍方式不明",
+                "en": "Poetic selection / unknown recruitment"
+              },
+              {
+                "zh-HK": "D 的親屬身分／圍城有別",
+                "zh-CN": "D 的亲属身分／围城有别",
+                "en": "Kinship in D / siege context"
+              },
+              {
+                "zh-HK": "綜合限度／所需樣本",
+                "zh-CN": "综合限度／所需样本",
+                "en": "Combined limits / sample needed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh-HK": "抗日戰爭",
+          "zh-CN": "抗日战争",
+          "en": "The War of Resistance against Japan"
+        },
+        "map": "anti-japanese-war",
+        "picture": "q-gallery-a-anti-japanese-war",
+        "caption": {
+          "zh-HK": "淞滬會戰中的中國軍隊機槍陣地，1937年。",
+          "zh-CN": "淞沪会战中的中国军队机枪阵地，1937年。",
+          "en": "Chinese machine-gun position in the Battle of Shanghai, 1937."
+        },
+        "documents": [
+          {
+            "original": "如果戰端一開，那就是地無分南北，年無分老幼，無論何人，皆有守土抗戰之責任，皆應抱定犧牲一切之決心。",
+            "citation": {
+              "zh-HK": "蔣介石《廬山聲明》，1937年",
+              "zh-CN": "蒋介石《庐山声明》，1937年",
+              "en": "Chiang Kai-shek, Lushan statement, 1937"
+            },
+            "reading": {
+              "zh-HK": "如全面開戰，各地各年齡的人都要保衞國土，準備犧牲。",
+              "zh-CN": "如全面开战，各地各年龄的人都要保卫国土，准备牺牲。",
+              "en": "If war breaks out, everyone regardless of region or age must defend the country and be prepared for sacrifice."
+            },
+            "url": "https://zh.wikisource.org/wiki/廬山聲明",
+            "lang": "zh-Hant"
+          },
+          {
+            "original": "（三十一）訓練青年，俾能服務於戰區及農村。（三十二）訓練婦女，俾能服務於社會事業，以增強抗戰力量。",
+            "citation": {
+              "zh-HK": "國民黨《抗戰建國綱領》，1938年",
+              "zh-CN": "国民党《抗战建国纲领》，1938年",
+              "en": "Kuomintang programme for resistance and national reconstruction, 1938"
+            },
+            "reading": {
+              "zh-HK": "訓練青年到戰區和農村服務，訓練婦女從事社會工作。",
+              "zh-CN": "训练青年到战区和农村服务，训练妇女从事社会工作。",
+              "en": "Train young people to serve in war zones and villages and women to undertake social work."
+            },
+            "url": "https://zh.wikisource.org/wiki/抗戰建國綱領",
+            "lang": "zh-Hant"
+          }
+        ],
+        "parts": [
+          {
+            "prompt": {
+              "zh-HK": "若研究1937年中國軍隊怎樣爭取時間，E 與 F 各能支持甚麼推論？",
+              "zh-CN": "若研究1937年中国军队怎样争取时间，E 与 F 各能支持什么推论？",
+              "en": "What different inferences can E and F support about how China’s forces bought time in 1937?"
+            },
+            "points": [
+              {
+                "zh-HK": "E 顯示上海、南京在東，武漢和重慶在更西面。沿途可逐步後撤和轉移機構，避免在一城失守時同時失去全部指揮能力。",
+                "zh-CN": "E 显示上海、南京在东，武汉和重庆在更西面。沿途可逐步后撤和转移机构，避免在一城失守时同时失去全部指挥能力。",
+                "en": "E places Shanghai and Nanjing east of Wuhan and Chongqing. Staged withdrawals and relocation could preserve command even after losing a city."
+              },
+              {
+                "zh-HK": "F 的沙包高於士兵和機槍，掩護守軍留守射擊。前線延阻可替後方轉移爭取時間，但照片不能量出陣地守了幾天。",
+                "zh-CN": "F 的沙包高于士兵和机枪，掩护守军留守射击。前线延阻可替后方转移争取时间，但照片不能量出阵地守了几天。",
+                "en": "In F sandbags rise above the soldiers and gun, sheltering defenders who could delay an advance. This could buy time for relocation, though the photograph cannot measure the delay."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "城市相對位置／分段轉移",
+                "zh-CN": "城市相对位置／分段转移",
+                "en": "Relative positions / staged relocation"
+              },
+              {
+                "zh-HK": "掩體細節／遲滯敵軍",
+                "zh-CN": "掩体细节／迟滞敌军",
+                "en": "Shelter detail / delaying an advance"
+              }
+            ]
+          },
+          {
+            "prompt": {
+              "zh-HK": "「G 和 H 提出相同的動員方式。」參考 E、F 和一項史實，評估這一判斷。",
+              "zh-CN": "「G 和 H 提出相同的动员方式。」参考 E、F 和一项史实，评估这一判断。",
+              "en": "“G and H propose the same form of mobilisation.” Assess using E, F and a contextual fact."
+            },
+            "points": [
+              {
+                "zh-HK": "G 以南北、老幼並舉，把守土說成全民責任。它要讓遠離上海前線的人也認為自己與戰事有關。",
+                "zh-CN": "G 以南北、老幼并举，把守土说成全民责任。它要让远离上海前线的人也认为自己与战事有关。",
+                "en": "G invokes north and south, young and old, to make defence a universal duty. Even those distant from Shanghai were addressed."
+              },
+              {
+                "zh-HK": "H 同樣擴大參與，卻把青年服務戰區和農村、婦女服務社會分列，還提出訓練，顯示工作有分工和準備過程。",
+                "zh-CN": "H 同样扩大参与，却把青年服务战区和农村、妇女服务社会分列，还提出训练，显示工作有分工和准备过程。",
+                "en": "H widens participation too, but specifies youth service in war zones and villages and social work for women. Training implies preparation and differentiated roles."
+              },
+              {
+                "zh-HK": "F 只呈現武裝防守。隨着 E 所示內遷，沿海工廠把機器運往西南，拆裝、運輸和照顧流離者也能維持抗戰。",
+                "zh-CN": "F 只呈现武装防守。随着 E 所示内迁，沿海工厂把机器运往西南，拆装、运输和照顾流离者也能维持抗战。",
+                "en": "F shows only armed defence. During the westward movement in E, coastal factories shipped machinery southwest. Dismantling, transport and relief for displaced people also sustained resistance."
+              },
+              {
+                "zh-HK": "因此兩者在擴大承擔方面一致，方法卻由宣示共同義務伸展至安排不同職務。綱領列出角色，也不能證明個人實際上只做所列工作。",
+                "zh-CN": "因此两者在扩大承担方面一致，方法却由宣示共同义务伸展至安排不同职务。纲领列出角色，也不能证明个人实际上只做所列工作。",
+                "en": "Both extend responsibility, but a common appeal differs from organising specialised tasks. Nor does a programme establish that people actually served only in their assigned roles."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "G 的用語／受眾",
+                "zh-CN": "G 的用语／受众",
+                "en": "Language in G / audience"
+              },
+              {
+                "zh-HK": "H 的分工／訓練",
+                "zh-CN": "H 的分工／训练",
+                "en": "Division in H / training"
+              },
+              {
+                "zh-HK": "圖像與遷移／戰時事例",
+                "zh-CN": "图像与迁移／战时事例",
+                "en": "Image and relocation / wartime example"
+              },
+              {
+                "zh-HK": "相同目標／方法差異",
+                "zh-CN": "相同目标／方法差异",
+                "en": "Shared aim / different methods"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "comparison": [
+      {
+        "prompt": {
+          "zh-HK": "以「願意犧牲」為題，比較 C、D 與 G、H 能否讓我們聽到當事人的聲音。",
+          "zh-CN": "以「愿意牺牲」为题，比较 C、D 与 G、H 能否让我们听到当事人的声音。",
+          "en": "For an enquiry into willingness to sacrifice, compare whose voices we can hear in C and D with those in G and H."
+        },
+        "points": [
+          {
+            "zh-HK": "C 讓讀者聽到母親報告死訊，卻隔着詩人的敘述。失子之痛不能直接當作兒子自願參戰或拒絕參戰的證據。",
+            "zh-CN": "C 让读者听到母亲报告死讯，却隔着诗人的叙述。失子之痛不能直接当作儿子自愿参战或拒绝参战的证据。",
+            "en": "C lets readers hear a mother report deaths through a poet. Her grief cannot settle whether her sons volunteered or resisted."
+          },
+          {
+            "zh-HK": "D 是死者親屬親筆哀辭，對撰寫者的悲痛較直接。即使如此，姪兒本人的選擇仍須由其書信等查考。",
+            "zh-CN": "D 是死者亲属亲笔哀辞，对撰写者的悲痛较直接。即使如此，姪儿本人的选择仍须由其书信等查考。",
+            "en": "D is a relative’s own lament and closer to the writer’s grief. His nephew’s choices would still need evidence such as personal letters."
+          },
+          {
+            "zh-HK": "G 的決心是領袖要求民眾具備的，H 是政黨期望的服務安排。二者最能說明動員者的期望，若研究接受程度，應對照不同地區參加者及拒絕者的記述。",
+            "zh-CN": "G 的决心是领袖要求民众具备的，H 是政党期望的服务安排。二者最能说明动员者的期望，若研究接受程度，应对照不同地区参加者及拒绝者的记述。",
+            "en": "G asks citizens to show resolve and H prescribes service. They reveal organisers’ expectations. Accounts from participants and refusers in several regions would better test reception."
+          }
+        ],
+        "criteria": [
+          {
+            "zh-HK": "C 的中介／意願界限",
+            "zh-CN": "C 的中介／意愿界限",
+            "en": "Mediation in C / limits on consent"
+          },
+          {
+            "zh-HK": "D 的直接性／誰仍缺席",
+            "zh-CN": "D 的直接性／谁仍缺席",
+            "en": "Direct testimony in D / missing voice"
+          },
+          {
+            "zh-HK": "G、H 發令者／核實民眾反應",
+            "zh-CN": "G、H 发令者／核实民众反应",
+            "en": "Authorities in G and H / checking response"
+          }
+        ]
+      },
+      {
+        "prompt": {
+          "zh-HK": "「戰爭能否持久，取決於後方能否繼續運作，多於前線的戰鬥力。」以兩個時期的資料和所學史實作比較。",
+          "zh-CN": "「战争能否持久，取决于后方能否继续运作，多于前线的战斗力。」以两个时期的资料和所学史实作比较。",
+          "en": "“Sustaining war depended more on keeping the rear functioning than on combat strength at the front.” Compare the two periods with source evidence and contextual knowledge."
+        },
+        "points": [
+          {
+            "zh-HK": "我以一次失利後能否重新補給和作戰為準。兩個時期的後方都有決定性作用，但只有在前線爭取到時間時才能發揮。",
+            "zh-CN": "我以一次失利后能否重新补给和作战为准。两个时期的后方都有决定性作用，但只有在前线争取到时间时才能发挥。",
+            "en": "I judge endurance by the ability to resupply and fight after a reverse. The rear was decisive in both cases, provided the front bought time."
+          },
+          {
+            "zh-HK": "A 中汴水連接中原和江淮，B 所示的騎兵也需飼料。張巡、許遠守睢陽牽制叛軍，使江淮資源不致立即暴露在進攻之下。",
+            "zh-CN": "A 中汴水连接中原和江淮，B 所示的骑兵也需饲料。张巡、许远守睢阳牵制叛军，使江淮资源不致立即暴露在进攻之下。",
+            "en": "The Bian in A linked the Central Plain with the Huai region. Cavalry like B needed fodder. Zhang Xun and Xu Yuan tied down rebel forces at Suiyang, shielding southern resources from immediate attack."
+          },
+          {
+            "zh-HK": "C 所述一戶失去兩子又顯示前線徵調會削弱後方家庭。若補兵破壞生產，短期增兵會危及日後供應。",
+            "zh-CN": "C 所述一户失去两子又显示前线征调会削弱后方家庭。若补兵破坏生产，短期增兵会危及日后供应。",
+            "en": "The family losing two sons in C shows how replacement demands could weaken households. Immediate reinforcement might undermine future supply by damaging production."
+          },
+          {
+            "zh-HK": "1937年上海陣地終未能保住城市，但 E 所示的內地提供空間，工業內遷和 H 的人力訓練可在失地後維持修造與服務。",
+            "zh-CN": "1937年上海阵地终未能保住城市，但 E 所示的内地提供空间，工业内迁和 H 的人力训练可在失地后维持修造与服务。",
+            "en": "The Shanghai position could not save the city in 1937. Yet the inland space in E, industrial relocation and the training envisaged in H offered repair and service capacity after territorial loss."
+          },
+          {
+            "zh-HK": "唐代在保衞補給路線，抗戰時則還要重建生產基地。兩者都需要 F 那樣的前線抵抗所能爭取的時間，但後方的恢復力較能解釋為何失城後仍可再戰。",
+            "zh-CN": "唐代在保卫补给路线，抗战时则还要重建生产基地。两者都需要 F 那样的前线抵抗所能争取的时间，但后方的恢复力较能解释为何失城后仍可再战。",
+            "en": "Tang defenders protected a supply corridor. The later war also required rebuilding production. Both needed time gained through resistance such as F, but recovery behind the lines better explains renewed fighting after cities fell."
+          }
+        ],
+        "criteria": [
+          {
+            "zh-HK": "持久的準則／立場",
+            "zh-CN": "持久的准则／立场",
+            "en": "Definition of endurance / position"
+          },
+          {
+            "zh-HK": "睢陽史實／供應作用",
+            "zh-CN": "睢阳史实／供应作用",
+            "en": "Suiyang example / supply function"
+          },
+          {
+            "zh-HK": "家庭損失／長短期影響",
+            "zh-CN": "家庭损失／长短期影响",
+            "en": "Household loss / different time scales"
+          },
+          {
+            "zh-HK": "內遷證據／復戰能力",
+            "zh-CN": "内迁证据／复战能力",
+            "en": "Relocation evidence / renewed capacity"
+          },
+          {
+            "zh-HK": "兩期差異／權衡前後方",
+            "zh-CN": "两期差异／权衡前后方",
+            "en": "Contrast / weighing front and rear"
+          }
+        ]
+      }
+    ],
+    "alternative": {
+      "zh-HK": "可主張前線先決，須解釋若無守城或陣地戰，後方具體哪一步會來不及完成。",
+      "zh-CN": "可主张前线先决，须解释若无守城或阵地战，后方具体哪一步会来不及完成。",
+      "en": "Credit the front as decisive if the answer identifies which rear operations would have run out of time without defence."
+    }
+  },
+  {
+    "id": "trade",
+    "title": {
+      "zh-HK": "港口、腹地與市場",
+      "zh-CN": "港口、腹地与市场",
+      "en": "Ports, hinterlands and markets"
+    },
+    "sets": [
+      {
+        "title": {
+          "zh-HK": "南宋海運與臨安",
+          "zh-CN": "南宋海运与临安",
+          "en": "Southern Song shipping and Lin’an"
+        },
+        "map": "song-politics-economy",
+        "picture": "q-scene-song-politics-economy",
+        "caption": {
+          "zh-HK": "泉州灣出土的南宋海船遺存。",
+          "zh-CN": "泉州湾出土的南宋海船遗存。",
+          "en": "Remains of a Southern Song ship excavated at Quanzhou Bay."
+        },
+        "documents": [
+          {
+            "original": "番舶艱於直達，自泉發船四十餘日，至藍里博易住冬，次年再發，順風六十餘日方至其國。",
+            "citation": {
+              "zh-HK": "趙汝适《諸蕃志·大食國》，南宋",
+              "zh-CN": "赵汝适《诸蕃志·大食国》，南宋",
+              "en": "Zhao Rugua, Zhu fan zhi, entry on Dashi, Southern Song"
+            },
+            "reading": {
+              "zh-HK": "從泉州出發四十多天到藍里，貿易和過冬後翌年再啟航，順風也要六十多天才到大食。",
+              "zh-CN": "从泉州出发四十多天到蓝里，贸易和过冬后翌年再启航，顺风也要六十多天才到大食。",
+              "en": "From Quanzhou it took over forty days to Lamuri for trade and wintering. Even with favourable winds the next year it took over sixty more days to reach Dashi."
+            },
+            "url": "https://zh.wikisource.org/wiki/諸蕃志/卷上",
+            "lang": "zh-Hant"
+          },
+          {
+            "original": "戶口蕃盛，商賈買賣者十倍於昔，往來輻輳，非他郡比也。",
+            "citation": {
+              "zh-HK": "吳自牧《夢粱錄》卷十三，追述南宋杭州",
+              "zh-CN": "吴自牧《梦粱录》卷十三，追述南宋杭州",
+              "en": "Wu Zimu, Mengliang lu 13, recollections of Southern Song Hangzhou"
+            },
+            "reading": {
+              "zh-HK": "人口稠密，經商者比以前多十倍，人流集中，其他地方無法相比。",
+              "zh-CN": "人口稠密，经商者比以前多十倍，人流集中，其他地方无法相比。",
+              "en": "The population was dense, people in trade ten times as numerous as before and traffic unrivalled elsewhere."
+            },
+            "url": "https://zh.wikisource.org/wiki/夢粱錄/卷13",
+            "lang": "zh-Hant"
+          }
+        ],
+        "parts": [
+          {
+            "prompt": {
+              "zh-HK": "從 A、B 推斷泉州能參與哪兩種不同範圍的貨物交流。區分圖中所見與你的推論。",
+              "zh-CN": "从 A、B 推断泉州能参与哪两种不同范围的货物交流。区分图中所见与你的推论。",
+              "en": "Infer two scales of exchange open to Quanzhou from A and B. Separate observation from inference."
+            },
+            "points": [
+              {
+                "zh-HK": "A 把泉州置於福州和廣州之間，沿海多個節點相連。商人可分段把一港的貨轉往另一港，不必每次都遠航外國。",
+                "zh-CN": "A 把泉州置于福州和广州之间，沿海多个节点相连。商人可分段把一港的货转往另一港，不必每次都远航外国。",
+                "en": "A places Quanzhou between Fuzhou and Guangzhou among connected coastal points. Merchants could redistribute cargo port to port without sailing overseas each time."
+              },
+              {
+                "zh-HK": "B 見多塊木板組成寬闊船身，留下可裝貨的空間，與較遠海運相符。但在泉州出土不能證實這一艘船曾到哪個外國港口。",
+                "zh-CN": "B 见多块木板组成宽阔船身，留下可装货的空间，与较远海运相符。但在泉州出土不能证实这一艘船曾到哪个外国港口。",
+                "en": "B shows planks forming a broad hull with room for cargo, compatible with longer sea carriage. Excavation at Quanzhou cannot identify a foreign port visited by this particular vessel."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "沿海位置／區域轉運",
+                "zh-CN": "沿海位置／区域转运",
+                "en": "Coastal position / regional distribution"
+              },
+              {
+                "zh-HK": "船體細節／海外推論界限",
+                "zh-CN": "船体细节／海外推论界限",
+                "en": "Hull detail / limit on overseas inference"
+              }
+            ]
+          },
+          {
+            "prompt": {
+              "zh-HK": "有人把 C 兩段航程相加，說「泉州貨物約一百天便到大食，所以臨安商業增長十倍」。用 C、D 及所學指出這個論證的問題。",
+              "zh-CN": "有人把 C 两段航程相加，说「泉州货物约一百天便到大食，所以临安商业增长十倍」。用 C、D 及所学指出这个论证的问题。",
+              "en": "A reader adds the legs in C and claims, “Quanzhou goods reached Dashi in about 100 days, so commerce in Lin’an grew tenfold.” Test the argument using C, D and contextual knowledge."
+            },
+            "points": [
+              {
+                "zh-HK": "四十餘日與六十餘日相加已超過一百日，而且後段要有順風。這是兩段航行所需時間，未計全部旅程。",
+                "zh-CN": "四十余日与六十余日相加已超过一百日，而且后段要有顺风。这是两段航行所需时间，未计全部旅程。",
+                "en": "Over forty days plus over sixty already exceeds a hundred, and the second leg assumes favourable winds. These are sailing times, not elapsed time."
+              },
+              {
+                "zh-HK": "船在藍里交易、過冬，到翌年才再出發。貨物可能在當地售出，未必每批都隨船到終點。",
+                "zh-CN": "船在蓝里交易、过冬，到翌年才再出发。货物可能在当地售出，未必每批都随船到终点。",
+                "en": "Trading and wintering at Lamuri delayed departure until the next year. Some goods might have been sold there without reaching the final destination."
+              },
+              {
+                "zh-HK": "D 說「商賈買賣者」增加，未交代貨值、統計基期或貨源。即使人數上升十倍，也不能推出泉州輸往大食的貨值有同樣增幅。",
+                "zh-CN": "D 说「商贾买卖者」增加，未交代货值、统计基期或货源。即使人数上升十倍，也不能推出泉州输往大食的货值有同样增幅。",
+                "en": "D speaks of people trading, with no cargo values, baseline or origins. Even a tenfold rise in traders would not imply the same change in exports to Dashi."
+              },
+              {
+                "zh-HK": "南宋定都臨安，官員與移民集中也會刺激日常買賣。若要證明某航線帶動增長，須有港口貨單和臨安商戶進貨記錄互證。",
+                "zh-CN": "南宋定都临安，官员与移民集中也会刺激日常买卖。若要证明某航线带动增长，须有港口货单和临安商户进货记录互证。",
+                "en": "The Southern Song court and migrants concentrated demand in Lin’an. A causal case for this route would need port manifests linked to purchases by Lin’an merchants."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "兩段數字／風向條件",
+                "zh-CN": "两段数字／风向条件",
+                "en": "Two durations / wind condition"
+              },
+              {
+                "zh-HK": "停留過冬／貨物去向",
+                "zh-CN": "停留过冬／货物去向",
+                "en": "Winter stop / cargo destination"
+              },
+              {
+                "zh-HK": "十倍的對象／數據不足",
+                "zh-CN": "十倍的对象／数据不足",
+                "en": "Object of the tenfold claim / missing data"
+              },
+              {
+                "zh-HK": "都城需求／檢驗因果",
+                "zh-CN": "都城需求／检验因果",
+                "en": "Capital demand / testing causation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh-HK": "改革開放與香港",
+          "zh-CN": "改革开放与香港",
+          "en": "Reform, opening and Hong Kong"
+        },
+        "map": "reform-opening",
+        "picture": "q-gallery-a-reform-opening",
+        "caption": {
+          "zh-HK": "2013年攝深圳灣大橋，連接香港與深圳。",
+          "zh-CN": "2013年摄深圳湾大桥，连接香港与深圳。",
+          "en": "Shenzhen Bay Bridge between Hong Kong and Shenzhen, photographed in 2013."
+        },
+        "documents": [
+          {
+            "original": "特区鼓励外国公民、华侨、港澳同胞及其公司、企业（以下简称客商），投资设厂或者与我方合资设厂，兴办企业和其他事业，并依法保护其资产、应得利润和其他合法权益。",
+            "citation": {
+              "zh-HK": "《廣東省經濟特區條例》第一條，1980年",
+              "zh-CN": "《广东省经济特区条例》第一条，1980年",
+              "en": "Guangdong Special Economic Zones Regulations, Article 1, 1980"
+            },
+            "reading": {
+              "zh-HK": "鼓勵境外投資者獨資或合資設廠，依法保護資產與應得利潤。",
+              "zh-CN": "鼓励境外投资者独资或合资设厂，依法保护资产与应得利润。",
+              "en": "Encourage outside investors to set up factories alone or jointly and legally protect their assets and rightful profits."
+            },
+            "url": "https://zh.wikisource.org/wiki/廣東省經濟特區條例",
+            "lang": "zh-Hans"
+          },
+          {
+            "original": "香港特别行政区将保持国际金融中心的地位，继续开放外汇、黄金、证券、期货等市场，资金进出自由。港币继续流通，自由兑换。",
+            "citation": {
+              "zh-HK": "《中英聯合聲明》第三條第七款，1984年",
+              "zh-CN": "《中英联合声明》第三条第七款，1984年",
+              "en": "Sino-British Joint Declaration, paragraph 3(7), 1984"
+            },
+            "reading": {
+              "zh-HK": "香港將維持金融中心地位和資金自由流動，港元可自由兌換。",
+              "zh-CN": "香港将维持金融中心地位和资金自由流动，港元可自由兑换。",
+              "en": "Hong Kong will remain a financial centre. Capital will move freely and the Hong Kong dollar will remain convertible."
+            },
+            "url": "https://zh.wikisource.org/wiki/中英聯合聲明",
+            "lang": "zh-Hans"
+          }
+        ],
+        "parts": [
+          {
+            "prompt": {
+              "zh-HK": "解釋 E 的貨物流向與 F 的橋樑有何關係。為何不可把橋畫在1980年的地圖上？",
+              "zh-CN": "解释 E 的货物流向与 F 的桥梁有何关系。为何不可把桥画在1980年的地图上？",
+              "en": "Relate the flows in E to the bridge in F. Why should the bridge be omitted from a map of 1980?"
+            },
+            "points": [
+              {
+                "zh-HK": "香港與深圳隔水相鄰，深圳又連東莞。橋面跨越海灣，為珠江口東岸往來提供直接的公路選擇。",
+                "zh-CN": "香港与深圳隔水相邻，深圳又连东莞。桥面跨越海湾，为珠江口东岸往来提供直接的公路选择。",
+                "en": "Hong Kong and Shenzhen face each other across water, with Dongguan farther inland. The bridge provides a road crossing on the eastern side of the estuary."
+              },
+              {
+                "zh-HK": "E 概括較早時期的貨流，線段不等於某條道路。深圳灣大橋2007年才通車，2013年的照片只能說明其後的運輸條件。",
+                "zh-CN": "E 概括较早时期的货流，线段不等于某条道路。深圳湾大桥2007年才通车，2013年的照片只能说明其后的运输条件。",
+                "en": "E summarises earlier flows. A line need not denote a road. The bridge opened in 2007, so its 2013 photograph illustrates later infrastructure only."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "地點與橋面／通道作用",
+                "zh-CN": "地点与桥面／通道作用",
+                "en": "Locations and span / transport role"
+              },
+              {
+                "zh-HK": "通車時序／貨流不等於路線",
+                "zh-CN": "通车时序／货流不等于路线",
+                "en": "Opening date / flow versus route"
+              }
+            ]
+          },
+          {
+            "prompt": {
+              "zh-HK": "G、H 的承諾怎樣配合「前店後廠」？用一例說明兩項資料都未保證的經營條件。",
+              "zh-CN": "G、H 的承诺怎样配合「前店后厂」？用一例说明两项资料都未保证的经营条件。",
+              "en": "How could the commitments in G and H complement a front-office and factory arrangement? Explain one operating condition guaranteed by neither."
+            },
+            "points": [
+              {
+                "zh-HK": "G 鼓勵港商獨資或合資設廠，並提出保護資產和利潤。這可減低把設備和資金投入深圳的顧慮。",
+                "zh-CN": "G 鼓励港商独资或合资设厂，并提出保护资产和利润。这可减低把设备和资金投入深圳的顾虑。",
+                "en": "G encourages Hong Kong investors to own factories or enter joint ventures and promises protection for assets and profits. That could reduce the perceived risk of moving equipment into Shenzhen."
+              },
+              {
+                "zh-HK": "H 承諾香港維持自由兌換及資金進出。香港辦事處因而可向外國接單，以不同貨幣收款和安排融資。",
+                "zh-CN": "H 承诺香港维持自由兑换及资金进出。香港办事处因而可向外国接单，以不同货币收款和安排融资。",
+                "en": "H promises convertibility and capital mobility in Hong Kong. An office there could take overseas orders, receive different currencies and organise finance."
+              },
+              {
+                "zh-HK": "兩者合起來，企業可以在香港處理客戶和結算，在毗鄰的特區安排生產。這是兩地分工的制度條件，並不要求兩地使用同一貨幣。",
+                "zh-CN": "两者合起来，企业可以在香港处理客户和结算，在毗邻的特区安排生产。这是两地分工的制度条件，并不要求两地使用同一货币。",
+                "en": "Together these provisions support customer relations and settlement in Hong Kong alongside production in a neighbouring zone. A common currency was unnecessary for this division."
+              },
+              {
+                "zh-HK": "客戶若指定交貨期，還要有可靠運輸和通關安排。F 展示後來可用的道路，不能證明企業在1980年代已有同等運力，也沒有任何條文保證準時交貨。",
+                "zh-CN": "客户若指定交货期，还要有可靠运输和通关安排。F 展示后来可用的道路，不能证明企业在1980年代已有同等运力，也没有任何条文保证准时交货。",
+                "en": "Delivery deadlines still required dependable transport and clearance. F shows a later crossing and establishes no comparable capacity in the 1980s. Neither commitment guaranteed timely delivery."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "G 的保障／投資風險",
+                "zh-CN": "G 的保障／投资风险",
+                "en": "Protection in G / investment risk"
+              },
+              {
+                "zh-HK": "H 的金融安排／接單結算",
+                "zh-CN": "H 的金融安排／接单结算",
+                "en": "Financial terms in H / settlement"
+              },
+              {
+                "zh-HK": "兩地職能／互補機制",
+                "zh-CN": "两地职能／互补机制",
+                "en": "Distinct roles / complementarity"
+              },
+              {
+                "zh-HK": "一項缺口／實際影響",
+                "zh-CN": "一项缺口／实际影响",
+                "en": "Missing condition / operational consequence"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "comparison": [
+      {
+        "prompt": {
+          "zh-HK": "以「商人最難控制的風險」為題，比較 C 所述旅程和 G、H 所指的投資。提出一種能比較風險的額外資料。",
+          "zh-CN": "以「商人最难控制的风险」为题，比较 C 所述旅程和 G、H 所指的投资。提出一种能比较风险的额外资料。",
+          "en": "Compare risks beyond merchants’ control in C and in the investment setting of G and H. Suggest evidence for comparing exposure."
+        },
+        "points": [
+          {
+            "zh-HK": "C 的風險包括錯過季風而長期滯留。商人在藍里尚可交易，但何時再開船仍受風向支配，資金可能長期押在存貨上。",
+            "zh-CN": "C 的风险包括错过季风而长期滞留。商人在蓝里尚可交易，但何时再开船仍受风向支配，资金可能长期押在存货上。",
+            "en": "In C missing favourable winds could strand capital in inventory. Merchants might trade at Lamuri but could not command the weather for departure."
+          },
+          {
+            "zh-HK": "G、H 則分別回應產權和跨境資金流動的顧慮。投資者即使擁有廠房，也依賴兩地當局執行承諾才能順利調回收益。",
+            "zh-CN": "G、H 则分别回应产权和跨境资金流动的顾虑。投资者即使拥有厂房，也依赖两地当局执行承诺才能顺利调回收益。",
+            "en": "G and H address property and mobility of funds. Even a factory owner relied on authorities in two places honouring commitments to move returns."
+          },
+          {
+            "zh-HK": "可找兩期商人帳簿，分別計算從付出貨款或投入生產到收回貨款的時間。比較逾期比例，比直接把兩期貨幣金額相加更有意義。",
+            "zh-CN": "可找两期商人帐簿，分别计算从付出货款或投入生产到收回货款的时间。比较逾期比例，比直接把两期货币金额相加更有意义。",
+            "en": "Merchant ledgers could reveal time from payment for goods or production to receipt of proceeds. Comparing overdue shares would be more meaningful than combining money amounts across periods."
+          }
+        ],
+        "criteria": [
+          {
+            "zh-HK": "自然風險／資金影響",
+            "zh-CN": "自然风险／资金影响",
+            "en": "Natural risk / capital exposure"
+          },
+          {
+            "zh-HK": "制度風險／兩地執行",
+            "zh-CN": "制度风险／两地执行",
+            "en": "Institutional risk / enforcement in two places"
+          },
+          {
+            "zh-HK": "可得帳項／可比指標",
+            "zh-CN": "可得帐项／可比指标",
+            "en": "Ledger entries / comparable indicator"
+          }
+        ]
+      },
+      {
+        "prompt": {
+          "zh-HK": "「港口經濟繁榮，關鍵在有利位置而非制度安排。」以泉州及香港為例，兩組各用圖像或地圖及文字，另加所學史實，評估此說。",
+          "zh-CN": "「港口经济繁荣，关键在有利位置而非制度安排。」以泉州及香港为例，两组各用图像或地图及文字，另加所学史实，评估此说。",
+          "en": "“A port economy prospers chiefly because of location rather than institutions.” For Quanzhou and Hong Kong, use visual or map evidence and a text from each set plus contextual knowledge. Assess."
+        },
+        "points": [
+          {
+            "zh-HK": "我把繁榮理解為商人願意反覆在一地組織交易。位置影響去得到哪裏，制度則影響是否值得持續回來。",
+            "zh-CN": "我把繁荣理解为商人愿意反复在一地组织交易。位置影响去得到哪里，制度则影响是否值得持续回来。",
+            "en": "I define prosperity as merchants repeatedly choosing a place to organise transactions. Location sets reach, institutions affect whether returning pays."
+          },
+          {
+            "zh-HK": "A 的泉州可接沿海航線，B 的船體顯示運載能力，但 C 所述過冬使跨海周轉漫長。能不能集中貨物等待合適時機同樣重要。",
+            "zh-CN": "A 的泉州可接沿海航线，B 的船体显示运载能力，但 C 所述过冬使跨海周转漫长。能不能集中货物等待合适时机同样重要。",
+            "en": "Quanzhou connected with the coast in A and B shows carrying capacity. Wintering in C lengthened turnover, making the ability to assemble cargo and wait important too."
+          },
+          {
+            "zh-HK": "宋廷在泉州設市舶司，辦理查驗和抽解，使政府能取得海外貿易收入，也給商人固定辦理手續的地方。這讓港口職能超出天然停泊點。",
+            "zh-CN": "宋廷在泉州设市舶司，办理查验和抽解，使政府能取得海外贸易收入，也给商人固定办理手续的地方。这让港口职能超出天然停泊点。",
+            "en": "The Song maritime trade office at Quanzhou handled inspections and duties. It collected revenue while giving merchants a recognised point for clearance, extending the port’s function beyond anchorage."
+          },
+          {
+            "zh-HK": "香港早已靠近珠江口，E 的分工卻要到改革開放的條件下才大規模擴展。G 的投資保障和 H 的兌換承諾能把鄰近轉化為生產和金融合作。",
+            "zh-CN": "香港早已靠近珠江口，E 的分工却要到改革开放的条件下才大规模扩展。G 的投资保障和 H 的兑换承诺能把邻近转化为生产和金融合作。",
+            "en": "Hong Kong had long been near the estuary, yet the division in E expanded under opening. Investment protections in G and convertibility in H turned proximity into cooperation in production and finance."
+          },
+          {
+            "zh-HK": "宋代偏重管理入港貨物，近代還要協調跨境資金。兩例都需要可通達的位置，但制度更能解釋同一位置何以在特定時期發展出持續交易。",
+            "zh-CN": "宋代偏重管理入港货物，近代还要协调跨境资金。两例都需要可通达的位置，但制度更能解释同一位置何以在特定时期发展出持续交易。",
+            "en": "Song administration centred on cargo while the later economy also required cross-border capital coordination. Access mattered in both, but institutions better explain why sustained transactions developed at particular times."
+          }
+        ],
+        "criteria": [
+          {
+            "zh-HK": "繁榮定義／權衡",
+            "zh-CN": "繁荣定义／权衡",
+            "en": "Definition / weighting"
+          },
+          {
+            "zh-HK": "南宋圖文／物流條件",
+            "zh-CN": "南宋图文／物流条件",
+            "en": "Song visual and text / logistics"
+          },
+          {
+            "zh-HK": "市舶司史實／運作效果",
+            "zh-CN": "市舶司史实／运作效果",
+            "en": "Trade office / effect"
+          },
+          {
+            "zh-HK": "香港圖文／制度作用",
+            "zh-CN": "香港图文／制度作用",
+            "en": "Hong Kong map and text / institutions"
+          },
+          {
+            "zh-HK": "兩期差別／時間解釋",
+            "zh-CN": "两期差别／时间解释",
+            "en": "Period contrast / timing"
+          }
+        ]
+      }
+    ],
+    "alternative": {
+      "zh-HK": "可主張位置較重要，須說明即使有相同法規，遠離航道或生產腹地的港口仍有甚麼額外成本。",
+      "zh-CN": "可主张位置较重要，须说明即使有相同法规，远离航道或生产腹地的港口仍有什么额外成本。",
+      "en": "Credit a stronger geographical case if it explains extra costs for a port distant from shipping or production under identical rules."
+    }
+  },
+  {
+    "id": "diplomacy",
+    "title": {
+      "zh-HK": "遠行、禮儀與外交成果",
+      "zh-CN": "远行、礼仪与外交成果",
+      "en": "Journeys, ceremony and diplomacy"
+    },
+    "sets": [
+      {
+        "title": {
+          "zh-HK": "鄭和下西洋",
+          "zh-CN": "郑和下西洋",
+          "en": "Zheng He’s voyages"
+        },
+        "map": "detail-ming-rise-fall",
+        "picture": "q-scene-ming-rise-fall",
+        "caption": {
+          "zh-HK": "南京展出的加勒碑複製品。原碑在斯里蘭卡發現，有中文、泰米爾文和波斯文。",
+          "zh-CN": "南京展出的加勒碑复制品。原碑在斯里兰卡发现，有中文、泰米尔文和波斯文。",
+          "en": "Replica of the Galle inscription in Nanjing. The original found in Sri Lanka uses Chinese, Tamil and Persian."
+        },
+        "documents": [
+          {
+            "original": "皇上嘉其忠誠，命和等統率官校旗軍數萬人，乘巨舶百餘艘，齎幣往賚之；所以宣德化而柔遠人也。",
+            "citation": {
+              "zh-HK": "鄭和等《天妃之神靈應記》，長樂，1431年",
+              "zh-CN": "郑和等《天妃之神灵应记》，长乐，1431年",
+              "en": "Zheng He and colleagues, Changle inscription to Tianfei, 1431"
+            },
+            "reading": {
+              "zh-HK": "皇帝派大隊人馬乘船攜禮物，宣揚德化，安撫遠方的人。",
+              "zh-CN": "皇帝派大队人马乘船携礼物，宣扬德化，安抚远方的人。",
+              "en": "The emperor sent a large fleet with gifts to spread his virtuous influence and win over distant peoples."
+            },
+            "url": "https://zh.wikisource.org/wiki/天妃之神靈應記",
+            "lang": "zh-Hant"
+          },
+          {
+            "original": "道經錫蘭山，其王亞列苦奈兒負固不恭，謀害舟師，賴神靈顯應知覺，遂擒其王",
+            "citation": {
+              "zh-HK": "鄭和等《婁東劉家港天妃宮石刻通番事蹟記》，1431年，記永樂七年出發的航次",
+              "zh-CN": "郑和等《娄东刘家港天妃宫石刻通番事迹记》，1431年，记永乐七年出发的航次",
+              "en": "Zheng He and colleagues, Liujiagang inscription, 1431, recalling the voyage begun in 1409"
+            },
+            "reading": {
+              "zh-HK": "碑文稱錫蘭國王圖謀襲擊船隊，船隊得神明指引，擒獲其王。",
+              "zh-CN": "碑文称锡兰国王图谋袭击船队，船队得神明指引，擒获其王。",
+              "en": "The inscription claims that a ruler in Ceylon plotted against the fleet and that divine guidance helped the fleet capture him."
+            },
+            "url": "https://zh.wikisource.org/wiki/婁東劉家港天妃宮石刻通番事蹟記",
+            "lang": "zh-Hant"
+          }
+        ],
+        "parts": [
+          {
+            "prompt": {
+              "zh-HK": "結合 A、B，推斷船隊在錫蘭與不同人群接觸時面對的一項問題及一種應對方法。",
+              "zh-CN": "结合 A、B，推断船队在锡兰与不同人群接触时面对的一项问题及一种应对方法。",
+              "en": "Use A and B to infer one problem in dealing with different communities in Ceylon and a way of addressing it."
+            },
+            "points": [
+              {
+                "zh-HK": "從長樂經滿剌加到錫蘭和古里，船隊要跨越多處港口，沿途人群未必共用一種語言，發布消息容易只傳到部分人。",
+                "zh-CN": "从长乐经满剌加到锡兰和古里，船队要跨越多处港口，沿途人群未必共用一种语言，发布消息容易只传到部分人。",
+                "en": "The journey from Changle through Melaka towards Ceylon and Calicut crossed ports without a necessarily shared language. A message might reach only one community."
+              },
+              {
+                "zh-HK": "B 的碑文分用三種文字，可讓不同識字者讀到內容，再轉告所屬社群。複製品顯示文字安排，不能證明所有人都理解或同意。",
+                "zh-CN": "B 的碑文分用三种文字，可让不同识字者读到内容，再转告所属社群。复制品显示文字安排，不能证明所有人都理解或同意。",
+                "en": "The three scripts in B could reach different readers who could then inform their communities. The replica shows arrangement, leaving actual understanding or agreement uncertain."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "跨港行程／溝通困難",
+                "zh-CN": "跨港行程／沟通困难",
+                "en": "Multiple ports / communication problem"
+              },
+              {
+                "zh-HK": "多種文字／接觸方法",
+                "zh-CN": "多种文字／接触方法",
+                "en": "Multiple scripts / means of reaching readers"
+              }
+            ]
+          },
+          {
+            "prompt": {
+              "zh-HK": "D 能否推翻 C 對下西洋目的的解釋？考慮兩碑的關係及記述立場。",
+              "zh-CN": "D 能否推翻 C 对下西洋目的的解释？考虑两碑的关系及记述立场。",
+              "en": "Does D overturn the purpose of the voyages offered in C? Consider the relationship and viewpoint of the inscriptions."
+            },
+            "points": [
+              {
+                "zh-HK": "C 強調皇帝派船送禮以安撫遠人，卻也明列數萬官兵和百餘艘大船。送禮外交本身便以強大動員力作後盾。",
+                "zh-CN": "C 强调皇帝派船送礼以安抚远人，却也明列数万官兵和百余艘大船。送礼外交本身便以强大动员力作后盾。",
+                "en": "C presents gifts to win distant peoples but also lists tens of thousands of personnel and over a hundred vessels. The gift mission displayed considerable coercive capacity."
+              },
+              {
+                "zh-HK": "D 提到擒獲錫蘭統治者，足以推翻全程只用和平手段的說法。可是行動中曾經用武，不能直接證明整個出使目的就是征服。",
+                "zh-CN": "D 提到擒获锡兰统治者，足以推翻全程只用和平手段的说法。可是行动中曾经用武，不能直接证明整个出使目的就是征服。",
+                "en": "D’s capture of a ruler rules out exclusively peaceful means. Force in one encounter does not establish conquest as the purpose of the whole mission."
+              },
+              {
+                "zh-HK": "D 將衝突歸因於對方「謀害」，又把成功歸於神助。這有為船隊動武辯解的作用，要查衝突起因還須當地一方的記錄。",
+                "zh-CN": "D 将冲突归因于对方「谋害」，又把成功归于神助。这有为船队动武辩解的作用，要查冲突起因还须当地一方的记录。",
+                "en": "D assigns the plot to the other party and success to divine help. This could justify the fleet’s actions. A local account would help establish who initiated the conflict."
+              },
+              {
+                "zh-HK": "兩碑同年由鄭和等人署名，不能當作兩名獨立證人。合讀可把 C 的說法修正為以賞賜建立關係，必要時以武力維護明廷聲威。",
+                "zh-CN": "两碑同年由郑和等人署名，不能当作两名独立证人。合读可把 C 的说法修正为以赏赐建立关系，必要时以武力维护明廷声威。",
+                "en": "Both inscriptions bear the names of Zheng He and colleagues in the same year. They are hardly independent witnesses. Together they qualify C as diplomacy backed by readiness to defend Ming prestige by force."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "C 的禮物／武力背景",
+                "zh-CN": "C 的礼物／武力背景",
+                "en": "Gifts in C / military backing"
+              },
+              {
+                "zh-HK": "擒王事例／目的與手段之別",
+                "zh-CN": "擒王事例／目的与手段之别",
+                "en": "Capture / ends versus means"
+              },
+              {
+                "zh-HK": "D 的措辭／自辯作用",
+                "zh-CN": "D 的措辞／自辩作用",
+                "en": "Wording in D / justification"
+              },
+              {
+                "zh-HK": "共同來源／修正判斷",
+                "zh-CN": "共同来源／修正判断",
+                "en": "Common origin / qualified judgement"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh-HK": "中美關係，1972至1979年",
+          "zh-CN": "中美关系，1972至1979年",
+          "en": "Sino-American relations, 1972–1979"
+        },
+        "map": "detail-prc-to-1978",
+        "picture": "b13",
+        "caption": {
+          "zh-HK": "1972年尼克遜抵達北京，與周恩來握手。",
+          "zh-CN": "1972年尼克逊抵达北京，与周恩来握手。",
+          "en": "Nixon shaking hands with Zhou Enlai on arrival in Beijing, 1972."
+        },
+        "documents": [
+          {
+            "original": "双方同意，他们将通过不同渠道保持接触，包括不定期地派遣美国高级代表前来北京，就促进两国关系正常化进行具体磋商并继续就共同关心的问题交换意见。",
+            "citation": {
+              "zh-HK": "《上海公報》，1972年2月",
+              "zh-CN": "《上海公报》，1972年2月",
+              "en": "Shanghai Communiqué, February 1972"
+            },
+            "reading": {
+              "zh-HK": "雙方將保持接觸，美方不時派高級代表到北京商談關係正常化。",
+              "zh-CN": "双方将保持接触，美方不时派高级代表到北京商谈关系正常化。",
+              "en": "The two sides will maintain contact, including occasional visits by senior US representatives to Beijing for talks on normalisation."
+            },
+            "url": "https://zh.wikisource.org/wiki/中華人民共和國和美利堅合眾國聯合公報_(1972年)",
+            "lang": "zh-Hans"
+          },
+          {
+            "original": "中华人民共和国和美利坚合众国商定自一九七九年一月一日起互相承认并建立外交关系。",
+            "citation": {
+              "zh-HK": "《中美建交公報》，1978年12月公布",
+              "zh-CN": "《中美建交公报》，1978年12月公布",
+              "en": "Joint communiqué on diplomatic relations, announced in December 1978"
+            },
+            "reading": {
+              "zh-HK": "兩國議定自1979年1月1日起互相承認並建交。",
+              "zh-CN": "两国议定自1979年1月1日起互相承认并建交。",
+              "en": "The two countries agree to mutual recognition and diplomatic relations from 1 January 1979."
+            },
+            "url": "https://zh.wikisource.org/wiki/中華人民共和國和美利堅合眾國關於建立外交關係的聯合公報",
+            "lang": "zh-Hans"
+          }
+        ],
+        "parts": [
+          {
+            "prompt": {
+              "zh-HK": "若報章以「北京一握手，兩國隨即建交」為標題，E、F 可證實哪一部分？哪一部分須另尋證據？",
+              "zh-CN": "若报章以「北京一握手，两国随即建交」为标题，E、F 可证实哪一部分？哪一部分须另寻证据？",
+              "en": "A headline reads “Beijing handshake brings immediate diplomatic relations”. Which part can E and F confirm and which needs further evidence?"
+            },
+            "points": [
+              {
+                "zh-HK": "F 中尼克遜與周恩來在飛機旁相握，配合圖說可確認高層公開接觸，北京是其中一站。",
+                "zh-CN": "F 中尼克逊与周恩来在飞机旁相握，配合图说可确认高层公开接触，北京是其中一站。",
+                "en": "F shows Nixon and Zhou shaking hands beside the aircraft. The caption identifies public high-level contact in Beijing."
+              },
+              {
+                "zh-HK": "E 把北京、杭州、上海連成訪問行程，能說明接觸並非只限機場。行程線沒有表示承認對方政府的日期，建交須查正式協議。",
+                "zh-CN": "E 把北京、杭州、上海连成访问行程，能说明接触并非只限机场。行程线没有表示承认对方政府的日期，建交须查正式协议。",
+                "en": "E links Beijing, Hangzhou and Shanghai, extending the visit beyond the airport. The itinerary dates no recognition of a government. That needs a formal agreement."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "照片動作／確認事件",
+                "zh-CN": "照片动作／确认事件",
+                "en": "Photographed gesture / event confirmed"
+              },
+              {
+                "zh-HK": "城市行程／法律證據界限",
+                "zh-CN": "城市行程／法律证据界限",
+                "en": "Itinerary / limits as legal evidence"
+              }
+            ]
+          },
+          {
+            "prompt": {
+              "zh-HK": "根據 G、H，從1972年到1979年究竟改變了甚麼？加入一項兩份公報以外的史實，評估1972年的重要性。",
+              "zh-CN": "根据 G、H，从1972年到1979年究竟改变了什么？加入一项两份公报以外的史实，评估1972年的重要性。",
+              "en": "What changed from 1972 to 1979 according to G and H? Add a fact outside both communiqués to assess the significance of 1972."
+            },
+            "points": [
+              {
+                "zh-HK": "G 說要「促進」正常化，顯示當時把正常化當作未完成的目標。美國高級代表不定期來京是雙方同意的磋商辦法。",
+                "zh-CN": "G 说要「促进」正常化，显示当时把正常化当作未完成的目标。美国高级代表不定期来京是双方同意的磋商办法。",
+                "en": "G speaks of advancing normalisation, a goal still to be achieved. Occasional visits by senior US representatives were an agreed negotiating mechanism."
+              },
+              {
+                "zh-HK": "1973年兩國互設聯絡處，讓雙方可在對方首都維持較固定的聯絡。這說明訪問以後有制度跟進。",
+                "zh-CN": "1973年两国互设联络处，让双方可在对方首都维持较固定的联络。这说明访问以后有制度跟进。",
+                "en": "In 1973 the countries opened liaison offices in each other’s capitals. The visit thus led to more regular institutional contact."
+              },
+              {
+                "zh-HK": "H 的「互相承認」和「建立外交關係」訂明生效日期，雙方的正式關係由1979年1月1日起有了新的地位。",
+                "zh-CN": "H 的「互相承认」和「建立外交关系」订明生效日期，双方的正式关系由1979年1月1日起有了新的地位。",
+                "en": "H attaches a date to mutual recognition and the establishment of diplomatic relations. Formal status changed on 1 January 1979."
+              },
+              {
+                "zh-HK": "所以1972年在建立持續溝通方面十分重要，但即使加上 F 所見的公開禮節，仍不能把接近七年的磋商過程縮為一天。",
+                "zh-CN": "所以1972年在建立持续沟通方面十分重要，但即使加上 F 所见的公开礼节，仍不能把接近七年的磋商过程缩为一天。",
+                "en": "Thus 1972 was crucial for sustained communication. Even with the public gesture in F it cannot collapse nearly seven years of negotiation into a day."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "G 的動詞／未完成目標",
+                "zh-CN": "G 的动词／未完成目标",
+                "en": "Verb in G / unfinished objective"
+              },
+              {
+                "zh-HK": "中間史實／溝通機制",
+                "zh-CN": "中间史实／沟通机制",
+                "en": "Intervening event / mechanism"
+              },
+              {
+                "zh-HK": "H 的日期／正式地位",
+                "zh-CN": "H 的日期／正式地位",
+                "en": "Date in H / formal status"
+              },
+              {
+                "zh-HK": "1972年意義／時序限定",
+                "zh-CN": "1972年意义／时序限定",
+                "en": "Significance of 1972 / temporal qualification"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "comparison": [
+      {
+        "prompt": {
+          "zh-HK": "比較 B 與 F 作為公開外交訊息的受眾、傳播手段和限制。",
+          "zh-CN": "比较 B 与 F 作为公开外交讯息的受众、传播手段和限制。",
+          "en": "Compare the audiences, media and limits of B and F as public diplomatic messages."
+        },
+        "points": [
+          {
+            "zh-HK": "B 藉多種文字接觸不同社群的讀者，F 借握手這個較少依賴語言的動作向在場者和遠方讀者表態。",
+            "zh-CN": "B 借多种文字接触不同社群的读者，F 借握手这个较少依赖语言的动作向在场者和远方读者表态。",
+            "en": "B addresses readers from several language communities. F presents a gesture less dependent on language to witnesses and distant audiences."
+          },
+          {
+            "zh-HK": "石刻有利反覆閱讀，原來卻要到場觀看或靠轉述。照片可以經報刊迅速複製，編者又能選擇只刊登友好一刻。",
+            "zh-CN": "石刻有利反复阅读，原来却要到场观看或靠转述。照片可以经报刊迅速复制，编者又能选择只刊登友好一刻。",
+            "en": "A carved message could be revisited but originally required presence or retelling. Newspapers could circulate a photograph quickly while selecting only a friendly instant."
+          },
+          {
+            "zh-HK": "B 的文字選擇不能證明當地統治者接受明廷秩序，F 的握手也不能證明談判已無分歧。兩者都較適合研究公開形象。",
+            "zh-CN": "B 的文字选择不能证明当地统治者接受明廷秩序，F 的握手也不能证明谈判已无分歧。两者都较适合研究公开形象。",
+            "en": "Scripts cannot establish local acceptance of Ming hierarchy, and handshakes cannot establish an absence of disagreement. Both are stronger on public presentation."
+          }
+        ],
+        "criteria": [
+          {
+            "zh-HK": "受眾對照／表達選擇",
+            "zh-CN": "受众对照／表达选择",
+            "en": "Audience contrast / expressive choice"
+          },
+          {
+            "zh-HK": "媒介特點／傳播差別",
+            "zh-CN": "媒介特点／传播差别",
+            "en": "Media features / circulation"
+          },
+          {
+            "zh-HK": "兩項限制／研究價值",
+            "zh-CN": "两项限制／研究价值",
+            "en": "Two limits / research value"
+          }
+        ]
+      },
+      {
+        "prompt": {
+          "zh-HK": "「官方遠行是否成功，最可靠的指標是接待儀式的規模。」運用兩組資料及所學，自訂較佳或相同的衡量準則，作出比較。",
+          "zh-CN": "「官方远行是否成功，最可靠的指标是接待仪式的规模。」运用两组资料及所学，自订较佳或相同的衡量准则，作出比较。",
+          "en": "“The scale of the reception is the most reliable measure of a successful official journey.” Compare the two sets with contextual knowledge, defending this test or choosing a better one."
+        },
+        "points": [
+          {
+            "zh-HK": "我以出訪後能否引出符合原定目標的持續往來為準。盛大接待能令人注意，但不能量度其後是否合作。",
+            "zh-CN": "我以出访后能否引出符合原定目标的持续往来为准。盛大接待能令人注意，但不能量度其后是否合作。",
+            "en": "I would test whether a visit produced continued exchanges serving its stated purpose. A large reception attracts attention without measuring later cooperation."
+          },
+          {
+            "zh-HK": "明廷在 C 強調安撫遠人。A 顯示遠達印度洋，B 反映有意讓當地人理解訊息。若外國其後遣使回訪，比單計出航船數更符合目的。",
+            "zh-CN": "明廷在 C 强调安抚远人。A 显示远达印度洋，B 反映有意让当地人理解讯息。若外国其后遣使回访，比单计出航船数更符合目的。",
+            "en": "C stresses winning over distant peoples. A shows Indian Ocean reach and B efforts to communicate. Return embassies would serve that purpose better than a count of ships departing."
+          },
+          {
+            "zh-HK": "滿剌加國王曾於永樂年間率眾來華，可作雙向往來的例子。D 所述錫蘭衝突又說明一次船隊展示實力，在不同地方可能有很不同的後果。",
+            "zh-CN": "满剌加国王曾于永乐年间率众来华，可作双向往来的例子。D 所述锡兰冲突又说明一次船队展示实力，在不同地方可能有很不同的后果。",
+            "en": "The ruler of Melaka travelled to China with a following under Yongle, an example of reciprocal contact. The conflict in D shows how the same display of power could have different local effects."
+          },
+          {
+            "zh-HK": "1972年訪問數城並有 F 的握手，但 G 提出的後續磋商、互設聯絡處，以及 H 的建交日期，才構成可以按先後檢驗的結果。",
+            "zh-CN": "1972年访问数城并有 F 的握手，但 G 提出的后续磋商、互设联络处，以及 H 的建交日期，才构成可以按先后检验的结果。",
+            "en": "The 1972 itinerary and handshake in F were visible. Follow-up talks in G, liaison offices and the date in H supply a sequence of verifiable outcomes."
+          },
+          {
+            "zh-HK": "明廷重視遠人來朝，現代兩國則以互相承認為正式成果。不能把朝貢等同建交，卻可在兩例都追問對方事後做了甚麼。這比場面大小更可靠。",
+            "zh-CN": "明廷重视远人来朝，现代两国则以互相承认为正式成果。不能把朝贡等同建交，却可在两例都追问对方事后做了什么。这比场面大小更可靠。",
+            "en": "The Ming valued attendance at court and the modern parties sought mutual recognition. Tribute and diplomatic recognition differ, yet in both cases we can ask what the other side subsequently did. That is a stronger test than spectacle."
+          }
+        ],
+        "criteria": [
+          {
+            "zh-HK": "指標／理由",
+            "zh-CN": "指标／理由",
+            "en": "Test / justification"
+          },
+          {
+            "zh-HK": "明代圖文／目的",
+            "zh-CN": "明代图文／目的",
+            "en": "Ming visual and text / objective"
+          },
+          {
+            "zh-HK": "回訪史實／反例",
+            "zh-CN": "回访史实／反例",
+            "en": "Return visit / counterexample"
+          },
+          {
+            "zh-HK": "中美資料／後續成果",
+            "zh-CN": "中美资料／后续成果",
+            "en": "Modern sources / subsequent outcome"
+          },
+          {
+            "zh-HK": "制度差異／共同準則",
+            "zh-CN": "制度差异／共同准则",
+            "en": "Institutional difference / common test"
+          }
+        ]
+      }
+    ],
+    "alternative": {
+      "zh-HK": "可把儀式視為向國內外展示威信的重要成果，須解釋如何判斷受眾反應，並回應武力衝突或建交時差。",
+      "zh-CN": "可把仪式视为向国内外展示威信的重要成果，须解释如何判断受众反应，并回应武力冲突或建交时差。",
+      "en": "Credit prestige as a goal of ceremony if reception by audiences is tested against conflict or delayed recognition."
+    }
+  }
+]

@@ -519,7 +519,7 @@ async function checkWrittenPractice(page, root) {
   await page.locator('.unit:target summary').click();
   assert.equal(await page.locator('.unit:target details li').count(), 3);
   await checkWidth(page);
-  await page.locator('.full-paper a').click();
+  await page.locator('#papers a[href$="/studies/paper/"]').click();
   await page.waitForURL(root + 'studies/paper/');
   assert.equal(await page.locator('[data-part]').count(), 8);
   assert.equal(await page.locator('[data-award]').count(), 22);
@@ -530,6 +530,24 @@ async function checkWrittenPractice(page, root) {
   assert.equal(await page.locator('output').last().textContent(), '40 / 40');
   await checkWidth(page);
 
+  await page.locator('a[href$="/exams/#papers"]').click();
+  const papers = data('papers', 'dse');
+  assert.equal(await page.locator('#papers a').count(), papers.length + 1);
+  for (const { id } of papers) {
+    await page.goto(root + 'studies/paper/' + id + '/');
+    assert.equal(await page.locator('[data-part]').count(), 6);
+    assert.equal(await page.locator('.paper-set blockquote[cite]').count(), 4);
+    assert.equal(await page.locator('.paper-set svg').count(), 2);
+    assert.equal(await page.locator('.paper-set img').count(), 2);
+    await page.locator('.paper-set img').evaluateAll((imgs) => Promise.all(imgs.map((img) => img.decode())));
+    await page.locator('[data-award]').evaluateAll((selects) => {
+      for (const field of selects) field.selectedIndex = field.length - 1;
+      selects[0].dispatchEvent(new Event('change', { bubbles: true }));
+    });
+    assert.equal(await page.locator('output').last().textContent(), '40 / 40');
+    await page.locator('.model summary').last().click();
+    await checkWidth(page);
+  }
   await page.goto(root + 'studies/s6/');
   await page.locator('.course-list a[href$="/s6/c10/"]').click();
   assert.equal(await page.locator('#sources blockquote').count(), 2);

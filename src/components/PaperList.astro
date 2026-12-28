@@ -1,0 +1,35 @@
+---
+import { fullPapers, studyHref, studyText } from '../lib/studies';
+import type { Locale } from '../lib/types';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = studyText(locale);
+const papers = [
+  { path: 'paper', title: t('paperTitle'), periods: t('paperFirst') },
+  ...fullPapers.map((p) => ({
+    path: 'paper/' + p.id, title: p.title[locale],
+    periods: p.sets.map((s) => s.title[locale]).join(' · '),
+  })),
+];
+---
+<section id="papers" class="no-print">
+  <h2>{t('paperBank')}</h2>
+  <p>{t('paperPick')}</p>
+  <nav aria-label={t('paperBank')}>
+    {papers.map(({ path, title, periods }, i) => (
+      <a href={studyHref(locale, path)}>
+        <span>{String(i + 1).padStart(2,'0')}</span>
+        <div><b>{title}</b><small>{periods}</small></div>
+        <span aria-hidden="true">→</span>
+      </a>
+    ))}
+  </nav>
+</section>
+<style>
+  #papers { margin: 2rem 0; }
+  nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem),1fr)); gap: .8rem; }
+  a { display: grid; grid-template-columns: auto 1fr auto; align-items: baseline; gap: .8rem; background: var(--sheet); padding: .95rem 1rem; border-top: 3px solid var(--teal); text-decoration: none; }
+  a:hover b, a:focus-visible b { text-decoration: underline; }
+  span { color: var(--brick); font: 600 1.2rem var(--serif); }
+  small { display: block; font-size: .9rem; color: var(--muted); margin-top: .22rem; }
+</style>

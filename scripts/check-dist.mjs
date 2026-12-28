@@ -43,10 +43,12 @@ const comics = [
 ];
 
 const localePrefixes = ['', 'zh-cn/', 'en/'];
+const papers = JSON.parse(readFileSync('src/data/dse/papers.json', 'utf8'));
 const courses = ['s4', 's5', 's6'].flatMap((grade) =>
   JSON.parse(readFileSync('src/data/dse/' + grade + '.json', 'utf8')));
 const expected = [];
 for (const prefix of localePrefixes) {
+  for (const { id } of papers) expected.push(prefix + 'studies/paper/' + id + '/');
   for (const { grade, code } of courses) expected.push(prefix + 'studies/' + grade + '/' + code + '/');
   expected.push(`${prefix}`);
   expected.push(`${prefix}s1/`);

@@ -109,10 +109,28 @@ The table counts the texts in the original workshop and comparison. The new exer
 
 The HKEAA frameworks for [2027](https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subject_Information/chist/2027hkdse-c-chist.pdf), [2028](https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subject_Information/chist/2028hkdse-c-chist-3c7.pdf) and [2029](https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subject_Information/chist/2029hkdse-c-chist-1ps.pdf) describe the same structure.
 
-- **Paper 1** carries 70% and lasts 135 minutes. Start with the [40-mark cross-period question](https://kochiuyu.github.io/hk-chhist/en/studies/paper/). Allow about 55 minutes. Choose one 25-mark essay from each part of the [practice selection](https://kochiuyu.github.io/hk-chhist/en/studies/exams/#paper1).
+- **Paper 1** carries 70% and lasts 135 minutes. Choose one of the [seven 40-mark cross-period questions](https://kochiuyu.github.io/hk-chhist/en/studies/exams/#papers). Allow about 55 minutes. Choose one 25-mark essay from each part of the [practice selection](https://kochiuyu.github.io/hk-chhist/en/studies/exams/#paper1).
 - **Paper 2** carries 30% and lasts 80 minutes. Choose one [thematic unit](https://kochiuyu.github.io/hk-chhist/en/studies/exams/#paper2) and answer two of its three 25-mark questions.
 - The exercises, model answers and suggested marks are original, unofficial classroom resources. Each essay has a five-paragraph model. Ask students to identify the evidence for its judgement and defend a different conclusion where the evidence permits. The 2-mark map tasks, 4-mark illustrated workshops and 4-mark source comparisons are additional practice. The page totals marks selected manually. Copy responses before leaving the page.
 - Print each lesson as a blank worksheet or with solutions. Both formats include every map. The practice selection links to lessons for answers. Print the cross-period question separately with its own source booklet and key.
+
+### Choosing a compulsory question
+
+Each row is a complete 55-minute exercise. Follow the link and select 繁體中文, 简体中文 or English to keep the same paper when changing languages.
+
+| Question | First period | Second period |
+| --- | --- | --- |
+| [Transport, technology and state capacity](https://kochiuyu.github.io/hk-chhist/en/studies/paper/) | Sui canals | Late Qing industry |
+| [Royal command, sovereignty and local allegiance](https://kochiuyu.github.io/hk-chhist/en/studies/paper/authority/) | Western Zhou settlement | Abdication and the early Republic |
+| [From fields to frontiers and factories](https://kochiuyu.github.io/hk-chhist/en/studies/paper/provisions/) | Food and frontier defence under Western Han | Farming and industrialisation in the 1950s |
+| [Can reforming office change society?](https://kochiuyu.github.io/hk-chhist/en/studies/paper/reform/) | Xiaowen’s move to Luoyang | Studies and careers in the late Qing |
+| [Who sustained the war effort?](https://kochiuyu.github.io/hk-chhist/en/studies/paper/wartime/) | The An Lushan Rebellion | The War of Resistance against Japan |
+| [Ports, hinterlands and markets](https://kochiuyu.github.io/hk-chhist/en/studies/paper/trade/) | Southern Song shipping and Lin’an | Reform, opening and Hong Kong |
+| [Journeys, ceremony and diplomacy](https://kochiuyu.github.io/hk-chhist/en/studies/paper/diplomacy/) | Zheng He’s voyages | Sino-American relations, 1972–1979 |
+
+The first paper combines two 12-mark junior source exercises with two 8-mark comparisons. In the other six papers, allow 16 minutes for each set of four sources (4 + 8 marks) and 23 minutes for the comparison (6 + 10 marks). These subdivisions are suggestions for classroom practice. Each set pairs a teaching map and a visual source with two linked excerpts from Chinese Wikisource. The original text appears alongside a reading in the selected language.
+
+For the final 10 marks, ask students to state a test for their judgement, apply it to both periods and address evidence that challenges it. Compare the model answer with the alternative position in the marking copy. Award one mark for each element separated by a slash in the marking rows, counting each point once. Accept other arguments supported by the sources and relevant historical knowledge.
 
 ## Teaching materials
 

@@ -963,6 +963,31 @@ for (const [grade, prefix, sizes] of [
   });
 }
 
+const papers = dse('papers');
+const paperIds = new Set();
+const paperImages = new Set(['s4', 's5', 's6'].flatMap((grade) => dse(grade).map((l) => l.code)));
+if (papers.length < 6) fail('expected six additional compulsory papers');
+for (const { id, title, sets, comparison, alternative } of papers) {
+  if (paperIds.has(id) || !/^[a-z-]+$/.test(id) || !isLocalized(title) ||
+      !isLocalized(alternative) || sets.length !== 2) fail('invalid compulsory paper ' + id);
+  paperIds.add(id);
+  if (sets[0].map === sets[1].map || sets[0].picture === sets[1].picture ||
+      new Set(sets.flatMap((set) => set.documents.map((d) => d.original))).size !== 4)
+    fail('repeated material in ' + id);
+  for (const set of sets) {
+    if (!isLocalized(set.title) || !isLocalized(set.caption) || (!mapped.has(set.map) && !Object.hasOwn(charts, set.map)) ||
+        (!paperImages.has(set.picture) && !questions.get(set.picture)?.image) ||
+        set.documents.some((doc) => !doc.original.trim() || !doc.url.startsWith('https://zh.wikisource.org/wiki/') ||
+          !['zh-Hant', 'zh-Hans'].includes(doc.lang) || ![doc.citation, doc.reading].every(isLocalized)) ||
+        set.documents.length !== 2) fail('invalid paper sources in ' + id);
+    checkParts(set.parts, [2, 4], id);
+  }
+  checkParts(comparison, [3, 5], id);
+  const rows = [...sets.flatMap((s) => s.parts), ...comparison].flatMap((p) => p.criteria);
+  if (rows.length * 2 !== 40 || rows.some((row) => LOCALES.some((l) =>
+    row[l].split(/[／/]/).filter((x) => x.trim()).length !== 2))) fail('invalid marking in ' + id);
+}
+
 if (remainingChallenges.size) fail('orphan data-based exercise ' + [...remainingChallenges].join(', '));
 
 if (errors.length) {
