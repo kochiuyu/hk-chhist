@@ -62,6 +62,48 @@
       ]
     },
     {
+      "id": "focus-xinhai-early-republic",
+      "topicId": "xinhai-early-republic",
+      "section": "warlords",
+      "base": "canal",
+      "label": { "zh-HK": "政黨與首都", "zh-CN": "政党与首都", "en": "Party and capital" },
+      "era": { "zh-HK": "1912至1913年｜京、寧、滬", "zh-CN": "1912至1913年｜京、宁、沪", "en": "1912–1913 · Beijing, Nanjing and Shanghai" },
+      "title": { "zh-HK": "民國成立之初，為何要同時留意三座城市？", "zh-CN": "民国成立之初，为何要同时留意三座城市？", "en": "Why follow three cities when studying the new republic?" },
+      "reading": { "zh-HK": "孫中山在南京宣誓就任臨時大總統。袁世凱在北京接任，國會也在北京開會。宋教仁則在準備北上的途中於上海遇刺。", "zh-CN": "孙中山在南京宣誓就任临时大总统。袁世凯在北京接任，国会也在北京开会。宋教仁则在准备北上的途中于上海遇刺。", "en": "Sun Yat-sen took the provisional presidency in Nanjing. Yuan Shikai took office in Beijing, where parliament also met. Song Jiaoren was shot in Shanghai as he prepared to travel north." },
+      "question": { "zh-HK": "只讀南京發出的建國宣言，可以知道政府日後設在哪裏嗎？", "zh-CN": "只读南京发出的建国宣言，可以知道政府日后设在哪里吗？", "en": "Does a founding declaration issued in Nanjing tell us where government would later sit?" },
+      "answer": { "zh-HK": "文件能確定當時的發表地點。其後南北交涉和總統就職地點的記錄，才解釋了政治中心如何轉移。", "zh-CN": "文件能确定当时的发表地点。其后南北交涉和总统就职地点的记录，才解释了政治中心如何转移。", "en": "The document identifies its place of issue. Later negotiations and records of the presidential inauguration explain the shift in the seat of government." },
+      "reference": { "label": {"zh-HK": "孫文〈中華民國大總統宣言書〉（南京，1912年）", "zh-CN": "孙文〈中华民国大总统宣言书〉（南京，1912年）", "en": "Sun Yat-sen’s presidential declaration, Nanjing, 1912"}, "url": "https://zh.wikisource.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E8%87%A8%E6%99%82%E5%A4%A7%E7%B8%BD%E7%B5%B1%E5%AE%A3%E8%A8%80%E6%9B%B8" },
+      "paths": [],
+      "points": [
+        { "type": "capital", "x": 276, "y": 237, "dx": -12, "dy": 6, "label": {"zh-HK": "南京", "zh-CN": "南京", "en": "Nanjing"} },
+        { "type": "capital", "x": 228, "y": 50, "dx": -12, "dy": 6, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} },
+        { "type": "site", "x": 329, "y": 257, "dx": 0, "dy": 28, "label": {"zh-HK": "上海", "zh-CN": "上海", "en": "Shanghai"} },
+        { "type": "site", "x": 244, "y": 68, "dx": 12, "dy": 6, "label": {"zh-HK": "天津", "zh-CN": "天津", "en": "Tianjin"} },
+        { "type": "water", "x": 229, "y": 280, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ]
+    },
+    {
+      "id": "context-xinhai-early-republic",
+      "topicId": "xinhai-early-republic",
+      "section": "diplomacy-may4",
+      "base": "peking",
+      "label": { "zh-HK": "五四北京", "zh-CN": "五四北京", "en": "May Fourth" },
+      "era": { "zh-HK": "1919年｜北京城內", "zh-CN": "1919年｜北京城内", "en": "1919 · Central Beijing" },
+      "title": { "zh-HK": "學生怎樣把校園內的討論帶到街頭？", "zh-CN": "学生怎样把校园内的讨论带到街头？", "en": "How did students take debate from campus to the streets?" },
+      "reading": { "zh-HK": "先找北京大學當時的紅樓，再找天安門。不同學校的學生在天安門前集合，向東交民巷方向遊行，後來部分人前往趙家樓。圖中只標示地點，沒有重建每段街道。", "zh-CN": "先找北京大学当时的红楼，再找天安门。不同学校的学生在天安门前集合，向东交民巷方向游行，后来部分人前往赵家楼。图中只标示地点，没有重建每段街道。", "en": "Locate Peking University’s Red Building and Tiananmen. Students from several institutions gathered at Tiananmen and moved towards the Legation Quarter. Some later went to Zhaojialou. The points locate places without reconstructing individual streets." },
+      "question": { "zh-HK": "羅家倫在宣言自註提到北大新潮社，這個地點能解釋甚麼？", "zh-CN": "罗家伦在宣言自注提到北大新潮社，这个地点能解释什么？", "en": "What does Luo Jialun’s mention of the university’s New Tide Society help explain?" },
+      "answer": { "zh-HK": "學生社團提供寫作、印刷和聯絡的網絡。要知道街上哪些人讀過宣言，還要查報刊和參加者的記述。", "zh-CN": "学生社团提供写作、印刷和联络的网络。要知道街上哪些人读过宣言，还要查报刊和参加者的记述。", "en": "Societies offered networks for writing, printing and organising. Identifying who read a leaflet on the street would require press reports or participants’ accounts." },
+      "reference": { "label": {"zh-HK": "羅家倫〈五四運動宣言〉及自註", "zh-CN": "罗家伦〈五四运动宣言〉及自注", "en": "Luo Jialun, May Fourth declaration and author’s note"}, "url": "https://zh.wikisource.org/wiki/%E4%BA%94%E5%9B%9B%E9%81%8B%E5%8B%95%E5%AE%A3%E8%A8%80" },
+      "paths": [],
+      "points": [
+        { "type": "site", "x": 177, "y": 94, "dx": 12, "dy": 6, "label": {"zh-HK": "北大紅樓", "zh-CN": "北大红楼", "en": "Red Building"} },
+        { "type": "site", "x": 137, "y": 163, "dx": 12, "dy": 6, "label": {"zh-HK": "天安門", "zh-CN": "天安门", "en": "Tiananmen"} },
+        { "type": "site", "x": 187, "y": 192, "dx": 12, "dy": 6, "label": {"zh-HK": "東交民巷", "zh-CN": "东交民巷", "en": "Legation Quarter"} },
+        { "type": "site", "x": 250, "y": 135, "dx": 12, "dy": 6, "label": {"zh-HK": "趙家樓", "zh-CN": "赵家楼", "en": "Zhaojialou"} },
+        { "type": "region", "x": 130, "y": 122, "dx": 0, "dy": 10, "label": {"zh-HK": "紫禁城", "zh-CN": "紫禁城", "en": "Forbidden City"} }
+      ]
+    },
+    {
       "topicId": "kmt-cpc-relations",
       "section": "united-fronts",
       "base": "empire",
@@ -126,6 +168,48 @@
         { "type": "site", "x": 124, "y": 109, "dx": 12, "dy": 6, "label": {"zh-HK": "保安", "zh-CN": "保安", "en": "Bao’an"} },
         { "type": "site", "x": 183, "y": 150, "dx": 12, "dy": 6, "label": {"zh-HK": "洛陽", "zh-CN": "洛阳", "en": "Luoyang"} },
         { "type": "water", "x": 146, "y": 76, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow R."} }
+      ]
+    },
+    {
+      "id": "focus-kmt-cpc-relations",
+      "topicId": "kmt-cpc-relations",
+      "section": "hk-1920s",
+      "base": "canton",
+      "label": { "zh-HK": "合作與罷工", "zh-CN": "合作与罢工", "en": "Party and strike" },
+      "era": { "zh-HK": "1923至1926年｜廣州", "zh-CN": "1923至1926年｜广州", "en": "1923–1926 · Guangzhou" },
+      "title": { "zh-HK": "廣州哪些地方見證國共合作和工人運動？", "zh-CN": "广州哪些地方见证国共合作和工人运动？", "en": "Which places in Guangzhou connect the united front and the labour movement?" },
+      "reading": { "zh-HK": "中共三大在東山召開，黃埔軍校在廣州城東的長洲島。再找沙基和沙面。1925年工人、學生遊行經過沙基時，與租界只隔一條水道。", "zh-CN": "中共三大在东山召开，黄埔军校在广州城东的长洲岛。再找沙基和沙面。1925年工人、学生游行经过沙基时，与租界只隔一条水道。", "en": "The Third Communist Party Congress met in Dongshan. The Whampoa Military Academy was on Changzhou Island east of the city. Find Shaji and Shamian. The 1925 march at Shaji passed just across a channel from the concessions." },
+      "question": { "zh-HK": "為何介紹省港大罷工時，還要細看廣州城內的地點？", "zh-CN": "为何介绍省港大罢工时，还要细看广州城内的地点？", "en": "Why examine Guangzhou when studying the strike in Hong Kong?" },
+      "answer": { "zh-HK": "部分離港工人在廣州生活和組織行動。廣州發生的沙基事件也令罷工擴大，兩地工人的行動互相影響。", "zh-CN": "部分离港工人在广州生活和组织行动。广州发生的沙基事件也令罢工扩大，两地工人的行动互相影响。", "en": "Some workers who left Hong Kong lived and organised in Guangzhou. The Shaji shootings intensified the strike, connecting action in both cities." },
+      "reference": { "label": {"zh-HK": "〈中國共產黨第三次全國代表大會宣言〉（廣州，1923年）", "zh-CN": "〈中国共产党第三次全国代表大会宣言〉（广州，1923年）", "en": "Declaration of the Third Congress of the Chinese Communist Party, Guangzhou, 1923"}, "url": "https://zh.wikisource.org/wiki/%E4%B8%AD%E5%9C%8B%E5%85%B1%E7%94%A2%E9%BB%A8%E7%AC%AC%E4%B8%89%E6%AC%A1%E5%85%A8%E5%9C%8B%E4%BB%A3%E8%A1%A8%E5%A4%A7%E6%9C%83%E5%AE%A3%E8%A8%80" },
+      "paths": [{ "type": "river", "d": "M50 3 L67 60 L71 131 L86 149 L120 116 L151 128 L200 116 L254 146 L308 191 L395 268" }, { "type": "river", "d": "M71 125 L80 128 L90 137" }],
+      "points": [
+        { "type": "site", "x": 146, "y": 98, "dx": 12, "dy": 6, "label": {"zh-HK": "東山", "zh-CN": "东山", "en": "Dongshan"} },
+        { "type": "site", "x": 296, "y": 197, "dx": -12, "dy": 6, "label": {"zh-HK": "黃埔軍校", "zh-CN": "黄埔军校", "en": "Whampoa"} },
+        { "type": "site", "x": 77, "y": 119, "dx": -12, "dy": 6, "label": {"zh-HK": "沙基", "zh-CN": "沙基", "en": "Shaji"} },
+        { "type": "site", "x": 80, "y": 137, "dx": 10, "dy": 24, "label": {"zh-HK": "沙面", "zh-CN": "沙面", "en": "Shamian"} },
+        { "type": "water", "x": 216, "y": 152, "dx": 0, "dy": 18, "label": {"zh-HK": "珠江", "zh-CN": "珠江", "en": "Pearl River"} }
+      ]
+    },
+    {
+      "id": "context-kmt-cpc-relations",
+      "topicId": "kmt-cpc-relations",
+      "section": "united-fronts",
+      "base": "jiang",
+      "label": { "zh-HK": "寧漢分立", "zh-CN": "宁汉分立", "en": "Wuhan and Nanjing" },
+      "era": { "zh-HK": "1927年春夏｜長江中下游", "zh-CN": "1927年春夏｜长江中下游", "en": "Spring and summer 1927 · Middle and lower Yangzi" },
+      "title": { "zh-HK": "「寧漢」兩個政府相隔多遠？", "zh-CN": "「宁汉」两个政府相隔多远？", "en": "What separated the governments at Wuhan and Nanjing?" },
+      "reading": { "zh-HK": "「寧」指南京，「漢」指武漢。上海在更下游。按四月上海清黨、南京政府成立和七月武漢分共的次序找出三地。", "zh-CN": "「宁」指南京，「汉」指武汉。上海在更下游。按四月上海清党、南京政府成立和七月武汉分共的次序找出三地。", "en": "In the term Ning–Han, Ning means Nanjing and Han means Wuhan. Shanghai lay farther downstream. Locate the April purge in Shanghai, the new Nanjing government and the July break in Wuhan." },
+      "question": { "zh-HK": "八月的中央委員宣言同時批評武漢和南京。讀這份文件前，為何要先分清兩地？", "zh-CN": "八月的中央委员宣言同时批评武汉和南京。读这份文件前，为何要先分清两地？", "en": "An August declaration criticises both governments. Why distinguish them first?" },
+      "answer": { "zh-HK": "兩地曾有不同的國民黨領導層。文件是反對兩方的部分委員發出的，不能直接當作兩個政府自己的說法。", "zh-CN": "两地曾有不同的国民党领导层。文件是反对两方的部分委员发出的，不能直接当作两个政府自己的说法。", "en": "Different Nationalist leaders held power in the two cities. The declaration came from dissident members and cannot stand for either government’s own account." },
+      "reference": { "label": {"zh-HK": "〈中國國民黨中央委員宣言〉（1927年8月，反對寧漢兩方的聲明）", "zh-CN": "〈中国国民党中央委员宣言〉（1927年8月，反对宁汉两方的声明）", "en": "Declaration by dissident Nationalist Central Committee members opposing both governments, August 1927"}, "url": "https://zh.wikisource.org/wiki/%E4%B8%AD%E5%9C%8B%E5%9C%8B%E6%B0%91%E9%BB%A8%E4%B8%AD%E5%A4%AE%E5%A7%94%E5%93%A1%E5%AE%A3%E8%A8%80" },
+      "paths": [],
+      "points": [
+        { "type": "site", "x": 52, "y": 164, "dx": 12, "dy": 6, "label": {"zh-HK": "武漢 7月", "zh-CN": "武汉 7月", "en": "Wuhan · July"} },
+        { "type": "site", "x": 231, "y": 93, "dx": 12, "dy": 6, "label": {"zh-HK": "南京 4月", "zh-CN": "南京 4月", "en": "Nanjing · April"} },
+        { "type": "site", "x": 339, "y": 132, "dx": -12, "dy": 6, "label": {"zh-HK": "上海 4月", "zh-CN": "上海 4月", "en": "Shanghai · April"} },
+        { "type": "site", "x": 114, "y": 254, "dx": 12, "dy": 6, "label": {"zh-HK": "南昌", "zh-CN": "南昌", "en": "Nanchang"} },
+        { "type": "water", "x": 145, "y": 173, "dx": 0, "dy": 18, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
       ]
     },
     {

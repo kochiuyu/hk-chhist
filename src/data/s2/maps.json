@@ -706,6 +706,53 @@
       ]
     },
     {
+      "id": "focus-qing-external-internal",
+      "topicId": "qing-external-internal",
+      "section": "opium-wars-hk",
+      "base": "wusong",
+      "label": { "zh-HK": "長江下游戰事", "zh-CN": "长江下游战事", "en": "Up the Yangzi" },
+      "era": { "zh-HK": "1842年夏｜吳淞至南京", "zh-CN": "1842年夏｜吴淞至南京", "en": "Summer 1842 · Wusong to Nanjing" },
+      "title": { "zh-HK": "從海口深入內陸，英軍可以威脅哪條糧運路線？", "zh-CN": "从海口深入内陆，英军可以威胁哪条粮运路线？", "en": "Which grain route could a fleet threaten by advancing inland?" },
+      "reading": { "zh-HK": "先找黃浦江口的吳淞，再沿長江西上找鎮江。鎮江與江北的瓜洲相望，南北漕運在這裏橫渡長江。南京在更上游。", "zh-CN": "先找黄浦江口的吴淞，再沿长江西上找镇江。镇江与江北的瓜洲相望，南北漕运在这里横渡长江。南京在更上游。", "en": "Locate Wusong at the mouth of the Huangpu. Follow the Yangzi west to Zhenjiang, opposite Guazhou. Northbound grain shipments crossed the Yangzi here. Nanjing lies farther upstream." },
+      "question": { "zh-HK": "為何只說英軍從海上來，不能充分解釋南京受到威脅的原因？", "zh-CN": "为何只说英军从海上来，不能充分解释南京受到威胁的原因？", "en": "Why is a seaborne invasion only part of the explanation for the threat to Nanjing?" },
+      "answer": { "zh-HK": "英艦能從海口轉入長江，向上游推進。清廷既要保衞沿岸城鎮，也要保住南北運糧通道。", "zh-CN": "英舰能从海口转入长江，向上游推进。清廷既要保卫沿岸城镇，也要保住南北运粮通道。", "en": "British ships could enter the Yangzi and sail upriver. Qing defenders had to protect river towns and maintain north–south grain traffic." },
+      "reference": { "label": {"zh-HK": "《清史稿》〈陳化成傳〉及〈海齡傳〉", "zh-CN": "《清史稿》〈陈化成传〉及〈海龄传〉", "en": "Draft History of Qing, Biographies of Chen Huacheng and Hailing"}, "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7372" },
+      "paths": [{ "type": "canal", "d": "M125 3 L126 68 L122 88" }, { "type": "canal", "d": "M127 103 L175 172 L210 207 L237 252 L244 307" }],
+      "points": [
+        { "type": "battle", "x": 321, "y": 237, "dx": -12, "dy": 6, "label": {"zh-HK": "吳淞", "zh-CN": "吴淞", "en": "Wusong"} },
+        { "type": "site", "x": 321, "y": 263, "dx": 0, "dy": 28, "label": {"zh-HK": "上海", "zh-CN": "上海", "en": "Shanghai"} },
+        { "type": "battle", "x": 127, "y": 103, "dx": 12, "dy": 6, "label": {"zh-HK": "鎮江", "zh-CN": "镇江", "en": "Zhenjiang"} },
+        { "type": "site", "x": 122, "y": 88, "dx": -12, "dy": 6, "label": {"zh-HK": "瓜洲", "zh-CN": "瓜洲", "en": "Guazhou"} },
+        { "type": "site", "x": 126, "y": 68, "dx": 12, "dy": 6, "label": {"zh-HK": "揚州", "zh-CN": "扬州", "en": "Yangzhou"} },
+        { "type": "site", "x": 64, "y": 125, "dx": 0, "dy": 28, "label": {"zh-HK": "南京", "zh-CN": "南京", "en": "Nanjing"} },
+        { "type": "water", "x": 251, "y": 133, "dx": 0, "dy": 10, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ]
+    },
+    {
+      "id": "context-qing-external-internal",
+      "topicId": "qing-external-internal",
+      "section": "jiawu-nt",
+      "base": "yellowsea",
+      "label": { "zh-HK": "護航與基地", "zh-CN": "护航与基地", "en": "Escort and base" },
+      "era": { "zh-HK": "1894至1895年｜黃海", "zh-CN": "1894至1895年｜黄海", "en": "1894–1895 · Yellow Sea" },
+      "title": { "zh-HK": "大東溝海戰與威海衞之戰有何分別？", "zh-CN": "大东沟海战与威海卫之战有何分别？", "en": "How did fighting off Dadonggou differ from the battle at Weihaiwei?" },
+      "reading": { "zh-HK": "大東溝接近鴨綠江口，北洋艦隊先護送運兵船，後在外海作戰。威海衞在山東半島北岸，是艦隊停泊的基地。日軍在半島東面的榮成一帶登陸。", "zh-CN": "大东沟接近鸭绿江口，北洋舰队先护送运兵船，后在外海作战。威海卫在山东半岛北岸，是舰队停泊的基地。日军在半岛东面的荣成一带登陆。", "en": "Dadonggou lay near the Yalu estuary, where the fleet escorted transports before fighting offshore. Weihaiwei was a base on the north coast of Shandong. Japanese forces landed near Rongcheng to the east." },
+      "question": { "zh-HK": "有港口炮臺保護，為何艦隊仍有危險？", "zh-CN": "有港口炮台保护，为何舰队仍有危险？", "en": "Why could a fleet remain vulnerable inside a fortified harbour?" },
+      "answer": { "zh-HK": "敵軍可以從另一處登岸，再從陸路攻擊炮臺。失去炮臺後，港口狹窄的出入口反而令船隻難以脫身。", "zh-CN": "敌军可以从另一处登岸，再从陆路攻击炮台。失去炮台后，港口狭窄的出入口反而令船只难以脱身。", "en": "Troops could land elsewhere and attack the batteries overland. Once those guns were lost, narrow harbour exits made escape harder." },
+      "reference": { "label": {"zh-HK": "《清史稿》〈鄧世昌傳〉及〈劉步蟾傳〉", "zh-CN": "《清史稿》〈邓世昌传〉及〈刘步蟾传〉", "en": "Draft History of Qing, Biographies of Deng Shichang and Liu Buchan"}, "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7460" },
+      "paths": [],
+      "points": [
+        { "type": "battle", "x": 234, "y": 120, "dx": -12, "dy": 6, "label": {"zh-HK": "大東溝外海", "zh-CN": "大东沟外海", "en": "Off Dadonggou"} },
+        { "type": "site", "x": 250, "y": 101, "dx": 12, "dy": 6, "label": {"zh-HK": "鴨綠江口", "zh-CN": "鸭绿江口", "en": "Yalu mouth"} },
+        { "type": "site", "x": 126, "y": 156, "dx": 12, "dy": 6, "label": {"zh-HK": "旅順", "zh-CN": "旅顺", "en": "Lüshun"} },
+        { "type": "battle", "x": 163, "y": 224, "dx": -12, "dy": 6, "label": {"zh-HK": "威海衞", "zh-CN": "威海卫", "en": "Weihaiwei"} },
+        { "type": "site", "x": 182, "y": 242, "dx": 12, "dy": 6, "label": {"zh-HK": "榮成", "zh-CN": "荣成", "en": "Rongcheng"} },
+        { "type": "site", "x": 319, "y": 145, "dx": 0, "dy": 28, "label": {"zh-HK": "平壤", "zh-CN": "平壤", "en": "Pyongyang"} },
+        { "type": "water", "x": 251, "y": 225, "dx": 0, "dy": -8, "label": {"zh-HK": "黃海", "zh-CN": "黄海", "en": "Yellow Sea"} },
+        { "type": "region", "x": 113, "y": 277, "dx": 0, "dy": 0, "label": {"zh-HK": "山東半島", "zh-CN": "山东半岛", "en": "Shandong"} }
+      ]
+    },
+    {
       "topicId": "late-qing-reforms",
       "section": "self-strengthening",
       "base": "empire",
@@ -763,6 +810,50 @@
         { "type": "site", "x": 352, "y": 99, "dx": -10, "dy": -10, "label": {"zh-HK": "東京", "zh-CN": "东京", "en": "Tokyo"} },
         { "type": "site", "x": 306, "y": 112, "dx": -12, "dy": 6, "label": {"zh-HK": "大阪", "zh-CN": "大阪", "en": "Osaka"} },
         { "type": "water", "x": 198, "y": 193, "dx": 0, "dy": 0, "label": {"zh-HK": "東海", "zh-CN": "东海", "en": "East China Sea"} }
+      ]
+    },
+    {
+      "id": "focus-late-qing-reforms",
+      "topicId": "late-qing-reforms",
+      "section": "self-strengthening",
+      "base": "ironworks",
+      "label": { "zh-HK": "鐵廠的原料", "zh-CN": "铁厂的原料", "en": "Coal and iron" },
+      "era": { "zh-HK": "1890至1908年｜湖北與江西", "zh-CN": "1890至1908年｜湖北与江西", "en": "1890–1908 · Hubei and Jiangxi" },
+      "title": { "zh-HK": "「漢冶萍」三個字如何變成一張原料供應圖？", "zh-CN": "「汉冶萍」三个字如何变成一张原料供应图？", "en": "What do the three parts of the name Hanyeping locate?" },
+      "reading": { "zh-HK": "「漢」是漢陽鐵廠，「冶」是湖北大冶鐵礦，「萍」是江西萍鄉煤礦。先看三地的位置，再找煤炭轉運所經的湖南株洲。", "zh-CN": "「汉」是汉阳铁厂，「冶」是湖北大冶铁矿，「萍」是江西萍乡煤矿。先看三地的位置，再找煤炭转运所经的湖南株洲。", "en": "Han stands for Hanyang Ironworks, Ye for Daye iron ore in Hubei and Ping for Pingxiang coal in Jiangxi. Locate the three, then look for Zhuzhou in Hunan, where coal could be transferred." },
+      "question": { "zh-HK": "為甚麼一間煉鐵廠會關心外省的鐵路和水位？", "zh-CN": "为什么一间炼铁厂会关心外省的铁路和水位？", "en": "Why would an ironworks care about railways and river levels in another province?" },
+      "answer": { "zh-HK": "萍鄉煤可經鐵路運到株洲，再沿湘江、洞庭湖和長江轉運。鐵路或水道受阻，都會影響漢陽收到燃料的時間。", "zh-CN": "萍乡煤可经铁路运到株洲，再沿湘江、洞庭湖和长江转运。铁路或水道受阻，都会影响汉阳收到燃料的时间。", "en": "Coal could travel by rail to Zhuzhou, then by water via the Xiang, Dongting Lake and the Yangzi. Rail or shipping delays could hold up fuel deliveries to Hanyang." },
+      "reference": { "label": {"zh-HK": "《清史稿》〈張之洞傳〉", "zh-CN": "《清史稿》〈张之洞传〉", "en": "Draft History of Qing, Biography of Zhang Zhidong"}, "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7437" },
+      "paths": [{ "type": "rail", "d": "M153 231 L130 229 L109 220" }, { "type": "river", "d": "M97 298 L109 220 L97 196 L91 162 L108 129" }],
+      "points": [
+        { "type": "site", "x": 179, "y": 59, "dx": 12, "dy": 6, "label": {"zh-HK": "漢陽鐵廠", "zh-CN": "汉阳铁厂", "en": "Hanyang works"} },
+        { "type": "site", "x": 222, "y": 86, "dx": 12, "dy": 6, "label": {"zh-HK": "大冶鐵礦", "zh-CN": "大冶铁矿", "en": "Daye ore"} },
+        { "type": "site", "x": 153, "y": 231, "dx": 12, "dy": 6, "label": {"zh-HK": "萍鄉煤礦", "zh-CN": "萍乡煤矿", "en": "Pingxiang coal"} },
+        { "type": "site", "x": 109, "y": 220, "dx": -12, "dy": 6, "label": {"zh-HK": "株洲", "zh-CN": "株洲", "en": "Zhuzhou"} },
+        { "type": "site", "x": 108, "y": 129, "dx": 12, "dy": 6, "label": {"zh-HK": "岳州", "zh-CN": "岳州", "en": "Yuezhou"} },
+        { "type": "water", "x": 224, "y": 53, "dx": 0, "dy": -8, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} },
+        { "type": "water", "x": 68, "y": 185, "dx": 0, "dy": 10, "label": {"zh-HK": "湘江", "zh-CN": "湘江", "en": "Xiang"} }
+      ]
+    },
+    {
+      "id": "context-late-qing-reforms",
+      "topicId": "late-qing-reforms",
+      "section": "new-policies",
+      "base": "zhangrail",
+      "label": { "zh-HK": "京張鐵路", "zh-CN": "京张铁路", "en": "Jingzhang line" },
+      "era": { "zh-HK": "1905至1909年｜北京至張家口", "zh-CN": "1905至1909年｜北京至张家口", "en": "1905–1909 · Beijing to Zhangjiakou" },
+      "title": { "zh-HK": "直線最近，為何火車不能照直走？", "zh-CN": "直线最近，为何火车不能照直走？", "en": "Why couldn’t the trains simply take the shortest line?" },
+      "reading": { "zh-HK": "由北京沿鐵路向西北追蹤，經南口、八達嶺一帶到懷來、張家口。山地一段包括青龍橋折返線，圖中只表示沿途次序。", "zh-CN": "由北京沿铁路向西北追踪，经南口、八达岭一带到怀来、张家口。山地一段包括青龙桥折返线，图中只表示沿途次序。", "en": "Trace the railway northwest from Beijing through Nankou, the Badaling area and Huailai to Zhangjiakou. The mountain section included the Qinglongqiao switchback. The line shows the order of places at regional scale." },
+      "question": { "zh-HK": "還要加上哪種資料，才可以比較兩條候選路線的坡度？", "zh-CN": "还要加上哪种资料，才可以比较两条候选路线的坡度？", "en": "What would we need to compare the gradients of two possible routes?" },
+      "answer": { "zh-HK": "要有各點海拔和實際路程，才可比較每走一段上升多少。平面圖上的長短不能代替高程資料。", "zh-CN": "要有各点海拔和实际路程，才可比较每走一段上升多少。平面图上的长短不能代替高程资料。", "en": "We would need elevations and actual track distances to calculate the rise per unit of travel. A plan view alone cannot show that rise." },
+      "reference": { "label": {"zh-HK": "《清史稿》〈交通志〉鐵路", "zh-CN": "《清史稿》〈交通志〉铁路", "en": "Draft History of Qing, Transport, Railways"}, "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7149" },
+      "paths": [{ "type": "rail", "d": "M270 238 L263 220 L238 184 L223 164 L203 151 L161 156 L106 125 L85 90" }],
+      "points": [
+        { "type": "capital", "x": 270, "y": 238, "dx": 12, "dy": 6, "label": {"zh-HK": "北京", "zh-CN": "北京", "en": "Beijing"} },
+        { "type": "site", "x": 238, "y": 184, "dx": 12, "dy": 6, "label": {"zh-HK": "南口", "zh-CN": "南口", "en": "Nankou"} },
+        { "type": "site", "x": 223, "y": 164, "dx": 10, "dy": -10, "label": {"zh-HK": "八達嶺", "zh-CN": "八达岭", "en": "Badaling"} },
+        { "type": "site", "x": 161, "y": 156, "dx": 0, "dy": 28, "label": {"zh-HK": "懷來", "zh-CN": "怀来", "en": "Huailai"} },
+        { "type": "site", "x": 85, "y": 90, "dx": 12, "dy": 6, "label": {"zh-HK": "張家口", "zh-CN": "张家口", "en": "Zhangjiakou"} }
       ]
     }
   ]
