@@ -33,6 +33,8 @@ The five existing S1 comics keep their current panel filenames rather than the `
 | Portrait prompt log | `portraits/s1-existing-14-prompts-log.md` | To be written by Antigravity on `art/s1-refresh-14-portraits` | `art/s1-refresh-14-portraits` | `docs/art-prompts/portraits/s1-existing-14-prompts-log.md` | Pending Antigravity |
 | Portrait spec | [`portraits/s1-wave2-portraits-spec.md`](./portraits/s1-wave2-portraits-spec.md) | 30 Wave 2 S1 portraits: 20 existing portraitless figures plus 10 new S1 figures | `art/s1-wave2-portraits` | `public/images/figures/<id>.jpg` | Spec ready |
 | Portrait prompt log | `portraits/s1-wave2-prompts-log.md` | To be written by Antigravity on `art/s1-wave2-portraits` | `art/s1-wave2-portraits` | `docs/art-prompts/portraits/s1-wave2-prompts-log.md` | Pending Antigravity |
+| Portrait spec | [`portraits/s1-wave3-portraits-spec.md`](./portraits/s1-wave3-portraits-spec.md) | 21 Wave 3 S1 portraits: 9 remaining portraitless figures plus 12 new S1 figures | `art/s1-wave3-portraits` | `public/images/figures/<id>.jpg` | Spec ready |
+| Portrait prompt log | `portraits/s1-wave3-prompts-log.md` | To be written by Antigravity on `art/s1-wave3-portraits` | `art/s1-wave3-portraits` | `docs/art-prompts/portraits/s1-wave3-prompts-log.md` | Pending Antigravity |
 | Comic prompt logs | `comics/<comic-id>-prompts-log.md` | To be written by Antigravity on `art/s1-refresh-5-comics` | `art/s1-refresh-5-comics` | `docs/art-prompts/comics/<comic-id>-prompts-log.md` | Pending Antigravity |
 
 ### Existing S1 comic regeneration specs (5)
@@ -94,7 +96,28 @@ Draw these only after the Wave 2 portraits exist at `public/images/figures/<id>.
 
 Wave 2 Antigravity branch: `art/s1-wave2-comics`, or `art/comic-<slug>` for a single strip. Prompt log: `docs/art-prompts/comics/s1-wave2-prompts-log.md`.
 
-## Antigravity quick start — S1 Wave 1 and Wave 2 comics
+### S1 Wave 3 comic specs (12 — ready after `art/s1-wave3-portraits` is merged)
+
+Draw these only after the Wave 3 portraits exist at `public/images/figures/<id>.jpg`. Several strips also reuse portraits already on `main`: `emperor-wu.jpg`, `zhou-yu.jpg`, `tang-taizong.jpg`, and `tang-xuanzong.jpg`.
+
+| # | Slug | Spec | Covers | Figures |
+| --- | --- | --- | --- | --- |
+| 30 | `yu-shang-dynasties` | [`comics/yu-shang-dynasties.md`](./comics/yu-shang-dynasties.md) | 大禹治水與夏商興替 | `yu-the-great`, `king-tang-shang` |
+| 31 | `hezong-lianheng` | [`comics/hezong-lianheng.md`](./comics/hezong-lianheng.md) | 合縱連橫：蘇秦與張儀 | `su-qin`, `zhang-yi` |
+| 32 | `wenjing-reign` | [`comics/wenjing-reign.md`](./comics/wenjing-reign.md) | 文景之治與休養生息 | `emperor-wen-han`, `emperor-jing-han` |
+| 33 | `weiqing-huoqubing` | [`comics/weiqing-huoqubing.md`](./comics/weiqing-huoqubing.md) | 衛青、霍去病北擊匈奴 | `wei-qing`, `huo-qubing`, `emperor-wu` |
+| 34 | `huoguang-yellow-turbans` | [`comics/huoguang-yellow-turbans.md`](./comics/huoguang-yellow-turbans.md) | 霍光輔政至東漢黃巾起義 | `huo-guang`, `zhang-jiao` |
+| 35 | `sunquan-three-kingdoms` | [`comics/sunquan-three-kingdoms.md`](./comics/sunquan-three-kingdoms.md) | 孫權定江東與三國鼎立 | `sun-quan`, `cao-pi`, `zhou-yu` |
+| 36 | `western-jin-unification` | [`comics/western-jin-unification.md`](./comics/western-jin-unification.md) | 晉武帝統一與八王之亂 | `emperor-wu-jin` |
+| 37 | `late-sui-rebellions` | [`comics/late-sui-rebellions.md`](./comics/late-sui-rebellions.md) | 楊玄感反隋與瓦崗軍起義 | `yang-su`, `yang-xuangan`, `li-mi-wagang` |
+| 38 | `xuanwumen-lijing` | [`comics/xuanwumen-lijing.md`](./comics/xuanwumen-lijing.md) | 玄武門之變與李靖滅東突厥（天可汗） | `li-jing`, `tang-taizong` |
+| 39 | `kaiyuan-prosperity` | [`comics/kaiyuan-prosperity.md`](./comics/kaiyuan-prosperity.md) | 姚崇輔政與開元盛世 | `yao-chong`, `tang-xuanzong` |
+| 40 | `lisu-huangchao` | [`comics/lisu-huangchao.md`](./comics/lisu-huangchao.md) | 李愬雪夜入蔡州與黃巢民變 | `li-su`, `huang-chao` |
+| 41 | `yijing-maritime-silk-road` | [`comics/yijing-maritime-silk-road.md`](./comics/yijing-maritime-silk-road.md) | 義淨海路求法與海上絲路 | `yijing` |
+
+Wave 3 Antigravity branch: `art/s1-wave3-comics`, or `art/comic-<slug>` for a single strip. Prompt log: `docs/art-prompts/comics/s1-wave3-prompts-log.md`. These 12 strips contain 60 panels.
+
+## Antigravity quick start — S1 Wave 1, Wave 2, and Wave 3 comics
 
 Copy one of the blocks below. Never push to `main`.
 
@@ -121,6 +144,18 @@ References: public/images/figures/<id>.jpg listed in that slug’s spec
 Log every verbatim prompt in docs/art-prompts/comics/s1-wave2-prompts-log.md
 ```
 
+**Whole Wave 3 (after Wave 3 portraits are merged):**
+
+```text
+Branch: art/s1-wave3-comics
+Prerequisite: public/images/figures/<id>.jpg from art/s1-wave3-portraits
+Read: docs/art-prompts/README.md and every file in the Wave 3 table above
+For each slug: generate public/images/comics/<slug>/panel-01.jpg … panel-05.jpg
+Size: 1152×864 RGB JPG, quality ~90, completely text-free
+References: public/images/figures/<id>.jpg listed in that slug’s spec
+Log every verbatim prompt in docs/art-prompts/comics/s1-wave3-prompts-log.md
+```
+
 **One comic by slug:**
 
 ```text
@@ -130,10 +165,11 @@ Spec: docs/art-prompts/comics/hongmen-banquet.md
 Output: public/images/comics/hongmen-banquet/panel-01.jpg … panel-05.jpg
 If the slug is in the Wave 1 table, portraits are already on main.
 If the slug is in the Wave 2 table, wait until those portrait files exist.
+If the slug is in the Wave 3 table, wait until those portrait files exist.
 Log prompts in the matching wave log, and name the slug in each log entry.
 ```
 
-Replace `hongmen-banquet` with any slug from the two tables. The spec filename always matches `docs/art-prompts/comics/<slug>.md`.
+Replace `hongmen-banquet` with any slug from the three tables. The spec filename always matches `docs/art-prompts/comics/<slug>.md`.
 
 ## Recommended regeneration order
 
@@ -142,8 +178,10 @@ Replace `hongmen-banquet` with any slug from the two tables. The spec filename a
 3. Generate the 30 Wave 2 S1 portraits on branch `art/s1-wave2-portraits`, using [`portraits/s1-wave2-portraits-spec.md`](./portraits/s1-wave2-portraits-spec.md). Save files to `public/images/figures/<id>.jpg` and log prompts in `docs/art-prompts/portraits/s1-wave2-prompts-log.md`.
 4. Generate the 15 Wave 1 S1 comics on `art/s1-wave1-comics` (or `art/comic-<slug>`). These can start immediately.
 5. After Wave 2 portraits are merged, generate the 14 Wave 2 S1 comics on `art/s1-wave2-comics` (or `art/comic-<slug>`).
+6. Generate the 21 Wave 3 S1 portraits on branch `art/s1-wave3-portraits`, using [`portraits/s1-wave3-portraits-spec.md`](./portraits/s1-wave3-portraits-spec.md). Save files to `public/images/figures/<id>.jpg` and log prompts in `docs/art-prompts/portraits/s1-wave3-prompts-log.md`.
+7. After Wave 3 portraits are merged, generate the 12 Wave 3 S1 comics on `art/s1-wave3-comics` (or `art/comic-<slug>`).
 
-Never push either refresh, the Wave 2 portraits, or the new comics directly to `main`.
+Never push either refresh, the Wave 2 or Wave 3 portraits, or the new comics directly to `main`.
 
 ## Prompt log format
 
@@ -157,7 +195,7 @@ Every generated image committed by Antigravity must have a matching entry in its
 
 ## Branch naming
 
-Use feature branches such as `art/s1-portraits` (or `art/s1-portraits-batch1`) and `art/comic-<comic-id>`. For this S1 refresh, use `art/s1-refresh-14-portraits` and `art/s1-refresh-5-comics`. For Wave 2 S1 portraits, use `art/s1-wave2-portraits`. For new S1 comics, use `art/s1-wave1-comics` or `art/s1-wave2-comics`, or `art/comic-<slug>` for a single strip. Never push directly to `main`.
+Use feature branches such as `art/s1-portraits` (or `art/s1-portraits-batch1`) and `art/comic-<comic-id>`. For this S1 refresh, use `art/s1-refresh-14-portraits` and `art/s1-refresh-5-comics`. For Wave 2 S1 portraits, use `art/s1-wave2-portraits`. For Wave 3 S1 portraits, use `art/s1-wave3-portraits`. For new S1 comics, use `art/s1-wave1-comics`, `art/s1-wave2-comics`, or `art/s1-wave3-comics`, or `art/comic-<slug>` for a single strip. Never push directly to `main`.
 
 ## Visual consistency and distinction
 
