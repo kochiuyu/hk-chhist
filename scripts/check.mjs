@@ -951,6 +951,35 @@ const dse = (file) => readJson('src/data/dse/' + file + '.json');
 const texts = dse('sources');
 const charts = dse('maps');
 const challenges = dse('dbq');
+const chapters = dse('chapters');
+const papers = dse('papers');
+const furtherTexts = new Map(papers.flatMap((paper) => paper.sets.flatMap((set) => set.documents)
+  .map((doc, index) => ['paper-' + paper.id + '-' + (index + 1), doc])));
+const remainingChapters = new Set(Object.keys(chapters));
+function checkChapter(lesson) {
+  const { code } = lesson;
+  const chapter = chapters[code];
+  if (!remainingChapters.delete(code) || !chapter) return fail('missing chapter ' + code);
+  const { opening, inquiry, cases, prompt, plan, claim, worked, focus, related } = chapter;
+  if (!opening?.paragraphs.length || cases.length !== 3 || worked.length !== 2 || focus.length !== 4 ||
+      ![opening.title, ...opening.paragraphs, inquiry, prompt, plan, claim, ...worked, ...focus,
+        ...cases.flatMap(({ title, evidence, analysis }) => [title, evidence, analysis])].every(isLocalized) ||
+      related === code || !Object.hasOwn(chapters, related)) fail('incomplete chapter ' + code);
+  for (const [field, ids] of [['events', timelineIds], ['people', figureIds], ['terms', glossaryIds]]) {
+    const refs = chapter[field];
+    if (!refs.length || new Set(refs).size !== refs.length || refs.some((id) => !ids.has(id))) {
+      fail('invalid chapter ' + field + ' in ' + code);
+    }
+  }
+  const maps = [...lesson.maps, ...chapter.maps];
+  if (maps.length < 4 || new Set(maps).size !== maps.length ||
+      maps.some((id) => !mapped.has(id) && !Object.hasOwn(charts, id))) fail('invalid chapter maps ' + code);
+  const sources = [...lesson.sources, lesson.workshop.document, ...chapter.sources];
+  const extracts = sources.map((key) => (texts[key] ?? questions.get(key)?.source ?? furtherTexts.get(key))?.original);
+  if (chapter.sources.length !== 3 || extracts.includes(undefined) || new Set(extracts).size !== extracts.length) {
+    fail('missing or repeated chapter text ' + code);
+  }
+}
 const remainingChallenges = new Set(Object.keys(challenges));
 if (!Object.values(dse('labels')).every(isLocalized)) fail('missing senior course translation');
 for (const [key, doc] of Object.entries(texts)) {
@@ -980,6 +1009,7 @@ for (const [grade, prefix, sizes] of [
     if (lesson.grade !== grade || unit !== units[i] || code !== prefix + (i+1) ||
         !senior.some((u) => u.id === unit)) fail('incorrect course position ' + code);
     const { photo, readings, document, comparison, question: visualQ, answer: visualA } = lesson.workshop;
+    checkChapter(lesson);
     const challenge = challenges[code];
     if (!remainingChallenges.delete(code) || !maps.includes(challenge.map) ||
         !['photo', 'comparison'].includes(challenge.image) ||
@@ -1014,7 +1044,7 @@ for (const [grade, prefix, sizes] of [
   });
 }
 
-const papers = dse('papers');
+if (remainingChapters.size) fail('orphan chapter ' + [...remainingChapters].join(', '));
 const paperIds = new Set();
 const paperImages = new Set(['s4', 's5', 's6'].flatMap((grade) => dse(grade).map((l) => l.code)));
 if (papers.length < 6) fail('expected six additional compulsory papers');

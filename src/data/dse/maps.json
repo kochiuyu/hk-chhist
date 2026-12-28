@@ -1846,5 +1846,817 @@
       "zh-CN": "杭州与建阳可供应不同市场，运费、纸价和收入仍决定购买力。宋濂借书的记述有助说明这一点。",
       "en": "Hangzhou and Jianyang could serve different markets. Freight, paper and income affected affordability, as illustrated by Song Lian’s borrowing."
     }
+  },
+  "han-seats": {
+    "base": "central",
+    "era": {
+      "zh-HK": "東漢末年｜皇帝與軍隊分處何地？",
+      "zh-CN": "东汉末年｜皇帝与军队分处何地？",
+      "en": "Late Eastern Han · The court and rival armies"
+    },
+    "reading": {
+      "zh-HK": "洛陽遭破壞後，皇帝輾轉東歸。196年曹操迎獻帝到許，袁紹則以鄴為重心。",
+      "zh-CN": "洛阳遭破坏后，皇帝辗转东归。196年曹操迎献帝到许，袁绍则以邺为重心。",
+      "en": "After the devastation of Luoyang the emperor returned east. In 196 Cao Cao brought him to Xu. Yuan Shao’s power centred on Ye."
+    },
+    "question": {
+      "zh-HK": "為何把皇帝接到許會影響向北用兵？",
+      "zh-CN": "为何把皇帝接到许会影响向北用兵？",
+      "en": "How could holding the court at Xu affect northern campaigns?"
+    },
+    "answer": {
+      "zh-HK": "可借朝廷名義調動資源並爭取官員支持，仍要在官渡阻擋南下的袁軍。",
+      "zh-CN": "可借朝廷名义调动资源并争取官员支持，仍要在官渡阻挡南下的袁军。",
+      "en": "Court authorisation could win officials and resources. Cao still had to stop Yuan’s advance at Guandu."
+    },
+    "points": [
+      {
+        "x": 126.4,
+        "y": 156.9,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "長安",
+          "zh-CN": "长安",
+          "en": "Chang’an"
+        }
+      },
+      {
+        "x": 183.0,
+        "y": 150.8,
+        "dx": -7,
+        "dy": -11,
+        "type": "site",
+        "label": {
+          "zh-HK": "洛陽",
+          "zh-CN": "洛阳",
+          "en": "Luoyang"
+        }
+      },
+      {
+        "x": 206.4,
+        "y": 162.6,
+        "dx": 0,
+        "dy": 24,
+        "type": "site",
+        "label": {
+          "zh-HK": "許",
+          "zh-CN": "许",
+          "en": "Xu"
+        }
+      },
+      {
+        "x": 217.9,
+        "y": 118.3,
+        "dx": 0,
+        "dy": -12,
+        "type": "site",
+        "label": {
+          "zh-HK": "鄴",
+          "zh-CN": "邺",
+          "en": "Ye"
+        }
+      },
+      {
+        "x": 208.2,
+        "y": 149.0,
+        "dx": 10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "官渡",
+          "zh-CN": "官渡",
+          "en": "Guandu"
+        }
+      }
+    ],
+    "paths": []
+  },
+  "land-frontier": {
+    "base": "central",
+    "era": {
+      "zh-HK": "西漢至東漢｜京畿、外戚與地方將領",
+      "zh-CN": "西汉至东汉｜京畿、外戚与地方将领",
+      "en": "Both Han dynasties · Capital regions and commanders"
+    },
+    "reading": {
+      "zh-HK": "王莽建立新朝後，起兵者從南陽、河北等地發展力量。劉秀後來以洛陽為都。",
+      "zh-CN": "王莽建立新朝后，起兵者从南阳、河北等地发展力量。刘秀后来以洛阳为都。",
+      "en": "After Wang Mang founded Xin, challengers built forces around Nanyang and Hebei. Liu Xiu made Luoyang his capital."
+    },
+    "question": {
+      "zh-HK": "軍隊若遠離京師，宮廷失勢者可往何處尋求外援？",
+      "zh-CN": "军队若远离京师，宫廷失势者可往何处寻求外援？",
+      "en": "Where might a court faction seek help outside the capital?"
+    },
+    "answer": {
+      "zh-HK": "可向州郡將領求援，但控制京師與控制分布各地的兵糧是兩回事。",
+      "zh-CN": "可向州郡将领求援，但控制京师与控制分布各地的兵粮是两回事。",
+      "en": "Provincial commanders had men and provisions outside the control of those holding the court."
+    },
+    "points": [
+      {
+        "x": 126.4,
+        "y": 156.9,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "長安",
+          "zh-CN": "长安",
+          "en": "Chang’an"
+        }
+      },
+      {
+        "x": 183.0,
+        "y": 150.8,
+        "dx": 7,
+        "dy": -11,
+        "type": "site",
+        "label": {
+          "zh-HK": "洛陽",
+          "zh-CN": "洛阳",
+          "en": "Luoyang"
+        }
+      },
+      {
+        "x": 184.5,
+        "y": 181.5,
+        "dx": 0,
+        "dy": 24,
+        "type": "site",
+        "label": {
+          "zh-HK": "南陽",
+          "zh-CN": "南阳",
+          "en": "Nanyang"
+        }
+      },
+      {
+        "x": 216.0,
+        "y": 87.0,
+        "dx": 10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "河北",
+          "zh-CN": "河北",
+          "en": "Hebei"
+        }
+      }
+    ],
+    "paths": []
+  },
+  "factories": {
+    "base": "dse-north",
+    "era": {
+      "zh-HK": "1953至1957年｜重工業的空間分布",
+      "zh-CN": "1953至1957年｜重工业的空间分布",
+      "en": "1953–57 · Centres of heavy industry"
+    },
+    "reading": {
+      "zh-HK": "鞍山鋼鐵、長春汽車和瀋陽機床均在東北，武漢、包頭等地也建設新鋼鐵基地。",
+      "zh-CN": "鞍山钢铁、长春汽车和沈阳机床均在东北，武汉、包头等地也建设新钢铁基地。",
+      "en": "Steel at Anshan, vehicles at Changchun and machinery at Shenyang clustered in the northeast. Wuhan and Baotou developed as steel centres."
+    },
+    "question": {
+      "zh-HK": "為何建廠不能只看離鐵礦多遠？",
+      "zh-CN": "为何建厂不能只看离铁矿多远？",
+      "en": "Why does distance to iron ore alone tell little?"
+    },
+    "answer": {
+      "zh-HK": "還須比較電力、鐵路、技工和消費工業的分布。分散設廠可以開發新區，也增加配套成本。",
+      "zh-CN": "还须比较电力、铁路、技工和消费工业的分布。分散设厂可以开发新区，也增加配套成本。",
+      "en": "Compare power, rail, skilled labour and downstream users. Dispersal develops regions but requires supporting investment."
+    },
+    "points": [
+      {
+        "x": 58.7,
+        "y": 139.5,
+        "dx": 10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "包頭",
+          "zh-CN": "包头",
+          "en": "Baotou"
+        }
+      },
+      {
+        "x": 112.7,
+        "y": 275.0,
+        "dx": 0,
+        "dy": 24,
+        "type": "site",
+        "label": {
+          "zh-HK": "武漢",
+          "zh-CN": "武汉",
+          "en": "Wuhan"
+        }
+      },
+      {
+        "x": 218.1,
+        "y": 133.4,
+        "dx": 0,
+        "dy": 24,
+        "type": "site",
+        "label": {
+          "zh-HK": "鞍山",
+          "zh-CN": "鞍山",
+          "en": "Anshan"
+        }
+      },
+      {
+        "x": 223.4,
+        "y": 124.0,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "瀋陽",
+          "zh-CN": "沈阳",
+          "en": "Shenyang"
+        }
+      },
+      {
+        "x": 246.3,
+        "y": 95.7,
+        "dx": 0,
+        "dy": -12,
+        "type": "site",
+        "label": {
+          "zh-HK": "長春",
+          "zh-CN": "长春",
+          "en": "Changchun"
+        }
+      }
+    ],
+    "paths": []
+  },
+  "turns": {
+    "base": "empire",
+    "era": {
+      "zh-HK": "1966至1976年｜首都、工業城市與內陸",
+      "zh-CN": "1966至1976年｜首都、工业城市与内陆",
+      "en": "1966–76 · Capital, industrial cities and interior"
+    },
+    "reading": {
+      "zh-HK": "北京的群眾集會、上海的一月奪權和武漢的派別衝突都涉及中央與地方組織，但發生的時刻和形式有別。",
+      "zh-CN": "北京的群众集会、上海的一月夺权和武汉的派别冲突都涉及中央与地方组织，但发生的时刻和形式有别。",
+      "en": "Beijing rallies, the January seizure in Shanghai and factional conflict in Wuhan involved different combinations of central and local actors."
+    },
+    "question": {
+      "zh-HK": "為何不能從北京一地推斷奪權的全國進程？",
+      "zh-CN": "为何不能从北京一地推断夺权的全国进程？",
+      "en": "Why can Beijing alone not explain the nationwide seizures?"
+    },
+    "answer": {
+      "zh-HK": "工業城市的工人組織與駐軍改變了力量對比。必須分別核對當地的軍隊介入和新機構成立日期。",
+      "zh-CN": "工业城市的工人组织与驻军改变了力量对比。必须分别核对当地的军队介入和新机构成立日期。",
+      "en": "Workers and garrisons changed local balances. Check dates of intervention and new institutions separately."
+    },
+    "points": [
+      {
+        "x": 240.0,
+        "y": 40.9,
+        "dx": 0,
+        "dy": -12,
+        "type": "site",
+        "label": {
+          "zh-HK": "北京",
+          "zh-CN": "北京",
+          "en": "Beijing"
+        }
+      },
+      {
+        "x": 299.6,
+        "y": 155.3,
+        "dx": 0,
+        "dy": 24,
+        "type": "site",
+        "label": {
+          "zh-HK": "上海",
+          "zh-CN": "上海",
+          "en": "Shanghai"
+        }
+      },
+      {
+        "x": 215.3,
+        "y": 163.6,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "武漢",
+          "zh-CN": "武汉",
+          "en": "Wuhan"
+        }
+      },
+      {
+        "x": 152.2,
+        "y": 114.2,
+        "dx": 0,
+        "dy": -12,
+        "type": "site",
+        "label": {
+          "zh-HK": "西安",
+          "zh-CN": "西安",
+          "en": "Xi’an"
+        }
+      }
+    ],
+    "paths": []
+  },
+  "strait": {
+    "base": "dse-east",
+    "era": {
+      "zh-HK": "1979至1999年｜探親、投資與轉口",
+      "zh-CN": "1979至1999年｜探亲、投资与转口",
+      "en": "1979–99 · Visits, investment and indirect trade"
+    },
+    "reading": {
+      "zh-HK": "廈門與台灣距離近，香港卻長期是兩岸間接貿易與旅行的重要中介。",
+      "zh-CN": "厦门与台湾距离近，香港却长期是两岸间接贸易与旅行的重要中介。",
+      "en": "Xiamen lies close to Taiwan, yet Hong Kong was an important intermediary for travel and trade across the Strait."
+    },
+    "question": {
+      "zh-HK": "最近的港口為何未必最常用？",
+      "zh-CN": "最近的港口为何未必最常用？",
+      "en": "Why might the nearest port not be the busiest link?"
+    },
+    "answer": {
+      "zh-HK": "直航限制、通關安排和金融網絡影響實際成本。圖上距離不能代替客貨流量記錄。",
+      "zh-CN": "直航限制、通关安排和金融网络影响实际成本。图上距离不能代替客货流量记录。",
+      "en": "Direct service rules, customs and financial networks affected cost. Distance cannot replace traffic records."
+    },
+    "points": [
+      {
+        "x": 113.2,
+        "y": 262.4,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "香港",
+          "zh-CN": "香港",
+          "en": "Hong Kong"
+        }
+      },
+      {
+        "x": 149.6,
+        "y": 238.3,
+        "dx": -7,
+        "dy": -11,
+        "type": "site",
+        "label": {
+          "zh-HK": "廈門",
+          "zh-CN": "厦门",
+          "en": "Xiamen"
+        }
+      },
+      {
+        "x": 182.0,
+        "y": 232.2,
+        "dx": 10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "台北",
+          "zh-CN": "台北",
+          "en": "Taipei"
+        }
+      },
+      {
+        "x": 181.1,
+        "y": 163.5,
+        "dx": 0,
+        "dy": -12,
+        "type": "site",
+        "label": {
+          "zh-HK": "上海",
+          "zh-CN": "上海",
+          "en": "Shanghai"
+        }
+      }
+    ],
+    "paths": []
+  },
+  "coalition": {
+    "base": "empire",
+    "era": {
+      "zh-HK": "1924至1927年｜北伐與政治中心分化",
+      "zh-CN": "1924至1927年｜北伐与政治中心分化",
+      "en": "1924–27 · The Northern Expedition and rival centres"
+    },
+    "reading": {
+      "zh-HK": "廣州是軍校和早期組織基地，軍隊推進至長江後，武漢與南京先後成為不同領導集團的中心。",
+      "zh-CN": "广州是军校和早期组织基地，军队推进至长江后，武汉与南京先后成为不同领导集团的中心。",
+      "en": "Guangzhou hosted the academy and early organisation. As forces reached the Yangzi, Wuhan and Nanjing became competing centres."
+    },
+    "question": {
+      "zh-HK": "為何上海的工人武裝也會影響沿江政治？",
+      "zh-CN": "为何上海的工人武装也会影响沿江政治？",
+      "en": "Why could armed workers in Shanghai affect politics along the river?"
+    },
+    "answer": {
+      "zh-HK": "上海是金融和運輸樞紐，能否控制港口與籌款會改變其他城市的軍政資源。",
+      "zh-CN": "上海是金融和运输枢纽，能否控制港口与筹款会改变其他城市的军政资源。",
+      "en": "Control of this financial and shipping hub affected funds and supplies elsewhere."
+    },
+    "points": [
+      {
+        "x": 203.1,
+        "y": 262.5,
+        "dx": 0,
+        "dy": 24,
+        "type": "site",
+        "label": {
+          "zh-HK": "廣州",
+          "zh-CN": "广州",
+          "en": "Guangzhou"
+        }
+      },
+      {
+        "x": 215.3,
+        "y": 163.6,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "武漢",
+          "zh-CN": "武汉",
+          "en": "Wuhan"
+        }
+      },
+      {
+        "x": 268.2,
+        "y": 144.3,
+        "dx": 0,
+        "dy": -12,
+        "type": "site",
+        "label": {
+          "zh-HK": "南京",
+          "zh-CN": "南京",
+          "en": "Nanjing"
+        }
+      },
+      {
+        "x": 299.6,
+        "y": 155.3,
+        "dx": 0,
+        "dy": 24,
+        "type": "site",
+        "label": {
+          "zh-HK": "上海",
+          "zh-CN": "上海",
+          "en": "Shanghai"
+        }
+      }
+    ],
+    "paths": []
+  },
+  "diplomatic": {
+    "base": "dse-north",
+    "era": {
+      "zh-HK": "1950至1972年｜東北亞安全與外交",
+      "zh-CN": "1950至1972年｜东北亚安全与外交",
+      "en": "1950–72 · Security and diplomacy in Northeast Asia"
+    },
+    "reading": {
+      "zh-HK": "北京與莫斯科交惡時，美軍已在日本和南韓駐紮，中國東北又面對蘇聯遠東地區。",
+      "zh-CN": "北京与莫斯科交恶时，美军已在日本和南韩驻扎，中国东北又面对苏联远东地区。",
+      "en": "As Sino-Soviet relations deteriorated, US forces were based in Japan and South Korea and northeastern China faced the Soviet Far East."
+    },
+    "question": {
+      "zh-HK": "珍寶島衝突何以影響北京對其他鄰近國家的考慮？",
+      "zh-CN": "珍宝岛冲突何以影响北京对其他邻近国家的考虑？",
+      "en": "How could the Zhenbao Island clash alter Beijing’s calculations?"
+    },
+    "answer": {
+      "zh-HK": "降低與美日對抗可減少同時應付多方壓力的風險。地理只能提出可能性，決策動機要用談話紀錄檢驗。",
+      "zh-CN": "降低与美日对抗可减少同时应付多方压力的风险。地理只能提出可能性，决策动机要用谈话纪录检验。",
+      "en": "Easing tensions with Washington and Tokyo reduced simultaneous pressures. Test motives with diplomatic records."
+    },
+    "points": [
+      {
+        "x": 138.2,
+        "y": 149.6,
+        "dx": 0,
+        "dy": 24,
+        "type": "site",
+        "label": {
+          "zh-HK": "北京",
+          "zh-CN": "北京",
+          "en": "Beijing"
+        }
+      },
+      {
+        "x": 349.6,
+        "y": 60.8,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "珍寶島",
+          "zh-CN": "珍宝岛",
+          "en": "Zhenbao I."
+        }
+      },
+      {
+        "x": 325.9,
+        "y": 106.2,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "海參崴",
+          "zh-CN": "海参崴",
+          "en": "Vladivostok"
+        }
+      },
+      {
+        "x": 266.4,
+        "y": 181.0,
+        "dx": 0,
+        "dy": 24,
+        "type": "site",
+        "label": {
+          "zh-HK": "首爾",
+          "zh-CN": "首尔",
+          "en": "Seoul"
+        }
+      }
+    ],
+    "paths": []
+  },
+  "song-reform": {
+    "base": "central",
+    "era": {
+      "zh-HK": "北宋｜由地方經驗到朝中變法",
+      "zh-CN": "北宋｜由地方经验到朝中变法",
+      "en": "Northern Song · From local office to court reform"
+    },
+    "reading": {
+      "zh-HK": "王安石在鄞縣任職時接觸農田水利。入開封主持新政後，政策還要適用於不同耕作條件的地區。",
+      "zh-CN": "王安石在鄞县任职时接触农田水利。入开封主持新政后，政策还要适用于不同耕作条件的地区。",
+      "en": "Wang encountered irrigation issues in Yin. Reforms devised at Kaifeng had to operate under very different farming conditions."
+    },
+    "question": {
+      "zh-HK": "為何不能直接把鄞縣的經驗套用到西北？",
+      "zh-CN": "为何不能直接把鄞县的经验套用到西北？",
+      "en": "Why might experience in Yin transfer poorly to the northwest?"
+    },
+    "answer": {
+      "zh-HK": "東南水田、城鎮和信貸市場與西北邊防州縣不同，收成時間和軍糧需求都影響償貸能力。",
+      "zh-CN": "东南水田、城镇和信贷市场与西北边防州县不同，收成时间和军粮需求都影响偿贷能力。",
+      "en": "Irrigated farming, market access and credit differed. Harvests and garrison demands affected repayment."
+    },
+    "points": [
+      {
+        "x": 328.8,
+        "y": 240.6,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "鄞縣",
+          "zh-CN": "鄞县",
+          "en": "Yin"
+        }
+      },
+      {
+        "x": 213.0,
+        "y": 147.4,
+        "dx": 10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "開封",
+          "zh-CN": "开封",
+          "en": "Kaifeng"
+        }
+      },
+      {
+        "x": 183.0,
+        "y": 150.8,
+        "dx": -8,
+        "dy": 23,
+        "type": "site",
+        "label": {
+          "zh-HK": "洛陽",
+          "zh-CN": "洛阳",
+          "en": "Luoyang"
+        }
+      },
+      {
+        "x": 135.8,
+        "y": 113.6,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "延州",
+          "zh-CN": "延州",
+          "en": "Yanzhou"
+        }
+      },
+      {
+        "x": 284.6,
+        "y": 199.2,
+        "dx": 10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "江寧",
+          "zh-CN": "江宁",
+          "en": "Jiangning"
+        }
+      }
+    ],
+    "paths": []
+  },
+  "jesuits": {
+    "base": "empire",
+    "era": {
+      "zh-HK": "1583至1601年｜利瑪竇的活動據點",
+      "zh-CN": "1583至1601年｜利玛窦的活动据点",
+      "en": "1583–1601 · Ricci’s bases"
+    },
+    "reading": {
+      "zh-HK": "由肇慶至韶州、南昌和南京，利瑪竇逐步接觸地方官員及士人，最後留居北京。",
+      "zh-CN": "由肇庆至韶州、南昌和南京，利玛窦逐步接触地方官员及士人，最后留居北京。",
+      "en": "From Zhaoqing to Shaozhou, Nanchang and Nanjing, Ricci cultivated official and scholarly contacts before settling in Beijing."
+    },
+    "question": {
+      "zh-HK": "哪些資料能證明內陸移動伴隨知識交流？",
+      "zh-CN": "哪些资料能证明内陆移动伴随知识交流？",
+      "en": "What would show knowledge moving inland with Ricci?"
+    },
+    "answer": {
+      "zh-HK": "查沿途友人的序跋、地圖刊本與書信。到達地點只能證明接觸機會。",
+      "zh-CN": "查沿途友人的序跋、地图刊本与书信。到达地点只能证明接触机会。",
+      "en": "Check prefaces by acquaintances, dated maps and correspondence. Visiting a place establishes opportunity only."
+    },
+    "points": [
+      {
+        "x": 193.8,
+        "y": 263.2,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "肇慶",
+          "zh-CN": "肇庆",
+          "en": "Zhaoqing"
+        }
+      },
+      {
+        "x": 206.9,
+        "y": 240.0,
+        "dx": 10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "韶州",
+          "zh-CN": "韶州",
+          "en": "Shaozhou"
+        }
+      },
+      {
+        "x": 233.6,
+        "y": 188.9,
+        "dx": 10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "南昌",
+          "zh-CN": "南昌",
+          "en": "Nanchang"
+        }
+      },
+      {
+        "x": 268.2,
+        "y": 144.3,
+        "dx": 10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "南京",
+          "zh-CN": "南京",
+          "en": "Nanjing"
+        }
+      },
+      {
+        "x": 240.0,
+        "y": 40.9,
+        "dx": 0,
+        "dy": -12,
+        "type": "site",
+        "label": {
+          "zh-HK": "北京",
+          "zh-CN": "北京",
+          "en": "Beijing"
+        }
+      }
+    ],
+    "paths": []
+  },
+  "studies": {
+    "base": "dse-east",
+    "era": {
+      "zh-HK": "二十世紀中期｜戰亂與大學遷移",
+      "zh-CN": "二十世纪中期｜战乱与大学迁移",
+      "en": "Mid-twentieth century · Universities on the move"
+    },
+    "reading": {
+      "zh-HK": "抗戰時北京、天津的師生經長沙等地轉往昆明。戰後另有學者南下香港或赴台灣任教。",
+      "zh-CN": "抗战时北京、天津的师生经长沙等地转往昆明。战后另有学者南下香港或赴台湾任教。",
+      "en": "In wartime students and teachers moved from Beijing and Tianjin via Changsha to Kunming. After the war some scholars taught in Hong Kong or Taiwan."
+    },
+    "question": {
+      "zh-HK": "兩次移動對傳承學術有何相似之處？",
+      "zh-CN": "两次移动对传承学术有何相似之处？",
+      "en": "What did the two movements mean for scholarship?"
+    },
+    "answer": {
+      "zh-HK": "師生可在異地重組課程和保存書籍，兩次移動的政治背景與經費來源卻不同。",
+      "zh-CN": "师生可在异地重组课程和保存书籍，两次移动的政治背景与经费来源却不同。",
+      "en": "Teaching and library collections could be reconstituted elsewhere under different political and financial conditions."
+    },
+    "points": [
+      {
+        "x": 134.0,
+        "y": 67.5,
+        "dx": 0,
+        "dy": -12,
+        "type": "site",
+        "label": {
+          "zh-HK": "北京",
+          "zh-CN": "北京",
+          "en": "Beijing"
+        }
+      },
+      {
+        "x": 141.4,
+        "y": 76.4,
+        "dx": 10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "天津",
+          "zh-CN": "天津",
+          "en": "Tianjin"
+        }
+      },
+      {
+        "x": 101.8,
+        "y": 196.7,
+        "dx": 0,
+        "dy": -12,
+        "type": "site",
+        "label": {
+          "zh-HK": "長沙",
+          "zh-CN": "长沙",
+          "en": "Changsha"
+        }
+      },
+      {
+        "x": 6.6,
+        "y": 232.1,
+        "dx": 10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "昆明",
+          "zh-CN": "昆明",
+          "en": "Kunming"
+        }
+      },
+      {
+        "x": 113.2,
+        "y": 262.4,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "香港",
+          "zh-CN": "香港",
+          "en": "Hong Kong"
+        }
+      },
+      {
+        "x": 182.0,
+        "y": 232.5,
+        "dx": 10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "台北",
+          "zh-CN": "台北",
+          "en": "Taipei"
+        }
+      }
+    ],
+    "paths": []
   }
 }
