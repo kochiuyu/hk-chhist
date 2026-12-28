@@ -533,7 +533,15 @@ async function checkWrittenPractice(page, root) {
   await page.goto(root + 'studies/s6/');
   await page.locator('.course-list a[href$="/s6/c10/"]').click();
   assert.equal(await page.locator('#sources blockquote').count(), 2);
+  assert.equal(await page.locator('.reading').count(), 4);
+  assert.equal(await page.locator('.cases h3').count(), 2);
+  assert.equal(await page.locator('#workshop img').count(), 2);
+  await page.locator('#workshop img').evaluateAll((imgs) => Promise.all(imgs.map((i) => i.decode())));
+  await page.locator('#visual summary').click();
+  await page.locator('#visual select').selectOption('3');
+  assert.equal(await page.locator('#visual output').textContent(), '3 / 4');
   await page.locator('#essay summary').click();
+  assert.equal(await page.locator('#essay .response p:not(.note)').count(), 5);
   await page.locator('#essay select').first().selectOption('4');
   assert.equal(await page.locator('#essay output').textContent(), '4 / 25');
   await checkWidth(page);

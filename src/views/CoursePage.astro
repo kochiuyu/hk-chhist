@@ -1,9 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
+import AnnotatedPhoto from '../components/AnnotatedPhoto.astro';
 import MapDrawing from '../components/MapDrawing.astro';
 import CourseTask from '../components/CourseTask.astro';
-import { assessments, choices, lessons, mapFor, sourceFor, courseLink, courseText, unitName } from '../lib/dse';
+import { assessments, choices, lessons, mapFor, sourceFor, courseLink, courseText, unitName, workshopFor } from '../lib/dse';
 import { studyText, studyHref, stages, frameworks } from '../lib/studies';
 import { uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
@@ -14,6 +15,7 @@ const s = studyText(locale);
 const index = lessons.findIndex((item) => item.code === code);
 if (index < 0 && code !== 'exams') throw new Error('Unknown lesson ' + code);
 const lesson = lessons[index];
+const lab = lesson && workshopFor(lesson);
 const title = lesson?.title[locale] ?? t('paperHub');
 const grade = stages.find((id) => id === lesson?.grade);
 const stageName = grade ? s(grade) : '';
@@ -46,6 +48,8 @@ const assessment = elective ? t('paper2') : t('paper1');
         {lesson ? <>
           <a href="#notes">{t('chapter')}</a>
           <a href="#maps">{t('map')} ({lesson.maps.length})</a>
+          <a href="#cases">{t('case')}</a>
+          <a href="#workshop">{t('workshop')}</a>
           <a href="#sources">{t('docs')} ({lesson.sources.length})</a>
           <a href="#essay">{t('essay')} ↓</a>
         </> : <>
@@ -63,6 +67,10 @@ const assessment = elective ? t('paper2') : t('paper1');
             <h3><span>{String(i+1).padStart(2,'0')}</span> {lesson.headings[i][locale]}</h3>
             <p>{p[locale]}</p>
           </div>)}
+          <div class="reading">
+            <h3><span>04</span> {lesson.focus.title[locale]}</h3>
+            <p>{lesson.focus.body[locale]}</p>
+          </div>
         </section>
         <section id="maps">
           <h2>{t('map')}</h2>
@@ -85,6 +93,29 @@ const assessment = elective ? t('paper2') : t('paper1');
           <p class="note">{s('mapNote')} <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a></p>
         </section>
       </div>
+      <section id="cases">
+        <h2>{t('case')}</h2>
+        <div class="cases">
+          {lab.readings.map((reading, i) => <section>
+            <h3><span>0{i+5}</span> {reading.title[locale]}</h3>
+            {reading.paragraphs.map((p) => <p>{p[locale]}</p>)}
+          </section>)}
+        </div>
+      </section>
+      <section id="workshop">
+        <h2>{t('workshop')}</h2>
+        <p>{t('approach')}</p>
+        <div class="visual-pair">
+          <AnnotatedPhoto {locale} eager photo={lesson.workshop.photo} />
+          <AnnotatedPhoto {locale} eager photo={lab.comparison} />
+        </div>
+        <figure class="extra">
+          <figcaption><strong>{t('extra')}</strong> · <a href={lab.doc.url}>{lab.doc.citation[locale]} ↗</a></figcaption>
+          <blockquote lang={lab.doc.lang ?? 'zh-Hant'} cite={lab.doc.url}>{lab.doc.original}</blockquote>
+          <p>{lab.doc.reading[locale]}</p>
+        </figure>
+        <CourseTask {locale} id="visual" kind="imageTask" prompt={lesson.workshop.question[locale]} response={[lesson.workshop.answer[locale]]} />
+      </section>
       <section id="sources">
         <h2>{t('docs')}</h2>
         <p class="note">{t('original')}</p>
@@ -173,7 +204,14 @@ const assessment = elective ? t('paper2') : t('paper1');
   .sources b { display: block; color: var(--brick); margin-bottom: .5rem; }
   blockquote { font: 600 1.25rem/1.75 var(--serif); margin: .9rem 0; padding-left: .85rem; border-left: .2rem solid var(--brick); }
   .sources p { font-size: .98rem; margin-bottom: 0; }
-  #sources { border-top: 1px solid var(--line); margin-top: 2rem; }
+  .cases { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(24rem,100%),1fr)); gap: 1.25rem; }
+  .cases section { padding: 1rem 1.2rem .4rem; background: var(--sheet); border-top: 3px solid var(--brick); }
+  .cases h3 { margin-top: 0; color: var(--teal); }
+  .cases span { color: var(--brick); padding-right: .25rem; font-style: italic; }
+  .cases p { line-height: 1.85; }
+  .extra { background: #e5eeeb; border-block: 1px solid #b4ccc6; padding: 1rem 1.3rem 0; margin: 1.45rem 0; }
+  .extra strong { color: var(--brick); }
+  #cases, #workshop, #sources { border-top: 1px solid var(--line); margin-top: 2rem; }
   .course :global(#essay) { margin-top: 2rem; padding-top: 1.5rem; border-top: 2px solid var(--brick); }
   .paper, .option, footer { margin-top: 1.5rem; }
   .paper { background: #e4eeeb; }
@@ -195,7 +233,14 @@ const assessment = elective ? t('paper2') : t('paper1');
     .atlas figcaption { grid-area: 2/2; }
     .reading p, .note, .sources p, .atlas figcaption { font-size: 10pt; line-height: 1.35; margin-block: 2mm; }
     blockquote { font-size: 11pt; margin-block: 2mm; }
-    #sources, #paper2 { break-before: page; }
+    .cases { display: block; }
+    .cases section, .extra { break-inside: avoid; padding: 2mm; }
+    .cases p, #workshop p { font-size: 10pt; line-height: 1.35; margin-block: 2mm; }
+    #workshop, #sources, #paper2 { break-before: page; }
+    #cases h2 { break-after: avoid; }
+    #workshop :global(.frame) { width: min(100%, 80mm); margin: auto; }
+    #workshop :global(.photograph ol) { margin: 2mm 0; }
+    #workshop h2 { margin: 0; }
     footer { display: none; }
     .paper { padding: 0; border: none; }
     .option p { margin: .3rem 0; }

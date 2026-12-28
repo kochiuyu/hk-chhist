@@ -4,7 +4,7 @@ import c from '../data/dse/s6.json';
 import labels from '../data/dse/labels.json';
 import sources from '../data/dse/sources.json';
 import geography from '../data/dse/maps.json';
-import { allQuestions, mapsById } from './data';
+import { allQuestions, allTopics, imagesByQuestion, visualsByTopic, mapsById } from './data';
 import { senior, studyHref } from './studies';
 import type { Locale, QuizQuestion, StudyMap } from './types';
 
@@ -50,3 +50,15 @@ export const choices = [
 export const assessments = [
   [2027, '2027hkdse-c-chist'], [2028, '2028hkdse-c-chist-3c7'], [2029, '2029hkdse-c-chist-1ps'],
 ].map(([year, file]) => ({ year, href: 'https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subject_Information/chist/' + file + '.pdf' }));
+
+const sections = new Map(allTopics.flatMap((topic) => topic.sections.map((s) => [s.id, s] as const)));
+export function workshopFor({ workshop }: Lesson) {
+  const comparison = imagesByQuestion.get(workshop.comparison) ?? visualsByTopic.get(workshop.comparison)?.photo;
+  if (!comparison) throw new Error('Missing comparison photograph ' + workshop.comparison);
+  const readings = workshop.readings.map(({ section, kind }) => {
+    const entry = sections.get(section);
+    if (!entry || (kind !== 'explanation' && kind !== 'caseStudy')) throw new Error('Unknown reading ' + section);
+    return entry[kind];
+  });
+  return { comparison, readings, doc: sourceFor(workshop.document) };
+}

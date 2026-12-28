@@ -895,6 +895,12 @@ for (const [key, chart] of Object.entries(charts)) {
       !chart.points.length || chart.points.some(({x,y,label}) =>
         !(x >= 0 && x <= 400 && y >= 0 && y <= 310 && isLocalized(label)))) fail('invalid senior map ' + key);
 }
+const comparisonImages = new Set([
+  ...quizzes.questions.filter((q) => q.image).map((q) => q.id),
+  ...Object.values(grades).flatMap((g) => g.visuals.map((item) => item.topicId)),
+]);
+const readingSections = new Map(allTopics.flatMap((t) => t.sections.map((s) => [s.id, s])));
+const seniorImages = new Set();
 for (const [grade, prefix, sizes] of [
   ['s4', 'a', [3,3,2,3]], ['s5', 'b', [3,5,5]], ['s6', 'c', [3,3,5,3,4,3]],
 ]) {
@@ -905,13 +911,28 @@ for (const [grade, prefix, sizes] of [
     const { code, unit, headings, paragraphs, question, answer, essay, model, sources, maps } = lesson;
     if (lesson.grade !== grade || unit !== units[i] || code !== prefix + (i+1) ||
         !senior.some((u) => u.id === unit)) fail('incorrect course position ' + code);
-    if (![lesson.title, question, answer, essay].every(isLocalized) ||
-        [headings, paragraphs, model].some((items) => items.length !== 3 || !items.every(isLocalized))) {
+    const { photo, readings, document, comparison, question: visualQ, answer: visualA } = lesson.workshop;
+    checkImage(photo, code);
+    if (seniorImages.has(photo.file) || !comparisonImages.has(comparison)) fail('invalid image pair ' + code);
+    seniorImages.add(photo.file);
+    if (sources.includes(document) || (!Object.hasOwn(texts, document) && !questions.get(document)?.source)) {
+      fail('missing or repeated workshop document ' + code);
+    }
+    if (readings.length !== 2 || readings.some(({ section, kind }) =>
+      !['caseStudy', 'explanation'].includes(kind) || !readingSections.get(section)?.[kind]?.paragraphs.length)) {
+      fail('missing case study ' + code);
+    }
+    if (model.length < 5 || !model.every(isLocalized) ||
+        LOCALES.some((locale) => new Set(model.map((part) => part[locale])).size !== model.length)) {
+      fail('incomplete essay ' + code);
+    }
+    if (![lesson.title, lesson.focus.title, lesson.focus.body, question, answer, visualQ, visualA, essay].every(isLocalized) ||
+        [headings, paragraphs].some((items) => items.length !== 3 || !items.every(isLocalized))) {
       fail('incomplete senior lesson ' + code);
     }
     if (sources.length < 2 || sources.length > 3 || new Set(sources).size !== sources.length ||
         sources.some((key) => !Object.hasOwn(texts, key) && !questions.get(key)?.source)) fail('invalid source set ' + code);
-    if (!maps.length || new Set(maps).size !== maps.length ||
+    if (maps.length < 2 || new Set(maps).size !== maps.length ||
         maps.some((key) => !Object.hasOwn(charts, key) && !mapped.has(key))) fail('invalid map set ' + code);
   });
 }

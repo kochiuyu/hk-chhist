@@ -1106,5 +1106,745 @@
       }
     ],
     "paths": []
+  },
+  "steppe": {
+    "base": "dse-asia",
+    "era": {
+      "zh-HK": "1911–1924｜外蒙古的對外通道",
+      "zh-CN": "1911–1924｜外蒙古的对外通道",
+      "en": "1911–24 · Approaches to Outer Mongolia"
+    },
+    "points": [
+      {
+        "x": 261.8,
+        "y": 68.6,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "庫倫",
+          "zh-CN": "库伦",
+          "en": "Urga"
+        }
+      },
+      {
+        "x": 258.7,
+        "y": 45.0,
+        "dx": 10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "恰克圖",
+          "zh-CN": "恰克图",
+          "en": "Kyakhta"
+        }
+      },
+      {
+        "x": 323.9,
+        "y": 146.2,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "北京",
+          "zh-CN": "北京",
+          "en": "Beijing"
+        }
+      },
+      {
+        "x": 244.5,
+        "y": 26.3,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "伊爾庫茨克",
+          "zh-CN": "伊尔库茨克",
+          "en": "Irkutsk"
+        }
+      }
+    ],
+    "paths": [],
+    "reading": {
+      "zh-HK": "從北京經張家口北行，可到庫倫。庫倫北面越過恰克圖就是俄國西伯利亞的商路。",
+      "zh-CN": "从北京经张家口北行，可到库伦。库伦北面越过恰克图就是俄国西伯利亚的商路。",
+      "en": "Kalgan lay on the northern approach from Beijing to Urga. North of Urga, routes through Kyakhta led into Siberia."
+    },
+    "question": {
+      "zh-HK": "為何庫倫的政治變化不能只從北京的命令解釋？",
+      "zh-CN": "为何库伦的政治变化不能只从北京的命令解释？",
+      "en": "Why are orders from Beijing insufficient to explain political changes in Urga?"
+    },
+    "answer": {
+      "zh-HK": "庫倫北通俄境，南通張家口。俄方可以提供借款及軍事援助；要判斷實際干預，還要查協定和出兵紀錄。",
+      "zh-CN": "库伦北通俄境，南通张家口。俄方可以提供借款及军事援助；要判断实际干预，还要查协定和出兵纪录。",
+      "en": "Urga had northern connections into Russia as well as southern ones through Kalgan. Loans and troops could come from the north. Agreements and orders show whether they did."
+    }
+  },
+  "steel": {
+    "base": "dse-hubei",
+    "era": {
+      "zh-HK": "1950年代｜武鋼與原料",
+      "zh-CN": "1950年代｜武钢与原料",
+      "en": "1950s · Wuhan steel and its inputs"
+    },
+    "points": [
+      {
+        "x": 156.0,
+        "y": 86.3,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "青山",
+          "zh-CN": "青山",
+          "en": "Qingshan"
+        }
+      },
+      {
+        "x": 248.0,
+        "y": 151.0,
+        "dx": 10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "鄂州",
+          "zh-CN": "鄂州",
+          "en": "Ezhou"
+        }
+      },
+      {
+        "x": 264.0,
+        "y": 229.1,
+        "dx": 0,
+        "dy": 24,
+        "type": "site",
+        "label": {
+          "zh-HK": "大冶",
+          "zh-CN": "大冶",
+          "en": "Daye"
+        }
+      },
+      {
+        "x": 130.0,
+        "y": 105.1,
+        "dx": 0,
+        "dy": 24,
+        "type": "site",
+        "label": {
+          "zh-HK": "武昌",
+          "zh-CN": "武昌",
+          "en": "Wuchang"
+        }
+      }
+    ],
+    "paths": [],
+    "reading": {
+      "zh-HK": "武漢鋼鐵廠建於青山，東南面有大冶鐵礦，兩地之間有長江航道和陸路。",
+      "zh-CN": "武汉钢铁厂建于青山，东南面有大冶铁矿，两地之间有长江航道和陆路。",
+      "en": "The steelworks at Qingshan lay northwest of Daye’s iron ore, within reach of the Yangzi and overland transport."
+    },
+    "question": {
+      "zh-HK": "為何接近礦場仍不能保證鋼產量？",
+      "zh-CN": "为何接近矿场仍不能保证钢产量？",
+      "en": "Why would nearby ore be insufficient to guarantee steel output?"
+    },
+    "answer": {
+      "zh-HK": "大冶鄰近武漢，可減少運礦距離。焦煤、電力和煉鋼設備也須配合，地圖沒有表示供應是否穩定。",
+      "zh-CN": "大冶邻近武汉，可减少运矿距离。焦煤、电力和炼钢设备也须配合，地图没有表示供应是否稳定。",
+      "en": "Daye shortened ore transport to Wuhan. Coking coal, electricity and machinery still mattered. Supply reliability is absent from this map."
+    }
+  },
+  "youth": {
+    "base": "dse-north",
+    "era": {
+      "zh-HK": "1968年後｜城市與知青安置地",
+      "zh-CN": "1968年后｜城市与知青安置地",
+      "en": "After 1968 · Cities and rural destinations"
+    },
+    "points": [
+      {
+        "x": 138.2,
+        "y": 149.6,
+        "dx": 0,
+        "dy": 24,
+        "type": "site",
+        "label": {
+          "zh-HK": "北京",
+          "zh-CN": "北京",
+          "en": "Beijing"
+        }
+      },
+      {
+        "x": 262.2,
+        "y": 70.8,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "哈爾濱",
+          "zh-CN": "哈尔滨",
+          "en": "Harbin"
+        }
+      },
+      {
+        "x": 307.4,
+        "y": 56.5,
+        "dx": 0,
+        "dy": -12,
+        "type": "site",
+        "label": {
+          "zh-HK": "佳木斯",
+          "zh-CN": "佳木斯",
+          "en": "Jiamusi"
+        }
+      },
+      {
+        "x": 199.6,
+        "y": 266.5,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "上海",
+          "zh-CN": "上海",
+          "en": "Shanghai"
+        }
+      }
+    ],
+    "paths": [],
+    "reading": {
+      "zh-HK": "黑龍江三江平原的農場接收來自多個城市的知青。佳木斯是通往農墾區的節點。",
+      "zh-CN": "黑龙江三江平原的农场接收来自多个城市的知青。佳木斯是通往农垦区的节点。",
+      "en": "Farms on the Sanjiang Plain received young people from several cities. Jiamusi was a gateway to the reclamation areas."
+    },
+    "question": {
+      "zh-HK": "從上海到黑龍江，除了距離還有甚麼生活上的改變？",
+      "zh-CN": "从上海到黑龙江，除了距离还有什么生活上的改变？",
+      "en": "Beyond distance, what changes might a young person sent from Shanghai to Heilongjiang face?"
+    },
+    "answer": {
+      "zh-HK": "跨越多個緯度，須適應長冬和農事週期。車站位置不能告訴我們口糧和升學機會，須查農場檔案。",
+      "zh-CN": "跨越多个纬度，须适应长冬和农事周期。车站位置不能告诉我们口粮和升学机会，须查农场档案。",
+      "en": "The move crossed many degrees of latitude and required adapting to long winters and farming seasons. Farm records are needed for rations and schooling."
+    }
+  },
+  "east": {
+    "base": "dse-east",
+    "era": {
+      "zh-HK": "1972年｜東亞的首都與訪問城市",
+      "zh-CN": "1972年｜东亚的首都与访问城市",
+      "en": "1972 · East Asian capitals and visits"
+    },
+    "points": [
+      {
+        "x": 134.0,
+        "y": 67.5,
+        "dx": 0,
+        "dy": 24,
+        "type": "site",
+        "label": {
+          "zh-HK": "北京",
+          "zh-CN": "北京",
+          "en": "Beijing"
+        }
+      },
+      {
+        "x": 181.1,
+        "y": 163.5,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "上海",
+          "zh-CN": "上海",
+          "en": "Shanghai"
+        }
+      },
+      {
+        "x": 350.6,
+        "y": 114.3,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "東京",
+          "zh-CN": "东京",
+          "en": "Tokyo"
+        }
+      },
+      {
+        "x": 182.0,
+        "y": 232.1,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "台北",
+          "zh-CN": "台北",
+          "en": "Taipei"
+        }
+      }
+    ],
+    "paths": [],
+    "reading": {
+      "zh-HK": "在上海發表的中美公報和在北京簽署的中日聲明都涉及台灣。",
+      "zh-CN": "在上海发表的中美公报和在北京签署的中日声明都涉及台湾。",
+      "en": "The Shanghai Communiqué and the Japan–PRC statement signed in Beijing both addressed Taiwan."
+    },
+    "question": {
+      "zh-HK": "兩份文件都在中國內地發表，能否推斷對台措辭完全相同？",
+      "zh-CN": "两份文件都在中国内地发表，能否推断对台措辞完全相同？",
+      "en": "Both texts were issued on the mainland. Does that establish identical wording on Taiwan?"
+    },
+    "answer": {
+      "zh-HK": "地點只顯示會談所在。東京和華盛頓與台北的外交關係在不同年份改變，須逐句查對承認的對象和用語。",
+      "zh-CN": "地点只显示会谈所在。东京和华盛顿与台北的外交关系在不同年份改变，须逐句查对承认的对象和用语。",
+      "en": "Location identifies the meetings. Tokyo and Washington changed diplomatic relations with Taipei in different years. Check what each government recognised."
+    }
+  },
+  "journals": {
+    "base": "dse-east",
+    "era": {
+      "zh-HK": "1898–1920｜刊物、學校與讀者",
+      "zh-CN": "1898–1920｜刊物、学校与读者",
+      "en": "1898–1920 · Print and education"
+    },
+    "points": [
+      {
+        "x": 350.1,
+        "y": 116.9,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "橫濱",
+          "zh-CN": "横滨",
+          "en": "Yokohama"
+        }
+      },
+      {
+        "x": 181.1,
+        "y": 163.5,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "上海",
+          "zh-CN": "上海",
+          "en": "Shanghai"
+        }
+      },
+      {
+        "x": 134.0,
+        "y": 67.4,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "北京",
+          "zh-CN": "北京",
+          "en": "Beijing"
+        }
+      },
+      {
+        "x": 113.2,
+        "y": 262.3,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "香港",
+          "zh-CN": "香港",
+          "en": "Hong Kong"
+        }
+      }
+    ],
+    "paths": [],
+    "reading": {
+      "zh-HK": "梁啟超在橫濱辦報，陳獨秀在上海創刊，後來《新青年》的編輯活動重心移到北京。",
+      "zh-CN": "梁启超在横滨办报，陈独秀在上海创刊，后来《新青年》的编辑活动重心移到北京。",
+      "en": "Liang published in Yokohama. Chen launched his magazine in Shanghai before its editorial activity shifted towards Beijing."
+    },
+    "question": {
+      "zh-HK": "出版地等於思想影響的範圍嗎？",
+      "zh-CN": "出版地等于思想影响的范围吗？",
+      "en": "Are places of publication a measure of intellectual reach?"
+    },
+    "answer": {
+      "zh-HK": "橫濱的中文刊物也面向中國讀者。海路可運載書報，卻須訂戶地址、轉載和書店帳簿才能重建讀者網絡。",
+      "zh-CN": "横滨的中文刊物也面向中国读者。海路可运载书报，却须订户地址、转载和书店帐簿才能重建读者网络。",
+      "en": "Chinese periodicals from Yokohama addressed readers in China. Sea links enabled distribution. Subscription addresses, reprints and booksellers’ records reveal actual reach."
+    }
+  },
+  "academies": {
+    "base": "dse-east",
+    "era": {
+      "zh-HK": "1949年後｜儒學研究機構",
+      "zh-CN": "1949年后｜儒学研究机构",
+      "en": "After 1949 · Confucian scholarship"
+    },
+    "points": [
+      {
+        "x": 113.2,
+        "y": 262.3,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "香港",
+          "zh-CN": "香港",
+          "en": "Hong Kong"
+        }
+      },
+      {
+        "x": 182.0,
+        "y": 232.1,
+        "dx": 10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "台北",
+          "zh-CN": "台北",
+          "en": "Taipei"
+        }
+      },
+      {
+        "x": 134.0,
+        "y": 67.4,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "北京",
+          "zh-CN": "北京",
+          "en": "Beijing"
+        }
+      },
+      {
+        "x": 139.4,
+        "y": 115.1,
+        "dx": 10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "曲阜",
+          "zh-CN": "曲阜",
+          "en": "Qufu"
+        }
+      }
+    ],
+    "paths": [],
+    "reading": {
+      "zh-HK": "香港新亞書院、台北的大學和研究機構為學人提供不同的講學平台。曲阜兼具學術與紀念功能。",
+      "zh-CN": "香港新亚书院、台北的大学和研究机构为学人提供不同的讲学平台。曲阜兼具学术与纪念功能。",
+      "en": "New Asia College in Hong Kong and institutions in Taipei offered teaching posts. Qufu was a place of commemoration and research."
+    },
+    "question": {
+      "zh-HK": "如何分辨儒學的學術傳承與民間禮俗的延續？",
+      "zh-CN": "如何分辨儒学的学术传承与民间礼俗的延续？",
+      "en": "How can academic transmission be distinguished from continued ritual practice?"
+    },
+    "answer": {
+      "zh-HK": "香港和台北的課程表可見文本傳授，曲阜的禮典紀錄可見儀式。兩者均不能直接量度各地家庭習慣。",
+      "zh-CN": "香港和台北的课程表可见文本传授，曲阜的礼典纪录可见仪式。两者均不能直接量度各地家庭习惯。",
+      "en": "Syllabuses in Hong Kong and Taipei show textual study. Records from Qufu show rites. Neither directly measures family practice elsewhere."
+    }
+  },
+  "lake": {
+    "base": "dse-delta",
+    "era": {
+      "zh-HK": "南宋｜兩浙的水路與海口",
+      "zh-CN": "南宋｜两浙的水路与海口",
+      "en": "Southern Song · Waterways and ports"
+    },
+    "points": [
+      {
+        "x": 139.6,
+        "y": 202.4,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "臨安",
+          "zh-CN": "临安",
+          "en": "Lin’an"
+        }
+      },
+      {
+        "x": 176.9,
+        "y": 111.9,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "平江",
+          "zh-CN": "平江",
+          "en": "Pingjiang"
+        }
+      },
+      {
+        "x": 262.2,
+        "y": 235.1,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "明州",
+          "zh-CN": "明州",
+          "en": "Mingzhou"
+        }
+      },
+      {
+        "x": 191.1,
+        "y": 158.4,
+        "dx": 10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "嘉興",
+          "zh-CN": "嘉兴",
+          "en": "Jiaxing"
+        }
+      }
+    ],
+    "paths": [],
+    "reading": {
+      "zh-HK": "平江和嘉興在臨安東北，明州在杭州灣以南。明州於1195年升為慶元府。",
+      "zh-CN": "平江和嘉兴在临安东北，明州在杭州湾以南。明州于1195年升为庆元府。",
+      "en": "Pingjiang and Jiaxing lay northeast of Lin’an. Mingzhou, renamed Qingyuan in 1195, lay south of Hangzhou Bay."
+    },
+    "question": {
+      "zh-HK": "京城若同時需要稻米和舶來品，兩類物資可從何處集散？",
+      "zh-CN": "京城若同时需要稻米和舶来品，两类物资可从何处集散？",
+      "en": "Where could the capital obtain rice and overseas goods respectively?"
+    },
+    "answer": {
+      "zh-HK": "太湖流域的平江、嘉興可經水網送米。明州接通海外，抵港貨物再轉運入城。地圖未標各自所佔比重。",
+      "zh-CN": "太湖流域的平江、嘉兴可经水网送米。明州接通海外，抵港货物再转运入城。地图未标各自所占比重。",
+      "en": "Pingjiang and Jiaxing in the Taihu region could dispatch rice by inland waterways. Mingzhou received overseas goods for onward shipment. Shares are unknown."
+    }
+  },
+  "scholars": {
+    "base": "empire",
+    "era": {
+      "zh-HK": "明代｜南北取士的區域比較",
+      "zh-CN": "明代｜南北取士的区域比较",
+      "en": "Ming · Regional recruitment"
+    },
+    "points": [
+      {
+        "x": 240.0,
+        "y": 40.8,
+        "dx": 10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "北京",
+          "zh-CN": "北京",
+          "en": "Beijing"
+        }
+      },
+      {
+        "x": 194.7,
+        "y": 67.7,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "太原",
+          "zh-CN": "太原",
+          "en": "Taiyuan"
+        }
+      },
+      {
+        "x": 268.1,
+        "y": 144.3,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "南京",
+          "zh-CN": "南京",
+          "en": "Nanjing"
+        }
+      },
+      {
+        "x": 274.1,
+        "y": 223.3,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "福州",
+          "zh-CN": "福州",
+          "en": "Fuzhou"
+        }
+      }
+    ],
+    "paths": [],
+    "reading": {
+      "zh-HK": "太原和福州分別在山西、福建。比較兩地赴北京會試的距離。",
+      "zh-CN": "太原和福州分别在山西、福建。比较两地赴北京会试的距离。",
+      "en": "Compare travel from Taiyuan in Shanxi and Fuzhou in Fujian to metropolitan examinations in Beijing."
+    },
+    "question": {
+      "zh-HK": "單憑距離可以解釋明代南方士子在會試的表現嗎？",
+      "zh-CN": "单凭距离可以解释明代南方士子在会试的表现吗？",
+      "en": "Can distance alone explain the success of southern candidates?"
+    },
+    "answer": {
+      "zh-HK": "福州離北京較遠，旅費可能較高。藏書、師資和富戶資助卻可抵銷不利，須比較應試人數和錄取率。",
+      "zh-CN": "福州离北京较远，旅费可能较高。藏书、师资和富户资助却可抵销不利，须比较应试人数和录取率。",
+      "en": "Fuzhou lay farther away and travel might cost more. Books, teachers and patronage could offset that disadvantage. Compare applicant numbers and success rates."
+    }
+  },
+  "burials": {
+    "base": "central",
+    "era": {
+      "zh-HK": "魏晉南北朝｜女性典範的流傳",
+      "zh-CN": "魏晋南北朝｜女性典范的流传",
+      "en": "Division · Representations of women"
+    },
+    "points": [
+      {
+        "x": 196.8,
+        "y": 47.6,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "平城",
+          "zh-CN": "平城",
+          "en": "Pingcheng"
+        }
+      },
+      {
+        "x": 183.2,
+        "y": 150.8,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "洛陽",
+          "zh-CN": "洛阳",
+          "en": "Luoyang"
+        }
+      },
+      {
+        "x": 284.8,
+        "y": 199.2,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "建康",
+          "zh-CN": "建康",
+          "en": "Jiankang"
+        }
+      },
+      {
+        "x": 313.3,
+        "y": 238.2,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "會稽",
+          "zh-CN": "会稽",
+          "en": "Kuaiji"
+        }
+      }
+    ],
+    "paths": [],
+    "reading": {
+      "zh-HK": "北魏平城墓葬和南方士族活動地相距遙遠，經典故事卻能跨地域流傳。",
+      "zh-CN": "北魏平城墓葬和南方士族活动地相距遥远，经典故事却能跨地域流传。",
+      "en": "Burials at Pingcheng were distant from southern aristocratic centres, yet exemplary stories travelled."
+    },
+    "question": {
+      "zh-HK": "兩地都見孝行故事，能否推斷女子的財產權相同？",
+      "zh-CN": "两地都见孝行故事，能否推断女子的财产权相同？",
+      "en": "If both areas knew tales of filial conduct, were women’s property rights identical?"
+    },
+    "answer": {
+      "zh-HK": "平城墓畫和會稽家訓若有類似題材，只能支持共享典範。判斷權利須比較兩地婚書、契約和判例。",
+      "zh-CN": "平城墓画和会稽家训若有类似题材，只能支持共享典范。判断权利须比较两地婚书、契约和判例。",
+      "en": "Shared themes in Pingcheng tomb art and family instructions from Kuaiji would support common ideals. Marriage agreements, deeds and cases would test property rights."
+    }
+  },
+  "books": {
+    "base": "empire",
+    "era": {
+      "zh-HK": "北宋至明代｜書籍刻印中心",
+      "zh-CN": "北宋至明代｜书籍刻印中心",
+      "en": "Song to Ming · Printing centres"
+    },
+    "points": [
+      {
+        "x": 94.9,
+        "y": 162.7,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "成都",
+          "zh-CN": "成都",
+          "en": "Chengdu"
+        }
+      },
+      {
+        "x": 215.4,
+        "y": 108.2,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "開封",
+          "zh-CN": "开封",
+          "en": "Kaifeng"
+        }
+      },
+      {
+        "x": 284.4,
+        "y": 168.2,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "杭州",
+          "zh-CN": "杭州",
+          "en": "Hangzhou"
+        }
+      },
+      {
+        "x": 260.2,
+        "y": 206.7,
+        "dx": -10,
+        "dy": 6,
+        "type": "site",
+        "label": {
+          "zh-HK": "建陽",
+          "zh-CN": "建阳",
+          "en": "Jianyang"
+        }
+      }
+    ],
+    "paths": [],
+    "reading": {
+      "zh-HK": "四川、江南和福建都有刻書中心。不同時期，官府、書院和書坊可同時參與印行。",
+      "zh-CN": "四川、江南和福建都有刻书中心。不同时期，官府、书院和书坊可同时参与印行。",
+      "en": "Sichuan, Jiangnan and Fujian all had printing centres. Government, academies and commercial publishers could print in the same period."
+    },
+    "question": {
+      "zh-HK": "為何刻書中心增加也不一定使窮家學生買得起書？",
+      "zh-CN": "为何刻书中心增加也不一定使穷家学生买得起书？",
+      "en": "Why might more printing centres still leave poor students unable to buy books?"
+    },
+    "answer": {
+      "zh-HK": "杭州與建陽可供應不同市場，運費、紙價和收入仍決定購買力。宋濂借書的記述有助說明這一點。",
+      "zh-CN": "杭州与建阳可供应不同市场，运费、纸价和收入仍决定购买力。宋濂借书的记述有助说明这一点。",
+      "en": "Hangzhou and Jianyang could serve different markets. Freight, paper and income affected affordability, as illustrated by Song Lian’s borrowing."
+    }
   }
 }

@@ -7,6 +7,7 @@ interface Props {
   photo: NonNullable<QuizQuestion['image']>;
   locale: Locale;
   questionId?: string;
+  eager?: boolean;
 }
 const { photo, locale, questionId } = Astro.props;
 const src = import.meta.env.BASE_URL + photo.file;
@@ -16,7 +17,7 @@ const width = Math.min(100, 100 * (photo.width / photo.height) * (310 / 400));
 <figure class="photograph" id={questionId && `photo-${questionId}`}>
   <div class="frame">
     <a href={src} class="photo" style={`width:${width}%`} title={uiText('openPicture', locale)}>
-      <img src={src} width={photo.width} height={photo.height} alt={photo.caption[locale]} loading="lazy" />
+      <img src={src} width={photo.width} height={photo.height} alt={photo.caption[locale]} loading={Astro.props.eager ? 'eager' : 'lazy'} />
       {photo.notes?.map(({ x, y }, index) => (
         <b aria-hidden="true" style={`left:${x}%;top:${y}%`}>{index + 1}</b>
       ))}
@@ -24,11 +25,11 @@ const width = Math.min(100, 100 * (photo.width / photo.height) * (310 / 400));
   </div>
   <figcaption>
     <p>{photo.caption[locale]} <a class="no-print" href={src}>{uiText('openPicture', locale)} ↗</a></p>
-    <ol>
+    {photo.notes && <ol>
       {photo.notes?.map(({ text }, index) => (
         <li><b>{index + 1}</b><span>{text[locale]}</span></li>
       ))}
-    </ol>
+    </ol>}
     <small><a href={photo.url}>{photo.credit}</a> · Wikimedia Commons · <a href={photo.licenseUrl}>{photo.license}</a></small>
     {questionId && <a class="try-photo no-print" href={`#${questionId}`}>{uiText('tryPicture', locale)} →</a>}
   </figcaption>
