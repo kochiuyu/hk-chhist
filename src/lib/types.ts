@@ -89,6 +89,13 @@ export interface Reading {
   pinyin: string;
 }
 
+export interface FigurePortrait {
+  file: string;
+  width: number;
+  height: number;
+  alt: Localized;
+}
+
 export interface FigureRecord extends Reading {
   audioId?: string;
   id: string;
@@ -103,6 +110,7 @@ export interface FigureRecord extends Reading {
   answer?: Localized;
   noteAnchor?: string;
   extended?: boolean;
+  portrait?: FigurePortrait;
 }
 
 export interface GlossaryTerm extends Reading {
@@ -236,4 +244,61 @@ export interface LessonVisual {
   };
   question: Localized;
   answer: Localized;
+}
+
+/** Percentage box on the uncropped panel artwork. */
+export interface ComicPlace {
+  x: number;
+  y: number;
+  w?: number;
+}
+
+export type ComicTail = 'left' | 'right' | 'top' | 'bottom';
+
+export interface ComicLayout {
+  narration?: ComicPlace;
+  nameplates?: ComicPlace[];
+  bubbles?: (ComicPlace & { tail: ComicTail })[];
+}
+
+export interface ComicNameplate {
+  figureId?: string;
+  name: Localized;
+  role: Localized;
+}
+
+export interface ComicBubble {
+  speaker?: string;
+  text: Localized;
+}
+
+export interface ComicPanel {
+  id: string;
+  image: string;
+  width: number;
+  height: number;
+  alt: Localized;
+  narration: Localized;
+  nameplates?: ComicNameplate[];
+  bubbles?: ComicBubble[];
+  caption: {
+    title: Localized;
+    text: Localized;
+  };
+  layout: {
+    chinese: ComicLayout;
+    english: ComicLayout;
+  };
+}
+
+export interface ComicSeries {
+  id: string;
+  grade: GradeId;
+  periodId: string;
+  topicId: string;
+  section: string;
+  timelineEventId?: string;
+  title: Localized;
+  lead?: Localized;
+  panels: ComicPanel[];
 }

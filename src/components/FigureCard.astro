@@ -1,5 +1,6 @@
 ---
 import Pronunciation from './Pronunciation.astro';
+import FigurePortrait from './FigurePortrait.astro';
 import { uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
 import type { FigureRecord, Locale } from '../lib/types';
@@ -10,6 +11,7 @@ const href = localeHref(locale, `figures/${figure.id}`, import.meta.env.BASE_URL
 ---
 
 <li class="card">
+  <FigurePortrait {figure} {locale} />
   <h3>
     <a href={href}>{figure.name[locale]}</a>
     {locale === 'en' && <small lang="zh-HK">{figure.name['zh-HK']}</small>}
@@ -22,4 +24,5 @@ const href = localeHref(locale, `figures/${figure.id}`, import.meta.env.BASE_URL
 <style>
   h3 a { display: inline-block; padding-block: 0.35rem; }
   small { display: block; font: 500 1rem/1.4 var(--sans); }
+  :global(.figure-portrait) { margin-bottom: 0.35rem; }
 </style>

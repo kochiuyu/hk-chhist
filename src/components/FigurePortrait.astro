@@ -1,0 +1,40 @@
+---
+import type { FigureRecord, Locale } from '../lib/types';
+
+interface Props {
+  figure: FigureRecord;
+  locale: Locale;
+  size?: 'card' | 'profile';
+}
+
+const { figure, locale, size = 'card' } = Astro.props;
+const portrait = figure.portrait;
+const src = portrait ? import.meta.env.BASE_URL + portrait.file : '';
+---
+
+{portrait && (
+  <img
+    class:list={['figure-portrait', size]}
+    src={src}
+    width={portrait.width}
+    height={portrait.height}
+    alt={portrait.alt[locale]}
+    loading="lazy"
+  />
+)}
+
+<style>
+  .figure-portrait {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    background: #efe9dd;
+    border: 1px solid var(--line);
+  }
+  .figure-portrait.profile {
+    max-width: 16rem;
+    margin: 0.8rem 0 0.4rem;
+  }
+</style>

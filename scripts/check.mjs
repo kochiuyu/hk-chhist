@@ -52,6 +52,7 @@ function loadGrade(grade) {
     tables: readJson(`src/data/${grade}/tables.json`),
     maps: readJson(`src/data/${grade}/maps.json`),
     quizzes: readJson(`src/data/${grade}/quizzes.json`),
+    comics: readJson(`src/data/${grade}/comics.json`),
   };
 }
 
@@ -75,6 +76,7 @@ for (const grade of ['s1', 's2', 's3']) {
   walkLocalized(grades[grade].tables, `${grade}.tables`);
   walkLocalized(grades[grade].maps, `${grade}.maps`);
   walkLocalized(grades[grade].quizzes, `${grade}.quizzes`);
+  walkLocalized(grades[grade].comics, `${grade}.comics`);
 }
 
 if (curriculum.sources.frameworkBilingual !== 'https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/references-and-resources/chinese-history/chinese_history_framework_bilingual_r.pdf') {
@@ -545,6 +547,14 @@ for (const figure of profiles) {
   if ((figure.question || figure.answer) && ![figure.question, figure.answer].every(isLocalized)) {
     fail(`incomplete profile question for ${figure.id}`);
   }
+  if (figure.portrait) {
+    const { file, width, height, alt } = figure.portrait;
+    if (!file?.startsWith('images/figures/') || !existsSync(`public/${file}`)) {
+      fail(`missing figure portrait for ${figure.id}: ${file}`);
+    }
+    if (!(width > 0 && height > 0)) fail(`invalid figure portrait size for ${figure.id}`);
+    if (!isLocalized(alt)) fail(`incomplete figure portrait alt for ${figure.id}`);
+  }
 }
 const periodIds = new Set(s1.map((period) => period.id));
 
@@ -770,10 +780,104 @@ for (const u of senior) {
 }
 
 
+const comicIds = new Set();
+const comicTails = new Set(['left', 'right', 'top', 'bottom']);
+const figureIds = new Set(Object.values(grades).flatMap((grade) => grade.figures.map((figure) => figure.id)));
+const timelineIds = new Set(timeline.map((event) => event.id));
+function validPlace(place, path) {
+  if (!place || ![place.x, place.y].every((value) => Number.isFinite(value) && value >= 0 && value <= 100)) {
+    fail(`invalid comic overlay position at ${path}`);
+    return;
+  }
+  if (place.w !== undefined && !(Number.isFinite(place.w) && place.w > 0 && place.w <= 100)) {
+    fail(`invalid comic overlay width at ${path}`);
+  }
+}
+for (const grade of ['s1', 's2', 's3']) {
+  if (!Array.isArray(grades[grade].comics)) {
+    fail(`${grade}/comics.json must be an array`);
+    continue;
+  }
+  const topicIds = new Set(curriculum.periods.filter((period) => period.grade === grade).flatMap((period) => period.topics.map((topic) => topic.id)));
+  const sections = new Map(grades[grade].topics.map((topic) => [topic.id, new Set(topic.sections.map((section) => section.id))]));
+  for (const comic of grades[grade].comics) {
+    if (!comic?.id || !/^[a-z0-9-]+$/.test(comic.id) || comicIds.has(comic.id)) fail(`invalid or duplicate comic id ${comic?.id}`);
+    comicIds.add(comic.id);
+    if (comic.grade !== grade) fail(`comic ${comic.id} grade mismatch`);
+    if (!topicIds.has(comic.topicId) || !curriculum.periods.some((period) => period.id === comic.periodId && period.topics.some((topic) => topic.id === comic.topicId))) {
+      fail(`comic ${comic.id} unknown topic or period`);
+    }
+    if (!sections.get(comic.topicId)?.has(comic.section)) fail(`comic ${comic.id} unknown section ${comic.section}`);
+    if (!isLocalized(comic.title)) fail(`comic ${comic.id} missing title`);
+    if (comic.lead && !isLocalized(comic.lead)) fail(`comic ${comic.id} incomplete lead`);
+    if (comic.timelineEventId && !timelineIds.has(comic.timelineEventId)) fail(`comic ${comic.id} unknown timeline event`);
+    if (!Array.isArray(comic.panels) || comic.panels.length < 1) fail(`comic ${comic.id} needs panels`);
+    const panelIds = new Set();
+    for (const [index, panel] of (comic.panels ?? []).entries()) {
+      const path = `${comic.id}[${index}]`;
+      if (!panel?.id || panelIds.has(panel.id)) fail(`invalid panel id in ${path}`);
+      panelIds.add(panel.id);
+      if (!panel.image?.startsWith('images/comics/') || !existsSync(`public/${panel.image}`)) fail(`missing comic image for ${path}: ${panel.image}`);
+      if (!(panel.width > 0 && panel.height > 0)) fail(`invalid comic image size for ${path}`);
+      for (const key of ['alt', 'narration']) {
+        if (!isLocalized(panel[key])) fail(`comic ${path} missing ${key}`);
+      }
+      if (!isLocalized(panel.caption?.title) || !isLocalized(panel.caption?.text)) fail(`comic ${path} incomplete caption`);
+      for (const plate of panel.nameplates ?? []) {
+        if (!isLocalized(plate.name) || !isLocalized(plate.role)) fail(`comic ${path} incomplete nameplate`);
+        if (plate.figureId && !figureIds.has(plate.figureId)) fail(`comic ${path} unknown figure ${plate.figureId}`);
+        if (plate.figureId) {
+          const figure = profiles.find((person) => person.id === plate.figureId);
+          if (figure && figure.name['zh-HK'] !== plate.name['zh-HK']) {
+            fail(`comic ${path} nameplate ${plate.figureId} does not match the figure name`);
+          }
+        }
+      }
+      for (const bubble of panel.bubbles ?? []) {
+        if (!isLocalized(bubble.text)) fail(`comic ${path} incomplete speech bubble`);
+      }
+      for (const script of ['chinese', 'english']) {
+        const layout = panel.layout?.[script];
+        if (!layout) {
+          fail(`comic ${path} missing ${script} layout`);
+          continue;
+        }
+        if (panel.narration && !layout.narration) fail(`comic ${path} missing ${script} narration box`);
+        if (layout.narration) validPlace(layout.narration, `${path}.${script}.narration`);
+        if ((layout.nameplates?.length ?? 0) !== (panel.nameplates?.length ?? 0)) fail(`comic ${path} ${script} nameplate layout mismatch`);
+        if ((layout.bubbles?.length ?? 0) !== (panel.bubbles?.length ?? 0)) fail(`comic ${path} ${script} bubble layout mismatch`);
+        for (const [i, place] of (layout.nameplates ?? []).entries()) validPlace(place, `${path}.${script}.nameplates[${i}]`);
+        for (const [i, place] of (layout.bubbles ?? []).entries()) {
+          validPlace(place, `${path}.${script}.bubbles[${i}]`);
+          if (!comicTails.has(place.tail)) fail(`comic ${path} ${script} bubble ${i} needs a tail direction`);
+        }
+      }
+    }
+  }
+}
+if (![...comicIds].includes('chibi-red-cliffs')) fail('missing Red Cliffs comic series');
+const redCliffs = grades.s1.comics.find((comic) => comic.id === 'chibi-red-cliffs');
+if (redCliffs && (redCliffs.topicId !== 'wei-jin-division' || redCliffs.periodId !== 'three-kingdoms-jin-nb'
+    || redCliffs.timelineEventId !== 'red-cliffs-208' || redCliffs.panels.length !== 5
+    || redCliffs.title['zh-HK'] !== '赤壁火攻（公元 208 年）' || redCliffs.title.en !== 'Fire Attack at Red Cliffs (208 CE)')) {
+  fail('Red Cliffs comic series metadata mismatch');
+}
+const comicFigureIds = new Set(Object.values(grades).flatMap((grade) =>
+  (grade.comics ?? []).flatMap((comic) => comic.panels.flatMap((panel) =>
+    (panel.nameplates ?? []).map((plate) => plate.figureId).filter(Boolean)))));
+for (const id of comicFigureIds) {
+  const figure = profiles.find((person) => person.id === id);
+  if (!figure) fail(`comic figure ${id} is missing from the figure directory`);
+  else if (!figure.portrait) fail(`comic figure ${id} needs a portrait`);
+}
+for (const id of ['cao-cao', 'zhou-yu', 'huang-gai']) {
+  if (!comicFigureIds.has(id)) fail(`Red Cliffs comic is missing nameplate figure ${id}`);
+}
+
 if (errors.length) {
   console.error(`check failed with ${errors.length} error(s):`);
   for (const error of errors) console.error(`- ${error}`);
   process.exit(1);
 }
 
-console.log('check: curriculum, S1–S3 data, locales, and quizzes look consistent.');
+console.log('check: curriculum, S1–S3 data, locales, comics, and quizzes look consistent.');
