@@ -939,6 +939,18 @@ if (grades.s1.comics.findIndex((comic) => comic.id === 'wuchao-night-raid')
     > grades.s1.comics.findIndex((comic) => comic.id === 'chibi-red-cliffs')) {
   fail('Wuchao comic series should appear before Red Cliffs');
 }
+if (![...comicIds].includes('jingke-assassination')) fail('missing Jing Ke comic series');
+const jingke = grades.s1.comics.find((comic) => comic.id === 'jingke-assassination');
+if (jingke && (jingke.topicId !== 'spring-autumn-warring-states' || jingke.periodId !== 'prehistoric-xia-shang-zhou'
+    || jingke.section !== 'case-studies' || jingke.timelineEventId !== 'jing-ke-227' || jingke.panels.length !== 5
+    || jingke.title['zh-HK'] !== '荊軻刺秦（公元前 227 年）'
+    || jingke.title.en !== 'Jing Ke Assassinates the King of Qin (227 BCE)')) {
+  fail('Jing Ke comic series metadata mismatch');
+}
+if (grades.s1.comics.findIndex((comic) => comic.id === 'jingke-assassination')
+    > grades.s1.comics.findIndex((comic) => comic.id === 'qin-unification-standards')) {
+  fail('Jing Ke comic series should appear before Qin unification');
+}
 if (![...comicIds].includes('qin-unification-standards')) fail('missing Qin unification comic series');
 const qinStandards = grades.s1.comics.find((comic) => comic.id === 'qin-unification-standards');
 if (qinStandards && (qinStandards.topicId !== 'qin-unification' || qinStandards.periodId !== 'qin-han'
@@ -968,6 +980,9 @@ for (const id of ['cao-cao', 'xu-you', 'yuan-shao']) {
 }
 for (const id of ['qin-shi-huang', 'li-si']) {
   if (!comicFigureIds.has(id)) fail(`Qin unification comic is missing nameplate figure ${id}`);
+}
+for (const id of ['jing-ke', 'yan-taizi-dan', 'qin-wu-yang', 'gao-jian-li', 'qin-shi-huang']) {
+  if (!comicFigureIds.has(id)) fail(`Jing Ke comic is missing nameplate figure ${id}`);
 }
 
 const dse = (file) => readJson('src/data/dse/' + file + '.json');
