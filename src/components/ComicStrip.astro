@@ -1,7 +1,7 @@
 ---
 import { allFigures, uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
-import { verticalizeComicSpeech } from '../lib/comic-speech.mjs';
+import { splitVerticalComicSpeech } from '../lib/comic-speech.mjs';
 import type { ComicLayout, ComicSeries, Locale } from '../lib/types';
 
 interface Props {
@@ -23,6 +23,10 @@ function boxStyle(place?: { x: number; y: number; w?: number }) {
   if (!place) return undefined;
   const width = place.w != null ? `max-width:${place.w}%;` : '';
   return `left:${place.x}%;top:${place.y}%;${width}`;
+}
+
+function speechSlices(line: string, cut: number) {
+  return cut > 0 && cut < line.length ? [line.slice(0, cut), line.slice(cut)] : [line];
 }
 ---
 
@@ -68,7 +72,6 @@ function boxStyle(place?: { x: number; y: number; w?: number }) {
                   const place = layout.bubbles?.[bubbleIndex];
                   if (!place) return null;
                   const line = bubble.text[locale];
-                  const display = locale === 'en' ? line : verticalizeComicSpeech(line);
                   const cut = locale !== 'en' && place.breakAt ? place.breakAt : 0;
                   return (
                     <div
@@ -77,7 +80,7 @@ function boxStyle(place?: { x: number; y: number; w?: number }) {
                       style={boxStyle(place)}
                       aria-label={locale === 'en' ? undefined : line}
                     >
-                      <p aria-hidden={locale === 'en' ? undefined : 'true'}>{cut > 0 && cut < display.length ? <>{display.slice(0, cut)}<br />{display.slice(cut)}</> : display}</p>
+                      <p aria-hidden={locale === 'en' ? undefined : 'true'}>{speechSlices(line, cut).map((slice, sliceIndex) => (<>{sliceIndex > 0 && <br />}{locale === 'en' ? slice : splitVerticalComicSpeech(slice).map((part) => part.type === 'ellipsis' ? <svg class="v-ellipsis" data-dots={String(part.dots)} viewBox={Number(part.dots) === 6 ? '0 0 16 35' : '0 0 16 17'} aria-hidden="true" focusable="false">{Array.from({ length: Number(part.dots) }, (_, index) => <circle cx="8" cy={Number(part.dots) === 6 ? 3.1 + index * 5.76 : 3.1 + index * 5.4} r="1.35" />)}</svg> : part.value)}</>))}</p>
                       <svg class="tail" viewBox="0 0 22 16" aria-hidden="true">
                         <path d="M1 1.2 20.2 8 1 14.8Z" />
                       </svg>
@@ -210,6 +213,29 @@ function boxStyle(place?: { x: number; y: number; w?: number }) {
   .bubble-zh.bubble-split {
     border-radius: 1.5em;
     padding: 0.7em 0.62em;
+  }
+  .bubble-zh .v-ellipsis {
+    display: inline-block;
+    writing-mode: horizontal-tb;
+    width: 1em;
+    height: 2.16em;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+    letter-spacing: 0;
+    line-height: 2.16em;
+    vertical-align: top;
+    /* Chromium paints CJK glyphs below the vertical line box that positions
+       this orthogonal mark, so the six dots have to follow the painted text. */
+    position: relative;
+    top: 0.82em;
+  }
+  .bubble-zh .v-ellipsis[data-dots="3"] {
+    height: 1.08em;
+    line-height: 1.08em;
+  }
+  .bubble-zh .v-ellipsis circle {
+    fill: currentColor;
   }
   .bubble-en {
     border-radius: 999px;
