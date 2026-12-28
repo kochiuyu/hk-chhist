@@ -952,6 +952,19 @@ if (grades.s1.comics.findIndex((comic) => comic.id === 'qin-unification-standard
     > grades.s1.comics.findIndex((comic) => comic.id === 'wuchao-night-raid')) {
   fail('Qin unification comic series should appear before Wuchao');
 }
+if (![...comicIds].includes('lingqu-lingnan')) fail('missing Lingqu and Lingnan comic series');
+const lingqu = grades.s1.comics.find((comic) => comic.id === 'lingqu-lingnan');
+if (lingqu && (lingqu.topicId !== 'qin-unification' || lingqu.periodId !== 'qin-han'
+    || lingqu.section !== 'qin-effects' || lingqu.timelineEventId !== 'lingnan-214'
+    || lingqu.panels.length !== 5
+    || lingqu.title['zh-HK'] !== '開鑿靈渠、平定嶺南（前 214 年）'
+    || lingqu.title.en !== 'Digging the Lingqu Canal and Pacifying Lingnan (214 BCE)')) {
+  fail('Lingqu and Lingnan comic series metadata mismatch');
+}
+if (grades.s1.comics.findIndex((comic) => comic.id === 'qin-unification-standards')
+    > grades.s1.comics.findIndex((comic) => comic.id === 'lingqu-lingnan')) {
+  fail('Qin unification comic series should appear before Lingqu and Lingnan');
+}
 const comicFigureIds = new Set(Object.values(grades).flatMap((grade) =>
   (grade.comics ?? []).flatMap((comic) => comic.panels.flatMap((panel) =>
     (panel.nameplates ?? []).map((plate) => plate.figureId).filter(Boolean)))));
@@ -968,6 +981,9 @@ for (const id of ['cao-cao', 'xu-you', 'yuan-shao']) {
 }
 for (const id of ['qin-shi-huang', 'li-si']) {
   if (!comicFigureIds.has(id)) fail(`Qin unification comic is missing nameplate figure ${id}`);
+}
+for (const id of ['qin-shi-huang', 'shi-lu', 'ren-xiao', 'zhao-tuo']) {
+  if (!comicFigureIds.has(id)) fail(`Lingqu and Lingnan comic is missing nameplate figure ${id}`);
 }
 
 const dse = (file) => readJson('src/data/dse/' + file + '.json');
