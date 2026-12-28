@@ -869,6 +869,18 @@ if (redCliffs && (redCliffs.topicId !== 'wei-jin-division' || redCliffs.periodId
     || redCliffs.title['zh-HK'] !== '赤壁火攻（公元 208 年）' || redCliffs.title.en !== 'Fire Attack at Red Cliffs (208 CE)')) {
   fail('Red Cliffs comic series metadata mismatch');
 }
+if (![...comicIds].includes('wuchao-night-raid')) fail('missing Wuchao comic series');
+const wuchao = grades.s1.comics.find((comic) => comic.id === 'wuchao-night-raid');
+if (wuchao && (wuchao.topicId !== 'wei-jin-division' || wuchao.periodId !== 'three-kingdoms-jin-nb'
+    || wuchao.timelineEventId !== 'three-kingdoms-200' || wuchao.panels.length !== 5
+    || wuchao.title['zh-HK'] !== '官渡之戰：夜襲烏巢（公元 200 年）'
+    || wuchao.title.en !== 'Battle of Guandu: Night Raid on Wuchao (200 CE)')) {
+  fail('Wuchao comic series metadata mismatch');
+}
+if (grades.s1.comics.findIndex((comic) => comic.id === 'wuchao-night-raid')
+    > grades.s1.comics.findIndex((comic) => comic.id === 'chibi-red-cliffs')) {
+  fail('Wuchao comic series should appear before Red Cliffs');
+}
 const comicFigureIds = new Set(Object.values(grades).flatMap((grade) =>
   (grade.comics ?? []).flatMap((comic) => comic.panels.flatMap((panel) =>
     (panel.nameplates ?? []).map((plate) => plate.figureId).filter(Boolean)))));
@@ -879,6 +891,9 @@ for (const id of comicFigureIds) {
 }
 for (const id of ['cao-cao', 'zhou-yu', 'huang-gai']) {
   if (!comicFigureIds.has(id)) fail(`Red Cliffs comic is missing nameplate figure ${id}`);
+}
+for (const id of ['cao-cao', 'xu-you', 'yuan-shao']) {
+  if (!comicFigureIds.has(id)) fail(`Wuchao comic is missing nameplate figure ${id}`);
 }
 
 const dse = (file) => readJson('src/data/dse/' + file + '.json');
