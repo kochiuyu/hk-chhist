@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import AnnotatedPhoto from '../components/AnnotatedPhoto.astro';
 import MapDrawing from '../components/MapDrawing.astro';
+import DataQuestion from '../components/DataQuestion.astro';
 import CourseTask from '../components/CourseTask.astro';
 import { assessments, choices, lessons, mapFor, sourceFor, courseLink, courseText, unitName, workshopFor } from '../lib/dse';
 import { studyText, studyHref, stages, frameworks } from '../lib/studies';
@@ -51,8 +52,10 @@ const assessment = elective ? t('paper2') : t('paper1');
           <a href="#cases">{t('case')}</a>
           <a href="#workshop">{t('workshop')}</a>
           <a href="#sources">{t('docs')} ({lesson.sources.length})</a>
+          <a href="#dbq">{t('dbq')}</a>
           <a href="#essay">{t('essay')} ↓</a>
         </> : <>
+          <a href="#questions">{t('dbq')}</a>
           <a href="#paper1">{t('paper1')} ↓</a>
           <a href="#paper2">{t('paper2')} ↓</a>
         </>}
@@ -133,6 +136,7 @@ const assessment = elective ? t('paper2') : t('paper1');
         </div>
         <CourseTask {locale} id="analysis" kind="analyse" prompt={lesson.question[locale]} response={[lesson.answer[locale]]} />
       </section>
+      <DataQuestion {locale} {lesson} />
       <CourseTask {locale} id="essay" kind="essay" prompt={lesson.essay[locale]} response={lesson.model.map((p) => p[locale])} />
       <div class="page-actions">
         <button type="button" data-print>{t('blank')}</button>
@@ -145,6 +149,15 @@ const assessment = elective ? t('paper2') : t('paper1');
         {next && <a href={courseLink(next, locale)}>{t('next')} · {next.title[locale]} →</a>}
       </nav>
     </> : <>
+      <section class="no-print" id="questions">
+        <h2>{t('dbqIndex')}</h2>
+        <p>{t('dbqIntro')}</p>
+        {stages.map((stage) => <details>
+          <summary>{s(stage)} · {s(`${stage}title`)}</summary>
+          {lessons.filter((item) => item.grade === stage).map((item) =>
+            <a href={courseLink(item, locale) + '#dbq'}>{item.code.toUpperCase()} · {item.title[locale]} →</a>)}
+        </details>)}
+      </section>
       {examGroups.map((id,i) => <>
         {(i === 0 || i === 2) && <section id={i === 0 ? 'paper1' : 'paper2'} class="paper">
           <h2>{t(i === 0 ? 'paper1' : 'paper2')}</h2>
@@ -213,6 +226,9 @@ const assessment = elective ? t('paper2') : t('paper1');
   .extra strong { color: var(--brick); }
   #cases, #workshop, #sources { border-top: 1px solid var(--line); margin-top: 2rem; }
   .course :global(#essay) { margin-top: 2rem; padding-top: 1.5rem; border-top: 2px solid var(--brick); }
+  #questions details { background: var(--sheet); border-bottom: 1px solid var(--line); padding: .75rem 1rem; }
+  #questions summary { cursor: pointer; font-weight: bold; color: var(--teal); }
+  #questions a { display: block; padding: .4rem; }
   .paper, .option, footer { margin-top: 1.5rem; }
   .paper { background: #e4eeeb; }
   .option { border-top-color: var(--brick); }
@@ -225,6 +241,7 @@ const assessment = elective ? t('paper2') : t('paper1');
     .neighbours a { flex: auto; }
   }
   @media print {
+    :global([data-only-question]) .course > :global(:not(#dbq)) { display: none !important; }
     .spread, .sources { display: block; }
     .atlas, .option, .sources figure { break-inside: avoid; margin: 3mm 0; padding: 2mm; }
     .atlas figure { display: grid; grid-template-columns: 45% 1fr; gap: 2mm 5mm; }

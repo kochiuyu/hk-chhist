@@ -1,0 +1,83 @@
+---
+import type { Locale } from '../lib/types';
+import { courseText, exerciseFor, type Lesson } from '../lib/dse';
+import MapDrawing from './MapDrawing.astro';
+import AnnotatedPhoto from './AnnotatedPhoto.astro';
+import CourseTask from './CourseTask.astro';
+
+interface Props { locale: Locale; lesson: Lesson }
+const { lesson, locale } = Astro.props;
+const t = courseText(locale);
+const { parts, chart, photo, document: doc, gloss, alternative } = exerciseFor(lesson);
+const tasks = [
+  { kind: 'dbqA', instruction: t('dbqAskA'), criteria: [[t('dbqMapMark'), 2], [t('dbqImageMark'), 2]] },
+  { kind: 'dbqB', instruction: t('dbqAskB'), criteria: [[t('dbqReadMark'), 2], [t('dbqTestMark'), 2]] },
+  { kind: 'dbqC', instruction: t('dbqAskC'), criteria: [[t('dbqLinkMark'), 2], [t('dbqFactMark'), 3], [t('dbqJudgeMark'), 3]] },
+] as const;
+---
+<section id="dbq">
+  <h2>{lesson.code.toUpperCase()} · {t('dbq')}</h2>
+  <p class="subject">{lesson.title[locale]}</p>
+  <p>{t('dbqIntro')}</p>
+  <div class="controls no-print">
+    <button type="button" data-question-print hidden>{t('dbqPrint')}</button>
+    <button type="button" class="secondary" data-question-key hidden>{t('dbqKey')}</button>
+  </div>
+  <div class="visual-pair">
+    <figure>
+      <h3 id="evidence-title">{t('dbqMap')} · {chart.era[locale]}</h3>
+      <MapDrawing {locale} id="evidence" map={{ ...chart, reading: chart.era }} />
+      <figcaption><small>{chart.reference && <a href={chart.reference.url}>{chart.reference.label[locale]} ↗ </a>}
+        <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a></small></figcaption>
+    </figure>
+    <div>
+      <h3>{t('dbqImage')}</h3>
+      <AnnotatedPhoto {locale} {photo} eager />
+    </div>
+  </div>
+  <figure class="text">
+    <h3>{t('dbqText')} · <a href={doc.url}>{doc.citation[locale]} ↗</a></h3>
+    <blockquote lang={doc.lang ?? 'zh-Hant'} cite={doc.url}>{doc.original}</blockquote>
+    <figcaption>{gloss[locale]}</figcaption>
+  </figure>
+  {tasks.map((task,i) => <CourseTask {locale} {...task} alternative={i === 2 ? alternative[locale] : undefined} id={'dbq-' + 'abc'[i]}
+    prompt={parts[i].question[locale]} response={parts[i].model.map((p) => p[locale])} />)}
+  <strong class="total no-print" hidden>{t('dbqTotal')} <output aria-live="polite">— / 16</output></strong>
+</section>
+<style>
+  #dbq { margin-top: 2rem; border-top: 3px solid var(--brick); }
+  .subject { color: var(--teal); font-weight: 650; }
+  .controls { display: flex; gap: .6rem; flex-wrap: wrap; margin: 1rem 0; }
+  h3 { font-size: 1.08rem; color: var(--teal); margin: 0 0 .6rem; }
+  .visual-pair > *, .text { min-width: 0; padding: clamp(.6rem,2vw,1.1rem); background: var(--sheet); border-top: 2px solid var(--teal); }
+  .text { margin: 1rem 0; border-color: var(--brick); }
+  blockquote { font: 600 1.2rem/1.7 var(--serif); margin: .6rem 0; padding-left: 1rem; border-left: 3px solid var(--brick); }
+  .total { padding: 1rem; color: var(--teal); background: #e4eeeb; }
+  .total:not([hidden]) { display: flex; justify-content: space-between; }
+  #dbq :global(.task) { border-top: 1px solid var(--line); padding-top: .5rem; }
+  @media print {
+    #dbq { margin: 0; break-before: page; }
+    :global([data-only-question]) #dbq { break-before: auto; }
+    h2, p, .text { margin: 2mm 0; }
+    h3, p, blockquote, .text { font-size: 10pt; line-height: 1.4; }
+    .visual-pair > *, .text { padding: 1.5mm; break-inside: avoid; }
+    .visual-pair :global(svg), .visual-pair :global(.frame) { width: 74mm; max-width: 100%; margin: auto; }
+    #dbq :global(.task) { padding-top: 0; }
+    #dbq :global(.task > p) { margin: 1mm 0; font-size: 10pt; }
+    #dbq :global(.task h3) { margin: 1mm 0; }
+  }
+</style>
+<script>
+  const set = document.querySelector('#dbq');
+  if (set) {
+    const fields = Array.from(set.querySelectorAll<HTMLSelectElement>('[data-course-mark]'));
+    const total = set.querySelector<HTMLElement>('.total')!;
+    total.hidden = false;
+    const update = () => {
+      const sum = fields.reduce((score, field) => score + Number(field.value), 0);
+      total.querySelector('output')!.value = (fields.some((f) => f.value) ? sum : '—') + ' / 16';
+    };
+    set.addEventListener('change', update);
+    window.addEventListener('pageshow', update);
+  }
+</script>

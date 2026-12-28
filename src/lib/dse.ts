@@ -1,6 +1,7 @@
 import a from '../data/dse/s4.json';
 import b from '../data/dse/s5.json';
 import c from '../data/dse/s6.json';
+import dbqs from '../data/dse/dbq.json';
 import labels from '../data/dse/labels.json';
 import sources from '../data/dse/sources.json';
 import geography from '../data/dse/maps.json';
@@ -25,6 +26,16 @@ export function sourceFor(id: string) {
   if (!item) throw new Error('Missing senior source ' + id);
   return item;
 }
+export function exerciseFor(lesson: Lesson) {
+  const task = dbqs[lesson.code as keyof typeof dbqs];
+  if (!task) throw new Error('Missing data-based question ' + lesson.code);
+  const photo = task.image === 'photo' ? lesson.workshop.photo : workshopFor(lesson).comparison;
+  return {
+    ...task, chart: mapFor(task.map), document: sourceFor(task.source),
+    photo: { ...photo, caption: task.caption, notes: undefined },
+  };
+}
+
 export const courseText = (locale: Locale) => (key: keyof typeof labels) => labels[key][locale];
 export const unitName = (id: string, locale: Locale) => {
   const key = 'group' + id.slice(1).replace('-', '');

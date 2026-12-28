@@ -5,44 +5,50 @@ import { studyText } from '../lib/studies';
 
 interface Props {
   locale: Locale;
-  kind: 'mapQ' | 'imageTask' | 'analyse' | 'essay';
+  kind: 'mapQ' | 'imageTask' | 'analyse' | 'essay' | 'dbqA' | 'dbqB' | 'dbqC';
   id: string;
   prompt: string;
   response: string[];
+  instruction?: string;
+  alternative?: string;
+  criteria?: readonly (readonly [string, number])[];
 }
-const { locale, kind, id, prompt, response } = Astro.props;
+const { locale, kind, id, prompt, response, instruction, criteria, alternative } = Astro.props;
 const t = courseText(locale);
 const s = studyText(locale);
 const essay = kind === 'essay';
 const short = kind === 'mapQ';
-const scheme = essay ? [
+const scheme = criteria ?? (essay ? [
   [t('thesis'), 5], [t('support'), 10], [t('counter'), 6], [t('close'), 4],
-] as const : [[t(short ? 'mapRubric' : kind === 'imageTask' ? 'imageRubric' : 'sourceRubric'), short ? 2 : 4]] as const;
+] as const : [[t(short ? 'mapRubric' : kind === 'imageTask' ? 'imageRubric' : 'sourceRubric'), short ? 2 : 4]] as const);
 const total = scheme.reduce((sum, [, points]) => sum + points, 0);
 ---
 <section id={id} class:list={['task', { essay }]} data-course-task>
   <p class="kicker">{t(kind)} · {total} {t('point')}{essay && ' · ' + t('timing')}</p>
   <h3><label for={id + '-entry'}>{prompt}</label></h3>
+  {instruction && <p>{instruction}</p>}
+  {criteria && <a class="no-print note" href="#dbq">↑ {t('dbqReturn')}</a>}
   {!short && <p class="note no-print">{t('write')}</p>}
-  <textarea id={id + '-entry'} rows={essay ? 12 : short ? 2 : 5} class="no-print" autocomplete="off" placeholder={t('answer')}></textarea>
+  <textarea id={id + '-entry'} rows={essay ? 12 : total === 8 ? 9 : short ? 2 : 5} class="no-print" autocomplete="off" placeholder={t('answer')}></textarea>
   <div class="paper-lines" aria-hidden="true">
-    {Array.from({ length: essay ? 23 : short ? 3 : 6 }, () => <div></div>)}
+    {Array.from({ length: essay ? 23 : total === 8 ? 11 : short ? 3 : 6 }, () => <div></div>)}
   </div>
   <details data-key>
     <summary>{t(essay ? 'longAnswer' : 'example')}</summary>
     <div class="response">
       {essay && <p class="note">{t('model')}</p>}
-      {response.map((paragraph) => <p>{paragraph}</p>)}
+      {response.map((paragraph, i) => <p>{criteria && <b>{i+1}. </b>}{paragraph}</p>)}
       <h4>{t('marking')}</h4>
       {scheme.map(([criterion, limit], i) => (
         <div class="criterion">
-          <label for={id + '-score-' + i}>{criterion} <b>({limit})</b></label>
+          <label for={id + '-score-' + i}>{criteria && (i+1) + '. '}{criterion} <b>({limit})</b></label>
           <select class="no-print" data-course-mark hidden id={id + '-score-' + i}>
             <option value="">—</option>
             {Array.from({ length: limit + 1 }, (_, n) => <option value={n}>{n}</option>)}
           </select>
         </div>
       ))}
+      {alternative && <p class="note"><b>{t('dbqOther')}</b> · {alternative}</p>}
       {essay && <p class="note">{t('rubric')}</p>}
       <strong class="no-print" data-result hidden>{s('score')} <output aria-live="polite">— / {total}</output></strong>
     </div>
@@ -100,6 +106,19 @@ const total = scheme.reduce((sum, [, points]) => sum + points, 0);
   if (printKeys) {
     printKeys.hidden = false;
     let open: boolean[] = [];
+    const printQuestion = document.querySelector<HTMLButtonElement>('[data-question-print]');
+    const printSolution = document.querySelector<HTMLButtonElement>('[data-question-key]');
+    if (printQuestion && printSolution) {
+      printQuestion.hidden = printSolution.hidden = false;
+      printQuestion.addEventListener('click', () => {
+        document.documentElement.setAttribute('data-only-question', '');
+        window.print();
+      });
+      printSolution.addEventListener('click', () => {
+        document.documentElement.setAttribute('data-only-question', '');
+        printKeys.click();
+      });
+    }
     printKeys.addEventListener('click', () => {
       open = models.map((m) => m.open);
       models.forEach((m) => { m.open = true; });
@@ -107,6 +126,7 @@ const total = scheme.reduce((sum, [, points]) => sum + points, 0);
       window.print();
     });
     window.addEventListener('afterprint', () => {
+      document.documentElement.removeAttribute('data-only-question');
       if (!document.documentElement.hasAttribute('data-solutions')) return;
       models.forEach((m,i) => { m.open = open[i]; });
       document.documentElement.removeAttribute('data-solutions');
