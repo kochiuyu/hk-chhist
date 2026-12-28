@@ -777,6 +777,103 @@ async function checkDraftPrivacy() {
   await context.close();
 }
 
+async function checkDraftTransfer() {
+  // Each page has an isolated browser profile. Transfer only the downloaded file.
+  const source = await openPage(375);
+  const target = await openPage(320);
+  const route = 'studies/s5/b2/';
+  const incoming = '梁啟超\n<em>變法</em> ☀';
+  await source.goto(base + route);
+  await source.locator('#step-1').fill(incoming);
+  await source.locator('#essay-entry').fill('Same essay');
+  await source.goto(base + 'studies/paper/');
+  const paper = source.locator('textarea').first();
+  await paper.fill('Evidence from the map');
+  await source.evaluate(() => localStorage.setItem('unrelated', 'private'));
+  await source.goto(base + 'studies/#drafts');
+  const [download] = await Promise.all([
+    source.waitForEvent('download'), source.locator('[data-export]').click(),
+  ]);
+  assert.match(download.suggestedFilename(), /\.json$/);
+  const bytes = readFileSync(await download.path());
+  const backup = JSON.parse(bytes);
+  assert.equal(backup.answers.length, 3);
+  assert(!bytes.includes('private'));
+  await source.close();
+
+  await target.goto(base + 'en/' + route);
+  await target.locator('#step-1').fill('Local answer');
+  await target.locator('#essay-entry').fill('Same essay');
+  await target.goto(base + 'en/revision/#drafts');
+  const transfer = target.locator('#draft-transfer');
+  const state = () => target.evaluate(() => ({ ...localStorage }));
+  const original = await state();
+  const load = (buffer = bytes) => transfer.locator('input[type=file]').setInputFiles({
+    name: 'backup.json', mimeType: 'application/json', buffer,
+  });
+  const preview = transfer.locator('[data-preview]');
+  const apply = transfer.locator('[data-apply]');
+  const error = transfer.locator('[data-transfer-status].error');
+  for (const invalid of [
+    '{',
+    JSON.stringify({ ...backup, version: 99 }),
+    JSON.stringify({ ...backup, answers: [{ ...backup.answers[0], updated: Number.MAX_SAFE_INTEGER }] }),
+    JSON.stringify({ ...backup, answers: [...backup.answers, backup.answers[0]] }),
+    JSON.stringify({ ...backup, answers: [...backup.answers, { ...backup.answers[0], id: 'unrelated' }] }),
+  ]) {
+    await load(Buffer.from(invalid));
+    await error.waitFor();
+    assert(await preview.isHidden());
+    assert.deepEqual(await state(), original);
+  }
+  await load();
+  await preview.waitFor();
+  for (const kind of ['new', 'different', 'same']) {
+    assert.equal(await preview.locator('[data-' + kind + ']').textContent(), '1');
+  }
+  assert.equal(await apply.locator('span').textContent(), '1');
+  const conflict = preview.locator('.choice').filter({ hasText: 'Local answer' });
+  await conflict.locator('summary').click();
+  assert.equal(await conflict.locator('[data-incoming]').textContent(), incoming);
+  assert.equal(await conflict.locator('em').count(), 0);
+  await checkWidth(target);
+  await transfer.locator('[data-cancel-import]').click();
+  assert.deepEqual(await state(), original);
+
+  await load();
+  await apply.click();
+  await target.goto(base + 'zh-cn/studies/paper/');
+  assert.equal(await target.locator('textarea').first().inputValue(), 'Evidence from the map');
+  await target.goto(base + 'zh-cn/studies/#drafts');
+  await load();
+  await preview.waitFor();
+  assert(await apply.isDisabled());
+  await conflict.locator('input').check();
+  await apply.click();
+  await target.goto(base + 'zh-cn/' + route);
+  assert.equal(await target.locator('#step-1').inputValue(), incoming);
+  assert.equal(await target.locator('#essay-entry').inputValue(), 'Same essay');
+
+  // Simulate running out of storage after replacing one existing answer.
+  await target.goto(base + 'en/studies/#drafts');
+  await target.evaluate((before) => {
+    localStorage.clear();
+    for (const [key, value] of Object.entries(before)) localStorage.setItem(key, value);
+    const set = Storage.prototype.setItem;
+    let writes = 0;
+    Storage.prototype.setItem = function (key, value) {
+      if (++writes === 2) throw new DOMException('Full', 'QuotaExceededError');
+      set.call(this, key, value);
+    };
+  }, original);
+  await load();
+  await conflict.locator('input').check();
+  await apply.click();
+  await error.waitFor();
+  assert.deepEqual(await state(), original);
+  await target.close();
+}
+
 async function checkPrinting(page, root) {
   await page.goto(root + 'revision/s1-sources/');
   await page.evaluate(() => { window.print = () => {}; });
@@ -890,6 +987,7 @@ try {
   }
 
   await checkDraftPrivacy();
+  await checkDraftTransfer();
   const offline = await openPage(375, { javaScriptEnabled: false });
   await offline.goto(base + 'en/studies/s4/a5/');
   assert(await offline.locator('#drafts').isHidden());

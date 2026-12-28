@@ -1,29 +1,5 @@
-// Translation pages share a route and field IDs. Each answer has its own key
-// so editing another question in a second tab cannot overwrite the first.
-const prefix = 'hk-chhist-draft-v1:';
-type Answer = { text: string; updated: number };
-
-function read(key: string): Answer | undefined {
-  const raw = localStorage.getItem(key);
-  if (!raw) return;
-  try {
-    const item = JSON.parse(raw);
-    if (typeof item?.text === 'string' && item.text.trim() && Number.isSafeInteger(item.updated)) {
-      return item;
-    }
-  } catch {
-    // Ignore a damaged record without blocking access to the other questions.
-  }
-}
-
-function keys(start: string) {
-  const matches: string[] = [];
-  for (let i = 0; i < localStorage.length; i++) {
-    const key = localStorage.key(i);
-    if (key?.startsWith(start)) matches.push(key);
-  }
-  return matches;
-}
+import { prefix, read, keys } from './draft-store';
+import { setupTransfer } from './draft-transfer';
 
 function setup(panel: HTMLElement) {
   const page = panel.dataset.draftPage!;
@@ -40,6 +16,7 @@ function setup(panel: HTMLElement) {
   const unsaved = new Set<HTMLTextAreaElement>();
   let blocked = false;
   let lastUpdate = 0;
+  const transfer = list ? setupTransfer(panel, rows, restore) : undefined;
 
   function message(node: HTMLElement, text: string, error = false) {
     if (node.textContent !== text) node.textContent = text;
@@ -72,6 +49,7 @@ function setup(panel: HTMLElement) {
     }
     if (clearPage) clearPage.hidden = !current && !unsaved.size;
     clearAll.hidden = !saved.size && !unsaved.size;
+    transfer?.update(saved.size, blocked);
     const ready = list && !list.hidden ? '' : labels.ready!;
     message(status, failed ? labels.failed! : current ? (restored ? labels.loaded! : labels.saved!) : ready, failed);
     for (const [field, note] of notes) {
@@ -154,6 +132,7 @@ function setup(panel: HTMLElement) {
     if (dialog.returnValue !== 'erase') return;
     try {
       for (const key of keys(scope === 'all' ? prefix : here)) localStorage.removeItem(key);
+      transfer?.reset();
       unsaved.clear();
       restore();
       if (blocked) throw new Error('Draft storage unavailable');
@@ -167,8 +146,14 @@ function setup(panel: HTMLElement) {
   panel.hidden = false;
   restore();
   window.addEventListener('pageshow', restore);
+  // A single import may change hundreds of keys in a neighbouring tab.
+  let timer: number | undefined;
   window.addEventListener('storage', (event) => {
-    if (event.key === null || event.key.startsWith(prefix)) restore();
+    if (event.key === null || event.key.startsWith(prefix)) {
+      transfer?.invalidate();
+      clearTimeout(timer);
+      timer = window.setTimeout(restore, 25);
+    }
   });
 }
 

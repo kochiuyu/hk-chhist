@@ -480,9 +480,9 @@
     "en": "Written drafts"
   },
   "draftList": {
-    "zh-HK": "查看所有草稿",
-    "zh-CN": "查看所有草稿",
-    "en": "View all drafts"
+    "zh-HK": "查看及轉移草稿",
+    "zh-CN": "查看及转移草稿",
+    "en": "View or transfer drafts"
   },
   "draftEmpty": {
     "zh-HK": "這個瀏覽器暫無作答草稿。",
@@ -568,5 +568,120 @@
     "zh-HK": "未能清除所有指定草稿。請檢查瀏覽器的網站資料設定。",
     "zh-CN": "未能清除所有指定草稿。请检查浏览器的网站数据设置。",
     "en": "Some drafts could not be removed. Check your browser’s site data settings."
+  },
+  "transferTitle": {
+    "zh-HK": "轉移草稿到另一部裝置",
+    "zh-CN": "转移草稿到另一台设备",
+    "en": "Continue on another device"
+  },
+  "transferHow": {
+    "zh-HK": "匯出所有已儲存的答案，將 JSON 檔案帶到另一部裝置，再在此匯入。無需帳戶，可在任何語言版本使用。",
+    "zh-CN": "导出所有已保存的答案，将 JSON 文件带到另一台设备，再在此导入。无需账号，可在任何语言版本使用。",
+    "en": "Export your saved answers, move the JSON file to your other device, then import it here in any language. No account needed."
+  },
+  "transferPrivate": {
+    "zh-HK": "檔案只在裝置上處理。任何取得檔案的人都能閱讀答案。使用公用電腦後，請另行刪除下載的檔案。",
+    "zh-CN": "文件只在设备上处理。任何拿到文件的人都能阅读答案。使用公用电脑后，请另行删除下载的文件。",
+    "en": "Files are processed on this device. Anyone with the file can read your answers. Delete downloaded copies separately on shared computers."
+  },
+  "transferExport": {
+    "zh-HK": "匯出所有草稿",
+    "zh-CN": "导出所有草稿",
+    "en": "Export all drafts"
+  },
+  "transferImport": {
+    "zh-HK": "匯入草稿",
+    "zh-CN": "导入草稿",
+    "en": "Import drafts"
+  },
+  "transferPreview": {
+    "zh-HK": "核對匯入內容",
+    "zh-CN": "核对导入内容",
+    "en": "Review your import"
+  },
+  "transferNew": {
+    "zh-HK": "新增",
+    "zh-CN": "新增",
+    "en": "New"
+  },
+  "transferSame": {
+    "zh-HK": "相同",
+    "zh-CN": "相同",
+    "en": "Identical"
+  },
+  "transferConflict": {
+    "zh-HK": "答案不同",
+    "zh-CN": "答案不同",
+    "en": "Different"
+  },
+  "transferLocal": {
+    "zh-HK": "此瀏覽器的答案",
+    "zh-CN": "此浏览器的答案",
+    "en": "In this browser"
+  },
+  "transferFile": {
+    "zh-HK": "檔案內的答案",
+    "zh-CN": "文件中的答案",
+    "en": "In the file"
+  },
+  "transferChoices": {
+    "zh-HK": "只匯入已勾選的答案。若兩個版本不同，勾選該題即表示用檔案內的答案取代本機版本。",
+    "zh-CN": "只导入已勾选的答案。如果两个版本不同，勾选该题即表示用文件中的答案替换本机版本。",
+    "en": "Only checked answers will be imported. For a different answer, check its box to replace the version in this browser."
+  },
+  "transferApply": {
+    "zh-HK": "匯入已選答案",
+    "zh-CN": "导入已选答案",
+    "en": "Import selected answers"
+  },
+  "transferSaved": {
+    "zh-HK": "已匯入 {n} 份答案。從下方的草稿列表繼續作答。",
+    "zh-CN": "已导入 {n} 份答案。从下方的草稿列表继续作答。",
+    "en": "Import complete. Continue from the draft list below."
+  },
+  "transferNoChange": {
+    "zh-HK": "檔案中的答案與此瀏覽器內的草稿完全相同，無需匯入。",
+    "zh-CN": "文件中的答案与此浏览器内的草稿完全相同，无需导入。",
+    "en": "All answers in this file are already saved here."
+  },
+  "transferInvalid": {
+    "zh-HK": "無法匯入。請選擇由「匯出所有草稿」產生的 JSON 檔案。文字檔只供閱讀。",
+    "zh-CN": "无法导入。请选择由“导出所有草稿”生成的 JSON 文件。文本文件仅供阅读。",
+    "en": "Choose a valid JSON file from Export all drafts. The reading copy in .txt format cannot be imported."
+  },
+  "transferSize": {
+    "zh-HK": "檔案太大，請選擇不超過 16 MB 的草稿檔案。",
+    "zh-CN": "文件太大，请选择不超过 16 MB 的草稿文件。",
+    "en": "Choose a draft file no larger than 16 MB."
+  },
+  "transferBusy": {
+    "zh-HK": "正在核對檔案…",
+    "zh-CN": "正在核对文件…",
+    "en": "Checking the file…"
+  },
+  "transferExported": {
+    "zh-HK": "已開始下載。匯出的答案數目為 {n}。",
+    "zh-CN": "已开始下载。导出的答案数为 {n}。",
+    "en": "Download started. Keep the JSON file private."
+  },
+  "transferExportFailed": {
+    "zh-HK": "無法匯出草稿，請檢查瀏覽器的儲存及下載設定。",
+    "zh-CN": "无法导出草稿，请检查浏览器的存储和下载设置。",
+    "en": "Could not export drafts. Check your browser’s storage and download settings."
+  },
+  "transferChanged": {
+    "zh-HK": "本機草稿已有變動。請重新選擇檔案並核對答案。",
+    "zh-CN": "本机草稿已有变动。请重新选择文件并核对答案。",
+    "en": "Drafts changed in this browser. Choose the file again to review the latest answers."
+  },
+  "transferFailed": {
+    "zh-HK": "無法儲存，原有草稿已保留。請檢查瀏覽器的儲存空間或減少匯入的答案。",
+    "zh-CN": "无法保存，原有草稿已保留。请检查浏览器的存储空间或减少导入的答案。",
+    "en": "Could not save the import. Existing drafts were preserved. Check browser storage or select fewer answers."
+  },
+  "transferPartial": {
+    "zh-HK": "未能完成匯入或還原所有草稿。請保留檔案並檢查草稿列表。",
+    "zh-CN": "未能完成导入或还原所有草稿。请保留文件并检查草稿列表。",
+    "en": "Some changes could not be reversed. Keep your file and check your draft list."
   }
 }

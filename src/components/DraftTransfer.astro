@@ -1,0 +1,70 @@
+---
+import { uiText } from '../lib/data';
+import { studyText } from '../lib/studies';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = studyText(locale);
+---
+<section id="draft-transfer" aria-labelledby="transfer-title"
+  data-invalid={t('transferInvalid')} data-size={t('transferSize')} data-busy={t('transferBusy')}
+  data-exported={t('transferExported')} data-export-failed={t('transferExportFailed')}
+  data-changed={t('transferChanged')} data-failed={t('transferFailed')} data-partial={t('transferPartial')}
+  data-success={t('transferSaved')} data-identical={t('transferNoChange')}>
+  <h3 id="transfer-title">{t('transferTitle')}</h3>
+  <p>{t('transferHow')}</p>
+  <div class="actions">
+    <button type="button" data-export disabled>{t('transferExport')}</button>
+    <button type="button" class="secondary" data-import>{t('transferImport')}</button>
+    <input type="file" accept=".json,application/json" aria-label={t('transferImport')} hidden />
+  </div>
+  <small>{t('transferPrivate')}</small>
+  <div role="status" data-transfer-status></div>
+  <section data-preview hidden aria-labelledby="preview-title">
+    <h4 id="preview-title" tabindex="-1">{t('transferPreview')}</h4>
+    <div class="counts">
+      <span>{t('transferNew')} <b data-new></b></span>
+      <span>{t('transferConflict')} <b data-different></b></span>
+      <span>{t('transferSame')} <b data-same></b></span>
+    </div>
+    <p>{t('transferChoices')}</p>
+    <div class="review"></div>
+    <div class="actions">
+      <button type="button" data-apply>{t('transferApply')} (<span></span>)</button>
+      <button type="button" class="secondary" data-cancel-import>{uiText('cancel', locale)}</button>
+    </div>
+  </section>
+  <template>
+    <div class="choice">
+      <label><input type="checkbox" /><span></span></label>
+      <details>
+        <summary><span data-new-label>{t('transferNew')}</span><span data-different-label>{t('transferConflict')}</span></summary>
+        <div data-current><b>{t('transferLocal')}</b><p dir="auto"></p></div>
+        <b>{t('transferFile')}</b><p dir="auto" data-incoming></p>
+      </details>
+    </div>
+  </template>
+</section>
+<style>
+  #draft-transfer { margin: .8rem 0; padding: .8rem 1rem; background: var(--sheet); border: 1px solid var(--line); overflow-wrap: anywhere; }
+  h3, h4 { margin: 0; font: bold 1.1rem/1.4 var(--serif); color: var(--teal-deep); }
+  p { margin: .4rem 0; line-height: 1.5; }
+  small { font-size: .89rem; color: var(--muted); }
+  .actions, .counts { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-block: .7rem; }
+  button { padding: .35rem .75rem; font-size: inherit; }
+  button:disabled { background: var(--paper); color: var(--muted); border-color: var(--line); cursor: default; }
+  [data-transfer-status]:not(:empty), [data-preview] { margin-top: .8rem; border-top: 1px solid var(--line); padding-top: .7rem; }
+  [data-transfer-status], .counts b { font-weight: bold; color: var(--teal); }
+  [data-transfer-status].error, [data-different-label] { color: var(--brick); }
+  .review { max-height: 45vh; overflow: auto; overscroll-behavior: contain; }
+  .choice { border-top: 1px solid var(--line); padding: .25rem .4rem; }
+  label { display: flex; gap: .6rem; align-items: center; cursor: pointer; min-height: 44px; font-weight: 600; }
+  input[type=checkbox] { flex: none; width: 1.2rem; height: 1.2rem; min-height: auto; accent-color: var(--teal); }
+  summary { color: var(--teal); padding: .35rem 0; cursor: pointer; }
+  details p { white-space: pre-wrap; padding: .6rem; background: var(--paper); user-select: text; }
+  @media (max-width: 32rem) {
+    #draft-transfer { padding: .65rem; }
+    .actions button { flex: 1 1 auto; }
+  }
+</style>

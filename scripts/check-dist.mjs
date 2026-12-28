@@ -190,6 +190,8 @@ for (const [prefix] of localeMeta) {
 }
 
 const htmlFiles = walk(DIST).filter((path) => path.endsWith('.html'));
+// A backup must work on both draft lists, including after switching languages.
+const draftFields = new Map(localePrefixes.map(prefix => [prefix, []]));
 const hrefs = [];
 const anchors = new Map();
 for (const file of htmlFiles) {
@@ -209,9 +211,31 @@ for (const file of htmlFiles) {
   const directory = file.split(/[\\/]/)[1];
   const language = directory === 'en' ? 'en' : directory === 'zh-cn' ? 'zh-CN' : 'zh-HK';
   if (!html.includes(`<html lang="${language}"`)) fail(`${file} expected document language ${language}`);
+  const route = html.match(/data-draft-page="([^"]+)"/)?.[1];
+  if (route) {
+    const prefix = directory === 'en' || directory === 'zh-cn' ? directory + '/' : '';
+    for (const [, id] of html.matchAll(/<textarea\b[^>]*\sid="([^"]+)"/g)) {
+      draftFields.get(prefix).push(route + '#' + id);
+    }
+  }
   anchors.set(file, ids);
   for (const match of html.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
     hrefs.push({ file, href: match[1] });
+  }
+}
+
+const reference = draftFields.get('').sort().join('\n');
+for (const [prefix, fields] of draftFields) {
+  if (!reference || fields.sort().join('\n') !== reference) fail(prefix + ' inconsistent draft fields');
+  for (const route of ['studies', 'revision']) {
+    const file = join(DIST, prefix, route, 'index.html');
+    const html = readFileSync(file, 'utf8');
+    const available = [];
+    for (const [, path, json] of html.matchAll(/<li\b[^>]*data-path="([^"]+)"[^>]*data-fields="([^"]+)"/g)) {
+      const labels = JSON.parse(json.replaceAll(/&(?:#34|quot);/g, '"').replaceAll('&amp;', '&'));
+      for (const id of Object.keys(labels)) available.push(path + '#' + id);
+    }
+    if (available.sort().join('\n') !== reference) fail(file + ' draft transfer fields differ from exercises');
   }
 }
 

@@ -48,6 +48,10 @@ Written practice automatically saves each non-blank answer in the current browse
 
 Use [Written drafts](https://kochiuyu.github.io/hk-chhist/en/studies/#drafts) on the practice or revision page to reopen work in order of recent edits. **Manage drafts** beside any answer leads to the controls for clearing that page or every written draft. Both actions ask for confirmation. Deleting the text in one answer removes that answer from storage. Clearing drafts leaves quiz results, preferences and downloaded files alone.
 
+To continue on another device without an account, choose **Export all drafts** on either draft list. Move the JSON file privately to the other device. Choose **Import drafts** in any language, review the answers and select **Import selected answers**. New answers are checked by default. Expand **Different** to compare the two versions and check the box only to replace the local copy. Identical answers are skipped.
+
+The backup contains question IDs, written answers and edit times. Quiz results, self-assessments and preferences stay behind. The importer accepts up to 16 MB and validates question IDs against the current exercises. The lesson’s plain-text download is a separate reading copy. Anyone with the JSON file can read all the answers. Delete downloaded copies separately on shared devices.
+
 On a shared computer, other users of the same browser profile can read saved drafts and quiz results. Clear all drafts before leaving. If JavaScript or storage is unavailable, copy answers before navigating away. If storage is unavailable, the current page can still mark answers. Without JavaScript, readers can use the notes, maps and manual answer disclosures.
 
 ## Content and attribution
@@ -166,7 +170,7 @@ npm run check:dist
 
 `npm run check` validates curriculum and S1–S3 data, locale completeness, quiz integrity, comic-strip schema and artwork files, figure portrait paths, and TypeScript. `npm run check:dist` confirms the built locale routes and internal links under the `/hk-chhist` base path, including fragment targets. It also checks each document’s language, main heading, duplicate IDs and links between controls and their labels, that every comic series renders on its lesson page in all three locales with working image and nameplate links, and that figure portraits appear on the directory and profile pages.
 
-After building, run `npm run check:browser` for the optional local Chromium checks. They start and stop an Astro preview on the loopback interface, exercise navigation, term lookups, map recall, filters, quiz retries and print modes, and check glossary links and manual answers with JavaScript disabled. The development dependency `playwright-core` uses an existing browser. Set `CHROMIUM_PATH` if Chromium or Chrome is installed outside the usual Linux paths.
+After building, run `npm run check:browser` for the optional local Chromium checks. They start and stop an Astro preview on the loopback interface, exercise navigation, term lookups, map recall, filters, quiz retries, draft transfer across browser profiles and print modes, and check glossary links and manual answers with JavaScript disabled. The development dependency `playwright-core` uses an existing browser. Set `CHROMIUM_PATH` if Chromium or Chrome is installed outside the usual Linux paths.
 
 ```bash
 CHROMIUM_PATH=/usr/bin/chromium npm run check:browser

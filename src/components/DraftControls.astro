@@ -1,6 +1,7 @@
 ---
 import { uiText } from '../lib/data';
-import { lessons, pathFor } from '../lib/dse';
+import DraftTransfer from './DraftTransfer.astro';
+import { courseText, lessons, pathFor } from '../lib/dse';
 import { stripLocalePrefix } from '../lib/i18n';
 import { enquiries, fullPapers, studyHref, studyText } from '../lib/studies';
 import type { Locale } from '../lib/types';
@@ -9,11 +10,26 @@ interface Props { locale: Locale; library?: boolean }
 const { locale, library = false } = Astro.props;
 const t = studyText(locale);
 const page = library ? '' : stripLocalePrefix(Astro.url.pathname, import.meta.env.BASE_URL);
+const d = courseText(locale);
+const parts = (...groups: number[]) => Object.fromEntries(groups.flatMap((size, i) =>
+  Array.from({ length: size }, (_, j) => ['part-' + (i+1) + '-' + j + '-response', (i+1) + '(' + 'abc'[j] + ')'])
+));
 const choices = library ? [
-  ...enquiries.map((q) => ({ path: 'question/' + q.topic, title: q.title[locale] })),
-  ...lessons.map((l) => ({ path: pathFor(l), title: l.code.toUpperCase() + ' · ' + l.title[locale] })),
-  { path: 'paper', title: t('paperTitle') },
-  ...fullPapers.map((p) => ({ path: 'paper/' + p.id, title: p.title[locale] })),
+  ...enquiries.map((q) => ({ path: 'question/' + q.topic, title: q.title[locale], fields: parts(q.parts.length) })),
+  ...lessons.map((l) => ({
+    path: pathFor(l), title: l.code.toUpperCase() + ' · ' + l.title[locale],
+    fields: {
+      ...Object.fromEntries([0, 1, 2].map(i => ['step-' + i, d('essaySteps') + ' ' + (i+1)])),
+      ...Object.fromEntries(l.maps.map((_, i) => ['map-question-' + i + '-entry', d('mapQ') + ' ' + (i+1)])),
+      'visual-entry': d('imageTask'), 'analysis-entry': d('analyse'), 'essay-entry': d('essay'),
+      'dbq-a-entry': d('dbqA'), 'dbq-b-entry': d('dbqB'), 'dbq-c-entry': d('dbqC'),
+    },
+  })),
+  { path: 'paper', title: t('paperTitle'), fields: parts(3, 3, 2) },
+  ...fullPapers.map((p) => ({
+    path: 'paper/' + p.id, title: p.title[locale],
+    fields: parts(...p.sets.map(set => set.parts.length), p.comparison.length),
+  })),
 ] : [];
 ---
 <aside class="no-print" id="drafts" data-draft-page={page} aria-label={t('drafts')} tabindex="-1" hidden
@@ -26,8 +42,9 @@ const choices = library ? [
     {!library && <a data-resume-draft hidden>{t('draftResume')} ↓</a>}
   </div>
   <p>{t('draftPrivacy')}</p>
+  {library && <DraftTransfer {locale} />}
   {library && <ul hidden>
-    {choices.map(({ path, title }) => <li hidden data-path={'studies/' + path}>
+    {choices.map(({ path, title, fields }) => <li hidden data-path={'studies/' + path} data-fields={JSON.stringify(fields)}>
       <a href={studyHref(locale, path)}>{title} →</a>
     </li>)}
   </ul>}
