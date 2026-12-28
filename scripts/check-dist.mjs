@@ -162,20 +162,20 @@ const distFiles = walk(DIST);
 const comicCss = distFiles.filter((path) => path.endsWith('.css') || path.endsWith('.html'))
   .map((path) => readFileSync(path, 'utf8'))
   .join('\n');
-if (!/bubble-zh[^{]*\{[^}]*text-orientation:\s*mixed/.test(comicCss) && !/\.bubble-zh\{[^}]*text-orientation:mixed/.test(comicCss)) {
-  fail('built comic CSS must set mixed text orientation on vertical Chinese bubbles');
+if (!/bubble-zh[^{]*\{[^}]*writing-mode:\s*horizontal-tb/.test(comicCss) && !/\.bubble-zh\{[^}]*writing-mode:horizontal-tb/.test(comicCss)) {
+  fail('built comic CSS must set horizontal writing on Chinese bubbles so fallback fonts still paint every glyph');
 }
-if (/bubble-zh[^{]*\{[^}]*text-orientation:\s*upright/.test(comicCss) || /\.bubble-zh\{[^}]*text-orientation:upright/.test(comicCss)) {
-  fail('built comic CSS still uses upright orientation on vertical Chinese bubbles');
+if (/bubble-zh[^{]*\{[^}]*writing-mode:\s*vertical-rl/.test(comicCss) || /\.bubble-zh\{[^}]*writing-mode:vertical-rl/.test(comicCss)) {
+  fail('built comic CSS still uses vertical-rl on Chinese bubbles');
 }
-if (!/v-ellipsis[^{]*\{[^}]*height:\s*2\.16em/.test(comicCss) && !/\.v-ellipsis\{[^}]*height:2\.16em/.test(comicCss)) {
+if (!comicCss.includes('zh-glyph')) {
+  fail('built comic CSS must style stacked Chinese bubble glyphs');
+}
+if (!/v-ellipsis[^{]*\{[^}]*height:\s*2\.4em/.test(comicCss) && !/\.v-ellipsis\{[^}]*height:2\.4em/.test(comicCss)) {
   fail('built comic CSS must give the six-dot ellipsis a two-character vertical advance');
 }
-if (!/v-ellipsis[^{]*\{[^}]*line-height:\s*2\.16em/.test(comicCss) && !/\.v-ellipsis\{[^}]*line-height:2\.16em/.test(comicCss)) {
+if (!/v-ellipsis[^{]*\{[^}]*line-height:\s*2\.4em/.test(comicCss) && !/\.v-ellipsis\{[^}]*line-height:2\.4em/.test(comicCss)) {
   fail('built comic CSS must keep the six-dot ellipsis line box tall enough to paint every dot');
-}
-if (!/v-ellipsis[^{]*\{[^}]*top:\s*0?\.82em/.test(comicCss)) {
-  fail('built comic CSS must shift the six-dot ellipsis onto the painted vertical text');
 }
 
 for (const [prefix] of localeMeta) {

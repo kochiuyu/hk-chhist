@@ -1,5 +1,325 @@
 [
   {
+    "id": "qin-unification-standards",
+    "grade": "s1",
+    "periodId": "qin-han",
+    "topicId": "qin-unification",
+    "section": "qin-effects",
+    "timelineEventId": "qin-effects-221bc",
+    "title": {
+      "zh-HK": "秦始皇書同文、統一度量衡（公元前 221 年）",
+      "zh-CN": "秦始皇书同文、统一度量衡（公元前 221 年）",
+      "en": "Qin Shi Huang Unifies Script, Weights and Measures (221 BCE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，按制度次序重溫六國貨幣與量器不一、咸陽議定標準、小篆書寫、半兩錢與權量，以及車同軌的馳道。圖中對白是溫習用的敘事。《史記·秦始皇本紀》記二十六年「一法度衡石丈尺。車同軌。書同文字。」當時李斯為廷尉，丞相之職在後。",
+      "zh-CN": "五格港漫，按制度次序重温六国货币与量器不一、咸阳议定标准、小篆书写、半两钱与权量，以及车同轨的驰道。图中对白是温习用的叙事。《史记·秦始皇本纪》记二十六年「一法度衡石丈尺。车同轨。书同文字。」当时李斯为廷尉，丞相之职在后。",
+      "en": "Five comic panels retell mismatched coins and measures, the Xianyang decree, small-seal writing, Banliang coins with standard weights, and the imperial highway of uniform cart gauges. The dialogue is a study narrative. The Records of the Grand Historian, in the twenty-sixth year of the First Emperor, records: “He unified the laws and the measures of weight and length; carts had axles of one gauge; writing used one script.” In 221 BCE Li Si held the office of Commandant of Justice; the chancellorship came later."
+    },
+    "panels": [
+      {
+        "id": "chaotic-six-states",
+        "image": "images/comics/qin-01-chaotic-six-states.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "市集木案上擺着大小不一的布幣、刀幣、貝幣和長短不同的木尺，五名商人指着貨物爭論。",
+          "zh-CN": "市集木案上摆着大小不一的布币、刀币、贝币和长短不同的木尺，五名商人指着货物争论。",
+          "en": "Five merchants argue over a market table of mismatched spade coins, knife coins, shell coins and wooden measures of unequal length."
+        },
+        "narration": {
+          "zh-HK": "公元前221年，秦統一六國，但各地貨幣、量器和文字仍不相同。",
+          "zh-CN": "公元前221年，秦统一六国，但各地货币、量器和文字仍不相同。",
+          "en": "In 221 BCE Qin united the six states, but coins, measures, and scripts still differed from place to place."
+        },
+        "bubbles": [
+          {
+            "speaker": "merchant",
+            "text": {
+              "zh-HK": "這斗比我的大！這錢又怎麼算？",
+              "zh-CN": "这斗比我的大！这钱又怎么算？",
+              "en": "Your scoop is bigger than mine! And how do we reckon these coins?"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "六國舊市・標準不一",
+            "zh-CN": "六国旧市・标准不一",
+            "en": "Uneven Standards after Conquest"
+          },
+          "text": {
+            "zh-HK": "六國雖已統一，各地貨幣、量器和文字仍不相同，交易難以核算。",
+            "zh-CN": "六国虽已统一，各地货币、量器和文字仍不相同，交易难以核算。",
+            "en": "The six states were conquered, yet coins, measures and scripts still differed, so trade was hard to reckon."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": { "x": 2, "y": 1.6, "w": 52 },
+            "bubbles": [
+              { "x": 82.4, "y": 56.5, "w": 15, "tail": "top", "breakAt": 7 }
+            ]
+          },
+          "english": {
+            "narration": { "x": 2, "y": 1.8, "w": 46 },
+            "bubbles": [
+              { "x": 62, "y": 58, "w": 34, "tail": "top" }
+            ]
+          }
+        }
+      },
+      {
+        "id": "xianyang-decree",
+        "image": "images/comics/qin-02-xianyang-decree.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "咸陽宮中，秦始皇居左持簡，廷尉李斯居右捧卷，案上放着竹簡與卷軸。",
+          "zh-CN": "咸阳宫中，秦始皇居左持简，廷尉李斯居右捧卷，案上放着竹简与卷轴。",
+          "en": "In Xianyang Palace, Qin Shi Huang stands at left holding a slip, while Li Si, Commandant of Justice, holds a scroll at right above a table of documents."
+        },
+        "narration": {
+          "zh-HK": "咸陽宮中，秦始皇與廷尉李斯議定統一制度。",
+          "zh-CN": "咸阳宫中，秦始皇与廷尉李斯议定统一制度。",
+          "en": "In Xianyang Palace, Qin Shi Huang and Li Si, the Commandant of Justice, settle on uniform standards."
+        },
+        "nameplates": [
+          {
+            "figureId": "qin-shi-huang",
+            "name": { "zh-HK": "秦始皇", "zh-CN": "秦始皇", "en": "Qin Shi Huang" },
+            "role": { "zh-HK": "始皇帝", "zh-CN": "始皇帝", "en": "First Emperor" }
+          },
+          {
+            "figureId": "li-si",
+            "name": { "zh-HK": "李斯", "zh-CN": "李斯", "en": "Li Si" },
+            "role": { "zh-HK": "廷尉", "zh-CN": "廷尉", "en": "Commandant of Justice" }
+          }
+        ],
+        "bubbles": [
+          {
+            "speaker": "qin-shi-huang",
+            "text": {
+              "zh-HK": "天下初定，法度、文字、車軌都要歸於一。",
+              "zh-CN": "天下初定，法度、文字、车轨都要归于一。",
+              "en": "The realm is newly settled. Laws, measures, script, and cart axles must all be made one."
+            }
+          },
+          {
+            "speaker": "li-si",
+            "text": {
+              "zh-HK": "臣請以秦制為準，罷各地不合之制。",
+              "zh-CN": "臣请以秦制为准，罢各地不合之制。",
+              "en": "Let the Qin standard be the rule, and set aside whatever does not match it."
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "咸陽議制・法度歸一",
+            "zh-CN": "咸阳议制・法度归一",
+            "en": "Decree in Xianyang"
+          },
+          "text": {
+            "zh-HK": "秦始皇與廷尉李斯在咸陽宮議定統一法度、文字和車軌。",
+            "zh-CN": "秦始皇与廷尉李斯在咸阳宫议定统一法度、文字和车轨。",
+            "en": "Qin Shi Huang and Li Si, then Commandant of Justice, settle uniform laws, script and cart gauges in Xianyang Palace."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": { "x": 1.6, "y": 1.2, "w": 36 },
+            "nameplates": [
+              { "x": 1.6, "y": 62 },
+              { "x": 91.2, "y": 58 }
+            ],
+            "bubbles": [
+              { "x": 43.2, "y": 16.5, "w": 14, "tail": "left", "breakAt": 11 },
+              { "x": 84.2, "y": 6.5, "w": 13, "tail": "left", "breakAt": 8 }
+            ]
+          },
+          "english": {
+            "narration": { "x": 18, "y": 1.2, "w": 64 },
+            "nameplates": [
+              { "x": 1.6, "y": 84 },
+              { "x": 72, "y": 84 }
+            ],
+            "bubbles": [
+              { "x": 3, "y": 55, "w": 46, "tail": "top" },
+              { "x": 51, "y": 55, "w": 46, "tail": "top" }
+            ]
+          }
+        }
+      },
+      {
+        "id": "unified-script",
+        "image": "images/comics/qin-03-unified-script.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "李斯立於左側指導書吏，案上四人在長短一致的竹簡上書寫。",
+          "zh-CN": "李斯立于左侧指导书吏，案上四人在长短一致的竹简上书写。",
+          "en": "Li Si stands at left instructing scribes who copy onto bamboo slips of matching length."
+        },
+        "narration": {
+          "zh-HK": "李斯奏請統一文字，以大篆為基礎整理成小篆，廢去與秦文不合的寫法。",
+          "zh-CN": "李斯奏请统一文字，以大篆为基础整理成小篆，废去与秦文不合的写法。",
+          "en": "Li Si proposed one script: small seal script, adapted from the older large seal script, replacing forms that did not match Qin writing."
+        },
+        "nameplates": [
+          {
+            "figureId": "li-si",
+            "name": { "zh-HK": "李斯", "zh-CN": "李斯", "en": "Li Si" },
+            "role": { "zh-HK": "廷尉", "zh-CN": "廷尉", "en": "Commandant of Justice" }
+          }
+        ],
+        "bubbles": [
+          {
+            "speaker": "li-si",
+            "text": {
+              "zh-HK": "簡牘長短一致，字形也要一致。",
+              "zh-CN": "简牍长短一致，字形也要一致。",
+              "en": "The slips must be uniform, and so must the written forms."
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "書同文字・小篆為準",
+            "zh-CN": "书同文字・小篆为准",
+            "en": "One Script in Small Seal"
+          },
+          "text": {
+            "zh-HK": "李斯以大篆為基礎整理小篆，書吏按統一字形抄寫簡牘。",
+            "zh-CN": "李斯以大篆为基础整理小篆，书吏按统一字形抄写简牍。",
+            "en": "Li Si ordered small seal script, adapted from large seal forms, and scribes copied slips in the same written standard."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": { "x": 42, "y": 1.4, "w": 42 },
+            "nameplates": [
+              { "x": 1.6, "y": 58 }
+            ],
+            "bubbles": [
+              { "x": 33.2, "y": 24, "w": 13, "tail": "left", "breakAt": 7 }
+            ]
+          },
+          "english": {
+            "narration": { "x": 36, "y": 1.2, "w": 50 },
+            "nameplates": [
+              { "x": 1.6, "y": 74 }
+            ],
+            "bubbles": [
+              { "x": 34, "y": 35, "w": 32, "tail": "left" }
+            ]
+          }
+        }
+      },
+      {
+        "id": "coins-and-measures",
+        "image": "images/comics/qin-04-coins-and-measures.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "鑄造作坊內，李斯持簡檢視案上的銅權、天平、圓形方孔半兩錢和方形銅量。",
+          "zh-CN": "铸造作坊内，李斯持简检视案上的铜权、天平、圆形方孔半两钱和方形铜量。",
+          "en": "In the imperial foundry, Li Si inspects bronze weights, a balance scale, round Banliang coins with square holes, and bronze measuring vessels."
+        },
+        "narration": {
+          "zh-HK": "秦統一度量衡；貨幣分為二等，黃金為上幣，銅錢「半兩」圓形方孔，為下幣。",
+          "zh-CN": "秦统一度量衡；货币分为二等，黄金为上币，铜钱“半两”圆形方孔，为下币。",
+          "en": "Qin standardized weights and measures. Currency had two grades: gold as the higher, and round copper Banliang coins with square holes as the lower."
+        },
+        "nameplates": [
+          {
+            "figureId": "li-si",
+            "name": { "zh-HK": "李斯", "zh-CN": "李斯", "en": "Li Si" },
+            "role": { "zh-HK": "廷尉", "zh-CN": "廷尉", "en": "Commandant of Justice" }
+          }
+        ],
+        "bubbles": [
+          {
+            "speaker": "li-si",
+            "text": {
+              "zh-HK": "權、量、錢，都照同一標準鑄造。",
+              "zh-CN": "权、量、钱，都照同一标准铸造。",
+              "en": "Weights, measures, and coins are all cast to one standard."
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "權量與半兩錢",
+            "zh-CN": "权量与半两钱",
+            "en": "Weights, Measures and Banliang"
+          },
+          "text": {
+            "zh-HK": "秦統一度量衡，並以黃金為上幣、圓形方孔半兩錢為下幣。",
+            "zh-CN": "秦统一度量衡，并以黄金为上币、圆形方孔半两钱为下币。",
+            "en": "Qin standardized weights and measures, with gold as the higher currency and round Banliang coins with square holes as the lower."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": { "x": 6, "y": 1.0, "w": 88 },
+            "nameplates": [
+              { "x": 62.5, "y": 62 }
+            ],
+            "bubbles": [
+              { "x": 46.8, "y": 17.2, "w": 13, "tail": "right", "breakAt": 6 }
+            ]
+          },
+          "english": {
+            "narration": { "x": 8, "y": 1.0, "w": 84 },
+            "nameplates": [
+              { "x": 56, "y": 87 }
+            ],
+            "bubbles": [
+              { "x": 48, "y": 54, "w": 34, "tail": "top" }
+            ]
+          }
+        }
+      },
+      {
+        "id": "imperial-highway",
+        "image": "images/comics/qin-05-imperial-highway.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "夕陽下的馳道上，馬車沿着整齊車轍駛向遠處關城，路面可見統一輪距的軌跡。",
+          "zh-CN": "夕阳下的驰道上，马车沿着整齐车辙驶向远处关城，路面可见统一轮距的轨迹。",
+          "en": "At sunset, carts follow uniform wheel ruts along the imperial highway toward a Qin pass gate."
+        },
+        "narration": {
+          "zh-HK": "《史記》記：「一法度衡石丈尺。車同軌。書同文字。」",
+          "zh-CN": "《史记》记：“一法度衡石丈尺。车同轨。书同文字。”",
+          "en": "The Records of the Grand Historian: “He unified the laws and the measures of weight and length; carts had axles of one gauge; writing used one script.”"
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "車同軌・馳道通衢",
+            "zh-CN": "车同轨・驰道通衢",
+            "en": "One Gauge on the Imperial Road"
+          },
+          "text": {
+            "zh-HK": "馳道上車轍一致，對照《史記》所記「車同軌」。",
+            "zh-CN": "驰道上车辙一致，对照《史记》所记「车同轨」。",
+            "en": "Uniform wheel ruts on the imperial highway illustrate the Records’ phrase that carts had axles of one gauge."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": { "x": 2, "y": 1.8, "w": 62 }
+          },
+          "english": {
+            "narration": { "x": 2, "y": 1.8, "w": 52 }
+          }
+        }
+      }
+    ]
+  },
+  {
     "id": "wuchao-night-raid",
     "grade": "s1",
     "periodId": "three-kingdoms-jin-nb",

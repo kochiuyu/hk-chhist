@@ -887,8 +887,17 @@ if (!comicStrip.includes('class="v-ellipsis"') || !comicStrip.includes('data-dot
 if (comicStrip.includes('\uFE19') || comicStrip.includes('︙')) {
   fail('ComicStrip must not substitute U+FE19 presentation ellipsis glyphs');
 }
-if (!/\.bubble-zh\s*\{[^}]*writing-mode:\s*vertical-rl;[^}]*text-orientation:\s*mixed;/s.test(comicStrip)) {
-  fail('Chinese comic bubbles must use vertical-rl with mixed text orientation');
+if (!/\.bubble-zh\s*\{[^}]*writing-mode:\s*horizontal-tb;/s.test(comicStrip)
+    || !comicStrip.includes('zh-glyph')
+    || !/\.bubble-zh p\s*\{[^}]*flex-direction:\s*row-reverse;/s.test(comicStrip)
+    || !/\.bubble-zh \.zh-col\s*\{[^}]*flex-direction:\s*column;/s.test(comicStrip)) {
+  fail('Chinese comic bubbles must stack horizontal glyphs in right-to-left columns');
+}
+if (/\.bubble-zh\s*\{[^}]*writing-mode:\s*vertical-rl;/s.test(comicStrip)) {
+  fail('Chinese comic bubbles must not use vertical-rl, which drops 一 and punctuation in Chromium fallback fonts');
+}
+if (!comicStrip.includes('centerComicPunctuation') || !/\.bubble-zh \.zh-punct\s*\{[^}]*text-align:\s*center;/s.test(comicStrip)) {
+  fail('Chinese comic punctuation must be centered on the column ink axis');
 }
 if (!/\.plate-zh\s*\{[^}]*writing-mode:\s*vertical-rl;[^}]*text-orientation:\s*mixed;/s.test(comicStrip)) {
   fail('Chinese comic nameplates must use vertical-rl with mixed text orientation');
@@ -905,11 +914,9 @@ if (verticalizeComicSpeech('甲——乙') !== `甲${VERTICAL_DASH}${VERTICAL_DA
 if (!comicStrip.includes('<svg class="v-ellipsis"') || !comicStrip.includes('<circle ')) {
   fail('ComicStrip must draw vertical omission dots as SVG circles');
 }
-if (!/\.bubble-zh \.v-ellipsis\s*\{[^}]*height:\s*2\.16em;/s.test(comicStrip)
-    || !/\.bubble-zh \.v-ellipsis\s*\{[^}]*width:\s*1em;/s.test(comicStrip)
-    || !/\.bubble-zh \.v-ellipsis\s*\{[^}]*line-height:\s*2\.16em;/s.test(comicStrip)
-    || !/\.bubble-zh \.v-ellipsis\s*\{[^}]*position:\s*relative;/s.test(comicStrip)
-    || !/\.bubble-zh \.v-ellipsis\s*\{[^}]*top:\s*0\.82em;/s.test(comicStrip)) {
+if (!/\.bubble-zh \.v-ellipsis\s*\{[^}]*height:\s*2\.4em;/s.test(comicStrip)
+    || !/\.bubble-zh \.v-ellipsis\s*\{[^}]*width:\s*1\.08em;/s.test(comicStrip)
+    || !/\.bubble-zh \.v-ellipsis\s*\{[^}]*line-height:\s*2\.4em;/s.test(comicStrip)) {
   fail('vertical comic ellipsis must occupy a two-character column and stack dots top-to-bottom');
 }
 
@@ -932,6 +939,19 @@ if (grades.s1.comics.findIndex((comic) => comic.id === 'wuchao-night-raid')
     > grades.s1.comics.findIndex((comic) => comic.id === 'chibi-red-cliffs')) {
   fail('Wuchao comic series should appear before Red Cliffs');
 }
+if (![...comicIds].includes('qin-unification-standards')) fail('missing Qin unification comic series');
+const qinStandards = grades.s1.comics.find((comic) => comic.id === 'qin-unification-standards');
+if (qinStandards && (qinStandards.topicId !== 'qin-unification' || qinStandards.periodId !== 'qin-han'
+    || qinStandards.section !== 'qin-effects' || qinStandards.timelineEventId !== 'qin-effects-221bc'
+    || qinStandards.panels.length !== 5
+    || qinStandards.title['zh-HK'] !== '秦始皇書同文、統一度量衡（公元前 221 年）'
+    || qinStandards.title.en !== 'Qin Shi Huang Unifies Script, Weights and Measures (221 BCE)')) {
+  fail('Qin unification comic series metadata mismatch');
+}
+if (grades.s1.comics.findIndex((comic) => comic.id === 'qin-unification-standards')
+    > grades.s1.comics.findIndex((comic) => comic.id === 'wuchao-night-raid')) {
+  fail('Qin unification comic series should appear before Wuchao');
+}
 const comicFigureIds = new Set(Object.values(grades).flatMap((grade) =>
   (grade.comics ?? []).flatMap((comic) => comic.panels.flatMap((panel) =>
     (panel.nameplates ?? []).map((plate) => plate.figureId).filter(Boolean)))));
@@ -945,6 +965,9 @@ for (const id of ['cao-cao', 'zhou-yu', 'huang-gai']) {
 }
 for (const id of ['cao-cao', 'xu-you', 'yuan-shao']) {
   if (!comicFigureIds.has(id)) fail(`Wuchao comic is missing nameplate figure ${id}`);
+}
+for (const id of ['qin-shi-huang', 'li-si']) {
+  if (!comicFigureIds.has(id)) fail(`Qin unification comic is missing nameplate figure ${id}`);
 }
 
 const dse = (file) => readJson('src/data/dse/' + file + '.json');
