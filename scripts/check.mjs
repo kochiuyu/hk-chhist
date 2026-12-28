@@ -447,7 +447,7 @@ const sectionIds = new Map(allTopics.map((topic) => [topic.id, new Set(topic.sec
 // A lesson and its map link to each other. Both ends must exist in every locale.
 const mapped = new Map();
 const pointTypes = ['capital', 'site', 'ceded', 'battle', 'region', 'water'];
-const pathTypes = ['ties', 'canal', 'trade', 'move', 'flight', 'wall', 'rail', 'road', 'bridge', 'equator', 'river', 'lake', 'mountain'];
+const pathTypes = ['ties', 'canal', 'trade', 'shipping', 'move', 'flight', 'wall', 'rail', 'road', 'bridge', 'equator', 'river', 'lake', 'mountain'];
 function checkDrawing({ base, points, paths }, topicId) {
   if (!existsSync(`public/maps/${base}.svg`)) fail(`map ${topicId} missing base ${base}`);
   if (!points.some((p) => ['capital', 'site', 'battle'].includes(p.type))) fail(`map ${topicId} needs a place to identify`);

@@ -211,7 +211,7 @@ export interface StudyMap {
   question: Localized;
   answer: Localized;
   paths: {
-    type: 'ties' | 'canal' | 'trade' | 'move' | 'flight' | 'wall' | 'rail' | 'road' | 'bridge' | 'equator' | 'river' | 'lake' | 'mountain';
+    type: 'ties' | 'canal' | 'trade' | 'shipping' | 'move' | 'flight' | 'wall' | 'rail' | 'road' | 'bridge' | 'equator' | 'river' | 'lake' | 'mountain';
     d: string;
   }[];
   points: {

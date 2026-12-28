@@ -62,6 +62,52 @@
       ]
     },
     {
+      "id": "focus-five-dynasties-song-unification",
+      "topicId": "five-dynasties-song-unification",
+      "section": "five-ten",
+      "base": "huai",
+      "label": { "zh-HK": "淮南戰事", "zh-CN": "淮南战事", "en": "Fighting for Huainan" },
+      "era": { "zh-HK": "957至958年｜後周與南唐", "zh-CN": "957至958年｜后周与南唐", "en": "957–958 · Later Zhou and Southern Tang" },
+      "title": { "zh-HK": "後周攻取壽州，距離南唐都城還有甚麼阻隔？", "zh-CN": "后周攻取寿州，距离南唐都城还有什么阻隔？", "en": "After taking Shouzhou, what still separated Later Zhou from the Southern Tang capital?" },
+      "reading": { "zh-HK": "在淮河南岸找壽州，再往東看揚州，最後找長江南面的金陵。兩河之間當時有多座南唐城鎮。後周進攻前，長江以北也有南唐土地。", "zh-CN": "在淮河南岸找寿州，再往东看扬州，最后找长江南面的金陵。两河之间当时有多座南唐城镇。后周进攻前，长江以北也有南唐土地。", "en": "Locate Shouzhou south of the Huai, Yangzhou farther east and Jinling south of the Yangzi. Southern Tang initially held many towns between these rivers, well north of the Yangzi." },
+      "question": { "zh-HK": "若只把長江畫成五代十國全期的南北分界，會有甚麼問題？", "zh-CN": "若只把长江画成五代十国全期的南北分界，会有什么问题？", "en": "What would be misleading about using the Yangzi as a dividing line for the entire period?" },
+      "answer": { "zh-HK": "南唐一度控制淮南，後周到958年才迫使它交出江北大片土地。不同年份的邊界不能用同一條線概括。", "zh-CN": "南唐一度控制淮南，后周到958年才迫使它交出江北大片土地。不同年份的边界不能用同一条线概括。", "en": "Southern Tang controlled Huainan until Later Zhou forced it to cede extensive lands north of the Yangzi in 958. One line cannot represent every year." },
+      "reference": { "label": {"zh-HK": "《新五代史》〈周本紀〉世宗治世", "zh-CN": "《新五代史》〈周本纪〉世宗治世", "en": "New History of the Five Dynasties, Later Zhou annals"}, "url": "https://zh.wikisource.org/wiki/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B712" },
+      "paths": [{ "type": "river", "d": "M16 175 L91 179 L140 170 L189 172 L220 166 L241 152 L277 146 L285 130 L309 126 L334 113" }],
+      "points": [
+        { "type": "battle", "x": 220, "y": 169, "dx": -12, "dy": 22, "label": {"zh-HK": "壽州", "zh-CN": "寿州", "en": "Shouzhou"} },
+        { "type": "site", "x": 321, "y": 177, "dx": 0, "dy": -15, "label": {"zh-HK": "揚州", "zh-CN": "扬州", "en": "Yangzhou"} },
+        { "type": "capital", "x": 296, "y": 191, "dx": 0, "dy": 28, "label": {"zh-HK": "金陵", "zh-CN": "金陵", "en": "Jinling"} },
+        { "type": "site", "x": 237, "y": 200, "dx": -12, "dy": 13, "label": {"zh-HK": "廬州", "zh-CN": "庐州", "en": "Luzhou"} },
+        { "type": "water", "x": 131, "y": 152, "dx": 0, "dy": 0, "label": {"zh-HK": "淮河", "zh-CN": "淮河", "en": "Huai"} },
+        { "type": "water", "x": 206, "y": 268, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} },
+        { "type": "region", "x": 259, "y": 110, "dx": 0, "dy": 0, "label": {"zh-HK": "後周", "zh-CN": "后周", "en": "Later Zhou"} },
+        { "type": "region", "x": 313, "y": 255, "dx": 0, "dy": 0, "label": {"zh-HK": "南唐", "zh-CN": "南唐", "en": "Southern Tang"} }
+      ]
+    },
+    {
+      "id": "context-five-dynasties-song-unification",
+      "topicId": "five-dynasties-song-unification",
+      "section": "song-founding-policies",
+      "base": "jiangnan",
+      "label": { "zh-HK": "吳越與南唐", "zh-CN": "吴越与南唐", "en": "Wuyue and Tang" },
+      "era": { "zh-HK": "974至978年｜長江下游", "zh-CN": "974至978年｜长江下游", "en": "974–978 · Lower Yangzi" },
+      "title": { "zh-HK": "宋軍和吳越軍從哪兩面威脅金陵？", "zh-CN": "宋军和吴越军从哪两面威胁金陵？", "en": "On which sides did Song and Wuyue threaten Jinling?" },
+      "reading": { "zh-HK": "宋軍在采石一帶渡江，吳越則從太湖一帶往常州方向出兵。兩路箭頭只提示進攻方向。吳越的政治中心杭州在更南面。", "zh-CN": "宋军在采石一带渡江，吴越则从太湖一带往常州方向出兵。两路箭头只提示进攻方向。吴越的政治中心杭州在更南面。", "en": "Song troops crossed near Caishi. Wuyue troops advanced from the Lake Tai region towards Changzhou. The arrows show general approaches. Hangzhou, the centre of Wuyue, lay farther south." },
+      "question": { "zh-HK": "975年和978年，地圖上哪兩個政治中心相繼改由宋朝管治？", "zh-CN": "975年和978年，地图上哪两个政治中心相继改由宋朝管治？", "en": "Which two political centres passed to Song rule in 975 and 978 respectively?" },
+      "answer": { "zh-HK": "金陵先因南唐戰敗而歸宋。三年後，錢俶交出吳越州縣，杭州也改由宋朝管治。", "zh-CN": "金陵先因南唐战败而归宋。三年后，钱俶交出吴越州县，杭州也改由宋朝管治。", "en": "Jinling fell with Southern Tang. Three years later Qian Chu transferred Wuyue’s territories and Hangzhou came under Song administration." },
+      "reference": { "label": {"zh-HK": "《宋史》〈世家〉吳越錢氏", "zh-CN": "《宋史》〈世家〉吴越钱氏", "en": "History of Song, Qian family of Wuyue"}, "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2/%E5%8D%B7480" },
+      "paths": [{ "type": "move", "d": "M70 78 L103 92" }, { "type": "move", "d": "M254 116 L240 100 L222 91" }],
+      "points": [
+        { "type": "capital", "x": 134, "y": 67, "dx": 10, "dy": -10, "label": {"zh-HK": "金陵", "zh-CN": "金陵", "en": "Jinling"} },
+        { "type": "capital", "x": 228, "y": 195, "dx": 12, "dy": 6, "label": {"zh-HK": "杭州", "zh-CN": "杭州", "en": "Hangzhou"} },
+        { "type": "battle", "x": 111, "y": 96, "dx": 12, "dy": 6, "label": {"zh-HK": "采石", "zh-CN": "采石", "en": "Caishi"} },
+        { "type": "battle", "x": 214, "y": 87, "dx": 10, "dy": -10, "label": {"zh-HK": "常州", "zh-CN": "常州", "en": "Changzhou"} },
+        { "type": "site", "x": 259, "y": 121, "dx": 12, "dy": 6, "label": {"zh-HK": "蘇州", "zh-CN": "苏州", "en": "Suzhou"} },
+        { "type": "water", "x": 225, "y": 135, "dx": 0, "dy": 18, "label": {"zh-HK": "太湖", "zh-CN": "太湖", "en": "Lake Tai"} }
+      ]
+    },
+    {
       "topicId": "song-politics-economy",
       "section": "southern-trade-hk",
       "base": "empire",
@@ -120,6 +166,50 @@
         { "type": "site", "x": 203, "y": 118, "dx": -12, "dy": -10, "label": {"zh-HK": "真定", "zh-CN": "真定", "en": "Zhending"} },
         { "type": "site", "x": 283, "y": 45, "dx": -12, "dy": 6, "label": {"zh-HK": "幽州", "zh-CN": "幽州", "en": "Youzhou"} },
         { "type": "site", "x": 113, "y": 129, "dx": -12, "dy": 6, "label": {"zh-HK": "太原", "zh-CN": "太原", "en": "Taiyuan"} }
+      ]
+    },
+    {
+      "id": "focus-song-politics-economy",
+      "topicId": "song-politics-economy",
+      "section": "frontier-extended",
+      "base": "northwest",
+      "label": { "zh-HK": "宋夏邊防", "zh-CN": "宋夏边防", "en": "Song and Xia" },
+      "era": { "zh-HK": "1038至1044年｜西北邊境", "zh-CN": "1038至1044年｜西北边境", "en": "1038–1044 · Northwest frontier" },
+      "title": { "zh-HK": "從延州看，西夏的都城在何方？", "zh-CN": "从延州看，西夏的都城在何方？", "en": "Where was the Western Xia capital in relation to Yanzhou?" },
+      "reading": { "zh-HK": "在黃河附近找興慶府，再找范仲淹駐守的延州。宋朝在西北另有慶州等據點，關中平原的京兆府則在更南面。", "zh-CN": "在黄河附近找兴庆府，再找范仲淹驻守的延州。宋朝在西北另有庆州等据点，关中平原的京兆府则在更南面。", "en": "Locate Xingqing near the Yellow River and Yanzhou, where Fan Zhongyan served. Song also held posts such as Qingzhou. Jingzhao lay farther south on the Guanzhong plain." },
+      "question": { "zh-HK": "要比較延州和慶州哪裏容易得到援軍，還缺甚麼資料？", "zh-CN": "要比较延州和庆州哪里容易得到援军，还缺什么资料？", "en": "What more would we need to compare how easily Yanzhou and Qingzhou could be reinforced?" },
+      "answer": { "zh-HK": "地圖只顯示相對位置。山路是否可通車馬、沿途有沒有糧倉和水源、附近有多少兵力，都會影響增援速度。", "zh-CN": "地图只显示相对位置。山路是否可通车马、沿途有没有粮仓和水源、附近有多少兵力，都会影响增援速度。", "en": "The map gives relative positions. Roads suitable for horses and carts, grain stores, water sources and nearby troop strength would affect response times." },
+      "reference": { "label": {"zh-HK": "《宋史》〈范仲淹傳〉", "zh-CN": "《宋史》〈范仲淹传〉", "en": "History of Song, Biography of Fan Zhongyan"}, "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2/%E5%8D%B7314" },
+      "paths": [],
+      "points": [
+        { "type": "capital", "x": 118, "y": 78, "dx": 12, "dy": 6, "label": {"zh-HK": "興慶府", "zh-CN": "兴庆府", "en": "Xingqing"} },
+        { "type": "site", "x": 236, "y": 158, "dx": -12, "dy": 6, "label": {"zh-HK": "延州", "zh-CN": "延州", "en": "Yanzhou"} },
+        { "type": "site", "x": 177, "y": 183, "dx": 0, "dy": 28, "label": {"zh-HK": "慶州", "zh-CN": "庆州", "en": "Qingzhou"} },
+        { "type": "site", "x": 216, "y": 257, "dx": 12, "dy": 6, "label": {"zh-HK": "京兆府", "zh-CN": "京兆府", "en": "Jingzhao"} },
+        { "type": "water", "x": 275, "y": 105, "dx": 0, "dy": 0, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow River"} },
+        { "type": "region", "x": 81, "y": 37, "dx": 0, "dy": 0, "label": {"zh-HK": "西夏", "zh-CN": "西夏", "en": "Western Xia"} },
+        { "type": "region", "x": 242, "y": 207, "dx": 0, "dy": 0, "label": {"zh-HK": "北宋", "zh-CN": "北宋", "en": "Song"} }
+      ]
+    },
+    {
+      "id": "context-song-politics-economy",
+      "topicId": "song-politics-economy",
+      "section": "southern-trade-hk",
+      "base": "estuary",
+      "label": { "zh-HK": "零丁洋與崖山", "zh-CN": "零丁洋与崖山", "en": "Lingding and Yamen" },
+      "era": { "zh-HK": "1279年｜珠江口", "zh-CN": "1279年｜珠江口", "en": "1279 · Pearl River estuary" },
+      "title": { "zh-HK": "零丁洋和崖山在珠江口何處？", "zh-CN": "零丁洋和崖山在珠江口何处？", "en": "Where are Lingding and Yamen in the estuary?" },
+      "reading": { "zh-HK": "在珠江口東岸找今香港，再向西看零丁洋和崖山。圖中零丁洋標示一片水域，崖山在更西面的海灣。古代岸線與今天不同。", "zh-CN": "在珠江口东岸找今香港，再向西看零丁洋和崖山。图中零丁洋标示一片水域，崖山在更西面的海湾。古代岸线与今天不同。", "en": "Locate present-day Hong Kong on the eastern side of the estuary and look west towards Lingding and Yamen. Lingding denotes an area of water. Yamen lay in another inlet farther west. Coastlines have changed." },
+      "question": { "zh-HK": "《過零丁洋》為何有助把香港附近的海面和宋末戰事聯繫起來？", "zh-CN": "《过零丁洋》为何有助把香港附近的海面和宋末战事联系起来？", "en": "How does Wen’s poem connect waters near Hong Kong with the last campaigns of Song?" },
+      "answer": { "zh-HK": "詩題留下水域名稱，文天祥的傳記補充他被俘和拒絕勸降的背景。合讀兩者，才較清楚這段航程和崖山宋軍的關係。", "zh-CN": "诗题留下水域名称，文天祥的传记补充他被俘和拒绝劝降的背景。合读两者，才较清楚这段航程和崖山宋军的关系。", "en": "The title names the waters. Wen’s biography supplies the context of his capture and refusal to urge surrender. Together they connect the voyage with Song forces at Yamen." },
+      "reference": { "label": {"zh-HK": "《宋史》〈文天祥傳〉", "zh-CN": "《宋史》〈文天祥传〉", "en": "History of Song, Biography of Wen Tianxiang"}, "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2/%E5%8D%B7418" },
+      "paths": [],
+      "points": [
+        { "type": "site", "x": 326, "y": 241, "dx": -12, "dy": 6, "label": {"zh-HK": "今香港島", "zh-CN": "今香港岛", "en": "Hong Kong Island"} },
+        { "type": "battle", "x": 120, "y": 237, "dx": -12, "dy": 6, "label": {"zh-HK": "崖山", "zh-CN": "崖山", "en": "Yamen"} },
+        { "type": "water", "x": 250, "y": 189, "dx": 0, "dy": 0, "label": {"zh-HK": "零丁洋", "zh-CN": "零丁洋", "en": "Lingding"} },
+        { "type": "site", "x": 156, "y": 62, "dx": 12, "dy": 6, "label": {"zh-HK": "廣州", "zh-CN": "广州", "en": "Guangzhou"} },
+        { "type": "water", "x": 244, "y": 287, "dx": 0, "dy": 0, "label": {"zh-HK": "南海", "zh-CN": "南海", "en": "South China Sea"} }
       ]
     },
     {
@@ -182,6 +272,49 @@
         { "type": "capital", "x": 246, "y": 51, "dx": 12, "dy": 6, "label": {"zh-HK": "大都", "zh-CN": "大都", "en": "Dadu"} },
         { "type": "water", "x": 150, "y": 183, "dx": 0, "dy": -8, "label": {"zh-HK": "漢水", "zh-CN": "汉水", "en": "Han River"} },
         { "type": "water", "x": 251, "y": 274, "dx": 0, "dy": 0, "label": {"zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi"} }
+      ]
+    },
+    {
+      "id": "focus-yuan-governance",
+      "topicId": "yuan-governance",
+      "section": "mongol-rise",
+      "base": "jinnorth",
+      "label": { "zh-HK": "金朝南遷", "zh-CN": "金朝南迁", "en": "Jin moves south" },
+      "era": { "zh-HK": "1211至1215年｜華北", "zh-CN": "1211至1215年｜华北", "en": "1211–1215 · Northern China" },
+      "title": { "zh-HK": "蒙古軍突破山口後，金朝為何把朝廷南移？", "zh-CN": "蒙古军突破山口后，金朝为何把朝廷南移？", "en": "Why did Jin move its court south after the Mongol breakthrough?" },
+      "reading": { "zh-HK": "從野狐嶺看中都的相對位置，再沿箭頭找到金朝遷都的開封。箭頭只表示政治中心的轉移。黃河改道多次，底圖河道供今天定位。", "zh-CN": "从野狐岭看中都的相对位置，再沿箭头找到金朝迁都的开封。箭头只表示政治中心的转移。黄河改道多次，底图河道供今天定位。", "en": "Compare Yehuling and Zhongdu, then follow the arrow to Kaifeng. It represents the move of the court. The Yellow River has changed course several times. The base map uses modern geography." },
+      "question": { "zh-HK": "1215年中都失守，為何金朝仍能繼續抵抗？", "zh-CN": "1215年中都失守，为何金朝仍能继续抵抗？", "en": "How could Jin keep fighting after Zhongdu fell in 1215?" },
+      "answer": { "zh-HK": "朝廷早一年已移到開封，尚能調動其他州縣的人力和物資。要了解金朝何時滅亡，還要追查其後的戰事。", "zh-CN": "朝廷早一年已移到开封，尚能调动其他州县的人力和物资。要了解金朝何时灭亡，还要追查其后的战事。", "en": "The court had moved to Kaifeng a year earlier and could still mobilise other districts. We must follow the later campaigns to establish when Jin fell." },
+      "reference": { "label": {"zh-HK": "《元史》〈太祖本紀〉", "zh-CN": "《元史》〈太祖本纪〉", "en": "History of Yuan, Annals of Chinggis Khan"}, "url": "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7001" },
+      "paths": [{ "type": "move", "d": "M228 93 L160 261" }],
+      "points": [
+        { "type": "battle", "x": 171, "y": 50, "dx": 12, "dy": 6, "label": {"zh-HK": "野狐嶺", "zh-CN": "野狐岭", "en": "Yehuling"} },
+        { "type": "capital", "x": 231, "y": 87, "dx": 12, "dy": 6, "label": {"zh-HK": "中都", "zh-CN": "中都", "en": "Zhongdu"} },
+        { "type": "capital", "x": 157, "y": 269, "dx": 12, "dy": 6, "label": {"zh-HK": "開封", "zh-CN": "开封", "en": "Kaifeng"} },
+        { "type": "site", "x": 166, "y": 149, "dx": -12, "dy": 6, "label": {"zh-HK": "真定", "zh-CN": "真定", "en": "Zhending"} },
+        { "type": "water", "x": 226, "y": 230, "dx": 0, "dy": 18, "label": {"zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow River"} }
+      ]
+    },
+    {
+      "id": "context-yuan-governance",
+      "topicId": "yuan-governance",
+      "section": "yuan-ethnic",
+      "base": "seagrain",
+      "label": { "zh-HK": "海運漕糧", "zh-CN": "海运漕粮", "en": "Grain by sea" },
+      "era": { "zh-HK": "13世紀末｜江南至大都", "zh-CN": "13世纪末｜江南至大都", "en": "Late 13th century · Jiangnan to Dadu" },
+      "title": { "zh-HK": "糧船為何要繞過山東半島？", "zh-CN": "粮船为何要绕过山东半岛？", "en": "Why did grain ships go around the Shandong Peninsula?" },
+      "reading": { "zh-HK": "從長江口附近的劉家港出發，向北繞過山東半島，進入渤海到直沽。虛線概括不同時期海運的大方向，沿岸和外海航線曾經調整。", "zh-CN": "从长江口附近的刘家港出发，向北绕过山东半岛，进入渤海到直沽。虚线概括不同时期海运的大方向，沿岸和外海航线曾经调整。", "en": "From Liujiagang near the Yangzi estuary, ships rounded Shandong and entered the Bohai Sea to reach Zhigu. Dashes give the general direction. Coastal and offshore routes changed over time." },
+      "question": { "zh-HK": "糧食運到直沽，為何還要管理內河水道？", "zh-CN": "粮食运到直沽，为何还要管理内河水道？", "en": "Why maintain inland waterways once grain reached Zhigu?" },
+      "answer": { "zh-HK": "直沽接近海岸，大都卻在內陸。糧食仍要轉運到通州、大都一帶，最後一段是否暢通會影響全程。", "zh-CN": "直沽接近海岸，大都却在内陆。粮食仍要转运到通州、大都一带，最后一段是否畅通会影响全程。", "en": "Zhigu was near the coast but Dadu was inland. Grain had to continue towards Tongzhou and Dadu. A delay on the final leg could hold up the whole supply chain." },
+      "reference": { "label": {"zh-HK": "《元史》〈食貨志〉海運條", "zh-CN": "《元史》〈食货志〉海运条", "en": "History of Yuan, Treatise on Food and Money, section on shipping"}, "url": "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2/%E5%8D%B7093" },
+      "paths": [{ "type": "shipping", "d": "M244 275 L282 285 L301 193 L297 100 L241 87 L185 76 L141 66 L125 62" }],
+      "points": [
+        { "type": "site", "x": 244, "y": 275, "dx": -12, "dy": 6, "label": {"zh-HK": "劉家港", "zh-CN": "刘家港", "en": "Liujiagang"} },
+        { "type": "site", "x": 125, "y": 62, "dx": -12, "dy": 6, "label": {"zh-HK": "直沽", "zh-CN": "直沽", "en": "Zhigu"} },
+        { "type": "capital", "x": 100, "y": 40, "dx": 10, "dy": -10, "label": {"zh-HK": "大都", "zh-CN": "大都", "en": "Dadu"} },
+        { "type": "region", "x": 201, "y": 134, "dx": 0, "dy": 0, "label": {"zh-HK": "山東半島", "zh-CN": "山东半岛", "en": "Shandong"} },
+        { "type": "water", "x": 198, "y": 65, "dx": 0, "dy": 0, "label": {"zh-HK": "渤海", "zh-CN": "渤海", "en": "Bohai"} },
+        { "type": "water", "x": 346, "y": 184, "dx": 0, "dy": 0, "label": {"zh-HK": "黃海", "zh-CN": "黄海", "en": "Yellow Sea"} }
       ]
     }
   ],

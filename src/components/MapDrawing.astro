@@ -16,7 +16,7 @@ const letters = 'notes' in map ? ['A', 'B'] : [];
 const labels = map.points.map((point, index) => [letters[index], point.label[locale]].filter(Boolean).join(' '));
 const legend = {
   capital: 'atlasCapital', site: keys.has('ceded') ? 'atlasPorts' : 'atlasPlace', ceded: 'atlasCeded', battle: 'atlasBattle', ties: 'atlasTies',
-  trade: 'atlasTrade', move: 'atlasMove', flight: 'atlasFlight', canal: 'atlasCanal', wall: 'atlasWall', rail: 'atlasRail', road: 'atlasRoad', bridge: 'atlasBridge', equator: 'atlasEquator',
+  trade: 'atlasTrade', shipping: 'atlasShipping', move: 'atlasMove', flight: 'atlasFlight', canal: 'atlasCanal', wall: 'atlasWall', rail: 'atlasRail', road: 'atlasRoad', bridge: 'atlasBridge', equator: 'atlasEquator',
 };
 ---
 <svg viewBox="0 0 400 310" role="img" aria-labelledby={`${id}-title`} aria-describedby={`${id}-description`}>
@@ -73,8 +73,8 @@ const legend = {
   svg .mountain { stroke: #866b4d; stroke-width: 1.6px; }
   svg .ties { stroke: var(--brick); stroke-width: 2px; stroke-dasharray: 3 4; }
   svg .canal { stroke: #233f94; stroke-width: 4px; stroke-linejoin: round; }
-  svg .trade, svg .move, svg .flight { stroke: #a23827; stroke-width: 3.4px; stroke-linejoin: round; }
-  svg .trade { stroke-dasharray: 8 4; }
+  svg .shipping, svg .trade, svg .move, svg .flight { stroke: #a23827; stroke-width: 3.4px; stroke-linejoin: round; }
+  svg .shipping, svg .trade { stroke-dasharray: 8 4; }
   svg .flight { stroke: #28467c; stroke-dasharray: 6 3; }
   svg .equator { stroke: #455e66; stroke-width: 2px; stroke-dasharray: 4 4; }
   svg .bridge { stroke: #8e3423; stroke-width: 4px; }
@@ -91,7 +91,7 @@ const legend = {
   i.flight { color: #28467c; }
   i.battle { width: auto; }
   i.battle::before { content: '×'; }
-  i.trade { border-top: 3px dashed #a23827; }
+  i.shipping, i.trade { border-top: 3px dashed #a23827; }
   i.canal { border-top: 4px solid #233f94; }
   i.ties { border-top: 2px dotted var(--brick); }
   i.equator { border-top: 2px dashed #455e66; }
