@@ -1,4 +1,5 @@
 ---
+import { courseText } from '../lib/dse';
 import { studyText, studyHref } from '../lib/studies';
 import StudyFilters from '../components/StudyFilters.astro';
 import Base from '../layouts/Base.astro';
@@ -30,6 +31,7 @@ const groups = [
       </nav>
       <div class="page-actions no-print">
         <a class="button" href={studyHref(locale)}>{studyText(locale)('allSets')} →</a>
+        <a href={studyHref(locale,'exams')}>HKDSE · {courseText(locale)('practice')} ↗</a>
         <a href={studyHref(locale,'paper')}>{studyText(locale)('seniorPaper')} ↗</a>
       </div>
     </div>

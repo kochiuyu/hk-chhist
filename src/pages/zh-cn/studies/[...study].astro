@@ -1,8 +1,13 @@
 ---
+import CoursePage from '../../../views/CoursePage.astro';
+import { seniorRoutes } from '../../../lib/dse';
 import StudyPage from '../../../views/StudyPage.astro';
 import { studyPaths } from '../../../lib/studies';
+interface Props { view: string; topic?: string }
 export function getStaticPaths() {
-  return studyPaths();
+  return [...studyPaths(), ...seniorRoutes()];
 }
 ---
-<StudyPage locale="zh-CN" {...Astro.props} />
+{Astro.props.view === 'course'
+  ? <CoursePage locale="zh-CN" code={Astro.props.topic!} />
+  : <StudyPage locale="zh-CN" {...Astro.props} />}

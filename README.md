@@ -1,6 +1,6 @@
-# 香港初中中國歷史 · Hong Kong Junior Secondary Chinese History
+# 香港中學中國歷史 · Hong Kong Secondary Chinese History
 
-A study and revision site for Hong Kong Junior Secondary Chinese History (S1–S3 / 中一至中三), aligned with the Education Bureau 2019 revised curriculum.
+A trilingual study site for Hong Kong secondary students (S1–S6 / 中一至中六). The junior lessons follow the 2019 revised curriculum. The [senior course](docs/hkdse-coverage.md) covers both compulsory parts and all six HKDSE elective units.
 
 Live site: [https://kochiuyu.github.io/hk-chhist/](https://kochiuyu.github.io/hk-chhist/)
 
@@ -9,14 +9,15 @@ Live site: [https://kochiuyu.github.io/hk-chhist/](https://kochiuyu.github.io/hk
 - [《中國歷史科課程大綱（中一至中三）(2019)(中英雙語版)》](https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/references-and-resources/chinese-history/chinese_history_framework_bilingual_r.pdf)
 - [《中國歷史科課程指引（中一至中三）》(2019)](https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/CHist_Curr_Guide_S1-3_Chi_final.pdf)
 
-The site follows the nine official periods and the three strands 政治演變 / 文化特色 / 香港發展. Suggested allocation is 50 lessons a year and 150 lessons across S1–S3. Suggested lessons exclude the 延伸部分.
+The junior course follows the nine official periods and the three strands 政治演變 / 文化特色 / 香港發展. Suggested allocation is 50 lessons a year and 150 lessons across S1–S3. Suggested lessons exclude the 延伸部分.
 
-## Written source practice and senior readings
+## Written source practice and senior course
 
 [Source practice](https://kochiuyu.github.io/hk-chhist/studies/) pairs each junior lesson with one 12-mark written exercise. The three parts develop observation and inference, comparison, and evaluation. The sources are credited images, teaching maps and document excerpts from the lesson bank. The [40-mark practice paper](https://kochiuyu.github.io/hk-chhist/studies/paper/) combines the Sui and late Qing sets with two 8-mark comparisons. Use the blank copy for students and the marking copy for model answers and suggested allocations. Self-marking is manual. The site does not save written responses or marks.
 
 - `src/data/enquiries.json` links lesson IDs to their three sources. Each model answer has one sentence or passage per criterion. The allocations in `src/lib/studies.ts` are 1+2, 2+2 and 1+2+2. The cross-period questions in `synthesis.json` use four two-mark criteria each.
-- `src/data/senior.json` contains separate introductory units with a six-mark task, model argument and three criteria. S4 introduces Part A and S5 introduces Part B. S6 samples the six elective themes, of which students choose one. This is a suggested sequence and a starting collection. The school determines the teaching sequence.
+- `src/data/senior.json` contains separate introductory units with a six-mark task, model argument and three criteria. S4 introduces Part A and S5 introduces Part B. S6 covers the six electives, of which students choose one. The school determines the teaching sequence.
+- `src/data/dse/` holds the 45 lessons, new texts and maps, and interface labels. The [exam practice page](https://kochiuyu.github.io/hk-chhist/studies/exams/) groups 24 of the essays into a practice selection. See the [curriculum index and teaching notes](docs/hkdse-coverage.md) for each lesson and its sources.
 - See the [EDB S4–S6 curriculum and assessment guide](https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/CHistCAGuide_updated_c_20180108_clean.pdf) and the [2027 HKEAA assessment framework](https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subject_Information/chist/2027hkdse-c-chist.pdf). The practice paper takes its 40 marks and suggested 55 minutes from the compulsory question in Paper 1. All exercises and marking criteria are original, unofficial practice.
 
 ## Study materials

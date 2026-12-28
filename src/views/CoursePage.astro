@@ -1,0 +1,218 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import MapDrawing from '../components/MapDrawing.astro';
+import CourseTask from '../components/CourseTask.astro';
+import { assessments, choices, lessons, mapFor, sourceFor, courseLink, courseText, unitName } from '../lib/dse';
+import { studyText, studyHref, stages, frameworks } from '../lib/studies';
+import { uiText } from '../lib/data';
+import type { Locale } from '../lib/types';
+interface Props { locale: Locale; code: string }
+const { locale, code } = Astro.props;
+const t = courseText(locale);
+const s = studyText(locale);
+const index = lessons.findIndex((item) => item.code === code);
+if (index < 0 && code !== 'exams') throw new Error('Unknown lesson ' + code);
+const lesson = lessons[index];
+const title = lesson?.title[locale] ?? t('paperHub');
+const grade = stages.find((id) => id === lesson?.grade);
+const stageName = grade ? s(grade) : '';
+const elective = grade === 's6';
+const unit = lesson && unitName(lesson.unit, locale);
+const back = lesson && studyHref(locale, lesson.grade) + '#' + lesson.unit;
+const exam = studyHref(locale, 'exams');
+const nearby = (offset: number) => {
+  const item = lessons[index + offset];
+  return item && (elective ? item.unit === lesson.unit : item.grade === grade) ? item : undefined;
+};
+const prev = nearby(-1);
+const next = nearby(1);
+const selected = (id: string) => choices.find((x) => x.id === id)!.codes.map((code) => lessons.find((item) => item.code === code)!);
+const examGroups = choices.map((g) => g.id);
+const assessment = elective ? t('paper2') : t('paper1');
+---
+<Base {locale} current={grade ?? 'studies'} title={title + ' · ' + s('senior')} description={lesson?.essay[locale] ?? t('practiceNote')}>
+  <Crumbs {locale} items={[
+    { href: studyHref(locale) + '#senior', label: s('senior') },
+    ...(lesson ? [{ href: back, label: stageName + ' · ' + unit }] : []),
+    { label: lesson ? code.toUpperCase() : t('practice') },
+  ]} />
+  <article class="course">
+    <header>
+      <p class="kicker">HKDSE · {lesson ? assessment + ' · ' + code.toUpperCase() : s('senior')}</p>
+      <h1>{title}</h1>
+      <p class="lede">{lesson ? lesson.essay[locale] : t('practiceNote')}</p>
+      <nav class="jump no-print" aria-label={uiText('contents', locale)}>
+        {lesson ? <>
+          <a href="#notes">{t('chapter')}</a>
+          <a href="#maps">{t('map')} ({lesson.maps.length})</a>
+          <a href="#sources">{t('docs')} ({lesson.sources.length})</a>
+          <a href="#essay">{t('essay')} ↓</a>
+        </> : <>
+          <a href="#paper1">{t('paper1')} ↓</a>
+          <a href="#paper2">{t('paper2')} ↓</a>
+        </>}
+      </nav>
+    </header>
+
+    {lesson ? <>
+      <div class="spread">
+        <section id="notes">
+          <h2>{t('chapter')}</h2>
+          {lesson.paragraphs.map((p,i) => <div class="reading">
+            <h3><span>{String(i+1).padStart(2,'0')}</span> {lesson.headings[i][locale]}</h3>
+            <p>{p[locale]}</p>
+          </div>)}
+        </section>
+        <section id="maps">
+          <h2>{t('map')}</h2>
+          {lesson.maps.length > 1 && <div class="map-switch no-print" hidden>
+            {lesson.maps.map((key, i) => <button type="button" data-switch aria-controls={'atlas-' + i}
+              aria-label={(i+1) + ' · ' + mapFor(key).era[locale]}>{i+1}</button>)}
+          </div>}
+          {lesson.maps.map((key, i) => {
+            const m = mapFor(key);
+            const id = 'geo-' + i;
+            return <section class="atlas" id={'atlas-' + i}>
+              <figure>
+                <h3 id={id + '-title'}>{i+1} · {m.era[locale]}</h3>
+                <MapDrawing {locale} map={m} {id} />
+                {m.reference && <figcaption><a href={m.reference.url}>{m.reference.label[locale]} ↗</a></figcaption>}
+              </figure>
+              <CourseTask {locale} id={'map-question-' + i} kind="mapQ" prompt={m.question[locale]} response={[m.answer[locale], t('read') + ' · ' + m.reading[locale]]} />
+            </section>;
+          })}
+          <p class="note">{s('mapNote')} <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a></p>
+        </section>
+      </div>
+      <section id="sources">
+        <h2>{t('docs')}</h2>
+        <p class="note">{t('original')}</p>
+        <div class="sources">
+          {lesson.sources.map((key,i) => {
+            const doc = sourceFor(key);
+            return <figure>
+              <figcaption><b>{s(i === 0 ? 'a' : i === 1 ? 'b' : 'c')}</b>
+                <a href={doc.url}>{doc.citation[locale]} ↗</a>
+              </figcaption>
+              <blockquote lang={doc.lang ?? 'zh-Hant'} cite={doc.url}>{doc.original}</blockquote>
+              <p><strong>{s('translation')}</strong> · {doc.reading[locale]}</p>
+            </figure>;
+          })}
+        </div>
+        <CourseTask {locale} id="analysis" kind="analyse" prompt={lesson.question[locale]} response={[lesson.answer[locale]]} />
+      </section>
+      <CourseTask {locale} id="essay" kind="essay" prompt={lesson.essay[locale]} response={lesson.model.map((p) => p[locale])} />
+      <div class="page-actions">
+        <button type="button" data-print>{t('blank')}</button>
+        <button type="button" class="secondary" data-print-course hidden>{t('teacher')}</button>
+        <a href={exam}>{t('paper')} →</a>
+      </div>
+      <nav class="neighbours no-print" aria-label={t('lessons')}>
+        {prev && <a href={courseLink(prev, locale)}>← {t('prev')} · {prev.title[locale]}</a>}
+        <a href={back}>{t('back')} · {unit}</a>
+        {next && <a href={courseLink(next, locale)}>{t('next')} · {next.title[locale]} →</a>}
+      </nav>
+    </> : <>
+      {examGroups.map((id,i) => <>
+        {(i === 0 || i === 2) && <section id={i === 0 ? 'paper1' : 'paper2'} class="paper">
+          <h2>{t(i === 0 ? 'paper1' : 'paper2')}</h2>
+          <p>{t(i === 0 ? 'one' : 'two')}</p>
+          {i === 0
+            ? <a class="button" href={studyHref(locale, 'paper')}>{t('start')} · 40 {s('mark')} →</a>
+            : <nav class="themes no-print">{examGroups.slice(2).map((k,n) =>
+              <a href={'#' + k}>{n+1} · {unitName(k, locale)}</a>)}</nav>}
+        </section>}
+        <section id={id} class="option">
+          <h3>{i < 2 ? t(i === 0 ? 's4a' : 's5a') : (i-1) + ' · ' + unitName(id,locale)}</h3>
+          <ol>{selected(id).map((item) => (
+            <li>
+              <p>{item.essay[locale]}</p>
+              <a class="no-print" href={courseLink(item, locale)+'#essay'}>{item.code.toUpperCase()} · {t('example')} ↗</a>
+            </li>
+          ))}</ol>
+        </section>
+      </>)}
+      <div class="page-actions"><button type="button" data-print>{uiText('print',locale)}</button></div>
+    </>}
+    <footer>
+      <p>{s('practice')}</p>
+      <div class="themes"><a href={frameworks.guide}>{s('guide')} ↗</a></div>
+      <p>{t('framework')} {assessments.map(({year,href}) => <a href={href}>{year} ↗ </a>)}</p>
+      <nav class="jump no-print">
+        {stages.map((id) => <a href={studyHref(locale,id)}>{s(id)} · {s(`${id}title`)}</a>)}
+      </nav>
+    </footer>
+  </article>
+</Base>
+<style>
+  .course { max-width: 64rem; margin: auto; overflow-wrap: anywhere; }
+  header .lede { font: 500 1.28rem/1.6 var(--serif); color: var(--teal); margin-block: .65rem 1.35rem; }
+  .jump, .neighbours, .themes { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; }
+  .jump, .neighbours { justify-content: space-between; border-block: 1px solid var(--line); padding: .75rem 0; font-weight: 600; }
+  .neighbours { margin-top: 1.6rem; }
+  .neighbours a { flex: 1 1 12rem; }
+  .spread, .sources { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1rem,3vw,2.35rem); align-items: start; }
+  .spread > *, .sources > * { min-width: 0; }
+  .sources { grid-template-columns: repeat(auto-fit,minmax(min(17.5rem,100%),1fr)); gap: 1rem; align-items: stretch; }
+  .reading { border-top: 1px solid var(--line); }
+  .reading h3 { color: var(--teal); font-size: 1.3rem; }
+  .reading span { margin-right: .35rem; color: var(--brick); font-style: italic; }
+  .reading p { line-height: 1.85; margin: .6rem 0 1.5rem; }
+  .atlas, .sources figure, .option, .paper { background: var(--sheet); border: 1px solid var(--line); border-top: 3px solid var(--teal); padding: clamp(.7rem,2vw,1.2rem); }
+  figure { margin: 0; }
+  .atlas { margin-bottom: 1.2rem; }
+  .atlas h3, .option h3, .paper h2 { margin-top: 0; }
+  .atlas :global(.task) { margin-bottom: 0; }
+  .atlas figcaption, .note, footer { color: var(--muted); font-size: .94rem; }
+  .map-switch { margin: 0 0 .8rem; }
+  .map-switch button { min-width: 2.8rem; margin-right: .45rem; }
+  .map-switch button[aria-pressed=false] { color: var(--teal); border-color: var(--teal); background: var(--sheet); }
+  @media screen { .atlas[data-inactive] { display: none; } }
+  .sources figure { border-top-color: var(--brick); }
+  .sources b { display: block; color: var(--brick); margin-bottom: .5rem; }
+  blockquote { font: 600 1.25rem/1.75 var(--serif); margin: .9rem 0; padding-left: .85rem; border-left: .2rem solid var(--brick); }
+  .sources p { font-size: .98rem; margin-bottom: 0; }
+  #sources { border-top: 1px solid var(--line); margin-top: 2rem; }
+  .course :global(#essay) { margin-top: 2rem; padding-top: 1.5rem; border-top: 2px solid var(--brick); }
+  .paper, .option, footer { margin-top: 1.5rem; }
+  .paper { background: #e4eeeb; }
+  .option { border-top-color: var(--brick); }
+  .option ol { padding-left: 1.5rem; margin-bottom: .5rem; }
+  .option p { margin: .8rem 0 .25rem; }
+  .option a { font-size: .93rem; }
+  @media (max-width: 50rem) {
+    .spread, .sources { grid-template-columns: minmax(0,1fr); gap: .9rem; }
+    .neighbours { flex-direction: column; }
+    .neighbours a { flex: auto; }
+  }
+  @media print {
+    .spread, .sources { display: block; }
+    .atlas, .option, .sources figure { break-inside: avoid; margin: 3mm 0; padding: 2mm; }
+    .atlas figure { display: grid; grid-template-columns: 45% 1fr; gap: 2mm 5mm; }
+    .atlas h3 { grid-column: 1/-1; }
+    .atlas :global(.legend) { grid-column: 1; }
+    .atlas figcaption { grid-area: 2/2; }
+    .reading p, .note, .sources p, .atlas figcaption { font-size: 10pt; line-height: 1.35; margin-block: 2mm; }
+    blockquote { font-size: 11pt; margin-block: 2mm; }
+    #sources, #paper2 { break-before: page; }
+    footer { display: none; }
+    .paper { padding: 0; border: none; }
+    .option p { margin: .3rem 0; }
+    .course :global(#essay) { margin-top: 0; padding-top: 1mm; }
+  }
+</style>
+
+<script>
+  const switcher = document.querySelector<HTMLElement>('.map-switch');
+  if (switcher) {
+    const buttons = switcher.querySelectorAll<HTMLButtonElement>('[data-switch]');
+    const show = (index: number) => buttons.forEach((button,i) => {
+      button.setAttribute('aria-pressed', String(i === index));
+      document.getElementById(button.getAttribute('aria-controls')!)!.toggleAttribute('data-inactive', i !== index);
+    });
+    switcher.hidden = false;
+    buttons.forEach((button,i) => button.addEventListener('click', () => show(i)));
+    show(0);
+  }
+</script>

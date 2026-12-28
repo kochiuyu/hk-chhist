@@ -38,8 +38,11 @@ const quizzes = {
 };
 
 const localePrefixes = ['', 'zh-cn/', 'en/'];
+const courses = ['s4', 's5', 's6'].flatMap((grade) =>
+  JSON.parse(readFileSync('src/data/dse/' + grade + '.json', 'utf8')));
 const expected = [];
 for (const prefix of localePrefixes) {
+  for (const { grade, code } of courses) expected.push(prefix + 'studies/' + grade + '/' + code + '/');
   expected.push(`${prefix}`);
   expected.push(`${prefix}s1/`);
   expected.push(`${prefix}s2/`);
@@ -49,7 +52,7 @@ for (const prefix of localePrefixes) {
   expected.push(`${prefix}glossary/`);
   expected.push(`${prefix}revision/`);
   expected.push(`${prefix}revision/missed/`);
-  for (const path of ['', 'paper/', 's4/', 's5/', 's6/']) expected.push(prefix + 'studies/' + path);
+  for (const path of ['', 'paper/', 'exams/', 's4/', 's5/', 's6/']) expected.push(prefix + 'studies/' + path);
   for (const period of curriculum.periods) {
     expected.push(`${prefix}${period.grade}/${period.id}/`);
     for (const topic of period.topics) {
