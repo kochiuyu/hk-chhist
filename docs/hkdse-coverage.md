@@ -8,7 +8,11 @@ The tables count all lesson maps and extracts, including the chapter, workshop a
 
 Choose **Build an argument** on any lesson to read three extracts and try the second essay. Students can answer the three guiding questions separately, opening each model paragraph when ready. For example, [B3](https://kochiuyu.github.io/hk-chhist/en/studies/s5/b3/#chapter-texts) asks who held final authority under the Qing, how citizens could exercise sovereignty and who could force concessions in the early Republic. Have students combine their answers into one judgement about political change.
 
-**Print source worksheet** gives the extracts, essay question and writing space without the plan, models or typed drafts. Drafts stay on the current page during printing. Copy your work before leaving the lesson.
+Use **Review source** beside each answer to bring A, B or C into view. Select the same letter again to hide it. **Parts drafted** counts responses containing text. It does not assess correctness.
+
+**Download draft (.txt)** saves the essay question, three prompts, current responses and source links to a file on your device. Download or copy your draft before switching languages or leaving the page. On shared devices, take your file with you and remove the local copy.
+
+**Print source worksheet** gives the extracts, essay question and writing space without the plan, models or typed drafts. Drafts stay on the current page during printing.
 
 For the original timed essay, compare the student's argument with the four lesson-specific points alongside the marking criteria and the full model answer.
 

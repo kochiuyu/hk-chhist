@@ -7,6 +7,7 @@ import MapDrawing from './MapDrawing.astro';
 interface Props { locale: Locale; lesson: Lesson; chapter: ReturnType<typeof chapterFor> }
 const { locale, lesson, chapter } = Astro.props;
 const t = courseText(locale);
+const sourceLetters = ['A', 'B', 'C'];
 const path = (part: string) => localeHref(locale, part, import.meta.env.BASE_URL);
 const { cases, events, people, terms, maps, sources, related } = chapter;
 ---
@@ -106,7 +107,8 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
       <button class="no-print secondary" data-source-print type="button" hidden>{t('stepPrint')}</button>
     </div>
     <div class="extracts">
-      {sources.map((doc) => <figure>
+      {sources.map((doc, i) => <figure>
+        <span class="letter">{sourceLetters[i]}</span>{' '}
         <a href={doc.url}>{doc.citation[locale]} ↗</a>
         <blockquote lang={doc.lang ?? 'zh-Hant'} cite={doc.url}>{doc.original}</blockquote>
         <figcaption>{doc.reading[locale]}</figcaption>
@@ -125,6 +127,14 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
     {chapter.discussion.map(({ question, answer }, i) => (
       <section class="step">
         <h4><label for={'step-' + i}><span>0{i + 1}</span> {question[locale]}</label></h4>
+        <div class="references no-print" hidden>
+          <span>{t('readAgain')}</span>
+          {sourceLetters.map((letter) => (
+            <button type="button" class="secondary" aria-label={t('readAgain') + ' ' + letter}
+              aria-expanded="false" aria-controls={'reference-' + i}>{letter}</button>
+          ))}
+        </div>
+        <div class="reference no-print" id={'reference-' + i} hidden></div>
         <textarea id={'step-' + i} class="no-print" rows="3" autocomplete="off" placeholder={t('answer')}></textarea>
         <details>
           <summary>{t('stepModel')} {i + 1}</summary>
@@ -132,6 +142,10 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
         </details>
       </section>
     ))}
+    <div class="draft tools no-print" hidden>
+      <span role="status">{t('draftCount')} <b>0</b> / {chapter.discussion.length}</span>
+      <button type="button" data-draft={lesson.code.toUpperCase() + '-' + locale} disabled>{t('draftDownload')}</button>
+    </div>
   </section>
   <nav class="tools no-print">
     <a href={courseLink(related,locale)+'#in-depth'}>{t('relatedChapter')} · {related.title[locale]} →</a>
@@ -172,12 +186,20 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
   article p, figcaption p { margin: .5rem 0 0; }
   .example { border-left: 2px solid var(--brick); padding-left: .75rem; }
   #chapter-texts { border-top: 2px solid var(--teal); }
-  .extracts a { font-size: .94rem; }
+  .extracts a, .reference a { font-size: .94rem; }
+  .letter { color: var(--brick); font-weight: 700; margin-right: .3rem; }
+  .references { display: flex; align-items: center; gap: .45rem; flex-wrap: wrap; margin-bottom: .55rem; font-size: .95rem; }
+  .references button { min-width: 44px; font-weight: 650; padding: .3rem; border-width: 1px; }
+  .references button[aria-expanded=true] { background: var(--teal); color: var(--on-teal); }
+  .reference figure { border-left: 3px solid var(--teal); margin-bottom: .6rem; }
+  .draft { background: #e4eeeb; padding: .75rem; margin-bottom: 1.4rem; }
+  .draft button:disabled { background: transparent; color: var(--muted); border-color: var(--muted); cursor: default; }
+  .draft b { color: var(--teal); }
   blockquote { font: 600 1.12rem/1.7 var(--serif); margin: .8rem 0; }
   .practice { background: #e4eeeb; border-left: 3px solid var(--teal); margin-bottom: 1.4rem; }
   .step { margin-bottom: 1.25rem; border-bottom: 1px solid var(--line); }
   .step h4 { margin: 0 0 .65rem; font: 650 1.12rem/1.5 var(--serif); }
-  .step span { color: var(--brick); font: 650 .95rem var(--sans); margin-right: .35rem; }
+  .step h4 span { color: var(--brick); font: 650 .95rem var(--sans); margin-right: .35rem; }
   .step textarea { display: block; width: 100%; padding: .65rem; font: inherit; color: inherit; background: var(--sheet); border: 1px solid var(--muted); resize: vertical; }
   .step details { border: 0; }
   .step p { margin: 0 auto 1rem; max-width: 74ch; line-height: 1.85; }
@@ -218,6 +240,63 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
   }
 </style>
 <script>
+  const exercise = document.querySelector<HTMLElement>('#chapter-texts');
+  if (exercise) {
+    const extracts = exercise.querySelectorAll<HTMLElement>('.extracts figure');
+    for (const step of exercise.querySelectorAll<HTMLElement>('.step')) {
+      const controls = step.querySelector<HTMLElement>('.references')!;
+      const preview = step.querySelector<HTMLElement>('.reference')!;
+      controls.hidden = false;
+      const buttons = controls.querySelectorAll('button');
+      buttons.forEach((button, i) => {
+        button.addEventListener('click', () => {
+          const show = button.getAttribute('aria-expanded') === 'false';
+          buttons.forEach((other) => other.setAttribute('aria-expanded', String(show && button === other)));
+          preview.hidden = !show;
+          preview.replaceChildren();
+          if (show) {
+            const copy = extracts[i].cloneNode(true) as HTMLElement;
+            const citation = copy.querySelector('a')!;
+            citation.target = '_blank';
+            citation.rel = 'noopener';
+            preview.append(copy);
+          }
+        });
+      });
+    }
+
+    const prompts = Array.from(exercise.querySelectorAll('textarea'));
+    const draft = exercise.querySelector<HTMLElement>('.draft')!;
+    const download = draft.querySelector('button')!;
+    const count = draft.querySelector('b')!;
+    function updateCount() {
+      const filled = prompts.filter((field) => field.value.trim()).length;
+      if (count.textContent !== String(filled)) count.textContent = String(filled);
+      download.disabled = !filled;
+    }
+    draft.hidden = false;
+    exercise.addEventListener('input', updateCount);
+    window.addEventListener('pageshow', updateCount);
+    updateCount();
+    download.addEventListener('click', () => {
+      const lines = [
+        download.dataset.draft + ' · ' + document.querySelector('h1')!.textContent,
+        exercise.querySelector('.practice h3')!.textContent,
+        ...prompts.map((field) => field.labels[0].textContent + '\n' + field.value),
+        ...Array.from(extracts, (figure) => {
+          const source = figure.querySelector('a')!;
+          return figure.querySelector('.letter')!.textContent + ' · ' + source.textContent + '\n' + source.href;
+        }),
+      ];
+      const file = new Blob(['\uFEFF', lines.join('\n\n')], { type: 'text/plain;charset=utf-8' });
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(file);
+      link.download = 'HKDSE-' + download.dataset.draft + '.txt';
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+    });
+  }
+
   for (const button of document.querySelectorAll<HTMLButtonElement>('[data-chapter-print], [data-source-print]')) {
     button.hidden = false;
     button.addEventListener('click', () => {

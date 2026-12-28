@@ -601,10 +601,38 @@ async function checkWrittenPractice(page, root) {
   await page.locator('.jump a[href="#chapter-texts"]').click();
   const steps = chapter.locator('#chapter-texts:target .step');
   assert.equal(await steps.count(), 3);
+  const draft = chapter.locator('[data-draft]');
+  const count = chapter.locator('.draft b');
+  const refs = steps.first().locator('.references button');
+  const preview = steps.first().locator('.reference');
+  assert(await draft.isDisabled());
   await steps.first().locator('textarea').fill('My reasoning');
+  await steps.last().locator('textarea').fill('  ');
+  assert.equal(await count.textContent(), '1');
+  await steps.last().locator('textarea').fill('史料互證\n第二行');
+  assert.equal(await count.textContent(), '2');
+  for (const i of [0, 2, 1]) {
+    await refs.nth(i).press('Enter');
+    assert.equal(await steps.locator('[aria-expanded=true]').count(), 1);
+    assert.equal(await preview.locator('blockquote').textContent(), await chapter.locator('.extracts blockquote').nth(i).textContent());
+    assert.equal(await preview.locator('figcaption').textContent(), await chapter.locator('.extracts figcaption').nth(i).textContent());
+  }
+  await refs.nth(1).click();
+  assert(await preview.isHidden());
+  await refs.first().click();
   await steps.first().locator('summary').click();
   assert.equal(await steps.locator('p:visible').count(), 1);
   await checkWidth(page);
+  const [file] = await Promise.all([page.waitForEvent('download'), draft.click()]);
+  assert.equal(file.suggestedFilename(), 'HKDSE-' + await draft.getAttribute('data-draft') + '.txt');
+  const text = readFileSync(await file.path(), 'utf8');
+  assert(text.includes('My reasoning') && text.includes('史料互證\n第二行'));
+  assert(text.includes(await chapter.locator('.practice h3').textContent()));
+  for (const link of await chapter.locator('.extracts a').all()) {
+    assert(text.includes(await link.evaluate((a) => a.href)));
+  }
+  assert(!text.includes(await steps.first().locator('details p').textContent()));
+  assert(!text.includes('Practice draft'));
   await chapter.locator('[data-source-print]').click();
   await page.emulateMedia({ media: 'print' });
   assert.equal(await chapter.locator('details:visible,textarea:visible,.opening:visible').count(), 0);
@@ -622,6 +650,8 @@ async function checkWrittenPractice(page, root) {
   await page.evaluate(() => window.dispatchEvent(new Event('afterprint')));
   await page.emulateMedia({ media: 'screen' });
   assert.equal(await chapter.locator('details[open]').count(), 3);
+  assert(await preview.isVisible());
+  assert.equal(await count.textContent(), '2');
   assert.equal(await steps.locator('p:visible').count(), 1);
   assert.equal(await steps.first().locator('textarea').inputValue(), 'My reasoning');
   assert.equal(await exercise.locator('textarea').first().inputValue(), 'Practice draft');
