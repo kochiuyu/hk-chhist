@@ -4,7 +4,7 @@ import type { LessonVisual, Locale, StudyMap } from '../lib/types';
 
 interface Props {
   locale: Locale;
-  map: StudyMap | LessonVisual['map'];
+  map: Pick<StudyMap, 'base' | 'points' | 'paths' | 'reading'> | LessonVisual['map'];
   id: string;
   recall?: boolean;
 }

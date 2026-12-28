@@ -1,4 +1,5 @@
 ---
+import { courseLink, courseText, unitLessons, unitName } from '../lib/dse';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import EvidenceSet from '../components/EvidenceSet.astro';
@@ -12,6 +13,7 @@ interface Props { locale: Locale; view: string; topic?: string }
 const { locale, view, topic } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const t = studyText(locale);
+const d = courseText(locale);
 const link = (path = '') => studyHref(locale, path);
 const catalogue = view === 'index';
 const paper = view === 'paper';
@@ -30,7 +32,7 @@ const marks = paper ? 40 : 12;
 const papers = (grade: string) => enquiries.filter((s) => byTopic.get(s.topic)?.grade === grade);
 const first = study && byTopic.get(study.topic)!;
 ---
-<Base {locale} current="studies" title={title + ' · ' + uiText('siteTitle', locale)} description={intro}>
+<Base {locale} current={stage ?? 'studies'} title={title + ' · ' + uiText('siteTitle', locale)} description={intro}>
   <Crumbs {locale} items={catalogue ? [{ label: title }] : [
     { href: link(), label: t('allSets') },
     { label: stage ? t(stage) : paper ? t('seniorPaper') : t('evidence') },
@@ -46,7 +48,7 @@ const first = study && byTopic.get(study.topic)!;
         <nav class="route-nav no-print" aria-label={t('allSets')}>
           {catalogue && curriculum.grades.map((g) => <a href={'#group-' + g.id}>{uiText(g.id, locale)} ↓</a>)}
           {stages.map((s) => <a href={link(s)} aria-current={s === stage ? 'page' : undefined}>{t(s)}</a>)}
-          <a href={link('paper')}>{t('seniorPaper')} ↗</a>
+          <a href={link('exams')}>{d('practice')} ↗</a>
         </nav>
       )}
     </header>
@@ -78,13 +80,24 @@ const first = study && byTopic.get(study.topic)!;
     </>}
 
     {stage && <>
+      <p class="note">{d(stage === 's6' ? 'two' : 'one')}</p>
       <ol class="contents no-print">
-        {units.map((u) => <li><a href={'#' + u.id}>{u.title[locale]}</a></li>)}
+        {units.map((u) => <li><a href={'#' + u.id}>{unitName(u.id,locale)} ({unitLessons(u.id).length})</a></li>)}
       </ol>
       {units.map((u, index) => (
         <section id={u.id} class="unit">
           <p class="kicker">{t(stage)} · {String(index + 1).padStart(2, '0')}</p>
-          <h2>{u.title[locale]}</h2>
+          <h2>{unitName(u.id,locale)}</h2>
+          <ol class="course-list">
+            {unitLessons(u.id).map((item) => (
+              <li><a href={courseLink(item,locale)}>
+                <b>{item.code.toUpperCase()}</b>
+                <span>{item.title[locale]}<small>{item.essay[locale]}</small></span>
+                <span aria-hidden="true">→</span>
+              </a></li>
+            ))}
+          </ol>
+          <h3>{d('study')} · {u.title[locale]}</h3>
           <p class="focus">{u.question[locale]}</p>
           {u.paragraphs.map((p) => <p>{p[locale]}</p>)}
           <aside>
@@ -226,6 +239,11 @@ const first = study && byTopic.get(study.topic)!;
   aside ol { padding-left: 1.4rem; }
   summary { cursor: pointer; color: var(--teal); font-weight: 650; }
   .contents, .unit-links { padding-left: 1.5rem; }
+  .course-list { list-style: none; margin: 1rem 0 1.5rem; padding: 0; border-bottom: 1px solid var(--line); }
+  .course-list a { display: grid; grid-template-columns: 2.3rem 1fr auto; align-items: baseline; gap: .4rem; text-decoration: none; padding: .8rem .3rem; border-top: 1px solid var(--line); font-weight: 650; }
+  .course-list a:hover { background: var(--paper); }
+  .course-list b { color: var(--brick); font-family: var(--serif); }
+  .course-list small { display: block; font-weight: 400; color: var(--muted); font-size: .92rem; }
   .contents li, .unit-links li { margin-block: .5rem; }
   .unit-links li a + a { display: inline-block; color: var(--brick); margin-inline-start: .5rem; }
   .marks-line { background: var(--teal); color: white; padding: .75rem 1rem; margin-bottom: 1rem; }

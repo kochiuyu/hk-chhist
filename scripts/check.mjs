@@ -874,10 +874,45 @@ for (const id of ['cao-cao', 'zhou-yu', 'huang-gai']) {
   if (!comicFigureIds.has(id)) fail(`Red Cliffs comic is missing nameplate figure ${id}`);
 }
 
+const dse = (file) => readJson('src/data/dse/' + file + '.json');
+const texts = dse('sources');
+const charts = dse('maps');
+if (!Object.values(dse('labels')).every(isLocalized)) fail('missing senior course translation');
+for (const [key, doc] of Object.entries(texts)) {
+  if (questions.has(key) || !doc.original.trim() || !doc.url.startsWith('https://') ||
+      ![doc.citation, doc.reading].every(isLocalized)) fail('invalid senior document ' + key);
+}
+for (const [key, chart] of Object.entries(charts)) {
+  if (mapped.has(key) || !existsSync('public/maps/' + chart.base + '.svg') ||
+      ![chart.era, chart.reading, chart.question, chart.answer].every(isLocalized) ||
+      !chart.points.length || chart.points.some(({x,y,label}) =>
+        !(x >= 0 && x <= 400 && y >= 0 && y <= 310 && isLocalized(label)))) fail('invalid senior map ' + key);
+}
+for (const [grade, prefix, sizes] of [
+  ['s4', 'a', [3,3,2,3]], ['s5', 'b', [3,5,5]], ['s6', 'c', [3,3,5,3,4,3]],
+]) {
+  const course = dse(grade);
+  const units = sizes.flatMap((n, i) => Array(n).fill(grade + '-' + (i+1)));
+  if (course.length !== units.length) fail('incomplete senior course ' + grade);
+  course.forEach((lesson, i) => {
+    const { code, unit, headings, paragraphs, question, answer, essay, model, sources, maps } = lesson;
+    if (lesson.grade !== grade || unit !== units[i] || code !== prefix + (i+1) ||
+        !senior.some((u) => u.id === unit)) fail('incorrect course position ' + code);
+    if (![lesson.title, question, answer, essay].every(isLocalized) ||
+        [headings, paragraphs, model].some((items) => items.length !== 3 || !items.every(isLocalized))) {
+      fail('incomplete senior lesson ' + code);
+    }
+    if (sources.length < 2 || sources.length > 3 || new Set(sources).size !== sources.length ||
+        sources.some((key) => !Object.hasOwn(texts, key) && !questions.get(key)?.source)) fail('invalid source set ' + code);
+    if (!maps.length || new Set(maps).size !== maps.length ||
+        maps.some((key) => !Object.hasOwn(charts, key) && !mapped.has(key))) fail('invalid map set ' + code);
+  });
+}
+
 if (errors.length) {
   console.error(`check failed with ${errors.length} error(s):`);
   for (const error of errors) console.error(`- ${error}`);
   process.exit(1);
 }
 
-console.log('check: curriculum, S1–S3 data, locales, comics, and quizzes look consistent.');
+console.log('check: curriculum, S1–S6 data, locales, comics, and quizzes look consistent.');

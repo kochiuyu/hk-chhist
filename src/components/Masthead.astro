@@ -1,5 +1,5 @@
 ---
-import { studyText, studyHref } from '../lib/studies';
+import { studyText, studyHref, stages } from '../lib/studies';
 import { localeHref } from '../lib/i18n';
 import { uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
@@ -16,11 +16,12 @@ const items = [
   { id: 's1', href: localeHref(locale, 's1', base), label: uiText('navS1', locale) },
   { id: 's2', href: localeHref(locale, 's2', base), label: uiText('navS2', locale) },
   { id: 's3', href: localeHref(locale, 's3', base), label: uiText('navS3', locale) },
+  ...stages.map((id) => ({ id, href: studyHref(locale, id), label: studyText(locale)(id) })),
   { id: 'timeline', href: localeHref(locale, 'timeline', base), label: uiText('navTimeline', locale) },
   { id: 'figures', href: localeHref(locale, 'figures', base), label: uiText('navFigures', locale) },
   { id: 'glossary', href: localeHref(locale, 'glossary', base), label: uiText('navGlossary', locale) },
   { id: 'revision', href: localeHref(locale, 'revision', base), label: uiText('navRevision', locale) },
-  { id: 'studies', href: studyHref(locale), label: studyText(locale)('allSets') },
+  { id: 'studies', href: studyHref(locale), label: studyText(locale)('evidence') },
 ];
 ---
 

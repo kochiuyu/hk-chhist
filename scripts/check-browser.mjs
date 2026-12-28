@@ -529,6 +529,18 @@ async function checkWrittenPractice(page, root) {
   });
   assert.equal(await page.locator('output').last().textContent(), '40 / 40');
   await checkWidth(page);
+
+  await page.goto(root + 'studies/s6/');
+  await page.locator('.course-list a[href$="/s6/c10/"]').click();
+  assert.equal(await page.locator('#sources blockquote').count(), 2);
+  await page.locator('#essay summary').click();
+  await page.locator('#essay select').first().selectOption('4');
+  assert.equal(await page.locator('#essay output').textContent(), '4 / 25');
+  await checkWidth(page);
+  await page.locator('.page-actions a[href$="/studies/exams/"]').click();
+  assert.equal(await page.locator('#s6-3 li').count(), 3);
+  assert.equal(await page.locator('.option li').count(), 24);
+  await checkWidth(page);
 }
 
 
