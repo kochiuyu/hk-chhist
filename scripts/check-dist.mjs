@@ -1,5 +1,6 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
+import { hasHorizontalEllipsis, verticalizeComicSpeech, VERTICAL_ELLIPSIS } from '../src/lib/comic-speech.mjs';
 
 const BASE = '/hk-chhist';
 const DIST = 'dist';
@@ -123,8 +124,39 @@ for (const comic of comics) {
         const href = `${BASE}/${prefix}figures/#person-${plate.figureId}`;
         if (!html.includes(`href="${href}"`)) fail(`${file} missing nameplate link ${href}`);
       }
+      if (locale !== 'en') {
+        for (const bubble of panel.bubbles ?? []) {
+          const source = bubble.text[locale];
+          const display = verticalizeComicSpeech(source);
+          if (!text.includes(source)) fail(`${file} missing original ${locale} speech for ${panel.id}`);
+          if (hasHorizontalEllipsis(source) && !text.includes(display)) {
+            fail(`${file} vertical ${locale} speech for ${panel.id} is missing mapped omission dots`);
+          }
+          if (hasHorizontalEllipsis(source) && !text.includes(VERTICAL_ELLIPSIS)) {
+            fail(`${file} vertical ${locale} speech for ${panel.id} still lacks U+FE19`);
+          }
+        }
+      } else {
+        for (const bubble of panel.bubbles ?? []) {
+          if (bubble.text.en.includes(VERTICAL_ELLIPSIS) || bubble.text.en.includes('\uFE31')) {
+            fail(`${file} English speech for ${panel.id} should keep horizontal punctuation`);
+          }
+          if (!text.includes(bubble.text.en)) fail(`${file} missing English speech for ${panel.id}`);
+        }
+      }
     }
   }
+}
+
+const distFiles = walk(DIST);
+const comicCss = distFiles.filter((path) => path.endsWith('.css') || path.endsWith('.html'))
+  .map((path) => readFileSync(path, 'utf8'))
+  .join('\n');
+if (!/bubble-zh[^{]*\{[^}]*text-orientation:\s*mixed/.test(comicCss) && !/\.bubble-zh\{[^}]*text-orientation:mixed/.test(comicCss)) {
+  fail('built comic CSS must set mixed text orientation on vertical Chinese bubbles');
+}
+if (/bubble-zh[^{]*\{[^}]*text-orientation:\s*upright/.test(comicCss) || /\.bubble-zh\{[^}]*text-orientation:upright/.test(comicCss)) {
+  fail('built comic CSS still uses upright orientation on vertical Chinese bubbles');
 }
 
 for (const [prefix] of localeMeta) {

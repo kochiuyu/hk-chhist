@@ -1,5 +1,6 @@
 import { linkTerms } from '../src/lib/term-links.mjs';
 import { compareDates, datesAreDistinct } from '../src/lib/chronology.mjs';
+import { hasHorizontalEllipsis, verticalizeComicSpeech, VERTICAL_ELLIPSIS } from '../src/lib/comic-speech.mjs';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
@@ -835,6 +836,15 @@ for (const grade of ['s1', 's2', 's3']) {
       }
       for (const bubble of panel.bubbles ?? []) {
         if (!isLocalized(bubble.text)) fail(`comic ${path} incomplete speech bubble`);
+        for (const locale of ['zh-HK', 'zh-CN']) {
+          const source = bubble.text?.[locale] ?? '';
+          const display = verticalizeComicSpeech(source);
+          if (display.length !== source.length) fail(`comic ${path} ${locale} vertical speech mapping changed length`);
+          if (hasHorizontalEllipsis(display)) fail(`comic ${path} ${locale} still has horizontal ellipsis after vertical mapping`);
+          if (hasHorizontalEllipsis(source) && !display.includes(VERTICAL_ELLIPSIS)) {
+            fail(`comic ${path} ${locale} ellipsis was not mapped to vertical presentation form`);
+          }
+        }
       }
       for (const script of ['chinese', 'english']) {
         const layout = panel.layout?.[script];
@@ -862,6 +872,26 @@ for (const grade of ['s1', 's2', 's3']) {
     }
   }
 }
+const comicStrip = readFileSync('src/components/ComicStrip.astro', 'utf8');
+if (!comicStrip.includes("from '../lib/comic-speech.mjs'") || !comicStrip.includes('verticalizeComicSpeech')) {
+  fail('ComicStrip must verticalize Chinese speech punctuation');
+}
+if (!/\.bubble-zh\s*\{[^}]*writing-mode:\s*vertical-rl;[^}]*text-orientation:\s*mixed;/s.test(comicStrip)) {
+  fail('Chinese comic bubbles must use vertical-rl with mixed text orientation');
+}
+if (!/\.plate-zh\s*\{[^}]*writing-mode:\s*vertical-rl;[^}]*text-orientation:\s*mixed;/s.test(comicStrip)) {
+  fail('Chinese comic nameplates must use vertical-rl with mixed text orientation');
+}
+if (/\.bubble-zh\s*\{[^}]*text-orientation:\s*upright;/s.test(comicStrip) || /\.plate-zh\s*\{[^}]*text-orientation:\s*upright;/s.test(comicStrip)) {
+  fail('Chinese comic overlays must not use text-orientation: upright');
+}
+if (verticalizeComicSpeech('撤軍北還……江南未可輕取。') !== '撤軍北還︙︙江南未可輕取。') {
+  fail('vertical comic speech must map Chinese ellipsis to U+FE19');
+}
+if (verticalizeComicSpeech('甲——乙') !== '甲︱︱乙') {
+  fail('vertical comic speech must map em dashes to U+FE31');
+}
+
 if (![...comicIds].includes('chibi-red-cliffs')) fail('missing Red Cliffs comic series');
 const redCliffs = grades.s1.comics.find((comic) => comic.id === 'chibi-red-cliffs');
 if (redCliffs && (redCliffs.topicId !== 'wei-jin-division' || redCliffs.periodId !== 'three-kingdoms-jin-nb'

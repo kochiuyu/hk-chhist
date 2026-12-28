@@ -1,6 +1,7 @@
 ---
 import { allFigures, uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
+import { verticalizeComicSpeech } from '../lib/comic-speech.mjs';
 import type { ComicLayout, ComicSeries, Locale } from '../lib/types';
 
 interface Props {
@@ -67,14 +68,16 @@ function boxStyle(place?: { x: number; y: number; w?: number }) {
                   const place = layout.bubbles?.[bubbleIndex];
                   if (!place) return null;
                   const line = bubble.text[locale];
+                  const display = locale === 'en' ? line : verticalizeComicSpeech(line);
                   const cut = locale !== 'en' && place.breakAt ? place.breakAt : 0;
                   return (
                     <div
                       class:list={['bubble', locale === 'en' ? 'bubble-en' : 'bubble-zh', cut > 0 && 'bubble-split']}
                       data-tail={place.tail}
                       style={boxStyle(place)}
+                      aria-label={locale === 'en' ? undefined : line}
                     >
-                      <p>{cut > 0 && cut < line.length ? <>{line.slice(0, cut)}<br />{line.slice(cut)}</> : line}</p>
+                      <p aria-hidden={locale === 'en' ? undefined : 'true'}>{cut > 0 && cut < display.length ? <>{display.slice(0, cut)}<br />{display.slice(cut)}</> : display}</p>
                       <svg class="tail" viewBox="0 0 22 16" aria-hidden="true">
                         <path d="M1 1.2 20.2 8 1 14.8Z" />
                       </svg>
@@ -198,7 +201,7 @@ function boxStyle(place?: { x: number; y: number; w?: number }) {
   .bubble p { margin: 0; font-weight: 700; }
   .bubble-zh {
     writing-mode: vertical-rl;
-    text-orientation: upright;
+    text-orientation: mixed;
     border-radius: 50%;
     padding: 0.85em 0.55em;
     letter-spacing: 0.08em;
@@ -246,7 +249,7 @@ function boxStyle(place?: { x: number; y: number; w?: number }) {
   a.nameplate:hover, a.nameplate:focus-visible { color: #fff8e4; }
   .plate-zh {
     writing-mode: vertical-rl;
-    text-orientation: upright;
+    text-orientation: mixed;
     min-height: 6.4em;
   }
   .plate-zh .role { color: #e2b15a; font-size: 0.72em; letter-spacing: 0.12em; }
