@@ -2,11 +2,15 @@
 
 The index follows section 2.2.1 of the [EDB Chinese History Curriculum and Assessment Guide for S4–S6](https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/CHistCAGuide_updated_c_20180108_clean.pdf). The course groups 21 compulsory topics into 24 lessons and offers 21 thematic lessons across six electives. The grades below suggest a teaching sequence. Schools set their own order.
 
-Use the language selector on a lesson to switch between Traditional Chinese, Simplified Chinese and English. Students can start with **Quick revision** for the four original sections of notes or open **In-depth study** for the full chapter. Each chapter begins with a historical problem and compares three cases. Ask students to challenge the claim before opening the worked argument. The chapter print button includes the expanded reference sections and essay plan. Use the separate exercise print controls for a blank practice sheet.
+Use the language selector on a lesson to switch between Traditional Chinese, Simplified Chinese and English. Students can start with **Quick revision** for the four original sections of notes or open **In-depth study** for the full chapter. Each chapter begins with a historical problem and compares three cases. Ask students to challenge the claim before opening the worked argument. The chapter print button includes all reference sections, the essay plan and the worked response.
 
 The tables count all lesson maps and extracts, including the chapter, workshop and comparison, counting each placement once even if the exam exercise uses it again. Source cards preserve the quoted text, link to its edition and supply a reading in the chosen language. Ask students to identify which writers witnessed the events, which wrote later, and what evidence each can reasonably supply. For example, C10 uses contemporaries to examine Hong Kong public life. Their views cannot establish Ho Kai’s influence by themselves.
 
-Each chapter offers a second essay question with a suggested plan. For the original timed essay, compare the student's argument with the four lesson-specific points alongside the marking criteria and the full model answer.
+Choose **Build an argument** on any lesson to read three extracts and try the second essay. Students can answer the three guiding questions separately, opening each model paragraph when ready. For example, [B3](https://kochiuyu.github.io/hk-chhist/en/studies/s5/b3/#chapter-texts) asks who held final authority under the Qing, how citizens could exercise sovereignty and who could force concessions in the early Republic. Have students combine their answers into one judgement about political change.
+
+**Print source worksheet** gives the extracts, essay question and writing space without the plan, models or typed drafts. Drafts stay on the current page during printing. Copy your work before leaving the lesson.
+
+For the original timed essay, compare the student's argument with the four lesson-specific points alongside the marking criteria and the full model answer.
 
 ## S4 · Paper 1, Part A
 

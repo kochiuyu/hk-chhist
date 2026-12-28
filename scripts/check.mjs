@@ -956,6 +956,7 @@ const papers = dse('papers');
 const furtherTexts = new Map(papers.flatMap((paper) => paper.sets.flatMap((set) => set.documents)
   .map((doc, index) => ['paper-' + paper.id + '-' + (index + 1), doc])));
 const remainingChapters = new Set(Object.keys(chapters));
+const chapterAnswers = new Set();
 function checkChapter(lesson) {
   const { code } = lesson;
   const chapter = chapters[code];
@@ -969,6 +970,15 @@ function checkChapter(lesson) {
     const refs = chapter[field];
     if (!refs.length || new Set(refs).size !== refs.length || refs.some((id) => !ids.has(id))) {
       fail('invalid chapter ' + field + ' in ' + code);
+    }
+  }
+  if (chapter.discussion?.length !== 3) fail('expected three essay steps in ' + code);
+  for (const { question, answer } of chapter.discussion ?? []) {
+    if (!isLocalized(question) || !isLocalized(answer)) fail('missing essay step translation in ' + code);
+    for (const locale of ['zh-HK', 'zh-CN', 'en']) {
+      const text = locale + ':' + answer[locale];
+      if (chapterAnswers.has(text)) fail('duplicate model paragraph in ' + code);
+      chapterAnswers.add(text);
     }
   }
   const maps = [...lesson.maps, ...chapter.maps];
