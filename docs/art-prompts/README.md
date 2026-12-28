@@ -13,7 +13,7 @@ This folder is the GitHub record for historical figure portraits and comic-panel
 | Kind | Path | Requirements |
 | --- | --- | --- |
 | Portraits | `public/images/figures/<id>.jpg` | `480×600` px, 4:5 vertical JPG, quality ~90, zero text, watermarks, or borders |
-| Raw comic panels | `public/images/comics/<comic-id>/panel-01.jpg` … `panel-0N.jpg` | 4:3 horizontal JPG (for example `1200×900` or `1024×768`), zero text, speech bubbles, or borders |
+| Raw comic panels | `public/images/comics/<comic-id>/panel-01.jpg` … `panel-0N.jpg` | `1152×864` px, 4:3 RGB JPG, quality ~90; completely text-free: zero speech bubbles, narration boxes, captions, watermarks, or borders |
 | Portrait specs | `docs/art-prompts/portraits/<level>-portraits-spec.md` | Visual and costume cues for that grade |
 | Portrait prompt logs | `docs/art-prompts/portraits/<level>-prompts-log.md` | Exact prompts for that grade’s portraits |
 | Comic specs | `docs/art-prompts/comics/<comic-id>.md` | Panel-by-panel visual brief |
@@ -33,20 +33,117 @@ The five existing S1 comics keep their current panel filenames rather than the `
 | Portrait prompt log | `portraits/s1-existing-14-prompts-log.md` | To be written by Antigravity on `art/s1-refresh-14-portraits` | `art/s1-refresh-14-portraits` | `docs/art-prompts/portraits/s1-existing-14-prompts-log.md` | Pending Antigravity |
 | Portrait spec | [`portraits/s1-wave2-portraits-spec.md`](./portraits/s1-wave2-portraits-spec.md) | 30 Wave 2 S1 portraits: 20 existing portraitless figures plus 10 new S1 figures | `art/s1-wave2-portraits` | `public/images/figures/<id>.jpg` | Spec ready |
 | Portrait prompt log | `portraits/s1-wave2-prompts-log.md` | To be written by Antigravity on `art/s1-wave2-portraits` | `art/s1-wave2-portraits` | `docs/art-prompts/portraits/s1-wave2-prompts-log.md` | Pending Antigravity |
-| Comic spec | [`comics/jingke-assassination.md`](./comics/jingke-assassination.md) | 荊軻刺秦, 5 panels | `art/s1-refresh-5-comics` | `public/images/comics/<comic-id>/` | Spec ready |
-| Comic spec | [`comics/qin-unification-standards.md`](./comics/qin-unification-standards.md) | 書同文、統一度量衡, 5 panels | `art/s1-refresh-5-comics` | `public/images/comics/<comic-id>/` | Spec ready |
-| Comic spec | [`comics/lingqu-lingnan.md`](./comics/lingqu-lingnan.md) | 靈渠與嶺南, 5 panels | `art/s1-refresh-5-comics` | `public/images/comics/<comic-id>/` | Spec ready |
-| Comic spec | [`comics/wuchao-night-raid.md`](./comics/wuchao-night-raid.md) | 官渡・烏巢, 5 panels | `art/s1-refresh-5-comics` | `public/images/comics/<comic-id>/` | Spec ready |
-| Comic spec | [`comics/chibi-red-cliffs.md`](./comics/chibi-red-cliffs.md) | 赤壁火攻, 5 panels | `art/s1-refresh-5-comics` | `public/images/comics/<comic-id>/` | Spec ready |
 | Comic prompt logs | `comics/<comic-id>-prompts-log.md` | To be written by Antigravity on `art/s1-refresh-5-comics` | `art/s1-refresh-5-comics` | `docs/art-prompts/comics/<comic-id>-prompts-log.md` | Pending Antigravity |
+
+### Existing S1 comic regeneration specs (5)
+
+These five strips keep their current wired filenames. Do not rename them to `panel-01.jpg`.
+
+| Comic ID | Spec | Covers | Panels | Target branch |
+| --- | --- | --- | --- | --- |
+| `jingke-assassination` | [`comics/jingke-assassination.md`](./comics/jingke-assassination.md) | 荊軻刺秦 | 5 | `art/s1-refresh-5-comics` |
+| `qin-unification-standards` | [`comics/qin-unification-standards.md`](./comics/qin-unification-standards.md) | 書同文、統一度量衡 | 5 | `art/s1-refresh-5-comics` |
+| `lingqu-lingnan` | [`comics/lingqu-lingnan.md`](./comics/lingqu-lingnan.md) | 靈渠與嶺南 | 5 | `art/s1-refresh-5-comics` |
+| `wuchao-night-raid` | [`comics/wuchao-night-raid.md`](./comics/wuchao-night-raid.md) | 官渡・烏巢 | 5 | `art/s1-refresh-5-comics` |
+| `chibi-red-cliffs` | [`comics/chibi-red-cliffs.md`](./comics/chibi-red-cliffs.md) | 赤壁火攻 | 5 | `art/s1-refresh-5-comics` |
+
+### S1 Wave 1 comic specs (15 — ready immediately)
+
+All required portraits are already on `main`. Output path for every new strip: `public/images/comics/<slug>/panel-01.jpg` … `panel-05.jpg`.
+
+| # | Slug | Spec | Covers | Figures |
+| --- | --- | --- | --- | --- |
+| 1 | `wuding-fuhao` | [`comics/wuding-fuhao.md`](./comics/wuding-fuhao.md) | 武丁與婦好出征（殷墟甲骨） | `wu-ding`, `fu-hao` |
+| 2 | `zhou-feudal-rites` | [`comics/zhou-feudal-rites.md`](./comics/zhou-feudal-rites.md) | 武王克商與周公輔成王 | `king-wu-zhou`, `duke-of-zhou`, `king-cheng-zhou` |
+| 3 | `guanzhong-kuaiqiu` | [`comics/guanzhong-kuaiqiu.md`](./comics/guanzhong-kuaiqiu.md) | 管仲相齊與葵丘會盟 | `duke-huan-qi`, `guan-zhong` |
+| 4 | `shangyang-reform` | [`comics/shangyang-reform.md`](./comics/shangyang-reform.md) | 商鞅立木為信與變法 | `shang-yang`, `duke-xiao-qin` |
+| 5 | `hongmen-banquet` | [`comics/hongmen-banquet.md`](./comics/hongmen-banquet.md) | 楚漢相爭：鴻門宴 | `liu-bang`, `xiang-yu`, `zhang-liang`, `fan-zeng`, `fan-kuai` |
+| 6 | `zhangqian-western-regions` | [`comics/zhangqian-western-regions.md`](./comics/zhangqian-western-regions.md) | 張騫出使西域 | `emperor-wu`, `zhang-qian` |
+| 7 | `cailun-papermaking` | [`comics/cailun-papermaking.md`](./comics/cailun-papermaking.md) | 蔡倫改進造紙術 | `cai-lun`, `emperor-he-han` |
+| 8 | `banchao-western-regions` | [`comics/banchao-western-regions.md`](./comics/banchao-western-regions.md) | 班超投筆從戎、經營西域 | `ban-chao` |
+| 9 | `three-visits-cottage` | [`comics/three-visits-cottage.md`](./comics/three-visits-cottage.md) | 三顧草廬 | `liu-bei`, `zhuge-liang`, `guan-yu`, `zhang-fei` |
+| 10 | `xiaowen-luoyang` | [`comics/xiaowen-luoyang.md`](./comics/xiaowen-luoyang.md) | 北魏孝文帝遷都洛陽與漢化 | `emperor-xiaowen`, `feng-dowager` |
+| 11 | `sui-grand-canal` | [`comics/sui-grand-canal.md`](./comics/sui-grand-canal.md) | 隋煬帝開鑿大運河與營建東都 | `emperor-yang-sui`, `yuwen-kai` |
+| 12 | `zhenguan-remonstrance` | [`comics/zhenguan-remonstrance.md`](./comics/zhenguan-remonstrance.md) | 貞觀之治：唐太宗納諫魏徵 | `tang-taizong`, `wei-zheng` |
+| 13 | `princess-wencheng-tibet` | [`comics/princess-wencheng-tibet.md`](./comics/princess-wencheng-tibet.md) | 文成公主入藏 | `tang-taizong`, `princess-wencheng`, `songtsen-gampo` |
+| 14 | `an-lushan-rebellion` | [`comics/an-lushan-rebellion.md`](./comics/an-lushan-rebellion.md) | 安史之亂：漁陽鼙鼓與睢陽保衛戰 | `tang-xuanzong`, `an-lushan`, `guo-ziyi`, `zhang-xun` |
+| 15 | `xuanzang-journey-west` | [`comics/xuanzang-journey-west.md`](./comics/xuanzang-journey-west.md) | 玄奘西行天竺取經 | `xuanzang` |
+
+Wave 1 Antigravity branch: `art/s1-wave1-comics`, or `art/comic-<slug>` for a single strip. Prompt log: `docs/art-prompts/comics/s1-wave1-prompts-log.md`.
+
+### S1 Wave 2 comic specs (14 — ready after `art/s1-wave2-portraits` is merged)
+
+Draw these only after the Wave 2 portraits exist at `public/images/figures/<id>.jpg`. `mengtian-great-wall` also reuses `qin-shi-huang.jpg`, which is already on `main`.
+
+| # | Slug | Spec | Covers | Figures |
+| --- | --- | --- | --- | --- |
+| 16 | `pangeng-yin` | [`comics/pangeng-yin.md`](./comics/pangeng-yin.md) | 盤庚遷殷 | `pan-geng` |
+| 17 | `fenghuo-eastern-zhou` | [`comics/fenghuo-eastern-zhou.md`](./comics/fenghuo-eastern-zhou.md) | 烽火戲諸侯與平王東遷 | `king-you-zhou`, `king-ping-zhou` |
+| 18 | `goujian-perseverance` | [`comics/goujian-perseverance.md`](./comics/goujian-perseverance.md) | 越王勾踐臥薪嘗膽 | `goujian`, `fuchai` |
+| 19 | `hundred-schools` | [`comics/hundred-schools.md`](./comics/hundred-schools.md) | 孔子周遊列國與百家爭鳴 | `confucius`, `mencius`, `mozi` |
+| 20 | `dujiangyan-libing` | [`comics/dujiangyan-libing.md`](./comics/dujiangyan-libing.md) | 李冰修築都江堰 | `li-bing` |
+| 21 | `mengtian-great-wall` | [`comics/mengtian-great-wall.md`](./comics/mengtian-great-wall.md) | 蒙恬北擊匈奴與築長城 | `meng-tian`, `qin-shi-huang` |
+| 22 | `dazexiang-uprising` | [`comics/dazexiang-uprising.md`](./comics/dazexiang-uprising.md) | 陳勝吳廣大澤鄉起義 | `chen-sheng`, `wu-guang` |
+| 23 | `zhaojun-frontier` | [`comics/zhaojun-frontier.md`](./comics/zhaojun-frontier.md) | 昭君出塞與漢匈和親 | `wang-zhaojun`, `emperor-yuan-han` |
+| 24 | `zhangheng-seismoscope` | [`comics/zhangheng-seismoscope.md`](./comics/zhangheng-seismoscope.md) | 張衡發明候風地動儀 | `zhang-heng` |
+| 25 | `eastern-jin-feishui` | [`comics/eastern-jin-feishui.md`](./comics/eastern-jin-feishui.md) | 東晉立國與淝水之戰 | `wang-dao`, `emperor-yuan-jin`, `fu-jian`, `xie-an` |
+| 26 | `weijin-culture-yungang` | [`comics/weijin-culture-yungang.md`](./comics/weijin-culture-yungang.md) | 蘭亭雅集、歸去來兮與雲岡石窟 | `wang-xizhi`, `tao-yuanming`, `tanyao`, `taiwu` |
+| 27 | `sui-kaihuang-rule` | [`comics/sui-kaihuang-rule.md`](./comics/sui-kaihuang-rule.md) | 隋文帝統一與開皇之治 | `emperor-wen-sui`, `gao-jiong`, `chen-houzhu` |
+| 28 | `wuzetian-direnjie` | [`comics/wuzetian-direnjie.md`](./comics/wuzetian-direnjie.md) | 武則天稱帝與狄仁傑輔政 | `wu-zetian`, `di-renjie` |
+| 29 | `tang-pingyang-tuenmun` | [`comics/tang-pingyang-tuenmun.md`](./comics/tang-pingyang-tuenmun.md) | 平陽公主娘子軍與唐代屯門軍鎮 | `princess-pingyang`, `jia-dan` |
+
+Wave 2 Antigravity branch: `art/s1-wave2-comics`, or `art/comic-<slug>` for a single strip. Prompt log: `docs/art-prompts/comics/s1-wave2-prompts-log.md`.
+
+## Antigravity quick start — S1 Wave 1 and Wave 2 comics
+
+Copy one of the blocks below. Never push to `main`.
+
+**Whole Wave 1 (portraits already on `main`):**
+
+```text
+Branch: art/s1-wave1-comics
+Read: docs/art-prompts/README.md and every file in the Wave 1 table above
+For each slug: generate public/images/comics/<slug>/panel-01.jpg … panel-05.jpg
+Size: 1152×864 RGB JPG, quality ~90, completely text-free
+References: public/images/figures/<id>.jpg listed in that slug’s spec
+Log every verbatim prompt in docs/art-prompts/comics/s1-wave1-prompts-log.md
+```
+
+**Whole Wave 2 (after Wave 2 portraits are merged):**
+
+```text
+Branch: art/s1-wave2-comics
+Prerequisite: public/images/figures/<id>.jpg from art/s1-wave2-portraits
+Read: docs/art-prompts/README.md and every file in the Wave 2 table above
+For each slug: generate public/images/comics/<slug>/panel-01.jpg … panel-05.jpg
+Size: 1152×864 RGB JPG, quality ~90, completely text-free
+References: public/images/figures/<id>.jpg listed in that slug’s spec
+Log every verbatim prompt in docs/art-prompts/comics/s1-wave2-prompts-log.md
+```
+
+**One comic by slug:**
+
+```text
+Example slug: hongmen-banquet
+Branch: art/comic-hongmen-banquet
+Spec: docs/art-prompts/comics/hongmen-banquet.md
+Output: public/images/comics/hongmen-banquet/panel-01.jpg … panel-05.jpg
+If the slug is in the Wave 1 table, portraits are already on main.
+If the slug is in the Wave 2 table, wait until those portrait files exist.
+Log prompts in the matching wave log, and name the slug in each log entry.
+```
+
+Replace `hongmen-banquet` with any slug from the two tables. The spec filename always matches `docs/art-prompts/comics/<slug>.md`.
 
 ## Recommended regeneration order
 
 1. Refresh the 14 earlier portraits first on branch `art/s1-refresh-14-portraits`, using [`portraits/s1-existing-14-portraits-spec.md`](./portraits/s1-existing-14-portraits-spec.md).
 2. Then refresh the 5 comics’ raw panels on branch `art/s1-refresh-5-comics`, using the comic specs above and the canonical portraits in `public/images/figures/<id>.jpg` (the 36 from PR #12 plus the 14 refreshed portraits) as character references.
 3. Generate the 30 Wave 2 S1 portraits on branch `art/s1-wave2-portraits`, using [`portraits/s1-wave2-portraits-spec.md`](./portraits/s1-wave2-portraits-spec.md). Save files to `public/images/figures/<id>.jpg` and log prompts in `docs/art-prompts/portraits/s1-wave2-prompts-log.md`.
+4. Generate the 15 Wave 1 S1 comics on `art/s1-wave1-comics` (or `art/comic-<slug>`). These can start immediately.
+5. After Wave 2 portraits are merged, generate the 14 Wave 2 S1 comics on `art/s1-wave2-comics` (or `art/comic-<slug>`).
 
-Never push either refresh or the Wave 2 portraits directly to `main`.
+Never push either refresh, the Wave 2 portraits, or the new comics directly to `main`.
 
 ## Prompt log format
 
@@ -60,7 +157,7 @@ Every generated image committed by Antigravity must have a matching entry in its
 
 ## Branch naming
 
-Use feature branches such as `art/s1-portraits` (or `art/s1-portraits-batch1`) and `art/comic-<comic-id>`. For this S1 refresh, use `art/s1-refresh-14-portraits` and `art/s1-refresh-5-comics`. For Wave 2 S1 portraits, use `art/s1-wave2-portraits`. Never push directly to `main`.
+Use feature branches such as `art/s1-portraits` (or `art/s1-portraits-batch1`) and `art/comic-<comic-id>`. For this S1 refresh, use `art/s1-refresh-14-portraits` and `art/s1-refresh-5-comics`. For Wave 2 S1 portraits, use `art/s1-wave2-portraits`. For new S1 comics, use `art/s1-wave1-comics` or `art/s1-wave2-comics`, or `art/comic-<slug>` for a single strip. Never push directly to `main`.
 
 ## Visual consistency and distinction
 
