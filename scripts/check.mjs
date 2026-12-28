@@ -896,6 +896,9 @@ if (!/\.bubble-zh\s*\{[^}]*writing-mode:\s*horizontal-tb;/s.test(comicStrip)
 if (/\.bubble-zh\s*\{[^}]*writing-mode:\s*vertical-rl;/s.test(comicStrip)) {
   fail('Chinese comic bubbles must not use vertical-rl, which drops 一 and punctuation in Chromium fallback fonts');
 }
+if (!comicStrip.includes('centerComicPunctuation') || !/\.bubble-zh \.zh-punct\s*\{[^}]*text-align:\s*center;/s.test(comicStrip)) {
+  fail('Chinese comic punctuation must be centered on the column ink axis');
+}
 if (!/\.plate-zh\s*\{[^}]*writing-mode:\s*vertical-rl;[^}]*text-orientation:\s*mixed;/s.test(comicStrip)) {
   fail('Chinese comic nameplates must use vertical-rl with mixed text orientation');
 }

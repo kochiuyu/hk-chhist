@@ -182,6 +182,79 @@ function zhColumns(line: string, cut: number) {
     syncNarrow();
     narrow.addEventListener('change', syncNarrow);
   }
+
+  type InkCenter = { cx: number; cy: number };
+  let inkCanvas: HTMLCanvasElement | undefined;
+
+  function measureInkCenter(ch: string, font: string, size: number): InkCenter | null {
+    const canvas = inkCanvas ?? (inkCanvas = document.createElement('canvas'));
+    const ctx = canvas.getContext('2d', { willReadFrequently: true });
+    if (!ctx) return null;
+    const pad = Math.ceil(size * 0.5);
+    canvas.width = size * 3;
+    canvas.height = size * 3;
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    ctx.font = font;
+    ctx.fillStyle = '#000';
+    ctx.textAlign = 'left';
+    ctx.textBaseline = 'alphabetic';
+    const originX = pad;
+    const originY = pad + size;
+    ctx.fillText(ch, originX, originY);
+    const { data, width, height } = ctx.getImageData(0, 0, canvas.width, canvas.height);
+    let minX = width;
+    let minY = height;
+    let maxX = -1;
+    let maxY = -1;
+    for (let y = 0; y < height; y += 1) {
+      for (let x = 0; x < width; x += 1) {
+        const i = (y * width + x) * 4;
+        if (data[i + 3] < 40) continue;
+        const luma = 0.2126 * data[i] + 0.7152 * data[i + 1] + 0.0722 * data[i + 2];
+        if (luma > 90) continue;
+        if (x < minX) minX = x;
+        if (y < minY) minY = y;
+        if (x > maxX) maxX = x;
+        if (y > maxY) maxY = y;
+      }
+    }
+    if (maxX < 0) return null;
+    return { cx: (minX + maxX) / 2 - originX, cy: (minY + maxY) / 2 - originY };
+  }
+
+  function canvasFont(style: CSSStyleDeclaration, size: number) {
+    return `${style.fontStyle} ${style.fontWeight} ${size}px ${style.fontFamily}`;
+  }
+
+  function centerComicPunctuation() {
+    const size = 96;
+    for (const column of document.querySelectorAll<HTMLElement>('.bubble-zh .zh-col')) {
+      const glyphs = [...column.querySelectorAll<HTMLElement>('.zh-glyph')];
+      const puncts = glyphs.filter((glyph) => glyph.classList.contains('zh-punct'));
+      if (!puncts.length) continue;
+      const sample = glyphs.find((glyph) => !glyph.classList.contains('zh-punct')) ?? puncts[0];
+      const sampleChar = sample.textContent?.trim() ?? '';
+      const sampleInk = sampleChar ? measureInkCenter(sampleChar, canvasFont(getComputedStyle(sample), size), size) : null;
+      if (!sampleInk) continue;
+      for (const punct of puncts) {
+        const ch = punct.textContent?.trim() ?? '';
+        const ink = ch ? measureInkCenter(ch, canvasFont(getComputedStyle(punct), size), size) : null;
+        if (!ink) continue;
+        const dx = (sampleInk.cx - ink.cx) / size;
+        const dy = (sampleInk.cy - ink.cy) / size;
+        punct.style.transform = `translate(${dx.toFixed(4)}em, ${dy.toFixed(4)}em)`;
+      }
+    }
+    for (const bubble of document.querySelectorAll<HTMLElement>('.bubble-zh')) {
+      bubble.dataset.punctCentered = '1';
+    }
+  }
+
+  const startCentering = () => {
+    centerComicPunctuation();
+  };
+  if (document.fonts?.ready) document.fonts.ready.then(startCentering);
+  else startCentering();
 </script>
 
 <style>
@@ -253,9 +326,9 @@ function zhColumns(line: string, cut: number) {
     text-align: center;
   }
   .bubble-zh .zh-punct {
-    text-align: right;
-    line-height: 0.82em;
-    padding-right: 0.04em;
+    text-align: center;
+    line-height: 1.2em;
+    overflow: visible;
   }
   .bubble-zh.bubble-split {
     border-radius: 1.5em;
