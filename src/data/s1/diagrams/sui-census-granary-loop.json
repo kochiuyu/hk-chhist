@@ -1,0 +1,179 @@
+{
+  "id": "sui-census-granary-loop",
+  "grade": "s1",
+  "topicId": "sui-kaihuang",
+  "periodId": "sui-tang",
+  "viewBox": "0 0 960 560",
+  "title": {
+    "zh-HK": "隋朝戶籍、均田與義倉循環圖（開皇之治）",
+    "zh-CN": "隋朝户籍、均田与义仓循环图（开皇之治）",
+    "en": "Sui registers, equal fields and granaries (Kaihuang)"
+  },
+  "subtitle": {
+    "zh-HK": "看戶籍、田地和糧倉怎樣連在一起，形成開皇年間的民生循環。",
+    "zh-CN": "看户籍、田地和粮仓怎样连在一起，形成开皇年间的民生循环。",
+    "en": "See how registers, fields and granaries worked together in the Kaihuang recovery."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按課文整理大索貌閱、輸籍定樣、均田和義倉。戶口增加也可能因為登記比以前完備，不宜全當作出生人數上升。",
+    "zh-CN": "示意图按课文整理大索貌阅、输籍定样、均田和义仓。户口增加也可能因为登记比以前完备，不宜全当作出生人数上升。",
+    "en": "The diagram follows the lesson on household inspections, assessment rules, equal fields and relief granaries. A rise in registered households may also mean better counting, not only more births."
+  },
+  "nodes": [
+    {
+      "id": "register",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 300, "y": 20, "w": 360, "h": 70,
+      "label": { "zh-HK": "大索貌閱與輸籍定樣", "zh-CN": "大索貌阅与输籍定样", "en": "Inspections and assessment rules" },
+      "sublabel": { "zh-HK": "步驟 1 · 清查戶籍", "zh-CN": "步骤 1 · 清查户籍", "en": "Step 1 · Check the registers" },
+      "note": {
+        "zh-HK": "隋文帝命官員核對居民的年齡、相貌和戶籍，查出漏報人口，稱為大索貌閱。高熲提出輸籍定樣，由中央訂出評定戶等的標準，減少任意抬高負擔。依附豪族的人口較願意列入官籍。",
+        "zh-CN": "隋文帝命官员核对居民的年龄、相貌和户籍，查出漏报人口，称为大索貌阅。高颎提出输籍定样，由中央订出评定户等的标准，减少任意抬高负担。依附豪族的人口较愿意列入官籍。",
+        "en": "Emperor Wen ordered officials to compare ages and appearance with the registers. Gao Jiong proposed common rules for household grades, so assessors could not raise burdens at will. Dependants of powerful families had more reason to register."
+      }
+    },
+    {
+      "id": "equal-field",
+      "kind": "card",
+      "tone": "jade",
+      "x": 668, "y": 196, "w": 256, "h": 96,
+      "label": { "zh-HK": "推行均田制", "zh-CN": "推行均田制", "en": "Equal-field allotment" },
+      "sublabel": { "zh-HK": "步驟 2 · 按丁口授田", "zh-CN": "步骤 2 · 按丁口授田", "en": "Step 2 · Allot land" },
+      "note": {
+        "zh-HK": "朝廷掌握較確切的丁口後，沿用均田制，按人口、身分等條件分配田地。農戶有地可耕，有助恢復戰亂後的生產。人口稠密處未必能依額授足。",
+        "zh-CN": "朝廷掌握较确切的丁口后，沿用均田制，按人口、身分等条件分配田地。农户有地可耕，有助恢复战乱后的生产。人口稠密处未必能依额授足。",
+        "en": "Once the court had firmer household figures, it continued equal-field allotment by population and status. Land for cultivation helped farming recover. Crowded districts might not meet the stated allowances."
+      }
+    },
+    {
+      "id": "tax-granary",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 300, "y": 430, "w": 360, "h": 86,
+      "label": { "zh-HK": "按戶籍徵稅與置倉", "zh-CN": "按户籍征税与置仓", "en": "Tax by register and store grain" },
+      "sublabel": { "zh-HK": "步驟 3 · 稅源與倉窖", "zh-CN": "步骤 3 · 税源与仓窖", "en": "Step 3 · Revenue and depots" },
+      "note": {
+        "zh-HK": "官府依據戶籍徵收穀物和布帛、徵發勞役。編戶較完備，朝廷較能掌握稅源，並置倉窖儲糧。黎陽倉、興洛倉是後來史籍和地圖上常見的官倉例子。",
+        "zh-CN": "官府依据户籍征收谷物和布帛、征发劳役。编户较完备，朝廷较能掌握税源，并置仓窖储粮。黎阳仓、兴洛仓是后来史籍和地图上常见的官仓例子。",
+        "en": "Registers helped officials collect grain, cloth and labour. Fuller rolls made revenue easier to assess, and granaries stored grain. Liyang and Xingluo are later well-known state depots."
+      }
+    },
+    {
+      "id": "yicang",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 36, "y": 196, "w": 256, "h": 96,
+      "label": { "zh-HK": "設立義倉備荒", "zh-CN": "设立义仓备荒", "en": "Local relief granaries" },
+      "sublabel": { "zh-HK": "步驟 4 · 豐儲災放", "zh-CN": "步骤 4 · 丰储灾放", "en": "Step 4 · Store and relieve" },
+      "note": {
+        "zh-HK": "585 年朝廷推行義倉，讓地方平日積穀，歉收時開倉救濟。戶籍幫助官員估計有多少人需要救援。附近有存糧，才可能在遠方運糧到達前先行賑濟。",
+        "zh-CN": "585 年朝廷推行义仓，让地方平日积谷，歉收时开仓救济。户籍帮助官员估计有多少人需要救援。附近有存粮，才可能在远方运粮到达前先行赈济。",
+        "en": "In 585 the court promoted local relief granaries to store grain for bad years. Registers helped estimate need. Nearby reserves could feed people before distant shipments arrived."
+      }
+    },
+    {
+      "id": "kaihuang",
+      "kind": "band",
+      "tone": "ink",
+      "x": 330, "y": 206, "w": 300, "h": 76,
+      "label": { "zh-HK": "開皇之治", "zh-CN": "开皇之治", "en": "Kaihuang recovery" },
+      "sublabel": { "zh-HK": "戶籍 · 田地 · 糧倉", "zh-CN": "户籍 · 田地 · 粮仓", "en": "registers, land and granaries" },
+      "note": {
+        "zh-HK": "課文問戶籍、田地和糧倉怎樣配合。清查戶口才能授田和徵稅，有稅源和存糧才能在災年救濟。這些措施和文帝提倡節儉，都是開皇之治的重要內容。",
+        "zh-CN": "课文问户籍、田地和粮仓怎样配合。清查户口才能授田和征税，有税源和存粮才能在灾年救济。这些措施和文帝提倡节俭，都是开皇之治的重要内容。",
+        "en": "The lesson asks how registers, land and granaries worked together. Checked households made allotment and tax possible. Revenue and reserves then supported relief. Emperor Wen’s restraint in spending also belonged to this recovery."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "to-field", "from": "register", "to": "equal-field", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "top", "mid": 796, "label": { "zh-HK": "知丁口", "zh-CN": "知丁口", "en": "known adults" }, "labelOffset": { "x": 36, "y": -8 }, "labelOffsetEn": { "x": 42, "y": -8 } },
+    { "id": "to-tax", "from": "equal-field", "to": "tax-granary", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "right", "mid": 400, "label": { "zh-HK": "有地可耕", "zh-CN": "有地可耕", "en": "land to farm" }, "labelOffset": { "x": 48, "y": 14 }, "labelOffsetEn": { "x": 52, "y": 14 } },
+    { "id": "to-yicang", "from": "tax-granary", "to": "yicang", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "left", "toAnchor": "bottom", "mid": 164, "label": { "zh-HK": "儲糧", "zh-CN": "储粮", "en": "store grain" }, "labelOffset": { "x": -36, "y": 12 }, "labelOffsetEn": { "x": -42, "y": 12 } },
+    { "id": "to-register", "from": "yicang", "to": "register", "route": "orthogonal", "style": "dashed", "tone": "cinnabar", "fromAnchor": "top", "toAnchor": "left", "mid": 164, "label": { "zh-HK": "按戶估計", "zh-CN": "按户估计", "en": "count by household" }, "labelOffset": { "x": -48, "y": -10 }, "labelOffsetEn": { "x": -58, "y": -10 } },
+    { "id": "to-centre-1", "from": "register", "to": "kaihuang", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "to-centre-2", "from": "equal-field", "to": "kaihuang", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "left", "toAnchor": "right" },
+    { "id": "to-centre-3", "from": "tax-granary", "to": "kaihuang", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "top", "toAnchor": "bottom" },
+    { "id": "to-centre-4", "from": "yicang", "to": "kaihuang", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" }
+  ],
+  "modes": [
+    {
+      "id": "cycle",
+      "label": { "zh-HK": "開皇財政循環", "zh-CN": "开皇财政循环", "en": "Kaihuang fiscal cycle" },
+      "steps": [
+        {
+          "id": "step-register",
+          "label": { "zh-HK": "步驟 1 · 清查戶籍", "zh-CN": "步骤 1 · 清查户籍", "en": "Step 1 · Registers" },
+          "summary": {
+            "zh-HK": "隋文帝與高熲以大索貌閱核對戶口，又以輸籍定樣訂定戶等。大量依附豪族的人口被納回國家編戶。",
+            "zh-CN": "隋文帝与高颎以大索貌阅核对户口，又以输籍定样订定户等。大量依附豪族的人口被纳回国家编户。",
+            "en": "Emperor Wen and Gao Jiong checked households by inspection and set common assessment rules. Many dependants of powerful families were brought back onto the state registers."
+          },
+          "takeaway": {
+            "zh-HK": "先查清有多少人，後面的授田、徵稅和賑災才有依據。",
+            "zh-CN": "先查清有多少人，后面的授田、征税和赈灾才有依据。",
+            "en": "Allotment, tax and relief all depended on knowing who lived in each household."
+          },
+          "visibleNodes": ["register", "equal-field", "tax-granary", "yicang", "kaihuang"],
+          "highlightNodes": ["register", "kaihuang"],
+          "visibleEdges": ["to-centre-1"],
+          "highlightEdges": ["to-centre-1"]
+        },
+        {
+          "id": "step-field",
+          "label": { "zh-HK": "步驟 2 · 推行均田", "zh-CN": "步骤 2 · 推行均田", "en": "Step 2 · Equal fields" },
+          "summary": {
+            "zh-HK": "國家掌握較確切的丁口後，按人口和身分授田，讓農戶恢復耕作。",
+            "zh-CN": "国家掌握较确切的丁口后，按人口和身分授田，让农户恢复耕作。",
+            "en": "With firmer household figures, the state allotted land by population and status so farming could recover."
+          },
+          "takeaway": {
+            "zh-HK": "均田要把戶籍上的人與可耕土地連起來。",
+            "zh-CN": "均田要把户籍上的人与可耕土地连起来。",
+            "en": "Equal-field allotment linked people on the register to land they could farm."
+          },
+          "visibleNodes": ["register", "equal-field", "tax-granary", "yicang", "kaihuang"],
+          "highlightNodes": ["equal-field"],
+          "visibleEdges": ["to-centre-1", "to-field", "to-centre-2"],
+          "highlightEdges": ["to-field"]
+        },
+        {
+          "id": "step-tax",
+          "label": { "zh-HK": "步驟 3 · 稅源與倉窖", "zh-CN": "步骤 3 · 税源与仓窖", "en": "Step 3 · Tax and depots" },
+          "summary": {
+            "zh-HK": "編戶較完備，朝廷較能按戶籍徵收穀物和布帛，並置倉窖儲糧。文帝又提倡節儉。不宜把這一步寫成單戶稅額必定減輕。",
+            "zh-CN": "编户较完备，朝廷较能按户籍征收谷物和布帛，并置仓窖储粮。文帝又提倡节俭。不宜把这一步写成单户税额必定减轻。",
+            "en": "Fuller registers helped the court collect grain and cloth and fill granaries. Emperor Wen also urged restraint. This step is about a steadier tax base, not a proven cut in every household’s dues."
+          },
+          "takeaway": {
+            "zh-HK": "戶籍幫助掌握稅源；倉窖把徵來的糧食儲存起來。",
+            "zh-CN": "户籍帮助掌握税源；仓窖把征来的粮食储存起来。",
+            "en": "Registers made revenue easier to assess. Granaries stored the grain that came in."
+          },
+          "visibleNodes": ["register", "equal-field", "tax-granary", "yicang", "kaihuang"],
+          "highlightNodes": ["tax-granary"],
+          "visibleEdges": ["to-centre-1", "to-field", "to-centre-2", "to-tax", "to-centre-3"],
+          "highlightEdges": ["to-tax"]
+        },
+        {
+          "id": "step-yicang",
+          "label": { "zh-HK": "步驟 4 · 義倉備荒", "zh-CN": "步骤 4 · 义仓备荒", "en": "Step 4 · Relief granaries" },
+          "summary": {
+            "zh-HK": "各地設義倉，平時儲糧，歉收時開倉救濟。戶籍幫助估計哪裏需要救援。義倉與授田、徵稅連成循環，災年仍可按戶口安排賑濟。",
+            "zh-CN": "各地设义仓，平时储粮，歉收时开仓救济。户籍帮助估计哪里需要救援。义仓与授田、征税连成循环，灾年仍可按户口安排赈济。",
+            "en": "Local granaries stored grain in ordinary years and opened it after poor harvests. Registers showed where help was needed. Relief, allotment and tax formed one cycle."
+          },
+          "takeaway": {
+            "zh-HK": "戶籍、田地和糧倉連在一起：先知人數，再授田徵稅，最後以存糧備荒。",
+            "zh-CN": "户籍、田地和粮仓连在一起：先知人数，再授田征税，最后以存粮备荒。",
+            "en": "Registers, fields and granaries belonged together: count the people, allot land and tax, then keep grain for bad years."
+          },
+          "visibleNodes": ["register", "equal-field", "tax-granary", "yicang", "kaihuang"],
+          "highlightNodes": ["yicang", "register"],
+          "visibleEdges": ["to-centre-1", "to-field", "to-centre-2", "to-tax", "to-centre-3", "to-yicang", "to-register", "to-centre-4"],
+          "highlightEdges": ["to-yicang", "to-register"]
+        }
+      ]
+    }
+  ]
+}

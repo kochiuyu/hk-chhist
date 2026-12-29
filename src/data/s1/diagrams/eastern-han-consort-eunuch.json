@@ -1,0 +1,192 @@
+{
+  "id": "eastern-han-consort-eunuch",
+  "grade": "s1",
+  "topicId": "han-politics-exchange",
+  "periodId": "qin-han",
+  "viewBox": "0 0 960 560",
+  "title": {
+    "zh-HK": "東漢外戚與宦官交替掌權循環圖",
+    "zh-CN": "东汉外戚与宦官交替掌权循环图",
+    "en": "Eastern Han consort and eunuch cycles"
+  },
+  "subtitle": {
+    "zh-HK": "看幼帝、太后、外戚和宦官怎樣反覆爭權，形成戚宦政治。",
+    "zh-CN": "看幼帝、太后、外戚和宦官怎样反复争权，形成戚宦政治。",
+    "en": "Follow how child emperors, empress dowagers, in-laws and eunuchs took turns in power."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按課文整理東漢戚宦政治。例子取和帝與竇憲、桓帝與梁冀，並非每一位皇帝都走完同一條路。",
+    "zh-CN": "示意图按课文整理东汉戚宦政治。例子取和帝与窦宪、桓帝与梁冀，并非每一位皇帝都走完同一条路。",
+    "en": "The diagram follows the lesson on consort-and-eunuch politics. Emperors He and Huan, with Dou Xian and Liang Ji, are the lesson’s examples. Not every reign followed the same path."
+  },
+  "nodes": [
+    {
+      "id": "child-emperor",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 280, "y": 20, "w": 400, "h": 72,
+      "label": { "zh-HK": "幼帝即位、太后臨朝", "zh-CN": "幼帝即位、太后临朝", "en": "A child emperor, a dowager at court" },
+      "sublabel": { "zh-HK": "階段 1", "zh-CN": "阶段 1", "en": "Stage 1" },
+      "note": {
+        "zh-HK": "東漢屢有幼帝即位。太后代為處理政務。和帝年幼時，竇太后臨朝，就是課文和年表中的例子。",
+        "zh-CN": "东汉屡有幼帝即位。太后代为处理政务。和帝年幼时，窦太后临朝，就是课文和年表中的例子。",
+        "en": "Several Eastern Han emperors came to the throne as children, and an empress dowager governed for them. Empress Dowager Dou’s regency for the young Emperor He is the timeline’s example."
+      }
+    },
+    {
+      "id": "consort",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 668, "y": 200, "w": 256, "h": 100,
+      "label": { "zh-HK": "外戚把持朝政", "zh-CN": "外戚把持朝政", "en": "In-laws hold the court" },
+      "sublabel": { "zh-HK": "階段 2 · 如竇憲、梁冀", "zh-CN": "阶段 2 · 如窦宪、梁冀", "en": "Stage 2 · Dou Xian, Liang Ji" },
+      "note": {
+        "zh-HK": "太后常倚重自己的父兄。竇憲擁有兵權；梁冀是皇后的兄長，曾參與擁立皇帝，親屬多人身居要職。外戚靠親屬關係接近權力。",
+        "zh-CN": "太后常倚重自己的父兄。窦宪拥有兵权；梁冀是皇后的兄长，曾参与拥立皇帝，亲属多人身居要职。外戚靠亲属关系接近权力。",
+        "en": "A dowager often relied on her father or brothers. Dou Xian held military power. Liang Ji, brother of an empress, helped enthrone rulers and placed relatives in high posts. In-laws gained power through kinship."
+      }
+    },
+    {
+      "id": "eunuch-coup",
+      "kind": "card",
+      "tone": "jade",
+      "x": 280, "y": 428, "w": 400, "h": 88,
+      "label": { "zh-HK": "皇帝成年，密聯宦官", "zh-CN": "皇帝成年，密联宦官", "en": "The grown emperor turns to eunuchs" },
+      "sublabel": { "zh-HK": "階段 3 · 如鄭眾、單超", "zh-CN": "阶段 3 · 如郑众、单超", "en": "Stage 3 · Zheng Zhong, Shan Chao" },
+      "note": {
+        "zh-HK": "皇帝長大後想收回權力，卻難以透過受外戚影響的朝臣秘密部署。宦官每天在皇帝身邊侍奉，可以秘密傳話。和帝與鄭眾除去竇憲；桓帝與單超等人除去梁冀。",
+        "zh-CN": "皇帝长大后想收回权力，却难以透过受外戚影响的朝臣秘密部署。宦官每天在皇帝身边侍奉，可以秘密传话。和帝与郑众除去窦宪；桓帝与单超等人除去梁冀。",
+        "en": "As the emperor grew up he wanted power back, but could hardly plot through officials tied to the in-laws. Eunuchs served beside him and could carry secret messages. Emperor He used Zheng Zhong against Dou Xian; Emperor Huan used Shan Chao and others against Liang Ji."
+      }
+    },
+    {
+      "id": "eunuch-power",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 36, "y": 200, "w": 256, "h": 100,
+      "label": { "zh-HK": "宦官專權", "zh-CN": "宦官专权", "en": "Eunuchs take power" },
+      "sublabel": { "zh-HK": "階段 4 · 黨錮之禍", "zh-CN": "阶段 4 · 党锢之祸", "en": "Stage 4 · Partisan bans" },
+      "note": {
+        "zh-HK": "協助皇帝的宦官獲封侯，成為新的權勢集團。士人批評宦官干政，部分遭逮捕或終身禁仕，史稱黨錮之禍。",
+        "zh-CN": "协助皇帝的宦官获封侯，成为新的权势集团。士人批评宦官干政，部分遭逮捕或终身禁仕，史称党锢之祸。",
+        "en": "Eunuchs who helped the emperor received titles and became a new centre of power. Scholars who criticised them faced arrest or lifelong bans from office, known as the Partisan Prohibitions."
+      }
+    },
+    {
+      "id": "cycle-centre",
+      "kind": "band",
+      "tone": "ink",
+      "x": 330, "y": 208, "w": 300, "h": 84,
+      "label": { "zh-HK": "戚宦政治", "zh-CN": "戚宦政治", "en": "Consort-eunuch politics" },
+      "sublabel": { "zh-HK": "外戚與宦官輪流掌權", "zh-CN": "外戚与宦官轮流掌权", "en": "in-laws and eunuchs in turn" },
+      "note": {
+        "zh-HK": "幼帝倚靠太后家人，成年後又可能借宦官的力量擺脫他們的控制。外戚與宦官反覆爭權，形成戚宦政治。",
+        "zh-CN": "幼帝倚靠太后家人，成年后又可能借宦官的力量摆脱他们的控制。外戚与宦官反复争权，形成戚宦政治。",
+        "en": "A child emperor might depend on his mother’s family, then turn to palace attendants to break their hold. This recurring struggle is consort-and-eunuch politics."
+      }
+    },
+    {
+      "id": "collapse",
+      "kind": "box",
+      "tone": "paper",
+      "x": 80, "y": 348, "w": 176, "h": 64,
+      "label": { "zh-HK": "黃巾與漢亡", "zh-CN": "黄巾与汉亡", "en": "Yellow Turbans and fall" },
+      "note": {
+        "zh-HK": "豪強兼併土地，許多農民失去生計。184 年黃巾起義爆發，朝廷倚靠地方官募兵平亂。220 年曹丕代漢。循環並非東漢滅亡的唯一原因，但削弱了朝廷控制。",
+        "zh-CN": "豪强兼并土地，许多农民失去生计。184 年黄巾起义爆发，朝廷倚靠地方官募兵平乱。220 年曹丕代汉。循环并非东汉灭亡的唯一原因，但削弱了朝廷控制。",
+        "en": "Powerful families took more land, and many farmers lost their livelihoods. The Yellow Turbans rose in 184, and the court relied on local recruitment. Cao Pi replaced Han in 220. The cycle was not the only cause of collapse, but it weakened central control."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "to-consort", "from": "child-emperor", "to": "consort", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "top", "mid": 796, "label": { "zh-HK": "倚重父兄", "zh-CN": "倚重父兄", "en": "rely on kin" }, "labelOffset": { "x": 42, "y": -8 }, "labelOffsetEn": { "x": 40, "y": -8 } },
+    { "id": "to-coup", "from": "consort", "to": "eunuch-coup", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "right", "mid": 400, "label": { "zh-HK": "成年奪權", "zh-CN": "成年夺权", "en": "regain power" }, "labelOffset": { "x": 46, "y": 14 }, "labelOffsetEn": { "x": 50, "y": 14 } },
+    { "id": "to-eunuch", "from": "eunuch-coup", "to": "eunuch-power", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "left", "toAnchor": "bottom", "mid": 164, "label": { "zh-HK": "封侯掌權", "zh-CN": "封侯掌权", "en": "titles and power" }, "labelOffset": { "x": -42, "y": 12 }, "labelOffsetEn": { "x": -52, "y": 12 } },
+    { "id": "to-child", "from": "eunuch-power", "to": "child-emperor", "route": "orthogonal", "style": "dashed", "tone": "ochre", "fromAnchor": "top", "toAnchor": "left", "mid": 164, "label": { "zh-HK": "新幼帝再立", "zh-CN": "新幼帝再立", "en": "another child heir" }, "labelOffset": { "x": -52, "y": -10 }, "labelOffsetEn": { "x": -62, "y": -10 } },
+    { "id": "c-1", "from": "child-emperor", "to": "cycle-centre", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "c-2", "from": "consort", "to": "cycle-centre", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "left", "toAnchor": "right" },
+    { "id": "c-3", "from": "eunuch-coup", "to": "cycle-centre", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "top", "toAnchor": "bottom" },
+    { "id": "c-4", "from": "eunuch-power", "to": "cycle-centre", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "to-collapse", "from": "eunuch-power", "to": "collapse", "route": "straight", "style": "dashed", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" }
+  ],
+  "modes": [
+    {
+      "id": "cycle",
+      "label": { "zh-HK": "戚宦循環", "zh-CN": "戚宦循环", "en": "The power cycle" },
+      "steps": [
+        {
+          "id": "stage-1",
+          "label": { "zh-HK": "階段 1 · 幼帝與太后", "zh-CN": "阶段 1 · 幼帝与太后", "en": "Stage 1 · Child and dowager" },
+          "summary": {
+            "zh-HK": "東漢中後期多位皇帝年幼即位。太后代為處理政務，朝廷大權往往先落到太后手中。",
+            "zh-CN": "东汉中后期多位皇帝年幼即位。太后代为处理政务，朝廷大权往往先落到太后手中。",
+            "en": "In middle and later Eastern Han, several emperors came to the throne as children. An empress dowager governed for them, so court power first gathered around her."
+          },
+          "takeaway": {
+            "zh-HK": "幼帝即位，是外戚容易掌權的起點。",
+            "zh-CN": "幼帝即位，是外戚容易掌权的起点。",
+            "en": "A child on the throne was the starting point that let imperial in-laws gain power."
+          },
+          "visibleNodes": ["child-emperor", "consort", "eunuch-coup", "eunuch-power", "cycle-centre"],
+          "highlightNodes": ["child-emperor", "cycle-centre"],
+          "visibleEdges": ["c-1"],
+          "highlightEdges": ["c-1"]
+        },
+        {
+          "id": "stage-2",
+          "label": { "zh-HK": "階段 2 · 外戚掌權", "zh-CN": "阶段 2 · 外戚掌权", "en": "Stage 2 · In-laws in power" },
+          "summary": {
+            "zh-HK": "太后倚重娘家父兄。竇憲、梁冀等外戚總攬軍政，並排斥異己。",
+            "zh-CN": "太后倚重娘家父兄。窦宪、梁冀等外戚总揽军政，并排斥异己。",
+            "en": "The dowager relied on her own family. In-laws such as Dou Xian and Liang Ji held military and court power and pushed rivals aside."
+          },
+          "takeaway": {
+            "zh-HK": "外戚靠親屬關係接近皇帝，不是靠每天在宮中侍奉。",
+            "zh-CN": "外戚靠亲属关系接近皇帝，不是靠每天在宫中侍奉。",
+            "en": "In-laws reached power through kinship, not through daily palace attendance."
+          },
+          "visibleNodes": ["child-emperor", "consort", "eunuch-coup", "eunuch-power", "cycle-centre"],
+          "highlightNodes": ["consort"],
+          "visibleEdges": ["c-1", "to-consort", "c-2"],
+          "highlightEdges": ["to-consort"]
+        },
+        {
+          "id": "stage-3",
+          "label": { "zh-HK": "階段 3 · 聯宦官除外戚", "zh-CN": "阶段 3 · 联宦官除外戚", "en": "Stage 3 · Emperor and eunuchs" },
+          "summary": {
+            "zh-HK": "幼帝長大後不甘受制，只能倚靠身邊宦官密謀。和帝用鄭眾除去竇憲，桓帝用單超等人除去梁冀。",
+            "zh-CN": "幼帝长大后不甘受制，只能倚靠身边宦官密谋。和帝用郑众除去窦宪，桓帝用单超等人除去梁冀。",
+            "en": "The grown emperor would not remain under control and turned to eunuchs for a secret plan. Emperor He used Zheng Zhong against Dou Xian; Emperor Huan used Shan Chao against Liang Ji."
+          },
+          "takeaway": {
+            "zh-HK": "宦官能接近皇帝、傳遞消息，因此成為皇帝奪回權力的幫手。",
+            "zh-CN": "宦官能接近皇帝、传递消息，因此成为皇帝夺回权力的帮手。",
+            "en": "Eunuchs could reach the emperor and carry messages, so they became his means of taking power back."
+          },
+          "visibleNodes": ["child-emperor", "consort", "eunuch-coup", "eunuch-power", "cycle-centre"],
+          "highlightNodes": ["eunuch-coup", "child-emperor"],
+          "visibleEdges": ["c-1", "to-consort", "c-2", "to-coup", "c-3"],
+          "highlightEdges": ["to-coup"]
+        },
+        {
+          "id": "stage-4",
+          "label": { "zh-HK": "階段 4 · 宦官專權與循環", "zh-CN": "阶段 4 · 宦官专权与循环", "en": "Stage 4 · Eunuchs and the loop" },
+          "summary": {
+            "zh-HK": "宦官因功封侯掌權，並引發黨錮之禍。皇帝早逝、新幼帝即位時，外戚再度抬頭。黃巾起義和地方募兵，加上這套循環，動搖了東漢。",
+            "zh-CN": "宦官因功封侯掌权，并引发党锢之祸。皇帝早逝、新幼帝即位时，外戚再度抬头。黄巾起义和地方募兵，加上这套循环，动摇了东汉。",
+            "en": "Rewarded eunuchs took power and the Partisan Prohibitions followed. When an emperor died young and another child succeeded, in-laws rose again. The Yellow Turbans, local armies and this cycle shook Eastern Han."
+          },
+          "takeaway": {
+            "zh-HK": "東漢為何出現外戚與宦官輪流掌權？因為幼帝靠太后家族，成年皇帝又只能靠宦官奪權，兩者交替得勢。",
+            "zh-CN": "东汉为何出现外戚与宦官轮流掌权？因为幼帝靠太后家族，成年皇帝又只能靠宦官夺权，两者交替得势。",
+            "en": "Why did in-laws and eunuchs take turns in power? A child depended on the dowager’s family, and a grown emperor often had only eunuchs to break that hold."
+          },
+          "visibleNodes": ["child-emperor", "consort", "eunuch-coup", "eunuch-power", "cycle-centre", "collapse"],
+          "highlightNodes": ["eunuch-power", "collapse"],
+          "visibleEdges": ["c-1", "to-consort", "c-2", "to-coup", "c-3", "to-eunuch", "to-child", "c-4", "to-collapse"],
+          "highlightEdges": ["to-eunuch", "to-child"]
+        }
+      ]
+    }
+  ]
+}

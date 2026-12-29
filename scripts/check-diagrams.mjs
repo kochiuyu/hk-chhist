@@ -9,7 +9,11 @@ const executablePath = process.env.CHROMIUM_PATH || ['/usr/bin/google-chrome', '
 const diagrams = [
   'western-zhou-feudalism',
   'qin-central-commandery',
+  'qin-unification-standards',
+  'eastern-han-consort-eunuch',
+  'cailun-papermaking',
   'nine-rank-vs-imperial-exam',
+  'sui-census-granary-loop',
   'tang-three-departments',
 ];
 const locales = [
@@ -137,4 +141,4 @@ if (failures.length) {
   process.exit(1);
 }
 
-console.log('diagram QA: 0 overlaps and 0 clips across 4 diagrams, all modes/steps, 3 locales, desktop and mobile.');
+console.log('diagram QA: 0 overlaps and 0 clips across 8 diagrams, all modes/steps, 3 locales, desktop and mobile.');

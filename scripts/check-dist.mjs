@@ -106,7 +106,11 @@ for (const prefix of localePrefixes) {
   const diagrams = [
     JSON.parse(readFileSync('src/data/s1/diagrams/western-zhou-feudalism.json', 'utf8')),
     JSON.parse(readFileSync('src/data/s1/diagrams/qin-central-commandery.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s1/diagrams/qin-unification-standards.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s1/diagrams/eastern-han-consort-eunuch.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s1/diagrams/cailun-papermaking.json', 'utf8')),
     JSON.parse(readFileSync('src/data/s1/diagrams/nine-rank-vs-imperial-exam.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s1/diagrams/sui-census-granary-loop.json', 'utf8')),
     JSON.parse(readFileSync('src/data/s1/diagrams/tang-three-departments.json', 'utf8')),
   ];
   const diagramHub = join(DIST, `${prefix}diagrams/index.html`);

@@ -423,6 +423,58 @@ if (eurasiaBaseMap.viewBox !== '0 0 960 640' || yangtzeHuaiBaseMap.viewBox !== '
         en: ['Secretariat', 'Chancellery', 'returned for revision'],
       },
     },
+    {
+      file: 'qin-unification-standards.json',
+      id: 'qin-unification-standards',
+      topicId: 'qin-unification',
+      periodId: 'qin-han',
+      modes: ['chaos', 'script-roads', 'money-measures'],
+      requiredNodes: ['chaos-script', 'chaos-coins', 'chaos-carts', 'chaos-measures', 'small-seal', 'cart-gauge', 'banliang', 'du', 'liang', 'heng'],
+      phrases: {
+        'zh-HK': ['書同文', '車同軌', '半兩錢', '小篆', '度量衡'],
+        'zh-CN': ['书同文', '车同轨', '半两钱', '小篆', '度量衡'],
+        en: ['small seal', 'banliang', 'cart gauge'],
+      },
+    },
+    {
+      file: 'cailun-papermaking.json',
+      id: 'cailun-papermaking',
+      topicId: 'han-politics-exchange',
+      periodId: 'qin-han',
+      modes: ['materials', 'process', 'compare'],
+      requiredNodes: ['cai-lun', 'bark', 'hemp', 'rags', 'nets', 'step-cut', 'step-pulp', 'step-sheet', 'step-press', 'step-dry', 'oracle', 'slips', 'silk', 'paper'],
+      phrases: {
+        'zh-HK': ['蔡倫', '樹皮', '麻頭', '破布', '舊漁網', '公元 105'],
+        'zh-CN': ['蔡伦', '树皮', '麻头', '破布', '旧渔网', '公元 105'],
+        en: ['Cai Lun', '105 CE', 'fishing nets'],
+      },
+    },
+    {
+      file: 'sui-census-granary-loop.json',
+      id: 'sui-census-granary-loop',
+      topicId: 'sui-kaihuang',
+      periodId: 'sui-tang',
+      modes: ['cycle'],
+      requiredNodes: ['register', 'equal-field', 'tax-granary', 'yicang', 'kaihuang'],
+      phrases: {
+        'zh-HK': ['大索貌閱', '輸籍定樣', '均田', '義倉', '開皇之治'],
+        'zh-CN': ['大索貌阅', '输籍定样', '均田', '义仓', '开皇之治'],
+        en: ['Gao Jiong', 'equal-field', 'relief granaries'],
+      },
+    },
+    {
+      file: 'eastern-han-consort-eunuch.json',
+      id: 'eastern-han-consort-eunuch',
+      topicId: 'han-politics-exchange',
+      periodId: 'qin-han',
+      modes: ['cycle'],
+      requiredNodes: ['child-emperor', 'consort', 'eunuch-coup', 'eunuch-power', 'cycle-centre'],
+      phrases: {
+        'zh-HK': ['外戚', '宦官', '戚宦政治', '黨錮之禍', '梁冀'],
+        'zh-CN': ['外戚', '宦官', '戚宦政治', '党锢之祸', '梁冀'],
+        en: ['consort-and-eunuch', 'Liang Ji', 'Partisan Prohibitions'],
+      },
+    },
   ];
 
   if (!existsSync('src/data/s1/diagrams')) fail('missing src/data/s1/diagrams');
