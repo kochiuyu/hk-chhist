@@ -4,6 +4,7 @@ import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import AnnotatedPhoto from '../components/AnnotatedPhoto.astro';
 import MapDrawing from '../components/MapDrawing.astro';
+import CourseText from '../components/CourseText.astro';
 import Chapter from '../components/Chapter.astro';
 import PaperList from '../components/PaperList.astro';
 import DataQuestion from '../components/DataQuestion.astro';
@@ -77,11 +78,11 @@ const assessment = elective ? t('paper2') : t('paper1');
           <h2>{t('quick')} · {t('chapter')}</h2>
           {lesson.paragraphs.map((p,i) => <div class="reading">
             <h3><span>{String(i+1).padStart(2,'0')}</span> {lesson.headings[i][locale]}</h3>
-            <p>{p[locale]}</p>
+            <p><CourseText terms={chapter.terms} {locale} anchor={"notes-"+i} text={p[locale]} /></p>
           </div>)}
           <div class="reading">
             <h3><span>04</span> {lesson.focus.title[locale]}</h3>
-            <p>{lesson.focus.body[locale]}</p>
+            <p><CourseText terms={chapter.terms} {locale} anchor="focus" text={lesson.focus.body[locale]} /></p>
           </div>
         </section>
         <section id="maps">

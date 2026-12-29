@@ -2,6 +2,10 @@
 import { type chapterFor, courseLink, courseText, type Lesson } from '../lib/dse';
 import { localeHref } from '../lib/i18n';
 import type { Locale } from '../lib/types';
+import entryQuestions from '../data/dse/entry-questions.json';
+import TermLookup from './TermLookup.astro';
+import CourseText from './CourseText.astro';
+import { uiText } from '../lib/data';
 import MapDrawing from './MapDrawing.astro';
 
 interface Props { locale: Locale; lesson: Lesson; chapter: ReturnType<typeof chapterFor> }
@@ -9,6 +13,9 @@ const { locale, lesson, chapter } = Astro.props;
 const t = courseText(locale);
 const sourceLetters = ['A', 'B', 'C'];
 const path = (part: string) => localeHref(locale, part, import.meta.env.BASE_URL);
+const entry = entryQuestions[lesson.code as keyof typeof entryQuestions];
+const keyword = chapter.terms.find(term => term.id === entry.term)!;
+const [before, after] = entry.text[locale].split('#');
 const { cases, events, people, terms, maps, sources, related } = chapter;
 ---
 <section id="in-depth" aria-labelledby="chapter-title">
@@ -17,9 +24,15 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
     <button class="no-print secondary" data-chapter-print type="button" hidden>{t('chapterPrint')}</button>
   </div>
   <h2 id="chapter-title">{chapter.inquiry[locale]}</h2>
+  <p class="start">{before}<a id="entry-term" data-term={keyword.id} href={path('glossary')+'#term-'+keyword.id}>{locale === 'en' ? entry.english : keyword.term[locale]}</a>{after}</p>
+  <div class="vocabulary no-print">
+    <p>{uiText('termHint', locale)}</p>
+    {terms.map(term => <a id={'key-'+term.id} data-term={term.id} href={path('glossary')+'#term-'+term.id}>{term.term[locale]}</a>)}
+  </div>
+  <TermLookup {locale} {terms} glossaryHref={path('glossary')} />
   <div class="opening">
     <h3>{chapter.opening.title[locale]}</h3>
-    {chapter.opening.paragraphs.map((para) => <p>{para[locale]}</p>)}
+    {chapter.opening.paragraphs.map((para, i) => <p><CourseText {terms} {locale} anchor={"opening-"+i} text={para[locale]} /></p>)}
   </div>
   <table class="argument">
     <thead>
@@ -28,8 +41,8 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
     <tbody>
       {cases.map((c, i) => <tr>
         <th scope="row"><span>0{i+1}</span> {c.title[locale]}</th>
-        <td>{c.evidence[locale]}</td>
-        <td>{c.analysis[locale]}</td>
+        <td><CourseText {terms} {locale} anchor={"evidence-"+i} text={c.evidence[locale]} /></td>
+        <td><CourseText {terms} {locale} anchor={"analysis-"+i} text={c.analysis[locale]} /></td>
       </tr>)}
     </tbody>
   </table>
@@ -153,6 +166,12 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
   </nav>
 </section>
 <style>
+  .start { padding:.75rem 1rem; border-inline-start:4px solid var(--teal); background:var(--sheet); }
+  .start a { text-decoration:underline dotted; text-underline-offset:.2em; }
+  .vocabulary { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem; margin-block:.8rem; }
+  .vocabulary p { flex-basis:100%; margin:0; color:var(--muted); font-size:.94rem; }
+  .vocabulary a { border:1px solid var(--line); padding:.4rem .6rem; background:var(--sheet); text-decoration:underline dotted; text-underline-offset:.2em; }
+  .vocabulary a:hover, .vocabulary a:focus-visible { background:var(--sand); }
   #in-depth { margin-block: 1.75rem; border-bottom: 3px double var(--line); padding-bottom: 1.5rem; }
   .tools { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .65rem; }
   .tools p { margin: 0; }
