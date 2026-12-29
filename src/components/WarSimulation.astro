@@ -290,7 +290,7 @@ const coast = map.land.coast ?? map.land.d;
 
         <g class="arrows" data-arrows>
           {first.arrows.map((arrow) => (
-            <g class="campaign-arrow" data-arrow={arrow.id}>
+            <g class:list={['campaign-arrow', { 'is-canal': arrow.kind === 'canal' }]} data-arrow={arrow.id} data-kind={arrow.kind ?? 'campaign'}>
               <path class="arrow-halo" d={stemCurve(arrow.from, arrow.controlPoint, arrow.to)}></path>
               <path class="arrow-stem" d={taperedStem(arrow.from, arrow.controlPoint, arrow.to)}></path>
               <path class="arrow-head" d={arrowHead(arrow.from, arrow.controlPoint, arrow.to)}></path>
@@ -418,7 +418,7 @@ const coast = map.land.coast ?? map.land.d;
     summary: Record<string, string>;
     keyTakeaway: Record<string, string>;
     ownership: Record<string, string>;
-    arrows: { id: string; from: [number, number]; to: [number, number]; controlPoint: [number, number]; label: Record<string, string>; labelOffset?: { x: number; y: number }; labelOffsetEn?: { x: number; y: number } }[];
+    arrows: { id: string; from: [number, number]; to: [number, number]; controlPoint: [number, number]; label: Record<string, string>; labelOffset?: { x: number; y: number }; labelOffsetEn?: { x: number; y: number }; kind?: string }[];
     highlightCapitals: string[];
     relatedFigures: string[];
     relatedComics: string[];
@@ -561,8 +561,9 @@ const coast = map.land.coast ?? map.land.d;
       arrowsGroup.replaceChildren();
       for (const arrow of phase.arrows) {
         const group = svgEl('g');
-        group.setAttribute('class', 'campaign-arrow');
+        group.setAttribute('class', arrow.kind === 'canal' ? 'campaign-arrow is-canal' : 'campaign-arrow');
         group.setAttribute('data-arrow', arrow.id);
+        group.setAttribute('data-kind', arrow.kind ?? 'campaign');
         const halo = svgEl('path');
         halo.setAttribute('class', 'arrow-halo');
         halo.setAttribute('d', stemCurve(arrow.from, arrow.controlPoint, arrow.to));
@@ -862,6 +863,15 @@ const coast = map.land.coast ?? map.land.d;
   }
   .campaign-arrow text,
   :global(.campaign-arrow text) { fill: #6d1c16; }
+  .campaign-arrow.is-canal .arrow-stem,
+  .campaign-arrow.is-canal .arrow-head,
+  :global(.campaign-arrow.is-canal .arrow-stem),
+  :global(.campaign-arrow.is-canal .arrow-head) {
+    fill: #1f6f86;
+    stroke: #e7f3f6;
+  }
+  .campaign-arrow.is-canal text,
+  :global(.campaign-arrow.is-canal text) { fill: #1a4d5c; }
   .north path { fill: #0a303b; }
   .badge-mark rect { fill: #f3e2b8; stroke: #7a2e24; stroke-width: 1.1; }
   .badge-mark text { fill: #1a1814; stroke: none; }

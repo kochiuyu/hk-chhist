@@ -398,6 +398,7 @@ export interface SimulationArrow {
   label: Localized;
   labelOffset?: SimulationPoint;
   labelOffsetEn?: SimulationPoint;
+  kind?: 'campaign' | 'canal';
 }
 
 export interface SimulationPhase {

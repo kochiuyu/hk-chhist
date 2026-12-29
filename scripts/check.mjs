@@ -88,6 +88,26 @@ walkLocalized(chinaBaseMap, 'simulations.baseMap');
   const topicIds = new Set(grades.s1.topics.map((topic) => topic.id));
   const expected = [
     {
+      file: 'western-zhou-spring-autumn.json',
+      id: 'western-zhou-spring-autumn',
+      topicId: 'western-zhou-feudal',
+      periodId: 'prehistoric-xia-shang-zhou',
+      phases: 5,
+      factions: 'zhou,shang,lords,wu,yue',
+      places: {
+        haojing: [108.94, 34.26],
+        muye: [113.90, 35.30],
+        zhaoge: [114.20, 35.61],
+        luoyi: [112.45, 34.62],
+        qufu: [116.99, 35.60],
+        linzi: [118.31, 36.82],
+        ji: [116.40, 39.90],
+        ying: [112.19, 30.35],
+        gusu: [120.62, 31.30],
+        kuaiji: [120.58, 30.00],
+      },
+    },
+    {
       file: 'qin-unification-war.json',
       id: 'qin-unification-war',
       topicId: 'qin-unification',
@@ -95,6 +115,22 @@ walkLocalized(chinaBaseMap, 'simulations.baseMap');
       phases: 7,
       factions: 'qin,han,zhao,wei,chu,yan,qi',
       territoriesMatchFactions: true,
+    },
+    {
+      file: 'qin-expansion-collapse.json',
+      id: 'qin-expansion-collapse',
+      topicId: 'qin-unification',
+      periodId: 'qin-han',
+      phases: 5,
+      factions: 'qin,xiongnu,rebels,chu,han',
+      places: {
+        xianyang: [108.71, 34.34],
+        jiuyuan: [109.84, 40.66],
+        yueyang: [113.13, 29.37],
+        daze: [117.07, 33.54],
+        julu: [115.03, 37.22],
+        wuguan: [110.62, 33.28],
+      },
     },
     {
       file: 'chu-han-contention.json',
@@ -127,6 +163,40 @@ walkLocalized(chinaBaseMap, 'simulations.baseMap');
         chibi: [113.62, 29.87],
         chengdu: [104.07, 30.67],
         jianye: [118.79, 32.06],
+      },
+    },
+    {
+      file: 'yongjia-feishui-southern-northern.json',
+      id: 'yongjia-feishui-southern-northern',
+      topicId: 'north-politics-jiangnan',
+      periodId: 'three-kingdoms-jin-nb',
+      phases: 5,
+      factions: 'jin,north,south,sui',
+      places: {
+        luoyang: [112.45, 34.62],
+        changan: [108.94, 34.26],
+        jiankang: [118.79, 32.06],
+        shouyang: [116.79, 32.57],
+        pingcheng: [113.30, 40.08],
+        yecheng: [114.51, 36.26],
+      },
+    },
+    {
+      file: 'sui-grand-canal.json',
+      id: 'sui-grand-canal',
+      topicId: 'sui-grand-canal',
+      periodId: 'sui-tang',
+      phases: 5,
+      factions: 'sui,unlinked',
+      places: {
+        luoyang: [112.45, 34.62],
+        changan: [108.94, 34.26],
+        banzhu: [113.38, 34.86],
+        chuzhou: [119.14, 33.50],
+        jiangdu: [119.41, 32.39],
+        jingkou: [119.45, 32.20],
+        yuhang: [120.15, 30.27],
+        zhuojun: [116.40, 39.90],
       },
     },
     {
@@ -189,6 +259,9 @@ walkLocalized(chinaBaseMap, 'simulations.baseMap');
     }
     for (const capital of sim.capitals) {
       if (!factionIds.includes(capital.faction)) fail(`${spec.id} capital ${capital.id} has unknown faction`);
+      if (capital.x < 16 || capital.x > 944 || capital.y < 16 || capital.y > 624) {
+        fail(`${spec.id} ${capital.id} projects outside the atlas crop`);
+      }
       if (spec.places?.[capital.id]) {
         const [lon, lat] = spec.places[capital.id];
         if (capital.lon !== lon || capital.lat !== lat) fail(`${spec.id} ${capital.id} lat/lon mismatch`);

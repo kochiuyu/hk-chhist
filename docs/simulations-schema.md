@@ -7,13 +7,18 @@ The interactive maps on this site and the later `video-factory` SVG/Manim render
 | File | Role |
 | --- | --- |
 | `src/data/simulations/china-base-map.json` | Reusable projected base map: land fill, coastline, lakes, rivers, terrain, passes, sea labels, north mark, disclaimer. |
+| `src/data/s1/simulations/western-zhou-spring-autumn.json` | Western Zhou enfeoffment and Spring and Autumn hegemons, 1046–476 BCE. |
 | `src/data/s1/simulations/qin-unification-war.json` | First prototype: Qin’s conquest of the six states, 230–221 BCE. |
+| `src/data/s1/simulations/qin-expansion-collapse.json` | Qin expansion, Lingnan and the late-Qin uprisings, 221–206 BCE. |
 | `src/data/s1/simulations/chu-han-contention.json` | Chu–Han contention, 206–202 BCE. |
 | `src/data/s1/simulations/three-kingdoms-jin.json` | Warlords, Three Kingdoms and Western Jin, 190–280. |
+| `src/data/s1/simulations/yongjia-feishui-southern-northern.json` | Yongjia crossing, Feishui and the Northern and Southern Dynasties, 311–589. |
+| `src/data/s1/simulations/sui-grand-canal.json` | Sui Grand Canal network, 605–611. |
 | `src/data/s1/simulations/an-lushan-rebellion.json` | An Lushan Rebellion and late-Tang fanzhen, 755–907. |
 | `scripts/build-china-base-map.mjs` | Deterministic generator. Downloads Natural Earth 1:10m land, coastline, rivers and lakes into `scripts/.cache/natural-earth/` and writes the base map. |
 | `scripts/project-qin-territories.mjs` | Projects the seven Warring States polygons, capitals and campaign arrows into the same coordinate space. |
 | `scripts/project-s1-batch1-simulations.mjs` | Projects the Batch 1 S1 simulations, including verified city and battlefield lat/lon. |
+| `scripts/project-s1-batch2-simulations.mjs` | Projects the Batch 2 S1 simulations, including verified city and canal-node lat/lon. |
 
 Later S1/S2/S3 simulations should add another file under `src/data/s1/simulations/` (or the matching grade folder) and register it in `src/lib/simulations.ts`.
 
@@ -42,6 +47,7 @@ Rebuild with:
 node scripts/build-china-base-map.mjs
 node scripts/project-qin-territories.mjs
 node scripts/project-s1-batch1-simulations.mjs
+node scripts/project-s1-batch2-simulations.mjs
 ```
 
 ## War simulation
@@ -91,6 +97,16 @@ Chu–Han contention (`han-politics-exchange`): 咸陽／長安 34.34°N, 108.71
 Three Kingdoms to Western Jin (`wei-jin-division`): 洛陽 34.62°N, 112.45°E; 許昌 34.04°N, 113.85°E; 官渡 34.72°N, 114.01°E; 鄴城 36.26°N, 114.51°E; 赤壁 29.87°N, 113.62°E; 成都 30.67°N, 104.07°E; 建業 32.06°N, 118.79°E.
 
 An Lushan Rebellion (`an-lushan-tang-decline`): 范陽 39.90°N, 116.40°E; 洛陽 34.62°N, 112.45°E; 潼關 34.55°N, 110.24°E; 長安 34.26°N, 108.94°E; 成都 30.67°N, 104.07°E; 睢陽 34.39°N, 115.65°E; 靈武 38.10°N, 106.33°E; 蔡州 33.00°N, 114.36°E.
+
+## Batch 2 S1 simulations
+
+Western Zhou and Spring and Autumn (`western-zhou-feudal`): 鎬京 34.26°N, 108.94°E; 牧野 35.30°N, 113.90°E; 朝歌 35.61°N, 114.20°E; 洛邑 34.62°N, 112.45°E; 曲阜 35.60°N, 116.99°E; 臨淄 36.82°N, 118.31°E; 薊 39.90°N, 116.40°E; 郢 30.35°N, 112.19°E; 姑蘇 31.30°N, 120.62°E; 會稽 30.00°N, 120.58°E.
+
+Qin expansion and collapse (`qin-unification`): 咸陽 34.34°N, 108.71°E; 九原 40.66°N, 109.84°E; 大澤鄉 33.54°N, 117.07°E; 鉅鹿 37.22°N, 115.03°E; 武關 33.28°N, 110.62°E. 靈渠 25.61°N, 110.67°E and 番禺 23.13°N, 113.26°E fall south of the 960×640 crop, so the map marks the in-frame Xiang / Dongting corridor at 岳陽 29.37°N, 113.13°E.
+
+Yongjia, Feishui and the Northern and Southern Dynasties (`north-politics-jiangnan`): 洛陽 34.62°N, 112.45°E; 長安 34.26°N, 108.94°E; 建康 32.06°N, 118.79°E; 壽陽 32.57°N, 116.79°E; 平城 40.08°N, 113.30°E; 鄴城 36.26°N, 114.51°E.
+
+Sui Grand Canal (`sui-grand-canal`): 洛陽 34.62°N, 112.45°E; 長安 34.26°N, 108.94°E; 板渚 34.86°N, 113.38°E; 楚州 33.50°N, 119.14°E; 江都 32.39°N, 119.41°E; 京口 32.20°N, 119.45°E; 餘杭 30.27°N, 120.15°E; 涿郡 39.90°N, 116.40°E. Canal phases use `kind: "canal"` arrows.
 
 Verified projected places:
 

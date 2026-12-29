@@ -64,9 +64,13 @@ for (const prefix of localePrefixes) {
 }
 
 const simulations = [
+  JSON.parse(readFileSync('src/data/s1/simulations/western-zhou-spring-autumn.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s1/simulations/qin-unification-war.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s1/simulations/qin-expansion-collapse.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s1/simulations/chu-han-contention.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s1/simulations/three-kingdoms-jin.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s1/simulations/yongjia-feishui-southern-northern.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s1/simulations/sui-grand-canal.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s1/simulations/an-lushan-rebellion.json', 'utf8')),
 ];
 for (const prefix of localePrefixes) {
@@ -78,6 +82,10 @@ for (const prefix of localePrefixes) {
       if (!html.includes(`data-war-sim="${simulation.id}"`)) fail(`${hub} missing simulation ${simulation.id}`);
       if (!html.includes(simulation.title[locale])) fail(`${hub} missing ${locale} title for ${simulation.id}`);
     }
+    const hubOrder = simulations.map((simulation) => html.indexOf(`data-war-sim="${simulation.id}"`));
+    if (hubOrder.some((index, i) => index < 0 || (i > 0 && index < hubOrder[i - 1]))) {
+      fail(`${hub} simulations are not listed in chronological order`);
+    }
   }
   for (const simulation of simulations) {
     const route = `${prefix}${simulation.grade}/${simulation.periodId}/${simulation.topicId}/`;
@@ -88,6 +96,7 @@ for (const prefix of localePrefixes) {
     }
     const html = readFileSync(file, 'utf8');
     if (!html.includes(`data-war-sim="${simulation.id}"`)) fail(`${file} does not embed simulation ${simulation.id}`);
+    if (!html.includes(`id="sim-${simulation.id}"`)) fail(`${file} missing simulation anchor sim-${simulation.id}`);
     if (!html.includes('id="war-simulation"')) fail(`${file} missing war-simulation anchor`);
   }
   for (const path of ['', 'paper/', 'exams/', 's4/', 's5/', 's6/']) expected.push(prefix + 'studies/' + path);

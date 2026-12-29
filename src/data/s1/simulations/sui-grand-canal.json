@@ -1,0 +1,858 @@
+{
+  "id": "sui-grand-canal",
+  "grade": "s1",
+  "topicId": "sui-grand-canal",
+  "periodId": "sui-tang",
+  "baseMapId": "china-warring-states",
+  "homeFactionId": "sui",
+  "title": {
+    "zh-HK": "隋朝大運河水運網絡",
+    "zh-CN": "隋朝大运河水运网络",
+    "en": "The Sui Grand Canal network"
+  },
+  "subtitle": {
+    "zh-HK": "605–611 年｜以洛陽為中心貫通五大水系",
+    "zh-CN": "605–611 年｜以洛阳为中心贯通五大水系",
+    "en": "605–611 · Five river systems linked through Luoyang"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製。藍色水道箭頭標示通濟渠、邗溝、永濟渠與江南河的相對走向，並非精確古河道。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制。蓝色水道箭头标示通济渠、邗沟、永济渠与江南河的相对走向，并非精确古河道。",
+    "en": "This schematic map uses a real geographic projection. Blue waterway arrows show the relative courses of the Tongji, Hangou, Yongji and Jiangnan canals, not precise ancient channels."
+  },
+  "openingLabel": {
+    "zh-HK": "隋",
+    "zh-CN": "隋",
+    "en": "Sui"
+  },
+  "unifiedNote": {
+    "zh-HK": "運河貫通：海河、黃河、淮河、長江、錢塘江五大水系相連。",
+    "zh-CN": "运河贯通：海河、黄河、淮河、长江、钱塘江五大水系相连。",
+    "en": "The canal is complete: the Hai, Yellow, Huai, Yangzi and Qiantang systems are linked."
+  },
+  "factions": [
+    {
+      "id": "sui",
+      "name": {
+        "zh-HK": "隋",
+        "zh-CN": "隋",
+        "en": "Sui"
+      },
+      "color": "#8c2f2a",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "unlinked",
+      "name": {
+        "zh-HK": "未通",
+        "zh-CN": "未通",
+        "en": "Unlinked"
+      },
+      "color": "#8a8478",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "heluo",
+      "faction": "sui",
+      "annexedYear": null,
+      "d": "M341.3 307.8L345.3 301.5L349.4 295.1L353.4 288.8L357.5 282.4L361.5 276.1L365.5 269.8L369.6 263.4L373.6 257.1L377.7 250.7L381.7 244.4L388.8 243.5L395.9 242.6L403.1 241.7L410.2 240.8L417.3 239.9L424.4 239.1L431.5 238.2L438.6 237.3L445.8 236.4L452.9 235.5L460 234.6L466.4 238.4L472.7 242.3L479.1 246.1L485.4 249.9L491.8 253.8L498.1 257.6L504.5 261.4L510.8 265.2L517.2 269.1L523.5 272.9L525.5 280.5L527.5 288.1L529.4 295.7L531.4 303.3L533.4 310.9L535.4 318.5L537.3 326.1L539.3 333.7L541.3 341.3L536.4 346.4L531.4 351.4L526.5 356.5L521.6 361.5L516.7 366.6L511.8 371.6L506.8 376.7L501.9 381.7L494.5 382.2L487.2 382.7L479.8 383.2L472.4 383.7L465 384.2L457.7 384.8L450.3 385.3L442.9 385.8L435.5 386.3L428.2 386.8L420.8 387.3L414 384.8L407.1 382.3L400.3 379.7L393.4 377.2L386.6 374.7L379.7 372.2L372.9 369.7L366 367.1L359.2 364.6L352.3 362.1L350.7 354.3L349.2 346.6L347.6 338.8L346 331.1L344.4 323.3L342.9 315.6L341.3 307.8Z",
+      "label": {
+        "x": 405.2,
+        "y": 264.2
+      },
+      "note": {
+        "zh-HK": "洛陽是東都，也是大運河網絡的樞紐。板渚在滎陽一帶，是通濟渠接入黃河的節點。",
+        "zh-CN": "洛阳是东都，也是大运河网络的枢纽。板渚在荥阳一带，是通济渠接入黄河的节点。",
+        "en": "Luoyang was the eastern capital and the hub of the canal. Banzhu near Xingyang was where the Tongji met the Yellow River."
+      }
+    },
+    {
+      "id": "guanzhong",
+      "faction": "sui",
+      "annexedYear": null,
+      "d": "M184.2 267.1L191.6 265.4L199.1 263.7L206.5 262L213.9 260.2L221.3 258.5L228.8 256.8L236.2 255.1L243.4 257.5L250.6 259.9L257.8 262.3L265.1 264.6L272.3 267L279.5 269.4L286.7 271.8L292.8 275.8L298.8 279.8L304.9 283.8L311 287.8L317 291.8L323.1 295.8L329.2 299.8L335.2 303.8L341.3 307.8L342.9 315.6L344.4 323.3L346 331.1L347.6 338.8L349.2 346.6L350.7 354.3L352.3 362.1L345.6 365.6L339 369.2L332.3 372.7L325.7 376.3L319 379.8L312.3 383.3L305.7 386.9L299 390.4L292 388.9L284.9 387.4L277.9 385.9L270.8 384.5L263.8 383L256.7 381.5L249.7 380L242.6 378.5L237 373.8L231.4 369.2L225.8 364.5L220.2 359.9L214.6 355.2L209 350.6L203.4 345.9L197.8 341.3L192.2 336.6L191.3 328.9L190.4 321.2L189.5 313.4L188.6 305.7L187.8 298L186.9 290.3L186 282.5L185.1 274.8L184.2 267.1Z",
+      "label": {
+        "x": 210.8,
+        "y": 288.3
+      },
+      "note": {
+        "zh-HK": "長安是西京。江南漕糧到洛陽後，仍可西運關中。",
+        "zh-CN": "长安是西京。江南漕粮到洛阳后，仍可西运关中。",
+        "en": "Chang’an was the western capital. Grain that reached Luoyang could still be forwarded west to Guanzhong."
+      }
+    },
+    {
+      "id": "huai",
+      "faction": "unlinked",
+      "annexedYear": 605,
+      "d": "M541.3 341.3L546.8 336.2L552.4 331.1L557.9 326L563.5 320.9L569 315.8L574.6 310.7L580.1 305.6L587.3 306.9L594.4 308.2L601.6 309.5L608.7 310.8L615.9 312.2L623 313.5L630.2 314.8L637.3 316.1L644.5 317.4L651.4 319.8L658.2 322.3L665.1 324.7L671.9 327.2L678.8 329.6L685.6 332L692.5 334.5L699.3 336.9L706.2 339.4L713 341.8L719.9 344.3L726.7 346.7L729.5 353.5L732.4 360.4L735.2 367.2L738.1 374L740.9 380.8L743.8 387.7L746.6 394.5L739.3 396.3L732 398.2L724.6 400L717.3 401.9L710 403.7L702.7 405.6L695.4 407.4L688.1 409.3L680.7 411.1L673.4 413L666.1 414.8L659.2 417.1L652.4 419.4L645.5 421.7L638.7 424L631.8 426.4L624.9 428.7L618.1 431L611.2 433.3L604.4 435.6L597.5 437.9L592 433.2L586.5 428.4L581.1 423.7L575.6 418.9L570.1 414.2L564.6 409.5L559.1 404.7L553.7 400L548.2 395.2L542.7 390.5L542.5 383.5L542.3 376.4L542.1 369.4L541.9 362.4L541.7 355.4L541.5 348.3L541.3 341.3Z",
+      "label": {
+        "x": 635,
+        "y": 367.2
+      },
+      "note": {
+        "zh-HK": "楚州在今天淮安一帶。通濟渠把黃河與淮河接通後，江淮糧食可以北運。",
+        "zh-CN": "楚州在今天淮安一带。通济渠把黄河与淮河接通后，江淮粮食可以北运。",
+        "en": "Chuzhou lay near modern Huai’an. Once the Tongji joined the Yellow River to the Huai, Jiang-Huai grain could move north."
+      }
+    },
+    {
+      "id": "jiangnan",
+      "faction": "unlinked",
+      "annexedYear": 610,
+      "d": "M666.1 414.8L673.7 416.1L681.2 417.4L688.8 418.6L696.3 419.9L703.9 421.2L711.4 422.5L719 423.8L726.5 425.1L734.1 426.3L741.6 427.6L749.2 428.9L754.2 434L759.2 439L764.3 444.1L769.3 449.2L774.3 454.2L779.3 459.3L784.4 464.4L789.4 469.4L794.4 474.5L798.6 480.3L802.8 486.1L807 491.9L811.2 497.7L815.4 503.4L819.6 509.2L823.8 515L828 520.8L824.3 526.8L820.6 532.7L816.9 538.7L813.2 544.7L809.5 550.7L805.8 556.6L802.1 562.6L794.6 562L787.1 561.3L779.6 560.7L772.1 560.1L764.6 559.4L757.1 558.8L749.6 558.1L742.1 557.5L735 554.3L728 551.1L720.9 547.9L713.8 544.7L706.7 541.4L699.7 538.2L692.6 535L685.5 531.8L683.3 524.9L681.1 518L678.9 511.1L676.6 504.2L674.4 497.3L672.2 490.4L670 483.5L669.6 475.9L669.1 468.2L668.7 460.6L668.3 453L667.8 445.3L667.4 437.7L667 430.1L666.5 422.4L666.1 414.8Z",
+      "label": {
+        "x": 754.1,
+        "y": 492.6
+      },
+      "note": {
+        "zh-HK": "江都在長江北岸，京口在南岸。江南河由京口南抵餘杭。",
+        "zh-CN": "江都在长江北岸，京口在南岸。江南河由京口南抵余杭。",
+        "en": "Jiangdu stood on the north bank of the Yangzi and Jingkou on the south. The Jiangnan Canal ran from Jingkou to Yuhang."
+      }
+    },
+    {
+      "id": "north",
+      "faction": "unlinked",
+      "annexedYear": 608,
+      "d": "M421 126.6L425.6 120.4L430.3 114.3L434.9 108.1L439.6 101.9L444.2 95.8L448.8 89.6L453.5 83.4L458.1 77.3L462.7 71.1L467.4 64.9L472 58.7L476.7 52.6L481.3 46.4L485.9 40.2L490.6 34.1L495.2 27.9L502.7 29.7L510.2 31.4L517.7 33.2L525.2 34.9L532.7 36.7L540.1 38.4L547.6 40.2L555.1 41.9L562.6 43.7L570.1 45.4L577.4 42.6L584.7 39.8L592 37L599.4 34.3L606.7 31.5L614 28.7L621.3 25.9L628.6 23.1L630.2 30.6L631.8 38L633.3 45.5L634.9 52.9L636.5 60.4L638.1 67.9L639.6 75.3L641.2 82.8L642.8 90.3L644.4 97.7L645.9 105.2L647.5 112.6L649.1 120.1L642.7 123.9L636.3 127.7L629.9 131.5L623.5 135.3L617.1 139.1L610.7 142.9L604.4 146.8L598 150.6L591.6 154.4L585.2 158.2L578.8 162L572.4 165.8L566 169.6L559.6 173.4L552.6 175.4L545.7 177.3L538.7 179.3L531.7 181.3L524.7 183.2L517.8 185.2L510.8 187.1L503.8 189.1L496.8 191.1L489.9 193L482.9 195L477.7 189.3L472.6 183.6L467.4 177.9L462.3 172.2L457.1 166.5L452 160.8L446.8 155.1L441.6 149.4L436.5 143.7L431.3 138L426.2 132.3L421 126.6Z",
+      "label": {
+        "x": 534.2,
+        "y": 95.6
+      },
+      "note": {
+        "zh-HK": "涿郡在今天北京一帶。永濟渠北達涿郡，方便北運軍糧。",
+        "zh-CN": "涿郡在今天北京一带。永济渠北达涿郡，方便北运军粮。",
+        "en": "Zhuojun lay near modern Beijing. The Yongji Canal reached Zhuojun and carried army grain north."
+      }
+    }
+  ],
+  "capitals": [
+    {
+      "id": "luoyang",
+      "faction": "sui",
+      "name": {
+        "zh-HK": "洛陽",
+        "zh-CN": "洛阳",
+        "en": "Luoyang"
+      },
+      "lon": 112.45,
+      "lat": 34.62,
+      "x": 416.9,
+      "y": 319.9,
+      "label": {
+        "dx": -16,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "605 年宇文愷營建東都洛陽。大運河以洛陽為中心。",
+        "zh-CN": "605 年宇文恺营建东都洛阳。大运河以洛阳为中心。",
+        "en": "In 605 Yuwen Kai directed the building of the eastern capital Luoyang. The Grand Canal centred on Luoyang."
+      }
+    },
+    {
+      "id": "changan",
+      "faction": "sui",
+      "name": {
+        "zh-HK": "長安",
+        "zh-CN": "长安",
+        "en": "Chang’an"
+      },
+      "lon": 108.94,
+      "lat": 34.26,
+      "x": 276.2,
+      "y": 335,
+      "label": {
+        "dx": -16,
+        "dy": -20
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": -22
+      },
+      "note": {
+        "zh-HK": "長安是隋的西京。漕糧可經洛陽轉運至此。",
+        "zh-CN": "长安是隋的西京。漕粮可经洛阳转运至此。",
+        "en": "Chang’an was Sui’s western capital. Canal grain could be forwarded here through Luoyang."
+      }
+    },
+    {
+      "id": "banzhu",
+      "faction": "sui",
+      "name": {
+        "zh-HK": "板渚",
+        "zh-CN": "板渚",
+        "en": "Banzhu"
+      },
+      "lon": 113.38,
+      "lat": 34.86,
+      "x": 453.9,
+      "y": 308,
+      "label": {
+        "dx": 16,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "板渚在今天滎陽一帶，通濟渠由此溝通黃河。",
+        "zh-CN": "板渚在今天荥阳一带，通济渠由此沟通黄河。",
+        "en": "Banzhu lay near modern Xingyang, where the Tongji Canal met the Yellow River."
+      }
+    },
+    {
+      "id": "chuzhou",
+      "faction": "sui",
+      "name": {
+        "zh-HK": "楚州",
+        "zh-CN": "楚州",
+        "en": "Chuzhou"
+      },
+      "lon": 119.14,
+      "lat": 33.5,
+      "x": 687.2,
+      "y": 366.7,
+      "label": {
+        "dx": 16,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "楚州在今天淮安一帶，是邗溝北口與淮河的交會處。",
+        "zh-CN": "楚州在今天淮安一带，是邗沟北口与淮河的交会处。",
+        "en": "Chuzhou, near modern Huai’an, stood where the Hangou met the Huai."
+      }
+    },
+    {
+      "id": "jiangdu",
+      "faction": "sui",
+      "name": {
+        "zh-HK": "江都",
+        "zh-CN": "江都",
+        "en": "Jiangdu"
+      },
+      "lon": 119.41,
+      "lat": 32.39,
+      "x": 701.7,
+      "y": 420.5,
+      "label": {
+        "dx": -18,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": -22,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "江都在今天揚州一帶。邗溝南通江都入長江。",
+        "zh-CN": "江都在今天扬州一带。邗沟南通江都入长江。",
+        "en": "Jiangdu lay near modern Yangzhou. The Hangou ran south to Jiangdu and the Yangzi."
+      }
+    },
+    {
+      "id": "jingkou",
+      "faction": "sui",
+      "name": {
+        "zh-HK": "京口",
+        "zh-CN": "京口",
+        "en": "Jingkou"
+      },
+      "lon": 119.45,
+      "lat": 32.2,
+      "x": 704,
+      "y": 429.7,
+      "label": {
+        "dx": 16,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 20
+      },
+      "note": {
+        "zh-HK": "京口在今天鎮江一帶。江南河由此南抵餘杭。",
+        "zh-CN": "京口在今天镇江一带。江南河由此南抵余杭。",
+        "en": "Jingkou lay near modern Zhenjiang. The Jiangnan Canal ran south from here to Yuhang."
+      }
+    },
+    {
+      "id": "yuhang",
+      "faction": "sui",
+      "name": {
+        "zh-HK": "餘杭",
+        "zh-CN": "余杭",
+        "en": "Yuhang"
+      },
+      "lon": 120.15,
+      "lat": 30.27,
+      "x": 739.6,
+      "y": 522.3,
+      "label": {
+        "dx": 16,
+        "dy": 20
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 22
+      },
+      "note": {
+        "zh-HK": "餘杭在今天杭州一帶，是江南河的南端。",
+        "zh-CN": "余杭在今天杭州一带，是江南河的南端。",
+        "en": "Yuhang, near modern Hangzhou, was the southern end of the Jiangnan Canal."
+      }
+    },
+    {
+      "id": "zhuojun",
+      "faction": "sui",
+      "name": {
+        "zh-HK": "涿郡",
+        "zh-CN": "涿郡",
+        "en": "Zhuojun"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 565,
+      "y": 57.8,
+      "label": {
+        "dx": -16,
+        "dy": 20
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 22
+      },
+      "note": {
+        "zh-HK": "涿郡在今天北京一帶。永濟渠北達此地，以備北運軍糧。",
+        "zh-CN": "涿郡在今天北京一带。永济渠北达此地，以备北运军粮。",
+        "en": "Zhuojun lay near modern Beijing. The Yongji Canal reached here so army grain could move north."
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "tongji",
+      "year": 605,
+      "yearLabel": {
+        "zh-HK": "605 年",
+        "zh-CN": "605 年",
+        "en": "605"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "營建東都洛陽與開通濟渠",
+        "zh-CN": "营建东都洛阳与开通济渠",
+        "en": "Luoyang rebuilt and the Tongji Canal opened"
+      },
+      "summary": {
+        "zh-HK": "隋煬帝命宇文愷營建東都洛陽，並徵發民夫開鑿通濟渠，自洛陽引穀水、洛水入黃河，再引黃河通淮河。",
+        "zh-CN": "隋炀帝命宇文恺营建东都洛阳，并征发民夫开凿通济渠，自洛阳引谷水、洛水入黄河，再引黄河通淮河。",
+        "en": "Emperor Yang ordered Yuwen Kai to build the eastern capital Luoyang and levied workers to cut the Tongji Canal, drawing the Gu and Luo into the Yellow River and then linking the Yellow River to the Huai."
+      },
+      "keyTakeaway": {
+        "zh-HK": "通濟渠先把洛陽與淮河接通，江淮方向的運道才有中段。",
+        "zh-CN": "通济渠先把洛阳与淮河接通，江淮方向的运道才有中段。",
+        "en": "The Tongji first joined Luoyang to the Huai, giving the Jiang-Huai route a middle section."
+      },
+      "ownership": {
+        "heluo": "sui",
+        "guanzhong": "sui",
+        "huai": "sui",
+        "jiangnan": "unlinked",
+        "north": "unlinked"
+      },
+      "arrows": [
+        {
+          "id": "tongji-luoyang-banzhu",
+          "from": [
+            416.9,
+            319.9
+          ],
+          "to": [
+            453.9,
+            308
+          ],
+          "controlPoint": [
+            440.3,
+            329.2
+          ],
+          "label": {
+            "zh-HK": "通濟渠",
+            "zh-CN": "通济渠",
+            "en": "Tongji Canal"
+          },
+          "labelOffset": {
+            "x": 6,
+            "y": -54
+          },
+          "labelOffsetEn": {
+            "x": 46,
+            "y": -66
+          },
+          "kind": "canal"
+        },
+        {
+          "id": "tongji-banzhu-chuzhou",
+          "from": [
+            453.9,
+            308
+          ],
+          "to": [
+            687.2,
+            366.7
+          ],
+          "controlPoint": [
+            565.2,
+            358.7
+          ],
+          "label": {
+            "zh-HK": "通淮",
+            "zh-CN": "通淮",
+            "en": "To the Huai"
+          },
+          "labelOffset": {
+            "x": 8,
+            "y": 28
+          },
+          "labelOffsetEn": {
+            "x": 48,
+            "y": -28
+          },
+          "kind": "canal"
+        }
+      ],
+      "highlightCapitals": [
+        "luoyang",
+        "banzhu",
+        "chuzhou"
+      ],
+      "relatedFigures": [
+        "emperor-yang-sui",
+        "yuwen-kai"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "hangou",
+      "year": 605,
+      "yearLabel": {
+        "zh-HK": "605 年",
+        "zh-CN": "605 年",
+        "en": "605"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "疏通邗溝、貫通淮水與長江",
+        "zh-CN": "疏通邗沟、贯通淮水与长江",
+        "en": "Hangou reopened; Huai joined to the Yangzi"
+      },
+      "summary": {
+        "zh-HK": "同年開鑿邗溝，自淮水南通江都入長江。江南糧食可直運中原與洛陽。",
+        "zh-CN": "同年开凿邗沟，自淮水南通江都入长江。江南粮食可直运中原与洛阳。",
+        "en": "In the same year the Hangou was cut from the Huai south through Jiangdu to the Yangzi. Jiangnan grain could then move toward the Central Plains and Luoyang."
+      },
+      "keyTakeaway": {
+        "zh-HK": "邗溝接通後，淮河與長江之間不再只靠陸路轉運。",
+        "zh-CN": "邗沟接通后，淮河与长江之间不再只靠陆路转运。",
+        "en": "Once the Hangou was open, cargo between the Huai and the Yangzi no longer depended on overland transfer alone."
+      },
+      "ownership": {
+        "heluo": "sui",
+        "guanzhong": "sui",
+        "huai": "sui",
+        "jiangnan": "unlinked",
+        "north": "unlinked"
+      },
+      "arrows": [
+        {
+          "id": "tongji-keep",
+          "from": [
+            416.9,
+            319.9
+          ],
+          "to": [
+            687.2,
+            366.7
+          ],
+          "controlPoint": [
+            548.6,
+            363
+          ],
+          "label": {
+            "zh-HK": "通濟渠",
+            "zh-CN": "通济渠",
+            "en": "Tongji Canal"
+          },
+          "labelOffset": {
+            "x": -8,
+            "y": -26
+          },
+          "labelOffsetEn": {
+            "x": -12,
+            "y": -30
+          },
+          "kind": "canal"
+        },
+        {
+          "id": "hangou-jiangdu",
+          "from": [
+            687.2,
+            366.7
+          ],
+          "to": [
+            701.7,
+            420.5
+          ],
+          "controlPoint": [
+            680.9,
+            397.2
+          ],
+          "label": {
+            "zh-HK": "邗溝",
+            "zh-CN": "邗沟",
+            "en": "Hangou Canal"
+          },
+          "labelOffset": {
+            "x": 36,
+            "y": 4
+          },
+          "labelOffsetEn": {
+            "x": 52,
+            "y": 6
+          },
+          "kind": "canal"
+        }
+      ],
+      "highlightCapitals": [
+        "chuzhou",
+        "jiangdu",
+        "luoyang"
+      ],
+      "relatedFigures": [
+        "emperor-yang-sui"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "yongji",
+      "year": 608,
+      "yearLabel": {
+        "zh-HK": "608 年",
+        "zh-CN": "608 年",
+        "en": "608"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "開鑿永濟渠、北達涿郡",
+        "zh-CN": "开凿永济渠、北达涿郡",
+        "en": "Yongji Canal opened north to Zhuojun"
+      },
+      "summary": {
+        "zh-HK": "自洛口北引沁水，向東北貫通至涿郡，方便北運軍糧以備征討高句麗。",
+        "zh-CN": "自洛口北引沁水，向东北贯通至涿郡，方便北运军粮以备征讨高句丽。",
+        "en": "From Luokou the canal drew the Qin River north-east to Zhuojun, so army grain could move north for campaigns against Goguryeo."
+      },
+      "keyTakeaway": {
+        "zh-HK": "永濟渠把運河網伸向東北邊地，軍事運輸成為開河的直接目的之一。",
+        "zh-CN": "永济渠把运河网伸向东北边地，军事运输成为开河的直接目的之一。",
+        "en": "The Yongji extended the network toward the north-east frontier. Military supply was one direct purpose of the works."
+      },
+      "ownership": {
+        "heluo": "sui",
+        "guanzhong": "sui",
+        "huai": "sui",
+        "jiangnan": "unlinked",
+        "north": "sui"
+      },
+      "arrows": [
+        {
+          "id": "yongji-zhuojun",
+          "from": [
+            416.9,
+            319.9
+          ],
+          "to": [
+            565,
+            57.8
+          ],
+          "controlPoint": [
+            513.6,
+            201.6
+          ],
+          "label": {
+            "zh-HK": "永濟渠",
+            "zh-CN": "永济渠",
+            "en": "Yongji Canal"
+          },
+          "labelOffset": {
+            "x": 48,
+            "y": 8
+          },
+          "labelOffsetEn": {
+            "x": 78,
+            "y": 10
+          },
+          "kind": "canal"
+        },
+        {
+          "id": "south-keep",
+          "from": [
+            687.2,
+            366.7
+          ],
+          "to": [
+            701.7,
+            420.5
+          ],
+          "controlPoint": [
+            682.9,
+            396.7
+          ],
+          "label": {
+            "zh-HK": "邗溝",
+            "zh-CN": "邗沟",
+            "en": "Hangou Canal"
+          },
+          "labelOffset": {
+            "x": 34,
+            "y": 4
+          },
+          "labelOffsetEn": {
+            "x": 50,
+            "y": 6
+          },
+          "kind": "canal"
+        }
+      ],
+      "highlightCapitals": [
+        "luoyang",
+        "zhuojun"
+      ],
+      "relatedFigures": [
+        "emperor-yang-sui"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "jiangnan-canal",
+      "year": 610,
+      "yearLabel": {
+        "zh-HK": "610 年",
+        "zh-CN": "610 年",
+        "en": "610"
+      },
+      "fallen": "unlinked",
+      "label": {
+        "zh-HK": "疏通江南河、南抵餘杭",
+        "zh-CN": "疏通江南河、南抵余杭",
+        "en": "Jiangnan Canal opened south to Yuhang"
+      },
+      "summary": {
+        "zh-HK": "自京口南修江南河直達餘杭。大運河全線貫通海河、黃河、淮河、長江、錢塘江五大水系。",
+        "zh-CN": "自京口南修江南河直达余杭。大运河全线贯通海河、黄河、淮河、长江、钱塘江五大水系。",
+        "en": "The Jiangnan Canal was repaired south from Jingkou to Yuhang. The Grand Canal then linked the Hai, Yellow, Huai, Yangzi and Qiantang river systems."
+      },
+      "keyTakeaway": {
+        "zh-HK": "江南河最後接通，餘杭的糧船才可以全程北上洛陽與涿郡。",
+        "zh-CN": "江南河最后接通，余杭的粮船才可以全程北上洛阳与涿郡。",
+        "en": "Only after the Jiangnan Canal opened could grain boats from Yuhang travel the whole way north to Luoyang and Zhuojun."
+      },
+      "ownership": {
+        "heluo": "sui",
+        "guanzhong": "sui",
+        "huai": "sui",
+        "jiangnan": "sui",
+        "north": "sui"
+      },
+      "arrows": [
+        {
+          "id": "full-north",
+          "from": [
+            416.9,
+            319.9
+          ],
+          "to": [
+            565,
+            57.8
+          ],
+          "controlPoint": [
+            511.8,
+            200.7
+          ],
+          "label": {
+            "zh-HK": "永濟渠",
+            "zh-CN": "永济渠",
+            "en": "Yongji Canal"
+          },
+          "labelOffset": {
+            "x": 46,
+            "y": 6
+          },
+          "labelOffsetEn": {
+            "x": 74,
+            "y": 8
+          },
+          "kind": "canal"
+        },
+        {
+          "id": "full-huai",
+          "from": [
+            416.9,
+            319.9
+          ],
+          "to": [
+            701.7,
+            420.5
+          ],
+          "controlPoint": [
+            550,
+            396.6
+          ],
+          "label": {
+            "zh-HK": "通濟／邗溝",
+            "zh-CN": "通济／邗沟",
+            "en": "Tongji / Hangou"
+          },
+          "labelOffset": {
+            "x": 8,
+            "y": -32
+          },
+          "labelOffsetEn": {
+            "x": -8,
+            "y": -58
+          },
+          "kind": "canal"
+        },
+        {
+          "id": "jiangnan-yuhang",
+          "from": [
+            704,
+            429.7
+          ],
+          "to": [
+            739.6,
+            522.3
+          ],
+          "controlPoint": [
+            706.9,
+            481.7
+          ],
+          "label": {
+            "zh-HK": "江南河",
+            "zh-CN": "江南河",
+            "en": "Jiangnan Canal"
+          },
+          "labelOffset": {
+            "x": 42,
+            "y": 8
+          },
+          "labelOffsetEn": {
+            "x": 64,
+            "y": 10
+          },
+          "kind": "canal"
+        }
+      ],
+      "highlightCapitals": [
+        "jingkou",
+        "yuhang",
+        "luoyang",
+        "zhuojun"
+      ],
+      "relatedFigures": [
+        "emperor-yang-sui",
+        "emperor-wen-sui"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "canal-costs",
+      "year": 611,
+      "yearLabel": {
+        "zh-HK": "611–618 年",
+        "zh-CN": "611–618 年",
+        "en": "611–618"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "利民與勞民：經濟動脈與隋末民變",
+        "zh-CN": "利民与劳民：经济动脉与隋末民变",
+        "en": "Benefits, burdens and the late-Sui risings"
+      },
+      "summary": {
+        "zh-HK": "大運河促進南北經濟文化交流、澤被後世。短期內急功近利徵役過重，疊加征討高句麗，引發楊玄感反隋與瓦崗軍等民變，加速隋亡。",
+        "zh-CN": "大运河促进南北经济文化交流、泽被后世。短期内急功近利征役过重，叠加征讨高句丽，引发杨玄感反隋与瓦岗军等民变，加速隋亡。",
+        "en": "The canal promoted north–south exchange and benefited later dynasties. In the short term, hurried levies and the campaigns against Goguryeo helped spark Yang Xuangan’s revolt, the Wagang rising and other rebellions, hastening Sui’s fall."
+      },
+      "keyTakeaway": {
+        "zh-HK": "同一條運河，後世看到的是漕運，開河當年的農戶先付出徭役。",
+        "zh-CN": "同一条运河，后世看到的是漕运，开河当年的农户先付出徭役。",
+        "en": "Later ages saw the canal as a grain route. The households levied to dig it paid first."
+      },
+      "ownership": {
+        "heluo": "sui",
+        "guanzhong": "sui",
+        "huai": "sui",
+        "jiangnan": "sui",
+        "north": "sui"
+      },
+      "arrows": [
+        {
+          "id": "grain-north",
+          "from": [
+            739.6,
+            522.3
+          ],
+          "to": [
+            416.9,
+            319.9
+          ],
+          "controlPoint": [
+            597.4,
+            390.6
+          ],
+          "label": {
+            "zh-HK": "漕糧北運",
+            "zh-CN": "漕粮北运",
+            "en": "Grain north by canal"
+          },
+          "labelOffset": {
+            "x": -18,
+            "y": 28
+          },
+          "labelOffsetEn": {
+            "x": -28,
+            "y": 34
+          },
+          "kind": "canal"
+        }
+      ],
+      "highlightCapitals": [
+        "luoyang",
+        "jiangdu",
+        "yuhang",
+        "zhuojun"
+      ],
+      "relatedFigures": [
+        "emperor-yang-sui",
+        "yang-xuangan",
+        "li-mi-wagang"
+      ],
+      "relatedComics": []
+    }
+  ],
+  "unifiedLabel": {
+    "x": 516,
+    "y": 470
+  }
+}

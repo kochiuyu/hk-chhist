@@ -92,7 +92,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
       </details>
       <div class="links shortcuts">
         {simulations.map((simulation) => (
-          <a href="#war-simulation">{simulation.title[locale]} ↓</a>
+          <a href={`#sim-${simulation.id}`}>{simulation.title[locale]} ↓</a>
         ))}
         {visual && <a href={`#visual-${topicId}`}>{uiText('visualStudy', locale)} ↓</a>}
         {comics.map((comic) => (
