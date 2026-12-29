@@ -1,0 +1,510 @@
+{
+  "id": "sui-founding-conquest-chen",
+  "grade": "s1",
+  "topicId": "sui-kaihuang",
+  "periodId": "sui-tang",
+  "baseMapId": "china-warring-states",
+  "showPasses": false,
+  "homeFactionId": "sui",
+  "title": {
+    "zh-HK": "建隋與滅陳：八年之間的南北形勢",
+    "zh-CN": "建隋与灭陈：八年之间的南北形势",
+    "en": "Founding Sui and conquering Chen"
+  },
+  "subtitle": {
+    "zh-HK": "577–589 年｜北周統一北方，隋文帝渡江滅陳",
+    "zh-CN": "577–589 年｜北周统一北方，隋文帝渡江灭陈",
+    "en": "577–589 · Northern Zhou unites the north; Emperor Wen crosses the Yangzi"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，疆域只顯示相對範圍與進軍方向，並非精確古界。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，疆域只显示相对范围与进军方向，并非精确古界。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Territories show approximate relative extent and campaign directions, not precise ancient borders."
+  },
+  "openingLabel": {
+    "zh-HK": "北周",
+    "zh-CN": "北周",
+    "en": "N. Zhou"
+  },
+  "unifiedNote": {
+    "zh-HK": "589 年建康陷落，南北再由同一個朝廷管治。",
+    "zh-CN": "589 年建康陷落，南北再由同一个朝廷管治。",
+    "en": "Jiankang fell in 589, and one court again governed north and south."
+  },
+  "factions": [
+    {
+      "id": "zhou",
+      "name": {
+        "zh-HK": "北周",
+        "zh-CN": "北周",
+        "en": "N. Zhou"
+      },
+      "color": "#3d5a80",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "sui",
+      "name": {
+        "zh-HK": "隋",
+        "zh-CN": "隋",
+        "en": "Sui"
+      },
+      "color": "#8c2f2a",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "chen",
+      "name": {
+        "zh-HK": "陳",
+        "zh-CN": "陈",
+        "en": "Chen"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "guanzhong",
+      "faction": "zhou",
+      "annexedYear": null,
+      "d": "M184.2 267.1L191.6 265.4L199.1 263.7L206.5 262L213.9 260.2L221.3 258.5L228.8 256.8L236.2 255.1L243.4 257.5L250.6 259.9L257.8 262.3L265.1 264.6L272.3 267L279.5 269.4L286.7 271.8L292.5 276.3L298.4 280.8L304.2 285.2L310 289.7L315.8 294.2L321.7 298.7L327.5 303.1L333.3 307.6L334.8 314.5L336.2 321.4L337.7 328.4L339.1 335.3L340.6 342.2L333.8 345.3L327 348.4L320.3 351.5L313.5 354.7L306.7 357.8L299.9 360.9L293.1 362.3L286.3 363.7L279.5 365.2L272.8 366.6L266 368L259.2 369.4L252.6 365.8L246.1 362.2L239.5 358.7L232.9 355.1L226.4 351.5L219.8 347.9L212.6 344.2L205.5 340.6L198.3 336.9L191.1 333.2L184 329.6L176.8 325.9L177.7 318.5L178.7 311.2L179.6 303.9L180.5 296.5L181.4 289.2L182.4 281.8L183.3 274.5L184.2 267.1Z",
+      "label": {
+        "x": 198,
+        "y": 292
+      },
+      "note": {
+        "zh-HK": "大興在今天西安一帶。隋文帝在北方建隋，以此為都。",
+        "zh-CN": "大兴在今天西安一带。隋文帝在北方建隋，以此为都。",
+        "en": "Daxing lay near present-day Xi’an. Emperor Wen founded Sui in the north and ruled from here."
+      }
+    },
+    {
+      "id": "north",
+      "faction": "zhou",
+      "annexedYear": null,
+      "d": "M344.7 337.4L346.4 330L348.1 322.7L349.8 315.3L351.6 308L353.3 300.6L355 293.2L356.7 285.9L358.4 278.5L360.1 271.2L361.8 263.8L363.5 256.5L365.3 249.1L367 241.7L368.7 234.4L370.4 227L372.1 219.7L373.8 212.3L375.5 204.9L377.3 197.6L379 190.2L380.7 182.9L382.4 175.5L386.2 168.9L389.9 162.3L393.7 155.7L397.5 149.1L401.3 142.5L405 135.8L408.8 129.2L412.6 122.6L416.4 116L420.1 109.4L423.9 102.8L427.7 96.2L431.5 89.6L435.2 83L439 76.4L442.8 69.8L446.6 63.2L450.3 56.5L454.1 49.9L457.9 43.3L461.7 36.7L465.4 30.1L469.2 23.5L475.2 19.3L481.2 15L487.2 10.8L493.2 6.6L499.2 2.3L505.2 -1.9L511.2 -6.1L517.2 -10.4L523.2 -14.6L529.2 -18.8L535.2 -23.1L541.2 -27.3L547.2 -31.5L553.2 -35.8L559.2 -40L565.2 -44.2L571.2 -48.5L577.2 -52.7L584.4 -51.1L591.6 -49.4L598.9 -47.8L606.1 -46.2L613.3 -44.5L620.5 -42.9L627.7 -41.3L635 -39.6L642.2 -38L649.4 -36.4L656.6 -34.8L663.9 -33.1L671.1 -31.5L678.3 -29.9L685.5 -28.2L692.7 -26.6L700 -25L707.2 -23.3L714.4 -21.7L720.1 -16.8L725.8 -11.9L731.4 -7L737.1 -2.1L742.8 2.8L748.5 7.6L754.2 12.5L759.8 17.4L765.5 22.3L771.2 27.2L776.9 32.1L782.6 37L788.2 41.9L793.9 46.8L799.6 51.6L805.3 56.5L811 61.4L816.6 66.3L822.3 71.2L828 76.1L827.1 83.5L826.2 90.8L825.3 98.2L824.5 105.6L823.6 112.9L822.7 120.3L821.8 127.6L820.9 135L820 142.4L819.2 149.7L818.3 157.1L817.4 164.5L816.5 171.8L815.6 179.2L814.7 186.5L813.9 193.9L813 201.3L812.1 208.6L811.2 216L806.7 222.1L802.2 228.2L797.7 234.3L793.2 240.4L788.7 246.5L784.2 252.6L779.7 258.7L775.2 264.8L770.7 270.9L766.1 277.1L761.6 283.2L757.1 289.3L752.6 295.4L748.1 301.5L743.6 307.6L739.1 313.7L734.6 319.8L730.1 325.9L725.6 332L719.3 336.4L713 340.8L706.6 345.2L700.3 349.6L694 353.9L687.7 358.3L681.4 362.7L675.1 367.1L668.7 371.5L662.4 375.9L656.1 380.3L649.8 384.7L643.5 389L637.1 393.4L630.8 397.8L624.5 402.2L616.9 402.1L609.2 402.1L601.6 402L594 402L586.3 401.9L578.7 401.9L571 401.8L563.4 401.8L555.8 401.7L548.1 401.6L540.5 401.6L532.9 401.5L525.2 401.5L517.6 401.4L509.9 401.4L502.3 401.3L495 399.7L487.7 398.1L480.3 396.5L473 394.9L465.7 393.3L458.4 391.7L451.1 390.1L443.7 388.6L436.4 387L429.1 385.4L421.8 383.8L414.5 382.2L407.1 380.6L399.8 379L392.5 377.4L386.5 372.4L380.6 367.4L374.6 362.4L368.6 357.4L362.6 352.4L356.7 347.4L350.7 342.4L344.7 337.4Z",
+      "label": {
+        "x": 512,
+        "y": 148
+      },
+      "note": {
+        "zh-HK": "577 年北周滅北齊，北方再度統一。隋朝後來繼承這片北方土地。",
+        "zh-CN": "577 年北周灭北齐，北方再度统一。隋朝后来继承这片北方土地。",
+        "en": "Northern Zhou defeated Northern Qi in 577 and reunited the north. Sui later inherited these northern lands."
+      }
+    },
+    {
+      "id": "jiangnan",
+      "faction": "chen",
+      "annexedYear": 589,
+      "d": "M253.4 516.8L260.8 516.1L268.2 515.4L275.6 514.8L283 514.1L290.4 513.4L297.8 512.7L305.2 512L312.6 511.3L319.9 510.7L327.3 510L334.7 509.3L342.1 508.6L349.5 507.9L356.9 507.2L364.3 506.6L371.7 505.9L379.1 505.2L386.5 506.6L393.9 508L401.3 509.4L408.7 510.8L416 512.3L423.4 513.7L430.8 515.1L438.2 516.5L445.6 517.9L453 519.3L460.4 520.7L467.8 522.1L475.1 523.6L482.5 525L489.9 526.4L497.3 527.8L504.7 529.2L512.1 528.4L519.4 527.6L526.8 526.7L534.2 525.9L541.6 525.1L548.9 524.3L556.3 523.4L563.7 522.6L571 521.8L578.4 521L585.8 520.1L593.1 519.3L600.5 518.5L607.9 517.7L615.3 516.8L622.6 516L630 515.2L637.3 516.1L644.7 516.9L652 517.8L659.3 518.7L666.7 519.5L674 520.4L681.3 521.3L688.7 522.1L696 523L703.3 523.9L710.7 524.7L718 525.6L725.3 526.5L732.7 527.3L740 528.2L746 533.2L752.1 538.2L758.1 543.2L764.2 548.2L770.2 553.1L776.3 558.1L782.3 563.1L788.4 568.1L794.4 573.1L792.5 580.3L790.6 587.4L788.8 594.6L786.9 601.8L785 609L783.1 616.1L781.3 623.3L779.4 630.5L777.5 637.6L775.6 644.8L773.7 652L771.9 659.2L770 666.3L768.1 673.5L761.4 676.5L754.6 679.5L747.9 682.5L741.2 685.5L734.5 688.5L727.7 691.5L721 694.5L714.3 697.5L707.6 700.5L700.8 703.4L694.1 706.4L687.4 709.4L680.7 712.4L673.9 715.4L667.2 718.4L660.5 721.4L653.8 724.4L647 727.4L640.3 730.4L633 731.2L625.7 732L618.4 732.9L611.1 733.7L603.7 734.5L596.4 735.3L589.1 736.1L581.8 736.9L574.5 737.8L567.2 738.6L559.9 739.4L552.6 740.2L545.2 741L537.9 741.8L530.6 742.7L523.3 743.5L516 744.3L508.7 745.1L501.4 745.9L494.1 746.7L486.7 747.6L479.4 748.4L472.1 749.2L464.8 750L457.3 748.7L449.9 747.5L442.4 746.2L434.9 744.9L427.5 743.7L420 742.4L412.5 741.1L405.1 739.8L397.6 738.6L390.2 737.3L382.7 736L375.2 734.8L367.8 733.5L360.3 732.2L352.8 731L345.4 729.7L337.9 728.4L330.4 727.1L323 725.9L315.5 724.6L310.8 718.9L306.1 713.3L301.4 707.6L296.7 702L292 696.3L287.3 690.7L282.6 685L277.9 679.4L273.1 673.7L268.4 668L263.7 662.4L259 656.7L254.3 651.1L249.6 645.4L244.9 639.8L240.2 634.1L241 626.8L241.9 619.4L242.7 612.1L243.5 604.8L244.3 597.4L245.2 590.1L246 582.8L246.8 575.5L247.6 568.1L248.5 560.8L249.3 553.5L250.1 546.1L250.9 538.8L251.8 531.5L252.6 524.1L253.4 516.8Z",
+      "label": {
+        "x": 492,
+        "y": 556
+      },
+      "note": {
+        "zh-HK": "陳朝以建康為都，控制長江以南。陳軍要分兵守衞漫長的江岸。",
+        "zh-CN": "陈朝以建康为都，控制长江以南。陈军要分兵守卫漫长的江岸。",
+        "en": "Chen ruled from Jiankang and held the lands south of the Yangzi. Its armies had to defend a long riverbank."
+      }
+    }
+  ],
+  "capitals": [
+    {
+      "id": "daxing",
+      "faction": "sui",
+      "name": {
+        "zh-HK": "大興",
+        "zh-CN": "大兴",
+        "en": "Daxing"
+      },
+      "lon": 108.94,
+      "lat": 34.26,
+      "x": 276.2,
+      "y": 335,
+      "label": {
+        "dx": -20,
+        "dy": -22
+      },
+      "labelEn": {
+        "dx": -24,
+        "dy": -24
+      },
+      "note": {
+        "zh-HK": "隋都大興城，在今天西安一帶。隋文帝在此鞏固北方。",
+        "zh-CN": "隋都大兴城，在今天西安一带。隋文帝在此巩固北方。",
+        "en": "Daxing, the Sui capital, lay near present-day Xi’an. Emperor Wen secured the north from here."
+      }
+    },
+    {
+      "id": "jiankang",
+      "faction": "chen",
+      "name": {
+        "zh-HK": "建康",
+        "zh-CN": "建康",
+        "en": "Jiankang"
+      },
+      "lon": 118.79,
+      "lat": 32.06,
+      "x": 677.3,
+      "y": 438.3,
+      "label": {
+        "dx": 18,
+        "dy": 20
+      },
+      "labelEn": {
+        "dx": 20,
+        "dy": 22
+      },
+      "note": {
+        "zh-HK": "陳都建康在長江南岸，今天南京一帶。589 年隋軍攻入此城。",
+        "zh-CN": "陈都建康在长江南岸，今天南京一带。589 年隋军攻入此城。",
+        "en": "Chen’s capital Jiankang lay on the south bank of the Yangzi, near present-day Nanjing. Sui forces entered the city in 589."
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "zhou-unites-north",
+      "year": 577,
+      "yearLabel": {
+        "zh-HK": "577 年",
+        "zh-CN": "577 年",
+        "en": "577"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "北周滅北齊，北方再統一",
+        "zh-CN": "北周灭北齐，北方再统一",
+        "en": "Northern Zhou reunites the north"
+      },
+      "summary": {
+        "zh-HK": "577 年北周攻滅北齊，北方再度統一。這時長江以南仍由陳朝管治，南北尚未合一。",
+        "zh-CN": "577 年北周攻灭北齐，北方再度统一。这时长江以南仍由陈朝管治，南北尚未合一。",
+        "en": "Northern Zhou defeated Northern Qi in 577 and reunited the north. Chen still ruled south of the Yangzi, so north and south remained divided."
+      },
+      "keyTakeaway": {
+        "zh-HK": "北方統一，並不等於全國統一。南方的陳朝仍在。",
+        "zh-CN": "北方统一，并不等于全国统一。南方的陈朝仍在。",
+        "en": "Uniting the north did not yet unite the whole country. Chen still held the south."
+      },
+      "ownership": {
+        "guanzhong": "zhou",
+        "north": "zhou",
+        "jiangnan": "chen"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "daxing",
+        "jiankang"
+      ],
+      "relatedFigures": [],
+      "relatedComics": []
+    },
+    {
+      "id": "sui-founded",
+      "year": 581,
+      "yearLabel": {
+        "zh-HK": "581 年",
+        "zh-CN": "581 年",
+        "en": "581"
+      },
+      "fallen": "zhou",
+      "label": {
+        "zh-HK": "楊堅建隋，陳仍在江南",
+        "zh-CN": "杨坚建隋，陈仍在江南",
+        "en": "Yang Jian founds Sui; Chen still holds the south"
+      },
+      "summary": {
+        "zh-HK": "楊堅的女兒是北周宣帝的皇后。581 年他取代北周，建立隋朝，是為隋文帝，年號開皇。隋朝繼承北周在北方的勢力，長江以南仍有陳朝。",
+        "zh-CN": "杨坚的女儿是北周宣帝的皇后。581 年他取代北周，建立隋朝，是为隋文帝，年号开皇。隋朝继承北周在北方的势力，长江以南仍有陈朝。",
+        "en": "Yang Jian’s daughter was married to Emperor Xuan of Northern Zhou. In 581 he took the throne, founded Sui and became Emperor Wen, with the reign name Kaihuang. Sui inherited Northern Zhou’s north, while Chen still ruled south of the Yangzi."
+      },
+      "keyTakeaway": {
+        "zh-HK": "581 年建隋時，南北仍分治。統一還要再等八年。",
+        "zh-CN": "581 年建隋时，南北仍分治。统一还要再等八年。",
+        "en": "When Sui was founded in 581, north and south were still divided. Unification took another eight years."
+      },
+      "ownership": {
+        "guanzhong": "sui",
+        "north": "sui",
+        "jiangnan": "chen"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "daxing",
+        "jiankang"
+      ],
+      "relatedFigures": [
+        "emperor-wen-sui",
+        "chen-houzhu"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "secure-north",
+      "year": 581,
+      "yearLabel": {
+        "zh-HK": "開皇年間",
+        "zh-CN": "开皇年间",
+        "en": "Kaihuang years"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "先鞏固北方，再準備南伐",
+        "zh-CN": "先巩固北方，再准备南伐",
+        "en": "Secure the north before the southern campaign"
+      },
+      "summary": {
+        "zh-HK": "楊堅接收北周的軍隊、人口和財政資源後，先穩定北方，減輕突厥從北面進攻的威脅，才可把更多兵力用於南方。陳朝雖有長江之險，卻要分兵守衞漫長江岸。",
+        "zh-CN": "杨坚接收北周的军队、人口和财政资源后，先稳定北方，减轻突厥从北面进攻的威胁，才可把更多兵力用于南方。陈朝虽有长江之险，却要分兵守卫漫长江岸。",
+        "en": "Yang Jian inherited Northern Zhou’s armies, population and revenue. He first stabilised the north and reduced the threat of Turk attacks from the north, so that more forces could be used in the south. Chen had the Yangzi as a barrier but needed to defend a long riverbank."
+      },
+      "keyTakeaway": {
+        "zh-HK": "八年間隔，是因為隋文帝先要穩住北方，才能渡江南下。",
+        "zh-CN": "八年间隔，是因为隋文帝先要稳住北方，才能渡江南下。",
+        "en": "The eight-year gap came because Emperor Wen first had to secure the north before crossing the Yangzi."
+      },
+      "ownership": {
+        "guanzhong": "sui",
+        "north": "sui",
+        "jiangnan": "chen"
+      },
+      "arrows": [
+        {
+          "id": "turk-watch",
+          "from": [
+            279.9,
+            229.8
+          ],
+          "to": [
+            276.2,
+            335
+          ],
+          "controlPoint": [
+            256.1,
+            281.6
+          ],
+          "label": {
+            "zh-HK": "北方邊患示意",
+            "zh-CN": "北方边患示意",
+            "en": "Northern threat, schematic"
+          },
+          "labelOffset": {
+            "x": 86,
+            "y": -18
+          },
+          "labelOffsetEn": {
+            "x": 104,
+            "y": -20
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "daxing",
+        "jiankang"
+      ],
+      "relatedFigures": [
+        "emperor-wen-sui"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "cross-yangzi",
+      "year": 588,
+      "yearLabel": {
+        "zh-HK": "588 年",
+        "zh-CN": "588 年",
+        "en": "588"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "隋軍分路渡過長江",
+        "zh-CN": "隋军分路渡过长江",
+        "en": "Sui armies cross the Yangzi on several routes"
+      },
+      "summary": {
+        "zh-HK": "588 年隋軍分路伐陳。上游有船隊順江而下，下游又有部隊渡江進逼建康。陳軍難以集中防守。圖中箭頭只標示上游、中游和下游的相對方向，並非精確行軍路線。",
+        "zh-CN": "588 年隋军分路伐陈。上游有船队顺江而下，下游又有部队渡江进逼建康。陈军难以集中防守。图中箭头只标示上游、中游和下游的相对方向，并非精确行军路线。",
+        "en": "In 588 Sui attacked Chen along several routes. Ships moved downstream from the upper river, while other forces crossed near the lower reaches and advanced on Jiankang. Chen struggled to concentrate its defence. The arrows show relative upstream, middle and downstream directions, not precise march routes."
+      },
+      "keyTakeaway": {
+        "zh-HK": "分路渡江，令陳軍無法只守一個渡口。",
+        "zh-CN": "分路渡江，令陈军无法只守一个渡口。",
+        "en": "Crossings at several points kept Chen from concentrating at a single ford."
+      },
+      "ownership": {
+        "guanzhong": "sui",
+        "north": "sui",
+        "jiangnan": "chen"
+      },
+      "arrows": [
+        {
+          "id": "upstream-fleet",
+          "from": [
+            389.5,
+            502.8
+          ],
+          "to": [
+            677.3,
+            438.3
+          ],
+          "controlPoint": [
+            542.6,
+            511.5
+          ],
+          "label": {
+            "zh-HK": "上游順江示意",
+            "zh-CN": "上游顺江示意",
+            "en": "Upstream fleet, schematic"
+          },
+          "labelOffset": {
+            "x": -58,
+            "y": -28
+          },
+          "labelOffsetEn": {
+            "x": -78,
+            "y": -34
+          }
+        },
+        {
+          "id": "midstream-cross",
+          "from": [
+            514.9,
+            519.1
+          ],
+          "to": [
+            677.3,
+            438.3
+          ],
+          "controlPoint": [
+            581.8,
+            450.1
+          ],
+          "label": {
+            "zh-HK": "中游渡江示意",
+            "zh-CN": "中游渡江示意",
+            "en": "Middle crossing, schematic"
+          },
+          "labelOffset": {
+            "x": 52,
+            "y": 40
+          },
+          "labelOffsetEn": {
+            "x": 64,
+            "y": 48
+          }
+        },
+        {
+          "id": "downstream-cross",
+          "from": [
+            699.4,
+            422.6
+          ],
+          "to": [
+            677.3,
+            438.3
+          ],
+          "controlPoint": [
+            677.9,
+            415.8
+          ],
+          "label": {
+            "zh-HK": "下游渡江示意",
+            "zh-CN": "下游渡江示意",
+            "en": "Lower crossing, schematic"
+          },
+          "labelOffset": {
+            "x": 58,
+            "y": -22
+          },
+          "labelOffsetEn": {
+            "x": 72,
+            "y": -26
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "daxing",
+        "jiankang"
+      ],
+      "relatedFigures": [
+        "emperor-wen-sui",
+        "yang-su",
+        "chen-houzhu"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "jiankang-falls",
+      "year": 589,
+      "yearLabel": {
+        "zh-HK": "589 年",
+        "zh-CN": "589 年",
+        "en": "589"
+      },
+      "fallen": "chen",
+      "label": {
+        "zh-HK": "建康陷落，南北再統一",
+        "zh-CN": "建康陷落，南北再统一",
+        "en": "Jiankang falls and the empire is reunited"
+      },
+      "summary": {
+        "zh-HK": "589 年隋軍攻入陳都建康，陳亡。自西晉末年以來長期分治的南北，終於又由同一個朝廷管治。統一之後，隋廷還要把南方的戶籍、稅收和官員任命納入同一套制度。",
+        "zh-CN": "589 年隋军攻入陈都建康，陈亡。自西晋末年以来长期分治的南北，终于又由同一个朝廷管治。统一之后，隋廷还要把南方的户籍、税收和官员任命纳入同一套制度。",
+        "en": "In 589 Sui forces entered Jiankang, the Chen capital, and Chen fell. For the first time since the collapse of Western Jin, one court governed both north and south. After unification, Sui still had to bring southern household registers, taxation and appointments into one system."
+      },
+      "keyTakeaway": {
+        "zh-HK": "建隋和統一相隔八年：先穩北方，再分路渡江，589 年才滅陳。",
+        "zh-CN": "建隋和统一相隔八年：先稳北方，再分路渡江，589 年才灭陈。",
+        "en": "Eight years separated the founding of Sui from unification: first secure the north, then cross the Yangzi on several routes, and only in 589 conquer Chen."
+      },
+      "ownership": {
+        "guanzhong": "sui",
+        "north": "sui",
+        "jiangnan": "sui"
+      },
+      "arrows": [
+        {
+          "id": "take-jiankang",
+          "from": [
+            699.4,
+            422.6
+          ],
+          "to": [
+            677.3,
+            438.3
+          ],
+          "controlPoint": [
+            679.1,
+            417.4
+          ],
+          "label": {
+            "zh-HK": "攻入建康",
+            "zh-CN": "攻入建康",
+            "en": "Enter Jiankang"
+          },
+          "labelOffset": {
+            "x": 56,
+            "y": -24
+          },
+          "labelOffsetEn": {
+            "x": 68,
+            "y": -28
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "daxing",
+        "jiankang"
+      ],
+      "relatedFigures": [
+        "emperor-wen-sui",
+        "chen-houzhu",
+        "yang-su"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

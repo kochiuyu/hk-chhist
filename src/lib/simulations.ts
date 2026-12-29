@@ -1,6 +1,7 @@
 import chinaBaseMap from '../data/simulations/china-base-map.json';
 import eurasiaSilkRoadBaseMap from '../data/simulations/eurasia-silk-road-base-map.json';
 import middleYangtzeHuaiBaseMap from '../data/simulations/middle-yangtze-huai-base-map.json';
+import pearlRiverEstuaryBaseMap from '../data/simulations/pearl-river-estuary-base-map.json';
 import neolithicXiaShangZhou from '../data/s1/simulations/neolithic-xia-shang-zhou.json';
 import westernZhouSpringAutumn from '../data/s1/simulations/western-zhou-spring-autumn.json';
 import qinUnificationWar from '../data/s1/simulations/qin-unification-war.json';
@@ -11,9 +12,11 @@ import threeKingdomsJin from '../data/s1/simulations/three-kingdoms-jin.json';
 import chibiFeishuiTactical from '../data/s1/simulations/chibi-feishui-tactical.json';
 import yongjiaFeishui from '../data/s1/simulations/yongjia-feishui-southern-northern.json';
 import northSouthMigrationJiangnan from '../data/s1/simulations/north-south-migration-jiangnan.json';
+import suiFoundingConquestChen from '../data/s1/simulations/sui-founding-conquest-chen.json';
 import suiGrandCanal from '../data/s1/simulations/sui-grand-canal.json';
 import tangEmpireMaritimeRoutes from '../data/s1/simulations/tang-empire-maritime-routes.json';
 import tangCulturalDiplomacy from '../data/s1/simulations/tang-cultural-diplomacy-map.json';
+import tangGuangzhouTuenMun from '../data/s1/simulations/tang-guangzhou-tuen-mun.json';
 import anLushanRebellion from '../data/s1/simulations/an-lushan-rebellion.json';
 import type { SimulationBaseMap, WarSimulationData } from './types';
 
@@ -23,6 +26,7 @@ export const simulationMaps: Record<string, SimulationBaseMap> = {
   [chinaBaseMap.id]: chinaBaseMap as unknown as SimulationBaseMap,
   [eurasiaSilkRoadBaseMap.id]: eurasiaSilkRoadBaseMap as unknown as SimulationBaseMap,
   [middleYangtzeHuaiBaseMap.id]: middleYangtzeHuaiBaseMap as unknown as SimulationBaseMap,
+  [pearlRiverEstuaryBaseMap.id]: pearlRiverEstuaryBaseMap as unknown as SimulationBaseMap,
 };
 
 export const warSimulations: WarSimulationData[] = [
@@ -36,9 +40,11 @@ export const warSimulations: WarSimulationData[] = [
   chibiFeishuiTactical as unknown as WarSimulationData,
   yongjiaFeishui as unknown as WarSimulationData,
   northSouthMigrationJiangnan as unknown as WarSimulationData,
+  suiFoundingConquestChen as unknown as WarSimulationData,
   suiGrandCanal as unknown as WarSimulationData,
   tangEmpireMaritimeRoutes as unknown as WarSimulationData,
   tangCulturalDiplomacy as unknown as WarSimulationData,
+  tangGuangzhouTuenMun as unknown as WarSimulationData,
   anLushanRebellion as unknown as WarSimulationData,
 ];
 

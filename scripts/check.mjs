@@ -83,17 +83,21 @@ for (const grade of ['s1', 's2', 's3']) {
 const chinaBaseMap = readJson('src/data/simulations/china-base-map.json');
 const eurasiaBaseMap = readJson('src/data/simulations/eurasia-silk-road-base-map.json');
 const yangtzeHuaiBaseMap = readJson('src/data/simulations/middle-yangtze-huai-base-map.json');
+const pearlEstuaryBaseMap = readJson('src/data/simulations/pearl-river-estuary-base-map.json');
 walkLocalized(chinaBaseMap, 'simulations.baseMap');
 walkLocalized(eurasiaBaseMap, 'simulations.eurasiaBaseMap');
 walkLocalized(yangtzeHuaiBaseMap, 'simulations.yangtzeHuaiBaseMap');
+walkLocalized(pearlEstuaryBaseMap, 'simulations.pearlEstuaryBaseMap');
 const simulationMaps = {
   'china-warring-states': chinaBaseMap,
   'eurasia-silk-road': eurasiaBaseMap,
   'middle-yangtze-huai': yangtzeHuaiBaseMap,
+  'pearl-river-estuary': pearlEstuaryBaseMap,
 };
 if (eurasiaBaseMap.id !== 'eurasia-silk-road') fail('eurasia base map id mismatch');
 if (yangtzeHuaiBaseMap.id !== 'middle-yangtze-huai') fail('yangtze-huai base map id mismatch');
-if (eurasiaBaseMap.viewBox !== '0 0 960 640' || yangtzeHuaiBaseMap.viewBox !== '0 0 960 640') {
+if (pearlEstuaryBaseMap.id !== 'pearl-river-estuary') fail('pearl-estuary base map id mismatch');
+if (eurasiaBaseMap.viewBox !== '0 0 960 640' || yangtzeHuaiBaseMap.viewBox !== '0 0 960 640' || pearlEstuaryBaseMap.viewBox !== '0 0 960 640') {
   fail('batch 3 base maps must use viewBox 0 0 960 640');
 }
 {
@@ -271,6 +275,18 @@ if (eurasiaBaseMap.viewBox !== '0 0 960 640' || yangtzeHuaiBaseMap.viewBox !== '
       },
     },
     {
+      file: 'sui-founding-conquest-chen.json',
+      id: 'sui-founding-conquest-chen',
+      topicId: 'sui-kaihuang',
+      periodId: 'sui-tang',
+      phases: 5,
+      factions: 'zhou,sui,chen',
+      places: {
+        daxing: [108.94, 34.26],
+        jiankang: [118.79, 32.06],
+      },
+    },
+    {
       file: 'sui-grand-canal.json',
       id: 'sui-grand-canal',
       topicId: 'sui-grand-canal',
@@ -324,6 +340,20 @@ if (eurasiaBaseMap.viewBox !== '0 0 960 640' || yangtzeHuaiBaseMap.viewBox !== '
         lhasa: [91.17, 29.65],
         yangzhou: [119.41, 32.39],
         nara: [135.80, 34.69],
+      },
+    },
+    {
+      file: 'tang-guangzhou-tuen-mun.json',
+      id: 'tang-guangzhou-tuen-mun',
+      topicId: 'tang-open-society',
+      periodId: 'sui-tang',
+      baseMapId: 'pearl-river-estuary',
+      phases: 5,
+      factions: 'tang,overseas',
+      places: {
+        guangzhou: [113.26, 23.13],
+        tuenmun: [113.97, 22.39],
+        hongkong: [114.17, 22.28],
       },
     },
     {
