@@ -1,0 +1,855 @@
+{
+  "id": "late-qing-reforms-network",
+  "grade": "s2",
+  "topicId": "late-qing-reforms",
+  "periodId": "qing",
+  "baseMapId": "china-warring-states",
+  "showPasses": false,
+  "homeFactionId": "qing-court",
+  "balanceMode": "network",
+  "balanceTitle": {
+    "zh-HK": "改革據點",
+    "zh-CN": "改革据点",
+    "en": "Reform hubs"
+  },
+  "title": {
+    "zh-HK": "晚清自強、變法、新政與辛亥變局",
+    "zh-CN": "晚清自强、变法、新政与辛亥变局",
+    "en": "Late Qing Self-Strengthening, reforms and the 1911 turning point"
+  },
+  "subtitle": {
+    "zh-HK": "公元 1861–1912 年｜由洋務船廠煤礦、戊戌維新到清末新政與武昌起義",
+    "zh-CN": "公元 1861–1912 年｜由洋务船厂煤矿、戊戌维新到清末新政与武昌起义",
+    "en": "1861–1912 · From Self-Strengthening arsenals to 1898, New Policies and Wuchang (1911)"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，分區邊界貼合黃河、淮河與秦嶺山脊，只顯示相對範圍與進軍方向，並非精確古界。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，分区边界贴合黄河、淮河与秦岭山脊，只显示相对范围与进军方向，并非精确古界。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Theatre zones follow river and ridge lines to show approximate extent and campaign directions, not precise ancient borders."
+  },
+  "openingLabel": {
+    "zh-HK": "1861 年",
+    "zh-CN": "1861 年",
+    "en": "1861"
+  },
+  "unifiedNote": {
+    "zh-HK": "福州船政局位於本圖南界以外；晚清改革從器物到制度層層推進，最終未能避免 1911 年辛亥革命。",
+    "zh-CN": "福州船政局位于本图南界以外；晚清改革从器物到制度层层推进，最终未能避免 1911 年辛亥革命。",
+    "en": "Foochow Arsenal lies south of this map crop. Reforms widened from hardware to institutions yet gave way to 1911."
+  },
+  "factions": [
+    {
+      "id": "qing-court",
+      "name": {
+        "zh-HK": "清廷中央",
+        "zh-CN": "清廷中央",
+        "en": "Qing court"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "yangwu-hub",
+      "name": {
+        "zh-HK": "洋務據點",
+        "zh-CN": "洋务据点",
+        "en": "Self-Strengthening"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "reform-base",
+      "name": {
+        "zh-HK": "新政憲政",
+        "zh-CN": "新政宪政",
+        "en": "New Policies"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "uprising",
+      "name": {
+        "zh-HK": "辛亥響應",
+        "zh-CN": "辛亥响应",
+        "en": "1911 Uprising"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "zhili-beiyang",
+      "faction": "qing-court",
+      "annexedYear": null,
+      "d": "M145 -32.9L711.7 -33.7L722.1 102.9L361.9 105.7Z",
+      "label": {
+        "x": 363.3,
+        "y": 40.4
+      },
+      "note": {
+        "zh-HK": "北京為清廷中樞，設有同文館、京師大學堂；天津與開平煤礦為北洋重鎮。",
+        "zh-CN": "北京为清廷中枢，设有同文馆、京师大学堂；天津与开平煤矿为北洋重镇。",
+        "en": "Beijing housed the court, Tongwenguan and Imperial University; Tianjin and Kaiping backed Beiyang."
+      },
+      "name": {
+        "zh-HK": "京津北洋",
+        "zh-CN": "京津北洋",
+        "en": "Beijing–Beiyang"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "central-north",
+      "faction": "qing-court",
+      "annexedYear": null,
+      "d": "M104.7 101.4L361.9 105.7L722.1 102.9L661.8 141.5L812.2 146.8L735.9 257.1L693.9 339.1L750.2 321.7L611.1 404L581.6 423.2L575 421.5L569.6 423.8L560.4 418.4L549.4 423.6L547.4 426.3L537.6 426.9L530.1 430.4L526.5 429.9L520.7 433.7L495.7 433.3L486.6 427.7L478.9 435.9L473.2 428.7L468.8 428.1L334.9 370.4L273.5 360.1L208.4 345.4L85.7 334.2Z",
+      "label": {
+        "x": 643.1,
+        "y": 255.8
+      },
+      "note": {
+        "zh-HK": "華北腹地連接京津與長江流域；甲午戰後北洋艦隊在威海衛覆沒。",
+        "zh-CN": "华北腹地连接京津与长江流域；甲午战后北洋舰队在威海卫覆没。",
+        "en": "North China linked Beijing to the Yangzi; the Beiyang Fleet fell at Weihaiwei in 1895."
+      },
+      "name": {
+        "zh-HK": "華北腹地",
+        "zh-CN": "华北腹地",
+        "en": "North Plain"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "west-interior",
+      "faction": "qing-court",
+      "annexedYear": null,
+      "d": "M85.7 334.2L208.4 345.4L273.5 360.1L288.8 662.7L16.9 646.3Z",
+      "label": {
+        "x": 165.8,
+        "y": 475.5
+      },
+      "note": {
+        "zh-HK": "內陸省分在清末新政時期亦受鐵路、新學與廢科舉轉變影響。",
+        "zh-CN": "内陆省份在清末新政时期亦受铁路、新学与废科举转变影响。",
+        "en": "Interior provinces also felt the impact of New Policies, schools and exam abolition."
+      },
+      "name": {
+        "zh-HK": "西北西南",
+        "zh-CN": "西北西南",
+        "en": "Interior"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "hubei-yangzi",
+      "faction": "yangwu-hub",
+      "annexedYear": null,
+      "d": "M273.5 360.1L334.9 370.4L468.8 428.1L552.6 662.9L288.8 662.7Z",
+      "label": {
+        "x": 321.2,
+        "y": 570.5
+      },
+      "note": {
+        "zh-HK": "張之洞在湖北推動近代工業與新學；1911 年 10 月武昌起義在此爆發。",
+        "zh-CN": "张之洞在湖北推动近代工业与新学；1911 年 10 月武昌起义在此爆发。",
+        "en": "Zhang Zhidong built modern industry in Hubei, where the October 1911 Wuchang Uprising erupted."
+      },
+      "name": {
+        "zh-HK": "湖北長江",
+        "zh-CN": "湖北长江",
+        "en": "Hubei"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "jiangnan-coast",
+      "faction": "yangwu-hub",
+      "annexedYear": null,
+      "d": "M468.8 428.1L473.2 428.7L478.9 435.9L486.6 427.7L495.7 433.3L520.7 433.7L526.5 429.9L530.1 430.4L537.6 426.9L547.4 426.3L549.4 423.6L560.4 418.4L569.6 423.8L575 421.5L581.6 423.2L611.1 404L750.2 321.7L707.3 357.9L794.7 430.1L818.5 487.2L790.9 607.8L734 653.9L552.6 662.9Z",
+      "label": {
+        "x": 729.9,
+        "y": 595.3
+      },
+      "note": {
+        "zh-HK": "上海設江南製造局與輪船招商局；福建福州船政局另位於本圖南界以南。",
+        "zh-CN": "上海设江南制造局与轮船招商局；福建福州船政局另位于本图南界以南。",
+        "en": "Shanghai hosted Jiangnan Arsenal and China Merchants Steam; Foochow Arsenal lay farther south."
+      },
+      "name": {
+        "zh-HK": "江南口岸",
+        "zh-CN": "江南口岸",
+        "en": "Jiangnan Ports"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "beijing",
+      "faction": "qing-court",
+      "name": {
+        "zh-HK": "北京",
+        "zh-CN": "北京",
+        "en": "Beijing"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 565,
+      "y": 57.8,
+      "label": {
+        "dx": -18,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "同文館、戊戌維新、京師大學堂與京張鐵路起點。",
+        "zh-CN": "同文馆、戊戌维新、京师大学堂与京张铁路起点。",
+        "en": "Site of Tongwenguan, 1898 reforms, Imperial University and the Jingzhang line."
+      },
+      "territoryId": "zhili-beiyang",
+      "phases": [
+        0,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "tianjin",
+      "faction": "qing-court",
+      "name": {
+        "zh-HK": "天津／開平",
+        "zh-CN": "天津／开平",
+        "en": "Tianjin / Kaiping"
+      },
+      "lon": 117.71,
+      "lat": 38.98,
+      "x": 616.1,
+      "y": 100.7,
+      "label": {
+        "dx": -16,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "開平煤礦供應輪船燃料，天津為北洋樞紐。",
+        "zh-CN": "开平煤矿供应轮船燃料，天津为北洋枢纽。",
+        "en": "Kaiping mines supplied coal for steamships and the Beiyang network."
+      },
+      "territoryId": "zhili-beiyang",
+      "phases": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "weihaiwei",
+      "faction": "yangwu-hub",
+      "name": {
+        "zh-HK": "威海衛",
+        "zh-CN": "威海卫",
+        "en": "Weihaiwei"
+      },
+      "lon": 122.12,
+      "lat": 37.51,
+      "x": 789.2,
+      "y": 160.8,
+      "label": {
+        "dx": -18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 20
+      },
+      "note": {
+        "zh-HK": "北洋艦隊重要基地，1895 年甲午戰爭中覆沒。",
+        "zh-CN": "北洋舰队重要基地，1895 年甲午战争中覆没。",
+        "en": "Major Beiyang Navy base, lost during the 1894–95 Jiawu War."
+      },
+      "territoryId": "central-north",
+      "phases": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "nanjing",
+      "faction": "yangwu-hub",
+      "name": {
+        "zh-HK": "南京",
+        "zh-CN": "南京",
+        "en": "Nanjing"
+      },
+      "lon": 118.79,
+      "lat": 32.06,
+      "x": 677.3,
+      "y": 438.3,
+      "label": {
+        "dx": -18,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": -16
+      },
+      "note": {
+        "zh-HK": "長江下游重鎮與兩江地區行政中心。",
+        "zh-CN": "长江下游重镇与两江地区行政中心。",
+        "en": "Lower Yangzi administrative centre."
+      },
+      "territoryId": "jiangnan-coast",
+      "phases": [
+        4
+      ]
+    },
+    {
+      "id": "shanghai",
+      "faction": "yangwu-hub",
+      "name": {
+        "zh-HK": "上海",
+        "zh-CN": "上海",
+        "en": "Shanghai"
+      },
+      "lon": 121.47,
+      "lat": 31.23,
+      "x": 790.8,
+      "y": 470.9,
+      "label": {
+        "dx": -18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 20
+      },
+      "note": {
+        "zh-HK": "江南製造局與輪船招商局所在地。",
+        "zh-CN": "江南制造局与轮船招商局所在地。",
+        "en": "Home to Jiangnan Arsenal and China Merchants Steam Navigation."
+      },
+      "territoryId": "jiangnan-coast",
+      "phases": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "wuchang",
+      "faction": "yangwu-hub",
+      "name": {
+        "zh-HK": "武昌",
+        "zh-CN": "武昌",
+        "en": "Wuchang"
+      },
+      "lon": 114.3,
+      "lat": 30.59,
+      "x": 494,
+      "y": 517.6,
+      "label": {
+        "dx": -18,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "張之洞推行新政與工業；1911 年武昌起義爆發。",
+        "zh-CN": "张之洞推行新政与工业；1911 年武昌起义爆发。",
+        "en": "Zhang Zhidong’s industrial hub; site of the October 1911 uprising."
+      },
+      "territoryId": "hubei-yangzi",
+      "phases": [
+        1,
+        3,
+        4
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "yangwu-1861",
+      "year": 1861,
+      "yearLabel": {
+        "zh-HK": "1861–1870s 年",
+        "zh-CN": "1861–1870s 年",
+        "en": "1861–1870s"
+      },
+      "stepLabel": {
+        "zh-HK": "洋務自強",
+        "zh-CN": "洋务自强",
+        "en": "Self-Strengthening"
+      },
+      "balanceNote": {
+        "zh-HK": "奕訢、曾國藩、李鴻章等以「自強」辦軍械與翻譯學堂，另設福州船政局。",
+        "zh-CN": "奕訢、曾国藩、李鸿章等以“自强”办军械与翻译学堂，另设福州船政局。",
+        "en": "Jiangnan Arsenal, Foochow Arsenal and Tongwenguan pursue “self-strengthening”."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "洋務運動「自強」：軍械廠、船政與學堂",
+        "zh-CN": "洋务运动“自强”：军械厂、船政与学堂",
+        "en": "Self-Strengthening: arsenals, shipyards and schools"
+      },
+      "summary": {
+        "zh-HK": "1860 年代起，奕訢、曾國藩、李鴻章、左宗棠等推行洋務運動，先以「自強」為目標：上海設江南製造局製軍械、福州設船政局造船（本圖南界以外），北京設同文館並派幼童留美。",
+        "zh-CN": "1860 年代起，奕訢、曾国藩、李鸿章、左宗棠等推行洋务运动，先以“自强”为目标：上海设江南制造局制军械、福州设船政局造船（本图南界以外），北京设同文馆并派幼童留美。",
+        "en": "From the 1860s, Self-Strengthening officials founded Jiangnan Arsenal (Shanghai), Foochow Arsenal (south of map), Beijing’s Tongwenguan, and overseas youth study missions."
+      },
+      "keyTakeaway": {
+        "zh-HK": "造一艘新式軍艦，必須同時配合機器、燃料與技術人才。",
+        "zh-CN": "造一艘新式军舰，必须同时配合机器、燃料与技术人才。",
+        "en": "Modern warships required arsenals, training and skilled crews together."
+      },
+      "ownership": {
+        "zhili-beiyang": "qing-court",
+        "central-north": "qing-court",
+        "west-interior": "qing-court",
+        "hubei-yangzi": "yangwu-hub",
+        "jiangnan-coast": "yangwu-hub"
+      },
+      "arrows": [
+        {
+          "id": "sh-to-bj",
+          "from": [
+            790.8,
+            470.9
+          ],
+          "to": [
+            565,
+            57.8
+          ],
+          "controlPoint": [
+            658.6,
+            274.9
+          ],
+          "label": {
+            "zh-HK": "人才技術交流",
+            "zh-CN": "人才技术交流",
+            "en": "Tech & cadets"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 734,
+            "y": 204
+          },
+          "labelPosEn": {
+            "x": 742,
+            "y": 204
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "shanghai",
+        "beijing"
+      ],
+      "relatedFigures": [
+        "li-hongzhang",
+        "zeng-guofan"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "qiufu-beiyang-1894",
+      "year": 1894,
+      "yearLabel": {
+        "zh-HK": "1872–1894 年",
+        "zh-CN": "1872–1894 年",
+        "en": "1872–1894"
+      },
+      "stepLabel": {
+        "zh-HK": "求富與北洋",
+        "zh-CN": "求富与北洋",
+        "en": "1872–1894"
+      },
+      "balanceNote": {
+        "zh-HK": "求富創辦開平煤礦與輪船招商局，張之洞興辦湖北工業，北洋艦隊駐威海衛。",
+        "zh-CN": "求富创办开平煤矿与轮船招商局，张之洞兴办湖北工业，北洋舰队驻威海卫。",
+        "en": "Kaiping mines, China Merchants Steam, Hubei industry and Beiyang Fleet."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "「求富」實業與北洋海軍基地",
+        "zh-CN": "“求富”实业与北洋海军基地",
+        "en": "“Seeking wealth” enterprises and the Beiyang Navy"
+      },
+      "summary": {
+        "zh-HK": "洋務後期兼顧「求富」：開平煤礦為蒸汽船供應煤炭，上海輪船招商局經營航運帶來收入；張之洞在湖北興建工業。但 1894–95 年甲午戰爭中北洋艦隊在威海衛覆沒，暴露只買器物的不足。",
+        "zh-CN": "洋务后期兼顾“求富”：开平煤矿为蒸汽船供应煤炭，上海轮船招商局经营航运带来收入；张之洞在湖北兴建工业。但 1894–95 年甲午战争中北洋舰队在威海卫覆没，暴露只买器物的不足。",
+        "en": "Kaiping coal powered steamships while China Merchants Steam raised funds and Zhang Zhidong built Hubei works. Yet the Beiyang Fleet’s 1895 loss showed hardware alone was not enough."
+      },
+      "keyTakeaway": {
+        "zh-HK": "新式裝備仍須配合穩定經費、訓練、指揮與制度改革。",
+        "zh-CN": "新式装备仍须配合稳定经费、训练、指挥与制度改革。",
+        "en": "Equipment alone could not succeed without sustained funding, training and reform."
+      },
+      "ownership": {
+        "zhili-beiyang": "yangwu-hub",
+        "central-north": "qing-court",
+        "west-interior": "qing-court",
+        "hubei-yangzi": "yangwu-hub",
+        "jiangnan-coast": "yangwu-hub"
+      },
+      "arrows": [
+        {
+          "id": "tj-weihai",
+          "from": [
+            616.1,
+            100.7
+          ],
+          "to": [
+            789.2,
+            160.8
+          ],
+          "controlPoint": [
+            709.2,
+            111.9
+          ],
+          "label": {
+            "zh-HK": "煤糧補給",
+            "zh-CN": "煤粮补给",
+            "en": "Coal & fleet"
+          },
+          "kind": "sea",
+          "labelPos": {
+            "x": 742,
+            "y": 120
+          },
+          "labelPosEn": {
+            "x": 744,
+            "y": 120
+          }
+        },
+        {
+          "id": "wuchang-sh",
+          "from": [
+            494,
+            517.6
+          ],
+          "to": [
+            790.8,
+            470.9
+          ],
+          "controlPoint": [
+            639.3,
+            474.5
+          ],
+          "label": {
+            "zh-HK": "長江航運",
+            "zh-CN": "长江航运",
+            "en": "River trade"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 642,
+            "y": 492
+          },
+          "labelPosEn": {
+            "x": 644,
+            "y": 492
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "tianjin",
+        "weihaiwei",
+        "shanghai",
+        "wuchang"
+      ],
+      "relatedFigures": [
+        "li-hongzhang",
+        "zhang-zhidong"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "wuxu-1898",
+      "year": 1898,
+      "yearLabel": {
+        "zh-HK": "1895–1898 年",
+        "zh-CN": "1895–1898 年",
+        "en": "1895–1898"
+      },
+      "stepLabel": {
+        "zh-HK": "戊戌維新",
+        "zh-CN": "戊戌维新",
+        "en": "1898 Reform"
+      },
+      "balanceNote": {
+        "zh-HK": "甲午敗後康梁提倡改制；1898 年百日維新遭政變中止，僅保留京師大學堂等。",
+        "zh-CN": "甲午败后康梁提倡改制；1898 年百日维新遭政变中止，仅保留京师大学堂等。",
+        "en": "Hundred Days’ Reform (1898) halted by coup; Imperial University survives."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1898 年戊戌維新（百日維新）與政變",
+        "zh-CN": "1898 年戊戌维新（百日维新）与政变",
+        "en": "Hundred Days’ Reform (1898) and backlash"
+      },
+      "summary": {
+        "zh-HK": "甲午戰敗後，康有為、梁啟超認為須進一步改革制度。1898 年光緒帝頒令改考試、裁多餘官署與興新學，但因缺乏足夠軍政支持及觸動既得利益，遭慈禧太后政變中止，僅京師大學堂得以保留。",
+        "zh-CN": "甲午战败后，康有为、梁启超认为须进一步改革制度。1898 年光绪帝颁令改考试、裁多余官署与兴新学，但因缺乏足够军政支持及触动既得利益，遭慈禧太后政变中止，仅京师大学堂得以保留。",
+        "en": "Kang Youwei and Liang Qichao urged institutional reform. Guangxu’s 1898 decrees met resistance from entrenched officials and ended in Cixi’s coup, leaving only the Imperial University."
+      },
+      "keyTakeaway": {
+        "zh-HK": "一紙詔令若無軍政支持與配套，難以推向全國。",
+        "zh-CN": "一纸诏令若无军政支持与配套，难以推向全国。",
+        "en": "Reform decrees falter without political backing and execution capacity."
+      },
+      "ownership": {
+        "zhili-beiyang": "reform-base",
+        "central-north": "qing-court",
+        "west-interior": "qing-court",
+        "hubei-yangzi": "yangwu-hub",
+        "jiangnan-coast": "yangwu-hub"
+      },
+      "arrows": [
+        {
+          "id": "sh-bj-ideas",
+          "from": [
+            790.8,
+            470.9
+          ],
+          "to": [
+            565,
+            57.8
+          ],
+          "controlPoint": [
+            658.6,
+            274.9
+          ],
+          "label": {
+            "zh-HK": "報刊倡變法",
+            "zh-CN": "报刊倡变法",
+            "en": "Reform press"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 734,
+            "y": 204
+          },
+          "labelPosEn": {
+            "x": 742,
+            "y": 204
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "weihaiwei"
+      ],
+      "relatedFigures": [
+        "kang-youwei",
+        "liang-qichao"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "xinzheng-1905",
+      "year": 1905,
+      "yearLabel": {
+        "zh-HK": "1901–1909 年",
+        "zh-CN": "1901–1909 年",
+        "en": "1901–1909"
+      },
+      "stepLabel": {
+        "zh-HK": "清末新政",
+        "zh-CN": "清末新政",
+        "en": "New Policies"
+      },
+      "balanceNote": {
+        "zh-HK": "1905 年廢科舉、練新軍、修京張鐵路並宣布預備立憲，但新軍與學生也接觸革命。",
+        "zh-CN": "1905 年废科举、练新军、修京张铁路并宣布预备立宪，但新军与学生也接触革命。",
+        "en": "Exams abolished (1905), New Army trained, Jingzhang Railway built."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "清末新政、1905 廢科舉與預備立憲",
+        "zh-CN": "清末新政、1905 废科举与预备立宪",
+        "en": "New Policies, 1905 exam abolition and railway"
+      },
+      "summary": {
+        "zh-HK": "1901 年起清廷推行清末新政，練新軍、辦新學，並於 1905 年廢除科舉，詹天佑亦主持修築京張鐵路。惟讀書人轉向新式學堂或留學後，部分新軍士兵與學生開始接觸革命思想。",
+        "zh-CN": "1901 年起清廷推行清末新政，练新军、办新学，并于 1905 年废除科举，詹天佑亦主持修筑京张铁路。惟读书人转向新式学堂或留学后，部分新军士兵与学生开始接触革命思想。",
+        "en": "New Policies created modern schools, New Armies and the Jingzhang Railway (Zhan Tianyou), and abolished civil exams in 1905—yet also exposed students and soldiers to revolutionary ideas."
+      },
+      "keyTakeaway": {
+        "zh-HK": "改革培育出新式軍隊與青年知識群體，反過來改變了政治風向。",
+        "zh-CN": "改革培育出新式军队与青年知识群体，反过来改变了政治风向。",
+        "en": "Modernising institutions produced new constituencies that reshaped late-Qing politics."
+      },
+      "ownership": {
+        "zhili-beiyang": "reform-base",
+        "central-north": "reform-base",
+        "west-interior": "qing-court",
+        "hubei-yangzi": "reform-base",
+        "jiangnan-coast": "reform-base"
+      },
+      "arrows": [
+        {
+          "id": "bj-wuchang-army",
+          "from": [
+            565,
+            57.8
+          ],
+          "to": [
+            494,
+            517.6
+          ],
+          "controlPoint": [
+            551.2,
+            291.1
+          ],
+          "label": {
+            "zh-HK": "新政新軍",
+            "zh-CN": "新政新军",
+            "en": "New Army & rail"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 562,
+            "y": 204
+          },
+          "labelPosEn": {
+            "x": 566,
+            "y": 204
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "tianjin",
+        "wuchang"
+      ],
+      "relatedFigures": [
+        "zhan-tianyou",
+        "zhang-zhidong"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "wuchang-1911",
+      "year": 1911,
+      "yearLabel": {
+        "zh-HK": "1911–1912 年",
+        "zh-CN": "1911–1912 年",
+        "en": "1911–1912"
+      },
+      "stepLabel": {
+        "zh-HK": "武昌起義",
+        "zh-CN": "武昌起义",
+        "en": "1911–1912"
+      },
+      "balanceNote": {
+        "zh-HK": "1911 年皇族內閣令立憲派失望；10 月武昌起義爆發，次年宣統帝退位。",
+        "zh-CN": "1911 年皇族内阁令立宪派失望；10 月武昌起义爆发，次年宣统帝退位。",
+        "en": "Royal Cabinet alienates elites; Wuchang Uprising (1911) ends in 1912 abdication."
+      },
+      "fallen": "qing-court",
+      "label": {
+        "zh-HK": "皇族內閣、1911 年武昌起義與清朝結束",
+        "zh-CN": "皇族内阁、1911 年武昌起义与清朝结束",
+        "en": "1911 Wuchang Uprising and end of Qing"
+      },
+      "summary": {
+        "zh-HK": "清廷曾宣布預備立憲，但 1911 年新內閣卻有多名皇族成員，令士紳和商人懷疑朝廷是否願分權。同年 10 月武昌起義爆發並迅速波及多省，1912 年宣統帝退位，清朝結束。",
+        "zh-CN": "清廷曾宣布预备立宪，但 1911 年新内阁却有多名皇族成员，令士绅和商人怀疑朝廷是否愿分权。同年 10 月武昌起义爆发并迅速波及多省，1912 年宣统帝退位，清朝结束。",
+        "en": "After the 1911 Royal Cabinet dashed hopes of power-sharing, the October 1911 Wuchang Uprising spread across provinces, leading to the Xuantong emperor’s abdication in 1912."
+      },
+      "keyTakeaway": {
+        "zh-HK": "改革期間遲遲不願真正分權，最終令清廷失去關鍵支持。",
+        "zh-CN": "改革期间迟迟不愿真正分权，最终令清廷失去关键支持。",
+        "en": "Refusing real power-sharing during reform alienated elites ahead of 1911."
+      },
+      "ownership": {
+        "zhili-beiyang": "qing-court",
+        "central-north": "reform-base",
+        "west-interior": "uprising",
+        "hubei-yangzi": "uprising",
+        "jiangnan-coast": "uprising"
+      },
+      "arrows": [
+        {
+          "id": "wc-nj",
+          "from": [
+            494,
+            517.6
+          ],
+          "to": [
+            677.3,
+            438.3
+          ],
+          "controlPoint": [
+            577.7,
+            459.6
+          ],
+          "label": {
+            "zh-HK": "各省響應",
+            "zh-CN": "各省响应",
+            "en": "Spread east"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 564,
+            "y": 454
+          },
+          "labelPosEn": {
+            "x": 562,
+            "y": 452
+          }
+        },
+        {
+          "id": "wc-bj",
+          "from": [
+            494,
+            517.6
+          ],
+          "to": [
+            565,
+            57.8
+          ],
+          "controlPoint": [
+            507.8,
+            284.3
+          ],
+          "label": {
+            "zh-HK": "動搖清廷",
+            "zh-CN": "动摇清廷",
+            "en": "Pressure north"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 562,
+            "y": 204
+          },
+          "labelPosEn": {
+            "x": 566,
+            "y": 204
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "wuchang",
+        "nanjing",
+        "shanghai",
+        "beijing"
+      ],
+      "relatedFigures": [
+        "liang-qichao",
+        "zhan-tianyou"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

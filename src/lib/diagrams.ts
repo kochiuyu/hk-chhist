@@ -44,6 +44,11 @@ import lateTangCentralWeakness from '../data/s1/diagrams/late-tang-central-weakn
 import songCentralizationPolicy from '../data/s2/diagrams/song-centralization-policy.json';
 import songJiaoziCommerce from '../data/s2/diagrams/song-jiaozi-commerce.json';
 import yuanProvincesFourClasses from '../data/s2/diagrams/yuan-provinces-four-classes.json';
+import mingAutocracyStructure from '../data/s2/diagrams/ming-autocracy-structure.json';
+import mingFiscalCrisisLoop from '../data/s2/diagrams/ming-fiscal-crisis-loop.json';
+import qingMultiethnicGovernance from '../data/s2/diagrams/qing-multiethnic-governance.json';
+import lateQingTreatyImpact from '../data/s2/diagrams/late-qing-treaty-impact.json';
+import lateQingThreeReforms from '../data/s2/diagrams/late-qing-three-reforms.json';
 import type {
   DiagramAnchor,
   DiagramEdge,
@@ -99,6 +104,11 @@ export const institutionalDiagrams: InstitutionalDiagramData[] = [
   songCentralizationPolicy as unknown as InstitutionalDiagramData,
   songJiaoziCommerce as unknown as InstitutionalDiagramData,
   yuanProvincesFourClasses as unknown as InstitutionalDiagramData,
+  mingAutocracyStructure as unknown as InstitutionalDiagramData,
+  mingFiscalCrisisLoop as unknown as InstitutionalDiagramData,
+  qingMultiethnicGovernance as unknown as InstitutionalDiagramData,
+  lateQingTreatyImpact as unknown as InstitutionalDiagramData,
+  lateQingThreeReforms as unknown as InstitutionalDiagramData,
 ];
 
 export const diagramsById = new Map(institutionalDiagrams.map((item) => [item.id, item]));

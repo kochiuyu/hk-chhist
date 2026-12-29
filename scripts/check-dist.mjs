@@ -87,6 +87,11 @@ const simulations = [
   JSON.parse(readFileSync('src/data/s2/simulations/five-dynasties-song-unification.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s2/simulations/song-liao-jin-mongol.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s2/simulations/mongol-yuan-eurasia.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s2/simulations/ming-founding-beijing.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s2/simulations/zheng-he-ming-frontiers.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s2/simulations/qing-multiethnic-consolidation.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s2/simulations/opium-wars-hong-kong-treaties.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s2/simulations/late-qing-reforms-network.json', 'utf8')),
 ];
 for (const prefix of localePrefixes) {
   const locale = prefix === 'en/' ? 'en' : prefix === 'zh-cn/' ? 'zh-CN' : 'zh-HK';
@@ -161,6 +166,11 @@ for (const prefix of localePrefixes) {
     JSON.parse(readFileSync('src/data/s2/diagrams/song-centralization-policy.json', 'utf8')),
     JSON.parse(readFileSync('src/data/s2/diagrams/song-jiaozi-commerce.json', 'utf8')),
     JSON.parse(readFileSync('src/data/s2/diagrams/yuan-provinces-four-classes.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s2/diagrams/ming-autocracy-structure.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s2/diagrams/ming-fiscal-crisis-loop.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s2/diagrams/qing-multiethnic-governance.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s2/diagrams/late-qing-treaty-impact.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s2/diagrams/late-qing-three-reforms.json', 'utf8')),
   ];
   const diagramHub = join(DIST, `${prefix}diagrams/index.html`);
   if (existsSync(diagramHub)) {

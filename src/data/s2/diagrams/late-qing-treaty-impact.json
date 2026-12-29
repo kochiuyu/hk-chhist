@@ -1,0 +1,209 @@
+{
+  "id": "late-qing-treaty-impact",
+  "grade": "s2",
+  "topicId": "qing-external-internal",
+  "periodId": "qing",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "條約與香港示意",
+    "zh-CN": "条约与香港示意",
+    "en": "Treaties & Hong Kong"
+  },
+  "title": {
+    "zh-HK": "晚清外力衝擊、內憂與香港三份條約對照圖",
+    "zh-CN": "晚清外力冲击、内忧与香港三份条约对照图",
+    "en": "Late Qing crises, internal unrest and Hong Kong’s three treaties"
+  },
+  "subtitle": {
+    "zh-HK": "看 1842、1860 兩次「割讓」與 1898「租借」有何分別，並串連太平天國、甲午與《辛丑條約》。",
+    "zh-CN": "看 1842、1860 两次“割让”与 1898“租借”有何分别，并串连太平天国、甲午与《辛丑条约》。",
+    "en": "Compare the 1842 and 1860 cessions against the 1898 lease alongside Taiping, Jiawu and the Boxer Protocol."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按中二課文「香港島、九龍南部和新界，為何分別牽涉三份文件？」及內憂段落整理，屬教學示意。",
+    "zh-CN": "此图按中二课文“香港岛、九龙南部和新界，为何分别牵涉三份文件？”及内忧段落整理，属教学示意。",
+    "en": "This teaching schematic follows the S2 lesson comparing Hong Kong’s three treaty documents and late-Qing crises."
+  },
+  "nodes": [
+    {
+      "id": "nanjing-1842",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 36, "y": 28, "w": 272, "h": 98,
+      "label": { "zh-HK": "1842《南京條約》", "zh-CN": "1842《南京条约》", "en": "1842 Nanjing Treaty" },
+      "sublabel": { "zh-HK": "割讓香港島（無期限）", "zh-CN": "割让香港岛（无期限）", "en": "HK Island ceded · 5 ports" },
+      "note": {
+        "zh-HK": "第一次鴉片戰爭（1840–42）後簽訂。清廷賠款、開五口通商，並把香港島「割讓」給英國（沒有訂明歸還期限）。",
+        "zh-CN": "第一次鸦片战争（1840–42）后签订。清廷赔款、开五口通商，并把香港岛“割让”给英国（没有订明归还期限）。",
+        "en": "After the First Opium War, Qing paid indemnities, opened five ports, and ceded Hong Kong Island with no return date."
+      }
+    },
+    {
+      "id": "beijing-1860",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 344, "y": 28, "w": 272, "h": 98,
+      "label": { "zh-HK": "1860《北京條約》", "zh-CN": "1860《北京条约》", "en": "1860 Beijing Treaty" },
+      "sublabel": { "zh-HK": "割讓界限街以南九龍", "zh-CN": "割让界限街以南九龙", "en": "Kowloon S. ceded (no term)" },
+      "note": {
+        "zh-HK": "第二次鴉片戰爭（1856–60）中英法聯軍攻至北京並焚毀圓明園。條約割讓九龍半島界限街以南及昂船洲；新界仍屬清廷。",
+        "zh-CN": "第二次鸦片战争（1856–60）中英法联军攻至北京并焚毁圆明园。条约割让九龙半岛界限街以南及昂船洲；新界仍属清廷。",
+        "en": "After the Second Opium War, Kowloon south of Boundary Street and Stonecutters Island were ceded; the New Territories remained Qing."
+      }
+    },
+    {
+      "id": "nt-1898",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 652, "y": 28, "w": 272, "h": 98,
+      "label": { "zh-HK": "1898《展拓香港界址》", "zh-CN": "1898《展拓香港界址》", "en": "1898 NT Convention" },
+      "sublabel": { "zh-HK": "租借新界（九十九年）", "zh-CN": "租借新界（九十九年）", "en": "99-year lease to Shenzhen R." },
+      "note": {
+        "zh-HK": "甲午戰後列強爭租港灣。英國為加強香港防衞，租借界限街以北至深圳河及附近島嶼，訂明期限九十九年。",
+        "zh-CN": "甲午战后列强争租港湾。英国为加强香港防卫，租借界限街以北至深圳河及附近岛屿，订明期限九十九年。",
+        "en": "Amid the Scramble for Concessions, Britain leased the New Territories for 99 years to deepen Hong Kong’s defence."
+      }
+    },
+    {
+      "id": "taiping-1851",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 196, "w": 272, "h": 96,
+      "label": { "zh-HK": "1851–64 太平天國", "zh-CN": "1851–64 太平天国", "en": "1851–64 Taiping" },
+      "sublabel": { "zh-HK": "金田起義；定都天京", "zh-CN": "金田起义；定都天京", "en": "Jintian revolt & Nanjing" },
+      "note": {
+        "zh-HK": "洪秀全 1851 年金田起義，1853 年定都天京（南京）。戰火多年令南方人口與生產蒙受重大損失。",
+        "zh-CN": "洪秀全 1851 年金田起义，1853 年定都天京（南京）。战火多年令南方人口与生产蒙受重大损失。",
+        "en": "Hong Xiuquan’s uprising seized Nanjing (1853), inflicting heavy population and economic losses across the south."
+      }
+    },
+    {
+      "id": "governors-rise",
+      "kind": "card",
+      "tone": "paper",
+      "x": 344, "y": 196, "w": 272, "h": 96,
+      "label": { "zh-HK": "湘淮軍與督撫權重", "zh-CN": "湘淮军与督抚权重", "en": "Regional armies rise" },
+      "sublabel": { "zh-HK": "曾國藩湘軍、李鴻章淮軍", "zh-CN": "曾国藩湘军、李鸿章淮军", "en": "Zeng & Li raise own funds" },
+      "note": {
+        "zh-HK": "地方官自行籌餉、招兵，士兵聽命於將領。平定太平天國後，掌握兵權與軍餉的督撫權力上升。",
+        "zh-CN": "地方官自行筹饷、招兵，士兵听命于将领。平定太平天国后，掌握兵权与军饷的督抚权力上升。",
+        "en": "Because provincial officials raised troops and funds themselves, regional governors gained lasting leverage over Beijing."
+      }
+    },
+    {
+      "id": "maguan-1895",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 652, "y": 196, "w": 272, "h": 96,
+      "label": { "zh-HK": "1895《馬關條約》", "zh-CN": "1895《马关条约》", "en": "1895 Shimonoseki" },
+      "sublabel": { "zh-HK": "甲午戰敗；列強劃勢力範圍", "zh-CN": "甲午战败；列强划势力范围", "en": "concessions & lease race" },
+      "note": {
+        "zh-HK": "甲午戰爭北洋艦隊覆沒，割讓台灣、澎湖與遼東（後贖回）並准設廠。列強遂爭相租借港灣與劃分勢力範圍。",
+        "zh-CN": "甲午战争北洋舰队覆没，割让台湾、澎湖与辽东（后赎回）并准设厂。列强遂争相租借港湾与划分势力范围。",
+        "en": "Defeat against Japan cost Taiwan, Penghu and indemnities, sparking foreign demands for leased ports and railways."
+      }
+    },
+    {
+      "id": "xinchou-1901",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 116, "y": 352, "w": 328, "h": 84,
+      "label": { "zh-HK": "1901《辛丑條約》", "zh-CN": "1901《辛丑条约》", "en": "1901 Boxer Protocol" },
+      "sublabel": { "zh-HK": "巨額賠款與京津沿線駐軍", "zh-CN": "巨额赔款与京津沿线驻军", "en": "heavy fines & foreign troops" },
+      "note": {
+        "zh-HK": "義和團與八國聯軍後簽訂。清廷須付巨額賠款、拆大沽砲台，並准外國駐軍北京至海邊沿線。",
+        "zh-CN": "义和团与八国联军后签订。清廷须付巨额赔款、拆大沽炮台，并准外国驻军北京至海边沿线。",
+        "en": "After the Boxer uprising and eight-power invasion, Qing faced huge indemnities, razed forts and foreign garrisons near Beijing."
+      }
+    },
+    {
+      "id": "sovereignty-loss",
+      "kind": "band",
+      "tone": "ink",
+      "x": 496, "y": 352, "w": 388, "h": 84,
+      "label": { "zh-HK": "主權、財政與防務全面受制", "zh-CN": "主权、财政与防务全面受制", "en": "Eroded sovereignty & finances" },
+      "sublabel": { "zh-HK": "稅收償款，催生晚清三次改革壓力", "zh-CN": "税收偿款，催生晚清三次改革压力", "en": "drove urgent late-Qing reform" },
+      "note": {
+        "zh-HK": "連番戰敗、賠款與駐軍使清廷既要拿稅收還債，又喪失首都附近完整防務，迫使朝廷尋求改革。",
+        "zh-CN": "连番战败、赔款与驻军使清廷既要拿税收还债，又丧失首都附近完整防务，迫使朝廷寻求改革。",
+        "en": "Cumulative losses in territory, tax revenue and capital security drove successive Self-Strengthening and institutional reforms."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-nj-bj", "from": "nanjing-1842", "to": "beijing-1860", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-bj-nt", "from": "beijing-1860", "to": "nt-1898", "route": "straight", "style": "dashed", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-tp-gov", "from": "taiping-1851", "to": "governors-rise", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-mg-nt", "from": "maguan-1895", "to": "nt-1898", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "top", "toAnchor": "bottom", "label": { "zh-HK": "爭租港灣", "zh-CN": "争租港湾", "en": "lease race" }, "labelOffset": { "x": 42, "y": 24 }, "labelOffsetEn": { "x": 46, "y": 24 } },
+    { "id": "e-mg-xc", "from": "maguan-1895", "to": "xinchou-1901", "route": "orthogonal", "style": "dashed", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 322 },
+    { "id": "e-xc-sov", "from": "xinchou-1901", "to": "sovereignty-loss", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" }
+  ],
+  "modes": [
+    {
+      "id": "hk-three",
+      "label": { "zh-HK": "香港三份條約", "zh-CN": "香港三份条约", "en": "Hong Kong treaties" },
+      "steps": [
+        {
+          "id": "step-cessions",
+          "label": { "zh-HK": "1. 割讓 vs. 租借", "zh-CN": "1. 割让 vs. 租借", "en": "1. Cession vs. lease" },
+          "summary": {
+            "zh-HK": "1842《南京條約》割讓香港島、1860《北京條約》割讓九龍南部，均無歸還期限；1898 年新界則訂明租借九十九年。",
+            "zh-CN": "1842《南京条约》割让香港岛、1860《北京条约》割让九龙南部，均无归还期限；1898 年新界则订明租借九十九年。",
+            "en": "1842 and 1860 ceded HK Island and Kowloon South with no term; 1898 leased the New Territories for 99 years."
+          },
+          "takeaway": {
+            "zh-HK": "讀條約要分清範圍、權利種類與有沒有訂明期限。",
+            "zh-CN": "读条约要分清范围、权利种类与有没有订明期限。",
+            "en": "Always check area, type of transfer and whether a return term is stated."
+          },
+          "visibleNodes": ["nanjing-1842", "beijing-1860", "nt-1898", "taiping-1851", "governors-rise", "maguan-1895", "xinchou-1901", "sovereignty-loss"],
+          "highlightNodes": ["nanjing-1842", "beijing-1860", "nt-1898"],
+          "visibleEdges": ["e-nj-bj", "e-bj-nt", "e-tp-gov", "e-mg-nt", "e-mg-xc", "e-xc-sov"],
+          "highlightEdges": ["e-nj-bj", "e-bj-nt"]
+        },
+        {
+          "id": "step-context",
+          "label": { "zh-HK": "2. 甲午催化新界租約", "zh-CN": "2. 甲午催化新界租约", "en": "2. 1895 trigger" },
+          "summary": {
+            "zh-HK": "1895 年《馬關條約》後列強爭相租借港灣與劃勢力範圍，成為英國 1898 年要求租借新界的直接背景。",
+            "zh-CN": "1895 年《马关条约》后列强争相租借港湾与划势力范围，成为英国 1898 年要求租借新界的直接背景。",
+            "en": "Foreign lease demands after 1895 directly prompted Britain’s 1898 push for a New Territories buffer."
+          },
+          "takeaway": {
+            "zh-HK": "香港地圖的改變與整個晚清對外局勢緊密扣連。",
+            "zh-CN": "香港地图的改变与整个晚清对外局势紧密扣连。",
+            "en": "Hong Kong’s treaty map moved in lockstep with late-Qing crises."
+          },
+          "visibleNodes": ["nanjing-1842", "beijing-1860", "nt-1898", "taiping-1851", "governors-rise", "maguan-1895", "xinchou-1901", "sovereignty-loss"],
+          "highlightNodes": ["maguan-1895", "nt-1898"],
+          "visibleEdges": ["e-nj-bj", "e-bj-nt", "e-tp-gov", "e-mg-nt", "e-mg-xc", "e-xc-sov"],
+          "highlightEdges": ["e-mg-nt"]
+        }
+      ]
+    },
+    {
+      "id": "crisis-chain",
+      "label": { "zh-HK": "內憂與辛丑條約", "zh-CN": "内忧与辛丑条约", "en": "Unrest & Boxer Protocol" },
+      "steps": [
+        {
+          "id": "step-taiping-boxer",
+          "label": { "zh-HK": "督撫坐大與主權受損", "zh-CN": "督抚坐大与主权受损", "en": "Governors & 1901" },
+          "summary": {
+            "zh-HK": "太平天國令曾國藩、李鴻章等督撫掌握兵餉；1901《辛丑條約》更令清廷背負巨債並准外國駐軍京師沿線。",
+            "zh-CN": "太平天国令曾国藩、李鸿章等督抚掌握兵饷；1901《辛丑条约》更令清廷背负巨债并准外国驻军京师沿线。",
+            "en": "Taiping strengthened regional governors; the 1901 Boxer Protocol burdened taxes and capital defence."
+          },
+          "takeaway": {
+            "zh-HK": "外患與內憂並行，令中央既失財又失權。",
+            "zh-CN": "外患与内忧并行，令中央既失财又失权。",
+            "en": "Combined shocks left Beijing financially strained and militarily exposed."
+          },
+          "visibleNodes": ["taiping-1851", "governors-rise", "maguan-1895", "xinchou-1901", "sovereignty-loss"],
+          "highlightNodes": ["governors-rise", "xinchou-1901", "sovereignty-loss"],
+          "visibleEdges": ["e-tp-gov", "e-mg-xc", "e-xc-sov"],
+          "highlightEdges": ["e-tp-gov", "e-xc-sov"]
+        }
+      ]
+    }
+  ]
+}

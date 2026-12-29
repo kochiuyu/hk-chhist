@@ -1,0 +1,866 @@
+{
+  "id": "ming-founding-beijing",
+  "grade": "s2",
+  "topicId": "ming-autocracy",
+  "periodId": "ming",
+  "baseMapId": "china-warring-states",
+  "showPasses": false,
+  "homeFactionId": "ming",
+  "balanceMode": "conflict",
+  "balanceTitle": {
+    "zh-HK": "政權勢力",
+    "zh-CN": "政权势力",
+    "en": "Competing powers"
+  },
+  "title": {
+    "zh-HK": "元末紅巾軍、明初統一與遷都北京",
+    "zh-CN": "元末红巾军、明初统一与迁都北京",
+    "en": "Red Turbans, Ming founding and the move to Beijing"
+  },
+  "subtitle": {
+    "zh-HK": "公元 1351–1421 年｜從黃河決口起義、朱元璋建明到明成祖遷都北京",
+    "zh-CN": "公元 1351–1421 年｜从黄河决口起义、朱元璋建明到明成祖迁都北京",
+    "en": "1351–1421 · From Yellow River floods and Red Turbans to Ming’s founding and Beijing"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，分區邊界貼合黃河、淮河與秦嶺山脊，只顯示相對範圍與進軍方向，並非精確古界。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，分区边界贴合黄河、淮河与秦岭山脊，只显示相对范围与进军方向，并非精确古界。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Theatre zones follow river and ridge lines to show approximate extent and campaign directions, not precise ancient borders."
+  },
+  "openingLabel": {
+    "zh-HK": "1351 年",
+    "zh-CN": "1351 年",
+    "en": "1351"
+  },
+  "unifiedNote": {
+    "zh-HK": "1368 年明軍入大都，1421 年明成祖遷都北京，靠近北方防線並由大運河北運南糧。",
+    "zh-CN": "1368 年明军入大都，1421 年明成祖迁都北京，靠近北方防线并由大运河北运南粮。",
+    "en": "Ming took Dadu in 1368 and Yongle moved the capital to Beijing in 1421, supplied by the Grand Canal."
+  },
+  "factions": [
+    {
+      "id": "yuan",
+      "name": {
+        "zh-HK": "元／北元",
+        "zh-CN": "元／北元",
+        "en": "Yuan"
+      },
+      "color": "#6a4d7a",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "ming",
+      "name": {
+        "zh-HK": "明",
+        "zh-CN": "明",
+        "en": "Ming"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "chen",
+      "name": {
+        "zh-HK": "陳友諒",
+        "zh-CN": "陈友谅",
+        "en": "Chen Youliang"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "zhang",
+      "name": {
+        "zh-HK": "張士誠",
+        "zh-CN": "张士诚",
+        "en": "Zhang Shicheng"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "rebels",
+      "name": {
+        "zh-HK": "紅巾軍",
+        "zh-CN": "红巾军",
+        "en": "Red Turbans"
+      },
+      "color": "#b56e35",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "north-beijing",
+      "faction": "yuan",
+      "annexedYear": 1368,
+      "d": "M145 -32.9L711.7 -33.7L722.1 102.9L361.9 105.7Z",
+      "label": {
+        "x": 441.5,
+        "y": 40.8
+      },
+      "note": {
+        "zh-HK": "元朝中央原在大都（今北京）。1368 年明軍北伐攻入大都，元廷北撤。",
+        "zh-CN": "元朝中央原在大都（今北京）。1368 年明军北伐攻入大都，元廷北撤。",
+        "en": "Yuan governed from Dadu (Beijing) until Ming forces entered in 1368 and the court withdrew north."
+      },
+      "name": {
+        "zh-HK": "元大都北疆",
+        "zh-CN": "元大都北疆",
+        "en": "North & Dadu"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "central-yellow",
+      "faction": "rebels",
+      "annexedYear": 1368,
+      "d": "M104.7 101.4L361.9 105.7L722.1 102.9L661.8 141.5L800.7 167.6L735.9 257.1L693.9 339.1L750.2 321.7L611.1 404L581.6 423.2L575 421.5L569.6 423.8L560.4 418.4L549.4 423.6L547.4 426.3L537.6 426.9L530.1 430.4L526.5 429.9L520.7 433.7L495.7 433.3L486.6 427.7L478.9 435.9L473.2 428.7L468.8 428.1L334.9 370.4L273.5 360.1L208.4 345.4L85.7 334.2Z",
+      "label": {
+        "x": 676.5,
+        "y": 221.8
+      },
+      "note": {
+        "zh-HK": "黃河決口淹田，官府又徵民夫修河加重負擔，1351 年紅巾軍在多地起義。",
+        "zh-CN": "黄河决口淹田，官府又征民夫修河加重负担，1351 年红巾军在多地起义。",
+        "en": "Yellow River floods and corvée repair levies deepened rural hardship, sparking the 1351 Red Turban uprisings."
+      },
+      "name": {
+        "zh-HK": "黃淮中原",
+        "zh-CN": "黄淮中原",
+        "en": "Yellow–Huai"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "west-basin",
+      "faction": "yuan",
+      "annexedYear": 1371,
+      "d": "M85.7 334.2L208.4 345.4L273.5 360.1L288.8 662.7L16.9 646.3Z",
+      "label": {
+        "x": 165.8,
+        "y": 475.5
+      },
+      "note": {
+        "zh-HK": "西部巴蜀與關西山川阻隔，明軍在平定東南與大都後逐步收復。",
+        "zh-CN": "西部巴蜀与关西山川阻隔，明军在平定东南与大都后逐步收复。",
+        "en": "Western basins and passes were consolidated after Ming secured the southeast and Dadu."
+      },
+      "name": {
+        "zh-HK": "巴蜀關西",
+        "zh-CN": "巴蜀关西",
+        "en": "West Basin"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "middle-yangzi",
+      "faction": "chen",
+      "annexedYear": 1364,
+      "d": "M273.5 360.1L334.9 370.4L468.8 428.1L552.6 662.9L288.8 662.7Z",
+      "label": {
+        "x": 321.2,
+        "y": 570.5
+      },
+      "note": {
+        "zh-HK": "長江中游武昌一帶原由陳友諒據守，朱元璋先擊敗陳友諒，解除西面威脅。",
+        "zh-CN": "长江中游武昌一带原由陈友谅据守，朱元璋先击败陈友谅，解除西面威胁。",
+        "en": "Chen Youliang held the middle Yangzi around Wuchang; Zhu Yuanzhang defeated him first to secure the west."
+      },
+      "name": {
+        "zh-HK": "荊湖江西",
+        "zh-CN": "荆湖江西",
+        "en": "Mid-Yangzi"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "jiangnan-yingtian",
+      "faction": "ming",
+      "annexedYear": null,
+      "d": "M468.8 428.1L473.2 428.7L478.9 435.9L486.6 427.7L495.7 433.3L520.7 433.7L526.5 429.9L530.1 430.4L537.6 426.9L547.4 426.3L549.4 423.6L560.4 418.4L569.6 423.8L575 421.5L581.6 423.2L611.1 404L750.2 321.7L707.3 357.9L794.7 430.1L818.5 487.2L790.9 607.8L734 653.9L552.6 662.9Z",
+      "label": {
+        "x": 729.9,
+        "y": 595.3
+      },
+      "note": {
+        "zh-HK": "長江下游糧食與人力豐足。朱元璋據應天（今南京）並擊敗張士誠後建明。",
+        "zh-CN": "长江下游粮食与人力丰足。朱元璋据应天（今南京）并击败张士诚后建明。",
+        "en": "With lower Yangzi grain and manpower, Zhu Yuanzhang held Yingtian (Nanjing), defeated Zhang Shicheng, and founded Ming."
+      },
+      "name": {
+        "zh-HK": "江南應天",
+        "zh-CN": "江南应天",
+        "en": "Lower Yangzi"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "dadu",
+      "faction": "yuan",
+      "name": {
+        "zh-HK": "大都／北京",
+        "zh-CN": "大都／北京",
+        "en": "Dadu / Beijing"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 565,
+      "y": 57.8,
+      "label": {
+        "dx": -16,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "1368 年明軍入大都；1421 年明成祖遷都北京。",
+        "zh-CN": "1368 年明军入大都；1421 年明成祖迁都北京。",
+        "en": "Yuan capital taken in 1368; Ming capital moved here in 1421."
+      },
+      "territoryId": "north-beijing",
+      "phases": [
+        0,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "shanhaiguan",
+      "faction": "yuan",
+      "name": {
+        "zh-HK": "山海關",
+        "zh-CN": "山海关",
+        "en": "Shanhaiguan"
+      },
+      "lon": 119.75,
+      "lat": 40.01,
+      "x": 689.7,
+      "y": 45.8,
+      "label": {
+        "dx": 14,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": 20
+      },
+      "note": {
+        "zh-HK": "明代北部防線與東北出入要衝。",
+        "zh-CN": "明代北部防线与东北出入要冲。",
+        "en": "Key pass linking the Beijing plain with Liaodong."
+      },
+      "territoryId": "north-beijing",
+      "phases": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "bianjing",
+      "faction": "rebels",
+      "name": {
+        "zh-HK": "汴梁",
+        "zh-CN": "汴梁",
+        "en": "Bianliang"
+      },
+      "lon": 114.31,
+      "lat": 34.79,
+      "x": 491,
+      "y": 311,
+      "label": {
+        "dx": 18,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "黃河水災與紅巾軍活動要地。",
+        "zh-CN": "黄河水灾与红巾军活动要地。",
+        "en": "Central Plain hub struck by Yellow River floods and uprisings."
+      },
+      "territoryId": "central-yellow",
+      "phases": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "wuchang",
+      "faction": "chen",
+      "name": {
+        "zh-HK": "武昌",
+        "zh-CN": "武昌",
+        "en": "Wuchang"
+      },
+      "lon": 114.3,
+      "lat": 30.59,
+      "x": 494,
+      "y": 517.6,
+      "label": {
+        "dx": -18,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "陳友諒勢力在長江中游的重鎮。",
+        "zh-CN": "陈友谅势力在长江中游的重镇。",
+        "en": "Chen Youliang’s middle Yangzi stronghold."
+      },
+      "territoryId": "middle-yangzi",
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "yingtian",
+      "faction": "ming",
+      "name": {
+        "zh-HK": "應天",
+        "zh-CN": "应天",
+        "en": "Yingtian"
+      },
+      "lon": 118.79,
+      "lat": 32.06,
+      "x": 677.3,
+      "y": 438.3,
+      "label": {
+        "dx": -18,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": -16
+      },
+      "note": {
+        "zh-HK": "1368 年朱元璋在應天（今南京）稱帝建明。",
+        "zh-CN": "1368 年朱元璋在应天（今南京）称帝建明。",
+        "en": "Yingtian (modern Nanjing), first Ming capital founded in 1368."
+      },
+      "territoryId": "jiangnan-yingtian",
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "pingjiang",
+      "faction": "zhang",
+      "name": {
+        "zh-HK": "平江",
+        "zh-CN": "平江",
+        "en": "Pingjiang"
+      },
+      "lon": 120.62,
+      "lat": 31.3,
+      "x": 755.3,
+      "y": 470.3,
+      "label": {
+        "dx": -18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 20
+      },
+      "note": {
+        "zh-HK": "張士誠在江南的據點平江（今蘇州）。",
+        "zh-CN": "张士诚在江南的据点平江（今苏州）。",
+        "en": "Zhang Shicheng’s stronghold at Pingjiang (modern Suzhou)."
+      },
+      "territoryId": "jiangnan-yingtian",
+      "phases": [
+        1
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "red-turbans-1351",
+      "year": 1351,
+      "yearLabel": {
+        "zh-HK": "1351 年",
+        "zh-CN": "1351 年",
+        "en": "1351"
+      },
+      "stepLabel": {
+        "zh-HK": "紅巾起義",
+        "zh-CN": "红巾起义",
+        "en": "1351 Revolts"
+      },
+      "balanceNote": {
+        "zh-HK": "黃河水災與徵夫修河加重賦役，1351 年紅巾軍在多地起兵。",
+        "zh-CN": "黄河水灾与征夫修河加重赋役，1351 年红巾军在多地起兵。",
+        "en": "Yellow River floods and repair levies ignite the 1351 Red Turban uprisings."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1351 年黃河水災與紅巾軍起義",
+        "zh-CN": "1351 年黄河水灾与红巾军起义",
+        "en": "Yellow River floods and Red Turbans (1351)"
+      },
+      "summary": {
+        "zh-HK": "元末黃河決口淹沒農田，農戶失收；官府又徵調民夫修河，賦役更重。1351 年頭裹紅巾的起義軍在多地起兵，元朝對中原與南方的控制迅速動搖。",
+        "zh-CN": "元末黄河决口淹没农田，农户失收；官府又征调民夫修河，赋役更重。1351 年头裹红巾的起义军在多地起兵，元朝对中原与南方的控制迅速动摇。",
+        "en": "Repeated Yellow River floods ruined crops while corvée repair work added burdens. In 1351 Red Turban uprisings broke out across multiple regions, shaking Yuan control."
+      },
+      "keyTakeaway": {
+        "zh-HK": "天災加上沉重賦役，往往迅速轉化為大規模動亂。",
+        "zh-CN": "天灾加上沉重赋役，往往迅速转化为大规模动乱。",
+        "en": "Disaster compounded by heavy labour levies rapidly destabilised late Yuan rule."
+      },
+      "ownership": {
+        "north-beijing": "yuan",
+        "central-yellow": "rebels",
+        "west-basin": "yuan",
+        "middle-yangzi": "rebels",
+        "jiangnan-yingtian": "rebels"
+      },
+      "arrows": [
+        {
+          "id": "bian-yingtian",
+          "from": [
+            491,
+            311
+          ],
+          "to": [
+            677.3,
+            438.3
+          ],
+          "controlPoint": [
+            596.6,
+            356.5
+          ],
+          "label": {
+            "zh-HK": "戰火南延",
+            "zh-CN": "战火南延",
+            "en": "Spread south"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 604,
+            "y": 344
+          },
+          "labelPosEn": {
+            "x": 608,
+            "y": 344
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "dadu",
+        "bianjing",
+        "yingtian"
+      ],
+      "relatedFigures": [
+        "zhu-yuanzhang"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "defeat-rivals-1363",
+      "year": 1363,
+      "yearLabel": {
+        "zh-HK": "1363–1367 年",
+        "zh-CN": "1363–1367 年",
+        "en": "1363–1367"
+      },
+      "stepLabel": {
+        "zh-HK": "逐個擊破",
+        "zh-CN": "逐个击破",
+        "en": "1363–1367"
+      },
+      "balanceNote": {
+        "zh-HK": "朱元璋據應天，先擊敗陳友諒再平張士誠，穩固長江下游。",
+        "zh-CN": "朱元璋据应天，先击败陈友谅再平张士诚，稳固长江下游。",
+        "en": "From Yingtian, Zhu defeats Chen Youliang and then Zhang Shicheng."
+      },
+      "fallen": "chen",
+      "label": {
+        "zh-HK": "擊敗陳友諒與張士誠，穩固江南",
+        "zh-CN": "击败陈友谅与张士诚，稳固江南",
+        "en": "Defeating Chen Youliang and Zhang Shicheng"
+      },
+      "summary": {
+        "zh-HK": "朱元璋佔領應天（今南京），以長江下游糧食和人力為後盾，先後擊敗據守武昌一帶的陳友諒與盤據平江（今蘇州）的張士誠，取得統一全國的財政與糧源基礎。",
+        "zh-CN": "朱元璋占领应天（今南京），以长江下游粮食和人力为后盾，先后击败据守武昌一带的陈友谅与盘据平江（今苏州）的张士诚，取得统一全国的财政与粮源基础。",
+        "en": "Holding Yingtian, Zhu Yuanzhang drew on lower Yangzi grain and manpower to defeat Chen Youliang and then Zhang Shicheng at Pingjiang."
+      },
+      "keyTakeaway": {
+        "zh-HK": "掌握江南糧倉與航運，令朱元璋在群雄競爭中佔據優勢。",
+        "zh-CN": "掌握江南粮仓与航运，令朱元璋在群雄竞争中占据优势。",
+        "en": "Controlling Jiangnan’s food and river network powered Zhu’s rise over rival leaders."
+      },
+      "ownership": {
+        "north-beijing": "yuan",
+        "central-yellow": "rebels",
+        "west-basin": "yuan",
+        "middle-yangzi": "ming",
+        "jiangnan-yingtian": "ming"
+      },
+      "arrows": [
+        {
+          "id": "yt-wuchang",
+          "from": [
+            677.3,
+            438.3
+          ],
+          "to": [
+            494,
+            517.6
+          ],
+          "controlPoint": [
+            593.6,
+            496.3
+          ],
+          "label": {
+            "zh-HK": "西破陳友諒",
+            "zh-CN": "西破陈友谅",
+            "en": "Defeat Chen"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 564,
+            "y": 454
+          },
+          "labelPosEn": {
+            "x": 560,
+            "y": 452
+          }
+        },
+        {
+          "id": "yt-pingjiang",
+          "from": [
+            677.3,
+            438.3
+          ],
+          "to": [
+            755.3,
+            470.3
+          ],
+          "controlPoint": [
+            708.7,
+            472.8
+          ],
+          "label": {
+            "zh-HK": "東滅張士誠",
+            "zh-CN": "东灭张士诚",
+            "en": "Take Pingjiang"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 742,
+            "y": 416
+          },
+          "labelPosEn": {
+            "x": 746,
+            "y": 414
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "yingtian",
+        "wuchang",
+        "pingjiang"
+      ],
+      "relatedFigures": [
+        "zhu-yuanzhang",
+        "zhang-shicheng"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "found-ming-1368",
+      "year": 1368,
+      "yearLabel": {
+        "zh-HK": "1368 年",
+        "zh-CN": "1368 年",
+        "en": "1368"
+      },
+      "stepLabel": {
+        "zh-HK": "建明入大都",
+        "zh-CN": "建明入大都",
+        "en": "1368 Ming"
+      },
+      "balanceNote": {
+        "zh-HK": "1368 年朱元璋在應天稱帝建明，同年明軍攻入大都，元廷北撤。",
+        "zh-CN": "1368 年朱元璋在应天称帝建明，同年明军攻入大都，元廷北撤。",
+        "en": "Ming founded at Yingtian (1368); Xu Da enters Dadu as Yuan retreats north."
+      },
+      "fallen": "yuan",
+      "label": {
+        "zh-HK": "1368 年應天建明與北伐入大都",
+        "zh-CN": "1368 年应天建明与北伐入大都",
+        "en": "Ming founded (1368) and northern campaign takes Dadu"
+      },
+      "summary": {
+        "zh-HK": "1368 年朱元璋在應天稱帝，建立明朝，年號洪武，是為明太祖。同年徐達率明軍北伐攻入大都，元廷退往塞北，結束元朝在中國內地的統治。",
+        "zh-CN": "1368 年朱元璋在应天称帝，建立明朝，年号洪武，是为明太祖。同年徐达率明军北伐攻入大都，元廷退往塞北，结束元朝在中国内地的统治。",
+        "en": "In 1368 Zhu Yuanzhang founded the Ming dynasty at Yingtian (Hongwu era). That same year General Xu Da captured Dadu, pushing the Yuan court north."
+      },
+      "keyTakeaway": {
+        "zh-HK": "明初先由南方建政，再派徐達北伐收復中原與大都。",
+        "zh-CN": "明初先由南方建政，再派徐达北伐收复中原与大都。",
+        "en": "Ming first secured the south before launching Xu Da’s northern drive to Dadu."
+      },
+      "ownership": {
+        "north-beijing": "ming",
+        "central-yellow": "ming",
+        "west-basin": "ming",
+        "middle-yangzi": "ming",
+        "jiangnan-yingtian": "ming"
+      },
+      "arrows": [
+        {
+          "id": "yt-dadu-1368",
+          "from": [
+            677.3,
+            438.3
+          ],
+          "to": [
+            565,
+            57.8
+          ],
+          "controlPoint": [
+            491,
+            311
+          ],
+          "waypoints": [
+            [
+              677.3,
+              438.3
+            ],
+            [
+              491,
+              311
+            ],
+            [
+              565,
+              57.8
+            ]
+          ],
+          "label": {
+            "zh-HK": "徐達北伐",
+            "zh-CN": "徐达北伐",
+            "en": "Xu Da north"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 562,
+            "y": 204
+          },
+          "labelPosEn": {
+            "x": 566,
+            "y": 204
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "yingtian",
+        "bianjing",
+        "dadu"
+      ],
+      "relatedFigures": [
+        "zhu-yuanzhang",
+        "xu-da"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "centralise-1380",
+      "year": 1380,
+      "yearLabel": {
+        "zh-HK": "1380–1402 年",
+        "zh-CN": "1380–1402 年",
+        "en": "1380–1402"
+      },
+      "stepLabel": {
+        "zh-HK": "廢相集權",
+        "zh-CN": "废相集权",
+        "en": "1380–1402"
+      },
+      "balanceNote": {
+        "zh-HK": "1380 年廢丞相後六部直屬皇帝，其後經歷建文至永樂皇位更替。",
+        "zh-CN": "1380 年废丞相后六部直属皇帝，其后经历建文至永乐皇位更替。",
+        "en": "Chancellor abolished (1380), followed by Jianwen-to-Yongle succession."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1380 年廢丞相與明初權力集中",
+        "zh-CN": "1380 年废丞相与明初权力集中",
+        "en": "Abolishing the chancellery (1380) and early succession"
+      },
+      "summary": {
+        "zh-HK": "1380 年胡惟庸案後，明太祖廢除丞相，六部直接向皇帝負責，地方分設三司；另設錦衣衛偵查官民。太祖逝世後，鎮守北方的燕王朱棣與建文帝發生爭位，終成明成祖。",
+        "zh-CN": "1380 年胡惟庸案后，明太祖废除丞相，六部直接向皇帝负责，地方分设三司；另设锦衣卫侦查官民。太祖逝世后，镇守北方的燕王朱棣与建文帝发生争位，终成明成祖。",
+        "en": "After the 1380 Hu Weiyong case, Hongwu abolished the chancellery so the Six Ministries reported directly to him. Following his death, Prince of Yan (later Yongle) succeeded Jianwen."
+      },
+      "keyTakeaway": {
+        "zh-HK": "廢丞相強化皇權，也令皇帝須仰賴內閣票擬與日後宦官傳旨。",
+        "zh-CN": "废丞相强化皇权，也令皇帝须仰赖内阁票拟与日后宦官传旨。",
+        "en": "Abolishing the chancellor centralised power while creating heavy paperwork for the throne."
+      },
+      "ownership": {
+        "north-beijing": "ming",
+        "central-yellow": "ming",
+        "west-basin": "ming",
+        "middle-yangzi": "ming",
+        "jiangnan-yingtian": "ming"
+      },
+      "arrows": [
+        {
+          "id": "beijing-nanjing",
+          "from": [
+            565,
+            57.8
+          ],
+          "to": [
+            677.3,
+            438.3
+          ],
+          "controlPoint": [
+            642.3,
+            241.8
+          ],
+          "label": {
+            "zh-HK": "燕王南下",
+            "zh-CN": "燕王南下",
+            "en": "Yongle south"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 520,
+            "y": 184
+          },
+          "labelPosEn": {
+            "x": 522,
+            "y": 184
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "yingtian",
+        "dadu"
+      ],
+      "relatedFigures": [
+        "zhu-yuanzhang",
+        "jianwen",
+        "yongle"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "move-beijing-1421",
+      "year": 1421,
+      "yearLabel": {
+        "zh-HK": "1421 年",
+        "zh-CN": "1421 年",
+        "en": "1421"
+      },
+      "stepLabel": {
+        "zh-HK": "遷都北京",
+        "zh-CN": "迁都北京",
+        "en": "1421 Beijing"
+      },
+      "balanceNote": {
+        "zh-HK": "1421 年遷都北京靠近北疆，南方糧米依靠大運河北運。",
+        "zh-CN": "1421 年迁都北京靠近北疆，南方粮米依靠大运河北运。",
+        "en": "Capital moves to Beijing (1421), supplied by southern grain via the Grand Canal."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1421 年遷都北京與南北補給線",
+        "zh-CN": "1421 年迁都北京与南北补给线",
+        "en": "Moving the capital to Beijing (1421)"
+      },
+      "summary": {
+        "zh-HK": "明成祖在永樂年間營建北京紫禁城，1421 年正式遷都。北京靠近北方長城防線，便於統籌邊防；但龐大京師人口所需糧食，須仰賴大運河從江南源源北運。",
+        "zh-CN": "明成祖在永乐年间营建北京紫禁城，1421 年正式迁都。北京靠近北方长城防线，便于统筹边防；但庞大京师人口所需粮食，须仰赖大运河从江南源源北运。",
+        "en": "Emperor Yongle built Beijing’s Forbidden City and moved the capital north in 1421 to stay near the frontier—relying on the Grand Canal to bring grain from the south."
+      },
+      "keyTakeaway": {
+        "zh-HK": "遷都北京使政治中心北移，而經濟重心仍在江南。",
+        "zh-CN": "迁都北京使政治中心北移，而经济重心仍在江南。",
+        "en": "Moving north placed politics near the frontier while the economy remained southern."
+      },
+      "ownership": {
+        "north-beijing": "ming",
+        "central-yellow": "ming",
+        "west-basin": "ming",
+        "middle-yangzi": "ming",
+        "jiangnan-yingtian": "ming"
+      },
+      "arrows": [
+        {
+          "id": "canal-grain-north",
+          "from": [
+            677.3,
+            438.3
+          ],
+          "to": [
+            565,
+            57.8
+          ],
+          "controlPoint": [
+            574.3,
+            207.3
+          ],
+          "waypoints": [
+            [
+              677.3,
+              438.3
+            ],
+            [
+              687.2,
+              366.7
+            ],
+            [
+              574.3,
+              207.3
+            ],
+            [
+              565,
+              57.8
+            ]
+          ],
+          "label": {
+            "zh-HK": "運河北運南糧",
+            "zh-CN": "运河北运南粮",
+            "en": "Canal grain"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 644,
+            "y": 186
+          },
+          "labelPosEn": {
+            "x": 648,
+            "y": 186
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "dadu",
+        "shanhaiguan",
+        "yingtian"
+      ],
+      "relatedFigures": [
+        "yongle"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

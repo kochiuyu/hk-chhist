@@ -1,0 +1,212 @@
+{
+  "id": "late-qing-three-reforms",
+  "grade": "s2",
+  "topicId": "late-qing-reforms",
+  "periodId": "qing",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "晚清改革示意",
+    "zh-CN": "晚清改革示意",
+    "en": "Late Qing reforms"
+  },
+  "title": {
+    "zh-HK": "晚清三次改革比較：洋務、戊戌與新政圖",
+    "zh-CN": "晚清三次改革比较：洋务、戊戌与新政图",
+    "en": "Comparing late Qing’s three waves of reform"
+  },
+  "subtitle": {
+    "zh-HK": "從辦工廠造船（器物）、改制度官署（維新）到廢科舉與預備立憲（新政），看每一步想解決甚麼問題。",
+    "zh-CN": "从办工厂造船（器物）、改制度官署（维新）到废科举与预备立宪（新政），看每一步想解决什么问题。",
+    "en": "Trace the shift from technology (Self-Strengthening) to institutions (1898) and exam abolition / constitutional debates (New Policies)."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按中二課文「晚清三次改革各想解決甚麼問題？」整理目標、措施與限制，屬教學示意。",
+    "zh-CN": "此图按中二课文“晚清三次改革各想解决什么问题？”整理目标、措施与限制，属教学示意。",
+    "en": "This teaching schematic follows the S2 lesson comparing Self-Strengthening, 1898 and the New Policies."
+  },
+  "nodes": [
+    {
+      "id": "crisis-trigger",
+      "kind": "seal",
+      "tone": "ink",
+      "x": 160, "y": 22, "w": 640, "h": 68,
+      "label": { "zh-HK": "晚清內憂外患與救亡圖強", "zh-CN": "晚清内忧外患与救亡图强", "en": "External shocks & search for strength" },
+      "sublabel": { "zh-HK": "從機器武器逐步推進至政治制度", "zh-CN": "从机器武器逐步推进至政治制度", "en": "reform deepened from hardware to politics" },
+      "note": {
+        "zh-HK": "面對兩次鴉片戰爭、甲午戰敗與《辛丑條約》，清朝士大夫與朝廷先後推動三波不同層次的改革。",
+        "zh-CN": "面对两次鸦片战争、甲午战败与《辛丑条约》，清朝士大夫与朝廷先后推动三波不同层次的改革。",
+        "en": "Facing wars and treaties, officials tried three escalating waves of reform from factories to constitutionalism."
+      }
+    },
+    {
+      "id": "yangwu",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 144, "w": 268, "h": 92,
+      "label": { "zh-HK": "1. 洋務運動（1860s–94）", "zh-CN": "1. 洋务运动（1860s–94）", "en": "1. Self-Strengthening" },
+      "sublabel": { "zh-HK": "「自強」與「求富」 · 學技術", "zh-CN": "“自强”与“求富” · 学技术", "en": "1860s–1894 · Western tech" },
+      "note": {
+        "zh-HK": "奕訢、曾國藩、李鴻章、左宗棠等提倡學習西方技術，先辦軍械造船求自強，再辦煤礦航運求富。",
+        "zh-CN": "奕訢、曾国藩、李鸿章、左宗棠等提倡学习西方技术，先办军械造船求自强，再办煤矿航运求富。",
+        "en": "Leaders pursued “self-strengthening” (arms) and “seeking wealth” (coal, shipping) without changing the political system."
+      }
+    },
+    {
+      "id": "wuxu",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 348, "y": 144, "w": 268, "h": 92,
+      "label": { "zh-HK": "2. 戊戌維新（1898）", "zh-CN": "2. 戊戌维新（1898）", "en": "2. Hundred Days (1898)" },
+      "sublabel": { "zh-HK": "百日維新 · 改考試與官署", "zh-CN": "百日维新 · 改考试与官署", "en": "institutional reform push" },
+      "note": {
+        "zh-HK": "甲午戰敗後康有為、梁啟超提倡改制。光緒帝下令改考試、裁多餘官署、鼓勵工商與興新學。",
+        "zh-CN": "甲午战败后康有为、梁启超提倡改制。光绪帝下令改考试、裁多余官署、鼓励工商与兴新学。",
+        "en": "After 1895, Kang and Liang backed Guangxu’s decrees reforming exams, cutting offices and promoting industry."
+      }
+    },
+    {
+      "id": "xinzheng",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 660, "y": 144, "w": 264, "h": 92,
+      "label": { "zh-HK": "3. 清末新政（1901–11）", "zh-CN": "3. 清末新政（1901–11）", "en": "3. New Policies (1901–11)" },
+      "sublabel": { "zh-HK": "練新軍、廢科舉、預備立憲", "zh-CN": "练新军、废科举、预备立宪", "en": "New Army · no exams · charter" },
+      "note": {
+        "zh-HK": "《辛丑條約》後推行新政，練新軍、辦新學、1905 年廢除科舉，並宣布預備立憲。",
+        "zh-CN": "《辛丑条约》后推行新政，练新军、办新学、1905 年废除科举，并宣布预备立宪。",
+        "en": "After 1901, the court trained New Armies, abolished civil exams (1905), and announced preparatory constitutionalism."
+      }
+    },
+    {
+      "id": "yangwu-works",
+      "kind": "card",
+      "tone": "paper",
+      "x": 36, "y": 292, "w": 268, "h": 100,
+      "label": { "zh-HK": "工廠煤礦與學堂配套", "zh-CN": "工厂煤矿与学堂配套", "en": "Arsenals, coal & schools" },
+      "sublabel": { "zh-HK": "江南製造局、開平、同文館", "zh-CN": "江南制造局、开平、同文馆", "en": "1895 defeat showed limits" },
+      "note": {
+        "zh-HK": "包括江南製造局、福州船政局、開平煤礦、輪船招商局、同文館與派幼童留美。1895 北洋艦隊覆沒顯示裝備還須配合訓練與制度。",
+        "zh-CN": "包括江南制造局、福州船政局、开平煤矿、轮船招商局、同文馆与派幼童留美。1895 北洋舰队覆没显示装备还须配合训练与制度。",
+        "en": "Hardware needed fuel, crews and funding; the Beiyang Fleet’s 1895 loss exposed deeper institutional weaknesses."
+      }
+    },
+    {
+      "id": "wuxu-block",
+      "kind": "card",
+      "tone": "paper",
+      "x": 348, "y": 292, "w": 268, "h": 100,
+      "label": { "zh-HK": "缺乏支持遭政變中止", "zh-CN": "缺乏支持遭政变中止", "en": "Halted by Cixi’s coup" },
+      "sublabel": { "zh-HK": "留京師大學堂；六君子遇害", "zh-CN": "留京师大学堂；六君子遇害", "en": "Imperial University survived" },
+      "note": {
+        "zh-HK": "裁官觸動既得利益，光緒帝缺足夠軍政支持，慈禧發動政變，譚嗣同等六人被殺，僅保留京師大學堂。",
+        "zh-CN": "裁官触动既得利益，光绪帝缺足够军政支持，慈禧发动政变，谭嗣同等六人被杀，仅保留京师大学堂。",
+        "en": "Cutting posts provoked backlash; lacking military backing, Guangxu was confined and most decrees were reversed."
+      }
+    },
+    {
+      "id": "xinzheng-shift",
+      "kind": "card",
+      "tone": "paper",
+      "x": 660, "y": 292, "w": 264, "h": 100,
+      "label": { "zh-HK": "新軍學生轉向與皇族內閣", "zh-CN": "新军学生转向与皇族内阁", "en": "New elites & Royal Cabinet" },
+      "sublabel": { "zh-HK": "士紳商人不滿遲遲不分權", "zh-CN": "士绅商人不满迟迟不分权", "en": "doubt over real power-sharing" },
+      "note": {
+        "zh-HK": "廢科舉令青年湧向新學堂與留學，部分接觸革命思想。1911 皇族內閣令立憲派懷疑清廷無意真正分權。",
+        "zh-CN": "废科举令青年涌向新学堂与留学，部分接触革命思想。1911 皇族内阁令立宪派怀疑清廷无意真正分权。",
+        "en": "Modern schools and armies exposed youth to revolution, while the 1911 Royal Cabinet alienated constitutionalists."
+      }
+    },
+    {
+      "id": "wuchang-1911",
+      "kind": "band",
+      "tone": "cinnabar",
+      "x": 140, "y": 448, "w": 680, "h": 74,
+      "label": { "zh-HK": "1911 年武昌起義爆發，1912 年宣統帝退位", "zh-CN": "1911 年武昌起义爆发，1912 年宣统帝退位", "en": "1911 Wuchang Uprising · 1912 abdication" },
+      "sublabel": { "zh-HK": "改革愈深入，未能解決的分權矛盾愈尖銳", "zh-CN": "改革愈深入，未能解决的分权矛盾愈尖锐", "en": "unmet power-sharing ended Qing rule" },
+      "note": {
+        "zh-HK": "1911 年武昌起義爆發後各省響應，次年宣統帝退位，結束中國二千多年帝制。",
+        "zh-CN": "1911 年武昌起义爆发后各省响应，次年宣统帝退位，结束中国二千多年帝制。",
+        "en": "Provincial uprisings followed Wuchang in October 1911, leading to abdication in 1912."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-tr-yw", "from": "crisis-trigger", "to": "yangwu", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 116 },
+    { "id": "e-tr-wx", "from": "crisis-trigger", "to": "wuxu", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "e-tr-xz", "from": "crisis-trigger", "to": "xinzheng", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 116 },
+    { "id": "e-yw-wx", "from": "yangwu", "to": "wuxu", "route": "straight", "style": "dashed", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-wx-xz", "from": "wuxu", "to": "xinzheng", "route": "straight", "style": "dashed", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-yw-w", "from": "yangwu", "to": "yangwu-works", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "e-wx-b", "from": "wuxu", "to": "wuxu-block", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "e-xz-s", "from": "xinzheng", "to": "xinzheng-shift", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "e-xs-1911", "from": "xinzheng-shift", "to": "wuchang-1911", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 420 }
+  ],
+  "modes": [
+    {
+      "id": "stages",
+      "label": { "zh-HK": "三波改革遞進", "zh-CN": "三波改革递进", "en": "Three reform waves" },
+      "steps": [
+        {
+          "id": "step-yw",
+          "label": { "zh-HK": "1. 洋務器物", "zh-CN": "1. 洋务器物", "en": "1. Tech & industry" },
+          "summary": {
+            "zh-HK": "洋務運動從兵工廠、船廠擴展到煤礦、航運與翻譯學堂，但 1895 年甲午戰敗暴露制度不足。",
+            "zh-CN": "洋务运动从兵工厂、船厂扩展到煤矿、航运与翻译学堂，但 1895 年甲午战败暴露制度不足。",
+            "en": "Self-Strengthening built arsenals, mines and schools, yet 1895 defeat revealed hardware alone wasn’t enough."
+          },
+          "takeaway": {
+            "zh-HK": "技術須與經費、訓練及制度配合才能持久。",
+            "zh-CN": "技术须与经费、训练及制度配合才能持久。",
+            "en": "Technology needed training, funding and institutional backing."
+          },
+          "visibleNodes": ["crisis-trigger", "yangwu", "wuxu", "xinzheng", "yangwu-works", "wuxu-block", "xinzheng-shift", "wuchang-1911"],
+          "highlightNodes": ["yangwu", "yangwu-works"],
+          "visibleEdges": ["e-tr-yw", "e-tr-wx", "e-tr-xz", "e-yw-wx", "e-wx-xz", "e-yw-w", "e-wx-b", "e-xz-s", "e-xs-1911"],
+          "highlightEdges": ["e-tr-yw", "e-yw-w"]
+        },
+        {
+          "id": "step-wx-xz",
+          "label": { "zh-HK": "2. 維新與新政", "zh-CN": "2. 维新与新政", "en": "2. 1898 & New Policies" },
+          "summary": {
+            "zh-HK": "1898 戊戌維新嘗試改制卻遭政變中止；1901 清末新政廢科舉、練新軍、預備立憲，範圍更廣。",
+            "zh-CN": "1898 戊戌维新尝试改制却遭政变中止；1901 清末新政废科举、练新军、预备立宪，范围更广。",
+            "en": "1898 pushed institutional change briefly; 1901–11 went further by abolishing exams and training New Armies."
+          },
+          "takeaway": {
+            "zh-HK": "改革每失敗一次，社會對更深層變革的要求便更高。",
+            "zh-CN": "改革每失败一次，社会对更深层变革的要求便更高。",
+            "en": "Each setback pushed reform demands deeper into core governance."
+          },
+          "visibleNodes": ["crisis-trigger", "yangwu", "wuxu", "xinzheng", "yangwu-works", "wuxu-block", "xinzheng-shift", "wuchang-1911"],
+          "highlightNodes": ["wuxu", "wuxu-block", "xinzheng", "xinzheng-shift"],
+          "visibleEdges": ["e-tr-yw", "e-tr-wx", "e-tr-xz", "e-yw-wx", "e-wx-xz", "e-yw-w", "e-wx-b", "e-xz-s", "e-xs-1911"],
+          "highlightEdges": ["e-yw-wx", "e-wx-xz", "e-wx-b", "e-xz-s"]
+        }
+      ]
+    },
+    {
+      "id": "why-fell",
+      "label": { "zh-HK": "為何改革間走向終局", "zh-CN": "为何改革间走向终局", "en": "Why 1911 followed" },
+      "steps": [
+        {
+          "id": "step-1911",
+          "label": { "zh-HK": "新群體與分權落空", "zh-CN": "新群体与分权落空", "en": "New elites & 1911" },
+          "summary": {
+            "zh-HK": "廢科舉後新軍與學生接觸革命；1911 年皇族內閣令士紳商人失望，隨即爆發武昌起義。",
+            "zh-CN": "废科举后新军与学生接触革命；1911 年皇族内阁令士绅商人失望，随即爆发武昌起义。",
+            "en": "Modern schools and armies radicalised youth while the 1911 Royal Cabinet alienated elites ahead of Wuchang."
+          },
+          "takeaway": {
+            "zh-HK": "改革培養出新力量，若朝廷不願分權，反易觸發政局劇變。",
+            "zh-CN": "改革培养出新力量，若朝廷不愿分权，反易触发政局剧变。",
+            "en": "Reforms created new constituencies that refused an unshared throne."
+          },
+          "visibleNodes": ["xinzheng", "xinzheng-shift", "wuchang-1911"],
+          "highlightNodes": ["xinzheng-shift", "wuchang-1911"],
+          "visibleEdges": ["e-xz-s", "e-xs-1911"],
+          "highlightEdges": ["e-xs-1911"]
+        }
+      ]
+    }
+  ]
+}

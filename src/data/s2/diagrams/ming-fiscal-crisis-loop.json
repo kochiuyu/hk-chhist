@@ -1,0 +1,210 @@
+{
+  "id": "ming-fiscal-crisis-loop",
+  "grade": "s2",
+  "topicId": "ming-rise-fall",
+  "periodId": "ming",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "晚明衰亡示意",
+    "zh-CN": "晚明衰亡示意",
+    "en": "Late Ming crisis"
+  },
+  "title": {
+    "zh-HK": "晚明遼餉、災荒與民變惡性循環圖",
+    "zh-CN": "晚明辽饷、灾荒与民变恶性循环图",
+    "en": "How Liaodong war taxes and famine broke late Ming"
+  },
+  "subtitle": {
+    "zh-HK": "看邊境軍費「遼餉」撞上陝北連年災荒，怎樣一步步把農民逼向起義並拖垮明廷。",
+    "zh-CN": "看边境军费“辽饷”撞上陕北连年灾荒，怎样一步步把农民逼向起义并拖垮明廷。",
+    "en": "Trace how Liaodong surcharges collided with Shaanbei famine, driving a tax-and-revolt spiral to 1644."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按中二課文「為甚麼軍費增加會牽動農村？」整理因果鏈，屬教學示意。",
+    "zh-CN": "此图按中二课文“为什么军费增加会牵动农村？”整理因果链，属教学示意。",
+    "en": "This teaching schematic follows the S2 lesson question on how military costs hit rural households."
+  },
+  "nodes": [
+    {
+      "id": "early-peak",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 36, "y": 24, "w": 424, "h": 72,
+      "label": { "zh-HK": "明初國力：鄭和遠航與北京九邊", "zh-CN": "明初国力：郑和远航与北京九边", "en": "Earlier strength: fleets & wall" },
+      "sublabel": { "zh-HK": "1405–1433 下西洋；1421 遷都北京", "zh-CN": "1405–1433 下西洋；1421 迁都北京", "en": "Zheng He voyages & Beijing capital (1421)" },
+      "note": {
+        "zh-HK": "明初曾七下西洋展現國力，並遷都北京與築長城九邊防禦蒙古。後期則因黨爭、皇族供養與邊戰陷入財政危機。",
+        "zh-CN": "明初曾七下西洋展现国力，并迁都北京与筑长城九边防御蒙古。后期则因党争、皇族供养与边战陷入财政危机。",
+        "en": "Early Ming projected reach via Zheng He and fortified the north at Beijing. Later factional strife and war drained the treasury."
+      }
+    },
+    {
+      "id": "court-strife",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 500, "y": 24, "w": 424, "h": 72,
+      "label": { "zh-HK": "宦官黨爭與供養皇族負擔", "zh-CN": "宦官党争与供养皇族负担", "en": "Court strife & royal stipends" },
+      "sublabel": { "zh-HK": "魏忠賢打擊東林黨；朝政內耗", "zh-CN": "魏忠贤打击东林党；朝政内耗", "en": "Wei Zhongxian vs. Donglin & outlays" },
+      "note": {
+        "zh-HK": "晚明魏忠賢等宦官擅權，東林黨人遭打擊，加上龐大皇族供養費用，令國庫難以應付危機。",
+        "zh-CN": "晚明魏忠贤等宦官擅权，东林党人遭打击，加上庞大皇族供养费用，令国库难以应付危机。",
+        "en": "Factional purges targeting Donglin scholars and costly royal stipends left late Ming finances fragile."
+      }
+    },
+    {
+      "id": "liaodong-cost",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 36, "y": 152, "w": 268, "h": 92,
+      "label": { "zh-HK": "遼東戰事軍費激增", "zh-CN": "辽东战事军费激增", "en": "Liaodong war costs" },
+      "sublabel": { "zh-HK": "後金／清在東北崛起", "zh-CN": "后金／清在东北崛起", "en": "rising northeast conflict" },
+      "note": {
+        "zh-HK": "明廷須同時應付東北遼東戰事，龐大軍費令原有稅收不敷應用。",
+        "zh-CN": "明廷须同时应付东北辽东战事，庞大军费令原有税收不敷应用。",
+        "en": "Warfare in Liaodong against rising Jurchen/Qing forces demanded funds far beyond normal revenue."
+      }
+    },
+    {
+      "id": "liaoxiang",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 348, "y": 152, "w": 268, "h": 92,
+      "label": { "zh-HK": "田賦上加徵「遼餉」", "zh-CN": "田赋上加征“辽饷”", "en": "“Liaodong surcharges”" },
+      "sublabel": { "zh-HK": "把邊境軍費轉嫁農村", "zh-CN": "把边境军费转嫁农村", "en": "added atop regular land tax" },
+      "note": {
+        "zh-HK": "朝廷在原有田賦以外加徵軍費，稱為「遼餉」，使本來脆弱的農戶壓力大增。",
+        "zh-CN": "朝廷在原有田赋以外加征军费，称为“辽饷”，使本来脆弱的农户压力大增。",
+        "en": "The court added war surcharges (liaoxiang) onto regular land taxes, directly squeezing farming households."
+      }
+    },
+    {
+      "id": "shaanbei-famine",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 660, "y": 152, "w": 264, "h": 92,
+      "label": { "zh-HK": "陝北連年災荒失收", "zh-CN": "陕北连年灾荒失收", "en": "Shaanbei famines" },
+      "sublabel": { "zh-HK": "收糧減少卻仍要加稅", "zh-CN": "收粮减少却仍要加税", "en": "less harvest, higher tax" },
+      "note": {
+        "zh-HK": "陝北連年旱災飢荒，農民收成銳減，卻依然面對增加的稅款，難以維生。",
+        "zh-CN": "陕北连年旱灾饥荒，农民收成锐减，却依然面对增加的税款，难以维生。",
+        "en": "Successive droughts devastated Shaanbei harvests precisely while tax demands rose."
+      }
+    },
+    {
+      "id": "peasant-revolt",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 116, "y": 304, "w": 336, "h": 88,
+      "label": { "zh-HK": "農民投奔李自成、張獻忠", "zh-CN": "农民投奔李自成、张献忠", "en": "Peasant uprisings grow" },
+      "sublabel": { "zh-HK": "饑民與失業驛卒紛起抗官", "zh-CN": "饥民与失业驿卒纷起抗官", "en": "Li Zicheng & Zhang Xianzhong" },
+      "note": {
+        "zh-HK": "走投無路的農民加入李自成、張獻忠等起義軍，內亂迅速蔓延多省。",
+        "zh-CN": "走投无路的农民加入李自成、张献忠等起义军，内乱迅速蔓延多省。",
+        "en": "Desperate peasants joined rebel leaders such as Li Zicheng and Zhang Xianzhong across multiple provinces."
+      }
+    },
+    {
+      "id": "more-tax",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 508, "y": 304, "w": 336, "h": 88,
+      "label": { "zh-HK": "再加稅籌餉平亂", "zh-CN": "再加税筹饷平乱", "en": "Even heavier war taxes" },
+      "sublabel": { "zh-HK": "民怨更深，形成惡性循環", "zh-CN": "民怨更深，形成恶性循环", "en": "deepens unrest in a vicious loop" },
+      "note": {
+        "zh-HK": "明廷為鎮壓起義再加徵軍費，結果逼出更多饑民加入反抗，形成「加稅—起義—再加稅」循環。",
+        "zh-CN": "明廷为镇压起义再加征军费，结果逼出更多饥民加入反抗，形成“加税—起义—再加税”循环。",
+        "en": "Raising taxes again to suppress revolts pushed still more peasants into rebellion."
+      }
+    },
+    {
+      "id": "fall-1644",
+      "kind": "band",
+      "tone": "ink",
+      "x": 120, "y": 446, "w": 720, "h": 76,
+      "label": { "zh-HK": "1644 年李自成入北京、崇禎帝自縊，清軍隨後入關", "zh-CN": "1644 年李自成入北京、崇祯帝自缢，清军随后入关", "en": "1644: Li Zicheng enters Beijing; Qing passes Shanhaiguan" },
+      "sublabel": { "zh-HK": "內憂與外患同時引爆明朝覆亡", "zh-CN": "内忧与外患同时引爆明朝覆亡", "en": "internal revolt & frontier war converged" },
+      "note": {
+        "zh-HK": "1644 年李自成攻入北京，崇禎帝自縊。清軍隨後入山海關，南方仍有明朝宗室繼續抵抗。",
+        "zh-CN": "1644 年李自成攻入北京，崇祯帝自缢。清军随后入山海关，南方仍有明朝宗室继续抵抗。",
+        "en": "In 1644 Li Zicheng captured Beijing and Chongzhen died. Qing forces then entered Shanhaiguan while Southern Ming resisted southward."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-court-lx", "from": "court-strife", "to": "liaoxiang", "route": "orthogonal", "style": "dashed", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 124 },
+    { "id": "e-ld-lx", "from": "liaodong-cost", "to": "liaoxiang", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-lx-sb", "from": "liaoxiang", "to": "shaanbei-famine", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-sb-rev", "from": "shaanbei-famine", "to": "peasant-revolt", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 274, "label": { "zh-HK": "無以為生", "zh-CN": "无以为生", "en": "rural collapse" }, "labelOffset": { "x": 254, "y": -10 }, "labelOffsetEn": { "x": 254, "y": -10 } },
+    { "id": "e-rev-tax", "from": "peasant-revolt", "to": "more-tax", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-tax-rev", "from": "more-tax", "to": "peasant-revolt", "route": "orthogonal", "style": "dashed", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "bottom", "mid": 416, "label": { "zh-HK": "民怨更深", "zh-CN": "民怨更深", "en": "deeper revolt" }, "labelOffset": { "x": 292, "y": 19 }, "labelOffsetEn": { "x": 292, "y": 19 } },
+    { "id": "e-rev-fall", "from": "peasant-revolt", "to": "fall-1644", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 424 }
+  ],
+  "modes": [
+    {
+      "id": "spiral",
+      "label": { "zh-HK": "遼餉與民變循環", "zh-CN": "辽饷与民变循环", "en": "Tax-and-revolt spiral" },
+      "steps": [
+        {
+          "id": "step-tax",
+          "label": { "zh-HK": "1. 遼餉撞上災荒", "zh-CN": "1. 辽饷撞上灾荒", "en": "1. War tax & famine" },
+          "summary": {
+            "zh-HK": "遼東軍費迫使明廷加徵「遼餉」，碰上陝北連年旱荒失收，農戶難以負荷。",
+            "zh-CN": "辽东军费迫使明廷加征“辽饷”，碰上陕北连年旱荒失收，农户难以负荷。",
+            "en": "Liaodong war surcharges landed on Shaanbei farmers just as repeated droughts wiped out crops."
+          },
+          "takeaway": {
+            "zh-HK": "邊境戰事的帳單最終落到內地農戶身上。",
+            "zh-CN": "边境战事的账单最终落到内地农户身上。",
+            "en": "Frontier war bills fell directly on interior peasants."
+          },
+          "visibleNodes": ["early-peak", "court-strife", "liaodong-cost", "liaoxiang", "shaanbei-famine", "peasant-revolt", "more-tax", "fall-1644"],
+          "highlightNodes": ["liaodong-cost", "liaoxiang", "shaanbei-famine"],
+          "visibleEdges": ["e-court-lx", "e-ld-lx", "e-lx-sb", "e-sb-rev", "e-rev-tax", "e-tax-rev", "e-rev-fall"],
+          "highlightEdges": ["e-ld-lx", "e-lx-sb"]
+        },
+        {
+          "id": "step-loop",
+          "label": { "zh-HK": "2. 愈加稅愈動亂", "zh-CN": "2. 愈加税愈动乱", "en": "2. Revolt loop" },
+          "summary": {
+            "zh-HK": "農民投奔李自成、張獻忠；朝廷再加稅平亂，結果民怨更深，終在 1644 年失去北京。",
+            "zh-CN": "农民投奔李自成、张献忠；朝廷再加税平乱，结果民怨更深，终在 1644 年失去北京。",
+            "en": "Tax hikes to suppress uprisings drove more recruits to rebels, ending with the fall of Beijing in 1644."
+          },
+          "takeaway": {
+            "zh-HK": "晚明並非單一原因覆亡，而是內憂外患互相放大。",
+            "zh-CN": "晚明并非单一原因覆亡，而是内忧外患互相放大。",
+            "en": "Late Ming collapsed where internal unrest and frontier conflict amplified each other."
+          },
+          "visibleNodes": ["early-peak", "court-strife", "liaodong-cost", "liaoxiang", "shaanbei-famine", "peasant-revolt", "more-tax", "fall-1644"],
+          "highlightNodes": ["peasant-revolt", "more-tax", "fall-1644"],
+          "visibleEdges": ["e-court-lx", "e-ld-lx", "e-lx-sb", "e-sb-rev", "e-rev-tax", "e-tax-rev", "e-rev-fall"],
+          "highlightEdges": ["e-sb-rev", "e-rev-tax", "e-tax-rev", "e-rev-fall"]
+        }
+      ]
+    },
+    {
+      "id": "contrast",
+      "label": { "zh-HK": "明初與晚明對照", "zh-CN": "明初与晚明对照", "en": "Early vs. late Ming" },
+      "steps": [
+        {
+          "id": "step-compare",
+          "label": { "zh-HK": "由盛而衰關鍵", "zh-CN": "由盛而衰关键", "en": "Shift in capacity" },
+          "summary": {
+            "zh-HK": "明初國力足以支撐七下西洋與修九邊長城；晚明卻被黨爭、皇族供養、遼餉與災荒拖垮。",
+            "zh-CN": "明初国力足以支撑七下西洋与修九边长城；晚明却被党争、皇族供养、辽饷与灾荒拖垮。",
+            "en": "Early Ming funded ocean fleets and the Great Wall; late Ming faltered under court strife, war taxes and famine."
+          },
+          "takeaway": {
+            "zh-HK": "讀懂財政與行政能力，就能看清盛世與衰亡的轉折。",
+            "zh-CN": "读懂财政与行政能力，就能看清盛世与衰亡的转折。",
+            "en": "Fiscal and administrative capacity explains Ming’s shift from reach to collapse."
+          },
+          "visibleNodes": ["early-peak", "court-strife", "liaodong-cost", "liaoxiang", "fall-1644"],
+          "highlightNodes": ["early-peak", "court-strife"],
+          "visibleEdges": ["e-court-lx", "e-ld-lx"],
+          "highlightEdges": ["e-court-lx"]
+        }
+      ]
+    }
+  ]
+}
