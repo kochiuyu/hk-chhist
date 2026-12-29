@@ -1,0 +1,1201 @@
+{
+  "id": "warring-states-annexation-shift",
+  "grade": "s1",
+  "topicId": "spring-autumn-warring-states",
+  "periodId": "prehistoric-xia-shang-zhou",
+  "baseMapId": "china-warring-states",
+  "showPasses": true,
+  "terrainLabelOffsets": {
+    "taihang": {
+      "dx": 14,
+      "dy": -66
+    }
+  },
+  "homeFactionId": "qin",
+  "balanceMode": "conflict",
+  "balanceTitle": {
+    "zh-HK": "列國勢力",
+    "zh-CN": "列国势力",
+    "en": "Rival states"
+  },
+  "title": {
+    "zh-HK": "從爭霸到兼併：三家分晉與長平之戰",
+    "zh-CN": "从争霸到兼并：三家分晋与长平之战",
+    "en": "From hegemony to annexation: Partition of Jin and Changping"
+  },
+  "subtitle": {
+    "zh-HK": "公元前 632–前 260 年｜由城濮會盟到三家分晉、商鞅變法與長平決戰",
+    "zh-CN": "公元前 632–前 260 年｜由城濮会盟到三家分晋、商鞅变法与长平决战",
+    "en": "632–260 BCE · From Chengpu’s alliance to the partition of Jin, Shang Yang’s reforms and Changping"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，分區邊界貼合黃河、淮河、秦嶺與山脊，只顯示相對範圍與進軍方向，並非精確古界。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，分区边界贴合黄河、淮河、秦岭与山脊，只显示相对范围与进军方向，并非精确古界。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Theatre zones follow river and ridge lines to show approximate extent and campaign directions, not precise ancient borders."
+  },
+  "openingLabel": {
+    "zh-HK": "春秋",
+    "zh-CN": "春秋",
+    "en": "Spring & Autumn"
+  },
+  "unifiedNote": {
+    "zh-HK": "長平之戰後，趙軍元氣大傷，秦奪得上黨並取得兼併優勢，距公元前 221 年統一尚餘數十年。",
+    "zh-CN": "长平之战后，赵军元气大伤，秦夺得上党并取得兼并优势，距公元前 221 年统一尚余数十年。",
+    "en": "After Changping, Zhao was crippled and Qin absorbed Shangdang, gaining a decisive edge decades before unification in 221 BCE."
+  },
+  "factions": [
+    {
+      "id": "qin",
+      "name": {
+        "zh-HK": "秦",
+        "zh-CN": "秦",
+        "en": "Qin"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "jin",
+      "name": {
+        "zh-HK": "晉",
+        "zh-CN": "晋",
+        "en": "Jin"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "zhao",
+      "name": {
+        "zh-HK": "趙",
+        "zh-CN": "赵",
+        "en": "Zhao"
+      },
+      "color": "#456978",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "wei",
+      "name": {
+        "zh-HK": "魏",
+        "zh-CN": "魏",
+        "en": "Wei"
+      },
+      "color": "#6a4d7a",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "han",
+      "name": {
+        "zh-HK": "韓",
+        "zh-CN": "韩",
+        "en": "Han"
+      },
+      "color": "#b56e35",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "qi",
+      "name": {
+        "zh-HK": "齊",
+        "zh-CN": "齐",
+        "en": "Qi"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "chu",
+      "name": {
+        "zh-HK": "楚",
+        "zh-CN": "楚",
+        "en": "Chu"
+      },
+      "color": "#5c4b7d",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "yan",
+      "name": {
+        "zh-HK": "燕",
+        "zh-CN": "燕",
+        "en": "Yan"
+      },
+      "color": "#5c6b54",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "guanzhong",
+      "faction": "qin",
+      "annexedYear": null,
+      "d": "M175.5 185.3L348.5 186.8L339 200.7L337 201.4L336.9 212.7L340.2 228.3L339.8 248L343.8 270.8L341.8 278.1L333 292.1L330.4 301.4L329.7 314.3L331.6 318.1L339.9 378.1L334.9 370.4L273.5 360.1L208.4 345.4Z",
+      "label": {
+        "x": 209.7,
+        "y": 234
+      },
+      "note": {
+        "zh-HK": "秦以關中為根據地，依託函谷關與秦嶺天險。商鞅變法後，耕戰與縣制使秦能長期動員。",
+        "zh-CN": "秦以关中为根据地，依托函谷关与秦岭天险。商鞅变法后，耕战与县制使秦能长期动员。",
+        "en": "Qin held Guanzhong behind Hangu Pass and the Qinling peaks. After Shang Yang’s reforms, farming, military merit and counties sustained long wars."
+      },
+      "name": {
+        "zh-HK": "關中",
+        "zh-CN": "关中",
+        "en": "Guanzhong"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "shanxi-north",
+      "faction": "zhao",
+      "annexedYear": null,
+      "d": "M348.5 186.8L347.1 182.2L351.5 177.1L352.8 171.3L350.7 164.4L343.4 153.7L343.2 144.2L346.2 138.9L357 129.2L361.9 105.7L367.3 99L370.1 91.5L367.6 84.6L477.5 91.9L536.7 115.2L540 228.1L467.9 239.4L401.5 219.9Z",
+      "label": {
+        "x": 422.9,
+        "y": 141.4
+      },
+      "note": {
+        "zh-HK": "三家分晉後，趙據太行東西與邯鄲，北方鄰近草原，後來推行胡服騎射加強戰力。",
+        "zh-CN": "三家分晋后，赵据太行东西与邯郸，北方邻近草原，后来推行胡服骑射加强战力。",
+        "en": "After the partition of Jin, Zhao held lands across the Taihang range around Handan, flanking the northern frontier."
+      },
+      "name": {
+        "zh-HK": "晉北",
+        "zh-CN": "晋北",
+        "en": "N. Jin"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "shangdang",
+      "faction": "han",
+      "annexedYear": -260,
+      "d": "M331.6 318.1L329.7 314.3L330.4 301.4L333 292.1L341.8 278.1L343.8 270.8L339.8 248L340.2 228.3L336.9 212.7L337 201.4L339 200.7L348.5 186.8L401.5 219.9L467.9 239.4L466.5 293.6L481.3 362.3L402.7 367.6L339.9 378.1Z",
+      "label": {
+        "x": 418.8,
+        "y": 360.3
+      },
+      "note": {
+        "zh-HK": "上黨高地扼守太行與中原之間，並連接韓都新鄭。公元前 260 年秦趙在此決戰長平。",
+        "zh-CN": "上党高地扼守太行与中原之间，并连接韩都新郑。公元前 260 年秦赵在此决战长平。",
+        "en": "The Shangdang highland commanded the Taihang approaches and connected south to Han’s capital Xinzheng. In 260 BCE Qin and Zhao fought decisively at Changping."
+      },
+      "name": {
+        "zh-HK": "上黨",
+        "zh-CN": "上党",
+        "en": "Shangdang"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "wei-core",
+      "faction": "wei",
+      "annexedYear": null,
+      "d": "M481.3 362.3L466.5 293.6L467.9 239.4L540 228.1L561.9 242.2L566.4 372.6Z",
+      "label": {
+        "x": 553.5,
+        "y": 348.4
+      },
+      "note": {
+        "zh-HK": "城濮之戰在黃河中下游一帶。戰國時魏據中原腹地，魏文侯任用李悝變法，是最早強盛的諸侯。",
+        "zh-CN": "城濮之战在黄河中下游一带。战国时魏据中原腹地，魏文侯任用李悝变法，是最早强盛的诸侯。",
+        "en": "Chengpu lay near the middle–lower Yellow River. In the Warring States era, Wei held the Central Plain and reformed early under Marquis Wen and Li Kui."
+      },
+      "name": {
+        "zh-HK": "中原",
+        "zh-CN": "中原",
+        "en": "Wei"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "qi-east",
+      "faction": "qi",
+      "annexedYear": null,
+      "d": "M561.9 242.2L546.6 199.3L573.5 166.3L594.6 145.8L647 103L662 143.9L742.9 148.1L800.7 167.6L764.5 220.3L710.2 283.7L689.9 339.3L566.4 372.6Z",
+      "label": {
+        "x": 657.3,
+        "y": 262.4
+      },
+      "note": {
+        "zh-HK": "齊國位於山東半島，憑魚鹽之利富強。春秋齊桓公任用管仲會盟稱霸，戰國仍是東方大國。",
+        "zh-CN": "齐国位于山东半岛，凭鱼盐之利富强。春秋齐桓公任用管仲会盟称霸，战国仍是东方大国。",
+        "en": "Qi held Shandong with rich fish and salt resources. Duke Huan and Guan Zhong led Spring and Autumn alliances; Qi stayed a major eastern rival."
+      },
+      "name": {
+        "zh-HK": "齊",
+        "zh-CN": "齐",
+        "en": "Qi"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "yan-north",
+      "faction": "yan",
+      "annexedYear": null,
+      "d": "M477.5 91.9L482.3 33.1L549.3 -17.5L680.5 -33.9L742.5 5.4L682.8 54.1L617.5 97.2L536.7 115.2Z",
+      "label": {
+        "x": 534.3,
+        "y": 34.3
+      },
+      "note": {
+        "zh-HK": "燕國遠處東北，都城在薊。面對強秦威脅，燕國既參與合縱，亦曾在前 227 年派荊軻行刺。",
+        "zh-CN": "燕国远处东北，都城在蓟。面对强秦威胁，燕国既参与合纵，亦曾在前 227 年派荆轲行刺。",
+        "en": "Yan lay in the far northeast with its capital at Ji. Threatened by Qin, it joined vertical alliances and later backed Jing Ke’s attempt in 227 BCE."
+      },
+      "name": {
+        "zh-HK": "燕",
+        "zh-CN": "燕",
+        "en": "Yan"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "chu-south",
+      "faction": "chu",
+      "annexedYear": null,
+      "d": "M339.9 378.1L402.7 367.6L481.3 362.3L566.4 372.6L677.7 369.7L736.7 454.5L682.1 618L403.4 664.7L189.9 609.7L173.4 451.4Z",
+      "label": {
+        "x": 584.1,
+        "y": 465.5
+      },
+      "note": {
+        "zh-HK": "楚國疆域廣闊，涵蓋長江與漢水中下游。春秋與晉爭霸，戰國悼王時任用吳起變法。",
+        "zh-CN": "楚国疆域广阔，涵盖长江与汉水中下游。春秋与晋争霸，战国悼王时任用吴起变法。",
+        "en": "Chu spanned the middle Yangzi and Han valleys. It rivalled Jin in the Spring and Autumn period and later backed Wu Qi’s reforms under King Dao."
+      },
+      "name": {
+        "zh-HK": "楚",
+        "zh-CN": "楚",
+        "en": "Chu"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "xianyang",
+      "faction": "qin",
+      "name": {
+        "zh-HK": "咸陽",
+        "zh-CN": "咸阳",
+        "en": "Xianyang"
+      },
+      "lon": 108.71,
+      "lat": 34.34,
+      "x": 267.1,
+      "y": 330.7,
+      "label": {
+        "dx": -18,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": -22,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "戰國秦都咸陽（商鞅變法後遷入）。",
+        "zh-CN": "战国秦都咸阳（商鞅变法后迁入）。",
+        "en": "Qin capital Xianyang (occupied after Shang Yang’s reforms)."
+      },
+      "territoryId": "guanzhong",
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "xintian",
+      "faction": "jin",
+      "name": {
+        "zh-HK": "新田",
+        "zh-CN": "新田",
+        "en": "Xintian"
+      },
+      "lon": 111.35,
+      "lat": 35.62,
+      "x": 373.6,
+      "y": 270.4,
+      "label": {
+        "dx": -16,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": -20,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "晉國後期都城新田（今山西侯馬一帶）。",
+        "zh-CN": "晋国后期都城新田（今山西侯马一带）。",
+        "en": "Late Jin capital at Xintian (near modern Houma, Shanxi)."
+      },
+      "territoryId": "shangdang",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "chengpu",
+      "faction": "jin",
+      "name": {
+        "zh-HK": "城濮",
+        "zh-CN": "城濮",
+        "en": "Chengpu"
+      },
+      "lon": 115.46,
+      "lat": 35.72,
+      "x": 535.5,
+      "y": 264.2,
+      "label": {
+        "dx": 16,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "公元前 632 年晉楚決戰城濮，晉勝後會盟諸侯。",
+        "zh-CN": "公元前 632 年晋楚决战城濮，晋胜后会盟诸侯。",
+        "en": "Site of the 632 BCE Battle of Chengpu, where Jin defeated Chu and claimed hegemony."
+      },
+      "territoryId": "wei-core",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "handan",
+      "faction": "zhao",
+      "name": {
+        "zh-HK": "邯鄲",
+        "zh-CN": "邯郸",
+        "en": "Handan"
+      },
+      "lon": 114.49,
+      "lat": 36.61,
+      "x": 496.5,
+      "y": 221.3,
+      "label": {
+        "dx": 18,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 20,
+        "dy": -16
+      },
+      "note": {
+        "zh-HK": "趙國都城邯鄲，扼守太行東麓。",
+        "zh-CN": "赵国都城邯郸，扼守太行东麓。",
+        "en": "Zhao’s capital Handan at the eastern foot of the Taihang range."
+      },
+      "territoryId": "shanxi-north",
+      "phases": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "daliang",
+      "faction": "wei",
+      "name": {
+        "zh-HK": "大梁",
+        "zh-CN": "大梁",
+        "en": "Daliang"
+      },
+      "lon": 114.31,
+      "lat": 34.79,
+      "x": 491,
+      "y": 311,
+      "label": {
+        "dx": 18,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 20,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "魏國遷都大梁（今河南開封）。",
+        "zh-CN": "魏国迁都大梁（今河南开封）。",
+        "en": "Wei’s later capital Daliang (modern Kaifeng)."
+      },
+      "territoryId": "wei-core",
+      "phases": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "xinzheng",
+      "faction": "han",
+      "name": {
+        "zh-HK": "新鄭",
+        "zh-CN": "新郑",
+        "en": "Xinzheng"
+      },
+      "lon": 113.74,
+      "lat": 34.39,
+      "x": 468.5,
+      "y": 331,
+      "label": {
+        "dx": 14,
+        "dy": 24
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": 26
+      },
+      "note": {
+        "zh-HK": "韓國都城新鄭，地處中原要道。",
+        "zh-CN": "韩国都城新郑，地处中原要道。",
+        "en": "Han’s capital Xinzheng, straddling Central Plain routes."
+      },
+      "territoryId": "shangdang",
+      "phases": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "changping",
+      "faction": "zhao",
+      "name": {
+        "zh-HK": "長平",
+        "zh-CN": "长平",
+        "en": "Changping"
+      },
+      "lon": 112.92,
+      "lat": 35.8,
+      "x": 435.5,
+      "y": 261.8,
+      "label": {
+        "dx": 14,
+        "dy": 24
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": 26
+      },
+      "note": {
+        "zh-HK": "公元前 260 年秦趙長平決戰地。",
+        "zh-CN": "公元前 260 年秦赵长平决战地。",
+        "en": "Site of the 260 BCE Battle of Changping between Qin and Zhao."
+      },
+      "territoryId": "shangdang",
+      "phases": [
+        4
+      ]
+    },
+    {
+      "id": "linzi",
+      "faction": "qi",
+      "name": {
+        "zh-HK": "臨淄",
+        "zh-CN": "临淄",
+        "en": "Linzi"
+      },
+      "lon": 118.31,
+      "lat": 36.82,
+      "x": 644.7,
+      "y": 205.5,
+      "label": {
+        "dx": 18,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 20,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "齊國都城臨淄，商貿與學術繁盛。",
+        "zh-CN": "齐国都城临淄，商贸与学术繁盛。",
+        "en": "Qi’s capital Linzi, a centre of trade and scholarship."
+      },
+      "territoryId": "qi-east",
+      "phases": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "ying",
+      "faction": "chu",
+      "name": {
+        "zh-HK": "郢",
+        "zh-CN": "郢",
+        "en": "Ying"
+      },
+      "lon": 112.19,
+      "lat": 30.35,
+      "x": 405.7,
+      "y": 529.9,
+      "label": {
+        "dx": -18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -22,
+        "dy": 20
+      },
+      "note": {
+        "zh-HK": "楚國都城郢，位於長江中游。",
+        "zh-CN": "楚国都城郢，位于长江中游。",
+        "en": "Chu’s capital Ying on the middle Yangzi."
+      },
+      "territoryId": "chu-south",
+      "phases": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "ji",
+      "faction": "yan",
+      "name": {
+        "zh-HK": "薊",
+        "zh-CN": "蓟",
+        "en": "Ji"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 565,
+      "y": 57.8,
+      "label": {
+        "dx": -18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -22,
+        "dy": 20
+      },
+      "note": {
+        "zh-HK": "燕國都城薊（今北京一帶）。",
+        "zh-CN": "燕国都城蓟（今北京一带）。",
+        "en": "Yan’s capital Ji (modern Beijing area)."
+      },
+      "territoryId": "yan-north",
+      "phases": [
+        1,
+        3
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "chengpu-hegemony",
+      "year": -632,
+      "yearLabel": {
+        "zh-HK": "公元前 632 年",
+        "zh-CN": "公元前 632 年",
+        "en": "632 BCE"
+      },
+      "stepLabel": {
+        "zh-HK": "城濮爭霸",
+        "zh-CN": "城濮争霸",
+        "en": "Chengpu"
+      },
+      "balanceNote": {
+        "zh-HK": "春秋爭霸以會盟領導為主，戰敗國仍保國君與疆土。",
+        "zh-CN": "春秋争霸以会盟领导为主，战败国仍保国君与疆土。",
+        "en": "Spring and Autumn hegemons led alliances; defeated states usually kept their rulers."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "城濮之戰與會盟稱霸",
+        "zh-CN": "城濮之战与会盟称霸",
+        "en": "Battle of Chengpu and alliance hegemony"
+      },
+      "summary": {
+        "zh-HK": "春秋時，齊桓公任用管仲，前 651 年會盟葵丘。前 632 年，晉文公在城濮擊敗楚軍，隨後召集諸侯會盟稱霸。此時霸主爭奪的是盟會領導權，楚國戰敗後仍保有國君和軍隊。",
+        "zh-CN": "春秋时，齐桓公任用管仲，前 651 年会盟葵丘。前 632 年，晋文公在城濮击败楚军，随后召集诸侯会盟称霸。此时霸主争夺的是盟会领导权，楚国战败后仍保有国君和军队。",
+        "en": "In the Spring and Autumn era, Duke Huan of Qi and Guan Zhong held the 651 BCE Kuiqiu covenant. In 632 BCE Duke Wen of Jin defeated Chu at Chengpu and led an alliance. Hegemons sought leadership of treaties; Chu kept its ruler and army."
+      },
+      "keyTakeaway": {
+        "zh-HK": "春秋霸主靠盟約維持領導，不同於戰國直接吞併土地。",
+        "zh-CN": "春秋霸主靠盟约维持领导，不同于战国直接吞并土地。",
+        "en": "Spring and Autumn hegemony relied on covenants, unlike Warring States annexation."
+      },
+      "ownership": {
+        "guanzhong": "qin",
+        "shanxi-north": "jin",
+        "shangdang": "jin",
+        "wei-core": "jin",
+        "qi-east": "qi",
+        "yan-north": "yan",
+        "chu-south": "chu"
+      },
+      "arrows": [
+        {
+          "id": "chu-north-chengpu",
+          "from": [
+            405.7,
+            529.9
+          ],
+          "to": [
+            535.5,
+            264.2
+          ],
+          "controlPoint": [
+            441.8,
+            383
+          ],
+          "label": {
+            "zh-HK": "楚軍北上",
+            "zh-CN": "楚军北上",
+            "en": "Chu advances north"
+          },
+          "labelOffset": {
+            "x": 24,
+            "y": 12
+          },
+          "labelOffsetEn": {
+            "x": 28,
+            "y": 16
+          },
+          "kind": "campaign"
+        },
+        {
+          "id": "jin-chengpu",
+          "from": [
+            373.6,
+            270.4
+          ],
+          "to": [
+            535.5,
+            264.2
+          ],
+          "controlPoint": [
+            453.6,
+            241.3
+          ],
+          "label": {
+            "zh-HK": "晉迎戰城濮",
+            "zh-CN": "晋迎战城濮",
+            "en": "Jin to Chengpu"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -14
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -18
+          },
+          "kind": "campaign"
+        }
+      ],
+      "highlightCapitals": [
+        "xintian",
+        "chengpu",
+        "ying",
+        "linzi"
+      ],
+      "relatedFigures": [
+        "duke-wen-jin",
+        "king-cheng-chu",
+        "duke-huan-qi",
+        "guan-zhong"
+      ],
+      "relatedComics": [
+        "guanzhong-kuaiqiu"
+      ]
+    },
+    {
+      "id": "partition-of-jin",
+      "year": -403,
+      "yearLabel": {
+        "zh-HK": "公元前 403 年",
+        "zh-CN": "公元前 403 年",
+        "en": "403 BCE"
+      },
+      "stepLabel": {
+        "zh-HK": "三家分晉",
+        "zh-CN": "三家分晋",
+        "en": "Jin split"
+      },
+      "balanceNote": {
+        "zh-HK": "韓、趙、魏獲周室承認為諸侯，七雄並立兼併時代開啟。",
+        "zh-CN": "韩、赵、魏获周室承认为诸侯，七雄并立兼并时代开启。",
+        "en": "Han, Zhao and Wei are recognised as states, opening the Warring States rivalry."
+      },
+      "fallen": "jin",
+      "label": {
+        "zh-HK": "三家分晉與七雄並立",
+        "zh-CN": "三家分晋与七雄并立",
+        "en": "Partition of Jin and the Seven States"
+      },
+      "summary": {
+        "zh-HK": "晉國內部大夫勢力坐大，韓、趙、魏三家瓜分晉國土地，於公元前 403 年獲周天子承認為諸侯。此後秦、楚、齊、燕、韓、趙、魏七雄並立，戰爭目標轉為消滅對手、直接管轄其土地與人口。",
+        "zh-CN": "晋国内部大夫势力坐大，韩、赵、魏三家瓜分晋国土地，于公元前 403 年获周天子承认为诸侯。此后秦、楚、齐、燕、韩、赵、魏七雄并立，战争目标转为消灭对手、直接管辖其土地与人口。",
+        "en": "Powerful Jin lineages divided the state into Han, Zhao and Wei, formally recognised in 403 BCE. Seven rivals — Qin, Chu, Qi, Yan, Han, Zhao and Wei — now fought to annex land and populations directly."
+      },
+      "keyTakeaway": {
+        "zh-HK": "三家分晉標誌舊秩序瓦解，兼併戰爭全面展開。",
+        "zh-CN": "三家分晋标志旧秩序瓦解，兼并战争全面展开。",
+        "en": "The partition of Jin ended the older covenant order and opened wars of annexation."
+      },
+      "ownership": {
+        "guanzhong": "qin",
+        "shanxi-north": "zhao",
+        "shangdang": "han",
+        "wei-core": "wei",
+        "qi-east": "qi",
+        "yan-north": "yan",
+        "chu-south": "chu"
+      },
+      "arrows": [
+        {
+          "id": "jin-split-zhao",
+          "from": [
+            373.6,
+            270.4
+          ],
+          "to": [
+            496.5,
+            221.3
+          ],
+          "controlPoint": [
+            428.4,
+            229.1
+          ],
+          "label": {
+            "zh-HK": "趙據太行東",
+            "zh-CN": "赵据太行东",
+            "en": "Zhao east"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 404,
+            "y": 226
+          },
+          "labelPosEn": {
+            "x": 400,
+            "y": 224
+          }
+        },
+        {
+          "id": "jin-split-wei",
+          "from": [
+            373.6,
+            270.4
+          ],
+          "to": [
+            491,
+            311
+          ],
+          "controlPoint": [
+            440.1,
+            268
+          ],
+          "label": {
+            "zh-HK": "魏據中原",
+            "zh-CN": "魏据中原",
+            "en": "Wei plain"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 454,
+            "y": 274
+          },
+          "labelPosEn": {
+            "x": 456,
+            "y": 272
+          }
+        },
+        {
+          "id": "jin-split-han",
+          "from": [
+            373.6,
+            270.4
+          ],
+          "to": [
+            468.5,
+            331
+          ],
+          "controlPoint": [
+            407.1,
+            322.6
+          ],
+          "label": {
+            "zh-HK": "韓據新鄭",
+            "zh-CN": "韩据新郑",
+            "en": "Han south"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 418,
+            "y": 312
+          },
+          "labelPosEn": {
+            "x": 416,
+            "y": 312
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "handan",
+        "daliang",
+        "xinzheng"
+      ],
+      "relatedFigures": [
+        "duke-wen-jin",
+        "confucius"
+      ],
+      "relatedComics": [
+        "hundred-schools"
+      ]
+    },
+    {
+      "id": "shang-yang-reform",
+      "year": -356,
+      "yearLabel": {
+        "zh-HK": "公元前 356 年",
+        "zh-CN": "公元前 356 年",
+        "en": "356 BCE"
+      },
+      "stepLabel": {
+        "zh-HK": "商鞅變法",
+        "zh-CN": "商鞅变法",
+        "en": "Shang Yang"
+      },
+      "balanceNote": {
+        "zh-HK": "魏、楚、秦相繼變法，秦以耕戰、縣制與統一度量衡蓄積實力。",
+        "zh-CN": "魏、楚、秦相继变法，秦以耕战、县制与统一度量衡蓄积实力。",
+        "en": "Wei, Chu and Qin all reformed; Qin’s farming-and-war system sustained mass armies."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "各國變法與商鞅強秦",
+        "zh-CN": "各国变法与商鞅强秦",
+        "en": "State reforms and Shang Yang in Qin"
+      },
+      "summary": {
+        "zh-HK": "長戰消耗大量糧草。魏文侯任用李悝推行平糴，楚悼王支持吳起裁減冗官。前 356 年起，秦孝公任用商鞅開阡陌、獎耕戰、推縣制、統一度量衡並實行戶籍連坐，令秦能持續徵糧與動員。",
+        "zh-CN": "长战消耗大量粮草。魏文侯任用李悝推行平籴，楚悼王支持吴起裁减冗官。前 356 年起，秦孝公任用商鞅开阡陌、奖耕战、推县制、统一度量衡并实行户籍连坐，令秦能持续征粮与动员。",
+        "en": "Long wars demanded steady grain and manpower. Wei reformed under Li Kui and Chu under Wu Qi. From 356 BCE Duke Xiao backed Shang Yang in Qin: opening fields, rewarding military merit, setting up counties, standardising measures and registering households."
+      },
+      "keyTakeaway": {
+        "zh-HK": "兼併戰不只是陣前勝敗，更考驗國家徵糧與動員的制度能力。",
+        "zh-CN": "兼并战不只是阵前胜败，更考验国家征粮与动员的制度能力。",
+        "en": "Wars of annexation tested administrative capacity to tax, feed and mobilise armies."
+      },
+      "ownership": {
+        "guanzhong": "qin",
+        "shanxi-north": "zhao",
+        "shangdang": "han",
+        "wei-core": "wei",
+        "qi-east": "qi",
+        "yan-north": "yan",
+        "chu-south": "chu"
+      },
+      "arrows": [
+        {
+          "id": "reform-east",
+          "from": [
+            267.1,
+            330.7
+          ],
+          "to": [
+            491,
+            311
+          ],
+          "controlPoint": [
+            376.6,
+            293
+          ],
+          "label": {
+            "zh-HK": "法家變法競爭",
+            "zh-CN": "法家变法竞争",
+            "en": "Reform rivalry"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -14
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -16
+          },
+          "kind": "trade"
+        }
+      ],
+      "highlightCapitals": [
+        "xianyang",
+        "daliang",
+        "ying"
+      ],
+      "relatedFigures": [
+        "duke-xiao-qin",
+        "shang-yang"
+      ],
+      "relatedComics": [
+        "shangyang-reform"
+      ]
+    },
+    {
+      "id": "hezong-lianheng",
+      "year": -333,
+      "yearLabel": {
+        "zh-HK": "公元前 333 年前後",
+        "zh-CN": "公元前 333 年前后",
+        "en": "c. 333 BCE"
+      },
+      "stepLabel": {
+        "zh-HK": "合縱連橫",
+        "zh-CN": "合纵连横",
+        "en": "Alliances"
+      },
+      "balanceNote": {
+        "zh-HK": "六國合縱難長期負擔共同軍費，秦得以連橫逐一離間。",
+        "zh-CN": "六国合纵难长期负担共同军费，秦得以连横逐一离间。",
+        "en": "Six-state alliances struggled to share costs, letting Qin peel rivals off."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "合縱抗秦與連橫破盟",
+        "zh-CN": "合纵抗秦与连横破盟",
+        "en": "Vertical alliances and horizontal diplomacy"
+      },
+      "summary": {
+        "zh-HK": "強秦東出威脅六國。蘇秦等遊說各國南北聯合抗秦，稱為「合縱」。但出兵救鄰成本高昂、他國卻同受其益，秦得以利誘威嚇推「連橫」，令各國單獨與秦結盟，削弱集體抗秦力量。",
+        "zh-CN": "强秦东出威胁六国。苏秦等游说各国南北联合抗秦，称为「合纵」。但出兵救邻成本高昂、他国却同受其益，秦得以利诱威吓推「连横」，令各国单独与秦结盟，削弱集体抗秦力量。",
+        "en": "As Qin pressed east, Su Qin urged the six states to unite north-to-south (“vertical alliance”). Because rescuing a neighbour cost one state while benefiting all, Qin used “horizontal” bilateral deals and threats to split the coalition."
+      },
+      "keyTakeaway": {
+        "zh-HK": "共同利益不等於穩定聯盟，軍費分擔與互信欠缺讓合縱易碎。",
+        "zh-CN": "共同利益不等于稳定联盟，军费分担与互信欠缺让合纵易碎。",
+        "en": "Shared danger did not guarantee stable coalitions when states bore unequal costs."
+      },
+      "ownership": {
+        "guanzhong": "qin",
+        "shanxi-north": "zhao",
+        "shangdang": "han",
+        "wei-core": "wei",
+        "qi-east": "qi",
+        "yan-north": "yan",
+        "chu-south": "chu"
+      },
+      "arrows": [
+        {
+          "id": "hezong-axis",
+          "from": [
+            565,
+            57.8
+          ],
+          "to": [
+            405.7,
+            529.9
+          ],
+          "controlPoint": [
+            491,
+            311
+          ],
+          "waypoints": [
+            [
+              565,
+              57.8
+            ],
+            [
+              496.5,
+              221.3
+            ],
+            [
+              491,
+              311
+            ],
+            [
+              405.7,
+              529.9
+            ]
+          ],
+          "label": {
+            "zh-HK": "合縱示意",
+            "zh-CN": "合纵示意",
+            "en": "Vertical alliance"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 572,
+            "y": 392
+          },
+          "labelPosEn": {
+            "x": 586,
+            "y": 392
+          }
+        },
+        {
+          "id": "lianheng-push",
+          "from": [
+            267.1,
+            330.7
+          ],
+          "to": [
+            468.5,
+            331
+          ],
+          "controlPoint": [
+            367.8,
+            358.8
+          ],
+          "label": {
+            "zh-HK": "連橫東壓",
+            "zh-CN": "连横东压",
+            "en": "Horizontal push"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 322,
+            "y": 364
+          },
+          "labelPosEn": {
+            "x": 322,
+            "y": 364
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "xianyang",
+        "handan",
+        "ji",
+        "linzi",
+        "ying"
+      ],
+      "relatedFigures": [
+        "su-qin",
+        "zhang-yi",
+        "lin-xiangru"
+      ],
+      "relatedComics": [
+        "hezong-lianheng"
+      ]
+    },
+    {
+      "id": "changping-decisive",
+      "year": -260,
+      "yearLabel": {
+        "zh-HK": "公元前 260 年",
+        "zh-CN": "公元前 260 年",
+        "en": "260 BCE"
+      },
+      "stepLabel": {
+        "zh-HK": "長平決戰",
+        "zh-CN": "长平决战",
+        "en": "Changping"
+      },
+      "balanceNote": {
+        "zh-HK": "秦切斷趙軍糧道並奪取上黨，兼併格局趨於明朗。",
+        "zh-CN": "秦切断赵军粮道并夺取上党，兼并格局趋于明朗。",
+        "en": "Qin cuts Zhao’s supply line and takes Shangdang, tipping the balance toward unification."
+      },
+      "fallen": "han",
+      "label": {
+        "zh-HK": "長平之戰與奪取上黨",
+        "zh-CN": "长平之战与夺取上党",
+        "en": "Battle of Changping and fall of Shangdang"
+      },
+      "summary": {
+        "zh-HK": "公元前 260 年，秦趙在上黨長平展開決戰。趙以趙括代廉頗主動出擊，秦將白起誘敵深入並切斷趙軍糧道，趙軍慘敗。秦奪得上黨高地，將土地與人口直接編入本國，東方諸國已難單獨抗衡。",
+        "zh-CN": "公元前 260 年，秦赵在上党长平展开决战。赵以赵括代廉颇主动出击，秦将白起诱敌深入并切断赵军粮道，赵军惨败。秦夺得上党高地，将土地与人口直接编入本国，东方诸国已难单独抗衡。",
+        "en": "In 260 BCE Qin and Zhao clashed at Changping over Shangdang. After Zhao replaced Lian Po with Zhao Kuo, Qin’s Bai Qi lured Zhao forward and cut its supply line. Zhao suffered a devastating defeat, leaving Qin poised to dominate the east."
+      },
+      "keyTakeaway": {
+        "zh-HK": "長平之後，秦同時奪得戰略高地與兵員優勢，為統一六國奠基。",
+        "zh-CN": "长平之后，秦同时夺得战略高地与兵员优势，为统一六国奠基。",
+        "en": "Changping gave Qin both the Shangdang high ground and a crushing manpower edge."
+      },
+      "ownership": {
+        "guanzhong": "qin",
+        "shanxi-north": "zhao",
+        "shangdang": "qin",
+        "wei-core": "wei",
+        "qi-east": "qi",
+        "yan-north": "yan",
+        "chu-south": "chu"
+      },
+      "arrows": [
+        {
+          "id": "qin-changping",
+          "from": [
+            267.1,
+            330.7
+          ],
+          "to": [
+            435.5,
+            261.8
+          ],
+          "controlPoint": [
+            341.5,
+            272.2
+          ],
+          "label": {
+            "zh-HK": "秦軍東進斷糧",
+            "zh-CN": "秦军东进断粮",
+            "en": "Qin cuts supply"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 338,
+            "y": 258
+          },
+          "labelPosEn": {
+            "x": 334,
+            "y": 256
+          }
+        },
+        {
+          "id": "zhao-changping",
+          "from": [
+            496.5,
+            221.3
+          ],
+          "to": [
+            435.5,
+            261.8
+          ],
+          "controlPoint": [
+            476,
+            256.5
+          ],
+          "label": {
+            "zh-HK": "趙軍南援",
+            "zh-CN": "赵军南援",
+            "en": "Zhao south"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 512,
+            "y": 256
+          },
+          "labelPosEn": {
+            "x": 516,
+            "y": 254
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "xianyang",
+        "changping",
+        "handan"
+      ],
+      "relatedFigures": [
+        "bai-qi",
+        "lian-po",
+        "zhao-kuo"
+      ],
+      "relatedComics": [
+        "jingke-assassination"
+      ]
+    }
+  ]
+}

@@ -496,6 +496,7 @@ export interface WarSimulationData {
   openingLabel?: Localized;
   unifiedNote?: Localized;
   showPasses?: boolean;
+  terrainLabelOffsets?: Record<string, { dx?: number; dy?: number }>;
   balanceMode?: 'conquest' | 'conflict' | 'network';
   balanceTitle?: Localized;
   overlays?: SimulationOverlay[];

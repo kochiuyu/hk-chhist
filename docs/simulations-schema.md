@@ -35,6 +35,10 @@ The interactive maps on this site and the later `video-factory` SVG/Manim render
 | `scripts/project-s1-batch3-simulations.mjs` | Projects the Batch 3 S1 simulations onto the Eurasia or Middle Yangtze–Huai maps. |
 | `scripts/project-s1-batch-e-simulations.mjs` | Projects the Batch E S1 simulations onto the China or Eurasia maps. |
 | `scripts/project-s1-batch-h-simulations.mjs` | Projects the Batch H S1 simulations onto the China or Pearl River estuary maps. |
+| `src/data/s1/simulations/warring-states-annexation-shift.json` | Spring and Autumn hegemony to Warring States annexation, 632–260 BCE. |
+| `src/data/s1/simulations/wei-jin-grotto-transmission.json` | Buddhist cave-temple art moving east from Gandhara to Dunhuang, Yungang and Longmen (4th–6th centuries). |
+| `src/data/s1/simulations/tang-founding-unification-frontier.json` | Li Yuan’s founding of Tang, Hulao, Yangzi pacification, Zhenguan frontiers and Kaiyuan era, 617–741. |
+| `scripts/project-s1-batch-l-simulations.mjs` | Projects the Batch L S1 simulations onto the China or Silk Road overland maps. |
 
 Later S1/S2/S3 simulations should add another file under `src/data/s1/simulations/` (or the matching grade folder) and register it in `src/lib/simulations.ts`.
 
@@ -69,6 +73,7 @@ node scripts/project-s1-batch3-simulations.mjs
 node scripts/project-s1-batch-e-simulations.mjs
 node scripts/build-s1-batch-h-base-map.mjs
 node scripts/project-s1-batch-h-simulations.mjs
+node scripts/project-s1-batch-l-simulations.mjs
 ```
 
 ## War simulation
@@ -81,6 +86,8 @@ Required top-level fields:
 - `territories[]`: `id`, home `faction`, `annexedYear` (`null` for Qin), SVG polygon `d`, label point, trilingual `note`
 - `capitals[]`: `id`, `faction`, trilingual `name`, `x`, `y`, label offset, optional `labelEn` offset, trilingual `note`
 - `phases[]`: ordered steps
+
+Optional top-level field: `terrainLabelOffsets?: Record<string, { dx?: number; dy?: number }>` nudges specific base-map terrain labels without modifying the shared base map.
 
 Each phase contains:
 
@@ -150,6 +157,14 @@ Tang cultural diplomacy (`tang-open-society`, `eurasia-silk-road`): 長安 34.26
 Sui founding and the conquest of Chen (`sui-kaihuang`): 大興 34.26°N, 108.94°E; 建康 32.06°N, 118.79°E. Crossing arrows show relative upstream, middle and downstream directions only.
 
 Tang Guangzhou and Tuen Mun (`tang-open-society`, `pearl-river-estuary`): 廣州 23.13°N, 113.26°E; 屯門 22.39°N, 113.97°E; 今香港 22.28°N, 114.17°E. The continental Tang map names Guangzhou and Tuen Mun with pins about 12 pixels apart, so this estuary map shows why the garrison stood near the river mouth. Sea and river routes are schematic. The lesson does not date the garrison, so phases use 唐代.
+
+## Batch L S1 simulations
+
+From hegemony to annexation (`spring-autumn-warring-states`): 咸陽 34.34°N, 108.71°E; 新田 35.62°N, 111.35°E; 城濮 35.72°N, 115.46°E; 邯鄲 36.61°N, 114.49°E; 大梁 34.79°N, 114.31°E; 新鄭 34.39°N, 113.74°E; 長平 35.80°N, 112.92°E; 臨淄 36.82°N, 118.31°E; 郢 30.35°N, 112.19°E; 薊 39.90°N, 116.40°E.
+
+Cave-temple art moving east (`wei-jin-culture`, `silk-road-overland`): 犍陀羅 33.75°N, 72.83°E; 龜茲 41.72°N, 82.96°E; 敦煌 40.04°N, 94.80°E; 炳靈寺 35.81°N, 103.05°E; 麥積山 34.35°N, 106.00°E; 長安 34.26°N, 108.94°E; 雲岡 40.11°N, 113.13°E; 龍門 34.55°N, 112.47°E.
+
+Founding Tang and Zhenguan frontiers (`tang-founding-prosperity`): 太原 37.87°N, 112.55°E; 長安 34.26°N, 108.94°E; 洛陽 34.62°N, 112.45°E; 虎牢 34.84°N, 113.21°E; 江都 32.39°N, 119.41°E; 江陵 30.35°N, 112.19°E; 丹陽 32.00°N, 119.57°E; 馬邑方向 39.33°N, 112.43°E.
 
 Verified projected places:
 

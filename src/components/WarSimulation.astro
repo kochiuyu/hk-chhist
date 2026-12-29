@@ -260,7 +260,11 @@ const initialNorthY = Math.max(32, map.north.y);
 
           <g class="terrain" clip-path={`url(#${uid}-land)`}>
             {map.terrain.map((item) => {
-              const lbl = mapLabel(item, locale) as { x: number; y: number; angle?: number };
+              const baseLbl = mapLabel(item, locale) as { x: number; y: number; angle?: number };
+              const nudge = simulation.terrainLabelOffsets?.[item.id];
+              const lbl = nudge
+                ? { ...baseLbl, x: baseLbl.x + (nudge.dx ?? 0), y: baseLbl.y + (nudge.dy ?? 0) }
+                : baseLbl;
               return (
                 <>
                   <path class="ridge" d={item.d}></path>
