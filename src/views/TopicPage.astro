@@ -316,7 +316,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
 </script>
 
 <style>
-  .lesson { display: grid; grid-template-columns: minmax(0, 1fr) minmax(17rem, 29%); column-gap: clamp(2rem, 5vw, 5rem); }
+  .lesson { display: grid; grid-template-columns: minmax(0, 1fr) minmax(15.5rem, 23%); column-gap: clamp(1.5rem, 3vw, 2.5rem); }
   .lesson header, .reading { grid-column: 1; }
   .lesson-guide {
     grid-column: 2;
@@ -325,20 +325,22 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
     background: var(--sheet);
     border: 1px solid var(--line);
     border-top: 3px solid var(--brick);
-    padding: 0.35rem 1.15rem 0.65rem;
-    font-size: 1rem;
+    border-radius: 3px;
+    box-shadow: 0 1px 3px rgba(26, 24, 20, 0.05);
+    padding: 0.35rem 1rem 0.65rem;
+    font-size: 0.96rem;
   }
   @media (min-width: 60rem) and (min-height: 40rem) {
     .lesson-guide { position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow-y: auto; }
   }
-  .lesson-guide summary { font-family: var(--serif); font-size: 1.3rem; }
-  .lesson-guide ol { margin: 0; padding-left: 1.35rem; }
+  .lesson-guide summary { font-family: var(--serif); font-size: 1.25rem; }
+  .lesson-guide ol { margin: 0; padding-left: 1.3rem; }
   .lesson-guide li::marker { font-weight: bold; color: var(--brick); }
-  .lesson-guide a { display: inline-block; padding: 0.45rem 0; text-decoration-color: var(--line); }
+  .lesson-guide a { display: inline-block; vertical-align: top; padding: 0.4rem 0; text-decoration-color: var(--line); }
   .lesson-guide a[aria-current] { text-decoration: underline 0.13em var(--brick); color: var(--brick); }
   .lesson-guide a:hover { text-decoration-color: currentColor; }
-  .links { display: flex; flex-wrap: wrap; gap: 0 1.1rem; padding-top: 0.2rem; border-top: 1px solid var(--line); }
-  .shortcuts { font-weight: 600; }
+  .links { display: flex; flex-wrap: wrap; gap: 0.05rem 0.9rem; padding-top: 0.25rem; border-top: 1px solid var(--line); }
+  .shortcuts { font-weight: 600; font-size: 0.92rem; line-height: 1.4; gap: 0.1rem 0.9rem; }
   .shortcuts .source-link { color: var(--brick); }
   summary { color: var(--teal); min-height: 44px; font-weight: 600; cursor: pointer; padding: 0.6rem 0; }
   .outline { font-size: 1rem; border-block: 1px solid var(--line); }

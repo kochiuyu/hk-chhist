@@ -673,7 +673,7 @@ const EURASIA = {
     { id: 'tian-shan', name: loc('天山', '天山', 'Tian Shan'), points: [[74.6, 40.4], [78.2, 41.6], [82.0, 42.4], [86.0, 42.8], [90.2, 43.2], [94.0, 43.4]], labelT: 0.78, offset: [0, -18], labelEnT: 0.82, labelEnOffset: [0, -20], tickEvery: 5, tickScale: 2.6 },
     { id: 'pamirs', name: loc('蔥嶺', '葱岭', 'Pamirs'), points: [[71.4, 39.2], [72.6, 38.4], [73.8, 37.6], [74.8, 36.8], [75.4, 36.0]], labelT: 0.88, offset: [10, 18], labelEnT: 0.9, labelEnOffset: [12, 20], tickEvery: 4, tickScale: 2.5 },
     { id: 'kunlun', name: loc('崑崙山', '昆仑山', 'Kunlun'), points: [[76.5, 36.4], [80.5, 36.2], [84.5, 36.0], [88.5, 36.2], [92.5, 36.4], [96.0, 36.2]], labelT: 0.72, offset: [0, 16], labelEnT: 0.78, labelEnOffset: [0, 18], tickEvery: 5, tickScale: 2.6 },
-    { id: 'himalaya', name: loc('喜馬拉雅', '喜马拉雅', 'Himalaya'), points: [[78.0, 31.2], [82.0, 29.6], [86.0, 28.4], [90.0, 28.0], [94.0, 28.4], [97.5, 28.8]], labelT: 0.35, offset: [0, 18], labelEnT: 0.35, labelEnOffset: [0, 20], tickEvery: 5, tickScale: 2.7 },
+    { id: 'himalaya', name: loc('喜馬拉雅', '喜马拉雅', 'Himalaya'), points: [[78.0, 31.2], [82.0, 29.6], [86.0, 28.4], [90.0, 28.0], [94.0, 28.4], [97.5, 28.8]], labelT: 0.45, offset: [0, 16], labelEnT: 0.45, labelEnOffset: [0, 18], tickEvery: 5, tickScale: 2.7 },
     { id: 'qinling', name: loc('秦嶺', '秦岭', 'Qinling'), points: [[105.2, 34.38], [107.4, 33.96], [109.55, 33.66], [112.4, 33.42]], labelT: 0.35, offset: [0, 20], labelEnT: 0.35, labelEnOffset: [0, 22], tickEvery: 5, tickScale: 2.4 },
   ],
   waters: [
@@ -683,7 +683,7 @@ const EURASIA = {
     { id: 'south-china-sea', name: loc('南海', '南海', 'South China Sea'), lon: 111.5, lat: 13.4 },
     { id: 'east-china-sea', name: loc('東海', '东海', 'East China Sea'), lon: 126.2, lat: 28.6 },
     { id: 'sea-of-japan', name: loc('日本海', '日本海', 'Sea of Japan'), lon: 136.8, lat: 43.2 },
-    { id: 'malacca', name: loc('馬六甲海峽', '马六甲海峡', 'Malacca Strait'), lon: 96.4, lat: 6.4 },
+    { id: 'malacca', name: loc('馬六甲海峽', '马六甲海峡', 'Malacca Strait'), lon: 94.4, lat: 6.4 },
   ],
   places: {
     changan: [108.94, 34.26],

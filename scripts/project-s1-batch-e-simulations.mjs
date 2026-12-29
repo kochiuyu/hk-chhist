@@ -261,7 +261,7 @@ const neolithic = {
       keyTakeaway: loc('夏的年代屬推算。讀二里頭時，要把考古遺跡和後世文獻分開。', '夏的年代属推算。读二里头时，要把考古遗迹和后世文献分开。', 'Xia dates are estimates. At Erlitou, keep the excavated remains separate from later written accounts.'),
       ownership: { 'wei-yellow': 'xia', 'east-plain': 'longshan', 'jiangnan-neo': 'liangzhu', heluo: 'xia', 'shang-core': 'longshan', northeast: 'hongshan' },
       arrows: [
-        makeArrow('heluo-centre', neoPlaces.banpo, neoPlaces.erlitou, loc('伊洛聚落', '伊洛聚落', 'Yi–Luo centre'), 22, { x: -16, y: -34 }, { x: -18, y: -38 }, 'trade'),
+        makeArrow('heluo-centre', neoPlaces.banpo, neoPlaces.erlitou, loc('伊洛聚落', '伊洛聚落', 'Yi–Luo centre'), 22, { x: -32, y: -38 }, { x: -36, y: -42 }, 'trade'),
       ],
       highlightCapitals: ['erlitou', 'banpo'],
       relatedFigures: ['yu-the-great'],

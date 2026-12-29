@@ -372,7 +372,7 @@ const qinExpansion = {
       QE_ZY_EA,
       QE_ZY_SO,
       rev(QE_GZ_ZY),
-    ), [112.6, 35.2], loc('中原是秦統一後推行郡縣、馳道與法令的核心地區。鉅鹿在其北。', '中原是秦统一后推行郡县、驰道与法令的核心地区。巨鹿在其北。', 'The Central Plains were the core of Qin’s commanderies, roads and laws after unification. Julu lay to the north.'), {
+    ), [113.0, 34.4], loc('中原是秦統一後推行郡縣、馳道與法令的核心地區。鉅鹿在其北。', '中原是秦统一后推行郡县、驰道与法令的核心地区。巨鹿在其北。', 'The Central Plains were the core of Qin’s commanderies, roads and laws after unification. Julu lay to the north.'), {
       name: loc('中原', '中原', 'Central Plains'),
       capitalId: 'julu',
       labelEnLonLat: [113.0, 34.4],

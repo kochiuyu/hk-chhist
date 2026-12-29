@@ -48,7 +48,7 @@ const items = [
   <nav id="main-menu" class="nav-inner" aria-label={uiText('siteTitle', locale)}>
     <ul class="nav-list">
       {items.map((item) => (
-        <li>
+        <li class:list={[{ 'nav-group-start': item.id === 'timeline' }]}>
           <a href={item.href} aria-current={current === item.id ? 'page' : undefined}>{item.label}</a>
         </li>
       ))}

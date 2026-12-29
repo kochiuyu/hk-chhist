@@ -3,13 +3,17 @@ import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import InstitutionalDiagram from '../components/InstitutionalDiagram.astro';
 import { localeHref } from '../lib/i18n';
-import { uiText } from '../lib/data';
+import { getPeriod, periodLabel, periodsByGrade, uiText } from '../lib/data';
 import { institutionalDiagrams } from '../lib/diagrams';
+import { warSimulations } from '../lib/simulations';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const base = import.meta.env.BASE_URL;
+const allPeriods = (['s1', 's2', 's3'] as const).flatMap((grade) =>
+  periodsByGrade(grade).map((period) => ({ grade, period })),
+);
 ---
 
 <Base
@@ -23,20 +27,38 @@ const base = import.meta.env.BASE_URL;
     <h1>{uiText('diagramHubTitle', locale)}</h1>
     <p class="lede">{uiText('diagramHubLede', locale)}</p>
     <p class="note">{uiText('diagramHubNote', locale)}</p>
-    <p class="note no-print">
-      <a href={localeHref(locale, 'simulations', base)}>{uiText('simAllLink', locale)}</a>
-    </p>
+    <div class="hub-switch no-print">
+      <a class="hub-switch-item" href={localeHref(locale, 'simulations', base)}>
+        {uiText('simHubTitle', locale)}
+        <span class="hub-count">{warSimulations.length}</span>
+      </a>
+      <span class="hub-switch-item is-current" aria-current="page">
+        {uiText('diagramHubTitle', locale)}
+        <span class="hub-count">{institutionalDiagrams.length}</span>
+      </span>
+    </div>
 
     <nav class="diagram-tabs no-print" aria-label={uiText('diagramHubTitle', locale)}>
-      {institutionalDiagrams.map((diagram, index) => (
-        <a
-          href={`#diagram-${diagram.id}`}
-          data-diagram-tab={diagram.id}
-          aria-current={index === 0 ? 'true' : undefined}
-        >
-          {diagram.title[locale]}
-        </a>
-      ))}
+      {allPeriods.map(({ grade, period }) => {
+        const items = institutionalDiagrams.filter((diagram) => diagram.periodId === period.id);
+        if (!items.length) return null;
+        return (
+          <div class="diagram-group">
+            <span class="diagram-group-label">{uiText(grade, locale)} · {periodLabel(period, locale)}</span>
+            <div class="diagram-group-links">
+              {items.map((diagram) => (
+                <a
+                  href={`#diagram-${diagram.id}`}
+                  data-diagram-tab={diagram.id}
+                  aria-current={diagram.id === institutionalDiagrams[0].id ? 'true' : undefined}
+                >
+                  {diagram.title[locale]}
+                </a>
+              ))}
+            </div>
+          </div>
+        );
+      })}
     </nav>
 
     {institutionalDiagrams.map((diagram, index) => (
@@ -45,13 +67,14 @@ const base = import.meta.env.BASE_URL;
       </div>
     ))}
 
+    <h2 class="hub-dir-heading">{uiText('diagramAllHeading', locale)}</h2>
     <ul class="grid">
       {institutionalDiagrams.map((diagram) => (
         <li class="card">
-          <p class="kicker">{uiText(diagram.grade, locale)}</p>
-          <h2>{diagram.title[locale]}</h2>
+          <p class="kicker">{uiText(diagram.grade, locale)} · {periodLabel(getPeriod(diagram.periodId), locale)}</p>
+          <h3>{diagram.title[locale]}</h3>
           <p>{diagram.subtitle[locale]}</p>
-          <p>
+          <p class="card-links">
             <a href={`#diagram-${diagram.id}`}>{uiText('diagramShow', locale)}</a>
             {' · '}
             <a href={localeHref(locale, `${diagram.grade}/${diagram.periodId}/${diagram.topicId}`, base)}>
@@ -67,12 +90,16 @@ const base = import.meta.env.BASE_URL;
 <script>
   const tabs = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-diagram-tab]'));
   const panels = Array.from(document.querySelectorAll<HTMLElement>('[data-diagram-panel]'));
-  function show(id: string) {
+  function show(id: string, scroll = false) {
     for (const tab of tabs) {
       if (tab.dataset.diagramTab === id) tab.setAttribute('aria-current', 'true');
       else tab.removeAttribute('aria-current');
     }
     for (const panel of panels) panel.hidden = panel.dataset.diagramPanel !== id;
+    if (scroll) {
+      const target = document.getElementById(`diagram-${id}`);
+      target?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
   }
   function fromHash() {
     const id = location.hash.replace(/^#diagram-/, '');
@@ -86,28 +113,115 @@ const base = import.meta.env.BASE_URL;
       show(id);
     });
   });
+  document.querySelectorAll<HTMLAnchorElement>('.diagram-hub a[href^="#diagram-"]:not([data-diagram-tab])').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      const id = (link.getAttribute('href') || '').replace(/^#diagram-/, '');
+      if (!tabs.some((tab) => tab.dataset.diagramTab === id)) return;
+      event.preventDefault();
+      history.replaceState(null, '', `#diagram-${id}`);
+      show(id, true);
+    });
+  });
   window.addEventListener('hashchange', fromHash);
   fromHash();
 </script>
 
 <style>
   .diagram-hub h1 { margin-bottom: 0.35rem; }
-  .diagram-hub .lede, .diagram-hub .note { margin: 0.3rem 0 0.55rem; }
+  .diagram-hub .lede, .diagram-hub .note { margin: 0.28rem 0 0.45rem; }
+  .hub-switch {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin: 0.7rem 0 0.55rem;
+    padding: 0.28rem;
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+  }
+  .hub-switch-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 44px;
+    padding: 0.3rem 0.85rem;
+    border-radius: 3px;
+    text-decoration: none;
+    font-weight: 650;
+    color: var(--teal);
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+  a.hub-switch-item:hover, a.hub-switch-item:focus-visible {
+    background: var(--paper);
+  }
+  .hub-switch-item.is-current {
+    background: var(--teal);
+    color: var(--on-teal);
+  }
+  .hub-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 1.55rem;
+    padding: 0.05rem 0.4rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    background: rgba(14, 61, 74, 0.12);
+    color: var(--teal);
+  }
+  .hub-switch-item.is-current .hub-count {
+    background: rgba(255, 253, 248, 0.2);
+    color: var(--on-teal);
+  }
   .diagram-tabs {
     display: flex;
+    flex-direction: column;
+    gap: 0.38rem;
+    margin: 0.7rem 0 0.4rem;
+    padding: 0.7rem 0.85rem;
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+  }
+  .diagram-group {
+    display: grid;
+    grid-template-columns: 10.5rem minmax(0, 1fr);
+    gap: 0.35rem 0.75rem;
+    align-items: start;
+  }
+  .diagram-group + .diagram-group {
+    padding-top: 0.38rem;
+    border-top: 1px dashed var(--line);
+  }
+  .diagram-group-label {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--brick);
+    padding-top: 0.42rem;
+    line-height: 1.3;
+  }
+  .diagram-group-links {
+    display: flex;
     flex-wrap: wrap;
-    gap: 0.4rem;
-    margin: 0.8rem 0 0.4rem;
+    gap: 0.32rem;
   }
   .diagram-tabs a {
     display: inline-flex;
     align-items: center;
-    min-height: 44px;
-    padding: 0.35rem 0.75rem;
+    min-height: 36px;
+    padding: 0.24rem 0.62rem;
     border: 1px solid var(--line);
+    border-radius: 3px;
     background: var(--paper);
+    font-size: 0.88rem;
+    line-height: 1.25;
     text-decoration: none;
-    font-weight: 650;
+    font-weight: 600;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  }
+  .diagram-tabs a:hover {
+    border-color: var(--teal);
+    background: #eef4f3;
   }
   .diagram-tabs a[aria-current] {
     background: var(--teal);
@@ -115,4 +229,11 @@ const base = import.meta.env.BASE_URL;
     color: var(--on-teal);
   }
   .diagram-panel[hidden] { display: none; }
+  .hub-dir-heading { margin-top: 2rem; }
+  .card-links { margin-top: auto; padding-top: 0.35rem; font-size: 0.94rem; }
+  @media (max-width: 48rem) {
+    .diagram-group { grid-template-columns: 1fr; gap: 0.25rem; }
+    .diagram-group-label { padding-top: 0; }
+    .diagram-tabs a { min-height: 44px; }
+  }
 </style>

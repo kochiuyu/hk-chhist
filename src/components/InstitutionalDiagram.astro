@@ -169,10 +169,30 @@ function visible(ids: string[], id: string) {
       </figcaption>
     </figure>
 
+    <div class="inst-diagram-controls no-print">
+      <div class="transport">
+        <button type="button" data-diagram-play aria-pressed="false">{uiText('simPlay', locale)}</button>
+        <button type="button" data-diagram-prev>{uiText('simPrev', locale)}</button>
+        <button type="button" data-diagram-next>{uiText('simNext', locale)}</button>
+        <button type="button" data-diagram-reset>{uiText('simReset', locale)}</button>
+      </div>
+      <ol class="step-scrubber" data-step-scrubber style={`--step-count: ${firstMode.steps.length}`}>
+        {firstMode.steps.map((step, index) => (
+          <li>
+            <button type="button" class:list={['step-chip', { 'is-current': index === 0 }]} data-diagram-step={index} aria-current={index === 0 ? 'step' : undefined}>
+              {step.label[locale]}
+            </button>
+          </li>
+        ))}
+      </ol>
+    </div>
+
     <aside class="inst-diagram-side">
-      <p class="step-kicker" data-step-label>{firstStep.label[locale]}</p>
-      <p data-step-summary>{firstStep.summary[locale]}</p>
-      <p class="takeaway" data-step-takeaway>{firstStep.takeaway[locale]}</p>
+      <div class="step-copy">
+        <p class="step-kicker" data-step-label>{firstStep.label[locale]}</p>
+        <p data-step-summary>{firstStep.summary[locale]}</p>
+        <p class="takeaway" data-step-takeaway>{firstStep.takeaway[locale]}</p>
+      </div>
       <div class="inspect-card" data-inspect-card>
         <div class="inspect-head">
           <h3 data-inspect-title>{uiText('diagramInspectHint', locale)}</h3>
@@ -181,24 +201,6 @@ function visible(ids: string[], id: string) {
         <p data-inspect-body>{uiText('diagramInspectBody', locale)}</p>
       </div>
     </aside>
-  </div>
-
-  <div class="inst-diagram-controls no-print">
-    <div class="transport">
-      <button type="button" data-diagram-prev>{uiText('simPrev', locale)}</button>
-      <button type="button" data-diagram-play aria-pressed="false">{uiText('simPlay', locale)}</button>
-      <button type="button" data-diagram-next>{uiText('simNext', locale)}</button>
-      <button type="button" data-diagram-reset>{uiText('simReset', locale)}</button>
-    </div>
-    <ol class="step-scrubber" data-step-scrubber style={`--step-count: ${firstMode.steps.length}`}>
-      {firstMode.steps.map((step, index) => (
-        <li>
-          <button type="button" class:list={['step-chip', { 'is-current': index === 0 }]} data-diagram-step={index} aria-current={index === 0 ? 'step' : undefined}>
-            {step.label[locale]}
-          </button>
-        </li>
-      ))}
-    </ol>
   </div>
 
   <script type="application/json" data-diagram-payload set:html={JSON.stringify(payload).replaceAll('<', '\\u003c')}></script>
@@ -377,26 +379,30 @@ function visible(ids: string[], id: string) {
 <style>
   .inst-diagram {
     margin: 1.4rem 0 2rem;
-    padding: 1rem 1rem 1.15rem;
+    padding: 1rem 1.15rem 1.25rem;
     background: var(--sheet);
     border: 1px solid var(--line);
     border-top: 4px solid var(--teal);
+    border-radius: 3px;
+    box-shadow: 0 1px 3px rgba(26, 24, 20, 0.05);
   }
   .inst-diagram-head { margin-bottom: 0.7rem; }
-  .inst-diagram-head h2, .inst-diagram-head h3 { margin-bottom: 0.28rem; }
-  .inst-diagram-head .lede, .inst-diagram-head .note { margin: 0.28rem 0; }
+  .inst-diagram-head h2, .inst-diagram-head h3 { margin: 0 0 0.25rem; }
+  .inst-diagram-head .lede, .inst-diagram-head .note { margin: 0.25rem 0; }
+  .inst-diagram-head .note { font-size: 0.88rem; max-width: none; }
   .inst-mode-tabs {
     display: flex;
     flex-wrap: wrap;
     gap: 0.4rem;
-    margin: 0 0 0.8rem;
+    margin: 0 0 0.85rem;
   }
   .inst-mode-tabs button {
     min-height: 44px;
-    padding: 0.35rem 0.75rem;
+    padding: 0.35rem 0.8rem;
     background: var(--paper);
     color: var(--ink);
     border: 1px solid var(--line);
+    border-radius: 3px;
     font-weight: 650;
   }
   .inst-mode-tabs button[aria-selected="true"] {
@@ -405,10 +411,9 @@ function visible(ids: string[], id: string) {
     color: var(--on-teal);
   }
   .inst-diagram-layout {
-    display: grid;
-    grid-template-columns: minmax(0, 1.95fr) minmax(15rem, 0.72fr);
-    gap: 1rem 1.15rem;
-    align-items: start;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
   }
   .inst-diagram-figure { margin: 0; min-width: 0; }
   .inst-diagram-svg-wrap { overflow-x: auto; }
@@ -418,9 +423,10 @@ function visible(ids: string[], id: string) {
     height: auto;
     background: #f7f1e4;
     border: 1px solid #b7aa94;
-    box-shadow: inset 0 0 0 8px #f4efe4, 0 0 0 1px #efe6d4;
+    border-radius: 2px;
+    box-shadow: 0 2px 10px rgba(26, 24, 20, 0.07);
   }
-  .inst-diagram-figure figcaption { margin-top: 0.45rem; color: var(--muted); font-size: 0.92rem; }
+  .inst-diagram-figure figcaption { margin-top: 0.4rem; color: var(--muted); font-size: 0.86rem; }
   .scroll-hint { display: none; }
   .paper { fill: #f7f1e4; }
   .neatline { fill: none; stroke: #8e8575; stroke-width: 1.3; }
@@ -456,46 +462,81 @@ function visible(ids: string[], id: string) {
   .tone-ochre .edge-head { fill: #8a6230; }
   .tone-cinnabar .edge-stem { stroke: #7a2e24; }
   .tone-cinnabar .edge-head { fill: #7a2e24; }
+  .inst-diagram-side {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 1rem 1.5rem;
+    align-items: start;
+    padding-top: 0.9rem;
+    border-top: 1px solid var(--line);
+  }
+  .step-copy { min-width: 0; }
   .step-kicker { margin: 0; color: var(--brick); font-weight: 700; letter-spacing: 0.04em; }
-  .inst-diagram-side p { margin: 0.4rem 0; }
-  .takeaway { padding: 0.55rem 0.7rem; background: #e3ebe7; border-left: 3px solid var(--teal); }
+  .inst-diagram-side p { margin: 0.35rem 0; }
+  .takeaway { margin-top: 0.55rem; padding: 0.55rem 0.75rem; background: #e3ebe7; border-left: 3px solid var(--teal); border-radius: 0 3px 3px 0; }
   .inspect-card {
-    margin-top: 0.8rem;
+    margin: 0;
     padding: 0.75rem 0.85rem;
     background: var(--paper);
     border: 1px solid var(--line);
+    border-left: 3px solid var(--teal);
+    border-radius: 3px;
   }
   .inspect-head { display: flex; justify-content: space-between; gap: 0.6rem; align-items: start; }
   .inspect-card h3 { margin: 0; font-size: 1.05rem; }
-  .inst-diagram-controls { margin-top: 1rem; }
+  .inst-diagram-controls { margin-top: 0; }
   .transport { display: flex; flex-wrap: wrap; gap: 0.45rem; }
   .transport button, .inspect-close, .step-chip {
     min-height: 44px;
-    padding: 0.35rem 0.75rem;
+    padding: 0.35rem 0.8rem;
     background: var(--paper);
     color: var(--ink);
     border: 1px solid var(--line);
+    border-radius: 3px;
+  }
+  .transport [data-diagram-play] {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: var(--on-teal);
+    font-weight: 600;
+  }
+  .transport [data-diagram-play]:hover {
+    background: var(--teal-deep);
+    border-color: var(--teal-deep);
+    color: var(--on-teal);
   }
   .step-scrubber {
     display: grid;
     grid-template-columns: repeat(var(--step-count, 4), minmax(0, 1fr));
     gap: 0.35rem;
-    margin: 0.75rem 0 0;
+    margin: 0.65rem 0 0;
     padding: 0;
     list-style: none;
   }
-  .step-chip, :global(.step-chip) { width: 100%; font-size: 0.86rem; min-height: 44px; padding: 0.35rem 0.75rem; background: var(--paper); color: var(--ink); border: 1px solid var(--line); }
+  .step-chip, :global(.step-chip) {
+    width: 100%;
+    font-size: 0.86rem;
+    min-height: 44px;
+    padding: 0.35rem 0.7rem;
+    background: var(--paper);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+  }
   .step-chip.is-current, .step-chip:hover, :global(.step-chip.is-current), :global(.step-chip:hover) {
     background: var(--teal);
     border-color: var(--teal);
     color: var(--on-teal);
   }
+  .step-chip.is-current, :global(.step-chip.is-current) { box-shadow: inset 0 3px 0 var(--sand); }
   :global(html[lang="en"]) .node-label { font-size: 20px; }
   :global(html[lang="en"]) .node-sublabel { font-size: 15.5px; }
   :global(html[lang="en"]) .edge-label { font-size: 16px; }
   @media (max-width: 58rem) {
-    .inst-diagram { padding: 0.75rem 0.7rem 0.9rem; }
-    .inst-diagram-layout { grid-template-columns: minmax(0, 1fr); }
+    .inst-diagram { padding: 0.8rem 0.75rem 1rem; }
+  }
+  @media (max-width: 52rem) {
+    .inst-diagram-side { grid-template-columns: minmax(0, 1fr); gap: 0.85rem; }
     .step-scrubber { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   @media (max-width: 28rem) {
