@@ -1,6 +1,7 @@
 import chinaBaseMap from '../data/simulations/china-base-map.json';
 import eurasiaSilkRoadBaseMap from '../data/simulations/eurasia-silk-road-base-map.json';
 import middleYangtzeHuaiBaseMap from '../data/simulations/middle-yangtze-huai-base-map.json';
+import neolithicXiaShangZhou from '../data/s1/simulations/neolithic-xia-shang-zhou.json';
 import westernZhouSpringAutumn from '../data/s1/simulations/western-zhou-spring-autumn.json';
 import qinUnificationWar from '../data/s1/simulations/qin-unification-war.json';
 import qinExpansionCollapse from '../data/s1/simulations/qin-expansion-collapse.json';
@@ -9,8 +10,10 @@ import hanXiongnuSilkRoad from '../data/s1/simulations/han-xiongnu-silk-road.jso
 import threeKingdomsJin from '../data/s1/simulations/three-kingdoms-jin.json';
 import chibiFeishuiTactical from '../data/s1/simulations/chibi-feishui-tactical.json';
 import yongjiaFeishui from '../data/s1/simulations/yongjia-feishui-southern-northern.json';
+import northSouthMigrationJiangnan from '../data/s1/simulations/north-south-migration-jiangnan.json';
 import suiGrandCanal from '../data/s1/simulations/sui-grand-canal.json';
 import tangEmpireMaritimeRoutes from '../data/s1/simulations/tang-empire-maritime-routes.json';
+import tangCulturalDiplomacy from '../data/s1/simulations/tang-cultural-diplomacy-map.json';
 import anLushanRebellion from '../data/s1/simulations/an-lushan-rebellion.json';
 import type { SimulationBaseMap, WarSimulationData } from './types';
 
@@ -23,6 +26,7 @@ export const simulationMaps: Record<string, SimulationBaseMap> = {
 };
 
 export const warSimulations: WarSimulationData[] = [
+  neolithicXiaShangZhou as unknown as WarSimulationData,
   westernZhouSpringAutumn as unknown as WarSimulationData,
   qinUnificationWar as unknown as WarSimulationData,
   qinExpansionCollapse as unknown as WarSimulationData,
@@ -31,8 +35,10 @@ export const warSimulations: WarSimulationData[] = [
   threeKingdomsJin as unknown as WarSimulationData,
   chibiFeishuiTactical as unknown as WarSimulationData,
   yongjiaFeishui as unknown as WarSimulationData,
+  northSouthMigrationJiangnan as unknown as WarSimulationData,
   suiGrandCanal as unknown as WarSimulationData,
   tangEmpireMaritimeRoutes as unknown as WarSimulationData,
+  tangCulturalDiplomacy as unknown as WarSimulationData,
   anLushanRebellion as unknown as WarSimulationData,
 ];
 
