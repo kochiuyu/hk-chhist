@@ -1,0 +1,79 @@
+---
+import { courseText } from '../lib/dse';
+import type { Locale } from '../lib/types';
+interface Props { locale: Locale }
+const t = courseText(Astro.props.locale);
+---
+<aside id="essay-timer" class="no-print" hidden aria-label={t('mockTimer')}
+  data-go={t('mockGo')} data-pause={t('mockStop')} data-timer-resume={t('mockResume')} data-end={t('mockDone')}>
+  <div>
+    <b>{t('mockTimer')}</b>
+    <span role="timer">80:00</span>
+    <button type="button" data-toggle>{t('mockGo')}</button>
+    <button type="button" data-reset class="secondary" disabled>{t('mockReset')}</button>
+  </div>
+  <p role="status"></p>
+  <small>{t('mockLimit')}</small>
+</aside>
+<style>
+  aside { background: var(--sheet); border-left: 4px solid var(--teal); padding: .75rem 1rem; margin-block: 1rem; }
+  div { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+  span { font: 600 1.5rem var(--serif); font-variant-numeric: tabular-nums; color: var(--brick); }
+  button { padding: .4rem .8rem; }
+  p:empty { margin: 0; }
+  small { display: block; margin-top: .5rem; }
+  @media screen and (min-height: 650px) and (min-width: 680px) {
+    aside:has([data-reset]:enabled) { position: sticky; top: 0; z-index: 2; border-bottom: 1px solid var(--line); }
+    aside:has([data-reset]:enabled) small { display: none; }
+  }
+</style>
+<script>
+  const panel = document.querySelector<HTMLElement>('#essay-timer')!;
+  const toggle = panel.querySelector<HTMLButtonElement>('[data-toggle]')!;
+  const reset = panel.querySelector<HTMLButtonElement>('[data-reset]')!;
+  const timer = panel.querySelector('[role=timer]')!;
+  const notice = panel.querySelector('[role=status]')!;
+  const duration = 80 * 60 * 1000;
+  let remaining = duration;
+  let deadline = 0;
+  let interval: number | undefined;
+  function stop() {
+    window.clearInterval(interval);
+    interval = undefined;
+  }
+  function display() {
+    if (interval !== undefined) remaining = Math.max(0, deadline - Date.now());
+    const seconds = Math.ceil(remaining / 1000);
+    timer.textContent = [Math.floor(seconds / 60), seconds % 60].map(x => String(x).padStart(2,'0')).join(':');
+    if (remaining === 0) {
+      stop();
+      toggle.disabled = true;
+      toggle.textContent = panel.dataset.go!;
+      notice.textContent = panel.dataset.end!;
+    }
+  }
+  toggle.addEventListener('click', () => {
+    if (interval === undefined) {
+      deadline = Date.now() + remaining;
+      interval = window.setInterval(display, 500);
+      toggle.textContent = panel.dataset.pause!;
+      reset.disabled = false;
+    } else {
+      display();
+      stop();
+      if (remaining) toggle.textContent = panel.dataset.timerResume!;
+    }
+  });
+  reset.addEventListener('click', () => {
+    stop();
+    remaining = duration;
+    toggle.disabled = false;
+    toggle.textContent = panel.dataset.go!;
+    reset.disabled = true;
+    notice.textContent = '';
+    display();
+  });
+  document.addEventListener('visibilitychange', display);
+  window.addEventListener('pagehide', () => reset.click());
+  panel.hidden = false;
+</script>

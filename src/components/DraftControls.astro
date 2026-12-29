@@ -2,7 +2,7 @@
 import { uiText } from '../lib/data';
 import { seminarFor } from '../lib/seminar';
 import DraftTransfer from './DraftTransfer.astro';
-import { courseText, lessons, pathFor } from '../lib/dse';
+import { courseText, lessons, mockUnits, mockQuestions, mockTitle, pathFor } from '../lib/dse';
 import { stripLocalePrefix } from '../lib/i18n';
 import { enquiries, fullPapers, studyHref, studyText } from '../lib/studies';
 import type { Locale } from '../lib/types';
@@ -16,6 +16,10 @@ const parts = (...groups: number[]) => Object.fromEntries(groups.flatMap((size, 
   Array.from({ length: size }, (_, j) => ['part-' + (i+1) + '-' + j + '-response', (i+1) + '(' + 'abc'[j] + ')'])
 ));
 const choices = library ? [
+  ...mockUnits.map(unit => ({
+    path: 'mock/' + unit, title: d('mock') + ' · ' + mockTitle(unit, locale),
+    fields: Object.fromEntries(mockQuestions(unit).map((q, i) => ['mock-' + (i + 1) + '-entry', q.question[locale]])),
+  })),
   ...enquiries.map((q) => ({ path: 'question/' + q.topic, title: q.title[locale], fields: parts(q.parts.length) })),
   ...lessons.map((l) => ({
     path: pathFor(l), title: l.code.toUpperCase() + ' · ' + l.title[locale],

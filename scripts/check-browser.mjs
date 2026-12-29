@@ -669,6 +669,17 @@ async function checkWrittenPractice(page, root) {
   assert.equal(await page.locator('.option li').count(), 24);
   assert.equal(await page.locator('#questions a[href$="#dbq"]').count(), 45);
   await checkWidth(page);
+  const mock = page.locator('#mock-planner a');
+  assert.equal(await mock.count(), 7);
+  await mock.last().click();
+  assert.equal(await page.locator('#mock-exam textarea').count(), 3);
+  await page.locator('#essay-timer [data-toggle]').click();
+  await page.locator('#essay-timer [data-reset]').click();
+  assert.equal(await page.locator('[role="timer"]').innerText(), '80:00');
+  await page.locator('#mock-1 summary').click();
+  await page.locator('#mock-1 select').nth(1).selectOption('9');
+  assert.equal(await page.locator('#mock-1 output').textContent(), '9 / 25');
+  await checkWidth(page);
 }
 
 

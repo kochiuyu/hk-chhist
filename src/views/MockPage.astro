@@ -1,0 +1,86 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import CourseTask from '../components/CourseTask.astro';
+import DraftControls from '../components/DraftControls.astro';
+import EssayTimer from '../components/EssayTimer.astro';
+import { assessments, courseLink, courseText, lessons, mockTitle, mockQuestions } from '../lib/dse';
+import { studyHref, studyText } from '../lib/studies';
+import type { Locale } from '../lib/types';
+interface Props { unit: string; locale: Locale }
+const { unit, locale } = Astro.props;
+const t = courseText(locale);
+const title = mockTitle(unit, locale);
+const core = unit === 'paper1';
+const exam = studyHref(locale, 'exams') + '#mock-planner';
+const items = mockQuestions(unit).map((q, i) => ({
+  ...q, number: i + 1, prompt: (i + 1) + '. ' + q.question[locale],
+  readings: q.refs.map(code => lessons.find(l => l.code === code)!),
+}));
+const groups = core
+  ? [{ label: t('mockA'), list: items.slice(0,3) }, { label: t('mockB'), list: items.slice(3) }]
+  : [{ label: t('mockTwo'), list: items }];
+---
+<Base {locale} current="studies" title={t('mock') + ' · ' + title} description={t('mockIntro')}>
+  <Crumbs {locale} items={[
+    { href: studyHref(locale) + '#senior', label: studyText(locale)('senior') },
+    { href: exam, label: t('mock') }, { label: title },
+  ]} />
+  <article id="mock-exam">
+    <header>
+      <p class="kicker">HKDSE · {t('mock')} · {t(core ? 'paper1' : 'paper2')}</p>
+      <h1>{title}</h1>
+      <p>{t(core ? 'one' : 'two')}</p>
+      {core && <p>{t('mockPair')} <a href={studyHref(locale,'paper/households')}>{t('mockStart')} →</a></p>}
+      <p>{t('mockGuide')}</p>
+    </header>
+    <nav id="selection" aria-label={t('mock')}>
+      {groups.map(group => <section>
+        <h2>{group.label}</h2>
+        {group.list.map(q => <a href={'#mock-' + q.number}>{q.prompt}</a>)}
+      </section>)}
+    </nav>
+    <p class="note">{t('rubric')}</p>
+    <div class="page-actions no-print">
+      <button type="button" data-print>{t('blank')}</button>
+      <button type="button" class="secondary" data-print-course hidden>{t('teacher')}</button>
+      <a href={exam}>{t('practice')} →</a>
+      {assessments.map(a => <a href={a.href}>HKEAA {a.year}</a>)}
+    </div>
+    <DraftControls {locale} />
+    <EssayTimer {locale} />
+    {items.map(q => <>
+      <CourseTask {locale} id={'mock-' + q.number} kind="essay" prompt={q.prompt}
+        focus={q.focus.map(c => c[locale])} response={q.model.map(p => p[locale])} />
+      <details class="no-print review">
+        <summary>{t('mockReview')}</summary>
+        {q.readings.map(l => <p>
+          <a href={courseLink(l, locale)+'#turning-points'}>{l.code.toUpperCase()} · {l.title[locale]}</a>
+          <a href={courseLink(l, locale)+'#source-test'}>{t('shortSource')} →</a>
+        </p>)}
+      </details>
+      <a href="#selection" class="no-print">{t('mockIndex')} ↑</a>
+    </>)}
+  </article>
+</Base>
+<style>
+  article { max-width: 56rem; margin: auto; }
+  nav { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
+  nav section { border-top: 3px solid var(--brick); padding: 1rem; background: var(--sheet); }
+  nav h2 { margin: 0; font-size: 1.25rem; }
+  nav a { display: block; margin-top: .75rem; }
+  .review { margin-block: .65rem; }
+  .review a { display: block; margin: .4rem 1rem; }
+  @media screen {
+    article :global(.essay) { margin-top: 2rem; border-top: 2px solid var(--teal); padding-top: 1rem; }
+  }
+  @media screen and (min-height: 650px) and (min-width: 680px) {
+    article :global(.essay), article :global(.essay :focus) { scroll-margin-top: 8rem; }
+  }
+  @media print {
+    nav { display: block; }
+    nav section { padding: 2mm 0; }
+    nav a { margin-top: 2mm; }
+    h1 { font-size: 17pt; }
+  }
+</style>

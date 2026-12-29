@@ -36,3 +36,13 @@ For the first two marks, connect an exact detail with an inference. For the othe
 An ancient event described centuries later by a dynastic historian is evidence of a later reconstruction. A novel supplies a crafted voice. An edict sets out an intention. Check who was speaking, to whom, under what conditions and how far the text can answer the question. For constitutional and legal questions about a historical period, use the version in force at the stated date.
 
 To maintain the exercises, review the cited text at each entry's URL in `src/data/dse/witnesses.json`, allowing for whitespace and excluding editorial footnotes. Check the source language, title, context and date. Recheck the reading clue, paraphrase, two-part question, two paragraphs and four scoring points together.
+
+## Running an essay session
+
+Open the [mock essays](https://kochiuyu.github.io/hk-chhist/en/studies/exams/#mock-planner). The two essays take 80 minutes together. For a full Paper 1 sitting, pair the six choices with the separate 40-mark [households question](https://kochiuyu.github.io/hk-chhist/en/studies/paper/households/). Allow 55 minutes for that question and return to the essays for one response from each part. Paper 2 students choose two questions within a single elective.
+
+Students can pause the optional timer and continue writing after it expires. Reloading resets the clock. The draft library saves written answers locally when storage is available. The blank print view omits drafts, responses and scores. The teacher version shows a possible argument and marking prompts for each question.
+
+A useful debrief is to compare the opening and closing judgements. Ask which example most changed the student's view, and why. Use the links following the essay to check the context and one additional source. Students can defend another conclusion if they explain how the evidence supports it.
+
+The question order within each set in `src/data/dse/mock-essays.json` determines the draft field IDs. Append new sets under new routes and keep published questions in place.

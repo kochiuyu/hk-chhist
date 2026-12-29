@@ -12,6 +12,7 @@ import MapDrawing from '../components/MapDrawing.astro';
 import CourseText from '../components/CourseText.astro';
 import paths from '../data/dse/paths.json';
 import Chapter from '../components/Chapter.astro';
+import MockList from '../components/MockList.astro';
 import PaperList from '../components/PaperList.astro';
 import DataQuestion from '../components/DataQuestion.astro';
 import CourseTask from '../components/CourseTask.astro';
@@ -74,6 +75,7 @@ const assessment = elective ? t('paper2') : t('paper1');
           <a href="#dbq">{t('dbq')}</a>
           <a href="#essay">{t('essay')} ↓</a>
         </> : <>
+          <a href="#mock-planner">{t('mock')}</a>
           <a href="#papers">{s('paperLink')}</a>
           <a href="#questions">{t('dbq')}</a>
           <a href="#electives">{t("extension")}</a>
@@ -168,6 +170,7 @@ const assessment = elective ? t('paper2') : t('paper1');
       <div class="page-actions">
         <button type="button" data-print>{t('blank')}</button>
         <button type="button" class="secondary" data-print-course hidden>{t('teacher')}</button>
+        <a href={studyHref(locale, 'mock/' + (elective ? lesson.unit : 'paper1'))}>{t('mock')} →</a>
         <a href={exam}>{t('paper')} →</a>
       </div>
       <nav class="neighbours no-print" aria-label={t('lessons')}>
@@ -176,6 +179,7 @@ const assessment = elective ? t('paper2') : t('paper1');
         {next && <a href={courseLink(next, locale)}>{t('next')} · {next.title[locale]} →</a>}
       </nav>
     </> : <>
+      <MockList {locale} />
       <PaperList {locale} />
       <section class="no-print" id="questions">
         <h2>{t('dbqIndex')}</h2>

@@ -1,6 +1,7 @@
 import a from '../data/dse/s4.json';
 import b from '../data/dse/s5.json';
 import c from '../data/dse/s6.json';
+import mockEssays from '../data/dse/mock-essays.json';
 import dbqs from '../data/dse/dbq.json';
 import labels from '../data/dse/labels.json';
 import sources from '../data/dse/sources.json';
@@ -51,7 +52,12 @@ export const unitName = (id: string, locale: Locale) => {
 export const pathFor = (lesson: Lesson) => lesson.grade + '/' + lesson.code;
 export const courseLink = (lesson: Lesson, locale: Locale) => studyHref(locale, pathFor(lesson));
 export const unitLessons = (id: string) => lessons.filter((item) => item.unit === id);
+export const mockUnits = [...new Set(mockEssays.map(q => q.unit))];
+export const mockQuestions = (unit: string) => mockEssays.filter(q => q.unit === unit);
+export const mockTitle = (unit: string, locale: Locale) =>
+  unit === 'paper1' ? courseText(locale)('mockCore') : unit.slice(-1) + ' · ' + unitName(unit, locale);
 export const seniorRoutes = () => [
+  ...mockUnits.map(unit => ({ params: { study: 'mock/' + unit }, props: { view: 'mock', topic: unit } })),
   ...lessons.map((item) => ({ params: { study: pathFor(item) }, props: { view: 'course', topic: item.code } })),
   { params: { study: 'exams' }, props: { view: 'course', topic: 'exams' } },
 ];

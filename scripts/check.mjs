@@ -2567,6 +2567,20 @@ for (const [code, reading] of Object.entries(witnesses)) {
   seenExtracts.add(reading.original);
 }
 
+const mockEssays = dse('mock-essays');
+const mockGroups = ['paper1', 's6-1', 's6-2', 's6-3', 's6-4', 's6-5', 's6-6'];
+if (mockEssays.length !== 24 || ['zh-HK','zh-CN','en'].some(locale =>
+  new Set(mockEssays.map(q => q.question[locale])).size !== 24)) fail('expected 24 distinct mock essays');
+for (const unit of mockGroups) {
+  const group = mockEssays.filter(q => q.unit === unit);
+  if (group.length !== (unit === 'paper1' ? 6 : 3)) fail('wrong question count for ' + unit);
+  group.forEach(({question, refs, model, focus}, i) => {
+    if (!refs.length || refs.some(k => !enrolled.has(k) ||
+        (unit === 'paper1' ? !k.startsWith(i < 3 ? 'a' : 'b') : enrolled.get(k) !== unit))
+        || model.length !== 5 || focus.length !== 4 || ![question, ...model, ...focus].every(isLocalized))
+      fail('invalid mock essay ' + unit + ' ' + (i + 1));
+  });
+}
 if (remainingChallenges.size) fail('orphan data-based exercise ' + [...remainingChallenges].join(', '));
 
 if (errors.length) {

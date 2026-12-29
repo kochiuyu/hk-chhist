@@ -1,0 +1,26 @@
+---
+import { courseText, mockTitle, mockUnits } from '../lib/dse';
+import { studyHref } from '../lib/studies';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = courseText(locale);
+---
+<section id="mock-planner" class="no-print">
+  <h2>{t('mock')}</h2>
+  <p>{t('mockIntro')}</p>
+  <nav aria-label={t('mock')}>
+    {mockUnits.map(unit => <a href={studyHref(locale, 'mock/' + unit)}>
+      <small>{t(unit === 'paper1' ? 'paper1' : 'paper2')}</small>
+      {mockTitle(unit, locale)} →
+    </a>)}
+  </nav>
+</section>
+<style>
+  section { margin-block: 2rem; }
+  nav { display: grid; gap: .7rem; grid-template-columns: repeat(auto-fit,minmax(min(100%,21rem),1fr)); }
+  a { padding: .9rem 1rem; border-top: 3px solid var(--teal); background: var(--sheet); font-weight: 600; }
+  a:first-child { grid-column: 1/-1; border-color: var(--brick); }
+  small { display: block; margin-bottom: .4rem; color: var(--brick); }
+</style>

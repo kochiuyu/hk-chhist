@@ -49,6 +49,9 @@ const courses = ['s4', 's5', 's6'].flatMap((grade) =>
   JSON.parse(readFileSync('src/data/dse/' + grade + '.json', 'utf8')));
 const expected = [];
 for (const prefix of localePrefixes) {
+  for (const unit of ['paper1', 's6-1', 's6-2', 's6-3', 's6-4', 's6-5', 's6-6']) {
+    expected.push(prefix + 'studies/mock/' + unit + '/');
+  }
   for (const { id } of papers) expected.push(prefix + 'studies/paper/' + id + '/');
   for (const { grade, code } of courses) expected.push(prefix + 'studies/' + grade + '/' + code + '/');
   expected.push(`${prefix}`);
