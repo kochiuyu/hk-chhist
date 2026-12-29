@@ -26,6 +26,10 @@ import caveTemplesCulturalExchange from '../data/s1/diagrams/cave-temples-cultur
 import suiFoundingToUnification from '../data/s1/diagrams/sui-founding-to-unification.json';
 import grandCanalBenefitBurden from '../data/s1/diagrams/grand-canal-benefit-burden.json';
 import tangGuangzhouTuenMun from '../data/s1/diagrams/tang-guangzhou-tuen-mun.json';
+import pluralUnityArtefacts from '../data/s1/diagrams/plural-unity-artefacts.json';
+import zhouLordsLaterHegemony from '../data/s1/diagrams/zhou-lords-later-hegemony.json';
+import northernPeoplesComingTogether from '../data/s1/diagrams/northern-peoples-coming-together.json';
+import liShiminThrone from '../data/s1/diagrams/li-shimin-throne.json';
 import westernJinNorthSouthRegimes from '../data/s1/diagrams/western-jin-north-south-regimes.json';
 import cavalryMeetsYangzi from '../data/s1/diagrams/cavalry-meets-yangzi.json';
 import wuZetianToKaiyuan from '../data/s1/diagrams/wu-zetian-to-kaiyuan.json';
@@ -67,6 +71,10 @@ export const institutionalDiagrams: InstitutionalDiagramData[] = [
   suiFoundingToUnification as unknown as InstitutionalDiagramData,
   grandCanalBenefitBurden as unknown as InstitutionalDiagramData,
   tangGuangzhouTuenMun as unknown as InstitutionalDiagramData,
+  pluralUnityArtefacts as unknown as InstitutionalDiagramData,
+  zhouLordsLaterHegemony as unknown as InstitutionalDiagramData,
+  northernPeoplesComingTogether as unknown as InstitutionalDiagramData,
+  liShiminThrone as unknown as InstitutionalDiagramData,
   westernJinNorthSouthRegimes as unknown as InstitutionalDiagramData,
   cavalryMeetsYangzi as unknown as InstitutionalDiagramData,
   wuZetianToKaiyuan as unknown as InstitutionalDiagramData,

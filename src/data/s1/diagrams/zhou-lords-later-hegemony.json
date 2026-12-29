@@ -1,0 +1,408 @@
+{
+  "id": "zhou-lords-later-hegemony",
+  "grade": "s1",
+  "topicId": "western-zhou-feudal",
+  "periodId": "prehistoric-xia-shang-zhou",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "封建後來的變化",
+    "zh-CN": "封建后来的变化",
+    "en": "How enfeoffment later changed"
+  },
+  "title": {
+    "zh-HK": "保衞王室的諸侯後來為何爭霸",
+    "zh-CN": "保卫王室的诸侯后来为何争霸",
+    "en": "Why Zhou lords who guarded the king later contended for hegemony"
+  },
+  "subtitle": {
+    "zh-HK": "先看諸侯怎樣就地徵兵、如蕃屏保衞王室，再看世襲、東遷之後，誰能召集諸侯主持盟會。",
+    "zh-CN": "先看诸侯怎样就地征兵、如蕃屏保卫王室，再看世袭、东迁之后，谁能召集诸侯主持盟会。",
+    "en": "See how lords raised troops nearby as a shield for the royal house, then how hereditary rule and the move east left stronger states competing to lead alliances."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按中一課文「為何保衞王室的諸侯後來能夠爭霸？」整理。等級與義務另見西周宗法與分封等級圖。圖中只取課文寫明的東遷、護送和繻葛之戰，並非春秋全部會盟。",
+    "zh-CN": "示意图按中一课文「为何保卫王室的诸侯后来能够争霸？」整理。等级与义务另见西周宗法与分封等级图。图中只取课文写明的东迁、护送和繻葛之战，并非春秋全部会盟。",
+    "en": "The diagram follows the S1 lesson on why the king’s defenders later contended for power. Ranks and duties are shown on the Western Zhou lineage diagram. The eastward move, the escort by lords, and the battle at Xuge are lesson examples, not a full list of Spring and Autumn meetings."
+  },
+  "nodes": [
+    {
+      "id": "head",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 180, "y": 20, "w": 600, "h": 52,
+      "label": { "zh-HK": "從保衞王室到諸侯爭霸", "zh-CN": "从保卫王室到诸侯争霸", "en": "From guarding the king to rivalry" },
+      "note": {
+        "zh-HK": "周初王室藉諸侯就地徵兵，穩定新征服的地區。封國世襲之後，諸侯在當地徵糧養兵，親屬關係卻愈來愈疏遠。王室東遷後難以號令強國，召集諸侯、主持盟會便成了爭奪的權力。",
+        "zh-CN": "周初王室借诸侯就地征兵，稳定新征服的地区。封国世袭之后，诸侯在当地征粮养兵，亲属关系却愈来愈疏远。王室东迁后难以号令强国，召集诸侯、主持盟会便成了争夺的权力。",
+        "en": "Early Zhou kings used nearby lords who could raise troops quickly to hold newly conquered land. After hereditary rule, lords collected grain and kept armies while kinship ties grew distant. After the move east, stronger states competed to call meetings and lead alliances."
+      }
+    },
+    {
+      "id": "king",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 28, "y": 92, "w": 280, "h": 76,
+      "label": { "zh-HK": "周天子在鎬京", "zh-CN": "周天子在镐京", "en": "Zhou king at Haojing" },
+      "sublabel": { "zh-HK": "難以只靠京師調兵", "zh-CN": "难以只靠京师调兵", "en": "capital too far for every crisis" },
+      "note": {
+        "zh-HK": "周人定都鎬京。從鎬京到遠方封國路程很長，單靠天子派人傳令，難以及時應付邊境變化。",
+        "zh-CN": "周人定都镐京。从镐京到远方封国路程很长，单靠天子派人传令，难以及时应付边境变化。",
+        "en": "The Zhou ruled from Haojing. Distant grants lay far from the capital. Orders sent from the king alone could not meet every frontier crisis in time."
+      }
+    },
+    {
+      "id": "local-troops",
+      "kind": "card",
+      "tone": "jade",
+      "x": 340, "y": 92, "w": 280, "h": 76,
+      "label": { "zh-HK": "諸侯就地徵兵", "zh-CN": "诸侯就地征兵", "en": "Lords raise troops nearby" },
+      "sublabel": { "zh-HK": "省去從鎬京調兵", "zh-CN": "省去从镐京调兵", "en": "faster than a capital army" },
+      "note": {
+        "zh-HK": "假如東方邊境受到襲擊，附近的諸侯可以就地徵兵，省去從鎬京調兵的時間。周初王室藉此穩定新征服的地區。",
+        "zh-CN": "假如东方边境受到袭击，附近的诸侯可以就地征兵，省去从镐京调兵的时间。周初王室借此稳定新征服的地区。",
+        "en": "If an enemy attacked in the east, a nearby lord could raise troops long before an army arrived from Haojing. This helped the Zhou hold newly conquered land."
+      }
+    },
+    {
+      "id": "shield",
+      "kind": "card",
+      "tone": "jade",
+      "x": 652, "y": 92, "w": 280, "h": 76,
+      "label": { "zh-HK": "諸侯如蕃屏", "zh-CN": "诸侯如蕃屏", "en": "Lords as a royal shield" },
+      "sublabel": { "zh-HK": "保護王室的屏障", "zh-CN": "保护王室的屏障", "en": "a barrier around the house" },
+      "note": {
+        "zh-HK": "富辰後來用「蕃屏」形容諸侯的作用，就像一道保護王室的屏障。起初這套安排是用來保衞王室。",
+        "zh-CN": "富辰后来用「蕃屏」形容诸侯的作用，就像一道保护王室的屏障。起初这套安排是用来保卫王室。",
+        "en": "Centuries later, the adviser Fu Chen described these lords as a shield around the royal house. At first the grants were meant to guard the king."
+      }
+    },
+    {
+      "id": "hereditary",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 28, "y": 196, "w": 280, "h": 76,
+      "label": { "zh-HK": "封國通常世襲", "zh-CN": "封国通常世袭", "en": "Rule usually hereditary" },
+      "sublabel": { "zh-HK": "子孫一代代接管", "zh-CN": "子孙一代代接管", "en": "sons succeed in the same land" },
+      "note": {
+        "zh-HK": "封國通常可以世襲。諸侯的子孫一代代留在當地，封國不再只是天子臨時派出的據點。",
+        "zh-CN": "封国通常可以世袭。诸侯的子孙一代代留在当地，封国不再只是天子临时派出的据点。",
+        "en": "Rule over an enfeoffed state was usually hereditary. Later generations stayed in the same land. A grant was no longer a temporary posting from the king."
+      }
+    },
+    {
+      "id": "grain-army",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 340, "y": 196, "w": 280, "h": 76,
+      "label": { "zh-HK": "當地徵糧養兵", "zh-CN": "当地征粮养兵", "en": "Grain and armies at home" },
+      "sublabel": { "zh-HK": "諸侯自有實力", "zh-CN": "诸侯自有实力", "en": "lords build their own force" },
+      "note": {
+        "zh-HK": "諸侯的子孫一代代在當地徵糧、養兵。天子能授予名分，諸侯還得在當地建立實力，日後各國強弱因此不同。",
+        "zh-CN": "诸侯的子孙一代代在当地征粮、养兵。天子能授予名分，诸侯还得在当地建立实力，日后各国强弱因此不同。",
+        "en": "Over the generations, lords collected grain and supported armies of their own. A royal grant conferred authority, but local resources shaped how strong a state became."
+      }
+    },
+    {
+      "id": "distant-kin",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 652, "y": 196, "w": 280, "h": 76,
+      "label": { "zh-HK": "親屬關係疏遠", "zh-CN": "亲属关系疏远", "en": "Kinship grows distant" },
+      "sublabel": { "zh-HK": "與天子愈來愈遠", "zh-CN": "与天子愈来愈远", "en": "ties to the king weaken" },
+      "note": {
+        "zh-HK": "諸侯的子孫與天子的親屬關係愈來愈疏遠。血緣不再像周初那樣把強大的封國緊緊綁在王室身邊。",
+        "zh-CN": "诸侯的子孙与天子的亲属关系愈来愈疏远。血缘不再像周初那样把强大的封国紧紧绑在王室身边。",
+        "en": "Their ties of kinship to the king grew more distant. Family bonds no longer held the stronger states as closely as they had in the early Zhou."
+      }
+    },
+    {
+      "id": "east-move",
+      "kind": "card",
+      "tone": "ink",
+      "x": 28, "y": 300, "w": 280, "h": 76,
+      "label": { "zh-HK": "王室東遷", "zh-CN": "王室东迁", "en": "The court moves east" },
+      "sublabel": { "zh-HK": "失去西方土地人口", "zh-CN": "失去西方土地人口", "en": "western land and people lost" },
+      "note": {
+        "zh-HK": "公元前 771 年，王都失守，幽王身亡。平王東遷要借助諸侯護送，王室失去西方部分土地和收入。能直接徵收的糧食和調用的兵員都減少了。",
+        "zh-CN": "公元前 771 年，王都失守，幽王身亡。平王东迁要借助诸侯护送，王室失去西方部分土地和收入。能直接征收的粮食和调用的兵员都减少了。",
+        "en": "In 771 BCE the capital fell and King You died. King Ping needed the lords’ protection to move east. The royal house lost western lands and revenue, and could draw on less grain and manpower directly."
+      }
+    },
+    {
+      "id": "depend",
+      "kind": "card",
+      "tone": "ink",
+      "x": 340, "y": 300, "w": 280, "h": 76,
+      "label": { "zh-HK": "王室倚賴諸侯", "zh-CN": "王室倚赖诸侯", "en": "The king now needs lords" },
+      "sublabel": { "zh-HK": "晉、鄭護送東遷", "zh-CN": "晋、郑护送东迁", "en": "Jin and Zheng escort the move" },
+      "note": {
+        "zh-HK": "東遷有賴晉、鄭等國護送，天子處理政務時更須顧及這些諸侯的利益。昔日受命保衞王室的諸侯，反過來成為王室必須倚賴的力量。鄭莊公既是鄭國國君，又在王室任職。",
+        "zh-CN": "东迁有赖晋、郑等国护送，天子处理政务时更须顾及这些诸侯的利益。昔日受命保卫王室的诸侯，反过来成为王室必须倚赖的力量。郑庄公既是郑国国君，又在王室任职。",
+        "en": "The move east depended on help from Jin and Zheng. Their rulers now had greater influence at court. Lords once charged with guarding the king became a force the royal house had to rely on. Duke Zhuang of Zheng was both a state ruler and a royal minister."
+      }
+    },
+    {
+      "id": "xuge",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 652, "y": 300, "w": 280, "h": 76,
+      "label": { "zh-HK": "繻葛之戰", "zh-CN": "繻葛之战", "en": "Battle of Xuge" },
+      "sublabel": { "zh-HK": "前 707 年 · 周王中箭", "zh-CN": "前 707 年 · 周王中箭", "en": "707 BCE · the king is wounded" },
+      "note": {
+        "zh-HK": "公元前 707 年，周桓王聯合幾個諸侯國攻鄭，在繻葛戰敗，自己也中箭受傷。鄭莊公仍派人慰問周王。戰場上誰佔上風，禮儀上誰的地位最高，在這件事上有兩個不同的答案。",
+        "zh-CN": "公元前 707 年，周桓王联合几个诸侯国攻郑，在繻葛战败，自己也中箭受伤。郑庄公仍派人慰问周王。战场上谁占上风，礼仪上谁的地位最高，在这件事上有两个不同的答案。",
+        "en": "In 707 BCE King Huan led several states against Zheng. Defeated at Xuge, the king was wounded by an arrow. Duke Zhuang still sent an envoy to enquire after him. Military supremacy and the highest ritual rank now belonged to different people."
+      }
+    },
+    {
+      "id": "hegemony",
+      "kind": "band",
+      "tone": "cinnabar",
+      "x": 28, "y": 404, "w": 904, "h": 80,
+      "label": { "zh-HK": "誰能召集諸侯、主持盟會", "zh-CN": "谁能召集诸侯、主持盟会", "en": "Who can call the lords and lead alliances" },
+      "sublabel": { "zh-HK": "王室難以號令強國 · 地方軍隊也可讓諸侯自行爭霸", "zh-CN": "王室难以号令强国 · 地方军队也可让诸侯自行争霸", "en": "the court cannot command strong states; local armies also serve rivalry" },
+      "note": {
+        "zh-HK": "王室東遷後，已難以號令強國。誰能召集諸侯、主持盟會，就成了春秋各國爭奪的權力。地方軍隊可以迅速保衞王室，也可以讓強大的諸侯自行爭霸。",
+        "zh-CN": "王室东迁后，已难以号令强国。谁能召集诸侯、主持盟会，就成了春秋各国争夺的权力。地方军队可以迅速保卫王室，也可以让强大的诸侯自行争霸。",
+        "en": "After the court moved east, it struggled to command the stronger states. Their rulers competed to call meetings and lead alliances. Local armies could defend the king quickly. They also gave powerful lords the means to compete for leadership."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "king-troops",
+      "from": "king",
+      "to": "local-troops",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "label": { "zh-HK": "就近", "zh-CN": "就近", "en": "nearby" },
+      "labelOffset": { "x": 0, "y": -12 },
+      "labelOffsetEn": { "x": 0, "y": -12 }
+    },
+    {
+      "id": "troops-shield",
+      "from": "local-troops",
+      "to": "shield",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "label": { "zh-HK": "蕃屏", "zh-CN": "蕃屏", "en": "shield" },
+      "labelOffset": { "x": 0, "y": -12 },
+      "labelOffsetEn": { "x": 0, "y": -12 }
+    },
+    {
+      "id": "king-hereditary",
+      "from": "king",
+      "to": "hereditary",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "hereditary-grain",
+      "from": "hereditary",
+      "to": "grain-army",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "grain-distant",
+      "from": "grain-army",
+      "to": "distant-kin",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "distant-xuge",
+      "from": "distant-kin",
+      "to": "xuge",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "hereditary-east",
+      "from": "hereditary",
+      "to": "east-move",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "east-depend",
+      "from": "east-move",
+      "to": "depend",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "depend-xuge",
+      "from": "depend",
+      "to": "xuge",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "xuge-hegemony",
+      "from": "xuge",
+      "to": "hegemony",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 390
+    }
+  ],
+  "modes": [
+    {
+      "id": "guard",
+      "label": { "zh-HK": "周初怎樣保衞王室", "zh-CN": "周初怎样保卫王室", "en": "How lords first guarded the king" },
+      "steps": [
+        {
+          "id": "guard-local",
+          "label": { "zh-HK": "就地徵兵", "zh-CN": "就地征兵", "en": "Raise troops nearby" },
+          "summary": {
+            "zh-HK": "東方邊境若受襲擊，附近諸侯可以就地徵兵，不必等鎬京大軍趕到。周初王室藉此穩定新征服的地區。",
+            "zh-CN": "东方边境若受袭击，附近诸侯可以就地征兵，不必等镐京大军赶到。周初王室借此稳定新征服的地区。",
+            "en": "If the eastern frontier was attacked, a nearby lord could raise troops without waiting for an army from Haojing. Early Zhou used this to hold newly conquered land."
+          },
+          "takeaway": {
+            "zh-HK": "封建起初有鞏固統治的作用。",
+            "zh-CN": "封建起初有巩固统治的作用。",
+            "en": "Enfeoffment first helped the Zhou consolidate their rule."
+          },
+          "visibleNodes": ["head", "king", "local-troops"],
+          "highlightNodes": ["king", "local-troops"],
+          "visibleEdges": ["king-troops"],
+          "highlightEdges": ["king-troops"]
+        },
+        {
+          "id": "guard-shield",
+          "label": { "zh-HK": "諸侯如蕃屏", "zh-CN": "诸侯如蕃屏", "en": "Lords as a shield" },
+          "summary": {
+            "zh-HK": "富辰用「蕃屏」形容諸侯，就像一道保護王室的屏障。地方軍隊可以迅速保衞王室。",
+            "zh-CN": "富辰用「蕃屏」形容诸侯，就像一道保护王室的屏障。地方军队可以迅速保卫王室。",
+            "en": "Fu Chen called the lords a shield around the royal house. Local armies could defend the king quickly."
+          },
+          "takeaway": {
+            "zh-HK": "保衞王室，是諸侯起初的職分。",
+            "zh-CN": "保卫王室，是诸侯起初的职分。",
+            "en": "Guarding the royal house was the lords’ first duty."
+          },
+          "visibleNodes": ["head", "king", "local-troops", "shield"],
+          "highlightNodes": ["shield"],
+          "visibleEdges": ["king-troops", "troops-shield"],
+          "highlightEdges": ["troops-shield"]
+        }
+      ]
+    },
+    {
+      "id": "weaken",
+      "label": { "zh-HK": "王室後來難以號令", "zh-CN": "王室后来难以号令", "en": "Why the court later lost command" },
+      "steps": [
+        {
+          "id": "weaken-hereditary",
+          "label": { "zh-HK": "世襲、徵糧、疏遠", "zh-CN": "世袭、征粮、疏远", "en": "Hereditary rule and distant ties" },
+          "summary": {
+            "zh-HK": "封國通常世襲。諸侯子孫在當地徵糧養兵，與天子的親屬關係卻愈來愈疏遠。",
+            "zh-CN": "封国通常世袭。诸侯子孙在当地征粮养兵，与天子的亲属关系却愈来愈疏远。",
+            "en": "Rule was usually hereditary. Lords collected grain and kept armies, while kinship ties to the king grew more distant."
+          },
+          "takeaway": {
+            "zh-HK": "保衞王室的實力，也留在了諸侯自己手裏。",
+            "zh-CN": "保卫王室的实力，也留在了诸侯自己手里。",
+            "en": "The force that could guard the king also stayed in the lords’ own hands."
+          },
+          "visibleNodes": ["head", "king", "shield", "hereditary", "grain-army", "distant-kin"],
+          "highlightNodes": ["hereditary", "grain-army", "distant-kin"],
+          "visibleEdges": ["king-hereditary", "hereditary-grain", "grain-distant"],
+          "highlightEdges": ["hereditary-grain", "grain-distant"]
+        },
+        {
+          "id": "weaken-east",
+          "label": { "zh-HK": "東遷與繻葛", "zh-CN": "东迁与繻葛", "en": "The move east and Xuge" },
+          "summary": {
+            "zh-HK": "公元前 771 年王都失守，平王靠諸侯護送東遷。王室失去西方土地和收入。前 707 年周桓王在繻葛戰敗中箭，鄭莊公仍派人慰問。",
+            "zh-CN": "公元前 771 年王都失守，平王靠诸侯护送东迁。王室失去西方土地和收入。前 707 年周桓王在繻葛战败中箭，郑庄公仍派人慰问。",
+            "en": "In 771 BCE the capital fell, and King Ping needed lords to escort the move east. The court lost western land and revenue. In 707 BCE King Huan was defeated and wounded at Xuge, yet Duke Zhuang still sent greetings."
+          },
+          "takeaway": {
+            "zh-HK": "軍事實力和禮儀上的最高地位，已經不在同一人身上。",
+            "zh-CN": "军事实力和礼仪上的最高地位，已经不在同一人身上。",
+            "en": "Military supremacy and the highest ritual rank now belonged to different people."
+          },
+          "visibleNodes": ["head", "hereditary", "distant-kin", "east-move", "depend", "xuge"],
+          "highlightNodes": ["east-move", "depend", "xuge"],
+          "visibleEdges": ["hereditary-east", "distant-xuge", "east-depend", "depend-xuge"],
+          "highlightEdges": ["east-depend", "depend-xuge"]
+        }
+      ]
+    },
+    {
+      "id": "hegemony",
+      "label": { "zh-HK": "後來為何能夠爭霸", "zh-CN": "后来为何能够争霸", "en": "Why lords could later contend" },
+      "steps": [
+        {
+          "id": "heg-meetings",
+          "label": { "zh-HK": "召集諸侯主持盟會", "zh-CN": "召集诸侯主持盟会", "en": "Call meetings and lead alliances" },
+          "summary": {
+            "zh-HK": "王室東遷後已難以號令強國。誰能召集諸侯、主持盟會，就成了春秋各國爭奪的權力。",
+            "zh-CN": "王室东迁后已难以号令强国。谁能召集诸侯、主持盟会，就成了春秋各国争夺的权力。",
+            "en": "After the move east, the court struggled to command the stronger states. Rulers competed to call meetings and lead alliances."
+          },
+          "takeaway": {
+            "zh-HK": "爭霸爭的是諸侯領袖的位置，不是立刻取代天子名分。",
+            "zh-CN": "争霸争的是诸侯领袖的位置，不是立刻取代天子名分。",
+            "en": "The contest was for leadership among the lords, while the king’s ritual rank remained."
+          },
+          "visibleNodes": ["head", "east-move", "depend", "xuge", "hegemony"],
+          "highlightNodes": ["hegemony"],
+          "visibleEdges": ["east-depend", "depend-xuge", "xuge-hegemony"],
+          "highlightEdges": ["xuge-hegemony"]
+        },
+        {
+          "id": "heg-both",
+          "label": { "zh-HK": "同一套地方實力", "zh-CN": "同一套地方实力", "en": "The same local power" },
+          "summary": {
+            "zh-HK": "地方軍隊可以迅速保衞王室，也可以讓強大的諸侯自行爭霸。封建起初鞏固統治，後來卻與春秋爭霸的局面連在一起。",
+            "zh-CN": "地方军队可以迅速保卫王室，也可以让强大的诸侯自行争霸。封建起初巩固统治，后来却与春秋争霸的局面连在一起。",
+            "en": "Local armies could defend the king quickly. They also gave powerful lords the means to compete. Enfeoffment first consolidated rule, then fed the later contest for hegemony."
+          },
+          "takeaway": {
+            "zh-HK": "保衞王室的安排，後來也成了諸侯爭霸的條件。",
+            "zh-CN": "保卫王室的安排，后来也成了诸侯争霸的条件。",
+            "en": "The arrangement that guarded the king later gave lords the means to contend."
+          },
+          "visibleNodes": ["head", "king", "local-troops", "shield", "hereditary", "grain-army", "distant-kin", "east-move", "depend", "xuge", "hegemony"],
+          "highlightNodes": ["shield", "hegemony"],
+          "visibleEdges": ["king-troops", "troops-shield", "king-hereditary", "hereditary-grain", "grain-distant", "hereditary-east", "distant-xuge", "east-depend", "depend-xuge", "xuge-hegemony"],
+          "highlightEdges": ["troops-shield", "xuge-hegemony"]
+        }
+      ]
+    }
+  ]
+}

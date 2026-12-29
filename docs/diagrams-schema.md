@@ -34,6 +34,10 @@ The interactive SVG diagrams on this site and the later `video-factory` renderer
 | `src/data/s1/diagrams/sui-founding-to-unification.json` | Why founding Sui in 581 and conquering Chen in 589 were eight years apart. Topic: `sui-kaihuang`. |
 | `src/data/s1/diagrams/grand-canal-benefit-burden.json` | Cause and effect of the Grand Canal’s help and burden. Topic: `sui-grand-canal`. |
 | `src/data/s1/diagrams/tang-guangzhou-tuen-mun.json` | Why the army guarding Guangzhou was stationed at Tuen Mun. Topic: `tang-open-society`. |
+| `src/data/s1/diagrams/plural-unity-artefacts.json` | How artefacts show regional diversity and later shared traditions. Topic: `origin-of-chinese-ethnicities`. |
+| `src/data/s1/diagrams/zhou-lords-later-hegemony.json` | Why lords who guarded the Zhou royal house later contended for hegemony. Topic: `western-zhou-feudal`. |
+| `src/data/s1/diagrams/northern-peoples-coming-together.json` | How northern peoples came together through inward migration, mixed settlement and later unification. Topic: `north-politics-jiangnan`. |
+| `src/data/s1/diagrams/li-shimin-throne.json` | After Li Yuan founded Tang, how Li Shimin came to the throne. Topic: `tang-founding-prosperity`. |
 | `src/data/s1/diagrams/western-jin-north-south-regimes.json` | After Western Jin unified China, how northern and southern regimes developed. Topic: `wei-jin-division`. |
 | `src/data/s1/diagrams/cavalry-meets-yangzi.json` | What happens when northern cavalry meet the Yangzi, and how Western Jin used a fleet. Topic: `wei-jin-division`. |
 | `src/data/s1/diagrams/wu-zetian-to-kaiyuan.json` | From Wu Zetian’s rule to the Kaiyuan prosperity. Topic: `tang-founding-prosperity`. |
