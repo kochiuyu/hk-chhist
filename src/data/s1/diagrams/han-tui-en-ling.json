@@ -1,0 +1,439 @@
+{
+  "id": "han-tui-en-ling",
+  "grade": "s1",
+  "topicId": "han-politics-exchange",
+  "periodId": "qin-han",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "制度示意",
+    "zh-CN": "制度示意",
+    "en": "Institutional diagram"
+  },
+  "title": {
+    "zh-HK": "西漢郡國並行、七國之亂與推恩令圖",
+    "zh-CN": "西汉郡国并行、七国之乱与推恩令图",
+    "en": "Western Han kingdoms, the Seven States and the decree of grace"
+  },
+  "subtitle": {
+    "zh-HK": "先看郡縣與王國並行，再看削藩引發七國之亂，最後看推恩令怎樣把王國逐代分小。",
+    "zh-CN": "先看郡县与王国并行，再看削藩引发七国之乱，最后看推恩令怎样把王国逐代分小。",
+    "en": "Follow commanderies beside kingdoms, the revolt that followed cuts to royal land, and the later order that split kingdoms across generations."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按中一課文整理漢初郡國並行、公元前 154 年七國之亂，以及公元前 127 年推恩令。王國再分封的樹狀圖是溫習用的示意，並非某一國的全部侯國名單。課文說封地逐代縮小；圖中把後來的小封地比作接近縣的規模，是幫助理解，不是另立一條漢律。",
+    "zh-CN": "示意图按中一课文整理汉初郡国并行、公元前 154 年七国之乱，以及公元前 127 年推恩令。王国再分封的树状图是温习用的示意，并非某一国的全部侯国名单。课文说封地逐代缩小；图中把后来的小封地比作接近县的规模，是帮助理解，不是另立一条汉律。",
+    "en": "The diagram follows the S1 lesson on early Han commanderies and kingdoms, the Rebellion of the Seven States in 154 BCE, and the decree of extended grace in 127 BCE. The subdivision tree is a study sketch, not a full list of one kingdom’s marquisates. The lesson says domains grew smaller over generations. Comparing later fiefs to county size is a teaching aid, not a separate Han statute."
+  },
+  "nodes": [
+    {
+      "id": "par-head",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 220, "y": 22, "w": 520, "h": 54,
+      "label": { "zh-HK": "漢初郡國並行", "zh-CN": "汉初郡国并行", "en": "Commanderies and kingdoms together" },
+      "note": {
+        "zh-HK": "漢初在郡縣以外又分封諸侯王。劉邦希望同姓諸王保衛劉氏政權。地圖課也寫明漢初實行郡國並行。",
+        "zh-CN": "汉初在郡县以外又分封诸侯王。刘邦希望同姓诸王保卫刘氏政权。地图课也写明汉初实行郡国并行。",
+        "en": "Early Han emperors governed through both commanderies and kingdoms. Liu Bang expected royal relatives to defend his dynasty. The lesson map likewise notes that the early Han combined commanderies and kingdoms."
+      }
+    },
+    {
+      "id": "emperor",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 330, "y": 100, "w": 300, "h": 56,
+      "label": { "zh-HK": "漢廷", "zh-CN": "汉廷", "en": "Han court" },
+      "sublabel": { "zh-HK": "劉邦建漢，定都長安", "zh-CN": "刘邦建汉，定都长安", "en": "Liu Bang, capital Chang’an" },
+      "note": {
+        "zh-HK": "公元前 202 年，劉邦建立西漢，定都長安。朝廷既設郡縣，也分封諸侯王。",
+        "zh-CN": "公元前 202 年，刘邦建立西汉，定都长安。朝廷既设郡县，也分封诸侯王。",
+        "en": "Liu Bang founded Western Han in 202 BCE and made Chang’an its capital. The court used both commanderies and kingdoms."
+      }
+    },
+    {
+      "id": "commandery",
+      "kind": "card",
+      "tone": "jade",
+      "x": 48, "y": 196, "w": 400, "h": 88,
+      "label": { "zh-HK": "郡縣", "zh-CN": "郡县", "en": "Commanderies and counties" },
+      "sublabel": { "zh-HK": "朝廷直接管治的地方", "zh-CN": "朝廷直接管治的地方", "en": "districts under the court" },
+      "note": {
+        "zh-HK": "郡縣是朝廷直接管治的地方。漢初並沒有取消這套辦法，而是在郡縣以外再封王國。",
+        "zh-CN": "郡县是朝廷直接管治的地方。汉初并没有取消这套办法，而是在郡县以外再封王国。",
+        "en": "Commanderies and counties were districts under the court. Early Han kept that system and also granted kingdoms beside it."
+      }
+    },
+    {
+      "id": "kingdom",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 512, "y": 196, "w": 400, "h": 88,
+      "label": { "zh-HK": "諸侯王國", "zh-CN": "诸侯王国", "en": "Kingdoms" },
+      "sublabel": { "zh-HK": "同姓諸王，封地可很大", "zh-CN": "同姓诸王，封地可很大", "en": "royal relatives, large domains" },
+      "note": {
+        "zh-HK": "有些王國管轄數十座城，自收租稅，甚至可以鑄錢。吳都廣陵靠近長江，吳王可利用鹽、銅資源積聚財富。",
+        "zh-CN": "有些王国管辖数十座城，自收租税，甚至可以铸钱。吴都广陵靠近长江，吴王可利用盐、铜资源积聚财富。",
+        "en": "Some kings controlled dozens of towns, collected revenue and even minted coins. At Guangling near the Yangzi, the king of Wu could draw on salt and copper."
+      }
+    },
+    {
+      "id": "par-risk",
+      "kind": "band",
+      "tone": "ink",
+      "x": 48, "y": 324, "w": 864, "h": 80,
+      "label": { "zh-HK": "王國財力大，中央不易控制", "zh-CN": "王国财力大，中央不易控制", "en": "Rich kingdoms were hard to control" },
+      "sublabel": { "zh-HK": "保衛劉氏 · 也可能抗衡朝廷", "zh-CN": "保卫刘氏 · 也可能抗衡朝廷", "en": "defence of Liu, or a rival to the court" },
+      "note": {
+        "zh-HK": "劉邦希望同姓諸王保衛政權，但王國自收租稅、可以鑄錢，地盤和財力後來成為中央要處理的問題。農業恢復也不等於諸侯王已服從朝廷。",
+        "zh-CN": "刘邦希望同姓诸王保卫政权，但王国自收租税、可以铸钱，地盘和财力后来成为中央要处理的问题。农业恢复也不等于诸侯王已服从朝廷。",
+        "en": "Liu Bang hoped royal kings would defend the dynasty, but their land, taxes and coinage later became a problem for the centre. Farm recovery did not mean the kings accepted tighter control."
+      }
+    },
+    {
+      "id": "par-ask",
+      "kind": "box",
+      "tone": "paper",
+      "x": 80, "y": 432, "w": 800, "h": 80,
+      "label": { "zh-HK": "郡國並行要同時看見兩面", "zh-CN": "郡国并行要同时看见两面", "en": "See both sides of the dual system" },
+      "note": {
+        "zh-HK": "一面是同姓諸王協助防衛，一面是王國太大、太富。後面的削藩和推恩令，都是在處理這第二面。",
+        "zh-CN": "一面是同姓诸王协助防卫，一面是王国太大、太富。后面的削藩和推恩令，都是在处理这第二面。",
+        "en": "One side is defence by royal relatives. The other is kingdoms that grew too large and rich. Later cuts and the decree of grace both addressed that second side."
+      }
+    },
+    {
+      "id": "rev-head",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 200, "y": 22, "w": 560, "h": 54,
+      "label": { "zh-HK": "削藩與七國之亂", "zh-CN": "削藩与七国之乱", "en": "Cuts to royal land and the Seven States" },
+      "note": {
+        "zh-HK": "漢初同姓諸侯王擁有大片封地，漢景帝下令削藩。公元前 154 年吳、楚等七國起兵反抗。",
+        "zh-CN": "汉初同姓诸侯王拥有大片封地，汉景帝下令削藩。公元前 154 年吴、楚等七国起兵反抗。",
+        "en": "Early Han kings held large domains. Emperor Jing ordered cuts. In 154 BCE seven kingdoms including Wu and Chu rebelled."
+      }
+    },
+    {
+      "id": "jing",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 48, "y": 112, "w": 280, "h": 92,
+      "label": { "zh-HK": "景帝削藩", "zh-CN": "景帝削藩", "en": "Jing cuts domains" },
+      "sublabel": { "zh-HK": "直接削減封地", "zh-CN": "直接削减封地", "en": "direct reduction" },
+      "note": {
+        "zh-HK": "景帝直接削減封地。課文把這件事和後來的推恩令對照：同一目標，先用了直接削減的方法。",
+        "zh-CN": "景帝直接削减封地。课文把这件事和后来的推恩令对照：同一目标，先用了直接削减的方法。",
+        "en": "Emperor Jing cut royal lands directly. The lesson sets this beside the later decree of grace: the same aim, first pursued by direct reduction."
+      }
+    },
+    {
+      "id": "seven",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 340, "y": 112, "w": 280, "h": 92,
+      "label": { "zh-HK": "七國之亂", "zh-CN": "七国之乱", "en": "Seven States revolt" },
+      "sublabel": { "zh-HK": "公元前 154 年", "zh-CN": "公元前 154 年", "en": "154 BCE" },
+      "note": {
+        "zh-HK": "公元前 154 年吳、楚等七國起兵反抗。削藩觸發兵變，說明漢初郡國並行仍有內戰風險。",
+        "zh-CN": "公元前 154 年吴、楚等七国起兵反抗。削藩触发兵变，说明汉初郡国并行仍有内战风险。",
+        "en": "In 154 BCE Wu, Chu and five other kingdoms rebelled. The cuts provoked war, showing that commanderies and kingdoms still carried a risk of civil conflict."
+      }
+    },
+    {
+      "id": "wu-chu",
+      "kind": "card",
+      "tone": "ink",
+      "x": 632, "y": 112, "w": 280, "h": 92,
+      "label": { "zh-HK": "吳、楚等國", "zh-CN": "吴、楚等国", "en": "Wu, Chu and others" },
+      "sublabel": { "zh-HK": "課文點名吳、楚", "zh-CN": "课文点名吴、楚", "en": "the lesson names Wu and Chu" },
+      "note": {
+        "zh-HK": "課文寫吳、楚等七國起兵。年表寫吳楚等國起兵失敗，朝廷進一步收回王國的行政權。地圖則標出吳、楚、齊的都城，用來讀郡國並行。",
+        "zh-CN": "课文写吴、楚等七国起兵。年表写吴楚等国起兵失败，朝廷进一步收回王国的行政权。地图则标出吴、楚、齐的都城，用来读郡国并行。",
+        "en": "The lesson names Wu, Chu and the other seven kingdoms. The timeline records their defeat and the court’s tighter hold on royal administration. The map marks the seats of Wu, Chu and Qi for reading the dual system."
+      }
+    },
+    {
+      "id": "rev-win",
+      "kind": "band",
+      "tone": "jade",
+      "x": 48, "y": 244, "w": 864, "h": 72,
+      "label": { "zh-HK": "叛亂被平定，眼前兵威脅消除", "zh-CN": "叛乱被平定，眼前兵威胁消除", "en": "The revolt was suppressed" },
+      "note": {
+        "zh-HK": "七國之亂被平定。平亂消除了眼前的軍事威脅，但如何避免諸王再度聯手仍是難題。",
+        "zh-CN": "七国之乱被平定。平乱消除了眼前的军事威胁，但如何避免诸王再度联手仍是难题。",
+        "en": "The rebellion was put down. Suppression dealt with the immediate military threat. Preventing another coalition remained a problem."
+      }
+    },
+    {
+      "id": "rev-left",
+      "kind": "box",
+      "tone": "paper",
+      "x": 80, "y": 356, "w": 800, "h": 88,
+      "label": { "zh-HK": "平亂之後，王國仍可把大地整片傳下去", "zh-CN": "平乱之后，王国仍可把大地整片传下去", "en": "Large domains could still pass intact" },
+      "note": {
+        "zh-HK": "年表提示：諸侯王的封地仍可整片傳給繼承人。所以武帝時仍要另想辦法，不能只靠一次平亂。",
+        "zh-CN": "年表提示：诸侯王的封地仍可整片传给继承人。所以武帝时仍要另想办法，不能只靠一次平乱。",
+        "en": "The timeline notes that regional kings could still pass large domains to a single heir. Emperor Wu therefore still needed another method, not suppression alone."
+      }
+    },
+    {
+      "id": "rev-ask",
+      "kind": "band",
+      "tone": "ink",
+      "x": 120, "y": 468, "w": 720, "h": 52,
+      "label": { "zh-HK": "削藩與推恩，同一目標兩種方法", "zh-CN": "削藩与推恩，同一目标两种方法", "en": "Two methods, one aim" },
+      "note": {
+        "zh-HK": "課文設問：削藩與推恩，為何同一目標要用兩種方法？直接削減引發兵變；推恩則讓子弟分地，王國在繼承中逐步縮小。",
+        "zh-CN": "课文设问：削藩与推恩，为何同一目标要用两种方法？直接削减引发兵变；推恩则让子弟分地，王国在继承中逐步缩小。",
+        "en": "The lesson asks why one aim needed two methods. Direct cuts provoked revolt. Extended grace let sons share land, so kingdoms shrank through inheritance."
+      }
+    },
+    {
+      "id": "fav-head",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 180, "y": 18, "w": 600, "h": 48,
+      "label": { "zh-HK": "推恩令：王國逐代分小", "zh-CN": "推恩令：王国逐代分小", "en": "Extended grace: kingdoms split by generations" },
+      "note": {
+        "zh-HK": "公元前 127 年，漢武帝採納主父偃建議，推行「推恩令」。諸侯王可把恩澤推及多個兒子，分出土地封侯。",
+        "zh-CN": "公元前 127 年，汉武帝采纳主父偃建议，推行「推恩令」。诸侯王可把恩泽推及多个儿子，分出土地封侯。",
+        "en": "In 127 BCE Emperor Wu adopted Zhufu Yan’s proposal. Kings could extend grace to several sons and grant them land as marquisates."
+      }
+    },
+    {
+      "id": "king-root",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 330, "y": 82, "w": 300, "h": 52,
+      "label": { "zh-HK": "諸侯王國", "zh-CN": "诸侯王国", "en": "A kingdom" },
+      "sublabel": { "zh-HK": "原本可整片傳給一人", "zh-CN": "原本可整片传给一人", "en": "once passed to one heir" },
+      "note": {
+        "zh-HK": "推恩之前，諸侯王的封地仍可整片傳給繼承人。一位諸侯王因此仍可能掌握可觀的兵糧。",
+        "zh-CN": "推恩之前，诸侯王的封地仍可整片传给继承人。一位诸侯王因此仍可能掌握可观的兵粮。",
+        "en": "Before the decree, a king could still pass a large domain to one heir, and so keep substantial grain and troops."
+      }
+    },
+    {
+      "id": "hou-a",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 168, "w": 200, "h": 56,
+      "label": { "zh-HK": "王子封侯", "zh-CN": "王子封侯", "en": "A son as marquis" },
+      "note": {
+        "zh-HK": "對原本無權繼承王位的子弟來說，分地封侯是得益的機會。侯國從王國土地中分出。",
+        "zh-CN": "对原本无权继承王位的子弟来说，分地封侯是得益的机会。侯国从王国土地中分出。",
+        "en": "Younger sons stood to gain land they would otherwise have missed. A marquisate was carved from the kingdom."
+      }
+    },
+    {
+      "id": "hou-b",
+      "kind": "card",
+      "tone": "jade",
+      "x": 256, "y": 168, "w": 200, "h": 56,
+      "label": { "zh-HK": "再封一侯", "zh-CN": "再封一侯", "en": "Another marquisate" },
+      "note": {
+        "zh-HK": "推恩令讓諸侯王把恩澤推及多個兒子，不是只傳給一位繼承人。圖中並列幾個侯國，只是示意分割，不是某一國的實數。",
+        "zh-CN": "推恩令让诸侯王把恩泽推及多个儿子，不是只传给一位继承人。图中并列几个侯国，只是示意分割，不是某一国的实数。",
+        "en": "The decree let a king share grace among several sons, not one heir alone. The side-by-side marquisates are a sketch of division, not a counted list for one kingdom."
+      }
+    },
+    {
+      "id": "hou-c",
+      "kind": "card",
+      "tone": "jade",
+      "x": 476, "y": 168, "w": 200, "h": 56,
+      "label": { "zh-HK": "又一侯國", "zh-CN": "又一侯国", "en": "A further grant" },
+      "note": {
+        "zh-HK": "每多封一位子弟，原來王國能直接掌握的土地就少一些。這是推恩令和削藩不同的地方：子弟有所得，王國卻變小。",
+        "zh-CN": "每多封一位子弟，原来王国能直接掌握的土地就少一些。这是推恩令和削藩不同的地方：子弟有所得，王国却变小。",
+        "en": "Each extra grant reduced the land the original kingdom held. Unlike direct cuts, younger sons gained while the kingdom itself grew smaller."
+      }
+    },
+    {
+      "id": "hou-d",
+      "kind": "card",
+      "tone": "jade",
+      "x": 696, "y": 168, "w": 228, "h": 56,
+      "label": { "zh-HK": "王國餘地縮小", "zh-CN": "王国余地缩小", "en": "The kingdom shrinks" },
+      "note": {
+        "zh-HK": "王位仍可傳下去，但王國本身經過分割，能調用的兵糧減少。",
+        "zh-CN": "王位仍可传下去，但王国本身经过分割，能调用的兵粮减少。",
+        "en": "The royal title could still pass on, but after division the kingdom had fewer resources to command."
+      }
+    },
+    {
+      "id": "small-a",
+      "kind": "box",
+      "tone": "paper",
+      "x": 36, "y": 258, "w": 200, "h": 56,
+      "label": { "zh-HK": "再傳再分", "zh-CN": "再传再分", "en": "Split again" },
+      "note": {
+        "zh-HK": "課文說王國經過幾代分割。下一代若再按推恩分地，封地會繼續縮小。",
+        "zh-CN": "课文说王国经过几代分割。下一代若再按推恩分地，封地会继续缩小。",
+        "en": "The lesson says kingdoms were divided across generations. If later heirs also shared land, the grants continued to shrink."
+      }
+    },
+    {
+      "id": "small-b",
+      "kind": "box",
+      "tone": "paper",
+      "x": 256, "y": 258, "w": 200, "h": 56,
+      "label": { "zh-HK": "封地更小", "zh-CN": "封地更小", "en": "Smaller still" },
+      "note": {
+        "zh-HK": "年表寫王子可分得侯國，封地逐代縮小，中央較易控制地方。",
+        "zh-CN": "年表写王子可分得侯国，封地逐代缩小，中央较易控制地方。",
+        "en": "The timeline says sons could receive marquisates, domains shrank over generations, and the centre could control localities more easily."
+      }
+    },
+    {
+      "id": "small-c",
+      "kind": "box",
+      "tone": "paper",
+      "x": 476, "y": 258, "w": 200, "h": 56,
+      "label": { "zh-HK": "接近縣的規模", "zh-CN": "接近县的规模", "en": "Toward county size" },
+      "note": {
+        "zh-HK": "溫習時可把後來一再分割的小封地，理解為接近縣的規模。課文本身只寫封地逐代縮小、兵糧減少，沒有另寫一條「必須等於一縣」的漢律。",
+        "zh-CN": "温习时可以把后来一再分割的小封地，理解为接近县的规模。课文本身只写封地逐代缩小、兵粮减少，没有另写一条「必须等于一县」的汉律。",
+        "en": "For revision, later subdivided fiefs can be pictured as approaching county size. The lesson itself says domains shrank and resources fell. It does not add a Han statute that a fief had to equal one county."
+      }
+    },
+    {
+      "id": "small-d",
+      "kind": "box",
+      "tone": "paper",
+      "x": 696, "y": 258, "w": 228, "h": 56,
+      "label": { "zh-HK": "兵糧更少", "zh-CN": "兵粮更少", "en": "Fewer resources" },
+      "note": {
+        "zh-HK": "對朝廷來說，王國經過幾代分割，能供一位諸侯王調用的兵糧就少了。",
+        "zh-CN": "对朝廷来说，王国经过几代分割，能供一位诸侯王调用的兵粮就少了。",
+        "en": "For the court, after successive divisions each king had fewer resources with which to challenge the emperor."
+      }
+    },
+    {
+      "id": "fav-band",
+      "kind": "band",
+      "tone": "ink",
+      "x": 48, "y": 348, "w": 864, "h": 72,
+      "label": { "zh-HK": "子弟得益，王國削弱，中央較易控制", "zh-CN": "子弟得益，王国削弱，中央较易控制", "en": "Sons gained, kingdoms weakened, the centre held more easily" },
+      "note": {
+        "zh-HK": "推恩令利用諸侯子弟分封，原有封國隨繼承逐步分小，政治效果要跨越幾代。平定七國之亂處理眼前兵變，推恩令則降低日後抗衡中央的能力。",
+        "zh-CN": "推恩令利用诸侯子弟分封，原有封国随继承逐步分小，政治效果要跨越几代。平定七国之乱处理眼前兵变，推恩令则降低日后抗衡中央的能力。",
+        "en": "The decree used royal sons to divide inheritances, so the political effect took generations. Suppressing the Seven States met the immediate revolt. Extended grace reduced later capacity to resist the centre."
+      }
+    },
+    {
+      "id": "fav-ask",
+      "kind": "box",
+      "tone": "paper",
+      "x": 80, "y": 444, "w": 800, "h": 72,
+      "label": { "zh-HK": "為何七國之亂後仍要推恩？", "zh-CN": "为何七国之乱后仍要推恩？", "en": "Why was grace still needed after the revolt?" },
+      "note": {
+        "zh-HK": "平亂消除了眼前的軍事威脅。推恩令則使封地在繼承時逐步分小，降低諸侯日後抗衡中央的能力。",
+        "zh-CN": "平乱消除了眼前的军事威胁。推恩令则使封地在继承时逐步分小，降低诸侯日后抗衡中央的能力。",
+        "en": "Suppression dealt with the immediate revolt. Dividing estates among heirs gradually reduced the resources available to future challengers."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "p-emp", "from": "par-head", "to": "emperor", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "p-jun", "from": "emperor", "to": "commandery", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 176 },
+    { "id": "p-guo", "from": "emperor", "to": "kingdom", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 176 },
+    { "id": "p-risk", "from": "commandery", "to": "par-risk", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 304 },
+    { "id": "p-risk-2", "from": "kingdom", "to": "par-risk", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 304 },
+    { "id": "p-ask", "from": "par-risk", "to": "par-ask", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "v-jing", "from": "rev-head", "to": "jing", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 94 },
+    { "id": "v-seven", "from": "rev-head", "to": "seven", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 94 },
+    { "id": "v-wu", "from": "rev-head", "to": "wu-chu", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 94 },
+    { "id": "v-js", "from": "jing", "to": "seven", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "v-sw", "from": "seven", "to": "wu-chu", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "v-win", "from": "seven", "to": "rev-win", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "v-left", "from": "rev-win", "to": "rev-left", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "v-ask", "from": "rev-left", "to": "rev-ask", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "f-root", "from": "fav-head", "to": "king-root", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "f-a", "from": "king-root", "to": "hou-a", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 150 },
+    { "id": "f-b", "from": "king-root", "to": "hou-b", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 150 },
+    { "id": "f-c", "from": "king-root", "to": "hou-c", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 150 },
+    { "id": "f-d", "from": "king-root", "to": "hou-d", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 150 },
+    { "id": "f-sa", "from": "hou-a", "to": "small-a", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "f-sb", "from": "hou-b", "to": "small-b", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "f-sc", "from": "hou-c", "to": "small-c", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "f-sd", "from": "hou-d", "to": "small-d", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "f-band", "from": "small-b", "to": "fav-band", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 330 },
+    { "id": "f-band-2", "from": "small-c", "to": "fav-band", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 330 },
+    { "id": "f-ask", "from": "fav-band", "to": "fav-ask", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" }
+  ],
+  "modes": [
+    {
+      "id": "parallel",
+      "label": { "zh-HK": "郡國並行", "zh-CN": "郡国并行", "en": "Dual local system" },
+      "steps": [
+        {
+          "id": "two-tracks",
+          "label": { "zh-HK": "郡縣與王國", "zh-CN": "郡县与王国", "en": "Two tracks" },
+          "summary": {
+            "zh-HK": "漢初在郡縣以外又分封諸侯王。有些王國管轄數十座城，自收租稅，甚至可以鑄錢。",
+            "zh-CN": "汉初在郡县以外又分封诸侯王。有些王国管辖数十座城，自收租税，甚至可以铸钱。",
+            "en": "Early Han kept commanderies and also granted kingdoms. Some kings held dozens of towns, collected taxes and even minted coins."
+          },
+          "takeaway": {
+            "zh-HK": "郡國並行既能借同姓諸王防衛，也讓王國積聚抗衡中央的財力。",
+            "zh-CN": "郡国并行既能借同姓诸王防卫，也让王国积聚抗衡中央的财力。",
+            "en": "The dual system used royal kings for defence, and also let kingdoms gather wealth that could rival the centre."
+          },
+          "visibleNodes": ["par-head", "emperor", "commandery", "kingdom", "par-risk", "par-ask"],
+          "highlightNodes": ["commandery", "kingdom", "par-risk"],
+          "visibleEdges": ["p-emp", "p-jun", "p-guo", "p-risk", "p-risk-2", "p-ask"],
+          "highlightEdges": ["p-jun", "p-guo"]
+        }
+      ]
+    },
+    {
+      "id": "revolt",
+      "label": { "zh-HK": "七國之亂", "zh-CN": "七国之乱", "en": "Seven States" },
+      "steps": [
+        {
+          "id": "cut-and-revolt",
+          "label": { "zh-HK": "削藩引發兵變", "zh-CN": "削藩引发兵变", "en": "Cuts provoke revolt" },
+          "summary": {
+            "zh-HK": "景帝直接削減封地，公元前 154 年吳、楚等七國起兵。叛亂雖被平定，王國仍可把大地整片傳下去。",
+            "zh-CN": "景帝直接削减封地，公元前 154 年吴、楚等七国起兵。叛乱虽被平定，王国仍可把大地整片传下去。",
+            "en": "Jing cut royal lands, and in 154 BCE Wu, Chu and others rebelled. After suppression, large domains could still pass to a single heir."
+          },
+          "takeaway": {
+            "zh-HK": "平亂消除眼前威脅，卻沒有解決王國再次坐大的問題。",
+            "zh-CN": "平乱消除眼前威胁，却没有解决王国再次坐大的问题。",
+            "en": "Suppression ended the immediate threat. It did not stop kingdoms from growing strong again."
+          },
+          "visibleNodes": ["rev-head", "jing", "seven", "wu-chu", "rev-win", "rev-left", "rev-ask"],
+          "highlightNodes": ["jing", "seven", "rev-win"],
+          "visibleEdges": ["v-jing", "v-seven", "v-wu", "v-js", "v-sw", "v-win", "v-left", "v-ask"],
+          "highlightEdges": ["v-js", "v-win"]
+        }
+      ]
+    },
+    {
+      "id": "favour",
+      "label": { "zh-HK": "推恩令分封樹", "zh-CN": "推恩令分封树", "en": "Subdivision tree" },
+      "steps": [
+        {
+          "id": "tree",
+          "label": { "zh-HK": "分地封侯，逐代縮小", "zh-CN": "分地封侯，逐代缩小", "en": "Share land, shrink over time" },
+          "summary": {
+            "zh-HK": "公元前 127 年推恩令讓諸侯王把土地分給多個兒子封侯。再經幾代分割，封地接近更小的規模，一位諸侯王能調用的兵糧也減少。",
+            "zh-CN": "公元前 127 年推恩令让诸侯王把土地分给多个儿子封侯。再经几代分割，封地接近更小的规模，一位诸侯王能调用的兵粮也减少。",
+            "en": "In 127 BCE kings could grant marquisates to several sons. After further generations the fiefs grew smaller, and each king had fewer resources."
+          },
+          "takeaway": {
+            "zh-HK": "推恩令讓子弟得益，同時把王國逐代分小，中央較易控制地方。",
+            "zh-CN": "推恩令让子弟得益，同时把王国逐代分小，中央较易控制地方。",
+            "en": "Extended grace benefited younger sons and, over generations, reduced kingdoms so the centre could control localities more easily."
+          },
+          "visibleNodes": ["fav-head", "king-root", "hou-a", "hou-b", "hou-c", "hou-d", "small-a", "small-b", "small-c", "small-d", "fav-band", "fav-ask"],
+          "highlightNodes": ["king-root", "hou-a", "hou-b", "hou-c", "small-c", "fav-band"],
+          "visibleEdges": ["f-root", "f-a", "f-b", "f-c", "f-d", "f-sa", "f-sb", "f-sc", "f-sd", "f-band", "f-band-2", "f-ask"],
+          "highlightEdges": ["f-a", "f-b", "f-c", "f-d", "f-sc"]
+        }
+      ]
+    }
+  ]
+}

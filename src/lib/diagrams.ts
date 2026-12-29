@@ -10,6 +10,10 @@ import dujiangyanIrrigation from '../data/s1/diagrams/dujiangyan-irrigation.json
 import lingquFlashLocks from '../data/s1/diagrams/lingqu-flash-locks.json';
 import zhanghengSeismoscope from '../data/s1/diagrams/zhangheng-seismoscope.json';
 import tangChanganGrid from '../data/s1/diagrams/tang-changan-grid.json';
+import chineseScriptEvolution from '../data/s1/diagrams/chinese-script-evolution.json';
+import wellFieldShangyang from '../data/s1/diagrams/well-field-shangyang.json';
+import hundredSchoolsMatrix from '../data/s1/diagrams/hundred-schools-matrix.json';
+import hanTuiEnLing from '../data/s1/diagrams/han-tui-en-ling.json';
 import type {
   DiagramAnchor,
   DiagramEdge,
@@ -31,6 +35,10 @@ export const institutionalDiagrams: InstitutionalDiagramData[] = [
   lingquFlashLocks as unknown as InstitutionalDiagramData,
   zhanghengSeismoscope as unknown as InstitutionalDiagramData,
   tangChanganGrid as unknown as InstitutionalDiagramData,
+  chineseScriptEvolution as unknown as InstitutionalDiagramData,
+  wellFieldShangyang as unknown as InstitutionalDiagramData,
+  hundredSchoolsMatrix as unknown as InstitutionalDiagramData,
+  hanTuiEnLing as unknown as InstitutionalDiagramData,
 ];
 
 export const diagramsById = new Map(institutionalDiagrams.map((item) => [item.id, item]));

@@ -1,0 +1,434 @@
+{
+  "id": "chinese-script-evolution",
+  "grade": "s1",
+  "topicId": "origin-of-chinese-ethnicities",
+  "periodId": "prehistoric-xia-shang-zhou",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "文字演變示意",
+    "zh-CN": "文字演变示意",
+    "en": "Script diagram"
+  },
+  "title": {
+    "zh-HK": "早期漢字演變圖（甲骨文、金文、小篆、隸書）",
+    "zh-CN": "早期汉字演变图（甲骨文、金文、小篆、隶书）",
+    "en": "Early Chinese scripts: oracle bones to clerical forms"
+  },
+  "subtitle": {
+    "zh-HK": "按載體和用途看四種書體，再留意它們並非一夜之間互相取代。",
+    "zh-CN": "按载体和用途看四种书体，再留意它们并非一夜之间互相取代。",
+    "en": "Follow four scripts by the objects that carry them, then note that one form did not replace another overnight."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按中一課文整理：殷墟甲骨文、周代金文、秦以小篆為標準字體，以及秦簡上便於快寫的隸書。字形例子是溫習用的標示，並非逐字摹本。",
+    "zh-CN": "示意图按中一课文整理：殷墟甲骨文、周代金文、秦以小篆为标准字体，以及秦简上便于快写的隶书。字形例子是温习用的标示，并非逐字摹本。",
+    "en": "The diagram follows the S1 lessons: oracle-bone inscriptions from Yinxu, Zhou bronze inscriptions, Qin small seal as the standard, and quicker clerical forms on Qin slips. The script names are study labels, not traced copies of individual graphs."
+  },
+  "nodes": [
+    {
+      "id": "seq-head",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 180, "y": 22, "w": 600, "h": 54,
+      "label": { "zh-HK": "早期漢字的四種書體", "zh-CN": "早期汉字的四种书体", "en": "Four early Chinese scripts" },
+      "note": {
+        "zh-HK": "中一先讀殷墟甲骨文。其後周人把王命鑄在青銅器上，秦統一後以小篆為標準字體，秦簡上又常見便於快寫的隸書。",
+        "zh-CN": "中一先读殷墟甲骨文。其后周人把王命铸在青铜器上，秦统一后以小篆为标准字体，秦简上又常见便于快写的隶书。",
+        "en": "S1 first reads oracle-bone inscriptions from Yinxu. Zhou grants were later cast on bronzes. After unification Qin made small seal the standard, while Qin slips still show quicker clerical forms."
+      }
+    },
+    {
+      "id": "oracle",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 28, "y": 128, "w": 210, "h": 92,
+      "label": { "zh-HK": "甲骨文", "zh-CN": "甲骨文", "en": "Oracle-bone script" },
+      "sublabel": { "zh-HK": "龜甲與獸骨", "zh-CN": "龟甲与兽骨", "en": "shells and bones" },
+      "note": {
+        "zh-HK": "殷墟出土的龜甲和獸骨刻有當時占卜的問題。從這些甲骨文，我們可以直接讀到商王關心的收成、戰事等事。課文稱它是目前所見最早的成熟漢字系統之一，主要用於商王占卜。",
+        "zh-CN": "殷墟出土的龟甲和兽骨刻有当时占卜的问题。从这些甲骨文，我们可以直接读到商王关心的收成、战事等事。课文称它是目前所见最早的成熟汉字系统之一，主要用于商王占卜。",
+        "en": "Turtle shells and animal bones from Yinxu carry questions put to the oracle. These inscriptions let us read what concerned Shang kings, such as harvests and wars. The lesson calls oracle-bone script one of the earliest mature Chinese writing systems, used mainly for royal divination."
+      }
+    },
+    {
+      "id": "bronze",
+      "kind": "card",
+      "tone": "jade",
+      "x": 262, "y": 128, "w": 210, "h": 92,
+      "label": { "zh-HK": "金文", "zh-CN": "金文", "en": "Bronze inscriptions" },
+      "sublabel": { "zh-HK": "鑄在青銅禮器上", "zh-CN": "铸在青铜礼器上", "en": "cast on ritual bronzes" },
+      "note": {
+        "zh-HK": "周人把王命鑄在祭祀用的青銅器上。琉璃河出土的克盉、克罍銘文，記載周王命克到燕地為侯。西周晚期的金文也記下周王命貴族出征和賞賜的情形。",
+        "zh-CN": "周人把王命铸在祭祀用的青铜器上。琉璃河出土的克盉、克罍铭文，记载周王命克到燕地为侯。西周晚期的金文也记下周王命贵族出征和赏赐的情形。",
+        "en": "Zhou families cast royal commands on bronzes used in ancestral rites. Inscriptions on the Ke vessels from Liulihe record a king’s order to Ke to rule Yan. Late Western Zhou inscriptions also record military commissions and rewards."
+      }
+    },
+    {
+      "id": "small-seal",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 496, "y": 128, "w": 210, "h": 92,
+      "label": { "zh-HK": "小篆", "zh-CN": "小篆", "en": "Small seal script" },
+      "sublabel": { "zh-HK": "秦的標準字體", "zh-CN": "秦的标准字体", "en": "Qin standard form" },
+      "note": {
+        "zh-HK": "秦統一後，朝廷以小篆為標準字體。各地官員較容易讀懂同一份公文。課文把這項措施放在秦統一文字之中。",
+        "zh-CN": "秦统一后，朝廷以小篆为标准字体。各地官员较容易读懂同一份公文。课文把这项措施放在秦统一文字之中。",
+        "en": "After unification the Qin court made small seal script the standard form, so officials could read the same document. The lesson places this measure under Qin’s unification of writing."
+      }
+    },
+    {
+      "id": "clerical",
+      "kind": "card",
+      "tone": "ink",
+      "x": 730, "y": 128, "w": 202, "h": 92,
+      "label": { "zh-HK": "隸書", "zh-CN": "隶书", "en": "Clerical script" },
+      "sublabel": { "zh-HK": "便於快寫", "zh-CN": "便于快写", "en": "quicker to write" },
+      "note": {
+        "zh-HK": "秦簡上常見比小篆便於快寫的隸書字形。朝廷要各地使用相通的文字，縣吏每天又要抄寫大量簿冊，字形便會因實際用途而有差異。",
+        "zh-CN": "秦简上常见比小篆便于快写的隶书字形。朝廷要各地使用相通的文字，县吏每天又要抄写大量簿册，字形便会因实际用途而有差异。",
+        "en": "Many Qin slips show clerical forms that were quicker to write than small seal. The court wanted a shared script, yet clerks copied long registers every day, so the forms they used followed practical needs."
+      }
+    },
+    {
+      "id": "seq-band",
+      "kind": "band",
+      "tone": "paper",
+      "x": 48, "y": 280, "w": 864, "h": 72,
+      "label": { "zh-HK": "載體不同，用途也不同", "zh-CN": "载体不同，用途也不同", "en": "Each script sat on a different object" },
+      "sublabel": { "zh-HK": "占卜 · 王命 · 標準公文 · 日常簿冊", "zh-CN": "占卜 · 王命 · 标准公文 · 日常簿册", "en": "divination, commands, orders, registers" },
+      "note": {
+        "zh-HK": "甲骨記下占卜，金文記下王命和賞賜，小篆方便各地讀懂公文，隸書則方便縣吏快寫簿冊。比較書體時，要同時看它寫在甚麼物件上。",
+        "zh-CN": "甲骨记下占卜，金文记下王命和赏赐，小篆方便各地读懂公文，隶书则方便县吏快写簿册。比较书体时，要同时看它写在什么物件上。",
+        "en": "Bones recorded divination, bronzes recorded commands and rewards, small seal helped distant offices read orders, and clerical forms helped clerks copy registers. Compare scripts together with the objects that carry them."
+      }
+    },
+    {
+      "id": "seq-ask",
+      "kind": "box",
+      "tone": "paper",
+      "x": 80, "y": 400, "w": 800, "h": 88,
+      "label": { "zh-HK": "這條次序是溫習用的線索", "zh-CN": "这条次序是温习用的线索", "en": "The sequence is a study thread" },
+      "note": {
+        "zh-HK": "由甲骨文、金文、小篆到隸書，方便按時代和用途溫習。殷墟甲骨屬商代晚期，比商湯建商的傳說晚得多，不能把四種書體畫成同一年忽然換完。",
+        "zh-CN": "由甲骨文、金文、小篆到隶书，方便按时代和用途温习。殷墟甲骨属商代晚期，比商汤建商的传说晚得多，不能把四种书体画成同一年忽然换完。",
+        "en": "Oracle bones, bronze inscriptions, small seal and clerical forms make a useful study order. Yinxu bones belong to the late Shang, long after the traditional founding of Shang, so the four scripts should not be drawn as a single overnight change."
+      }
+    },
+    {
+      "id": "use-head",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 200, "y": 22, "w": 560, "h": 54,
+      "label": { "zh-HK": "四種書體各記甚麼事", "zh-CN": "四种书体各记什么事", "en": "What each script was used to record" },
+      "note": {
+        "zh-HK": "同一套漢字可以刻在甲骨、鑄在銅器、寫成標準公文，也可以由縣吏快寫。用途不同，留下的證據也不同。",
+        "zh-CN": "同一套汉字可以刻在甲骨、铸在铜器、写成标准公文，也可以由县吏快写。用途不同，留下的证据也不同。",
+        "en": "Chinese graphs could be carved on bones, cast on bronzes, written as standard orders, or copied quickly by clerks. Different uses leave different kinds of evidence."
+      }
+    },
+    {
+      "id": "use-oracle",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 28, "y": 118, "w": 216, "h": 100,
+      "label": { "zh-HK": "商王占卜", "zh-CN": "商王占卜", "en": "Royal divination" },
+      "sublabel": { "zh-HK": "收成、戰事、祭祀", "zh-CN": "收成、战事、祭祀", "en": "harvests, wars, rites" },
+      "note": {
+        "zh-HK": "商王就收成、戰事和祭祀占卜。卜辭有時記下日期、所問的事、商王的判斷，甚至後來的結果。只見商王問會否下雨，還不能把當天列為雨天。",
+        "zh-CN": "商王就收成、战事和祭祀占卜。卜辞有时记下日期、所问的事、商王的判断，甚至后来的结果。只见商王问会否下雨，还不能把当天列为雨天。",
+        "en": "Shang kings divined about harvests, campaigns and sacrifices. Some inscriptions give the date, the question, the king’s reading and even the outcome. A question about rain is not itself a record that rain fell."
+      }
+    },
+    {
+      "id": "use-bronze",
+      "kind": "card",
+      "tone": "jade",
+      "x": 260, "y": 118, "w": 216, "h": 100,
+      "label": { "zh-HK": "記下王命", "zh-CN": "记下王命", "en": "Royal commands" },
+      "sublabel": { "zh-HK": "封授、出征、賞賜", "zh-CN": "封授、出征、赏赐", "en": "grants, campaigns, rewards" },
+      "note": {
+        "zh-HK": "受封家族把王命鑄在祭器上，後人祭祖時便能追述家族權力的來源。克器銘文列出交給克管治的群體，但不能單靠銘文知道當地居民怎樣看待新來的諸侯。",
+        "zh-CN": "受封家族把王命铸在祭器上，后人祭祖时便能追述家族权力的来源。克器铭文列出交给克管治的群体，但不能单靠铭文知道当地居民怎样看待新来的诸侯。",
+        "en": "A family cast the command on ritual vessels so later generations could recall where its authority came from. The Ke inscriptions list groups entrusted to Ke, but they do not tell us how local people received the new lord."
+      }
+    },
+    {
+      "id": "use-seal",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 492, "y": 118, "w": 216, "h": 100,
+      "label": { "zh-HK": "標準公文", "zh-CN": "标准公文", "en": "Standard documents" },
+      "sublabel": { "zh-HK": "書同文", "zh-CN": "书同文", "en": "one written standard" },
+      "note": {
+        "zh-HK": "朝廷以小篆為標準字體，使者可傳送詔令，各地官員也較容易讀懂同一份公文。統一文字是秦的統治措施之一。",
+        "zh-CN": "朝廷以小篆为标准字体，使者可传送诏令，各地官员也较容易读懂同一份公文。统一文字是秦的统治措施之一。",
+        "en": "The court made small seal the standard, so messengers could carry edicts and officials in different places could read the same document. Unifying writing was one of Qin’s administrative measures."
+      }
+    },
+    {
+      "id": "use-clerical",
+      "kind": "card",
+      "tone": "ink",
+      "x": 724, "y": 118, "w": 208, "h": 100,
+      "label": { "zh-HK": "縣吏簿冊", "zh-CN": "县吏簿册", "en": "Clerks’ registers" },
+      "sublabel": { "zh-HK": "里耶秦簡", "zh-CN": "里耶秦简", "en": "Liye Qin slips" },
+      "note": {
+        "zh-HK": "湖南里耶秦簡保存遷陵縣官署收發的文書。縣吏每天要抄寫大量簿冊，所以簡上常見比小篆便於快寫的隸書字形。",
+        "zh-CN": "湖南里耶秦简保存迁陵县官署收发的文书。县吏每天要抄写大量簿册，所以简上常见比小篆便于快写的隶书字形。",
+        "en": "Qin slips from Liye preserve documents of the Qianling county office. Clerks copied long registers every day, so the slips often show clerical forms quicker than small seal."
+      }
+    },
+    {
+      "id": "use-band",
+      "kind": "band",
+      "tone": "ink",
+      "x": 48, "y": 268, "w": 864, "h": 80,
+      "label": { "zh-HK": "先問：這件文字證據能回答甚麼？", "zh-CN": "先问：这件文字证据能回答什么？", "en": "Ask what the written object can answer" },
+      "sublabel": { "zh-HK": "占卜問題 · 家族受命 · 公文往來 · 縣廷簿冊", "zh-CN": "占卜问题 · 家族受命 · 公文往来 · 县廷簿册", "en": "oracle questions, grants, orders, county files" },
+      "note": {
+        "zh-HK": "甲骨文讓我們讀到商王關心的事。金文讓我們讀到王命和賞賜。小篆和隸書則分別對應秦要各地讀懂公文，以及縣吏日常抄寫。證據種類不同，能回答的問題也不同。",
+        "zh-CN": "甲骨文让我们读到商王关心的事。金文让我们读到王命和赏赐。小篆和隶书则分别对应秦要各地读懂公文，以及县吏日常抄写。证据种类不同，能回答的问题也不同。",
+        "en": "Oracle bones show what concerned Shang kings. Bronze inscriptions show commands and rewards. Small seal and clerical forms match Qin’s need for readable orders and the clerks’ daily copying. Different evidence answers different questions."
+      }
+    },
+    {
+      "id": "use-limit",
+      "kind": "box",
+      "tone": "paper",
+      "x": 80, "y": 392, "w": 800, "h": 96,
+      "label": { "zh-HK": "文字出現後，問題才比較具體", "zh-CN": "文字出现后，问题才比较具体", "en": "Writing lets us ask more specific questions" },
+      "note": {
+        "zh-HK": "史前居民沒有留下文字告訴我們他們怎樣稱呼自己。到了殷墟甲骨，我們才能直接讀到商王的占卜。夏、商、周的證據愈來愈多，能回答的問題也隨之改變。",
+        "zh-CN": "史前居民没有留下文字告诉我们他们怎样称呼自己。到了殷墟甲骨，我们才能直接读到商王的占卜。夏、商、周的证据愈来愈多，能回答的问题也随之改变。",
+        "en": "Prehistoric communities left no written account of what they called themselves. Only with Yinxu bones can we read Shang royal divinations directly. As Xia, Shang and Zhou leave more evidence, the questions we can ask also change."
+      }
+    },
+    {
+      "id": "cau-head",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 180, "y": 22, "w": 600, "h": 54,
+      "label": { "zh-HK": "讀文字演變時要分開的幾件事", "zh-CN": "读文字演变时要分开的几件事", "en": "Keep these points separate" },
+      "note": {
+        "zh-HK": "書體名稱方便溫習，但課文同時提醒：甲骨屬晚商，秦以小篆為準，秦簡上仍有隸書。不要把溫習次序寫成一刀切的替代。",
+        "zh-CN": "书体名称方便温习，但课文同时提醒：甲骨属晚商，秦以小篆为准，秦简上仍有隶书。不要把温习次序写成一刀切的替代。",
+        "en": "Script names help revision, but the lessons also note that the bones are late Shang, that Qin set small seal as the standard, and that Qin slips still show clerical forms. A study order is not a sudden replacement."
+      }
+    },
+    {
+      "id": "cau-late",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 36, "y": 118, "w": 280, "h": 100,
+      "label": { "zh-HK": "甲骨屬商代晚期", "zh-CN": "甲骨属商代晚期", "en": "Bones are late Shang" },
+      "sublabel": { "zh-HK": "殷墟，並非商初", "zh-CN": "殷墟，并非商初", "en": "Yinxu, not early Shang" },
+      "note": {
+        "zh-HK": "傳說商湯推翻夏桀。殷墟出土的甲骨文屬商代晚期，比商湯時代晚得多，不能直接當作商湯本人的記錄。",
+        "zh-CN": "传说商汤推翻夏桀。殷墟出土的甲骨文属商代晚期，比商汤时代晚得多，不能直接当作商汤本人的记录。",
+        "en": "Tradition says Tang overthrew Jie of Xia. Oracle bones from Yinxu belong to the late Shang, long after Tang, and cannot be read as his own records."
+      }
+    },
+    {
+      "id": "cau-zhou",
+      "kind": "card",
+      "tone": "jade",
+      "x": 340, "y": 118, "w": 280, "h": 100,
+      "label": { "zh-HK": "金文多見於周", "zh-CN": "金文多见于周", "en": "Bronzes speak for Zhou" },
+      "sublabel": { "zh-HK": "克器與晚期金文", "zh-CN": "克器与晚期金文", "en": "Ke vessels and later texts" },
+      "note": {
+        "zh-HK": "中一用琉璃河克器說明周初封授，又用西周晚期金文說明王命與賞賜。金文是鑄在銅器上的文字，和刻在甲骨上的占卜記錄用途不同。",
+        "zh-CN": "中一用琉璃河克器说明周初封授，又用西周晚期金文说明王命与赏赐。金文是铸在铜器上的文字，和刻在甲骨上的占卜记录用途不同。",
+        "en": "S1 uses the Liulihe Ke vessels for an early Zhou grant, and late Western Zhou inscriptions for commands and rewards. Bronze writing and oracle-bone questions served different purposes."
+      }
+    },
+    {
+      "id": "cau-qin",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 644, "y": 118, "w": 280, "h": 100,
+      "label": { "zh-HK": "小篆與隸書並見", "zh-CN": "小篆与隶书并见", "en": "Seal and clerical together" },
+      "sublabel": { "zh-HK": "標準字體與快寫", "zh-CN": "标准字体与快写", "en": "standard and quicker forms" },
+      "note": {
+        "zh-HK": "秦以小篆為標準字體，但秦簡上仍常見隸書。統一文字之後，日常抄寫仍可使用較快的字形。",
+        "zh-CN": "秦以小篆为标准字体，但秦简上仍常见隶书。统一文字之后，日常抄写仍可使用较快的字形。",
+        "en": "Qin made small seal the standard, yet clerical forms still appear on Qin slips. After writing was unified, daily copying could still use quicker graphs."
+      }
+    },
+    {
+      "id": "cau-band",
+      "kind": "band",
+      "tone": "ink",
+      "x": 48, "y": 268, "w": 864, "h": 80,
+      "label": { "zh-HK": "不要把四種書體畫成互相消滅", "zh-CN": "不要把四种书体画成互相消灭", "en": "Do not draw the scripts as wiping one another out" },
+      "note": {
+        "zh-HK": "溫習時可以按甲骨文、金文、小篆、隸書排列。讀史料時仍要核對年代、載體和用途。新書體出現後，舊的記錄方式也可以繼續留下證據。",
+        "zh-CN": "温习时可以按甲骨文、金文、小篆、隶书排列。读史料时仍要核对年代、载体和用途。新书体出现后，旧的记录方式也可以继续留下证据。",
+        "en": "For revision the four names can be lined up in order. When reading sources, still check date, object and use. An older way of recording could still leave evidence after a newer script appeared."
+      }
+    },
+    {
+      "id": "cau-ask",
+      "kind": "box",
+      "tone": "paper",
+      "x": 80, "y": 392, "w": 800, "h": 96,
+      "label": { "zh-HK": "先核對：這是哪一類文字證據？", "zh-CN": "先核对：这是哪一类文字证据？", "en": "First ask what kind of writing this is" },
+      "note": {
+        "zh-HK": "看見甲骨，先問是不是晚商占卜。看見銅器銘文，先問是不是王命或賞賜。看見秦的文字，先分開標準小篆和簡上的隸書。這樣才不會把課文沒有寫明的年份或故事補進去。",
+        "zh-CN": "看见甲骨，先问是不是晚商占卜。看见铜器铭文，先问是不是王命或赏赐。看见秦的文字，先分开标准小篆和简上的隶书。这样才不会把课文没有写明的年份或故事补进去。",
+        "en": "With a bone, ask whether it is late Shang divination. With a bronze inscription, ask whether it records a command or reward. With Qin writing, separate standard small seal from clerical forms on slips. That keeps unsupported dates and stories out of the answer."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "s-oracle", "from": "seq-head", "to": "oracle", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 100 },
+    { "id": "s-bronze", "from": "seq-head", "to": "bronze", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 100 },
+    { "id": "s-seal", "from": "seq-head", "to": "small-seal", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 100 },
+    { "id": "s-clerical", "from": "seq-head", "to": "clerical", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 100 },
+    { "id": "s-ob", "from": "oracle", "to": "bronze", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "s-bs", "from": "bronze", "to": "small-seal", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "s-sc", "from": "small-seal", "to": "clerical", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "s-band", "from": "bronze", "to": "seq-band", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 248 },
+    { "id": "s-band-2", "from": "small-seal", "to": "seq-band", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 248 },
+    { "id": "s-ask", "from": "seq-band", "to": "seq-ask", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "u-oracle", "from": "use-head", "to": "use-oracle", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 96 },
+    { "id": "u-bronze", "from": "use-head", "to": "use-bronze", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 96 },
+    { "id": "u-seal", "from": "use-head", "to": "use-seal", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 96 },
+    { "id": "u-clerical", "from": "use-head", "to": "use-clerical", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 96 },
+    { "id": "u-band", "from": "use-bronze", "to": "use-band", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 240 },
+    { "id": "u-band-2", "from": "use-seal", "to": "use-band", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 240 },
+    { "id": "u-limit", "from": "use-band", "to": "use-limit", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "c-late", "from": "cau-head", "to": "cau-late", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 96 },
+    { "id": "c-zhou", "from": "cau-head", "to": "cau-zhou", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 96 },
+    { "id": "c-qin", "from": "cau-head", "to": "cau-qin", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 96 },
+    { "id": "c-band", "from": "cau-zhou", "to": "cau-band", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "c-ask", "from": "cau-band", "to": "cau-ask", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" }
+  ],
+  "modes": [
+    {
+      "id": "sequence",
+      "label": { "zh-HK": "四種書體次序", "zh-CN": "四种书体次序", "en": "Four scripts in order" },
+      "steps": [
+        {
+          "id": "oracle-step",
+          "label": { "zh-HK": "甲骨文", "zh-CN": "甲骨文", "en": "Oracle bones" },
+          "summary": {
+            "zh-HK": "殷墟甲骨文刻在龜甲和獸骨上，記下商王對收成、戰事等事情的占卜。",
+            "zh-CN": "殷墟甲骨文刻在龟甲和兽骨上，记下商王对收成、战事等事情的占卜。",
+            "en": "Oracle-bone inscriptions from Yinxu were carved on shells and bones and record Shang royal questions about harvests and wars."
+          },
+          "takeaway": {
+            "zh-HK": "甲骨文是目前所見最早的成熟漢字系統之一，主要用於商王占卜。",
+            "zh-CN": "甲骨文是目前所见最早的成熟汉字系统之一，主要用于商王占卜。",
+            "en": "Oracle-bone script is one of the earliest mature Chinese writing systems and was used mainly for Shang royal divination."
+          },
+          "visibleNodes": ["seq-head", "oracle", "bronze", "small-seal", "clerical", "seq-band", "seq-ask"],
+          "highlightNodes": ["oracle"],
+          "visibleEdges": ["s-oracle", "s-bronze", "s-seal", "s-clerical", "s-ob", "s-bs", "s-sc", "s-band", "s-band-2", "s-ask"],
+          "highlightEdges": ["s-oracle"]
+        },
+        {
+          "id": "bronze-step",
+          "label": { "zh-HK": "金文", "zh-CN": "金文", "en": "Bronze texts" },
+          "summary": {
+            "zh-HK": "周人把王命鑄在青銅禮器上。克器銘文記載受封，晚期金文也記下出征和賞賜。",
+            "zh-CN": "周人把王命铸在青铜礼器上。克器铭文记载受封，晚期金文也记下出征和赏赐。",
+            "en": "Zhou commands were cast on ritual bronzes. The Ke inscriptions record a grant, and later inscriptions record campaigns and rewards."
+          },
+          "takeaway": {
+            "zh-HK": "金文讓後人在祭器上追述王命和家族權力的來源。",
+            "zh-CN": "金文让后人在祭器上追述王命和家族权力的来源。",
+            "en": "Bronze inscriptions let later generations recall a royal command and the source of a family’s authority."
+          },
+          "visibleNodes": ["seq-head", "oracle", "bronze", "small-seal", "clerical", "seq-band", "seq-ask"],
+          "highlightNodes": ["bronze"],
+          "visibleEdges": ["s-oracle", "s-bronze", "s-seal", "s-clerical", "s-ob", "s-bs", "s-sc", "s-band", "s-band-2", "s-ask"],
+          "highlightEdges": ["s-ob", "s-bronze"]
+        },
+        {
+          "id": "seal-step",
+          "label": { "zh-HK": "小篆", "zh-CN": "小篆", "en": "Small seal" },
+          "summary": {
+            "zh-HK": "秦統一後，朝廷以小篆為標準字體，各地官員較容易讀懂同一份公文。",
+            "zh-CN": "秦统一后，朝廷以小篆为标准字体，各地官员较容易读懂同一份公文。",
+            "en": "After unification the Qin court made small seal the standard, so officials could read the same document."
+          },
+          "takeaway": {
+            "zh-HK": "小篆對應課文所說的秦統一文字。",
+            "zh-CN": "小篆对应课文所说的秦统一文字。",
+            "en": "Small seal matches the lesson’s account of Qin unifying writing."
+          },
+          "visibleNodes": ["seq-head", "oracle", "bronze", "small-seal", "clerical", "seq-band", "seq-ask"],
+          "highlightNodes": ["small-seal"],
+          "visibleEdges": ["s-oracle", "s-bronze", "s-seal", "s-clerical", "s-ob", "s-bs", "s-sc", "s-band", "s-band-2", "s-ask"],
+          "highlightEdges": ["s-bs", "s-seal"]
+        },
+        {
+          "id": "clerical-step",
+          "label": { "zh-HK": "隸書", "zh-CN": "隶书", "en": "Clerical forms" },
+          "summary": {
+            "zh-HK": "秦簡上常見比小篆便於快寫的隸書。縣吏要抄寫大量簿冊，字形會因用途而不同。",
+            "zh-CN": "秦简上常见比小篆便于快写的隶书。县吏要抄写大量簿册，字形会因用途而不同。",
+            "en": "Qin slips often show clerical forms quicker than small seal. Clerks copied long registers, so the graphs followed practical use."
+          },
+          "takeaway": {
+            "zh-HK": "標準小篆和快寫隸書可以同時出現在秦的文字材料中。",
+            "zh-CN": "标准小篆和快写隶书可以同时出现在秦的文字材料中。",
+            "en": "Standard small seal and quicker clerical forms can both appear in Qin writing."
+          },
+          "visibleNodes": ["seq-head", "oracle", "bronze", "small-seal", "clerical", "seq-band", "seq-ask"],
+          "highlightNodes": ["clerical", "seq-band"],
+          "visibleEdges": ["s-oracle", "s-bronze", "s-seal", "s-clerical", "s-ob", "s-bs", "s-sc", "s-band", "s-band-2", "s-ask"],
+          "highlightEdges": ["s-sc", "s-clerical"]
+        }
+      ]
+    },
+    {
+      "id": "uses",
+      "label": { "zh-HK": "載體與用途", "zh-CN": "载体与用途", "en": "Objects and uses" },
+      "steps": [
+        {
+          "id": "uses-all",
+          "label": { "zh-HK": "四類文字證據", "zh-CN": "四类文字证据", "en": "Four kinds of evidence" },
+          "summary": {
+            "zh-HK": "甲骨記占卜，金文記王命，小篆作標準公文，隸書方便縣吏抄寫簿冊。",
+            "zh-CN": "甲骨记占卜，金文记王命，小篆作标准公文，隶书方便县吏抄写簿册。",
+            "en": "Bones record divination, bronzes record commands, small seal serves standard documents, and clerical forms help clerks copy registers."
+          },
+          "takeaway": {
+            "zh-HK": "比較書體時，要同時看它寫在甚麼物件上、用來做甚麼。",
+            "zh-CN": "比较书体时，要同时看它写在什么物件上、用来做什么。",
+            "en": "Compare scripts together with the object that carries them and the job they did."
+          },
+          "visibleNodes": ["use-head", "use-oracle", "use-bronze", "use-seal", "use-clerical", "use-band", "use-limit"],
+          "highlightNodes": ["use-oracle", "use-bronze", "use-seal", "use-clerical"],
+          "visibleEdges": ["u-oracle", "u-bronze", "u-seal", "u-clerical", "u-band", "u-band-2", "u-limit"],
+          "highlightEdges": ["u-oracle", "u-bronze", "u-seal", "u-clerical"]
+        }
+      ]
+    },
+    {
+      "id": "caution",
+      "label": { "zh-HK": "讀證據的限制", "zh-CN": "读证据的限制", "en": "Limits of the evidence" },
+      "steps": [
+        {
+          "id": "caution-all",
+          "label": { "zh-HK": "年代、載體、用途", "zh-CN": "年代、载体、用途", "en": "Date, object and use" },
+          "summary": {
+            "zh-HK": "殷墟甲骨屬商代晚期。金文多用來記周的王命。秦以小篆為準，秦簡上仍有隸書。",
+            "zh-CN": "殷墟甲骨属商代晚期。金文多用来记周的王命。秦以小篆为准，秦简上仍有隶书。",
+            "en": "Yinxu bones are late Shang. Bronze inscriptions often record Zhou commands. Qin set small seal as the standard, while slips still show clerical forms."
+          },
+          "takeaway": {
+            "zh-HK": "溫習次序方便記憶，讀史料仍要核對年代和用途。",
+            "zh-CN": "温习次序方便记忆，读史料仍要核对年代和用途。",
+            "en": "A study order helps memory. Reading a source still requires checking date and use."
+          },
+          "visibleNodes": ["cau-head", "cau-late", "cau-zhou", "cau-qin", "cau-band", "cau-ask"],
+          "highlightNodes": ["cau-late", "cau-qin", "cau-band"],
+          "visibleEdges": ["c-late", "c-zhou", "c-qin", "c-band", "c-ask"],
+          "highlightEdges": ["c-band"]
+        }
+      ]
+    }
+  ]
+}
