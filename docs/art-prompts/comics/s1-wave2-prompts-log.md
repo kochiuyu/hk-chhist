@@ -221,3 +221,145 @@ Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp
 ```text
 Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 conceptual triptych composition separated ONLY by soft swirling misty ink-wash atmosphere (NO black panel dividing lines, NO frame borders!) showing three distinct thinkers from different eras answering disorder in their own ways (NOT meeting each other). Reference images: image 1 is elderly Confucius (60s, long grey-white beard, dark cap, warm brown-cream robes, blank bamboo slips); image 2 is Warring States Mencius (40s-50s, rounder face, shorter grey beard, pale cap, slate-blue robes); image 3 is austere Mozi (sun-browned face, plain cloth head-wrap, coarse undyed hemp robes, blank wooden measuring rod). Composition staging: LEFT third (x=6-30%, head in y=26-50%) stands Confucius before faint misty Spring-and-Autumn willow road & hall; soft cloud mist separates him from CENTRE third (x=37-63%, head in y=26-50%) where Mencius stands before faint misty Warring States palace silhouette; soft cloud mist separates him from RIGHT third (x=70-94%, head in y=26-50%) where Mozi stands before faint misty dusk city rampart. Unmistakably three different silhouettes, ages, faces, headwear, and palettes! Leave top strip (y=0-16%) and upper corners (y=8-28%) as calm pale parchment sky haze, and keep lower edge (y=78-100%) quiet for three nameplates. STRICTLY NO text, NO Chinese characters, NO English letters, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
 ```
+
+---
+
+## Strip 20: `dujiangyan-libing` — 李冰修築都江堰（約公元前 256 年）
+
+### `dujiangyan-libing/panel-01.jpg` — 岷江水患 / Min River floods and drought
+- **Slug / Filename:** `dujiangyan-libing` / `public/images/comics/dujiangyan-libing/panel-01.jpg`
+- **Date (HKT):** `2026-12-29 11:01 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/li-bing.jpg` (optional distant ridge figure)
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 atmospheric split-contrast landscape scene of the Min River leaving misty rugged mountains for the Chengdu plain, c. 256 BCE: alternating floods and droughts before Dujiangyan. Composition staging: LEFT half (x=0-48%) shows rushing brown floodwater overflowing into muddy fields with worried Shu farmers rescuing woven baskets; RIGHT half (x=52-100%) shows cracked parched dry soil plots and withered crops under a dusty haze with struggling farmers. Towering mountain river gorge rises across the distant centre horizon. Optionally include a small distant figure of Qin Shu governor Li Bing (from image 1, black Qin cap, teal-grey robes) observing from a riverbank ridge. All Shu farmers varied in age, face, and simple tunics. Leave the top strip (y=0-16%) as open pale sky haze across the entire width, and keep the bottom strip (y=80-100%) quiet. STRICTLY NO text, NO Chinese characters, NO English letters, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO dividing line between left and right, NO panel frames.
+```
+
+### `dujiangyan-libing/panel-02.jpg` — 李冰勘察 / Li Bing surveys the river
+- **Slug / Filename:** `dujiangyan-libing` / `public/images/comics/dujiangyan-libing/panel-02.jpg`
+- **Date (HKT):** `2026-12-29 11:01 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/li-bing.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 outdoor river-surveying scene beside the rushing Min River gorge in Shu, c. 256 BCE: governor Li Bing studying the water current and terrain. Reference image: image 1 is Qin governor of Shu Li Bing (40s-50s, weathered resolute face, short dark beard, black Qin official cap, muted teal-grey field robes, holding a wooden surveying staff and completely blank wooden tally). Composition staging: LEFT / CENTRE-LEFT (x=14-42%, head strictly in middle band y=24-48%) stands Li Bing firmly on the rocky riverbank studying the rushing gorge water, holding his surveying staff and blank wooden tally. RIGHT side (x=48-94%) sweeps into the dramatic Min River canyon emerging from forested cliffs, with a few Qin-Shu workmen standing nearby with bamboo measuring poles and ropes (varied ages, faces, humble work attire; none resembling Li Bing). Leave top strip (y=0-16%) and upper-right sky (x=66-98%, y=8-28%) as open pale sky, quiet lower-left margin. STRICTLY NO text, NO Chinese characters, NO English letters, NO labelled maps or writing on tally, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `dujiangyan-libing/panel-03.jpg` — 分水魚嘴 / Splitting the river
+- **Slug / Filename:** `dujiangyan-libing` / `public/images/comics/dujiangyan-libing/panel-03.jpg`
+- **Date (HKT):** `2026-12-29 11:01 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/li-bing.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 sweeping engineering-construction scene on the Min River, c. 256 BCE: building the fish-mouth dividing levee (Yuzui) out of woven bamboo gabion baskets filled with river boulders and timber tripods. Reference image: image 1 is Qin governor Li Bing (weathered face, short beard, black Qin cap, teal-grey field robes, surveying staff). Composition staging: LEFT side (x=10-32%, head strictly in middle band y=24-48%) stands Li Bing on the stone bank directing the work. CENTRE and RIGHT (x=34-94%, y=30-78%) dramatically show a tapered fish-mouth-shaped stone-and-bamboo levee island splitting the rushing turquoise-slate river into two clear curving channels (left outer channel and right inner irrigation channel), with crews of varied workmen carrying woven stone baskets and setting timber frames (no resemblance to Li Bing). Leave top strip (y=0-16%) and upper-right sky (x=66-98%, y=8-28%) open misty mountain sky, quiet lower-left margin. STRICTLY NO text, NO Chinese characters, NO English letters, NO modern labels or concrete, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `dujiangyan-libing/panel-04.jpg` — 灌溉平原 / Watering the plain
+- **Slug / Filename:** `dujiangyan-libing` / `public/images/comics/dujiangyan-libing/panel-04.jpg`
+- **Date (HKT):** `2026-12-29 11:01 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/li-bing.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 serene sunlit agricultural scene on the fertile Chengdu plain, c. 256 BCE: diverted river water flowing cleanly through irrigation ditches into lush green fields. Reference image: image 1 is Qin governor Li Bing (weathered face, short beard, black Qin cap, teal-grey field robes, surveying staff). Composition staging: LEFT side (x=12-34%, head strictly in middle band y=24-48%) stands Li Bing calmly inspecting a branching earthen irrigation channel from a low embankment. CENTRE and RIGHT (x=38-94%) stretch lush terraced jade-green rice and grain fields watered by shimmering branching canals where varied Shu farmers open wooden sluice boards with hoes (distinct ages, faces, straw hats, plain garments). Distant misty mountains behind. Leave top strip (y=0-16%) and upper-right sky (x=66-98%, y=8-28%) as open pale sunlit sky, quiet lower-left margin. STRICTLY NO text, NO Chinese characters, NO English letters, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `dujiangyan-libing/panel-05.jpg` — 後世維修 / Later maintenance
+- **Slug / Filename:** `dujiangyan-libing` / `public/images/comics/dujiangyan-libing/panel-05.jpg`
+- **Date (HKT):** `2026-12-29 11:01 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** None
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 serene timeless ink-wash panorama of the working Dujiangyan fish-mouth stone weir and curving irrigation channels nestled below misty forested western Sichuan peaks at dawn: clear flowing river splitting smoothly around the weathered stone-and-bamboo-basket dividing dike with small traditional timber maintenance frames and calm quiet grassy banks on both left and right edges. No modern concrete bridges, NO tourists, NO modern railings, NO signage — pure timeless historical-craftsmanship mood suggesting enduring upkeep across centuries (small distant figures dredging silt optional). Leave the entire top strip (y=0-16%) as calm pale misty sky, and keep bottom edge (y=80-100%) quiet water/bank margins. STRICTLY NO text, NO Chinese characters, NO English letters, NO inscriptions carved on stones, NO plaques, NO speech bubbles, NO narration boxes, NO watermarks, NO borders, NO panel frames.
+```
+
+---
+
+## Strip 21: `mengtian-great-wall` — 蒙恬北擊匈奴與築長城（公元前 215–212 年）
+
+### `mengtian-great-wall/panel-01.jpg` — 始皇北顧 / The emperor looks north
+- **Slug / Filename:** `mengtian-great-wall` / `public/images/comics/mengtian-great-wall/panel-01.jpg`
+- **Date (HKT):** `2026-12-29 11:04 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`, 2nd attempt `w2_mengtian_01_v2` removing background banner glyph) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/qin-shi-huang.jpg` (refreshed HK manhua version from `art/s1-refresh-14-portraits` commit `2bcb415`), `public/images/figures/meng-tian.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 imposing Qin imperial palace hall scene at Xianyang, c. 215 BCE: First Emperor Qin Shi Huang ordering veteran general Meng Tian north against the Xiongnu. Reference images: image 1 is Qin Shi Huang (40s, severe imperious face, black-and-gold imperial mianguan crown with jade beads, black-and-gold imperial dragon robes); image 2 is veteran Qin general Meng Tian (square weathered face, short dark beard, bronze helmet, dark iron lamellar armour, ochre commander cloak). Composition staging: LEFT side (x=12-38%, head strictly in middle band y=24-48%) sits Qin Shi Huang on his dark timber throne extending completely blank tied bamboo slips issuing the command. RIGHT side (x=60-88%, head strictly in middle band y=24-48%) kneels Meng Tian resolutely clasping fists in acceptance. Keep rear timber pillars completely bare — NO hanging flags, NO hanging banners, NO wall calligraphy, NO plaques anywhere in the hall! Small varied Xianyang officers stand in shadow behind. Leave top strip (y=0-16%) as shadowed palace rafters, upper corners (y=8-28%) clear, quiet lower-left and lower-right margins. STRICTLY NO text, NO Chinese characters, NO seal script, NO English letters, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `mengtian-great-wall/panel-02.jpg` — 收復河套 / Campaign in the Ordos
+- **Slug / Filename:** `mengtian-great-wall` / `public/images/comics/mengtian-great-wall/panel-02.jpg`
+- **Date (HKT):** `2026-12-29 11:04 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/meng-tian.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 sweeping classroom-safe northern frontier campaign scene, 215 BCE: Meng Tian leading Qin troops to recover the Ordos grasslands along the Yellow River loop (no blood, no gore). Reference image: image 1 is veteran Qin commander Meng Tian (square weathered face, short beard, bronze helmet, iron lamellar armour, ochre cloak). Composition staging: LEFT / CENTRE-LEFT (x=14-42%, head strictly in middle band y=24-48%) stands or rides Meng Tian on a windswept loess ridge beside Qin infantry and cavalry carrying completely blank dark-charcoal/ochre cloth banners. RIGHT distance (x=52-94%) sweeps across the bending Yellow River loop and wide arid grasslands where small distant retreating steppe Xiongnu riders in fur hats and leather coats pull back northward (clearly distinct from Qin troops). Leave top strip (y=0-16%) and upper-right sky (x=66-98%, y=8-28%) open pale cold sky, quiet lower-left margin. STRICTLY NO text, NO Chinese characters, NO English letters, NO writing on banners, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `mengtian-great-wall/panel-03.jpg` — 連接長城 / Linking the walls
+- **Slug / Filename:** `mengtian-great-wall` / `public/images/comics/mengtian-great-wall/panel-03.jpg`
+- **Date (HKT):** `2026-12-29 11:04 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/meng-tian.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 epic cold-frontier engineering scene, c. 215 BCE: Qin linking and extending rammed-earth and rough stone Great Wall segments along rugged northern mountain ridges. Reference image: image 1 is veteran Qin commander Meng Tian (square weathered face, short beard, bronze helmet, iron lamellar armour, ochre cloak). Composition staging: LEFT side (x=10-32%, head strictly in middle band y=24-48%) stands Meng Tian inspecting the wall line on a stone outcrop. CENTRE and RIGHT (x=36-94%, y=30-76%) show large crews of conscripted labourers carrying rough stones, earth baskets, and ramming wooden shuttering forms to connect earlier wall segments winding far along cold arid northern crests (varied ages, faces, rough padded hemp tunics; none resembling Meng Tian). Cold windswept overcast northern sky. Leave top strip (y=0-16%) and upper-left sky (x=2-34%, y=8-28%) clear, quiet lower-left margin. STRICTLY NO text, NO Chinese characters, NO English letters, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `mengtian-great-wall/panel-04.jpg` — 開闢直道 / The Straight Road
+- **Slug / Filename:** `mengtian-great-wall` / `public/images/comics/mengtian-great-wall/panel-04.jpg`
+- **Date (HKT):** `2026-12-29 11:04 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/meng-tian.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 vast landscape-engineering scene, 212 BCE: cutting through loess hills and filling valleys to build the Qin Straight Road running north from Guanzhong toward Jiuyuan. Reference image: image 1 is veteran Qin commander Meng Tian (square weathered face, short beard, bronze helmet, iron lamellar armour, ochre cloak). Composition staging: LEFT side (x=12-34%, head strictly in middle band y=24-48%) stands Meng Tian overlooking a broad carved straight earthen roadbed. RIGHT side and centre (x=38-94%) show the wide arrow-straight packed-earth highway cutting dramatically across hills and filled ravines toward northern horizons, with road-building crews hauling dirt baskets and horse-mounted Qin couriers galloping down the finished lane (varied faces and work clothes; none resembling Meng Tian). Leave top strip (y=0-16%) and upper-right sky (x=66-98%, y=8-28%) open pale sky, quiet lower-left margin. STRICTLY NO text, NO Chinese characters, NO English letters, NO milestones with writing, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `mengtian-great-wall/panel-05.jpg` — 戍守與徭役 / Garrison and labour
+- **Slug / Filename:** `mengtian-great-wall` / `public/images/comics/mengtian-great-wall/panel-05.jpg`
+- **Date (HKT):** `2026-12-29 11:04 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/meng-tian.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 solemn dusk frontier contrast scene (classroom-safe hardship, no gore): showing both the strategic defence and the heavy human cost of Qin frontier walls and garrisons. Reference image: image 1 is veteran Qin commander Meng Tian (square weathered face, short beard, bronze helmet, iron lamellar armour, ochre cloak). Composition staging: LEFT half (x=8-48%, lower-mid y=36-78%) shows weary thin conscripted labourers in plain coarse hemp clothes bent hauling heavy woven earth baskets and unmarked grain sacks up a windy slope under cold dusk light (varied worn faces, ages). RIGHT side (x=58-92%, head strictly in middle band y=24-48%) stands Meng Tian atop the completed rammed-earth stone wall parapet flanked by orderly Qin garrison spearmen keeping watch over the northern frontier haze. Leave top strip (y=0-16%) and upper corners (y=8-28%) open pale twilight sky, quiet lower-right margin for Meng Tian nameplate. STRICTLY NO text, NO Chinese characters, NO English letters, NO writing on sacks or banners, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+---
+
+## Strip 22: `dazexiang-uprising` — 陳勝吳廣大澤鄉起義（公元前 209 年） *(WIP: 3/5 panels; P2 & P4 pending quota reset)*
+
+### `dazexiang-uprising/panel-01.jpg` — 赴漁陽 / Bound for Yuyang
+- **Slug / Filename:** `dazexiang-uprising` / `public/images/comics/dazexiang-uprising/panel-01.jpg`
+- **Date (HKT):** `2026-12-29 11:04 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/chen-sheng.jpg`, `public/images/figures/wu-guang.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 gritty outdoor road-march scene, 209 BCE: Chen Sheng and Wu Guang leading poor Qin conscripts north along a muddy road toward Yuyang under gathering grey storm clouds. Reference images: image 1 is lean intense conscript Chen Sheng (late 20s-30s, sharp angular face, short stubble, dark damp cloth head-wrap, patched brown-ash labourer tunic); image 2 is broader heavier fellow commander Wu Guang (30s, wider square jaw, thicker brows, heavier stubble, rust-brown tunic under a coarse straw-and-cloth rain cloak). Composition staging: LEFT side (x=14-38%, head strictly in middle band y=24-48%) walks lean Chen Sheng glancing back urgently. RIGHT side (x=60-86%, head strictly in middle band y=24-48%) strides heavier Wu Guang holding a rough wooden staff. Between and behind them trudge varied ragged rain-damp conscripts carrying bedrolls and plain farming/camp gear (none copying either leader). Leave top strip (y=0-16%) and upper corners (y=8-28%) as open brooding overcast sky, quiet lower-left and lower-right margins. STRICTLY NO text, NO Chinese characters, NO English letters, NO writing on tallies/banners, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `dazexiang-uprising/panel-03.jpg` — 大澤鄉起事 / Rising at Dazexiang
+- **Slug / Filename:** `dazexiang-uprising` / `public/images/comics/dazexiang-uprising/panel-03.jpg`
+- **Date (HKT):** `2026-12-29 11:04 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/chen-sheng.jpg`, `public/images/figures/wu-guang.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 electric night-rain uprising scene at Dazexiang, 209 BCE: both company commanders launching the revolt together before roaring campfires (classroom-safe, no blood, no slogans). Reference images: image 1 is lean intense Chen Sheng (angular face, wet cloth head-wrap, patched brown-ash tunic); image 2 is broader heavier Wu Guang (square jaw, thick brows, heavier stubble, rust-brown tunic and rain cloak). Composition staging: LEFT side (x=14-38%, head strictly in middle band y=24-48%) stands Chen Sheng elevated on a muddy bank raising his fist passionately as he speaks. RIGHT side (x=60-86%, head strictly in middle band y=24-48%) stands Wu Guang gripping a wooden pole beside him backing the call. Background and lower midground pack roaring conscripts raising bamboo poles, wooden staves, hoes, and completely blank ragged crimson/cloth banners under warm firelight and dark rain sky (all extras varied in age, face, and dress). Leave top strip (y=0-16%) and upper corners (y=8-28%) open smoky night sky, quiet lower-left/lower-right margins. STRICTLY NO text, NO Chinese characters, NO slogans on banners, NO English letters, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `dazexiang-uprising/panel-05.jpg` — 浪潮未止 / The wave continues
+- **Slug / Filename:** `dazexiang-uprising` / `public/images/comics/dazexiang-uprising/panel-05.jpg`
+- **Date (HKT):** `2026-12-29 11:04 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** None
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 atmospheric dusk panoramic scene after 209 BCE showing the anti-Qin wave spreading irreversibly across China even without its original two leaders (classroom-safe, NO corpses, NO deaths, NO gore). Composition staging: CENTRE and FOREGROUND (y=36-82%) show multiple separate rebel columns marching along branching dusty hill roads from every direction toward distant valleys, carrying wooden spears, staves, and completely blank ragged banners of muted crimson, ochre, and grey (all figures varied ordinary farmers and soldiers — NOT Chen Sheng or Wu Guang). BACKGROUND horizon shows small besieged dark Qin watchtowers and beacon smoke plumes flaring across mountain ridges under dramatic sunset clouds. Leave top strip (y=0-16%) and upper-left sky (x=2-34%, y=8-28%) open pale sunset-slate sky, quiet bottom strip (y=80-100%). STRICTLY NO text, NO Chinese characters, NO English letters, NO writing on banners, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
