@@ -1,0 +1,897 @@
+{
+  "id": "tang-founding-unification-frontier",
+  "grade": "s1",
+  "topicId": "tang-founding-prosperity",
+  "periodId": "sui-tang",
+  "baseMapId": "china-warring-states",
+  "showPasses": false,
+  "homeFactionId": "tang",
+  "balanceMode": "conflict",
+  "balanceTitle": {
+    "zh-HK": "唐初局勢",
+    "zh-CN": "唐初局势",
+    "en": "Tang & rivals"
+  },
+  "title": {
+    "zh-HK": "李淵建唐、統一全國與貞觀邊疆",
+    "zh-CN": "李渊建唐、统一全国与贞观边疆",
+    "en": "Founding Tang, unification and Zhenguan frontiers"
+  },
+  "subtitle": {
+    "zh-HK": "公元 617–741 年｜從太原起兵、虎牢平洛到擊敗東突厥與開元盛世",
+    "zh-CN": "公元 617–741 年｜从太原起兵、虎牢平洛到击败东突厥与开元盛世",
+    "en": "617–741 · From Taiyuan and Hulao to the Eastern Turks and the Kaiyuan era"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，分區邊界貼合黃河、淮河、秦嶺與山脊，只顯示相對範圍與進軍方向，並非精確古界。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，分区边界贴合黄河、淮河、秦岭与山脊，只显示相对范围与进军方向，并非精确古界。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Theatre zones follow river and ridge lines to show approximate extent and campaign directions, not precise ancient borders."
+  },
+  "openingLabel": {
+    "zh-HK": "617 年",
+    "zh-CN": "617 年",
+    "en": "617"
+  },
+  "unifiedNote": {
+    "zh-HK": "唐高祖定都長安，唐太宗貞觀之治穩定內政邊疆；經武則天至開元年間，兩京繁榮達到頂峰。",
+    "zh-CN": "唐高祖定都长安，唐太宗贞观之治稳定内政边疆；经武则天至开元年间，两京繁荣达到顶峰。",
+    "en": "Tang ruled from Chang’an; Zhenguan secured administration and borders, leading through Wu Zetian to Kaiyuan prosperity."
+  },
+  "factions": [
+    {
+      "id": "tang",
+      "name": {
+        "zh-HK": "唐",
+        "zh-CN": "唐",
+        "en": "Tang"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "central",
+      "name": {
+        "zh-HK": "中原河北割據",
+        "zh-CN": "中原河北割据",
+        "en": "Central & Hebei"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "south",
+      "name": {
+        "zh-HK": "江淮割據",
+        "zh-CN": "江淮割据",
+        "en": "Yangzi rivals"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "turks",
+      "name": {
+        "zh-HK": "東突厥",
+        "zh-CN": "东突厥",
+        "en": "Eastern Turks"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "taiyuan-guanzhong",
+      "faction": "tang",
+      "annexedYear": null,
+      "d": "M165.2 105.9L361.9 105.7L447.5 114.3L444.2 210.1L377.3 288.6L372.3 379.6L339.9 378.1L334.9 370.4L273.5 360.1L208.4 345.4L149.1 319.2Z",
+      "label": {
+        "x": 213.2,
+        "y": 204.7
+      },
+      "note": {
+        "zh-HK": "李淵在太原起兵，先入關中攻佔大興城（唐長安），建立唐朝根本。",
+        "zh-CN": "李渊在太原起兵，先入关中攻占大兴城（唐长安），建立唐朝根本。",
+        "en": "Li Yuan rose at Taiyuan and took Daxing (Tang Chang’an) in Guanzhong as his base."
+      },
+      "name": {
+        "zh-HK": "太原關中",
+        "zh-CN": "太原关中",
+        "en": "Taiyuan–Wei"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "central-hebei",
+      "faction": "central",
+      "annexedYear": 621,
+      "d": "M447.5 114.3L618.1 109.5L624.6 89.5L661.8 141.5L800.7 167.6L735.9 257.1L693.9 339.1L750.2 321.7L611.1 404L581.6 423.2L575 421.5L569.6 423.8L560.4 418.4L549.4 423.6L547.4 426.3L537.6 426.9L530.1 430.4L526.5 429.9L520.7 433.7L495.7 433.3L486.6 427.7L478.9 435.9L473.2 428.7L468.8 428.1L372.3 379.6L377.3 288.6L444.2 210.1Z",
+      "label": {
+        "x": 575,
+        "y": 224.5
+      },
+      "note": {
+        "zh-HK": "王世充據洛陽，竇建德據河北。621 年虎牢一戰後，中原與河北相繼歸唐。",
+        "zh-CN": "王世充据洛阳，窦建德据河北。621 年虎牢一战后，中原与河北相继归唐。",
+        "en": "Wang Shichong held Luoyang and Dou Jiande held Hebei; Hulao (621) brought both under Tang."
+      },
+      "name": {
+        "zh-HK": "中原河北",
+        "zh-CN": "中原河北",
+        "en": "Central & Hebei"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "jianghuai-south",
+      "faction": "south",
+      "annexedYear": 624,
+      "d": "M339.9 378.1L372.3 379.6L468.8 428.1L473.2 428.7L478.9 435.9L486.6 427.7L495.7 433.3L520.7 433.7L526.5 429.9L530.1 430.4L537.6 426.9L547.4 426.3L549.4 423.6L560.4 418.4L569.6 423.8L575 421.5L581.6 423.2L611.1 404L750.2 321.7L707.3 357.9L794.7 430.1L818.5 487.2L790.9 607.8L634.7 659.7L245.6 661.2L168.5 500.3Z",
+      "label": {
+        "x": 671,
+        "y": 574.5
+      },
+      "note": {
+        "zh-HK": "618 年隋煬帝遇害江都後，長江流域仍有多方勢力；唐軍 621 年取江陵，624 年抵丹陽。",
+        "zh-CN": "618 年隋炀帝遇害江都后，长江流域仍有多方势力；唐军 621 年取江陵，624 年抵丹阳。",
+        "en": "After Emperor Yang’s death at Jiangdu (618), Tang secured Jiangling (621) and Danyang (624)."
+      },
+      "name": {
+        "zh-HK": "長江流域",
+        "zh-CN": "长江流域",
+        "en": "Yangzi Basin"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "northern-steppe",
+      "faction": "turks",
+      "annexedYear": 630,
+      "d": "M179 -47.7L597.7 -43.8L618.1 109.5L447.5 114.3L361.9 105.7L165.2 105.9Z",
+      "label": {
+        "x": 296.5,
+        "y": 36.3
+      },
+      "note": {
+        "zh-HK": "唐初東突厥常威脅北方。630 年唐軍擊敗東突厥，緩解北方邊患。",
+        "zh-CN": "唐初东突厥常威胁北方。630 年唐军击败东突厥，缓解北方边患。",
+        "en": "The Eastern Turks threatened early Tang until defeated by Tang campaigns in 630."
+      },
+      "name": {
+        "zh-HK": "北方草原",
+        "zh-CN": "北方草原",
+        "en": "N. Steppe"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "taiyuan",
+      "faction": "tang",
+      "name": {
+        "zh-HK": "太原",
+        "zh-CN": "太原",
+        "en": "Taiyuan"
+      },
+      "lon": 112.55,
+      "lat": 37.87,
+      "x": 421,
+      "y": 160,
+      "label": {
+        "dx": -18,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": -22,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "617 年李淵在此起兵，南下入關中。",
+        "zh-CN": "617 年李渊在此起兵，南下入关中。",
+        "en": "Li Yuan raised troops here in 617 before marching into Guanzhong."
+      },
+      "territoryId": "taiyuan-guanzhong",
+      "phases": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "changan",
+      "faction": "tang",
+      "name": {
+        "zh-HK": "長安",
+        "zh-CN": "长安",
+        "en": "Chang’an"
+      },
+      "lon": 108.94,
+      "lat": 34.26,
+      "x": 276.2,
+      "y": 335,
+      "label": {
+        "dx": -18,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": -22,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "唐都長安，設三省六部與東西坊市。",
+        "zh-CN": "唐都长安，设三省六部与东西坊市。",
+        "en": "Tang capital Chang’an, seat of the Three Departments and regulated markets."
+      },
+      "territoryId": "taiyuan-guanzhong",
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "luoyang",
+      "faction": "central",
+      "name": {
+        "zh-HK": "洛陽",
+        "zh-CN": "洛阳",
+        "en": "Luoyang"
+      },
+      "lon": 112.45,
+      "lat": 34.62,
+      "x": 416.9,
+      "y": 319.9,
+      "label": {
+        "dx": -18,
+        "dy": 20
+      },
+      "labelEn": {
+        "dx": -22,
+        "dy": 22
+      },
+      "note": {
+        "zh-HK": "中原要地洛陽，亦為武則天時期重要都城。",
+        "zh-CN": "中原要地洛阳，亦为武则天时期重要都城。",
+        "en": "Strategic Central Plain city and Wu Zetian’s key imperial seat."
+      },
+      "territoryId": "central-hebei",
+      "phases": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "hulao",
+      "faction": "central",
+      "name": {
+        "zh-HK": "虎牢",
+        "zh-CN": "虎牢",
+        "en": "Hulao"
+      },
+      "lon": 113.21,
+      "lat": 34.84,
+      "x": 447.2,
+      "y": 309,
+      "label": {
+        "dx": 18,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 20,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "621 年李世民在此擊敗竇建德援軍，洛陽隨之投降。",
+        "zh-CN": "621 年李世民在此击败窦建德援军，洛阳随之投降。",
+        "en": "In 621 Li Shimin defeated Dou Jiande here, forcing Luoyang’s surrender."
+      },
+      "territoryId": "central-hebei",
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "jiangdu",
+      "faction": "south",
+      "name": {
+        "zh-HK": "江都",
+        "zh-CN": "江都",
+        "en": "Jiangdu"
+      },
+      "lon": 119.41,
+      "lat": 32.39,
+      "x": 701.7,
+      "y": 420.5,
+      "label": {
+        "dx": -18,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": -22,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "618 年隋煬帝在江都遇害。",
+        "zh-CN": "618 年隋炀帝在江都遇害。",
+        "en": "Emperor Yang of Sui was killed at Jiangdu in 618."
+      },
+      "territoryId": "jianghuai-south",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "jiangling",
+      "faction": "south",
+      "name": {
+        "zh-HK": "江陵",
+        "zh-CN": "江陵",
+        "en": "Jiangling"
+      },
+      "lon": 112.19,
+      "lat": 30.35,
+      "x": 405.7,
+      "y": 529.9,
+      "label": {
+        "dx": -18,
+        "dy": 20
+      },
+      "labelEn": {
+        "dx": -22,
+        "dy": 22
+      },
+      "note": {
+        "zh-HK": "621 年唐軍攻克江陵，打通長江上游要衝。",
+        "zh-CN": "621 年唐军攻克江陵，打通长江上游要冲。",
+        "en": "Tang took Jiangling in 621, opening the upper–middle Yangzi corridor."
+      },
+      "territoryId": "jianghuai-south",
+      "phases": [
+        2
+      ]
+    },
+    {
+      "id": "danyang",
+      "faction": "south",
+      "name": {
+        "zh-HK": "丹陽",
+        "zh-CN": "丹阳",
+        "en": "Danyang"
+      },
+      "lon": 119.57,
+      "lat": 32,
+      "x": 709.5,
+      "y": 439.2,
+      "label": {
+        "dx": -18,
+        "dy": 20
+      },
+      "labelEn": {
+        "dx": -22,
+        "dy": 22
+      },
+      "note": {
+        "zh-HK": "624 年唐軍推進至丹陽一帶，江南漸平。",
+        "zh-CN": "624 年唐军推进至丹阳一带，江南渐平。",
+        "en": "Tang reached the Danyang area in 624 as the south was pacified."
+      },
+      "territoryId": "jianghuai-south",
+      "phases": [
+        2
+      ]
+    },
+    {
+      "id": "mayi",
+      "faction": "turks",
+      "name": {
+        "zh-HK": "馬邑方向",
+        "zh-CN": "马邑方向",
+        "en": "Mayi frontier"
+      },
+      "lon": 112.43,
+      "lat": 39.33,
+      "x": 416.5,
+      "y": 88.4,
+      "label": {
+        "dx": 18,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 20,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "630 年唐軍越過塞北防線擊敗東突厥（示意）。",
+        "zh-CN": "630 年唐军越过塞北防线击败东突厥（示意）。",
+        "en": "Schematic northern frontier marker for the 630 campaign against the Eastern Turks."
+      },
+      "territoryId": "northern-steppe",
+      "phases": [
+        3
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "taiyuan-changan",
+      "year": 617,
+      "yearLabel": {
+        "zh-HK": "617–618 年",
+        "zh-CN": "617–618 年",
+        "en": "617–618"
+      },
+      "stepLabel": {
+        "zh-HK": "建唐長安",
+        "zh-CN": "建唐长安",
+        "en": "Chang’an"
+      },
+      "balanceNote": {
+        "zh-HK": "李淵起兵太原、入據長安建唐，但中原與南方仍待平定。",
+        "zh-CN": "李渊起兵太原、入据长安建唐，但中原与南方仍待平定。",
+        "en": "Li Yuan takes Chang’an and founds Tang while rival regimes still hold the east and south."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "李淵太原起兵與長安建唐",
+        "zh-CN": "李渊太原起兵与长安建唐",
+        "en": "Li Yuan rises at Taiyuan and founds Tang"
+      },
+      "summary": {
+        "zh-HK": "617 年，太原留守李淵起兵南下進入關中，攻取隋都大興城（唐長安）。618 年隋煬帝在江都遇害，李淵取代楊侑稱帝建唐，是為唐高祖。當時全國各地仍有多支勢力並立。",
+        "zh-CN": "617 年，太原留守李渊起兵南下进入关中，攻取隋都大兴城（唐长安）。618 年隋炀帝在江都遇害，李渊取代杨侑称帝建唐，是为唐高祖。当时全国各地仍有多支势力并立。",
+        "en": "In 617 Li Yuan marched from Taiyuan into Guanzhong and seized Daxing (later Tang Chang’an). After Emperor Yang died at Jiangdu in 618, Li Yuan founded Tang as Emperor Gaozu, though rival armies still controlled much of China."
+      },
+      "keyTakeaway": {
+        "zh-HK": "取得長安只是立國起點，統一仍需平定中原與江南諸勢力。",
+        "zh-CN": "取得长安只是立国起点，统一仍需平定中原与江南诸势力。",
+        "en": "Holding Chang’an founded the court; reunifying China required winning the east and south."
+      },
+      "ownership": {
+        "taiyuan-guanzhong": "tang",
+        "central-hebei": "central",
+        "jianghuai-south": "south",
+        "northern-steppe": "turks"
+      },
+      "arrows": [
+        {
+          "id": "taiyuan-changan-march",
+          "from": [
+            421,
+            160
+          ],
+          "to": [
+            276.2,
+            335
+          ],
+          "controlPoint": [
+            367.1,
+            262.8
+          ],
+          "label": {
+            "zh-HK": "太原入關中",
+            "zh-CN": "太原入关中",
+            "en": "Into Guanzhong"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 356,
+            "y": 274
+          },
+          "labelPosEn": {
+            "x": 356,
+            "y": 274
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "taiyuan",
+        "changan",
+        "jiangdu"
+      ],
+      "relatedFigures": [
+        "li-yuan",
+        "tang-taizong"
+      ],
+      "relatedComics": [
+        "xuanwumen-lijing"
+      ]
+    },
+    {
+      "id": "hulao-luoyang",
+      "year": 621,
+      "yearLabel": {
+        "zh-HK": "621 年",
+        "zh-CN": "621 年",
+        "en": "621"
+      },
+      "stepLabel": {
+        "zh-HK": "虎牢平洛",
+        "zh-CN": "虎牢平洛",
+        "en": "Hulao"
+      },
+      "balanceNote": {
+        "zh-HK": "虎牢擊敗竇建德、洛陽王世充投降，唐控中原要地。",
+        "zh-CN": "虎牢击败窦建德、洛阳王世充投降，唐控中原要地。",
+        "en": "Victory at Hulao and Luoyang secures the Central Plain and Hebei."
+      },
+      "fallen": "central",
+      "label": {
+        "zh-HK": "虎牢之戰與收復洛陽",
+        "zh-CN": "虎牢之战与收复洛阳",
+        "en": "Battle of Hulao and capture of Luoyang"
+      },
+      "summary": {
+        "zh-HK": "621 年，李世民率唐軍圍攻據守洛陽的王世充。竇建德從河北率軍西援，李世民在虎牢擊敗援軍，王世充隨即投降。唐廷奪得中原與河北要地，李世民威望亦隨之大增。",
+        "zh-CN": "621 年，李世民率唐军围攻据守洛阳的王世充。窦建德从河北率军西援，李世民在虎牢击败援军，王世充随即投降。唐廷夺得中原与河北要地，李世民威望亦随之大增。",
+        "en": "In 621 Li Shimin besieged Wang Shichong in Luoyang. When Dou Jiande marched west from Hebei to relieve the city, Li Shimin defeated him at Hulao, forcing Luoyang to surrender and greatly raising his own prestige."
+      },
+      "keyTakeaway": {
+        "zh-HK": "洛陽與虎牢之戰決定中原歸屬，也種下日後太子與秦王之爭。",
+        "zh-CN": "洛阳与虎牢之战决定中原归属，也种下日后太子与秦王之争。",
+        "en": "Winning Hulao settled the Central Plain and deepened succession rivalry at court."
+      },
+      "ownership": {
+        "taiyuan-guanzhong": "tang",
+        "central-hebei": "tang",
+        "jianghuai-south": "south",
+        "northern-steppe": "turks"
+      },
+      "arrows": [
+        {
+          "id": "changan-luoyang",
+          "from": [
+            276.2,
+            335
+          ],
+          "to": [
+            416.9,
+            319.9
+          ],
+          "controlPoint": [
+            348.5,
+            345.3
+          ],
+          "label": {
+            "zh-HK": "東出洛陽",
+            "zh-CN": "东出洛阳",
+            "en": "To Luoyang"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": 18
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": 20
+          },
+          "kind": "campaign"
+        },
+        {
+          "id": "changan-hulao",
+          "from": [
+            276.2,
+            335
+          ],
+          "to": [
+            447.2,
+            309
+          ],
+          "controlPoint": [
+            357.5,
+            294.3
+          ],
+          "label": {
+            "zh-HK": "虎牢阻援",
+            "zh-CN": "虎牢阻援",
+            "en": "Block at Hulao"
+          },
+          "labelOffset": {
+            "x": 6,
+            "y": -16
+          },
+          "labelOffsetEn": {
+            "x": 8,
+            "y": -18
+          },
+          "kind": "campaign"
+        }
+      ],
+      "highlightCapitals": [
+        "changan",
+        "luoyang",
+        "hulao"
+      ],
+      "relatedFigures": [
+        "tang-taizong",
+        "li-yuan"
+      ],
+      "relatedComics": [
+        "xuanwumen-lijing"
+      ]
+    },
+    {
+      "id": "yangzi-pacification",
+      "year": 624,
+      "yearLabel": {
+        "zh-HK": "621–626 年",
+        "zh-CN": "621–626 年",
+        "en": "621–626"
+      },
+      "stepLabel": {
+        "zh-HK": "平定江淮",
+        "zh-CN": "平定江淮",
+        "en": "Yangzi"
+      },
+      "balanceNote": {
+        "zh-HK": "唐軍沿江東進平定南方，626 年玄武門之變後太宗即位。",
+        "zh-CN": "唐军沿江东进平定南方，626 年玄武门之变后太宗即位。",
+        "en": "Tang pacifies the Yangzi by 624; Taizong takes the throne in 626."
+      },
+      "fallen": "south",
+      "label": {
+        "zh-HK": "平定長江流域與玄武門之變",
+        "zh-CN": "平定长江流域与玄武门之变",
+        "en": "Yangzi pacification and Xuanwu Gate"
+      },
+      "summary": {
+        "zh-HK": "唐軍於 621 年攻取江陵，再沿長江下游推進，624 年抵丹陽一帶，大致平定南方。626 年發生玄武門之變，李世民殺李建成與李元吉，其後高祖退位，李世民即位為唐太宗。",
+        "zh-CN": "唐军于 621 年攻取江陵，再沿长江下游推进，624 年抵丹阳一带，大致平定南方。626 年发生玄武门之变，李世民杀李建成与李元吉，其后高祖退位，李世民即位为唐太宗。",
+        "en": "Tang took Jiangling in 621 and pushed down the Yangzi to Danyang by 624. In 626, after the Xuanwu Gate Incident, Li Shimin succeeded Emperor Gaozu as Emperor Taizong."
+      },
+      "keyTakeaway": {
+        "zh-HK": "沿長江下游推進完成統一，穩定的繼承制度卻仍受考驗。",
+        "zh-CN": "沿长江下游推进完成统一，稳定的继承制度却仍受考验。",
+        "en": "River campaigns reunited China, while court succession remained fragile."
+      },
+      "ownership": {
+        "taiyuan-guanzhong": "tang",
+        "central-hebei": "tang",
+        "jianghuai-south": "tang",
+        "northern-steppe": "turks"
+      },
+      "arrows": [
+        {
+          "id": "jiangling-danyang",
+          "from": [
+            405.7,
+            529.9
+          ],
+          "to": [
+            709.5,
+            439.2
+          ],
+          "controlPoint": [
+            610.6,
+            503.7
+          ],
+          "waypoints": [
+            [
+              405.7,
+              529.9
+            ],
+            [
+              494,
+              519.5
+            ],
+            [
+              610.6,
+              503.7
+            ],
+            [
+              677.3,
+              438.3
+            ],
+            [
+              709.5,
+              439.2
+            ]
+          ],
+          "label": {
+            "zh-HK": "沿江東進",
+            "zh-CN": "沿江东进",
+            "en": "Down the Yangzi"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 560,
+            "y": 472
+          },
+          "labelPosEn": {
+            "x": 556,
+            "y": 468
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "changan",
+        "jiangling",
+        "danyang"
+      ],
+      "relatedFigures": [
+        "tang-taizong",
+        "li-jing"
+      ],
+      "relatedComics": [
+        "xuanwumen-lijing"
+      ]
+    },
+    {
+      "id": "zhenguan-frontier",
+      "year": 630,
+      "yearLabel": {
+        "zh-HK": "627–649 年",
+        "zh-CN": "627–649 年",
+        "en": "627–649"
+      },
+      "stepLabel": {
+        "zh-HK": "貞觀邊疆",
+        "zh-CN": "贞观边疆",
+        "en": "Zhenguan"
+      },
+      "balanceNote": {
+        "zh-HK": "內行三省科舉納諫，外破東突厥並以文成公主入藏維繫吐蕃。",
+        "zh-CN": "内行三省科举纳谏，外破东突厥并以文成公主入藏维系吐蕃。",
+        "en": "Domestic reforms pair with defeating the Eastern Turks (630) and marriage ties with Tibet (641)."
+      },
+      "fallen": "turks",
+      "label": {
+        "zh-HK": "貞觀之治：內政穩固與擊敗東突厥",
+        "zh-CN": "贞观之治：内政稳固与击败东突厥",
+        "en": "Zhenguan rule and defeating the Eastern Turks"
+      },
+      "summary": {
+        "zh-HK": "貞觀年間，唐太宗完善三省制與科舉，任用房玄齡、杜如晦並納諫魏徵。對外 630 年唐軍擊敗東突厥，後設安西都護府管理西域；641 年又以文成公主嫁松贊干布，兼採軍事與和親應對邊疆。",
+        "zh-CN": "贞观年间，唐太宗完善三省制与科举，任用房玄龄、杜如晦并纳谏魏征。对外 630 年唐军击败东突厥，后设安西都护府管理西域；641 年又以文成公主嫁松赞干布，兼采军事与和亲应对边疆。",
+        "en": "During Zhenguan, Taizong refined the Three Departments and examinations, employed Fang Xuanling and Du Ruhui, and listened to Wei Zheng. In 630 Tang defeated the Eastern Turks, later established the Anxi Protectorate, and in 641 sent Princess Wencheng to Tibet."
+      },
+      "keyTakeaway": {
+        "zh-HK": "貞觀盛世建基於審慎政令、任用賢才與因地制宜的邊疆政策。",
+        "zh-CN": "贞观盛世建基于审慎政令、任用贤才与因地制宜的边疆政策。",
+        "en": "Zhenguan stability rested on reviewed edicts, capable advisers and flexible frontier policy."
+      },
+      "ownership": {
+        "taiyuan-guanzhong": "tang",
+        "central-hebei": "tang",
+        "jianghuai-south": "tang",
+        "northern-steppe": "tang"
+      },
+      "arrows": [
+        {
+          "id": "taiyuan-mayi",
+          "from": [
+            421,
+            160
+          ],
+          "to": [
+            416.5,
+            88.4
+          ],
+          "controlPoint": [
+            396.8,
+            125.6
+          ],
+          "label": {
+            "zh-HK": "北破東突厥",
+            "zh-CN": "北破东突厥",
+            "en": "Eastern Turks"
+          },
+          "labelOffset": {
+            "x": 46,
+            "y": 8
+          },
+          "labelOffsetEn": {
+            "x": 54,
+            "y": 10
+          },
+          "kind": "campaign"
+        }
+      ],
+      "highlightCapitals": [
+        "changan",
+        "taiyuan",
+        "mayi"
+      ],
+      "relatedFigures": [
+        "tang-taizong",
+        "li-jing",
+        "wei-zheng",
+        "fang-xuanling",
+        "du-ruhui",
+        "princess-wencheng"
+      ],
+      "relatedComics": [
+        "zhenguan-remonstrance",
+        "princess-wencheng-tibet"
+      ]
+    },
+    {
+      "id": "wu-to-kaiyuan",
+      "year": 713,
+      "yearLabel": {
+        "zh-HK": "690–741 年",
+        "zh-CN": "690–741 年",
+        "en": "690–741"
+      },
+      "stepLabel": {
+        "zh-HK": "開元盛世",
+        "zh-CN": "开元盛世",
+        "en": "Kaiyuan"
+      },
+      "balanceNote": {
+        "zh-HK": "武則天於洛陽擴大科舉取士，玄宗開元年間兩京經濟文化蓬勃。",
+        "zh-CN": "武则天于洛阳扩大科举取士，玄宗开元年间两京经济文化蓬勃。",
+        "en": "Wu Zetian widens exams at Luoyang; Xuanzong’s Kaiyuan era peaks across both capitals."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "從武則天到開元盛世",
+        "zh-CN": "从武则天到开元盛世",
+        "en": "From Wu Zetian to the Kaiyuan era"
+      },
+      "summary": {
+        "zh-HK": "690 年武則天稱帝改號周，於洛陽親試舉子並設武舉，提拔舊貴族以外人才。705 年復唐後，玄宗開元年間（713–741 年）由姚崇、宋璟整頓吏治、清查戶口與田地，出現開元盛世。",
+        "zh-CN": "690 年武则天称帝改号周，于洛阳亲试举子并设武举，提拔旧贵族以外人才。705 年复唐后，玄宗开元年间（713–741 年）由姚崇、宋璟整顿吏治、清查户口与田地，出现开元盛世。",
+        "en": "In 690 Wu Zetian founded Zhou, examining candidates in Luoyang and adding military exams. After Tang’s restoration (705), Emperor Xuanzong’s Kaiyuan era (713–741) saw Yao Chong and Song Jing tighten administration and land registers."
+      },
+      "keyTakeaway": {
+        "zh-HK": "科舉擴大與戶籍整頓串連了貞觀、武周與開元三段繁榮。",
+        "zh-CN": "科举扩大与户籍整顿串连了贞观、武周与开元三段繁荣。",
+        "en": "Expanded examinations and updated registers linked Zhenguan, Wu Zhou and Kaiyuan prosperity."
+      },
+      "ownership": {
+        "taiyuan-guanzhong": "tang",
+        "central-hebei": "tang",
+        "jianghuai-south": "tang",
+        "northern-steppe": "tang"
+      },
+      "arrows": [
+        {
+          "id": "changan-luoyang-axis",
+          "from": [
+            276.2,
+            335
+          ],
+          "to": [
+            416.9,
+            319.9
+          ],
+          "controlPoint": [
+            344.4,
+            307.6
+          ],
+          "label": {
+            "zh-HK": "兩京樞紐",
+            "zh-CN": "两京枢纽",
+            "en": "Two capitals"
+          },
+          "labelOffset": {
+            "x": -2,
+            "y": -14
+          },
+          "labelOffsetEn": {
+            "x": -2,
+            "y": -16
+          },
+          "kind": "trade"
+        }
+      ],
+      "highlightCapitals": [
+        "changan",
+        "luoyang"
+      ],
+      "relatedFigures": [
+        "wu-zetian",
+        "di-renjie",
+        "tang-xuanzong",
+        "yao-chong"
+      ],
+      "relatedComics": [
+        "wuzetian-direnjie",
+        "kaiyuan-prosperity"
+      ]
+    }
+  ]
+}

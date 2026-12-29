@@ -5,6 +5,7 @@ import middleYangtzeHuaiBaseMap from '../data/simulations/middle-yangtze-huai-ba
 import pearlRiverEstuaryBaseMap from '../data/simulations/pearl-river-estuary-base-map.json';
 import neolithicXiaShangZhou from '../data/s1/simulations/neolithic-xia-shang-zhou.json';
 import westernZhouSpringAutumn from '../data/s1/simulations/western-zhou-spring-autumn.json';
+import warringStatesAnnexationShift from '../data/s1/simulations/warring-states-annexation-shift.json';
 import qinUnificationWar from '../data/s1/simulations/qin-unification-war.json';
 import qinExpansionCollapse from '../data/s1/simulations/qin-expansion-collapse.json';
 import chuHanContention from '../data/s1/simulations/chu-han-contention.json';
@@ -13,8 +14,10 @@ import threeKingdomsJin from '../data/s1/simulations/three-kingdoms-jin.json';
 import chibiFeishuiTactical from '../data/s1/simulations/chibi-feishui-tactical.json';
 import yongjiaFeishui from '../data/s1/simulations/yongjia-feishui-southern-northern.json';
 import northSouthMigrationJiangnan from '../data/s1/simulations/north-south-migration-jiangnan.json';
+import weiJinGrottoTransmission from '../data/s1/simulations/wei-jin-grotto-transmission.json';
 import suiFoundingConquestChen from '../data/s1/simulations/sui-founding-conquest-chen.json';
 import suiGrandCanal from '../data/s1/simulations/sui-grand-canal.json';
+import tangFoundingUnificationFrontier from '../data/s1/simulations/tang-founding-unification-frontier.json';
 import tangEmpireMaritimeRoutes from '../data/s1/simulations/tang-empire-maritime-routes.json';
 import tangCulturalDiplomacy from '../data/s1/simulations/tang-cultural-diplomacy-map.json';
 import tangGuangzhouTuenMun from '../data/s1/simulations/tang-guangzhou-tuen-mun.json';
@@ -34,6 +37,7 @@ export const simulationMaps: Record<string, SimulationBaseMap> = {
 export const warSimulations: WarSimulationData[] = [
   neolithicXiaShangZhou as unknown as WarSimulationData,
   westernZhouSpringAutumn as unknown as WarSimulationData,
+  warringStatesAnnexationShift as unknown as WarSimulationData,
   qinUnificationWar as unknown as WarSimulationData,
   qinExpansionCollapse as unknown as WarSimulationData,
   chuHanContention as unknown as WarSimulationData,
@@ -42,8 +46,10 @@ export const warSimulations: WarSimulationData[] = [
   chibiFeishuiTactical as unknown as WarSimulationData,
   yongjiaFeishui as unknown as WarSimulationData,
   northSouthMigrationJiangnan as unknown as WarSimulationData,
+  weiJinGrottoTransmission as unknown as WarSimulationData,
   suiFoundingConquestChen as unknown as WarSimulationData,
   suiGrandCanal as unknown as WarSimulationData,
+  tangFoundingUnificationFrontier as unknown as WarSimulationData,
   tangEmpireMaritimeRoutes as unknown as WarSimulationData,
   tangCulturalDiplomacy as unknown as WarSimulationData,
   tangGuangzhouTuenMun as unknown as WarSimulationData,

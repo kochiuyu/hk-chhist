@@ -1,0 +1,916 @@
+{
+  "id": "wei-jin-grotto-transmission",
+  "grade": "s1",
+  "topicId": "wei-jin-culture",
+  "periodId": "three-kingdoms-jin-nb",
+  "baseMapId": "silk-road-overland",
+  "showPasses": false,
+  "homeFactionId": "gandhara",
+  "balanceMode": "network",
+  "balanceTitle": {
+    "zh-HK": "石窟與風格節點",
+    "zh-CN": "石窟与风格节点",
+    "en": "Cave & style hubs"
+  },
+  "title": {
+    "zh-HK": "石窟藝術東傳：從敦煌到雲岡與龍門",
+    "zh-CN": "石窟艺术东传：从敦煌到云冈与龙门",
+    "en": "Cave-temple art moving east: Dunhuang, Yungang and Longmen"
+  },
+  "subtitle": {
+    "zh-HK": "4 至 6 世紀｜沿絲路河西走向平城雲岡與洛陽龍門的造像演變",
+    "zh-CN": "4 至 6 世纪｜沿丝路河西走向平城云冈与洛阳龙门的造像演变",
+    "en": "4th–6th centuries · Buddhist cave art moving from the Silk Road to Yungang and Longmen"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製。石窟分布與傳播路線只標示相對位置與走向，並非精確古道或政區界線。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制。石窟分布与传播路线只标示相对位置与走向，并非精确古道或政区界线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Cave clusters and transmission arrows show relative locations and directions, not precise ancient roads or borders."
+  },
+  "openingLabel": {
+    "zh-HK": "4 世紀初",
+    "zh-CN": "4 世纪初",
+    "en": "Early 4th c."
+  },
+  "unifiedNote": {
+    "zh-HK": "從犍陀羅厚重衣褶到龍門寬袍垂褶，石窟題記與服飾見證外來題材與中原風格的融合。",
+    "zh-CN": "从犍陀罗厚重衣褶到龙门宽袍垂褶，石窟题记与服饰见证外来题材与中原风格的融合。",
+    "en": "From heavy Gandharan drapery to Longmen’s broad Central Plains robes, cave inscriptions and garments trace cultural blending."
+  },
+  "factions": [
+    {
+      "id": "gandhara",
+      "name": {
+        "zh-HK": "犍陀羅與西域",
+        "zh-CN": "犍陀罗与西域",
+        "en": "Gandhara & W."
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "hexi",
+      "name": {
+        "zh-HK": "河西",
+        "zh-CN": "河西",
+        "en": "Hexi"
+      },
+      "color": "#b56e35",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "guanzhong",
+      "name": {
+        "zh-HK": "關隴",
+        "zh-CN": "关陇",
+        "en": "Guanlong"
+      },
+      "color": "#3d6f78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "pingcheng",
+      "name": {
+        "zh-HK": "平城",
+        "zh-CN": "平城",
+        "en": "Pingcheng"
+      },
+      "color": "#6a4d7a",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "luoyang",
+      "name": {
+        "zh-HK": "洛陽",
+        "zh-CN": "洛阳",
+        "en": "Luoyang"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "gandhara-west",
+      "faction": "gandhara",
+      "annexedYear": null,
+      "d": "M334.1 325.9L401.9 336.4L380.9 388.9L313.8 379.2Z",
+      "label": {
+        "x": 350.8,
+        "y": 408
+      },
+      "note": {
+        "zh-HK": "犍陀羅地區受希臘式雕塑影響，早期佛像常有厚重貼體的衣褶，隨僧侶與商旅東傳。",
+        "zh-CN": "犍陀罗地区受希腊式雕塑影响，早期佛像常有厚重贴体的衣褶，随僧侣与商旅东传。",
+        "en": "Gandharan sculpture featured heavy, deeply carved drapery that moved east with monks and merchants."
+      },
+      "name": {
+        "zh-HK": "犍陀羅",
+        "zh-CN": "犍陀罗",
+        "en": "Gandhara"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "hexi-mogao",
+      "faction": "hexi",
+      "annexedYear": null,
+      "d": "M580.6 230.2L647.4 221.8L653.2 273.7L585.6 282.2Z",
+      "label": {
+        "x": 611.7,
+        "y": 199.1
+      },
+      "note": {
+        "zh-HK": "河西走廊西端敦煌莫高窟保存壁畫與題記，例如北魏第 257 窟的九色鹿本生故事畫。",
+        "zh-CN": "河西走廊西端敦煌莫高窟保存壁画与题记，例如北魏第 257 窟的九色鹿本生故事画。",
+        "en": "Mogao at Dunhuang guarded the Hexi gateway, preserving Jataka murals such as the Cave 257 Nine-Coloured Deer."
+      },
+      "name": {
+        "zh-HK": "河西",
+        "zh-CN": "河西",
+        "en": "Hexi"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "longyou-guanzhong",
+      "faction": "guanzhong",
+      "annexedYear": null,
+      "d": "M706 286.3L803.3 265.9L820.3 325.1L717.3 343.6Z",
+      "label": {
+        "x": 745.2,
+        "y": 265.1
+      },
+      "note": {
+        "zh-HK": "走出河西走廊後，炳靈寺、麥積山等石窟沿通往長安的交通線開鑿，反映工藝與信仰的擴散。",
+        "zh-CN": "走出河西走廊后，炳灵寺、麦积山等石窟沿通往长安的交通线开凿，反映工艺与信仰的扩散。",
+        "en": "Beyond Hexi, Binglingsi and Maijishan rose along the corridor to Chang’an, spreading cliff-carving crafts."
+      },
+      "name": {
+        "zh-HK": "關隴",
+        "zh-CN": "关陇",
+        "en": "Guanlong"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "pingcheng-yungang",
+      "faction": "pingcheng",
+      "annexedYear": null,
+      "d": "M787.8 187.2L842.1 169.8L861.4 224.8L804.2 243.2Z",
+      "label": {
+        "x": 822.2,
+        "y": 159.6
+      },
+      "note": {
+        "zh-HK": "北魏都平城期間，僧人曇曜主持開鑿雲岡曇曜五窟，巨型造像顯示皇室調動資源的能力。",
+        "zh-CN": "北魏都平城期间，僧人昙曜主持开凿云冈昙曜五窟，巨型造像显示皇室调动资源的能力。",
+        "en": "While Northern Wei ruled from Pingcheng, Tanyao led the carving of five colossal caves at Yungang."
+      },
+      "name": {
+        "zh-HK": "平城",
+        "zh-CN": "平城",
+        "en": "Pingcheng"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "luoyang-longmen",
+      "faction": "luoyang",
+      "annexedYear": null,
+      "d": "M812.7 268L870 249.6L889.8 306.2L829.6 325.6Z",
+      "label": {
+        "x": 877.1,
+        "y": 269.9
+      },
+      "note": {
+        "zh-HK": "494 年北魏遷都洛陽後，龍門石窟興盛，部分佛像寬袍垂褶，與中原服飾接近。",
+        "zh-CN": "494 年北魏迁都洛阳后，龙门石窟兴盛，部分佛像宽袍垂褶，与中原服饰接近。",
+        "en": "After the 494 move to Luoyang, artisans at Longmen carved Buddhas in flowing Central Plains robes."
+      },
+      "name": {
+        "zh-HK": "洛陽",
+        "zh-CN": "洛阳",
+        "en": "Luoyang"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "gandhara",
+      "faction": "gandhara",
+      "name": {
+        "zh-HK": "犍陀羅",
+        "zh-CN": "犍陀罗",
+        "en": "Gandhara"
+      },
+      "lon": 72.83,
+      "lat": 33.75,
+      "x": 358.8,
+      "y": 354,
+      "label": {
+        "dx": -16,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "佛像藝術重要源流地。",
+        "zh-CN": "佛像艺术重要源流地。",
+        "en": "An early centre of Buddhist sculpture."
+      },
+      "territoryId": "gandhara-west",
+      "phases": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "kucha",
+      "faction": "gandhara",
+      "name": {
+        "zh-HK": "龜茲",
+        "zh-CN": "龟兹",
+        "en": "Kucha"
+      },
+      "lon": 82.96,
+      "lat": 41.72,
+      "x": 483.7,
+      "y": 236.6,
+      "label": {
+        "dx": -16,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "塔里木北道重要石窟綠洲。",
+        "zh-CN": "塔里木北道重要石窟绿洲。",
+        "en": "Key oasis cave centre on the northern Tarim route."
+      },
+      "phases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "dunhuang",
+      "faction": "hexi",
+      "name": {
+        "zh-HK": "敦煌",
+        "zh-CN": "敦煌",
+        "en": "Dunhuang"
+      },
+      "lon": 94.8,
+      "lat": 40.04,
+      "x": 619.7,
+      "y": 253,
+      "label": {
+        "dx": -16,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "莫高窟位於河西走廊西端。",
+        "zh-CN": "莫高窟位于河西走廊西端。",
+        "en": "Mogao Caves stood at the west end of the Hexi Corridor."
+      },
+      "territoryId": "hexi-mogao",
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "binglingsi",
+      "faction": "guanzhong",
+      "name": {
+        "zh-HK": "炳靈寺",
+        "zh-CN": "炳灵寺",
+        "en": "Binglingsi"
+      },
+      "lon": 103.05,
+      "lat": 35.81,
+      "x": 726.8,
+      "y": 300.7,
+      "label": {
+        "dx": -20,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": -24,
+        "dy": -16
+      },
+      "note": {
+        "zh-HK": "黃河峽谷沿岸早期石窟之一。",
+        "zh-CN": "黄河峡谷沿岸早期石窟之一。",
+        "en": "Early grotto site along the upper Yellow River gorge."
+      },
+      "territoryId": "longyou-guanzhong",
+      "phases": [
+        2
+      ]
+    },
+    {
+      "id": "maijishan",
+      "faction": "guanzhong",
+      "name": {
+        "zh-HK": "麥積山",
+        "zh-CN": "麦积山",
+        "en": "Maijishan"
+      },
+      "lon": 106,
+      "lat": 34.35,
+      "x": 767.1,
+      "y": 314.5,
+      "label": {
+        "dx": -16,
+        "dy": 20
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 22
+      },
+      "note": {
+        "zh-HK": "隴東南石窟重鎮，泥塑著稱。",
+        "zh-CN": "陇东南石窟重镇，泥塑著称。",
+        "en": "Southeastern Gansu cliff caves known for clay sculpture."
+      },
+      "territoryId": "longyou-guanzhong",
+      "phases": [
+        2
+      ]
+    },
+    {
+      "id": "changan",
+      "faction": "guanzhong",
+      "name": {
+        "zh-HK": "長安",
+        "zh-CN": "长安",
+        "en": "Chang’an"
+      },
+      "lon": 108.94,
+      "lat": 34.26,
+      "x": 802.6,
+      "y": 306.7,
+      "label": {
+        "dx": 18,
+        "dy": -6
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -6
+      },
+      "note": {
+        "zh-HK": "關中樞紐，連接河西與中原。",
+        "zh-CN": "关中枢纽，连接河西与中原。",
+        "en": "Guanzhong hub linking Hexi with the Central Plain."
+      },
+      "territoryId": "longyou-guanzhong",
+      "phases": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "yungang",
+      "faction": "pingcheng",
+      "name": {
+        "zh-HK": "雲岡",
+        "zh-CN": "云冈",
+        "en": "Yungang"
+      },
+      "lon": 113.13,
+      "lat": 40.11,
+      "x": 824.8,
+      "y": 206.1,
+      "label": {
+        "dx": -14,
+        "dy": 22
+      },
+      "labelEn": {
+        "dx": -14,
+        "dy": 24
+      },
+      "note": {
+        "zh-HK": "平城西郊雲岡石窟，曇曜五窟所在地。",
+        "zh-CN": "平城西郊云冈石窟，昙曜五窟所在地。",
+        "en": "Yungang Grottoes west of Pingcheng, site of Tanyao’s five caves."
+      },
+      "territoryId": "pingcheng-yungang",
+      "phases": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "longmen",
+      "faction": "luoyang",
+      "name": {
+        "zh-HK": "龍門",
+        "zh-CN": "龙门",
+        "en": "Longmen"
+      },
+      "lon": 112.47,
+      "lat": 34.55,
+      "x": 843.2,
+      "y": 290.1,
+      "label": {
+        "dx": 16,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "洛陽南郊龍門石窟。",
+        "zh-CN": "洛阳南郊龙门石窟。",
+        "en": "Longmen Grottoes south of Luoyang."
+      },
+      "territoryId": "luoyang-longmen",
+      "phases": [
+        4
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "silk-road-east",
+      "year": 300,
+      "yearLabel": {
+        "zh-HK": "4 世紀初",
+        "zh-CN": "4 世纪初",
+        "en": "Early 4th c."
+      },
+      "stepLabel": {
+        "zh-HK": "西域東傳",
+        "zh-CN": "西域东传",
+        "en": "Silk Road"
+      },
+      "balanceNote": {
+        "zh-HK": "佛經與犍陀羅風格經帕米爾及塔里木綠洲傳向河西。",
+        "zh-CN": "佛经与犍陀罗风格经帕米尔及塔里木绿洲传向河西。",
+        "en": "Texts and Gandharan styles travel east via the Pamirs and Tarim oases."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "佛教與造像傳統沿絲路東傳",
+        "zh-CN": "佛教与造像传统沿丝路东传",
+        "en": "Buddhist imagery travels along the Silk Road"
+      },
+      "summary": {
+        "zh-HK": "佛教沿絲綢之路東傳，僧侶與工匠帶來佛經、故事與開窟造像技術。早期造像的厚重衣褶帶有犍陀羅藝術的影響，經龜茲等西域綠洲傳至河西走廊。",
+        "zh-CN": "佛教沿丝绸之路东传，僧侣与工匠带来佛经、故事与开窟造像技术。早期造像的厚重衣褶带有犍陀罗艺术的影响，经龟兹等西域绿洲传至河西走廊。",
+        "en": "Buddhism travelled east along the Silk Road with monks, texts and cliff-carving crafts. Early heavy-drapery styles carried Gandharan influence across Tarim oases like Kucha toward the Hexi Corridor."
+      },
+      "keyTakeaway": {
+        "zh-HK": "石窟不是孤立產物，而是跨區域信仰、技術與貿易交流的見證。",
+        "zh-CN": "石窟不是孤立产物，而是跨区域信仰、技术与贸易交流的见证。",
+        "en": "Cave temples grew out of long-distance exchange in faith, craft and trade."
+      },
+      "ownership": {
+        "gandhara-west": "gandhara",
+        "hexi-mogao": "hexi",
+        "longyou-guanzhong": "guanzhong",
+        "pingcheng-yungang": "pingcheng",
+        "luoyang-longmen": "luoyang"
+      },
+      "arrows": [
+        {
+          "id": "gandhara-dunhuang",
+          "from": [
+            358.8,
+            354
+          ],
+          "to": [
+            619.7,
+            253
+          ],
+          "controlPoint": [
+            483.7,
+            236.6
+          ],
+          "waypoints": [
+            [
+              358.8,
+              354
+            ],
+            [
+              400.9,
+              273.1
+            ],
+            [
+              483.7,
+              236.6
+            ],
+            [
+              556.7,
+              227.7
+            ],
+            [
+              619.7,
+              253
+            ]
+          ],
+          "label": {
+            "zh-HK": "絲路東傳示意",
+            "zh-CN": "丝路东传示意",
+            "en": "East along oases"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 520,
+            "y": 158
+          },
+          "labelPosEn": {
+            "x": 520,
+            "y": 154
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "gandhara",
+        "kucha",
+        "dunhuang"
+      ],
+      "relatedFigures": [
+        "tanyao"
+      ],
+      "relatedComics": [
+        "weijin-culture-yungang"
+      ]
+    },
+    {
+      "id": "dunhuang-mogao",
+      "year": 366,
+      "yearLabel": {
+        "zh-HK": "366 年起",
+        "zh-CN": "366 年起",
+        "en": "From 366"
+      },
+      "stepLabel": {
+        "zh-HK": "敦煌莫高",
+        "zh-CN": "敦煌莫高",
+        "en": "Mogao"
+      },
+      "balanceNote": {
+        "zh-HK": "莫高窟壁畫保存本生故事與供養人像，呈現宗教與社會生活。",
+        "zh-CN": "莫高窟壁画保存本生故事与供养人像，呈现宗教与社会生活。",
+        "en": "Mogao preserves Jataka narratives and donor portraits."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "敦煌莫高窟：故事壁畫與供養人",
+        "zh-CN": "敦煌莫高窟：故事壁画与供养人",
+        "en": "Mogao Caves: narrative murals and donors"
+      },
+      "summary": {
+        "zh-HK": "在河西走廊西端的敦煌莫高窟，工匠在崖壁開窟、塑像和作畫。北魏第 257 窟的九色鹿本生故事畫，以重複出現的鹿表達時間先後，方便講經者向聽眾解說；供養人像則記下出資建窟的身分。",
+        "zh-CN": "在河西走廊西端的敦煌莫高窟，工匠在崖壁开窟、塑像和作画。北魏第 257 窟的九色鹿本生故事画，以重复出现的鹿表达时间先后，方便讲经者向听众解说；供养人像则记下出资建窟的身分。",
+        "en": "At Dunhuang’s Mogao Caves, artisans painted Jataka stories and donor portraits. In Northern Wei Cave 257, the Nine-Coloured Deer repeats the deer to tell events in sequence for listeners."
+      },
+      "keyTakeaway": {
+        "zh-HK": "圖像不僅作裝飾，更是跨識字門檻講解佛經故事的媒介。",
+        "zh-CN": "图像不仅作装饰，更是跨识字门槛讲解佛经故事的媒介。",
+        "en": "Narrative murals communicated teachings visually to audiences who could not read."
+      },
+      "ownership": {
+        "gandhara-west": "gandhara",
+        "hexi-mogao": "hexi",
+        "longyou-guanzhong": "guanzhong",
+        "pingcheng-yungang": "pingcheng",
+        "luoyang-longmen": "luoyang"
+      },
+      "arrows": [
+        {
+          "id": "kucha-dunhuang",
+          "from": [
+            483.7,
+            236.6
+          ],
+          "to": [
+            619.7,
+            253
+          ],
+          "controlPoint": [
+            548.8,
+            268.6
+          ],
+          "label": {
+            "zh-HK": "龜茲至敦煌",
+            "zh-CN": "龟兹至敦煌",
+            "en": "To Dunhuang"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 564,
+            "y": 298
+          },
+          "labelPosEn": {
+            "x": 566,
+            "y": 300
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "kucha",
+        "dunhuang"
+      ],
+      "relatedFigures": [
+        "tanyao"
+      ],
+      "relatedComics": [
+        "weijin-culture-yungang"
+      ]
+    },
+    {
+      "id": "hexi-to-changan",
+      "year": 420,
+      "yearLabel": {
+        "zh-HK": "5 世紀初",
+        "zh-CN": "5 世纪初",
+        "en": "Early 5th c."
+      },
+      "stepLabel": {
+        "zh-HK": "關隴展開",
+        "zh-CN": "关陇展开",
+        "en": "Guanlong"
+      },
+      "balanceNote": {
+        "zh-HK": "石窟沿河西走廊向東延伸至炳靈寺、麥積山與長安。",
+        "zh-CN": "石窟沿河西走廊向东延伸至炳灵寺、麦积山与长安。",
+        "en": "Cave carving extends east through Binglingsi and Maijishan to Chang’an."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "走出河西：炳靈寺、麥積山與長安",
+        "zh-CN": "走出河西：炳灵寺、麦积山与长安",
+        "en": "East of Hexi: Binglingsi, Maijishan and Chang’an"
+      },
+      "summary": {
+        "zh-HK": "佛經翻譯與石窟開鑿走出河西走廊，經黃河上游的炳靈寺和隴東南的麥積山傳入關中長安。各地依崖石性質發展出石雕與泥塑，將外來題材與地方材料結合。",
+        "zh-CN": "佛经翻译与石窟开凿走出河西走廊，经黄河上游的炳灵寺和陇东南的麦积山传入关中长安。各地依崖石性质发展出石雕与泥塑，将外来题材与地方材料结合。",
+        "en": "Beyond Hexi, cave carving spread via Binglingsi and Maijishan into Guanzhong and Chang’an. Local cliff rock shaped whether artisans relied more on carved stone or painted clay."
+      },
+      "keyTakeaway": {
+        "zh-HK": "沿線石窟分布顯示文化傳播依託既有交通與補給網絡。",
+        "zh-CN": "沿线石窟分布显示文化传播依托既有交通与补给网络。",
+        "en": "The line of cave sites shows cultural transmission followed trade and supply corridors."
+      },
+      "ownership": {
+        "gandhara-west": "gandhara",
+        "hexi-mogao": "hexi",
+        "longyou-guanzhong": "guanzhong",
+        "pingcheng-yungang": "pingcheng",
+        "luoyang-longmen": "luoyang"
+      },
+      "arrows": [
+        {
+          "id": "hexi-guanzhong",
+          "from": [
+            619.7,
+            253
+          ],
+          "to": [
+            802.6,
+            306.7
+          ],
+          "controlPoint": [
+            726.8,
+            300.7
+          ],
+          "waypoints": [
+            [
+              619.7,
+              253
+            ],
+            [
+              686.4,
+              272.8
+            ],
+            [
+              726.8,
+              300.7
+            ],
+            [
+              767.1,
+              314.5
+            ],
+            [
+              802.6,
+              306.7
+            ]
+          ],
+          "label": {
+            "zh-HK": "東入關隴",
+            "zh-CN": "东入关陇",
+            "en": "East to Chang’an"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 696,
+            "y": 230
+          },
+          "labelPosEn": {
+            "x": 694,
+            "y": 226
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "dunhuang",
+        "binglingsi",
+        "maijishan",
+        "changan"
+      ],
+      "relatedFigures": [
+        "tanyao"
+      ],
+      "relatedComics": [
+        "weijin-culture-yungang"
+      ]
+    },
+    {
+      "id": "pingcheng-yungang",
+      "year": 460,
+      "yearLabel": {
+        "zh-HK": "約 460 年",
+        "zh-CN": "约 460 年",
+        "en": "c. 460"
+      },
+      "stepLabel": {
+        "zh-HK": "平城雲岡",
+        "zh-CN": "平城云冈",
+        "en": "Yungang"
+      },
+      "balanceNote": {
+        "zh-HK": "北魏皇室在平城支持曇曜開鑿大佛，顯示強大組織與糧餉動員。",
+        "zh-CN": "北魏皇室在平城支持昙曜开凿大佛，显示强大组织与粮饷动员。",
+        "en": "Royal patronage at Pingcheng funds Tanyao’s five colossal caves at Yungang."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "平城雲岡石窟與曇曜五窟",
+        "zh-CN": "平城云冈石窟与昙曜五窟",
+        "en": "Yungang Grottoes and Tanyao’s five caves"
+      },
+      "summary": {
+        "zh-HK": "北魏統一北方後定都平城，460 年左右由曇曜主持開鑿城西雲岡石窟曇曜五窟。巨型佛像須先選定崖壁、由上而下開鑿，還要供應工匠糧食，反映皇室支持的規模與早期較厚重的衣褶特徵。",
+        "zh-CN": "北魏统一北方后定都平城，460 年左右由昙曜主持开凿城西云冈石窟昙曜五窟。巨型佛像须先选定崖壁、由上而下开凿，还要供应工匠粮食，反映皇室支持的规模与早期较厚重的衣褶特征。",
+        "en": "From Pingcheng, Northern Wei supported Tanyao in carving the five colossal Yungang caves around 460. Organizing quarrymen, scaffolding and food reflects royal capacity, while early drapery still kept heavier silhouettes."
+      },
+      "keyTakeaway": {
+        "zh-HK": "大型石窟工程的規模，可直接反映政權調動人力與資源的能力。",
+        "zh-CN": "大型石窟工程的规模，可直接反映政权调动人力与资源的能力。",
+        "en": "Monumental cave works reflect a court’s power to mobilise labour and grain."
+      },
+      "ownership": {
+        "gandhara-west": "gandhara",
+        "hexi-mogao": "hexi",
+        "longyou-guanzhong": "guanzhong",
+        "pingcheng-yungang": "pingcheng",
+        "luoyang-longmen": "luoyang"
+      },
+      "arrows": [
+        {
+          "id": "hexi-yungang",
+          "from": [
+            619.7,
+            253
+          ],
+          "to": [
+            824.8,
+            206.1
+          ],
+          "controlPoint": [
+            715.1,
+            198.4
+          ],
+          "label": {
+            "zh-HK": "涼州工匠東遷",
+            "zh-CN": "凉州工匠东迁",
+            "en": "To Pingcheng"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 702,
+            "y": 162
+          },
+          "labelPosEn": {
+            "x": 696,
+            "y": 158
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "dunhuang",
+        "changan",
+        "yungang"
+      ],
+      "relatedFigures": [
+        "tanyao"
+      ],
+      "relatedComics": [
+        "weijin-culture-yungang"
+      ]
+    },
+    {
+      "id": "luoyang-longmen",
+      "year": 494,
+      "yearLabel": {
+        "zh-HK": "494 年後",
+        "zh-CN": "494 年后",
+        "en": "After 494"
+      },
+      "stepLabel": {
+        "zh-HK": "洛陽龍門",
+        "zh-CN": "洛阳龙门",
+        "en": "Longmen"
+      },
+      "balanceNote": {
+        "zh-HK": "遷都洛陽後，造像轉向寬袖垂褶的中原服飾，完成在地融合。",
+        "zh-CN": "迁都洛阳后，造像转向宽袖垂褶的中原服饰，完成在地融合。",
+        "en": "After moving to Luoyang, robes shift toward Central Plains broad sleeves."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "遷都洛陽與龍門石窟風格轉變",
+        "zh-CN": "迁都洛阳与龙门石窟风格转变",
+        "en": "Move to Luoyang and style shift at Longmen"
+      },
+      "summary": {
+        "zh-HK": "494 年孝文帝遷都洛陽，皇室與工匠隨之南移，洛陽南郊龍門石窟成為造像中心。比較題記年代與衣飾可見，部分佛像改穿寬袍大袖、衣褶垂下，與中原當時服裝相近，見證中外風格交融。",
+        "zh-CN": "494 年孝文帝迁都洛阳，皇室与工匠随之南移，洛阳南郊龙门石窟成为造像中心。比较题记年代与衣饰可见，部分佛像改穿宽袍大袖、衣褶垂下，与中原当时服装相近，见证中外风格交融。",
+        "en": "When Emperor Xiaowen moved the capital to Luoyang in 494, royal carving shifted to Longmen. Dated inscriptions and drapery show robes shifting toward the loose, wide-sleeved dress of the Central Plains."
+      },
+      "keyTakeaway": {
+        "zh-HK": "把衣飾、題記年代與出資者並讀，便可追查藝術風格如何隨政治重心演變。",
+        "zh-CN": "把衣饰、题记年代与出资者并读，便可追查艺术风格如何随政治重心演变。",
+        "en": "Pairing drapery, dates and donors tracks how artistic styles shifted with the court."
+      },
+      "ownership": {
+        "gandhara-west": "gandhara",
+        "hexi-mogao": "hexi",
+        "longyou-guanzhong": "guanzhong",
+        "pingcheng-yungang": "pingcheng",
+        "luoyang-longmen": "luoyang"
+      },
+      "arrows": [
+        {
+          "id": "yungang-longmen",
+          "from": [
+            824.8,
+            206.1
+          ],
+          "to": [
+            843.2,
+            290.1
+          ],
+          "controlPoint": [
+            853.5,
+            243.8
+          ],
+          "label": {
+            "zh-HK": "工匠隨遷洛陽",
+            "zh-CN": "工匠随迁洛阳",
+            "en": "Move to Longmen"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 892,
+            "y": 238
+          },
+          "labelPosEn": {
+            "x": 894,
+            "y": 238
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "gandhara",
+        "dunhuang",
+        "yungang",
+        "longmen"
+      ],
+      "relatedFigures": [
+        "emperor-xiaowen",
+        "tanyao"
+      ],
+      "relatedComics": [
+        "weijin-culture-yungang"
+      ]
+    }
+  ]
+}
