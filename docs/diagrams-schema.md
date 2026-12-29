@@ -34,6 +34,10 @@ The interactive SVG diagrams on this site and the later `video-factory` renderer
 | `src/data/s1/diagrams/sui-founding-to-unification.json` | Why founding Sui in 581 and conquering Chen in 589 were eight years apart. Topic: `sui-kaihuang`. |
 | `src/data/s1/diagrams/grand-canal-benefit-burden.json` | Cause and effect of the Grand Canal’s help and burden. Topic: `sui-grand-canal`. |
 | `src/data/s1/diagrams/tang-guangzhou-tuen-mun.json` | Why the army guarding Guangzhou was stationed at Tuen Mun. Topic: `tang-open-society`. |
+| `src/data/s1/diagrams/western-jin-north-south-regimes.json` | After Western Jin unified China, how northern and southern regimes developed. Topic: `wei-jin-division`. |
+| `src/data/s1/diagrams/cavalry-meets-yangzi.json` | What happens when northern cavalry meet the Yangzi, and how Western Jin used a fleet. Topic: `wei-jin-division`. |
+| `src/data/s1/diagrams/wu-zetian-to-kaiyuan.json` | From Wu Zetian’s rule to the Kaiyuan prosperity. Topic: `tang-founding-prosperity`. |
+| `src/data/s1/diagrams/xuanzang-brought-back.json` | What Xuanzang brought back: texts, translations and the Western Regions record. Topic: `tang-open-society`. |
 | `src/lib/diagrams.ts` | Loads the registered diagram files, indexes them by topic, and computes edge paths from node boxes. |
 | `src/components/InstitutionalDiagram.astro` | Publication-grade SVG renderer with mode tabs, Prev / Next / Play, and clickable node notes. |
 

@@ -820,6 +820,58 @@ if (eurasiaBaseMap.viewBox !== '0 0 960 640' || yangtzeHuaiBaseMap.viewBox !== '
         en: ['Tuen Mun', 'Guangzhou', 'Pearl River', 'Silla', 'monsoon'],
       },
     },
+    {
+      file: 'western-jin-north-south-regimes.json',
+      id: 'western-jin-north-south-regimes',
+      topicId: 'wei-jin-division',
+      periodId: 'three-kingdoms-jin-nb',
+      modes: ['unify', 'south', 'north'],
+      requiredNodes: ['shu-263', 'jin-found', 'unify-280', 'eight-princes', 'yongjia', 'jin-end', 'migrate', 'sixteen', 'eastern-jin', 'feishui', 'southern', 'nwei-439', 'split-wei', 'qi-zhou', 'sui-589', 'reunify'],
+      phrases: {
+        'zh-HK': ['八王之亂', '永嘉之亂', '東晉', '淝水', '南朝', '十六國', '北魏', '589'],
+        'zh-CN': ['八王之乱', '永嘉之乱', '东晋', '淝水', '南朝', '十六国', '北魏', '589'],
+        en: ['Eight Princes', 'Yongjia', 'Eastern Jin', 'Fei River', 'Southern Dynasties', 'Sixteen Kingdoms', '589'],
+      },
+    },
+    {
+      file: 'cavalry-meets-yangzi.json',
+      id: 'cavalry-meets-yangzi',
+      topicId: 'wei-jin-division',
+      periodId: 'three-kingdoms-jin-nb',
+      modes: ['plains', 'river', 'jin-fleet'],
+      requiredNodes: ['plains', 'cavalry', 'flank', 'yangzi', 'boats', 'navy', 'pottery', 'stirrups', 'supply', 'upper', 'wangjun', 'campaign', 'wu-fall', 'dual'],
+      phrases: {
+        'zh-HK': ['北方騎兵', '南方水軍', '長江', '王濬', '279', '280', '馬鐙'],
+        'zh-CN': ['北方骑兵', '南方水军', '长江', '王濬', '279', '280', '马镫'],
+        en: ['Northern cavalry', 'Southern navy', 'Yangzi', 'Wang Jun', '279', '280'],
+      },
+    },
+    {
+      file: 'wu-zetian-to-kaiyuan.json',
+      id: 'wu-zetian-to-kaiyuan',
+      topicId: 'tang-founding-prosperity',
+      periodId: 'sui-tang',
+      modes: ['wu', 'restore', 'kaiyuan'],
+      requiredNodes: ['wu-power', 'wu-690', 'zhou-name', 'exams', 'guanlong', 'harsh', 'shenlong', 'restore', 'yao-keep', 'kaiyuan', 'ministers', 'markets', 'evidence', 'caution'],
+      phrases: {
+        'zh-HK': ['武則天', '690', '關隴', '酷吏', '神龍', '開元', '姚崇', '宋璟'],
+        'zh-CN': ['武则天', '690', '关陇', '酷吏', '神龙', '开元', '姚崇', '宋璟'],
+        en: ['Wu Zetian', '690', 'Guanlong', 'Shenlong', 'Kaiyuan', 'Yao Chong', 'Song Jing'],
+      },
+    },
+    {
+      file: 'xuanzang-brought-back.json',
+      id: 'xuanzang-brought-back',
+      topicId: 'tang-open-society',
+      periodId: 'sui-tang',
+      modes: ['journey', 'texts', 'records'],
+      requiredNodes: ['differ', 'leave', 'tianzhu', 'nalanda', 'return-645', 'translate', 'dictate', 'bianji', 'records', 'visit-hear', 'workshop', 'bore', 'cien', 'readers'],
+      phrases: {
+        'zh-HK': ['玄奘', '那爛陀', '645', '大唐西域記', '辯機', '親踐', '傳聞', '般若', '慈恩寺'],
+        'zh-CN': ['玄奘', '那烂陀', '645', '大唐西域记', '辩机', '亲践', '传闻', '般若', '慈恩寺'],
+        en: ['Xuanzang', 'Nalanda', '645', 'Bianji', 'Ci’en', 'Western Regions'],
+      },
+    },
   ];
 
   if (!existsSync('src/data/s1/diagrams')) fail('missing src/data/s1/diagrams');

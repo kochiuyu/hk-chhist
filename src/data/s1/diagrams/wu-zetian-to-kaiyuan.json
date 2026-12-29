@@ -1,0 +1,536 @@
+{
+  "id": "wu-zetian-to-kaiyuan",
+  "grade": "s1",
+  "topicId": "tang-founding-prosperity",
+  "periodId": "sui-tang",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "武周與開元示意",
+    "zh-CN": "武周与开元示意",
+    "en": "Wu Zhou to Kaiyuan"
+  },
+  "title": {
+    "zh-HK": "從武則天到開元盛世圖",
+    "zh-CN": "从武则天到开元盛世图",
+    "en": "From Wu Zetian to the Kaiyuan prosperity"
+  },
+  "subtitle": {
+    "zh-HK": "按延伸研習，看武則天怎樣掌權施政，唐朝怎樣恢復，以及開元年間如何從吏治和證據判斷繁榮。",
+    "zh-CN": "按延伸研习，看武则天怎样掌权施政，唐朝怎样恢复，以及开元年间如何从吏治和证据判断繁荣。",
+    "en": "Follow the further-study section: how Wu Zetian held power, how Tang was restored, and how Kaiyuan prosperity can be judged from administration and evidence."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按中一延伸部分「武后施政的特色、開元之治的治績與影響」整理。課文寫武則天是中國歷史上唯一以皇帝身分統治全國的女性。戶籍數字上升，可能因人口增加，也可能因登記更完備。都城珠寶香料不能直接代表普通家庭的消費能力。",
+    "zh-CN": "示意图按中一延伸部分「武后施政的特色、开元之治的治绩与影响」整理。课文写武则天是中国历史上唯一以皇帝身分统治全国的女性。户籍数字上升，可能因人口增加，也可能因登记更完备。都城珠宝香料不能直接代表普通家庭的消费能力。",
+    "en": "The diagram follows the S1 extended study of Empress Wu’s rule and the Kaiyuan reign. The lesson calls Wu Zetian the only woman to rule China as emperor. Higher register totals could mean population growth or better registration. Gems and incense in the capital do not by themselves show ordinary households’ spending power."
+  },
+  "nodes": [
+    {
+      "id": "wu-power",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 36, "y": 28, "w": 280, "h": 72,
+      "label": { "zh-HK": "皇后太后掌權", "zh-CN": "皇后太后掌权", "en": "Power as empress" },
+      "sublabel": { "zh-HK": "先以皇后、太后身分", "zh-CN": "先以皇后、太后身分", "en": "then as empress dowager" },
+      "note": {
+        "zh-HK": "武則天先以皇后、太后身分掌權。稱帝之前，她已逐步掌握朝廷大權。",
+        "zh-CN": "武则天先以皇后、太后身分掌权。称帝之前，她已逐步掌握朝廷大权。",
+        "en": "Wu Zetian exercised power first as empress and then as empress dowager. She held court power before taking the imperial title."
+      }
+    },
+    {
+      "id": "wu-690",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 340, "y": 28, "w": 280, "h": 72,
+      "label": { "zh-HK": "690 武則天稱帝", "zh-CN": "690 武则天称帝", "en": "690 Wu takes the title" },
+      "sublabel": { "zh-HK": "以皇帝身分統治全國", "zh-CN": "以皇帝身分统治全国", "en": "rules as emperor" },
+      "note": {
+        "zh-HK": "690 年武則天稱帝。課文指出，她是中國歷史上唯一以皇帝身分統治全國的女性。",
+        "zh-CN": "690 年武则天称帝。课文指出，她是中国历史上唯一以皇帝身分统治全国的女性。",
+        "en": "In 690 Wu Zetian took the imperial title. The lesson calls her the only woman to rule China as emperor."
+      }
+    },
+    {
+      "id": "zhou-name",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 644, "y": 28, "w": 280, "h": 72,
+      "label": { "zh-HK": "改國號為周", "zh-CN": "改国号为周", "en": "Dynasty renamed Zhou" },
+      "sublabel": { "zh-HK": "武周取代唐朝國號", "zh-CN": "武周取代唐朝国号", "en": "Zhou replaces Tang’s name" },
+      "note": {
+        "zh-HK": "武則天稱帝後改國號為周。這時國號已不是唐，要到後來唐朝才恢復。",
+        "zh-CN": "武则天称帝后改国号为周。这时国号已不是唐，要到后来唐朝才恢复。",
+        "en": "After taking the throne, Wu Zetian named her dynasty Zhou. The dynastic name was no longer Tang until the later restoration."
+      }
+    },
+    {
+      "id": "exams",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 140, "w": 280, "h": 76,
+      "label": { "zh-HK": "重視科舉取士", "zh-CN": "重视科举取士", "en": "Wider examinations" },
+      "sublabel": { "zh-HK": "洛陽親試 · 又設武舉", "zh-CN": "洛阳亲试 · 又设武举", "en": "Luoyang tests; military exam" },
+      "note": {
+        "zh-HK": "她重視科舉，提拔舊貴族以外的人才。武則天在洛陽親自考問應試者，又增設武舉選拔軍事人才。來自不同家族的讀書人多了晉身機會。",
+        "zh-CN": "她重视科举，提拔旧贵族以外的人才。武则天在洛阳亲自考问应试者，又增设武举选拔军事人才。来自不同家族的读书人多了晋身机会。",
+        "en": "She used examinations to recruit beyond the old aristocracy. Wu Zetian personally examined candidates in Luoyang and introduced military examinations, widening opportunities for men from different families."
+      }
+    },
+    {
+      "id": "guanlong",
+      "kind": "card",
+      "tone": "paper",
+      "x": 340, "y": 140, "w": 280, "h": 76,
+      "label": { "zh-HK": "削弱關隴貴族", "zh-CN": "削弱关陇贵族", "en": "Weaker Guanlong clans" },
+      "sublabel": { "zh-HK": "舊貴族以外的人才", "zh-CN": "旧贵族以外的人才", "en": "talent beyond old houses" },
+      "note": {
+        "zh-HK": "武則天提拔舊貴族以外的人才，削弱關隴貴族的勢力。她需要建立支持自己的官員隊伍。",
+        "zh-CN": "武则天提拔旧贵族以外的人才，削弱关陇贵族的势力。她需要建立支持自己的官员队伍。",
+        "en": "By recruiting beyond the old aristocracy, Wu Zetian weakened powerful Guanlong families. She needed a body of officials who would support her."
+      }
+    },
+    {
+      "id": "harsh",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 644, "y": 140, "w": 280, "h": 76,
+      "label": { "zh-HK": "任用酷吏", "zh-CN": "任用酷吏", "en": "Harsh officials used" },
+      "sublabel": { "zh-HK": "打擊政敵", "zh-CN": "打击政敌", "en": "to suppress opponents" },
+      "note": {
+        "zh-HK": "武則天也任用酷吏打擊政敵。看她的施政，要同時看到科舉取士和以嚴刑對付對手這兩面。",
+        "zh-CN": "武则天也任用酷吏打击政敌。看她的施政，要同时看到科举取士和以严刑对付对手这两面。",
+        "en": "Wu Zetian also employed harsh officials to suppress opponents. Her rule has to be read through both examination recruitment and harsh action against rivals."
+      }
+    },
+    {
+      "id": "shenlong",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 36, "y": 256, "w": 280, "h": 72,
+      "label": { "zh-HK": "705 神龍政變", "zh-CN": "705 神龙政变", "en": "705 Shenlong coup" },
+      "sublabel": { "zh-HK": "武周結束", "zh-CN": "武周结束", "en": "Wu Zhou ends" },
+      "note": {
+        "zh-HK": "705 年神龍政變後，唐中宗復位。武則天以周為國號的局面至此結束。",
+        "zh-CN": "705 年神龙政变后，唐中宗复位。武则天以周为国号的局面至此结束。",
+        "en": "The Shenlong coup of 705 restored Emperor Zhongzong. Wu Zetian’s Zhou dynastic name ended."
+      }
+    },
+    {
+      "id": "restore",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 340, "y": 256, "w": 280, "h": 72,
+      "label": { "zh-HK": "唐中宗復位", "zh-CN": "唐中宗复位", "en": "Zhongzong restored" },
+      "sublabel": { "zh-HK": "唐朝國號恢復", "zh-CN": "唐朝国号恢复", "en": "Tang name restored" },
+      "note": {
+        "zh-HK": "神龍政變後，唐中宗復位，唐朝恢復。其後才進入唐玄宗開元年間。",
+        "zh-CN": "神龙政变后，唐中宗复位，唐朝恢复。其后才进入唐玄宗开元年间。",
+        "en": "After the coup, Emperor Zhongzong and the Tang dynasty were restored. Xuanzong’s Kaiyuan era came later."
+      }
+    },
+    {
+      "id": "yao-keep",
+      "kind": "card",
+      "tone": "jade",
+      "x": 644, "y": 256, "w": 280, "h": 72,
+      "label": { "zh-HK": "姚崇仍獲重用", "zh-CN": "姚崇仍获重用", "en": "Yao Chong kept on" },
+      "sublabel": { "zh-HK": "武周取士延續到開元", "zh-CN": "武周取士延续到开元", "en": "Wu’s recruits serve Kaiyuan" },
+      "note": {
+        "zh-HK": "武則天提拔的人中，有些在唐朝恢復後仍獲重用，例如開元初年主持政務的姚崇。",
+        "zh-CN": "武则天提拔的人中，有些在唐朝恢复后仍获重用，例如开元初年主持政务的姚崇。",
+        "en": "Some officials recruited under Wu continued in office after Tang was restored, including Yao Chong, a leading minister early in Kaiyuan."
+      }
+    },
+    {
+      "id": "kaiyuan",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 36, "y": 368, "w": 280, "h": 72,
+      "label": { "zh-HK": "開元 713 至 741", "zh-CN": "开元 713 至 741", "en": "Kaiyuan 713–741" },
+      "sublabel": { "zh-HK": "唐玄宗開元年間", "zh-CN": "唐玄宗开元年间", "en": "Emperor Xuanzong’s era" },
+      "note": {
+        "zh-HK": "到唐玄宗開元年間（713 至 741 年），經濟和文化蓬勃發展，史稱「開元之治」，又稱「開元盛世」。",
+        "zh-CN": "到唐玄宗开元年间（713 至 741 年），经济和文化蓬勃发展，史称「开元之治」，又称「开元盛世」。",
+        "en": "During Emperor Xuanzong’s Kaiyuan era (713–741), commerce and culture flourished in what became known as the Kaiyuan golden age."
+      }
+    },
+    {
+      "id": "ministers",
+      "kind": "card",
+      "tone": "jade",
+      "x": 340, "y": 368, "w": 280, "h": 72,
+      "label": { "zh-HK": "姚崇、宋璟治吏", "zh-CN": "姚崇、宋璟治吏", "en": "Yao Chong, Song Jing" },
+      "sublabel": { "zh-HK": "整頓吏治與戶籍", "zh-CN": "整顿吏治与户籍", "en": "reform officials; check rolls" },
+      "note": {
+        "zh-HK": "姚崇、宋璟等人整頓吏治。玄宗初年，朝廷整頓地方官吏，又清查逃離戶籍的人口和土地。",
+        "zh-CN": "姚崇、宋璟等人整顿吏治。玄宗初年，朝廷整顿地方官吏，又清查逃离户籍的人口和土地。",
+        "en": "Ministers including Yao Chong and Song Jing improved the administration. Under the young Xuanzong, officials checked local government and identified unregistered households and fields."
+      }
+    },
+    {
+      "id": "markets",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 644, "y": 368, "w": 280, "h": 72,
+      "label": { "zh-HK": "長安東市西市", "zh-CN": "长安东市西市", "en": "Chang’an markets" },
+      "sublabel": { "zh-HK": "官員管開市與量器", "zh-CN": "官员管开市与量器", "en": "hours, scales, measures" },
+      "note": {
+        "zh-HK": "唐長安城內，大街把住宅區劃成坊，東市和西市是集中交易的地方。官員管理開市、閉市的時間，檢查秤和量器。西市靠近通往西域的道路。",
+        "zh-CN": "唐长安城内，大街把住宅区划成坊，东市和西市是集中交易的地方。官员管理开市、闭市的时间，检查秤和量器。西市靠近通往西域的道路。",
+        "en": "Broad streets divided Tang Chang’an into wards. Trade centred on the Eastern and Western Markets. Officials regulated hours and inspected scales and measures. The Western Market lay near the western routes."
+      }
+    },
+    {
+      "id": "evidence",
+      "kind": "band",
+      "tone": "paper",
+      "x": 36, "y": 472, "w": 430, "h": 64,
+      "label": { "zh-HK": "戶籍上升要對讀", "zh-CN": "户籍上升要对读", "en": "Read rising registers with care" },
+      "sublabel": { "zh-HK": "人口增加或登記更完備", "zh-CN": "人口增加或登记更完备", "en": "growth or better records" },
+      "note": {
+        "zh-HK": "戶籍數字上升，可能因社會安定、人口增加，也可能因登記更完備。若同時見到糧倉充實、商旅頻繁等記錄，便較有把握判斷經濟恢復的程度。",
+        "zh-CN": "户籍数字上升，可能因社会安定、人口增加，也可能因登记更完备。若同时见到粮仓充实、商旅频繁等记录，便较有把握判断经济恢复的程度。",
+        "en": "Higher register totals could reflect population growth or better registration. Fuller granaries and busy trade help establish how far the economy recovered."
+      }
+    },
+    {
+      "id": "caution",
+      "kind": "band",
+      "tone": "ink",
+      "x": 494, "y": 472, "w": 430, "h": 64,
+      "label": { "zh-HK": "盛世要看傳到誰", "zh-CN": "盛世要看传到谁", "en": "Ask who shared prosperity" },
+      "sublabel": { "zh-HK": "勿只看都城珠寶香料", "zh-CN": "勿只看都城珠宝香料", "en": "not only gems and incense" },
+      "note": {
+        "zh-HK": "若只看都城裏的珠寶和香料，容易高估普通家庭的消費能力。把繁華市景跟農村的糧價、戶口和賦役記錄對讀，才較能判斷盛世的好處傳到哪些地方。",
+        "zh-CN": "若只看都城里的珠宝和香料，容易高估普通家庭的消费能力。把繁华市景跟农村的粮价、户口和赋役记录对读，才较能判断盛世的好处传到哪些地方。",
+        "en": "Luxury goods can make an ordinary family’s purchasing power look greater than it was. Compare city markets with rural grain prices, registers and labour duties to judge how far prosperity extended."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "power-690",
+      "from": "wu-power",
+      "to": "wu-690",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "690-zhou",
+      "from": "wu-690",
+      "to": "zhou-name",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "label": { "zh-HK": "改號", "zh-CN": "改号", "en": "rename" },
+      "labelOffset": { "x": 0, "y": -12 },
+      "labelOffsetEn": { "x": 0, "y": -12 }
+    },
+    {
+      "id": "690-exams",
+      "from": "wu-690",
+      "to": "exams",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 120
+    },
+    {
+      "id": "exams-guanlong",
+      "from": "exams",
+      "to": "guanlong",
+      "route": "straight",
+      "style": "solid",
+      "tone": "paper",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "zhou-harsh",
+      "from": "zhou-name",
+      "to": "harsh",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "harsh-shenlong",
+      "from": "harsh",
+      "to": "shenlong",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 236
+    },
+    {
+      "id": "shenlong-restore",
+      "from": "shenlong",
+      "to": "restore",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "restore-yao",
+      "from": "restore",
+      "to": "yao-keep",
+      "route": "straight",
+      "style": "dashed",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "exams-yao",
+      "from": "exams",
+      "to": "yao-keep",
+      "route": "orthogonal",
+      "style": "dashed",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 236
+    },
+    {
+      "id": "restore-kaiyuan",
+      "from": "restore",
+      "to": "kaiyuan",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 348
+    },
+    {
+      "id": "yao-ministers",
+      "from": "yao-keep",
+      "to": "ministers",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 348
+    },
+    {
+      "id": "kaiyuan-ministers",
+      "from": "kaiyuan",
+      "to": "ministers",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "ministers-markets",
+      "from": "ministers",
+      "to": "markets",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "kaiyuan-evidence",
+      "from": "kaiyuan",
+      "to": "evidence",
+      "route": "straight",
+      "style": "solid",
+      "tone": "paper",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "markets-caution",
+      "from": "markets",
+      "to": "caution",
+      "route": "orthogonal",
+      "style": "dashed",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 456
+    }
+  ],
+  "modes": [
+    {
+      "id": "wu",
+      "label": { "zh-HK": "武則天施政", "zh-CN": "武则天施政", "en": "Wu Zetian’s rule" },
+      "steps": [
+        {
+          "id": "wu-rise",
+          "label": { "zh-HK": "從掌權到稱帝", "zh-CN": "从掌权到称帝", "en": "From power to throne" },
+          "summary": {
+            "zh-HK": "武則天先以皇后、太后身分掌權，690 年稱帝，改國號為周。",
+            "zh-CN": "武则天先以皇后、太后身分掌权，690 年称帝，改国号为周。",
+            "en": "Wu Zetian held power first as empress and empress dowager. In 690 she took the imperial title and named the dynasty Zhou."
+          },
+          "takeaway": {
+            "zh-HK": "課文稱她是唯一以皇帝身分統治全國的女性。",
+            "zh-CN": "课文称她是唯一以皇帝身分统治全国的女性。",
+            "en": "The lesson calls her the only woman to rule China as emperor."
+          },
+          "visibleNodes": ["wu-power", "wu-690", "zhou-name"],
+          "highlightNodes": ["wu-power", "wu-690", "zhou-name"],
+          "visibleEdges": ["power-690", "690-zhou"],
+          "highlightEdges": ["power-690", "690-zhou"]
+        },
+        {
+          "id": "wu-exams",
+          "label": { "zh-HK": "科舉與關隴貴族", "zh-CN": "科举与关陇贵族", "en": "Exams and old clans" },
+          "summary": {
+            "zh-HK": "她重視科舉，提拔舊貴族以外的人才，削弱關隴貴族。她又在洛陽親試，並增設武舉。",
+            "zh-CN": "她重视科举，提拔旧贵族以外的人才，削弱关陇贵族。她又在洛阳亲试，并增设武举。",
+            "en": "She used examinations to recruit beyond the old aristocracy and weakened Guanlong families. She examined candidates in Luoyang and added military examinations."
+          },
+          "takeaway": {
+            "zh-HK": "取士範圍擴大，是武則天施政的一個特色。",
+            "zh-CN": "取士范围扩大，是武则天施政的一个特色。",
+            "en": "Widening recruitment was one distinctive feature of Wu Zetian’s rule."
+          },
+          "visibleNodes": ["wu-690", "exams", "guanlong"],
+          "highlightNodes": ["exams", "guanlong"],
+          "visibleEdges": ["690-exams", "exams-guanlong"],
+          "highlightEdges": ["exams-guanlong"]
+        },
+        {
+          "id": "wu-harsh",
+          "label": { "zh-HK": "酷吏打擊政敵", "zh-CN": "酷吏打击政敌", "en": "Harsh officials" },
+          "summary": {
+            "zh-HK": "武則天也任用酷吏打擊政敵。看武周，不能只記科舉，也要記這一面。",
+            "zh-CN": "武则天也任用酷吏打击政敌。看武周，不能只记科举，也要记这一面。",
+            "en": "Wu Zetian also used harsh officials against opponents. Wu Zhou cannot be read from examinations alone."
+          },
+          "takeaway": {
+            "zh-HK": "施政特色同時包括取士和打擊政敵。",
+            "zh-CN": "施政特色同时包括取士和打击政敌。",
+            "en": "Her administration included both wider recruitment and harsh action against rivals."
+          },
+          "visibleNodes": ["zhou-name", "exams", "harsh"],
+          "highlightNodes": ["harsh"],
+          "visibleEdges": ["zhou-harsh"],
+          "highlightEdges": ["zhou-harsh"]
+        }
+      ]
+    },
+    {
+      "id": "restore",
+      "label": { "zh-HK": "唐朝恢復", "zh-CN": "唐朝恢复", "en": "Tang restored" },
+      "steps": [
+        {
+          "id": "restore-coup",
+          "label": { "zh-HK": "神龍政變復位", "zh-CN": "神龙政变复位", "en": "Shenlong restoration" },
+          "summary": {
+            "zh-HK": "705 年神龍政變後，唐中宗復位，唐朝恢復。",
+            "zh-CN": "705 年神龙政变后，唐中宗复位，唐朝恢复。",
+            "en": "The Shenlong coup of 705 restored Emperor Zhongzong and the Tang dynasty."
+          },
+          "takeaway": {
+            "zh-HK": "武周結束後，國號回到唐朝。",
+            "zh-CN": "武周结束后，国号回到唐朝。",
+            "en": "After Wu Zhou, the dynastic name returned to Tang."
+          },
+          "visibleNodes": ["harsh", "shenlong", "restore"],
+          "highlightNodes": ["shenlong", "restore"],
+          "visibleEdges": ["harsh-shenlong", "shenlong-restore"],
+          "highlightEdges": ["shenlong-restore"]
+        },
+        {
+          "id": "restore-yao",
+          "label": { "zh-HK": "舊臣延續到開元", "zh-CN": "旧臣延续到开元", "en": "Officials who continued" },
+          "summary": {
+            "zh-HK": "武則天取士的人中，有些在唐朝恢復後仍獲重用，例如開元初年的姚崇。",
+            "zh-CN": "武则天取士的人中，有些在唐朝恢复后仍获重用，例如开元初年的姚崇。",
+            "en": "Some men recruited under Wu still held office after Tang returned, including Yao Chong early in Kaiyuan."
+          },
+          "takeaway": {
+            "zh-HK": "武則天到開元，中間有人事上的延續。",
+            "zh-CN": "武则天到开元，中间有人事上的延续。",
+            "en": "From Wu Zetian to Kaiyuan, some officials continued across the restoration."
+          },
+          "visibleNodes": ["exams", "restore", "yao-keep"],
+          "highlightNodes": ["yao-keep"],
+          "visibleEdges": ["restore-yao", "exams-yao"],
+          "highlightEdges": ["restore-yao"]
+        }
+      ]
+    },
+    {
+      "id": "kaiyuan",
+      "label": { "zh-HK": "開元盛世", "zh-CN": "开元盛世", "en": "Kaiyuan prosperity" },
+      "steps": [
+        {
+          "id": "kaiyuan-rule",
+          "label": { "zh-HK": "整頓吏治", "zh-CN": "整顿吏治", "en": "Repairing administration" },
+          "summary": {
+            "zh-HK": "開元年間，姚崇、宋璟等人整頓吏治。玄宗初年又清查逃離戶籍的人口和土地。",
+            "zh-CN": "开元年间，姚崇、宋璟等人整顿吏治。玄宗初年又清查逃离户籍的人口和土地。",
+            "en": "In Kaiyuan, Yao Chong, Song Jing and others improved administration. Early Xuanzong also checked unregistered households and fields."
+          },
+          "takeaway": {
+            "zh-HK": "開元之治先見於吏治和戶籍整頓。",
+            "zh-CN": "开元之治先见于吏治和户籍整顿。",
+            "en": "The Kaiyuan reign is first seen in administrative repair and register checks."
+          },
+          "visibleNodes": ["restore", "yao-keep", "kaiyuan", "ministers"],
+          "highlightNodes": ["kaiyuan", "ministers"],
+          "visibleEdges": ["restore-kaiyuan", "yao-ministers", "kaiyuan-ministers"],
+          "highlightEdges": ["kaiyuan-ministers"]
+        },
+        {
+          "id": "kaiyuan-markets",
+          "label": { "zh-HK": "市場與繁榮", "zh-CN": "市场与繁荣", "en": "Markets and growth" },
+          "summary": {
+            "zh-HK": "開元年間經濟和文化蓬勃。長安東市、西市由官員管理開市時間和量器，西市靠近西域道路。",
+            "zh-CN": "开元年间经济和文化蓬勃。长安东市、西市由官员管理开市时间和量器，西市靠近西域道路。",
+            "en": "Commerce and culture flourished in Kaiyuan. Officials regulated Chang’an’s markets; the Western Market stood near the western routes."
+          },
+          "takeaway": {
+            "zh-HK": "市場繁榮是開元局面的一面，仍要看由誰管理。",
+            "zh-CN": "市场繁荣是开元局面的一面，仍要看由谁管理。",
+            "en": "Busy markets were one face of Kaiyuan, and officials still regulated them."
+          },
+          "visibleNodes": ["kaiyuan", "ministers", "markets"],
+          "highlightNodes": ["markets"],
+          "visibleEdges": ["kaiyuan-ministers", "ministers-markets"],
+          "highlightEdges": ["ministers-markets"]
+        },
+        {
+          "id": "kaiyuan-evidence",
+          "label": { "zh-HK": "怎樣判斷盛世", "zh-CN": "怎样判断盛世", "en": "How to judge prosperity" },
+          "summary": {
+            "zh-HK": "戶籍上升可能是人口增加，也可能是登記更完備。都城珠寶香料不能直接代表普通家庭。",
+            "zh-CN": "户籍上升可能是人口增加，也可能是登记更完备。都城珠宝香料不能直接代表普通家庭。",
+            "en": "Rising registers may mean growth or better records. Capital luxuries do not stand for ordinary households."
+          },
+          "takeaway": {
+            "zh-HK": "判斷開元盛世，要把戶籍、糧倉、商旅和農村記錄對讀。",
+            "zh-CN": "判断开元盛世，要把户籍、粮仓、商旅和农村记录对读。",
+            "en": "To judge Kaiyuan prosperity, read registers together with granaries, trade and rural records."
+          },
+          "visibleNodes": ["kaiyuan", "markets", "evidence", "caution"],
+          "highlightNodes": ["evidence", "caution"],
+          "visibleEdges": ["kaiyuan-evidence", "markets-caution"],
+          "highlightEdges": ["kaiyuan-evidence", "markets-caution"]
+        }
+      ]
+    }
+  ]
+}
