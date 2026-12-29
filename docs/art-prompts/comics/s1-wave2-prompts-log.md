@@ -599,3 +599,165 @@ Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp
 ```text
 Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 awe-inspiring northern sandstone cliff scene near Pingcheng, c. 460 CE: monk-official Tanyao inspecting the large-scale excavation of the monumental Yungang Grottoes (Tanyao Five Caves). Reference image: image 1 is monk-official Tanyao (50s, shaved head, calm heavy-lidded eyes, saffron-and-rust patchwork kasaya robe over slate-grey under-robe). Composition staging: LEFT side (x=10-32%, head strictly in middle band y=26-50%) stands Tanyao calmly observing from the dusty plateau ledge. CENTRE and RIGHT (x=34-96%, y=20-84%) towers a sunlit ochre-sandstone cliff face pierced by five monumental dark cave mouths, with the grand seated colossal stone Buddha emerging inside the largest open arch showing early heavy draped robe folds (NO carved inscriptions anywhere!), surrounded by bamboo scaffolding and varied stone-carvers chiselling rock in warm dusk light. Leave top strip (y=0-16%) and upper-left/upper-right sky (y=8-28%) open crisp plateau blue sky above the cliff edge, quiet lower-left margin for Tanyao nameplate. STRICTLY NO text, NO Chinese characters, NO English letters, NO carved inscriptions on cliff, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
 ```
+
+---
+
+## Strip 27: `sui-kaihuang-rule` — 隋文帝統一與開皇之治（581–589 年及其後）
+
+### `sui-kaihuang-rule/panel-01.jpg` — 建隋開皇 / Founding Sui
+- **Slug / Filename:** `sui-kaihuang-rule` / `public/images/comics/sui-kaihuang-rule/panel-01.jpg`
+- **Date (HKT):** `2026-12-29 14:21 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/emperor-wen-sui.jpg`, `public/images/figures/gao-jiong.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 solemn imperial hall scene at Daxing, 581 CE: Emperor Wen founding the Sui dynasty with chief planner Gao Jiong beside him. Reference images: image 1 is austere founding Sui Emperor Wen (50s, broad sober face, neat grey-streaked beard, Sui imperial cap, muted ochre-and-dark-blue court robes — restrained, NOT flamboyant Emperor Yang); image 2 is lean Sui minister Gao Jiong (50s, lean planning face, short grey beard, black Sui futou official cap, slate-and-olive official robes, holding a blank rolled plan). Composition staging: LEFT side (x=12-38%, head strictly in middle band y=24-48%) sits or stands Emperor Wen gravely on the Daxing timber dais. RIGHT side (x=60-86%, head strictly in middle band y=24-48%) stands Gao Jiong respectfully holding his blank rolled parchment plan. Varied northern courtiers stand quietly in rear shadows (none copying either lead). Leave top strip (y=0-16%) and upper corners (y=8-28%) open shadowed hall beams/wall, quiet lower-left and lower-right margins. STRICTLY NO text, NO Chinese characters, NO English letters, NO writing on plan/plaques/banners, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `sui-kaihuang-rule/panel-02.jpg` — 分路伐陳 / Crossing on several routes
+- **Slug / Filename:** `sui-kaihuang-rule` / `public/images/comics/sui-kaihuang-rule/panel-02.jpg`
+- **Date (HKT):** `2026-12-29 14:21 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/gao-jiong.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 sweeping 588 CE Yangzi river-campaign planning scene: Sui minister Gao Jiong directing multi-route river fleets advancing against Chen. Reference image: image 1 is lean Sui minister Gao Jiong (50s, short grey beard, black Sui futou official cap, slate-and-olive official robes). Composition staging: LEFT side (x=12-36%, head strictly in middle band y=24-48%) stands Gao Jiong on a northern riverbank ridge holding an unrolled COMPLETELY BLANK parchment map scroll (no writing, no labels, only faint blank parchment or subtle river contours without text). RIGHT side and centre (x=42-94%) sweeps across the broad misty Yangzi River filled with multiple multi-deck wooden Sui warships sailing downstream and crossing toward distant southern watchtowers defended by smaller distinct Chen river guards (plain blank banners on both sides, varied sailors). Leave top strip (y=0-16%) and upper-right sky (x=66-98%, y=8-28%) open pale river sky, quiet lower-left margin. STRICTLY NO text, NO Chinese characters, NO English letters, NO labels on map/banners, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `sui-kaihuang-rule/panel-03.jpg` — 建康陷落 / Jiankang falls
+- **Slug / Filename:** `sui-kaihuang-rule` / `public/images/comics/sui-kaihuang-rule/panel-03.jpg`
+- **Date (HKT):** `2026-12-29 14:21 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/chen-houzhu.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 dramatic classroom-safe dusk scene inside the fallen southern palace at Jiankang, 589 CE: Sui troops enter the capital and capture the last Chen emperor, ending the north-south division (zero blood, zero gore, restrained historical dignity). Reference image: image 1 is softer younger Last Emperor of Chen, Chen Houzhu (30s, handsome weary uneasy face, light neat moustache, ornate southern imperial cap slightly askew, pale cream-and-lavender silk robes with overly rich gold embroidery — unmistakably softer and younger than austere Emperor Wen). Composition staging: LEFT / CENTRE-LEFT (x=14-42%, head strictly in middle band y=24-48%) stands or sits Chen Houzhu guarded calmly beside upset palace silk curtains and two worried varied Chen palace attendants. RIGHT side (x=58-92%) shows disciplined armoured Sui infantry advancing steadily through the open timber palace gate carrying plain blank dark-ochre banners (varied faces, none matching Chen Houzhu). Leave top strip (y=0-16%) and upper-left (x=2-34%, y=8-28%) shadowed courtyard dusk sky/wall, quiet lower-left margin. STRICTLY NO text, NO Chinese characters, NO English letters, NO writing on plaques/banners, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `sui-kaihuang-rule/panel-04.jpg` — 大索貌閱 / Checking the registers
+- **Slug / Filename:** `sui-kaihuang-rule` / `public/images/comics/sui-kaihuang-rule/panel-04.jpg`
+- **Date (HKT):** `2026-12-29 14:21 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/emperor-wen-sui.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 crisp administrative village-inspection scene during Sui Kaihuang rule (dasuo maoyue household registration checks): Emperor Wen observing officials verifying family ages and faces against blank registers. Reference image: image 1 is austere founding Sui Emperor Wen (50s, broad sober face, neat grey-streaked beard, Sui imperial cap, muted ochre-and-dark-blue court robes). Composition staging: LEFT side (x=12-34%, head strictly in middle band y=24-48%) stands Emperor Wen attentively overseeing the inspection along a clean earthen village lane. RIGHT side (x=42-94%, heads y=28-62%) shows Sui census clerks seated at a wooden table comparing completely blank open paper ledger books and unmarked bamboo tallies against a line of varied village families — elderly grandparents, parents, and children (distinct faces, plain hemp clothes). Leave top strip (y=0-16%) and upper-right sky (x=66-98%, y=8-28%) open pale morning sky, quiet lower-left margin. STRICTLY NO text, NO Chinese characters, NO English letters, NO writing inside ledger books, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `sui-kaihuang-rule/panel-05.jpg` — 授田與義倉 / Fields and granaries
+- **Slug / Filename:** `sui-kaihuang-rule` / `public/images/comics/sui-kaihuang-rule/panel-05.jpg`
+- **Date (HKT):** `2026-12-29 14:21 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/emperor-wen-sui.jpg`, `public/images/figures/gao-jiong.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 bright orderly Sui Kaihuang rural-governance panorama: equal-field allotments and public famine-relief granaries (yicang) marked by Emperor Wen's frugality. Reference images: image 1 is austere founding Sui Emperor Wen (50s, sober face, grey-streaked beard, Sui imperial cap, muted ochre-and-dark-blue robes — plain understated trim); image 2 is lean Sui minister Gao Jiong (50s, short grey beard, black Sui futou cap, slate-and-olive robes assisting calmly behind left). Composition staging: LEFT side (x=10-34%, heads strictly in middle band y=24-48%) stands austere Emperor Wen inspecting grain stores with Gao Jiong right behind him. CENTRE (x=38-64%, y=34-76%) features an open-timber public granary stacked with neat piles of completely unmarked burlap grain sacks and woven baskets. RIGHT side (x=68-94%) stretches orderly sunlit newly allotted green fields where varied joyful farming families work with hoes and wooden carts (none copying either lead). Leave top strip (y=0-16%) and upper corners (y=8-28%) open clear sky, quiet lower-left margin. STRICTLY NO text, NO Chinese characters, NO English letters, NO writing on sacks/plaques, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+---
+
+## Strip 28: `wuzetian-direnjie` — 武則天稱帝與狄仁傑輔政（690–705 年）
+
+### `wuzetian-direnjie/panel-01.jpg` — 稱帝改周 / Taking the imperial title
+- **Slug / Filename:** `wuzetian-direnjie` / `public/images/comics/wuzetian-direnjie/panel-01.jpg`
+- **Date (HKT):** `2026-12-29 14:22 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/wu-zetian.jpg`
+- **Verbatim Prompt:**
+```text
+2D hand-drawn traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 majestic imperial court scene in Luoyang, 690 CE: Wu Zetian enthroned as female emperor upon taking the imperial title and proclaiming Zhou. Reference image: image 1 is female emperor Wu Zetian (60s, strong dignified lined face, sharp commanding gaze, high regal Tang imperial chignon adorned with gold crown-pins, imperial golden-yellow and deep crimson layered court robes — distinct from Northern Wei Feng Dowager). Composition staging: CENTRE (x=34-66%, head strictly in middle band y=24-48%) sits commanding Wu Zetian enthroned on an elevated carved timber dais flanked by bronze incense braziers. LEFT and RIGHT lower midground (x=6-28% and x=72-94%, heads y=38-64%) bow varied Luoyang court officials in crimson, purple, and slate round-collar robes and black futou caps (none resembling Wu Zetian). Open bare timber palace hall walls behind — NO written dynastic plaques or hanging banners. Leave top strip (y=0-16%) and upper-right (x=66-98%, y=8-28%) open shadowed hall rafters/wall, quiet lower-left margin. STRICTLY NO text, NO Chinese characters, NO English letters, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `wuzetian-direnjie/panel-02.jpg` — 科舉取士 / Examinations
+- **Slug / Filename:** `wuzetian-direnjie` / `public/images/comics/wuzetian-direnjie/panel-02.jpg`
+- **Date (HKT):** `2026-12-29 14:22 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/wu-zetian.jpg`
+- **Verbatim Prompt:**
+```text
+2D hand-drawn traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 bright orderly Tang/Zhou palace examination hall scene: Empress Wu Zetian emphasizing imperial examinations to recruit capable scholars beyond the old aristocratic clans. Reference image: image 1 is female emperor Wu Zetian (60s, strong dignified lined face, high Tang imperial chignon with gold ornaments, golden-yellow and deep crimson imperial court robes). Composition staging: LEFT side (x=12-36%, head strictly in middle band y=24-48%) stands or sits Wu Zetian observing attentively beside a wooden balustrade. RIGHT side (x=46-94%, heads y=30-62%) shows rows of varied examination candidates seated at low wooden writing tables with fine brushes poised over COMPLETELY BLANK pale paper sheets (ZERO writing or calligraphy visible; candidates vary in age, face, humble/scholarly attire). Leave top strip (y=0-16%) and upper-right (x=66-98%, y=8-28%) quiet open hall rafters/wall, quiet lower-left margin. STRICTLY NO text, NO Chinese characters, NO English letters, NO writing on exam papers or plaques, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `wuzetian-direnjie/panel-03.jpg` — 狄仁傑被貶再相 / Demotion and return
+- **Slug / Filename:** `wuzetian-direnjie` / `public/images/comics/wuzetian-direnjie/panel-03.jpg`
+- **Date (HKT):** `2026-12-29 14:22 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/di-renjie.jpg`
+- **Verbatim Prompt:**
+```text
+2D hand-drawn traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 dignified return-to-court scene in Luoyang after 692 CE: veteran chancellor Di Renjie recalled from provincial demotion back to the grand Tang/Zhou imperial capital. Reference image: image 1 is Tang chancellor Di Renjie (60s-70s, long lined dignified face, calm wise steady eyes, long neat flowing white beard and moustache, black Tang futou official cap, deep crimson round-collar official robes, holding a completely blank ivory court tablet). Composition staging: LEFT / CENTRE-LEFT (x=14-44%, head strictly in middle band y=24-48%) strides Di Renjie calmly up the sunlit stone palace steps toward the Luoyang court hall wearing his restored crimson chancellor robes and holding his blank ivory court tablet. RIGHT midground (x=54-88%) shows a respectful court herald presenting an unrolled COMPLETELY BLANK cream recall edict scroll (zero characters, tied silk ribbon) beside varied watching courtiers (distinct faces, none copying Di Renjie). Distant misty Luoyang timber eaves. Leave top strip (y=0-16%) and upper-right sky (x=66-98%, y=8-28%) open pale sky, quiet lower-left margin. STRICTLY NO text, NO Chinese characters, NO English letters, NO writing on scroll or tablet, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `wuzetian-direnjie/panel-04.jpg` — 勸定皇嗣 / Advice on the heir
+- **Slug / Filename:** `wuzetian-direnjie` / `public/images/comics/wuzetian-direnjie/panel-04.jpg`
+- **Date (HKT):** `2026-12-29 14:22 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/di-renjie.jpg`, `public/images/figures/wu-zetian.jpg`
+- **Verbatim Prompt:**
+```text
+2D hand-drawn traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 tense respectful private-council scene inside the Luoyang imperial hall, c. 698 CE: chancellor Di Renjie earnestly advising Wu Zetian on restoring her son as crown prince and imperial heir. Reference images: image 1 is Tang chancellor Di Renjie (60s-70s, long lined dignified face, long flowing white beard, black Tang futou cap, deep crimson round-collar robe, blank ivory court tablet); image 2 is female emperor Wu Zetian (60s, strong lined commanding face, high imperial chignon with gold crown-pins, golden-yellow and deep crimson court robes). Composition staging: LEFT side (x=14-40%, head strictly in middle band y=24-48%) stands Di Renjie bowing slightly yet speaking firmly with his blank ivory court tablet. RIGHT side (x=60-88%, head strictly in middle band y=24-48%) sits Wu Zetian on her carved throne leaning slightly forward listening deeply and thoughtfully. Quiet warm lantern light and tall bare timber palace pillars behind. Leave top strip (y=0-16%) and upper corners (y=8-28%) open shadowed hall wall/beams, quiet lower-left and lower-right margins for both nameplates. STRICTLY NO text, NO Chinese characters, NO English letters, NO writing on tablet or screens, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `wuzetian-direnjie/panel-05.jpg` — 神龍復唐 / Tang restored
+- **Slug / Filename:** `wuzetian-direnjie` / `public/images/comics/wuzetian-direnjie/panel-05.jpg`
+- **Date (HKT):** `2026-12-29 14:22 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/wu-zetian.jpg`
+- **Verbatim Prompt:**
+```text
+2D hand-drawn traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 solemn dignified classroom-safe historical transition scene in Luoyang, 705 CE (NO violence, NO bloodshed, NO slogans): the Shenlong court transition restoring Tang rule as an aged Wu Zetian steps quietly away from the centre of power. Reference image: image 1 is older female emperor Wu Zetian (70s-80s, same recognizable strong bone structure now more deeply lined and weary, high imperial chignon with restrained gold pins, deep crimson-and-gold robes — dignified and calm). Composition staging: LEFT side (x=12-36%, head strictly in middle band y=26-50%) stands aged Wu Zetian turning quietly down a serene palace colonnade accompanied by two respectful attendants. CENTRE and RIGHT (x=44-94%) show Tang officials in crimson/indigo robes and black futou caps alongside disciplined palace guards changing watch peacefully beneath warm dawn light entering the open hall doors (all extras varied faces, blank unlabelled banners). Leave top strip (y=0-16%) and upper-right (x=66-98%, y=8-28%) open pale hall rafters/sky, quiet lower-left margin for Wu Zetian nameplate. STRICTLY NO text, NO Chinese characters, NO English letters, NO slogans on banners, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+---
+
+## Strip 29: `tang-pingyang-tuenmun` — 平陽公主娘子軍與唐代屯門軍鎮（617 年與唐代海路）
+
+### `tang-pingyang-tuenmun/panel-01.jpg` — 關中起兵 / Rising in Guanzhong
+- **Slug / Filename:** `tang-pingyang-tuenmun` / `public/images/comics/tang-pingyang-tuenmun/panel-01.jpg`
+- **Date (HKT):** `2026-12-29 14:24 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/princess-pingyang.jpg`
+- **Verbatim Prompt:**
+```text
+2D hand-drawn traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 dramatic early Tang gathering scene in the rolling hills of Guanzhong, 617 CE: Princess Pingyang recruiting local troops using family wealth and connections. Reference image: image 1 is early Tang woman commander Princess Pingyang (late 20s-early 30s, resolute noble face, dark hair pinned up neatly in a practical high bun secured by a single plain gold hairpin, lightweight dark-bronze-and-leather Tang lamellar shoulder plates and light lamellar cuirass worn over a deep crimson Tang robe — distinct from Princess Wencheng). Composition staging: LEFT / CENTRE-LEFT (x=14-42%, head strictly in middle band y=24-48%) stands Princess Pingyang confidently reviewing assembled volunteers standing beside wooden supply crates and plain blank crimson/ochre cloth banners. RIGHT background (x=52-94%) stretches misty rolling Guanzhong hills and camp tents filled with varied male and female local recruits of different ages, faces, and humble garments (none copying Princess Pingyang). Leave top strip (y=0-16%) and upper-right sky (x=66-98%, y=8-28%) open pale morning sky, quiet lower-left margin. STRICTLY NO text, NO Chinese characters, NO English letters, NO writing on banners, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `tang-pingyang-tuenmun/panel-02.jpg` — 娘子軍 / The women's army
+- **Slug / Filename:** `tang-pingyang-tuenmun` / `public/images/comics/tang-pingyang-tuenmun/panel-02.jpg`
+- **Date (HKT):** `2026-12-29 14:24 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/princess-pingyang.jpg`
+- **Verbatim Prompt:**
+```text
+2D hand-drawn traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 heroic early Tang march scene, 617 CE: Princess Pingyang leading her organized army column across the open valleys of Guanzhong. Reference image: image 1 is early Tang woman commander Princess Pingyang (late 20s-early 30s, resolute noble face, dark hair pinned up in a practical high bun with single plain gold hairpin, lightweight bronze-and-dark-leather Tang lamellar shoulder plates and cuirass over deep crimson Tang robe). Composition staging: CENTRE (x=36-64%, head strictly in middle band y=24-48%) sits Princess Pingyang mounted proudly on horseback in three-quarter view commanding forward, wearing her crimson cloak fluttering over light bronze lamellar. Flanking LEFT and RIGHT behind her march disciplined ranks of varied mixed Tang infantry and cavalry carrying spears and completely blank crimson/ochre cloth banners (distinct faces, ages, helmets; none resembling Princess Pingyang). Wide pale open sky above misty mountain ridges. Leave top strip (y=0-16%) and upper-left sky (x=2-34%, y=8-28%) clear, quiet lower-left margin. STRICTLY NO text, NO Chinese characters, NO English letters, NO writing on banners, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `tang-pingyang-tuenmun/panel-03.jpg` — 軍禮送葬 / Military funeral rites
+- **Slug / Filename:** `tang-pingyang-tuenmun` / `public/images/comics/tang-pingyang-tuenmun/panel-03.jpg`
+- **Date (HKT):** `2026-12-29 14:24 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** None
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 solemn dignified early Tang state funeral procession outside Chang'an, 623 CE (classroom-safe, NO body shown, NO gore): honouring Princess Pingyang with rare military funeral rites. Composition staging: CENTRE (x=20-84%, y=34-80%) stretches a solemn formation of Tang military honour guards wearing iron helmets and dark muted crimson cloaks, carrying tall completely blank silk banners, ceremonial bronze-fitted halberds, and large wooden procession drums draped in pale mourning cloth along a wide dusty avenue. Distant misty rammed-earth city walls and gate towers of Chang'an rise softly in the background beneath drifting quiet autumn clouds (gate plaques completely blank). All honour guards have varied ages, faces, and beards. Leave the entire top strip (y=0-16%) as serene pale slate-parchment sky, and keep the bottom strip (y=80-100%) quiet earth margins. STRICTLY NO text, NO Chinese characters, NO English letters, NO writing on banners/drums/plaques, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `tang-pingyang-tuenmun/panel-04.jpg` — 廣州海路 / The Guangzhou sea route
+- **Slug / Filename:** `tang-pingyang-tuenmun` / `public/images/comics/tang-pingyang-tuenmun/panel-04.jpg`
+- **Date (HKT):** `2026-12-29 14:24 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** None
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 vibrant Tang dynasty maritime trade panorama at the Pearl River estuary near the misty coastal hills of Tuen Mun (Hong Kong), 8th century CE: overseas merchant vessels entering the inland waterway toward Guangzhou. Composition staging: LEFT / FOREGROUND (x=6-48%, y=30-80%) displays ocean-going lateen-rigged Arab/Persian wooden dhow ships and multi-masted Chinese wooden junks anchored or sailing past green rugged coastal hills resembling Tuen Mun; foreground dock/deck shows varied Arab, Persian, and Chinese sailors and merchants working ropes and unmarked cargo amphorae/crates (distinct headgear, turbans, beards, robes, and faces across the three groups). RIGHT distance (x=54-96%) sweeps inland up the broad shimmering river estuary channel lined with small trading junks heading toward distant misty Guangzhou port hills. Leave the entire top strip (y=0-16%) as open pale coastal sky and clouds, quiet lower margin. STRICTLY NO text, NO Chinese characters, NO English letters, NO modern city skyline or labels, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `tang-pingyang-tuenmun/panel-05.jpg` — 屯門鎮與賈耽 / Tuen Mun garrison and Jia Dan
+- **Slug / Filename:** `tang-pingyang-tuenmun` / `public/images/comics/tang-pingyang-tuenmun/panel-05.jpg`
+- **Date (HKT):** `2026-12-29 14:24 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/jia-dan.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 atmospheric late-8th-century maritime-geography panorama (NO Princess Pingyang — strictly 736-801 CE era!): Tang garrison at Tuen Mun guarding the sea route to Guangzhou alongside chancellor-cartographer Jia Dan presenting his compiled geography. Reference image: image 1 is Tang chancellor and geographer Jia Dan (60s-70s, scholarly lined face, full neat white beard and moustache, formal black Tang futou official cap, muted indigo official round-collar robes, holding a completely blank rolled parchment map — distinct from crimson-robed Di Renjie). Composition staging: LEFT half (x=6-48%, y=30-78%) shows a timber-and-stone Tang coastal garrison watchtower (Tuen Mun zhen) overlooking misty sea channels where wooden merchant junks and dhows sail past, staffed by varied Tang garrison soldiers with spears and completely blank pennants (none copying Jia Dan). Soft estuary haze blends into RIGHT side (x=58-92%, head strictly in middle band y=24-48%) where Jia Dan stands calmly holding his completely blank rolled parchment map against subtle coastal Pearl River hills. Leave top strip (y=0-16%) and upper-right sky (x=66-98%, y=8-28%) open pale estuary sky, quiet lower-right margin for Jia Dan nameplate. STRICTLY NO text, NO Chinese characters, NO English letters, NO writing on rolled map or banners, NO speech bubbles, NO narration boxes, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
