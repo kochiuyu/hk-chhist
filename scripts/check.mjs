@@ -2325,6 +2325,13 @@ for (const [code, path] of Object.entries(paths)) {
     fail('invalid historical sequence ' + code);
   }
 }
+const policyLines = dse('policy-lines');
+for (const [code, diagram] of Object.entries(policyLines)) {
+  if (!Object.hasOwn(paths, code) || !isLocalized(diagram.title) || diagram.lines.length !== 2
+    || diagram.lines.some(line => line.nodes.length !== 3 || ![line.name, ...line.nodes].every(isLocalized))) {
+    fail('invalid policy diagram ' + code);
+  }
+}
 const comparisons = dse('comparisons');
 const seniorProfiles = dse('profiles');
 const pairedMaps = dse('comparison-maps');

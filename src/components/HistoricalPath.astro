@@ -1,4 +1,5 @@
 ---
+import PolicyLines from './PolicyLines.astro';
 import CourseText from './CourseText.astro';
 import type { GlossaryTerm, Locale } from '../lib/types';
 import paths from '../data/dse/paths.json';
@@ -25,6 +26,7 @@ const guide = 'https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/p
       </div>
     </li>)}
   </ol>
+  <PolicyLines {locale} {code} />
   <div class="challenge">
     <h4>{text[1]}</h4>
     <p>{path.question[locale]}</p>
