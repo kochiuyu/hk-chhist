@@ -1029,6 +1029,58 @@ if (
         en: ['narrow sleeves', 'polo', 'Wu Zetian', 'fangqi shu', 'zu-yong-diao'],
       },
     },
+    {
+      file: 'chibi-three-kingdoms-balance.json',
+      id: 'chibi-three-kingdoms-balance',
+      topicId: 'wei-jin-division',
+      periodId: 'three-kingdoms-jin-nb',
+      modes: ['shift', 'timing'],
+      requiredNodes: ['han-crisis', 'cao-north', 'cao-south', 'sun-liu-ally', 'chibi-fire', 'wei-base', 'wu-base', 'shu-base', 'wei-220', 'wu-229', 'shu-221'],
+      phrases: {
+        'zh-HK': ['赤壁之戰', '孫權', '劉備', '曹丕建魏', '蜀漢', '229 年'],
+        'zh-CN': ['赤壁之战', '孙权', '刘备', '曹丕建魏', '蜀汉', '229 年'],
+        en: ['Red Cliffs', 'Sun Quan', 'Liu Bei', 'Wei (220)', 'Shu Han', '229'],
+      },
+    },
+    {
+      file: 'wei-jin-gentry-pedigree.json',
+      id: 'wei-jin-gentry-pedigree',
+      topicId: 'wei-jin-culture',
+      periodId: 'three-kingdoms-jin-nb',
+      modes: ['career', 'culture'],
+      requiredNodes: ['nine-rank', 'clan-resources', 'high-post', 'commoner-gap', 'genealogy-marriage', 'qingtan-arts', 'lanting-353', 'summary-band'],
+      phrases: {
+        'zh-HK': ['九品中正制', '門第', '清談', '王羲之', '蘭亭集序', '上品無寒門'],
+        'zh-CN': ['九品中正制', '门第', '清谈', '王羲之', '兰亭集序', '上品无寒门'],
+        en: ['Nine-Rank System', 'pedigree', 'pure conversation', 'Wang Xizhi', 'Lanting Preface'],
+      },
+    },
+    {
+      file: 'sui-grand-canal-waterways.json',
+      id: 'sui-grand-canal-waterways',
+      topicId: 'sui-grand-canal',
+      periodId: 'sui-tang',
+      modes: ['south-to-north', 'five-basins'],
+      requiredNodes: ['west-east-problem', 'jiangnan-canal', 'hangou-canal', 'tongji-canal', 'yongji-canal', 'qiantang-basin', 'yangzi-basin', 'huai-basin', 'yellow-basin', 'hai-basin', 'luoyang-hub'],
+      phrases: {
+        'zh-HK': ['江南河', '邗溝', '通濟渠', '永濟渠', '洛陽', '涿郡'],
+        'zh-CN': ['江南河', '邗沟', '通济渠', '永济渠', '洛阳', '涿郡'],
+        en: ['Jiangnan Canal', 'Hangou Canal', 'Tongji Canal', 'Yongji Canal', 'Luoyang', 'Zhuojun'],
+      },
+    },
+    {
+      file: 'late-tang-central-weakness.json',
+      id: 'late-tang-central-weakness',
+      topicId: 'an-lushan-tang-decline',
+      periodId: 'sui-tang',
+      modes: ['drains', 'loop'],
+      requiredNodes: ['recovery-757', 'fanzhen', 'eunuchs', 'factions', 'weak-center', 'peasant-burden', 'tang-fall-907'],
+      phrases: {
+        'zh-HK': ['藩鎮', '宦禍', '牛李黨爭', '黃巢', '朱溫', '907'],
+        'zh-CN': ['藩镇', '宦祸', '牛李党争', '黄巢', '朱温', '907'],
+        en: ['fanzhen', 'eunuch', 'Niu–Li', 'Huang Chao', 'Zhu Wen', '907'],
+      },
+    },
   ];
 
   if (!existsSync('src/data/s1/diagrams')) fail('missing src/data/s1/diagrams');

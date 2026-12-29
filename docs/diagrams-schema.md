@@ -45,6 +45,10 @@ The interactive SVG diagrams on this site and the later `video-factory` renderer
 | `src/data/s1/diagrams/xia-shang-zhou-succession-evidence.json` | Evidence left by the rise and fall of Xia, Shang and Zhou. Topic: `origin-of-chinese-ethnicities`. |
 | `src/data/s1/diagrams/four-choices-in-disorder.json` | Confucius, Goujian, Su Qin and Jing Ke: four choices in a time of disorder. Topic: `spring-autumn-warring-states`. |
 | `src/data/s1/diagrams/tang-horse-riding-woman-figurine.json` | What a Tang horse-riding figurine of a woman can tell us. Topic: `tang-open-society`. |
+| `src/data/s1/diagrams/chibi-three-kingdoms-balance.json` | How Red Cliffs (208) shifted the balance of power and preceded the 220–229 imperial declarations. Topic: `wei-jin-division`. |
+| `src/data/s1/diagrams/wei-jin-gentry-pedigree.json` | How the Nine-Rank System reinforced pedigree across generations alongside estates, pure conversation and the 353 Lanting gathering. Topic: `wei-jin-culture`. |
+| `src/data/s1/diagrams/sui-grand-canal-waterways.json` | How the four Sui Grand Canal sections linked five east-flowing river basins around Luoyang. Topic: `sui-grand-canal`. |
+| `src/data/s1/diagrams/late-tang-central-weakness.json` | Why Tang remained weak after recovering the capitals: fanzhen, eunuch guards, Niu–Li factionalism, Huang Chao and 907 fall. Topic: `an-lushan-tang-decline`. |
 | `src/lib/diagrams.ts` | Loads the registered diagram files, indexes them by topic, and computes edge paths from node boxes. |
 | `src/components/InstitutionalDiagram.astro` | Publication-grade SVG renderer with mode tabs, Prev / Next / Play, and clickable node notes. |
 

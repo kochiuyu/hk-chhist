@@ -1,0 +1,306 @@
+{
+  "id": "chibi-three-kingdoms-balance",
+  "grade": "s1",
+  "topicId": "wei-jin-division",
+  "periodId": "three-kingdoms-jin-nb",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "勢力演變示意",
+    "zh-CN": "势力演变示意",
+    "en": "Balance of power"
+  },
+  "title": {
+    "zh-HK": "赤壁之戰與三國鼎立形成圖",
+    "zh-CN": "赤壁之战与三国鼎立形成图",
+    "en": "How Red Cliffs shaped the Three Kingdoms"
+  },
+  "subtitle": {
+    "zh-HK": "看 208 年赤壁之戰怎樣改變曹、孫、劉三方力量，並與十餘年後的稱帝分清先後。",
+    "zh-CN": "看 208 年赤壁之战怎样改变曹、孙、刘三方力量，并与十余年后的称帝分清先后。",
+    "en": "Follow how Red Cliffs (208) shifted the balance among Cao, Sun and Liu, years before the three states were formally declared."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按課文「赤壁之戰如何改變三方的力量？」整理勢力因果，屬教學示意，並不取代赤壁與淝水戰術地圖模擬。",
+    "zh-CN": "此图按课文「赤壁之战如何改变三方的力量？」整理势力因果，属教学示意，并不取代赤壁与淝水战术地图模拟。",
+    "en": "This teaching schematic follows the lesson on how Red Cliffs reshaped the balance of power. It complements rather than replaces the Chibi and Feishui tactical map simulation."
+  },
+  "nodes": [
+    {
+      "id": "han-crisis",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 36, "y": 26, "w": 268, "h": 68,
+      "label": { "zh-HK": "黃巾起義與將領擁兵", "zh-CN": "黄巾起义与将领拥兵", "en": "Yellow Turbans & warlords" },
+      "sublabel": { "zh-HK": "東漢中央失控", "zh-CN": "东汉中央失控", "en": "Eastern Han loses control" },
+      "note": {
+        "zh-HK": "黃巾之亂後，東漢朝廷倚靠地方將領領兵平亂，結果將領掌握兵權，群雄割據的局面由此形成。",
+        "zh-CN": "黄巾之乱后，东汉朝廷倚靠地方将领领兵平乱，结果将领掌握兵权，群雄割据的局面由此形成。",
+        "en": "After the Yellow Turban rising, local commanders held military power, eroding Eastern Han control and opening a period of rival warlords."
+      }
+    },
+    {
+      "id": "cao-north",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 348, "y": 26, "w": 268, "h": 68,
+      "label": { "zh-HK": "曹操迎獻帝據北方", "zh-CN": "曹操迎献帝据北方", "en": "Cao Cao holds the North" },
+      "sublabel": { "zh-HK": "移駕許縣，號令各地", "zh-CN": "移驾许县，号令各地", "en": "Emperor Xian at Xuxian" },
+      "note": {
+        "zh-HK": "曹操迎漢獻帝到許縣，得以借皇帝的名義號令各地，並逐步控制北方，成為最強的割據力量。",
+        "zh-CN": "曹操迎汉献帝到许县，得以借皇帝的名义号令各地，并逐步控制北方，成为最强的割据力量。",
+        "en": "Cao Cao brought Emperor Xian to Xuxian, allowing him to issue orders in the emperor’s name and gradually consolidate control over the North."
+      }
+    },
+    {
+      "id": "cao-south",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 660, "y": 26, "w": 264, "h": 68,
+      "label": { "zh-HK": "208 年曹軍南下", "zh-CN": "208 年曹军南下", "en": "Cao marches south (208)" },
+      "sublabel": { "zh-HK": "逐一擊破的威脅", "zh-CN": "逐一击破的威胁", "en": "threat to split rivals" },
+      "note": {
+        "zh-HK": "208 年曹操率軍南下，意圖統一江南。若孫權和劉備各自迎戰，便很可能被曹軍逐一擊破。",
+        "zh-CN": "208 年曹操率军南下，意图统一江南。若孙权和刘备各自迎战，便很可能被曹军逐一击破。",
+        "en": "In 208 Cao Cao pushed south toward the Yangzi. If Sun Quan and Liu Bei fought separately, each risked being defeated in turn."
+      }
+    },
+    {
+      "id": "sun-liu-ally",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 148, "w": 420, "h": 82,
+      "label": { "zh-HK": "孫權與劉備聯手抗曹", "zh-CN": "孙权与刘备联手抗曹", "en": "Sun Quan and Liu Bei unite" },
+      "sublabel": { "zh-HK": "單獨迎戰恐被逐一擊破", "zh-CN": "单独迎战恐被逐一击破", "en": "fighting alone risked defeat" },
+      "note": {
+        "zh-HK": "面對強大的南下曹軍，孫權和劉備選擇暫時放下彼此分歧，聯手迎敵，避免被逐一擊破。",
+        "zh-CN": "面对强大的南下曹军，孙权和刘备选择暂时放下彼此分歧，联手迎敌，避免被逐一击破。",
+        "en": "Confronted with Cao Cao’s southern campaign, Sun Quan and Liu Bei allied to stop him from crushing them one by one."
+      }
+    },
+    {
+      "id": "chibi-fire",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 504, "y": 148, "w": 420, "h": 82,
+      "label": { "zh-HK": "208 年赤壁之戰火攻", "zh-CN": "208 年赤壁之战火攻", "en": "Fire attack at Red Cliffs (208)" },
+      "sublabel": { "zh-HK": "聯軍擊敗南下曹軍", "zh-CN": "联军击败南下曹军", "en": "allies defeat Cao’s forces" },
+      "note": {
+        "zh-HK": "208 年孫劉聯軍在赤壁運用火攻擊敗曹軍，阻止曹操即時統一江南。此戰扭轉了南北力量對比，但當時尚未有「三國」稱帝。",
+        "zh-CN": "208 年孙刘联军在赤壁运用火攻击败曹军，阻止曹操即时统一江南。此战扭转了南北力量对比，但当时尚未有「三国」称帝。",
+        "en": "The allied fire attack defeated Cao Cao’s southern drive at Red Cliffs in 208. It checked immediate unification, though none of the rivals had yet claimed the imperial title."
+      }
+    },
+    {
+      "id": "wei-base",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 36, "y": 288, "w": 268, "h": 84,
+      "label": { "zh-HK": "曹氏穩守北方", "zh-CN": "曹氏稳守北方", "en": "Cao base in the North" },
+      "sublabel": { "zh-HK": "未能統一江南", "zh-CN": "未能统一江南", "en": "unable to unify the South" },
+      "note": {
+        "zh-HK": "赤壁戰敗後，曹操退回北方鞏固根基，依然是三方中最具實力的一方，卻短期內難以渡江南下。",
+        "zh-CN": "赤壁战败后，曹操退回北方巩固根基，依然是三方中最具实力的一方，却短期内难以渡江南下。",
+        "en": "After Red Cliffs, Cao Cao remained strongest in the North, but lacked the opening to cross and hold the Yangzi valley."
+      }
+    },
+    {
+      "id": "wu-base",
+      "kind": "card",
+      "tone": "jade",
+      "x": 348, "y": 288, "w": 268, "h": 84,
+      "label": { "zh-HK": "孫權保住江東", "zh-CN": "孙权保住江东", "en": "Sun Quan holds Jiangdong" },
+      "sublabel": { "zh-HK": "憑長江水道立國", "zh-CN": "凭长江水道立国", "en": "secured behind the Yangzi" },
+      "note": {
+        "zh-HK": "孫權憑赤壁之勝守住江東，倚靠長江防線與水軍維持東南根基，為日後建立吳國奠定基礎。",
+        "zh-CN": "孙权凭赤壁之胜守住江东，倚靠长江防线与水军维持东南根基，为日后建立吴国奠定基础。",
+        "en": "Victory at Red Cliffs let Sun Quan keep Jiangdong behind the Yangzi river line, laying the base for the later state of Wu."
+      }
+    },
+    {
+      "id": "shu-base",
+      "kind": "card",
+      "tone": "jade",
+      "x": 660, "y": 288, "w": 264, "h": 84,
+      "label": { "zh-HK": "劉備後來取得益州", "zh-CN": "刘备后来取得益州", "en": "Liu Bei takes Yizhou" },
+      "sublabel": { "zh-HK": "建立蜀漢根據地", "zh-CN": "建立蜀汉根据地", "en": "gains a western base" },
+      "note": {
+        "zh-HK": "赤壁之後，劉備逐步擴展勢力，後來取得益州，才真正擁有一塊穩固的立國根據地。",
+        "zh-CN": "赤壁之后，刘备逐步扩展势力，后来取得益州，才真正拥有一块稳固的立国根据地。",
+        "en": "Only after Red Cliffs did Liu Bei expand westward and take Yizhou, securing a stable base for Shu Han."
+      }
+    },
+    {
+      "id": "wei-220",
+      "kind": "box",
+      "tone": "paper",
+      "x": 36, "y": 432, "w": 268, "h": 90,
+      "label": { "zh-HK": "220 年曹丕建魏", "zh-CN": "220 年曹丕建魏", "en": "Cao Pi founds Wei (220)" },
+      "sublabel": { "zh-HK": "代漢稱帝，開啟三國", "zh-CN": "代汉称帝，开启三国", "en": "replaces Han first" },
+      "note": {
+        "zh-HK": "220 年曹丕取代漢朝稱帝建立魏國，這距 208 年赤壁之戰已超過十年。東漢至此正式結束。",
+        "zh-CN": "220 年曹丕取代汉朝称帝建立魏国，这距 208 年赤壁之战已超过十年。东汉至此正式结束。",
+        "en": "In 220 Cao Pi replaced the Han dynasty and founded Wei—more than a decade after Red Cliffs."
+      }
+    },
+    {
+      "id": "wu-229",
+      "kind": "box",
+      "tone": "paper",
+      "x": 348, "y": 432, "w": 268, "h": 90,
+      "label": { "zh-HK": "229 年孫權稱帝建吳", "zh-CN": "229 年孙权称帝建吴", "en": "Sun Quan founds Wu (229)" },
+      "sublabel": { "zh-HK": "先稱吳王，後稱帝", "zh-CN": "先称吴王，后称帝", "en": "King of Wu, then emperor" },
+      "note": {
+        "zh-HK": "孫權在曹丕建魏後先稱吳王，直到 229 年才正式稱帝，三國稱帝至此全部完成。",
+        "zh-CN": "孙权在曹丕建魏后先称吴王，直到 229 年才正式称帝，三国称帝至此全部完成。",
+        "en": "Sun Quan first took the title King of Wu before proclaiming himself emperor in 229, completing the formal Three Kingdoms."
+      }
+    },
+    {
+      "id": "shu-221",
+      "kind": "box",
+      "tone": "paper",
+      "x": 660, "y": 432, "w": 264, "h": 90,
+      "label": { "zh-HK": "221 年劉備建蜀漢", "zh-CN": "221 年刘备建蜀汉", "en": "Liu Bei founds Shu Han (221)" },
+      "sublabel": { "zh-HK": "稱帝距赤壁十餘年", "zh-CN": "称帝距赤壁十余年", "en": "over a decade after 208" },
+      "note": {
+        "zh-HK": "221 年劉備在益州稱帝，國號仍稱漢，史稱蜀漢。學習這段歷史，宜分清 208 年赤壁之戰與 220–229 年相繼稱帝的先後。",
+        "zh-CN": "221 年刘备在益州称帝，国号仍称汉，史称蜀汉。学习这段历史，宜分清 208 年赤壁之战与 220–229 年相继称帝的先后。",
+        "en": "In 221 Liu Bei declared himself emperor of Han in Yizhou (historically Shu Han). Keep the 208 battle distinct from the 220–229 imperial declarations."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-crisis-cao", "from": "han-crisis", "to": "cao-north", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-cao-south", "from": "cao-north", "to": "cao-south", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-south-ally", "from": "cao-south", "to": "sun-liu-ally", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 122, "label": { "zh-HK": "逼使結盟", "zh-CN": "逼使结盟", "en": "forces alliance" }, "labelOffset": { "x": 160, "y": -8 }, "labelOffsetEn": { "x": 160, "y": -8 } },
+    { "id": "e-ally-fire", "from": "sun-liu-ally", "to": "chibi-fire", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-fire-wei", "from": "chibi-fire", "to": "wei-base", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 258, "label": { "zh-HK": "北返守土", "zh-CN": "北返守土", "en": "halted in North" }, "labelOffset": { "x": 100, "y": -8 }, "labelOffsetEn": { "x": 100, "y": -8 } },
+    { "id": "e-fire-wu", "from": "chibi-fire", "to": "wu-base", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 258, "label": { "zh-HK": "保住江東", "zh-CN": "保住江东", "en": "holds Jiangdong" }, "labelOffset": { "x": 40, "y": -8 }, "labelOffsetEn": { "x": 44, "y": -8 } },
+    { "id": "e-fire-shu", "from": "chibi-fire", "to": "shu-base", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 258, "label": { "zh-HK": "轉取益州", "zh-CN": "转取益州", "en": "takes Yizhou" }, "labelOffset": { "x": 30, "y": -8 }, "labelOffsetEn": { "x": 36, "y": -8 } },
+    { "id": "e-wei-220", "from": "wei-base", "to": "wei-220", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "label": { "zh-HK": "代漢稱帝", "zh-CN": "代汉称帝", "en": "empire in 220" }, "labelOffset": { "x": 60, "y": -26 }, "labelOffsetEn": { "x": 64, "y": -26 } },
+    { "id": "e-wu-229", "from": "wu-base", "to": "wu-229", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "label": { "zh-HK": "先稱吳王", "zh-CN": "先称吴王", "en": "king, then 229" }, "labelOffset": { "x": 60, "y": -26 }, "labelOffsetEn": { "x": 64, "y": -26 } },
+    { "id": "e-shu-221", "from": "shu-base", "to": "shu-221", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "label": { "zh-HK": "十餘年後", "zh-CN": "十余年后", "en": "emperor in 221" }, "labelOffset": { "x": -64, "y": -26 }, "labelOffsetEn": { "x": -68, "y": -26 } }
+  ],
+  "modes": [
+    {
+      "id": "shift",
+      "label": { "zh-HK": "赤壁與三分", "zh-CN": "赤壁与三分", "en": "Red Cliffs & split" },
+      "steps": [
+        {
+          "id": "north-consolidates",
+          "label": { "zh-HK": "1. 曹操據北方", "zh-CN": "1. 曹操据北方", "en": "1. North unites" },
+          "summary": {
+            "zh-HK": "黃巾之亂後將領擁兵。曹操迎漢獻帝到許縣，逐步控制北方，並於 208 年南下。",
+            "zh-CN": "黄巾之乱后将领拥兵。曹操迎汉献帝到许县，逐步控制北方，并于 208 年南下。",
+            "en": "Warlords grew strong after the Yellow Turbans. Cao Cao moved Emperor Xian to Xuxian, secured the North, and marched south in 208."
+          },
+          "takeaway": {
+            "zh-HK": "赤壁之前，曹操是三方中最接近統一的力量。",
+            "zh-CN": "赤壁之前，曹操是三方中最接近统一的力量。",
+            "en": "Before Red Cliffs, Cao Cao was closest to uniting the empire."
+          },
+          "visibleNodes": ["han-crisis", "cao-north", "cao-south"],
+          "highlightNodes": ["han-crisis", "cao-north", "cao-south"],
+          "visibleEdges": ["e-crisis-cao", "e-cao-south"],
+          "highlightEdges": ["e-crisis-cao", "e-cao-south"]
+        },
+        {
+          "id": "ally-and-fire",
+          "label": { "zh-HK": "2. 孫劉聯手火攻", "zh-CN": "2. 孙刘联手火攻", "en": "2. Sun–Liu alliance" },
+          "summary": {
+            "zh-HK": "孫權和劉備若分開應戰，恐被逐一擊破。兩人聯手在赤壁以火攻擊敗南下曹軍。",
+            "zh-CN": "孙权和刘备若分开应战，恐被逐一击破。两人联手在赤壁以火攻击败南下曹军。",
+            "en": "Facing defeat if they fought alone, Sun Quan and Liu Bei combined forces and beat Cao Cao with fire ships at Red Cliffs."
+          },
+          "takeaway": {
+            "zh-HK": "結盟改變的不只是單場戰役，更擋住曹操即時統一江南。",
+            "zh-CN": "结盟改变的不只是单场战役，更挡住曹操即时统一江南。",
+            "en": "Their alliance did more than win one battle—it blocked immediate unification of the South."
+          },
+          "visibleNodes": ["han-crisis", "cao-north", "cao-south", "sun-liu-ally", "chibi-fire"],
+          "highlightNodes": ["sun-liu-ally", "chibi-fire"],
+          "visibleEdges": ["e-crisis-cao", "e-cao-south", "e-south-ally", "e-ally-fire"],
+          "highlightEdges": ["e-south-ally", "e-ally-fire"]
+        },
+        {
+          "id": "three-bases",
+          "label": { "zh-HK": "3. 三方形成根據地", "zh-CN": "3. 三方形成根据地", "en": "3. Three bases" },
+          "summary": {
+            "zh-HK": "赤壁之後，曹氏穩守北方，孫權保住江東，劉備後來取得益州，各自建立立國根基。",
+            "zh-CN": "赤壁之后，曹氏稳守北方，孙权保住江东，刘备后来取得益州，各自建立立国根基。",
+            "en": "After 208, Cao held the North, Sun kept Jiangdong, and Liu later took Yizhou—three distinct regional bases emerged."
+          },
+          "takeaway": {
+            "zh-HK": "三分勢力在赤壁後逐步成形，但各國稱帝尚在後頭。",
+            "zh-CN": "三分势力在赤壁后逐步成形，但各国称帝尚在后头。",
+            "en": "Three regional bases took shape after Red Cliffs, well before imperial titles."
+          },
+          "visibleNodes": ["han-crisis", "cao-north", "cao-south", "sun-liu-ally", "chibi-fire", "wei-base", "wu-base", "shu-base"],
+          "highlightNodes": ["wei-base", "wu-base", "shu-base"],
+          "visibleEdges": ["e-crisis-cao", "e-cao-south", "e-south-ally", "e-ally-fire", "e-fire-wei", "e-fire-wu", "e-fire-shu"],
+          "highlightEdges": ["e-fire-wei", "e-fire-wu", "e-fire-shu"]
+        },
+        {
+          "id": "formal-founding",
+          "label": { "zh-HK": "4. 先後稱帝建國", "zh-CN": "4. 先后称帝建国", "en": "4. 220–229 states" },
+          "summary": {
+            "zh-HK": "十餘年後，220 年曹丕建魏，221 年劉備建蜀漢，孫權先稱吳王，至 229 年正式稱帝建吳。",
+            "zh-CN": "十余年后，220 年曹丕建魏，221 年刘备建蜀汉，孙权先称吴王，至 229 年正式称帝建吴。",
+            "en": "Over a decade later, Cao Pi founded Wei (220), Liu Bei founded Shu Han (221), and Sun Quan proclaimed Wu (229)."
+          },
+          "takeaway": {
+            "zh-HK": "三國鼎立是「先有勢力平衡、後有稱帝建國」的過程。",
+            "zh-CN": "三国鼎立是「先有势力平衡、后有称帝建国」的过程。",
+            "en": "The Three Kingdoms emerged in two stages: military balance first, formal empires later."
+          },
+          "visibleNodes": ["han-crisis", "cao-north", "cao-south", "sun-liu-ally", "chibi-fire", "wei-base", "wu-base", "shu-base", "wei-220", "wu-229", "shu-221"],
+          "highlightNodes": ["wei-220", "wu-229", "shu-221"],
+          "visibleEdges": ["e-crisis-cao", "e-cao-south", "e-south-ally", "e-ally-fire", "e-fire-wei", "e-fire-wu", "e-fire-shu", "e-wei-220", "e-wu-229", "e-shu-221"],
+          "highlightEdges": ["e-wei-220", "e-wu-229", "e-shu-221"]
+        }
+      ]
+    },
+    {
+      "id": "timing",
+      "label": { "zh-HK": "辨清先後", "zh-CN": "辨清先后", "en": "Check the dates" },
+      "steps": [
+        {
+          "id": "year-208",
+          "label": { "zh-HK": "208 年：尚未稱帝", "zh-CN": "208 年：尚未称帝", "en": "208: no empires yet" },
+          "summary": {
+            "zh-HK": "赤壁之戰發生在東漢末年（208 年），當時漢獻帝仍在位，劉備也尚未取得益州。",
+            "zh-CN": "赤壁之战发生在东汉末年（208 年），当时汉献帝仍在位，刘备也尚未取得益州。",
+            "en": "In 208 Emperor Xian was still on the Han throne and Liu Bei did not yet hold Yizhou."
+          },
+          "takeaway": {
+            "zh-HK": "不可把赤壁之戰直接說成魏、蜀、吳三國已經正式並立。",
+            "zh-CN": "不可把赤壁之战直接说成魏、蜀、吴三国已经正式并立。",
+            "en": "Do not confuse the 208 battle with the formal founding of Wei, Shu Han and Wu."
+          },
+          "visibleNodes": ["cao-south", "sun-liu-ally", "chibi-fire", "wei-base", "wu-base", "shu-base"],
+          "highlightNodes": ["chibi-fire"],
+          "visibleEdges": ["e-south-ally", "e-ally-fire", "e-fire-wei", "e-fire-wu", "e-fire-shu"],
+          "highlightEdges": ["e-ally-fire"]
+        },
+        {
+          "id": "years-220-229",
+          "label": { "zh-HK": "220–229 年：相繼稱帝", "zh-CN": "220–229 年：相继称帝", "en": "220–229: three crowns" },
+          "summary": {
+            "zh-HK": "先是 220 年曹丕代漢建魏，翌年 221 年劉備稱帝，孫權先稱吳王、229 年才稱帝。",
+            "zh-CN": "先是 220 年曹丕代汉建魏，翌年 221 年刘备称帝，孙权先称吴王、229 年才称帝。",
+            "en": "Wei began in 220, Shu Han followed in 221, and Wu was formally proclaimed in 229."
+          },
+          "takeaway": {
+            "zh-HK": "記清年份先後：魏（220）→ 蜀漢（221）→ 吳（229）。",
+            "zh-CN": "记清年份先后：魏（220）→ 蜀汉（221）→ 吴（229）。",
+            "en": "Keep the exact sequence: Wei (220), Shu Han (221), Wu (229)."
+          },
+          "visibleNodes": ["wei-base", "wu-base", "shu-base", "wei-220", "wu-229", "shu-221"],
+          "highlightNodes": ["wei-220", "shu-221", "wu-229"],
+          "visibleEdges": ["e-wei-220", "e-wu-229", "e-shu-221"],
+          "highlightEdges": ["e-wei-220", "e-wu-229", "e-shu-221"]
+        }
+      ]
+    }
+  ]
+}

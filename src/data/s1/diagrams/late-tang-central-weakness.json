@@ -1,0 +1,253 @@
+{
+  "id": "late-tang-central-weakness",
+  "grade": "s1",
+  "topicId": "an-lushan-tang-decline",
+  "periodId": "sui-tang",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "唐末衰落示意",
+    "zh-CN": "唐末衰落示意",
+    "en": "Late-Tang decline"
+  },
+  "title": {
+    "zh-HK": "安史之亂後唐中央式微因果圖",
+    "zh-CN": "安史之乱后唐中央式微因果图",
+    "en": "Why Tang remained weak after recovering the capitals"
+  },
+  "subtitle": {
+    "zh-HK": "看藩鎮割據、宦官掌禁軍與牛李黨爭怎樣削弱唐廷，最終引致黃巢起義與 907 年唐亡。",
+    "zh-CN": "看藩镇割据、宦官掌禁军与牛李党争怎样削弱唐廷，最终引致黄巢起义与 907 年唐亡。",
+    "en": "Trace how fanzhen autonomy, eunuch guards and court factionalism drained Tang authority until Huang Chao’s rising and the dynasty’s fall in 907."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按課文「為何收復兩京仍未能恢復中央權力？」整理因果，與安史之亂地圖模擬及均田府兵轉變圖互補。",
+    "zh-CN": "此图按课文「为何收复两京仍未能恢复中央权力？」整理因果，与安史之乱地图模拟及均田府兵转变图互补。",
+    "en": "This causal diagram follows the lesson on why recovering the capitals left the court weak, complementing the An Lushan map simulation and the fiscal-military shift diagram."
+  },
+  "nodes": [
+    {
+      "id": "recovery-757",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 160, "y": 24, "w": 640, "h": 70,
+      "label": { "zh-HK": "757 年收復兩京、763 年平亂", "zh-CN": "757 年收复两京、763 年平乱", "en": "Capitals recovered (757), war ends (763)" },
+      "sublabel": { "zh-HK": "為換取叛軍投降，准許部分降將留鎮統兵", "zh-CN": "为换取叛军投降，准许部分降将留镇统兵", "en": "surrendering commanders kept troops and posts" },
+      "note": {
+        "zh-HK": "郭子儀、李光弼等於 757 年收復兩京，戰事至 763 年才結束。但為了讓叛軍放下武器，朝廷准許部分降將繼續統兵、管理原來地區。",
+        "zh-CN": "郭子仪、李光弼等于 757 年收复两京，战事至 763 年才结束。但为了让叛军放下武器，朝廷准许部分降将继续统兵、管理原来地区。",
+        "en": "Tang forces recovered the capitals in 757 and ended the war in 763, but to secure surrenders the court let former rebels keep troops and territories."
+      }
+    },
+    {
+      "id": "fanzhen",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 36, "y": 154, "w": 268, "h": 98,
+      "label": { "zh-HK": "外重：藩鎮割據", "zh-CN": "外重：藩镇割据", "en": "Fanzhen autonomy" },
+      "sublabel": { "zh-HK": "河北三鎮自掌軍隊與賦稅", "zh-CN": "河北三镇自掌军队与赋税", "en": "Hebei garrisons kept troops & tax" },
+      "note": {
+        "zh-HK": "由節度使統領軍隊的地區稱為藩鎮。河北三鎮等藩鎮能自行支配軍隊和部分賦稅，令中央難以收回實權。",
+        "zh-CN": "由节度使统领军队的地区称为藩镇。河北三镇等藩镇能自行支配军队和部分赋税，令中央难以收回实权。",
+        "en": "Regions under military governors were called fanzhen. Several, including three in Hebei, controlled their own troops and kept part of the taxes."
+      }
+    },
+    {
+      "id": "eunuchs",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 348, "y": 154, "w": 268, "h": 98,
+      "label": { "zh-HK": "內患：宦官掌禁軍", "zh-CN": "内患：宦官掌禁军", "en": "Eunuch guard control" },
+      "sublabel": { "zh-HK": "左右皇帝廢立，釀成宦禍", "zh-CN": "左右皇帝废立，酿成宦祸", "en": "controlled guards & succession" },
+      "note": {
+        "zh-HK": "宮中一些宦官掌握守衞皇宮和京城的禁軍，甚至能左右皇帝廢立。史家稱這種干預朝政的禍患為「宦禍」。",
+        "zh-CN": "宫中一些宦官掌握守卫皇宫和京城的禁军，甚至能左右皇帝废立。史家称这种干预朝政的祸患为「宦祸」。",
+        "en": "Palace eunuchs gained command of the imperial guards and even influenced who sat on the throne—a crisis known as eunuch interference."
+      }
+    },
+    {
+      "id": "factions",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 660, "y": 154, "w": 264, "h": 98,
+      "label": { "zh-HK": "朝爭：牛李黨爭", "zh-CN": "朝争：牛李党争", "en": "Court factionalism" },
+      "sublabel": { "zh-HK": "官員結黨互相排斥", "zh-CN": "官员结党互相排斥", "en": "Niu–Li officials blocked action" },
+      "note": {
+        "zh-HK": "朝中官員結黨互相排斥，牛李黨爭便是代表。軍權與人事之爭令朝廷更難協力處理地方問題。",
+        "zh-CN": "朝中官员结党互相排斥，牛李党争便是代表。军权与人事之争令朝廷更难协力处理地方问题。",
+        "en": "Rival official factions—such as the Niu–Li dispute—pushed one another out of office, leaving the court divided over regional crises."
+      }
+    },
+    {
+      "id": "weak-center",
+      "kind": "band",
+      "tone": "ink",
+      "x": 36, "y": 318, "w": 420, "h": 80,
+      "label": { "zh-HK": "中央錢糧日少，有事再靠藩鎮", "zh-CN": "中央钱粮日少，有事再靠藩镇", "en": "Court short of funds, relies on fanzhen" },
+      "sublabel": { "zh-HK": "地方留稅愈多，中央愈難統御", "zh-CN": "地方留税愈多，中央愈难统御", "en": "less tax meant weaker central control" },
+      "note": {
+        "zh-HK": "地方留下的錢糧愈多，中央能直接調用的資源便愈少。遇上戰事，朝廷反而又要倚靠藩鎮出兵，進一步助長割據。",
+        "zh-CN": "地方留下的钱粮愈多，中央能直接调用的资源便愈少。遇上战事，朝廷反而又要倚靠藩镇出兵，进一步助长割据。",
+        "en": "The more grain and money regional governors kept, the less the court controlled—forcing it to ask those same governors for troops in emergencies."
+      }
+    },
+    {
+      "id": "peasant-burden",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 504, "y": 318, "w": 420, "h": 80,
+      "label": { "zh-HK": "百姓賦役沉重與黃巢起義", "zh-CN": "百姓赋役沉重与黄巢起义", "en": "Heavy burden & Huang Chao rising" },
+      "sublabel": { "zh-HK": "870 年代王仙芝、黃巢相繼起兵", "zh-CN": "870 年代王仙芝、黄巢相继起兵", "en": "Wang Xianzhi & Huang Chao (870s)" },
+      "note": {
+        "zh-HK": "唐末百姓既要繳交錢糧，又要服役，負擔沉重。870 年代王仙芝、黃巢相繼起兵，黃巢一度攻入長安。",
+        "zh-CN": "唐末百姓既要缴交钱粮，又要服役，负担沉重。870 年代王仙芝、黄巢相继起兵，黄巢一度攻入长安。",
+        "en": "Crushed by taxes and labour service, Wang Xianzhi and Huang Chao led uprisings in the 870s, with Huang Chao briefly capturing Chang’an."
+      }
+    },
+    {
+      "id": "tang-fall-907",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 140, "y": 454, "w": 680, "h": 72,
+      "label": { "zh-HK": "907 年節度使朱溫代唐建後梁", "zh-CN": "907 年节度使朱温代唐建后梁", "en": "Zhu Wen replaces Tang with Later Liang (907)" },
+      "sublabel": { "zh-HK": "朝廷再借地方兵平亂，終致唐亡", "zh-CN": "朝廷再借地方兵平乱，终致唐亡", "en": "relying on regional armies ended Tang rule" },
+      "note": {
+        "zh-HK": "為平定黃巢之亂，朝廷再次倚靠地方軍隊。907 年，勢力強大的節度使朱溫取代唐朝，建立後梁，唐朝滅亡。",
+        "zh-CN": "为平定黄巢之乱，朝廷再次倚靠地方军队。907 年，势力强大的节度使朱温取代唐朝，建立后梁，唐朝灭亡。",
+        "en": "Suppressing Huang Chao meant calling on regional armies again. In 907 the powerful military governor Zhu Wen ended Tang and founded Later Liang."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-rec-fz", "from": "recovery-757", "to": "fanzhen", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 124, "label": { "zh-HK": "降將留鎮", "zh-CN": "降将留镇", "en": "rebels keep posts" }, "labelOffset": { "x": 112, "y": -8 }, "labelOffsetEn": { "x": 116, "y": -8 } },
+    { "id": "e-rec-eu", "from": "recovery-757", "to": "eunuchs", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "e-rec-fac", "from": "recovery-757", "to": "factions", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 124, "label": { "zh-HK": "朝局失衡", "zh-CN": "朝局失衡", "en": "court splits" }, "labelOffset": { "x": -112, "y": -8 }, "labelOffsetEn": { "x": -114, "y": -8 } },
+    { "id": "e-fz-weak", "from": "fanzhen", "to": "weak-center", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 285, "label": { "zh-HK": "截留賦稅", "zh-CN": "截留赋税", "en": "keeps taxes" }, "labelOffset": { "x": -58, "y": -8 }, "labelOffsetEn": { "x": -58, "y": -8 } },
+    { "id": "e-eu-weak", "from": "eunuchs", "to": "weak-center", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 285, "label": { "zh-HK": "軍權內耗", "zh-CN": "军权内耗", "en": "guard strife" }, "labelOffset": { "x": 132, "y": -8 }, "labelOffsetEn": { "x": 132, "y": -8 } },
+    { "id": "e-fac-peasant", "from": "factions", "to": "peasant-burden", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 285, "label": { "zh-HK": "難解民困", "zh-CN": "难解民困", "en": "court paralysis" }, "labelOffset": { "x": 64, "y": -8 }, "labelOffsetEn": { "x": 68, "y": -8 } },
+    { "id": "e-weak-peasant", "from": "weak-center", "to": "peasant-burden", "route": "straight", "style": "dashed", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-weak-fall", "from": "weak-center", "to": "tang-fall-907", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 426, "label": { "zh-HK": "再靠地方平亂", "zh-CN": "再靠地方平乱", "en": "calls regional armies" }, "labelOffset": { "x": -130, "y": -8 }, "labelOffsetEn": { "x": -136, "y": -8 } },
+    { "id": "e-peasant-fall", "from": "peasant-burden", "to": "tang-fall-907", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 426, "label": { "zh-HK": "黃巢入長安", "zh-CN": "黄巢入长安", "en": "Huang Chao enters capital" }, "labelOffset": { "x": 132, "y": -8 }, "labelOffsetEn": { "x": 152, "y": -8 } }
+  ],
+  "modes": [
+    {
+      "id": "drains",
+      "label": { "zh-HK": "三大內外困局", "zh-CN": "三大内外困局", "en": "Three interlocking drains" },
+      "steps": [
+        {
+          "id": "step-compromise",
+          "label": { "zh-HK": "1. 降將留鎮", "zh-CN": "1. 降将留镇", "en": "1. Fanzhen compromise" },
+          "summary": {
+            "zh-HK": "收復兩京後，朝廷為換取投降而准許部分降將留守原鎮，河北三鎮等藩鎮自掌軍隊與賦稅。",
+            "zh-CN": "收复两京后，朝廷为换取投降而准许部分降将留守原镇，河北三镇等藩镇自掌军队与赋税。",
+            "en": "To end the war after recovering the capitals, the court let surrendering governors keep troops and revenues."
+          },
+          "takeaway": {
+            "zh-HK": "戰事雖止，地方割據的隱患卻被制度化。",
+            "zh-CN": "战事虽止，地方割据的隐患却被制度化。",
+            "en": "The fighting stopped, but autonomous military regions remained entrenched."
+          },
+          "visibleNodes": ["recovery-757", "fanzhen"],
+          "highlightNodes": ["recovery-757", "fanzhen"],
+          "visibleEdges": ["e-rec-fz"],
+          "highlightEdges": ["e-rec-fz"]
+        },
+        {
+          "id": "step-palace-court",
+          "label": { "zh-HK": "2. 宦禍與黨爭", "zh-CN": "2. 宦祸与党争", "en": "2. Eunuchs & factions" },
+          "summary": {
+            "zh-HK": "宮中宦官掌握禁軍左右廢立，朝中則出現牛李黨爭，內耗令中央難以協力處理藩鎮。",
+            "zh-CN": "宫中宦官掌握禁军左右废立，朝中则出现牛李党争，内耗令中央难以协力处理藩镇。",
+            "en": "Eunuchs commanding the imperial guards and Niu–Li factionalism paralysed cooperation at court."
+          },
+          "takeaway": {
+            "zh-HK": "外有藩鎮、內有宦禍與黨爭，唐中央雙面受削。",
+            "zh-CN": "外有藩镇、内有宦祸与党争，唐中央双面受削。",
+            "en": "Regional autonomy outside was matched by guard strife and factions inside."
+          },
+          "visibleNodes": ["recovery-757", "fanzhen", "eunuchs", "factions"],
+          "highlightNodes": ["eunuchs", "factions"],
+          "visibleEdges": ["e-rec-fz", "e-rec-eu", "e-rec-fac"],
+          "highlightEdges": ["e-rec-eu", "e-rec-fac"]
+        },
+        {
+          "id": "step-fiscal-squeeze",
+          "label": { "zh-HK": "3. 中央錢糧匱乏", "zh-CN": "3. 中央钱粮匮乏", "en": "3. Shrinking funds" },
+          "summary": {
+            "zh-HK": "藩鎮截留賦稅，中央可直接調用的資源減少；百姓仍要背負沉重賦役。",
+            "zh-CN": "藩镇截留赋税，中央可直接调用的资源减少；百姓仍要背负沉重赋役。",
+            "en": "With governors keeping taxes, central funds shrank while commoners bore mounting tax and labour demands."
+          },
+          "takeaway": {
+            "zh-HK": "收稅權與兵權外流，中央愈來愈難以單獨平亂。",
+            "zh-CN": "收税权与兵权外流，中央愈来愈难以单独平乱。",
+            "en": "Once tax and troop power slipped away, the court could no longer crush crises alone."
+          },
+          "visibleNodes": ["recovery-757", "fanzhen", "eunuchs", "factions", "weak-center", "peasant-burden"],
+          "highlightNodes": ["weak-center", "peasant-burden"],
+          "visibleEdges": ["e-rec-fz", "e-rec-eu", "e-rec-fac", "e-fz-weak", "e-eu-weak", "e-fac-peasant", "e-weak-peasant"],
+          "highlightEdges": ["e-fz-weak", "e-eu-weak", "e-fac-peasant"]
+        },
+        {
+          "id": "step-907-fall",
+          "label": { "zh-HK": "4. 黃巢起義與 907 唐亡", "zh-CN": "4. 黄巢起义与 907 唐亡", "en": "4. Rising & 907 fall" },
+          "summary": {
+            "zh-HK": "870 年代王仙芝、黃巢相繼起兵，黃巢一度攻入長安。朝廷再借地方軍平亂，907 年節度使朱溫代唐建後梁。",
+            "zh-CN": "870 年代王仙芝、黄巢相继起兵，黄巢一度攻入长安。朝廷再借地方军平乱，907 年节度使朱温代唐建后梁。",
+            "en": "Uprisings by Wang Xianzhi and Huang Chao broke out in the 870s. Relying on regional troops again left Zhu Wen strong enough to replace Tang in 907."
+          },
+          "takeaway": {
+            "zh-HK": "唐朝不是只敗於一次亂事，而是長期權力失衡的總結果。",
+            "zh-CN": "唐朝不是只败于一次乱事，而是长期权力失衡的总结果。",
+            "en": "Tang fell not from one rising alone, but from over a century of eroded central power."
+          },
+          "visibleNodes": ["recovery-757", "fanzhen", "eunuchs", "factions", "weak-center", "peasant-burden", "tang-fall-907"],
+          "highlightNodes": ["tang-fall-907"],
+          "visibleEdges": ["e-rec-fz", "e-rec-eu", "e-rec-fac", "e-fz-weak", "e-eu-weak", "e-fac-peasant", "e-weak-peasant", "e-weak-fall", "e-peasant-fall"],
+          "highlightEdges": ["e-weak-fall", "e-peasant-fall"]
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "label": { "zh-HK": "為何愈平亂愈難收權？", "zh-CN": "为何愈平乱愈难收权？", "en": "Why suppression weakened Tang" },
+      "steps": [
+        {
+          "id": "loop-tax-army",
+          "label": { "zh-HK": "1. 失稅再靠地方兵", "zh-CN": "1. 失税再靠地方兵", "en": "1. Less tax, local armies" },
+          "summary": {
+            "zh-HK": "地方留下的錢糧愈多，中央愈沒能力養兵；遇上民變，只能反覆召請節度使出兵平亂。",
+            "zh-CN": "地方留下的钱粮愈多，中央愈没能力养兵；遇上民变，只能反复召请节度使出兵平乱。",
+            "en": "As regional governors kept more taxes, the court had to call on those same governors whenever revolts struck."
+          },
+          "takeaway": {
+            "zh-HK": "每次借兵平亂，都令地方武人更強大、中央更被動。",
+            "zh-CN": "每次借兵平乱，都令地方武人更强大、中央更被动。",
+            "en": "Every appeal for regional troops tilted the balance further away from Chang’an."
+          },
+          "visibleNodes": ["fanzhen", "weak-center", "peasant-burden"],
+          "highlightNodes": ["fanzhen", "weak-center"],
+          "visibleEdges": ["e-fz-weak", "e-weak-peasant"],
+          "highlightEdges": ["e-fz-weak", "e-weak-peasant"]
+        },
+        {
+          "id": "loop-zhu-wen",
+          "label": { "zh-HK": "2. 終致節度使代唐", "zh-CN": "2. 终致节度使代唐", "en": "2. Zhu Wen replaces Tang" },
+          "summary": {
+            "zh-HK": "平定黃巢之亂再次依賴地方軍力，使節度使朱溫坐大，最終在 907 年取代唐朝建立後梁。",
+            "zh-CN": "平定黄巢之乱再次依赖地方军力，使节度使朱温坐大，最终在 907 年取代唐朝建立后梁。",
+            "en": "Relying on regional forces against Huang Chao raised Zhu Wen’s power until he ended Tang in 907."
+          },
+          "takeaway": {
+            "zh-HK": "收復兩京只是軍事勝利，未解決中央與地方的權力結構。",
+            "zh-CN": "收复两京只是军事胜利，未解决中央与地方的权力结构。",
+            "en": "Retaking the capitals won a battle without repairing the balance between court and provinces."
+          },
+          "visibleNodes": ["fanzhen", "weak-center", "peasant-burden", "tang-fall-907"],
+          "highlightNodes": ["tang-fall-907"],
+          "visibleEdges": ["e-fz-weak", "e-weak-peasant", "e-weak-fall", "e-peasant-fall"],
+          "highlightEdges": ["e-weak-fall", "e-peasant-fall"]
+        }
+      ]
+    }
+  ]
+}

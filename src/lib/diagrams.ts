@@ -37,6 +37,10 @@ import xuanzangBroughtBack from '../data/s1/diagrams/xuanzang-brought-back.json'
 import xiaShangZhouSuccessionEvidence from '../data/s1/diagrams/xia-shang-zhou-succession-evidence.json';
 import fourChoicesInDisorder from '../data/s1/diagrams/four-choices-in-disorder.json';
 import tangHorseRidingWomanFigurine from '../data/s1/diagrams/tang-horse-riding-woman-figurine.json';
+import chibiThreeKingdomsBalance from '../data/s1/diagrams/chibi-three-kingdoms-balance.json';
+import weiJinGentryPedigree from '../data/s1/diagrams/wei-jin-gentry-pedigree.json';
+import suiGrandCanalWaterways from '../data/s1/diagrams/sui-grand-canal-waterways.json';
+import lateTangCentralWeakness from '../data/s1/diagrams/late-tang-central-weakness.json';
 import type {
   DiagramAnchor,
   DiagramEdge,
@@ -85,6 +89,10 @@ export const institutionalDiagrams: InstitutionalDiagramData[] = [
   xiaShangZhouSuccessionEvidence as unknown as InstitutionalDiagramData,
   fourChoicesInDisorder as unknown as InstitutionalDiagramData,
   tangHorseRidingWomanFigurine as unknown as InstitutionalDiagramData,
+  chibiThreeKingdomsBalance as unknown as InstitutionalDiagramData,
+  weiJinGentryPedigree as unknown as InstitutionalDiagramData,
+  suiGrandCanalWaterways as unknown as InstitutionalDiagramData,
+  lateTangCentralWeakness as unknown as InstitutionalDiagramData,
 ];
 
 export const diagramsById = new Map(institutionalDiagrams.map((item) => [item.id, item]));
