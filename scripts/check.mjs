@@ -527,6 +527,58 @@ if (eurasiaBaseMap.viewBox !== '0 0 960 640' || yangtzeHuaiBaseMap.viewBox !== '
         en: ['Vermilion Bird', 'Western Market', 'Eastern Market', 'curfew'],
       },
     },
+    {
+      file: 'xiaowen-sinicization.json',
+      id: 'xiaowen-sinicization',
+      topicId: 'north-politics-jiangnan',
+      periodId: 'three-kingdoms-jin-nb',
+      modes: ['move', 'land', 'measures', 'impact'],
+      requiredNodes: ['pingcheng', 'xiaowen', 'luoyang', 'equal-field', 'three-heads', 'dress', 'speech', 'surname', 'marriage', 'rites', 'luoyang-register', 'mixing', 'six-garrisons'],
+      phrases: {
+        'zh-HK': ['平城', '洛陽', '穿漢服', '說漢語', '改漢姓', '通婚姻', '習漢禮', '均田制', '民族融和'],
+        'zh-CN': ['平城', '洛阳', '穿汉服', '说汉语', '改汉姓', '通婚姻', '习汉礼', '均田制', '民族融和'],
+        en: ['Pingcheng', 'Luoyang', 'Han dress', 'Yuan', 'Equal-field', 'Six Garrisons'],
+      },
+    },
+    {
+      file: 'jiangnan-development.json',
+      id: 'jiangnan-development',
+      topicId: 'north-politics-jiangnan',
+      periodId: 'three-kingdoms-jin-nb',
+      modes: ['migration', 'farming', 'trade'],
+      requiredNodes: ['yongjia', 'yiguan', 'labour', 'wetland', 'waterworks', 'rice-silk', 'taihu', 'jiankang', 'ports', 'qiaozhi', 'uneven', 'growth'],
+      phrases: {
+        'zh-HK': ['衣冠南渡', '永嘉之亂', '建康', '太湖', '一歲或稔', '僑置'],
+        'zh-CN': ['衣冠南渡', '永嘉之乱', '建康', '太湖', '一岁或稔', '侨置'],
+        en: ['Yongjia', 'Jiankang', 'Taihu', 'Book of Song', 'tuduan'],
+      },
+    },
+    {
+      file: 'tang-juntian-fubing-shift.json',
+      id: 'tang-juntian-fubing-shift',
+      topicId: 'an-lushan-tang-decline',
+      periodId: 'sui-tang',
+      modes: ['early', 'strain', 'late'],
+      requiredNodes: ['juntian', 'zuyongdiao', 'fubing', 'registers', 'land-strain', 'frontier', 'mubing', 'jiedushi', 'rebellion', 'liangshui', 'fanzhen', 'decline'],
+      phrases: {
+        'zh-HK': ['均田制', '租庸調', '府兵制', '募兵', '兩稅法', '節度使', '藩鎮', '安史之亂'],
+        'zh-CN': ['均田制', '租庸调', '府兵制', '募兵', '两税法', '节度使', '藩镇', '安史之乱'],
+        en: ['Equal-field', 'Fubing', 'Yang Yan', 'An Lushan', 'Zhu Wen'],
+      },
+    },
+    {
+      file: 'tang-open-society-hub.json',
+      id: 'tang-open-society-hub',
+      topicId: 'tang-open-society',
+      periodId: 'sui-tang',
+      modes: ['hub', 'women', 'faith', 'maritime'],
+      requiredNodes: ['changan', 'women', 'figurine', 'marriage', 'silk-work', 'xuanzang', 'buddhism', 'envoys', 'sea-trade', 'tuen-mun', 'jianzhen', 'caution'],
+      phrases: {
+        'zh-HK': ['遣唐使', '玄奘西行', '騎馬女俑', '屯門鎮', '鑑真', '婦女生活與地位'],
+        'zh-CN': ['遣唐使', '玄奘西行', '骑马女俑', '屯门镇', '鉴真', '妇女生活与地位'],
+        en: ['Xuanzang', 'Jianzhen', 'Tuen Mun', 'Chang’an', 'polo'],
+      },
+    },
   ];
 
   if (!existsSync('src/data/s1/diagrams')) fail('missing src/data/s1/diagrams');

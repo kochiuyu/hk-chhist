@@ -1,0 +1,453 @@
+{
+  "id": "jiangnan-development",
+  "grade": "s1",
+  "topicId": "north-politics-jiangnan",
+  "periodId": "three-kingdoms-jin-nb",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "江南開發示意",
+    "zh-CN": "江南开发示意",
+    "en": "Jiangnan development"
+  },
+  "title": {
+    "zh-HK": "衣冠南渡與江南開發圖",
+    "zh-CN": "衣冠南渡与江南开发图",
+    "en": "Southward migration and Jiangnan growth"
+  },
+  "subtitle": {
+    "zh-HK": "看南遷怎樣帶來人手和農耕經驗，江南水鄉如何開墾，以及建康一帶的買賣。",
+    "zh-CN": "看南迁怎样带来人手和农耕经验，江南水乡如何开垦，以及建康一带的买卖。",
+    "en": "See how migration brought labour and farming skill, how wet Jiangnan was opened, and how trade grew around Jiankang."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按課文整理人口南遷與江南開發。衣冠南渡在本課模擬中指永嘉之亂後北方士民大規模南渡。收成仍受天氣影響；江南發展也不平均。",
+    "zh-CN": "示意图按课文整理人口南迁与江南开发。衣冠南渡在本课模拟中指永嘉之乱后北方士民大规模南渡。收成仍受天气影响；江南发展也不平均。",
+    "en": "The diagram follows the lesson on southward migration and Jiangnan growth. The topic simulation uses 衣冠南渡 for the large-scale move south after Yongjia. Harvests still depended on weather, and development was uneven."
+  },
+  "nodes": [
+    {
+      "id": "yongjia",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 36, "y": 28, "w": 220, "h": 70,
+      "label": { "zh-HK": "永嘉之亂", "zh-CN": "永嘉之乱", "en": "Yongjia crisis" },
+      "sublabel": { "zh-HK": "北方戰亂，洛陽失陷", "zh-CN": "北方战乱，洛阳失陷", "en": "northern war; Luoyang falls" },
+      "note": {
+        "zh-HK": "永嘉之亂後，許多北方士族和百姓渡江避難。311 年洛陽失陷後，更多北方居民渡江南下。",
+        "zh-CN": "永嘉之乱后，许多北方士族和百姓渡江避难。311 年洛阳失陷后，更多北方居民渡江南下。",
+        "en": "After the Yongjia crisis, many great families and ordinary people from the north fled across the Yangzi. After Luoyang fell in 311, still more northerners moved south."
+      }
+    },
+    {
+      "id": "yiguan",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 356, "y": 28, "w": 248, "h": 70,
+      "label": { "zh-HK": "衣冠南渡", "zh-CN": "衣冠南渡", "en": "Robes and caps cross south" },
+      "sublabel": { "zh-HK": "士民渡江 · 人口南遷", "zh-CN": "士民渡江 · 人口南迁", "en": "elites and families cross" },
+      "note": {
+        "zh-HK": "本課模擬把永嘉之亂後北方士民大規模南渡稱為衣冠南渡。課文用「人口南遷」說明這股潮流為江南帶來人手和農耕經驗。",
+        "zh-CN": "本课模拟把永嘉之乱后北方士民大规模南渡称为衣冠南渡。课文用「人口南迁」说明这股潮流为江南带来人手和农耕经验。",
+        "en": "The topic simulation calls the large southward move after Yongjia 衣冠南渡. The lesson uses southward migration to explain the workers and farming skills that reached Jiangnan."
+      }
+    },
+    {
+      "id": "labour",
+      "kind": "card",
+      "tone": "jade",
+      "x": 704, "y": 28, "w": 220, "h": 70,
+      "label": { "zh-HK": "人手與農耕經驗", "zh-CN": "人手与农耕经验", "en": "Labour and farming skill" },
+      "sublabel": { "zh-HK": "與當地居民一起開墾", "zh-CN": "与当地居民一起开垦", "en": "work with local families" },
+      "note": {
+        "zh-HK": "南來的人與當地居民一起築堤、挖渠，讓更多土地可以耕種。人口南遷推動江南經濟發展。",
+        "zh-CN": "南来的人与当地居民一起筑堤、挖渠，让更多土地可以耕种。人口南迁推动江南经济发展。",
+        "en": "Newcomers and local people built banks and dug channels together, making more land usable. Southward migration drove Jiangnan’s economic growth."
+      }
+    },
+    {
+      "id": "wetland",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 36, "y": 140, "w": 280, "h": 78,
+      "label": { "zh-HK": "江南低窪易積水", "zh-CN": "江南低洼易积水", "en": "Low wet Jiangnan land" },
+      "sublabel": { "zh-HK": "種稻要引水也要排水", "zh-CN": "种稻要引水也要排水", "en": "rice needs water in and out" },
+      "note": {
+        "zh-HK": "江南低窪的土地容易積水。種稻既要引水，也要在大雨後排水。水多並不代表不必興修水利。",
+        "zh-CN": "江南低洼的土地容易积水。种稻既要引水，也要在大雨后排水。水多并不代表不必兴修水利。",
+        "en": "Water collected on Jiangnan’s low ground. Rice farmers had to bring water in during dry spells and drain it after heavy rain. A wet region still needed waterworks."
+      }
+    },
+    {
+      "id": "waterworks",
+      "kind": "card",
+      "tone": "jade",
+      "x": 340, "y": 140, "w": 280, "h": 78,
+      "label": { "zh-HK": "築堤挖渠", "zh-CN": "筑堤挖渠", "en": "Banks and channels" },
+      "sublabel": { "zh-HK": "南人與土著合作", "zh-CN": "南人与土著合作", "en": "migrants and locals together" },
+      "note": {
+        "zh-HK": "南來的人與當地居民一起修築水利，開墾江南土地。移民與本地居民合作，才讓更多低地可以耕種。",
+        "zh-CN": "南来的人与当地居民一起修筑水利，开垦江南土地。移民与本地居民合作，才让更多低地可以耕种。",
+        "en": "Migrants and local residents worked together on drainage and irrigation. Cooperation, not migration alone, made more southern land cultivable."
+      }
+    },
+    {
+      "id": "rice-silk",
+      "kind": "card",
+      "tone": "jade",
+      "x": 644, "y": 140, "w": 280, "h": 78,
+      "label": { "zh-HK": "稻作與養蠶", "zh-CN": "稻作与养蚕", "en": "Rice and silk farming" },
+      "sublabel": { "zh-HK": "《宋書》一歲或稔", "zh-CN": "《宋书》一岁或稔", "en": "Book of Song: a good year" },
+      "note": {
+        "zh-HK": "稻作和養蠶業逐漸發展。《宋書》說江南豐收時，幾個郡都可以免於飢餓。「一歲或稔」說明收成仍然受天氣影響。",
+        "zh-CN": "稻作和养蚕业逐渐发展。《宋书》说江南丰收时，几个郡都可以免于饥饿。「一岁或稔」说明收成仍然受天气影响。",
+        "en": "Rice farming and silk production expanded. The Book of Song says a good harvest could spare several commanderies from hunger. The words “a good harvest” matter: weather still decided the yield."
+      }
+    },
+    {
+      "id": "taihu",
+      "kind": "card",
+      "tone": "paper",
+      "x": 36, "y": 262, "w": 280, "h": 78,
+      "label": { "zh-HK": "太湖河道運米", "zh-CN": "太湖河道运米", "en": "Taihu boats carry rice" },
+      "sublabel": { "zh-HK": "小船到市鎮，商人轉運", "zh-CN": "小船到市镇，商人转运", "en": "small boats, then merchants" },
+      "note": {
+        "zh-HK": "太湖流域河道密布，農戶可以用小船運稻米到附近市鎮，再由商人集中轉運。",
+        "zh-CN": "太湖流域河道密布，农户可以用小船运稻米到附近市镇，再由商人集中转运。",
+        "en": "In the Taihu basin, farmers carried rice by small boat to nearby towns, where merchants assembled bigger cargoes."
+      }
+    },
+    {
+      "id": "jiankang",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 340, "y": 262, "w": 280, "h": 78,
+      "label": { "zh-HK": "建康人口買賣", "zh-CN": "建康人口买卖", "en": "Jiankang urban demand" },
+      "sublabel": { "zh-HK": "居民要買米、布和燃料", "zh-CN": "居民要买米、布和燃料", "en": "rice, cloth and fuel" },
+      "note": {
+        "zh-HK": "建康人口眾多，居民要買米、布和燃料。農戶生產自家所需之外，若還能出售餘糧，就有條件換取鐵器、鹽和其他用品。",
+        "zh-CN": "建康人口众多，居民要买米、布和燃料。农户生产自家所需之外，若还能出售余粮，就有条件换取铁器、盐和其他用品。",
+        "en": "The large population of Jiankang needed rice, cloth and fuel. Households with grain to spare could sell it for iron tools, salt and other necessities."
+      }
+    },
+    {
+      "id": "ports",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 644, "y": 262, "w": 280, "h": 78,
+      "label": { "zh-HK": "河港紡織製瓷", "zh-CN": "河港纺织制瓷", "en": "River-port crafts" },
+      "sublabel": { "zh-HK": "原料易入，成品易出", "zh-CN": "原料易入，成品易出", "en": "materials in, goods out" },
+      "note": {
+        "zh-HK": "河港附近既容易輸入原料，又方便運走成品，紡織和製瓷等行業較易集中。",
+        "zh-CN": "河港附近既容易输入原料，又方便运走成品，纺织和制瓷等行业较易集中。",
+        "en": "River ports made it easier to receive raw materials and ship out finished goods, so textiles and ceramics clustered there."
+      }
+    },
+    {
+      "id": "qiaozhi",
+      "kind": "card",
+      "tone": "ink",
+      "x": 36, "y": 384, "w": 430, "h": 72,
+      "label": { "zh-HK": "僑置與土斷", "zh-CN": "侨置与土断", "en": "Exile districts and tuduan" },
+      "sublabel": { "zh-HK": "安置移民，後來按現居地入籍", "zh-CN": "安置移民，后来按现居地入籍", "en": "settle migrants, then register them" },
+      "note": {
+        "zh-HK": "東晉政府為南遷人口設置沿用原籍名稱的州、郡、縣，稱為僑置。部分移民初到時享有賦役優待，日久卻令官府難以按居住地徵稅。朝廷多次推行土斷，把僑居者按現居地編入戶籍。",
+        "zh-CN": "东晋政府为南迁人口设置沿用原籍名称的州、郡、县，称为侨置。部分移民初到时享有赋役优待，日久却令官府难以按居住地征税。朝廷多次推行土断，把侨居者按现居地编入户籍。",
+        "en": "Eastern Jin set up exile provinces, commanderies and counties named after migrants’ old homes. Early tax exemptions later made collection hard. Tuduan drives enrolled migrants where they actually lived."
+      }
+    },
+    {
+      "id": "uneven",
+      "kind": "band",
+      "tone": "ink",
+      "x": 494, "y": 384, "w": 430, "h": 72,
+      "label": { "zh-HK": "發展並不平均", "zh-CN": "发展并不平均", "en": "Growth was uneven" },
+      "sublabel": { "zh-HK": "偏遠山區運費高", "zh-CN": "偏远山区运费高", "en": "upland transport cost more" },
+      "note": {
+        "zh-HK": "江南的發展並不平均。偏遠山區即使收成增加，也可能因運費太高而難以把農產賣到城裏。",
+        "zh-CN": "江南的发展并不平均。偏远山区即使收成增加，也可能因运费太高而难以把农产卖到城里。",
+        "en": "Development varied across the south. Even where upland harvests improved, transport costs could keep produce out of urban markets."
+      }
+    },
+    {
+      "id": "growth",
+      "kind": "band",
+      "tone": "jade",
+      "x": 36, "y": 476, "w": 888, "h": 52,
+      "label": { "zh-HK": "人口南遷推動江南經濟發展", "zh-CN": "人口南迁推动江南经济发展", "en": "Migration drove Jiangnan’s economy" },
+      "note": {
+        "zh-HK": "課文重點是：人口南遷為江南帶來人手和農耕經驗，水利、稻作、養蠶和建康一帶的買賣隨之發展。不宜把豐收寫成從此不再有飢荒。",
+        "zh-CN": "课文重点是：人口南迁为江南带来人手和农耕经验，水利、稻作、养蚕和建康一带的买卖随之发展。不宜把丰收写成从此不再有饥荒。",
+        "en": "The lesson’s point is that migration brought labour and skill. Waterworks, rice, silk and Jiankang trade then grew. A good harvest did not end the risk of hunger."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "yongjia-yiguan",
+      "from": "yongjia",
+      "to": "yiguan",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "label": { "zh-HK": "渡江", "zh-CN": "渡江", "en": "cross" },
+      "labelOffset": { "x": -50, "y": -16 },
+      "labelOffsetEn": { "x": -50, "y": -16 }
+    },
+    {
+      "id": "yiguan-labour",
+      "from": "yiguan",
+      "to": "labour",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "label": { "zh-HK": "帶來", "zh-CN": "带来", "en": "bring" },
+      "labelOffset": { "x": -50, "y": -16 },
+      "labelOffsetEn": { "x": -50, "y": -16 }
+    },
+    {
+      "id": "labour-wetland",
+      "from": "labour",
+      "to": "wetland",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 120
+    },
+    {
+      "id": "wetland-works",
+      "from": "wetland",
+      "to": "waterworks",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "works-rice",
+      "from": "waterworks",
+      "to": "rice-silk",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "rice-taihu",
+      "from": "rice-silk",
+      "to": "taihu",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "paper",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 242
+    },
+    {
+      "id": "taihu-jiankang",
+      "from": "taihu",
+      "to": "jiankang",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "jiankang-ports",
+      "from": "jiankang",
+      "to": "ports",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "labour-qiaozhi",
+      "from": "labour",
+      "to": "qiaozhi",
+      "route": "orthogonal",
+      "style": "dashed",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 364
+    },
+    {
+      "id": "ports-uneven",
+      "from": "ports",
+      "to": "uneven",
+      "route": "straight",
+      "style": "dashed",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "jiankang-growth",
+      "from": "jiankang",
+      "to": "growth",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "qiaozhi-growth",
+      "from": "qiaozhi",
+      "to": "growth",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "uneven-growth",
+      "from": "uneven",
+      "to": "growth",
+      "route": "straight",
+      "style": "dashed",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "migration",
+      "label": { "zh-HK": "衣冠南渡", "zh-CN": "衣冠南渡", "en": "Southward migration" },
+      "steps": [
+        {
+          "id": "migration-war",
+          "label": { "zh-HK": "永嘉之亂", "zh-CN": "永嘉之乱", "en": "Yongjia crisis" },
+          "summary": {
+            "zh-HK": "永嘉之亂後，許多北方士族和百姓渡江避難。洛陽失陷後，南遷人數更多。",
+            "zh-CN": "永嘉之乱后，许多北方士族和百姓渡江避难。洛阳失陷后，南迁人数更多。",
+            "en": "After Yongjia, many northern families fled across the Yangzi. The fall of Luoyang drove still more people south."
+          },
+          "takeaway": {
+            "zh-HK": "南遷首先是避亂，其後才成為開發江南的人手來源。",
+            "zh-CN": "南迁首先是避乱，其后才成为开发江南的人手来源。",
+            "en": "People first moved to escape war. Their labour later helped open Jiangnan."
+          },
+          "visibleNodes": ["yongjia", "yiguan", "labour"],
+          "highlightNodes": ["yongjia"],
+          "visibleEdges": ["yongjia-yiguan", "yiguan-labour"],
+          "highlightEdges": ["yongjia-yiguan"]
+        },
+        {
+          "id": "migration-skill",
+          "label": { "zh-HK": "人手與技術南來", "zh-CN": "人手与技术南来", "en": "Labour and skill arrive" },
+          "summary": {
+            "zh-HK": "衣冠南渡為江南帶來人手和農耕經驗。南來的人與當地居民一起開墾。",
+            "zh-CN": "衣冠南渡为江南带来人手和农耕经验。南来的人与当地居民一起开垦。",
+            "en": "The southward move brought workers and farming experience. Newcomers opened land together with local residents."
+          },
+          "takeaway": {
+            "zh-HK": "江南開發靠南來人手，也靠本地居民一起施工。",
+            "zh-CN": "江南开发靠南来人手，也靠本地居民一起施工。",
+            "en": "Jiangnan’s growth depended on migrant labour and on local people working beside them."
+          },
+          "visibleNodes": ["yongjia", "yiguan", "labour", "qiaozhi"],
+          "highlightNodes": ["yiguan", "labour"],
+          "visibleEdges": ["yongjia-yiguan", "yiguan-labour", "labour-qiaozhi"],
+          "highlightEdges": ["yiguan-labour"]
+        }
+      ]
+    },
+    {
+      "id": "farming",
+      "label": { "zh-HK": "水鄉開墾", "zh-CN": "水乡开垦", "en": "Opening wet farmland" },
+      "steps": [
+        {
+          "id": "farming-water",
+          "label": { "zh-HK": "低地要水利", "zh-CN": "低地要水利", "en": "Low land needs waterworks" },
+          "summary": {
+            "zh-HK": "江南低窪容易積水。種稻既要引水，也要在大雨後排水。南來的人與當地居民一起築堤、挖渠。",
+            "zh-CN": "江南低洼容易积水。种稻既要引水，也要在大雨后排水。南来的人与当地居民一起筑堤、挖渠。",
+            "en": "Low Jiangnan land held water. Rice needed both irrigation and drainage. Migrants and locals built banks and channels together."
+          },
+          "takeaway": {
+            "zh-HK": "水多的地方仍要興修水利，土地才種得成稻。",
+            "zh-CN": "水多的地方仍要兴修水利，土地才种得成稻。",
+            "en": "A wet region still needed waterworks before more land could grow rice."
+          },
+          "visibleNodes": ["yiguan", "labour", "wetland", "waterworks", "rice-silk"],
+          "highlightNodes": ["wetland", "waterworks"],
+          "visibleEdges": ["yiguan-labour", "labour-wetland", "wetland-works"],
+          "highlightEdges": ["wetland-works"]
+        },
+        {
+          "id": "farming-rice",
+          "label": { "zh-HK": "稻作養蠶", "zh-CN": "稻作养蚕", "en": "Rice and silk" },
+          "summary": {
+            "zh-HK": "水利修好後，稻作和養蠶業逐漸發展。《宋書》所記豐收，仍要讀成「一歲或稔」，因為天氣還會影響收成。",
+            "zh-CN": "水利修好后，稻作和养蚕业逐渐发展。《宋书》所记丰收，仍要读成「一岁或稔」，因为天气还会影响收成。",
+            "en": "After water control improved, rice and silk expanded. The Book of Song still speaks of “a good harvest”, because weather still shaped the yield."
+          },
+          "takeaway": {
+            "zh-HK": "農業發展不等於從此免除飢餓。",
+            "zh-CN": "农业发展不等于从此免除饥饿。",
+            "en": "Farm growth did not mean hunger could never return."
+          },
+          "visibleNodes": ["yiguan", "labour", "wetland", "waterworks", "rice-silk", "taihu", "growth"],
+          "highlightNodes": ["rice-silk"],
+          "visibleEdges": ["yiguan-labour", "labour-wetland", "wetland-works", "works-rice", "rice-taihu"],
+          "highlightEdges": ["works-rice"]
+        }
+      ]
+    },
+    {
+      "id": "trade",
+      "label": { "zh-HK": "建康與河港買賣", "zh-CN": "建康与河港买卖", "en": "Jiankang and river trade" },
+      "steps": [
+        {
+          "id": "trade-jiankang",
+          "label": { "zh-HK": "運米供應建康", "zh-CN": "运米供应建康", "en": "Rice for Jiankang" },
+          "summary": {
+            "zh-HK": "太湖河道讓農戶用小船運米到市鎮。建康人口眾多，要買米、布和燃料。餘糧可換鐵器、鹽和其他用品。",
+            "zh-CN": "太湖河道让农户用小船运米到市镇。建康人口众多，要买米、布和燃料。余粮可换铁器、盐和其他用品。",
+            "en": "Taihu channels let farmers boat rice to towns. Jiankang’s large population needed rice, cloth and fuel. Surplus grain bought tools, salt and other goods."
+          },
+          "takeaway": {
+            "zh-HK": "農村收成要經過河道和商人，才能供應都城。",
+            "zh-CN": "农村收成要经过河道和商人，才能供应都城。",
+            "en": "Rural harvests reached the capital through channels and merchants."
+          },
+          "visibleNodes": ["rice-silk", "taihu", "jiankang", "ports", "growth"],
+          "highlightNodes": ["taihu", "jiankang"],
+          "visibleEdges": ["rice-taihu", "taihu-jiankang", "jiankang-growth"],
+          "highlightEdges": ["taihu-jiankang"]
+        },
+        {
+          "id": "trade-uneven",
+          "label": { "zh-HK": "河港興盛，山區較難", "zh-CN": "河港兴盛，山区较难", "en": "Ports grew; uplands lagged" },
+          "summary": {
+            "zh-HK": "河港附近紡織和製瓷較易集中。偏遠山區即使增收，也可能因運費太高而賣不進城。僑置和土斷則說明政府要重新登記南遷人口。",
+            "zh-CN": "河港附近纺织和制瓷较易集中。偏远山区即使增收，也可能因运费太高而卖不进城。侨置和土断则说明政府要重新登记南迁人口。",
+            "en": "Textiles and ceramics clustered at river ports. Costly upland transport could keep extra grain out of cities. Exile districts and tuduan show the state recounting migrants."
+          },
+          "takeaway": {
+            "zh-HK": "江南開發有成果，但各地受惠並不相同。",
+            "zh-CN": "江南开发有成果，但各地受惠并不相同。",
+            "en": "Jiangnan grew, yet the gains were not shared equally in every district."
+          },
+          "visibleNodes": ["rice-silk", "taihu", "jiankang", "ports", "qiaozhi", "uneven", "growth"],
+          "highlightNodes": ["ports", "uneven"],
+          "visibleEdges": ["rice-taihu", "taihu-jiankang", "jiankang-ports", "ports-uneven", "jiankang-growth", "qiaozhi-growth", "uneven-growth"],
+          "highlightEdges": ["jiankang-ports", "ports-uneven"]
+        }
+      ]
+    }
+  ]
+}
