@@ -719,6 +719,14 @@ async function checkWrittenDrafts(page, root) {
 }
 
 async function checkSeniorPractice(page, root) {
+  await page.goto(root + 'studies/s4/a1/');
+  await page.locator('.jump a[href="#turning-points"]').click();
+  const path = page.locator('#turning-points:target');
+  assert.equal(await path.locator('li').count(), 3);
+  assert(await path.locator('details p').isHidden());
+  await path.locator('summary').press('Enter');
+  assert(await path.locator('details p').isVisible());
+  await checkWidth(page);
   await page.goto(root + 'studies/exams/');
   assert.equal(await page.locator('#revise > details').count(), 12);
   await page.locator('#revise-b11 > summary').click();

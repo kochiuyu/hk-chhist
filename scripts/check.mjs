@@ -2209,6 +2209,15 @@ for (const { id, title, sets, comparison, alternative } of papers) {
 
 // Senior supplements share chapter IDs, audio files and the lesson draft store.
 const entryQuestions = dse('entry-questions');
+const paths = dse('paths');
+for (const [code, path] of Object.entries(paths)) {
+  if (!Object.hasOwn(chapters, code) || !Number.isInteger(path.page) || path.page < 12 || path.page > 34
+    || ![path.title, path.question, path.answer].every(isLocalized)
+    || path.stages.length !== 3 || new Set(path.stages.map(s => s.title.en)).size !== 3
+    || path.stages.some(s => ![s.when, s.title, s.body].every(isLocalized))) {
+    fail('invalid historical sequence ' + code);
+  }
+}
 const comparisons = dse('comparisons');
 const seniorProfiles = dse('profiles');
 const pairedMaps = dse('comparison-maps');

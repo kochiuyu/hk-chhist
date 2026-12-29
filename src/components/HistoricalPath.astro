@@ -1,0 +1,68 @@
+---
+import CourseText from './CourseText.astro';
+import type { GlossaryTerm, Locale } from '../lib/types';
+import paths from '../data/dse/paths.json';
+
+interface Props { code: string; locale: Locale; terms: GlossaryTerm[] }
+const { code, locale, terms } = Astro.props;
+const path = paths[code as keyof typeof paths];
+const text = {
+  'zh-HK': ['歷史轉折', '試作解釋', '參考答案', '課程及評估指引', '頁'],
+  'zh-CN': ['历史转折', '试作解释', '参考答案', '课程及评估指引', '页'],
+  en: ['Turning points', 'Explain in your own words', 'Suggested answer', 'Curriculum and Assessment Guide', ''],
+}[locale];
+const guide = 'https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/CHistCAGuide_updated_c_20180108_clean.pdf';
+---
+{path && <section id="turning-points" aria-labelledby="path-title">
+  <p class="kicker">{text[0]}</p>
+  <h3 id="path-title">{path.title[locale]}</h3>
+  <ol>
+    {path.stages.map((stage, i) => <li>
+      <div class="when">{stage.when[locale]}</div>
+      <div class="explain">
+        <h4>{stage.title[locale]}</h4>
+        <p><CourseText {locale} {terms} anchor={'path-'+i} text={stage.body[locale]} /></p>
+      </div>
+    </li>)}
+  </ol>
+  <div class="challenge">
+    <h4>{text[1]}</h4>
+    <p>{path.question[locale]}</p>
+    <details>
+      <summary>{text[2]}</summary>
+      <p>{path.answer[locale]}</p>
+    </details>
+  </div>
+  <a class="guide no-print" href={guide+'#page='+(path.page+8)}>{text[3]} · {locale==='en'?'p. ':''}{path.page}{text[4]} ↗</a>
+</section>}
+<style>
+  section { max-width: 94ch; margin: 1.7rem auto; border-block-start: 3px double var(--line); padding-block-start: 1.1rem; overflow-wrap:anywhere; }
+  h3 { font: bold clamp(1.32rem, 2.5vw, 1.7rem)/1.45 var(--serif); margin:.3rem 0 1rem; }
+  p { margin:0; line-height:1.8; }
+  h4 { font: bold 1.14rem/1.5 var(--serif); margin:0 0 .3rem; color:var(--teal-deep); }
+  ol { margin:0; padding:0; list-style:none; }
+  li { display:grid; grid-template-columns: minmax(7rem, 21%) 1fr; gap:1.5rem; position:relative; }
+  li:not(:last-child)::after { content:''; position:absolute; left:21%; inset-block:.72rem -.72rem; border-inline-start:1px solid var(--line); }
+  li::before { content:''; position:absolute; left:21%; top:.72rem; width:.68rem; height:.68rem; border-radius:50%; background:var(--brick); transform:translate(-45%, -50%); z-index:1; }
+  .when { padding-right:1rem; font-weight:700; color:var(--brick); line-height:1.5; font-variant-numeric:tabular-nums; }
+  .explain { padding-bottom:1.2rem; }
+  .challenge { background:var(--sheet); border-inline-start:4px solid var(--teal); padding:1rem 1.25rem .65rem; }
+  summary { font-weight:bold; cursor:pointer; color:var(--teal-deep); padding:.55rem 0; }
+  details[open] p { padding:.65rem 0; border-top:1px solid var(--line); }
+  .guide { display:inline-block; margin-top:.65rem; font-size:.9rem; }
+  @media (max-width: 720px) {
+    li { display:block; padding-inline-start:1.3rem; }
+    li::before,li:not(:last-child)::after { left:.35rem; }
+    .when { margin-bottom:.25rem; }
+    .challenge { padding:.7rem .85rem .4rem; }
+  }
+  @media print {
+    section { max-width:none; margin:3mm auto; }
+    li { grid-template-columns:21% 1fr; }
+    li,.challenge { break-inside:avoid; }
+    h3,h4 { break-after:avoid; font-size:12pt; }
+    p,.when,summary { font-size:10pt; line-height:1.45; }
+    .explain,.challenge { padding-block:2mm; }
+    .challenge,li { color:black; }
+  }
+</style>

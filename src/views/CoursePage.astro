@@ -9,6 +9,7 @@ import Crumbs from '../components/Crumbs.astro';
 import AnnotatedPhoto from '../components/AnnotatedPhoto.astro';
 import MapDrawing from '../components/MapDrawing.astro';
 import CourseText from '../components/CourseText.astro';
+import paths from '../data/dse/paths.json';
 import Chapter from '../components/Chapter.astro';
 import PaperList from '../components/PaperList.astro';
 import DataQuestion from '../components/DataQuestion.astro';
@@ -58,6 +59,7 @@ const assessment = elective ? t('paper2') : t('paper1');
       <nav class="jump no-print" aria-label={uiText('contents', locale)}>
         {lesson ? <>
           <a href="#in-depth">{t('deep')}</a>
+          {Object.hasOwn(paths, code) && <a href="#turning-points">{{'zh-HK':'歷史轉折','zh-CN':'历史转折',en:'Turning points'}[locale]}</a>}
           <a href="#compare">{t('compare')}</a>
           <a href="#chapter-people">{t('biogs')}</a>
           <a href="#notes">{t('quick')}</a>
