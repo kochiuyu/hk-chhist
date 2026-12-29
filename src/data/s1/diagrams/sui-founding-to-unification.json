@@ -1,0 +1,453 @@
+{
+  "id": "sui-founding-to-unification",
+  "grade": "s1",
+  "topicId": "sui-kaihuang",
+  "periodId": "sui-tang",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "隋朝統一示意",
+    "zh-CN": "隋朝统一示意",
+    "en": "Sui unification"
+  },
+  "title": {
+    "zh-HK": "建隋和統一相隔八年圖",
+    "zh-CN": "建隋和统一相隔八年图",
+    "en": "Why founding Sui and unifying China took eight years"
+  },
+  "subtitle": {
+    "zh-HK": "按課文年份，看 581 年建隋之後，為何要先鞏固北方，到 589 年才滅陳。",
+    "zh-CN": "按课文年份，看 581 年建隋之后，为何要先巩固北方，到 589 年才灭陈。",
+    "en": "Use the lesson’s dates: after founding Sui in 581, why the north had to be secured before Chen fell in 589."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖只用課文寫出的年份：577 年北周滅北齊、581 年建隋、588 年分路伐陳、589 年入建康。課文沒有把這八年寫成單一原因，圖中把鞏固北方、減輕突厥威脅和分路渡江分開來看。",
+    "zh-CN": "示意图只用课文写出的年份：577 年北周灭北齐、581 年建隋、588 年分路伐陈、589 年入建康。课文没有把这八年写成单一原因，图中把巩固北方、减轻突厥威胁和分路渡江分开来看。",
+    "en": "The diagram uses only dates the lesson gives: 577 when Northern Zhou took Northern Qi, 581 for the founding of Sui, 588 for the multi-route campaign, and 589 for the fall of Jiankang. The lesson does not reduce the eight-year gap to a single cause."
+  },
+  "nodes": [
+    {
+      "id": "north-577",
+      "kind": "card",
+      "tone": "paper",
+      "x": 36, "y": 28, "w": 280, "h": 72,
+      "label": { "zh-HK": "577 北方再統一", "zh-CN": "577 北方再统一", "en": "577 north reunited" },
+      "sublabel": { "zh-HK": "北周攻滅北齊", "zh-CN": "北周攻灭北齐", "en": "Northern Zhou takes Qi" },
+      "note": {
+        "zh-HK": "577 年北周攻滅北齊，北方再度統一。後來楊堅接收的，是這個已經統一的北方所留下的軍隊、人口和財政資源。",
+        "zh-CN": "577 年北周攻灭北齐，北方再度统一。后来杨坚接收的，是这个已经统一的北方所留下的军队、人口和财政资源。",
+        "en": "In 577 Northern Zhou defeated Northern Qi and reunited the north. Yang Jian later inherited the armies, population and revenue of that reunited north."
+      }
+    },
+    {
+      "id": "yang-jian",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 340, "y": 28, "w": 280, "h": 72,
+      "label": { "zh-HK": "楊堅 · 外戚", "zh-CN": "杨坚 · 外戚", "en": "Yang Jian, in-law" },
+      "sublabel": { "zh-HK": "女兒是北周皇后", "zh-CN": "女儿是北周皇后", "en": "his daughter was Zhou’s empress" },
+      "note": {
+        "zh-HK": "楊堅的女兒是北周宣帝的皇后，所以他是北周皇室的外戚。他憑這個身分接近北周權力中心。",
+        "zh-CN": "杨坚的女儿是北周宣帝的皇后，所以他是北周皇室的外戚。他凭这个身分接近北周权力中心。",
+        "en": "Yang Jian’s daughter was married to Emperor Xuan of Northern Zhou. That made him one of the imperial in-laws and placed him close to Zhou power."
+      }
+    },
+    {
+      "id": "found-581",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 644, "y": 28, "w": 280, "h": 72,
+      "label": { "zh-HK": "581 建隋開皇", "zh-CN": "581 建隋开皇", "en": "581 Sui founded" },
+      "sublabel": { "zh-HK": "楊堅即隋文帝", "zh-CN": "杨坚即隋文帝", "en": "Yang Jian becomes Emperor Wen" },
+      "note": {
+        "zh-HK": "楊堅在 581 年取代北周，建立隋朝，是為隋文帝，年號開皇。建隋是改朝，還不是南北統一。",
+        "zh-CN": "杨坚在 581 年取代北周，建立隋朝，是为隋文帝，年号开皇。建隋是改朝，还不是南北统一。",
+        "en": "In 581 Yang Jian took the throne, founded Sui and became Emperor Wen, with the reign name Kaihuang. Founding the dynasty was not yet unification of north and south."
+      }
+    },
+    {
+      "id": "sui-north",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 148, "w": 280, "h": 78,
+      "label": { "zh-HK": "隋據北方", "zh-CN": "隋据北方", "en": "Sui holds the north" },
+      "sublabel": { "zh-HK": "繼承北周勢力", "zh-CN": "继承北周势力", "en": "inherits Northern Zhou lands" },
+      "note": {
+        "zh-HK": "這時隋朝繼承了北周在北方的勢力。楊堅接收北周的軍隊、人口和財政資源後，仍要先穩定這個北方。",
+        "zh-CN": "这时隋朝继承了北周在北方的势力。杨坚接收北周的军队、人口和财政资源后，仍要先稳定这个北方。",
+        "en": "Sui inherited Northern Zhou’s lands in the north. After taking over its armies, population and revenue, Yang Jian still had to stabilise that north."
+      }
+    },
+    {
+      "id": "gap-eight",
+      "kind": "band",
+      "tone": "ink",
+      "x": 340, "y": 148, "w": 280, "h": 78,
+      "label": { "zh-HK": "相隔八年", "zh-CN": "相隔八年", "en": "Eight-year gap" },
+      "sublabel": { "zh-HK": "581 建隋 · 589 滅陳", "zh-CN": "581 建隋 · 589 灭陈", "en": "581 founding; 589 Chen falls" },
+      "note": {
+        "zh-HK": "課文關鍵年份是 581 年建隋、589 年滅陳。中間隔了八年，因為建隋之後長江以南仍有陳朝，隋文帝要先鞏固北方，才能調動大軍渡江。",
+        "zh-CN": "课文关键年份是 581 年建隋、589 年灭陈。中间隔了八年，因为建隋之后长江以南仍有陈朝，隋文帝要先巩固北方，才能调动大军渡江。",
+        "en": "The lesson’s key dates are 581 for the founding and 589 for the conquest of Chen. Eight years lie between them because Chen still ruled south of the Yangzi, and Emperor Wen first had to secure the north."
+      }
+    },
+    {
+      "id": "chen-south",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 644, "y": 148, "w": 280, "h": 78,
+      "label": { "zh-HK": "陳朝仍在江南", "zh-CN": "陈朝仍在江南", "en": "Chen still south" },
+      "sublabel": { "zh-HK": "長江以南未入隋", "zh-CN": "长江以南未入隋", "en": "south of the Yangzi unconquered" },
+      "note": {
+        "zh-HK": "581 年建隋時，長江以南仍有陳朝。陳朝雖有長江之險，卻要分兵守衞漫長江岸。",
+        "zh-CN": "581 年建隋时，长江以南仍有陈朝。陈朝虽有长江之险，却要分兵守卫漫长江岸。",
+        "en": "When Sui was founded in 581, Chen still ruled south of the Yangzi. Chen had the river as a barrier, but had to defend a long bank."
+      }
+    },
+    {
+      "id": "secure-north",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 276, "w": 280, "h": 78,
+      "label": { "zh-HK": "先鞏固北方", "zh-CN": "先巩固北方", "en": "Secure the north first" },
+      "sublabel": { "zh-HK": "穩定後才可南征", "zh-CN": "稳定后才可南征", "en": "only then turn south" },
+      "note": {
+        "zh-HK": "隋文帝先鞏固北方，再調動大軍。課文把這個次序寫清楚：北方未穩，便難以把兵力用於南方。",
+        "zh-CN": "隋文帝先巩固北方，再调动大军。课文把这个次序写清楚：北方未稳，便难以把兵力用于南方。",
+        "en": "Emperor Wen first secured the north, then moved large armies. The lesson’s order is clear: without a stable north, forces could not be spared for the south."
+      }
+    },
+    {
+      "id": "turks",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 340, "y": 276, "w": 280, "h": 78,
+      "label": { "zh-HK": "減輕突厥威脅", "zh-CN": "减轻突厥威胁", "en": "Ease the Turk threat" },
+      "sublabel": { "zh-HK": "北面稍安，兵力南移", "zh-CN": "北面稍安，兵力南移", "en": "northern frontier quieter" },
+      "note": {
+        "zh-HK": "楊堅接收北周資源後，先穩定北方，減輕突厥從北面進攻的威脅，才可把更多兵力用於南方。",
+        "zh-CN": "杨坚接收北周资源后，先稳定北方，减轻突厥从北面进攻的威胁，才可把更多兵力用于南方。",
+        "en": "After inheriting Zhou’s resources, Yang Jian stabilised the north and reduced the threat of Turk attacks from that side. Only then could more troops be used in the south."
+      }
+    },
+    {
+      "id": "campaign-588",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 644, "y": 276, "w": 280, "h": 78,
+      "label": { "zh-HK": "588 分路伐陳", "zh-CN": "588 分路伐陈", "en": "588 multi-route attack" },
+      "sublabel": { "zh-HK": "上游船隊 · 下游渡江", "zh-CN": "上游船队 · 下游渡江", "en": "ships upstream, crossing below" },
+      "note": {
+        "zh-HK": "588 年隋軍分路伐陳，上游有船隊順江而下，下游又有部隊渡江進逼建康。陳軍難以集中防守。",
+        "zh-CN": "588 年隋军分路伐陈，上游有船队顺江而下，下游又有部队渡江进逼建康。陈军难以集中防守。",
+        "en": "In 588 Sui attacked along several routes. Ships moved downstream while other forces crossed near the lower reaches and advanced on Jiankang. Chen struggled to concentrate its defence."
+      }
+    },
+    {
+      "id": "jiankang-589",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 36, "y": 404, "w": 280, "h": 72,
+      "label": { "zh-HK": "589 入建康", "zh-CN": "589 入建康", "en": "589 Jiankang falls" },
+      "sublabel": { "zh-HK": "隋軍攻入陳都", "zh-CN": "隋军攻入陈都", "en": "Sui enters the Chen capital" },
+      "note": {
+        "zh-HK": "589 年隋軍攻入陳都建康，陳亡。都城陷落，是南北軍事統一的關鍵一步。",
+        "zh-CN": "589 年隋军攻入陈都建康，陈亡。都城陷落，是南北军事统一的关键一步。",
+        "en": "In 589 Sui troops entered Jiankang, the Chen capital, and Chen fell. The fall of the capital was the military turning point."
+      }
+    },
+    {
+      "id": "unify",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 340, "y": 404, "w": 280, "h": 72,
+      "label": { "zh-HK": "南北再度統一", "zh-CN": "南北再度统一", "en": "Realm reunited" },
+      "sublabel": { "zh-HK": "同一朝廷管治", "zh-CN": "同一朝廷管治", "en": "one court governs both" },
+      "note": {
+        "zh-HK": "自西晉末年以來長期分治的南北，終於又由同一個朝廷管治。統一之後，管治工作還沒有結束。",
+        "zh-CN": "自西晋末年以来长期分治的南北，终于又由同一个朝廷管治。统一之后，管治工作还没有结束。",
+        "en": "For the first time since the collapse of Western Jin, one court governed both north and south. Military victory did not finish the work of rule."
+      }
+    },
+    {
+      "id": "govern-south",
+      "kind": "card",
+      "tone": "paper",
+      "x": 644, "y": 404, "w": 280, "h": 72,
+      "label": { "zh-HK": "整合南方管治", "zh-CN": "整合南方管治", "en": "Govern the south" },
+      "sublabel": { "zh-HK": "戶籍、稅收、任命", "zh-CN": "户籍、税收、任命", "en": "registers, tax, appointments" },
+      "note": {
+        "zh-HK": "589 年都城陷落後，隋廷接着要把南方的戶籍、稅收和官員任命納入同一套制度。江南一些地方勢力起兵反抗，隋廷派楊素等平亂，又要地方人士合作。滅陳前，朝廷已着手裁併州縣。",
+        "zh-CN": "589 年都城陷落后，隋廷接着要把南方的户籍、税收和官员任命纳入同一套制度。江南一些地方势力起兵反抗，隋廷派杨素等平乱，又要地方人士合作。灭陈前，朝廷已着手裁并州县。",
+        "en": "After the capital fell in 589, Sui still had to bring southern registers, taxation and appointments into one system. Some southern leaders rebelled; Yang Su was sent to suppress resistance, and local cooperation was needed. Even before defeating Chen, the court had begun merging districts."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "north-yang",
+      "from": "north-577",
+      "to": "yang-jian",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "yang-found",
+      "from": "yang-jian",
+      "to": "found-581",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "label": { "zh-HK": "代周", "zh-CN": "代周", "en": "takes throne" },
+      "labelOffset": { "x": 0, "y": -14 },
+      "labelOffsetEn": { "x": 0, "y": -16 }
+    },
+    {
+      "id": "found-north",
+      "from": "found-581",
+      "to": "sui-north",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 124
+    },
+    {
+      "id": "found-chen",
+      "from": "found-581",
+      "to": "chen-south",
+      "route": "straight",
+      "style": "dashed",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "north-gap",
+      "from": "sui-north",
+      "to": "gap-eight",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "chen-gap",
+      "from": "chen-south",
+      "to": "gap-eight",
+      "route": "straight",
+      "style": "dashed",
+      "tone": "ochre",
+      "fromAnchor": "left",
+      "toAnchor": "right"
+    },
+    {
+      "id": "north-secure",
+      "from": "sui-north",
+      "to": "secure-north",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "secure-turks",
+      "from": "secure-north",
+      "to": "turks",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "turks-campaign",
+      "from": "turks",
+      "to": "campaign-588",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "label": { "zh-HK": "南征", "zh-CN": "南征", "en": "south" },
+      "labelOffset": { "x": 0, "y": -14 },
+      "labelOffsetEn": { "x": 0, "y": -14 }
+    },
+    {
+      "id": "chen-campaign",
+      "from": "chen-south",
+      "to": "campaign-588",
+      "route": "straight",
+      "style": "dashed",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "campaign-jiankang",
+      "from": "campaign-588",
+      "to": "jiankang-589",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 378
+    },
+    {
+      "id": "jiankang-unify",
+      "from": "jiankang-589",
+      "to": "unify",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "unify-govern",
+      "from": "unify",
+      "to": "govern-south",
+      "route": "straight",
+      "style": "solid",
+      "tone": "paper",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "founding",
+      "label": { "zh-HK": "581 建隋", "zh-CN": "581 建隋", "en": "Founding in 581" },
+      "steps": [
+        {
+          "id": "founding-zhou",
+          "label": { "zh-HK": "北周與外戚楊堅", "zh-CN": "北周与外戚杨坚", "en": "Northern Zhou and Yang Jian" },
+          "summary": {
+            "zh-HK": "577 年北周滅北齊，北方再統一。楊堅因女兒是北周皇后，成為皇室外戚。",
+            "zh-CN": "577 年北周灭北齐，北方再统一。杨坚因女儿是北周皇后，成为皇室外戚。",
+            "en": "In 577 Northern Zhou reunited the north. Yang Jian became an imperial in-law because his daughter was the Zhou empress."
+          },
+          "takeaway": {
+            "zh-HK": "建隋之前，北方已由北周統一，楊堅接收的是現成的北方資源。",
+            "zh-CN": "建隋之前，北方已由北周统一，杨坚接收的是现成的北方资源。",
+            "en": "Before Sui existed, Northern Zhou already held a reunited north. Yang Jian inherited those resources."
+          },
+          "visibleNodes": ["north-577", "yang-jian"],
+          "highlightNodes": ["north-577", "yang-jian"],
+          "visibleEdges": ["north-yang"],
+          "highlightEdges": ["north-yang"]
+        },
+        {
+          "id": "founding-sui",
+          "label": { "zh-HK": "581 年代周建隋", "zh-CN": "581 年代周建隋", "en": "Sui replaces Zhou in 581" },
+          "summary": {
+            "zh-HK": "581 年楊堅取代北周，建立隋朝，年號開皇。隋繼承北方，長江以南仍有陳朝。",
+            "zh-CN": "581 年杨坚取代北周，建立隋朝，年号开皇。隋继承北方，长江以南仍有陈朝。",
+            "en": "In 581 Yang Jian replaced Northern Zhou and founded Sui, with the reign name Kaihuang. Sui held the north; Chen still ruled south of the Yangzi."
+          },
+          "takeaway": {
+            "zh-HK": "建隋只完成改朝，南北仍未由同一個朝廷管治。",
+            "zh-CN": "建隋只完成改朝，南北仍未由同一个朝廷管治。",
+            "en": "Founding Sui changed the northern dynasty. North and south were not yet under one court."
+          },
+          "visibleNodes": ["north-577", "yang-jian", "found-581", "sui-north", "gap-eight", "chen-south"],
+          "highlightNodes": ["found-581", "gap-eight"],
+          "visibleEdges": ["north-yang", "yang-found", "found-north", "found-chen", "north-gap", "chen-gap"],
+          "highlightEdges": ["yang-found", "found-chen"]
+        }
+      ]
+    },
+    {
+      "id": "prepare",
+      "label": { "zh-HK": "先北後南", "zh-CN": "先北后南", "en": "North first, then south" },
+      "steps": [
+        {
+          "id": "prepare-north",
+          "label": { "zh-HK": "鞏固北方", "zh-CN": "巩固北方", "en": "Secure the north" },
+          "summary": {
+            "zh-HK": "楊堅先穩定北方，減輕突厥從北面進攻的威脅，才可把更多兵力用於南方。",
+            "zh-CN": "杨坚先稳定北方，减轻突厥从北面进攻的威胁，才可把更多兵力用于南方。",
+            "en": "Yang Jian first stabilised the north and reduced the Turk threat, so that more troops could be used in the south."
+          },
+          "takeaway": {
+            "zh-HK": "八年相隔，首先因為南征之前要處理北方。",
+            "zh-CN": "八年相隔，首先因为南征之前要处理北方。",
+            "en": "The eight-year gap begins with unfinished work in the north."
+          },
+          "visibleNodes": ["sui-north", "gap-eight", "secure-north", "turks"],
+          "highlightNodes": ["secure-north", "turks"],
+          "visibleEdges": ["north-secure", "secure-turks"],
+          "highlightEdges": ["secure-turks"]
+        },
+        {
+          "id": "prepare-campaign",
+          "label": { "zh-HK": "588 分路渡江", "zh-CN": "588 分路渡江", "en": "Cross the Yangzi in 588" },
+          "summary": {
+            "zh-HK": "北方稍穩後，588 年隋軍分路伐陳。上游船隊順江而下，下游部隊渡江進逼建康。",
+            "zh-CN": "北方稍稳后，588 年隋军分路伐陈。上游船队顺江而下，下游部队渡江进逼建康。",
+            "en": "Once the north was quieter, Sui attacked Chen on several routes in 588. Ships came downstream and other forces crossed toward Jiankang."
+          },
+          "takeaway": {
+            "zh-HK": "陳朝有長江之險，分路進攻使陳軍難以集中防守。",
+            "zh-CN": "陈朝有长江之险，分路进攻使陈军难以集中防守。",
+            "en": "Chen relied on the Yangzi, but a multi-route attack made it hard to concentrate the defence."
+          },
+          "visibleNodes": ["secure-north", "turks", "chen-south", "campaign-588", "gap-eight"],
+          "highlightNodes": ["campaign-588"],
+          "visibleEdges": ["secure-turks", "turks-campaign", "chen-campaign"],
+          "highlightEdges": ["turks-campaign"]
+        }
+      ]
+    },
+    {
+      "id": "unify",
+      "label": { "zh-HK": "589 滅陳", "zh-CN": "589 灭陈", "en": "Chen falls in 589" },
+      "steps": [
+        {
+          "id": "unify-jiankang",
+          "label": { "zh-HK": "攻入建康", "zh-CN": "攻入建康", "en": "Enter Jiankang" },
+          "summary": {
+            "zh-HK": "589 年隋軍攻入陳都建康，陳亡。南北終於又由同一個朝廷管治。",
+            "zh-CN": "589 年隋军攻入陈都建康，陈亡。南北终于又由同一个朝廷管治。",
+            "en": "In 589 Sui entered Jiankang and Chen fell. One court again governed north and south."
+          },
+          "takeaway": {
+            "zh-HK": "從 581 年到 589 年，課文用這兩個年份標出建隋和統一。",
+            "zh-CN": "从 581 年到 589 年，课文用这两个年份标出建隋和统一。",
+            "en": "The lesson marks founding and unification with 581 and 589."
+          },
+          "visibleNodes": ["campaign-588", "jiankang-589", "unify", "gap-eight"],
+          "highlightNodes": ["jiankang-589", "unify"],
+          "visibleEdges": ["campaign-jiankang", "jiankang-unify"],
+          "highlightEdges": ["jiankang-unify"]
+        },
+        {
+          "id": "unify-govern",
+          "label": { "zh-HK": "滅陳之後仍要管治", "zh-CN": "灭陈之后仍要管治", "en": "Rule after the conquest" },
+          "summary": {
+            "zh-HK": "都城陷落後，隋廷還要把南方戶籍、稅收和任命納入同一套制度。地方反抗需要平定，也需要熟悉南方的官員安撫百姓。",
+            "zh-CN": "都城陷落后，隋廷还要把南方户籍、税收和任命纳入同一套制度。地方反抗需要平定，也需要熟悉南方的官员安抚百姓。",
+            "en": "After the capital fell, Sui still had to integrate southern registers, tax and appointments. Resistance had to be put down, and officials who knew the south were needed to reassure residents."
+          },
+          "takeaway": {
+            "zh-HK": "軍事入城不等於南方已經完全納入隋的管治。",
+            "zh-CN": "军事入城不等于南方已经完全纳入隋的管治。",
+            "en": "Taking the capital did not by itself complete Sui rule in the south."
+          },
+          "visibleNodes": ["jiankang-589", "unify", "govern-south"],
+          "highlightNodes": ["govern-south"],
+          "visibleEdges": ["jiankang-unify", "unify-govern"],
+          "highlightEdges": ["unify-govern"]
+        }
+      ]
+    }
+  ]
+}

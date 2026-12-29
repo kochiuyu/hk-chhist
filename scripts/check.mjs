@@ -686,6 +686,58 @@ if (eurasiaBaseMap.viewBox !== '0 0 960 640' || yangtzeHuaiBaseMap.viewBox !== '
         en: ['Xuanzang', 'Jianzhen', 'Tuen Mun', 'Chang’an', 'polo'],
       },
     },
+    {
+      file: 'cave-temples-cultural-exchange.json',
+      id: 'cave-temples-cultural-exchange',
+      topicId: 'wei-jin-culture',
+      periodId: 'three-kingdoms-jin-nb',
+      modes: ['arrival', 'sites', 'clues'],
+      requiredNodes: ['silk-road', 'monks', 'grotto', 'mogao', 'yungang', 'longmen', 'robes', 'donors', 'jataka', 'exchange'],
+      phrases: {
+        'zh-HK': ['絲綢之路', '石窟藝術', '莫高窟', '雲岡', '龍門', '犍陀羅', '供養人', '九色鹿'],
+        'zh-CN': ['丝绸之路', '石窟艺术', '莫高窟', '云冈', '龙门', '犍陀罗', '供养人', '九色鹿'],
+        en: ['Silk Road', 'Mogao', 'Yungang', 'Longmen', 'Gandharan', 'nine-coloured deer'],
+      },
+    },
+    {
+      file: 'sui-founding-to-unification.json',
+      id: 'sui-founding-to-unification',
+      topicId: 'sui-kaihuang',
+      periodId: 'sui-tang',
+      modes: ['founding', 'prepare', 'unify'],
+      requiredNodes: ['north-577', 'yang-jian', 'found-581', 'sui-north', 'gap-eight', 'chen-south', 'secure-north', 'turks', 'campaign-588', 'jiankang-589', 'unify', 'govern-south'],
+      phrases: {
+        'zh-HK': ['581', '589', '588', '577', '外戚', '開皇', '建康', '突厥', '楊素'],
+        'zh-CN': ['581', '589', '588', '577', '外戚', '开皇', '建康', '突厥', '杨素'],
+        en: ['581', '589', '588', '577', 'Kaihuang', 'Jiankang', 'Yang Su'],
+      },
+    },
+    {
+      file: 'grand-canal-benefit-burden.json',
+      id: 'grand-canal-benefit-burden',
+      topicId: 'sui-grand-canal',
+      periodId: 'sui-tang',
+      modes: ['benefit', 'burden', 'together'],
+      requiredNodes: ['canal', 'caoyun', 'merchants', 'unity', 'corvee', 'farm-loss', 'tours-war', 'tang-later', 'both', 'fall-618'],
+      phrases: {
+        'zh-HK': ['漕運', '徭役', '高句麗', '618', '揚州', '皮日休', '既利民又勞民'],
+        'zh-CN': ['漕运', '徭役', '高句丽', '618', '扬州', '皮日休', '既利民又劳民'],
+        en: ['caoyun', 'Goguryeo', '618', 'Yangzhou', 'Pi Rixiu'],
+      },
+    },
+    {
+      file: 'tang-guangzhou-tuen-mun.json',
+      id: 'tang-guangzhou-tuen-mun',
+      topicId: 'tang-open-society',
+      periodId: 'sui-tang',
+      modes: ['approach', 'garrison', 'networks'],
+      requiredNodes: ['south-sea', 'estuary', 'guangzhou', 'tuen-area', 'tuen-zhen', 'guard-route', 'why-apart', 'monsoon', 'east-asia', 'hk-role'],
+      phrases: {
+        'zh-HK': ['屯門鎮', '珠江口', '軍事據點', '季候風', '新羅', '阿拉伯'],
+        'zh-CN': ['屯门镇', '珠江口', '军事据点', '季候风', '新罗', '阿拉伯'],
+        en: ['Tuen Mun', 'Guangzhou', 'Pearl River', 'Silla', 'monsoon'],
+      },
+    },
   ];
 
   if (!existsSync('src/data/s1/diagrams')) fail('missing src/data/s1/diagrams');

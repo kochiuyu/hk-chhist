@@ -1,0 +1,412 @@
+{
+  "id": "tang-guangzhou-tuen-mun",
+  "grade": "s1",
+  "topicId": "tang-open-society",
+  "periodId": "sui-tang",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "屯門航道示意",
+    "zh-CN": "屯门航道示意",
+    "en": "Tuen Mun sea approach"
+  },
+  "title": {
+    "zh-HK": "保衞廣州的軍隊駐屯門圖",
+    "zh-CN": "保卫广州的军队驻屯门图",
+    "en": "Why the army guarding Guangzhou stood at Tuen Mun"
+  },
+  "subtitle": {
+    "zh-HK": "按選教「海上貿易與屯門鎮」，看商船怎樣進入珠江口，以及軍鎮為何設在離廣州城一段距離的地方。",
+    "zh-CN": "按选教「海上贸易与屯门镇」，看商船怎样进入珠江口，以及军镇为何设在离广州城一段距离的地方。",
+    "en": "Follow the maritime elective: how ships entered the Pearl River estuary, and why a garrison stood some distance from Guangzhou."
+  },
+  "disclaimer": {
+    "zh-HK": "這是教學示意圖，不是航海圖，也不另繪課題地圖。課文寫屯門一帶靠近珠江口，唐朝設屯門鎮駐兵守衞進出廣州的航道。詞彙表指出古代地名範圍可能與今天不同，軍營確切位置仍有爭議。",
+    "zh-CN": "这是教学示意图，不是航海图，也不另绘课题地图。课文写屯门一带靠近珠江口，唐朝设屯门镇驻兵守卫进出广州的航道。词汇表指出古代地名范围可能与今天不同，军营确切位置仍有争议。",
+    "en": "This is a teaching diagram, not a sailing chart, and it does not add a new atlas map. The lesson places the Tuen Mun area near the Pearl River estuary and says Tang troops there guarded the approaches to Guangzhou. The glossary notes that the old place name may not match today’s extent, and the exact camp site is still debated."
+  },
+  "nodes": [
+    {
+      "id": "south-sea",
+      "kind": "card",
+      "tone": "paper",
+      "x": 36, "y": 28, "w": 280, "h": 72,
+      "label": { "zh-HK": "南海商船北上", "zh-CN": "南海商船北上", "en": "Ships from the South Sea" },
+      "sublabel": { "zh-HK": "阿拉伯、波斯商人", "zh-CN": "阿拉伯、波斯商人", "en": "Arab and Persian traders" },
+      "note": {
+        "zh-HK": "唐代廣州是海外商船雲集的港口，阿拉伯和波斯商人循海路來華。對一艘從南海駛往廣州的商船來說，抵達珠江口只是航程的一段。",
+        "zh-CN": "唐代广州是海外商船云集的港口，阿拉伯和波斯商人循海路来华。对一艘从南海驶往广州的商船来说，抵达珠江口只是航程的一段。",
+        "en": "Tang Guangzhou attracted overseas ships, including Arab and Persian merchants. For a vessel coming from the South China Sea, reaching the estuary was only part of the journey."
+      }
+    },
+    {
+      "id": "estuary",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 340, "y": 28, "w": 280, "h": 72,
+      "label": { "zh-HK": "珠江口航標", "zh-CN": "珠江口航标", "en": "Pearl River estuary" },
+      "sublabel": { "zh-HK": "島嶼、海峽、沿岸地點", "zh-CN": "岛屿、海峡、沿岸地点", "en": "islands, straits, landmarks" },
+      "note": {
+        "zh-HK": "唐人記述由廣州通海的航程，會用島嶼、海峽和沿岸地點標示路線。屯門一帶是進出珠江口的航標之一。",
+        "zh-CN": "唐人记述由广州通海的航程，会用岛屿、海峡和沿岸地点标示路线。屯门一带是进出珠江口的航标之一。",
+        "en": "Tang sailing accounts marked routes from Guangzhou with islands, straits and coastal landmarks. The Tuen Mun area was one marker for entering and leaving the estuary."
+      }
+    },
+    {
+      "id": "guangzhou",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 644, "y": 28, "w": 280, "h": 72,
+      "label": { "zh-HK": "溯江到廣州港", "zh-CN": "溯江到广州港", "en": "Upriver to Guangzhou" },
+      "sublabel": { "zh-HK": "港口在水道內側", "zh-CN": "港口在水道内侧", "en": "the port lies inland" },
+      "note": {
+        "zh-HK": "商船抵達珠江口後，還要沿水道向內航行才能到達廣州港口。保衞廣州，因此也要看守這段由海入江的航道。",
+        "zh-CN": "商船抵达珠江口后，还要沿水道向内航行才能到达广州港口。保卫广州，因此也要看守这段由海入江的航道。",
+        "en": "After reaching the estuary, a ship still had to sail upriver to the port. Guarding Guangzhou therefore meant watching the channel from the sea into the river."
+      }
+    },
+    {
+      "id": "tuen-area",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 36, "y": 148, "w": 280, "h": 78,
+      "label": { "zh-HK": "屯門一帶", "zh-CN": "屯门一带", "en": "Tuen Mun area" },
+      "sublabel": { "zh-HK": "今天香港 · 近珠江口", "zh-CN": "今天香港 · 近珠江口", "en": "today’s Hong Kong; near the mouth" },
+      "note": {
+        "zh-HK": "今天香港的屯門一帶靠近珠江口。課文用「一帶」，是因為古代地名所指的範圍可能與今天不同。",
+        "zh-CN": "今天香港的屯门一带靠近珠江口。课文用「一带」，是因为古代地名所指的范围可能与今天不同。",
+        "en": "The Tuen Mun area of present-day Hong Kong lies near the Pearl River mouth. The lesson says “area” because the old place name may not cover the same ground as today."
+      }
+    },
+    {
+      "id": "tuen-zhen",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 340, "y": 148, "w": 280, "h": 78,
+      "label": { "zh-HK": "屯門鎮駐兵", "zh-CN": "屯门镇驻兵", "en": "Tuen Mun garrison" },
+      "sublabel": { "zh-HK": "鎮指軍事據點", "zh-CN": "镇指军事据点", "en": "zhen means a military post" },
+      "note": {
+        "zh-HK": "唐朝在這裏設屯門鎮，駐兵守衞進出廣州的航道。當時的「鎮」指軍事據點。文獻記載屯門有駐軍，軍營確切位置仍有爭議。",
+        "zh-CN": "唐朝在这里设屯门镇，驻兵守卫进出广州的航道。当时的「镇」指军事据点。文献记载屯门有驻军，军营确切位置仍有争议。",
+        "en": "The Tang court stationed troops at the Tuen Mun garrison to guard the approaches to Guangzhou. Zhen meant a military post. Records mention troops at Tuen Mun; the exact camp site is still debated."
+      }
+    },
+    {
+      "id": "guard-route",
+      "kind": "card",
+      "tone": "jade",
+      "x": 644, "y": 148, "w": 280, "h": 78,
+      "label": { "zh-HK": "守衞進出航道", "zh-CN": "守卫进出航道", "en": "Guard the sea lane" },
+      "sublabel": { "zh-HK": "商船進出廣州", "zh-CN": "商船进出广州", "en": "ships to and from Guangzhou" },
+      "note": {
+        "zh-HK": "屯門鎮的任務是守衞進出廣州的航道。從它的位置可以看出，香港地區在唐代海上貿易中擔當了守衞航道的角色。",
+        "zh-CN": "屯门镇的任务是守卫进出广州的航道。从它的位置可以看出，香港地区在唐代海上贸易中担当了守卫航道的角色。",
+        "en": "The garrison’s task was to guard the sea route to Guangzhou. Its location shows Hong Kong’s role in protecting maritime trade under Tang."
+      }
+    },
+    {
+      "id": "why-apart",
+      "kind": "band",
+      "tone": "ink",
+      "x": 36, "y": 274, "w": 888, "h": 70,
+      "label": { "zh-HK": "離城一段距離設防", "zh-CN": "离城一段距离设防", "en": "Defend some distance from the city" },
+      "sublabel": { "zh-HK": "把海上航線和廣州城放在一起看", "zh-CN": "把海上航线和广州城放在一起看", "en": "read the sea route with the city’s position" },
+      "note": {
+        "zh-HK": "若把海上航線和廣州城的位置放在一起看，就知道朝廷為何在離城一段距離的地方設防。守軍要守的是進出珠江口、再溯江到港的航道，不是只守城牆。",
+        "zh-CN": "若把海上航线和广州城的位置放在一起看，就知道朝廷为何在离城一段距离的地方设防。守军要守的是进出珠江口、再溯江到港的航道，不是只守城墙。",
+        "en": "Locating the sea route together with the city explains why guards stood some distance from Guangzhou. They watched the channel through the estuary and upriver, not only the city walls."
+      }
+    },
+    {
+      "id": "monsoon",
+      "kind": "card",
+      "tone": "paper",
+      "x": 36, "y": 392, "w": 280, "h": 78,
+      "label": { "zh-HK": "季候風與候港", "zh-CN": "季候风与候港", "en": "Monsoon waiting" },
+      "sublabel": { "zh-HK": "夏北上 · 冬回航", "zh-CN": "夏北上 · 冬回航", "en": "north in summer, return in winter" },
+      "note": {
+        "zh-HK": "南海航行受季候風影響。來自東南亞方向的商船可借夏季西南風北上，回航則往往利用冬季東北風。商人候風期間需要住宿、貨倉、翻譯和買家，港口因此成為不同語言和習俗的人長期接觸的地方。",
+        "zh-CN": "南海航行受季候风影响。来自东南亚方向的商船可借夏季西南风北上，回航则往往利用冬季东北风。商人候风期间需要住宿、货仓、翻译和买家，港口因此成为不同语言和习俗的人长期接触的地方。",
+        "en": "South China Sea sailing depended on monsoon winds. Ships from Southeast Asia could use summer southwesterlies to go north and winter northeasterlies to return. While waiting, merchants needed lodgings, storage, interpreters and buyers."
+      }
+    },
+    {
+      "id": "east-asia",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 340, "y": 392, "w": 280, "h": 78,
+      "label": { "zh-HK": "日本與新羅往來", "zh-CN": "日本与新罗往来", "en": "Japan and Silla links" },
+      "sublabel": { "zh-HK": "遣唐使 · 山東沿海", "zh-CN": "遣唐使 · 山东沿海", "en": "missions; Shandong coast" },
+      "note": {
+        "zh-HK": "唐朝與日本、新羅之間也有使節和商旅往來。日本多次派遣唐使；新羅商人在山東沿海活動。這些航線和廣州、屯門、南海的航線，同屬唐代沿海交通。",
+        "zh-CN": "唐朝与日本、新罗之间也有使节和商旅往来。日本多次派遣唐使；新罗商人在山东沿海活动。这些航线和广州、屯门、南海的航线，同属唐代沿海交通。",
+        "en": "Envoys and traders also moved between Tang, Japan and Silla. Japan sent missions; Silla merchants worked the Shandong coast. Those routes and the Guangzhou–Tuen Mun–South Sea route were parts of Tang coastal traffic."
+      }
+    },
+    {
+      "id": "hk-role",
+      "kind": "card",
+      "tone": "jade",
+      "x": 644, "y": 392, "w": 280, "h": 78,
+      "label": { "zh-HK": "香港守衞航道", "zh-CN": "香港守卫航道", "en": "Hong Kong guards the lane" },
+      "sublabel": { "zh-HK": "海路交通上的地位", "zh-CN": "海路交通上的地位", "en": "a place on the sea route" },
+      "note": {
+        "zh-HK": "課程選教包括屯門鎮的設置及其在海路交通上的地位。從駐軍位置可以看出，香港地區在唐代海上貿易中擔當守衞航道的角色。",
+        "zh-CN": "课程选教包括屯门镇的设置及其在海路交通上的地位。从驻军位置可以看出，香港地区在唐代海上贸易中担当守卫航道的角色。",
+        "en": "The curriculum elective covers the Tuen Mun garrison and its place in maritime travel. The troop position shows Hong Kong’s role in guarding the sea route under Tang."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "sea-estuary",
+      "from": "south-sea",
+      "to": "estuary",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "label": { "zh-HK": "入海口", "zh-CN": "入海口", "en": "enter" },
+      "labelOffset": { "x": 0, "y": -14 },
+      "labelOffsetEn": { "x": 0, "y": -14 }
+    },
+    {
+      "id": "estuary-port",
+      "from": "estuary",
+      "to": "guangzhou",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "label": { "zh-HK": "溯江", "zh-CN": "溯江", "en": "upriver" },
+      "labelOffset": { "x": 0, "y": -14 },
+      "labelOffsetEn": { "x": 0, "y": -14 }
+    },
+    {
+      "id": "estuary-area",
+      "from": "estuary",
+      "to": "tuen-area",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 124
+    },
+    {
+      "id": "area-zhen",
+      "from": "tuen-area",
+      "to": "tuen-zhen",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "label": { "zh-HK": "設鎮", "zh-CN": "设镇", "en": "post" },
+      "labelOffset": { "x": 0, "y": -14 },
+      "labelOffsetEn": { "x": 0, "y": -14 }
+    },
+    {
+      "id": "zhen-guard",
+      "from": "tuen-zhen",
+      "to": "guard-route",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "port-guard",
+      "from": "guangzhou",
+      "to": "guard-route",
+      "route": "straight",
+      "style": "dashed",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "guard-why",
+      "from": "guard-route",
+      "to": "why-apart",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 250
+    },
+    {
+      "id": "zhen-why",
+      "from": "tuen-zhen",
+      "to": "why-apart",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "why-monsoon",
+      "from": "why-apart",
+      "to": "monsoon",
+      "route": "orthogonal",
+      "style": "dashed",
+      "tone": "paper",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 368
+    },
+    {
+      "id": "why-east",
+      "from": "why-apart",
+      "to": "east-asia",
+      "route": "straight",
+      "style": "dashed",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "why-hk",
+      "from": "why-apart",
+      "to": "hk-role",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 368
+    }
+  ],
+  "modes": [
+    {
+      "id": "approach",
+      "label": { "zh-HK": "商船怎樣到廣州", "zh-CN": "商船怎样到广州", "en": "How ships reached Guangzhou" },
+      "steps": [
+        {
+          "id": "approach-sea",
+          "label": { "zh-HK": "南海到珠江口", "zh-CN": "南海到珠江口", "en": "From the South Sea to the estuary" },
+          "summary": {
+            "zh-HK": "阿拉伯和波斯商人循海路來華。商船從南海駛到珠江口，還未到達廣州港。",
+            "zh-CN": "阿拉伯和波斯商人循海路来华。商船从南海驶到珠江口，还未到达广州港。",
+            "en": "Arab and Persian merchants came by sea. A ship could reach the Pearl River estuary and still be short of Guangzhou’s port."
+          },
+          "takeaway": {
+            "zh-HK": "到珠江口，不等於已經進入廣州城。",
+            "zh-CN": "到珠江口，不等于已经进入广州城。",
+            "en": "Reaching the estuary was not the same as entering Guangzhou."
+          },
+          "visibleNodes": ["south-sea", "estuary"],
+          "highlightNodes": ["south-sea", "estuary"],
+          "visibleEdges": ["sea-estuary"],
+          "highlightEdges": ["sea-estuary"]
+        },
+        {
+          "id": "approach-port",
+          "label": { "zh-HK": "再溯江到港", "zh-CN": "再溯江到港", "en": "Then sail upriver" },
+          "summary": {
+            "zh-HK": "抵達珠江口後，商船還要沿水道向內航行，才能到達廣州港口。",
+            "zh-CN": "抵达珠江口后，商船还要沿水道向内航行，才能到达广州港口。",
+            "en": "After the estuary, ships still had to sail inland along the river to reach the port."
+          },
+          "takeaway": {
+            "zh-HK": "保衞廣州，也要看守由海入江的這段航道。",
+            "zh-CN": "保卫广州，也要看守由海入江的这段航道。",
+            "en": "Guarding Guangzhou meant watching the channel from sea to river."
+          },
+          "visibleNodes": ["south-sea", "estuary", "guangzhou"],
+          "highlightNodes": ["guangzhou"],
+          "visibleEdges": ["sea-estuary", "estuary-port"],
+          "highlightEdges": ["estuary-port"]
+        }
+      ]
+    },
+    {
+      "id": "garrison",
+      "label": { "zh-HK": "屯門鎮為何設防", "zh-CN": "屯门镇为何设防", "en": "Why station troops at Tuen Mun" },
+      "steps": [
+        {
+          "id": "garrison-post",
+          "label": { "zh-HK": "屯門鎮是軍事據點", "zh-CN": "屯门镇是军事据点", "en": "A military post at Tuen Mun" },
+          "summary": {
+            "zh-HK": "今天香港的屯門一帶靠近珠江口。唐朝設屯門鎮，駐兵守衞進出廣州的航道。當時的「鎮」指軍事據點。",
+            "zh-CN": "今天香港的屯门一带靠近珠江口。唐朝设屯门镇，驻兵守卫进出广州的航道。当时的「镇」指军事据点。",
+            "en": "The Tuen Mun area of today’s Hong Kong lies near the estuary. Tang stationed troops at the Tuen Mun garrison. Zhen meant a military post."
+          },
+          "takeaway": {
+            "zh-HK": "駐軍守的是航道，不是把廣州城搬到屯門。",
+            "zh-CN": "驻军守的是航道，不是把广州城搬到屯门。",
+            "en": "The troops guarded the sea lane. Guangzhou itself stayed upriver."
+          },
+          "visibleNodes": ["estuary", "tuen-area", "tuen-zhen", "guard-route", "guangzhou"],
+          "highlightNodes": ["tuen-zhen", "guard-route"],
+          "visibleEdges": ["estuary-area", "area-zhen", "zhen-guard", "port-guard"],
+          "highlightEdges": ["area-zhen", "zhen-guard"]
+        },
+        {
+          "id": "garrison-apart",
+          "label": { "zh-HK": "為何離城設防", "zh-CN": "为何离城设防", "en": "Why defend away from the city" },
+          "summary": {
+            "zh-HK": "屯門一帶是進出珠江口的航標之一。把海上航線和廣州城放在一起看，便明白朝廷為何在離城一段距離的地方設防。",
+            "zh-CN": "屯门一带是进出珠江口的航标之一。把海上航线和广州城放在一起看，便明白朝廷为何在离城一段距离的地方设防。",
+            "en": "Tuen Mun helped mark the estuary approach. Reading the sea route with the city’s position shows why guards stood some distance from Guangzhou."
+          },
+          "takeaway": {
+            "zh-HK": "設防位置跟着航道走，所以軍隊駐在屯門。",
+            "zh-CN": "设防位置跟着航道走，所以军队驻在屯门。",
+            "en": "The defence followed the sea lane, so the army stood at Tuen Mun."
+          },
+          "visibleNodes": ["estuary", "guangzhou", "tuen-area", "tuen-zhen", "guard-route", "why-apart"],
+          "highlightNodes": ["why-apart"],
+          "visibleEdges": ["estuary-port", "estuary-area", "area-zhen", "zhen-guard", "port-guard", "guard-why", "zhen-why"],
+          "highlightEdges": ["zhen-why", "guard-why"]
+        }
+      ]
+    },
+    {
+      "id": "networks",
+      "label": { "zh-HK": "海上交通與香港角色", "zh-CN": "海上交通与香港角色", "en": "Sea traffic and Hong Kong’s role" },
+      "steps": [
+        {
+          "id": "networks-port",
+          "label": { "zh-HK": "候風與沿海往來", "zh-CN": "候风与沿海往来", "en": "Waiting for wind and coastal links" },
+          "summary": {
+            "zh-HK": "南海航行受季候風影響，商人要在港口候風。日本遣唐使和新羅商人，則顯示唐代沿海還有其他交通圈。",
+            "zh-CN": "南海航行受季候风影响，商人要在港口候风。日本遣唐使和新罗商人，则显示唐代沿海还有其他交通圈。",
+            "en": "Monsoon winds made merchants wait in port. Japanese missions and Silla traders show other coastal networks along the Tang shore."
+          },
+          "takeaway": {
+            "zh-HK": "廣州和屯門屬於南海航線，同時可與東部沿海往來比較。",
+            "zh-CN": "广州和屯门属于南海航线，同时可与东部沿海往来比较。",
+            "en": "Guangzhou and Tuen Mun belong to the South Sea route, and can be compared with traffic farther east."
+          },
+          "visibleNodes": ["south-sea", "guangzhou", "why-apart", "monsoon", "east-asia"],
+          "highlightNodes": ["monsoon", "east-asia"],
+          "visibleEdges": ["why-monsoon", "why-east"],
+          "highlightEdges": ["why-monsoon", "why-east"]
+        },
+        {
+          "id": "networks-hk",
+          "label": { "zh-HK": "香港在海路上的地位", "zh-CN": "香港在海路上的地位", "en": "Hong Kong on the sea route" },
+          "summary": {
+            "zh-HK": "從屯門鎮的位置可以看出，香港地區在唐代海上貿易中擔當守衞航道的角色。課程選教正是屯門鎮的設置及其在海路交通上的地位。",
+            "zh-CN": "从屯门镇的位置可以看出，香港地区在唐代海上贸易中担当守卫航道的角色。课程选教正是屯门镇的设置及其在海路交通上的地位。",
+            "en": "The garrison’s position shows Hong Kong’s role in guarding maritime trade. The elective asks for the Tuen Mun post and its place on the sea route."
+          },
+          "takeaway": {
+            "zh-HK": "保衞廣州的軍隊駐在屯門，因為航道在珠江口一帶轉入內河。",
+            "zh-CN": "保卫广州的军队驻在屯门，因为航道在珠江口一带转入内河。",
+            "en": "The army guarding Guangzhou stood at Tuen Mun because the sea lane turned inland around the estuary."
+          },
+          "visibleNodes": ["tuen-zhen", "guard-route", "why-apart", "monsoon", "east-asia", "hk-role"],
+          "highlightNodes": ["hk-role"],
+          "visibleEdges": ["zhen-guard", "zhen-why", "why-monsoon", "why-east", "why-hk"],
+          "highlightEdges": ["why-hk"]
+        }
+      ]
+    }
+  ]
+}

@@ -18,6 +18,10 @@ import xiaowenSinicization from '../data/s1/diagrams/xiaowen-sinicization.json';
 import jiangnanDevelopment from '../data/s1/diagrams/jiangnan-development.json';
 import tangJuntianFubingShift from '../data/s1/diagrams/tang-juntian-fubing-shift.json';
 import tangOpenSocietyHub from '../data/s1/diagrams/tang-open-society-hub.json';
+import caveTemplesCulturalExchange from '../data/s1/diagrams/cave-temples-cultural-exchange.json';
+import suiFoundingToUnification from '../data/s1/diagrams/sui-founding-to-unification.json';
+import grandCanalBenefitBurden from '../data/s1/diagrams/grand-canal-benefit-burden.json';
+import tangGuangzhouTuenMun from '../data/s1/diagrams/tang-guangzhou-tuen-mun.json';
 import type {
   DiagramAnchor,
   DiagramEdge,
@@ -47,6 +51,10 @@ export const institutionalDiagrams: InstitutionalDiagramData[] = [
   jiangnanDevelopment as unknown as InstitutionalDiagramData,
   tangJuntianFubingShift as unknown as InstitutionalDiagramData,
   tangOpenSocietyHub as unknown as InstitutionalDiagramData,
+  caveTemplesCulturalExchange as unknown as InstitutionalDiagramData,
+  suiFoundingToUnification as unknown as InstitutionalDiagramData,
+  grandCanalBenefitBurden as unknown as InstitutionalDiagramData,
+  tangGuangzhouTuenMun as unknown as InstitutionalDiagramData,
 ];
 
 export const diagramsById = new Map(institutionalDiagrams.map((item) => [item.id, item]));

@@ -1,0 +1,397 @@
+{
+  "id": "grand-canal-benefit-burden",
+  "grade": "s1",
+  "topicId": "sui-grand-canal",
+  "periodId": "sui-tang",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "運河因果示意",
+    "zh-CN": "运河因果示意",
+    "en": "Canal cause and effect"
+  },
+  "title": {
+    "zh-HK": "大運河既利民又勞民圖",
+    "zh-CN": "大运河既利民又劳民图",
+    "en": "Why the same canal helped and burdened people"
+  },
+  "subtitle": {
+    "zh-HK": "同一條運河，一邊是漕運、商旅和南北聯繫，一邊是短期徭役、農時損失和隋末危機。",
+    "zh-CN": "同一条运河，一边是漕运、商旅和南北联系，一边是短期徭役、农时损失和隋末危机。",
+    "en": "The same canal carried grain, merchants and north–south ties, while short-term labour service, lost farm work and the late-Sui crisis fell on households."
+  },
+  "disclaimer": {
+    "zh-HK": "這是因果示意圖，按課文「同一條運河為何既利民又勞民？」整理，不是大運河路線圖，也不取代課題中的運河地圖模擬。課文寫 618 年隋亡，又寫唐代江淮漕糧和揚州集散；不宜把後來的受惠說成開河當年的農戶已經得益。",
+    "zh-CN": "这是因果示意图，按课文「同一条运河为何既利民又劳民？」整理，不是大运河路线图，也不取代课题中的运河地图模拟。课文写 618 年隋亡，又写唐代江淮漕粮和扬州集散；不宜把后来的受惠说成开河当年的农户已经得益。",
+    "en": "This is a cause-and-effect diagram for the lesson question on benefit and burden. It is not a route map and does not replace the Grand Canal atlas simulation. The lesson dates the fall of Sui to 618 and places later Tang grain shipments and Yangzhou’s trade after the Sui years. Later gains were not the same as relief for the families who dug the canal."
+  },
+  "nodes": [
+    {
+      "id": "canal",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 300, "y": 24, "w": 360, "h": 70,
+      "label": { "zh-HK": "大運河連通南北", "zh-CN": "大运河连通南北", "en": "Grand Canal links regions" },
+      "sublabel": { "zh-HK": "洛陽為樞紐的水道網", "zh-CN": "洛阳为枢纽的水道网", "en": "a network centred on Luoyang" },
+      "note": {
+        "zh-HK": "隋煬帝把原有河道和新開的運河接起來，讓南北水系互相連通。這個水道網絡合稱大運河，洛陽是樞紐。同一條運河後來既有人受惠，也有人在開鑿時付出代價。",
+        "zh-CN": "隋炀帝把原有河道和新开的运河接起来，让南北水系互相连通。这个水道网络合称大运河，洛阳是枢纽。同一条运河后来既有人受惠，也有人在开凿时付出代价。",
+        "en": "Emperor Yang linked older channels with new cuttings so northern and southern river systems joined. The network is called the Grand Canal, with Luoyang as its hub. The same waterway later helped some people and cost others dearly while it was dug."
+      }
+    },
+    {
+      "id": "caoyun",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 128, "w": 280, "h": 74,
+      "label": { "zh-HK": "漕運用船省力", "zh-CN": "漕运用船省力", "en": "Boats save labour" },
+      "sublabel": { "zh-HK": "南糧運往洛陽", "zh-CN": "南粮运往洛阳", "en": "southern rice to Luoyang" },
+      "note": {
+        "zh-HK": "要把南方徵收的稻米運往北方，用船比用車馬省力。官府沿水路把糧食運往洛陽，再轉送京師和邊軍。這種由政府安排的水路運糧方式叫漕運。",
+        "zh-CN": "要把南方征收的稻米运往北方，用船比用车马省力。官府沿水路把粮食运往洛阳，再转送京师和边军。这种由政府安排的水路运粮方式叫漕运。",
+        "en": "Rice collected as tax in the south had to reach the north. Boats carried heavy loads with less effort than carts. Officials shipped grain to Luoyang for onward transport to the capital and frontier armies. This state grain transport was called caoyun."
+      }
+    },
+    {
+      "id": "merchants",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 220, "w": 280, "h": 74,
+      "label": { "zh-HK": "商人沿途販運", "zh-CN": "商人沿途贩运", "en": "Merchants use the route" },
+      "sublabel": { "zh-HK": "絲綢等貨物往來", "zh-CN": "丝绸等货物往来", "en": "silk and other goods" },
+      "note": {
+        "zh-HK": "商人也能沿途販運絲綢等貨物。運河不只運送官糧，也讓民間貨物較容易南北流通。",
+        "zh-CN": "商人也能沿途贩运丝绸等货物。运河不只运送官粮，也让民间货物较容易南北流通。",
+        "en": "Merchants used the same routes to sell silk and other goods. The canal carried official grain and also made private trade between north and south easier."
+      }
+    },
+    {
+      "id": "unity",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 312, "w": 280, "h": 74,
+      "label": { "zh-HK": "維持南北聯繫", "zh-CN": "维持南北联系", "en": "Hold the regions together" },
+      "sublabel": { "zh-HK": "促進交流與統一", "zh-CN": "促进交流与统一", "en": "exchange and unification" },
+      "note": {
+        "zh-HK": "南北剛統一，穩定的物資往來有助朝廷維持各地的聯繫。課文把運河的作用寫成促進南北交流與鞏固統一。",
+        "zh-CN": "南北刚统一，稳定的物资往来有助朝廷维持各地的联系。课文把运河的作用写成促进南北交流与巩固统一。",
+        "en": "North and south had only just been reunited. Regular deliveries helped the court hold the regions together. The lesson states that the canal promoted exchange and supported unification."
+      }
+    },
+    {
+      "id": "corvee",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 644, "y": 128, "w": 280, "h": 74,
+      "label": { "zh-HK": "短期徵發民夫", "zh-CN": "短期征发民夫", "en": "Mass labour call-up" },
+      "sublabel": { "zh-HK": "挖泥、築堤、拖船", "zh-CN": "挖泥、筑堤、拖船", "en": "dig, bank and haul boats" },
+      "note": {
+        "zh-HK": "開河要在短期內徵發大批民夫。隋廷徵集人力挖泥、堆築河堤和拖船。工程來得急，負擔便集中在開河的那些年。",
+        "zh-CN": "开河要在短期内征发大批民夫。隋廷征集人力挖泥、堆筑河堤和拖船。工程来得急，负担便集中在开河的那些年。",
+        "en": "Construction called up large numbers of workers in a short time. Officials needed labour to dig channels, build banks and haul boats. The rush concentrated the burden in the years of cutting."
+      }
+    },
+    {
+      "id": "farm-loss",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 644, "y": 220, "w": 280, "h": 74,
+      "label": { "zh-HK": "農戶缺少人手", "zh-CN": "农户缺少人手", "en": "Farms lose workers" },
+      "sublabel": { "zh-HK": "插秧收割時被徵走", "zh-CN": "插秧收割时被征走", "en": "taken at planting or harvest" },
+      "note": {
+        "zh-HK": "農戶少了耕作的人手。若主要勞動力在插秧或收割時被徵走，錯過的農時很難彌補。",
+        "zh-CN": "农户少了耕作的人手。若主要劳动力在插秧或收割时被征走，错过的农时很难弥补。",
+        "en": "Farm households lost workers. If the main labourer was taken during planting or harvest, the missed season was hard to recover."
+      }
+    },
+    {
+      "id": "tours-war",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 644, "y": 312, "w": 280, "h": 74,
+      "label": { "zh-HK": "巡遊與遠征徭役", "zh-CN": "巡游与远征徭役", "en": "Tours and campaigns" },
+      "sublabel": { "zh-HK": "出兵高句麗負擔疊加", "zh-CN": "出兵高句丽负担叠加", "en": "Goguryeo adds to the load" },
+      "note": {
+        "zh-HK": "農戶又要為煬帝巡遊和出兵高句麗服徭役，生活更加困苦。北運的糧食也可用來供應遠征軍隊，徭役與戰事的負擔因而疊加。",
+        "zh-CN": "农户又要为炀帝巡游和出兵高句丽服徭役，生活更加困苦。北运的粮食也可用来供应远征军队，徭役与战事的负担因而叠加。",
+        "en": "Households also owed labour for Emperor Yang’s tours and the campaigns against Goguryeo. Grain carried north could supply those armies, so construction and war piled onto the same families."
+      }
+    },
+    {
+      "id": "tang-later",
+      "kind": "card",
+      "tone": "paper",
+      "x": 36, "y": 416, "w": 280, "h": 72,
+      "label": { "zh-HK": "唐代仍受惠", "zh-CN": "唐代仍受惠", "en": "Tang still benefited" },
+      "sublabel": { "zh-HK": "漕糧 · 揚州集散", "zh-CN": "漕粮 · 扬州集散", "en": "grain shipments; Yangzhou trade" },
+      "note": {
+        "zh-HK": "到了唐代，江淮漕糧成為供應京師的重要來源。揚州位處運河與長江交會附近，成為南北貨物集散地。晚唐詩人皮日休回望時，仍看見運河沿岸的人靠水路為生。後來的受惠，不能抵銷開河當年的代價。",
+        "zh-CN": "到了唐代，江淮漕粮成为供应京师的重要来源。扬州位处运河与长江交会附近，成为南北货物集散地。晚唐诗人皮日休回望时，仍看见运河沿岸的人靠水路为生。后来的受惠，不能抵销开河当年的代价。",
+        "en": "Under Tang, grain from the Yangzi and Huai region became vital to the capital. Yangzhou, near the canal’s junction with the Yangzi, became a distribution centre. The late Tang poet Pi Rixiu still saw canal-side communities living from the waterway. Later gains did not cancel the cost paid when the canal was cut."
+      }
+    },
+    {
+      "id": "both",
+      "kind": "band",
+      "tone": "ink",
+      "x": 340, "y": 416, "w": 280, "h": 72,
+      "label": { "zh-HK": "既利民又勞民", "zh-CN": "既利民又劳民", "en": "Help and burden together" },
+      "sublabel": { "zh-HK": "同一條運河，兩種後果", "zh-CN": "同一条运河，两种后果", "en": "one canal, two results" },
+      "note": {
+        "zh-HK": "同一條運河既利民又勞民：它促進南北交流與鞏固統一，沉重勞役也加深隋末危機。讀這段歷史，要同時看誰受惠、誰先付出。",
+        "zh-CN": "同一条运河既利民又劳民：它促进南北交流与巩固统一，沉重劳役也加深隋末危机。读这段历史，要同时看谁受惠、谁先付出。",
+        "en": "The same canal both helped and burdened people. It promoted exchange and unity, while heavy labour deepened the late-Sui crisis. Read both who gained and who paid first."
+      }
+    },
+    {
+      "id": "fall-618",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 644, "y": 416, "w": 280, "h": 72,
+      "label": { "zh-HK": "618 年隋朝滅亡", "zh-CN": "618 年隋朝灭亡", "en": "Sui falls in 618" },
+      "sublabel": { "zh-HK": "各地起義加深危機", "zh-CN": "各地起义加深危机", "en": "uprisings deepen the crisis" },
+      "note": {
+        "zh-HK": "開河的勞役，加上巡遊和戰事，使生活更加困苦。各地起義，隋朝於 618 年滅亡。課文把沉重勞役寫成加深隋末危機的原因之一。",
+        "zh-CN": "开河的劳役，加上巡游和战事，使生活更加困苦。各地起义，隋朝于 618 年灭亡。课文把沉重劳役写成加深隋末危机的原因之一。",
+        "en": "Canal labour, tours and war made life harder. Uprisings spread, and Sui fell in 618. The lesson treats heavy labour service as one cause that deepened the late-Sui crisis."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "canal-caoyun",
+      "from": "canal",
+      "to": "caoyun",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "left",
+      "toAnchor": "top",
+      "mid": 176,
+      "label": { "zh-HK": "利民", "zh-CN": "利民", "en": "helps" },
+      "labelOffset": { "x": -36, "y": -8 },
+      "labelOffsetEn": { "x": -40, "y": -8 }
+    },
+    {
+      "id": "canal-corvee",
+      "from": "canal",
+      "to": "corvee",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "top",
+      "mid": 784,
+      "label": { "zh-HK": "勞民", "zh-CN": "劳民", "en": "burdens" },
+      "labelOffset": { "x": 36, "y": -8 },
+      "labelOffsetEn": { "x": 42, "y": -8 }
+    },
+    {
+      "id": "caoyun-merchants",
+      "from": "caoyun",
+      "to": "merchants",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "merchants-unity",
+      "from": "merchants",
+      "to": "unity",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "unity-tang",
+      "from": "unity",
+      "to": "tang-later",
+      "route": "straight",
+      "style": "solid",
+      "tone": "paper",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "corvee-farm",
+      "from": "corvee",
+      "to": "farm-loss",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "farm-tours",
+      "from": "farm-loss",
+      "to": "tours-war",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "tours-fall",
+      "from": "tours-war",
+      "to": "fall-618",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "tang-both",
+      "from": "tang-later",
+      "to": "both",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "fall-both",
+      "from": "fall-618",
+      "to": "both",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "left",
+      "toAnchor": "right"
+    }
+  ],
+  "modes": [
+    {
+      "id": "benefit",
+      "label": { "zh-HK": "運河怎樣利民", "zh-CN": "运河怎样利民", "en": "How the canal helped" },
+      "steps": [
+        {
+          "id": "benefit-grain",
+          "label": { "zh-HK": "漕運省力", "zh-CN": "漕运省力", "en": "Grain by boat" },
+          "summary": {
+            "zh-HK": "南方稻米用船運往北方，比車馬省力。官府把糧食運到洛陽，再轉送京師和邊軍，稱為漕運。",
+            "zh-CN": "南方稻米用船运往北方，比车马省力。官府把粮食运到洛阳，再转送京师和边军，称为漕运。",
+            "en": "Southern rice moved north more easily by boat than by cart. Officials shipped it to Luoyang, then on to the capital and frontier armies. This was caoyun."
+          },
+          "takeaway": {
+            "zh-HK": "水路運糧，是運河對官府和北方供應的直接好處。",
+            "zh-CN": "水路运粮，是运河对官府和北方供应的直接好处。",
+            "en": "Moving tax grain by water was the canal’s direct gain for the state and the north."
+          },
+          "visibleNodes": ["canal", "caoyun"],
+          "highlightNodes": ["canal", "caoyun"],
+          "visibleEdges": ["canal-caoyun"],
+          "highlightEdges": ["canal-caoyun"]
+        },
+        {
+          "id": "benefit-trade",
+          "label": { "zh-HK": "商旅與南北聯繫", "zh-CN": "商旅与南北联系", "en": "Trade and northern-southern ties" },
+          "summary": {
+            "zh-HK": "商人沿途販運絲綢等貨物。南北剛統一，穩定的物資往來有助朝廷維持各地聯繫。",
+            "zh-CN": "商人沿途贩运丝绸等货物。南北刚统一，稳定的物资往来有助朝廷维持各地联系。",
+            "en": "Merchants sold silk along the route. After reunification, regular deliveries helped the court hold the regions together."
+          },
+          "takeaway": {
+            "zh-HK": "運河促進南北交流，也有助鞏固統一。",
+            "zh-CN": "运河促进南北交流，也有助巩固统一。",
+            "en": "The canal promoted exchange and helped support unification."
+          },
+          "visibleNodes": ["canal", "caoyun", "merchants", "unity"],
+          "highlightNodes": ["merchants", "unity"],
+          "visibleEdges": ["canal-caoyun", "caoyun-merchants", "merchants-unity"],
+          "highlightEdges": ["merchants-unity"]
+        }
+      ]
+    },
+    {
+      "id": "burden",
+      "label": { "zh-HK": "運河怎樣勞民", "zh-CN": "运河怎样劳民", "en": "How the canal burdened people" },
+      "steps": [
+        {
+          "id": "burden-labour",
+          "label": { "zh-HK": "徵發民夫", "zh-CN": "征发民夫", "en": "Call up workers" },
+          "summary": {
+            "zh-HK": "開河要在短期內徵發大批民夫。農戶少了耕作人手，插秧或收割時被徵走，農時很難彌補。",
+            "zh-CN": "开河要在短期内征发大批民夫。农户少了耕作人手，插秧或收割时被征走，农时很难弥补。",
+            "en": "Cutting the canal called up many workers at short notice. Farms lost labour, and a missed planting or harvest was hard to recover."
+          },
+          "takeaway": {
+            "zh-HK": "開河的代價，首先落在被徵發的農戶身上。",
+            "zh-CN": "开河的代价，首先落在被征发的农户身上。",
+            "en": "The first cost of the canal fell on the households called up to dig it."
+          },
+          "visibleNodes": ["canal", "corvee", "farm-loss"],
+          "highlightNodes": ["corvee", "farm-loss"],
+          "visibleEdges": ["canal-corvee", "corvee-farm"],
+          "highlightEdges": ["canal-corvee", "corvee-farm"]
+        },
+        {
+          "id": "burden-crisis",
+          "label": { "zh-HK": "徭役疊加與隋亡", "zh-CN": "徭役叠加与隋亡", "en": "Stacked labour and the fall of Sui" },
+          "summary": {
+            "zh-HK": "巡遊和出兵高句麗再加徭役，北運糧食也可供應遠征軍。各地起義，隋朝於 618 年滅亡。",
+            "zh-CN": "巡游和出兵高句丽再加徭役，北运粮食也可供应远征军。各地起义，隋朝于 618 年灭亡。",
+            "en": "Tours and the Goguryeo campaigns added more labour, and northern grain could feed those armies. Uprisings spread and Sui fell in 618."
+          },
+          "takeaway": {
+            "zh-HK": "沉重勞役加深了隋末危機。",
+            "zh-CN": "沉重劳役加深了隋末危机。",
+            "en": "Heavy labour service deepened the late-Sui crisis."
+          },
+          "visibleNodes": ["canal", "corvee", "farm-loss", "tours-war", "fall-618"],
+          "highlightNodes": ["tours-war", "fall-618"],
+          "visibleEdges": ["canal-corvee", "corvee-farm", "farm-tours", "tours-fall"],
+          "highlightEdges": ["tours-fall"]
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "label": { "zh-HK": "誰先付出，誰後來受惠", "zh-CN": "谁先付出，谁后来受惠", "en": "Who paid and who gained later" },
+      "steps": [
+        {
+          "id": "together-later",
+          "label": { "zh-HK": "唐代沿岸生計", "zh-CN": "唐代沿岸生计", "en": "Tang livelihoods on the canal" },
+          "summary": {
+            "zh-HK": "唐代江淮漕糧供應京師，揚州成為南北貨物集散地。皮日休回望時，仍見沿岸的人靠水路為生。",
+            "zh-CN": "唐代江淮漕粮供应京师，扬州成为南北货物集散地。皮日休回望时，仍见沿岸的人靠水路为生。",
+            "en": "Under Tang, Jiang-Huai grain supplied the capital and Yangzhou became a distribution centre. Pi Rixiu still saw canal-side communities living from the waterway."
+          },
+          "takeaway": {
+            "zh-HK": "後來受惠的人，不一定是當年開河的農戶。",
+            "zh-CN": "后来受惠的人，不一定是当年开河的农户。",
+            "en": "Those who later lived from the canal were not necessarily the families who dug it."
+          },
+          "visibleNodes": ["canal", "caoyun", "merchants", "unity", "tang-later", "both"],
+          "highlightNodes": ["tang-later"],
+          "visibleEdges": ["canal-caoyun", "caoyun-merchants", "merchants-unity", "unity-tang", "tang-both"],
+          "highlightEdges": ["unity-tang"]
+        },
+        {
+          "id": "together-both",
+          "label": { "zh-HK": "同時看利與害", "zh-CN": "同时看利与害", "en": "Read benefit and burden together" },
+          "summary": {
+            "zh-HK": "同一條運河既促進交流與統一，也因沉重勞役加深隋末危機。618 年隋亡之後，水路仍在，評價不能只取一邊。",
+            "zh-CN": "同一条运河既促进交流与统一，也因沉重劳役加深隋末危机。618 年隋亡之后，水路仍在，评价不能只取一边。",
+            "en": "The same canal promoted exchange and unity, and heavy labour deepened the late-Sui crisis. After 618 the waterway remained. A fair reading keeps both sides."
+          },
+          "takeaway": {
+            "zh-HK": "利民和勞民是同一條運河的兩種後果。",
+            "zh-CN": "利民和劳民是同一条运河的两种后果。",
+            "en": "Help and burden are two results of the same canal."
+          },
+          "visibleNodes": ["canal", "caoyun", "merchants", "unity", "corvee", "farm-loss", "tours-war", "tang-later", "both", "fall-618"],
+          "highlightNodes": ["both"],
+          "visibleEdges": ["canal-caoyun", "canal-corvee", "caoyun-merchants", "merchants-unity", "unity-tang", "corvee-farm", "farm-tours", "tours-fall", "tang-both", "fall-both"],
+          "highlightEdges": ["tang-both", "fall-both"]
+        }
+      ]
+    }
+  ]
+}

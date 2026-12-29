@@ -26,6 +26,10 @@ The interactive SVG diagrams on this site and the later `video-factory` renderer
 | `src/data/s1/diagrams/jiangnan-development.json` | Southward migration, Jiangnan waterworks, rice and silk, and Jiankang trade. Topic: `north-politics-jiangnan`. |
 | `src/data/s1/diagrams/tang-juntian-fubing-shift.json` | Tang equal fields, zu-yong-diao and fubing, then the twice-yearly tax, paid troops and military governors. Topic: `an-lushan-tang-decline`. |
 | `src/data/s1/diagrams/tang-open-society-hub.json` | Tang open society through women’s lives, Xuanzang, Japanese missions and maritime routes. Topic: `tang-open-society`. |
+| `src/data/s1/diagrams/cave-temples-cultural-exchange.json` | Cave temples as evidence of Silk Road Buddhist exchange, robe styles, donors and murals. Topic: `wei-jin-culture`. |
+| `src/data/s1/diagrams/sui-founding-to-unification.json` | Why founding Sui in 581 and conquering Chen in 589 were eight years apart. Topic: `sui-kaihuang`. |
+| `src/data/s1/diagrams/grand-canal-benefit-burden.json` | Cause and effect of the Grand Canal’s help and burden. Topic: `sui-grand-canal`. |
+| `src/data/s1/diagrams/tang-guangzhou-tuen-mun.json` | Why the army guarding Guangzhou was stationed at Tuen Mun. Topic: `tang-open-society`. |
 | `src/lib/diagrams.ts` | Loads the registered diagram files, indexes them by topic, and computes edge paths from node boxes. |
 | `src/components/InstitutionalDiagram.astro` | Publication-grade SVG renderer with mode tabs, Prev / Next / Play, and clickable node notes. |
 
