@@ -26,6 +26,10 @@ import caveTemplesCulturalExchange from '../data/s1/diagrams/cave-temples-cultur
 import suiFoundingToUnification from '../data/s1/diagrams/sui-founding-to-unification.json';
 import grandCanalBenefitBurden from '../data/s1/diagrams/grand-canal-benefit-burden.json';
 import tangGuangzhouTuenMun from '../data/s1/diagrams/tang-guangzhou-tuen-mun.json';
+import pluralUnityArtefacts from '../data/s1/diagrams/plural-unity-artefacts.json';
+import zhouLordsLaterHegemony from '../data/s1/diagrams/zhou-lords-later-hegemony.json';
+import northernPeoplesComingTogether from '../data/s1/diagrams/northern-peoples-coming-together.json';
+import liShiminThrone from '../data/s1/diagrams/li-shimin-throne.json';
 import type {
   DiagramAnchor,
   DiagramEdge,
@@ -63,6 +67,10 @@ export const institutionalDiagrams: InstitutionalDiagramData[] = [
   suiFoundingToUnification as unknown as InstitutionalDiagramData,
   grandCanalBenefitBurden as unknown as InstitutionalDiagramData,
   tangGuangzhouTuenMun as unknown as InstitutionalDiagramData,
+  pluralUnityArtefacts as unknown as InstitutionalDiagramData,
+  zhouLordsLaterHegemony as unknown as InstitutionalDiagramData,
+  northernPeoplesComingTogether as unknown as InstitutionalDiagramData,
+  liShiminThrone as unknown as InstitutionalDiagramData,
 ];
 
 export const diagramsById = new Map(institutionalDiagrams.map((item) => [item.id, item]));
