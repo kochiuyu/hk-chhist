@@ -83,17 +83,21 @@ for (const grade of ['s1', 's2', 's3']) {
 const chinaBaseMap = readJson('src/data/simulations/china-base-map.json');
 const eurasiaBaseMap = readJson('src/data/simulations/eurasia-silk-road-base-map.json');
 const yangtzeHuaiBaseMap = readJson('src/data/simulations/middle-yangtze-huai-base-map.json');
+const pearlEstuaryBaseMap = readJson('src/data/simulations/pearl-river-estuary-base-map.json');
 walkLocalized(chinaBaseMap, 'simulations.baseMap');
 walkLocalized(eurasiaBaseMap, 'simulations.eurasiaBaseMap');
 walkLocalized(yangtzeHuaiBaseMap, 'simulations.yangtzeHuaiBaseMap');
+walkLocalized(pearlEstuaryBaseMap, 'simulations.pearlEstuaryBaseMap');
 const simulationMaps = {
   'china-warring-states': chinaBaseMap,
   'eurasia-silk-road': eurasiaBaseMap,
   'middle-yangtze-huai': yangtzeHuaiBaseMap,
+  'pearl-river-estuary': pearlEstuaryBaseMap,
 };
 if (eurasiaBaseMap.id !== 'eurasia-silk-road') fail('eurasia base map id mismatch');
 if (yangtzeHuaiBaseMap.id !== 'middle-yangtze-huai') fail('yangtze-huai base map id mismatch');
-if (eurasiaBaseMap.viewBox !== '0 0 960 640' || yangtzeHuaiBaseMap.viewBox !== '0 0 960 640') {
+if (pearlEstuaryBaseMap.id !== 'pearl-river-estuary') fail('pearl-estuary base map id mismatch');
+if (eurasiaBaseMap.viewBox !== '0 0 960 640' || yangtzeHuaiBaseMap.viewBox !== '0 0 960 640' || pearlEstuaryBaseMap.viewBox !== '0 0 960 640') {
   fail('batch 3 base maps must use viewBox 0 0 960 640');
 }
 {
@@ -271,6 +275,18 @@ if (eurasiaBaseMap.viewBox !== '0 0 960 640' || yangtzeHuaiBaseMap.viewBox !== '
       },
     },
     {
+      file: 'sui-founding-conquest-chen.json',
+      id: 'sui-founding-conquest-chen',
+      topicId: 'sui-kaihuang',
+      periodId: 'sui-tang',
+      phases: 5,
+      factions: 'zhou,sui,chen',
+      places: {
+        daxing: [108.94, 34.26],
+        jiankang: [118.79, 32.06],
+      },
+    },
+    {
       file: 'sui-grand-canal.json',
       id: 'sui-grand-canal',
       topicId: 'sui-grand-canal',
@@ -324,6 +340,20 @@ if (eurasiaBaseMap.viewBox !== '0 0 960 640' || yangtzeHuaiBaseMap.viewBox !== '
         lhasa: [91.17, 29.65],
         yangzhou: [119.41, 32.39],
         nara: [135.80, 34.69],
+      },
+    },
+    {
+      file: 'tang-guangzhou-tuen-mun.json',
+      id: 'tang-guangzhou-tuen-mun',
+      topicId: 'tang-open-society',
+      periodId: 'sui-tang',
+      baseMapId: 'pearl-river-estuary',
+      phases: 5,
+      factions: 'tang,overseas',
+      places: {
+        guangzhou: [113.26, 23.13],
+        tuenmun: [113.97, 22.39],
+        hongkong: [114.17, 22.28],
       },
     },
     {
@@ -684,6 +714,58 @@ if (eurasiaBaseMap.viewBox !== '0 0 960 640' || yangtzeHuaiBaseMap.viewBox !== '
         'zh-HK': ['遣唐使', '玄奘西行', '騎馬女俑', '屯門鎮', '鑑真', '婦女生活與地位'],
         'zh-CN': ['遣唐使', '玄奘西行', '骑马女俑', '屯门镇', '鉴真', '妇女生活与地位'],
         en: ['Xuanzang', 'Jianzhen', 'Tuen Mun', 'Chang’an', 'polo'],
+      },
+    },
+    {
+      file: 'spring-autumn-hegemony-vs-annexation.json',
+      id: 'spring-autumn-hegemony-vs-annexation',
+      topicId: 'spring-autumn-warring-states',
+      periodId: 'prehistoric-xia-shang-zhou',
+      modes: ['hegemony', 'annexation', 'compare'],
+      requiredNodes: ['zhou-weak', 'honour-king', 'hegemon', 'qi-huan', 'jin-wen', 'keep-ruler', 'kuiqiu', 'seven', 'annex-aim', 'changping', 'unify-221', 'c-sa', 'c-ws'],
+      phrases: {
+        'zh-HK': ['春秋爭霸', '尊王攘夷', '兼併', '城濮', '長平', '公元前 221'],
+        'zh-CN': ['春秋争霸', '尊王攘夷', '兼并', '城濮', '长平', '公元前 221'],
+        en: ['hegemony', 'annexation', 'Chengpu', 'Changping', '221 BCE'],
+      },
+    },
+    {
+      file: 'qin-rapid-collapse.json',
+      id: 'qin-rapid-collapse',
+      topicId: 'qin-unification',
+      periodId: 'qin-han',
+      modes: ['burdens', 'revolt', 'fall'],
+      requiredNodes: ['great-wall', 'epang', 'mount-li', 'corvee', 'harvest-tax', 'harsh-law', 'burning-books', 'dazexiang', 'julu', 'ziying', 'chu-han', 'han-202'],
+      phrases: {
+        'zh-HK': ['徭役', '阿房宮', '驪山陵', '焚書坑儒', '陳勝', '楚漢相爭', '公元前 209'],
+        'zh-CN': ['徭役', '阿房宫', '骊山陵', '焚书坑儒', '陈胜', '楚汉相争', '公元前 209'],
+        en: ['compulsory labour', 'Epang', 'Dazexiang', 'Chu–Han', '209 BCE'],
+      },
+    },
+    {
+      file: 'han-recovery-to-emperor-wu.json',
+      id: 'han-recovery-to-emperor-wu',
+      topicId: 'han-politics-exchange',
+      periodId: 'qin-han',
+      modes: ['recovery', 'civil', 'military'],
+      requiredNodes: ['found-202', 'low-tax', 'wen-jing', 'reserves', 'emperor-wu', 'confucian', 'academy', 'chaju', 'scholar-gov', 'wei-qing', 'zhang-qian', 'salt-iron'],
+      phrases: {
+        'zh-HK': ['休養生息', '文景之治', '獨尊儒術', '太學', '士人政府', '察舉', '衞青', '張騫'],
+        'zh-CN': ['休养生息', '文景之治', '独尊儒术', '太学', '士人政府', '察举', '卫青', '张骞'],
+        en: ['Emperor Wu', 'Imperial academy', 'Scholar bureaucracy', 'Zhang Qian', 'Wei Qing'],
+      },
+    },
+    {
+      file: 'shu-cloth-western-regions.json',
+      id: 'shu-cloth-western-regions',
+      topicId: 'han-politics-exchange',
+      periodId: 'qin-han',
+      modes: ['find', 'relay', 'network'],
+      requiredNodes: ['first-mission', 'bactria-find', 'from-shendu', 'shu', 'relay-1', 'shendu', 'bactria', 'hexi', 'oases', 'network', 'west-goods', 'east-goods', 'protectorate', 'ban-chao'],
+      phrases: {
+        'zh-HK': ['蜀布', '大夏', '身毒', '絲綢之路', '西域都護', '班超', '張騫'],
+        'zh-CN': ['蜀布', '大夏', '身毒', '丝绸之路', '西域都护', '班超', '张骞'],
+        en: ['Shu cloth', 'Bactria', 'Shendu', 'Silk Road', 'Ban Chao', 'Zhang Qian'],
       },
     },
     {

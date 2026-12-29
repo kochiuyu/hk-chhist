@@ -9,6 +9,7 @@ The interactive maps on this site and the later `video-factory` SVG/Manim render
 | `src/data/simulations/china-base-map.json` | Reusable projected base map for the eight China-theatre simulations: land fill, coastline, lakes, rivers, terrain, passes, sea labels, north mark, disclaimer. |
 | `src/data/simulations/eurasia-silk-road-base-map.json` | Wider Eurasia and maritime Asia Albers map for the Han Silk Road and Tang land-and-sea simulations. |
 | `src/data/simulations/middle-yangtze-huai-base-map.json` | Zoomed Middle Yangtze–Huai Albers map for the Chibi / Feishui tactical comparison. |
+| `src/data/simulations/pearl-river-estuary-base-map.json` | Zoomed Pearl River estuary Albers map for Tang Guangzhou and the Tuen Mun garrison. |
 | `src/data/s1/simulations/neolithic-xia-shang-zhou.json` | Neolithic cultures and Xia, Shang and Western Zhou, as far as the origin lesson supports. Hongshan is marked in the northeast without a Niuheliang pin. |
 | `src/data/s1/simulations/western-zhou-spring-autumn.json` | Western Zhou enfeoffment and Spring and Autumn hegemons, 1046–476 BCE. |
 | `src/data/s1/simulations/qin-unification-war.json` | First prototype: Qin’s conquest of the six states, 230–221 BCE. |
@@ -17,25 +18,29 @@ The interactive maps on this site and the later `video-factory` SVG/Manim render
 | `src/data/s1/simulations/three-kingdoms-jin.json` | Warlords, Three Kingdoms and Western Jin, 190–280. |
 | `src/data/s1/simulations/yongjia-feishui-southern-northern.json` | Yongjia crossing, Feishui and the Northern and Southern Dynasties, 311–589. |
 | `src/data/s1/simulations/north-south-migration-jiangnan.json` | Five Hu inward migration, the southern crossing, Xiaowen’s move to Luoyang, and Jiangnan nodes. |
+| `src/data/s1/simulations/sui-founding-conquest-chen.json` | Sui founding and the conquest of Chen, 577–589. Crossing arrows are schematic. |
 | `src/data/s1/simulations/sui-grand-canal.json` | Sui Grand Canal network, 605–611. |
 | `src/data/s1/simulations/han-xiongnu-silk-road.json` | Han–Xiongnu wars and the overland Silk Road, 138 BCE–97 CE. |
 | `src/data/s1/simulations/chibi-feishui-tactical.json` | Red Cliffs and Feishui compared on the Middle Yangtze–Huai theatre, 208 / 383. |
 | `src/data/s1/simulations/tang-empire-maritime-routes.json` | Tang land and sea routes, including Guangzhou and Tuen Mun, 618–755. |
 | `src/data/s1/simulations/tang-cultural-diplomacy-map.json` | Tang cultural exchange: Xuanzang, Princess Wencheng, Jianzhen and Japanese missions. |
+| `src/data/s1/simulations/tang-guangzhou-tuen-mun.json` | Tang Guangzhou and the Tuen Mun garrison on the Pearl River estuary. Sea and river routes are schematic. |
 | `src/data/s1/simulations/an-lushan-rebellion.json` | An Lushan Rebellion and late-Tang fanzhen, 755–907. |
 | `scripts/build-china-base-map.mjs` | Deterministic generator. Downloads Natural Earth 1:10m land, coastline, rivers and lakes into `scripts/.cache/natural-earth/` and writes the China base map. |
 | `scripts/build-s1-batch3-base-maps.mjs` | Same Natural Earth Albers pipeline for the Eurasia Silk Road and Middle Yangtze–Huai base maps. |
+| `scripts/build-s1-batch-h-base-map.mjs` | Same Natural Earth Albers pipeline for the Pearl River estuary base map. |
 | `scripts/project-qin-territories.mjs` | Projects the seven Warring States polygons, capitals and campaign arrows into the same coordinate space. |
 | `scripts/project-s1-batch1-simulations.mjs` | Projects the Batch 1 S1 simulations, including verified city and battlefield lat/lon. |
 | `scripts/project-s1-batch2-simulations.mjs` | Projects the Batch 2 S1 simulations, including verified city and canal-node lat/lon. |
 | `scripts/project-s1-batch3-simulations.mjs` | Projects the Batch 3 S1 simulations onto the Eurasia or Middle Yangtze–Huai maps. |
 | `scripts/project-s1-batch-e-simulations.mjs` | Projects the Batch E S1 simulations onto the China or Eurasia maps. |
+| `scripts/project-s1-batch-h-simulations.mjs` | Projects the Batch H S1 simulations onto the China or Pearl River estuary maps. |
 
 Later S1/S2/S3 simulations should add another file under `src/data/s1/simulations/` (or the matching grade folder) and register it in `src/lib/simulations.ts`.
 
 ## Base map (`china-base-map.json`)
 
-- `id`: map key. Existing China-theatre simulations use `china-warring-states`. Batch 3 adds `eurasia-silk-road` and `middle-yangtze-huai`. A simulation JSON selects its map with `baseMapId`; if the field is omitted, the site defaults to `china-warring-states`.
+- `id`: map key. Existing China-theatre simulations use `china-warring-states`. Batch 3 adds `eurasia-silk-road` and `middle-yangtze-huai`. Batch H adds `pearl-river-estuary`. A simulation JSON selects its map with `baseMapId`; if the field is omitted, the site defaults to `china-warring-states`.
 - `kind`: `projected-historical-atlas`.
 - `viewBox`: always `"0 0 960 640"`. Optional `mobileViewBox` crops empty margins on narrow screens.
 - `schematic`: `true`. Ancient borders are approximate even though the geographic base is real.
@@ -62,6 +67,8 @@ node scripts/project-s1-batch2-simulations.mjs
 node scripts/build-s1-batch3-base-maps.mjs
 node scripts/project-s1-batch3-simulations.mjs
 node scripts/project-s1-batch-e-simulations.mjs
+node scripts/build-s1-batch-h-base-map.mjs
+node scripts/project-s1-batch-h-simulations.mjs
 ```
 
 ## War simulation
@@ -137,6 +144,12 @@ Neolithic cultures through Western Zhou (`origin-of-chinese-ethnicities`): 半�
 North–south migration and Jiangnan (`north-politics-jiangnan`): 平城 40.08°N, 113.30°E; 洛陽 34.62°N, 112.45°E; 長安 34.26°N, 108.94°E; 建康 32.06°N, 118.79°E; 京口 32.20°N, 119.45°E; 吳／蘇州 31.30°N, 120.62°E; 會稽 30.00°N, 120.58°E. Five Hu routes are schematic.
 
 Tang cultural diplomacy (`tang-open-society`, `eurasia-silk-road`): 長安 34.26°N, 108.94°E; 敦煌 40.14°N, 94.66°E; 高昌 42.85°N, 89.53°E; 那爛陀 25.14°N, 85.44°E; 邏些／拉薩 29.65°N, 91.17°E; 揚州 32.39°N, 119.41°E; 奈良 34.69°N, 135.80°E. Xuanzang, Wencheng, 遣唐使 and Jianzhen routes are schematic.
+
+## Batch H S1 simulations
+
+Sui founding and the conquest of Chen (`sui-kaihuang`): 大興 34.26°N, 108.94°E; 建康 32.06°N, 118.79°E. Crossing arrows show relative upstream, middle and downstream directions only.
+
+Tang Guangzhou and Tuen Mun (`tang-open-society`, `pearl-river-estuary`): 廣州 23.13°N, 113.26°E; 屯門 22.39°N, 113.97°E; 今香港 22.28°N, 114.17°E. The continental Tang map names Guangzhou and Tuen Mun with pins about 12 pixels apart, so this estuary map shows why the garrison stood near the river mouth. Sea and river routes are schematic. The lesson does not date the garrison, so phases use 唐代.
 
 Verified projected places:
 

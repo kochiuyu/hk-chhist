@@ -1,0 +1,624 @@
+{
+  "id": "spring-autumn-hegemony-vs-annexation",
+  "grade": "s1",
+  "topicId": "spring-autumn-warring-states",
+  "periodId": "prehistoric-xia-shang-zhou",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "戰爭目標比較",
+    "zh-CN": "战争目标比较",
+    "en": "Aims of war"
+  },
+  "title": {
+    "zh-HK": "春秋爭霸與戰國兼併比較圖",
+    "zh-CN": "春秋争霸与战国兼并比较图",
+    "en": "Hegemony and annexation compared"
+  },
+  "subtitle": {
+    "zh-HK": "對照春秋爭當諸侯領袖，與戰國奪地滅國，看戰爭目標怎樣改變。",
+    "zh-CN": "对照春秋争当诸侯领袖，与战国夺地灭国，看战争目标怎样改变。",
+    "en": "Compare the Spring and Autumn contest to lead other lords with Warring States annexation of land and states."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按中一課文整理春秋爭霸與戰國兼併。小國加入盟會後通常仍保有國君；戰國兼併則可能使戰敗一方失去國君。圖中會盟與戰役只取課文例子，並非各國戰爭的全部經過。",
+    "zh-CN": "示意图按中一课文整理春秋争霸与战国兼并。小国加入盟会后通常仍保有国君；战国兼并则可能使战败一方失去国君。图中会盟与战役只取课文例子，并非各国战争的全部经过。",
+    "en": "The diagram follows the S1 lesson on hegemony and annexation. A small ally could usually keep its ruler; annexation could remove a defeated ruler. The meetings and battles shown are lesson examples, not a full record of every war."
+  },
+  "nodes": [
+    {
+      "id": "h-head",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 180, "y": 20, "w": 600, "h": 52,
+      "label": { "zh-HK": "春秋：爭當諸侯領袖", "zh-CN": "春秋：争当诸侯领袖", "en": "Spring and Autumn: lead the lords" },
+      "note": {
+        "zh-HK": "春秋時期，周天子已難以調停各國的衝突。齊桓公、晉文公等以「尊王攘夷」為號召，召集諸侯訂立盟約，先後成為盟主，稱為「霸主」。",
+        "zh-CN": "春秋时期，周天子已难以调停各国的冲突。齐桓公、晋文公等以「尊王攘夷」为号召，召集诸侯订立盟约，先后成为盟主，称为「霸主」。",
+        "en": "In the Spring and Autumn period the Zhou king struggled to settle disputes. Duke Huan of Qi and Duke Wen of Jin urged lords to honour the king and resist outside threats, then led alliances as hegemons."
+      }
+    },
+    {
+      "id": "zhou-weak",
+      "kind": "card",
+      "tone": "ink",
+      "x": 28, "y": 96, "w": 288, "h": 78,
+      "label": { "zh-HK": "周天子難調停", "zh-CN": "周天子难调停", "en": "Zhou king cannot settle" },
+      "sublabel": { "zh-HK": "王室難以約束強國", "zh-CN": "王室难以约束强国", "en": "court too weak to restrain" },
+      "note": {
+        "zh-HK": "春秋時期，周天子已難以調停各國的衝突。強大的諸侯於是自行會盟、出兵，爭取其他諸侯支持。",
+        "zh-CN": "春秋时期，周天子已难以调停各国的冲突。强大的诸侯于是自行会盟、出兵，争取其他诸侯支持。",
+        "en": "The Zhou king could no longer settle conflicts among the states. Powerful lords called meetings and led campaigns to win other lords’ support."
+      }
+    },
+    {
+      "id": "honour-king",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 336, "y": 96, "w": 288, "h": 78,
+      "label": { "zh-HK": "尊王攘夷", "zh-CN": "尊王攘夷", "en": "Honour king, resist foes" },
+      "sublabel": { "zh-HK": "維護天子、抵禦外敵", "zh-CN": "维护天子、抵御外敌", "en": "uphold king, repel threats" },
+      "note": {
+        "zh-HK": "齊桓公、晉文公等以「尊王攘夷」為號召，聲稱要維護天子的地位、抵禦外敵。這是爭當盟主時常用的名義。",
+        "zh-CN": "齐桓公、晋文公等以「尊王攘夷」为号召，声称要维护天子的地位、抵御外敌。这是争当盟主时常用的名义。",
+        "en": "Duke Huan of Qi and Duke Wen of Jin used the call to honour the king and repel outside threats. It was the public claim behind the contest for leadership."
+      }
+    },
+    {
+      "id": "hegemon",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 644, "y": 96, "w": 288, "h": 78,
+      "label": { "zh-HK": "會盟稱霸主", "zh-CN": "会盟称霸主", "en": "Alliance makes a hegemon" },
+      "sublabel": { "zh-HK": "春秋爭霸", "zh-CN": "春秋争霸", "en": "contest for hegemony" },
+      "note": {
+        "zh-HK": "他們召集諸侯訂立盟約，先後成為盟主，稱為「霸主」。這種爭當諸侯領袖的局面，史稱「春秋爭霸」。",
+        "zh-CN": "他们召集诸侯订立盟约，先后成为盟主，称为「霸主」。这种争当诸侯领袖的局面，史称「春秋争霸」。",
+        "en": "They assembled the lords, made covenants and became leaders of alliances. The struggle to lead other lords is known as the contest for hegemony."
+      }
+    },
+    {
+      "id": "qi-huan",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 28, "y": 198, "w": 288, "h": 82,
+      "label": { "zh-HK": "齊桓公與管仲", "zh-CN": "齐桓公与管仲", "en": "Duke Huan and Guan Zhong" },
+      "sublabel": { "zh-HK": "魚鹽、保護小國", "zh-CN": "鱼盐、保护小国", "en": "salt, fish, protect small states" },
+      "note": {
+        "zh-HK": "齊桓公任用管仲，利用齊國沿海的魚鹽資源發展經濟。狄人攻破衞國後，齊協助安置衞人，又聯合諸侯築城。小國從合作中得到保護，齊國則可以在下一次出兵時要求盟國派兵和供糧。",
+        "zh-CN": "齐桓公任用管仲，利用齐国沿海的鱼盐资源发展经济。狄人攻破卫国后，齐协助安置卫人，又联合诸侯筑城。小国从合作中得到保护，齐国则可以在下一次出兵时要求盟国派兵和供粮。",
+        "en": "Duke Huan employed Guan Zhong and used coastal fish and salt to build the economy. After the Di overran Wei, Qi helped resettle its people. Small states gained protection; Qi could later ask allies for troops and grain."
+      }
+    },
+    {
+      "id": "jin-wen",
+      "kind": "card",
+      "tone": "jade",
+      "x": 336, "y": 198, "w": 288, "h": 82,
+      "label": { "zh-HK": "晉文公與城濮", "zh-CN": "晋文公与城濮", "en": "Duke Wen at Chengpu" },
+      "sublabel": { "zh-HK": "公元前 632 年", "zh-CN": "公元前 632 年", "en": "632 BCE" },
+      "note": {
+        "zh-HK": "公元前 632 年，晉文公在城濮擊敗楚軍。晉隨後召集諸侯會盟，取得領導地位。楚雖戰敗，仍有自己的國君和軍隊。",
+        "zh-CN": "公元前 632 年，晋文公在城濮击败楚军。晋随后召集诸侯会盟，取得领导地位。楚虽战败，仍有自己的国君和军队。",
+        "en": "In 632 BCE Duke Wen of Jin defeated Chu at Chengpu, then assembled the lords and claimed leadership. Chu still kept its ruler and armies."
+      }
+    },
+    {
+      "id": "keep-ruler",
+      "kind": "card",
+      "tone": "jade",
+      "x": 644, "y": 198, "w": 288, "h": 82,
+      "label": { "zh-HK": "小國仍保國君", "zh-CN": "小国仍保国君", "en": "Small states keep rulers" },
+      "sublabel": { "zh-HK": "加入盟會後通常如此", "zh-CN": "加入盟会后通常如此", "en": "usual after joining alliance" },
+      "note": {
+        "zh-HK": "小國加入盟會後，通常還能保有自己的國君。霸主須使其他國家願意或不得不跟隨，盟國的支持也可能隨形勢改變。",
+        "zh-CN": "小国加入盟会后，通常还能保有自己的国君。霸主须使其他国家愿意或不得不跟随，盟国的支持也可能随形势改变。",
+        "en": "A small ally could usually keep its own ruler. A hegemon needed other states to follow, willingly or under pressure, and alliances could shift."
+      }
+    },
+    {
+      "id": "kuiqiu",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 28, "y": 304, "w": 288, "h": 82,
+      "label": { "zh-HK": "葵丘之會", "zh-CN": "葵丘之会", "en": "Kuiqiu meeting" },
+      "sublabel": { "zh-HK": "公元前 651 年", "zh-CN": "公元前 651 年", "en": "651 BCE" },
+      "note": {
+        "zh-HK": "公元前 651 年葵丘之會，周王也派代表出席。諸侯當眾承諾遵守盟約，反悔會損害聲望。但盟主一死，繼承人能否繼續出兵、守約，便要重新考驗。",
+        "zh-CN": "公元前 651 年葵丘之会，周王也派代表出席。诸侯当众承诺遵守盟约，反悔会损害声望。但盟主一死，继承人能否继续出兵、守约，便要重新考验。",
+        "en": "The Zhou king sent a representative to Kuiqiu in 651 BCE. A public pledge made breaking the alliance costly. After a hegemon died, it was unclear whether a successor would still send troops and keep the promises."
+      }
+    },
+    {
+      "id": "fragile",
+      "kind": "card",
+      "tone": "ink",
+      "x": 336, "y": 304, "w": 596, "h": 82,
+      "label": { "zh-HK": "霸主一死，領導地位可動搖", "zh-CN": "霸主一死，领导地位可动摇", "en": "Leadership can fade when a hegemon dies" },
+      "sublabel": { "zh-HK": "齊桓公死後諸子爭位", "zh-CN": "齐桓公死后诸子争位", "en": "Qi’s sons fought after Duke Huan died" },
+      "note": {
+        "zh-HK": "齊桓公死後諸子爭位，齊國的領導地位隨之動搖。春秋爭霸靠會盟和跟隨，並不自動把別國土地人口收歸霸主直接管轄。",
+        "zh-CN": "齐桓公死后诸子争位，齐国的领导地位随之动摇。春秋争霸靠会盟和跟随，并不自动把别国土地人口收归霸主直接管辖。",
+        "en": "When Duke Huan died, rival sons fought and Qi’s leadership faltered. Hegemony rested on alliances and followership. It did not automatically place another state’s land and people under the hegemon’s direct rule."
+      }
+    },
+    {
+      "id": "h-band",
+      "kind": "band",
+      "tone": "ochre",
+      "x": 48, "y": 416, "w": 864, "h": 72,
+      "label": { "zh-HK": "春秋戰爭目標：爭當諸侯領袖", "zh-CN": "春秋战争目标：争当诸侯领袖", "en": "Spring and Autumn aim: lead the other lords" },
+      "note": {
+        "zh-HK": "春秋重爭霸。勝利者取得領導地位，戰敗國往往仍有國君和軍隊。戰爭目標是當盟主，不是把對方整國兼併。",
+        "zh-CN": "春秋重争霸。胜利者取得领导地位，战败国往往仍有国君和军队。战争目标是当盟主，不是把对方整国兼并。",
+        "en": "The Spring and Autumn period centred on hegemony. A victor claimed leadership, while a defeated state often kept its ruler and armies. The aim was to lead, not to annex the whole rival."
+      }
+    },
+    {
+      "id": "a-head",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 180, "y": 20, "w": 600, "h": 52,
+      "label": { "zh-HK": "戰國：以兼併為目標", "zh-CN": "战国：以兼并为目标", "en": "Warring States: fight to annex" },
+      "note": {
+        "zh-HK": "到了戰國，秦、楚、齊、燕、韓、趙、魏七雄並立，大國愈來愈常以兼併為目標。戰敗一方可能失去國君，土地和人口直接歸勝方管轄。",
+        "zh-CN": "到了战国，秦、楚、齐、燕、韩、赵、魏七雄并立，大国愈来愈常以兼并为目标。战败一方可能失去国君，土地和人口直接归胜方管辖。",
+        "en": "In the Warring States period seven powers dominated: Qin, Chu, Qi, Yan, Han, Zhao and Wei. Rulers increasingly fought for annexation. A victor could remove a defeated ruler and govern the land and people directly."
+      }
+    },
+    {
+      "id": "seven",
+      "kind": "card",
+      "tone": "ink",
+      "x": 28, "y": 96, "w": 288, "h": 78,
+      "label": { "zh-HK": "戰國七雄並立", "zh-CN": "战国七雄并立", "en": "Seven Warring States" },
+      "sublabel": { "zh-HK": "秦楚齊燕韓趙魏", "zh-CN": "秦楚齐燕韩赵魏", "en": "Qin Chu Qi Yan Han Zhao Wei" },
+      "note": {
+        "zh-HK": "到了戰國，秦、楚、齊、燕、韓、趙、魏七雄並立。大國愈來愈常以兼併為目標。",
+        "zh-CN": "到了战国，秦、楚、齐、燕、韩、赵、魏七雄并立。大国愈来愈常以兼并为目标。",
+        "en": "Seven powers stood together in the Warring States period. The larger states increasingly made annexation the aim of war."
+      }
+    },
+    {
+      "id": "annex-aim",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 336, "y": 96, "w": 288, "h": 78,
+      "label": { "zh-HK": "兼併", "zh-CN": "兼并", "en": "Annexation" },
+      "sublabel": { "zh-HK": "奪地納入自己管治", "zh-CN": "夺地纳入自己管治", "en": "take land under own rule" },
+      "note": {
+        "zh-HK": "兼併指強國奪取別國的土地，納入自己管治的範圍。若整個國家被兼併，原來的國君便失去統治權。",
+        "zh-CN": "兼并指强国夺取别国的土地，纳入自己管治的范围。若整个国家被兼并，原来的国君便失去统治权。",
+        "en": "Annexation means a stronger state takes another’s land and brings it under its own rule. If a whole state is annexed, its ruler loses power."
+      }
+    },
+    {
+      "id": "direct-rule",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 644, "y": 96, "w": 288, "h": 78,
+      "label": { "zh-HK": "土地人口歸勝方", "zh-CN": "土地人口归胜方", "en": "Land and people to victor" },
+      "sublabel": { "zh-HK": "戰敗一方可能失國君", "zh-CN": "战败一方可能失国君", "en": "defeated ruler may fall" },
+      "note": {
+        "zh-HK": "戰敗一方可能失去國君，土地和人口直接歸勝方管轄。勝方有時把新佔的土地劃為郡縣，派官員治理。",
+        "zh-CN": "战败一方可能失去国君，土地和人口直接归胜方管辖。胜方有时把新占的土地划为郡县，派官员治理。",
+        "en": "A defeated side could lose its ruler, and the land and people passed under the victor. Victors sometimes turned conquered lands into districts run by their own officials."
+      }
+    },
+    {
+      "id": "three-jin",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 28, "y": 198, "w": 288, "h": 82,
+      "label": { "zh-HK": "韓趙魏分晉", "zh-CN": "韩赵魏分晋", "en": "Han, Zhao, Wei divide Jin" },
+      "sublabel": { "zh-HK": "公元前 403 年獲承認", "zh-CN": "公元前 403 年获承认", "en": "recognised in 403 BCE" },
+      "note": {
+        "zh-HK": "韓、趙、魏三家瓜分晉國的土地，公元前 403 年獲周天子承認為諸侯。舊封國可被臣下瓜分，戰國七雄格局漸成。",
+        "zh-CN": "韩、赵、魏三家瓜分晋国的土地，公元前 403 年获周天子承认为诸侯。旧封国可被臣下瓜分，战国七雄格局渐成。",
+        "en": "Three leading families divided Jin. In 403 BCE the Zhou king recognised Han, Zhao and Wei as states. An old fief could be split, and the seven-power pattern took shape."
+      }
+    },
+    {
+      "id": "changping",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 336, "y": 198, "w": 288, "h": 82,
+      "label": { "zh-HK": "長平之戰", "zh-CN": "长平之战", "en": "Battle of Changping" },
+      "sublabel": { "zh-HK": "公元前 260 年秦趙決戰", "zh-CN": "公元前 260 年秦赵决战", "en": "Qin and Zhao, 260 BCE" },
+      "note": {
+        "zh-HK": "公元前 260 年，秦趙在長平決戰，爭奪上黨的控制權。秦軍切斷趙軍糧道，趙軍慘敗。",
+        "zh-CN": "公元前 260 年，秦赵在长平决战，争夺上党的控制权。秦军切断赵军粮道，赵军惨败。",
+        "en": "In 260 BCE Qin and Zhao fought at Changping over Shangdang. Qin cut Zhao’s supply lines and inflicted a devastating defeat."
+      }
+    },
+    {
+      "id": "absorb",
+      "kind": "card",
+      "tone": "jade",
+      "x": 644, "y": 198, "w": 288, "h": 82,
+      "label": { "zh-HK": "土地人口編入本國", "zh-CN": "土地人口编入本国", "en": "Absorb land and households" },
+      "sublabel": { "zh-HK": "加強下一輪兼併", "zh-CN": "加强下一轮兼并", "en": "feeds the next campaign" },
+      "note": {
+        "zh-HK": "秦國既可削弱對手，又可把取得的土地、人口編入本國，加強下一輪兼併的實力。這與春秋戰後仍讓敗國保留國君不同。",
+        "zh-CN": "秦国既可削弱对手，又可把取得的土地、人口编入本国，加强下一轮兼并的实力。这与春秋战后仍让败国保留国君不同。",
+        "en": "Qin could weaken a rival and also take conquered land and households into its own state, strengthening the next round of annexation. That differs from leaving a defeated Spring and Autumn state its ruler."
+      }
+    },
+    {
+      "id": "guanzhong",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 28, "y": 304, "w": 288, "h": 82,
+      "label": { "zh-HK": "秦以關中為根據地", "zh-CN": "秦以关中为根据地", "en": "Qin based in Guanzhong" },
+      "sublabel": { "zh-HK": "逐一攻滅其餘六國", "zh-CN": "逐一攻灭其余六国", "en": "conquered six rivals in turn" },
+      "note": {
+        "zh-HK": "秦以關中為根據地，逐一攻滅其餘六國。課文把六國滅亡次序記為韓、趙、魏、楚、燕、齊。",
+        "zh-CN": "秦以关中为根据地，逐一攻灭其余六国。课文把六国灭亡次序记为韩、赵、魏、楚、燕、齐。",
+        "en": "From its base in Guanzhong, Qin conquered its six rivals one by one. The lesson lists the order as Han, Zhao, Wei, Chu, Yan and Qi."
+      }
+    },
+    {
+      "id": "unify-221",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 336, "y": 304, "w": 596, "h": 82,
+      "label": { "zh-HK": "公元前 221 年秦完成統一", "zh-CN": "公元前 221 年秦完成统一", "en": "Qin completes unification in 221 BCE" },
+      "sublabel": { "zh-HK": "兼併戰爭的結果之一", "zh-CN": "兼并战争的结果之一", "en": "one result of wars of annexation" },
+      "note": {
+        "zh-HK": "秦以關中為根據地，逐一攻滅其餘六國，於公元前 221 年完成統一。戰國兼併把戰爭目標從爭當領袖，推進到奪取土地、人口以至滅國。",
+        "zh-CN": "秦以关中为根据地，逐一攻灭其余六国，于公元前 221 年完成统一。战国兼并把战争目标从争当领袖，推进到夺取土地、人口以至灭国。",
+        "en": "Qin conquered the six rivals and completed unification in 221 BCE. Annexation shifted the aim of war from leading other lords to taking land, people and whole states."
+      }
+    },
+    {
+      "id": "a-band",
+      "kind": "band",
+      "tone": "cinnabar",
+      "x": 48, "y": 416, "w": 864, "h": 72,
+      "label": { "zh-HK": "戰國戰爭目標：兼併土地、人口以至滅國", "zh-CN": "战国战争目标：兼并土地、人口以至灭国", "en": "Warring States aim: annex land, people and states" },
+      "note": {
+        "zh-HK": "戰國重兼併。勝利者可以把土地和人口直接納入本國管治，戰敗國可能失去國君。",
+        "zh-CN": "战国重兼并。胜利者可以把土地和人口直接纳入本国管治，战败国可能失去国君。",
+        "en": "The Warring States period centred on annexation. A victor could govern conquered land and people directly, and a defeated state could lose its ruler."
+      }
+    },
+    {
+      "id": "c-head",
+      "kind": "seal",
+      "tone": "ink",
+      "x": 180, "y": 20, "w": 600, "h": 50,
+      "label": { "zh-HK": "從爭霸到兼併，戰爭目標改變", "zh-CN": "从争霸到兼并，战争目标改变", "en": "From hegemony to annexation" },
+      "note": {
+        "zh-HK": "課文提問：從爭霸到兼併，戰爭的目標有何改變？比較時要看勝利者得到甚麼，以及戰敗一方能否保留國君。",
+        "zh-CN": "课文提问：从争霸到兼并，战争的目标有何改变？比较时要看胜利者得到什么，以及战败一方能否保留国君。",
+        "en": "The lesson asks how the aims of war changed. Compare what a victor gained, and whether a defeated side could keep its ruler."
+      }
+    },
+    {
+      "id": "c-sa",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 28, "y": 88, "w": 440, "h": 56,
+      "label": { "zh-HK": "春秋爭霸", "zh-CN": "春秋争霸", "en": "Spring and Autumn hegemony" },
+      "note": {
+        "zh-HK": "春秋爭霸是強國爭當諸侯領袖的局面。齊桓公、晉文公先後成為霸主。",
+        "zh-CN": "春秋争霸是强国争当诸侯领袖的局面。齐桓公、晋文公先后成为霸主。",
+        "en": "Hegemony was the contest among powerful states to lead the other lords. Duke Huan of Qi and Duke Wen of Jin became hegemons in turn."
+      }
+    },
+    {
+      "id": "c-ws",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 492, "y": 88, "w": 440, "h": 56,
+      "label": { "zh-HK": "戰國兼併", "zh-CN": "战国兼并", "en": "Warring States annexation" },
+      "note": {
+        "zh-HK": "兼併是強國奪取別國土地，納入自己管治。戰國大國愈來愈常以此為戰爭目標。",
+        "zh-CN": "兼并是强国夺取别国土地，纳入自己管治。战国大国愈来愈常以此为战争目标。",
+        "en": "Annexation is taking another state’s land under one’s own rule. Warring States powers increasingly made this the aim of war."
+      }
+    },
+    {
+      "id": "c-sa-goal",
+      "kind": "box",
+      "tone": "ochre",
+      "x": 28, "y": 160, "w": 440, "h": 70,
+      "label": { "zh-HK": "目標：當盟主、號令諸侯", "zh-CN": "目标：当盟主、号令诸侯", "en": "Aim: lead the alliance" },
+      "sublabel": { "zh-HK": "尊王攘夷、會盟", "zh-CN": "尊王攘夷、会盟", "en": "honour the king; make covenants" },
+      "note": {
+        "zh-HK": "霸主召集諸侯訂立盟約，要求盟國派兵和供糧。勝利帶來的是領導地位，不是自動接管對方全國。",
+        "zh-CN": "霸主召集诸侯订立盟约，要求盟国派兵和供粮。胜利带来的是领导地位，不是自动接管对方全国。",
+        "en": "A hegemon assembled lords, made covenants and called for troops and grain. Victory brought leadership, not automatic control of the rival’s whole state."
+      }
+    },
+    {
+      "id": "c-ws-goal",
+      "kind": "box",
+      "tone": "cinnabar",
+      "x": 492, "y": 160, "w": 440, "h": 70,
+      "label": { "zh-HK": "目標：奪地、滅國", "zh-CN": "目标：夺地、灭国", "en": "Aim: take land and states" },
+      "sublabel": { "zh-HK": "七雄並立，互相兼併", "zh-CN": "七雄并立，互相兼并", "en": "seven powers annex one another" },
+      "note": {
+        "zh-HK": "大國愈來愈常以兼併為目標。取得的土地和人口可以編入本國，加強下一輪作戰。",
+        "zh-CN": "大国愈来愈常以兼并为目标。取得的土地和人口可以编入本国，加强下一轮作战。",
+        "en": "Larger states increasingly fought to annex. Conquered land and households could be taken into the victor’s state and used for the next campaign."
+      }
+    },
+    {
+      "id": "c-sa-ruler",
+      "kind": "box",
+      "tone": "jade",
+      "x": 28, "y": 246, "w": 440, "h": 70,
+      "label": { "zh-HK": "戰敗後：通常仍有國君", "zh-CN": "战败后：通常仍有国君", "en": "After defeat: ruler often remains" },
+      "sublabel": { "zh-HK": "城濮後楚仍有國君軍隊", "zh-CN": "城濮后楚仍有国君军队", "en": "Chu kept ruler and army after Chengpu" },
+      "note": {
+        "zh-HK": "小國加入盟會後，通常還能保有自己的國君。城濮之戰後，楚雖戰敗，仍有自己的國君和軍隊。",
+        "zh-CN": "小国加入盟会后，通常还能保有自己的国君。城濮之战后，楚虽战败，仍有自己的国君和军队。",
+        "en": "A small ally could usually keep its ruler. After Chengpu, Chu still had its own ruler and armies despite defeat."
+      }
+    },
+    {
+      "id": "c-ws-ruler",
+      "kind": "box",
+      "tone": "cinnabar",
+      "x": 492, "y": 246, "w": 440, "h": 70,
+      "label": { "zh-HK": "戰敗後：可能失去國君", "zh-CN": "战败后：可能失去国君", "en": "After defeat: ruler may be removed" },
+      "sublabel": { "zh-HK": "土地人口直接歸勝方", "zh-CN": "土地人口直接归胜方", "en": "land and people pass to victor" },
+      "note": {
+        "zh-HK": "戰敗一方可能失去國君，土地和人口直接歸勝方管轄。若整個國家被兼併，原來的國君便失去統治權。",
+        "zh-CN": "战败一方可能失去国君，土地和人口直接归胜方管辖。若整个国家被兼并，原来的国君便失去统治权。",
+        "en": "A defeated side could lose its ruler, and land and people came under the victor. If a whole state was annexed, its former ruler lost power."
+      }
+    },
+    {
+      "id": "c-sa-win",
+      "kind": "box",
+      "tone": "ochre",
+      "x": 28, "y": 332, "w": 440, "h": 70,
+      "label": { "zh-HK": "勝利者得到：盟主地位", "zh-CN": "胜利者得到：盟主地位", "en": "Victor gains: leadership" },
+      "sublabel": { "zh-HK": "盟約仍可能動搖", "zh-CN": "盟约仍可能动摇", "en": "alliances could still shift" },
+      "note": {
+        "zh-HK": "城濮之後，晉文公召集諸侯會盟，取得領導地位。霸主仍須使其他國家跟隨，齊桓公死後齊國領導地位也曾動搖。",
+        "zh-CN": "城濮之后，晋文公召集诸侯会盟，取得领导地位。霸主仍须使其他国家跟随，齐桓公死后齐国领导地位也曾动摇。",
+        "en": "After Chengpu, Duke Wen assembled the lords and claimed leadership. A hegemon still needed others to follow. Qi’s leadership also faltered after Duke Huan died."
+      }
+    },
+    {
+      "id": "c-ws-win",
+      "kind": "box",
+      "tone": "jade",
+      "x": 492, "y": 332, "w": 440, "h": 70,
+      "label": { "zh-HK": "勝利者得到：土地與人口", "zh-CN": "胜利者得到：土地与人口", "en": "Victor gains: land and people" },
+      "sublabel": { "zh-HK": "長平後秦可編入本國", "zh-CN": "长平后秦可编入本国", "en": "Qin could absorb gains after Changping" },
+      "note": {
+        "zh-HK": "長平之戰後，秦既可削弱趙國，又可把取得的土地、人口編入本國。其後秦逐一攻滅六國，公元前 221 年完成統一。",
+        "zh-CN": "长平之战后，秦既可削弱赵国，又可把取得的土地、人口编入本国。其后秦逐一攻灭六国，公元前 221 年完成统一。",
+        "en": "After Changping, Qin could weaken Zhao and absorb conquered land and households. Qin then destroyed the six states and unified the realm in 221 BCE."
+      }
+    },
+    {
+      "id": "c-band",
+      "kind": "band",
+      "tone": "ink",
+      "x": 48, "y": 424, "w": 864, "h": 68,
+      "label": { "zh-HK": "春秋重爭霸，戰國重兼併", "zh-CN": "春秋重争霸，战国重兼并", "en": "Hegemony first; annexation later" },
+      "note": {
+        "zh-HK": "課文重點：春秋重爭霸，戰國重兼併。比較戰爭目標時，要同時看勝利者得到甚麼，以及戰敗國能否保留國君。",
+        "zh-CN": "课文重点：春秋重争霸，战国重兼并。比较战争目标时，要同时看胜利者得到什么，以及战败国能否保留国君。",
+        "en": "The lesson’s key point: the Spring and Autumn period centred on hegemony; the Warring States on annexation. Compare both what victors gained and whether defeated rulers remained."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "h-zhou-call", "from": "zhou-weak", "to": "honour-king", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "強國自行", "zh-CN": "强国自行", "en": "lords act" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "h-call-heg", "from": "honour-king", "to": "hegemon", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "會盟", "zh-CN": "会盟", "en": "meet" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "h-heg-qi", "from": "hegemon", "to": "qi-huan", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 186 },
+    { "id": "h-heg-jin", "from": "hegemon", "to": "jin-wen", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 186 },
+    { "id": "h-heg-keep", "from": "hegemon", "to": "keep-ruler", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "h-qi-kui", "from": "qi-huan", "to": "kuiqiu", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "h-jin-frag", "from": "jin-wen", "to": "fragile", "route": "orthogonal", "style": "dashed", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 292 },
+    { "id": "h-keep-frag", "from": "keep-ruler", "to": "fragile", "route": "orthogonal", "style": "dashed", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 292 },
+    { "id": "h-kui-band", "from": "kuiqiu", "to": "h-band", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 404 },
+    { "id": "h-frag-band", "from": "fragile", "to": "h-band", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 404 },
+    { "id": "a-seven-aim", "from": "seven", "to": "annex-aim", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "轉向", "zh-CN": "转向", "en": "shift" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "a-aim-rule", "from": "annex-aim", "to": "direct-rule", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "接管", "zh-CN": "接管", "en": "take over" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "a-seven-jin", "from": "seven", "to": "three-jin", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "a-aim-cp", "from": "annex-aim", "to": "changping", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "a-rule-abs", "from": "direct-rule", "to": "absorb", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "a-cp-abs", "from": "changping", "to": "absorb", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "編入", "zh-CN": "编入", "en": "absorb" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "a-jin-gz", "from": "three-jin", "to": "guanzhong", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "a-abs-un", "from": "absorb", "to": "unify-221", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 292 },
+    { "id": "a-gz-un", "from": "guanzhong", "to": "unify-221", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "a-un-band", "from": "unify-221", "to": "a-band", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 404 },
+    { "id": "a-gz-band", "from": "guanzhong", "to": "a-band", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 404 },
+    { "id": "c-sa-goal", "from": "c-sa", "to": "c-sa-goal", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "c-ws-goal", "from": "c-ws", "to": "c-ws-goal", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "c-sa-ruler", "from": "c-sa-goal", "to": "c-sa-ruler", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "c-ws-ruler", "from": "c-ws-goal", "to": "c-ws-ruler", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "c-sa-win", "from": "c-sa-ruler", "to": "c-sa-win", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "c-ws-win", "from": "c-ws-ruler", "to": "c-ws-win", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "c-sa-band", "from": "c-sa-win", "to": "c-band", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 414 },
+    { "id": "c-ws-band", "from": "c-ws-win", "to": "c-band", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 414 }
+  ],
+  "modes": [
+    {
+      "id": "hegemony",
+      "label": { "zh-HK": "春秋爭霸", "zh-CN": "春秋争霸", "en": "Hegemony" },
+      "steps": [
+        {
+          "id": "h-call",
+          "label": { "zh-HK": "尊王攘夷", "zh-CN": "尊王攘夷", "en": "Honour the king" },
+          "summary": {
+            "zh-HK": "周天子難以調停衝突。齊桓公、晉文公以尊王攘夷為號召，召集諸侯會盟，成為霸主。",
+            "zh-CN": "周天子难以调停冲突。齐桓公、晋文公以尊王攘夷为号召，召集诸侯会盟，成为霸主。",
+            "en": "The Zhou king could not settle disputes. Qi and Jin called lords together under the claim of honouring the king, and became hegemons."
+          },
+          "takeaway": {
+            "zh-HK": "春秋爭霸爭的是諸侯領袖地位，不是立刻滅掉對方的國家。",
+            "zh-CN": "春秋争霸争的是诸侯领袖地位，不是立刻灭掉对方的国家。",
+            "en": "Hegemony was a contest for leadership among lords, not an immediate conquest of rival states."
+          },
+          "visibleNodes": ["h-head", "zhou-weak", "honour-king", "hegemon"],
+          "highlightNodes": ["honour-king", "hegemon"],
+          "visibleEdges": ["h-zhou-call", "h-call-heg"],
+          "highlightEdges": ["h-call-heg"]
+        },
+        {
+          "id": "h-allies",
+          "label": { "zh-HK": "盟主與小國", "zh-CN": "盟主与小国", "en": "Hegemon and allies" },
+          "summary": {
+            "zh-HK": "齊桓公用管仲和魚鹽富國，又保護小國。小國加入盟會後，通常仍保有自己的國君。",
+            "zh-CN": "齐桓公用管仲和鱼盐富国，又保护小国。小国加入盟会后，通常仍保有自己的国君。",
+            "en": "Duke Huan used Guan Zhong and coastal resources, and protected smaller states. Allies could usually keep their own rulers."
+          },
+          "takeaway": {
+            "zh-HK": "小國得到保護，霸主則可要求盟國派兵供糧。國君通常仍在。",
+            "zh-CN": "小国得到保护，霸主则可要求盟国派兵供粮。国君通常仍在。",
+            "en": "Small states gained protection. The hegemon could ask for troops and grain. Rulers usually remained."
+          },
+          "visibleNodes": ["h-head", "zhou-weak", "honour-king", "hegemon", "qi-huan", "jin-wen", "keep-ruler"],
+          "highlightNodes": ["qi-huan", "keep-ruler"],
+          "visibleEdges": ["h-zhou-call", "h-call-heg", "h-heg-qi", "h-heg-jin", "h-heg-keep"],
+          "highlightEdges": ["h-heg-keep"]
+        },
+        {
+          "id": "h-cases",
+          "label": { "zh-HK": "葵丘與城濮", "zh-CN": "葵丘与城濮", "en": "Kuiqiu and Chengpu" },
+          "summary": {
+            "zh-HK": "葵丘之會有周王代表出席。城濮之戰後，晉取得領導地位，楚仍有國君和軍隊。霸主一死，盟約便要重新考驗。",
+            "zh-CN": "葵丘之会有周王代表出席。城濮之战后，晋取得领导地位，楚仍有国君和军队。霸主一死，盟约便要重新考验。",
+            "en": "A Zhou envoy attended Kuiqiu. After Chengpu, Jin led the lords, while Chu kept its ruler and armies. A hegemon’s death put the alliance to a new test."
+          },
+          "takeaway": {
+            "zh-HK": "春秋戰爭目標：爭當諸侯領袖。勝利不等於接管對方全國。",
+            "zh-CN": "春秋战争目标：争当诸侯领袖。胜利不等于接管对方全国。",
+            "en": "The Spring and Autumn aim was to lead the lords. Victory did not mean taking over the rival’s whole state."
+          },
+          "visibleNodes": ["h-head", "zhou-weak", "honour-king", "hegemon", "qi-huan", "jin-wen", "keep-ruler", "kuiqiu", "fragile", "h-band"],
+          "highlightNodes": ["kuiqiu", "jin-wen", "h-band"],
+          "visibleEdges": ["h-zhou-call", "h-call-heg", "h-heg-qi", "h-heg-jin", "h-heg-keep", "h-qi-kui", "h-jin-frag", "h-keep-frag", "h-kui-band", "h-frag-band"],
+          "highlightEdges": ["h-kui-band", "h-frag-band"]
+        }
+      ]
+    },
+    {
+      "id": "annexation",
+      "label": { "zh-HK": "戰國兼併", "zh-CN": "战国兼并", "en": "Annexation" },
+      "steps": [
+        {
+          "id": "a-seven",
+          "label": { "zh-HK": "七雄與兼併", "zh-CN": "七雄与兼并", "en": "Seven powers annex" },
+          "summary": {
+            "zh-HK": "戰國七雄並立。大國愈來愈常以兼併為目標，戰敗一方可能失去國君，土地和人口歸勝方管轄。",
+            "zh-CN": "战国七雄并立。大国愈来愈常以兼并为目标，战败一方可能失去国君，土地和人口归胜方管辖。",
+            "en": "Seven powers stood together. Larger states increasingly fought to annex. A defeated ruler could fall, and land and people passed to the victor."
+          },
+          "takeaway": {
+            "zh-HK": "兼併把別國土地納入自己管治，戰敗國君可能失去統治權。",
+            "zh-CN": "兼并把别国土地纳入自己管治，战败国君可能失去统治权。",
+            "en": "Annexation brought another state’s land under the victor’s rule, and a defeated ruler could lose power."
+          },
+          "visibleNodes": ["a-head", "seven", "annex-aim", "direct-rule"],
+          "highlightNodes": ["annex-aim", "direct-rule"],
+          "visibleEdges": ["a-seven-aim", "a-aim-rule"],
+          "highlightEdges": ["a-aim-rule"]
+        },
+        {
+          "id": "a-changping",
+          "label": { "zh-HK": "分晉與長平", "zh-CN": "分晋与长平", "en": "Jin split; Changping" },
+          "summary": {
+            "zh-HK": "韓、趙、魏分晉並獲承認。長平之戰後，秦可把土地、人口編入本國，加強下一輪兼併。",
+            "zh-CN": "韩、赵、魏分晋并获承认。长平之战后，秦可把土地、人口编入本国，加强下一轮兼并。",
+            "en": "Han, Zhao and Wei divided Jin and were recognised. After Changping, Qin could absorb land and households for the next campaign."
+          },
+          "takeaway": {
+            "zh-HK": "戰國勝利者得到的，可以是直接管轄的土地和人口。",
+            "zh-CN": "战国胜利者得到的，可以是直接管辖的土地和人口。",
+            "en": "A Warring States victor could gain land and people to govern directly."
+          },
+          "visibleNodes": ["a-head", "seven", "annex-aim", "direct-rule", "three-jin", "changping", "absorb"],
+          "highlightNodes": ["changping", "absorb"],
+          "visibleEdges": ["a-seven-aim", "a-aim-rule", "a-seven-jin", "a-aim-cp", "a-rule-abs", "a-cp-abs"],
+          "highlightEdges": ["a-cp-abs"]
+        },
+        {
+          "id": "a-unify",
+          "label": { "zh-HK": "秦滅六國", "zh-CN": "秦灭六国", "en": "Qin ends the six" },
+          "summary": {
+            "zh-HK": "秦以關中為根據地，逐一攻滅其餘六國，公元前 221 年完成統一。",
+            "zh-CN": "秦以关中为根据地，逐一攻灭其余六国，公元前 221 年完成统一。",
+            "en": "From Guanzhong, Qin conquered the six rivals one by one and completed unification in 221 BCE."
+          },
+          "takeaway": {
+            "zh-HK": "戰國戰爭目標：兼併土地、人口以至滅國。",
+            "zh-CN": "战国战争目标：兼并土地、人口以至灭国。",
+            "en": "The Warring States aim was to annex land, people and whole states."
+          },
+          "visibleNodes": ["a-head", "seven", "annex-aim", "direct-rule", "three-jin", "changping", "absorb", "guanzhong", "unify-221", "a-band"],
+          "highlightNodes": ["guanzhong", "unify-221", "a-band"],
+          "visibleEdges": ["a-seven-aim", "a-aim-rule", "a-seven-jin", "a-aim-cp", "a-rule-abs", "a-cp-abs", "a-jin-gz", "a-abs-un", "a-gz-un", "a-un-band", "a-gz-band"],
+          "highlightEdges": ["a-gz-un", "a-un-band"]
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "label": { "zh-HK": "對比模式", "zh-CN": "对比模式", "en": "Compare" },
+      "steps": [
+        {
+          "id": "c-goals",
+          "label": { "zh-HK": "戰爭目標", "zh-CN": "战争目标", "en": "Aims of war" },
+          "summary": {
+            "zh-HK": "春秋爭當盟主；戰國則愈來愈常以兼併為目標。",
+            "zh-CN": "春秋争当盟主；战国则愈来愈常以兼并为目标。",
+            "en": "Spring and Autumn rulers fought to lead alliances. Warring States rulers increasingly fought to annex."
+          },
+          "takeaway": {
+            "zh-HK": "先看戰爭要達成甚麼，再看勝利者實際得到甚麼。",
+            "zh-CN": "先看战争要达成什么，再看胜利者实际得到什么。",
+            "en": "Ask first what the war was meant to achieve, then what a victor actually gained."
+          },
+          "visibleNodes": ["c-head", "c-sa", "c-ws", "c-sa-goal", "c-ws-goal"],
+          "highlightNodes": ["c-sa-goal", "c-ws-goal"],
+          "visibleEdges": ["c-sa-goal", "c-ws-goal"],
+          "highlightEdges": ["c-sa-goal", "c-ws-goal"]
+        },
+        {
+          "id": "c-rulers",
+          "label": { "zh-HK": "戰敗一方", "zh-CN": "战败一方", "en": "The defeated side" },
+          "summary": {
+            "zh-HK": "春秋小國通常仍保國君；戰國戰敗一方可能失去國君，土地人口歸勝方。",
+            "zh-CN": "春秋小国通常仍保国君；战国战败一方可能失去国君，土地人口归胜方。",
+            "en": "A Spring and Autumn ally could usually keep its ruler. A Warring States defeat could remove the ruler and transfer land and people."
+          },
+          "takeaway": {
+            "zh-HK": "能否保留國君，是分辨爭霸與兼併的關鍵。",
+            "zh-CN": "能否保留国君，是分辨争霸与兼并的关键。",
+            "en": "Whether a defeated ruler remained is a key test of hegemony versus annexation."
+          },
+          "visibleNodes": ["c-head", "c-sa", "c-ws", "c-sa-goal", "c-ws-goal", "c-sa-ruler", "c-ws-ruler"],
+          "highlightNodes": ["c-sa-ruler", "c-ws-ruler"],
+          "visibleEdges": ["c-sa-goal", "c-ws-goal", "c-sa-ruler", "c-ws-ruler"],
+          "highlightEdges": ["c-sa-ruler", "c-ws-ruler"]
+        },
+        {
+          "id": "c-gains",
+          "label": { "zh-HK": "勝利者得到甚麼", "zh-CN": "胜利者得到什么", "en": "What victory brought" },
+          "summary": {
+            "zh-HK": "城濮之後晉得領導地位；長平之後秦可編入土地人口。春秋重爭霸，戰國重兼併。",
+            "zh-CN": "城濮之后晋得领导地位；长平之后秦可编入土地人口。春秋重争霸，战国重兼并。",
+            "en": "After Chengpu, Jin gained leadership. After Changping, Qin could absorb land and people. Hegemony came first; annexation later."
+          },
+          "takeaway": {
+            "zh-HK": "從爭霸到兼併，戰爭目標由爭當領袖，轉為奪地滅國。",
+            "zh-CN": "从争霸到兼并，战争目标由争当领袖，转为夺地灭国。",
+            "en": "From hegemony to annexation, the aim of war shifted from leading other lords to taking land and ending states."
+          },
+          "visibleNodes": ["c-head", "c-sa", "c-ws", "c-sa-goal", "c-ws-goal", "c-sa-ruler", "c-ws-ruler", "c-sa-win", "c-ws-win", "c-band"],
+          "highlightNodes": ["c-sa-win", "c-ws-win", "c-band"],
+          "visibleEdges": ["c-sa-goal", "c-ws-goal", "c-sa-ruler", "c-ws-ruler", "c-sa-win", "c-ws-win", "c-sa-band", "c-ws-band"],
+          "highlightEdges": ["c-sa-band", "c-ws-band"]
+        }
+      ]
+    }
+  ]
+}

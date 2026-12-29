@@ -26,6 +26,10 @@ The interactive SVG diagrams on this site and the later `video-factory` renderer
 | `src/data/s1/diagrams/jiangnan-development.json` | Southward migration, Jiangnan waterworks, rice and silk, and Jiankang trade. Topic: `north-politics-jiangnan`. |
 | `src/data/s1/diagrams/tang-juntian-fubing-shift.json` | Tang equal fields, zu-yong-diao and fubing, then the twice-yearly tax, paid troops and military governors. Topic: `an-lushan-tang-decline`. |
 | `src/data/s1/diagrams/tang-open-society-hub.json` | Tang open society through women’s lives, Xuanzang, Japanese missions and maritime routes. Topic: `tang-open-society`. |
+| `src/data/s1/diagrams/spring-autumn-hegemony-vs-annexation.json` | Spring and Autumn hegemony compared with Warring States annexation. Topic: `spring-autumn-warring-states`. |
+| `src/data/s1/diagrams/qin-rapid-collapse.json` | Qin compulsory labour, harsh rule, the Dazexiang rising, collapse and Chu–Han contention. Topic: `qin-unification`. |
+| `src/data/s1/diagrams/han-recovery-to-emperor-wu.json` | Early Han recovery, then Emperor Wu’s Confucian civil policies and military expansion. Topic: `han-politics-exchange`. |
+| `src/data/s1/diagrams/shu-cloth-western-regions.json` | How Shu cloth reached the Western Regions by relay trade, distinct from the Silk Road atlas simulation. Topic: `han-politics-exchange`. |
 | `src/data/s1/diagrams/cave-temples-cultural-exchange.json` | Cave temples as evidence of Silk Road Buddhist exchange, robe styles, donors and murals. Topic: `wei-jin-culture`. |
 | `src/data/s1/diagrams/sui-founding-to-unification.json` | Why founding Sui in 581 and conquering Chen in 589 were eight years apart. Topic: `sui-kaihuang`. |
 | `src/data/s1/diagrams/grand-canal-benefit-burden.json` | Cause and effect of the Grand Canal’s help and burden. Topic: `sui-grand-canal`. |
