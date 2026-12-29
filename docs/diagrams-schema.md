@@ -52,6 +52,11 @@ The interactive SVG diagrams on this site and the later `video-factory` renderer
 | `src/data/s2/diagrams/song-centralization-policy.json` | S2 Song–Yuan: early Song strong-trunk / weak-branches and civil-over-military policy and trade-offs. Topic: `five-dynasties-song-unification`. |
 | `src/data/s2/diagrams/song-jiaozi-commerce.json` | S2 Song–Yuan: early paper money (jiaozi), Bianjing open markets, shibosi ports and Hong Kong coastal trades. Topic: `song-politics-economy`. |
 | `src/data/s2/diagrams/yuan-provinces-four-classes.json` | S2 Song–Yuan: Branch Secretariats (xingsheng), relay stations, Xuanzhengyuan and four-class hierarchy. Topic: `yuan-governance`. |
+| `src/data/s2/diagrams/ming-autocracy-structure.json` | S2 Ming: abolition of chancellor (1380), Six Ministries, Three Provincial Offices, secret police, eight-legged essays, Grand Secretariat draft & red-ink approval. Topic: `ming-autocracy`. |
+| `src/data/s2/diagrams/ming-fiscal-crisis-loop.json` | S2 Ming: court strife, Liaodong surcharges, Shaanbei famine, peasant revolt loop and 1644 collapse. Topic: `ming-rise-fall`. |
+| `src/data/s2/diagrams/qing-multiethnic-governance.json` | S2 Qing: tailored governance across China proper, Mongolia, Tibet, Xinjiang, southwest and HK coastal evacuation, plus 1796 decline. Topic: `qing-multiethnic`. |
+| `src/data/s2/diagrams/late-qing-treaty-impact.json` | S2 Qing: Hong Kong’s three treaties (1842/1860 cessions vs. 1898 99-year lease), Taiping governors, 1895 Shimonoseki and 1901 Boxer Protocol. Topic: `qing-external-internal`. |
+| `src/data/s2/diagrams/late-qing-three-reforms.json` | S2 Qing: Self-Strengthening, 1898 Hundred Days’ Reform, 1901–11 New Policies and the 1911 turning point. Topic: `late-qing-reforms`. |
 | `src/lib/diagrams.ts` | Loads the registered diagram files, indexes them by topic, and computes edge paths from node boxes. |
 | `src/components/InstitutionalDiagram.astro` | Publication-grade SVG renderer with mode tabs, Prev / Next / Play, and clickable node notes. |
 

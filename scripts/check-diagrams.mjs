@@ -54,6 +54,11 @@ const diagrams = [
   'song-centralization-policy',
   'song-jiaozi-commerce',
   'yuan-provinces-four-classes',
+  'ming-autocracy-structure',
+  'ming-fiscal-crisis-loop',
+  'qing-multiethnic-governance',
+  'late-qing-treaty-impact',
+  'late-qing-three-reforms',
 ];
 const locales = [
   ['zh-HK', ''],

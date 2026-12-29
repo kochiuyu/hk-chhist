@@ -25,6 +25,11 @@ import anLushanRebellion from '../data/s1/simulations/an-lushan-rebellion.json';
 import fiveDynastiesSongUnification from '../data/s2/simulations/five-dynasties-song-unification.json';
 import songLiaoJinMongol from '../data/s2/simulations/song-liao-jin-mongol.json';
 import mongolYuanEurasia from '../data/s2/simulations/mongol-yuan-eurasia.json';
+import mingFoundingBeijing from '../data/s2/simulations/ming-founding-beijing.json';
+import zhengHeMingFrontiers from '../data/s2/simulations/zheng-he-ming-frontiers.json';
+import qingMultiethnicConsolidation from '../data/s2/simulations/qing-multiethnic-consolidation.json';
+import opiumWarsHongKongTreaties from '../data/s2/simulations/opium-wars-hong-kong-treaties.json';
+import lateQingReformsNetwork from '../data/s2/simulations/late-qing-reforms-network.json';
 import type { SimulationBaseMap, WarSimulationData } from './types';
 
 export const DEFAULT_SIMULATION_MAP_ID = 'china-warring-states';
@@ -60,6 +65,11 @@ export const warSimulations: WarSimulationData[] = [
   fiveDynastiesSongUnification as unknown as WarSimulationData,
   songLiaoJinMongol as unknown as WarSimulationData,
   mongolYuanEurasia as unknown as WarSimulationData,
+  mingFoundingBeijing as unknown as WarSimulationData,
+  zhengHeMingFrontiers as unknown as WarSimulationData,
+  qingMultiethnicConsolidation as unknown as WarSimulationData,
+  opiumWarsHongKongTreaties as unknown as WarSimulationData,
+  lateQingReformsNetwork as unknown as WarSimulationData,
 ];
 
 export const simulationsById = new Map(warSimulations.map((item) => [item.id, item]));

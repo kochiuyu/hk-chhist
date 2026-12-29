@@ -33,6 +33,11 @@ const simIds = [
   'five-dynasties-song-unification',
   'song-liao-jin-mongol',
   'mongol-yuan-eurasia',
+  'ming-founding-beijing',
+  'zheng-he-ming-frontiers',
+  'qing-multiethnic-consolidation',
+  'opium-wars-hong-kong-treaties',
+  'late-qing-reforms-network',
 ];
 
 const locales = [
@@ -70,6 +75,11 @@ const keyShots = {
   'five-dynasties-song-unification': [0, 2, 4],
   'song-liao-jin-mongol': [0, 2, 4],
   'mongol-yuan-eurasia': [0, 2, 4],
+  'ming-founding-beijing': [0, 2, 4],
+  'zheng-he-ming-frontiers': [0, 2, 4],
+  'qing-multiethnic-consolidation': [0, 2, 4],
+  'opium-wars-hong-kong-treaties': [0, 2, 4],
+  'late-qing-reforms-network': [0, 2, 4],
 };
 
 // Pure-Node polygon geometry helpers for territory self-intersection and overlap checks.

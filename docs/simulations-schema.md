@@ -43,6 +43,12 @@ The interactive maps on this site and the later `video-factory` SVG/Manim render
 | `src/data/s2/simulations/song-liao-jin-mongol.json` | S2 Song–Yuan: Song vs. Liao, Western Xia, Jin and Mongols, 1005–1276. |
 | `src/data/s2/simulations/mongol-yuan-eurasia.json` | S2 Song–Yuan: Mongol rise, Yuan unification, postal relays and technologies moving west (1206–14th c.). |
 | `scripts/project-s2-batch1-simulations.mjs` | Projects the S2 Unit 1 (Song–Yuan) simulations onto the China or Eurasia Silk Road maps. |
+| `src/data/s2/simulations/ming-founding-beijing.json` | S2 Ming: Red Turbans, Zhu Yuanzhang’s unification from Yingtian and the 1421 move to Beijing (1351–1421). |
+| `src/data/s2/simulations/zheng-he-ming-frontiers.json` | S2 Ming: Zheng He’s seven voyages, Great Wall Nine Garrisons, Matteo Ricci, Liaoxiang and 1644 (1405–1644). |
+| `src/data/s2/simulations/qing-multiethnic-consolidation.json` | S2 Qing: Qing entry, 1661–69 Coastal Evacuation/Return, Three Feudatories, Taiwan, Tibet, Xinjiang and 1796 White Lotus (1644–1796). |
+| `src/data/s2/simulations/opium-wars-hong-kong-treaties.json` | S2 Qing: Humen opium destruction and Hong Kong’s three treaties (1842/1860 cessions vs. 1898 99-year lease) on the Pearl River estuary map. |
+| `src/data/s2/simulations/late-qing-reforms-network.json` | S2 Qing: Self-Strengthening, 1898 Hundred Days’ Reform, 1901–11 New Policies and the 1911 Wuchang Uprising (1861–1912). |
+| `scripts/project-s2-batch2-simulations.mjs` | Projects the S2 Units 2 & 3 (Ming & Qing) simulations onto the China, Eurasia Silk Road, or Pearl River estuary maps. |
 
 Later S1/S2/S3 simulations should add another file under `src/data/s1/simulations/` (or the matching grade folder) and register it in `src/lib/simulations.ts`.
 
@@ -79,6 +85,7 @@ node scripts/build-s1-batch-h-base-map.mjs
 node scripts/project-s1-batch-h-simulations.mjs
 node scripts/project-s1-batch-l-simulations.mjs
 node scripts/project-s2-batch1-simulations.mjs
+node scripts/project-s2-batch2-simulations.mjs
 ```
 
 ## War simulation
@@ -178,6 +185,18 @@ Five Dynasties, Ten Kingdoms and Song unification (`five-dynasties-song-unificat
 Song, Liao, Western Xia, Jin and Mongols (`song-politics-economy`): 幽州／燕京 39.90°N, 116.40°E; 興慶 38.47°N, 106.27°E; 澶淵 35.76°N, 115.03°E; 汴京 34.79°N, 114.31°E; 襄陽 32.01°N, 112.14°E; 臨安 30.27°N, 120.15°E.
 
 Mongol rise, Yuan unification and Eurasian exchange (`yuan-governance`, `eurasia-silk-road`): 和林 47.21°N, 102.85°E; 撒馬爾罕 39.65°N, 66.96°E; 興慶 38.47°N, 106.27°E; 大都 39.90°N, 116.40°E; 拉薩 29.65°N, 91.17°E; 臨安 30.27°N, 120.15°E; 泉州 24.87°N, 118.67°E; 崖山 22.18°N, 113.07°E.
+
+## Batch 2 S2 simulations
+
+Red Turbans, Ming founding and the move to Beijing (`ming-autocracy`): 大都／北京 39.90°N, 116.40°E; 山海關 40.01°N, 119.75°E; 汴梁 34.79°N, 114.31°E; 武昌 30.59°N, 114.30°E; 應天 32.06°N, 118.79°E; 平江 31.30°N, 120.62°E.
+
+Zheng He’s voyages, Ming frontiers and late-Ming crises (`ming-rise-fall`, `eurasia-silk-road`): 南京 32.06°N, 118.79°E; 北京 39.90°N, 116.40°E; 嘉峪關 39.80°N, 98.22°E; 占城 15.88°N, 108.33°E; 馬六甲方向 5.65°N, 100.49°E; 古里 11.26°N, 75.78°E; 阿拉伯半島 23.61°N, 58.54°E; 陝北 36.60°N, 109.49°E; 遼東方向 41.80°N, 123.43°E.
+
+Early Qing unification, coastal evacuation and multi-ethnic frontiers (`qing-multiethnic`, `eurasia-silk-road`): 盛京 41.80°N, 123.43°E; 北京 39.90°N, 116.40°E; 東北邊界 47.00°N, 125.00°E; 新安／香港 22.30°N, 114.17°E; 台灣／澎湖 23.00°N, 120.20°E; 雲南 25.04°N, 102.71°E; 拉薩 29.65°N, 91.17°E; 伊犁 43.92°N, 81.33°E.
+
+Humen opium destruction and Hong Kong’s three treaties (`qing-external-internal`, `pearl-river-estuary`): 廣州 23.13°N, 113.26°E; 虎門 22.74°N, 113.66°E; 深圳河／新界 22.52°N, 114.12°E; 九龍南部 22.33°N, 114.17°E; 香港島 22.28°N, 114.17°E.
+
+Late Qing Self-Strengthening, reforms and the 1911 turning point (`late-qing-reforms`): 北京 39.90°N, 116.40°E; 天津／開平 38.98°N, 117.71°E; 威海衛 37.51°N, 122.12°E; 南京 32.06°N, 118.79°E; 上海 31.23°N, 121.47°E; 武昌 30.59°N, 114.30°E. Foochow Arsenal (福州船政局) falls south of the `china-base-map.json` crop.
 
 Verified projected places:
 

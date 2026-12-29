@@ -1,0 +1,910 @@
+{
+  "id": "qing-multiethnic-consolidation",
+  "grade": "s2",
+  "topicId": "qing-multiethnic",
+  "periodId": "qing",
+  "baseMapId": "eurasia-silk-road",
+  "showPasses": false,
+  "homeFactionId": "qing",
+  "balanceMode": "conflict",
+  "balanceTitle": {
+    "zh-HK": "疆域管治",
+    "zh-CN": "疆域管治",
+    "en": "Frontier control"
+  },
+  "title": {
+    "zh-HK": "清初統一、遷界復界與多民族疆域鞏固",
+    "zh-CN": "清初统一、迁界复界与多民族疆域巩固",
+    "en": "Early Qing unification, coastal evacuation and multi-ethnic frontiers"
+  },
+  "subtitle": {
+    "zh-HK": "公元 1644–1796 年｜由入關平藩、遷界復界與收台灣，到西藏新疆治理與白蓮教起義",
+    "zh-CN": "公元 1644–1796 年｜由入关平藩、迁界复界与收台湾，到西藏新疆治理与白莲教起义",
+    "en": "1644–1796 · From coastal evacuation and Taiwan to Tibet, Xinjiang and the White Lotus"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，政區方塊與路線只標示相對位置與走向，並非精確古界或航線。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，政区方块与路线只标示相对位置与走向，并非精确古界或航线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Region zones and routes show relative locations and directions, not precise ancient borders or sea lanes."
+  },
+  "openingLabel": {
+    "zh-HK": "1644 年",
+    "zh-CN": "1644 年",
+    "en": "1644"
+  },
+  "unifiedNote": {
+    "zh-HK": "康雍乾三朝鞏固多民族疆域，但乾隆後期人口劇增與貪污腐敗埋下中衰危機。",
+    "zh-CN": "康雍乾三朝巩固多民族疆域，但乾隆后期人口剧增与贪污腐败埋下中衰危机。",
+    "en": "Kangxi, Yongzheng and Qianlong consolidated vast frontiers before late-Qianlong demographic and fiscal strains grew."
+  },
+  "factions": [
+    {
+      "id": "qing",
+      "name": {
+        "zh-HK": "清",
+        "zh-CN": "清",
+        "en": "Qing"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "mingzheng",
+      "name": {
+        "zh-HK": "南明／鄭氏",
+        "zh-CN": "南明／郑氏",
+        "en": "Zheng / S. Ming"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "feudatories",
+      "name": {
+        "zh-HK": "三藩",
+        "zh-CN": "三藩",
+        "en": "Feudatories"
+      },
+      "color": "#b56e35",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "frontier",
+      "name": {
+        "zh-HK": "邊疆勢力",
+        "zh-CN": "边疆势力",
+        "en": "Frontier"
+      },
+      "color": "#6a4d7a",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "northeast-qing",
+      "faction": "qing",
+      "annexedYear": null,
+      "d": "M605.2 88.2L729 64L762.8 195.3L623.2 222.5Z",
+      "label": {
+        "x": 629,
+        "y": 121.9
+      },
+      "note": {
+        "zh-HK": "滿洲興起於東北，1636 年皇太極改國號清，1644 年入關定都北京。1689 年中俄《尼布楚條約》劃定部分東北邊界。",
+        "zh-CN": "满洲兴起于东北，1636 年皇太极改国号清，1644 年入关定都北京。1689 年中俄《尼布楚条约》划定部分东北边界。",
+        "en": "Qing arose in the northeast (1636), entered Beijing (1644), and set part of the northeast border in the 1689 Treaty of Nerchinsk."
+      },
+      "name": {
+        "zh-HK": "京畿東北",
+        "zh-CN": "京畿东北",
+        "en": "NE & Beijing"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "south-coast",
+      "faction": "mingzheng",
+      "annexedYear": 1683,
+      "d": "M600.4 274.3L722.1 254.7L749.9 386.2L615.1 407.9Z",
+      "label": {
+        "x": 658.6,
+        "y": 372.8
+      },
+      "note": {
+        "zh-HK": "1661 年遷界斷絕鄭氏補給，令今香港新安縣村民被迫離鄉；1669 年部分復界。1683 年施琅攻取澎湖後鄭氏投降。",
+        "zh-CN": "1661 年迁界断绝郑氏补给，令今香港新安县村民被迫离乡；1669 年部分复界。1683 年施琅攻取澎湖后郑氏投降。",
+        "en": "The 1661 Coastal Evacuation displaced Xin’an (Hong Kong) villagers until partial return in 1669. Zheng forces in Taiwan submitted in 1683."
+      },
+      "name": {
+        "zh-HK": "東南台澎",
+        "zh-CN": "东南台澎",
+        "en": "SE Coast"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "southwest-tusi",
+      "faction": "feudatories",
+      "annexedYear": 1681,
+      "d": "M482.8 318.4L584.2 312.8L592.8 404L484.2 410Z",
+      "label": {
+        "x": 505.8,
+        "y": 402.2
+      },
+      "note": {
+        "zh-HK": "康熙平定三藩之亂後，清廷在西南逐步推行「改土歸流」，改派可調任官員。",
+        "zh-CN": "康熙平定三藩之乱后，清廷在西南逐步推行“改土归流”，改派可调任官员。",
+        "en": "After crushing the Three Feudatories, Qing gradually replaced hereditary southwest chiefs with appointed officials (gaitu guiliu)."
+      },
+      "name": {
+        "zh-HK": "雲貴西南",
+        "zh-CN": "云贵西南",
+        "en": "Southwest"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "tibet-plateau",
+      "faction": "frontier",
+      "annexedYear": 1727,
+      "d": "M300.1 234.5L462.5 245.4L462.5 343L287.1 331.3Z",
+      "label": {
+        "x": 356.6,
+        "y": 271.3
+      },
+      "note": {
+        "zh-HK": "清廷支持藏傳佛教並派駐藏大臣，後規定部分活佛轉世須經「金瓶掣籤」。",
+        "zh-CN": "清廷支持藏传佛教并派驻藏大臣，后规定部分活佛转世须经“金瓶掣签”。",
+        "en": "Qing stationed ambans in Tibet and later instituted Golden Urn selection for major reincarnations."
+      },
+      "name": {
+        "zh-HK": "西藏",
+        "zh-CN": "西藏",
+        "en": "Tibet"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "xinjiang-ili",
+      "faction": "frontier",
+      "annexedYear": 1759,
+      "d": "M273.3 110L453.9 126.4L453.1 227.2L255.9 209.3Z",
+      "label": {
+        "x": 302.5,
+        "y": 182.5
+      },
+      "note": {
+        "zh-HK": "乾隆擊敗準噶爾與大小和卓勢力後，設伊犁將軍管理新疆軍政。",
+        "zh-CN": "乾隆击败准噶尔与大小和卓势力后，设伊犁将军管理新疆军政。",
+        "en": "After defeating the Dzungars and Khojas, Qianlong appointed the General of Ili to oversee Xinjiang."
+      },
+      "name": {
+        "zh-HK": "新疆伊犁",
+        "zh-CN": "新疆伊犁",
+        "en": "Xinjiang"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "shenyang",
+      "faction": "qing",
+      "name": {
+        "zh-HK": "盛京",
+        "zh-CN": "盛京",
+        "en": "Shengjing"
+      },
+      "lon": 123.43,
+      "lat": 41.8,
+      "x": 707,
+      "y": 143.3,
+      "label": {
+        "dx": 16,
+        "dy": 12
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 12
+      },
+      "note": {
+        "zh-HK": "清朝入關前都城盛京（今瀋陽）。",
+        "zh-CN": "清朝入关前都城盛京（今沈阳）。",
+        "en": "Pre-1644 Qing capital Shengjing (modern Shenyang)."
+      },
+      "territoryId": "northeast-qing",
+      "phases": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "beijing",
+      "faction": "qing",
+      "name": {
+        "zh-HK": "北京",
+        "zh-CN": "北京",
+        "en": "Beijing"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 648.6,
+      "y": 177.4,
+      "label": {
+        "dx": -18,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "清朝入關後都城北京，雍正設軍機處。",
+        "zh-CN": "清朝入关后都城北京，雍正设军机处。",
+        "en": "Qing capital from 1644; Yongzheng created the Grand Council here."
+      },
+      "territoryId": "northeast-qing",
+      "phases": [
+        0,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "heilongjiang",
+      "faction": "qing",
+      "name": {
+        "zh-HK": "東北邊界",
+        "zh-CN": "东北边界",
+        "en": "NE Border"
+      },
+      "lon": 125,
+      "lat": 47,
+      "x": 707.1,
+      "y": 81.1,
+      "label": {
+        "dx": -18,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "1689 年《尼布楚條約》劃定部分東北邊界。",
+        "zh-CN": "1689 年《尼布楚条约》划定部分东北边界。",
+        "en": "Direction of the 1689 Treaty of Nerchinsk boundary."
+      },
+      "territoryId": "northeast-qing",
+      "phases": [
+        2
+      ]
+    },
+    {
+      "id": "xinan",
+      "faction": "mingzheng",
+      "name": {
+        "zh-HK": "新安／香港",
+        "zh-CN": "新安／香港",
+        "en": "Xin’an / HK"
+      },
+      "lon": 114.17,
+      "lat": 22.3,
+      "x": 658.9,
+      "y": 392.5,
+      "label": {
+        "dx": -18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 20
+      },
+      "note": {
+        "zh-HK": "1661 年遷界波及今香港一帶的新安縣，1669 年部分復界。",
+        "zh-CN": "1661 年迁界波及今香港一带的新安县，1669 年部分复界。",
+        "en": "Xin’an (modern Hong Kong), evacuated in 1661 and reopened in 1669."
+      },
+      "territoryId": "south-coast",
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "taiwan",
+      "faction": "mingzheng",
+      "name": {
+        "zh-HK": "台灣／澎湖",
+        "zh-CN": "台湾／澎湖",
+        "en": "Taiwan"
+      },
+      "lon": 120.2,
+      "lat": 23,
+      "x": 721.8,
+      "y": 373.3,
+      "label": {
+        "dx": 16,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "1683 年施琅攻取澎湖，鄭氏在台灣投降。",
+        "zh-CN": "1683 年施琅攻取澎湖，郑氏在台湾投降。",
+        "en": "After Shi Lang took Penghu, Zheng forces surrendered Taiwan in 1683."
+      },
+      "territoryId": "south-coast",
+      "phases": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "kunming",
+      "faction": "feudatories",
+      "name": {
+        "zh-HK": "雲南",
+        "zh-CN": "云南",
+        "en": "Yunnan"
+      },
+      "lon": 102.71,
+      "lat": 25.04,
+      "x": 533.5,
+      "y": 371.2,
+      "label": {
+        "dx": -16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "吳三桂等三藩據點及日後改土歸流重點區域。",
+        "zh-CN": "吴三桂等三藩据点及日后改土归流重点区域。",
+        "en": "Base of Wu Sangui and later gaitu guiliu reforms."
+      },
+      "territoryId": "southwest-tusi",
+      "phases": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "lhasa",
+      "faction": "frontier",
+      "name": {
+        "zh-HK": "拉薩",
+        "zh-CN": "拉萨",
+        "en": "Lhasa"
+      },
+      "lon": 91.17,
+      "lat": 29.65,
+      "x": 413.5,
+      "y": 315.8,
+      "label": {
+        "dx": 16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "駐藏大臣與金瓶掣籤制度所在。",
+        "zh-CN": "驻藏大臣与金瓶掣签制度所在。",
+        "en": "Seat of the Qing amban in Tibet."
+      },
+      "territoryId": "tibet-plateau",
+      "phases": [
+        3
+      ]
+    },
+    {
+      "id": "ili",
+      "faction": "frontier",
+      "name": {
+        "zh-HK": "伊犁",
+        "zh-CN": "伊犁",
+        "en": "Ili"
+      },
+      "lon": 81.33,
+      "lat": 43.92,
+      "x": 333.9,
+      "y": 137.4,
+      "label": {
+        "dx": -16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "乾隆設伊犁將軍管理新疆軍政。",
+        "zh-CN": "乾隆设伊犁将军管理新疆军政。",
+        "en": "Seat of the General of Ili managing Xinjiang."
+      },
+      "territoryId": "xinjiang-ili",
+      "phases": [
+        3
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "qing-1644",
+      "year": 1644,
+      "yearLabel": {
+        "zh-HK": "1644 年",
+        "zh-CN": "1644 年",
+        "en": "1644"
+      },
+      "stepLabel": {
+        "zh-HK": "入關建政",
+        "zh-CN": "入关建政",
+        "en": "1644 Entry"
+      },
+      "balanceNote": {
+        "zh-HK": "清軍入山海關佔北京，南方仍有南明與鄭氏等勢力抗清。",
+        "zh-CN": "清军入山海关占北京，南方仍有南明与郑氏等势力抗清。",
+        "en": "Qing takes Beijing in 1644 while Southern Ming and Zheng hold the south."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1644 年清軍入關與南方抗清",
+        "zh-CN": "1644 年清军入关与南方抗清",
+        "en": "Qing enters Beijing (1644) and southern resistance"
+      },
+      "summary": {
+        "zh-HK": "努爾哈赤統一女真各部，皇太極 1636 年改國號清。1644 年清軍入山海關入北京，但南方尚有南明與鄭氏政權抵抗，並倚重吳三桂等降將平定南方。",
+        "zh-CN": "努尔哈赤统一女真各部，皇太极 1636 年改国号清。1644 年清军入山海关入北京，但南方尚有南明与郑氏政权抵抗，并倚重吴三桂等降将平定南方。",
+        "en": "After Hong Taiji named the dynasty Qing (1636), Qing entered Beijing in 1644 and relied partly on former Ming generals like Wu Sangui against southern resistance."
+      },
+      "keyTakeaway": {
+        "zh-HK": "1644 年入關不等於全國已穩，統一南方歷經數十年。",
+        "zh-CN": "1644 年入关不等于全国已稳，统一南方历经数十年。",
+        "en": "Taking Beijing in 1644 marked the start, not end, of Qing consolidation."
+      },
+      "ownership": {
+        "northeast-qing": "qing",
+        "south-coast": "mingzheng",
+        "southwest-tusi": "feudatories",
+        "tibet-plateau": "frontier",
+        "xinjiang-ili": "frontier"
+      },
+      "arrows": [
+        {
+          "id": "sy-bj-1644",
+          "from": [
+            707,
+            143.3
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            688.9,
+            179.3
+          ],
+          "label": {
+            "zh-HK": "入關定都",
+            "zh-CN": "入关定都",
+            "en": "To Beijing"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 752,
+            "y": 184
+          },
+          "labelPosEn": {
+            "x": 754,
+            "y": 184
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "shenyang",
+        "beijing"
+      ],
+      "relatedFigures": [
+        "kangxi",
+        "wu-sangui"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "coastal-evac-1661",
+      "year": 1661,
+      "yearLabel": {
+        "zh-HK": "1661–1669 年",
+        "zh-CN": "1661–1669 年",
+        "en": "1661–1669"
+      },
+      "stepLabel": {
+        "zh-HK": "遷界復界",
+        "zh-CN": "迁界复界",
+        "en": "1661–1669"
+      },
+      "balanceNote": {
+        "zh-HK": "1661 年遷界斷絕鄭氏沿岸補給，新安縣（今香港）被迫遷離；1669 年部分復界。",
+        "zh-CN": "1661 年迁界断绝郑氏沿岸补给，新安县（今香港）被迫迁离；1669 年部分复界。",
+        "en": "Coastal Evacuation (1661) impacts Xin’an (Hong Kong); partial return in 1669."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1661 年遷界與 1669 年復界（新安／香港）",
+        "zh-CN": "1661 年迁界与 1669 年复界（新安／香港）",
+        "en": "Coastal Evacuation (1661) and Return (1669)"
+      },
+      "summary": {
+        "zh-HK": "為截斷鄭氏海上補給，清廷 1661 年命令沿海居民內遷，嚴禁越界。今香港屬新安縣，大批村民失地離鄉、漁業受阻。1669 年廣東部分准許復界（展界），但村落多年才逐步恢復。",
+        "zh-CN": "为截断郑氏海上补给，清廷 1661 年命令沿海居民内迁，严禁越界。今香港属新安县，大批村民失地离乡、渔业受阻。1669 年广东部分准许复界（展界），但村落多年才逐步恢复。",
+        "en": "To cut Zheng supply lines, Qing ordered the 1661 Coastal Evacuation, emptying Xin’an (modern Hong Kong). Partial return began in 1669, though recovery took years."
+      },
+      "keyTakeaway": {
+        "zh-HK": "遷界直接把全國戰略拉進香港本地鄉村生活。",
+        "zh-CN": "迁界直接把全国战略拉进香港本地乡村生活。",
+        "en": "Imperial maritime strategy directly reshaped Hong Kong’s local villages."
+      },
+      "ownership": {
+        "northeast-qing": "qing",
+        "south-coast": "mingzheng",
+        "southwest-tusi": "feudatories",
+        "tibet-plateau": "frontier",
+        "xinjiang-ili": "frontier"
+      },
+      "arrows": [
+        {
+          "id": "hk-taiwan-block",
+          "from": [
+            658.9,
+            392.5
+          ],
+          "to": [
+            721.8,
+            373.3
+          ],
+          "controlPoint": [
+            696.2,
+            402
+          ],
+          "label": {
+            "zh-HK": "切斷補給",
+            "zh-CN": "切断补给",
+            "en": "Cut supply"
+          },
+          "kind": "sea",
+          "labelPos": {
+            "x": 694,
+            "y": 422
+          },
+          "labelPosEn": {
+            "x": 698,
+            "y": 422
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "xinan",
+        "taiwan"
+      ],
+      "relatedFigures": [
+        "kangxi"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "taiwan-nerchinsk-1689",
+      "year": 1689,
+      "yearLabel": {
+        "zh-HK": "1673–1689 年",
+        "zh-CN": "1673–1689 年",
+        "en": "1673–1689"
+      },
+      "stepLabel": {
+        "zh-HK": "平藩收台",
+        "zh-CN": "平藩收台",
+        "en": "1673–1689"
+      },
+      "balanceNote": {
+        "zh-HK": "康熙平三藩（1681）、施琅取澎湖後鄭氏投降（1683），並簽《尼布楚條約》（1689）。",
+        "zh-CN": "康熙平三藩（1681）、施琅取澎湖后郑氏投降（1683），并签《尼布楚条约》（1689）。",
+        "en": "Three Feudatories crushed, Taiwan annexed (1683), Nerchinsk signed (1689)."
+      },
+      "fallen": "mingzheng",
+      "label": {
+        "zh-HK": "平定三藩、收服台灣與《尼布楚條約》",
+        "zh-CN": "平定三藩、收服台湾与《尼布楚条约》",
+        "en": "Three Feudatories, Taiwan (1683) and Nerchinsk (1689)"
+      },
+      "summary": {
+        "zh-HK": "康熙平定吳三桂等三藩之亂；1683 年福建水師提督施琅攻取澎湖，台灣鄭氏投降。1689 年清朝與俄國訂立《尼布楚條約》，劃定部分東北邊界。",
+        "zh-CN": "康熙平定吴三桂等三藩之乱；1683 年福建水师提督施琅攻取澎湖，台湾郑氏投降。1689 年清朝与俄国订立《尼布楚条约》，划定部分东北边界。",
+        "en": "Kangxi suppressed the Three Feudatories, Shi Lang secured Penghu and Taiwan submitted in 1683, and the 1689 Treaty of Nerchinsk set part of the northeast border with Russia."
+      },
+      "keyTakeaway": {
+        "zh-HK": "1680 年代內亂與海防危機消除，奠定清初盛世基礎。",
+        "zh-CN": "1680 年代内乱与海防危机消除，奠定清初盛世基础。",
+        "en": "Resolving southern revolts, Taiwan and the northeast border ushered in early Qing stability."
+      },
+      "ownership": {
+        "northeast-qing": "qing",
+        "south-coast": "qing",
+        "southwest-tusi": "qing",
+        "tibet-plateau": "frontier",
+        "xinjiang-ili": "frontier"
+      },
+      "arrows": [
+        {
+          "id": "bj-kunming",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            533.5,
+            371.2
+          ],
+          "controlPoint": [
+            610,
+            285.5
+          ],
+          "label": {
+            "zh-HK": "平定三藩",
+            "zh-CN": "平定三藩",
+            "en": "End feudatories"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 526,
+            "y": 238
+          },
+          "labelPosEn": {
+            "x": 526,
+            "y": 238
+          }
+        },
+        {
+          "id": "bj-ne",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            707.1,
+            81.1
+          ],
+          "controlPoint": [
+            660.8,
+            118.9
+          ],
+          "label": {
+            "zh-HK": "尼布楚條約",
+            "zh-CN": "尼布楚条约",
+            "en": "Nerchinsk 1689"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 748,
+            "y": 122
+          },
+          "labelPosEn": {
+            "x": 752,
+            "y": 124
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "kunming",
+        "taiwan",
+        "heilongjiang"
+      ],
+      "relatedFigures": [
+        "kangxi",
+        "wu-sangui",
+        "shi-lang"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "tibet-xinjiang-1759",
+      "year": 1759,
+      "yearLabel": {
+        "zh-HK": "1720s–1759 年",
+        "zh-CN": "1720s–1759 年",
+        "en": "1720s–1759"
+      },
+      "stepLabel": {
+        "zh-HK": "鞏固邊疆",
+        "zh-CN": "巩固边疆",
+        "en": "Frontiers"
+      },
+      "balanceNote": {
+        "zh-HK": "雍乾時期設軍機處，並治理西藏、新疆（伊犁將軍）與西南改土歸流。",
+        "zh-CN": "雍乾时期设军机处，并治理西藏、新疆（伊犁将军）与西南改土归流。",
+        "en": "Grand Council, Tibet amban, General of Ili and southwest gaitu guiliu."
+      },
+      "fallen": "frontier",
+      "label": {
+        "zh-HK": "西南改土歸流、西藏駐藏大臣與新疆伊犁將軍",
+        "zh-CN": "西南改土归流、西藏驻藏大臣与新疆伊犁将军",
+        "en": "Tibet, Xinjiang and southwest consolidation"
+      },
+      "summary": {
+        "zh-HK": "雍正設軍機處迅速處理機密軍務，並在西南推行改土歸流。西藏設駐藏大臣及後來的金瓶掣籤；乾隆擊敗準噶爾與大小和卓，設伊犁將軍管轄新疆，奠定多民族統一國家格局。",
+        "zh-CN": "雍正设军机处迅速处理机密军务，并在西南推行改土归流。西藏设驻藏大臣及后来的金瓶掣签；乾隆击败准噶尔与大小和卓，设伊犁将军管辖新疆，奠定多民族统一国家格局。",
+        "en": "Yongzheng set up the Grand Council and expanded gaitu guiliu; Qing posted ambans in Tibet, while Qianlong defeated the Dzungars and Khojas and established the General of Ili."
+      },
+      "keyTakeaway": {
+        "zh-HK": "清廷針對內地、蒙古、西藏、新疆與西南採用差異化制度。",
+        "zh-CN": "清廷针对内地、蒙古、西藏、新疆与西南采用差异化制度。",
+        "en": "Qing paired central control with regionally tailored governance systems."
+      },
+      "ownership": {
+        "northeast-qing": "qing",
+        "south-coast": "qing",
+        "southwest-tusi": "qing",
+        "tibet-plateau": "qing",
+        "xinjiang-ili": "qing"
+      },
+      "arrows": [
+        {
+          "id": "bj-ili",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            333.9,
+            137.4
+          ],
+          "controlPoint": [
+            488.2,
+            181.2
+          ],
+          "label": {
+            "zh-HK": "伊犁將軍",
+            "zh-CN": "伊犁将军",
+            "en": "Ili General"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 500,
+            "y": 122
+          },
+          "labelPosEn": {
+            "x": 500,
+            "y": 120
+          }
+        },
+        {
+          "id": "bj-lhasa",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            413.5,
+            315.8
+          ],
+          "controlPoint": [
+            540.2,
+            262.1
+          ],
+          "label": {
+            "zh-HK": "駐藏大臣",
+            "zh-CN": "驻藏大臣",
+            "en": "Tibet amban"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 508,
+            "y": 274
+          },
+          "labelPosEn": {
+            "x": 510,
+            "y": 272
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "ili",
+        "lhasa",
+        "kunming"
+      ],
+      "relatedFigures": [
+        "yongzheng",
+        "qianlong"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "white-lotus-1796",
+      "year": 1796,
+      "yearLabel": {
+        "zh-HK": "1796 年",
+        "zh-CN": "1796 年",
+        "en": "1796"
+      },
+      "stepLabel": {
+        "zh-HK": "盛極轉衰",
+        "zh-CN": "盛极转衰",
+        "en": "1796 Decline"
+      },
+      "balanceNote": {
+        "zh-HK": "人口激增、耕地有限與貪污加重民怨，1796 年川楚爆發白蓮教起義。",
+        "zh-CN": "人口激增、耕地有限与贪污加重民怨，1796 年川楚爆发白莲教起义。",
+        "en": "Population pressure and corruption trigger the 1796 White Lotus Rebellion."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1796 年白蓮教起義與清代中衰",
+        "zh-CN": "1796 年白莲教起义与清代中衰",
+        "en": "White Lotus Rebellion (1796) and mid-Qing strain"
+      },
+      "summary": {
+        "zh-HK": "乾隆後期人口劇增而耕地擴展緩慢，加上和珅等官員貪污及額外苛稅，民怨日深。1796 年川楚等地爆發白蓮教起義，清廷耗費多年與巨額軍費才平定，國庫日益吃緊。",
+        "zh-CN": "乾隆后期人口剧增而耕地扩展缓慢，加上和珅等官员贪污及额外苛税，民怨日深。1796 年川楚等地爆发白莲教起义，清廷耗费多年与巨额军费才平定，国库日益吃紧。",
+        "en": "Rapid population growth outpaced farmland while corruption (Heshen) and extra fees stoked anger. Suppressing the 1796 White Lotus Rebellion drained the Qing treasury."
+      },
+      "keyTakeaway": {
+        "zh-HK": "人口壓力、吏治敗壞與軍費消耗互相疊加，標誌清朝盛極轉衰。",
+        "zh-CN": "人口压力、吏治败坏与军费消耗互相叠加，标志清朝盛极转衰。",
+        "en": "Demographic strain, corruption and costly warfare turned prosperity into mid-Qing decline."
+      },
+      "ownership": {
+        "northeast-qing": "qing",
+        "south-coast": "qing",
+        "southwest-tusi": "qing",
+        "tibet-plateau": "qing",
+        "xinjiang-ili": "qing"
+      },
+      "arrows": [
+        {
+          "id": "sw-to-bj",
+          "from": [
+            533.5,
+            371.2
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            610,
+            285.5
+          ],
+          "label": {
+            "zh-HK": "川楚耗財",
+            "zh-CN": "川楚耗财",
+            "en": "Revolt drain"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 526,
+            "y": 238
+          },
+          "labelPosEn": {
+            "x": 526,
+            "y": 238
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "kunming"
+      ],
+      "relatedFigures": [
+        "qianlong"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

@@ -1,0 +1,751 @@
+{
+  "id": "opium-wars-hong-kong-treaties",
+  "grade": "s2",
+  "topicId": "qing-external-internal",
+  "periodId": "qing",
+  "baseMapId": "pearl-river-estuary",
+  "showPasses": false,
+  "homeFactionId": "qing",
+  "balanceMode": "conflict",
+  "balanceTitle": {
+    "zh-HK": "條約地域",
+    "zh-CN": "条约地域",
+    "en": "Treaty status"
+  },
+  "title": {
+    "zh-HK": "虎門銷煙與香港三份條約的地域變遷",
+    "zh-CN": "虎门销烟与香港三份条约的地域变迁",
+    "en": "Humen opium destruction and Hong Kong’s three treaties"
+  },
+  "subtitle": {
+    "zh-HK": "公元 1839–1898 年｜從虎門銷煙、1842 割讓香港島、1860 割讓九龍南部到 1898 租借新界",
+    "zh-CN": "公元 1839–1898 年｜从虎门销烟、1842 割让香港岛、1860 割让九龙南部到 1898 租借新界",
+    "en": "1839–1898 · From Humen to Hong Kong Island (1842), Kowloon (1860) and the New Territories (1898)"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸與西江按真實地理投影繪製。香港島、九龍南部及新界分區只標示條約所涉相對範圍，並非精確測繪界線。",
+    "zh-CN": "此图为历史示意图：海岸与西江按真实地理投影绘制。香港岛、九龙南部及新界分区只标示条约所涉相对范围，并非精确测绘界线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts and the West River. Zones mark the approximate areas covered by Hong Kong’s three treaties, not surveyed boundaries."
+  },
+  "openingLabel": {
+    "zh-HK": "1839 年",
+    "zh-CN": "1839 年",
+    "en": "1839"
+  },
+  "unifiedNote": {
+    "zh-HK": "分清「割讓」（無歸還期限）與「租借」（1898 年新界訂明九十九年）。",
+    "zh-CN": "分清“割让”（无归还期限）与“租借”（1898 年新界订明九十九年）。",
+    "en": "Distinguish cession (no return date: 1842 & 1860) from lease (99-year term: 1898 New Territories)."
+  },
+  "factions": [
+    {
+      "id": "qing",
+      "name": {
+        "zh-HK": "清朝管治",
+        "zh-CN": "清朝管治",
+        "en": "Qing rule"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "britain-ceded",
+      "name": {
+        "zh-HK": "英國割讓",
+        "zh-CN": "英国割让",
+        "en": "Ceded (no term)"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "britain-leased",
+      "name": {
+        "zh-HK": "英國租借",
+        "zh-CN": "英国租借",
+        "en": "Leased (99 yrs)"
+      },
+      "color": "#b56e35",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "guangzhou-west",
+      "faction": "qing",
+      "annexedYear": null,
+      "d": "M27 -80.2L470.7 -78L464.6 298.1L23.4 296Z",
+      "label": {
+        "x": 246.4,
+        "y": 126
+      },
+      "note": {
+        "zh-HK": "清廷原規定西方海商主要在廣州貿易；1839 年林則徐在虎門銷煙。",
+        "zh-CN": "清廷原规定西方海商主要在广州贸易；1839 年林则徐在虎门销烟。",
+        "en": "Western merchants were largely restricted to Canton before Lin Zexu destroyed opium at Humen in 1839."
+      },
+      "name": {
+        "zh-HK": "廣州與虎門",
+        "zh-CN": "广州与虎门",
+        "en": "Canton & Humen"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "guangdong-north",
+      "faction": "qing",
+      "annexedYear": null,
+      "d": "M470.7 -78L932.4 -80.5L936.9 348.5L470.7 350.9Z",
+      "label": {
+        "x": 722.2,
+        "y": 106
+      },
+      "note": {
+        "zh-HK": "深圳河以北一帶在三份條約後仍由清廷管治。",
+        "zh-CN": "深圳河以北一带在三份条约后仍由清廷管治。",
+        "en": "Territory north of the Shenzhen River remained under Qing administration."
+      },
+      "name": {
+        "zh-HK": "廣東腹地",
+        "zh-CN": "广东腹地",
+        "en": "Guangdong inland"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "new-territories",
+      "faction": "qing",
+      "annexedYear": 1898,
+      "d": "M574.3 350.8L815 349.6L815.6 420.5L574.5 421.7Z",
+      "label": {
+        "x": 745.2,
+        "y": 383
+      },
+      "note": {
+        "zh-HK": "1898 年《展拓香港界址專條》租借界限街以北至深圳河及附近島嶼，期限九十九年。",
+        "zh-CN": "1898 年《展拓香港界址专条》租借界限街以北至深圳河及附近岛屿，期限九十九年。",
+        "en": "The 1898 Convention leased the New Territories (Boundary Street to Shenzhen River and islands) for 99 years."
+      },
+      "name": {
+        "zh-HK": "新界",
+        "zh-CN": "新界",
+        "en": "New Territories"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "kowloon-south",
+      "faction": "qing",
+      "annexedYear": 1860,
+      "d": "M650.8 421.5L705.7 421.2L705.8 436.1L650.8 436.3Z",
+      "label": {
+        "x": 825.3,
+        "y": 488.1
+      },
+      "note": {
+        "zh-HK": "1860 年中英《北京條約》割讓九龍半島界限街以南及昂船洲，無歸還期限。",
+        "zh-CN": "1860 年中英《北京条约》割让九龙半岛界限街以南及昂船洲，无归还期限。",
+        "en": "The 1860 Convention of Beijing ceded Kowloon south of Boundary Street and Stonecutters Island with no return date."
+      },
+      "name": {
+        "zh-HK": "九龍南部",
+        "zh-CN": "九龙南部",
+        "en": "Kowloon S."
+      },
+      "showLabel": false
+    },
+    {
+      "id": "hk-island",
+      "faction": "qing",
+      "annexedYear": 1842,
+      "d": "M647.8 436.3L708.8 436.1L709.1 475.7L648 475.9Z",
+      "label": {
+        "x": 825.3,
+        "y": 488.1
+      },
+      "note": {
+        "zh-HK": "1842 年中英《南京條約》割讓香港島給英國，無歸還期限。",
+        "zh-CN": "1842 年中英《南京条约》割让香港岛给英国，无归还期限。",
+        "en": "The 1842 Treaty of Nanjing ceded Hong Kong Island to Britain with no return date."
+      },
+      "name": {
+        "zh-HK": "香港島",
+        "zh-CN": "香港岛",
+        "en": "HK Island"
+      },
+      "showLabel": false
+    }
+  ],
+  "capitals": [
+    {
+      "id": "guangzhou",
+      "faction": "qing",
+      "name": {
+        "zh-HK": "廣州",
+        "zh-CN": "广州",
+        "en": "Guangzhou"
+      },
+      "lon": 113.26,
+      "lat": 23.13,
+      "x": 391.8,
+      "y": 162.8,
+      "label": {
+        "dx": 18,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "清代一口通商時期西方海商主要貿易港口。",
+        "zh-CN": "清代一口通商时期西方海商主要贸易港口。",
+        "en": "Principal port open to Western sea traders before 1842."
+      },
+      "territoryId": "guangzhou-west",
+      "phases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "humen",
+      "faction": "qing",
+      "name": {
+        "zh-HK": "虎門",
+        "zh-CN": "虎门",
+        "en": "Humen"
+      },
+      "lon": 113.66,
+      "lat": 22.74,
+      "x": 513.3,
+      "y": 291.5,
+      "label": {
+        "dx": 22,
+        "dy": 10
+      },
+      "labelEn": {
+        "dx": 24,
+        "dy": 10
+      },
+      "note": {
+        "zh-HK": "1839 年林則徐銷毀收繳鴉片之地。",
+        "zh-CN": "1839 年林则徐销毁收缴鸦片之地。",
+        "en": "Site of Lin Zexu’s 1839 opium destruction."
+      },
+      "territoryId": "guangdong-north",
+      "phases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "shenzhen",
+      "faction": "qing",
+      "name": {
+        "zh-HK": "深圳河／新界",
+        "zh-CN": "深圳河／新界",
+        "en": "Shenzhen R. / NT"
+      },
+      "lon": 114.12,
+      "lat": 22.52,
+      "x": 653.6,
+      "y": 363.7,
+      "label": {
+        "dx": -20,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": -22,
+        "dy": -16
+      },
+      "note": {
+        "zh-HK": "1898 年租借新界北界（租期九十九年）。",
+        "zh-CN": "1898 年租借新界北界（租期九十九年）。",
+        "en": "Northern boundary of the 1898 99-year New Territories lease."
+      },
+      "territoryId": "new-territories",
+      "phases": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "kowloon",
+      "faction": "qing",
+      "name": {
+        "zh-HK": "九龍南部",
+        "zh-CN": "九龙南部",
+        "en": "Kowloon S."
+      },
+      "lon": 114.17,
+      "lat": 22.33,
+      "x": 669.1,
+      "y": 426.4,
+      "label": {
+        "dx": 22,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 24,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "1860 年《北京條約》割讓界限街以南及昂船洲。",
+        "zh-CN": "1860 年《北京条约》割让界限街以南及昂船洲。",
+        "en": "Ceded under the 1860 Convention of Beijing."
+      },
+      "territoryId": "kowloon-south",
+      "phases": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "hkIsland",
+      "faction": "qing",
+      "name": {
+        "zh-HK": "香港島",
+        "zh-CN": "香港岛",
+        "en": "HK Island"
+      },
+      "lon": 114.17,
+      "lat": 22.28,
+      "x": 669.2,
+      "y": 442.9,
+      "label": {
+        "dx": 20,
+        "dy": 26
+      },
+      "labelEn": {
+        "dx": 22,
+        "dy": 26
+      },
+      "note": {
+        "zh-HK": "1842 年《南京條約》割讓香港島。",
+        "zh-CN": "1842 年《南京条约》割让香港岛。",
+        "en": "Ceded under the 1842 Treaty of Nanjing."
+      },
+      "territoryId": "hk-island",
+      "phases": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "humen-1839",
+      "year": 1839,
+      "yearLabel": {
+        "zh-HK": "1839 年",
+        "zh-CN": "1839 年",
+        "en": "1839"
+      },
+      "stepLabel": {
+        "zh-HK": "虎門銷煙",
+        "zh-CN": "虎门销烟",
+        "en": "1839 Humen"
+      },
+      "balanceNote": {
+        "zh-HK": "廣州貿易受限且鴉片走私導致白銀外流，1839 年林則徐在虎門銷煙。",
+        "zh-CN": "广州贸易受限且鸦片走私导致白银外流，1839 年林则徐在虎门销烟。",
+        "en": "Opium smuggling drained silver; Lin Zexu destroyed seized opium at Humen (1839)."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1839 年虎門銷煙與鴉片衝突",
+        "zh-CN": "1839 年虎门销烟与鸦片冲突",
+        "en": "Humen opium destruction (1839)"
+      },
+      "summary": {
+        "zh-HK": "清廷曾限定西方海商主要在廣州貿易。英商等走私鴉片害人並令白銀外流，1839 年林則徐在虎門銷毀收繳的鴉片，英國隨即於 1840 年派兵發動第一次鴉片戰爭。",
+        "zh-CN": "清廷曾限定西方海商主要在广州贸易。英商等走私鸦片害人并令白银外流，1839 年林则徐在虎门销毁收缴的鸦片，英国随即于 1840 年派兵发动第一次鸦片战争。",
+        "en": "Opium smuggled from India harmed health and drained silver. After Lin Zexu destroyed confiscated opium at Humen in 1839, Britain launched the First Opium War in 1840."
+      },
+      "keyTakeaway": {
+        "zh-HK": "鴉片戰爭源於貿易擴張要求與禁煙衝突，改變了清廷對外與香港格局。",
+        "zh-CN": "鸦片战争源于贸易扩张要求与禁烟冲突，改变了清廷对外与香港格局。",
+        "en": "Trade demands and the opium crackdown triggered war and transformed Hong Kong."
+      },
+      "ownership": {
+        "guangzhou-west": "qing",
+        "guangdong-north": "qing",
+        "new-territories": "qing",
+        "kowloon-south": "qing",
+        "hk-island": "qing"
+      },
+      "arrows": [
+        {
+          "id": "gz-humen",
+          "from": [
+            391.8,
+            162.8
+          ],
+          "to": [
+            513.3,
+            291.5
+          ],
+          "controlPoint": [
+            468.5,
+            212
+          ],
+          "label": {
+            "zh-HK": "禁煙銷煙",
+            "zh-CN": "禁烟销烟",
+            "en": "Seized opium"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 488,
+            "y": 194
+          },
+          "labelPosEn": {
+            "x": 492,
+            "y": 192
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "guangzhou",
+        "humen"
+      ],
+      "relatedFigures": [
+        "lin-zexu"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "nanjing-1842",
+      "year": 1842,
+      "yearLabel": {
+        "zh-HK": "1840–1842 年",
+        "zh-CN": "1840–1842 年",
+        "en": "1840–1842"
+      },
+      "stepLabel": {
+        "zh-HK": "南京條約",
+        "zh-CN": "南京条约",
+        "en": "1842 Nanjing"
+      },
+      "balanceNote": {
+        "zh-HK": "1842 年《南京條約》割讓香港島（無期），並開放五口通商。",
+        "zh-CN": "1842 年《南京条约》割让香港岛（无期），并开放五口通商。",
+        "en": "Treaty of Nanjing (1842) cedes Hong Kong Island with no return date."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1842 年《南京條約》：割讓香港島",
+        "zh-CN": "1842 年《南京条约》：割让香港岛",
+        "en": "Treaty of Nanjing (1842): Hong Kong Island ceded"
+      },
+      "summary": {
+        "zh-HK": "清軍在第一次鴉片戰爭戰敗，陳化成等人在吳淞陣亡。1842 年《南京條約》要求清廷賠款、開放廣州廈門福州寧波上海五口通商，並把香港島「割讓」給英國（沒有訂明歸還期限）。",
+        "zh-CN": "清军在第一次鸦片战争战败，陈化成等人在吴淞阵亡。1842 年《南京条约》要求清廷赔款、开放广州厦门福州宁波上海五口通商，并把香港岛“割让”给英国（没有订明归还期限）。",
+        "en": "After defeat in the First Opium War, the 1842 Treaty of Nanjing imposed indemnities, opened five treaty ports, and ceded Hong Kong Island to Britain with no return term."
+      },
+      "keyTakeaway": {
+        "zh-HK": "「割讓」指主權轉讓且未訂期限，與 1898 年「租借」不同。",
+        "zh-CN": "“割让”指主权转让且未订期限，与 1898 年“租借”不同。",
+        "en": "Cession carried no return term, unlike the 1898 lease."
+      },
+      "ownership": {
+        "guangzhou-west": "qing",
+        "guangdong-north": "qing",
+        "new-territories": "qing",
+        "kowloon-south": "qing",
+        "hk-island": "britain-ceded"
+      },
+      "arrows": [
+        {
+          "id": "sea-to-hk",
+          "from": [
+            428,
+            560
+          ],
+          "to": [
+            669.2,
+            442.9
+          ],
+          "controlPoint": [
+            539,
+            481.7
+          ],
+          "label": {
+            "zh-HK": "英艦北逼",
+            "zh-CN": "英舰北逼",
+            "en": "British fleet"
+          },
+          "kind": "sea",
+          "labelPos": {
+            "x": 526,
+            "y": 500
+          },
+          "labelPosEn": {
+            "x": 526,
+            "y": 498
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "hkIsland",
+        "humen"
+      ],
+      "relatedFigures": [
+        "lin-zexu",
+        "chen-huacheng"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "beijing-1860",
+      "year": 1860,
+      "yearLabel": {
+        "zh-HK": "1856–1860 年",
+        "zh-CN": "1856–1860 年",
+        "en": "1856–1860"
+      },
+      "stepLabel": {
+        "zh-HK": "北京條約",
+        "zh-CN": "北京条约",
+        "en": "1860 Beijing"
+      },
+      "balanceNote": {
+        "zh-HK": "1860 年《北京條約》割讓界限街以南九龍與昂船洲；新界仍屬清廷。",
+        "zh-CN": "1860 年《北京条约》割让界限街以南九龙与昂船洲；新界仍属清廷。",
+        "en": "Convention of Beijing (1860) cedes Kowloon South; New Territories stay Qing."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1860 年《北京條約》：割讓九龍南部",
+        "zh-CN": "1860 年《北京条约》：割让九龙南部",
+        "en": "Convention of Beijing (1860): Kowloon South ceded"
+      },
+      "summary": {
+        "zh-HK": "第二次鴉片戰爭中英法聯軍攻至北京並焚毀圓明園。1860 年中英《北京條約》把九龍半島界限街以南及昂船洲「割讓」給英國，此時界限街以北的新界仍由清廷管治。",
+        "zh-CN": "第二次鸦片战争中英法联军攻至北京并焚毁圆明园。1860 年中英《北京条约》把九龙半岛界限街以南及昂船洲“割让”给英国，此时界限街以北的新界仍由清廷管治。",
+        "en": "During the Second Opium War, Anglo-French troops burned the Yuanmingyuan. The 1860 Convention of Beijing ceded Kowloon south of Boundary Street and Stonecutters Island; the New Territories remained Qing."
+      },
+      "keyTakeaway": {
+        "zh-HK": "1860 年只涵蓋界限街以南，切勿把新界混入《北京條約》。",
+        "zh-CN": "1860 年只涵盖界限街以南，切勿把新界混入《北京条约》。",
+        "en": "1860 covered only south of Boundary Street—not the New Territories."
+      },
+      "ownership": {
+        "guangzhou-west": "qing",
+        "guangdong-north": "qing",
+        "new-territories": "qing",
+        "kowloon-south": "britain-ceded",
+        "hk-island": "britain-ceded"
+      },
+      "arrows": [
+        {
+          "id": "hk-to-kowloon",
+          "from": [
+            669.2,
+            442.9
+          ],
+          "to": [
+            669.1,
+            426.4
+          ],
+          "controlPoint": [
+            643.2,
+            434.8
+          ],
+          "label": {
+            "zh-HK": "擴至界限街",
+            "zh-CN": "扩至界限街",
+            "en": "To Kowloon S."
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 562,
+            "y": 444
+          },
+          "labelPosEn": {
+            "x": 556,
+            "y": 446
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "hkIsland",
+        "kowloon",
+        "shenzhen"
+      ],
+      "relatedFigures": [
+        "lin-zexu",
+        "zeng-guofan"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "taiping-jiawu-1895",
+      "year": 1895,
+      "yearLabel": {
+        "zh-HK": "1851–1895 年",
+        "zh-CN": "1851–1895 年",
+        "en": "1851–1895"
+      },
+      "stepLabel": {
+        "zh-HK": "內憂與甲午",
+        "zh-CN": "内忧与甲午",
+        "en": "1851–1895"
+      },
+      "balanceNote": {
+        "zh-HK": "太平天國（1851–64）令地方督撫權重；甲午（1894–95）後列強爭租港灣與勢力範圍。",
+        "zh-CN": "太平天国（1851–64）令地方督抚权重；甲午（1894–95）后列强争租港湾与势力范围。",
+        "en": "Taiping raised regional governors; Jiawu (1894–95) triggered the Scramble for Concessions."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "太平天國、甲午戰敗與列強劃勢力範圍",
+        "zh-CN": "太平天国、甲午战败与列强划势力范围",
+        "en": "Taiping, Jiawu War (1895) and spheres of influence"
+      },
+      "summary": {
+        "zh-HK": "太平天國（1851–1864）重創南方，清廷倚靠曾國藩湘軍與李鴻章淮軍平亂，督撫權力上升。1894–1895 年甲午戰爭敗後簽《馬關條約》，列強爭相租借港灣、劃分勢力範圍，亦引發英國擴展香港防衞的要求。",
+        "zh-CN": "太平天国（1851–1864）重创南方，清廷倚靠曾国藩湘军与李鸿章淮军平乱，督抚权力上升。1894–1895 年甲午战争败后签《马关条约》，列强争相租借港湾、划分势力范围，亦引发英国扩展香港防卫的要求。",
+        "en": "Suppressing Taiping elevated Xiang/Huai army leaders like Zeng Guofan and Li Hongzhang. Defeat in the 1894–95 Jiawu War spurred foreign powers to lease ports and carve spheres of influence."
+      },
+      "keyTakeaway": {
+        "zh-HK": "甲午戰敗後列強競相租借港灣，正是 1898 年新界租約的直接背景。",
+        "zh-CN": "甲午战败后列强竞相租借港湾，正是 1898 年新界租约的直接背景。",
+        "en": "Post-1895 port leases set the direct stage for Britain’s 1898 New Territories lease."
+      },
+      "ownership": {
+        "guangzhou-west": "qing",
+        "guangdong-north": "qing",
+        "new-territories": "qing",
+        "kowloon-south": "britain-ceded",
+        "hk-island": "britain-ceded"
+      },
+      "arrows": [
+        {
+          "id": "coast-pressure",
+          "from": [
+            750,
+            512
+          ],
+          "to": [
+            669.2,
+            442.9
+          ],
+          "controlPoint": [
+            722.6,
+            462.3
+          ],
+          "label": {
+            "zh-HK": "列強爭港",
+            "zh-CN": "列强争港",
+            "en": "Port pressure"
+          },
+          "kind": "sea",
+          "labelPos": {
+            "x": 744,
+            "y": 536
+          },
+          "labelPosEn": {
+            "x": 744,
+            "y": 536
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "hkIsland"
+      ],
+      "relatedFigures": [
+        "hong-xiuquan",
+        "zeng-guofan",
+        "li-hongzhang",
+        "deng-shichang"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "nt-lease-1898",
+      "year": 1898,
+      "yearLabel": {
+        "zh-HK": "1898–1901 年",
+        "zh-CN": "1898–1901 年",
+        "en": "1898–1901"
+      },
+      "stepLabel": {
+        "zh-HK": "展拓新界",
+        "zh-CN": "展拓新界",
+        "en": "1898 Lease"
+      },
+      "balanceNote": {
+        "zh-HK": "1898 年租借新界九十九年；其後 1901 年《辛丑條約》令清廷財政與京畿防務受制。",
+        "zh-CN": "1898 年租借新界九十九年；其后 1901 年《辛丑条约》令清廷财政与京畿防务受制。",
+        "en": "1898 New Territories 99-year lease, followed by the 1901 Boxer Protocol."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1898 年《展拓香港界址專條》：租借新界",
+        "zh-CN": "1898 年《展拓香港界址专条》：租借新界",
+        "en": "1898 Convention: 99-year lease of the New Territories"
+      },
+      "summary": {
+        "zh-HK": "為加強香港防衞，英國 1898 年逼簽《展拓香港界址專條》，租借界限街以北至深圳河及附近島嶼，期限九十九年。不久 1900 年義和團與八國聯軍後，1901 年《辛丑條約》更要巨額賠款並准外國駐軍京師沿線。",
+        "zh-CN": "为加强香港防卫，英国 1898 年逼签《展拓香港界址专条》，租借界限街以北至深圳河及附近岛屿，期限九十九年。不久 1900 年义和团与八国联军后，1901 年《辛丑条约》更要巨额赔款并准外国驻军京师沿线。",
+        "en": "To enlarge Hong Kong’s defence buffer, Britain leased the New Territories to the Shenzhen River for 99 years in 1898. Three years later, the 1901 Boxer Protocol levied massive indemnities and allowed foreign troops near Beijing."
+      },
+      "keyTakeaway": {
+        "zh-HK": "香港三份文件性質不同：1842、1860 為割讓，1898 為九十九年租借。",
+        "zh-CN": "香港三份文件性质不同：1842、1860 为割让，1898 为九十九年租借。",
+        "en": "1842 and 1860 were cessions; 1898 was a 99-year lease."
+      },
+      "ownership": {
+        "guangzhou-west": "qing",
+        "guangdong-north": "qing",
+        "new-territories": "britain-leased",
+        "kowloon-south": "britain-ceded",
+        "hk-island": "britain-ceded"
+      },
+      "arrows": [
+        {
+          "id": "kl-to-nt",
+          "from": [
+            669.1,
+            426.4
+          ],
+          "to": [
+            653.6,
+            363.7
+          ],
+          "controlPoint": [
+            638.1,
+            400.8
+          ],
+          "label": {
+            "zh-HK": "租借九十九年",
+            "zh-CN": "租借九十九年",
+            "en": "99-year lease"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 562,
+            "y": 374
+          },
+          "labelPosEn": {
+            "x": 556,
+            "y": 374
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "shenzhen",
+        "kowloon",
+        "hkIsland"
+      ],
+      "relatedFigures": [
+        "li-hongzhang"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

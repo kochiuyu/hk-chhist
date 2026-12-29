@@ -1,0 +1,225 @@
+{
+  "id": "qing-multiethnic-governance",
+  "grade": "s2",
+  "topicId": "qing-multiethnic",
+  "periodId": "qing",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "清代治邊示意",
+    "zh-CN": "清代治边示意",
+    "en": "Qing governance"
+  },
+  "title": {
+    "zh-HK": "清朝因地制宜的管治與盛衰線索圖",
+    "zh-CN": "清朝因地制宜的管治与盛衰线索图",
+    "en": "Qing’s regionally tailored governance and mid-Qing pressures"
+  },
+  "subtitle": {
+    "zh-HK": "看清廷怎樣對內地、蒙古、西藏、新疆、西南與香港沿岸採取不同辦法，以及康雍乾後出現的隱憂。",
+    "zh-CN": "看清廷怎样对内地、蒙古、西藏、新疆、西南与香港沿岸采取不同办法，以及康雍乾后出现的隐忧。",
+    "en": "Compare how Qing governed China proper, Mongolia, Tibet, Xinjiang, the southwest and coastal Hong Kong—plus late-Qianlong strains."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按中二課文「清廷在各地怎樣選官和維持管治？」及遷界、中衰段落整理，屬教學示意。",
+    "zh-CN": "此图按中二课文“清廷在各地怎样选官和维持管治？”及迁界、中衰段落整理，属教学示意。",
+    "en": "This teaching schematic follows the S2 Qing multi-ethnic governance, evacuation and mid-decline sections."
+  },
+  "nodes": [
+    {
+      "id": "qing-throne",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 160, "y": 22, "w": 640, "h": 70,
+      "label": { "zh-HK": "清廷中樞與雍正軍機處", "zh-CN": "清廷中枢与雍正军机处", "en": "Qing court & Grand Council" },
+      "sublabel": { "zh-HK": "1644 入關；1683 收台；1689《尼布楚條約》", "zh-CN": "1644 入关；1683 收台；1689《尼布楚条约》", "en": "1644 Beijing · 1683 Taiwan · 1689 Nerchinsk" },
+      "note": {
+        "zh-HK": "雍正設軍機處讓少數大臣迅速處理機密軍務，康雍乾三朝穩定多民族大國疆域。",
+        "zh-CN": "雍正设军机处让少数大臣迅速处理机密军务，康雍乾三朝稳定多民族大国疆域。",
+        "en": "Yongzheng established the Grand Council for rapid confidential decisions across a vast multi-ethnic empire."
+      }
+    },
+    {
+      "id": "inland-han",
+      "kind": "card",
+      "tone": "jade",
+      "x": 32, "y": 148, "w": 284, "h": 92,
+      "label": { "zh-HK": "內地：州縣科舉＋文字獄", "zh-CN": "内地：州县科举＋文字狱", "en": "Interior: exams & control" },
+      "sublabel": { "zh-HK": "攤丁入畝；薙髮易服與高壓", "zh-CN": "摊丁入亩；薙发易服与高压", "en": "land-merged tax & literary trials" },
+      "note": {
+        "zh-HK": "在內地沿用州縣制與科舉取士，並推行攤丁入畝減輕多丁少田者負擔；同時要求薙髮易服及以文字獄嚴控反清言論。",
+        "zh-CN": "在内地沿用州县制与科举取士，并推行摊丁入亩减轻多丁少田者负担；同时要求薙发易服及以文字狱严控反清言论。",
+        "en": "Qing kept prefectures, exams and shifted head taxes into land tax, while enforcing hair/dress decrees and literary inquisitions."
+      }
+    },
+    {
+      "id": "mongol-banners",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 338, "y": 148, "w": 284, "h": 92,
+      "label": { "zh-HK": "蒙古：盟旗制度與聯姻", "zh-CN": "蒙古：盟旗制度与联姻", "en": "Mongolia: leagues & banners" },
+      "sublabel": { "zh-HK": "編旗組盟、支持藏傳佛教", "zh-CN": "编旗组盟、支持藏传佛教", "en": "alliances & Tibetan Buddhism" },
+      "note": {
+        "zh-HK": "清廷把蒙古編為旗再組為盟（盟旗制度），並與貴族聯姻及支持藏傳佛教以維繫關係。",
+        "zh-CN": "清廷把蒙古编为旗再组为盟（盟旗制度），并与贵族联姻及支持藏传佛教以维系关系。",
+        "en": "Mongol groups were organised into banners and leagues alongside royal marriages and patronage of Tibetan Buddhism."
+      }
+    },
+    {
+      "id": "tibet-amban",
+      "kind": "card",
+      "tone": "paper",
+      "x": 644, "y": 148, "w": 284, "h": 92,
+      "label": { "zh-HK": "西藏：駐藏大臣", "zh-CN": "西藏：驻藏大臣", "en": "Tibet: resident amban" },
+      "sublabel": { "zh-HK": "後定金瓶掣籤選定轉世", "zh-CN": "后定金瓶掣签选定转世", "en": "later Golden Urn selection" },
+      "note": {
+        "zh-HK": "在西藏派駐駐藏大臣監督政務，後來規定部分重要活佛轉世人選須按「金瓶掣籤」選定。",
+        "zh-CN": "在西藏派驻驻藏大臣监督政务，后来规定部分重要活佛转世人选须按“金瓶掣签”选定。",
+        "en": "Resident ambans oversaw Tibetan affairs; later key reincarnations were confirmed through the Golden Urn."
+      }
+    },
+    {
+      "id": "xinjiang-ili",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 32, "y": 292, "w": 284, "h": 92,
+      "label": { "zh-HK": "新疆：伊犁將軍", "zh-CN": "新疆：伊犁将军", "en": "Xinjiang: General of Ili" },
+      "sublabel": { "zh-HK": "乾隆平準噶爾與大小和卓", "zh-CN": "乾隆平准噶尔与大小和卓", "en": "after Dzungar & Khoja wars" },
+      "note": {
+        "zh-HK": "乾隆擊敗準噶爾與大小和卓勢力後，設伊犁將軍管理新疆軍政。",
+        "zh-CN": "乾隆击败准噶尔与大小和卓势力后，设伊犁将军管理新疆军政。",
+        "en": "After defeating the Dzungars and Khojas, Qianlong posted the General of Ili to oversee Xinjiang."
+      }
+    },
+    {
+      "id": "sw-gaitu",
+      "kind": "card",
+      "tone": "jade",
+      "x": 338, "y": 292, "w": 284, "h": 92,
+      "label": { "zh-HK": "西南：改土歸流", "zh-CN": "西南：改土归流", "en": "Southwest: gaitu guiliu" },
+      "sublabel": { "zh-HK": "以調任官員取代世襲土司", "zh-CN": "以调任官员取代世袭土司", "en": "appointed officials replace chiefs" },
+      "note": {
+        "zh-HK": "清廷在西南逐步把世代管治的土司改為由朝廷派任、可以調動的官員，加強中央控制但也衝擊原有地方利益。",
+        "zh-CN": "清廷在西南逐步把世代管治的土司改为由朝廷派任、可以调动的官员，加强中央控制但也冲击原有地方利益。",
+        "en": "Replacing hereditary tusi chiefs with rotating officials deepened control while provoking some local resistance."
+      }
+    },
+    {
+      "id": "hk-coastal",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 644, "y": 292, "w": 284, "h": 92,
+      "label": { "zh-HK": "東南與香港：遷界復界", "zh-CN": "东南与香港：迁界复界", "en": "Coast & HK: evacuation" },
+      "sublabel": { "zh-HK": "1661 內遷新安；1669 部分復界", "zh-CN": "1661 内迁新安；1669 部分复界", "en": "1661 moved inland; 1669 return" },
+      "note": {
+        "zh-HK": "1661 年為斷絕鄭氏補給而遷界，今香港新安縣村民被迫離鄉；1669 年部分復界，後來亦有客家人遷入。",
+        "zh-CN": "1661 年为断绝郑氏补给而迁界，今香港新安县村民被迫离乡；1669 年部分复界，后来亦有客家人迁入。",
+        "en": "The 1661 evacuation cleared Xin’an (modern Hong Kong) to starve Zheng forces; partial reopening began in 1669."
+      }
+    },
+    {
+      "id": "prosperity-note",
+      "kind": "card",
+      "tone": "jade",
+      "x": 60, "y": 438, "w": 400, "h": 84,
+      "label": { "zh-HK": "康雍乾盛世：農商恢復、人口增長", "zh-CN": "康雍乾盛世：农商恢复、人口增长", "en": "Early peak: peace & growth" },
+      "sublabel": { "zh-HK": "免戰火與攤丁入畝助民生恢復", "zh-CN": "免战火与摊丁入亩助民生恢复", "en": "long internal peace lifted population" },
+      "note": {
+        "zh-HK": "康熙、雍正、乾隆三朝長期少有大型戰火，農業手工業恢復，人口持續上升。",
+        "zh-CN": "康熙、雍正、乾隆三朝长期少有大型战火，农业手工业恢复，人口持续上升。",
+        "en": "Extended stability under Kangxi, Yongzheng and Qianlong revived farming, crafts and population."
+      }
+    },
+    {
+      "id": "mid-decline",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 500, "y": 438, "w": 400, "h": 84,
+      "label": { "zh-HK": "乾隆後期隱憂：中衰與白蓮教", "zh-CN": "乾隆后期隐忧：中衰与白莲教", "en": "Late Qianlong strain (1796)" },
+      "sublabel": { "zh-HK": "人多地少＋和珅貪污＋1796 起義", "zh-CN": "人多地少＋和珅贪污＋1796 起义", "en": "land squeeze · corruption · White Lotus" },
+      "note": {
+        "zh-HK": "人口急增但耕地增長慢，加上和珅等貪污及額外苛費，1796 年爆發白蓮教起義，耗竭國庫。",
+        "zh-CN": "人口急增但耕地增长慢，加上和珅等贪污及额外苛费，1796 年爆发白莲教起义，耗竭国库。",
+        "en": "Population outpaced farmland while corruption stoked anger; crushing the 1796 White Lotus Rebellion strained state funds."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-th-in", "from": "qing-throne", "to": "inland-han", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 120 },
+    { "id": "e-th-mg", "from": "qing-throne", "to": "mongol-banners", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "e-th-tb", "from": "qing-throne", "to": "tibet-amban", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 120 },
+    { "id": "e-in-xj", "from": "inland-han", "to": "xinjiang-ili", "route": "straight", "style": "dashed", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "e-mg-sw", "from": "mongol-banners", "to": "sw-gaitu", "route": "straight", "style": "dashed", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "e-tb-hk", "from": "tibet-amban", "to": "hk-coastal", "route": "straight", "style": "dashed", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "e-xj-pro", "from": "xinjiang-ili", "to": "prosperity-note", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 412 },
+    { "id": "e-sw-pro", "from": "sw-gaitu", "to": "prosperity-note", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 412 },
+    { "id": "e-pro-dec", "from": "prosperity-note", "to": "mid-decline", "route": "straight", "style": "dashed", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" }
+  ],
+  "modes": [
+    {
+      "id": "regional",
+      "label": { "zh-HK": "因地制宜管治", "zh-CN": "因地制宜管治", "en": "Regional governance" },
+      "steps": [
+        {
+          "id": "step-north-west",
+          "label": { "zh-HK": "1. 內地、蒙古與西藏", "zh-CN": "1. 内地、蒙古与西藏", "en": "1. Interior, Mongolia, Tibet" },
+          "summary": {
+            "zh-HK": "清廷在內地用州縣科舉配合薙髮文字獄；蒙古推盟旗聯姻；西藏派駐藏大臣並定金瓶掣籤。",
+            "zh-CN": "清廷在内地用州县科举配合薙发文字狱；蒙古推盟旗联姻；西藏派驻藏大臣并定金瓶掣签。",
+            "en": "Interior kept exams and land-merged taxes; Mongolia used leagues and banners; Tibet had ambans and the Golden Urn."
+          },
+          "takeaway": {
+            "zh-HK": "同一朝廷會按地區背景調整統治方式，而非千篇一律。",
+            "zh-CN": "同一朝廷会按地区背景调整统治方式，而非千篇一律。",
+            "en": "Qing tailored institutions to each region rather than imposing one uniform rule."
+          },
+          "visibleNodes": ["qing-throne", "inland-han", "mongol-banners", "tibet-amban", "xinjiang-ili", "sw-gaitu", "hk-coastal", "prosperity-note", "mid-decline"],
+          "highlightNodes": ["qing-throne", "inland-han", "mongol-banners", "tibet-amban"],
+          "visibleEdges": ["e-th-in", "e-th-mg", "e-th-tb", "e-in-xj", "e-mg-sw", "e-tb-hk", "e-xj-pro", "e-sw-pro", "e-pro-dec"],
+          "highlightEdges": ["e-th-in", "e-th-mg", "e-th-tb"]
+        },
+        {
+          "id": "step-frontier-hk",
+          "label": { "zh-HK": "2. 新疆、西南與香港遷界", "zh-CN": "2. 新疆、西南与香港迁界", "en": "2. Xinjiang, SW & HK" },
+          "summary": {
+            "zh-HK": "新疆設伊犁將軍，西南推行改土歸流，東南沿海則一度遷界（含新安／香港）以斷絕鄭氏補給。",
+            "zh-CN": "新疆设伊犁将军，西南推行改土归流，东南沿海则一度迁界（含新安／香港）以断绝郑氏补给。",
+            "en": "Ili oversaw Xinjiang, gaitu guiliu reached the southwest, and the 1661 evacuation emptied coastal Xin’an (Hong Kong)."
+          },
+          "takeaway": {
+            "zh-HK": "鞏固邊疆亦伴隨地方利益重組與民生代價。",
+            "zh-CN": "巩固边疆亦伴随地方利益重组与民生代价。",
+            "en": "Consolidating frontiers reshaped local power and carried real civilian costs."
+          },
+          "visibleNodes": ["qing-throne", "inland-han", "mongol-banners", "tibet-amban", "xinjiang-ili", "sw-gaitu", "hk-coastal", "prosperity-note", "mid-decline"],
+          "highlightNodes": ["xinjiang-ili", "sw-gaitu", "hk-coastal"],
+          "visibleEdges": ["e-th-in", "e-th-mg", "e-th-tb", "e-in-xj", "e-mg-sw", "e-tb-hk", "e-xj-pro", "e-sw-pro", "e-pro-dec"],
+          "highlightEdges": ["e-in-xj", "e-mg-sw", "e-tb-hk"]
+        }
+      ]
+    },
+    {
+      "id": "pressure",
+      "label": { "zh-HK": "盛世與中衰", "zh-CN": "盛世与中衰", "en": "Peak to strain" },
+      "steps": [
+        {
+          "id": "step-turn",
+          "label": { "zh-HK": "人口壓力與白蓮教", "zh-CN": "人口压力与白莲教", "en": "1796 turning point" },
+          "summary": {
+            "zh-HK": "康雍乾人口大增卻耕地有限，加上和珅等貪污，終於在 1796 年觸發白蓮教起義，耗竭國庫。",
+            "zh-CN": "康雍乾人口大增却耕地有限，加上和珅等贪污，终于在 1796 年触发白莲教起义，耗竭国库。",
+            "en": "Rapid population growth, land scarcity and corruption fed the 1796 White Lotus Rebellion, draining the treasury."
+          },
+          "takeaway": {
+            "zh-HK": "盛世本身累積的人口與吏治問題，成為清朝中衰的起點。",
+            "zh-CN": "盛世本身积累的人口与吏治问题，成为清朝中衰的起点。",
+            "en": "Pressures accumulated during prosperity set up mid-Qing decline."
+          },
+          "visibleNodes": ["prosperity-note", "mid-decline"],
+          "highlightNodes": ["prosperity-note", "mid-decline"],
+          "visibleEdges": ["e-pro-dec"],
+          "highlightEdges": ["e-pro-dec"]
+        }
+      ]
+    }
+  ]
+}

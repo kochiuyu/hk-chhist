@@ -1,0 +1,243 @@
+{
+  "id": "ming-autocracy-structure",
+  "grade": "s2",
+  "topicId": "ming-autocracy",
+  "periodId": "ming",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "明代集權示意",
+    "zh-CN": "明代集权示意",
+    "en": "Ming autocracy"
+  },
+  "title": {
+    "zh-HK": "明代廢相、內閣票擬與廠衛監察示意圖",
+    "zh-CN": "明代废相、内阁票拟与厂卫监察示意图",
+    "en": "Ming abolition of the chancellor, Grand Secretariat and secret police"
+  },
+  "subtitle": {
+    "zh-HK": "看 1380 年廢丞相後六部如何直向皇帝報告，以及內閣「票擬」、皇帝「批紅」與宦官干政的連動。",
+    "zh-CN": "看 1380 年废丞相后六部如何直向皇帝报告，以及内阁“票拟”、皇帝“批红”与宦官干政的联动。",
+    "en": "See how the Six Ministries reported directly to the throne after 1380—and how draft advice, red-ink rescripts and eunuchs interacted."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按中二課文「丞相一職取消後，誰來看公文？」整理制度分工與影響，屬教學示意。",
+    "zh-CN": "此图按中二课文“丞相一职取消后，谁来看公文？”整理制度分工与影响，属教学示意。",
+    "en": "This teaching schematic follows the S2 lesson question on who handled paperwork after the chancellor was abolished."
+  },
+  "nodes": [
+    {
+      "id": "emperor",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 200, "y": 22, "w": 560, "h": 72,
+      "label": { "zh-HK": "皇帝獨掌決策（1380 年廢丞相）", "zh-CN": "皇帝独掌决策（1380 年废丞相）", "en": "Emperor alone (chancellor abolished 1380)" },
+      "sublabel": { "zh-HK": "胡惟庸案後取消丞相，六部直報皇帝", "zh-CN": "胡惟庸案后取消丞相，六部直报皇帝", "en": "Six Ministries reported directly to the throne" },
+      "note": {
+        "zh-HK": "1380 年胡惟庸案後，明太祖廢除丞相一職。雖然皇帝掌握最終決定權，卻須親自協調戶部、兵部等六部公文。",
+        "zh-CN": "1380 年胡惟庸案后，明太祖废除丞相一职。虽然皇帝掌握最终决定权，却须亲自协调户部、兵部等六部公文。",
+        "en": "After the 1380 Hu Weiyong case, Hongwu abolished the chancellery. Power concentrated at the top, yet the emperor had to coordinate all six ministries personally."
+      }
+    },
+    {
+      "id": "six-ministries",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 36, "y": 152, "w": 208, "h": 94,
+      "label": { "zh-HK": "中央：六部直轄", "zh-CN": "中央：六部直辖", "en": "Six Ministries" },
+      "sublabel": { "zh-HK": "吏戶禮兵刑工分責", "zh-CN": "吏户礼兵刑工分责", "en": "direct royal reporting" },
+      "note": {
+        "zh-HK": "吏、戶、禮、兵、刑、工六部各自直接向皇帝報告。例如調運軍糧須同時協調管錢糧的戶部與管軍務的兵部。",
+        "zh-CN": "吏、户、礼、兵、刑、工六部各自直接向皇帝报告。例如调运军粮须同时协调管钱粮的户部与管军务的兵部。",
+        "en": "Personnel, Revenue, Rites, War, Justice and Works reported directly to the throne, requiring royal coordination across offices."
+      }
+    },
+    {
+      "id": "three-offices",
+      "kind": "card",
+      "tone": "jade",
+      "x": 266, "y": 152, "w": 208, "h": 94,
+      "label": { "zh-HK": "地方：三司分權", "zh-CN": "地方：三司分权", "en": "Three Prov. Offices" },
+      "sublabel": { "zh-HK": "分掌民政、司法與軍事", "zh-CN": "分掌民政、司法与军事", "en": "civil, law & military split" },
+      "note": {
+        "zh-HK": "地方設三司分別管理民政、司法與軍事，彼此牽制，避免單一地方大員獨攬大權。",
+        "zh-CN": "地方设三司分别管理民政、司法与军事，彼此牵制，避免单一地方大员独揽大权。",
+        "en": "Provincial authority was split across three offices handling civil, judicial and military matters so no single official dominated."
+      }
+    },
+    {
+      "id": "changwei",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 496, "y": 152, "w": 208, "h": 94,
+      "label": { "zh-HK": "廠衛監察機關", "zh-CN": "厂卫监察机关", "en": "Secret police" },
+      "sublabel": { "zh-HK": "錦衣衛與東廠偵查", "zh-CN": "锦衣卫与东厂侦查", "en": "Jinyiwei & Eastern Depot" },
+      "note": {
+        "zh-HK": "明太祖設錦衣衛，明成祖後來設東廠，合稱「廠衛」，直接受皇帝或親信指揮，偵查官員與平民。",
+        "zh-CN": "明太祖设锦衣卫，明成祖后来设东厂，合称“厂卫”，直接受皇帝或亲信指挥，侦查官员与平民。",
+        "en": "Hongwu founded the Jinyiwei and Yongle added the Eastern Depot—agencies tasked with surveilling officials and subjects."
+      }
+    },
+    {
+      "id": "baguwen",
+      "kind": "card",
+      "tone": "paper",
+      "x": 726, "y": 152, "w": 198, "h": 94,
+      "label": { "zh-HK": "科舉：八股取士", "zh-CN": "科举：八股取士", "en": "Eight-legged essay" },
+      "sublabel": { "zh-HK": "固定格式釋儒家經典", "zh-CN": "固定格式释儒家经典", "en": "fixed-format exams" },
+      "note": {
+        "zh-HK": "明代科舉規定考生按固定格式「八股文」解釋儒家經典，強化思想統一，但亦可能限制靈活思考。",
+        "zh-CN": "明代科举规定考生按固定格式“八股文”解释儒家经典，强化思想统一，但亦可能限制灵活思考。",
+        "en": "Civil examinations prescribed a rigid essay structure interpreting Confucian classics, narrowing intellectual flexibility."
+      }
+    },
+    {
+      "id": "neige",
+      "kind": "card",
+      "tone": "jade",
+      "x": 96, "y": 300, "w": 352, "h": 94,
+      "label": { "zh-HK": "內閣大臣「票擬」", "zh-CN": "内阁大臣“票拟”", "en": "Grand Secretariat draft" },
+      "sublabel": { "zh-HK": "先看大量奏章並擬寫處理建議", "zh-CN": "先看大量奏章并拟写处理建议", "en": "prepared proposed replies on memorials" },
+      "note": {
+        "zh-HK": "皇帝難以獨力處理海量奏章，遂由內閣大臣先閱讀並寫出處理建議，稱為「票擬」。",
+        "zh-CN": "皇帝难以独力处理海量奏章，遂由内阁大臣先阅读并写出处理建议，称为“票拟”。",
+        "en": "Because paperwork overwhelmed the throne, Grand Secretaries drafted recommended replies (piao ni) attached to memorials."
+      }
+    },
+    {
+      "id": "eunuch-pihong",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 512, "y": 300, "w": 352, "h": 94,
+      "label": { "zh-HK": "皇帝「批紅」與宦官代筆", "zh-CN": "皇帝“批红”与宦官代笔", "en": "Red-ink approval & eunuchs" },
+      "sublabel": { "zh-HK": "紅筆定奪；有時由親近宦官代批", "zh-CN": "红笔定夺；有时由亲近宦官代批", "en": "final rescript sometimes delegated" },
+      "note": {
+        "zh-HK": "奏章須經皇帝用紅筆批示才算定案，稱為「批紅」。部分皇帝懶理政務或年幼時，有時交由宦官代筆。",
+        "zh-CN": "奏章须经皇帝用红笔批示才算定案，称为“批红”。部分皇帝懒理政务或年幼时，有时交由宦官代笔。",
+        "en": "Formal approval required the emperor’s red-ink endorsement (pi hong). When emperors delegated this, palace eunuchs stepped into the process."
+      }
+    },
+    {
+      "id": "power-concentrated",
+      "kind": "card",
+      "tone": "ink",
+      "x": 96, "y": 444, "w": 352, "h": 80,
+      "label": { "zh-HK": "結果一：皇權高度集中", "zh-CN": "结果一：皇权高度集中", "en": "Outcome: autocratic crown" },
+      "sublabel": { "zh-HK": "政令與監察均指向皇帝", "zh-CN": "政令与监察均指向皇帝", "en": "no formal chancellor check" },
+      "note": {
+        "zh-HK": "廢丞相、分三司、設廠衛與八股取士，令明代君主集權達到新高峰。",
+        "zh-CN": "废丞相、分三司、设厂卫与八股取士，令明代君主集权达到新高峰。",
+        "en": "Together these institutions eliminated formal prime-ministerial checks and maximised royal authority."
+      }
+    },
+    {
+      "id": "eunuch-risk",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 512, "y": 444, "w": 352, "h": 80,
+      "label": { "zh-HK": "結果二：宦官有機會干政", "zh-CN": "结果二：宦官有机会干政", "en": "Risk: eunuch influence" },
+      "sublabel": { "zh-HK": "王振、劉瑾、魏忠賢乘隙擅權", "zh-CN": "王振、刘瑾、魏忠贤乘隙擅权", "en": "e.g. Wang Zhen, Liu Jin, Wei Zhongxian" },
+      "note": {
+        "zh-HK": "能接觸和傳遞批示的宦官便有機會影響政務，明中後期先後出現王振、劉瑾、魏忠賢等宦官掌權。",
+        "zh-CN": "能接触和传递批示的宦官便有机会影响政务，明中后期先后出现王振、刘瑾、魏忠贤等宦官掌权。",
+        "en": "Eunuchs who transmitted or drafted red-ink orders could wield vast power, as seen under Wang Zhen, Liu Jin and Wei Zhongxian."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-emp-six", "from": "emperor", "to": "six-ministries", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 122 },
+    { "id": "e-emp-three", "from": "emperor", "to": "three-offices", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 122 },
+    { "id": "e-emp-cw", "from": "emperor", "to": "changwei", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 122 },
+    { "id": "e-emp-bg", "from": "emperor", "to": "baguwen", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 122 },
+    { "id": "e-six-ng", "from": "six-ministries", "to": "neige", "route": "orthogonal", "style": "dashed", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 272, "label": { "zh-HK": "大批奏章", "zh-CN": "大批奏章", "en": "memorials" }, "labelOffset": { "x": -66, "y": -10 }, "labelOffsetEn": { "x": -66, "y": -10 } },
+    { "id": "e-ng-ph", "from": "neige", "to": "eunuch-pihong", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-three-pc", "from": "three-offices", "to": "power-concentrated", "route": "orthogonal", "style": "dashed", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 418 },
+    { "id": "e-ng-pc", "from": "neige", "to": "power-concentrated", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "e-ph-er", "from": "eunuch-pihong", "to": "eunuch-risk", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" }
+  ],
+  "modes": [
+    {
+      "id": "central",
+      "label": { "zh-HK": "廢相後的集權架構", "zh-CN": "废相后的集权架构", "en": "Centralised structure" },
+      "steps": [
+        {
+          "id": "step-abolish",
+          "label": { "zh-HK": "1. 廢除丞相", "zh-CN": "1. 废除丞相", "en": "1. No chancellor" },
+          "summary": {
+            "zh-HK": "1380 年胡惟庸案後，明太祖廢除丞相，中央六部直接向皇帝負責。",
+            "zh-CN": "1380 年胡惟庸案后，明太祖废除丞相，中央六部直接向皇帝负责。",
+            "en": "After 1380, Hongwu abolished the chancellery and placed all six ministries directly under the throne."
+          },
+          "takeaway": {
+            "zh-HK": "沒有了統籌政務的丞相，皇帝權力更大，工作量亦劇增。",
+            "zh-CN": "没有了统筹政务的丞相，皇帝权力更大，工作量亦剧增。",
+            "en": "Without a chancellor, royal power rose alongside royal workload."
+          },
+          "visibleNodes": ["emperor", "six-ministries", "three-offices", "changwei", "baguwen", "neige", "eunuch-pihong", "power-concentrated", "eunuch-risk"],
+          "highlightNodes": ["emperor", "six-ministries"],
+          "visibleEdges": ["e-emp-six", "e-emp-three", "e-emp-cw", "e-emp-bg", "e-six-ng", "e-ng-ph", "e-three-pc", "e-ng-pc", "e-ph-er"],
+          "highlightEdges": ["e-emp-six"]
+        },
+        {
+          "id": "step-control",
+          "label": { "zh-HK": "2. 三司、廠衛與八股", "zh-CN": "2. 三司、厂卫与八股", "en": "2. Controls & exams" },
+          "summary": {
+            "zh-HK": "地方由三司分掌民政、司法、軍事，另設錦衣衛與東廠（廠衛）監察，並以八股文規範科舉。",
+            "zh-CN": "地方由三司分掌民政、司法、军事，另设锦衣卫与东厂（厂卫）监察，并以八股文规范科举。",
+            "en": "Provincial power was split into three offices, secret police monitored society, and eight-legged essays shaped exams."
+          },
+          "takeaway": {
+            "zh-HK": "行政、地方、監察與選士四線並進，鞏固君主集權。",
+            "zh-CN": "行政、地方、监察与选士四线并进，巩固君主集权。",
+            "en": "Administration, surveillance and exams worked together to reinforce autocracy."
+          },
+          "visibleNodes": ["emperor", "six-ministries", "three-offices", "changwei", "baguwen", "neige", "eunuch-pihong", "power-concentrated", "eunuch-risk"],
+          "highlightNodes": ["three-offices", "changwei", "baguwen", "power-concentrated"],
+          "visibleEdges": ["e-emp-six", "e-emp-three", "e-emp-cw", "e-emp-bg", "e-six-ng", "e-ng-ph", "e-three-pc", "e-ng-pc", "e-ph-er"],
+          "highlightEdges": ["e-emp-three", "e-emp-cw", "e-emp-bg"]
+        }
+      ]
+    },
+    {
+      "id": "piao-pi",
+      "label": { "zh-HK": "票擬、批紅與宦禍", "zh-CN": "票拟、批红与宦祸", "en": "Drafts & eunuchs" },
+      "steps": [
+        {
+          "id": "step-draft",
+          "label": { "zh-HK": "1. 內閣票擬", "zh-CN": "1. 内阁票拟", "en": "1. Secretariat draft" },
+          "summary": {
+            "zh-HK": "奏章數量龐大，皇帝交由內閣大臣先閱讀並擬寫處理建議，稱為「票擬」。",
+            "zh-CN": "奏章数量庞大，皇帝交由内阁大臣先阅读并拟写处理建议，称为“票拟”。",
+            "en": "Grand Secretaries relieved paperwork overload by drafting proposed replies (piao ni)."
+          },
+          "takeaway": {
+            "zh-HK": "內閣本是皇帝的顧問秘書機構，並無獨立決定權。",
+            "zh-CN": "内阁本是皇帝的顾问秘书机构，并无独立决定权。",
+            "en": "The Grand Secretariat advised; it did not replace the formal chancellor."
+          },
+          "visibleNodes": ["six-ministries", "neige", "eunuch-pihong", "power-concentrated", "eunuch-risk"],
+          "highlightNodes": ["six-ministries", "neige"],
+          "visibleEdges": ["e-six-ng", "e-ng-ph", "e-ng-pc", "e-ph-er"],
+          "highlightEdges": ["e-six-ng"]
+        },
+        {
+          "id": "step-red-ink",
+          "label": { "zh-HK": "2. 批紅與宦官擅權", "zh-CN": "2. 批红与宦官擅权", "en": "2. Red ink & eunuchs" },
+          "summary": {
+            "zh-HK": "最終批示靠皇帝「批紅」；一旦交由宦官代筆或傳遞，便造就王振、劉瑾、魏忠賢干政的空間。",
+            "zh-CN": "最终批示靠皇帝“批红”；一旦交由宦官代笔或传递，便造就王振、刘瑾、魏忠贤干政的空间。",
+            "en": "Once red-ink approvals (pi hong) passed through eunuchs, figures like Wei Zhongxian gained huge leverage."
+          },
+          "takeaway": {
+            "zh-HK": "制度過度依賴皇帝個人，若君主疏政或年幼，實權易旁落。",
+            "zh-CN": "制度过度依赖皇帝个人，若君主疏政或年幼，实权易旁落。",
+            "en": "Hyper-centralisation risked capture whenever the emperor withdrew from daily governance."
+          },
+          "visibleNodes": ["six-ministries", "neige", "eunuch-pihong", "power-concentrated", "eunuch-risk"],
+          "highlightNodes": ["eunuch-pihong", "eunuch-risk"],
+          "visibleEdges": ["e-six-ng", "e-ng-ph", "e-ng-pc", "e-ph-er"],
+          "highlightEdges": ["e-ng-ph", "e-ph-er"]
+        }
+      ]
+    }
+  ]
+}

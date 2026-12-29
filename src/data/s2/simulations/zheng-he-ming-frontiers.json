@@ -1,0 +1,980 @@
+{
+  "id": "zheng-he-ming-frontiers",
+  "grade": "s2",
+  "topicId": "ming-rise-fall",
+  "periodId": "ming",
+  "baseMapId": "eurasia-silk-road",
+  "showPasses": false,
+  "homeFactionId": "ming",
+  "balanceMode": "network",
+  "balanceTitle": {
+    "zh-HK": "海防與邊局",
+    "zh-CN": "海防与边局",
+    "en": "Sea & frontier"
+  },
+  "title": {
+    "zh-HK": "鄭和下西洋、明代邊防與晚明變局",
+    "zh-CN": "郑和下西洋、明代边防与晚明变局",
+    "en": "Zheng He’s voyages, Ming frontiers and late-Ming crises"
+  },
+  "subtitle": {
+    "zh-HK": "公元 1405–1644 年｜從七下西洋與北修長城到遼餉民變與清兵入關",
+    "zh-CN": "公元 1405–1644 年｜从七下西洋与北修长城到辽饷民变与清兵入关",
+    "en": "1405–1644 · From Indian Ocean voyages and the Great Wall to Liaodong taxes and 1644"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，政區方塊與路線只標示相對位置與走向，並非精確古界或航線。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，政区方块与路线只标示相对位置与走向，并非精确古界或航线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Region zones and routes show relative locations and directions, not precise ancient borders or sea lanes."
+  },
+  "openingLabel": {
+    "zh-HK": "1405–1433 年",
+    "zh-CN": "1405–1433 年",
+    "en": "1405–1433"
+  },
+  "unifiedNote": {
+    "zh-HK": "1644 年李自成攻入北京、崇禎帝自縊，清軍隨後入關，明朝覆亡於內地。",
+    "zh-CN": "1644 年李自成攻入北京、崇祯帝自缢，清军随后入关，明朝覆亡于内地。",
+    "en": "In 1644 Li Zicheng entered Beijing, Chongzhen died, and Qing troops passed Shanhaiguan."
+  },
+  "factions": [
+    {
+      "id": "ming",
+      "name": {
+        "zh-HK": "明",
+        "zh-CN": "明",
+        "en": "Ming"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "tributary",
+      "name": {
+        "zh-HK": "西洋往來",
+        "zh-CN": "西洋往来",
+        "en": "Indian Ocean"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "rebels",
+      "name": {
+        "zh-HK": "民變軍",
+        "zh-CN": "民变军",
+        "en": "Rebels"
+      },
+      "color": "#b56e35",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "qing",
+      "name": {
+        "zh-HK": "後金／清",
+        "zh-CN": "后金／清",
+        "en": "Qing"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "ming-north",
+      "faction": "ming",
+      "annexedYear": 1644,
+      "d": "M480.5 173.2L681.9 152.1L698.1 234.8L481.8 257.4Z",
+      "label": {
+        "x": 525.9,
+        "y": 247.4
+      },
+      "note": {
+        "zh-HK": "明朝在北部修築長城防禦蒙古騎兵，沿線九個重要防區合稱「九邊」。",
+        "zh-CN": "明朝在北部修筑长城防御蒙古骑兵，沿线九个重要防区合称“九边”。",
+        "en": "Ming rebuilt northern walls from Liaodong to Jiayuguan, organised into Nine Garrisons."
+      },
+      "name": {
+        "zh-HK": "北京九邊",
+        "zh-CN": "北京九边",
+        "en": "N. Ming"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "ming-south",
+      "faction": "ming",
+      "annexedYear": null,
+      "d": "M560.6 271.9L716 249.8L733.8 389.5L571.6 412Z",
+      "label": {
+        "x": 594.6,
+        "y": 367.1
+      },
+      "note": {
+        "zh-HK": "江南與東南沿海既支援遠航補給，亦面對倭患與晚明財政壓力。",
+        "zh-CN": "江南与东南沿海既支援远航补给，亦面对倭患与晚明财政压力。",
+        "en": "Jiangnan and the southeast coast backed shipping, faced coastal raids, and anchored Ming revenues."
+      },
+      "name": {
+        "zh-HK": "江南沿海",
+        "zh-CN": "江南沿海",
+        "en": "SE Coast"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "liaodong-frontier",
+      "faction": "qing",
+      "annexedYear": null,
+      "d": "M679.1 93.1L758.1 73.9L777.2 141.6L693.1 162Z",
+      "label": {
+        "x": 726.4,
+        "y": 95.4
+      },
+      "note": {
+        "zh-HK": "晚明女真在遼東崛起，明廷籌軍費加徵「遼餉」，加劇內地賦稅壓力。",
+        "zh-CN": "晚明女真在辽东崛起，明廷筹军费加征“辽饷”，加剧内地赋税压力。",
+        "en": "Rising Jurchen power in Liaodong forced Ming to levy heavy “Liaodong surcharges” across China."
+      },
+      "name": {
+        "zh-HK": "遼東女真",
+        "zh-CN": "辽东女真",
+        "en": "Liaodong"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "southeast-asia-hub",
+      "faction": "tributary",
+      "annexedYear": null,
+      "d": "M502.6 482.2L622.4 473.9L636.9 604.4L506.2 613.4Z",
+      "label": {
+        "x": 558.6,
+        "y": 553.2
+      },
+      "note": {
+        "zh-HK": "鄭和船隊經南海與東南亞往來，帶着詔書與禮物，各國使節回訪朝貢。",
+        "zh-CN": "郑和船队经南海与东南亚往来，带着诏书与礼物，各国使节回访朝贡。",
+        "en": "Zheng He’s fleets crossed the South China Sea and Southeast Asia on tributary-diplomatic voyages."
+      },
+      "name": {
+        "zh-HK": "南洋航站",
+        "zh-CN": "南洋航站",
+        "en": "SE Asia"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "indian-ocean-west",
+      "faction": "tributary",
+      "annexedYear": null,
+      "d": "M203.9 441.2L293.3 454.7L279.4 572.1L182.6 557.6Z",
+      "label": {
+        "x": 243.1,
+        "y": 484.2
+      },
+      "note": {
+        "zh-HK": "船隊穿越印度洋抵達南亞古里，部分分船遠達阿拉伯半島與東非沿岸。",
+        "zh-CN": "船队穿越印度洋抵达南亚古里，部分分船远达阿拉伯半岛与东非沿岸。",
+        "en": "Ships crossed the Indian Ocean to Calicut, with detachments reaching Arabia and East Africa."
+      },
+      "name": {
+        "zh-HK": "印度洋西岸",
+        "zh-CN": "印度洋西岸",
+        "en": "Indian Ocean"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "nanjing",
+      "faction": "ming",
+      "name": {
+        "zh-HK": "南京",
+        "zh-CN": "南京",
+        "en": "Nanjing"
+      },
+      "lon": 118.79,
+      "lat": 32.06,
+      "x": 687.1,
+      "y": 267.1,
+      "label": {
+        "dx": -16,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "鄭和下西洋船隊重要出發與補給港。",
+        "zh-CN": "郑和下西洋船队重要出发与补给港。",
+        "en": "Key staging area along the lower Yangzi for Zheng He’s fleets."
+      },
+      "territoryId": "ming-south",
+      "phases": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "beijing",
+      "faction": "ming",
+      "name": {
+        "zh-HK": "北京",
+        "zh-CN": "北京",
+        "en": "Beijing"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 648.6,
+      "y": 177.4,
+      "label": {
+        "dx": 20,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": 20,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "1421 年起明朝都城，近靠北方長城防線。",
+        "zh-CN": "1421 年起明朝都城，近靠北方长城防线。",
+        "en": "Ming capital from 1421, close to the northern wall."
+      },
+      "territoryId": "ming-north",
+      "phases": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "jiayuguan",
+      "faction": "ming",
+      "name": {
+        "zh-HK": "嘉峪關",
+        "zh-CN": "嘉峪关",
+        "en": "Jiayuguan"
+      },
+      "lon": 98.22,
+      "lat": 39.8,
+      "x": 482.9,
+      "y": 193.4,
+      "label": {
+        "dx": -16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": -16
+      },
+      "note": {
+        "zh-HK": "明長城西端重要關隘。",
+        "zh-CN": "明长城西端重要关隘。",
+        "en": "Western terminus of the Ming Great Wall."
+      },
+      "territoryId": "ming-north",
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "champa",
+      "faction": "tributary",
+      "name": {
+        "zh-HK": "占城",
+        "zh-CN": "占城",
+        "en": "Champa"
+      },
+      "lon": 108.33,
+      "lat": 15.88,
+      "x": 603.6,
+      "y": 477.3,
+      "label": {
+        "dx": -18,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": -16
+      },
+      "note": {
+        "zh-HK": "船隊途經東南亞的重要補給站。",
+        "zh-CN": "船队途经东南亚的重要补给站。",
+        "en": "Major Southeast Asian stopover for Ming fleets."
+      },
+      "territoryId": "southeast-asia-hub",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "malacca",
+      "faction": "tributary",
+      "name": {
+        "zh-HK": "馬六甲方向",
+        "zh-CN": "马六甲方向",
+        "en": "Malacca"
+      },
+      "lon": 100.49,
+      "lat": 5.65,
+      "x": 518.2,
+      "y": 603.3,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "連接南海與印度洋的海峽要衝。",
+        "zh-CN": "连接南海与印度洋的海峡要冲。",
+        "en": "Strait linking the South China Sea and Indian Ocean."
+      },
+      "territoryId": "southeast-asia-hub",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "calicut",
+      "faction": "tributary",
+      "name": {
+        "zh-HK": "古里",
+        "zh-CN": "古里",
+        "en": "Calicut"
+      },
+      "lon": 75.78,
+      "lat": 11.26,
+      "x": 223.1,
+      "y": 520,
+      "label": {
+        "dx": -18,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "鄭和多次抵達的印度洋貿易港。",
+        "zh-CN": "郑和多次抵达的印度洋贸易港。",
+        "en": "Indian Ocean hub visited repeatedly by Zheng He."
+      },
+      "territoryId": "indian-ocean-west",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "arabia",
+      "faction": "tributary",
+      "name": {
+        "zh-HK": "阿拉伯半島",
+        "zh-CN": "阿拉伯半岛",
+        "en": "Arabia"
+      },
+      "lon": 58.54,
+      "lat": 23.61,
+      "x": 66.7,
+      "y": 331.8,
+      "label": {
+        "dx": 16,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "部分船隻遠達阿拉伯半島，更遠可至東非。",
+        "zh-CN": "部分船只远达阿拉伯半岛，更远可至东非。",
+        "en": "Detached squadrons reached Arabia and East Africa."
+      },
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "yanan",
+      "faction": "rebels",
+      "name": {
+        "zh-HK": "陝北",
+        "zh-CN": "陕北",
+        "en": "Shaanbei"
+      },
+      "lon": 109.49,
+      "lat": 36.6,
+      "x": 590.1,
+      "y": 225.3,
+      "label": {
+        "dx": 18,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "晚明連年災荒，農民起義在此一帶醞釀。",
+        "zh-CN": "晚明连年灾荒，农民起义在此一带酝酿。",
+        "en": "Famine-struck northwest where late-Ming revolts grew."
+      },
+      "territoryId": "ming-north",
+      "phases": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "shenyang",
+      "faction": "qing",
+      "name": {
+        "zh-HK": "遼東方向",
+        "zh-CN": "辽东方向",
+        "en": "Liaodong"
+      },
+      "lon": 123.43,
+      "lat": 41.8,
+      "x": 707,
+      "y": 143.3,
+      "label": {
+        "dx": 16,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "後金／清在遼東崛起，迫使明朝大增軍費。",
+        "zh-CN": "后金／清在辽东崛起，迫使明朝大增军费。",
+        "en": "Rise of Later Jin / Qing in Liaodong strained Ming finances."
+      },
+      "territoryId": "liaodong-frontier",
+      "phases": [
+        3,
+        4
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "zheng-he-1405",
+      "year": 1405,
+      "yearLabel": {
+        "zh-HK": "1405–1433 年",
+        "zh-CN": "1405–1433 年",
+        "en": "1405–1433"
+      },
+      "stepLabel": {
+        "zh-HK": "七下西洋",
+        "zh-CN": "七下西洋",
+        "en": "1405–1433"
+      },
+      "balanceNote": {
+        "zh-HK": "鄭和率船隊七下西洋，經南海至印度洋、阿拉伯半島與東非。",
+        "zh-CN": "郑和率船队七下西洋，经南海至印度洋、阿拉伯半岛与东非。",
+        "en": "Seven state voyages link Ming to Southeast Asia, Calicut, Arabia and East Africa."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "鄭和七下西洋與朝貢貿易",
+        "zh-CN": "郑和七下西洋与朝贡贸易",
+        "en": "Zheng He’s seven voyages and tributary trade"
+      },
+      "summary": {
+        "zh-HK": "1405–1433 年，明成祖與宣宗派鄭和七次遠航「西洋」（東南亞以西印度洋海域）。船隊攜詔書與禮物出發，各國使節回訪朝貢，隨行商人亦有交易；官辦停航後，民間海貿仍續。",
+        "zh-CN": "1405–1433 年，明成祖与宣宗派郑和七次远航“西洋”（东南亚以西印度洋海域）。船队携诏书与礼物出发，各国使节回访朝贡，随行商人亦有交易；官办停航后，民间海贸仍续。",
+        "en": "From 1405 to 1433, Zheng He led seven voyages into the “Western Ocean” (Indian Ocean), combining diplomatic gifts, tributary missions and accompanying trade. Private maritime commerce continued after official voyages ended."
+      },
+      "keyTakeaway": {
+        "zh-HK": "同一支船隊既承擔外交朝貢，也帶動沿線物產交流。",
+        "zh-CN": "同一支船队既承担外交朝贡，也带动沿线物产交流。",
+        "en": "State fleets carried diplomacy and trade together across the Indian Ocean."
+      },
+      "ownership": {
+        "ming-north": "ming",
+        "ming-south": "ming",
+        "liaodong-frontier": "ming",
+        "southeast-asia-hub": "tributary",
+        "indian-ocean-west": "tributary"
+      },
+      "arrows": [
+        {
+          "id": "zhenghe-route",
+          "from": [
+            687.1,
+            267.1
+          ],
+          "to": [
+            66.7,
+            331.8
+          ],
+          "controlPoint": [
+            518.2,
+            603.3
+          ],
+          "waypoints": [
+            [
+              687.1,
+              267.1
+            ],
+            [
+              603.6,
+              477.3
+            ],
+            [
+              518.2,
+              603.3
+            ],
+            [
+              223.1,
+              520
+            ],
+            [
+              66.7,
+              331.8
+            ]
+          ],
+          "label": {
+            "zh-HK": "七下西洋示意",
+            "zh-CN": "七下西洋示意",
+            "en": "Zheng He voyages"
+          },
+          "kind": "sea",
+          "labelPos": {
+            "x": 356,
+            "y": 444
+          },
+          "labelPosEn": {
+            "x": 356,
+            "y": 446
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "nanjing",
+        "champa",
+        "malacca",
+        "calicut",
+        "arabia"
+      ],
+      "relatedFigures": [
+        "zheng-he",
+        "yongle"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "great-wall-1421",
+      "year": 1421,
+      "yearLabel": {
+        "zh-HK": "1421 年—15 世紀",
+        "zh-CN": "1421 年—15 世纪",
+        "en": "1421–15th c."
+      },
+      "stepLabel": {
+        "zh-HK": "北疆九邊",
+        "zh-CN": "北疆九边",
+        "en": "Great Wall"
+      },
+      "balanceNote": {
+        "zh-HK": "1421 年遷都北京，修築東至鴨綠江、西達嘉峪關的長城防線。",
+        "zh-CN": "1421 年迁都北京，修筑东至鸭绿江、西达嘉峪关的长城防线。",
+        "en": "Capital at Beijing (1421) backed by the Great Wall and Nine Garrisons."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "遷都北京與明長城「九邊」防線",
+        "zh-CN": "迁都北京与明长城“九边”防线",
+        "en": "Beijing capital and the Nine Garrisons wall"
+      },
+      "summary": {
+        "zh-HK": "明成祖 1421 年遷都北京，近逼北方防線；明廷分段修築長城，東至鴨綠江、西達嘉峪關，藉烽火台與「九邊」駐軍防禦蒙古騎兵。土木堡之變後，于謙等人主持北京防務。",
+        "zh-CN": "明成祖 1421 年迁都北京，近逼北方防线；明廷分段修筑长城，东至鸭绿江、西达嘉峪关，藉烽火台与“九边”驻军防御蒙古骑兵。土木堡之变后，于谦等人主持北京防务。",
+        "en": "Beijing (1421) anchored the northern wall stretching from the Yalu to Jiayuguan with beacon towers and Nine Garrisons. After Tumu, Yu Qian organised the capital’s defence."
+      },
+      "keyTakeaway": {
+        "zh-HK": "修長城與設九邊，反映明代由遠洋進取逐步轉向北方防禦。",
+        "zh-CN": "修长城与设九边，反映明代由远洋进取逐步转向北方防御。",
+        "en": "Ming’s security priorities shifted toward defending the northern frontier."
+      },
+      "ownership": {
+        "ming-north": "ming",
+        "ming-south": "ming",
+        "liaodong-frontier": "ming",
+        "southeast-asia-hub": "tributary",
+        "indian-ocean-west": "tributary"
+      },
+      "arrows": [
+        {
+          "id": "ming-wall-line",
+          "from": [
+            482.9,
+            193.4
+          ],
+          "to": [
+            696.9,
+            157.6
+          ],
+          "controlPoint": [
+            647.6,
+            171.5
+          ],
+          "waypoints": [
+            [
+              482.9,
+              193.4
+            ],
+            [
+              576,
+              178.4
+            ],
+            [
+              647.6,
+              171.5
+            ],
+            [
+              696.9,
+              157.6
+            ]
+          ],
+          "label": {
+            "zh-HK": "長城九邊",
+            "zh-CN": "长城九边",
+            "en": "Great Wall"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 544,
+            "y": 152
+          },
+          "labelPosEn": {
+            "x": 546,
+            "y": 150
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "jiayuguan"
+      ],
+      "relatedFigures": [
+        "yongle",
+        "yu-qian"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "coastal-ricci-1607",
+      "year": 1607,
+      "yearLabel": {
+        "zh-HK": "16 世紀—1607 年",
+        "zh-CN": "16 世纪—1607 年",
+        "en": "16th c.–1607"
+      },
+      "stepLabel": {
+        "zh-HK": "海防西學",
+        "zh-CN": "海防西学",
+        "en": "16th c.–1607"
+      },
+      "balanceNote": {
+        "zh-HK": "戚繼光先守東南沿海再守北邊；利瑪竇與徐光啟 1607 年合譯《幾何原本》。",
+        "zh-CN": "戚继光先守东南沿海再守北边；利玛窦与徐光启 1607 年合译《几何原本》。",
+        "en": "Qi Jiguang defends coast & wall; Ricci and Xu translate Elements (1607)."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "戚繼光海北聯防與利瑪竇西學東漸",
+        "zh-CN": "戚继光海北联防与利玛窦西学东渐",
+        "en": "Qi Jiguang’s defence and Matteo Ricci’s translations"
+      },
+      "summary": {
+        "zh-HK": "明中後期一方面面對沿海倭患與北邊壓力，戚繼光先後駐守東南沿海與長城；另一方面耶穌會士利瑪竇來華，與士大夫徐光啟於 1607 年合譯《幾何原本》前六卷，開啟科技曆算合作。",
+        "zh-CN": "明中后期一方面面对沿海倭患与北边压力，戚继光先后驻守东南沿海与长城；另一方面耶稣会士利玛窦来华，与士大夫徐光启于 1607 年合译《几何原本》前六卷，开启科技历算合作。",
+        "en": "As Qi Jiguang fought coastal raids and later guarded the Great Wall, Jesuit Matteo Ricci collaborated with Xu Guangqi to publish the Chinese Elements in 1607."
+      },
+      "keyTakeaway": {
+        "zh-HK": "邊患與改革並行之際，明末仍出現中西數學與曆法交流。",
+        "zh-CN": "边患与改革并行之际，明末仍出现中西数学与历法交流。",
+        "en": "Even amid military pressures, late Ming saw active scholarly exchange with Europe."
+      },
+      "ownership": {
+        "ming-north": "ming",
+        "ming-south": "ming",
+        "liaodong-frontier": "qing",
+        "southeast-asia-hub": "tributary",
+        "indian-ocean-west": "tributary"
+      },
+      "arrows": [
+        {
+          "id": "coast-to-wall",
+          "from": [
+            687.1,
+            267.1
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            688.1,
+            213.6
+          ],
+          "label": {
+            "zh-HK": "海防轉北邊",
+            "zh-CN": "海防转北边",
+            "en": "To north wall"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 758,
+            "y": 228
+          },
+          "labelPosEn": {
+            "x": 760,
+            "y": 228
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "nanjing",
+        "beijing"
+      ],
+      "relatedFigures": [
+        "qi-jiguang",
+        "matteo-ricci",
+        "zhang-juzheng"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "liaoxiang-revolt-1630",
+      "year": 1630,
+      "yearLabel": {
+        "zh-HK": "1618–1643 年",
+        "zh-CN": "1618–1643 年",
+        "en": "1618–1643"
+      },
+      "stepLabel": {
+        "zh-HK": "遼餉民變",
+        "zh-CN": "辽饷民变",
+        "en": "1618–1643"
+      },
+      "balanceNote": {
+        "zh-HK": "遼東戰事迫使朝廷加徵遼餉；陝北災荒加稅激發李自成等起義。",
+        "zh-CN": "辽东战事迫使朝廷加征辽饷；陕北灾荒加税激发李自成等起义。",
+        "en": "Liaodong war taxes collide with Shaanbei famine to fuel peasant revolts."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "遼東軍費加稅「遼餉」與陝北民變",
+        "zh-CN": "辽东军费加税“辽饷”与陕北民变",
+        "en": "Liaodong surcharges and Shaanbei uprisings"
+      },
+      "summary": {
+        "zh-HK": "晚明黨爭內耗與供養皇族負擔沉重，又要籌錢在遼東作戰，遂加徵「遼餉」。陝北連年災荒，農民失收卻反遭加稅，李自成、張獻忠等起義迅速壯大；平亂再加稅令民怨更深。",
+        "zh-CN": "晚明党争内耗与供养皇族负担沉重，又要筹钱在辽东作战，遂加征“辽饷”。陕北连年灾荒，农民失收却反遭加税，李自成、张献忠等起义迅速壮大；平乱再加税令民怨更深。",
+        "en": "Fighting in Liaodong pushed the court to add “Liaodong surcharges” on top of land tax. During severe Shaanbei famines, rising taxes drove peasants to Li Zicheng and Zhang Xianzhong."
+      },
+      "keyTakeaway": {
+        "zh-HK": "邊境戰事加稅碰上災荒失收，形成愈加稅愈動亂的惡性循環。",
+        "zh-CN": "边境战事加税碰上灾荒失收，形成愈加税愈动乱的恶性循环。",
+        "en": "War taxes amid famine fed a spiral of revolt and further taxation."
+      },
+      "ownership": {
+        "ming-north": "rebels",
+        "ming-south": "ming",
+        "liaodong-frontier": "qing",
+        "southeast-asia-hub": "tributary",
+        "indian-ocean-west": "tributary"
+      },
+      "arrows": [
+        {
+          "id": "liaodong-press",
+          "from": [
+            707,
+            143.3
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            688.9,
+            179.3
+          ],
+          "label": {
+            "zh-HK": "遼東壓力",
+            "zh-CN": "辽东压力",
+            "en": "Liaodong war"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 632,
+            "y": 120
+          },
+          "labelPosEn": {
+            "x": 632,
+            "y": 118
+          }
+        },
+        {
+          "id": "yanan-beijing",
+          "from": [
+            590.1,
+            225.3
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            607.9,
+            187.4
+          ],
+          "label": {
+            "zh-HK": "民變東進",
+            "zh-CN": "民变东进",
+            "en": "Rebels east"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 562,
+            "y": 188
+          },
+          "labelPosEn": {
+            "x": 558,
+            "y": 188
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "yanan",
+        "beijing",
+        "shenyang"
+      ],
+      "relatedFigures": [
+        "zhang-juzheng"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "beijing-1644",
+      "year": 1644,
+      "yearLabel": {
+        "zh-HK": "1644 年",
+        "zh-CN": "1644 年",
+        "en": "1644"
+      },
+      "stepLabel": {
+        "zh-HK": "甲申變局",
+        "zh-CN": "甲申变局",
+        "en": "1644"
+      },
+      "balanceNote": {
+        "zh-HK": "1644 年李自成入北京，崇禎帝自縊；清軍隨即入關。",
+        "zh-CN": "1644 年李自成入北京，崇祯帝自缢；清军随即入关。",
+        "en": "Li Zicheng enters Beijing (1644); Qing troops enter Shanhaiguan."
+      },
+      "fallen": "rebels",
+      "label": {
+        "zh-HK": "1644 年北京陷落與清軍入關",
+        "zh-CN": "1644 年北京陷落与清军入关",
+        "en": "Fall of Beijing and Qing entry (1644)"
+      },
+      "summary": {
+        "zh-HK": "1644 年李自成攻入北京，崇禎帝自縊。明朝邊將吳三桂引清軍入山海關，擊敗李自成並佔領北京；南方仍有明朝宗室組成南明繼續抵抗。",
+        "zh-CN": "1644 年李自成攻入北京，崇祯帝自缢。明朝边将吴三桂引清军入山海关，击败李自成并占领北京；南方仍有明朝宗室组成南明继续抵抗。",
+        "en": "In 1644 Li Zicheng entered Beijing and Chongzhen ended his life. Border general Wu Sangui opened Shanhaiguan to Qing forces, who took Beijing while Southern Ming resisted southward."
+      },
+      "keyTakeaway": {
+        "zh-HK": "內亂先推翻明都北京，清軍再乘勢入關接掌北方。",
+        "zh-CN": "内乱先推翻明都北京，清军再乘势入关接掌北方。",
+        "en": "Internal revolt felled Beijing before Qing troops entered to seize north China."
+      },
+      "ownership": {
+        "ming-north": "qing",
+        "ming-south": "ming",
+        "liaodong-frontier": "qing",
+        "southeast-asia-hub": "tributary",
+        "indian-ocean-west": "tributary"
+      },
+      "arrows": [
+        {
+          "id": "qing-enter-1644",
+          "from": [
+            707,
+            143.3
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            688.9,
+            179.3
+          ],
+          "label": {
+            "zh-HK": "清軍入關",
+            "zh-CN": "清军入关",
+            "en": "Qing entry"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 632,
+            "y": 120
+          },
+          "labelPosEn": {
+            "x": 632,
+            "y": 118
+          }
+        },
+        {
+          "id": "bj-south-1644",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            687.1,
+            267.1
+          ],
+          "controlPoint": [
+            647.6,
+            230.9
+          ],
+          "label": {
+            "zh-HK": "南明續抗",
+            "zh-CN": "南明续抗",
+            "en": "To south"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 758,
+            "y": 228
+          },
+          "labelPosEn": {
+            "x": 758,
+            "y": 228
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "shenyang",
+        "nanjing"
+      ],
+      "relatedFigures": [
+        "wu-sangui"
+      ],
+      "relatedComics": []
+    }
+  ]
+}
