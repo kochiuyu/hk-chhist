@@ -1,0 +1,358 @@
+{
+  "id": "qin-unification-standards",
+  "grade": "s1",
+  "topicId": "qin-unification",
+  "periodId": "qin-han",
+  "viewBox": "0 0 960 560",
+  "title": {
+    "zh-HK": "秦朝統一標準對照圖（書同文、車同軌、半兩錢、度量衡）",
+    "zh-CN": "秦朝统一标准对照图（书同文、车同轨、半两钱、度量衡）",
+    "en": "Qin standards: script, cart gauges, banliang coins, weights and measures"
+  },
+  "subtitle": {
+    "zh-HK": "對照六國舊制，再看文字、車軌、貨幣和度量衡怎樣統一。",
+    "zh-CN": "对照六国旧制，再看文字、车轨、货币和度量衡怎样统一。",
+    "en": "Compare the old regional standards, then follow writing, cart gauges, coins, weights and measures."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按課文和《史記》所記「車同軌。書同文字。」整理，並非秦朝全部法令。秦簡上仍常見便於快寫的隸書。",
+    "zh-CN": "示意图按课文和《史记》所记「车同轨。书同文字。」整理，并非秦朝全部法令。秦简上仍常见便于快写的隶书。",
+    "en": "The diagram follows the lesson and the Records of the Grand Historian on uniform cart gauges and writing. Clerical forms still appear on Qin slips."
+  },
+  "nodes": [
+    {
+      "id": "chaos-head",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 250, "y": 20, "w": 460, "h": 54,
+      "label": { "zh-HK": "六國舊制不一", "zh-CN": "六国旧制不一", "en": "Rival states kept unlike standards" },
+      "note": {
+        "zh-HK": "戰國各地同一個字常有不同寫法，錢幣形制和量器大小也不相同。商人很難比較價錢，官員也難核對各地帳目。",
+        "zh-CN": "战国各地同一个字常有不同写法，钱币形制和量器大小也不相同。商人很难比较价钱，官员也难核对各地帐目。",
+        "en": "Rival states wrote the same characters differently. Coins and measures also varied, so prices and official accounts were hard to compare."
+      }
+    },
+    {
+      "id": "chaos-script",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 28, "y": 118, "w": 216, "h": 92,
+      "label": { "zh-HK": "文字異形", "zh-CN": "文字异形", "en": "Unlike scripts" },
+      "sublabel": { "zh-HK": "同字不同寫法", "zh-CN": "同字不同写法", "en": "same word, many forms" },
+      "note": {
+        "zh-HK": "戰國各地同一個字常有不同寫法。一份公文送到另一國，當地人未必讀得懂。",
+        "zh-CN": "战国各地同一个字常有不同写法。一份公文送到另一国，当地人未必读得懂。",
+        "en": "The same character could take different forms in different states. An order written in one region might not be easy to read in another."
+      }
+    },
+    {
+      "id": "chaos-coins",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 256, "y": 118, "w": 216, "h": 92,
+      "label": { "zh-HK": "貨幣不一", "zh-CN": "货币不一", "en": "Unlike coins" },
+      "sublabel": { "zh-HK": "刀幣、布幣等", "zh-CN": "刀币、布币等", "en": "knife, spade and other types" },
+      "note": {
+        "zh-HK": "六國錢幣形制不同，市集上可見刀幣、布幣、蟻鼻錢和圜錢等。跨區買賣往往先要兌換。",
+        "zh-CN": "六国钱币形制不同，市集上可见刀币、布币、蚁鼻钱和圜钱等。跨区买卖往往先要兑换。",
+        "en": "The six states used unlike coins, including knife, spade, ant-nose and round coins. Trade across regions often began with exchange."
+      }
+    },
+    {
+      "id": "chaos-carts",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 484, "y": 118, "w": 216, "h": 92,
+      "label": { "zh-HK": "車軌寬窄不一", "zh-CN": "车轨宽窄不一", "en": "Unlike cart gauges" },
+      "sublabel": { "zh-HK": "道路車轍難合", "zh-CN": "道路车辙难合", "en": "ruts did not match" },
+      "note": {
+        "zh-HK": "各地車軸寬窄不一，車輛難以沿同一車轍行走。後來《史記》用「車同軌」記述秦統一後的改變。",
+        "zh-CN": "各地车轴宽窄不一，车辆难以沿同一车辙行走。后来《史记》用「车同轨」记述秦统一后的改变。",
+        "en": "Cart axles differed in width, so wheels did not share the same ruts. The Records of the Grand Historian later described the Qin change as carts sharing one gauge."
+      }
+    },
+    {
+      "id": "chaos-measures",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 712, "y": 118, "w": 220, "h": 92,
+      "label": { "zh-HK": "度量衡各異", "zh-CN": "度量衡各异", "en": "Unlike measures" },
+      "sublabel": { "zh-HK": "一斗容量不同", "zh-CN": "一斗容量不同", "en": "a dou held unlike amounts" },
+      "note": {
+        "zh-HK": "假設兩地各買一斤糧食，兩地的「斤」輕重不同，便很難比較價錢。一斗的容量也可能不同。",
+        "zh-CN": "假设两地各买一斤粮食，两地的「斤」轻重不同，便很难比较价钱。一斗的容量也可能不同。",
+        "en": "If a jin weighed more in one town than another, grain prices could not be compared. A dou could also hold different amounts."
+      }
+    },
+    {
+      "id": "chaos-block",
+      "kind": "band",
+      "tone": "ink",
+      "x": 80, "y": 268, "w": 800, "h": 72,
+      "label": { "zh-HK": "政令與跨區貿易受阻", "zh-CN": "政令与跨区贸易受阻", "en": "Orders and trade were slowed" },
+      "sublabel": { "zh-HK": "公文難讀 · 價錢難比 · 車轍難合", "zh-CN": "公文难读 · 价钱难比 · 车辙难合", "en": "hard to read, price and travel" },
+      "note": {
+        "zh-HK": "文字、貨幣、車軌和度量衡都不相同，朝廷難以把同一道命令送到各地，商旅也難以直接比較貨物。",
+        "zh-CN": "文字、货币、车轨和度量衡都不相同，朝廷难以把同一道命令送到各地，商旅也难以直接比较货物。",
+        "en": "Unlike writing, coins, cart gauges and measures made it hard to send one order across regions or to compare goods on the road."
+      }
+    },
+    {
+      "id": "chaos-ask",
+      "kind": "box",
+      "tone": "paper",
+      "x": 80, "y": 392, "w": 800, "h": 88,
+      "label": { "zh-HK": "統一後要解決甚麼？", "zh-CN": "统一后要解决什么？", "en": "What had unification still to solve?" },
+      "note": {
+        "zh-HK": "秦始皇能任命各地官員，還要讓相隔千里的官員讀得懂同一道命令、量得出同樣多的糧食。",
+        "zh-CN": "秦始皇能任命各地官员，还要让相隔千里的官员读得懂同一道命令、量得出同样多的粮食。",
+        "en": "The First Emperor could appoint local officials. He also needed officials far apart to read the same order and measure out the same amount of grain."
+      }
+    },
+    {
+      "id": "std-head",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 250, "y": 20, "w": 460, "h": 54,
+      "label": { "zh-HK": "書同文、車同軌", "zh-CN": "书同文、车同轨", "en": "One script and one cart gauge" },
+      "note": {
+        "zh-HK": "《史記·秦始皇本紀》記二十六年「車同軌。書同文字。」課文說明朝廷以小篆為標準字體，又修築馳道。",
+        "zh-CN": "《史记·秦始皇本纪》记二十六年「车同轨。书同文字。」课文说明朝廷以小篆为标准字体，又修筑驰道。",
+        "en": "The Records of the Grand Historian records that carts shared one gauge and writing used one script. The lesson adds small seal script and the imperial roads."
+      }
+    },
+    {
+      "id": "small-seal",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 118, "w": 430, "h": 88,
+      "label": { "zh-HK": "小篆為標準書體", "zh-CN": "小篆为标准书体", "en": "Small seal as the standard" },
+      "sublabel": { "zh-HK": "書同文", "zh-CN": "书同文", "en": "writing in one script" },
+      "note": {
+        "zh-HK": "朝廷以小篆為標準字體，各地官員較容易讀懂同一份公文。秦簡上仍常見比小篆便於快寫的隸書。",
+        "zh-CN": "朝廷以小篆为标准字体，各地官员较容易读懂同一份公文。秦简上仍常见比小篆便于快写的隶书。",
+        "en": "The court made small seal script the standard form, so officials could read the same document. Qin slips still show quicker clerical forms."
+      }
+    },
+    {
+      "id": "cart-gauge",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 494, "y": 118, "w": 430, "h": 88,
+      "label": { "zh-HK": "統一車軸與馳道", "zh-CN": "统一车轴与驰道", "en": "Shared gauge and roads" },
+      "sublabel": { "zh-HK": "車同軌", "zh-CN": "车同轨", "en": "carts of one gauge" },
+      "note": {
+        "zh-HK": "秦統一車軸寬度，並修築連接各地的馳道。車輛較易沿同一車轍往來，使者和物資也可沿路傳送。",
+        "zh-CN": "秦统一车轴宽度，并修筑连接各地的驰道。车辆较易沿同一车辙往来，使者和物资也可沿路传送。",
+        "en": "Qin set a common axle width and built roads linking distant regions. Carts could follow the same ruts, and messengers and goods could travel those roads."
+      }
+    },
+    {
+      "id": "edict-road",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 36, "y": 250, "w": 430, "h": 84,
+      "label": { "zh-HK": "詔令沿馳道傳送", "zh-CN": "诏令沿驰道传送", "en": "Edicts travelled the roads" },
+      "note": {
+        "zh-HK": "皇帝頒布的命令叫「詔令」。使者可以沿馳道傳送詔令，各地官員也較容易讀懂同一份公文。",
+        "zh-CN": "皇帝颁布的命令叫「诏令」。使者可以沿驰道传送诏令，各地官员也较容易读懂同一份公文。",
+        "en": "An order issued in the emperor’s name was an imperial edict. Messengers could carry it along the roads, and officials in different places could read the same document."
+      }
+    },
+    {
+      "id": "supply-road",
+      "kind": "card",
+      "tone": "jade",
+      "x": 494, "y": 250, "w": 430, "h": 84,
+      "label": { "zh-HK": "公文與物資較易往來", "zh-CN": "公文与物资较易往来", "en": "Documents and supplies moved" },
+      "note": {
+        "zh-HK": "長期管治需要官員到任、文書傳遞和糧食供應。馳道把各地連接起來，有助這些往來。",
+        "zh-CN": "长期管治需要官员到任、文书传递和粮食供应。驰道把各地连接起来，有助这些往来。",
+        "en": "Holding territory required officials, correspondence and supplies. The roads linked distant districts and helped those movements."
+      }
+    },
+    {
+      "id": "std-effect",
+      "kind": "band",
+      "tone": "ink",
+      "x": 80, "y": 384, "w": 800, "h": 88,
+      "label": { "zh-HK": "政令較易到達縣廷", "zh-CN": "政令较易到达县廷", "en": "Orders could reach county offices" },
+      "sublabel": { "zh-HK": "同一書體 · 相連馳道", "zh-CN": "同一书体 · 相连驰道", "en": "one script and connected roads" },
+      "note": {
+        "zh-HK": "湖南里耶秦簡記下縣廷收發文書的時間。統一書體和馳道，讓官員較能追查命令是否送達、有沒有照辦。",
+        "zh-CN": "湖南里耶秦简记下县廷收发文书的时间。统一书体和驰道，让官员较能追查命令是否送达、有没有照办。",
+        "en": "Qin slips from Liye record when county offices sent and received documents. A shared script and roads made it easier to ask whether an order had arrived and been carried out."
+      }
+    },
+    {
+      "id": "coin-head",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 250, "y": 20, "w": 460, "h": 54,
+      "label": { "zh-HK": "半兩錢與度量衡", "zh-CN": "半两钱与度量衡", "en": "Banliang coins and measures" },
+      "note": {
+        "zh-HK": "秦廢除六國舊幣，全國通行圓形方孔的半兩錢，又統一度量衡。買賣雙方能按相同的重量和貨幣計價。",
+        "zh-CN": "秦废除六国旧币，全国通行圆形方孔的半两钱，又统一度量衡。买卖双方能按相同的重量和货币计价。",
+        "en": "Qin set aside the old state coins and circulated round banliang coins with square holes. Common weights and measures let buyers and sellers price goods by the same units."
+      }
+    },
+    {
+      "id": "banliang",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 280, "y": 108, "w": 400, "h": 78,
+      "label": { "zh-HK": "圓形方孔半兩錢", "zh-CN": "圆形方孔半两钱", "en": "Round banliang coins" },
+      "sublabel": { "zh-HK": "全國通行", "zh-CN": "全国通行", "en": "used across the empire" },
+      "note": {
+        "zh-HK": "秦通行圓形方孔的半兩錢。錢面鑄「半兩」兩字，減少各地先兌換不同錢幣的麻煩。",
+        "zh-CN": "秦通行圆形方孔的半两钱。钱面铸「半两」两字，减少各地先兑换不同钱币的麻烦。",
+        "en": "Qin circulated round banliang coins with square holes. The two characters named the coin and reduced the need to exchange unlike local money."
+      }
+    },
+    {
+      "id": "du",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 230, "w": 280, "h": 84,
+      "label": { "zh-HK": "度", "zh-CN": "度", "en": "Length" },
+      "sublabel": { "zh-HK": "量長短", "zh-CN": "量长短", "en": "how long" },
+      "note": {
+        "zh-HK": "「度」量長短。統一長度標準後，各地丈尺才可以互相核對。",
+        "zh-CN": "「度」量长短。统一长度标准后，各地丈尺才可以互相核对。",
+        "en": "Du measured length. After the standard was unified, rods and rulers from different places could be checked against one another."
+      }
+    },
+    {
+      "id": "liang",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 340, "y": 230, "w": 280, "h": 84,
+      "label": { "zh-HK": "量", "zh-CN": "量", "en": "Volume" },
+      "sublabel": { "zh-HK": "量容積", "zh-CN": "量容积", "en": "how much a vessel holds" },
+      "note": {
+        "zh-HK": "「量」量容器能裝多少。兩縣量糧食的斗大小相同，上報的「十斗」才代表同樣多的糧食。",
+        "zh-CN": "「量」量容器能装多少。两县量粮食的斗大小相同，上报的「十斗」才代表同样多的粮食。",
+        "en": "Liang measured capacity. If two counties used the same dou, ten dou of grain meant the same amount in both."
+      }
+    },
+    {
+      "id": "heng",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 644, "y": 230, "w": 280, "h": 84,
+      "label": { "zh-HK": "衡", "zh-CN": "衡", "en": "Weight" },
+      "sublabel": { "zh-HK": "稱輕重", "zh-CN": "称轻重", "en": "how heavy" },
+      "note": {
+        "zh-HK": "「衡」稱輕重。「權」是衡量輕重的砝碼。一些出土秦權刻有統一度量衡的詔文，地方官可按標準器校驗。",
+        "zh-CN": "「衡」称轻重。「权」是衡量轻重的砝码。一些出土秦权刻有统一度量衡的诏文，地方官可按标准器校验。",
+        "en": "Heng measured weight. A quan was a balance weight. Some surviving Qin weights carry the decree on measures, so local officials could check instruments against a standard."
+      }
+    },
+    {
+      "id": "coin-effect",
+      "kind": "band",
+      "tone": "ink",
+      "x": 80, "y": 368, "w": 800, "h": 96,
+      "label": { "zh-HK": "賦稅與買賣有共同標準", "zh-CN": "赋税与买卖有共同标准", "en": "Tax and trade shared units" },
+      "sublabel": { "zh-HK": "同一貨幣 · 同一度量衡", "zh-CN": "同一货币 · 同一度量衡", "en": "one coinage and one set of measures" },
+      "note": {
+        "zh-HK": "統一的是計量方法和貨幣。同一重量的糧食仍可因運費和收成不同而有不同價格。",
+        "zh-CN": "统一的是计量方法和货币。同一重量的粮食仍可因运费和收成不同而有不同价格。",
+        "en": "The reform unified units and coinage. Grain of the same weight could still sell at different prices because of harvests and freight."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "c-script", "from": "chaos-head", "to": "chaos-script", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 96 },
+    { "id": "c-coins", "from": "chaos-head", "to": "chaos-coins", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 96 },
+    { "id": "c-carts", "from": "chaos-head", "to": "chaos-carts", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 96 },
+    { "id": "c-measures", "from": "chaos-head", "to": "chaos-measures", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 96 },
+    { "id": "c-block", "from": "chaos-carts", "to": "chaos-block", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "c-ask", "from": "chaos-block", "to": "chaos-ask", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "s-seal", "from": "std-head", "to": "small-seal", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 96 },
+    { "id": "s-cart", "from": "std-head", "to": "cart-gauge", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 96 },
+    { "id": "s-edict", "from": "small-seal", "to": "edict-road", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "s-supply", "from": "cart-gauge", "to": "supply-road", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "s-effect", "from": "edict-road", "to": "std-effect", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 356 },
+    { "id": "s-effect-2", "from": "supply-road", "to": "std-effect", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 356 },
+    { "id": "m-coin", "from": "coin-head", "to": "banliang", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "m-du", "from": "banliang", "to": "du", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 208 },
+    { "id": "m-liang", "from": "banliang", "to": "liang", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "m-heng", "from": "banliang", "to": "heng", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 208 },
+    { "id": "m-effect", "from": "liang", "to": "coin-effect", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" }
+  ],
+  "modes": [
+    {
+      "id": "chaos",
+      "label": { "zh-HK": "六國紛亂舊制", "zh-CN": "六国纷乱旧制", "en": "Old regional standards" },
+      "steps": [
+        {
+          "id": "unlike",
+          "label": { "zh-HK": "文字、貨幣、車軌、度量衡", "zh-CN": "文字、货币、车轨、度量衡", "en": "Script, coins, gauges, measures" },
+          "summary": {
+            "zh-HK": "戰國時期各地文字異形，貨幣有刀幣、布幣、蟻鼻錢、圜錢等，車軌寬窄不一，度量衡標準也各不相同。",
+            "zh-CN": "战国时期各地文字异形，货币有刀币、布币、蚁鼻钱、圜钱等，车轨宽窄不一，度量衡标准也各不相同。",
+            "en": "In the Warring States period, scripts differed, coins included knife, spade, ant-nose and round types, cart gauges varied, and measures were not the same."
+          },
+          "takeaway": {
+            "zh-HK": "舊制不一，阻礙政令傳遞和跨區貿易。",
+            "zh-CN": "旧制不一，阻碍政令传递和跨区贸易。",
+            "en": "Unlike standards slowed official orders and trade across regions."
+          },
+          "visibleNodes": ["chaos-head", "chaos-script", "chaos-coins", "chaos-carts", "chaos-measures", "chaos-block", "chaos-ask"],
+          "highlightNodes": ["chaos-script", "chaos-coins", "chaos-carts", "chaos-measures", "chaos-block"],
+          "visibleEdges": ["c-script", "c-coins", "c-carts", "c-measures", "c-block", "c-ask"],
+          "highlightEdges": ["c-block"]
+        }
+      ]
+    },
+    {
+      "id": "script-roads",
+      "label": { "zh-HK": "文字與交通統一", "zh-CN": "文字与交通统一", "en": "Writing and roads" },
+      "steps": [
+        {
+          "id": "seal-and-roads",
+          "label": { "zh-HK": "書同文、車同軌", "zh-CN": "书同文、车同轨", "en": "One script, one gauge" },
+          "summary": {
+            "zh-HK": "朝廷以秦國小篆為標準書體，統一車軸寬度並修築馳道。使者可沿馳道傳送詔令，公文與物資也較易往來。",
+            "zh-CN": "朝廷以秦国小篆为标准书体，统一车轴宽度并修筑驰道。使者可沿驰道传送诏令，公文与物资也较易往来。",
+            "en": "The court made small seal script the standard, set a common axle width and built the imperial roads. Edicts, documents and supplies could move more readily."
+          },
+          "takeaway": {
+            "zh-HK": "書同文讓各地讀懂同一份公文；車同軌和馳道讓政令較易到達地方。",
+            "zh-CN": "书同文让各地读懂同一份公文；车同轨和驰道让政令较易到达地方。",
+            "en": "A shared script let distant officials read the same document. Shared gauges and roads helped orders reach local offices."
+          },
+          "visibleNodes": ["std-head", "small-seal", "cart-gauge", "edict-road", "supply-road", "std-effect"],
+          "highlightNodes": ["small-seal", "cart-gauge"],
+          "visibleEdges": ["s-seal", "s-cart", "s-edict", "s-supply", "s-effect", "s-effect-2"],
+          "highlightEdges": ["s-seal", "s-cart"]
+        }
+      ]
+    },
+    {
+      "id": "money-measures",
+      "label": { "zh-HK": "貨幣與度量衡統一", "zh-CN": "货币与度量衡统一", "en": "Coins and measures" },
+      "steps": [
+        {
+          "id": "banliang-units",
+          "label": { "zh-HK": "半兩錢與度量衡", "zh-CN": "半两钱与度量衡", "en": "Banliang and standard units" },
+          "summary": {
+            "zh-HK": "秦廢除六國舊幣，全國通行圓形方孔半兩錢，並統一度、量、衡。賦稅和買賣可以按相同標準計算。",
+            "zh-CN": "秦废除六国旧币，全国通行圆形方孔半两钱，并统一度、量、衡。赋税和买卖可以按相同标准计算。",
+            "en": "Qin replaced the old state coins with round banliang coins and unified length, volume and weight. Tax and trade could then use the same units."
+          },
+          "takeaway": {
+            "zh-HK": "統一度量衡和半兩錢，方便比較價錢和核對帳目；統一的是標準，不是各地物價。",
+            "zh-CN": "统一度量衡和半两钱，方便比较价钱和核对帐目；统一的是标准，不是各地物价。",
+            "en": "Common measures and banliang coins made prices and accounts comparable. The reform unified units, not every local price."
+          },
+          "visibleNodes": ["coin-head", "banliang", "du", "liang", "heng", "coin-effect"],
+          "highlightNodes": ["banliang", "du", "liang", "heng"],
+          "visibleEdges": ["m-coin", "m-du", "m-liang", "m-heng", "m-effect"],
+          "highlightEdges": ["m-coin", "m-liang"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,11 @@
 import westernZhouFeudalism from '../data/s1/diagrams/western-zhou-feudalism.json';
 import qinCentralCommandery from '../data/s1/diagrams/qin-central-commandery.json';
+import qinUnificationStandards from '../data/s1/diagrams/qin-unification-standards.json';
+import easternHanConsortEunuch from '../data/s1/diagrams/eastern-han-consort-eunuch.json';
+import cailunPapermaking from '../data/s1/diagrams/cailun-papermaking.json';
 import tangThreeDepartments from '../data/s1/diagrams/tang-three-departments.json';
 import nineRankVsImperialExam from '../data/s1/diagrams/nine-rank-vs-imperial-exam.json';
+import suiCensusGranaryLoop from '../data/s1/diagrams/sui-census-granary-loop.json';
 import dujiangyanIrrigation from '../data/s1/diagrams/dujiangyan-irrigation.json';
 import lingquFlashLocks from '../data/s1/diagrams/lingqu-flash-locks.json';
 import zhanghengSeismoscope from '../data/s1/diagrams/zhangheng-seismoscope.json';
@@ -17,7 +21,11 @@ import type {
 export const institutionalDiagrams: InstitutionalDiagramData[] = [
   westernZhouFeudalism as unknown as InstitutionalDiagramData,
   qinCentralCommandery as unknown as InstitutionalDiagramData,
+  qinUnificationStandards as unknown as InstitutionalDiagramData,
+  easternHanConsortEunuch as unknown as InstitutionalDiagramData,
+  cailunPapermaking as unknown as InstitutionalDiagramData,
   nineRankVsImperialExam as unknown as InstitutionalDiagramData,
+  suiCensusGranaryLoop as unknown as InstitutionalDiagramData,
   tangThreeDepartments as unknown as InstitutionalDiagramData,
   dujiangyanIrrigation as unknown as InstitutionalDiagramData,
   lingquFlashLocks as unknown as InstitutionalDiagramData,

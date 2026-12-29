@@ -1,0 +1,442 @@
+{
+  "id": "cailun-papermaking",
+  "grade": "s1",
+  "topicId": "han-politics-exchange",
+  "periodId": "qin-han",
+  "viewBox": "0 0 960 560",
+  "title": {
+    "zh-HK": "蔡倫造紙術工序與書寫載體對比圖（公元 105 年）",
+    "zh-CN": "蔡伦造纸术工序与书写载体对比图（公元 105 年）",
+    "en": "Cai Lun’s papermaking steps and writing materials (105 CE)"
+  },
+  "subtitle": {
+    "zh-HK": "看原料、工序，以及甲骨、簡牘、縑帛和紙各有甚麼限制。",
+    "zh-CN": "看原料、工序，以及甲骨、简牍、缣帛和纸各有什么限制。",
+    "en": "Follow the materials and steps, then compare bones, slips, silk and paper."
+  },
+  "disclaimer": {
+    "zh-HK": "西漢已有紙張。示意圖按課文整理蔡倫約在公元 105 年呈報的改良方法。工序是溫習用的步驟，並非《後漢書》逐條列出的工藝流程。新材料出現後，簡牘仍沿用很長時間。",
+    "zh-CN": "西汉已有纸张。示意图按课文整理蔡伦约在公元 105 年呈报的改良方法。工序是温习用的步骤，并非《后汉书》逐条列出的工艺流程。新材料出现后，简牍仍沿用很长时间。",
+    "en": "Paper existed in Western Han. The diagram follows the lesson on Cai Lun’s improved method around 105 CE. The steps are a study sequence, not a line-by-line craft list in the Book of the Later Han. Slips remained in use long after paper appeared."
+  },
+  "nodes": [
+    {
+      "id": "cai-lun",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 250, "y": 20, "w": 460, "h": 58,
+      "label": { "zh-HK": "蔡倫改良造紙", "zh-CN": "蔡伦改良造纸", "en": "Cai Lun improved papermaking" },
+      "sublabel": { "zh-HK": "約公元 105 年呈報朝廷", "zh-CN": "约公元 105 年呈报朝廷", "en": "presented to the court c. 105 CE" },
+      "note": {
+        "zh-HK": "西漢已有紙張。東漢蔡倫總結前人經驗，改用較容易取得的材料造紙，並向朝廷呈報方法。他的貢獻在改良和推廣，而不是發明世上第一張紙。",
+        "zh-CN": "西汉已有纸张。东汉蔡伦总结前人经验，改用较容易取得的材料造纸，并向朝廷呈报方法。他的贡献在改良和推广，而不是发明世上第一张纸。",
+        "en": "Paper existed in Western Han. Cai Lun drew on earlier work, used easier materials and presented the method to the court. His contribution was improvement and wider knowledge, not the first sheet of paper."
+      }
+    },
+    {
+      "id": "bark",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 28, "y": 128, "w": 216, "h": 84,
+      "label": { "zh-HK": "樹皮", "zh-CN": "树皮", "en": "Bark" },
+      "note": {
+        "zh-HK": "《後漢書》記載蔡倫用樹皮等材料造紙。樹皮比縑帛容易取得。",
+        "zh-CN": "《后汉书》记载蔡伦用树皮等材料造纸。树皮比缣帛容易取得。",
+        "en": "The Book of the Later Han credits Cai Lun with using bark and similar fibres. Bark was easier to obtain than silk."
+      }
+    },
+    {
+      "id": "hemp",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 256, "y": 128, "w": 216, "h": 84,
+      "label": { "zh-HK": "麻頭", "zh-CN": "麻头", "en": "Hemp waste" },
+      "note": {
+        "zh-HK": "課文指出蔡倫利用麻頭等纖維。這些是加工後剩下的材料，來源較廣。",
+        "zh-CN": "课文指出蔡伦利用麻头等纤维。这些是加工后剩下的材料，来源较广。",
+        "en": "The lesson notes hemp waste among the fibres. These leftover materials were widely available."
+      }
+    },
+    {
+      "id": "rags",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 484, "y": 128, "w": 216, "h": 84,
+      "label": { "zh-HK": "破布", "zh-CN": "破布", "en": "Rags" },
+      "note": {
+        "zh-HK": "破布是舊衣料。用這類纖維造紙，不必只靠昂貴的縑帛。",
+        "zh-CN": "破布是旧衣料。用这类纤维造纸，不必只靠昂贵的缣帛。",
+        "en": "Rags were worn cloth. Using such fibres meant paper need not depend on costly silk."
+      }
+    },
+    {
+      "id": "nets",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 712, "y": 128, "w": 220, "h": 84,
+      "label": { "zh-HK": "舊漁網", "zh-CN": "旧渔网", "en": "Old fishing nets" },
+      "note": {
+        "zh-HK": "舊漁網也是纖維來源。原料便宜易得，有助紙張後來逐漸普及。",
+        "zh-CN": "旧渔网也是纤维来源。原料便宜易得，有助纸张后来逐渐普及。",
+        "en": "Old fishing nets were another fibre source. Cheap, ready materials helped paper spread later."
+      }
+    },
+    {
+      "id": "material-note",
+      "kind": "band",
+      "tone": "ink",
+      "x": 80, "y": 268, "w": 800, "h": 80,
+      "label": { "zh-HK": "原料革新", "zh-CN": "原料革新", "en": "A wider set of materials" },
+      "sublabel": { "zh-HK": "樹皮、麻頭、破布、舊漁網", "zh-CN": "树皮、麻头、破布、旧渔网", "en": "bark, hemp waste, rags and old nets" },
+      "note": {
+        "zh-HK": "蔡倫把樹皮、麻頭、破布和舊漁網等纖維製成紙漿。原料來源廣，紙又便於攜帶和抄寫。",
+        "zh-CN": "蔡伦把树皮、麻头、破布和旧渔网等纤维制成纸浆。原料来源广，纸又便于携带和抄写。",
+        "en": "Cai Lun turned bark, hemp waste, rags and old fishing nets into pulp. The ingredients were widely available, and sheets were easy to carry and copy."
+      }
+    },
+    {
+      "id": "older-paper",
+      "kind": "box",
+      "tone": "paper",
+      "x": 80, "y": 396, "w": 800, "h": 84,
+      "label": { "zh-HK": "先有紙，再談改良", "zh-CN": "先有纸，再谈改良", "en": "Paper first, then improvement" },
+      "note": {
+        "zh-HK": "判斷一項技術何時出現，可以找年代較早的實物。西漢墓葬已出土紙張，所以不宜把蔡倫寫成紙的唯一發明人。",
+        "zh-CN": "判断一项技术何时出现，可以找年代较早的实物。西汉墓葬已出土纸张，所以不宜把蔡伦写成纸的唯一发明人。",
+        "en": "An early object can show that a technology existed. Paper from Western Han tombs means Cai Lun should not be described as the sole inventor of paper."
+      }
+    },
+    {
+      "id": "step-cut",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 24, "y": 132, "w": 172, "h": 96,
+      "label": { "zh-HK": "切碎浸漚", "zh-CN": "切碎浸沤", "en": "Cut and soak" },
+      "sublabel": { "zh-HK": "步驟 1", "zh-CN": "步骤 1", "en": "Step 1" },
+      "note": {
+        "zh-HK": "先把樹皮、麻頭、破布和舊漁網切碎，再用水浸漚，讓纖維鬆開。這是把原料變成紙漿前的準備。",
+        "zh-CN": "先把树皮、麻头、破布和旧渔网切碎，再用水浸沤，让纤维松开。这是把原料变成纸浆前的准备。",
+        "en": "Bark, hemp waste, rags and nets were cut and soaked so the fibres could loosen. This prepared the materials for pulping."
+      }
+    },
+    {
+      "id": "step-pulp",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 208, "y": 132, "w": 172, "h": 96,
+      "label": { "zh-HK": "舂搗成漿", "zh-CN": "舂捣成浆", "en": "Beat into pulp" },
+      "sublabel": { "zh-HK": "步驟 2", "zh-CN": "步骤 2", "en": "Step 2" },
+      "note": {
+        "zh-HK": "課文說把樹皮、破布等材料製成紙漿。舂搗是把浸過的纖維打散，成為可以抄紙的漿。",
+        "zh-CN": "课文说把树皮、破布等材料制成纸浆。舂捣是把浸过的纤维打散，成为可以抄纸的浆。",
+        "en": "The lesson says the materials were turned into pulp. Beating broke the soaked fibres into a mash that could be formed into sheets."
+      }
+    },
+    {
+      "id": "step-sheet",
+      "kind": "card",
+      "tone": "jade",
+      "x": 392, "y": 132, "w": 172, "h": 96,
+      "label": { "zh-HK": "抄紙成型", "zh-CN": "抄纸成型", "en": "Lift a sheet" },
+      "sublabel": { "zh-HK": "步驟 3", "zh-CN": "步骤 3", "en": "Step 3" },
+      "note": {
+        "zh-HK": "課文說把紙漿抄成薄片。工匠用抄紙簾從漿中撈起一層纖維，形成濕紙。",
+        "zh-CN": "课文说把纸浆抄成薄片。工匠用抄纸帘从浆中捞起一层纤维，形成湿纸。",
+        "en": "The lesson says the pulp was lifted out as a thin layer. A mould screen took up the fibres and formed a wet sheet."
+      }
+    },
+    {
+      "id": "step-press",
+      "kind": "card",
+      "tone": "jade",
+      "x": 576, "y": 132, "w": 172, "h": 96,
+      "label": { "zh-HK": "壓水脫濕", "zh-CN": "压水脱湿", "en": "Press out water" },
+      "sublabel": { "zh-HK": "步驟 4", "zh-CN": "步骤 4", "en": "Step 4" },
+      "note": {
+        "zh-HK": "濕紙含大量水分。壓去多餘水分，紙張才較容易晾乾，也不易破損。",
+        "zh-CN": "湿纸含大量水分。压去多余水分，纸张才较容易晾干，也不易破损。",
+        "en": "A wet sheet held much water. Pressing removed extra moisture so the sheet could dry without tearing so easily."
+      }
+    },
+    {
+      "id": "step-dry",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 760, "y": 132, "w": 176, "h": 96,
+      "label": { "zh-HK": "晾乾揭紙", "zh-CN": "晾干揭纸", "en": "Dry and lift off" },
+      "sublabel": { "zh-HK": "步驟 5", "zh-CN": "步骤 5", "en": "Step 5" },
+      "note": {
+        "zh-HK": "課文說把薄片晾乾成紙。乾後揭下，便可供書寫。後世也稱這種改良紙為蔡侯紙。",
+        "zh-CN": "课文说把薄片晾干成纸。干后揭下，便可供书写。后世也称这种改良纸为蔡侯纸。",
+        "en": "The lesson says the thin layer was left to dry. Once dry, the sheet could be lifted for writing. Later writers also called this improved paper Cai Hou paper."
+      }
+    },
+    {
+      "id": "paper-done",
+      "kind": "band",
+      "tone": "ink",
+      "x": 80, "y": 292, "w": 800, "h": 80,
+      "label": { "zh-HK": "改良紙：蔡侯紙", "zh-CN": "改良纸：蔡侯纸", "en": "Improved paper, later called Cai Hou paper" },
+      "sublabel": { "zh-HK": "紙漿 · 抄成薄片 · 晾乾", "zh-CN": "纸浆 · 抄成薄片 · 晾干", "en": "pulp, a thin sheet, then drying" },
+      "note": {
+        "zh-HK": "課文把工序概括為製成紙漿、抄成薄片、晾乾成紙。圖中五步是把這段記載拆開，方便逐步溫習。",
+        "zh-CN": "课文把工序概括为制成纸浆、抄成薄片、晾干成纸。图中五步是把这段记载拆开，方便逐步温习。",
+        "en": "The lesson summarises the work as making pulp, lifting a thin layer and drying it. The five steps unpack that summary for study."
+      }
+    },
+    {
+      "id": "process-limit",
+      "kind": "box",
+      "tone": "paper",
+      "x": 80, "y": 416, "w": 800, "h": 72,
+      "label": { "zh-HK": "舊材料沒有立刻消失", "zh-CN": "旧材料没有立刻消失", "en": "Older materials did not vanish at once" },
+      "note": {
+        "zh-HK": "出土的漢代簡牘說明，新材料出現後，舊材料仍沿用了一段很長的時間。紙、簡牘和帛曾同時使用。",
+        "zh-CN": "出土的汉代简牍说明，新材料出现后，旧材料仍沿用了一段很长的时间。纸、简牍和帛曾同时使用。",
+        "en": "Excavated Han slips show that older materials remained in use for a long time. Paper, slips and silk were used together."
+      }
+    },
+    {
+      "id": "oracle",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 24, "y": 28, "w": 220, "h": 200,
+      "label": { "zh-HK": "甲骨", "zh-CN": "甲骨", "en": "Oracle bones" },
+      "sublabel": { "zh-HK": "刻寫 · 篇幅有限", "zh-CN": "刻写 · 篇幅有限", "en": "incised, limited space" },
+      "note": {
+        "zh-HK": "商代把占卜記錄刻在龜甲和獸骨上。刻寫比毛筆書寫費工，一片甲骨能記下的文字也有限。這是較早的書寫載體，不是漢代日常抄書的主要材料。",
+        "zh-CN": "商代把占卜记录刻在龟甲和兽骨上。刻写比毛笔书写费工，一片甲骨能记下的文字也有限。这是较早的书写载体，不是汉代日常抄书的主要材料。",
+        "en": "Shang scribes incised divination records on turtle shells and animal bones. Incising took more labour than brush writing, and one piece held limited text. This was an earlier writing surface, not the main Han copying material."
+      }
+    },
+    {
+      "id": "slips",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 256, "y": 28, "w": 220, "h": 200,
+      "label": { "zh-HK": "竹木簡", "zh-CN": "竹木简", "en": "Bamboo and wood slips" },
+      "sublabel": { "zh-HK": "笨重 · 要編連", "zh-CN": "笨重 · 要编连", "en": "bulky and bound" },
+      "note": {
+        "zh-HK": "竹簡要逐片加工，再用繩編連。一篇文章往往要許多簡，攜帶和收藏都笨重。漢代簡牘說明，紙出現後簡牘仍沿用很久。",
+        "zh-CN": "竹简要逐片加工，再用绳编连。一篇文章往往要许多简，携带和收藏都笨重。汉代简牍说明，纸出现后简牍仍沿用很久。",
+        "en": "Bamboo slips needed cutting and binding. A long text required many slips and was bulky to carry. Han finds show that slips stayed in use long after paper appeared."
+      }
+    },
+    {
+      "id": "silk",
+      "kind": "card",
+      "tone": "jade",
+      "x": 488, "y": 28, "w": 220, "h": 200,
+      "label": { "zh-HK": "縑帛", "zh-CN": "缣帛", "en": "Silk" },
+      "sublabel": { "zh-HK": "輕便但昂貴", "zh-CN": "轻便但昂贵", "en": "light but costly" },
+      "note": {
+        "zh-HK": "縑帛比簡牘輕便，方便書寫和捲藏，價錢卻高。一般人難以大量使用。",
+        "zh-CN": "缣帛比简牍轻便，方便书写和卷藏，价钱却高。一般人难以大量使用。",
+        "en": "Silk was lighter than slips and easy to write on and roll up, but it was costly. Most people could not use it in quantity."
+      }
+    },
+    {
+      "id": "paper",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 720, "y": 28, "w": 216, "h": 200,
+      "label": { "zh-HK": "蔡倫改良紙", "zh-CN": "蔡伦改良纸", "en": "Cai Lun’s paper" },
+      "sublabel": { "zh-HK": "輕便 · 原料易得", "zh-CN": "轻便 · 原料易得", "en": "light, with ready materials" },
+      "note": {
+        "zh-HK": "紙比竹簡輕便，書寫和攜帶長篇文章也較方便。原料較容易找到，有助紙張逐漸普及。",
+        "zh-CN": "纸比竹简轻便，书写和携带长篇文章也较方便。原料较容易找到，有助纸张逐渐普及。",
+        "en": "Paper weighed less than bamboo slips, so long texts were easier to write and carry. Ready materials helped paper spread over time."
+      }
+    },
+    {
+      "id": "compare-note",
+      "kind": "band",
+      "tone": "ink",
+      "x": 48, "y": 280, "w": 864, "h": 88,
+      "label": { "zh-HK": "比較書寫載體", "zh-CN": "比较书写载体", "en": "Compare writing materials" },
+      "sublabel": { "zh-HK": "刻寫、笨重、昂貴，對照輕便易得", "zh-CN": "刻写、笨重、昂贵，对照轻便易得", "en": "incising, bulk and cost against lighter sheets" },
+      "note": {
+        "zh-HK": "比較時要同時看到材料的限制：甲骨刻寫難、篇幅小；竹木簡笨重；縑帛輕便但昂貴；改良紙較輕便，原料也較易得。",
+        "zh-CN": "比较时要同时看到材料的限制：甲骨刻写难、篇幅小；竹木简笨重；缣帛轻便但昂贵；改良纸较轻便，原料也较易得。",
+        "en": "Compare the limits of each material: bones were hard to incise and held little text; slips were bulky; silk was light but costly; improved paper was lighter and used readier materials."
+      }
+    },
+    {
+      "id": "spread-note",
+      "kind": "box",
+      "tone": "paper",
+      "x": 48, "y": 408, "w": 864, "h": 80,
+      "label": { "zh-HK": "普及需要時間", "zh-CN": "普及需要时间", "en": "Wider use took time" },
+      "note": {
+        "zh-HK": "要判斷紙何時普及，須比較不同地區、不同用途的書寫材料。不能只因蔡倫在 105 年呈報方法，就說各地立刻改用紙。",
+        "zh-CN": "要判断纸何时普及，须比较不同地区、不同用途的书写材料。不能只因蔡伦在 105 年呈报方法，就说各地立刻改用纸。",
+        "en": "To judge when paper became common, compare writing materials across regions and uses. Cai Lun’s report in 105 CE does not mean every place switched at once."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "mat-bark", "from": "cai-lun", "to": "bark", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 104 },
+    { "id": "mat-hemp", "from": "cai-lun", "to": "hemp", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 104 },
+    { "id": "mat-rags", "from": "cai-lun", "to": "rags", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 104 },
+    { "id": "mat-nets", "from": "cai-lun", "to": "nets", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 104 },
+    { "id": "mat-note", "from": "hemp", "to": "material-note", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "mat-older", "from": "material-note", "to": "older-paper", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "p-pulp", "from": "step-cut", "to": "step-pulp", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "p-sheet", "from": "step-pulp", "to": "step-sheet", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "p-press", "from": "step-sheet", "to": "step-press", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "p-dry", "from": "step-press", "to": "step-dry", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "p-done", "from": "step-sheet", "to": "paper-done", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "p-limit", "from": "paper-done", "to": "process-limit", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "k-oracle", "from": "oracle", "to": "compare-note", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 252 },
+    { "id": "k-slips", "from": "slips", "to": "compare-note", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 252 },
+    { "id": "k-silk", "from": "silk", "to": "compare-note", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 252 },
+    { "id": "k-paper", "from": "paper", "to": "compare-note", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 252 },
+    { "id": "k-spread", "from": "compare-note", "to": "spread-note", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" }
+  ],
+  "modes": [
+    {
+      "id": "materials",
+      "label": { "zh-HK": "原料革新", "zh-CN": "原料革新", "en": "New materials" },
+      "steps": [
+        {
+          "id": "fibres",
+          "label": { "zh-HK": "廉價易得的纖維", "zh-CN": "廉价易得的纤维", "en": "Cheap, ready fibres" },
+          "summary": {
+            "zh-HK": "東漢蔡倫總結前人經驗，改用樹皮、麻頭、破布和舊漁網造紙。西漢已有紙張，他的貢獻在改良方法。",
+            "zh-CN": "东汉蔡伦总结前人经验，改用树皮、麻头、破布和旧渔网造纸。西汉已有纸张，他的贡献在改良方法。",
+            "en": "Cai Lun drew on earlier work and used bark, hemp waste, rags and old fishing nets. Paper already existed in Western Han; his contribution was an improved method."
+          },
+          "takeaway": {
+            "zh-HK": "原料較容易找到，有助紙張後來逐漸普及。",
+            "zh-CN": "原料较容易找到，有助纸张后来逐渐普及。",
+            "en": "The ready supply of these materials helped paper spread later."
+          },
+          "visibleNodes": ["cai-lun", "bark", "hemp", "rags", "nets", "material-note", "older-paper"],
+          "highlightNodes": ["cai-lun", "bark", "hemp", "rags", "nets"],
+          "visibleEdges": ["mat-bark", "mat-hemp", "mat-rags", "mat-nets", "mat-note", "mat-older"],
+          "highlightEdges": ["mat-bark", "mat-hemp", "mat-rags", "mat-nets"]
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "label": { "zh-HK": "造紙五步驟", "zh-CN": "造纸五步骤", "en": "Five papermaking steps" },
+      "steps": [
+        {
+          "id": "cut",
+          "label": { "zh-HK": "步驟 1 · 切碎浸漚", "zh-CN": "步骤 1 · 切碎浸沤", "en": "Step 1 · Cut and soak" },
+          "summary": {
+            "zh-HK": "先把樹皮、麻頭、破布和舊漁網切碎浸漚，讓纖維鬆開。",
+            "zh-CN": "先把树皮、麻头、破布和旧渔网切碎浸沤，让纤维松开。",
+            "en": "The fibres were first cut and soaked so they could loosen."
+          },
+          "takeaway": {
+            "zh-HK": "沒有先處理原料，後面便做不成紙漿。",
+            "zh-CN": "没有先处理原料，后面便做不成纸浆。",
+            "en": "Without this preparation, the fibres could not become pulp."
+          },
+          "visibleNodes": ["step-cut", "step-pulp", "step-sheet", "step-press", "step-dry"],
+          "highlightNodes": ["step-cut"],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "pulp",
+          "label": { "zh-HK": "步驟 2 · 舂搗成漿", "zh-CN": "步骤 2 · 舂捣成浆", "en": "Step 2 · Beat into pulp" },
+          "summary": {
+            "zh-HK": "把浸過的纖維舂搗成紙漿。課文說蔡倫把樹皮、破布等材料製成紙漿。",
+            "zh-CN": "把浸过的纤维舂捣成纸浆。课文说蔡伦把树皮、破布等材料制成纸浆。",
+            "en": "The soaked fibres were beaten into pulp. The lesson says bark and old cloth were turned into pulp."
+          },
+          "takeaway": {
+            "zh-HK": "紙漿是抄紙的原料。",
+            "zh-CN": "纸浆是抄纸的原料。",
+            "en": "Pulp was the material from which a sheet could be formed."
+          },
+          "visibleNodes": ["step-cut", "step-pulp", "step-sheet", "step-press", "step-dry"],
+          "highlightNodes": ["step-pulp"],
+          "visibleEdges": ["p-pulp"],
+          "highlightEdges": ["p-pulp"]
+        },
+        {
+          "id": "sheet",
+          "label": { "zh-HK": "步驟 3 · 抄紙成型", "zh-CN": "步骤 3 · 抄纸成型", "en": "Step 3 · Lift a sheet" },
+          "summary": {
+            "zh-HK": "用抄紙簾從漿中撈起一層纖維，形成濕紙。課文稱為抄成薄片。",
+            "zh-CN": "用抄纸帘从浆中捞起一层纤维，形成湿纸。课文称为抄成薄片。",
+            "en": "A mould screen lifted a layer of fibres from the pulp. The lesson calls this forming a thin sheet."
+          },
+          "takeaway": {
+            "zh-HK": "抄紙把紙漿變成可以晾乾的薄片。",
+            "zh-CN": "抄纸把纸浆变成可以晾干的薄片。",
+            "en": "Forming turned pulp into a thin sheet that could be dried."
+          },
+          "visibleNodes": ["step-cut", "step-pulp", "step-sheet", "step-press", "step-dry"],
+          "highlightNodes": ["step-sheet"],
+          "visibleEdges": ["p-pulp", "p-sheet"],
+          "highlightEdges": ["p-sheet"]
+        },
+        {
+          "id": "press",
+          "label": { "zh-HK": "步驟 4 · 壓水脫濕", "zh-CN": "步骤 4 · 压水脱湿", "en": "Step 4 · Press out water" },
+          "summary": {
+            "zh-HK": "濕紙含大量水分。壓去多餘水分，紙張才較容易晾乾。",
+            "zh-CN": "湿纸含大量水分。压去多余水分，纸张才较容易晾干。",
+            "en": "The wet sheet held much water. Pressing removed extra moisture so it could dry more evenly."
+          },
+          "takeaway": {
+            "zh-HK": "先脫濕，再晾乾，紙張較不易破損。",
+            "zh-CN": "先脱湿，再晾干，纸张较不易破损。",
+            "en": "Pressing before drying made the sheet less likely to tear."
+          },
+          "visibleNodes": ["step-cut", "step-pulp", "step-sheet", "step-press", "step-dry"],
+          "highlightNodes": ["step-press"],
+          "visibleEdges": ["p-pulp", "p-sheet", "p-press"],
+          "highlightEdges": ["p-press"]
+        },
+        {
+          "id": "dry",
+          "label": { "zh-HK": "步驟 5 · 晾乾揭紙", "zh-CN": "步骤 5 · 晾干揭纸", "en": "Step 5 · Dry and lift off" },
+          "summary": {
+            "zh-HK": "把薄片晾乾後揭下，便成可供書寫的紙。後世也稱這種改良紙為蔡侯紙。舊簡牘並沒有立刻停用。",
+            "zh-CN": "把薄片晾干后揭下，便成可供书写的纸。后世也称这种改良纸为蔡侯纸。旧简牍并没有立刻停用。",
+            "en": "After drying, the sheet could be lifted for writing. Later writers called this improved paper Cai Hou paper. Older slips did not disappear at once."
+          },
+          "takeaway": {
+            "zh-HK": "課文把工序概括為紙漿、薄片和晾乾；新材料出現後，簡牘仍沿用很長時間。",
+            "zh-CN": "课文把工序概括为纸浆、薄片和晾干；新材料出现后，简牍仍沿用很长时间。",
+            "en": "The lesson summarises pulp, a thin sheet and drying. Slips remained in use long after the new material appeared."
+          },
+          "visibleNodes": ["step-cut", "step-pulp", "step-sheet", "step-press", "step-dry", "paper-done", "process-limit"],
+          "highlightNodes": ["step-dry", "paper-done"],
+          "visibleEdges": ["p-pulp", "p-sheet", "p-press", "p-dry", "p-done", "p-limit"],
+          "highlightEdges": ["p-dry", "p-done"]
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "label": { "zh-HK": "書寫載體對比", "zh-CN": "书写载体对比", "en": "Writing materials" },
+      "steps": [
+        {
+          "id": "four-materials",
+          "label": { "zh-HK": "甲骨、簡牘、縑帛與紙", "zh-CN": "甲骨、简牍、缣帛与纸", "en": "Bones, slips, silk and paper" },
+          "summary": {
+            "zh-HK": "甲骨刻寫較難、篇幅有限。竹木簡笨重。縑帛輕便但昂貴。蔡倫改良的紙較輕便，原料也較易得，有助文化傳抄。",
+            "zh-CN": "甲骨刻写较难、篇幅有限。竹木简笨重。缣帛轻便但昂贵。蔡伦改良的纸较轻便，原料也较易得，有助文化传抄。",
+            "en": "Oracle bones were hard to incise and held little text. Slips were bulky. Silk was light but costly. Cai Lun’s paper was lighter, used readier materials, and made copying easier."
+          },
+          "takeaway": {
+            "zh-HK": "紙有助普及書寫，但漢代紙、簡牘和帛仍同時使用。",
+            "zh-CN": "纸有助普及书写，但汉代纸、简牍和帛仍同时使用。",
+            "en": "Paper made writing easier to spread, yet Han users still kept paper, slips and silk together."
+          },
+          "visibleNodes": ["oracle", "slips", "silk", "paper", "compare-note", "spread-note"],
+          "highlightNodes": ["oracle", "slips", "silk", "paper"],
+          "visibleEdges": ["k-oracle", "k-slips", "k-silk", "k-paper", "k-spread"],
+          "highlightEdges": ["k-paper"]
+        }
+      ]
+    }
+  ]
+}
