@@ -5,6 +5,7 @@ import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
 import { curriculum, getQuizSet, periodsByGrade, uiText } from '../lib/data';
+import { simulationsByPeriod, simulationsByTopic, warSimulations } from '../lib/simulations';
 import type { Locale } from '../lib/types';
 
 interface Props {
@@ -42,13 +43,13 @@ const upcoming = gradeInfo.status === 'upcoming';
   {available && <ResumeLesson locale={locale} />}
   {available && <div class="no-print"><PeriodGuide {locale} {grade} jump /></div>}
   {available && grade === 's1' && (
-    <p class="note no-print">
-      <a href={localeHref(locale, 'simulations', base)}>{uiText('simHubLink', locale)}</a>
-      {' · '}
-      <a href={localeHref(locale, 'diagrams', base)}>{uiText('diagramHubLink', locale)}</a>
-      {' · '}
-      {uiText('simHubLede', locale)}
-    </p>
+    <aside class="study-hubs no-print" aria-label={uiText('simSectionTitle', locale)}>
+      <div class="study-hub-links">
+        <a href={localeHref(locale, 'simulations', base)}>{uiText('simSectionTitle', locale)} ({warSimulations.length}) →</a>
+        <a href={localeHref(locale, 'diagrams', base)}>{uiText('diagramHubLink', locale)} →</a>
+      </div>
+      <p class="note">{uiText('simHomeIntro', locale)}</p>
+    </aside>
   )}
   <p class="note">
     {uiText('suggestedLessons', locale)} {gradeInfo.lessons} {uiText('lessons', locale)}
@@ -69,65 +70,97 @@ const upcoming = gradeInfo.status === 'upcoming';
     </aside>
   )}
 
-  {periods.map((period) => (
-    <section id={period.id}>
-      <h2>
-        {available ? <a href={localeHref(locale, `${grade}/${period.id}`, base)}>{period.name[locale]}</a> : period.name[locale]}
-      </h2>
-      <p class="period-meta">
-        <span>{period.focus[locale]} · {period.lessons} {uiText('lessons', locale)}</span>
-        {available && <a href={`${localeHref(locale, `${grade}/${period.id}`, base)}#map`}>{uiText('periodMap', locale)} →</a>}
-      </p>
-      <ul class:list={["grid", { lessons: available }]}>
-        {period.topics.map((topic) => (
-          <li class="card">
-            <h3>
-              {available
-                ? <a href={localeHref(locale, `${grade}/${period.id}/${topic.id}`, base)}>{topic.number}. {topic.name[locale]}</a>
-                : `${topic.number}. ${topic.name[locale]}`}
-            </h3>
-            <p>{uiText('maxLessons', locale)} {topic.maxLessons} {uiText('lessons', locale)}</p>
-            {(topic.kind === 'elective' || topic.electives) && (
-              <p><span class="badge">{uiText('elective', locale)} · {topic.electiveChoose === 3 ? uiText('chooseOneOfThree', locale) : uiText('chooseOneOfTwo', locale)}</span></p>
-            )}
-            {topic.extended && <p><span class="badge ext">{uiText('extended', locale)}</span></p>}
-            {available && topic.hongKong && <p><span class="badge hk">{uiText('hongKong', locale)}</span></p>}
-            <details open={!available} data-print-expand>
-              <summary>{uiText('outline', locale)}</summary>
-              {topic.hongKong && (
-                <div class="callout">
-                  <span class="badge hk">{uiText('hongKong', locale)}</span>
-                  <p>{topic.hongKong[locale]}</p>
-                </div>
+  {periods.map((period) => {
+    const periodSims = simulationsByPeriod.get(period.id) ?? [];
+    return (
+      <section id={period.id}>
+        <h2>
+          {available ? <a href={localeHref(locale, `${grade}/${period.id}`, base)}>{period.name[locale]}</a> : period.name[locale]}
+        </h2>
+        <p class="period-meta">
+          <span>{period.focus[locale]} · {period.lessons} {uiText('lessons', locale)}</span>
+          {available && (
+            <span class="period-links">
+              <a href={`${localeHref(locale, `${grade}/${period.id}`, base)}#map`}>{uiText('periodMap', locale)} →</a>
+              {periodSims.length > 0 && (
+                <a href={`${localeHref(locale, `${grade}/${period.id}`, base)}#simulations`}>{uiText('navSimulations', locale)} ({periodSims.length}) →</a>
               )}
-              <p>{uiText('expected', locale)}</p>
-              <ul>
-                {topic.expected.map((item) => <li>{item[locale]}</li>)}
-              </ul>
-              {topic.extended && (
-                <div class="extended">
-                  <strong>{uiText('extended', locale)}</strong>
-                  <p class="note">{uiText('extendedNote', locale)}</p>
-                  <ul>{topic.extended.map((item) => <li>{item[locale]}</li>)}</ul>
-                </div>
-              )}
-              {topic.electives && (
-                <div class="elective">
-                  <strong>{uiText('elective', locale)}</strong>
-                  <ul>{topic.electives.map((item) => <li>{item.name[locale]}{item.hongKong ? ` · ${uiText('hongKong', locale)}` : ''}</li>)}</ul>
-                </div>
-              )}
-            </details>
-          </li>
-        ))}
-      </ul>
-    </section>
-  ))}
+            </span>
+          )}
+        </p>
+        <ul class:list={["grid", { lessons: available }]}>
+          {period.topics.map((topic) => {
+            const topicSims = simulationsByTopic.get(topic.id) ?? [];
+            return (
+              <li class="card">
+                <h3>
+                  {available
+                    ? <a href={localeHref(locale, `${grade}/${period.id}/${topic.id}`, base)}>{topic.number}. {topic.name[locale]}</a>
+                    : `${topic.number}. ${topic.name[locale]}`}
+                </h3>
+                <p>{uiText('maxLessons', locale)} {topic.maxLessons} {uiText('lessons', locale)}</p>
+                {(topic.kind === 'elective' || topic.electives) && (
+                  <p><span class="badge">{uiText('elective', locale)} · {topic.electiveChoose === 3 ? uiText('chooseOneOfThree', locale) : uiText('chooseOneOfTwo', locale)}</span></p>
+                )}
+                {topic.extended && <p><span class="badge ext">{uiText('extended', locale)}</span></p>}
+                {available && topic.hongKong && <p><span class="badge hk">{uiText('hongKong', locale)}</span></p>}
+                {available && topicSims.length > 0 && (
+                  <div class="topic-sims no-print">
+                    {topicSims.map((sim) => (
+                      <a href={`${localeHref(locale, `${grade}/${period.id}/${topic.id}`, base)}#sim-${sim.id}`}>{uiText('navSimulations', locale)} · {sim.title[locale]} →</a>
+                    ))}
+                  </div>
+                )}
+                <details open={!available} data-print-expand>
+                  <summary>{uiText('outline', locale)}</summary>
+                  {topic.hongKong && (
+                    <div class="callout">
+                      <span class="badge hk">{uiText('hongKong', locale)}</span>
+                      <p>{topic.hongKong[locale]}</p>
+                    </div>
+                  )}
+                  <p>{uiText('expected', locale)}</p>
+                  <ul>
+                    {topic.expected.map((item) => <li>{item[locale]}</li>)}
+                  </ul>
+                  {topic.extended && (
+                    <div class="extended">
+                      <strong>{uiText('extended', locale)}</strong>
+                      <p class="note">{uiText('extendedNote', locale)}</p>
+                      <ul>{topic.extended.map((item) => <li>{item[locale]}</li>)}</ul>
+                    </div>
+                  )}
+                  {topic.electives && (
+                    <div class="elective">
+                      <strong>{uiText('elective', locale)}</strong>
+                      <ul>{topic.electives.map((item) => <li>{item.name[locale]}{item.hongKong ? ` · ${uiText('hongKong', locale)}` : ''}</li>)}</ul>
+                    </div>
+                  )}
+                </details>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    );
+  })}
 </Base>
 
 <style>
+  .study-hubs {
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--brick);
+    padding: 0.9rem 1.15rem;
+    margin: 1rem 0;
+  }
+  .study-hub-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; font-weight: 650; }
+  .study-hubs .note { margin: 0.35rem 0 0; }
   .period-meta { display: flex; flex-wrap: wrap; gap: 0.25rem 1.2rem; justify-content: space-between; align-items: baseline; }
+  .period-links { display: inline-flex; flex-wrap: wrap; gap: 0.25rem 1rem; }
   .period-meta a { font-weight: 600; }
+  .topic-sims { display: flex; flex-direction: column; gap: 0.2rem; margin: 0.35rem 0; font-size: 0.92rem; }
+  .topic-sims a { font-weight: 600; }
   section { scroll-margin-top: 1rem; }
   .lessons { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); align-items: start; }
   .lessons .card { height: auto; }

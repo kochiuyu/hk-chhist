@@ -1003,6 +1003,12 @@ try {
       assert(await page.locator('#main-menu').isHidden());
     }
     await checkPeriodGuides(page, root);
+    const simNav = page.locator('#main-menu a[href$="/simulations/"]');
+    assert.equal(await simNav.count(), 1);
+    await page.goto(root + 'simulations/');
+    assert.equal(await page.locator('#main-menu a[aria-current="page"]').getAttribute('href'), new URL(root + 'simulations/').pathname);
+    await checkWidth(page);
+    await page.goto(root);
     await page.locator('.guide summary').first().press('Space');
     await page.locator('.topic-list a').first().click();
     await checkWidth(page);

@@ -8,6 +8,7 @@ import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
 import { getFigure, getPeriod, getTopic, periodLabel, allFigures, allTimeline, figuresForEvent, comicsForFigure, topicPath, uiText } from '../lib/data';
+import { simulationsForFigure } from '../lib/simulations';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale; figureId: string }
@@ -20,6 +21,7 @@ const events = allTimeline.filter((event) => event.periodId === period.id && fig
 const timeline = localeHref(locale, 'timeline', base);
 const related = allFigures.filter((person) => person.id !== figureId && person.topicIds.some((id) => figure.topicIds.includes(id)));
 const comics = comicsForFigure(figureId);
+const simulations = simulationsForFigure(figureId);
 const alt = locale === 'en' ? 'zh-HK' : 'en';
 const profile = (id: string) => localeHref(locale, `figures/${id}`, base);
 ---
@@ -82,6 +84,20 @@ const profile = (id: string) => localeHref(locale, `figures/${id}`, base);
             <li>
               <a href={`${localeHref(locale, topicPath(comic.periodId, comic.topicId), base)}#comic-${comic.id}`}>
                 {comic.title[locale]} →
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+    {simulations.length > 0 && (
+      <section>
+        <h2>{uiText('simSectionTitle', locale)}</h2>
+        <ul>
+          {simulations.map((simulation) => (
+            <li>
+              <a href={`${localeHref(locale, 'simulations', base)}#sim-${simulation.id}`}>
+                {simulation.title[locale]} →
               </a>
             </li>
           ))}

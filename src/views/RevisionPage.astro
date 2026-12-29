@@ -34,6 +34,8 @@ const groups = [
         <a class="button" href={studyHref(locale)}>{studyText(locale)('allSets')} →</a>
         <a href={studyHref(locale,'exams')}>HKDSE · {courseText(locale)('practice')} ↗</a>
         <a href={studyHref(locale,'exams') + '#papers'}>{studyText(locale)('paperLink')} ↗</a>
+        <a href={localeHref(locale, 'simulations', base)}>{uiText('navSimulations', locale)} ↗</a>
+        <a href={localeHref(locale, 'diagrams', base)}>{uiText('diagramHubLink', locale)} ↗</a>
       </div>
     </div>
     <section class="progress-box no-print" data-dashboard>
