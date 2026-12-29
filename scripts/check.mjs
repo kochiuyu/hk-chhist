@@ -686,6 +686,58 @@ if (eurasiaBaseMap.viewBox !== '0 0 960 640' || yangtzeHuaiBaseMap.viewBox !== '
         en: ['Xuanzang', 'Jianzhen', 'Tuen Mun', 'Chang’an', 'polo'],
       },
     },
+    {
+      file: 'spring-autumn-hegemony-vs-annexation.json',
+      id: 'spring-autumn-hegemony-vs-annexation',
+      topicId: 'spring-autumn-warring-states',
+      periodId: 'prehistoric-xia-shang-zhou',
+      modes: ['hegemony', 'annexation', 'compare'],
+      requiredNodes: ['zhou-weak', 'honour-king', 'hegemon', 'qi-huan', 'jin-wen', 'keep-ruler', 'kuiqiu', 'seven', 'annex-aim', 'changping', 'unify-221', 'c-sa', 'c-ws'],
+      phrases: {
+        'zh-HK': ['春秋爭霸', '尊王攘夷', '兼併', '城濮', '長平', '公元前 221'],
+        'zh-CN': ['春秋争霸', '尊王攘夷', '兼并', '城濮', '长平', '公元前 221'],
+        en: ['hegemony', 'annexation', 'Chengpu', 'Changping', '221 BCE'],
+      },
+    },
+    {
+      file: 'qin-rapid-collapse.json',
+      id: 'qin-rapid-collapse',
+      topicId: 'qin-unification',
+      periodId: 'qin-han',
+      modes: ['burdens', 'revolt', 'fall'],
+      requiredNodes: ['great-wall', 'epang', 'mount-li', 'corvee', 'harvest-tax', 'harsh-law', 'burning-books', 'dazexiang', 'julu', 'ziying', 'chu-han', 'han-202'],
+      phrases: {
+        'zh-HK': ['徭役', '阿房宮', '驪山陵', '焚書坑儒', '陳勝', '楚漢相爭', '公元前 209'],
+        'zh-CN': ['徭役', '阿房宫', '骊山陵', '焚书坑儒', '陈胜', '楚汉相争', '公元前 209'],
+        en: ['compulsory labour', 'Epang', 'Dazexiang', 'Chu–Han', '209 BCE'],
+      },
+    },
+    {
+      file: 'han-recovery-to-emperor-wu.json',
+      id: 'han-recovery-to-emperor-wu',
+      topicId: 'han-politics-exchange',
+      periodId: 'qin-han',
+      modes: ['recovery', 'civil', 'military'],
+      requiredNodes: ['found-202', 'low-tax', 'wen-jing', 'reserves', 'emperor-wu', 'confucian', 'academy', 'chaju', 'scholar-gov', 'wei-qing', 'zhang-qian', 'salt-iron'],
+      phrases: {
+        'zh-HK': ['休養生息', '文景之治', '獨尊儒術', '太學', '士人政府', '察舉', '衞青', '張騫'],
+        'zh-CN': ['休养生息', '文景之治', '独尊儒术', '太学', '士人政府', '察举', '卫青', '张骞'],
+        en: ['Emperor Wu', 'Imperial academy', 'Scholar bureaucracy', 'Zhang Qian', 'Wei Qing'],
+      },
+    },
+    {
+      file: 'shu-cloth-western-regions.json',
+      id: 'shu-cloth-western-regions',
+      topicId: 'han-politics-exchange',
+      periodId: 'qin-han',
+      modes: ['find', 'relay', 'network'],
+      requiredNodes: ['first-mission', 'bactria-find', 'from-shendu', 'shu', 'relay-1', 'shendu', 'bactria', 'hexi', 'oases', 'network', 'west-goods', 'east-goods', 'protectorate', 'ban-chao'],
+      phrases: {
+        'zh-HK': ['蜀布', '大夏', '身毒', '絲綢之路', '西域都護', '班超', '張騫'],
+        'zh-CN': ['蜀布', '大夏', '身毒', '丝绸之路', '西域都护', '班超', '张骞'],
+        en: ['Shu cloth', 'Bactria', 'Shendu', 'Silk Road', 'Ban Chao', 'Zhang Qian'],
+      },
+    },
   ];
 
   if (!existsSync('src/data/s1/diagrams')) fail('missing src/data/s1/diagrams');

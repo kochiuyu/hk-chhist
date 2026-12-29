@@ -26,6 +26,10 @@ The interactive SVG diagrams on this site and the later `video-factory` renderer
 | `src/data/s1/diagrams/jiangnan-development.json` | Southward migration, Jiangnan waterworks, rice and silk, and Jiankang trade. Topic: `north-politics-jiangnan`. |
 | `src/data/s1/diagrams/tang-juntian-fubing-shift.json` | Tang equal fields, zu-yong-diao and fubing, then the twice-yearly tax, paid troops and military governors. Topic: `an-lushan-tang-decline`. |
 | `src/data/s1/diagrams/tang-open-society-hub.json` | Tang open society through women’s lives, Xuanzang, Japanese missions and maritime routes. Topic: `tang-open-society`. |
+| `src/data/s1/diagrams/spring-autumn-hegemony-vs-annexation.json` | Spring and Autumn hegemony compared with Warring States annexation. Topic: `spring-autumn-warring-states`. |
+| `src/data/s1/diagrams/qin-rapid-collapse.json` | Qin compulsory labour, harsh rule, the Dazexiang rising, collapse and Chu–Han contention. Topic: `qin-unification`. |
+| `src/data/s1/diagrams/han-recovery-to-emperor-wu.json` | Early Han recovery, then Emperor Wu’s Confucian civil policies and military expansion. Topic: `han-politics-exchange`. |
+| `src/data/s1/diagrams/shu-cloth-western-regions.json` | How Shu cloth reached the Western Regions by relay trade, distinct from the Silk Road atlas simulation. Topic: `han-politics-exchange`. |
 | `src/lib/diagrams.ts` | Loads the registered diagram files, indexes them by topic, and computes edge paths from node boxes. |
 | `src/components/InstitutionalDiagram.astro` | Publication-grade SVG renderer with mode tabs, Prev / Next / Play, and clickable node notes. |
 

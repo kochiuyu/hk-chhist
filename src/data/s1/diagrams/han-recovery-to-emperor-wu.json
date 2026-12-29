@@ -1,0 +1,489 @@
+{
+  "id": "han-recovery-to-emperor-wu",
+  "grade": "s1",
+  "topicId": "han-politics-exchange",
+  "periodId": "qin-han",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "西漢國力示意",
+    "zh-CN": "西汉国力示意",
+    "en": "Western Han strength"
+  },
+  "title": {
+    "zh-HK": "從休養生息到漢武帝文治武功圖",
+    "zh-CN": "从休养生息到汉武帝文治武功图",
+    "en": "From recovery to Emperor Wu’s civil and military work"
+  },
+  "subtitle": {
+    "zh-HK": "看漢初怎樣讓農戶恢復生產，再看武帝怎樣興儒學、用兵和籌款。",
+    "zh-CN": "看汉初怎样让农户恢复生产，再看武帝怎样兴儒学、用兵和筹款。",
+    "en": "See how early Han let farming recover, then how Emperor Wu promoted Confucian study, campaigned and raised funds."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按中一課文整理漢初休養生息與漢武帝文治武功。文治指獨尊儒術與士人政府；武功指出擊匈奴與遣使西域。用兵也加重國庫和百姓負擔。推恩令另見專圖，本圖不重畫分封樹。",
+    "zh-CN": "示意图按中一课文整理汉初休养生息与汉武帝文治武功。文治指独尊儒术与士人政府；武功指出击匈奴与遣使西域。用兵也加重国库和百姓负担。推恩令另见专图，本图不重画分封树。",
+    "en": "The diagram follows the S1 lesson from early Han recovery to Emperor Wu’s civil and military policies. Civil work means Confucian study and a scholar bureaucracy. Military work means campaigns against the Xiongnu and missions to the Western Regions. Campaigns also strained the treasury and the people. The decree of extended grace has its own diagram and is not redrawn here."
+  },
+  "nodes": [
+    {
+      "id": "r-head",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 180, "y": 20, "w": 600, "h": 52,
+      "label": { "zh-HK": "漢初休養生息", "zh-CN": "汉初休养生息", "en": "Early Han recovery" },
+      "note": {
+        "zh-HK": "公元前 202 年劉邦建立西漢。秦末戰亂使田地荒廢。漢初減輕田租，讓農戶休養生息。",
+        "zh-CN": "公元前 202 年刘邦建立西汉。秦末战乱使田地荒废。汉初减轻田租，让农户休养生息。",
+        "en": "Liu Bang founded Western Han in 202 BCE. War had left fields idle. Early Han lowered land taxes so farming families could recover."
+      }
+    },
+    {
+      "id": "found-202",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 28, "y": 96, "w": 288, "h": 80,
+      "label": { "zh-HK": "西漢建立", "zh-CN": "西汉建立", "en": "Western Han founded" },
+      "sublabel": { "zh-HK": "公元前 202 年 · 長安", "zh-CN": "公元前 202 年 · 长安", "en": "202 BCE · Chang’an" },
+      "note": {
+        "zh-HK": "公元前 202 年，劉邦建立西漢，定都長安。新朝面對的是戰後殘破的農業。",
+        "zh-CN": "公元前 202 年，刘邦建立西汉，定都长安。新朝面对的是战后残破的农业。",
+        "en": "Liu Bang founded Western Han in 202 BCE and made Chang’an the capital. The new dynasty faced farming ruined by war."
+      }
+    },
+    {
+      "id": "fields-idle",
+      "kind": "card",
+      "tone": "ink",
+      "x": 336, "y": 96, "w": 288, "h": 80,
+      "label": { "zh-HK": "田地荒廢", "zh-CN": "田地荒废", "en": "Fields left idle" },
+      "sublabel": { "zh-HK": "秦末戰亂之後", "zh-CN": "秦末战乱之后", "en": "after late-Qin war" },
+      "note": {
+        "zh-HK": "秦末戰亂使不少田地荒廢。戶口減少，農戶需要時間恢復口糧和種子。",
+        "zh-CN": "秦末战乱使不少田地荒废。户口减少，农户需要时间恢复口粮和种子。",
+        "en": "War at the end of Qin left many fields untended. Households needed time to recover food and seed grain."
+      }
+    },
+    {
+      "id": "low-tax",
+      "kind": "card",
+      "tone": "jade",
+      "x": 644, "y": 96, "w": 288, "h": 80,
+      "label": { "zh-HK": "減輕田租", "zh-CN": "减轻田租", "en": "Lower land taxes" },
+      "sublabel": { "zh-HK": "留下口糧和種子", "zh-CN": "留下口粮和种子", "en": "keep grain for food and seed" },
+      "note": {
+        "zh-HK": "漢初減輕田租，農戶能留下較多糧食作口糧和種子。這是休養生息的具體做法。",
+        "zh-CN": "汉初减轻田租，农户能留下较多粮食作口粮和种子。这是休养生息的具体做法。",
+        "en": "Lower land taxes let farmers keep more grain for food and seed. That was the practical meaning of recovery."
+      }
+    },
+    {
+      "id": "wen-jing",
+      "kind": "card",
+      "tone": "jade",
+      "x": 28, "y": 204, "w": 440, "h": 84,
+      "label": { "zh-HK": "文景之治", "zh-CN": "文景之治", "en": "Rule of Wen and Jing" },
+      "sublabel": { "zh-HK": "文帝、景帝繼續休養", "zh-CN": "文帝、景帝继续休养", "en": "Wen and Jing continue recovery" },
+      "note": {
+        "zh-HK": "經過文帝、景帝兩朝的「文景之治」，農業恢復，國庫也逐漸充實。景帝延續休養生息，節省開支。",
+        "zh-CN": "经过文帝、景帝两朝的「文景之治」，农业恢复，国库也逐渐充实。景帝延续休养生息，节省开支。",
+        "en": "Under Emperors Wen and Jing, agriculture recovered and state reserves grew. Jing continued the recovery and restrained spending."
+      }
+    },
+    {
+      "id": "reserves",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 492, "y": 204, "w": 440, "h": 84,
+      "label": { "zh-HK": "農業恢復，國庫充實", "zh-CN": "农业恢复，国库充实", "en": "Farms recover; reserves grow" },
+      "sublabel": { "zh-HK": "為後來政策準備財力", "zh-CN": "为后来政策准备财力", "en": "wealth for later policies" },
+      "note": {
+        "zh-HK": "漢初讓農戶休養生息，數代之後，漢武帝才有財力辦太學、派兵出征和遣使西行。",
+        "zh-CN": "汉初让农户休养生息，数代之后，汉武帝才有财力办太学、派兵出征和遣使西行。",
+        "en": "Early Han gave farming families time to recover. Generations later, Emperor Wu could afford an academy, armies and western missions."
+      }
+    },
+    {
+      "id": "r-band",
+      "kind": "band",
+      "tone": "jade",
+      "x": 48, "y": 324, "w": 864, "h": 76,
+      "label": { "zh-HK": "休養生息積累國力，武帝才有所作為", "zh-CN": "休养生息积累国力，武帝才有所作为", "en": "Recovery built the strength Wu later used" },
+      "note": {
+        "zh-HK": "課文提問：從休養生息到漢武帝的文治武功。沒有漢初的農業恢復和國庫積累，後來的太學、出征和遣使便難以展開。",
+        "zh-CN": "课文提问：从休养生息到汉武帝的文治武功。没有汉初的农业恢复和国库积累，后来的太学、出征和遣使便难以展开。",
+        "en": "The lesson asks how recovery made Emperor Wu’s policies possible. Without early Han farming recovery and fuller reserves, the academy, campaigns and missions would have been harder to sustain."
+      }
+    },
+    {
+      "id": "c-head",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 180, "y": 20, "w": 600, "h": 52,
+      "label": { "zh-HK": "漢武帝文治：獨尊儒術", "zh-CN": "汉武帝文治：独尊儒术", "en": "Wu’s civil work: Confucian study" },
+      "note": {
+        "zh-HK": "漢武帝採納董仲舒等人的建議，把儒學放在官學的首要位置，史稱「獨尊儒術」。",
+        "zh-CN": "汉武帝采纳董仲舒等人的建议，把儒学放在官学的首要位置，史称「独尊儒术」。",
+        "en": "Emperor Wu took advice from Dong Zhongshu and others and made Confucian teachings the core of state education."
+      }
+    },
+    {
+      "id": "emperor-wu",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 28, "y": 96, "w": 288, "h": 80,
+      "label": { "zh-HK": "漢武帝", "zh-CN": "汉武帝", "en": "Emperor Wu" },
+      "sublabel": { "zh-HK": "公元前 141 至前 87 年", "zh-CN": "公元前 141 至前 87 年", "en": "141–87 BCE" },
+      "note": {
+        "zh-HK": "漢武帝在位期間推行文治武功。課文寫明他在位年代為公元前 141 至前 87 年。",
+        "zh-CN": "汉武帝在位期间推行文治武功。课文写明他在位年代为公元前 141 至前 87 年。",
+        "en": "Emperor Wu pursued civil and military policies during his reign. The lesson dates that reign to 141–87 BCE."
+      }
+    },
+    {
+      "id": "dong",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 336, "y": 96, "w": 288, "h": 80,
+      "label": { "zh-HK": "董仲舒等建議", "zh-CN": "董仲舒等建议", "en": "Dong Zhongshu’s advice" },
+      "sublabel": { "zh-HK": "把儒學放在首位", "zh-CN": "把儒学放在首位", "en": "put Confucian study first" },
+      "note": {
+        "zh-HK": "漢武帝採納董仲舒等人的建議，把儒學放在官學的首要位置。",
+        "zh-CN": "汉武帝采纳董仲舒等人的建议，把儒学放在官学的首要位置。",
+        "en": "Emperor Wu accepted advice from Dong Zhongshu and other scholars, and gave Confucian teachings first place in official education."
+      }
+    },
+    {
+      "id": "confucian",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 644, "y": 96, "w": 288, "h": 80,
+      "label": { "zh-HK": "獨尊儒術", "zh-CN": "独尊儒术", "en": "Confucian study first" },
+      "sublabel": { "zh-HK": "官學以儒學為核心", "zh-CN": "官学以儒学为核心", "en": "state schools centre on Ru" },
+      "note": {
+        "zh-HK": "獨尊儒術指漢武帝把儒家學說放在官學的首要位置。法律和行政技術在日常政務中仍然重要。",
+        "zh-CN": "独尊儒术指汉武帝把儒家学说放在官学的首要位置。法律和行政技术在日常政务中仍然重要。",
+        "en": "Promotion of Confucian study meant Confucian teachings took first place in state education. Law and administrative skill still mattered in daily government."
+      }
+    },
+    {
+      "id": "academy",
+      "kind": "card",
+      "tone": "jade",
+      "x": 28, "y": 204, "w": 288, "h": 84,
+      "label": { "zh-HK": "太學", "zh-CN": "太学", "en": "Imperial academy" },
+      "sublabel": { "zh-HK": "長安最高學府", "zh-CN": "长安最高学府", "en": "highest school in Chang’an" },
+      "note": {
+        "zh-HK": "朝廷在長安設立最高學府，稱為太學。學生在這裏研讀儒家經典，通過考核後有機會做官。",
+        "zh-CN": "朝廷在长安设立最高学府，称为太学。学生在这里研读儒家经典，通过考核后有机会做官。",
+        "en": "The court set up the imperial academy in Chang’an. Students learnt the Confucian classics and could qualify for office through assessment."
+      }
+    },
+    {
+      "id": "chaju",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 336, "y": 204, "w": 288, "h": 84,
+      "label": { "zh-HK": "察舉孝廉", "zh-CN": "察举孝廉", "en": "Recommend the filial" },
+      "sublabel": { "zh-HK": "地方訪查後推薦", "zh-CN": "地方访查后推荐", "en": "local inquiry, then recommend" },
+      "note": {
+        "zh-HK": "漢武帝命郡國舉薦孝廉。「孝」指孝順父母，「廉」指操守清白。地方長官訪查人選，向朝廷推薦，稱為「察舉」。若推薦人只熟悉本地大族，寒門子弟也可能難以獲薦。",
+        "zh-CN": "汉武帝命郡国举荐孝廉。「孝」指孝顺父母，「廉」指操守清白。地方长官访查人选，向朝廷推荐，称为「察举」。若推荐人只熟悉本地大族，寒门子弟也可能难以获荐。",
+        "en": "Emperor Wu required commanderies and kingdoms to recommend people known for filial conduct and integrity. This was chaju. Candidates from poor families could be overlooked if officials knew only the leading clans."
+      }
+    },
+    {
+      "id": "scholar-gov",
+      "kind": "card",
+      "tone": "jade",
+      "x": 644, "y": 204, "w": 288, "h": 84,
+      "label": { "zh-HK": "士人政府", "zh-CN": "士人政府", "en": "Scholar bureaucracy" },
+      "sublabel": { "zh-HK": "讀書人參與政務", "zh-CN": "读书人参与政务", "en": "scholars enter government" },
+      "note": {
+        "zh-HK": "愈來愈多讀書人參與政務，逐漸形成「士人政府」。太學和察舉都是士人入仕的途徑。",
+        "zh-CN": "愈来愈多读书人参与政务，逐渐形成「士人政府」。太学和察举都是士人入仕的途径。",
+        "en": "As more scholars entered government, a scholar bureaucracy took shape. The academy and local recommendation were both routes into office."
+      }
+    },
+    {
+      "id": "c-band",
+      "kind": "band",
+      "tone": "ochre",
+      "x": 48, "y": 324, "w": 864, "h": 76,
+      "label": { "zh-HK": "文治：獨尊儒術，養成士人政府", "zh-CN": "文治：独尊儒术，养成士人政府", "en": "Civil work: Confucian study and scholar officials" },
+      "note": {
+        "zh-HK": "課程綱要把漢武帝文治寫成獨尊儒術與士人政府。太學考核和察舉推薦，說明讀書人怎樣成為官員。",
+        "zh-CN": "课程纲要把汉武帝文治写成独尊儒术与士人政府。太学考核和察举推荐，说明读书人怎样成为官员。",
+        "en": "The curriculum describes Emperor Wu’s civil administration as promotion of Confucian study and a scholar bureaucracy. Academy assessment and local recommendation show how scholars became officials."
+      }
+    },
+    {
+      "id": "m-head",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 180, "y": 20, "w": 600, "h": 52,
+      "label": { "zh-HK": "漢武帝武功：北擊匈奴、遣使西域", "zh-CN": "汉武帝武功：北击匈奴、遣使西域", "en": "Wu’s military work: Xiongnu and the west" },
+      "note": {
+        "zh-HK": "漢武帝多次派兵北擊匈奴，又派張騫到西域尋求盟友。軍隊愈深入遠方，運糧和補充戰馬的費用愈高。",
+        "zh-CN": "汉武帝多次派兵北击匈奴，又派张骞到西域寻求盟友。军队愈深入远方，运粮和补充战马的费用愈高。",
+        "en": "Emperor Wu sent armies north against the Xiongnu and dispatched Zhang Qian west to seek allies. The farther armies went, the higher the cost of grain and horses."
+      }
+    },
+    {
+      "id": "early-peace",
+      "kind": "card",
+      "tone": "ink",
+      "x": 28, "y": 92, "w": 288, "h": 76,
+      "label": { "zh-HK": "漢初和親贈物", "zh-CN": "汉初和亲赠物", "en": "Early marriage and gifts" },
+      "sublabel": { "zh-HK": "減少邊境衝突", "zh-CN": "减少边境冲突", "en": "reduce frontier clashes" },
+      "note": {
+        "zh-HK": "漢初曾以和親、贈送財物等方式減少邊境衝突。武帝時政策轉為主動出兵。",
+        "zh-CN": "汉初曾以和亲、赠送财物等方式减少边境冲突。武帝时政策转为主动出兵。",
+        "en": "Early Han used marriage alliances and gifts to reduce frontier conflict. Under Emperor Wu the policy shifted to active campaigns."
+      }
+    },
+    {
+      "id": "wei-qing",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 336, "y": 92, "w": 288, "h": 76,
+      "label": { "zh-HK": "衞青收河套", "zh-CN": "卫青收河套", "en": "Wei Qing in the Ordos" },
+      "sublabel": { "zh-HK": "北擊匈奴", "zh-CN": "北击匈奴", "en": "campaigns against Xiongnu" },
+      "note": {
+        "zh-HK": "到武帝時，衞青收復河套一帶。騎兵走得快，糧車卻難以跟上，出征前便要大量徵集馬匹。",
+        "zh-CN": "到武帝时，卫青收复河套一带。骑兵走得快，粮车却难以跟上，出征前便要大量征集马匹。",
+        "en": "Under Emperor Wu, Wei Qing recovered the Ordos region. Cavalry moved faster than supply carts, so horses had to be assembled before a campaign."
+      }
+    },
+    {
+      "id": "huo-hexi",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 644, "y": 92, "w": 288, "h": 76,
+      "label": { "zh-HK": "霍去病出河西", "zh-CN": "霍去病出河西", "en": "Huo Qubing in Hexi" },
+      "sublabel": { "zh-HK": "打開西行通道", "zh-CN": "打开西行通道", "en": "opens the western corridor" },
+      "note": {
+        "zh-HK": "霍去病出兵河西。公元前 119 年，衞青、霍去病分路深入漠北。河西後來成為通往西域的走廊。",
+        "zh-CN": "霍去病出兵河西。公元前 119 年，卫青、霍去病分路深入漠北。河西后来成为通往西域的走廊。",
+        "en": "Huo Qubing campaigned in Hexi. In 119 BCE Wei Qing and Huo Qubing advanced separately north of the Gobi. Hexi later became the corridor towards the Western Regions."
+      }
+    },
+    {
+      "id": "zhang-qian",
+      "kind": "card",
+      "tone": "jade",
+      "x": 28, "y": 192, "w": 288, "h": 80,
+      "label": { "zh-HK": "張騫使西域", "zh-CN": "张骞使西域", "en": "Zhang Qian goes west" },
+      "sublabel": { "zh-HK": "尋求盟友", "zh-CN": "寻求盟友", "en": "seek allies" },
+      "note": {
+        "zh-HK": "漢武帝派張騫到西域尋求盟友。第一次出使原為聯絡大月氏夾擊匈奴。蜀布如何西行，另見交流圖。",
+        "zh-CN": "汉武帝派张骞到西域寻求盟友。第一次出使原为联络大月氏夹击匈奴。蜀布如何西行，另见交流图。",
+        "en": "Emperor Wu sent Zhang Qian to the Western Regions to seek allies. The first mission aimed to join the Yuezhi against the Xiongnu. How Shu cloth travelled west is shown on the exchange diagram."
+      }
+    },
+    {
+      "id": "campaign-cost",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 336, "y": 192, "w": 288, "h": 80,
+      "label": { "zh-HK": "運糧與戰馬", "zh-CN": "运粮与战马", "en": "Grain and horses" },
+      "sublabel": { "zh-HK": "國庫與百姓負擔", "zh-CN": "国库与百姓负担", "en": "treasury and people pay" },
+      "note": {
+        "zh-HK": "軍隊愈深入遠方，運糧和補充戰馬的費用愈高，國庫和百姓的負擔也隨之增加。",
+        "zh-CN": "军队愈深入远方，运粮和补充战马的费用愈高，国库和百姓的负担也随之增加。",
+        "en": "The farther armies travelled, the more it cost to deliver grain and replace horses. These costs strained the treasury and the people who supplied it."
+      }
+    },
+    {
+      "id": "salt-iron",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 644, "y": 192, "w": 288, "h": 80,
+      "label": { "zh-HK": "鹽鐵官營、鑄幣", "zh-CN": "盐铁官营、铸币", "en": "Salt, iron and coinage" },
+      "sublabel": { "zh-HK": "為邊防籌款", "zh-CN": "为边防筹款", "en": "funds for frontier costs" },
+      "note": {
+        "zh-HK": "朝廷把鹽、鐵等重要物資的經營納入官府控制，又把鑄幣權收歸中央。這些措施與籌措邊防開支有關。",
+        "zh-CN": "朝廷把盐、铁等重要物资的经营纳入官府控制，又把铸币权收归中央。这些措施与筹措边防开支有关。",
+        "en": "The state brought salt and iron under official control and centralised coinage. These measures were tied to paying for frontier defence."
+      }
+    },
+    {
+      "id": "debate-81",
+      "kind": "card",
+      "tone": "ink",
+      "x": 28, "y": 296, "w": 440, "h": 78,
+      "label": { "zh-HK": "鹽鐵會議", "zh-CN": "盐铁会议", "en": "Salt and iron debates" },
+      "sublabel": { "zh-HK": "公元前 81 年，武帝死後", "zh-CN": "公元前 81 年，武帝死后", "en": "81 BCE, after Wu’s death" },
+      "note": {
+        "zh-HK": "武帝死後，公元前 81 年的鹽鐵會議上，官員強調邊防開支，部分儒生則批評官營物品質差價高。兩方衡量政策成效的準則不同。",
+        "zh-CN": "武帝死后，公元前 81 年的盐铁会议上，官员强调边防开支，部分儒生则批评官营物品质差价高。两方衡量政策成效的准则不同。",
+        "en": "In the salt and iron debates of 81 BCE, after Wu’s death, officials stressed defence costs. Some Confucian speakers complained about price and quality. Each side used a different measure of success."
+      }
+    },
+    {
+      "id": "m-band",
+      "kind": "band",
+      "tone": "cinnabar",
+      "x": 492, "y": 296, "w": 440, "h": 78,
+      "label": { "zh-HK": "武功擴張國力，也加重負擔", "zh-CN": "武功扩张国力，也加重负担", "en": "Campaigns expand power and costs" },
+      "note": {
+        "zh-HK": "課程綱要要求認識漢武帝武功對西漢國力發展的影響。出兵和遣使擴展了漢的力量，運糧、戰馬和籌款也加重國庫與百姓負擔。",
+        "zh-CN": "课程纲要要求认识汉武帝武功对西汉国力发展的影响。出兵和遣使扩展了汉的力量，运粮、战马和筹款也加重国库与百姓负担。",
+        "en": "The curriculum asks for the impact of Emperor Wu’s military expansion on Western Han strength. Campaigns and missions extended Han power, while grain, horses and fundraising increased the burden on the treasury and the people."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "r-found-idle", "from": "found-202", "to": "fields-idle", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "r-idle-tax", "from": "fields-idle", "to": "low-tax", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "休養", "zh-CN": "休养", "en": "recover" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "r-found-wj", "from": "found-202", "to": "wen-jing", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "r-tax-res", "from": "low-tax", "to": "reserves", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 190 },
+    { "id": "r-wj-res", "from": "wen-jing", "to": "reserves", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "積累", "zh-CN": "积累", "en": "stores" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "r-wj-band", "from": "wen-jing", "to": "r-band", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 308 },
+    { "id": "r-res-band", "from": "reserves", "to": "r-band", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 308 },
+    { "id": "c-wu-dong", "from": "emperor-wu", "to": "dong", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "採納", "zh-CN": "采纳", "en": "accepts" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "c-dong-ru", "from": "dong", "to": "confucian", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "c-ru-acad", "from": "confucian", "to": "academy", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 190 },
+    { "id": "c-wu-chaju", "from": "emperor-wu", "to": "chaju", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 190 },
+    { "id": "c-acad-sch", "from": "academy", "to": "scholar-gov", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 300 },
+    { "id": "c-chaju-sch", "from": "chaju", "to": "scholar-gov", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "入仕", "zh-CN": "入仕", "en": "office" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "c-acad-band", "from": "academy", "to": "c-band", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 308 },
+    { "id": "c-sch-band", "from": "scholar-gov", "to": "c-band", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 308 },
+    { "id": "m-peace-wei", "from": "early-peace", "to": "wei-qing", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "轉為出兵", "zh-CN": "转为出兵", "en": "then campaigns" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -14 } },
+    { "id": "m-wei-huo", "from": "wei-qing", "to": "huo-hexi", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "m-peace-zhang", "from": "early-peace", "to": "zhang-qian", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "m-wei-cost", "from": "wei-qing", "to": "campaign-cost", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "m-huo-salt", "from": "huo-hexi", "to": "salt-iron", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "m-cost-salt", "from": "campaign-cost", "to": "salt-iron", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "籌款", "zh-CN": "筹款", "en": "funds" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "m-zhang-deb", "from": "zhang-qian", "to": "debate-81", "route": "straight", "style": "dashed", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "m-salt-mband", "from": "salt-iron", "to": "m-band", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 284 },
+    { "id": "m-deb-mband", "from": "debate-81", "to": "m-band", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" }
+  ],
+  "modes": [
+    {
+      "id": "recovery",
+      "label": { "zh-HK": "休養生息", "zh-CN": "休养生息", "en": "Recovery" },
+      "steps": [
+        {
+          "id": "r-founding",
+          "label": { "zh-HK": "漢初殘破", "zh-CN": "汉初残破", "en": "War-torn start" },
+          "summary": {
+            "zh-HK": "公元前 202 年西漢建立，定都長安。秦末戰亂使不少田地荒廢。",
+            "zh-CN": "公元前 202 年西汉建立，定都长安。秦末战乱使不少田地荒废。",
+            "en": "Western Han was founded in 202 BCE at Chang’an. War had left many fields idle."
+          },
+          "takeaway": {
+            "zh-HK": "新朝先要面對戰後農業殘破，而不是立即大興土木或遠征。",
+            "zh-CN": "新朝先要面对战后农业残破，而不是立即大兴土木或远征。",
+            "en": "The new dynasty first faced ruined farming, not immediate great works or distant campaigns."
+          },
+          "visibleNodes": ["r-head", "found-202", "fields-idle"],
+          "highlightNodes": ["found-202", "fields-idle"],
+          "visibleEdges": ["r-found-idle"],
+          "highlightEdges": ["r-found-idle"]
+        },
+        {
+          "id": "r-wenjing",
+          "label": { "zh-HK": "文景積累", "zh-CN": "文景积累", "en": "Wen and Jing" },
+          "summary": {
+            "zh-HK": "漢初減輕田租。經過文景之治，農業恢復，國庫逐漸充實。",
+            "zh-CN": "汉初减轻田租。经过文景之治，农业恢复，国库逐渐充实。",
+            "en": "Early Han lowered land taxes. Under Wen and Jing, farming recovered and reserves grew."
+          },
+          "takeaway": {
+            "zh-HK": "休養生息讓農戶留下口糧和種子，國家也慢慢有了積蓄。",
+            "zh-CN": "休养生息让农户留下口粮和种子，国家也慢慢有了积蓄。",
+            "en": "Recovery let farmers keep food and seed, and the state slowly built reserves."
+          },
+          "visibleNodes": ["r-head", "found-202", "fields-idle", "low-tax", "wen-jing", "reserves", "r-band"],
+          "highlightNodes": ["low-tax", "wen-jing", "reserves", "r-band"],
+          "visibleEdges": ["r-found-idle", "r-idle-tax", "r-found-wj", "r-tax-res", "r-wj-res", "r-wj-band", "r-res-band"],
+          "highlightEdges": ["r-wj-res", "r-res-band"]
+        }
+      ]
+    },
+    {
+      "id": "civil",
+      "label": { "zh-HK": "文治", "zh-CN": "文治", "en": "Civil policies" },
+      "steps": [
+        {
+          "id": "c-ru",
+          "label": { "zh-HK": "獨尊儒術", "zh-CN": "独尊儒术", "en": "Confucian study" },
+          "summary": {
+            "zh-HK": "漢武帝採納董仲舒等人建議，把儒學放在官學的首要位置。",
+            "zh-CN": "汉武帝采纳董仲舒等人建议，把儒学放在官学的首要位置。",
+            "en": "Emperor Wu took Dong Zhongshu’s advice and placed Confucian teachings first in state education."
+          },
+          "takeaway": {
+            "zh-HK": "文治首先是改變官學內容，讓儒學成為讀書人入仕的核心。",
+            "zh-CN": "文治首先是改变官学内容，让儒学成为读书人入仕的核心。",
+            "en": "Civil policy first changed official schooling, making Confucian study central to a scholar’s path into office."
+          },
+          "visibleNodes": ["c-head", "emperor-wu", "dong", "confucian"],
+          "highlightNodes": ["dong", "confucian"],
+          "visibleEdges": ["c-wu-dong", "c-dong-ru"],
+          "highlightEdges": ["c-dong-ru"]
+        },
+        {
+          "id": "c-officials",
+          "label": { "zh-HK": "太學與察舉", "zh-CN": "太学与察举", "en": "Academy and chaju" },
+          "summary": {
+            "zh-HK": "太學教授儒家經典，察舉孝廉由地方推薦。愈來愈多讀書人參與政務，形成士人政府。",
+            "zh-CN": "太学教授儒家经典，察举孝廉由地方推荐。愈来愈多读书人参与政务，形成士人政府。",
+            "en": "The academy taught the classics, while chaju recommended local candidates. More scholars entered government, forming a scholar bureaucracy."
+          },
+          "takeaway": {
+            "zh-HK": "漢武帝文治：獨尊儒術與士人政府。",
+            "zh-CN": "汉武帝文治：独尊儒术与士人政府。",
+            "en": "Emperor Wu’s civil work: Confucian study and a scholar bureaucracy."
+          },
+          "visibleNodes": ["c-head", "emperor-wu", "dong", "confucian", "academy", "chaju", "scholar-gov", "c-band"],
+          "highlightNodes": ["academy", "chaju", "scholar-gov", "c-band"],
+          "visibleEdges": ["c-wu-dong", "c-dong-ru", "c-ru-acad", "c-wu-chaju", "c-acad-sch", "c-chaju-sch", "c-acad-band", "c-sch-band"],
+          "highlightEdges": ["c-chaju-sch", "c-sch-band"]
+        }
+      ]
+    },
+    {
+      "id": "military",
+      "label": { "zh-HK": "武功", "zh-CN": "武功", "en": "Military work" },
+      "steps": [
+        {
+          "id": "m-campaigns",
+          "label": { "zh-HK": "北擊與西使", "zh-CN": "北击与西使", "en": "North and west" },
+          "summary": {
+            "zh-HK": "漢初曾以和親贈物減少衝突。武帝時衞青、霍去病北擊匈奴，又派張騫出使西域。",
+            "zh-CN": "汉初曾以和亲赠物减少冲突。武帝时卫青、霍去病北击匈奴，又派张骞出使西域。",
+            "en": "Early Han used marriage and gifts. Under Wu, Wei Qing and Huo Qubing campaigned against the Xiongnu, and Zhang Qian went west."
+          },
+          "takeaway": {
+            "zh-HK": "武功包括軍事出擊，也包括遣使尋找盟友。",
+            "zh-CN": "武功包括军事出击，也包括遣使寻找盟友。",
+            "en": "Military work included campaigns and missions sent to find allies."
+          },
+          "visibleNodes": ["m-head", "early-peace", "wei-qing", "huo-hexi", "zhang-qian"],
+          "highlightNodes": ["wei-qing", "huo-hexi", "zhang-qian"],
+          "visibleEdges": ["m-peace-wei", "m-wei-huo", "m-peace-zhang"],
+          "highlightEdges": ["m-wei-huo"]
+        },
+        {
+          "id": "m-costs",
+          "label": { "zh-HK": "費用與鹽鐵", "zh-CN": "费用与盐铁", "en": "Costs and salt-iron" },
+          "summary": {
+            "zh-HK": "遠征要運糧和補充戰馬。朝廷把鹽鐵和鑄幣收歸官營。武帝死後，鹽鐵會議上仍有爭論。",
+            "zh-CN": "远征要运粮和补充战马。朝廷把盐铁和铸币收归官营。武帝死后，盐铁会议上仍有争论。",
+            "en": "Distant campaigns needed grain and horses. The state took over salt, iron and coinage. After Wu’s death, the salt and iron debates still argued over those costs."
+          },
+          "takeaway": {
+            "zh-HK": "武功擴張西漢力量，也加重國庫和百姓負擔。",
+            "zh-CN": "武功扩张西汉力量，也加重国库和百姓负担。",
+            "en": "Military expansion increased Western Han power and also the burden on the treasury and the people."
+          },
+          "visibleNodes": ["m-head", "early-peace", "wei-qing", "huo-hexi", "zhang-qian", "campaign-cost", "salt-iron", "debate-81", "m-band"],
+          "highlightNodes": ["campaign-cost", "salt-iron", "debate-81", "m-band"],
+          "visibleEdges": ["m-peace-wei", "m-wei-huo", "m-peace-zhang", "m-wei-cost", "m-huo-salt", "m-cost-salt", "m-zhang-deb", "m-salt-mband", "m-deb-mband"],
+          "highlightEdges": ["m-cost-salt", "m-deb-mband"]
+        }
+      ]
+    }
+  ]
+}
