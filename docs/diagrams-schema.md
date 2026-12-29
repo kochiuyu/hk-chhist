@@ -42,6 +42,9 @@ The interactive SVG diagrams on this site and the later `video-factory` renderer
 | `src/data/s1/diagrams/cavalry-meets-yangzi.json` | What happens when northern cavalry meet the Yangzi, and how Western Jin used a fleet. Topic: `wei-jin-division`. |
 | `src/data/s1/diagrams/wu-zetian-to-kaiyuan.json` | From Wu Zetian’s rule to the Kaiyuan prosperity. Topic: `tang-founding-prosperity`. |
 | `src/data/s1/diagrams/xuanzang-brought-back.json` | What Xuanzang brought back: texts, translations and the Western Regions record. Topic: `tang-open-society`. |
+| `src/data/s1/diagrams/xia-shang-zhou-succession-evidence.json` | Evidence left by the rise and fall of Xia, Shang and Zhou. Topic: `origin-of-chinese-ethnicities`. |
+| `src/data/s1/diagrams/four-choices-in-disorder.json` | Confucius, Goujian, Su Qin and Jing Ke: four choices in a time of disorder. Topic: `spring-autumn-warring-states`. |
+| `src/data/s1/diagrams/tang-horse-riding-woman-figurine.json` | What a Tang horse-riding figurine of a woman can tell us. Topic: `tang-open-society`. |
 | `src/lib/diagrams.ts` | Loads the registered diagram files, indexes them by topic, and computes edge paths from node boxes. |
 | `src/components/InstitutionalDiagram.astro` | Publication-grade SVG renderer with mode tabs, Prev / Next / Play, and clickable node notes. |
 

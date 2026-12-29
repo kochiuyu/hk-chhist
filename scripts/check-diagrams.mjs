@@ -43,6 +43,9 @@ const diagrams = [
   'cavalry-meets-yangzi',
   'wu-zetian-to-kaiyuan',
   'xuanzang-brought-back',
+  'xia-shang-zhou-succession-evidence',
+  'four-choices-in-disorder',
+  'tang-horse-riding-woman-figurine',
 ];
 const locales = [
   ['zh-HK', ''],
@@ -169,4 +172,4 @@ if (failures.length) {
   process.exit(1);
 }
 
-console.log('diagram QA: 0 overlaps and 0 clips across 36 diagrams, all modes/steps, 3 locales, desktop and mobile.');
+console.log('diagram QA: 0 overlaps and 0 clips across 39 diagrams, all modes/steps, 3 locales, desktop and mobile.');

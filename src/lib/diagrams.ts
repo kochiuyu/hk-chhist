@@ -34,6 +34,9 @@ import westernJinNorthSouthRegimes from '../data/s1/diagrams/western-jin-north-s
 import cavalryMeetsYangzi from '../data/s1/diagrams/cavalry-meets-yangzi.json';
 import wuZetianToKaiyuan from '../data/s1/diagrams/wu-zetian-to-kaiyuan.json';
 import xuanzangBroughtBack from '../data/s1/diagrams/xuanzang-brought-back.json';
+import xiaShangZhouSuccessionEvidence from '../data/s1/diagrams/xia-shang-zhou-succession-evidence.json';
+import fourChoicesInDisorder from '../data/s1/diagrams/four-choices-in-disorder.json';
+import tangHorseRidingWomanFigurine from '../data/s1/diagrams/tang-horse-riding-woman-figurine.json';
 import type {
   DiagramAnchor,
   DiagramEdge,
@@ -79,6 +82,9 @@ export const institutionalDiagrams: InstitutionalDiagramData[] = [
   cavalryMeetsYangzi as unknown as InstitutionalDiagramData,
   wuZetianToKaiyuan as unknown as InstitutionalDiagramData,
   xuanzangBroughtBack as unknown as InstitutionalDiagramData,
+  xiaShangZhouSuccessionEvidence as unknown as InstitutionalDiagramData,
+  fourChoicesInDisorder as unknown as InstitutionalDiagramData,
+  tangHorseRidingWomanFigurine as unknown as InstitutionalDiagramData,
 ];
 
 export const diagramsById = new Map(institutionalDiagrams.map((item) => [item.id, item]));

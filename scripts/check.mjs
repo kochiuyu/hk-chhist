@@ -924,6 +924,45 @@ if (eurasiaBaseMap.viewBox !== '0 0 960 640' || yangtzeHuaiBaseMap.viewBox !== '
         en: ['Xuanzang', 'Nalanda', '645', 'Bianji', 'Ci’en', 'Western Regions'],
       },
     },
+    {
+      file: 'xia-shang-zhou-succession-evidence.json',
+      id: 'xia-shang-zhou-succession-evidence',
+      topicId: 'origin-of-chinese-ethnicities',
+      periodId: 'prehistoric-xia-shang-zhou',
+      modes: ['succession', 'evidence', 'reading'],
+      requiredNodes: ['xia', 'shang', 'zhou', 'erlitou', 'yinxu', 'mandate', 'xia-debate', 'oracle-read', 'fuhao'],
+      phrases: {
+        'zh-HK': ['禪讓', '世襲', '二里頭', '殷墟', '甲骨', '婦好', '天命', '牧野'],
+        'zh-CN': ['禅让', '世袭', '二里头', '殷墟', '甲骨', '妇好', '天命', '牧野'],
+        en: ['shanrang', 'Erlitou', 'Yinxu', 'Fu Hao', 'Mandate', 'Muye'],
+      },
+    },
+    {
+      file: 'four-choices-in-disorder.json',
+      id: 'four-choices-in-disorder',
+      topicId: 'spring-autumn-warring-states',
+      periodId: 'prehistoric-xia-shang-zhou',
+      modes: ['four', 'compare', 'sources'],
+      requiredNodes: ['confucius', 'goujian', 'suqin', 'jingke', 'teach', 'endure', 'hezong', 'strike'],
+      phrases: {
+        'zh-HK': ['孔子', '勾踐', '蘇秦', '荊軻', '合縱', '臥薪嘗膽', '公元前 227'],
+        'zh-CN': ['孔子', '勾践', '苏秦', '荆轲', '合纵', '卧薪尝胆', '公元前 227'],
+        en: ['Confucius', 'Goujian', 'Su Qin', 'Jing Ke', 'vertical alliance', '227 BCE'],
+      },
+    },
+    {
+      file: 'tang-horse-riding-woman-figurine.json',
+      id: 'tang-horse-riding-woman-figurine',
+      topicId: 'tang-open-society',
+      periodId: 'sui-tang',
+      modes: ['figurine', 'whose', 'other-sources'],
+      requiredNodes: ['figurine', 'narrow', 'skirt', 'polo', 'wealthy', 'marriage-docs', 'remarriage', 'wu-zetian', 'silk-work', 'fangqi'],
+      phrases: {
+        'zh-HK': ['騎馬女俑', '窄袖', '打馬球', '武則天', '放妻書', '租庸調'],
+        'zh-CN': ['骑马女俑', '窄袖', '打马球', '武则天', '放妻书', '租庸调'],
+        en: ['narrow sleeves', 'polo', 'Wu Zetian', 'fangqi shu', 'zu-yong-diao'],
+      },
+    },
   ];
 
   if (!existsSync('src/data/s1/diagrams')) fail('missing src/data/s1/diagrams');
