@@ -1,0 +1,493 @@
+{
+  "id": "tang-open-society-hub",
+  "grade": "s1",
+  "topicId": "tang-open-society",
+  "periodId": "sui-tang",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "開放社會示意",
+    "zh-CN": "开放社会示意",
+    "en": "Open society hub"
+  },
+  "title": {
+    "zh-HK": "唐代開放社會交匯圖",
+    "zh-CN": "唐代开放社会交汇图",
+    "en": "Tang Chang’an as an open crossroads"
+  },
+  "subtitle": {
+    "zh-HK": "按選教三題，看婦女生活、玄奘西行與佛教交流，以及遣唐使和海上交通怎樣匯到唐代。",
+    "zh-CN": "按选教三题，看妇女生活、玄奘西行与佛教交流，以及遣唐使和海上交通怎样汇到唐代。",
+    "en": "Follow the three elective strands: women’s lives, Xuanzang and Buddhist exchange, and Japanese missions with maritime routes."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按中一「開放的唐朝社會」選教內容整理。課程三選一：婦女生活與地位、玄奘西行與中印交流、海上貿易與屯門鎮。課文寫日本多次派遣唐使，並寫玄奘求取佛經；沒有把胡服胡樂或其他宗教列為本課專節。騎馬女俑多出自富裕家庭，不能代表所有婦女。",
+    "zh-CN": "示意图按中一「开放的唐朝社会」选教内容整理。课程三选一：妇女生活与地位、玄奘西行与中印交流、海上贸易与屯门镇。课文写日本多次派遣唐使，并写玄奘求取佛经；没有把胡服胡乐或其他宗教列为本课专节。骑马女俑多出自富裕家庭，不能代表所有妇女。",
+    "en": "The diagram follows the S1 elective on Tang open society. Schools choose one strand: women’s lives and status, Xuanzang and China–India exchange, or maritime trade and the Tuen Mun garrison. The lesson records Japanese missions to Tang and Xuanzang’s search for Buddhist texts. It does not set hu dress, hu music or other religions as a separate S1 section. Riding figurines mostly come from wealthy tombs and cannot stand for every woman."
+  },
+  "nodes": [
+    {
+      "id": "changan",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 330, "y": 228, "w": 300, "h": 88,
+      "label": { "zh-HK": "長安 · 唐代交匯", "zh-CN": "长安 · 唐代交汇", "en": "Chang’an crossroads" },
+      "sublabel": { "zh-HK": "選教三題在此匯合", "zh-CN": "选教三题在此汇合", "en": "three elective strands meet" },
+      "note": {
+        "zh-HK": "本課以開放的唐朝社會為題。長安是玄奘出發和回國譯經的都城，也是認識唐代對外往來的中心。圖中三條路線對應課程三選一的主題。",
+        "zh-CN": "本课以开放的唐朝社会为题。长安是玄奘出发和回国译经的都城，也是认识唐代对外往来的中心。图中三条路线对应课程三选一的主题。",
+        "en": "This lesson studies Tang open society. Chang’an was the capital Xuanzang left and the place he later translated texts. The three routes match the curriculum’s choose-one strands."
+      }
+    },
+    {
+      "id": "women",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 36, "y": 28, "w": 280, "h": 78,
+      "label": { "zh-HK": "婦女生活與地位", "zh-CN": "妇女生活与地位", "en": "Women’s lives and status" },
+      "sublabel": { "zh-HK": "服飾、娛樂、婚姻", "zh-CN": "服饰、娱乐、婚姻", "en": "dress, leisure, marriage" },
+      "note": {
+        "zh-HK": "課程選教包括婦女的生活面貌，如服飾打扮、社交娛樂和婚姻，以及婦女地位。解讀時要分開貴族例子和普通家庭。",
+        "zh-CN": "课程选教包括妇女的生活面貌，如服饰打扮、社交娱乐和婚姻，以及妇女地位。解读时要分开贵族例子和普通家庭。",
+        "en": "One elective strand covers women’s dress, leisure and marriage, and their status. Elite examples and ordinary households have to be kept apart."
+      }
+    },
+    {
+      "id": "figurine",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 36, "y": 128, "w": 280, "h": 72,
+      "label": { "zh-HK": "騎馬女俑", "zh-CN": "骑马女俑", "en": "Women on horseback" },
+      "sublabel": { "zh-HK": "窄袖方便拉韁", "zh-CN": "窄袖方便拉缰", "en": "narrow sleeves for reins" },
+      "note": {
+        "zh-HK": "唐墓女俑有些身穿窄袖衣、騎在馬上。詩文和壁畫顯示一些貴族婦女會出遊、騎馬，甚至打馬球。有能力厚葬的多是富裕家庭。",
+        "zh-CN": "唐墓女俑有些身穿窄袖衣、骑在马上。诗文和壁画显示一些贵族妇女会出游、骑马，甚至打马球。有能力厚葬的多是富裕家庭。",
+        "en": "Some Tang tomb figurines show women riding in narrow sleeves. Poems and murals suggest some aristocratic women went out, rode and even played polo. Costly tombs mostly belonged to wealthy families."
+      }
+    },
+    {
+      "id": "marriage",
+      "kind": "card",
+      "tone": "paper",
+      "x": 36, "y": 228, "w": 280, "h": 78,
+      "label": { "zh-HK": "婚姻與再嫁", "zh-CN": "婚姻与再嫁", "en": "Marriage and remarriage" },
+      "sublabel": { "zh-HK": "可再嫁，仍多由父母安排", "zh-CN": "可再嫁，仍多由父母安排", "en": "remarriage, often arranged" },
+      "note": {
+        "zh-HK": "唐代婦女可以再嫁，但婚姻仍多由父母安排。武則天能登上皇位，也不能據此推斷普通女子有相同的選擇。敦煌放妻書顯示人們知道婚姻可以解除，範本卻未必記錄一宗真實婚姻。",
+        "zh-CN": "唐代妇女可以再嫁，但婚姻仍多由父母安排。武则天能登上皇位，也不能据此推断普通女子有相同的选择。敦煌放妻书显示人们知道婚姻可以解除，范本却未必记录一宗真实婚姻。",
+        "en": "Tang women could remarry, though parents often arranged marriages. Wu Zetian’s throne does not prove ordinary women had the same choices. Dunhuang divorce models show that separation was known; a model need not record a real marriage."
+      }
+    },
+    {
+      "id": "silk-work",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 336, "w": 280, "h": 78,
+      "label": { "zh-HK": "婦女養蠶織絹", "zh-CN": "妇女养蚕织绢", "en": "Women’s silk work" },
+      "sublabel": { "zh-HK": "布帛關係一家完稅", "zh-CN": "布帛关系一家完税", "en": "cloth helped pay tax" },
+      "note": {
+        "zh-HK": "農村婦女承擔採桑、餵蠶、收繭和織造。唐初租庸調下，家庭要交納布帛，婦女的生產直接關係到一家能否按時完稅。",
+        "zh-CN": "农村妇女承担采桑、喂蚕、收茧和织造。唐初租庸调下，家庭要交纳布帛，妇女的生产直接关系到一家能否按时完税。",
+        "en": "Rural women gathered mulberry leaves, fed silkworms, collected cocoons and wove. Under early Tang tax rules, their cloth helped decide whether a household could meet its dues."
+      }
+    },
+    {
+      "id": "xuanzang",
+      "kind": "card",
+      "tone": "jade",
+      "x": 644, "y": 28, "w": 280, "h": 78,
+      "label": { "zh-HK": "玄奘西行", "zh-CN": "玄奘西行", "en": "Xuanzang’s journey west" },
+      "sublabel": { "zh-HK": "長安出發，往天竺求經", "zh-CN": "长安出发，往天竺求经", "en": "from Chang’an to India" },
+      "note": {
+        "zh-HK": "玄奘在貞觀初年離開長安，經西域前往天竺，在那爛陀寺等地學習。645 年他帶着佛經回到長安。",
+        "zh-CN": "玄奘在贞观初年离开长安，经西域前往天竺，在那烂陀寺等地学习。645 年他带着佛经回到长安。",
+        "en": "Xuanzang left Chang’an early in the Zhenguan era, travelled through the Western Regions to India, and studied at Nalanda and elsewhere. In 645 he brought texts back to Chang’an."
+      }
+    },
+    {
+      "id": "buddhism",
+      "kind": "card",
+      "tone": "jade",
+      "x": 644, "y": 128, "w": 280, "h": 72,
+      "label": { "zh-HK": "佛教與譯經", "zh-CN": "佛教与译经", "en": "Buddhism and translation" },
+      "sublabel": { "zh-HK": "長安譯場 · 中印交流", "zh-CN": "长安译场 · 中印交流", "en": "Chang’an translation; India link" },
+      "note": {
+        "zh-HK": "課程選教包括玄奘西行與中印文化交流。玄奘回國後在長安主持譯場，與其他僧人合作翻譯，讓漢地讀者也能研習這些經典。《大唐西域記》區分親踐和傳聞。",
+        "zh-CN": "课程选教包括玄奘西行与中印文化交流。玄奘回国后在长安主持译场，与其他僧人合作翻译，让汉地读者也能研习这些经典。《大唐西域记》区分亲践和传闻。",
+        "en": "One elective strand is Xuanzang and China–India cultural exchange. After his return he led translation teams in Chang’an. The Great Tang Records on the Western Regions distinguishes places he visited from reports he heard."
+      }
+    },
+    {
+      "id": "envoys",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 644, "y": 228, "w": 280, "h": 78,
+      "label": { "zh-HK": "遣唐使", "zh-CN": "遣唐使", "en": "Missions to Tang" },
+      "sublabel": { "zh-HK": "日本使節、留學生、僧人", "zh-CN": "日本使节、留学生、僧人", "en": "Japanese envoys and students" },
+      "note": {
+        "zh-HK": "課文指出，日本多次派遣唐使，船上除了官員，還有留學生和僧人。他們帶回典籍、佛像和制度知識。唐朝與日本、新羅之間也有使節和商旅往來。",
+        "zh-CN": "课文指出，日本多次派遣唐使，船上除了官员，还有留学生和僧人。他们带回典籍、佛像和制度知识。唐朝与日本、新罗之间也有使节和商旅往来。",
+        "en": "The lesson notes that Japan sent missions to Tang with officials, students and monks, who took home books, Buddhist images and knowledge of government. Envoys and traders also moved between Tang, Japan and Silla."
+      }
+    },
+    {
+      "id": "sea-trade",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 644, "y": 336, "w": 280, "h": 78,
+      "label": { "zh-HK": "廣州海上貿易", "zh-CN": "广州海上贸易", "en": "Guangzhou sea trade" },
+      "sublabel": { "zh-HK": "阿拉伯、波斯商人來華", "zh-CN": "阿拉伯、波斯商人来华", "en": "Arab and Persian merchants" },
+      "note": {
+        "zh-HK": "唐代廣州是海外商船雲集的港口，阿拉伯和波斯商人循海路來華。課程把海上貿易與交通，以及唐朝與日本、朝鮮、阿拉伯等的關係，列為選教內容。",
+        "zh-CN": "唐代广州是海外商船云集的港口，阿拉伯和波斯商人循海路来华。课程把海上贸易与交通，以及唐朝与日本、朝鲜、阿拉伯等的关系，列为选教内容。",
+        "en": "Tang Guangzhou drew overseas ships, including Arab and Persian merchants. The curriculum lists maritime trade and Tang relations with Japan, Korea and the Arab world as elective content."
+      }
+    },
+    {
+      "id": "tuen-mun",
+      "kind": "card",
+      "tone": "ink",
+      "x": 330, "y": 444, "w": 300, "h": 76,
+      "label": { "zh-HK": "屯門鎮守航道", "zh-CN": "屯门镇守航道", "en": "Tuen Mun guards the route" },
+      "sublabel": { "zh-HK": "珠江口附近軍事據點", "zh-CN": "珠江口附近军事据点", "en": "post near the Pearl River mouth" },
+      "note": {
+        "zh-HK": "今天香港的屯門一帶靠近珠江口。唐朝在這裏設屯門鎮，駐兵守衞進出廣州的航道。當時的「鎮」指軍事據點。軍營確切位置仍有爭議。",
+        "zh-CN": "今天香港的屯门一带靠近珠江口。唐朝在这里设屯门镇，驻兵守卫进出广州的航道。当时的「镇」指军事据点。军营确切位置仍有争议。",
+        "en": "The Tuen Mun area of present-day Hong Kong lies near the Pearl River mouth. Tang troops there guarded the sea route to Guangzhou. Zhen meant a military post. The exact camp site is still debated."
+      }
+    },
+    {
+      "id": "jianzhen",
+      "kind": "card",
+      "tone": "paper",
+      "x": 36, "y": 444, "w": 270, "h": 76,
+      "label": { "zh-HK": "鑑真東渡", "zh-CN": "鉴真东渡", "en": "Jianzhen reaches Japan" },
+      "sublabel": { "zh-HK": "753 年到日本傳戒律", "zh-CN": "753 年到日本传戒律", "en": "753; taught precepts at Nara" },
+      "note": {
+        "zh-HK": "唐代僧人鑑真多次渡海失敗，753 年終於到達日本，後來在奈良傳授戒律。這與遣唐使同屬中日往來的例子。",
+        "zh-CN": "唐代僧人鉴真多次渡海失败，753 年终于到达日本，后来在奈良传授戒律。这与遣唐使同属中日往来的例子。",
+        "en": "After repeated failed crossings, the Tang monk Jianzhen reached Japan in 753 and later taught monastic rules at Nara. Like the Japanese missions, this belonged to Tang–Japan exchange."
+      }
+    },
+    {
+      "id": "caution",
+      "kind": "band",
+      "tone": "ink",
+      "x": 654, "y": 444, "w": 270, "h": 76,
+      "label": { "zh-HK": "材料要分開讀", "zh-CN": "材料要分开读", "en": "Read sources with care" },
+      "sublabel": { "zh-HK": "誰留下記錄，誰沒有", "zh-CN": "谁留下记录，谁没有", "en": "whose lives are missing" },
+      "note": {
+        "zh-HK": "課文提醒：騎馬女俑、西行見聞和屯門軍鎮，各能說明一部分人的經歷。繁華和開放，並不代表所有家庭都有相同選擇。",
+        "zh-CN": "课文提醒：骑马女俑、西行见闻和屯门军镇，各能说明一部分人的经历。繁华和开放，并不代表所有家庭都有相同选择。",
+        "en": "The lesson asks whose experience a figurine, a travel account or a garrison can show, and whose it leaves out. Openness did not give every family the same choices."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "women-changan",
+      "from": "women",
+      "to": "changan",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "mid": 322
+    },
+    {
+      "id": "women-figurine",
+      "from": "women",
+      "to": "figurine",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "figurine-marriage",
+      "from": "figurine",
+      "to": "marriage",
+      "route": "straight",
+      "style": "solid",
+      "tone": "paper",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "marriage-silk",
+      "from": "marriage",
+      "to": "silk-work",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "xuanzang-changan",
+      "from": "xuanzang",
+      "to": "changan",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "left",
+      "toAnchor": "right",
+      "mid": 638
+    },
+    {
+      "id": "xuanzang-buddhism",
+      "from": "xuanzang",
+      "to": "buddhism",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "buddhism-changan",
+      "from": "buddhism",
+      "to": "changan",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "left",
+      "toAnchor": "right",
+      "mid": 638
+    },
+    {
+      "id": "envoys-changan",
+      "from": "envoys",
+      "to": "changan",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "left",
+      "toAnchor": "right"
+    },
+    {
+      "id": "sea-envoys",
+      "from": "sea-trade",
+      "to": "envoys",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "top",
+      "toAnchor": "bottom"
+    },
+    {
+      "id": "sea-tuenmun",
+      "from": "sea-trade",
+      "to": "tuen-mun",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "right",
+      "mid": 430
+    },
+    {
+      "id": "envoys-jianzhen",
+      "from": "envoys",
+      "to": "jianzhen",
+      "route": "orthogonal",
+      "style": "dashed",
+      "tone": "paper",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 430
+    },
+    {
+      "id": "changan-tuenmun",
+      "from": "changan",
+      "to": "tuen-mun",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "silk-caution",
+      "from": "silk-work",
+      "to": "caution",
+      "route": "orthogonal",
+      "style": "dashed",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 430
+    }
+  ],
+  "modes": [
+    {
+      "id": "hub",
+      "label": { "zh-HK": "三題交匯", "zh-CN": "三题交汇", "en": "Three strands" },
+      "steps": [
+        {
+          "id": "hub-centre",
+          "label": { "zh-HK": "長安作為交匯點", "zh-CN": "长安作为交汇点", "en": "Chang’an as hub" },
+          "summary": {
+            "zh-HK": "本課選教三題：婦女生活與地位、玄奘西行與中印交流、海上貿易與周邊往來。長安是認識這些往來的都城。",
+            "zh-CN": "本课选教三题：妇女生活与地位、玄奘西行与中印交流、海上贸易与周边往来。长安是认识这些往来的都城。",
+            "en": "The lesson offers three elective strands: women’s lives, Xuanzang and India, and maritime links with neighbouring states. Chang’an is the capital through which those contacts can be read."
+          },
+          "takeaway": {
+            "zh-HK": "開放社會要從具體人物、旅程和港口來看，不宜只寫一句繁華。",
+            "zh-CN": "开放社会要从具体人物、旅程和港口来看，不宜只写一句繁华。",
+            "en": "Open society is easier to see in named journeys, ports and household work than in a single word for splendour."
+          },
+          "visibleNodes": ["changan", "women", "xuanzang", "envoys", "sea-trade"],
+          "highlightNodes": ["changan"],
+          "visibleEdges": ["women-changan", "xuanzang-changan", "envoys-changan"],
+          "highlightEdges": ["women-changan", "xuanzang-changan", "envoys-changan"]
+        },
+        {
+          "id": "hub-caution",
+          "label": { "zh-HK": "誰的經歷被記下", "zh-CN": "谁的经历被记下", "en": "Whose lives are recorded" },
+          "summary": {
+            "zh-HK": "騎馬女俑、玄奘行程和屯門駐軍，各留下不同線索。讀這些材料時，要問還有哪些人沒有留下記錄。",
+            "zh-CN": "骑马女俑、玄奘行程和屯门驻军，各留下不同线索。读这些材料时，要问还有哪些人没有留下记录。",
+            "en": "A riding figurine, Xuanzang’s route and the Tuen Mun garrison each leave different clues. The lesson asks whose lives those sources leave out."
+          },
+          "takeaway": {
+            "zh-HK": "有材料證明部分人較能出遊或遠行，並不代表人人如此。",
+            "zh-CN": "有材料证明部分人较能出游或远行，并不代表人人如此。",
+            "en": "Evidence that some people travelled or went out does not mean everyone could do the same."
+          },
+          "visibleNodes": ["changan", "women", "figurine", "silk-work", "xuanzang", "envoys", "sea-trade", "tuen-mun", "caution"],
+          "highlightNodes": ["caution"],
+          "visibleEdges": ["women-changan", "women-figurine", "xuanzang-changan", "envoys-changan", "sea-tuenmun", "changan-tuenmun", "silk-caution"],
+          "highlightEdges": []
+        }
+      ]
+    },
+    {
+      "id": "women",
+      "label": { "zh-HK": "婦女生活與地位", "zh-CN": "妇女生活与地位", "en": "Women’s lives" },
+      "steps": [
+        {
+          "id": "women-dress",
+          "label": { "zh-HK": "服飾與出遊", "zh-CN": "服饰与出游", "en": "Dress and outings" },
+          "summary": {
+            "zh-HK": "騎馬女俑穿窄袖，方便拉韁。一些貴族婦女會出遊、騎馬，甚至打馬球。這些形象多來自富裕家庭的墓葬。",
+            "zh-CN": "骑马女俑穿窄袖，方便拉缰。一些贵族妇女会出游、骑马，甚至打马球。这些形象多来自富裕家庭的墓葬。",
+            "en": "Riding figurines wear narrow sleeves for the reins. Some aristocratic women went out, rode and played polo. Such images mostly come from wealthy tombs."
+          },
+          "takeaway": {
+            "zh-HK": "服飾線索要連着墓主家境一起讀。",
+            "zh-CN": "服饰线索要连着墓主家境一起读。",
+            "en": "Dress is a clue only when the tomb owner’s wealth is also considered."
+          },
+          "visibleNodes": ["changan", "women", "figurine", "marriage", "silk-work"],
+          "highlightNodes": ["women", "figurine"],
+          "visibleEdges": ["women-changan", "women-figurine"],
+          "highlightEdges": ["women-figurine"]
+        },
+        {
+          "id": "women-status",
+          "label": { "zh-HK": "婚姻與勞動", "zh-CN": "婚姻与劳动", "en": "Marriage and labour" },
+          "summary": {
+            "zh-HK": "唐代婦女可以再嫁，婚姻仍多由父母安排。農村婦女養蠶織絹，關係到一家能否按租庸調交納布帛。",
+            "zh-CN": "唐代妇女可以再嫁，婚姻仍多由父母安排。农村妇女养蚕织绢，关系到一家能否按租庸调交纳布帛。",
+            "en": "Women could remarry, but parents often arranged the match. Rural silk work helped a household deliver the cloth required under zu-yong-diao."
+          },
+          "takeaway": {
+            "zh-HK": "武則天稱帝，不能用來推斷普通婦女的地位。",
+            "zh-CN": "武则天称帝，不能用来推断普通妇女的地位。",
+            "en": "Wu Zetian’s rule as emperor does not measure the choices of ordinary women."
+          },
+          "visibleNodes": ["changan", "women", "figurine", "marriage", "silk-work", "caution"],
+          "highlightNodes": ["marriage", "silk-work"],
+          "visibleEdges": ["women-changan", "women-figurine", "figurine-marriage", "marriage-silk", "silk-caution"],
+          "highlightEdges": ["figurine-marriage", "marriage-silk"]
+        }
+      ]
+    },
+    {
+      "id": "faith",
+      "label": { "zh-HK": "玄奘與佛教交流", "zh-CN": "玄奘与佛教交流", "en": "Xuanzang and Buddhism" },
+      "steps": [
+        {
+          "id": "faith-journey",
+          "label": { "zh-HK": "西行求經", "zh-CN": "西行求经", "en": "Journey for texts" },
+          "summary": {
+            "zh-HK": "玄奘因漢譯佛經譯法不一，離開長安前往天竺。他在那爛陀寺等地學習，645 年帶佛經回到長安。",
+            "zh-CN": "玄奘因汉译佛经译法不一，离开长安前往天竺。他在那烂陀寺等地学习，645 年带佛经回到长安。",
+            "en": "Xuanzang left Chang’an because Chinese Buddhist translations differed. He studied at Nalanda and returned with texts in 645."
+          },
+          "takeaway": {
+            "zh-HK": "求法旅程本身就是中印文化交流的路線。",
+            "zh-CN": "求法旅程本身就是中印文化交流的路线。",
+            "en": "The pilgrimage route was itself a channel of China–India exchange."
+          },
+          "visibleNodes": ["changan", "xuanzang", "buddhism", "envoys"],
+          "highlightNodes": ["xuanzang"],
+          "visibleEdges": ["xuanzang-changan", "xuanzang-buddhism"],
+          "highlightEdges": ["xuanzang-changan"]
+        },
+        {
+          "id": "faith-translate",
+          "label": { "zh-HK": "長安譯經", "zh-CN": "长安译经", "en": "Translation in Chang’an" },
+          "summary": {
+            "zh-HK": "玄奘回國後在長安主持譯場。《大唐西域記》記下各地風俗和宗教，並區分親歷與傳聞。",
+            "zh-CN": "玄奘回国后在长安主持译场。《大唐西域记》记下各地风俗和宗教，并区分亲历与传闻。",
+            "en": "After returning, Xuanzang led translation in Chang’an. His travel record noted customs and religions, and separated visits from hearsay."
+          },
+          "takeaway": {
+            "zh-HK": "譯本讓沒有到過天竺的人也能讀到外來經典。",
+            "zh-CN": "译本让没有到过天竺的人也能读到外来经典。",
+            "en": "Translations let readers who never reached India study the texts."
+          },
+          "visibleNodes": ["changan", "xuanzang", "buddhism", "envoys"],
+          "highlightNodes": ["buddhism", "changan"],
+          "visibleEdges": ["xuanzang-changan", "xuanzang-buddhism", "buddhism-changan"],
+          "highlightEdges": ["xuanzang-buddhism", "buddhism-changan"]
+        }
+      ]
+    },
+    {
+      "id": "maritime",
+      "label": { "zh-HK": "遣唐使與海上交通", "zh-CN": "遣唐使与海上交通", "en": "Missions and sea routes" },
+      "steps": [
+        {
+          "id": "maritime-envoys",
+          "label": { "zh-HK": "遣唐使與鑑真", "zh-CN": "遣唐使与鉴真", "en": "Missions and Jianzhen" },
+          "summary": {
+            "zh-HK": "日本多次派遣唐使，同行有留學生和僧人。鑑真在 753 年到達日本。唐朝與新羅之間也有往來。",
+            "zh-CN": "日本多次派遣唐使，同行有留学生和僧人。鉴真在 753 年到达日本。唐朝与新罗之间也有往来。",
+            "en": "Japan sent repeated missions with students and monks. Jianzhen reached Japan in 753. Tang and Silla were also in contact."
+          },
+          "takeaway": {
+            "zh-HK": "遣唐使帶回的是典籍、佛像和制度知識，不只是一次朝見。",
+            "zh-CN": "遣唐使带回的是典籍、佛像和制度知识，不只是一次朝见。",
+            "en": "The missions carried books, Buddhist images and knowledge of government, not only a court visit."
+          },
+          "visibleNodes": ["changan", "envoys", "jianzhen", "sea-trade"],
+          "highlightNodes": ["envoys", "jianzhen"],
+          "visibleEdges": ["envoys-changan", "sea-envoys", "envoys-jianzhen"],
+          "highlightEdges": ["envoys-changan", "envoys-jianzhen"]
+        },
+        {
+          "id": "maritime-tuenmun",
+          "label": { "zh-HK": "廣州與屯門鎮", "zh-CN": "广州与屯门镇", "en": "Guangzhou and Tuen Mun" },
+          "summary": {
+            "zh-HK": "阿拉伯和波斯商人循海路到廣州。屯門鎮駐兵守衞進出廣州的航道，顯示香港地區在唐代海路交通上的位置。",
+            "zh-CN": "阿拉伯和波斯商人循海路到广州。屯门镇驻兵守卫进出广州的航道，显示香港地区在唐代海路交通上的位置。",
+            "en": "Arab and Persian merchants sailed to Guangzhou. The Tuen Mun garrison guarded that approach, showing Hong Kong’s place on Tang sea routes."
+          },
+          "takeaway": {
+            "zh-HK": "守衞航道的軍鎮，說明海上貿易需要港口以外的防衛。",
+            "zh-CN": "守卫航道的军镇，说明海上贸易需要港口以外的防卫。",
+            "en": "A garrison on the approach shows that sea trade needed protection beyond the harbour itself."
+          },
+          "visibleNodes": ["changan", "envoys", "sea-trade", "tuen-mun", "caution"],
+          "highlightNodes": ["sea-trade", "tuen-mun"],
+          "visibleEdges": ["envoys-changan", "sea-envoys", "sea-tuenmun", "changan-tuenmun"],
+          "highlightEdges": ["sea-tuenmun", "changan-tuenmun"]
+        }
+      ]
+    }
+  ]
+}

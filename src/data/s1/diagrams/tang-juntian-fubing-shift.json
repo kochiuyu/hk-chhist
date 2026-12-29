@@ -1,0 +1,477 @@
+{
+  "id": "tang-juntian-fubing-shift",
+  "grade": "s1",
+  "topicId": "an-lushan-tang-decline",
+  "periodId": "sui-tang",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "制度轉變示意",
+    "zh-CN": "制度转变示意",
+    "en": "Institutional shift"
+  },
+  "title": {
+    "zh-HK": "唐均田、租庸調、府兵到兩稅法與藩鎮圖",
+    "zh-CN": "唐均田、租庸调、府兵到两税法与藩镇图",
+    "en": "Tang equal fields, tax and militia, then the twice-yearly tax"
+  },
+  "subtitle": {
+    "zh-HK": "看唐初三套制度怎樣互相依靠，後來戶籍和土地登記如何失效，以及兩稅法、募兵和節度使怎樣改變中央權力。",
+    "zh-CN": "看唐初三套制度怎样互相依靠，后来户籍和土地登记如何失效，以及两税法、募兵和节度使怎样改变中央权力。",
+    "en": "See how early Tang land, tax and militia depended on one another, how registers later failed, and how the twice-yearly tax, paid troops and military governors changed central power."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按中一課文整理。唐初均田、租庸調和府兵見於開國課題與安史課題；土地兼併並非本課專節，圖中只寫課文已說的授田不足和戶籍散失。安史之亂 755 年起兵，763 年結束，907 年朱溫代唐。",
+    "zh-CN": "示意图按中一课文整理。唐初均田、租庸调和府兵见于开国课题与安史课题；土地兼并并非本课专节，图中只写课文已说的授田不足和户籍散失。安史之乱 755 年起兵，763 年结束，907 年朱温代唐。",
+    "en": "The diagram follows the S1 lessons. Early Tang equal fields, zu-yong-diao and the fubing appear in the founding and An Lushan topics. Land concentration is not a separate S1 section, so the diagram only states the lesson’s limits on allotment and the later break-up of registers. The rebellion began in 755, ended in 763, and Zhu Wen replaced Tang in 907."
+  },
+  "nodes": [
+    {
+      "id": "juntian",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 28, "w": 230, "h": 72,
+      "label": { "zh-HK": "均田制", "zh-CN": "均田制", "en": "Equal-field system" },
+      "sublabel": { "zh-HK": "按戶口授田 · 口分與永業", "zh-CN": "按户口授田 · 口分与永业", "en": "allot by household" },
+      "note": {
+        "zh-HK": "唐初沿用均田制度，按戶口和可用土地授田。部分田地在受田人身故後要交還，稱為口分田；另有可以留給子孫的永業田。人口稠密的地方，官府未必有足夠田地依額授予。",
+        "zh-CN": "唐初沿用均田制度，按户口和可用土地授田。部分田地在受田人身故后要交还，称为口分田；另有可以留给子孙的永业田。人口稠密的地方，官府未必有足够田地依额授予。",
+        "en": "Early Tang continued equal-field allotment by household and available land. Koufen fields were returned at death; yongye fields could pass to descendants. Crowded districts might lack enough land to meet the stated allowances."
+      }
+    },
+    {
+      "id": "zuyongdiao",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 350, "y": 28, "w": 230, "h": 72,
+      "label": { "zh-HK": "租庸調", "zh-CN": "租庸调", "en": "Zu, yong and diao" },
+      "sublabel": { "zh-HK": "按丁徵糧、布帛和力役", "zh-CN": "按丁征粮、布帛和力役", "en": "grain, cloth and labour" },
+      "note": {
+        "zh-HK": "政府向登記的成年男子徵收穀物和布帛，稱為租和調。本應服役的人可以交納布帛代役，稱為庸。這套辦法要長期實行，官府便須知道誰遷入、誰離開。",
+        "zh-CN": "政府向登记的成年男子征收谷物和布帛，称为租和调。本应服役的人可以交纳布帛代役，称为庸。这套办法要长期实行，官府便须知道谁迁入、谁离开。",
+        "en": "Registered adult men owed grain and textiles, called zu and diao. Cloth could replace labour service, a payment called yong. Officials needed to track arrivals, departures and boys reaching adulthood."
+      }
+    },
+    {
+      "id": "fubing",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 664, "y": 28, "w": 230, "h": 72,
+      "label": { "zh-HK": "府兵制", "zh-CN": "府兵制", "en": "Fubing militia" },
+      "sublabel": { "zh-HK": "平時務農，輪流宿衞出征", "zh-CN": "平时务农，轮流宿卫出征", "en": "farm, then take turns on duty" },
+      "note": {
+        "zh-HK": "唐初府兵平時在家務農，按期輪流到京城宿衞或奉命出征。士兵有田可耕，才能在服役之間維持生計。",
+        "zh-CN": "唐初府兵平时在家务农，按期轮流到京城宿卫或奉命出征。士兵有田可耕，才能在服役之间维持生计。",
+        "en": "Early Tang militia soldiers farmed at home between turns guarding the capital or going on campaign. Land at home made that rotation possible."
+      }
+    },
+    {
+      "id": "registers",
+      "kind": "band",
+      "tone": "ink",
+      "x": 90, "y": 128, "w": 760, "h": 58,
+      "label": { "zh-HK": "戶籍把田、稅和兵連在一起", "zh-CN": "户籍把田、税和兵连在一起", "en": "Registers linked land, tax and troops" },
+      "note": {
+        "zh-HK": "授田、徵收租庸調和徵發府兵，都要依靠戶籍。戶籍若記錯人或漏記遷徙，三套制度都會難以維持。",
+        "zh-CN": "授田、征收租庸调和征发府兵，都要依靠户籍。户籍若记错人或漏记迁徙，三套制度都会难以维持。",
+        "en": "Allotment, zu-yong-diao and militia service all depended on registers. If rolls missed moves or named the wrong people, all three systems became hard to keep."
+      }
+    },
+    {
+      "id": "land-strain",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 36, "y": 216, "w": 230, "h": 78,
+      "label": { "zh-HK": "授田與戶籍漸難", "zh-CN": "授田与户籍渐难", "en": "Land and rolls under strain" },
+      "sublabel": { "zh-HK": "稠密處未必依額授足", "zh-CN": "稠密处未必依额授足", "en": "crowded districts fell short" },
+      "note": {
+        "zh-HK": "課文指出，人口稠密處未必能依額授足。玄宗初年又清查逃離戶籍的人口和土地。戰後人口流散，有人離鄉多年仍列在舊籍。本課沒有把土地兼併寫成單獨一節，這裏只標示授田和登記失效。",
+        "zh-CN": "课文指出，人口稠密处未必能依额授足。玄宗初年又清查逃离户籍的人口和土地。战后人口流散，有人离乡多年仍列在旧籍。本课没有把土地兼并写成单独一节，这里只标示授田和登记失效。",
+        "en": "The lesson notes that crowded districts might not meet allotment quotas. Early in Xuanzong’s reign officials checked unregistered households and fields. After the war, people who had left still appeared on old rolls. This S1 topic does not teach land concentration as its own section, so the node only marks failing allotment and registers."
+      }
+    },
+    {
+      "id": "frontier",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 664, "y": 216, "w": 230, "h": 78,
+      "label": { "zh-HK": "邊戰延長服役", "zh-CN": "边战延长服役", "en": "Longer frontier service" },
+      "sublabel": { "zh-HK": "府兵離家太久", "zh-CN": "府兵离家太久", "en": "militia kept from farms" },
+      "note": {
+        "zh-HK": "邊境戰事愈來愈頻密，服役時間延長，士兵離家太久便難以維持農業生計。府兵輪流服役的辦法因此難以照舊維持。",
+        "zh-CN": "边境战事愈来愈频密，服役时间延长，士兵离家太久便难以维持农业生计。府兵轮流服役的办法因此难以照旧维持。",
+        "en": "Frequent frontier wars kept militia soldiers away so long that their farms suffered. The old rotation became hard to maintain."
+      }
+    },
+    {
+      "id": "mubing",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 350, "y": 216, "w": 230, "h": 78,
+      "label": { "zh-HK": "募兵長駐", "zh-CN": "募兵长驻", "en": "Paid long-service troops" },
+      "sublabel": { "zh-HK": "玄宗時更多招募領餉士兵", "zh-CN": "玄宗时更多招募领饷士兵", "en": "Xuanzong recruits for pay" },
+      "note": {
+        "zh-HK": "玄宗時，朝廷更多招募長期服役、領取糧餉的士兵。士兵長期跟隨同一將領，升遷和糧餉多由軍鎮安排。課文用這段轉變說明府兵怎樣走向長駐邊軍。",
+        "zh-CN": "玄宗时，朝廷更多招募长期服役、领取粮饷的士兵。士兵长期跟随同一将领，升迁和粮饷多由军镇安排。课文用这段转变说明府兵怎样走向长驻边军。",
+        "en": "Under Xuanzong the court increasingly recruited soldiers who served for long periods in return for pay. They followed the same commanders, who arranged pay and promotion. The lesson uses this shift to explain the move from rotating militia to frontier garrisons."
+      }
+    },
+    {
+      "id": "jiedushi",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 36, "y": 324, "w": 230, "h": 78,
+      "label": { "zh-HK": "節度使坐大", "zh-CN": "节度使坐大", "en": "Governors gain power" },
+      "sublabel": { "zh-HK": "就地調兵籌糧", "zh-CN": "就地调兵筹粮", "en": "move troops and supplies" },
+      "note": {
+        "zh-HK": "唐朝邊境遼闊，朝廷派節度使鎮守邊境，讓他們就地調兵和籌集軍糧。安祿山一人兼任范陽、平盧、河東三鎮節度使，掌握大批精兵。",
+        "zh-CN": "唐朝边境辽阔，朝廷派节度使镇守边境，让他们就地调兵和筹集军粮。安禄山一人兼任范阳、平卢、河东三镇节度使，掌握大批精兵。",
+        "en": "The frontier was long, so the court posted military governors who could move troops and gather supplies locally. An Lushan held three commands at once and controlled experienced troops."
+      }
+    },
+    {
+      "id": "rebellion",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 350, "y": 324, "w": 230, "h": 78,
+      "label": { "zh-HK": "安史之亂", "zh-CN": "安史之乱", "en": "An Lushan Rebellion" },
+      "sublabel": { "zh-HK": "755 年起兵 · 763 年結束", "zh-CN": "755 年起兵 · 763 年结束", "en": "755 to 763" },
+      "note": {
+        "zh-HK": "755 年安祿山起兵。叛軍先取洛陽，756 年再入長安。757 年唐軍收復兩京，戰事到 763 年才結束。長年征戰使北方農田荒廢，經濟重心進一步南移。",
+        "zh-CN": "755 年安禄山起兵。叛军先取洛阳，756 年再入长安。757 年唐军收复两京，战事到 763 年才结束。长年征战使北方农田荒废，经济重心进一步南移。",
+        "en": "An Lushan rebelled in 755. The rebels took Luoyang, then Chang’an in 756. Tang recovered both capitals in 757, but fighting ended only in 763. War left northern fields untended and pushed economic weight further south."
+      }
+    },
+    {
+      "id": "liangshui",
+      "kind": "card",
+      "tone": "jade",
+      "x": 664, "y": 324, "w": 230, "h": 78,
+      "label": { "zh-HK": "兩稅法", "zh-CN": "两税法", "en": "Twice-yearly tax" },
+      "sublabel": { "zh-HK": "780 年 · 按現居地與資產", "zh-CN": "780 年 · 按现居地与资产", "en": "780 · residence and wealth" },
+      "note": {
+        "zh-HK": "安史之亂後，租庸調難依舊名冊徵收。780 年唐德宗採納楊炎建議，改行兩稅法。新法按現居地登記，考慮田地和資產，分夏、秋徵收。",
+        "zh-CN": "安史之乱后，租庸调难依旧名册征收。780 年唐德宗采纳杨炎建议，改行两税法。新法按现居地登记，考虑田地和资产，分夏、秋征收。",
+        "en": "After the rebellion, zu-yong-diao could no longer follow the old rolls. In 780 Emperor Dezong accepted Yang Yan’s twice-yearly tax. Officials registered people where they lived, assessed land and wealth, and collected in summer and autumn."
+      }
+    },
+    {
+      "id": "fanzhen",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 36, "y": 432, "w": 400, "h": 88,
+      "label": { "zh-HK": "藩鎮掌兵財", "zh-CN": "藩镇掌兵财", "en": "Fanzhen hold troops and taxes" },
+      "sublabel": { "zh-HK": "河北三鎮等自行支配", "zh-CN": "河北三镇等自行支配", "en": "some Hebei commands kept revenue" },
+      "note": {
+        "zh-HK": "為了讓叛軍放下武器，朝廷准許部分降將繼續統兵。由節度使統領的地區稱為藩鎮。河北三鎮等能自行支配軍隊和部分賦稅。朝廷能否收到兩稅，還取決於藩鎮肯把多少收入上交。",
+        "zh-CN": "为了让叛军放下武器，朝廷准许部分降将继续统兵。由节度使统领的地区称为藩镇。河北三镇等能自行支配军队和部分赋税。朝廷能否收到两税，还取决于藩镇肯把多少收入上交。",
+        "en": "To end the fighting, the court let some commanders keep their troops. A region under a military governor was a fanzhen. Some, including three in Hebei, kept troops and part of the taxes. Twice-yearly tax reaching the court still depended on what governors remitted."
+      }
+    },
+    {
+      "id": "decline",
+      "kind": "band",
+      "tone": "ink",
+      "x": 500, "y": 432, "w": 394, "h": 88,
+      "label": { "zh-HK": "唐中葉後中央轉弱", "zh-CN": "唐中叶后中央转弱", "en": "The late Tang court weakened" },
+      "sublabel": { "zh-HK": "藩鎮、宦禍、黨爭、民變 · 907", "zh-CN": "藩镇、宦祸、党争、民变 · 907", "en": "commands, eunuchs, factions, risings" },
+      "note": {
+        "zh-HK": "課程把唐中葉後的政局舉例為藩鎮、宦禍、黨爭和民變。唐末賦役沉重，黃巢一度攻入長安。907 年節度使朱溫取代唐朝，建立後梁。",
+        "zh-CN": "课程把唐中叶后的政局举例为藩镇、宦祸、党争和民变。唐末赋役沉重，黄巢一度攻入长安。907 年节度使朱温取代唐朝，建立后梁。",
+        "en": "The curriculum lists warlords, eunuchs, factional struggles and mass uprisings in late Tang politics. Heavy dues and Huang Chao’s rising followed. In 907 the military governor Zhu Wen replaced Tang with Later Liang."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "juntian-zuyong",
+      "from": "juntian",
+      "to": "zuyongdiao",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "label": { "zh-HK": "有田可稅", "zh-CN": "有田可税", "en": "land to tax" },
+      "labelOffset": { "x": -42, "y": -16 },
+      "labelOffsetEn": { "x": -42, "y": -16 }
+    },
+    {
+      "id": "zuyong-fubing",
+      "from": "zuyongdiao",
+      "to": "fubing",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "label": { "zh-HK": "丁口服役", "zh-CN": "丁口服役", "en": "adult service" },
+      "labelOffset": { "x": -42, "y": -16 },
+      "labelOffsetEn": { "x": -42, "y": -16 }
+    },
+    {
+      "id": "juntian-registers",
+      "from": "juntian",
+      "to": "registers",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "zuyong-registers",
+      "from": "zuyongdiao",
+      "to": "registers",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "fubing-registers",
+      "from": "fubing",
+      "to": "registers",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "registers-strain",
+      "from": "registers",
+      "to": "land-strain",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "fubing-frontier",
+      "from": "fubing",
+      "to": "frontier",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 200
+    },
+    {
+      "id": "frontier-mubing",
+      "from": "frontier",
+      "to": "mubing",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "left",
+      "toAnchor": "right"
+    },
+    {
+      "id": "mubing-jiedushi",
+      "from": "mubing",
+      "to": "jiedushi",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 310
+    },
+    {
+      "id": "jiedushi-rebellion",
+      "from": "jiedushi",
+      "to": "rebellion",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "strain-liangshui",
+      "from": "land-strain",
+      "to": "liangshui",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 310
+    },
+    {
+      "id": "rebellion-liangshui",
+      "from": "rebellion",
+      "to": "liangshui",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "rebellion-fanzhen",
+      "from": "rebellion",
+      "to": "fanzhen",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "liangshui-fanzhen",
+      "from": "liangshui",
+      "to": "fanzhen",
+      "route": "orthogonal",
+      "style": "dashed",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 418,
+      "label": { "zh-HK": "上供不定", "zh-CN": "上供不定", "en": "unsure" },
+      "labelOffset": { "x": 384, "y": -8 },
+      "labelOffsetEn": { "x": 384, "y": -8 }
+    },
+    {
+      "id": "fanzhen-decline",
+      "from": "fanzhen",
+      "to": "decline",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "early",
+      "label": { "zh-HK": "唐初制度", "zh-CN": "唐初制度", "en": "Early Tang systems" },
+      "steps": [
+        {
+          "id": "early-three",
+          "label": { "zh-HK": "均田、租庸調、府兵", "zh-CN": "均田、租庸调、府兵", "en": "Land, tax and militia" },
+          "summary": {
+            "zh-HK": "唐初沿用均田，按丁徵收租庸調，府兵平時務農、輪流宿衞出征。三套制度互相依靠。",
+            "zh-CN": "唐初沿用均田，按丁征收租庸调，府兵平时务农、轮流宿卫出征。三套制度互相依靠。",
+            "en": "Early Tang kept equal fields, taxed adult men in grain, cloth and labour, and rotated militia who farmed at home. The three systems depended on one another."
+          },
+          "takeaway": {
+            "zh-HK": "有田、有籍、有丁，朝廷才能授田、徵稅和徵兵。",
+            "zh-CN": "有田、有籍、有丁，朝廷才能授田、征税和征兵。",
+            "en": "Land, registers and adult men were what made allotment, tax and militia service possible."
+          },
+          "visibleNodes": ["juntian", "zuyongdiao", "fubing", "registers"],
+          "highlightNodes": ["juntian", "zuyongdiao", "fubing"],
+          "visibleEdges": ["juntian-zuyong", "zuyong-fubing", "juntian-registers", "zuyong-registers", "fubing-registers"],
+          "highlightEdges": ["juntian-zuyong", "zuyong-fubing"]
+        }
+      ]
+    },
+    {
+      "id": "strain",
+      "label": { "zh-HK": "制度鬆動", "zh-CN": "制度松动", "en": "Systems under strain" },
+      "steps": [
+        {
+          "id": "strain-land",
+          "label": { "zh-HK": "授田與戶籍", "zh-CN": "授田与户籍", "en": "Allotment and registers" },
+          "summary": {
+            "zh-HK": "人口稠密處未必能依額授田。後來又有人逃離戶籍。授田和租庸調所靠的登記開始不穩。",
+            "zh-CN": "人口稠密处未必能依额授田。后来又有人逃离户籍。授田和租庸调所靠的登记开始不稳。",
+            "en": "Crowded districts might not meet land quotas. Later, some households left the registers. The records behind allotment and zu-yong-diao began to fail."
+          },
+          "takeaway": {
+            "zh-HK": "課文先寫授田不足和戶籍失實，沒有把土地兼併列為本課專節。",
+            "zh-CN": "课文先写授田不足和户籍失实，没有把土地兼并列为本课专节。",
+            "en": "The lesson records short allotments and faulty rolls. It does not set land concentration as its own S1 section."
+          },
+          "visibleNodes": ["juntian", "zuyongdiao", "fubing", "registers", "land-strain"],
+          "highlightNodes": ["land-strain", "registers"],
+          "visibleEdges": ["juntian-zuyong", "zuyong-fubing", "juntian-registers", "zuyong-registers", "fubing-registers", "registers-strain"],
+          "highlightEdges": ["registers-strain"]
+        },
+        {
+          "id": "strain-army",
+          "label": { "zh-HK": "府兵轉為募兵", "zh-CN": "府兵转为募兵", "en": "From militia to paid troops" },
+          "summary": {
+            "zh-HK": "邊戰延長服役，府兵難以維持農事。玄宗時朝廷更多招募長期領餉的士兵，並把邊兵交給節度使就地調動。",
+            "zh-CN": "边战延长服役，府兵难以维持农事。玄宗时朝廷更多招募长期领饷的士兵，并把边兵交给节度使就地调动。",
+            "en": "Longer frontier wars broke the militia’s farming cycle. Under Xuanzong the court recruited more paid long-service troops and let governors move them locally."
+          },
+          "takeaway": {
+            "zh-HK": "兵源一變，將領便更容易長期掌握同一批士兵。",
+            "zh-CN": "兵源一变，将领便更容易长期掌握同一批士兵。",
+            "en": "Once troops served for pay under the same commanders, those commanders held men the court could less easily rotate away."
+          },
+          "visibleNodes": ["juntian", "zuyongdiao", "fubing", "registers", "land-strain", "frontier", "mubing", "jiedushi"],
+          "highlightNodes": ["frontier", "mubing", "jiedushi"],
+          "visibleEdges": ["juntian-registers", "zuyong-registers", "fubing-registers", "fubing-frontier", "frontier-mubing", "mubing-jiedushi"],
+          "highlightEdges": ["fubing-frontier", "frontier-mubing", "mubing-jiedushi"]
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "label": { "zh-HK": "亂後新局", "zh-CN": "乱后新局", "en": "After the rebellion" },
+      "steps": [
+        {
+          "id": "late-rebellion",
+          "label": { "zh-HK": "安史之亂", "zh-CN": "安史之乱", "en": "The rebellion" },
+          "summary": {
+            "zh-HK": "安祿山以三鎮節度使身分於 755 年起兵。兩京其後收復，戰事到 763 年才結束。北方戶籍和農田都受破壞。",
+            "zh-CN": "安禄山以三镇节度使身分于 755 年起兵。两京其后收复，战事到 763 年才结束。北方户籍和农田都受破坏。",
+            "en": "An Lushan rebelled in 755 while holding three commands. The capitals were recovered, but the war ended only in 763. Northern registers and farms were wrecked."
+          },
+          "takeaway": {
+            "zh-HK": "節度使權力過大，是叛軍能夠威脅兩京的條件之一。",
+            "zh-CN": "节度使权力过大，是叛军能够威胁两京的条件之一。",
+            "en": "A governor with too many troops was one reason the rebels could threaten both capitals."
+          },
+          "visibleNodes": ["fubing", "frontier", "mubing", "jiedushi", "rebellion", "land-strain", "liangshui"],
+          "highlightNodes": ["jiedushi", "rebellion"],
+          "visibleEdges": ["fubing-frontier", "frontier-mubing", "mubing-jiedushi", "jiedushi-rebellion", "rebellion-liangshui"],
+          "highlightEdges": ["jiedushi-rebellion"]
+        },
+        {
+          "id": "late-tax-commands",
+          "label": { "zh-HK": "兩稅法與藩鎮", "zh-CN": "两税法与藩镇", "en": "Twice-yearly tax and fanzhen" },
+          "summary": {
+            "zh-HK": "780 年改行兩稅法，按現居地和資產夏秋徵收。同時部分藩鎮留下軍隊和賦稅。中央能直接調用的資源減少。",
+            "zh-CN": "780 年改行两税法，按现居地和资产夏秋征收。同时部分藩镇留下军队和赋税。中央能直接调用的资源减少。",
+            "en": "In 780 the twice-yearly tax assessed residence and wealth. At the same time some fanzhen kept troops and taxes, so the court had fewer resources of its own."
+          },
+          "takeaway": {
+            "zh-HK": "稅法可以改，但錢糧能否送到長安，仍要看藩鎮是否上交。",
+            "zh-CN": "税法可以改，但钱粮能否送到长安，仍要看藩镇是否上交。",
+            "en": "The tax rules could change, yet grain and money still reached Chang’an only if governors remitted them."
+          },
+          "visibleNodes": ["land-strain", "rebellion", "liangshui", "fanzhen", "decline"],
+          "highlightNodes": ["liangshui", "fanzhen"],
+          "visibleEdges": ["strain-liangshui", "rebellion-liangshui", "rebellion-fanzhen", "liangshui-fanzhen", "fanzhen-decline"],
+          "highlightEdges": ["rebellion-liangshui", "rebellion-fanzhen"]
+        },
+        {
+          "id": "late-decline",
+          "label": { "zh-HK": "唐的衰亡", "zh-CN": "唐的衰亡", "en": "Tang decline" },
+          "summary": {
+            "zh-HK": "藩鎮掌兵財，加上宦禍、黨爭和民變，朝廷更難指揮各地。907 年朱溫代唐。",
+            "zh-CN": "藩镇掌兵财，加上宦祸、党争和民变，朝廷更难指挥各地。907 年朱温代唐。",
+            "en": "Regional commands kept troops and revenue. Eunuchs, factions and uprisings made the provinces harder to direct. Zhu Wen replaced Tang in 907."
+          },
+          "takeaway": {
+            "zh-HK": "安史之亂平定後，唐朝仍因地方兵財失控而走向衰亡。",
+            "zh-CN": "安史之乱平定后，唐朝仍因地方兵财失控而走向衰亡。",
+            "en": "Even after the rebellion ended, Tang declined because the court could not recover regional troops and revenue."
+          },
+          "visibleNodes": ["jiedushi", "rebellion", "liangshui", "fanzhen", "decline"],
+          "highlightNodes": ["decline", "fanzhen"],
+          "visibleEdges": ["jiedushi-rebellion", "rebellion-liangshui", "rebellion-fanzhen", "liangshui-fanzhen", "fanzhen-decline"],
+          "highlightEdges": ["fanzhen-decline"]
+        }
+      ]
+    }
+  ]
+}

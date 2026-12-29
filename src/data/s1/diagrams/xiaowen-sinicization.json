@@ -1,0 +1,507 @@
+{
+  "id": "xiaowen-sinicization",
+  "grade": "s1",
+  "topicId": "north-politics-jiangnan",
+  "periodId": "three-kingdoms-jin-nb",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "遷都與漢化示意",
+    "zh-CN": "迁都与汉化示意",
+    "en": "Capital move and reforms"
+  },
+  "title": {
+    "zh-HK": "北魏孝文帝遷都洛陽與漢化措施圖",
+    "zh-CN": "北魏孝文帝迁都洛阳与汉化措施图",
+    "en": "Emperor Xiaowen’s move to Luoyang and reforms"
+  },
+  "subtitle": {
+    "zh-HK": "看平城為何不便，洛陽如何接近糧產和士族，以及課文所列的漢化措施與影響。",
+    "zh-CN": "看平城为何不便，洛阳如何接近粮产和士族，以及课文所列的汉化措施与影响。",
+    "en": "See why Pingcheng was awkward, how Luoyang sat nearer grain and great families, and the sinicisation measures taught in the lesson."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按中一課文整理。均田令和三長制在馮太后主政時已推行，早於 494 年遷都；改姓、改籍和葬洛則在遷洛之後。漢化措施主要針對朝臣語言、服飾和習俗，民間變化仍須另找證據。",
+    "zh-CN": "示意图按中一课文整理。均田令和三长制在冯太后主政时已推行，早于 494 年迁都；改姓、改籍和葬洛则在迁洛之后。汉化措施主要针对朝臣语言、服饰和习俗，民间变化仍须另找证据。",
+    "en": "The diagram follows the S1 lesson. The equal-field decree and three local heads came under Empress Dowager Feng, before the 494 move. Surname, registration and burial rules followed the move. The reforms mainly addressed court language, dress and custom; household change needs other evidence."
+  },
+  "nodes": [
+    {
+      "id": "pingcheng",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 36, "y": 28, "w": 210, "h": 70,
+      "label": { "zh-HK": "舊都平城", "zh-CN": "旧都平城", "en": "Old capital Pingcheng" },
+      "sublabel": { "zh-HK": "較近北方草原", "zh-CN": "较近北方草原", "en": "near the northern steppe" },
+      "note": {
+        "zh-HK": "北魏統一北方後，仍以平城為都。平城離中原主要農業區較遠，統治中原和運糧都不方便。",
+        "zh-CN": "北魏统一北方后，仍以平城为都。平城离中原主要农业区较远，统治中原和运粮都不方便。",
+        "en": "After Northern Wei united the north, Pingcheng remained the capital. It lay far from the main farming areas of the Central Plains, which made rule and grain supply awkward."
+      }
+    },
+    {
+      "id": "xiaowen",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 330, "y": 28, "w": 250, "h": 70,
+      "label": { "zh-HK": "孝文帝遷都", "zh-CN": "孝文帝迁都", "en": "Xiaowen moves the court" },
+      "sublabel": { "zh-HK": "494 年由平城南移", "zh-CN": "494 年由平城南移", "en": "494, south from Pingcheng" },
+      "note": {
+        "zh-HK": "494 年，北魏孝文帝從平城遷都洛陽。遷都是為了讓朝廷更接近糧食產地，也更接近中原世代做官的士族。",
+        "zh-CN": "494 年，北魏孝文帝从平城迁都洛阳。迁都是为了让朝廷更接近粮食产地，也更接近中原世代做官的士族。",
+        "en": "In 494 Emperor Xiaowen moved the Northern Wei capital from Pingcheng to Luoyang, closer to grain supplies and to the great families who had held office for generations."
+      }
+    },
+    {
+      "id": "luoyang",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 664, "y": 28, "w": 208, "h": 70,
+      "label": { "zh-HK": "新都洛陽", "zh-CN": "新都洛阳", "en": "New capital Luoyang" },
+      "sublabel": { "zh-HK": "深入中原農業區", "zh-CN": "深入中原农业区", "en": "in the Central Plains" },
+      "note": {
+        "zh-HK": "洛陽接近中原農業區和士族。遷洛後，熟悉中原禮儀和文書的人更易在朝廷施展所長。",
+        "zh-CN": "洛阳接近中原农业区和士族。迁洛后，熟悉中原礼仪和文书的人更易在朝廷施展所长。",
+        "en": "Luoyang stood nearer Central Plains farms and great families. After the move, knowledge of local rituals and documents could help a court career."
+      }
+    },
+    {
+      "id": "equal-field",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 128, "w": 400, "h": 68,
+      "label": { "zh-HK": "均田制", "zh-CN": "均田制", "en": "Equal-field allotment" },
+      "sublabel": { "zh-HK": "遷都前已推行 · 按規定授田", "zh-CN": "迁都前已推行 · 按规定授田", "en": "before the move · allot land by rule" },
+      "note": {
+        "zh-HK": "遷都前，北魏已推行均田制，把政府掌握的土地按規定分給農戶耕種，部分田地須按例交還。馮太后主政期間頒布均田令。各戶所得並非完全相等。",
+        "zh-CN": "迁都前，北魏已推行均田制，把政府掌握的土地按规定分给农户耕种，部分田地须按例交还。冯太后主政期间颁布均田令。各户所得并非完全相等。",
+        "en": "Before the move, Northern Wei already allotted state land by rule. Some fields had to be returned. The decree came under Empress Dowager Feng. Holdings were not identical."
+      }
+    },
+    {
+      "id": "three-heads",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 500, "y": 128, "w": 372, "h": 68,
+      "label": { "zh-HK": "三長制", "zh-CN": "三长制", "en": "Three local heads" },
+      "sublabel": { "zh-HK": "鄰長、里長、黨長 · 清查戶口", "zh-CN": "邻长、里长、党长 · 清查户口", "en": "register households for tax" },
+      "note": {
+        "zh-HK": "朝廷設鄰長、里長、黨長，逐級登記戶口和協助徵稅。把三長制與均田合看，便能明白編戶和授田的關係。朝廷能掌握哪些人耕種哪些土地，才較容易徵收租調和徵發勞役。",
+        "zh-CN": "朝廷设邻长、里长、党长，逐级登记户口和协助征税。把三长制与均田合看，便能明白编户和授田的关系。朝廷能掌握哪些人耕种哪些土地，才较容易征收租调和征发劳役。",
+        "en": "Heads at three local levels registered households and helped collect tax. Read with equal fields, the measure shows why allotment needed accurate registers before tax and labour could be assessed."
+      }
+    },
+    {
+      "id": "dress",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 36, "y": 228, "w": 190, "h": 72,
+      "label": { "zh-HK": "穿漢服", "zh-CN": "穿汉服", "en": "Wear Han dress" },
+      "sublabel": { "zh-HK": "朝臣改穿漢人服飾", "zh-CN": "朝臣改穿汉人服饰", "en": "court dress rule" },
+      "note": {
+        "zh-HK": "孝文帝要求朝臣改穿漢服。課文把這項規定列為漢化措施，對象首先是朝廷官員的服飾。",
+        "zh-CN": "孝文帝要求朝臣改穿汉服。课文把这项规定列为汉化措施，对象首先是朝廷官员的服饰。",
+        "en": "Xiaowen required officials to wear Chinese dress. The lesson treats this as a court rule of dress, not a claim about every household."
+      }
+    },
+    {
+      "id": "speech",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 251, "y": 228, "w": 190, "h": 72,
+      "label": { "zh-HK": "說漢語", "zh-CN": "说汉语", "en": "Speak Chinese" },
+      "sublabel": { "zh-HK": "朝廷限制使用北語", "zh-CN": "朝廷限制使用北语", "en": "limit northern speech" },
+      "note": {
+        "zh-HK": "孝文帝要求朝臣在朝廷說漢語。年表記載遷洛後限制朝廷使用北語，違令官員可被免職。詔令顯示朝廷的要求，民間語言變化仍須另找證據。",
+        "zh-CN": "孝文帝要求朝臣在朝廷说汉语。年表记载迁洛后限制朝廷使用北语，违令官员可被免职。诏令显示朝廷的要求，民间语言变化仍须另找证据。",
+        "en": "Xiaowen required Chinese speech at court. After the move, officials who used northern speech at court risked dismissal. The order shows court policy; household speech needs other evidence."
+      }
+    },
+    {
+      "id": "surname",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 466, "y": 228, "w": 190, "h": 72,
+      "label": { "zh-HK": "改漢姓", "zh-CN": "改汉姓", "en": "Adopt Han surnames" },
+      "sublabel": { "zh-HK": "拓跋改為元", "zh-CN": "拓跋改为元", "en": "Tuoba becomes Yuan" },
+      "note": {
+        "zh-HK": "孝文帝把皇室的姓氏由拓跋改為元，部分貴族跟隨。家族名稱也反映文化交流。",
+        "zh-CN": "孝文帝把皇室的姓氏由拓跋改为元，部分贵族跟随。家族名称也反映文化交流。",
+        "en": "Xiaowen changed the imperial surname from Tuoba to Yuan. Other nobles followed, leaving traces of cultural exchange in family names."
+      }
+    },
+    {
+      "id": "marriage",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 681, "y": 228, "w": 191, "h": 72,
+      "label": { "zh-HK": "通婚姻", "zh-CN": "通婚姻", "en": "Encourage marriage" },
+      "sublabel": { "zh-HK": "鮮卑貴族與漢人士族", "zh-CN": "鲜卑贵族与汉人士族", "en": "Xianbei and Han elites" },
+      "note": {
+        "zh-HK": "孝文帝鼓勵鮮卑貴族與漢人士族通婚。透過婚姻結成親屬，有助雙方合作。課程把民族融和的例子連到這類通婚。",
+        "zh-CN": "孝文帝鼓励鲜卑贵族与汉人士族通婚。透过婚姻结成亲属，有助双方合作。课程把民族融和的例子连到这类通婚。",
+        "en": "Xiaowen encouraged marriages between Xianbei nobles and prominent Han families. Kin ties helped the two groups work together. The curriculum cites such intermarriage as an impact of the reforms."
+      }
+    },
+    {
+      "id": "rites",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 36, "y": 328, "w": 400, "h": 72,
+      "label": { "zh-HK": "習漢禮", "zh-CN": "习汉礼", "en": "Adopt Han court rites" },
+      "sublabel": { "zh-HK": "共同官制和禮儀", "zh-CN": "共同官制和礼仪", "en": "shared office and ritual" },
+      "note": {
+        "zh-HK": "課文指出，朝臣採用共同的官制和禮儀，有助合作。詞彙表把漢化措施說明為推動朝臣採用漢語、漢姓和漢人禮俗。",
+        "zh-CN": "课文指出，朝臣采用共同的官制和礼仪，有助合作。词汇表把汉化措施说明为推动朝臣采用汉语、汉姓和汉人礼俗。",
+        "en": "The lesson notes that shared rules of office and court ritual helped officials work together. The glossary describes the reforms as encouraging Han language, surnames and customs at court."
+      }
+    },
+    {
+      "id": "luoyang-register",
+      "kind": "card",
+      "tone": "ink",
+      "x": 460, "y": 328, "w": 412, "h": 72,
+      "label": { "zh-HK": "改籍葬洛陽", "zh-CN": "改籍葬洛阳", "en": "Register and bury at Luoyang" },
+      "sublabel": { "zh-HK": "籍貫改為河南洛陽", "zh-CN": "籍贯改为河南洛阳", "en": "origin recorded as Luoyang" },
+      "note": {
+        "zh-HK": "孝文帝要求隨朝廷南遷的鮮卑人把籍貫改為河南洛陽，死後葬在當地。規定葬地，是要把下一代的家族活動也留在新都附近。",
+        "zh-CN": "孝文帝要求随朝廷南迁的鲜卑人把籍贯改为河南洛阳，死后葬在当地。规定葬地，是要把下一代的家族活动也留在新都附近。",
+        "en": "Xianbei families who moved with the court had to register Luoyang as their place of origin and bury their dead there. The burial rule helped bind later generations to the new capital."
+      }
+    },
+    {
+      "id": "mixing",
+      "kind": "band",
+      "tone": "jade",
+      "x": 36, "y": 428, "w": 400, "h": 92,
+      "label": { "zh-HK": "民族融和", "zh-CN": "民族融和", "en": "Ethnic mixing" },
+      "sublabel": { "zh-HK": "共同語言、禮儀與婚姻", "zh-CN": "共同语言、礼仪与婚姻", "en": "language, rites and marriage" },
+      "note": {
+        "zh-HK": "課程預期學習內容把漢化措施的影響舉例為民族融和。課文指出，共同的官制、禮儀和婚姻有助朝臣合作。不宜把融和寫成所有族群立刻變成同一習俗。",
+        "zh-CN": "课程预期学习内容把汉化措施的影响举例为民族融和。课文指出，共同的官制、礼仪和婚姻有助朝臣合作。不宜把融和写成所有族群立刻变成同一习俗。",
+        "en": "The curriculum lists ethnic mixing as an impact of the reforms. The lesson stresses shared office, ritual and marriage. Mixing did not mean every community at once adopted the same customs."
+      }
+    },
+    {
+      "id": "six-garrisons",
+      "kind": "band",
+      "tone": "cinnabar",
+      "x": 460, "y": 428, "w": 412, "h": 92,
+      "label": { "zh-HK": "六鎮軍人地位下降", "zh-CN": "六镇军人地位下降", "en": "Six Garrisons lose standing" },
+      "sublabel": { "zh-HK": "邊鎮待遇變差 · 後來起兵", "zh-CN": "边镇待遇变差 · 后来起兵", "en": "frontier grievances later" },
+      "note": {
+        "zh-HK": "朝廷南移後，北方邊鎮軍人的地位下降，待遇也變差。留守北方的軍人離政治中心愈來愈遠。這些不滿是後來六鎮起兵的原因之一。",
+        "zh-CN": "朝廷南移后，北方边镇军人的地位下降，待遇也变差。留守北方的军人离政治中心愈来愈远。这些不满是后来六镇起兵的原因之一。",
+        "en": "As the court shifted south, soldiers in the northern frontier garrisons lost status and faced worsening conditions. Their grievances helped fuel the later revolt of the Six Garrisons."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "pingcheng-xiaowen",
+      "from": "pingcheng",
+      "to": "xiaowen",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "label": { "zh-HK": "南移", "zh-CN": "南移", "en": "move south" },
+      "labelOffset": { "x": -42, "y": -16 },
+      "labelOffsetEn": { "x": -42, "y": -16 }
+    },
+    {
+      "id": "xiaowen-luoyang",
+      "from": "xiaowen",
+      "to": "luoyang",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "label": { "zh-HK": "494", "zh-CN": "494", "en": "494" },
+      "labelOffset": { "x": -42, "y": -16 },
+      "labelOffsetEn": { "x": -42, "y": -16 }
+    },
+    {
+      "id": "field-heads",
+      "from": "equal-field",
+      "to": "three-heads",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "label": { "zh-HK": "戶口", "zh-CN": "户口", "en": "rolls" },
+      "labelOffset": { "x": -32, "y": -16 },
+      "labelOffsetEn": { "x": -32, "y": -16 }
+    },
+    {
+      "id": "luoyang-dress",
+      "from": "luoyang",
+      "to": "dress",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 214
+    },
+    {
+      "id": "luoyang-speech",
+      "from": "luoyang",
+      "to": "speech",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 214
+    },
+    {
+      "id": "luoyang-surname",
+      "from": "luoyang",
+      "to": "surname",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 214
+    },
+    {
+      "id": "luoyang-marriage",
+      "from": "luoyang",
+      "to": "marriage",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "dress-rites",
+      "from": "dress",
+      "to": "rites",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "surname-register",
+      "from": "surname",
+      "to": "luoyang-register",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "rites-mixing",
+      "from": "rites",
+      "to": "mixing",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "marriage-mixing",
+      "from": "marriage",
+      "to": "mixing",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "right",
+      "mid": 414
+    },
+    {
+      "id": "luoyang-garrisons",
+      "from": "luoyang",
+      "to": "six-garrisons",
+      "route": "orthogonal",
+      "style": "dashed",
+      "tone": "cinnabar",
+      "fromAnchor": "right",
+      "toAnchor": "right",
+      "mid": 910,
+      "label": { "zh-HK": "邊鎮疏遠", "zh-CN": "边镇疏远", "en": "frontier" },
+      "labelOffset": { "x": 0, "y": -22 },
+      "labelOffsetEn": { "x": 0, "y": -18 }
+    }
+  ],
+  "modes": [
+    {
+      "id": "move",
+      "label": { "zh-HK": "遷都洛陽", "zh-CN": "迁都洛阳", "en": "Move to Luoyang" },
+      "steps": [
+        {
+          "id": "move-pingcheng",
+          "label": { "zh-HK": "平城偏北", "zh-CN": "平城偏北", "en": "Pingcheng in the north" },
+          "summary": {
+            "zh-HK": "北魏統一北方後，舊都平城離中原主要農業區較遠，統治中原和運糧都不方便。",
+            "zh-CN": "北魏统一北方后，旧都平城离中原主要农业区较远，统治中原和运粮都不方便。",
+            "en": "After Northern Wei united the north, Pingcheng lay far from the main farming areas. Ruling the plains and moving grain were both awkward."
+          },
+          "takeaway": {
+            "zh-HK": "都城位置影響朝廷能否接近糧食和中原士族。",
+            "zh-CN": "都城位置影响朝廷能否接近粮食和中原士族。",
+            "en": "The capital’s place decided how close the court stood to grain and to Central Plains families."
+          },
+          "visibleNodes": ["pingcheng", "xiaowen", "luoyang", "equal-field", "three-heads"],
+          "highlightNodes": ["pingcheng"],
+          "visibleEdges": ["pingcheng-xiaowen"],
+          "highlightEdges": []
+        },
+        {
+          "id": "move-luoyang",
+          "label": { "zh-HK": "494 年遷洛陽", "zh-CN": "494 年迁洛阳", "en": "The 494 move" },
+          "summary": {
+            "zh-HK": "494 年孝文帝遷都洛陽，讓朝廷更接近糧食產地，也更接近中原士族。",
+            "zh-CN": "494 年孝文帝迁都洛阳，让朝廷更接近粮食产地，也更接近中原士族。",
+            "en": "In 494 Xiaowen moved to Luoyang, closer to grain supplies and to the great families of the Central Plains."
+          },
+          "takeaway": {
+            "zh-HK": "遷都把政治中心從近草原的平城，移到深入中原的洛陽。",
+            "zh-CN": "迁都把政治中心从近草原的平城，移到深入中原的洛阳。",
+            "en": "The move shifted the political centre from Pingcheng near the steppe to Luoyang in the plains."
+          },
+          "visibleNodes": ["pingcheng", "xiaowen", "luoyang", "equal-field", "three-heads"],
+          "highlightNodes": ["xiaowen", "luoyang"],
+          "visibleEdges": ["pingcheng-xiaowen", "xiaowen-luoyang", "field-heads"],
+          "highlightEdges": ["pingcheng-xiaowen", "xiaowen-luoyang"]
+        }
+      ]
+    },
+    {
+      "id": "land",
+      "label": { "zh-HK": "遷都前的均田與三長", "zh-CN": "迁都前的均田与三长", "en": "Land and registers before the move" },
+      "steps": [
+        {
+          "id": "land-field",
+          "label": { "zh-HK": "均田制", "zh-CN": "均田制", "en": "Equal fields" },
+          "summary": {
+            "zh-HK": "遷都前，北魏已推行均田制。馮太后主政期間頒布均田令，按規定分授土地，部分田地須按例交還。",
+            "zh-CN": "迁都前，北魏已推行均田制。冯太后主政期间颁布均田令，按规定分授土地，部分田地须按例交还。",
+            "en": "Equal-field allotment was already in use before the move. Under Empress Dowager Feng the court issued the land decree. Some fields had to be returned."
+          },
+          "takeaway": {
+            "zh-HK": "均田要和遷都、改姓分開記：前者在馮太后時期，後者在她去世之後。",
+            "zh-CN": "均田要和迁都、改姓分开记：前者在冯太后时期，后者在她去世之后。",
+            "en": "Keep equal fields apart from the later move and surname change. The land decree came under Feng; the move followed her death."
+          },
+          "visibleNodes": ["pingcheng", "equal-field", "three-heads", "luoyang"],
+          "highlightNodes": ["equal-field"],
+          "visibleEdges": ["field-heads"],
+          "highlightEdges": []
+        },
+        {
+          "id": "land-heads",
+          "label": { "zh-HK": "三長制清查戶口", "zh-CN": "三长制清查户口", "en": "Three heads count households" },
+          "summary": {
+            "zh-HK": "三長制以鄰長、里長、黨長登記戶口。朝廷能掌握哪些人耕種哪些土地，才較容易徵收租調和徵發勞役。",
+            "zh-CN": "三长制以邻长、里长、党长登记户口。朝廷能掌握哪些人耕种哪些土地，才较容易征收租调和征发劳役。",
+            "en": "The three local heads registered households. Knowing who farmed where made tax grain, cloth and labour easier to assess."
+          },
+          "takeaway": {
+            "zh-HK": "授田和徵稅都要先知道各地有多少戶。",
+            "zh-CN": "授田和征税都要先知道各地有多少户。",
+            "en": "Allotment and tax both depended on knowing how many households lived in each district."
+          },
+          "visibleNodes": ["pingcheng", "equal-field", "three-heads", "luoyang"],
+          "highlightNodes": ["three-heads", "equal-field"],
+          "visibleEdges": ["field-heads"],
+          "highlightEdges": ["field-heads"]
+        }
+      ]
+    },
+    {
+      "id": "measures",
+      "label": { "zh-HK": "漢化措施", "zh-CN": "汉化措施", "en": "Sinicisation measures" },
+      "steps": [
+        {
+          "id": "measures-court",
+          "label": { "zh-HK": "服飾、語言與姓氏", "zh-CN": "服饰、语言与姓氏", "en": "Dress, speech and surnames" },
+          "summary": {
+            "zh-HK": "遷洛後，孝文帝要求朝臣改穿漢服、在朝廷說漢語，又把皇室姓氏由拓跋改為元。",
+            "zh-CN": "迁洛后，孝文帝要求朝臣改穿汉服、在朝廷说汉语，又把皇室姓氏由拓跋改为元。",
+            "en": "After the move, Xiaowen required Han dress and Chinese speech at court, and changed the imperial surname from Tuoba to Yuan."
+          },
+          "takeaway": {
+            "zh-HK": "這些規定首先針對朝臣，不宜直接當成全國百姓已經全部改俗。",
+            "zh-CN": "这些规定首先针对朝臣，不宜直接当成全国百姓已经全部改俗。",
+            "en": "These rules first addressed court officials. They do not prove that every household changed custom at once."
+          },
+          "visibleNodes": ["luoyang", "dress", "speech", "surname", "marriage"],
+          "highlightNodes": ["dress", "speech", "surname"],
+          "visibleEdges": ["luoyang-dress", "luoyang-speech", "luoyang-surname", "luoyang-marriage"],
+          "highlightEdges": ["luoyang-dress", "luoyang-speech", "luoyang-surname"]
+        },
+        {
+          "id": "measures-custom",
+          "label": { "zh-HK": "通婚、禮儀與改籍", "zh-CN": "通婚、礼仪与改籍", "en": "Marriage, rites and registration" },
+          "summary": {
+            "zh-HK": "朝廷鼓勵鮮卑貴族與漢人士族通婚，朝臣採用共同禮儀。隨遷鮮卑人又須改籍河南洛陽，死後葬在當地。",
+            "zh-CN": "朝廷鼓励鲜卑贵族与汉人士族通婚，朝臣采用共同礼仪。随迁鲜卑人又须改籍河南洛阳，死后葬在当地。",
+            "en": "The court encouraged marriage between Xianbei nobles and Han great families, and shared court rites. Families who moved south had to register Luoyang and bury their dead there."
+          },
+          "takeaway": {
+            "zh-HK": "課文所列漢化措施，包括語言、服飾、姓氏、婚姻、禮儀，以及把家族留在洛陽的籍貫和葬地規定。",
+            "zh-CN": "课文所列汉化措施，包括语言、服饰、姓氏、婚姻、礼仪，以及把家族留在洛阳的籍贯和葬地规定。",
+            "en": "The lesson’s reforms cover language, dress, surnames, marriage, ritual, and the rules that tied families to Luoyang by registration and burial."
+          },
+          "visibleNodes": ["luoyang", "dress", "speech", "surname", "marriage", "rites", "luoyang-register"],
+          "highlightNodes": ["marriage", "rites", "luoyang-register"],
+          "visibleEdges": ["luoyang-dress", "luoyang-speech", "luoyang-surname", "luoyang-marriage", "dress-rites", "surname-register"],
+          "highlightEdges": ["luoyang-marriage", "dress-rites", "surname-register"]
+        }
+      ]
+    },
+    {
+      "id": "impact",
+      "label": { "zh-HK": "影響", "zh-CN": "影响", "en": "Impacts" },
+      "steps": [
+        {
+          "id": "impact-mixing",
+          "label": { "zh-HK": "民族融和", "zh-CN": "民族融和", "en": "Ethnic mixing" },
+          "summary": {
+            "zh-HK": "共同的官制、禮儀和婚姻，有助鮮卑朝臣與中原士族合作。課程把漢化措施的影響舉例為民族融和。",
+            "zh-CN": "共同的官制、礼仪和婚姻，有助鲜卑朝臣与中原士族合作。课程把汉化措施的影响举例为民族融和。",
+            "en": "Shared office, ritual and marriage helped Xianbei officials and Central Plains families work together. The curriculum cites ethnic mixing as an impact."
+          },
+          "takeaway": {
+            "zh-HK": "融和首先見於朝廷合作和貴族通婚，並非一朝改盡所有習俗。",
+            "zh-CN": "融和首先见于朝廷合作和贵族通婚，并非一朝改尽所有习俗。",
+            "en": "Mixing showed first in court cooperation and elite marriage, not in an overnight change of every custom."
+          },
+          "visibleNodes": ["luoyang", "marriage", "rites", "mixing", "six-garrisons"],
+          "highlightNodes": ["mixing"],
+          "visibleEdges": ["luoyang-marriage", "rites-mixing", "marriage-mixing"],
+          "highlightEdges": ["rites-mixing", "marriage-mixing"]
+        },
+        {
+          "id": "impact-garrisons",
+          "label": { "zh-HK": "邊鎮不滿", "zh-CN": "边镇不满", "en": "Frontier grievances" },
+          "summary": {
+            "zh-HK": "朝廷南移後，北方邊鎮軍人地位下降，待遇變差。這些不滿是後來六鎮起兵的原因之一。",
+            "zh-CN": "朝廷南移后，北方边镇军人地位下降，待遇变差。这些不满是后来六镇起兵的原因之一。",
+            "en": "After the court moved south, northern garrison soldiers lost status and faced worse conditions. Those grievances helped fuel the later Six Garrisons revolt."
+          },
+          "takeaway": {
+            "zh-HK": "遷洛官員與留守邊鎮的軍人，對同一套改革的感受可以很不相同。",
+            "zh-CN": "迁洛官员与留守边镇的军人，对同一套改革的感受可以很不相同。",
+            "en": "Officials who moved to Luoyang and soldiers who stayed on the frontier could experience the same reforms very differently."
+          },
+          "visibleNodes": ["luoyang", "marriage", "rites", "mixing", "six-garrisons"],
+          "highlightNodes": ["six-garrisons"],
+          "visibleEdges": ["luoyang-marriage", "rites-mixing", "marriage-mixing", "luoyang-garrisons"],
+          "highlightEdges": ["luoyang-garrisons"]
+        }
+      ]
+    }
+  ]
+}

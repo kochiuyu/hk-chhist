@@ -22,7 +22,11 @@ The interactive SVG diagrams on this site and the later `video-factory` renderer
 | `src/data/s1/diagrams/well-field-shangyang.json` | Iron ploughs, older field bounds, private land and Shang Yang’s reforms. Topic: `spring-autumn-warring-states`. |
 | `src/data/s1/diagrams/hundred-schools-matrix.json` | Confucian, Daoist, Legalist and Mohist comparison. Topic: `spring-autumn-warring-states`. |
 | `src/data/s1/diagrams/han-tui-en-ling.json` | Western Han commanderies and kingdoms, the Seven States, and the decree of extended grace. Topic: `han-politics-exchange`. |
-| `src/lib/diagrams.ts` | Loads the sixteen files, indexes them by topic, and computes edge paths from node boxes. |
+| `src/data/s1/diagrams/xiaowen-sinicization.json` | Emperor Xiaowen’s move from Pingcheng to Luoyang and the sinicisation measures taught in S1. Topic: `north-politics-jiangnan`. |
+| `src/data/s1/diagrams/jiangnan-development.json` | Southward migration, Jiangnan waterworks, rice and silk, and Jiankang trade. Topic: `north-politics-jiangnan`. |
+| `src/data/s1/diagrams/tang-juntian-fubing-shift.json` | Tang equal fields, zu-yong-diao and fubing, then the twice-yearly tax, paid troops and military governors. Topic: `an-lushan-tang-decline`. |
+| `src/data/s1/diagrams/tang-open-society-hub.json` | Tang open society through women’s lives, Xuanzang, Japanese missions and maritime routes. Topic: `tang-open-society`. |
+| `src/lib/diagrams.ts` | Loads the registered diagram files, indexes them by topic, and computes edge paths from node boxes. |
 | `src/components/InstitutionalDiagram.astro` | Publication-grade SVG renderer with mode tabs, Prev / Next / Play, and clickable node notes. |
 
 Register a later diagram by adding another JSON file and importing it in `src/lib/diagrams.ts`. Keep `viewBox` at `"0 0 960 560"`.
