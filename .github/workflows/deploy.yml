@@ -12,9 +12,8 @@ permissions:
   id-token: write
 
 concurrency:
-  # New commits supersede their own branch or PR, without cancelling a main deployment.
-  group: pages-${{ github.event_name }}-${{ github.ref }}
-  cancel-in-progress: true
+  group: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number) || 'pages' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
