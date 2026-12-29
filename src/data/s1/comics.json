@@ -1,5 +1,326 @@
 [
   {
+    "id": "yu-shang-dynasties",
+    "grade": "s1",
+    "periodId": "prehistoric-xia-shang-zhou",
+    "topicId": "origin-of-chinese-ethnicities",
+    "section": "xia-shang-zhou",
+    "timelineEventId": "xia-start",
+    "title": {
+      "zh-HK": "大禹治水與夏商興替（傳統紀年約公元前 2070–前 1600 年）",
+      "zh-CN": "大禹治水与夏商兴替（传统纪年约公元前 2070–前 1600 年）",
+      "en": "Yu the Great, Flood Control, and the Xia–Shang Transition (c. 2070–1600 BCE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，重溫傳世文獻所記的大禹治水、禪讓與世襲、二里頭遺址的勞力調動、商湯滅夏，以及晚商甲骨的年代差距。圖中沒有虛構對白。傳世史書把夏列為第一個王朝，但二里頭遺址能否直接證明夏王世系，學者仍有爭議；殷墟甲骨屬晚商，不能當作商湯本人的記錄。",
+      "zh-CN": "五格港漫，重温传世文献所记的大禹治水、禅让与世袭、二里头遗址的劳力调动、商汤灭夏，以及晚商甲骨的年代差距。图中没有虚构对白。传世史书把夏列为第一个王朝，但二里头遗址能否直接证明夏王世系，学者仍有争议；殷墟甲骨属晚商，不能当作商汤本人的记录。",
+      "en": "Five comic panels follow traditional accounts of Yu the Great’s flood work, shanrang and hereditary succession, organised labour at Erlitou, Tang’s overthrow of Xia, and the later date of Yinxu oracle bones. There is no invented dialogue. Scholars still debate whether Erlitou proves a Xia royal line, and late Shang oracle bones cannot be read as Tang’s own records."
+    },
+    "panels": [
+      {
+        "id": "flood-control-work",
+        "image": "images/comics/yu-shang-dynasties/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "大禹持木杖立於左側河堤，指揮民夫搬石開渠引導洪水。畫面沒有任何文字。",
+          "zh-CN": "大禹持木杖立于左侧河堤，指挥民夫搬石开渠引导洪水。画面没有任何文字。",
+          "en": "Yu the Great stands at left with a wooden staff directing workers moving stones to channel floodwater. There is no writing."
+        },
+        "narration": {
+          "zh-HK": "相傳洪水氾濫，大禹率領眾人疏導河道。後世常以治水說明早期領袖如何凝聚人力。",
+          "zh-CN": "相传洪水泛滥，大禹率领众人疏导河道。后世常以治水说明早期领袖如何凝聚人力。",
+          "en": "Legend says severe floods struck and Yu led people to dig channels. Later texts used flood work to explain how early leaders rallied labour."
+        },
+        "nameplates": [
+          {
+            "figureId": "yu-the-great",
+            "name": {
+              "zh-HK": "大禹",
+              "zh-CN": "大禹",
+              "en": "Yu the Great"
+            },
+            "role": {
+              "zh-HK": "治水領袖",
+              "zh-CN": "治水领袖",
+              "en": "Flood leader"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "洪水與治水",
+            "zh-CN": "洪水与治水",
+            "en": "Floods and Channel Work"
+          },
+          "text": {
+            "zh-HK": "大禹治水屬於傳說與傳世文獻的記述，反映後人怎樣理解大規模協作的起點。",
+            "zh-CN": "大禹治水属于传说与传世文献的记述，反映后人怎样理解大规模协作的起点。",
+            "en": "Yu’s flood story comes from legend and later texts, showing how writers pictured the start of large-scale cooperation."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 48,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 46,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "shanrang-and-hereditary",
+        "image": "images/comics/yu-shang-dynasties/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "木構堂屋內，左側年長領袖把空白木杖交予中央大禹，右側年輕男子靜立旁觀。",
+          "zh-CN": "木构堂屋内，左侧年长领袖把空白木杖交予中央大禹，右侧年轻男子静立旁观。",
+          "en": "Inside a timber hall, an elder leader at left hands a blank staff to Yu the Great at centre while a young man stands watching at right."
+        },
+        "narration": {
+          "zh-HK": "傳說舜因禹治水有功而禪讓；後來禹之子啟繼位，開啟同一家族承襲的「世襲」。",
+          "zh-CN": "传说舜因禹治水有功而禅让；后来禹之子启继位，开启同一家族承袭的「世袭」。",
+          "en": "Legend says Shun chose Yu for his flood work (shanrang). Yu’s son Qi then succeeded him, beginning hereditary rule."
+        },
+        "nameplates": [
+          {
+            "figureId": "yu-the-great",
+            "name": {
+              "zh-HK": "大禹",
+              "zh-CN": "大禹",
+              "en": "Yu the Great"
+            },
+            "role": {
+              "zh-HK": "治水領袖",
+              "zh-CN": "治水领袖",
+              "en": "Flood leader"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "禪讓與世襲",
+            "zh-CN": "禅让与世袭",
+            "en": "Chosen Successor, Then Hereditary Rule"
+          },
+          "text": {
+            "zh-HK": "禪讓強調推選賢能，世襲則由王族子孫繼承。兩者的轉變主要見於後世文獻。",
+            "zh-CN": "禅让强调推选贤能，世袭则由王族子孙继承。两者的转变主要见于后世文献。",
+            "en": "Shanrang highlighted choosing a capable successor, while hereditary rule kept power within one family. Both appear mainly in later texts."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 46,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 40,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "erlitou-labour",
+        "image": "images/comics/yu-shang-dynasties/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "遠山薄霧下，眾多工匠在二里頭夯土台基上運木築屋。畫面沒有任何地名標示。",
+          "zh-CN": "远山薄雾下，众多工匠在二里头夯土台基上运木筑屋。画面没有任何地名标示。",
+          "en": "Against misty hills, workers haul timber and build halls atop rammed-earth platforms like those at Erlitou. There are no labels."
+        },
+        "narration": {
+          "zh-HK": "二里頭大型建築反映高度組織的人力。至於當時領袖是否就是夏王，學者仍有爭議。",
+          "zh-CN": "二里头大型建筑反映高度组织的人力。至于当时领袖是否就是夏王，学者仍有争议。",
+          "en": "Large buildings at Erlitou show organised labour. Scholars still debate whether those leaders were the Xia kings of later texts."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "二里頭的人力",
+            "zh-CN": "二里头的人力",
+            "en": "Labour at Erlitou"
+          },
+          "text": {
+            "zh-HK": "考古材料證明當時有龐大營建能力，但不能單靠遺址就視為已直接證明夏王世系。",
+            "zh-CN": "考古材料证明当时有庞大营建能力，但不能单靠遗址就视为已直接证明夏王世系。",
+            "en": "Archaeology confirms major building capacity, yet the site alone is not accepted as direct proof of the Xia royal list."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            }
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "tang-overthrows-xia",
+        "image": "images/comics/yu-shang-dynasties/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "商湯立於左側率着持盾士兵，指向右側坐在傾頹宮廷前的夏桀。旗幟上沒有文字。",
+          "zh-CN": "商汤立于左侧率着持盾士兵，指向右侧坐在倾颓宫廷前的夏桀。旗帜上没有任何文字。",
+          "en": "Tang of Shang stands at left with armed followers, pointing toward Jie of Xia seated before a timber hall at right. Banners carry no writing."
+        },
+        "narration": {
+          "zh-HK": "傳統紀年說商湯於約公元前 1600 年推翻夏桀、建立商朝，後世史書多以夏桀失政解釋商興。",
+          "zh-CN": "传统纪年说商汤于约公元前 1600 年推翻夏桀、建立商朝，后世史书多以夏桀失政解释商兴。",
+          "en": "Traditional dates say Tang overthrew Jie of Xia and founded Shang c. 1600 BCE, linking Shang’s rise to Jie’s misrule."
+        },
+        "nameplates": [
+          {
+            "figureId": "king-tang-shang",
+            "name": {
+              "zh-HK": "商湯",
+              "zh-CN": "商汤",
+              "en": "Tang of Shang"
+            },
+            "role": {
+              "zh-HK": "商朝開國",
+              "zh-CN": "商朝开国",
+              "en": "Shang founder"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "商湯滅夏",
+            "zh-CN": "商汤灭夏",
+            "en": "Tang Overthrows Xia"
+          },
+          "text": {
+            "zh-HK": "商湯滅夏見於後世文獻記載，具體年代與細節仍需與考古材料分開檢視。",
+            "zh-CN": "商汤灭夏见于后世文献记载，具体年代与细节仍需与考古材料分开检视。",
+            "en": "Tang’s victory is told in later histories; its exact date and details must be checked separately from archaeology."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "late-shang-oracle-bones",
+        "image": "images/comics/yu-shang-dynasties/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "幽靜木室內，青銅鼎旁木案上擺放空白龜甲與獸骨。骨面上沒有可讀字跡。",
+          "zh-CN": "幽静木室内，青铜鼎旁木案上摆放空白龟甲与兽骨。骨面上没有可读字迹。",
+          "en": "Inside a quiet timber room, blank turtle shells and ox bones rest on a low table beside bronze ding vessels. No readable text appears."
+        },
+        "narration": {
+          "zh-HK": "殷墟甲骨屬於商代晚期，比商湯時代晚得多，不能直接當作商湯本人的記錄。",
+          "zh-CN": "殷墟甲骨属于商代晚期，比商汤时代晚得多，不能直接当作商汤本人的记录。",
+          "en": "Yinxu oracle bones belong to the late Shang, long after Tang, and cannot be read as his own records."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "晚商甲骨",
+            "zh-CN": "晚商甲骨",
+            "en": "Late Shang Oracle Bones"
+          },
+          "text": {
+            "zh-HK": "對讀史料時要注意年代距離：晚商卜辭有助認識晚商王室，但不能回推證明早商細節。",
+            "zh-CN": "对读史料时要注意年代距离：晚商卜辞有助认识晚商王室，但不能回推证明早商细节。",
+            "en": "Checking dates matters: late Shang bones illuminate the late royal court rather than early Shang events."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            }
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
     "id": "pangeng-yin",
     "grade": "s1",
     "periodId": "prehistoric-xia-shang-zhou",
@@ -3540,6 +3861,402 @@
     ]
   },
   {
+    "id": "hezong-lianheng",
+    "grade": "s1",
+    "periodId": "prehistoric-xia-shang-zhou",
+    "topicId": "spring-autumn-warring-states",
+    "section": "case-studies",
+    "timelineEventId": "hundred-schools-320bc",
+    "title": {
+      "zh-HK": "合縱連橫：蘇秦與張儀的外交較量（戰國時期）",
+      "zh-CN": "合纵连横：苏秦与张仪的外交较量（战国时期）",
+      "en": "Hezong and Lianheng: Su Qin and Zhang Yi (Warring States)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，對照戰國強秦壓境下「合縱」與「連橫」兩種外交策略：蘇秦遊說東方諸侯聯手抗秦，盟約卻因地理遠近與各自顧慮而脆弱；張儀則遊說各國單獨與秦結盟，以拆散同盟。圖中沒有虛構對白。蘇秦約卒於公元前 284 年，張儀卒於公元前 309 年。",
+      "zh-CN": "五格港漫，对照战国强秦压境下「合纵」与「连横」两种外交策略：苏秦游说东方诸侯联手抗秦，盟约却因地理远近与各自顾虑而脆弱；张仪则游说各国单独与秦结盟，以拆散同盟。图中没有虚构对白。苏秦约卒于公元前 284 年，张仪卒于公元前 309 年。",
+      "en": "Five comic panels contrast hezong and lianheng as Qin pressed the eastern states: Su Qin urged a joint alliance, fragile because of distance and competing worries; Zhang Yi promoted separate pacts with Qin to split rivals. There is no invented dialogue. Su Qin died c. 284 BCE and Zhang Yi in 309 BCE."
+    },
+    "panels": [
+      {
+        "id": "qins-pressure",
+        "image": "images/comics/hezong-lianheng/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "左側城牆下蘇秦與東方使者遙望山道，右側遠嶺出現舉着空白黑旗的秦軍騎兵。",
+          "zh-CN": "左侧城墙下苏秦与东方使者遥望山道，右侧远岭出现举着空白黑旗的秦军骑兵。",
+          "en": "Su Qin and eastern envoys stand below city walls at left, watching Qin troops with blank dark banners along a distant ridge at right."
+        },
+        "narration": {
+          "zh-HK": "戰國時秦國據有關中，威脅東方六國。各國必須權衡結盟抗秦或單獨求和。",
+          "zh-CN": "战国时秦国据有关中，威胁东方六国。各国必须权衡结盟抗秦或单独求和。",
+          "en": "In the Warring States, Qin pressed eastward from Guanzhong. Eastern states weighed alliance against making separate terms."
+        },
+        "nameplates": [
+          {
+            "figureId": "su-qin",
+            "name": {
+              "zh-HK": "蘇秦",
+              "zh-CN": "苏秦",
+              "en": "Su Qin"
+            },
+            "role": {
+              "zh-HK": "合縱說客",
+              "zh-CN": "合纵说客",
+              "en": "Alliance envoy"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "強秦壓境",
+            "zh-CN": "强秦压境",
+            "en": "Qin’s Pressure"
+          },
+          "text": {
+            "zh-HK": "面對兼併戰爭，外交策略與軍事同樣重要，直接影響各國存亡。",
+            "zh-CN": "面对兼并战争，外交策略与军事同样重要，直接影响各国存亡。",
+            "en": "As wars of annexation intensified, diplomacy mattered alongside armies in deciding a state’s survival."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "su-qin-hezong",
+        "image": "images/comics/hezong-lianheng/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "朝堂之內，蘇秦在左側舉起空白竹簡陳說，右側多位東方諸侯與卿大夫神色審慎。",
+          "zh-CN": "朝堂之内，苏秦在左侧举起空白竹简陈说，右侧多位东方诸侯与卿大夫神色审慎。",
+          "en": "In a court hall, Su Qin stands at left holding up a blank bamboo slip while eastern lords listen cautiously at right. The map table is blank."
+        },
+        "narration": {
+          "zh-HK": "傳世記載將蘇秦與「合縱」相連：遊說東方諸侯南北聯合，共同抵禦秦國。",
+          "zh-CN": "传世记载将苏秦与「合纵」相连：游说东方诸侯南北联合，共同抵御秦国。",
+          "en": "Traditional accounts link Su Qin with hezong, urging the eastern states to form a north–south alliance against Qin."
+        },
+        "nameplates": [
+          {
+            "figureId": "su-qin",
+            "name": {
+              "zh-HK": "蘇秦",
+              "zh-CN": "苏秦",
+              "en": "Su Qin"
+            },
+            "role": {
+              "zh-HK": "合縱說客",
+              "zh-CN": "合纵说客",
+              "en": "Alliance envoy"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "蘇秦說合縱",
+            "zh-CN": "苏秦说合纵",
+            "en": "Su Qin Urges a Vertical Alliance"
+          },
+          "text": {
+            "zh-HK": "《史記》記蘇秦遊說列國聯手，反映戰國諸侯希望以同盟力量制衡強秦。",
+            "zh-CN": "《史记》记苏秦游说列国联手，反映战国诸侯希望以同盟力量制衡强秦。",
+            "en": "The Records of the Grand Historian depict Su Qin urging cooperation to balance Qin’s strength."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 48
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "hezong-fragility",
+        "image": "images/comics/hezong-lianheng/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "左側邊境諸侯指着西方焦慮呼叫，中央蘇秦握簡默觀，右側遠方諸侯在糧車前抱臂猶豫。",
+          "zh-CN": "左侧边境诸侯指着西方焦虑呼叫，中央苏秦握简默观，右侧远方诸侯在粮车前抱臂犹豫。",
+          "en": "A border lord at left gestures anxiously westward, Su Qin stands at centre holding a blank slip, and a distant lord by grain carts hesitates at right."
+        },
+        "narration": {
+          "zh-HK": "鄰秦諸侯急需援軍；遠國卻要承受運糧出兵之費，又怕另一鄰國乘虛來犯。",
+          "zh-CN": "邻秦诸侯急需援军；远国却要承受运粮出兵之费，又怕另一邻国乘虚来犯。",
+          "en": "States bordering Qin urgently needed help, while distant allies faced troop and grain costs and feared other neighbours."
+        },
+        "nameplates": [
+          {
+            "figureId": "su-qin",
+            "name": {
+              "zh-HK": "蘇秦",
+              "zh-CN": "苏秦",
+              "en": "Su Qin"
+            },
+            "role": {
+              "zh-HK": "合縱說客",
+              "zh-CN": "合纵说客",
+              "en": "Alliance envoy"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "合縱難處",
+            "zh-CN": "合纵难处",
+            "en": "Why the Alliance Was Fragile"
+          },
+          "text": {
+            "zh-HK": "各國利益與距離不一，只要一國動搖，整個同盟便容易瓦解。",
+            "zh-CN": "各国利益与距离不一，只要一国动摇，整个同盟便容易瓦解。",
+            "en": "Uneven distances and rival interests meant a single hesitant member could weaken the entire coalition."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 46,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 40,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "zhang-yi-lianheng",
+        "image": "images/comics/hezong-lianheng/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "幽暗殿宇中，張儀立於左側持空白符節，右側一名東方國君端坐矮案後聽說，身後立着武士。",
+          "zh-CN": "幽暗殿宇中，张仪立于左侧持空白符节，右侧一名东方国君端坐矮案后听说，身后立着武士。",
+          "en": "In a dim court room, Zhang Yi stands at left holding a blank tally before a lone eastern lord seated at right with a guard behind him."
+        },
+        "narration": {
+          "zh-HK": "傳世記載把張儀與「連橫」相連：秦可利誘或威嚇各國單獨結盟，拆散合縱。",
+          "zh-CN": "传世记载把张仪与「连横」相连：秦可利诱或威吓各国单独结盟，拆散合纵。",
+          "en": "Traditional accounts link Zhang Yi with lianheng, inducing or threatening states one by one into separate pacts with Qin."
+        },
+        "nameplates": [
+          {
+            "figureId": "zhang-yi",
+            "name": {
+              "zh-HK": "張儀",
+              "zh-CN": "张仪",
+              "en": "Zhang Yi"
+            },
+            "role": {
+              "zh-HK": "連橫說客",
+              "zh-CN": "连横说客",
+              "en": "Qin envoy"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "張儀說連橫",
+            "zh-CN": "张仪说连横",
+            "en": "Zhang Yi Urges Separate Pacts"
+          },
+          "text": {
+            "zh-HK": "連橫着重逐個擊破，讓東方諸侯失去彼此互助的信任基礎。",
+            "zh-CN": "连横着重逐个击破，让东方诸侯失去彼此互助的信任基础。",
+            "en": "Separate agreements targeted one state at a time, eroding mutual trust among Qin’s rivals."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 48,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 46,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "two-diplomatic-choices",
+        "image": "images/comics/hezong-lianheng/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "分鏡畫面：左側蘇秦與多名東方使者商議，右側張儀與一名諸侯及秦使交談，中央留出開闊天空。",
+          "zh-CN": "分镜画面：左侧苏秦与多名东方使者商议，右侧张仪与一名诸侯及秦使交谈，中央留出开阔天空。",
+          "en": "A split scene shows Su Qin among eastern envoys at left, and Zhang Yi speaking with one lord and a Qin guard at right, under open sky."
+        },
+        "narration": {
+          "zh-HK": "六國若各自與秦訂約，合縱便難以維持。強國不必一次滅盡對手，先拆盟亦能占優。",
+          "zh-CN": "六国若各自与秦订约，合纵便难以维持。强国不必一次灭尽对手，先拆盟亦能占优。",
+          "en": "If each state made its own pact with Qin, the coalition collapsed. Breaking an alliance let a strong power prevail without conquering all at once."
+        },
+        "nameplates": [
+          {
+            "figureId": "su-qin",
+            "name": {
+              "zh-HK": "蘇秦",
+              "zh-CN": "苏秦",
+              "en": "Su Qin"
+            },
+            "role": {
+              "zh-HK": "合縱說客",
+              "zh-CN": "合纵说客",
+              "en": "Alliance envoy"
+            }
+          },
+          {
+            "figureId": "zhang-yi",
+            "name": {
+              "zh-HK": "張儀",
+              "zh-CN": "张仪",
+              "en": "Zhang Yi"
+            },
+            "role": {
+              "zh-HK": "連橫說客",
+              "zh-CN": "连横说客",
+              "en": "Qin envoy"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "兩種外交",
+            "zh-CN": "两种外交",
+            "en": "Two Diplomatic Choices"
+          },
+          "text": {
+            "zh-HK": "蘇秦約卒於公元前 284 年，張儀卒於公元前 309 年；合縱與連橫反映戰國列國的策略抉擇。",
+            "zh-CN": "苏秦约卒于公元前 284 年，张仪卒于公元前 309 年；合纵与连横反映战国列国的策略抉择。",
+            "en": "Su Qin died c. 284 BCE and Zhang Yi in 309 BCE; their strategies show the diplomatic choices of Warring States rulers."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              },
+              {
+                "x": 88,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              },
+              {
+                "x": 66,
+                "y": 62
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
     "id": "jingke-assassination",
     "grade": "s1",
     "periodId": "prehistoric-xia-shang-zhou",
@@ -3875,7 +4592,7 @@
           "chinese": {
             "narration": {
               "x": 43,
-              "y": 1.0,
+              "y": 1,
               "w": 30
             },
             "nameplates": [
@@ -4530,7 +5247,7 @@
           "chinese": {
             "narration": {
               "x": 6,
-              "y": 1.0,
+              "y": 1,
               "w": 88
             },
             "nameplates": [
@@ -4552,7 +5269,7 @@
           "english": {
             "narration": {
               "x": 8,
-              "y": 1.0,
+              "y": 1,
               "w": 84
             },
             "nameplates": [
@@ -5445,7 +6162,7 @@
           "chinese": {
             "narration": {
               "x": 16,
-              "y": 1.0,
+              "y": 1,
               "w": 68
             },
             "nameplates": [
@@ -5478,7 +6195,7 @@
           "english": {
             "narration": {
               "x": 14,
-              "y": 1.0,
+              "y": 1,
               "w": 72
             },
             "nameplates": [
@@ -6626,6 +7343,381 @@
     ]
   },
   {
+    "id": "wenjing-reign",
+    "grade": "s1",
+    "periodId": "qin-han",
+    "topicId": "han-politics-exchange",
+    "section": "han-founding-wu",
+    "timelineEventId": "han-founding-wu-180bc",
+    "title": {
+      "zh-HK": "文景之治與休養生息（公元前 180–前 141 年）",
+      "zh-CN": "文景之治与休养生息（公元前 180–前 141 年）",
+      "en": "The Wen–Jing Recovery (180–141 BCE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，重溫漢初田地荒蕪、漢文帝輕徭薄賦、漢景帝延續恢復、削藩引發公元前 154 年七國之亂，以及平亂後中央加強控制諸侯王國。圖中沒有虛構對白。漢文帝在位公元前 180–前 157 年，漢景帝在位公元前 157–前 141 年。",
+      "zh-CN": "五格港漫，重温汉初田地荒芜、汉文帝轻徭薄赋、汉景帝延续恢复、削藩引发公元前 154 年七国之乱，以及平乱后中央加强控制诸侯王国。图中没有虚构对白。汉文帝在位公元前 180–前 157 年，汉景帝在位公元前 157–前 141 年。",
+      "en": "Five comic panels trace idle fields in early Han, Emperor Wen easing burdens, Emperor Jing continuing recovery, the 154 BCE revolt of seven kingdoms after land reductions, and tighter central control afterward. There is no invented dialogue. Wen reigned 180–157 BCE; Jing reigned 157–141 BCE."
+    },
+    "panels": [
+      {
+        "id": "idle-fields-early-han",
+        "image": "images/comics/wenjing-reign/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "漢文帝立於左側田埂，右側農戶在空曠荒田間重新播種翻土。",
+          "zh-CN": "汉文帝立于左侧田埂，右侧农户在空旷荒田间重新播种翻土。",
+          "en": "Emperor Wen stands by a field path at left while farming families begin sowing and clearing idle fields at right."
+        },
+        "narration": {
+          "zh-HK": "公元前 202 年西漢建立，戰後不少田地荒廢，朝廷需要讓農戶逐步恢復生產。",
+          "zh-CN": "公元前 202 年西汉建立，战后不少田地荒废，朝廷需要让农户逐步恢复生产。",
+          "en": "After Western Han was founded in 202 BCE, many fields lay idle and the court needed farming families to recover."
+        },
+        "nameplates": [
+          {
+            "figureId": "emperor-wen-han",
+            "name": {
+              "zh-HK": "漢文帝",
+              "zh-CN": "汉文帝",
+              "en": "Emperor Wen"
+            },
+            "role": {
+              "zh-HK": "西漢皇帝",
+              "zh-CN": "西汉皇帝",
+              "en": "Han emperor"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "漢初荒田",
+            "zh-CN": "汉初荒田",
+            "en": "Idle Fields After War"
+          },
+          "text": {
+            "zh-HK": "長期戰亂削弱人口與糧食產量，漢初政策着重休養生息。",
+            "zh-CN": "长期战乱削弱人口与粮食产量，汉初政策着重休养生息。",
+            "en": "Long warfare reduced population and grain output, prompting early Han policies of rest and recovery."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 48,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 46,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "emperor-wen-eases-burdens",
+        "image": "images/comics/wenjing-reign/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "殿門前，漢文帝在左側手持空白竹簡，右側官員將裝滿穀物的籮筐與陶器交予百姓。",
+          "zh-CN": "殿门前，汉文帝在左侧手持空白竹简，右侧官员将装满谷物的箩筐与陶器交予百姓。",
+          "en": "Before a palace door, Emperor Wen holds blank bamboo slips at left while officials pass baskets of grain to villagers at right."
+        },
+        "narration": {
+          "zh-HK": "漢文帝（前 180–前 157 年）減輕田賦並節省開支，讓民間累積糧食與勞力。",
+          "zh-CN": "汉文帝（前 180–前 157 年）减轻田赋并节省开支，让民间累积粮食与劳力。",
+          "en": "Emperor Wen (180–157 BCE) cut land taxes and restrained spending so households could rebuild stores and labour."
+        },
+        "nameplates": [
+          {
+            "figureId": "emperor-wen-han",
+            "name": {
+              "zh-HK": "漢文帝",
+              "zh-CN": "汉文帝",
+              "en": "Emperor Wen"
+            },
+            "role": {
+              "zh-HK": "西漢皇帝",
+              "zh-CN": "西汉皇帝",
+              "en": "Han emperor"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "文帝輕徭薄賦",
+            "zh-CN": "文帝轻徭薄赋",
+            "en": "Emperor Wen Eases Burdens"
+          },
+          "text": {
+            "zh-HK": "節儉與輕稅減低農民負擔，為往後國力恢復奠下基礎。",
+            "zh-CN": "节俭与轻税降低农民负担，为往后国力恢复奠下基础。",
+            "en": "Frugality and lower taxes eased pressure on farmers and laid the groundwork for recovery."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "emperor-jing-recovery",
+        "image": "images/comics/wenjing-reign/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "漢景帝立於左側倉場前，右側民夫將成袋穀糧搬運入倉，並以秤斗計量。",
+          "zh-CN": "汉景帝立于左侧仓场前，右侧民夫将成袋谷粮搬运入仓，并以秤斗计量。",
+          "en": "Emperor Jing stands at left before a courtyard granary as workers haul sacks of grain and weigh measures at right."
+        },
+        "narration": {
+          "zh-HK": "漢景帝（前 157–前 141 年）延續休養生息政策，倉廩充實，經濟繼續恢復。",
+          "zh-CN": "汉景帝（前 157–前 141 年）延续休养生息政策，仓廪充实，经济继续恢复。",
+          "en": "Emperor Jing (157–141 BCE) continued recovery policies, filling granaries as the economy grew steadier."
+        },
+        "nameplates": [
+          {
+            "figureId": "emperor-jing-han",
+            "name": {
+              "zh-HK": "漢景帝",
+              "zh-CN": "汉景帝",
+              "en": "Emperor Jing"
+            },
+            "role": {
+              "zh-HK": "西漢皇帝",
+              "zh-CN": "西汉皇帝",
+              "en": "Han emperor"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "景帝延續恢復",
+            "zh-CN": "景帝延续恢复",
+            "en": "Emperor Jing Continues Recovery"
+          },
+          "text": {
+            "zh-HK": "後世把文帝、景帝兩朝並稱為「文景之治」，重點在農業與民生逐步穩定。",
+            "zh-CN": "后世把文帝、景帝两朝并称为「文景之治」，重点在农业与民生逐步稳定。",
+            "en": "Later writers paired both reigns as the Wen–Jing recovery, emphasising steadier farming and livelihoods."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 48,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 46,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "seven-kingdoms-revolt",
+        "image": "images/comics/wenjing-reign/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "漢景帝於左側廊下攤開空白卷軸，右側宮外塵土飛揚，數隊軍士舉着空白旗幟反抗。",
+          "zh-CN": "汉景帝于左侧廊下摊开空白卷轴，右侧宫外尘土飞扬，数队军士举着空白旗帜反抗。",
+          "en": "Emperor Jing holds a blank scroll on a palace veranda at left while armed rebel troops with blank banners gather in the dust at right."
+        },
+        "narration": {
+          "zh-HK": "景帝削減諸侯王封地。公元前 154 年，吳、楚等七國聯兵起亂，史稱七國之亂。",
+          "zh-CN": "景帝削减诸侯王封地。公元前 154 年，吴、楚等七国联兵起乱，史称七国之乱。",
+          "en": "When Jing reduced the kings’ large domains, Wu, Chu and five other kingdoms rebelled in 154 BCE."
+        },
+        "nameplates": [
+          {
+            "figureId": "emperor-jing-han",
+            "name": {
+              "zh-HK": "漢景帝",
+              "zh-CN": "汉景帝",
+              "en": "Emperor Jing"
+            },
+            "role": {
+              "zh-HK": "西漢皇帝",
+              "zh-CN": "西汉皇帝",
+              "en": "Han emperor"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "削藩與七國",
+            "zh-CN": "削藩与七国",
+            "en": "Reducing Kingdoms and Revolt"
+          },
+          "text": {
+            "zh-HK": "農業恢復並未令諸侯王自動接受中央收權，地方與中央的矛盾依然尖銳。",
+            "zh-CN": "农业恢复并未令诸侯王自动接受中央收权，地方与中央的矛盾依然尖锐。",
+            "en": "Economic recovery did not make the regional kings accept tighter central control without conflict."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 48,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 46,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "after-the-revolt",
+        "image": "images/comics/wenjing-reign/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "漢景帝立於左側殿階上，右側庭院中幾名官吏在木案旁整理空白冊籍與封印。",
+          "zh-CN": "汉景帝立于左侧殿阶上，右侧庭院中几名官吏在木案旁整理空白册籍与封印。",
+          "en": "Emperor Jing stands on palace steps at left while officials sort blank registers and seals at a courtyard table at right."
+        },
+        "narration": {
+          "zh-HK": "平亂後，朝廷進一步收回對諸侯王國的控制，加強中央集權。",
+          "zh-CN": "平乱后，朝廷进一步收回对诸侯王国的控制，加强中央集权。",
+          "en": "After the revolt failed, the court took greater control over the kingdoms and strengthened central authority."
+        },
+        "nameplates": [
+          {
+            "figureId": "emperor-jing-han",
+            "name": {
+              "zh-HK": "漢景帝",
+              "zh-CN": "汉景帝",
+              "en": "Emperor Jing"
+            },
+            "role": {
+              "zh-HK": "西漢皇帝",
+              "zh-CN": "西汉皇帝",
+              "en": "Han emperor"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "平亂之後",
+            "zh-CN": "平乱之后",
+            "en": "After the Revolt"
+          },
+          "text": {
+            "zh-HK": "七國之亂平定，使西漢皇權更穩固，也為漢武帝時期的政策打下條件。",
+            "zh-CN": "七国之乱平定，使西汉皇权更稳固，也为汉武帝时期的政策打下条件。",
+            "en": "Defeating the rebellion steadied imperial power and prepared the way for Emperor Wu’s later campaigns."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
     "id": "zhangqian-western-regions",
     "grade": "s1",
     "periodId": "qin-han",
@@ -7034,6 +8126,402 @@
               },
               {
                 "x": 76,
+                "y": 80
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "weiqing-huoqubing",
+    "grade": "s1",
+    "periodId": "qin-han",
+    "topicId": "han-politics-exchange",
+    "section": "han-founding-wu",
+    "timelineEventId": "han-founding-wu-119bc",
+    "title": {
+      "zh-HK": "衛青、霍去病北擊匈奴（公元前 121–前 119 年）",
+      "zh-CN": "卫青、霍去病北击匈奴（公元前 121–前 119 年）",
+      "en": "Wei Qing and Huo Qubing Strike North (121–119 BCE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，重溫漢武帝改採主動反擊、衛青收復河套、霍去病前 121 年進軍河西、前 119 年兩人分路深入漠北，以及封狼居胥與遠征消耗。圖中沒有虛構對白。霍去病卒於公元前 117 年。",
+      "zh-CN": "五格港漫，重温汉武帝改采主动反击、卫青收复河套、霍去病前 121 年进军河西、前 119 年两人分路深入漠北，以及封狼居胥与远征消耗。图中没有虚构对白。霍去病卒于公元前 117 年。",
+      "en": "Five comic panels follow Emperor Wu shifting to northern offensives, Wei Qing recovering the Ordos, Huo Qubing entering Hexi in 121 BCE, their separate 119 BCE advances north of the Gobi, and the sacrifice at Mount Langjuxu alongside campaign costs. There is no invented dialogue. Huo Qubing died in 117 BCE."
+    },
+    "panels": [
+      {
+        "id": "emperor-wu-looks-north",
+        "image": "images/comics/weiqing-huoqubing/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "漢武帝立於左側沙盤旁指着北方山河，身後將官肅立聆聽。沙盤沒有任何文字。",
+          "zh-CN": "汉武帝立于左侧沙盘旁指着北方山河，身后将官肃立聆听。沙盘没有任何文字。",
+          "en": "Emperor Wu stands beside a raised terrain model at left pointing north as officers listen behind him. The model has no labels."
+        },
+        "narration": {
+          "zh-HK": "漢初曾以和親緩和邊境衝突。漢武帝時國力增強，轉為主動北擊匈奴。",
+          "zh-CN": "汉初曾以和亲缓和边境冲突。汉武帝时国力增强，转为主动北击匈奴。",
+          "en": "Early Han used marriage alliances to ease frontier conflict. With stronger resources, Emperor Wu turned to northern offensives."
+        },
+        "nameplates": [
+          {
+            "figureId": "emperor-wu",
+            "name": {
+              "zh-HK": "漢武帝",
+              "zh-CN": "汉武帝",
+              "en": "Emperor Wu"
+            },
+            "role": {
+              "zh-HK": "西漢皇帝",
+              "zh-CN": "西汉皇帝",
+              "en": "Han emperor"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "武帝北顧",
+            "zh-CN": "武帝北顾",
+            "en": "Emperor Wu Looks North"
+          },
+          "text": {
+            "zh-HK": "主動出擊需要長期累積馬匹、糧草與將領人才，有賴文景時期的國力恢復。",
+            "zh-CN": "主动出击需要长期累积马匹、粮草与将领人才，有赖文景时期的国力恢复。",
+            "en": "Major campaigns demanded horses, grain and commanders built up during the Wen–Jing recovery."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "wei-qing-ordos",
+        "image": "images/comics/weiqing-huoqubing/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "河套草原上，衛青騎馬立於左側披黃披風向前指去，右側漢軍騎隊沿河推進。",
+          "zh-CN": "河套草原上，卫青骑马立于左侧披黄披风向前指去，右侧汉军骑队沿河推进。",
+          "en": "On the Ordos steppe, Wei Qing rides at left in an ochre cloak pointing across a winding river as Han cavalry advance at right."
+        },
+        "narration": {
+          "zh-HK": "漢武帝時期，大將衛青率軍收復河套一帶，減輕邊塞壓力，穩固北方防線。",
+          "zh-CN": "汉武帝时期，大将卫青率军收复河套一带，减轻边塞压力，稳固北方防线。",
+          "en": "Under Emperor Wu, General Wei Qing recovered the Ordos region, easing pressure on the northern frontier."
+        },
+        "nameplates": [
+          {
+            "figureId": "wei-qing",
+            "name": {
+              "zh-HK": "衛青",
+              "zh-CN": "卫青",
+              "en": "Wei Qing"
+            },
+            "role": {
+              "zh-HK": "漢朝將領",
+              "zh-CN": "汉朝将领",
+              "en": "Han general"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "衛青收復河套",
+            "zh-CN": "卫青收复河套",
+            "en": "Wei Qing Recovers the Ordos"
+          },
+          "text": {
+            "zh-HK": "奪回河套改善了漢軍進退形勢，也令關中北部獲得較安全的緩衝。",
+            "zh-CN": "夺回河套改善了汉军进退形势，也令关中北部获得较安全的缓冲。",
+            "en": "Holding the Ordos improved Han defence and shielded the approaches to Guanzhong."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "huo-qubing-hexi",
+        "image": "images/comics/weiqing-huoqubing/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "荒漠遠山前，年輕的霍去病繫紅巾於左側策馬奔馳，右側騎兵舉空白紅旗隨行。",
+          "zh-CN": "荒漠远山前，年轻的霍去病系红巾于左侧策马奔驰，右侧骑兵举空白红旗随行。",
+          "en": "Against desert peaks, young Huo Qubing in a crimson scarf gallops at left while cavalry follow with blank pennants at right."
+        },
+        "narration": {
+          "zh-HK": "公元前 121 年，霍去病進軍河西走廊；漢廷後來得以在該地逐步設郡管理。",
+          "zh-CN": "公元前 121 年，霍去病进军河西走廊；汉廷后来得以在该地逐步设郡管理。",
+          "en": "In 121 BCE Huo Qubing entered the Hexi Corridor, letting Han later set up commanderies there."
+        },
+        "nameplates": [
+          {
+            "figureId": "huo-qubing",
+            "name": {
+              "zh-HK": "霍去病",
+              "zh-CN": "霍去病",
+              "en": "Huo Qubing"
+            },
+            "role": {
+              "zh-HK": "漢朝騎將",
+              "zh-CN": "汉朝骑将",
+              "en": "Cavalry general"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "霍去病進軍河西",
+            "zh-CN": "霍去病进军河西",
+            "en": "Huo Qubing Enters Hexi"
+          },
+          "text": {
+            "zh-HK": "打通河西既削弱匈奴勢力，也為通往西域的陸路交通打開通道。",
+            "zh-CN": "打通河西既削弱匈奴势力，也为通往西域的陆路交通打开通道。",
+            "en": "Gains in Hexi weakened Xiongnu control and opened overland access toward the Western Regions."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "mobei-two-columns",
+        "image": "images/comics/weiqing-huoqubing/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "黃沙漠北上，衛青在左側率糧車與騎兵並進，霍去病在右側率輕騎疾馳。",
+          "zh-CN": "黄沙漠北上，卫青在左侧率粮车与骑兵并进，霍去病在右侧率轻骑疾驰。",
+          "en": "Across the Gobi, Wei Qing leads cavalry and supply carts at left while Huo Qubing pushes fast riders at right."
+        },
+        "narration": {
+          "zh-HK": "公元前 119 年漠北之戰，衛青與霍去病分路深入大漠以北，騎兵迅捷而補給艱難。",
+          "zh-CN": "公元前 119 年漠北之战，卫青与霍去病分路深入大漠以北，骑兵迅捷而补给艰难。",
+          "en": "In 119 BCE Wei Qing and Huo Qubing advanced separately north of the Gobi, moving swiftly despite heavy supply strain."
+        },
+        "nameplates": [
+          {
+            "figureId": "wei-qing",
+            "name": {
+              "zh-HK": "衛青",
+              "zh-CN": "卫青",
+              "en": "Wei Qing"
+            },
+            "role": {
+              "zh-HK": "漢朝將領",
+              "zh-CN": "汉朝将领",
+              "en": "Han general"
+            }
+          },
+          {
+            "figureId": "huo-qubing",
+            "name": {
+              "zh-HK": "霍去病",
+              "zh-CN": "霍去病",
+              "en": "Huo Qubing"
+            },
+            "role": {
+              "zh-HK": "漢朝騎將",
+              "zh-CN": "汉朝骑将",
+              "en": "Cavalry general"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "分路深入漠北",
+            "zh-CN": "分路深入漠北",
+            "en": "Separate Advances North of the Gobi"
+          },
+          "text": {
+            "zh-HK": "遠距離作戰令馬匹、糧草與運輸耗費大增，反映邊疆戰事的沉重代價。",
+            "zh-CN": "远距离作战令马匹、粮草与运输耗费大增，反映边疆战事的沉重代价。",
+            "en": "Distant steppe campaigns drove up the cost of fodder, grain and war horses."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              },
+              {
+                "x": 88,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              },
+              {
+                "x": 64,
+                "y": 62
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "langjuxu-and-cost",
+        "image": "images/comics/weiqing-huoqubing/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "霍去病立於左側石堆祭壇旁雙手捧起無字青銅禮器，右側軍士牽馬守着空糧車歇息。",
+          "zh-CN": "霍去病立于左侧石堆祭坛旁双手捧起无字青铜礼器，右侧军士牵马守着空粮车歇息。",
+          "en": "Huo Qubing stands by a stone mound at left lifting a plain bronze vessel while weary cavalry rest beside supply carts at right."
+        },
+        "narration": {
+          "zh-HK": "史載霍去病行祭於狼居胥山。他卒於公元前 117 年；連年遠征亦加重漢廷財政負擔。",
+          "zh-CN": "史载霍去病行祭于狼居胥山。他卒于公元前 117 年；连年远征亦加重汉廷财政负担。",
+          "en": "Histories record Huo Qubing’s sacrifice at Mount Langjuxu. He died in 117 BCE, as sustained campaigns strained Han finances."
+        },
+        "nameplates": [
+          {
+            "figureId": "huo-qubing",
+            "name": {
+              "zh-HK": "霍去病",
+              "zh-CN": "霍去病",
+              "en": "Huo Qubing"
+            },
+            "role": {
+              "zh-HK": "漢朝騎將",
+              "zh-CN": "汉朝骑将",
+              "en": "Cavalry general"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "封狼居胥與代價",
+            "zh-CN": "封狼居胥与代价",
+            "en": "Langjuxu and the Cost"
+          },
+          "text": {
+            "zh-HK": "評價漢武帝北擊匈奴時，既要看邊境戰果，也要兼顧馬匹與賦稅消耗。",
+            "zh-CN": "评价汉武帝北击匈奴时，既要看边境战果，也要兼顾马匹与赋税消耗。",
+            "en": "Assessing these victories requires weighing frontier gains alongside the cost in horses, grain and taxes."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
                 "y": 80
               }
             ]
@@ -8558,6 +10046,327 @@
     ]
   },
   {
+    "id": "huoguang-yellow-turbans",
+    "grade": "s1",
+    "periodId": "qin-han",
+    "topicId": "han-politics-exchange",
+    "section": "consort-eunuch",
+    "timelineEventId": "yellow-turban-184",
+    "title": {
+      "zh-HK": "霍光輔政至東漢黃巾起義（公元前 87 年–公元 184 年）",
+      "zh-CN": "霍光辅政至东汉黄巾起义（公元前 87 年–公元 184 年）",
+      "en": "Huo Guang’s Regency to the Yellow Turban Rising (87 BCE–184 CE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，對照兩漢中後期的權力與危機：西漢霍光受遺詔輔佐幼主、主導廢立；東漢末年民生困苦，張角在公元 184 年發動黃巾起義，朝廷倚重地方將領領兵，卻令中央更難約束地方。圖中沒有虛構對白。霍光卒於公元前 68 年，張角卒於公元 184 年。",
+      "zh-CN": "五格港漫，对照两汉中后期的权力与危机：西汉霍光受遗诏辅佐幼主、主导废立；东汉末年民生困苦，张角在公元 184 年发动黄巾起义，朝廷倚重地方将领领兵，却令中央更难约束地方。图中没有虚构对白。霍光卒于公元前 68 年，张角卒于公元 184 年。",
+      "en": "Five comic panels link Han’s later crises: Huo Guang’s regency and control over imperial succession in Western Han, followed by late Eastern Han distress, Zhang Jue’s 184 CE Yellow Turban rising, and the rise of regional commanders. There is no invented dialogue. Huo Guang died in 68 BCE; Zhang Jue died in 184 CE."
+    },
+    "panels": [
+      {
+        "id": "child-emperor-regent",
+        "image": "images/comics/huoguang-yellow-turbans/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "宮殿之內，霍光持空白笏板立於左側，右側年幼漢昭帝端坐御座，兩側群臣肅立。",
+          "zh-CN": "宫殿之内，霍光持空白笏板立于左侧，右侧年幼汉昭帝端坐御座，两侧群臣肃立。",
+          "en": "Inside a hall, Huo Guang stands at left holding a blank court tablet while young Emperor Zhao sits on the throne at right among quiet ministers."
+        },
+        "narration": {
+          "zh-HK": "公元前 87 年，漢武帝託孤於霍光等大臣，輔佐年幼的漢昭帝總理軍政。",
+          "zh-CN": "公元前 87 年，汉武帝托孤于霍光等大臣，辅佐年幼的汉昭帝总理军政。",
+          "en": "In 87 BCE Emperor Wu entrusted young Emperor Zhao to Huo Guang and other ministers to direct military and civil affairs."
+        },
+        "nameplates": [
+          {
+            "figureId": "huo-guang",
+            "name": {
+              "zh-HK": "霍光",
+              "zh-CN": "霍光",
+              "en": "Huo Guang"
+            },
+            "role": {
+              "zh-HK": "輔政大臣",
+              "zh-CN": "辅政大臣",
+              "en": "Han regent"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "幼主即位",
+            "zh-CN": "幼主即位",
+            "en": "A Child on the Throne"
+          },
+          "text": {
+            "zh-HK": "幼主臨朝時，輔政大臣掌握實權，也埋下皇室與權臣拉鋸的隱憂。",
+            "zh-CN": "幼主临朝时，辅政大臣掌握实权，也埋下皇室与权臣拉锯的隐忧。",
+            "en": "When a child took the throne, regents held real power and tensions with the throne could grow."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "replacing-an-emperor",
+        "image": "images/comics/huoguang-yellow-turbans/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "霍光立於左側殿中宣讀空白卷軸，身後有執戟衛士；右側一男子離去，另一年輕貴人步入。",
+          "zh-CN": "霍光立于左侧殿中宣读空白卷轴，身后有执戟卫士；右侧一男子离去，另一年轻贵人步入。",
+          "en": "Huo Guang reads a blank scroll at left backed by armed guards while one prince turns away and a younger claimant waits at right."
+        },
+        "narration": {
+          "zh-HK": "昭帝無子去世後，霍光與大臣先立劉賀，不久又請廢之，改擁後來的漢宣帝。",
+          "zh-CN": "昭帝无子去世后，霍光与大臣先立刘贺，不久又请废之，改拥后来的汉宣帝。",
+          "en": "After Zhao died without a son, Huo Guang first installed Liu He, then backed his removal in favour of the future Emperor Xuan."
+        },
+        "nameplates": [
+          {
+            "figureId": "huo-guang",
+            "name": {
+              "zh-HK": "霍光",
+              "zh-CN": "霍光",
+              "en": "Huo Guang"
+            },
+            "role": {
+              "zh-HK": "輔政大臣",
+              "zh-CN": "辅政大臣",
+              "en": "Han regent"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "廢立之權",
+            "zh-CN": "废立之权",
+            "en": "Replacing an Emperor"
+          },
+          "text": {
+            "zh-HK": "霍光卒於公元前 68 年。大臣能主導廢立，顯示皇位承繼受權臣勢力影響。",
+            "zh-CN": "霍光卒于公元前 68 年。大臣能主导废立，显示皇位承继受权臣势力影响。",
+            "en": "Huo Guang died in 68 BCE; choosing and removing emperors showed how strongly ministers shaped succession."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "eastern-han-distress",
+        "image": "images/comics/huoguang-yellow-turbans/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "破敗村舍前，衣衫簡樸的百姓與長者扶杖步行，田野乾涸荒蕪。畫面不含慘狀。",
+          "zh-CN": "破败村舍前，衣衫简朴的百姓与长者扶杖步行，田野干涸荒芜。画面不含惨状。",
+          "en": "By worn thatched cottages, ordinary families and elders walk beside dry, fallow fields. The scene stays classroom-safe."
+        },
+        "narration": {
+          "zh-HK": "東漢末年土地兼併嚴重，加上疫病與貧困，民間不滿情緒日益積聚。",
+          "zh-CN": "东汉末年土地兼并严重，加上疫病与贫困，民间不满情绪日益积聚。",
+          "en": "By late Eastern Han, land concentration, disease and poverty deepened popular hardship and discontent."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "東漢末年民怨",
+            "zh-CN": "东汉末年民怨",
+            "en": "Late Eastern Han Distress"
+          },
+          "text": {
+            "zh-HK": "朝政混亂加上天災民生困境，令廣大農戶更容易響應民間組織。",
+            "zh-CN": "朝政混乱加上天灾民生困境，令广大农户更容易响应民间组织。",
+            "en": "Court turmoil combined with rural hardship pushed struggling farmers toward popular movements."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            }
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "zhang-jiao-taipingdao",
+        "image": "images/comics/huoguang-yellow-turbans/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "雨幕下的鄉祠前，纏黃巾的張角在左側舉手召集，右側多名頭繫黃布的農民持杖響應。",
+          "zh-CN": "雨幕下的乡祠前，缠黄巾的张角在左侧举手召集，右侧多名头系黄布的农民持杖响应。",
+          "en": "In the rain before a rural shrine, Zhang Jue in a yellow head-wrap raises a hand at left as villagers carrying staves rally at right."
+        },
+        "narration": {
+          "zh-HK": "張角藉太平道聚集信眾；公元 184 年黃巾起義爆發，動搖東漢統治。",
+          "zh-CN": "张角借太平道聚集信众；公元 184 年黄巾起义爆发，动摇东汉统治。",
+          "en": "Zhang Jue organised followers through the Way of Great Peace, sparking the Yellow Turban rising in 184 CE."
+        },
+        "nameplates": [
+          {
+            "figureId": "zhang-jiao",
+            "name": {
+              "zh-HK": "張角",
+              "zh-CN": "张角",
+              "en": "Zhang Jue"
+            },
+            "role": {
+              "zh-HK": "黃巾領袖",
+              "zh-CN": "黄巾领袖",
+              "en": "Rebel leader"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "張角與太平道",
+            "zh-CN": "张角与太平道",
+            "en": "Zhang Jue and the Way of Great Peace"
+          },
+          "text": {
+            "zh-HK": "張角於 184 年病逝，但起義範圍廣闊，令東漢政局急速惡化。",
+            "zh-CN": "张角于 184 年病逝，但起义范围广阔，令东汉政局急速恶化。",
+            "en": "Zhang Jue died in 184 CE, yet the widespread rising severely weakened Eastern Han authority."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "regional-commanders",
+        "image": "images/comics/huoguang-yellow-turbans/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "一位東漢將領按劍立於左側木寨望台上，右側城外駐紮大隊舉着空白旗幟的兵馬。",
+          "zh-CN": "一位东汉将领按剑立于左侧木寨望台上，右侧城外驻扎大队举着空白旗帜的兵马。",
+          "en": "An Eastern Han regional commander rests a hand on his sword on a wooden watchtower at left overlooking massed troops with blank banners at right."
+        },
+        "narration": {
+          "zh-HK": "朝廷倚重地方將領與州牧領兵平亂。地方擁兵坐大後，中央便更難節制各地。",
+          "zh-CN": "朝廷倚重地方将领与州牧领兵平乱。地方拥兵坐大后，中央便更难节制各地。",
+          "en": "To suppress the rising, the court relied on regional commanders. Once they held armies, the centre struggled to control the provinces."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "地方將領坐大",
+            "zh-CN": "地方将领坐大",
+            "en": "Regional Commanders Gain Armies"
+          },
+          "text": {
+            "zh-HK": "群雄並起與東漢瓦解，正源自平亂過程中中央與地方兵權的失衡。",
+            "zh-CN": "群雄并起与东汉瓦解，正源自平乱过程中中央与地方兵权的失衡。",
+            "en": "The shift of military power to provincial commanders set the stage for Eastern Han’s collapse and the warlord era."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            }
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
     "id": "wuchao-night-raid",
     "grade": "s1",
     "periodId": "three-kingdoms-jin-nb",
@@ -9974,6 +11783,766 @@
                 "y": 62
               }
             ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "sunquan-three-kingdoms",
+    "grade": "s1",
+    "periodId": "three-kingdoms-jin-nb",
+    "topicId": "wei-jin-division",
+    "section": "three-kingdoms",
+    "timelineEventId": "wu-229",
+    "title": {
+      "zh-HK": "孫權定江東與三國鼎立（公元 208–229 年）",
+      "zh-CN": "孙权定江东与三国鼎立（公元 208–229 年）",
+      "en": "Sun Quan Holds Jiangdong and the Three Kingdoms Take Shape (208–229 CE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，重溫孫權繼承江東、赤壁後保住政權、公元 220 年曹丕代漢建魏、劉備與孫權先後稱帝，至 229 年三國並立。圖中沒有虛構對白。割據地盤與正式稱帝屬兩個不同過程；赤壁火攻細節另見赤壁漫畫。",
+      "zh-CN": "五格港漫，重温孙权继承江东、赤壁后保住政权、公元 220 年曹丕代汉建魏、刘备与孙权先后称帝，至 229 年三国并立。图中没有虚构对白。割据地盘与正式称帝属两个不同过程；赤壁火攻细节另见赤壁漫画。",
+      "en": "Five comic panels follow Sun Quan inheriting Jiangdong, holding it after Red Cliffs, Cao Pi founding Wei in 220 CE, and imperial titles claimed by Liu Bei (221) and Sun Quan (229). There is no invented dialogue. Holding territory and claiming the imperial title were separate steps."
+    },
+    "panels": [
+      {
+        "id": "inheriting-jiangdong",
+        "image": "images/comics/sunquan-three-kingdoms/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "江邊木欄旁，孫權立於左側着靛藍長袍，右側周瑜披白袍伸手相輔，江上舟船往來。",
+          "zh-CN": "江边木栏旁，孙权立于左侧着靛蓝长袍，右侧周瑜披白袍伸手相辅，江上舟船往来。",
+          "en": "By a riverside railing, Sun Quan in indigo stands at left while Zhou Yu in a white cloak gestures toward the ships on the Yangzi at right."
+        },
+        "narration": {
+          "zh-HK": "孫權繼承兄長孫策在江東的基業，倚重周瑜等將佐，穩固長江下游據點。",
+          "zh-CN": "孙权继承兄长孙策在江东的基业，倚重周瑜等将佐，稳固长江下游据点。",
+          "en": "Sun Quan inherited Sun Ce’s base in Jiangdong and relied on Zhou Yu and other commanders along the lower Yangzi."
+        },
+        "nameplates": [
+          {
+            "figureId": "sun-quan",
+            "name": {
+              "zh-HK": "孫權",
+              "zh-CN": "孙权",
+              "en": "Sun Quan"
+            },
+            "role": {
+              "zh-HK": "江東之主",
+              "zh-CN": "江东之主",
+              "en": "Wu ruler"
+            }
+          },
+          {
+            "figureId": "zhou-yu",
+            "name": {
+              "zh-HK": "周瑜",
+              "zh-CN": "周瑜",
+              "en": "Zhou Yu"
+            },
+            "role": {
+              "zh-HK": "東吳統帥",
+              "zh-CN": "东吴统帅",
+              "en": "Wu commander"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "繼承江東",
+            "zh-CN": "继承江东",
+            "en": "Inheriting Jiangdong"
+          },
+          "text": {
+            "zh-HK": "善用熟識水戰與地方情勢的人才，是孫權在江東立足的關鍵。",
+            "zh-CN": "善用熟识水战与地方情势的人才，是孙权在江东立足的关键。",
+            "en": "Relying on commanders who knew river warfare and local elites helped Sun Quan consolidate Jiangdong."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              },
+              {
+                "x": 88,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              },
+              {
+                "x": 64,
+                "y": 62
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "holding-after-red-cliffs",
+        "image": "images/comics/sunquan-three-kingdoms/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "孫權與周瑜立於左側江岸高崗，右側遠方江面飄起餘煙與戰船。",
+          "zh-CN": "孙权与周瑜立于左侧江岸高岗，右侧远方江面飘起余烟与战船。",
+          "en": "Sun Quan and Zhou Yu stand on a river bluff at left overlooking distant smoke and ships on the Yangzi at right."
+        },
+        "narration": {
+          "zh-HK": "公元 208 年周瑜等於赤壁聯兵抗曹，令孫權保住江東，北方暫未能南下兼併。",
+          "zh-CN": "公元 208 年周瑜等于赤壁联兵抗曹，令孙权保住江东，北方暂未能南下兼并。",
+          "en": "In 208 CE Zhou Yu led the allied stand at Red Cliffs, allowing Sun Quan to keep Jiangdong."
+        },
+        "nameplates": [
+          {
+            "figureId": "sun-quan",
+            "name": {
+              "zh-HK": "孫權",
+              "zh-CN": "孙权",
+              "en": "Sun Quan"
+            },
+            "role": {
+              "zh-HK": "江東之主",
+              "zh-CN": "江东之主",
+              "en": "Wu ruler"
+            }
+          },
+          {
+            "figureId": "zhou-yu",
+            "name": {
+              "zh-HK": "周瑜",
+              "zh-CN": "周瑜",
+              "en": "Zhou Yu"
+            },
+            "role": {
+              "zh-HK": "東吳統帥",
+              "zh-CN": "东吴统帅",
+              "en": "Wu commander"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "赤壁之後保住江東",
+            "zh-CN": "赤壁之后保住江东",
+            "en": "After Red Cliffs"
+          },
+          "text": {
+            "zh-HK": "赤壁之戰奠定南北分立的基礎，但不等於三個政權已即時正式稱帝。",
+            "zh-CN": "赤壁之战奠定南北分立的基础，但不等于三个政权已即时正式称帝。",
+            "en": "Red Cliffs secured the regional divide, though formal imperial titles still came years later."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              },
+              {
+                "x": 40,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              },
+              {
+                "x": 34,
+                "y": 60
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "cao-pi-replaces-han",
+        "image": "images/comics/sunquan-three-kingdoms/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "洛陽殿內，曹丕着黑金長袍立於左側，右側白袍漢使雙手捧出玉璽。",
+          "zh-CN": "洛阳殿内，曹丕着黑金长袍立于左侧，右侧白袍汉使双手捧出玉玺。",
+          "en": "Inside a Luoyang hall, Cao Pi in black and gold stands at left while a robed envoy hands forward the imperial seal at right."
+        },
+        "narration": {
+          "zh-HK": "公元 220 年，曹丕代漢獻帝稱帝，定都洛陽，建立魏朝，東漢正式結束。",
+          "zh-CN": "公元 220 年，曹丕代汉献帝称帝，定都洛阳，建立魏朝，东汉正式结束。",
+          "en": "In 220 CE Cao Pi replaced Emperor Xian and ruled from Luoyang as emperor of Wei, ending Eastern Han."
+        },
+        "nameplates": [
+          {
+            "figureId": "cao-pi",
+            "name": {
+              "zh-HK": "魏文帝（曹丕）",
+              "zh-CN": "魏文帝（曹丕）",
+              "en": "Cao Pi"
+            },
+            "role": {
+              "zh-HK": "魏朝開國",
+              "zh-CN": "魏朝开国",
+              "en": "Wei emperor"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "曹丕代漢",
+            "zh-CN": "曹丕代汉",
+            "en": "Cao Pi Replaces Han"
+          },
+          "text": {
+            "zh-HK": "三國時代的正式起始，以 220 年曹丕建魏為重要界標。",
+            "zh-CN": "三国时代的正式起始，以 220 年曹丕建魏为重要界标。",
+            "en": "The founding of Wei in 220 CE formally ended the Eastern Han dynasty."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 50
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "imperial-titles-later",
+        "image": "images/comics/sunquan-three-kingdoms/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "孫權憑欄立於左側俯瞰大江船隊與水城，身後隨從靜候。",
+          "zh-CN": "孙权凭栏立于左侧俯瞰大江船队与水城，身后随从静候。",
+          "en": "Sun Quan leans on a stone terrace at left overlooking busy river fleets and fortified walls at right."
+        },
+        "narration": {
+          "zh-HK": "劉備於 221 年在成都稱帝；孫權初稱吳王，至 229 年才稱帝，並由武昌遷都建業。",
+          "zh-CN": "刘备于 221 年在成都称帝；孙权初称吴王，至 229 年才称帝，并由武昌迁都建业。",
+          "en": "Liu Bei claimed the imperial title in 221 CE. Sun Quan ruled first as king of Wu before becoming emperor in 229 and moving to Jianye."
+        },
+        "nameplates": [
+          {
+            "figureId": "sun-quan",
+            "name": {
+              "zh-HK": "孫權",
+              "zh-CN": "孙权",
+              "en": "Sun Quan"
+            },
+            "role": {
+              "zh-HK": "江東之主",
+              "zh-CN": "江东之主",
+              "en": "Wu ruler"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "稱帝有先後",
+            "zh-CN": "称帝有先后",
+            "en": "Imperial Titles Came Later"
+          },
+          "text": {
+            "zh-HK": "實質控制地盤與正式稱帝並不同步，讀史時要區分兩個過程。",
+            "zh-CN": "实质控制地盘与正式称帝并不同步，读史时要区分两个过程。",
+            "en": "Controlling territory and formally claiming the throne happened at different times for each ruler."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "three-emperors-229",
+        "image": "images/comics/sunquan-three-kingdoms/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "分鏡畫面：左側孫權憑欄望江上吳船，右側曹丕立於洛陽殿內。",
+          "zh-CN": "分镜画面：左侧孙权凭栏望江上吴船，右侧曹丕立于洛阳殿内。",
+          "en": "A split composition shows Sun Quan by the Yangzi fleet at left and Cao Pi inside his Luoyang hall at right."
+        },
+        "narration": {
+          "zh-HK": "到公元 229 年，魏、蜀漢、吳三方皆已稱帝，三國鼎立的政治格局正式完成。",
+          "zh-CN": "到公元 229 年，魏、蜀汉、吴三方皆已称帝，三国鼎立的政治格局正式完成。",
+          "en": "By 229 CE Wei, Shu Han and Wu all had emperors, completing the Three Kingdoms political balance."
+        },
+        "nameplates": [
+          {
+            "figureId": "sun-quan",
+            "name": {
+              "zh-HK": "孫權",
+              "zh-CN": "孙权",
+              "en": "Sun Quan"
+            },
+            "role": {
+              "zh-HK": "江東之主",
+              "zh-CN": "江东之主",
+              "en": "Wu ruler"
+            }
+          },
+          {
+            "figureId": "cao-pi",
+            "name": {
+              "zh-HK": "魏文帝（曹丕）",
+              "zh-CN": "魏文帝（曹丕）",
+              "en": "Cao Pi"
+            },
+            "role": {
+              "zh-HK": "魏朝開國",
+              "zh-CN": "魏朝开国",
+              "en": "Wei emperor"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "229 年三國並立",
+            "zh-CN": "229 年三国并立",
+            "en": "Three Emperors by 229"
+          },
+          "text": {
+            "zh-HK": "曹魏據北方，蜀漢據巴蜀，孫吳據江東，彼此既對抗亦牽制。",
+            "zh-CN": "曹魏据北方，蜀汉据巴蜀，孙吴据江东，彼此既对抗亦牵制。",
+            "en": "Wei held the north, Shu Han the southwest, and Wu the southeast in a prolonged balance."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              },
+              {
+                "x": 88,
+                "y": 48
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              },
+              {
+                "x": 66,
+                "y": 80
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "western-jin-unification",
+    "grade": "s1",
+    "periodId": "three-kingdoms-jin-nb",
+    "topicId": "wei-jin-division",
+    "section": "jin-nanbeichao",
+    "timelineEventId": "jin-unify-280",
+    "title": {
+      "zh-HK": "晉武帝統一與八王之亂（公元 263–291 年及其後）",
+      "zh-CN": "晋武帝统一与八王之乱（公元 263–291 年及其后）",
+      "en": "Emperor Wu of Jin Unifies the Realm and the War of the Eight Princes (263–291 CE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，重溫 263 年魏滅蜀漢、266 年司馬炎代魏建晉、籌備戰船攻吳、280 年滅吳統一，以及其後皇族爭權引發的八王之亂。圖中沒有虛構對白。短暫統一未能消除宗室與地方兵權的隱患。",
+      "zh-CN": "五格港漫，重温 263 年魏灭蜀汉、266 年司马炎代魏建晋、筹备战船攻吴、280 年灭吴统一，以及其后皇族争权引发的八王之乱。图中没有虚构对白。短暂统一未能消除宗室与地方兵权的隐患。",
+      "en": "Five comic panels follow Wei conquering Shu Han (263), Sima Yan founding Jin (266), building fleets against Wu, unifying the realm (280), and the War of the Eight Princes (from 291). There is no invented dialogue. Unification did not remove rivalries among imperial princes."
+    },
+    "panels": [
+      {
+        "id": "wei-conquers-shu",
+        "image": "images/comics/western-jin-unification/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "關城門前，魏軍將領接過蜀漢降臣呈上的空白卷軸，兩側士兵放下兵器。旗幟沒有文字。",
+          "zh-CN": "关城门前，魏军将领接过蜀汉降臣呈上的空白卷轴，两侧士兵放下兵器。旗帜没有文字。",
+          "en": "Before a mountain city gate, a Wei officer receives a blank scroll from a Shu Han envoy while soldiers lay down arms. Banners carry no writing."
+        },
+        "narration": {
+          "zh-HK": "公元 263 年，司馬氏掌權的曹魏滅掉蜀漢，三分天下的局面首先被打破。",
+          "zh-CN": "公元 263 年，司马氏掌权的曹魏灭掉蜀汉，三分天下的局面首先被打破。",
+          "en": "In 263 CE, Wei under the Sima family conquered Shu Han, ending the three-way deadlock."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "魏滅蜀漢",
+            "zh-CN": "魏灭蜀汉",
+            "en": "Wei Conquers Shu Han"
+          },
+          "text": {
+            "zh-HK": "蜀漢先行滅亡，令北方在人口、糧產與戰略上對吳形成明顯優勢。",
+            "zh-CN": "蜀汉先行灭亡，令北方在人口、粮产与战略上对吴形成明显优势。",
+            "en": "The fall of Shu Han gave northern China a decisive advantage in manpower and strategy over Wu."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            }
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 48
+            }
+          }
+        }
+      },
+      {
+        "id": "founding-jin",
+        "image": "images/comics/western-jin-unification/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "1": "洛阳殿堂中，晋武帝司马炎着绛金朝袍立于左侧御座前，右侧百官低头行礼。",
+          "zh-HK": "洛陽殿堂中，晉武帝司馬炎着絳金朝袍立於左側御座前，右側百官低頭行禮。",
+          "zh-CN": "洛阳殿堂中，晋武帝司马炎着绛金朝袍立于左侧御座前，右侧百官低头行禮。",
+          "en": "In a Luoyang hall, Emperor Wu of Jin (Sima Yan) stands at left in crimson and gold while courtiers bow in rows at right."
+        },
+        "narration": {
+          "zh-HK": "公元 266 年，司馬炎代魏建立西晉，定都洛陽，並準備南下統一。",
+          "zh-CN": "公元 266 年，司马炎代魏建立西晋，定都洛阳，并准备南下统一。",
+          "en": "In 266 CE Sima Yan replaced Wei to found Western Jin at Luoyang and prepared to conquer Wu."
+        },
+        "nameplates": [
+          {
+            "figureId": "emperor-wu-jin",
+            "name": {
+              "zh-HK": "晉武帝（司馬炎）",
+              "zh-CN": "晋武帝（司马炎）",
+              "en": "Sima Yan"
+            },
+            "role": {
+              "zh-HK": "西晉開國",
+              "zh-CN": "西晋开国",
+              "en": "Jin founder"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "代魏建晉",
+            "zh-CN": "代魏建晋",
+            "en": "Founding Jin"
+          },
+          "text": {
+            "zh-HK": "西晉承接曹魏的北方基礎，但如何處理宗室權力成為日後隱患。",
+            "zh-CN": "西晋承接曹魏的北方基础，但如何处理宗室权力成为日后隐患。",
+            "en": "Western Jin inherited Wei’s northern base, yet managing imperial princes became a lasting danger."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 46
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "preparing-against-wu",
+        "image": "images/comics/western-jin-unification/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "江畔船台木臺上，晉武帝立於左側遙指江面，右側工匠正加緊建造大型樓船。",
+          "zh-CN": "江畔船台木台上，晋武帝立于左侧遥指江面，右侧工匠正加紧建造大型楼船。",
+          "en": "On a riverside dock, Emperor Wu of Jin points across the water at left while shipwrights assemble large river warships at right."
+        },
+        "narration": {
+          "zh-HK": "西晉在長江上游籌建水師與戰船，加強水陸配合，準備進攻孫吳。",
+          "zh-CN": "西晋在长江上游筹建水师与战船，加强水陆配合，准备进攻孙吴。",
+          "en": "Western Jin built river fleets along the upper Yangzi to prepare coordinated land and water attacks on Wu."
+        },
+        "nameplates": [
+          {
+            "figureId": "emperor-wu-jin",
+            "name": {
+              "zh-HK": "晉武帝（司馬炎）",
+              "zh-CN": "晋武帝（司马炎）",
+              "en": "Sima Yan"
+            },
+            "role": {
+              "zh-HK": "西晉開國",
+              "zh-CN": "西晋开国",
+              "en": "Jin founder"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "準備攻吳",
+            "zh-CN": "准备攻吴",
+            "en": "Preparing Against Wu"
+          },
+          "text": {
+            "zh-HK": "單靠陸軍難以跨過長江天險，戰船建設與下游配合決定勝負。",
+            "zh-CN": "单靠陆军难以跨过长江天险，战船建设与下游配合决定胜负。",
+            "en": "Crossing the Yangzi required large river fleets as well as northern armies."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 46
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "conquering-wu",
+        "image": "images/comics/western-jin-unification/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "晉武帝立於左側石臺，右側長江面晉軍戰船浩蕩駛向對岸城郭。",
+          "zh-CN": "晋武帝立于左侧石台，右侧长江面晋军战船浩荡驶向对岸城郭。",
+          "en": "Emperor Wu of Jin stands on a stone terrace at left as Jin warships sail toward distant walled shores at right."
+        },
+        "narration": {
+          "zh-HK": "公元 280 年西晉滅吳，結束自東漢末年以來的長期分裂，重新統一全國。",
+          "zh-CN": "公元 280 年西晋灭吴，结束自东汉末年以来的长期分裂，重新统一全国。",
+          "en": "In 280 CE Western Jin conquered Wu, ending the long division since late Eastern Han and reunifying China."
+        },
+        "nameplates": [
+          {
+            "figureId": "emperor-wu-jin",
+            "name": {
+              "zh-HK": "晉武帝（司馬炎）",
+              "zh-CN": "晋武帝（司马炎）",
+              "en": "Sima Yan"
+            },
+            "role": {
+              "zh-HK": "西晉開國",
+              "zh-CN": "西晋开国",
+              "en": "Jin founder"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "滅吳統一",
+            "zh-CN": "灭吴统一",
+            "en": "Conquering Wu"
+          },
+          "text": {
+            "zh-HK": "西晉統一歷時不長，但證明南北仍能重聚於同一中央王朝之下。",
+            "zh-CN": "西晋统一历时不长，但证明南北仍能重聚于同一中央王朝之下。",
+            "en": "Though short-lived, Jin’s victory reunited north and south under one court."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 46
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "eight-princes-war",
+        "image": "images/comics/western-jin-unification/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "荒原之上，左右兩隊舉着不同顏色無字旗幟的晉軍宗室兵馬彼此對峙。",
+          "zh-CN": "荒原之上，左右两队举着不同颜色无字旗帜的晋军宗室兵马彼此对峙。",
+          "en": "Across a windswept plain, two rival Jin princely armies stand facing each other with blank blue and crimson banners."
+        },
+        "narration": {
+          "zh-HK": "統一後不久，皇族諸王擁兵爭奪朝政。公元 291 年起爆發八王之亂，國力嚴重耗損。",
+          "zh-CN": "统一后不久，皇族诸王拥兵争夺朝政。公元 291 年起爆发八王之乱，国力严重耗损。",
+          "en": "Soon after unification, armed princes fought for court power. The War of the Eight Princes from 291 CE exhausted Jin."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "八王之亂",
+            "zh-CN": "八王之乱",
+            "en": "War of the Eight Princes"
+          },
+          "text": {
+            "zh-HK": "內部混戰削弱西晉統治與邊防，亦為隨後的北方動盪與南遷埋下導火線。",
+            "zh-CN": "内部混战削弱西晋统治与边防，亦为随后的北方动荡与南迁埋下导火线。",
+            "en": "Internal war weakened Jin’s defences and opened the way for northern upheaval and southern migration."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            }
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            }
           }
         }
       }
@@ -11900,6 +14469,798 @@
     ]
   },
   {
+    "id": "late-sui-rebellions",
+    "grade": "s1",
+    "periodId": "sui-tang",
+    "topicId": "sui-grand-canal",
+    "section": "canal-role",
+    "timelineEventId": "liyang-revolt",
+    "title": {
+      "zh-HK": "楊玄感反隋與瓦崗軍起義（公元 588–617 年）",
+      "zh-CN": "杨玄感反隋与瓦岗军起义（公元 588–617 年）",
+      "en": "Yang Xuangan’s Revolt and the Wagang Rising (588–617 CE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，重溫楊素於 588 年從長江上游伐陳與 590 年平定江南反隋、楊玄感於 613 年在黎陽督運時起兵，以及李密隨瓦崗軍於 617 年攻佔興洛倉開倉濟民。圖中沒有虛構對白。楊素卒於 606 年，楊玄感卒於 613 年。",
+      "zh-CN": "五格港漫，重温杨素于 588 年从长江上游伐陈与 590 年平定江南反隋、杨玄感于 613 年在黎阳督运时起兵，以及李密随瓦岗军于 617 年攻占兴洛仓开仓济民。图中没有虚构对白。杨素卒于 606 年，杨玄感卒于 613 年。",
+      "en": "Five comic panels trace Yang Su’s 588 upper-Yangzi advance and 590 Jiangnan suppression, Yang Xuangan’s 613 revolt at Liyang, and the Wagang army seizing Xingluo Granary under Li Mi in 617. There is no invented dialogue. Yang Su died in 606; Yang Xuangan died in 613."
+    },
+    "panels": [
+      {
+        "id": "yang-su-upper-yangzi",
+        "image": "images/comics/late-sui-rebellions/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "長江峽谷霧氣中，楊素按劍立於左側戰艦船頭，右側多艘隋軍木船順流而下。",
+          "zh-CN": "长江峡谷雾气中，杨素按剑立于左侧战舰船头，右侧多艘隋军木船顺流而下。",
+          "en": "In misty upper-Yangzi gorges, Yang Su stands at the prow at left as Sui warships sail downstream at right."
+        },
+        "narration": {
+          "zh-HK": "公元 588 年，隋朝分路伐陳，大將楊素率水師從長江上游東進。",
+          "zh-CN": "公元 588 年，隋朝分路伐陈，大将杨素率水师从长江上游东进。",
+          "en": "In 588 CE, Sui launched multi-front attacks on Chen, with Yang Su leading fleets down the upper Yangzi."
+        },
+        "nameplates": [
+          {
+            "figureId": "yang-su",
+            "name": {
+              "zh-HK": "楊素",
+              "zh-CN": "杨素",
+              "en": "Yang Su"
+            },
+            "role": {
+              "zh-HK": "隋朝將領",
+              "zh-CN": "隋朝将领",
+              "en": "Sui general"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "楊素出上游",
+            "zh-CN": "杨素出上游",
+            "en": "Yang Su on the Upper Yangzi"
+          },
+          "text": {
+            "zh-HK": "上游水軍牽制與突破防線，協助隋朝在 589 年滅陳統一全國。",
+            "zh-CN": "上游水军牵制与突破防线，协助隋朝在 589 年灭陈统一全国。",
+            "en": "Upper-Yangzi naval pressure helped Sui defeat Chen and reunify China in 589."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "jiangnan-rising",
+        "image": "images/comics/late-sui-rebellions/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "江南河橋白牆旁，楊素立於左側岸邊，右側隋兵經過石橋進入起事市鎮。",
+          "zh-CN": "江南河桥白墙旁，杨素立于左侧岸边，右侧隋兵经过石桥进入起事市镇。",
+          "en": "Beside whitewashed canal houses, Yang Su stands at left as Sui troops cross a stone bridge into a restless Jiangnan town at right."
+        },
+        "narration": {
+          "zh-HK": "滅陳之後，江南在公元 590 年再次多地反隋，仍須楊素率軍前往平定。",
+          "zh-CN": "灭陈之后，江南在公元 590 年再次多地反隋，仍须杨素率军前往平定。",
+          "en": "Even after Chen fell, Jiangnan rose in 590 CE, requiring Yang Su’s army to restore Sui control."
+        },
+        "nameplates": [
+          {
+            "figureId": "yang-su",
+            "name": {
+              "zh-HK": "楊素",
+              "zh-CN": "杨素",
+              "en": "Yang Su"
+            },
+            "role": {
+              "zh-HK": "隋朝將領",
+              "zh-CN": "隋朝将领",
+              "en": "Sui general"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "江南再亂",
+            "zh-CN": "江南再乱",
+            "en": "Jiangnan Rises Again"
+          },
+          "text": {
+            "zh-HK": "楊素卒於公元 606 年；南方在滅陳後仍需持續駐軍與調整政策。",
+            "zh-CN": "杨素卒于公元 606 年；南方在灭陈后仍需持续驻军与调整政策。",
+            "en": "Yang Su died in 606 CE; keeping southern China calm took years beyond the initial conquest."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "liyang-supplies",
+        "image": "images/comics/late-sui-rebellions/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "黎陽倉城黃昏下，楊玄感立於左側木案前點檢空白竹簡，右側民夫正搬運糧袋與車馬。",
+          "zh-CN": "黎阳仓城黄昏下，杨玄感立于左侧木案前点检空白竹简，右侧民夫正搬运粮袋与车马。",
+          "en": "At dusk before Liyang granary, Yang Xuangan stands by blank bamboo slips at left while workers haul grain sacks and carts at right."
+        },
+        "narration": {
+          "zh-HK": "隋煬帝徵調大量民夫與糧草北攻高句麗；613 年楊玄感奉命在黎陽督運補給。",
+          "zh-CN": "隋炀帝征调大量民夫与粮草北攻高句丽；613 年杨玄感奉命在黎阳督运补给。",
+          "en": "As Emperor Yang drafted workers and grain against Goguryeo, Yang Xuangan supervised supplies at Liyang in 613 CE."
+        },
+        "nameplates": [
+          {
+            "figureId": "yang-xuangan",
+            "name": {
+              "zh-HK": "楊玄感",
+              "zh-CN": "杨玄感",
+              "en": "Yang Xuangan"
+            },
+            "role": {
+              "zh-HK": "叛隋將領",
+              "zh-CN": "叛隋将领",
+              "en": "Sui rebel"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "黎陽督運",
+            "zh-CN": "黎阳督运",
+            "en": "Supplies at Liyang"
+          },
+          "text": {
+            "zh-HK": "龐大兵役與運糧集中在少數節點，既耗損民生，也讓督運官掌握動員條件。",
+            "zh-CN": "庞大兵役与运粮集中在少数节点，既耗损民生，也让督运官掌握动员条件。",
+            "en": "Concentrating conscripts and grain at key depots placed heavy strain on people and empowered local officials."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "yang-xuangan-revolt",
+        "image": "images/comics/late-sui-rebellions/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "塵霧中，楊玄感在左側伸手號令舉着空白旗幟的叛軍，右側李密手持空白符節凝視城樓。",
+          "zh-CN": "尘雾中，杨玄感在左侧伸手号令举着空白旗帜的叛军，右侧李密手持空白符节凝视城楼。",
+          "en": "Yang Xuangan gestures forward amid rebel banners at left while Li Mi stands holding a blank tally in the foreground at right."
+        },
+        "narration": {
+          "zh-HK": "公元 613 年楊玄感在黎陽起兵攻洛陽，迫使隋煬帝自高句麗前線撤軍。李密曾為他出謀。",
+          "zh-CN": "公元 613 年杨玄感在黎阳起兵攻洛阳，迫使隋炀帝自高句丽前线撤军。李密曾为他出谋。",
+          "en": "In 613 CE Yang Xuangan revolted and attacked Luoyang, forcing Emperor Yang to withdraw from Goguryeo. Li Mi advised him."
+        },
+        "nameplates": [
+          {
+            "figureId": "yang-xuangan",
+            "name": {
+              "zh-HK": "楊玄感",
+              "zh-CN": "杨玄感",
+              "en": "Yang Xuangan"
+            },
+            "role": {
+              "zh-HK": "叛隋將領",
+              "zh-CN": "叛隋将领",
+              "en": "Sui rebel"
+            }
+          },
+          {
+            "figureId": "li-mi-wagang",
+            "name": {
+              "zh-HK": "李密",
+              "zh-CN": "李密",
+              "en": "Li Mi"
+            },
+            "role": {
+              "zh-HK": "瓦崗領袖",
+              "zh-CN": "瓦岗领袖",
+              "en": "Wagang leader"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "楊玄感起兵",
+            "zh-CN": "杨玄感起兵",
+            "en": "Yang Xuangan Revolts"
+          },
+          "text": {
+            "zh-HK": "楊玄感同年兵敗身亡，但這次權貴反隋顯示隋室統治已出現裂痕。",
+            "zh-CN": "杨玄感同年兵败身亡，但这次权贵反隋显示隋室统治已出现裂痕。",
+            "en": "Though defeated the same year, the revolt showed how deeply Sui rule had fractured."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              },
+              {
+                "x": 88,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              },
+              {
+                "x": 66,
+                "y": 62
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "wagang-opens-granary",
+        "image": "images/comics/late-sui-rebellions/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "糧倉大門敞開，左側李密與粗獷將領指揮，右側眾人將穀米分裝給饑疲百姓。",
+          "zh-CN": "粮仓大门敞开，左侧李密与粗犷将领指挥，右侧众人将谷米分装给饥疲百姓。",
+          "en": "Before wide-open granary doors, Li Mi directs distribution at left as townspeople fill sacks and baskets with grain at right."
+        },
+        "narration": {
+          "zh-HK": "李密其後加入翟讓的瓦崗軍。公元 617 年，瓦崗軍攻佔興洛倉，開倉散糧。",
+          "zh-CN": "李密其后加入翟让的瓦岗军。公元 617 年，瓦岗军攻占兴洛仓，开仓散粮。",
+          "en": "Li Mi later joined Zhai Rang’s Wagang army. In 617 CE they took Xingluo Granary and distributed grain."
+        },
+        "nameplates": [
+          {
+            "figureId": "li-mi-wagang",
+            "name": {
+              "zh-HK": "李密",
+              "zh-CN": "李密",
+              "en": "Li Mi"
+            },
+            "role": {
+              "zh-HK": "瓦崗領袖",
+              "zh-CN": "瓦岗领袖",
+              "en": "Wagang leader"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "瓦崗開倉",
+            "zh-CN": "瓦岗开仓",
+            "en": "Wagang Opens the Granary"
+          },
+          "text": {
+            "zh-HK": "控制大型糧倉並賑濟民眾，使瓦崗軍迅速壯大，加速隋朝瓦解。",
+            "zh-CN": "控制大型粮仓并赈济民众，使瓦岗军迅速壮大，加速隋朝瓦解。",
+            "en": "Seizing major grain stores helped the Wagang force grow rapidly and hasten Sui’s collapse."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "xuanwumen-lijing",
+    "grade": "s1",
+    "periodId": "sui-tang",
+    "topicId": "tang-founding-prosperity",
+    "section": "tang-founding",
+    "timelineEventId": "tang-626",
+    "title": {
+      "zh-HK": "玄武門之變與李靖滅東突厥（公元 626–630 年）",
+      "zh-CN": "玄武门之变与李靖灭东突厥（公元 626–630 年）",
+      "en": "The Xuanwu Gate Incident and Li Jing’s Defeat of the Eastern Turks (626–630 CE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，重溫唐初兄弟爭位、公元 626 年玄武門之變、東突厥逼近長安、公元 630 年李靖等北擊東突厥，以及擊敗頡利可汗。圖中沒有虛構對白。唐廷在 630 年大勝後，後世記載尊唐太宗為「天可汗」，反映唐在草原的影響擴大。",
+      "zh-CN": "五格港漫，重温唐初兄弟争位、公元 626 年玄武门之变、东突厥逼近长安、公元 630 年李靖等北击东突厥，以及击败颉利可汗。图中没有虚构对白。唐廷在 630 年大胜后，后世记载尊唐太宗为「天可汗」，反映唐在草原的影响扩大。",
+      "en": "Five comic panels trace the Tang succession rivalry, the 626 CE Xuanwu Gate ambush, Eastern Turk pressure on Chang’an, and Li Jing’s 630 CE northern campaign defeating Illig Qaghan. There is no invented dialogue. Later accounts honour Taizong as Heavenly Qaghan after this victory."
+    },
+    "panels": [
+      {
+        "id": "succession-rivalry",
+        "image": "images/comics/xuanwumen-lijing/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "唐初宮殿內，唐太宗（秦王李世民）着深色袍立於左側，右側太子手持空白笏板，後方年老高祖端坐。",
+          "zh-CN": "唐初宫殿内，唐太宗（秦王李世民）着深色袍立于左侧，右侧太子手持空白笏板，后方年老高祖端坐。",
+          "en": "In an early Tang hall, Li Shimin (later Taizong) stands at left facing his brother at right while their ageing father sits between them."
+        },
+        "narration": {
+          "zh-HK": "公元 618 年李淵建唐，立長子李建成為太子；次子李世民戰功顯赫，兄弟猜忌日深。",
+          "zh-CN": "公元 618 年李渊建唐，立长子李建成为太子；次子李世民战功显赫，兄弟猜忌日深。",
+          "en": "Li Yuan founded Tang in 618 CE and named Li Jiancheng crown prince, while Li Shimin’s military prestige sharpened rivalry."
+        },
+        "nameplates": [
+          {
+            "figureId": "tang-taizong",
+            "name": {
+              "zh-HK": "唐太宗",
+              "zh-CN": "唐太宗",
+              "en": "Emperor Taizong"
+            },
+            "role": {
+              "zh-HK": "唐朝皇帝",
+              "zh-CN": "唐朝皇帝",
+              "en": "Tang emperor"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "兄弟爭位",
+            "zh-CN": "兄弟争位",
+            "en": "Brothers and the Succession"
+          },
+          "text": {
+            "zh-HK": "開國功勳與儲君名分之間的張力，終令皇室矛盾演變成宮廷政變。",
+            "zh-CN": "开国功勋与储君名分之间的张力，终令皇室矛盾演变成宫廷政变。",
+            "en": "Tension between battlefield prestige and the formal succession turned into a palace crisis."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "xuanwu-gate",
+        "image": "images/comics/xuanwumen-lijing/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "晨霧籠罩的玄武門前，披甲的李世民持弓按劍立於左側廊下，門洞內騎兵正逼近。匾額無字。",
+          "zh-CN": "晨雾笼罩的玄武门前，披甲的李世民持弓按剑立于左侧廊下，门洞内骑兵正逼近。匾额无字。",
+          "en": "In dawn mist at Xuanwu Gate, armoured Li Shimin waits with bow and sword at left as riders approach through the stone arch at right. Plaques are blank."
+        },
+        "narration": {
+          "zh-HK": "公元 626 年，李世民在玄武門伏擊太子李建成及李元吉；高祖退位後他即位為唐太宗。",
+          "zh-CN": "公元 626 年，李世民在玄武门伏击太子李建成及李元吉；高祖退位后他即位为唐太宗。",
+          "en": "In 626 CE Li Shimin ambushed Li Jiancheng and Li Yuanji at Xuanwu Gate, soon succeeding as Emperor Taizong."
+        },
+        "nameplates": [
+          {
+            "figureId": "tang-taizong",
+            "name": {
+              "zh-HK": "唐太宗",
+              "zh-CN": "唐太宗",
+              "en": "Emperor Taizong"
+            },
+            "role": {
+              "zh-HK": "唐朝皇帝",
+              "zh-CN": "唐朝皇帝",
+              "en": "Tang emperor"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "玄武門",
+            "zh-CN": "玄武门",
+            "en": "Xuanwu Gate"
+          },
+          "text": {
+            "zh-HK": "玄武門之變結束了唐初儲位之爭，讓太宗得以推行貞觀時期的施政。",
+            "zh-CN": "玄武门之变结束了唐初储位之争，让太宗得以推行贞观时期的施政。",
+            "en": "The ambush ended the succession struggle and opened the way for Taizong’s Zhenguan reign."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "eastern-turks-pressure",
+        "image": "images/comics/xuanwumen-lijing/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "唐太宗着黃袍披紅披風立於左側城垛上按劍遠眺，右側關外草原出現東突厥騎兵。",
+          "zh-CN": "唐太宗着黄袍披红披风立于左侧城垛上按剑远眺，右侧关外草原出现东突厥骑兵。",
+          "en": "Emperor Taizong stands on a rampart at left looking across northern plains as distant Eastern Turk riders appear at right."
+        },
+        "narration": {
+          "zh-HK": "唐初東突厥曾屢次逼近長安附近，其後內部發生災荒與內亂，形勢出現轉機。",
+          "zh-CN": "唐初东突厥曾屡次逼近长安附近，其后内部发生灾荒与内乱，形势出现转机。",
+          "en": "The Eastern Turks had pressed close to Chang’an early in Tang before suffering internal trouble."
+        },
+        "nameplates": [
+          {
+            "figureId": "tang-taizong",
+            "name": {
+              "zh-HK": "唐太宗",
+              "zh-CN": "唐太宗",
+              "en": "Emperor Taizong"
+            },
+            "role": {
+              "zh-HK": "唐朝皇帝",
+              "zh-CN": "唐朝皇帝",
+              "en": "Tang emperor"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "東突厥逼近",
+            "zh-CN": "东突厥逼近",
+            "en": "Eastern Turks Near Chang’an"
+          },
+          "text": {
+            "zh-HK": "太宗先穩住內部局勢，待邊境形勢變化後再發動北伐。",
+            "zh-CN": "太宗先稳住内部局势，待边境形势变化后再发动北伐。",
+            "en": "Taizong first steadied domestic affairs before seizing the moment to march north."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "li-jing-strikes-north",
+        "image": "images/comics/xuanwumen-lijing/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "塞北晨光中，唐將李靖於左側策馬向前揮手，右側唐軍騎兵馳向遠方穹廬營地。",
+          "zh-CN": "塞北晨光中，唐将李靖于左侧策马向前挥手，右侧唐军骑兵驰向远方穹庐营地。",
+          "en": "At steppe dawn, Tang general Li Jing rides at left pointing toward distant yurts as Tang cavalry advance at right."
+        },
+        "narration": {
+          "zh-HK": "公元 630 年，李靖等唐軍將領出兵北擊東突厥，乘其內亂長途奔襲。",
+          "zh-CN": "公元 630 年，李靖等唐军将领出兵北击东突厥，乘其内乱长途奔袭。",
+          "en": "In 630 CE Li Jing and other Tang commanders struck deep into the steppe against the Eastern Turks."
+        },
+        "nameplates": [
+          {
+            "figureId": "li-jing",
+            "name": {
+              "zh-HK": "李靖",
+              "zh-CN": "李靖",
+              "en": "Li Jing"
+            },
+            "role": {
+              "zh-HK": "唐朝將領",
+              "zh-CN": "唐朝将领",
+              "en": "Tang general"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "李靖北擊",
+            "zh-CN": "李靖北击",
+            "en": "Li Jing Strikes North"
+          },
+          "text": {
+            "zh-HK": "李靖此前已曾在江陵等戰役建功，是唐初重要的軍事統帥。",
+            "zh-CN": "李靖此前已曾在江陵等战役建功，是唐初重要的军事统帅。",
+            "en": "Li Jing had earlier proved his skill along the Yangzi before leading the northern campaign."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "defeat-illig-qaghan",
+        "image": "images/comics/xuanwumen-lijing/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "宮城階前，左側李靖拱手復命，身後士兵押着頡利可汗；右側唐太宗着黃袍肅立。",
+          "zh-CN": "宫城阶前，左侧李靖拱手复命，身后士兵押着颉利可汗；右侧唐太宗着黄袍肃立。",
+          "en": "On palace steps, Li Jing bows at left with the captive qaghan under guard behind him while Emperor Taizong stands in yellow at right."
+        },
+        "narration": {
+          "zh-HK": "公元 630 年唐軍擊敗頡利可汗。後世記載尊太宗為「天可汗」，反映唐在草原影響擴大。",
+          "zh-CN": "公元 630 年唐军击败颉利可汗。后世记载尊太宗为「天可汗」，反映唐在草原影响扩大。",
+          "en": "In 630 CE Tang forces defeated Illig Qaghan; later accounts honoured Taizong as Heavenly Qaghan as Tang influence widened on the steppe."
+        },
+        "nameplates": [
+          {
+            "figureId": "li-jing",
+            "name": {
+              "zh-HK": "李靖",
+              "zh-CN": "李靖",
+              "en": "Li Jing"
+            },
+            "role": {
+              "zh-HK": "唐朝將領",
+              "zh-CN": "唐朝将领",
+              "en": "Tang general"
+            }
+          },
+          {
+            "figureId": "tang-taizong",
+            "name": {
+              "zh-HK": "唐太宗",
+              "zh-CN": "唐太宗",
+              "en": "Emperor Taizong"
+            },
+            "role": {
+              "zh-HK": "唐朝皇帝",
+              "zh-CN": "唐朝皇帝",
+              "en": "Tang emperor"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "擊敗頡利",
+            "zh-CN": "击败颉利",
+            "en": "Defeat of Illig Qaghan"
+          },
+          "text": {
+            "zh-HK": "這次勝利減輕了北方威脅，亦令西域與草原各族更常與長安往來。",
+            "zh-CN": "这次胜利减轻了北方威胁，亦令西域与草原各族更常与长安往来。",
+            "en": "The victory eased northern threats and expanded diplomatic ties across the steppe."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              },
+              {
+                "x": 88,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              },
+              {
+                "x": 64,
+                "y": 62
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
     "id": "zhenguan-remonstrance",
     "grade": "s1",
     "periodId": "sui-tang",
@@ -13145,6 +16506,396 @@
     ]
   },
   {
+    "id": "kaiyuan-prosperity",
+    "grade": "s1",
+    "periodId": "sui-tang",
+    "topicId": "tang-founding-prosperity",
+    "section": "wu-kaiyuan",
+    "timelineEventId": "kaiyuan-713",
+    "title": {
+      "zh-HK": "姚崇輔政與開元盛世（公元 713–741 年）",
+      "zh-CN": "姚崇辅政与开元盛世（公元 713–741 年）",
+      "en": "Yao Chong and the Kaiyuan Prosperity (713–741 CE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，重溫唐玄宗於公元 713 年改元開元、任用姚崇整頓吏治、清查戶籍田畝、長安東西市繁盛，以及強調「開元盛世」只說明 713–741 年這段時期。圖中沒有虛構對白。姚崇生卒年為 650–721 年。",
+      "zh-CN": "五格港漫，重温唐玄宗于公元 713 年改元开元、任用姚崇整顿吏治、清查户籍田亩、长安东西市繁盛，以及强调「开元盛世」只说明 713–741 年这段时期。图中没有虚构对白。姚崇生卒年为 650–721 年。",
+      "en": "Five comic panels trace the start of Kaiyuan in 713, Yao Chong’s administrative reforms, checking household registers and fields, Chang’an’s busy markets, and the reminder that prosperity describes 713–741 rather than Xuanzong’s whole reign. There is no invented dialogue. Yao Chong lived 650–721."
+    },
+    "panels": [
+      {
+        "id": "beginning-kaiyuan",
+        "image": "images/comics/kaiyuan-prosperity/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "唐玄宗着黃袍立於左側殿內，右側成排身着紅、藍袍的群臣手捧空白笏板聽政。",
+          "zh-CN": "唐玄宗着黄袍立于左侧殿内，右侧成排身着红、蓝袍的群臣手捧空白笏板听政。",
+          "en": "Emperor Xuanzong stands in yellow inside a Chang’an hall at left while ranked ministers holding blank tablets listen at right."
+        },
+        "narration": {
+          "zh-HK": "705 年神龍政變恢復唐朝國號後，唐玄宗於公元 713 年改元「開元」，整頓朝政。",
+          "zh-CN": "705 年神龙政变恢复唐朝国号后，唐玄宗于公元 713 年改元「开元」，整顿朝政。",
+          "en": "After the 705 Shenlong coup restored Tang, Emperor Xuanzong began the Kaiyuan era in 713 CE to restore good government."
+        },
+        "nameplates": [
+          {
+            "figureId": "tang-xuanzong",
+            "name": {
+              "zh-HK": "唐玄宗",
+              "zh-CN": "唐玄宗",
+              "en": "Emperor Xuanzong"
+            },
+            "role": {
+              "zh-HK": "唐朝皇帝",
+              "zh-CN": "唐朝皇帝",
+              "en": "Tang emperor"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "改元開元",
+            "zh-CN": "改元开元",
+            "en": "Beginning Kaiyuan"
+          },
+          "text": {
+            "zh-HK": "經歷武周與政局變動後，玄宗早期著意選賢任能，力求穩定施政。",
+            "zh-CN": "经历武周与政局变动后，玄宗早期着意选贤任能，力求稳定施政。",
+            "en": "After years of court upheaval, Xuanzong’s early reign focused on capable ministers and orderly rule."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "yao-chong-office",
+        "image": "images/comics/kaiyuan-prosperity/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "木構殿室內，姚崇着紅袍持空白笏板立於中左，右側唐玄宗坐於椅上聽取建言。",
+          "zh-CN": "木构殿室内，姚崇着红袍持空白笏板立于中左，右侧唐玄宗坐于椅上听取建言。",
+          "en": "Inside a timber hall, Yao Chong in crimson holds a blank tablet at left-centre while Emperor Xuanzong listens from his seat at right."
+        },
+        "narration": {
+          "zh-HK": "開元初期，玄宗重用姚崇、宋璟等大臣，整飭吏治與行政效率。",
+          "zh-CN": "开元初期，玄宗重用姚崇、宋璟等大臣，整饬吏治与行政效率。",
+          "en": "Early in Kaiyuan, Xuanzong appointed Yao Chong, Song Jing and other ministers to improve administration."
+        },
+        "nameplates": [
+          {
+            "figureId": "yao-chong",
+            "name": {
+              "zh-HK": "姚崇",
+              "zh-CN": "姚崇",
+              "en": "Yao Chong"
+            },
+            "role": {
+              "zh-HK": "開元宰相",
+              "zh-CN": "开元宰相",
+              "en": "Chief minister"
+            }
+          },
+          {
+            "figureId": "tang-xuanzong",
+            "name": {
+              "zh-HK": "唐玄宗",
+              "zh-CN": "唐玄宗",
+              "en": "Emperor Xuanzong"
+            },
+            "role": {
+              "zh-HK": "唐朝皇帝",
+              "zh-CN": "唐朝皇帝",
+              "en": "Tang emperor"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "姚崇輔政",
+            "zh-CN": "姚崇辅政",
+            "en": "Yao Chong Takes Office"
+          },
+          "text": {
+            "zh-HK": "姚崇（650–721 年）重視務實施政，協助朝廷糾正過往弊端。",
+            "zh-CN": "姚崇（650–721 年）重视务实施政，协助朝廷纠正过往弊端。",
+            "en": "Yao Chong (650–721) focused on practical administration and correcting earlier abuses."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 38,
+                "y": 68
+              },
+              {
+                "x": 88,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 28,
+                "y": 80
+              },
+              {
+                "x": 64,
+                "y": 62
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "checking-registers",
+        "image": "images/comics/kaiyuan-prosperity/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "姚崇着紅袍持空白笏板立於左側庭院，右側多名書吏在矮案旁清點空白冊頁與算盤。",
+          "zh-CN": "姚崇着红袍持空白笏板立于左侧庭院，右侧多名书吏在矮案旁清点空白册页与算盘。",
+          "en": "Yao Chong stands at left holding a blank tablet while clerks inspect blank registers and counting frames at low tables at right."
+        },
+        "narration": {
+          "zh-HK": "官員清查地方隱漏戶口與田畝。戶籍數字上升，既可能反映增長，也可能是登記更準確。",
+          "zh-CN": "官员清查地方隐漏户口与田亩。户籍数字上升，既可能反映增长，也可能是登记更准确。",
+          "en": "Officials checked unregistered households and fields. Higher register totals could show growth or simply better counting."
+        },
+        "nameplates": [
+          {
+            "figureId": "yao-chong",
+            "name": {
+              "zh-HK": "姚崇",
+              "zh-CN": "姚崇",
+              "en": "Yao Chong"
+            },
+            "role": {
+              "zh-HK": "開元宰相",
+              "zh-CN": "开元宰相",
+              "en": "Chief minister"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "清查戶籍田畝",
+            "zh-CN": "清查户籍田亩",
+            "en": "Checking Registers and Fields"
+          },
+          "text": {
+            "zh-HK": "判讀古代統計數字時，不能把帳面增長直接等同於同等幅度的人口暴增。",
+            "zh-CN": "判读古代统计数字时，不能把账面增长直接等同于同等幅度的人口暴增。",
+            "en": "Reading historical totals carefully means separating real growth from improved record-keeping."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "changan-markets",
+        "image": "images/comics/kaiyuan-prosperity/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "長安繁華街市上，商販與買家在無字招牌鋪前交易，左側有官員查驗秤具與量斗。",
+          "zh-CN": "长安繁华街市上，商贩与买家在无字招牌铺前交易，左侧有官员查验秤具与量斗。",
+          "en": "Along a lively Chang’an market street with blank shop signs, an inspector checks scales and grain measures at left."
+        },
+        "narration": {
+          "zh-HK": "長安東、西市受官方管理，交易興旺。不過單看奢侈品，容易高估平民購買力。",
+          "zh-CN": "长安东、西市受官方管理，交易兴旺。不过单看奢侈品，容易高估平民购买力。",
+          "en": "Chang’an’s regulated Eastern and Western Markets bustled, yet luxury goods alone can overstate ordinary purchasing power."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "長安市井",
+            "zh-CN": "长安市井",
+            "en": "Chang’an Markets"
+          },
+          "text": {
+            "zh-HK": "評估盛世時，宜同時留意糧倉、市井日常物資與普通百姓的生活水平。",
+            "zh-CN": "评估盛世时，宜同时留意粮仓、市井日常物资与普通百姓的生活水平。",
+            "en": "Judging prosperity requires looking at granaries and everyday goods alongside court luxury."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            }
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "kaiyuan-period-only",
+        "image": "images/comics/kaiyuan-prosperity/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "宮閣露台遠眺田疇，左側姚崇與同僚立着，右側唐玄宗靜望原野收成。",
+          "zh-CN": "宫阁露台远眺田畴，左侧姚崇与同僚立着，右侧唐玄宗静望原野收成。",
+          "en": "From a palace terrace overlooking farmland, Yao Chong and a colleague stand at left while Emperor Xuanzong looks out at right."
+        },
+        "narration": {
+          "zh-HK": "「開元盛世」指的是公元 713 至 741 年這段時期，並不能概括唐玄宗整段在位歲月。",
+          "zh-CN": "「开元盛世」指的是公元 713 至 741 年这段时期，并不能概括唐玄宗整段在位岁月。",
+          "en": "Kaiyuan prosperity describes the years 713–741 CE, not the entirety of Emperor Xuanzong’s long reign."
+        },
+        "nameplates": [
+          {
+            "figureId": "yao-chong",
+            "name": {
+              "zh-HK": "姚崇",
+              "zh-CN": "姚崇",
+              "en": "Yao Chong"
+            },
+            "role": {
+              "zh-HK": "開元宰相",
+              "zh-CN": "开元宰相",
+              "en": "Chief minister"
+            }
+          },
+          {
+            "figureId": "tang-xuanzong",
+            "name": {
+              "zh-HK": "唐玄宗",
+              "zh-CN": "唐玄宗",
+              "en": "Emperor Xuanzong"
+            },
+            "role": {
+              "zh-HK": "唐朝皇帝",
+              "zh-CN": "唐朝皇帝",
+              "en": "Tang emperor"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "盛世只說明這段時期",
+            "zh-CN": "盛世只说明这段时期",
+            "en": "Prosperity Belongs to This Period"
+          },
+          "text": {
+            "zh-HK": "玄宗後期朝政鬆弛，最終在天寶末年爆發安史之亂，反映治亂可隨時期轉折。",
+            "zh-CN": "玄宗后期朝政松弛，最终在天宝末年爆发安史之乱，反映治乱可随时期转折。",
+            "en": "Xuanzong’s later decades grew looser, culminating in the An Lushan Rebellion and showing how fortunes can turn."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 16,
+                "y": 68
+              },
+              {
+                "x": 88,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 12,
+                "y": 80
+              },
+              {
+                "x": 64,
+                "y": 62
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
     "id": "an-lushan-rebellion",
     "grade": "s1",
     "periodId": "sui-tang",
@@ -13505,6 +17256,381 @@
           "english": {
             "narration": {
               "x": 2,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "lisu-huangchao",
+    "grade": "s1",
+    "periodId": "sui-tang",
+    "topicId": "an-lushan-tang-decline",
+    "section": "late-tang",
+    "timelineEventId": "caizhou-night",
+    "title": {
+      "zh-HK": "李愬雪夜入蔡州與黃巢民變（公元 817–884 年）",
+      "zh-CN": "李愬雪夜入蔡州与黄巢民变（公元 817–884 年）",
+      "en": "Li Su’s Snow Raid on Caizhou and the Huang Chao Rising (817–884 CE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，重溫唐後期藩鎮抗命、公元 817 年李愬重用降將雪夜奇襲蔡州、875 年起黃巢民變爆發、攻入長安與 884 年敗亡，以及 907 年唐朝滅亡。圖中沒有虛構對白。",
+      "zh-CN": "五格港漫，重温唐后期藩镇抗命、公元 817 年李愬重用降将雪夜奇袭蔡州、875 年起黄巢民变爆发、攻入长安与 884 年败亡，以及 907 年唐朝灭亡。图中没有虚构对白。",
+      "en": "Five comic panels follow defiant late-Tang governors, Li Su’s 817 CE snow raid on Caizhou guided by surrendered officers, Huang Chao’s rising from 875 to 884, and Tang’s end in 907. There is no invented dialogue."
+    },
+    "panels": [
+      {
+        "id": "huaixi-defies-court",
+        "image": "images/comics/lisu-huangchao/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "雪野之中，李愬披灰白披風立於左側手持空白地圖，遠方蔡州城樓緊閉。",
+          "zh-CN": "雪野之中，李愬披灰白披风立于左侧手持空白地图，远方蔡州城楼紧闭。",
+          "en": "In snowy fields, Li Su in a pale winter cloak studies a blank map at left while the walled city of Caizhou lies shut in the distance at right."
+        },
+        "narration": {
+          "zh-HK": "唐憲宗決心削弱抗命藩鎮。公元 817 年，淮西吳元濟割據不從，朝廷派李愬征討。",
+          "zh-CN": "唐宪宗决心削弱抗命藩镇。公元 817 年，淮西吴元济割据不从，朝廷派李愬征讨。",
+          "en": "Emperor Xianzong moved against defiant regional governors. In 817 CE Li Su was sent against Huaixi."
+        },
+        "nameplates": [
+          {
+            "figureId": "li-su",
+            "name": {
+              "zh-HK": "李愬",
+              "zh-CN": "李愬",
+              "en": "Li Su"
+            },
+            "role": {
+              "zh-HK": "唐朝將領",
+              "zh-CN": "唐朝将领",
+              "en": "Tang general"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "淮西不聽命",
+            "zh-CN": "淮西不听命",
+            "en": "Huaixi Defies the Court"
+          },
+          "text": {
+            "zh-HK": "安史之亂後，部分藩鎮長期割據，成為晚唐中央的一大難題。",
+            "zh-CN": "安史之乱后，部分藩镇长期割据，成为晚唐中央的一大难题。",
+            "en": "After the An Lushan Rebellion, autonomous provincial governors remained a persistent late-Tang problem."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "surrendered-guides",
+        "image": "images/comics/lisu-huangchao/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "落雪荒野石旁，左側李愬俯看空白地圖，右側兩名熟路的降將指點遠方小道。",
+          "zh-CN": "落雪荒野石旁，左侧李愬俯看空白地图，右侧两名熟路的降将指点远方小道。",
+          "en": "In falling snow, Li Su checks a blank map on a rock at left while two surrendered guides point out hidden tracks at right."
+        },
+        "narration": {
+          "zh-HK": "李愬善用熟識當地道路的降將作嚮導，擬定繞開重防據點的奇襲路線。",
+          "zh-CN": "李愬善用熟识当地道路的降将作向导，拟定绕开重防据点的奇袭路线。",
+          "en": "Li Su used surrendered officers who knew local roads to plan a surprise route past strongpoints."
+        },
+        "nameplates": [
+          {
+            "figureId": "li-su",
+            "name": {
+              "zh-HK": "李愬",
+              "zh-CN": "李愬",
+              "en": "Li Su"
+            },
+            "role": {
+              "zh-HK": "唐朝將領",
+              "zh-CN": "唐朝将领",
+              "en": "Tang general"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "降將指路",
+            "zh-CN": "降将指路",
+            "en": "Surrendered Officers as Guides"
+          },
+          "text": {
+            "zh-HK": "善用情報與地勢，令兵力較少的部隊也能避實擊虛。",
+            "zh-CN": "善用情报与地势，令兵力较少的部队也能避实击虚。",
+            "en": "Local knowledge let a smaller force bypass fortified posts and strike unexpectedly."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "snow-night-caizhou",
+        "image": "images/comics/lisu-huangchao/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "大雪夜色下，李愬於左側率兵悄然闖入府邸，右側敵將驚慌開門。燈籠無字。",
+          "zh-CN": "大雪夜色下，李愬于左侧率兵悄然闯入府邸，右侧敌将惊慌开门。灯笼无字。",
+          "en": "Under heavy night snow, Li Su leads soldiers into the courtyard at left, surprising the startled commander at right. Lanterns carry no writing."
+        },
+        "narration": {
+          "zh-HK": "李愬乘風雪夜行，直入蔡州擒獲吳元濟。其他部分藩鎮暫時歸順，但割據隱患未絕。",
+          "zh-CN": "李愬乘风雪夜行，直入蔡州擒获吴元济。其他部分藩镇暂时归顺，但割据隐患未绝。",
+          "en": "Marching through a snowstorm, Li Su entered Caizhou and captured Wu Yuanji, though provincial autonomy soon resurfaced."
+        },
+        "nameplates": [
+          {
+            "figureId": "li-su",
+            "name": {
+              "zh-HK": "李愬",
+              "zh-CN": "李愬",
+              "en": "Li Su"
+            },
+            "role": {
+              "zh-HK": "唐朝將領",
+              "zh-CN": "唐朝将领",
+              "en": "Tang general"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "雪夜入蔡州",
+            "zh-CN": "雪夜入蔡州",
+            "en": "Snow Night into Caizhou"
+          },
+          "text": {
+            "zh-HK": "河北等地鎮將其後仍自行擁立主帥，顯示中央權威並未長久穩固。",
+            "zh-CN": "河北等地镇将其后仍自行拥立主帅，显示中央权威并未长久稳固。",
+            "en": "Later Hebei garrisons again chose their own commanders, showing the recovery of central power was fragile."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "huang-chao-rises",
+        "image": "images/comics/lisu-huangchao/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "煙塵黃昏中，黃巢握長兵立於左側，右側大批攜農具與空白破旗的群眾聚攏。",
+          "zh-CN": "烟尘黄昏中，黄巢握长兵立于左侧，右侧大批携农具与空白破旗的群众聚拢。",
+          "en": "In smoky dusk, Huang Chao stands holding a polearm at left while crowds with farm tools and blank banners gather at right."
+        },
+        "narration": {
+          "zh-HK": "晚唐賦稅繁重、徭役不息。公元 875 年起王仙芝、黃巢相繼起義，黃巢曾短暫攻入長安。",
+          "zh-CN": "晚唐赋税繁重、徭役不息。公元 875 年起王仙芝、黄巢相继起义，黄巢曾短暂攻入长安。",
+          "en": "Heavy taxes and labour fuelled Wang Xianzhi and Huang Chao’s risings from 875 CE; Huang briefly entered Chang’an."
+        },
+        "nameplates": [
+          {
+            "figureId": "huang-chao",
+            "name": {
+              "zh-HK": "黃巢",
+              "zh-CN": "黄巢",
+              "en": "Huang Chao"
+            },
+            "role": {
+              "zh-HK": "民變領袖",
+              "zh-CN": "民变领袖",
+              "en": "Rebel leader"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "黃巢起兵",
+            "zh-CN": "黄巢起兵",
+            "en": "Huang Chao Rises"
+          },
+          "text": {
+            "zh-HK": "民變令唐廷再次依賴地方武將鎮壓，進一步加速中央衰落。",
+            "zh-CN": "民变令唐廷再次依赖地方武将镇压，进一步加速中央衰落。",
+            "en": "Relying once more on regional troops to fight the rebellion sped up the decline of the central court."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "aftermath-and-907",
+        "image": "images/comics/lisu-huangchao/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "城垣煙霧前，黃巢立於左側持刀，右側則是一位披甲地方藩將與騎隊列陣。",
+          "zh-CN": "城垣烟雾前，黄巢立于左侧持刀，右侧则是一位披甲地方藩将与骑队列阵。",
+          "en": "Before smoky city walls, Huang Chao stands at left while an armoured regional warlord and cavalry occupy the ground at right."
+        },
+        "narration": {
+          "zh-HK": "黃巢於公元 884 年敗亡於山東；其舊部朱溫其後據汴州壯大，於 907 年代唐建後梁。",
+          "zh-CN": "黄巢于公元 884 年败亡于山东；其旧部朱温其后据汴州壮大，于 907 年代唐建后梁。",
+          "en": "Huang Chao died in Shandong in 884 CE. His former follower Zhu Wen built power around Bianzhou and replaced Tang with Later Liang in 907."
+        },
+        "nameplates": [
+          {
+            "figureId": "huang-chao",
+            "name": {
+              "zh-HK": "黃巢",
+              "zh-CN": "黄巢",
+              "en": "Huang Chao"
+            },
+            "role": {
+              "zh-HK": "民變領袖",
+              "zh-CN": "民变领袖",
+              "en": "Rebel leader"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "長安與敗亡之後",
+            "zh-CN": "长安与败亡之后",
+            "en": "Chang’an, Defeat, and Aftermath"
+          },
+          "text": {
+            "zh-HK": "黃巢民變重創唐朝，隨後藩鎮兼併終結了近三百年的唐王朝。",
+            "zh-CN": "黄巢民变重创唐朝，随后藩镇兼并终结了近三百年的唐王朝。",
+            "en": "The rising shattered Tang’s remaining strength, ending the dynasty less than twenty-five years later."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
               "y": 1.8,
               "w": 50
             },
@@ -14203,6 +18329,382 @@
               "x": 2,
               "y": 1.8,
               "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "yijing-maritime-silk-road",
+    "grade": "s1",
+    "periodId": "sui-tang",
+    "topicId": "tang-open-society",
+    "section": "xuanzang",
+    "timelineEventId": "yijing-departs",
+    "title": {
+      "zh-HK": "義淨海路求法與海上絲路（公元 671–695 年）",
+      "zh-CN": "义净海路求法与海上丝路（公元 671–695 年）",
+      "en": "Yijing’s Sea Journey and the Maritime Silk Road (671–695 CE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，重溫義淨公元 671 年在廣州候船、與波斯船主同行南下、在佛逝學習梵語、再往印度那爛陀寺求學，以及 695 年返抵洛陽譯經。圖中沒有虛構對白。義淨生卒年為 635–713 年。",
+      "zh-CN": "五格港漫，重温义净公元 671 年在广州候船、与波斯船主同行南下、在佛逝学习梵语、再往印度那烂陀寺求学，以及 695 年返抵洛阳译经。图中没有虚构对白。义净生卒年为 635–713 年。",
+      "en": "Five comic panels follow Yijing waiting at Guangzhou in 671, sailing with a Persian shipmaster, studying Sanskrit at Srivijaya, reaching Nalanda in India, and returning to Luoyang in 695 to translate texts. There is no invented dialogue. Yijing lived 635–713."
+    },
+    "panels": [
+      {
+        "id": "waiting-at-guangzhou",
+        "image": "images/comics/yijing-maritime-silk-road/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "廣州木碼頭上，義淨手捧空白貝葉束立於左側，右側海面停泊多艘無字商船。",
+          "zh-CN": "广州木码头上，义净手捧空白贝叶束立于左侧，右侧海面停泊多艘无字商船。",
+          "en": "On a Guangzhou wooden pier, Yijing holds a blank palm-leaf bundle at left while merchant ships with blank sails anchor in the harbour at right."
+        },
+        "narration": {
+          "zh-HK": "玄奘經陸路西行後，仍有僧人遠赴印度求學。廣州海外商船往來，提供了海路選擇。",
+          "zh-CN": "玄奘经陆路西行后，仍有僧人远赴印度求学。广州海外商船往来，提供了海路选择。",
+          "en": "After Xuanzang’s overland journey, monks still sought study in India; Guangzhou’s overseas ships offered a sea route."
+        },
+        "nameplates": [
+          {
+            "figureId": "yijing",
+            "name": {
+              "zh-HK": "義淨",
+              "zh-CN": "义净",
+              "en": "Yijing"
+            },
+            "role": {
+              "zh-HK": "求法高僧",
+              "zh-CN": "求法高僧",
+              "en": "Tang monk"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "廣州候船",
+            "zh-CN": "广州候船",
+            "en": "Waiting at Guangzhou"
+          },
+          "text": {
+            "zh-HK": "海上貿易網絡同時承載貨物、旅客與宗教知識的跨海流通。",
+            "zh-CN": "海上贸易网络同时承载货物、旅客与宗教知识的跨海流通。",
+            "en": "Maritime trade networks carried goods, travellers and religious learning across the seas."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 48
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "persian-shipmaster",
+        "image": "images/comics/yijing-maritime-silk-road/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "碼頭跳板上，左側義淨合十登船，右側裹頭巾、着藍袍的波斯船主伸手相迎。",
+          "zh-CN": "码头跳板上，左侧义净合十登船，右侧裹头巾、着蓝袍的波斯船主伸手相迎。",
+          "en": "On a boarding gangway, Yijing bows at left as a Persian shipmaster in turban and blue coat welcomes him aboard at right."
+        },
+        "narration": {
+          "zh-HK": "公元 671 年，義淨與波斯船主相約南行，乘商船渡海展開求法之旅。",
+          "zh-CN": "公元 671 年，义净与波斯船主相约南行，乘商船渡海展开求法之旅。",
+          "en": "In 671 CE Yijing arranged passage south with a Persian shipmaster, beginning his sea pilgrimage."
+        },
+        "nameplates": [
+          {
+            "figureId": "yijing",
+            "name": {
+              "zh-HK": "義淨",
+              "zh-CN": "义净",
+              "en": "Yijing"
+            },
+            "role": {
+              "zh-HK": "求法高僧",
+              "zh-CN": "求法高僧",
+              "en": "Tang monk"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "與波斯船主同行",
+            "zh-CN": "与波斯船主同行",
+            "en": "Passage with a Persian Shipmaster"
+          },
+          "text": {
+            "zh-HK": "遠航需倚賴船主、季風與沿途港口補給，展現唐代中外交流的開放面貌。",
+            "zh-CN": "远航需倚赖船主、季风与沿途港口补给，展现唐代中外交流的开放面貌。",
+            "en": "Voyages relied on foreign captains, seasonal winds and port supplies, showing Tang openness."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 48,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 46,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "srivijaya-sanskrit",
+        "image": "images/comics/yijing-maritime-silk-road/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "熱帶寺院廊下，義淨坐於左側案前研讀空白貝葉，右側椰樹海港邊有當地僧侶走過。",
+          "zh-CN": "热带寺院廊下，义净坐于左侧案前研读空白贝叶，右侧椰树海港边有当地僧侣走过。",
+          "en": "On a tropical monastery veranda, Yijing studies blank palm-leaf bundles at left while local monks walk past palm trees and a harbour at right."
+        },
+        "narration": {
+          "zh-HK": "義淨抵佛逝後先停留數月學習梵語，同時查問下一段航程並安排船隻與補給。",
+          "zh-CN": "义净抵佛逝后先停留数月学习梵语，同时查问下一段航程并安排船只与补给。",
+          "en": "At Srivijaya Yijing stayed for months to learn Sanskrit, ask about the next leg, and arrange ships and supplies."
+        },
+        "nameplates": [
+          {
+            "figureId": "yijing",
+            "name": {
+              "zh-HK": "義淨",
+              "zh-CN": "义净",
+              "en": "Yijing"
+            },
+            "role": {
+              "zh-HK": "求法高僧",
+              "zh-CN": "求法高僧",
+              "en": "Tang monk"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "佛逝學梵語",
+            "zh-CN": "佛逝学梵语",
+            "en": "Sanskrit at Srivijaya"
+          },
+          "text": {
+            "zh-HK": "東南亞港口既是避風與補給站，也是跨區域的語言與佛教學習中心。",
+            "zh-CN": "东南亚港口既是避风与补给站，也是跨区域的语言与佛教学习中心。",
+            "en": "Southeast Asian ports served as both supply stops and centres of language and Buddhist study."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 48
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "onward-to-india",
+        "image": "images/comics/yijing-maritime-silk-road/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "紅磚佛塔院內，義淨於左側捧着空白貝葉步入，右側數名印度僧侶合十相迎。",
+          "zh-CN": "红砖佛塔院内，义净于左侧捧着空白贝叶步入，右侧数名印度僧侣合十相迎。",
+          "en": "In a red-brick monastery courtyard, Yijing enters at left carrying blank leaves while Indian monks greet him at right."
+        },
+        "narration": {
+          "zh-HK": "義淨其後續往印度，與玄奘一樣曾在那爛陀寺求學，依靠商港與陸路交通網往返。",
+          "zh-CN": "义净其后续往印度，与玄奘一样曾在那烂陀寺求学，依靠商港与陆路交通网往返。",
+          "en": "Yijing continued to India and, like Xuanzang, studied at Nalanda, relying on trade ports and overland roads."
+        },
+        "nameplates": [
+          {
+            "figureId": "yijing",
+            "name": {
+              "zh-HK": "義淨",
+              "zh-CN": "义净",
+              "en": "Yijing"
+            },
+            "role": {
+              "zh-HK": "求法高僧",
+              "zh-CN": "求法高僧",
+              "en": "Tang monk"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "續往印度",
+            "zh-CN": "续往印度",
+            "en": "Onward to India"
+          },
+          "text": {
+            "zh-HK": "海陸兩條路線雖風景與風險不同，卻同屬連接唐朝與南亞的交通網絡。",
+            "zh-CN": "海陆两条路线虽风景与风险不同，却同属连接唐朝与南亚的交通网络。",
+            "en": "Sea and land routes carried different risks yet formed one wider network linking Tang China and South Asia."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "return-to-luoyang",
+        "image": "images/comics/yijing-maritime-silk-road/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "1": "洛阳译经堂内，较年长的义净坐于左侧案前执笔书写无字长卷，右侧堆满空白经束与译者。",
+          "zh-HK": "洛陽譯經堂內，較年長的義淨坐於左側案前執筆書寫無字長卷，右側堆滿空白經束與譯者。",
+          "zh-CN": "洛阳译经堂内，较年长的义净坐于左侧案前執筆书写无字长卷，右侧堆满空白经束与译者。",
+          "en": "In a Luoyang translation hall, an older Yijing writes on a blank scroll at left beside stacked blank manuscripts and assistants at right."
+        },
+        "narration": {
+          "zh-HK": "公元 695 年義淨回到洛陽，帶回佛典繼續譯經，並記述其他僧人的陸海求法經歷。",
+          "zh-CN": "公元 695 年义净回到洛阳，带回佛典继续译经，并记述其他僧人的陆海求法经历。",
+          "en": "In 695 CE Yijing returned to Luoyang with texts, kept translating, and recorded other pilgrims’ land and sea journeys."
+        },
+        "nameplates": [
+          {
+            "figureId": "yijing",
+            "name": {
+              "zh-HK": "義淨",
+              "zh-CN": "义净",
+              "en": "Yijing"
+            },
+            "role": {
+              "zh-HK": "求法高僧",
+              "zh-CN": "求法高僧",
+              "en": "Tang monk"
+            }
+          }
+        ],
+        "caption": {
+          "title": {
+            "zh-HK": "回到洛陽",
+            "zh-CN": "回到洛阳",
+            "en": "Return to Luoyang"
+          },
+          "text": {
+            "zh-HK": "義淨（635–713 年）的記述讓後人得以比較陸路沙漠與海路風濤的挑戰。",
+            "zh-CN": "义净（635–713 年）的记述让后人得以比较陆路沙漠与海路风涛的挑战。",
+            "en": "Yijing’s accounts (635–713) let later readers compare the risks of desert roads and ocean voyages."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 48
             },
             "nameplates": [
               {
