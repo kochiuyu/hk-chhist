@@ -18,11 +18,14 @@ const featured = warSimulations[0];
   title={`${uiText('simHubTitle', locale)} · ${uiText('siteTitle', locale)}`}
   description={uiText('simHubLede', locale)}
 >
+  <div class="sim-hub">
   <Crumbs locale={locale} items={[{ label: uiText('simHubTitle', locale) }]} />
   <p class="kicker">{uiText('simKicker', locale)}</p>
   <h1>{uiText('simHubTitle', locale)}</h1>
   <p class="lede">{uiText('simHubLede', locale)}</p>
-  <p class="note">{uiText('schematicNote', locale)}</p>
+  <p class="note">{uiText('simHubNote', locale)}</p>
+
+  {featured && <WarSimulation locale={locale} simulation={featured} />}
 
   <ul class="grid">
     {warSimulations.map((simulation) => (
@@ -43,6 +46,10 @@ const featured = warSimulations[0];
       <p>{uiText('simFutureBody', locale)}</p>
     </li>
   </ul>
-
-  {featured && <WarSimulation locale={locale} simulation={featured} />}
+  </div>
 </Base>
+
+<style>
+  .sim-hub h1 { margin-bottom: 0.35rem; }
+  .sim-hub .lede, .sim-hub .note { margin: 0.3rem 0 0.55rem; }
+</style>

@@ -15,51 +15,79 @@
     "en": "230–221 BCE · From seven rival states to the First Emperor"
   },
   "schematicDisclaimer": {
-    "zh-HK": "此圖為歷史示意圖，只顯示戰國末年各國相對位置與秦軍進軍方向，並非精確疆界或現代地圖。",
-    "zh-CN": "此图为历史示意图，只显示战国末年各国相对位置与秦军进军方向，并非精确疆界或现代地图。",
-    "en": "This schematic historical map shows the relative positions of the late Warring States and Qin’s campaigns. It is not a precise border map or a modern atlas."
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，戰國疆域只顯示相對範圍與秦軍進軍方向，並非精確古界。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，战国疆域只显示相对范围与秦军进军方向，并非精确古界。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Warring States territories show approximate relative extent and Qin’s campaigns, not precise ancient borders."
   },
   "factions": [
     {
       "id": "qin",
-      "name": { "zh-HK": "秦", "zh-CN": "秦", "en": "Qin" },
-      "color": "#8f241c",
+      "name": {
+        "zh-HK": "秦",
+        "zh-CN": "秦",
+        "en": "Qin"
+      },
+      "color": "#8c2f2a",
       "ink": "#fff8ee"
     },
     {
       "id": "han",
-      "name": { "zh-HK": "韓", "zh-CN": "韩", "en": "Han" },
-      "color": "#c9842a",
+      "name": {
+        "zh-HK": "韓",
+        "zh-CN": "韩",
+        "en": "Han"
+      },
+      "color": "#c4923a",
       "ink": "#1a1814"
     },
     {
       "id": "zhao",
-      "name": { "zh-HK": "趙", "zh-CN": "赵", "en": "Zhao" },
-      "color": "#1f6f78",
+      "name": {
+        "zh-HK": "趙",
+        "zh-CN": "赵",
+        "en": "Zhao"
+      },
+      "color": "#3d6f78",
       "ink": "#fff8ee"
     },
     {
       "id": "wei",
-      "name": { "zh-HK": "魏", "zh-CN": "魏", "en": "Wei" },
-      "color": "#3f7a3a",
+      "name": {
+        "zh-HK": "魏",
+        "zh-CN": "魏",
+        "en": "Wei"
+      },
+      "color": "#8a6a32",
       "ink": "#fff8ee"
     },
     {
       "id": "chu",
-      "name": { "zh-HK": "楚", "zh-CN": "楚", "en": "Chu" },
-      "color": "#5b3d86",
+      "name": {
+        "zh-HK": "楚",
+        "zh-CN": "楚",
+        "en": "Chu"
+      },
+      "color": "#6a4d7a",
       "ink": "#fff8ee"
     },
     {
       "id": "yan",
-      "name": { "zh-HK": "燕", "zh-CN": "燕", "en": "Yan" },
-      "color": "#2c4f86",
+      "name": {
+        "zh-HK": "燕",
+        "zh-CN": "燕",
+        "en": "Yan"
+      },
+      "color": "#3d5a80",
       "ink": "#fff8ee"
     },
     {
       "id": "qi",
-      "name": { "zh-HK": "齊", "zh-CN": "齐", "en": "Qi" },
-      "color": "#1f7a62",
+      "name": {
+        "zh-HK": "齊",
+        "zh-CN": "齐",
+        "en": "Qi"
+      },
+      "color": "#2a7a78",
       "ink": "#fff8ee"
     }
   ],
@@ -68,8 +96,11 @@
       "id": "qin",
       "faction": "qin",
       "annexedYear": null,
-      "d": "M118 332 L128 246 L148 176 L168 118 L250 78 L348 68 L378 112 L386 198 L392 252 L378 300 L348 356 L292 412 L198 438 L142 418 Z",
-      "label": { "x": 228, "y": 188 },
+      "d": "M94 162.1L98 155.8L102 149.6L106 143.3L110 137.1L114 130.8L118 124.6L121.9 118.3L125.9 112L129.9 105.8L133.9 99.5L137.9 93.3L141.9 87L147.5 82.5L153 77.9L158.6 73.4L164.1 68.8L169.7 64.3L175.3 59.8L180.8 55.2L186.4 50.7L191.9 46.1L197.5 41.6L204.6 39.5L211.7 37.4L218.8 35.3L225.9 33.3L232.9 31.2L240 29.1L247.1 27L254.2 24.9L262.2 26L270.2 27.1L278.2 28.3L286.2 29.4L294.2 30.5L302.2 31.6L306.3 38L310.4 44.4L314.5 50.8L318.6 57.3L322.7 63.7L326.8 70.1L330.9 76.5L331.8 84.2L332.7 92L333.6 99.7L334.5 107.4L335.4 115.1L336.3 122.9L337.2 130.6L342.2 138.1L347.2 145.5L347.9 153.2L348.7 161L349.4 168.7L350.2 176.5L350.9 184.2L351.7 192L352.4 199.7L352.8 206.7L353.3 213.8L353.7 220.8L354.1 227.8L354.5 234.8L355 241.9L355.4 248.9L358.7 256L361.9 263.1L365.2 270.1L368.4 277.2L366.3 284.2L364.2 291.1L362.1 298L360 305L357.9 312L355.8 318.9L352.8 325.5L349.8 332.1L346.8 338.7L343.9 345.4L340.9 352L337.9 358.6L334.9 365.2L331 371.3L327 377.4L323.1 383.5L319.1 389.6L315.2 395.6L311.2 401.7L307.3 407.8L303.3 413.9L299.4 420L296.1 427L292.9 434L289.6 441L286.4 448L283.1 455L279.9 462L276.6 469L273.4 476L270.1 483L267.8 490.6L265.4 498.1L263.1 505.7L260.8 513.2L258.4 520.8L256.1 528.3L253.8 535.9L251.4 543.4L249.1 551L246.6 557.8L244 564.5L241.5 571.3L238.9 578.1L236.4 584.9L233.9 591.6L231.3 598.4L228.8 605.2L226.2 611.9L223.7 618.7L216.9 620.5L210 622.2L203.2 624L196.3 625.7L189.5 627.5L182.6 629.2L175.8 631L168.3 629.9L160.9 628.8L153.4 627.7L146 626.7L138.5 625.6L131 624.5L123.6 623.4L116.1 622.3L109.9 618.8L103.8 615.2L97.6 611.7L91.4 608.2L85.2 604.6L79.1 601.1L72.9 597.5L66.7 594L64 587.2L61.2 580.4L58.5 573.6L55.7 566.8L53 560.1L50.2 553.3L47.5 546.5L44.7 539.7L42 532.9L42.1 525.7L42.3 518.6L42.4 511.4L42.6 504.2L42.7 497.1L42.9 489.9L43 482.8L43.2 475.6L43.3 468.4L43.5 461.3L43.6 454.1L44.7 446.4L45.9 438.7L47 430.9L48.1 423.2L49.2 415.5L50.4 407.8L51.5 400L52.6 392.3L53.7 384.6L54.9 376.8L56 369.1L57.1 361.4L58.2 354.1L59.3 346.8L60.5 339.5L61.6 332.2L62.7 324.9L63.8 317.6L65 310.3L66.1 302.9L67.2 295.6L68.3 288.3L69.4 281L70.6 273.7L71.7 266.4L72.8 259.1Z",
+      "label": {
+        "x": 159,
+        "y": 418.5
+      },
       "note": {
         "zh-HK": "秦據關中，東有函谷關；又已取得巴、蜀，糧源較穩。",
         "zh-CN": "秦据关中，东有函谷关；又已取得巴、蜀，粮源较稳。",
@@ -80,8 +111,11 @@
       "id": "han",
       "faction": "han",
       "annexedYear": -230,
-      "d": "M392 252 L438 238 L486 252 L500 298 L472 340 L404 346 L378 300 Z",
-      "label": { "x": 418, "y": 268 },
+      "d": "M368.4 277.2L376.5 277.8L384.6 278.3L392.7 278.9L400.7 279.4L408.8 280L416.9 280.5L424 279.5L431.1 278.5L438.3 277.5L445.4 276.5L452.5 275.5L459.1 277.4L465.7 279.3L472.2 281.2L478.8 283.1L485.4 285L485.7 292.3L486.1 299.6L486.4 306.9L486.8 314.2L487.1 321.5L487.5 328.8L487.8 336.1L482.7 342.1L477.6 348.1L472.6 354L467.5 360L462.4 366L455.3 367.9L448.2 369.7L441.1 371.6L434.1 373.4L427 375.3L419.9 377.1L412.8 379L405.2 377.6L397.6 376.2L390 374.9L382.3 373.5L374.7 372.1L367.1 370.7L359.1 369.3L351 368L343 366.6L334.9 365.2L337.9 358.6L340.9 352L343.9 345.4L346.8 338.7L349.8 332.1L352.8 325.5L355.8 318.9L357.9 312L360 305L362.1 298L364.2 291.1L366.3 284.2L368.4 277.2Z",
+      "label": {
+        "x": 428.9,
+        "y": 339.6
+      },
       "note": {
         "zh-HK": "韓國地近秦東出之路。前 230 年韓王安降，秦設潁川郡。",
         "zh-CN": "韩国地近秦东出之路。前 230 年韩王安降，秦设颍川郡。",
@@ -92,8 +126,11 @@
       "id": "zhao",
       "faction": "zhao",
       "annexedYear": -228,
-      "d": "M378 112 L438 84 L538 78 L612 104 L638 148 L620 198 L596 238 L538 230 L486 252 L438 238 L392 252 L386 198 Z",
-      "label": { "x": 492, "y": 132 },
+      "d": "M368.4 277.2L365.2 270.1L361.9 263.1L358.7 256L355.4 248.9L355 241.9L354.5 234.8L354.1 227.8L353.7 220.8L353.3 213.8L352.8 206.7L352.4 199.7L351.7 192L350.9 184.2L350.2 176.5L349.4 168.7L348.7 161L347.9 153.2L347.2 145.5L342.2 138.1L337.2 130.6L336.3 122.9L335.4 115.1L334.5 107.4L333.6 99.7L332.7 92L331.8 84.2L330.9 76.5L333.2 68.9L335.5 61.2L337.8 53.6L340 45.9L342.3 38.3L344.6 30.6L346.9 23L353.1 18.2L359.4 13.4L365.6 8.6L371.8 3.8L378.1 -1L384.3 -5.8L392.2 -7.2L400 -8.5L407.9 -9.9L415.8 -11.3L423.7 -12.7L431.5 -14L439.4 -15.4L446.7 -15.2L454.1 -15.1L461.4 -14.9L468.7 -14.7L476.1 -14.6L483.4 -14.4L490.2 -11.3L497 -8.2L503.8 -5.1L510.6 -1.9L517.4 1.2L524.2 4.3L524.2 4.3L528.1 11L532 17.8L536 24.5L539.9 31.2L543.8 38L547.7 44.7L550.2 51.3L552.8 58L555.3 64.6L557.8 71.2L560.3 77.8L562.9 84.5L565.4 91.1L566.2 98.5L567 105.9L567.8 113.3L568.6 120.8L569.4 128.2L570.2 135.6L571 143L571.7 150.4L572.5 157.8L573.3 165.2L574.1 172.6L574.9 180.1L575.7 187.5L576.5 194.9L577.3 202.3L574.8 209.9L572.2 217.5L569.7 225.1L567.2 232.8L564.7 240.4L562.1 248L559.6 255.6L552.8 258.6L545.9 261.6L539.1 264.6L532.2 267.6L525.4 270.6L518.5 273.6L511.7 276.6L505.1 278.7L498.6 280.8L492 282.9L485.4 285L478.8 283.1L472.2 281.2L465.7 279.3L459.1 277.4L452.5 275.5L445.4 276.5L438.3 277.5L431.1 278.5L424 279.5L416.9 280.5L408.8 280L400.7 279.4L392.7 278.9L384.6 278.3L376.5 277.8L368.4 277.2Z",
+      "label": {
+        "x": 421,
+        "y": 151.2
+      },
       "note": {
         "zh-HK": "趙都邯鄲。前 228 年秦軍破邯鄲，趙王遷降；代地至前 222 年始平。",
         "zh-CN": "赵都邯郸。前 228 年秦军破邯郸，赵王迁降；代地至前 222 年始平。",
@@ -104,8 +141,11 @@
       "id": "wei",
       "faction": "wei",
       "annexedYear": -225,
-      "d": "M486 252 L538 230 L596 238 L622 282 L594 328 L536 346 L500 298 Z",
-      "label": { "x": 558, "y": 304 },
+      "d": "M485.4 285L492 282.9L498.6 280.8L505.1 278.7L511.7 276.6L518.5 273.6L525.4 270.6L532.2 267.6L539.1 264.6L545.9 261.6L552.8 258.6L559.6 255.6L565.1 259.8L570.6 264.1L576.1 268.3L581.6 272.5L587.5 278.8L593.5 285.2L599.4 291.5L595.1 298.6L590.9 305.6L586.6 312.7L582.4 319.7L578.1 326.8L571.3 331L564.6 335.2L557.8 339.3L551.1 343.5L544.3 347.7L536.7 349.3L529.1 350.8L521.5 352.4L513.8 354L506.2 355.5L498.6 357.1L491.4 358.9L484.1 360.7L476.9 362.4L469.6 364.2L462.4 366L467.5 360L472.6 354L477.6 348.1L482.7 342.1L487.8 336.1L487.5 328.8L487.1 321.5L486.8 314.2L486.4 306.9L486.1 299.6L485.7 292.3L485.4 285Z",
+      "label": {
+        "x": 540.5,
+        "y": 315.3
+      },
       "note": {
         "zh-HK": "魏都大梁。前 225 年秦將王賁引水灌城，魏王假降。",
         "zh-CN": "魏都大梁。前 225 年秦将王贲引水灌城，魏王假降。",
@@ -116,8 +156,11 @@
       "id": "chu",
       "faction": "chu",
       "annexedYear": -223,
-      "d": "M292 412 L348 356 L378 300 L404 346 L472 340 L500 298 L536 346 L594 328 L622 282 L688 272 L768 282 L828 272 L808 312 L832 358 L808 412 L772 468 L712 522 L628 562 L512 588 L392 582 L286 548 L198 492 L198 438 Z",
-      "label": { "x": 510, "y": 478 },
+      "d": "M223.7 618.7L226.2 611.9L228.8 605.2L231.3 598.4L233.9 591.6L236.4 584.9L238.9 578.1L241.5 571.3L244 564.5L246.6 557.8L249.1 551L251.4 543.4L253.8 535.9L256.1 528.3L258.4 520.8L260.8 513.2L263.1 505.7L265.4 498.1L267.8 490.6L270.1 483L273.4 476L276.6 469L279.9 462L283.1 455L286.4 448L289.6 441L292.9 434L296.1 427L299.4 420L303.3 413.9L307.3 407.8L311.2 401.7L315.2 395.6L319.1 389.6L323.1 383.5L327 377.4L331 371.3L334.9 365.2L343 366.6L351 368L359.1 369.3L367.1 370.7L374.7 372.1L382.3 373.5L390 374.9L397.6 376.2L405.2 377.6L412.8 379L419.9 377.1L427 375.3L434.1 373.4L441.1 371.6L448.2 369.7L455.3 367.9L462.4 366L469.6 364.2L476.9 362.4L484.1 360.7L491.4 358.9L498.6 357.1L506.2 355.5L513.8 354L521.5 352.4L529.1 350.8L536.7 349.3L544.3 347.7L551.1 343.5L557.8 339.3L564.6 335.2L571.3 331L578.1 326.8L582.4 319.7L586.6 312.7L590.9 305.6L595.1 298.6L599.4 291.5L607.4 292.5L615.4 293.5L623.4 294.5L631.4 295.5L639.4 296.5L647.2 294.4L655 292.3L662.8 290.2L670.7 288L678.5 285.9L686.3 283.8L694.1 281.6L701.9 279.4L709.7 277.3L717.4 275.1L725.2 272.9L733 270.7L740.4 272.2L747.8 273.8L755.3 275.3L762.7 276.8L770.1 278.4L777.5 279.9L784.5 282.8L791.4 285.7L798.4 288.6L805.3 291.5L812.3 294.4L819.3 297.4L826.2 300.3L833.2 303.2L840.1 306.1L847.1 309L854 311.9L861 314.8L862.4 322.1L863.7 329.4L865.1 336.6L866.5 343.9L867.8 351.2L869.2 358.5L870.6 365.8L871.9 373L873.3 380.3L874.6 387.6L876 394.9L877.4 402.1L878.7 409.4L880.1 416.7L879.9 424.2L879.6 431.6L879.4 439.1L879.1 446.5L878.9 454L878.6 461.4L878.4 468.9L878.1 476.3L877.9 483.8L877.6 491.2L877.4 498.7L877.1 506.1L876.5 513.4L876 520.6L875.4 527.9L874.9 535.1L874.3 542.4L873.8 549.7L873.2 556.9L872.7 564.2L872.1 571.5L871.6 578.7L871 586L870.5 593.2L869.9 600.5L866.7 606.8L863.4 613.1L860.2 619.5L857 625.8L853.7 632.1L850.5 638.4L847.3 644.8L844 651.1L840.8 657.4L834.3 661.2L827.9 665.1L821.4 668.9L814.9 672.7L808.5 676.6L802 680.4L795.5 684.2L789.1 688.1L782.6 691.9L775.4 693.2L768.2 694.6L761 695.9L753.8 697.2L746.6 698.5L739.4 699.8L732.1 701.2L724.9 702.5L717.7 703.8L710.5 705.2L703.3 706.5L696.1 707.8L688.4 707.8L680.6 707.8L672.9 707.8L665.1 707.8L657.4 707.8L649.7 707.8L641.9 707.9L634.2 707.9L626.5 707.9L618.7 707.9L611 707.9L603.2 707.9L595.5 707.9L588 707.4L580.5 706.9L573 706.4L565.5 705.9L558 705.4L550.5 704.9L543 704.4L535.5 703.9L528 703.4L520.5 702.9L513 702.4L505.5 701.9L498 701.4L490.5 700.9L483 700.2L475.6 699.6L468.1 698.9L460.6 698.2L453.1 697.5L445.7 696.9L438.2 696.2L430.7 695.5L423.3 694.9L415.8 694.2L408.3 693.5L400.8 692.8L393.4 692.2L385.9 691.5L378.6 689.9L371.3 688.2L364 686.6L356.6 684.9L349.3 683.3L342 681.6L334.7 680L327.4 678.3L320.1 676.7L312.7 675L305.4 673.4L298.1 671.7L290.8 670.1L284.2 667.1L277.6 664.2L270.9 661.2L264.3 658.3L257.7 655.3L251.1 652.4L244.4 649.4L237.8 646.5L231.2 643.5L228.7 635.2L226.2 627L223.7 618.7Z",
+      "label": {
+        "x": 454.5,
+        "y": 549.5
+      },
       "note": {
         "zh-HK": "楚地廣闊，後期都壽春。前 223 年秦將王翦攻克壽春，楚亡。",
         "zh-CN": "楚地广阔，后期都寿春。前 223 年秦将王翦攻克寿春，楚亡。",
@@ -128,8 +171,11 @@
       "id": "yan",
       "faction": "yan",
       "annexedYear": -222,
-      "d": "M612 104 L648 60 L728 68 L798 116 L832 150 L814 180 L762 172 L702 162 L638 148 Z",
-      "label": { "x": 728, "y": 128 },
+      "d": "M524.2 4.3L530.4 0.4L536.6 -3.5L542.8 -7.4L548.9 -11.3L555.1 -15.2L561.3 -19.1L567.5 -23L574.7 -25.2L581.9 -27.3L589.1 -29.5L596.4 -31.6L603.6 -33.8L610.8 -36L618 -38.1L625.2 -40.3L633 -40.2L640.8 -40L648.5 -39.9L656.3 -39.8L664.1 -39.7L671.9 -39.5L679.6 -39.4L687.4 -39.3L694.5 -37.7L701.5 -36.1L708.6 -34.4L715.7 -32.8L722.7 -31.2L729.8 -29.6L736.9 -27.9L743.9 -26.3L751 -24.7L757.9 -21L764.9 -17.3L771.8 -13.6L778.8 -9.9L785.7 -6.2L792.7 -2.5L799.6 1.2L806.6 4.9L813.5 8.6L817.9 15.2L822.4 21.7L826.8 28.3L831.3 34.9L835.7 41.5L840.2 48L844.6 54.6L843.7 61.7L842.9 68.9L842 76L841.2 83.2L840.3 90.3L839.5 97.5L838.6 104.6L832.1 109.4L825.5 114.1L819 118.9L812.4 123.7L805.8 128.4L799.3 133.2L792.2 134L785.2 134.9L778.1 135.7L771.1 136.6L764 137.4L757 138.3L749.9 139.1L743.5 134.7L737.2 130.2L730.8 125.8L724.5 121.4L718.1 117L711.8 112.5L705.4 108.1L697.6 105.7L689.9 103.3L682.1 100.8L674.4 98.4L666.6 96L662.2 101.7L657.8 107.3L653.4 113L649 118.6L641.9 119.8L634.8 121L627.7 122.2L620.5 123.4L613.4 124.6L606.3 125.8L599.6 128.6L592.8 131.5L586.1 134.3L579.3 137.2L572.6 140L570.7 132.7L568.8 125.3L566.9 118L564.9 110.7L563 103.3L561.1 96L559.2 88.7L557.3 81.4L555.4 74L553.4 66.7L551.5 59.4L549.6 52L547.7 44.7L550.2 51.3L552.8 58L555.3 64.6L557.8 71.2L560.3 77.8L562.9 84.5L565.4 91.1L566.4 98.1L567.5 105.1L568.5 112.1L569.5 119L570.5 126L571.6 133L572.6 140Z",
+      "label": {
+        "x": 645.8,
+        "y": 62.8
+      },
       "note": {
         "zh-HK": "燕都薊。趙亡後燕國危急，前 227 年荊軻刺秦失敗。前 222 年秦克遼東，俘燕王喜。",
         "zh-CN": "燕都蓟。赵亡后燕国危急，前 227 年荆轲刺秦失败。前 222 年秦克辽东，俘燕王喜。",
@@ -140,8 +186,11 @@
       "id": "qi",
       "faction": "qi",
       "annexedYear": -221,
-      "d": "M620 198 L702 162 L762 172 L814 180 L872 200 L896 230 L860 256 L828 272 L768 282 L688 272 L622 282 L596 238 Z",
-      "label": { "x": 748, "y": 236 },
+      "d": "M572.6 140L579.3 137.2L586.1 134.3L592.8 131.5L599.6 128.6L606.3 125.8L613.4 124.6L620.5 123.4L627.7 122.2L634.8 121L641.9 119.8L649 118.6L656.7 119.1L664.3 119.6L672 120.1L679.7 120.6L687.3 121L695 121.5L702.6 122L710.3 122.5L717.6 123.8L724.8 125L732.1 126.3L739.4 127.6L746.7 128.8L754 130.1L761.2 131.3L768.5 132.6L775.2 135.8L782 139L788.7 142.2L795.4 145.4L802.2 148.6L808.9 151.8L815.6 155L822.4 158.2L829.1 161.4L833.2 167.6L837.3 173.8L841.3 179.9L845.4 186.1L849.5 192.3L853.6 198.5L857.6 204.6L861.7 210.8L861 218.3L860.4 225.8L859.7 233.3L859 240.8L858.3 248.3L857.7 255.8L857 263.3L856.3 270.8L849.7 273.6L843.2 276.4L836.6 279.2L830.1 281.9L823.5 284.7L817 287.5L810.4 290.3L803.8 288.2L797.2 286.1L790.7 284.1L784.1 282L777.5 279.9L770.1 278.4L762.7 276.8L755.3 275.3L747.8 273.8L740.4 272.2L733 270.7L725.2 272.9L717.4 275.1L709.7 277.3L701.9 279.4L694.1 281.6L686.3 283.8L678.5 285.9L670.7 288L662.8 290.2L655 292.3L647.2 294.4L639.4 296.5L631.4 295.5L623.4 294.5L615.4 293.5L607.4 292.5L599.4 291.5L593.5 285.2L587.5 278.8L581.6 272.5L576.1 268.3L570.6 264.1L565.1 259.8L559.6 255.6L562.1 248L564.7 240.4L567.2 232.8L569.7 225.1L572.2 217.5L574.8 209.9L577.3 202.3L576.7 194.5L576.1 186.7L575.5 178.9L575 171.2L574.4 163.4L573.8 155.6L573.2 147.8L572.6 140Z",
+      "label": {
+        "x": 724.1,
+        "y": 205.2
+      },
       "note": {
         "zh-HK": "齊都臨淄，遠在東方海濱。前 221 年秦軍入臨淄，齊王建降，六國皆亡。",
         "zh-CN": "齐都临淄，远在东方海滨。前 221 年秦军入临淄，齐王建降，六国皆亡。",
@@ -153,92 +202,169 @@
     {
       "id": "xianyang",
       "faction": "qin",
-      "name": { "zh-HK": "咸陽", "zh-CN": "咸阳", "en": "Xianyang" },
-      "x": 268,
-      "y": 248,
-      "label": { "dx": -14, "dy": 20 },
+      "name": {
+        "zh-HK": "咸陽",
+        "zh-CN": "咸阳",
+        "en": "Xianyang"
+      },
+      "x": 267.1,
+      "y": 330.7,
+      "label": {
+        "dx": 14,
+        "dy": -16
+      },
       "note": {
         "zh-HK": "秦都咸陽，在渭水北岸、關中盆地。",
         "zh-CN": "秦都咸阳，在渭水北岸、关中盆地。",
         "en": "Qin’s capital Xianyang stood on the north bank of the Wei in Guanzhong."
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 18
       }
     },
     {
       "id": "xinzheng",
       "faction": "han",
-      "name": { "zh-HK": "新鄭", "zh-CN": "新郑", "en": "Xinzheng" },
-      "x": 448,
-      "y": 300,
-      "label": { "dx": 14, "dy": 20 },
+      "name": {
+        "zh-HK": "新鄭",
+        "zh-CN": "新郑",
+        "en": "Xinzheng"
+      },
+      "x": 468.5,
+      "y": 331,
+      "label": {
+        "dx": -18,
+        "dy": 36
+      },
       "note": {
         "zh-HK": "韓都新鄭，位於秦向東進軍的要道附近。",
         "zh-CN": "韩都新郑，位于秦向东进军的要道附近。",
         "en": "Han’s capital Xinzheng lay near the route Qin used to march east."
+      },
+      "labelEn": {
+        "dx": -22,
+        "dy": 38
       }
     },
     {
       "id": "handan",
       "faction": "zhao",
-      "name": { "zh-HK": "邯鄲", "zh-CN": "邯郸", "en": "Handan" },
-      "x": 548,
-      "y": 188,
-      "label": { "dx": 16, "dy": -10 },
+      "name": {
+        "zh-HK": "邯鄲",
+        "zh-CN": "邯郸",
+        "en": "Handan"
+      },
+      "x": 496.5,
+      "y": 221.3,
+      "label": {
+        "dx": -16,
+        "dy": -14
+      },
       "note": {
         "zh-HK": "趙都邯鄲，在太行山以東的平原。",
         "zh-CN": "赵都邯郸，在太行山以东的平原。",
         "en": "Zhao’s capital Handan lay on the plain east of the Taihang mountains."
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -14
       }
     },
     {
       "id": "daliang",
       "faction": "wei",
-      "name": { "zh-HK": "大梁", "zh-CN": "大梁", "en": "Daliang" },
-      "x": 530,
-      "y": 268,
-      "label": { "dx": 18, "dy": -14 },
+      "name": {
+        "zh-HK": "大梁",
+        "zh-CN": "大梁",
+        "en": "Daliang"
+      },
+      "x": 491,
+      "y": 311,
+      "label": {
+        "dx": 22,
+        "dy": 26
+      },
       "note": {
         "zh-HK": "魏都大梁，近黃河，前 225 年被秦軍水灌。",
         "zh-CN": "魏都大梁，近黄河，前 225 年被秦军水灌。",
         "en": "Wei’s capital Daliang stood near the Yellow River and was flooded by Qin in 225 BCE."
+      },
+      "labelEn": {
+        "dx": 22,
+        "dy": 26
       }
     },
     {
       "id": "shouchun",
       "faction": "chu",
-      "name": { "zh-HK": "壽春", "zh-CN": "寿春", "en": "Shouchun" },
-      "x": 668,
-      "y": 388,
-      "label": { "dx": 12, "dy": 18 },
+      "name": {
+        "zh-HK": "壽春",
+        "zh-CN": "寿春",
+        "en": "Shouchun"
+      },
+      "x": 594.1,
+      "y": 417.3,
+      "label": {
+        "dx": 14,
+        "dy": 20
+      },
       "note": {
         "zh-HK": "楚後期都壽春，在淮河流域。",
         "zh-CN": "楚后期都寿春，在淮河流域。",
         "en": "Chu’s later capital Shouchun stood in the Huai River basin."
+      },
+      "labelEn": {
+        "dx": -8,
+        "dy": 32
       }
     },
     {
       "id": "ji",
       "faction": "yan",
-      "name": { "zh-HK": "薊", "zh-CN": "蓟", "en": "Ji" },
-      "x": 700,
-      "y": 108,
-      "label": { "dx": 14, "dy": 6 },
+      "name": {
+        "zh-HK": "薊",
+        "zh-CN": "蓟",
+        "en": "Ji"
+      },
+      "x": 565,
+      "y": 57.8,
+      "label": {
+        "dx": -16,
+        "dy": 20
+      },
       "note": {
         "zh-HK": "燕都薊，在北方。趙都失守後，燕國直接面對秦軍。",
         "zh-CN": "燕都蓟，在北方。赵都失守后，燕国直接面对秦军。",
         "en": "Yan’s capital Ji lay in the north. After Handan fell, Yan faced Qin more directly."
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 20
       }
     },
     {
       "id": "linzi",
       "faction": "qi",
-      "name": { "zh-HK": "臨淄", "zh-CN": "临淄", "en": "Linzi" },
-      "x": 790,
-      "y": 198,
-      "label": { "dx": 12, "dy": 20 },
+      "name": {
+        "zh-HK": "臨淄",
+        "zh-CN": "临淄",
+        "en": "Linzi"
+      },
+      "x": 644.7,
+      "y": 205.5,
+      "label": {
+        "dx": 14,
+        "dy": 18
+      },
       "note": {
         "zh-HK": "齊都臨淄，在山東半島西側，是六國中最後滅亡的都城。",
         "zh-CN": "齐都临淄，在山东半岛西侧，是六国中最后灭亡的都城。",
         "en": "Qi’s capital Linzi stood on the west of the Shandong peninsula and was the last of the six capitals to fall."
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": 20
       }
     }
   ],
@@ -246,7 +372,11 @@
     {
       "id": "seven-states",
       "year": -230,
-      "yearLabel": { "zh-HK": "前 230 年前", "zh-CN": "前 230 年前", "en": "Before 230 BCE" },
+      "yearLabel": {
+        "zh-HK": "前 230 年前",
+        "zh-CN": "前 230 年前",
+        "en": "Before 230 BCE"
+      },
       "fallen": null,
       "label": {
         "zh-HK": "戰國七雄並立",
@@ -263,26 +393,68 @@
         "zh-CN": "韩位处秦向东进军的要道，齐远在东方海滨。六国灭亡次序有助理解外交如何配合用兵。",
         "en": "Han lay on Qin’s eastern approach; Qi was far away on the coast. The order of conquest shows how diplomacy supported the campaigns."
       },
-      "ownership": { "qin": "qin", "han": "han", "zhao": "zhao", "wei": "wei", "chu": "chu", "yan": "yan", "qi": "qi" },
+      "ownership": {
+        "qin": "qin",
+        "han": "han",
+        "zhao": "zhao",
+        "wei": "wei",
+        "chu": "chu",
+        "yan": "yan",
+        "qi": "qi"
+      },
       "arrows": [
         {
           "id": "qin-east-hangu",
-          "from": [268, 248],
-          "to": [372, 250],
-          "controlPoint": [320, 228],
-          "label": { "zh-HK": "東出函谷關", "zh-CN": "东出函谷关", "en": "East through Hangu Pass" }
+          "from": [
+            267.1,
+            330.7
+          ],
+          "to": [
+            355.8,
+            318.9
+          ],
+          "controlPoint": [
+            313.6,
+            340.7
+          ],
+          "label": {
+            "zh-HK": "東出函谷關",
+            "zh-CN": "东出函谷关",
+            "en": "East through Hangu Pass"
+          },
+          "labelOffset": {
+            "x": -36,
+            "y": 64
+          },
+          "labelOffsetEn": {
+            "x": -58,
+            "y": 86
+          }
         }
       ],
-      "highlightCapitals": ["xianyang"],
-      "relatedFigures": ["qin-shi-huang", "li-si"],
+      "highlightCapitals": [
+        "xianyang"
+      ],
+      "relatedFigures": [
+        "qin-shi-huang",
+        "li-si"
+      ],
       "relatedComics": []
     },
     {
       "id": "conquer-han",
       "year": -230,
-      "yearLabel": { "zh-HK": "前 230 年", "zh-CN": "前 230 年", "en": "230 BCE" },
+      "yearLabel": {
+        "zh-HK": "前 230 年",
+        "zh-CN": "前 230 年",
+        "en": "230 BCE"
+      },
       "fallen": "han",
-      "label": { "zh-HK": "滅韓", "zh-CN": "灭韩", "en": "Han falls" },
+      "label": {
+        "zh-HK": "滅韓",
+        "zh-CN": "灭韩",
+        "en": "Han falls"
+      },
       "summary": {
         "zh-HK": "前 230 年，秦軍首取近鄰韓國。韓王安降，秦在其地設潁川郡。",
         "zh-CN": "前 230 年，秦军首取近邻韩国。韩王安降，秦在其地设颍川郡。",
@@ -293,26 +465,67 @@
         "zh-CN": "先灭韩，符合先攻近邻、把新得土地与本土连成一片的做法。",
         "en": "Taking Han first matched the policy of attacking neighbours so newly won land could join Qin’s own territory."
       },
-      "ownership": { "qin": "qin", "han": "qin", "zhao": "zhao", "wei": "wei", "chu": "chu", "yan": "yan", "qi": "qi" },
+      "ownership": {
+        "qin": "qin",
+        "han": "qin",
+        "zhao": "zhao",
+        "wei": "wei",
+        "chu": "chu",
+        "yan": "yan",
+        "qi": "qi"
+      },
       "arrows": [
         {
           "id": "qin-to-xinzheng",
-          "from": [268, 248],
-          "to": [448, 300],
-          "controlPoint": [348, 268],
-          "label": { "zh-HK": "秦軍攻韓", "zh-CN": "秦军攻韩", "en": "Qin attacks Han" }
+          "from": [
+            267.1,
+            330.7
+          ],
+          "to": [
+            468.5,
+            331
+          ],
+          "controlPoint": [
+            367.8,
+            352.8
+          ],
+          "label": {
+            "zh-HK": "秦軍攻韓",
+            "zh-CN": "秦军攻韩",
+            "en": "Qin attacks Han"
+          },
+          "labelOffset": {
+            "x": -42,
+            "y": 54
+          },
+          "labelOffsetEn": {
+            "x": -70,
+            "y": 58
+          }
         }
       ],
-      "highlightCapitals": ["xinzheng"],
-      "relatedFigures": ["qin-shi-huang"],
+      "highlightCapitals": [
+        "xinzheng"
+      ],
+      "relatedFigures": [
+        "qin-shi-huang"
+      ],
       "relatedComics": []
     },
     {
       "id": "conquer-zhao",
       "year": -228,
-      "yearLabel": { "zh-HK": "前 228 年", "zh-CN": "前 228 年", "en": "228 BCE" },
+      "yearLabel": {
+        "zh-HK": "前 228 年",
+        "zh-CN": "前 228 年",
+        "en": "228 BCE"
+      },
       "fallen": "zhao",
-      "label": { "zh-HK": "滅趙", "zh-CN": "灭赵", "en": "Zhao falls" },
+      "label": {
+        "zh-HK": "滅趙",
+        "zh-CN": "灭赵",
+        "en": "Zhao falls"
+      },
       "summary": {
         "zh-HK": "前 228 年，秦軍破邯鄲，趙王遷降。燕國危急，促成前 227 年荊軻刺秦。事敗後，秦加緊攻燕。",
         "zh-CN": "前 228 年，秦军破邯郸，赵王迁降。燕国危急，促成前 227 年荆轲刺秦。事败后，秦加紧攻燕。",
@@ -323,26 +536,72 @@
         "zh-CN": "赵都失守后，北方的燕国再难依靠赵国作屏障。刺秦是危机下的选择，并不能单凭此判断秦军会否撤退。",
         "en": "After Handan fell, Yan could no longer rely on Zhao as a shield. The assassination plot shows the crisis; it does not by itself prove that Qin’s army would have withdrawn."
       },
-      "ownership": { "qin": "qin", "han": "qin", "zhao": "qin", "wei": "wei", "chu": "chu", "yan": "yan", "qi": "qi" },
+      "ownership": {
+        "qin": "qin",
+        "han": "qin",
+        "zhao": "qin",
+        "wei": "wei",
+        "chu": "chu",
+        "yan": "yan",
+        "qi": "qi"
+      },
       "arrows": [
         {
           "id": "qin-to-handan",
-          "from": [300, 230],
-          "to": [548, 188],
-          "controlPoint": [420, 168],
-          "label": { "zh-HK": "秦軍破邯鄲", "zh-CN": "秦军破邯郸", "en": "Qin takes Handan" }
+          "from": [
+            355.8,
+            318.9
+          ],
+          "to": [
+            496.5,
+            221.3
+          ],
+          "controlPoint": [
+            442.1,
+            293.1
+          ],
+          "label": {
+            "zh-HK": "秦軍破邯鄲",
+            "zh-CN": "秦军破邯郸",
+            "en": "Qin takes Handan"
+          },
+          "labelOffset": {
+            "x": -148,
+            "y": -78
+          },
+          "labelOffsetEn": {
+            "x": -176,
+            "y": -58
+          }
         }
       ],
-      "highlightCapitals": ["handan", "ji"],
-      "relatedFigures": ["qin-shi-huang", "jing-ke", "yan-taizi-dan"],
-      "relatedComics": ["jingke-assassination"]
+      "highlightCapitals": [
+        "handan",
+        "ji"
+      ],
+      "relatedFigures": [
+        "qin-shi-huang",
+        "jing-ke",
+        "yan-taizi-dan"
+      ],
+      "relatedComics": [
+        "jingke-assassination"
+      ]
     },
     {
       "id": "conquer-wei",
       "year": -225,
-      "yearLabel": { "zh-HK": "前 225 年", "zh-CN": "前 225 年", "en": "225 BCE" },
+      "yearLabel": {
+        "zh-HK": "前 225 年",
+        "zh-CN": "前 225 年",
+        "en": "225 BCE"
+      },
       "fallen": "wei",
-      "label": { "zh-HK": "滅魏", "zh-CN": "灭魏", "en": "Wei falls" },
+      "label": {
+        "zh-HK": "滅魏",
+        "zh-CN": "灭魏",
+        "en": "Wei falls"
+      },
       "summary": {
         "zh-HK": "前 225 年，秦將王賁引水灌大梁，魏王假降，魏亡。",
         "zh-CN": "前 225 年，秦将王贲引水灌大梁，魏王假降，魏亡。",
@@ -353,26 +612,67 @@
         "zh-CN": "大梁近黄河，秦军利用水道攻城。韩、赵、魏相继失守后，中原门户更难阻挡秦军。",
         "en": "Daliang stood near the Yellow River, and Qin used water against the city. After Han, Zhao and Wei fell, the central plain could no longer hold Qin back."
       },
-      "ownership": { "qin": "qin", "han": "qin", "zhao": "qin", "wei": "qin", "chu": "chu", "yan": "yan", "qi": "qi" },
+      "ownership": {
+        "qin": "qin",
+        "han": "qin",
+        "zhao": "qin",
+        "wei": "qin",
+        "chu": "chu",
+        "yan": "yan",
+        "qi": "qi"
+      },
       "arrows": [
         {
           "id": "qin-to-daliang",
-          "from": [448, 280],
-          "to": [530, 268],
-          "controlPoint": [490, 248],
-          "label": { "zh-HK": "水灌大梁", "zh-CN": "水灌大梁", "en": "Flooding of Daliang" }
+          "from": [
+            355.8,
+            318.9
+          ],
+          "to": [
+            491,
+            311
+          ],
+          "controlPoint": [
+            424.6,
+            334.9
+          ],
+          "label": {
+            "zh-HK": "水灌大梁",
+            "zh-CN": "水灌大梁",
+            "en": "Flooding of Daliang"
+          },
+          "labelOffset": {
+            "x": -28,
+            "y": 48
+          },
+          "labelOffsetEn": {
+            "x": -64,
+            "y": 54
+          }
         }
       ],
-      "highlightCapitals": ["daliang"],
-      "relatedFigures": ["qin-shi-huang"],
+      "highlightCapitals": [
+        "daliang"
+      ],
+      "relatedFigures": [
+        "qin-shi-huang"
+      ],
       "relatedComics": []
     },
     {
       "id": "conquer-chu",
       "year": -223,
-      "yearLabel": { "zh-HK": "前 223 年", "zh-CN": "前 223 年", "en": "223 BCE" },
+      "yearLabel": {
+        "zh-HK": "前 223 年",
+        "zh-CN": "前 223 年",
+        "en": "223 BCE"
+      },
       "fallen": "chu",
-      "label": { "zh-HK": "滅楚", "zh-CN": "灭楚", "en": "Chu falls" },
+      "label": {
+        "zh-HK": "滅楚",
+        "zh-CN": "灭楚",
+        "en": "Chu falls"
+      },
       "summary": {
         "zh-HK": "前 223 年，秦將王翦率大軍攻克壽春，楚亡，南方大定。",
         "zh-CN": "前 223 年，秦将王翦率大军攻克寿春，楚亡，南方大定。",
@@ -383,26 +683,67 @@
         "zh-CN": "楚地广阔，秦须以大军南下。寿春失守后，淮河与长江一带不再有独立的楚国朝廷。",
         "en": "Chu’s territory was wide, so Qin sent a large army south. After Shouchun fell, no independent Chu court remained in the Huai and Yangtze region."
       },
-      "ownership": { "qin": "qin", "han": "qin", "zhao": "qin", "wei": "qin", "chu": "qin", "yan": "yan", "qi": "qi" },
+      "ownership": {
+        "qin": "qin",
+        "han": "qin",
+        "zhao": "qin",
+        "wei": "qin",
+        "chu": "qin",
+        "yan": "yan",
+        "qi": "qi"
+      },
       "arrows": [
         {
           "id": "qin-to-shouchun",
-          "from": [530, 300],
-          "to": [668, 388],
-          "controlPoint": [600, 330],
-          "label": { "zh-HK": "王翦攻壽春", "zh-CN": "王翦攻寿春", "en": "Wang Jian attacks Shouchun" }
+          "from": [
+            491,
+            311
+          ],
+          "to": [
+            594.1,
+            417.3
+          ],
+          "controlPoint": [
+            519.6,
+            386.4
+          ],
+          "label": {
+            "zh-HK": "王翦攻壽春",
+            "zh-CN": "王翦攻寿春",
+            "en": "Wang Jian attacks Shouchun"
+          },
+          "labelOffset": {
+            "x": -118,
+            "y": 16
+          },
+          "labelOffsetEn": {
+            "x": -138,
+            "y": 20
+          }
         }
       ],
-      "highlightCapitals": ["shouchun"],
-      "relatedFigures": ["qin-shi-huang"],
+      "highlightCapitals": [
+        "shouchun"
+      ],
+      "relatedFigures": [
+        "qin-shi-huang"
+      ],
       "relatedComics": []
     },
     {
       "id": "conquer-yan",
       "year": -222,
-      "yearLabel": { "zh-HK": "前 222 年", "zh-CN": "前 222 年", "en": "222 BCE" },
+      "yearLabel": {
+        "zh-HK": "前 222 年",
+        "zh-CN": "前 222 年",
+        "en": "222 BCE"
+      },
       "fallen": "yan",
-      "label": { "zh-HK": "滅燕", "zh-CN": "灭燕", "en": "Yan falls" },
+      "label": {
+        "zh-HK": "滅燕",
+        "zh-CN": "灭燕",
+        "en": "Yan falls"
+      },
       "summary": {
         "zh-HK": "前 222 年，秦軍北克遼東，俘燕王喜，並平定代地。",
         "zh-CN": "前 222 年，秦军北克辽东，俘燕王喜，并平定代地。",
@@ -413,26 +754,71 @@
         "zh-CN": "燕、代平定后，北方再无独立诸侯。东方只余齐国未亡。",
         "en": "After Yan and Dai were taken, no independent northern rival remained. Only Qi in the east still stood."
       },
-      "ownership": { "qin": "qin", "han": "qin", "zhao": "qin", "wei": "qin", "chu": "qin", "yan": "qin", "qi": "qi" },
+      "ownership": {
+        "qin": "qin",
+        "han": "qin",
+        "zhao": "qin",
+        "wei": "qin",
+        "chu": "qin",
+        "yan": "qin",
+        "qi": "qi"
+      },
       "arrows": [
         {
           "id": "qin-to-ji",
-          "from": [548, 188],
-          "to": [700, 108],
-          "controlPoint": [620, 128],
-          "label": { "zh-HK": "秦軍北上滅燕", "zh-CN": "秦军北上灭燕", "en": "Qin marches north against Yan" }
+          "from": [
+            496.5,
+            221.3
+          ],
+          "to": [
+            565,
+            57.8
+          ],
+          "controlPoint": [
+            558.4,
+            151.1
+          ],
+          "label": {
+            "zh-HK": "秦軍北上滅燕",
+            "zh-CN": "秦军北上灭燕",
+            "en": "Qin marches north against Yan"
+          },
+          "labelOffset": {
+            "x": 82,
+            "y": 16
+          },
+          "labelOffsetEn": {
+            "x": 124,
+            "y": 8
+          }
         }
       ],
-      "highlightCapitals": ["ji"],
-      "relatedFigures": ["qin-shi-huang", "jing-ke", "yan-taizi-dan"],
-      "relatedComics": ["jingke-assassination"]
+      "highlightCapitals": [
+        "ji"
+      ],
+      "relatedFigures": [
+        "qin-shi-huang",
+        "jing-ke",
+        "yan-taizi-dan"
+      ],
+      "relatedComics": [
+        "jingke-assassination"
+      ]
     },
     {
       "id": "conquer-qi",
       "year": -221,
-      "yearLabel": { "zh-HK": "前 221 年", "zh-CN": "前 221 年", "en": "221 BCE" },
+      "yearLabel": {
+        "zh-HK": "前 221 年",
+        "zh-CN": "前 221 年",
+        "en": "221 BCE"
+      },
       "fallen": "qi",
-      "label": { "zh-HK": "滅齊統一", "zh-CN": "灭齐统一", "en": "Qi falls; Qin unifies" },
+      "label": {
+        "zh-HK": "滅齊統一",
+        "zh-CN": "灭齐统一",
+        "en": "Qi falls; Qin unifies"
+      },
       "summary": {
         "zh-HK": "前 221 年，秦軍直入臨淄，齊王建降。秦王嬴政統一六國，稱始皇帝。",
         "zh-CN": "前 221 年，秦军直入临淄，齐王建降。秦王嬴政统一六国，称始皇帝。",
@@ -443,19 +829,60 @@
         "zh-CN": "齐最后灭亡。统一之后，朝廷再以郡县官员、文字和度量衡等措施管治各地。",
         "en": "Qi fell last. After unification, the court governed through appointed local officials and common standards of writing, weights and measures."
       },
-      "ownership": { "qin": "qin", "han": "qin", "zhao": "qin", "wei": "qin", "chu": "qin", "yan": "qin", "qi": "qin" },
+      "ownership": {
+        "qin": "qin",
+        "han": "qin",
+        "zhao": "qin",
+        "wei": "qin",
+        "chu": "qin",
+        "yan": "qin",
+        "qi": "qin"
+      },
       "arrows": [
         {
           "id": "qin-to-linzi",
-          "from": [612, 230],
-          "to": [790, 198],
-          "controlPoint": [700, 188],
-          "label": { "zh-HK": "秦軍入臨淄", "zh-CN": "秦军入临淄", "en": "Qin enters Linzi" }
+          "from": [
+            491,
+            311
+          ],
+          "to": [
+            644.7,
+            205.5
+          ],
+          "controlPoint": [
+            583.7,
+            281.3
+          ],
+          "label": {
+            "zh-HK": "秦軍入臨淄",
+            "zh-CN": "秦军入临淄",
+            "en": "Qin enters Linzi"
+          },
+          "labelOffset": {
+            "x": 36,
+            "y": 78
+          },
+          "labelOffsetEn": {
+            "x": 42,
+            "y": 82
+          }
         }
       ],
-      "highlightCapitals": ["linzi", "xianyang"],
-      "relatedFigures": ["qin-shi-huang", "li-si"],
-      "relatedComics": ["qin-unification-standards"]
+      "highlightCapitals": [
+        "linzi",
+        "xianyang"
+      ],
+      "relatedFigures": [
+        "qin-shi-huang",
+        "li-si"
+      ],
+      "relatedComics": [
+        "qin-unification-standards"
+      ]
     }
-  ]
+  ],
+  "unifiedLabel": {
+    "x": 516,
+    "y": 470
+  }
 }
