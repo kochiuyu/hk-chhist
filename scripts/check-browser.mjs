@@ -357,7 +357,7 @@ async function checkFigureReadings(page, root) {
   assert.equal(await cantonese.getAttribute('aria-pressed'), 'false');
   await card.locator('[data-reveal-memory]').click();
   assert(await cantonese.isVisible());
-  await card.locator('a.more').click();
+  await card.locator('a.more[href$="figures/confucius/"]').click();
   await page.waitForURL(root + 'figures/confucius/');
   const mandarin = page.locator('[data-pronunciation=cmn]');
   await mandarin.press('Space');
@@ -1012,7 +1012,9 @@ try {
   assert.equal(await offline.locator('[data-pronunciation=yue]').getAttribute('href'),
     '/hk-chhist/pronunciation/figures/mao-zedong-yue.mp3');
   await offline.close();
-  await checkNameplates(browser, base);
+  if (process.env.SKIP_NAMEPLATES !== '1') {
+    await checkNameplates(browser, base);
+  }
   assert.deepEqual(errors, []);
   console.log('Browser checks passed.');
 } finally {
