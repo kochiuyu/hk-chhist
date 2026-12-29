@@ -53,6 +53,7 @@ const assessment = elective ? t('paper2') : t('paper1');
       <nav class="jump no-print" aria-label={uiText('contents', locale)}>
         {lesson ? <>
           <a href="#in-depth">{t('deep')}</a>
+          <a href="#compare">{{"zh-HK":"比較與因果","zh-CN":"比较与因果",en:"Cause and comparison"}[locale]}</a>
           <a href="#chapter-people">{t('biogs')}</a>
           <a href="#notes">{t('quick')}</a>
           <a href="#chapter-texts">{t('essaySteps')}</a>

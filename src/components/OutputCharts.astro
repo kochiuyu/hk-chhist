@@ -1,0 +1,37 @@
+---
+import { years, series } from '../data/dse/output.json';
+import type { Locale } from '../lib/types';
+interface Props { locale: Locale; code: string }
+const { locale, code } = Astro.props;
+const text = {
+  'zh-HK':['讀圖練習 · 全國年產量','各圖由零起算，量度單位和上限各異。先讀數值，再比較增幅。年份為選例。','國家統計局《中國統計年鑑 2005》'],
+  'zh-CN':['读图练习 · 全国年产量','各图由零起算，度量单位和上限各异。先读数值，再比较增幅。年份为选例。','国家统计局《中国统计年鉴 2005》'],
+  en:['Read the data · National annual output','Selected years. Each chart starts at zero with its own units and maximum. Compare changes using the values.','National Bureau of Statistics, China Statistical Yearbook 2005'],
+}[locale];
+const charts = code === 'c21' ? series.slice(3) : series;
+---
+<section class="outputs">
+  <h4>{text[0]} · 1978–1999</h4>
+  <p>{text[1]}</p>
+  <div class="panels">
+    {charts.map(s => <figure>
+      <h5>{s.label[locale]} · {s.unit[locale]}</h5>
+      {years.map((y, i) => <div class="bar">
+        <span>{y}</span><span class="track"><i style={'width:'+100*s.values[i]/Math.max(...s.values)+'%'}></i></span>
+        <b>{s.values[i].toLocaleString(locale)}</b>
+      </div>)}
+      <figcaption>{s.note[locale]}</figcaption>
+      <small><a href={s.url}>{text[2]} · {s.url.includes('M1317') ? '13-17' : '14-19'} ↗</a></small>
+    </figure>)}
+  </div>
+</section>
+<style>
+  h4, h5 { margin:.6rem 0; font-size:1.06rem; color:var(--teal-deep); }
+  .panels { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(17rem,100%),1fr)); gap:.65rem; }
+  figure { padding:.6rem; border:1px solid var(--line); margin:0; break-inside:avoid; }
+  .bar { display:grid; grid-template-columns:3em 1fr 5.5em; gap:.2em; align-items:center; font: .89rem/1.85 var(--sans); font-variant-numeric:tabular-nums; }
+  .track { background:var(--paper); }
+  b { text-align:end; }
+  i { display:block; height:.8em; background:var(--teal); print-color-adjust:exact; }
+  figcaption { margin:.65rem 0; }
+</style>
