@@ -9,16 +9,19 @@ The interactive maps on this site and the later `video-factory` SVG/Manim render
 | `src/data/simulations/china-base-map.json` | Reusable projected base map for the eight China-theatre simulations: land fill, coastline, lakes, rivers, terrain, passes, sea labels, north mark, disclaimer. |
 | `src/data/simulations/eurasia-silk-road-base-map.json` | Wider Eurasia and maritime Asia Albers map for the Han Silk Road and Tang land-and-sea simulations. |
 | `src/data/simulations/middle-yangtze-huai-base-map.json` | Zoomed Middle Yangtze–Huai Albers map for the Chibi / Feishui tactical comparison. |
+| `src/data/s1/simulations/neolithic-xia-shang-zhou.json` | Neolithic cultures and Xia, Shang and Western Zhou, as far as the origin lesson supports. Hongshan is marked in the northeast without a Niuheliang pin. |
 | `src/data/s1/simulations/western-zhou-spring-autumn.json` | Western Zhou enfeoffment and Spring and Autumn hegemons, 1046–476 BCE. |
 | `src/data/s1/simulations/qin-unification-war.json` | First prototype: Qin’s conquest of the six states, 230–221 BCE. |
 | `src/data/s1/simulations/qin-expansion-collapse.json` | Qin expansion, Lingnan and the late-Qin uprisings, 221–206 BCE. |
 | `src/data/s1/simulations/chu-han-contention.json` | Chu–Han contention, 206–202 BCE. |
 | `src/data/s1/simulations/three-kingdoms-jin.json` | Warlords, Three Kingdoms and Western Jin, 190–280. |
 | `src/data/s1/simulations/yongjia-feishui-southern-northern.json` | Yongjia crossing, Feishui and the Northern and Southern Dynasties, 311–589. |
+| `src/data/s1/simulations/north-south-migration-jiangnan.json` | Five Hu inward migration, the southern crossing, Xiaowen’s move to Luoyang, and Jiangnan nodes. |
 | `src/data/s1/simulations/sui-grand-canal.json` | Sui Grand Canal network, 605–611. |
 | `src/data/s1/simulations/han-xiongnu-silk-road.json` | Han–Xiongnu wars and the overland Silk Road, 138 BCE–97 CE. |
 | `src/data/s1/simulations/chibi-feishui-tactical.json` | Red Cliffs and Feishui compared on the Middle Yangtze–Huai theatre, 208 / 383. |
 | `src/data/s1/simulations/tang-empire-maritime-routes.json` | Tang land and sea routes, including Guangzhou and Tuen Mun, 618–755. |
+| `src/data/s1/simulations/tang-cultural-diplomacy-map.json` | Tang cultural exchange: Xuanzang, Princess Wencheng, Jianzhen and Japanese missions. |
 | `src/data/s1/simulations/an-lushan-rebellion.json` | An Lushan Rebellion and late-Tang fanzhen, 755–907. |
 | `scripts/build-china-base-map.mjs` | Deterministic generator. Downloads Natural Earth 1:10m land, coastline, rivers and lakes into `scripts/.cache/natural-earth/` and writes the China base map. |
 | `scripts/build-s1-batch3-base-maps.mjs` | Same Natural Earth Albers pipeline for the Eurasia Silk Road and Middle Yangtze–Huai base maps. |
@@ -26,6 +29,7 @@ The interactive maps on this site and the later `video-factory` SVG/Manim render
 | `scripts/project-s1-batch1-simulations.mjs` | Projects the Batch 1 S1 simulations, including verified city and battlefield lat/lon. |
 | `scripts/project-s1-batch2-simulations.mjs` | Projects the Batch 2 S1 simulations, including verified city and canal-node lat/lon. |
 | `scripts/project-s1-batch3-simulations.mjs` | Projects the Batch 3 S1 simulations onto the Eurasia or Middle Yangtze–Huai maps. |
+| `scripts/project-s1-batch-e-simulations.mjs` | Projects the Batch E S1 simulations onto the China or Eurasia maps. |
 
 Later S1/S2/S3 simulations should add another file under `src/data/s1/simulations/` (or the matching grade folder) and register it in `src/lib/simulations.ts`.
 
@@ -57,6 +61,7 @@ node scripts/project-s1-batch1-simulations.mjs
 node scripts/project-s1-batch2-simulations.mjs
 node scripts/build-s1-batch3-base-maps.mjs
 node scripts/project-s1-batch3-simulations.mjs
+node scripts/project-s1-batch-e-simulations.mjs
 ```
 
 ## War simulation
@@ -124,6 +129,14 @@ Han–Xiongnu and the Silk Road (`han-politics-exchange`, `eurasia-silk-road`): 
 Tang land and sea routes (`tang-open-society`, `eurasia-silk-road`): 長安 34.26°N, 108.94°E; 敦煌 40.14°N, 94.66°E; 邏些／拉薩 29.65°N, 91.17°E; 那爛陀 25.14°N, 85.44°E; 揚州 32.39°N, 119.41°E; 奈良 34.69°N, 135.80°E; 廣州 23.13°N, 113.26°E; 屯門 22.39°N, 113.97°E. 室利佛逝中心巨港在 5°N 以南，圖上以馬六甲海峽北口 5.65°N, 100.49°E 標示海路。
 
 Chibi and Feishui (`wei-jin-division`, `middle-yangtze-huai`): 江陵 30.35°N, 112.19°E; 烏林 29.88°N, 113.57°E; 赤壁 29.87°N, 113.62°E; 夏口 30.59°N, 114.30°E; 建業／建康 32.06°N, 118.79°E; 壽陽 32.57°N, 116.79°E; 洛澗 32.65°N, 117.13°E; 八公山 32.63°N, 116.99°E.
+
+## Batch E S1 simulations
+
+Neolithic cultures through Western Zhou (`origin-of-chinese-ethnicities`): 半坡 34.27°N, 109.05°E; 城子崖 36.73°N, 117.35°E; 良渚 30.39°N, 119.99°E; 河姆渡 29.96°N, 121.35°E; 二里頭 34.69°N, 112.69°E; 鄭州 34.75°N, 113.68°E; 殷墟 36.12°N, 114.32°E; 鎬京 34.26°N, 108.94°E; 牧野 35.30°N, 113.90°E; 洛邑 34.62°N, 112.45°E. 牛河梁 41.33°N, 119.51°E falls above the 960×640 crop, so the Hongshan northeast is marked without a site pin.
+
+North–south migration and Jiangnan (`north-politics-jiangnan`): 平城 40.08°N, 113.30°E; 洛陽 34.62°N, 112.45°E; 長安 34.26°N, 108.94°E; 建康 32.06°N, 118.79°E; 京口 32.20°N, 119.45°E; 吳／蘇州 31.30°N, 120.62°E; 會稽 30.00°N, 120.58°E. Five Hu routes are schematic.
+
+Tang cultural diplomacy (`tang-open-society`, `eurasia-silk-road`): 長安 34.26°N, 108.94°E; 敦煌 40.14°N, 94.66°E; 高昌 42.85°N, 89.53°E; 那爛陀 25.14°N, 85.44°E; 邏些／拉薩 29.65°N, 91.17°E; 揚州 32.39°N, 119.41°E; 奈良 34.69°N, 135.80°E. Xuanzang, Wencheng, 遣唐使 and Jianzhen routes are schematic.
 
 Verified projected places:
 

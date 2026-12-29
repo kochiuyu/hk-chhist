@@ -65,6 +65,7 @@ for (const prefix of localePrefixes) {
 }
 
 const simulations = [
+  JSON.parse(readFileSync('src/data/s1/simulations/neolithic-xia-shang-zhou.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s1/simulations/western-zhou-spring-autumn.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s1/simulations/qin-unification-war.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s1/simulations/qin-expansion-collapse.json', 'utf8')),
@@ -73,8 +74,10 @@ const simulations = [
   JSON.parse(readFileSync('src/data/s1/simulations/three-kingdoms-jin.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s1/simulations/chibi-feishui-tactical.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s1/simulations/yongjia-feishui-southern-northern.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s1/simulations/north-south-migration-jiangnan.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s1/simulations/sui-grand-canal.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s1/simulations/tang-empire-maritime-routes.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s1/simulations/tang-cultural-diplomacy-map.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s1/simulations/an-lushan-rebellion.json', 'utf8')),
 ];
 for (const prefix of localePrefixes) {

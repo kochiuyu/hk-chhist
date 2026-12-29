@@ -1,0 +1,777 @@
+{
+  "id": "tang-cultural-diplomacy-map",
+  "grade": "s1",
+  "topicId": "tang-open-society",
+  "periodId": "sui-tang",
+  "baseMapId": "eurasia-silk-road",
+  "showPasses": false,
+  "homeFactionId": "tang",
+  "title": {
+    "zh-HK": "唐代文化交流路線",
+    "zh-CN": "唐代文化交流路线",
+    "en": "Tang cultural exchange routes"
+  },
+  "subtitle": {
+    "zh-HK": "貞觀至天寶｜玄奘、文成公主、鑑真與遣唐使",
+    "zh-CN": "贞观至天宝｜玄奘、文成公主、鉴真与遣唐使",
+    "en": "Zhenguan to Tianbao · Xuanzang, Wencheng, Jianzhen and Japanese missions"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製。交流路線只標示相對走向，並非精確古道。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制。交流路线只标示相对走向，并非精确古道。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Exchange routes show relative directions, not precise ancient roads."
+  },
+  "openingLabel": {
+    "zh-HK": "唐",
+    "zh-CN": "唐",
+    "en": "Tang"
+  },
+  "unifiedNote": {
+    "zh-HK": "求法、和親、遣唐使和東渡，都依靠當時的陸路與海路交通。",
+    "zh-CN": "求法、和亲、遣唐使和东渡，都依靠当时的陆路与海路交通。",
+    "en": "Pilgrimage, marriage alliance, Japanese missions and eastward voyages all used the land and sea routes of the time."
+  },
+  "factions": [
+    {
+      "id": "tang",
+      "name": {
+        "zh-HK": "唐",
+        "zh-CN": "唐",
+        "en": "Tang"
+      },
+      "color": "#8c2f2a",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "tibet",
+      "name": {
+        "zh-HK": "吐蕃",
+        "zh-CN": "吐蕃",
+        "en": "Tibet"
+      },
+      "color": "#6a4d7a",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "india",
+      "name": {
+        "zh-HK": "天竺",
+        "zh-CN": "天竺",
+        "en": "India"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "japan",
+      "name": {
+        "zh-HK": "日本",
+        "zh-CN": "日本",
+        "en": "Japan"
+      },
+      "color": "#3d6f78",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "tang-core",
+      "faction": "tang",
+      "annexedYear": null,
+      "d": "M546.8 278.4L551.3 271.7L555.9 265L560.4 258.3L565 251.6L569.5 244.9L577.5 242.9L585.5 240.9L593.5 238.8L601.5 236.8L608.7 238.3L615.9 239.8L623 241.4L630.2 242.9L637.4 244.4L643.8 247.7L650.3 251.1L656.7 254.4L663.1 257.7L659.2 264.5L655.2 271.3L651.3 278.1L647.3 284.9L640.1 286.5L632.9 288L625.7 289.5L618.5 291.1L611.3 292.7L604.1 294.2L596.8 293.2L589.4 292.2L582.1 291.1L574.7 290.1L567.4 289.1L560.5 285.5L553.7 282L546.8 278.4Z",
+      "label": {
+        "x": 648,
+        "y": 228
+      },
+      "note": {
+        "zh-HK": "唐都長安。玄奘由此西行，文成公主也由此出發入吐蕃。",
+        "zh-CN": "唐都长安。玄奘由此西行，文成公主也由此出发入吐蕃。",
+        "en": "Tang ruled from Chang’an. Xuanzang set out west from here, and Princess Wencheng left for Tibet."
+      }
+    },
+    {
+      "id": "hexi-xiyu",
+      "faction": "tang",
+      "annexedYear": null,
+      "d": "M375.3 198.1L380.3 192.6L385.3 187.1L390.3 181.6L395.4 176.2L400.4 170.7L405.4 165.2L410.4 159.7L418.2 162.3L426 164.9L433.8 167.4L441.6 170L449.4 172.6L454 178.6L458.5 184.6L463.1 190.5L467.6 196.5L462 202.5L456.4 208.5L450.7 214.5L445.1 220.5L438 219.7L430.8 218.8L423.7 218L416.5 217.1L409.4 216.3L402.2 215.4L395.5 211.1L388.8 206.8L382 202.4L375.3 198.1Z",
+      "label": {
+        "x": 392,
+        "y": 176
+      },
+      "note": {
+        "zh-HK": "玄奘出玉門關後，經高昌、中亞，越過山嶺到達印度。路線在圖上只標相對走向。",
+        "zh-CN": "玄奘出玉门关后，经高昌、中亚，越过山岭到达印度。路线在图上只标相对走向。",
+        "en": "After the Jade Gate, Xuanzang travelled through Gaochang and Central Asia and crossed mountains into India. The map shows relative direction only."
+      }
+    },
+    {
+      "id": "tibet",
+      "faction": "tibet",
+      "annexedYear": null,
+      "d": "M369 282.7L376.1 284.6L383.1 286.5L390.2 288.4L397.2 290.3L404.3 292.2L410.9 295.3L417.5 298.3L424.1 301.4L430.6 304.4L437.2 307.5L443.8 310.5L441.6 318.6L439.5 326.7L437.3 334.8L430.4 335.2L423.5 335.6L416.7 336L409.8 336.3L402.9 336.7L396 337.1L389.2 333.5L382.5 329.9L375.7 326.2L369 322.6L362.2 319L363.6 311.7L364.9 304.5L366.3 297.2L367.6 290L369 282.7Z",
+      "label": {
+        "x": 318,
+        "y": 318
+      },
+      "note": {
+        "zh-HK": "吐蕃都城一帶在邏些。641 年文成公主入吐蕃，唐蕃使節、工匠和物品往來增加。",
+        "zh-CN": "吐蕃都城一带在逻些。641 年文成公主入吐蕃，唐蕃使节、工匠和物品往来增加。",
+        "en": "The Tibetan royal centre was at Lhasa. In 641 Princess Wencheng entered Tibet, and exchanges of envoys, craftspeople and goods increased."
+      }
+    },
+    {
+      "id": "india",
+      "faction": "india",
+      "annexedYear": null,
+      "d": "M283.6 322.8L290.3 324.9L296.9 326.9L303.6 329L310.3 331L316.9 333.1L323.6 335.1L330.3 338.6L336.9 342L343.6 345.5L350.3 349L356.9 352.4L363.6 355.9L361.9 363.7L360.3 371.5L358.6 379.4L356.9 387.2L349.7 387.4L342.5 387.5L335.3 387.7L328.1 387.8L320.9 388L313.7 388.1L307.9 383.3L302 378.4L296.2 373.6L290.3 368.8L284.5 363.9L278.6 359.1L279.6 351.8L280.6 344.6L281.6 337.3L282.6 330.1L283.6 322.8Z",
+      "label": {
+        "x": 292,
+        "y": 392
+      },
+      "note": {
+        "zh-HK": "那爛陀是天竺寺院。玄奘在此跟隨戒賢學習，645 年帶佛經回到長安。",
+        "zh-CN": "那烂陀是天竺寺院。玄奘在此跟随戒贤学习，645 年带佛经回到长安。",
+        "en": "Nalanda was an Indian monastery. Xuanzang studied there under Shilabhadra and returned to Chang’an with texts in 645."
+      }
+    },
+    {
+      "id": "jiangnan-port",
+      "faction": "tang",
+      "annexedYear": null,
+      "d": "M672.8 256.1L679.7 257.3L686.5 258.6L693.4 259.8L699.4 262.8L705.3 265.8L711.3 268.8L710 277.8L708.7 286.8L701.8 286.4L694.9 286.1L688 285.7L683.6 279.8L679.2 274L674.8 268.1L673.8 262.1L672.8 256.1Z",
+      "label": {
+        "x": 668,
+        "y": 292
+      },
+      "note": {
+        "zh-HK": "揚州是長江下游港口。鑑真多次從這一帶出發東渡。",
+        "zh-CN": "扬州是长江下游港口。鉴真多次从这一带出发东渡。",
+        "en": "Yangzhou was a lower Yangzi port. Jianzhen set out from this region on repeated attempts to reach Japan."
+      }
+    },
+    {
+      "id": "japan",
+      "faction": "japan",
+      "annexedYear": null,
+      "d": "M812.5 211.1L817.5 205.4L822.4 199.6L827.4 193.9L833 190.4L838.6 186.9L844.2 183.4L849.7 190.6L855.1 197.7L851.4 203.2L847.7 208.6L844 214.1L836.3 215.7L828.6 217.2L820.9 218.8L816.7 215L812.5 211.1Z",
+      "label": {
+        "x": 868,
+        "y": 168
+      },
+      "note": {
+        "zh-HK": "日本多次派遣唐使，船上有官員、留學生和僧人。鑑真後來在奈良傳授戒律。",
+        "zh-CN": "日本多次派遣唐使，船上有官员、留学生和僧人。鉴真后来在奈良传授戒律。",
+        "en": "Japan sent missions to Tang with officials, students and monks. Jianzhen later taught monastic rules at Nara."
+      }
+    }
+  ],
+  "capitals": [
+    {
+      "id": "changan",
+      "faction": "tang",
+      "name": {
+        "zh-HK": "長安",
+        "zh-CN": "长安",
+        "en": "Chang’an"
+      },
+      "lon": 108.94,
+      "lat": 34.26,
+      "x": 587.8,
+      "y": 254.1,
+      "label": {
+        "dx": -4,
+        "dy": -18
+      },
+      "labelEn": {
+        "dx": -8,
+        "dy": -20
+      },
+      "note": {
+        "zh-HK": "唐都長安。玄奘貞觀初年由此西行，645 年回到長安譯經。",
+        "zh-CN": "唐都长安。玄奘贞观初年由此西行，645 年回到长安译经。",
+        "en": "Tang capital. Xuanzang left early in Zhenguan and returned in 645 to translate texts."
+      }
+    },
+    {
+      "id": "dunhuang",
+      "faction": "tang",
+      "name": {
+        "zh-HK": "敦煌",
+        "zh-CN": "敦煌",
+        "en": "Dunhuang"
+      },
+      "lon": 94.66,
+      "lat": 40.14,
+      "x": 450.3,
+      "y": 189.4,
+      "label": {
+        "dx": 18,
+        "dy": 22
+      },
+      "labelEn": {
+        "dx": 20,
+        "dy": 24
+      },
+      "note": {
+        "zh-HK": "河西重鎮。西行者出玉門關後，經綠洲繼續西進。",
+        "zh-CN": "河西重镇。西行者出玉门关后，经绿洲继续西进。",
+        "en": "A Hexi hub. Westbound travellers passed Yumen and continued by oasis stages."
+      }
+    },
+    {
+      "id": "gaochang",
+      "faction": "tang",
+      "name": {
+        "zh-HK": "高昌",
+        "zh-CN": "高昌",
+        "en": "Gaochang"
+      },
+      "lon": 89.53,
+      "lat": 42.85,
+      "x": 405,
+      "y": 155.9,
+      "label": {
+        "dx": -16,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": -20,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "高昌在今天吐魯番一帶。課題記載玄奘出玉門關後經高昌西行。",
+        "zh-CN": "高昌在今天吐鲁番一带。课题记载玄奘出玉门关后经高昌西行。",
+        "en": "Gaochang lay near modern Turfan. The lesson records that Xuanzang passed Gaochang after Yumen."
+      }
+    },
+    {
+      "id": "nalanda",
+      "faction": "india",
+      "name": {
+        "zh-HK": "那爛陀",
+        "zh-CN": "那烂陀",
+        "en": "Nalanda"
+      },
+      "lon": 85.44,
+      "lat": 25.14,
+      "x": 351,
+      "y": 367.3,
+      "label": {
+        "dx": -18,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": -22,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "天竺寺院。玄奘在此跟隨戒賢學習。",
+        "zh-CN": "天竺寺院。玄奘在此跟随戒贤学习。",
+        "en": "An Indian monastery. Xuanzang studied here under Shilabhadra."
+      }
+    },
+    {
+      "id": "lhasa",
+      "faction": "tibet",
+      "name": {
+        "zh-HK": "邏些／拉薩",
+        "zh-CN": "逻些／拉萨",
+        "en": "Lhasa"
+      },
+      "lon": 91.17,
+      "lat": 29.65,
+      "x": 413.5,
+      "y": 315.8,
+      "label": {
+        "dx": 18,
+        "dy": 24
+      },
+      "labelEn": {
+        "dx": 20,
+        "dy": 24
+      },
+      "note": {
+        "zh-HK": "吐蕃都城一帶。文成公主入藏後，唐蕃往來增加。",
+        "zh-CN": "吐蕃都城一带。文成公主入藏后，唐蕃往来增加。",
+        "en": "The Tibetan royal centre. After Wencheng’s journey, Tang–Tibet contact increased."
+      }
+    },
+    {
+      "id": "yangzhou",
+      "faction": "tang",
+      "name": {
+        "zh-HK": "揚州",
+        "zh-CN": "扬州",
+        "en": "Yangzhou"
+      },
+      "lon": 119.41,
+      "lat": 32.39,
+      "x": 692.4,
+      "y": 262,
+      "label": {
+        "dx": 16,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "長江下游港口。鑑真多次從這一帶出發東渡。",
+        "zh-CN": "长江下游港口。鉴真多次从这一带出发东渡。",
+        "en": "A lower Yangzi port. Jianzhen set out from this region on repeated crossings."
+      }
+    },
+    {
+      "id": "nara",
+      "faction": "japan",
+      "name": {
+        "zh-HK": "奈良",
+        "zh-CN": "奈良",
+        "en": "Nara"
+      },
+      "lon": 135.8,
+      "lat": 34.69,
+      "x": 840.6,
+      "y": 195.5,
+      "label": {
+        "dx": -18,
+        "dy": 20
+      },
+      "labelEn": {
+        "dx": -22,
+        "dy": 22
+      },
+      "note": {
+        "zh-HK": "日本都城。鑑真到達日本後，在奈良傳授戒律。",
+        "zh-CN": "日本都城。鉴真到达日本后，在奈良传授戒律。",
+        "en": "Japanese capital. After reaching Japan, Jianzhen taught monastic rules at Nara."
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "xuanzang-west",
+      "year": 645,
+      "yearLabel": {
+        "zh-HK": "貞觀初年–645 年",
+        "zh-CN": "贞观初年–645 年",
+        "en": "Early Zhenguan–645"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "玄奘西行天竺",
+        "zh-CN": "玄奘西行天竺",
+        "en": "Xuanzang’s journey to India"
+      },
+      "summary": {
+        "zh-HK": "玄奘發現漢譯佛經譯法不一，於貞觀初年離開長安，經西域前往天竺，在那爛陀寺等地學習。645 年他帶着佛經回到長安，與其他僧人合作翻譯。《大唐西域記》區分親踐和傳聞。",
+        "zh-CN": "玄奘发现汉译佛经译法不一，于贞观初年离开长安，经西域前往天竺，在那烂陀寺等地学习。645 年他带着佛经回到长安，与其他僧人合作翻译。《大唐西域记》区分亲践和传闻。",
+        "en": "Xuanzang found Chinese translations of Buddhist texts inconsistent. Early in Zhenguan he left Chang’an, travelled through the Western Regions to India, and studied at Nalanda and elsewhere. In 645 he returned with texts and translated them with other monks. The Great Tang Records on the Western Regions distinguishes places he visited from hearsay."
+      },
+      "keyTakeaway": {
+        "zh-HK": "西行路線在圖上是示意走向：長安、敦煌、高昌到那爛陀，並非每一段驛程。",
+        "zh-CN": "西行路线在图上是示意走向：长安、敦煌、高昌到那烂陀，并非每一段驿程。",
+        "en": "The westbound line is schematic: Chang’an, Dunhuang, Gaochang and Nalanda, not every staging post."
+      },
+      "ownership": {
+        "tang-core": "tang",
+        "hexi-xiyu": "tang",
+        "tibet": "tibet",
+        "india": "india",
+        "jiangnan-port": "tang",
+        "japan": "japan"
+      },
+      "arrows": [
+        {
+          "id": "xuanzang-nalanda",
+          "from": [
+            587.8,
+            254.1
+          ],
+          "to": [
+            351,
+            367.3
+          ],
+          "controlPoint": [
+            451.3,
+            272.8
+          ],
+          "label": {
+            "zh-HK": "玄奘西行",
+            "zh-CN": "玄奘西行",
+            "en": "Xuanzang west"
+          },
+          "labelOffset": {
+            "x": -88,
+            "y": -18
+          },
+          "labelOffsetEn": {
+            "x": -108,
+            "y": -22
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "changan",
+        "dunhuang",
+        "gaochang",
+        "nalanda"
+      ],
+      "relatedFigures": [
+        "xuanzang",
+        "tang-taizong"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "wencheng-tibet",
+      "year": 641,
+      "yearLabel": {
+        "zh-HK": "641 年",
+        "zh-CN": "641 年",
+        "en": "641"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "文成公主入吐蕃",
+        "zh-CN": "文成公主入吐蕃",
+        "en": "Princess Wencheng travels to Tibet"
+      },
+      "summary": {
+        "zh-HK": "641 年，文成公主入吐蕃，嫁給松贊干布。這次婚姻為唐蕃使節、工匠和物品往來提供機會。公主行程在圖上以長安至邏些的示意路線表示。",
+        "zh-CN": "641 年，文成公主入吐蕃，嫁给松赞干布。这次婚姻为唐蕃使节、工匠和物品往来提供机会。公主行程在图上以长安至逻些的示意路线表示。",
+        "en": "In 641 Princess Wencheng entered Tibet and married Songtsen Gampo. The marriage encouraged exchanges of envoys, craftspeople and goods. The map shows a schematic line from Chang’an to Lhasa."
+      },
+      "keyTakeaway": {
+        "zh-HK": "和親是唐蕃之間的一種往來方式，重點在其後的使節與工匠交流。",
+        "zh-CN": "和亲是唐蕃之间的一种往来方式，重点在其后的使节与工匠交流。",
+        "en": "The marriage alliance was one form of Tang–Tibet contact. The later exchange of envoys and craftspeople matters most."
+      },
+      "ownership": {
+        "tang-core": "tang",
+        "hexi-xiyu": "tang",
+        "tibet": "tibet",
+        "india": "india",
+        "jiangnan-port": "tang",
+        "japan": "japan"
+      },
+      "arrows": [
+        {
+          "id": "wencheng-lhasa",
+          "from": [
+            587.8,
+            254.1
+          ],
+          "to": [
+            413.5,
+            315.8
+          ],
+          "controlPoint": [
+            491.3,
+            258.6
+          ],
+          "label": {
+            "zh-HK": "文成入藏",
+            "zh-CN": "文成入藏",
+            "en": "Wencheng"
+          },
+          "labelOffset": {
+            "x": 78,
+            "y": 58
+          },
+          "labelOffsetEn": {
+            "x": 82,
+            "y": 62
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "changan",
+        "lhasa"
+      ],
+      "relatedFigures": [
+        "princess-wencheng",
+        "songtsen-gampo",
+        "tang-taizong"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "kentoshi",
+      "year": 753,
+      "yearLabel": {
+        "zh-HK": "唐代多次",
+        "zh-CN": "唐代多次",
+        "en": "Repeated Tang missions"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "日本遣唐使往來",
+        "zh-CN": "日本遣唐使往来",
+        "en": "Japanese missions to Tang"
+      },
+      "summary": {
+        "zh-HK": "日本多次派遣唐使，船上除了官員，還有留學生和僧人。他們帶回典籍、佛像和制度知識。課題沒有指定某一次遣唐使的年份，圖上只標日本與唐朝之間的示意海路。",
+        "zh-CN": "日本多次派遣唐使，船上除了官员，还有留学生和僧人。他们带回典籍、佛像和制度知识。课题没有指定某一次遣唐使的年份，图上只标日本与唐朝之间的示意海路。",
+        "en": "Japan sent repeated missions to Tang, carrying officials, students and monks. They brought back books, Buddhist images and knowledge of government. The lesson does not date a single mission, so the map shows a schematic sea route between Japan and Tang."
+      },
+      "keyTakeaway": {
+        "zh-HK": "遣唐使依靠海港和航線，把制度、佛教和技藝帶回日本。",
+        "zh-CN": "遣唐使依靠海港和航线，把制度、佛教和技艺带回日本。",
+        "en": "The missions used ports and sea lanes to carry institutions, Buddhism and skills back to Japan."
+      },
+      "ownership": {
+        "tang-core": "tang",
+        "hexi-xiyu": "tang",
+        "tibet": "tibet",
+        "india": "india",
+        "jiangnan-port": "tang",
+        "japan": "japan"
+      },
+      "arrows": [
+        {
+          "id": "kentoshi-sea",
+          "from": [
+            840.6,
+            195.5
+          ],
+          "to": [
+            692.4,
+            262
+          ],
+          "controlPoint": [
+            751.8,
+            195.9
+          ],
+          "label": {
+            "zh-HK": "遣唐使",
+            "zh-CN": "遣唐使",
+            "en": "Japanese mission"
+          },
+          "labelOffset": {
+            "x": 8,
+            "y": -36
+          },
+          "labelOffsetEn": {
+            "x": 10,
+            "y": -42
+          },
+          "kind": "canal"
+        }
+      ],
+      "highlightCapitals": [
+        "nara",
+        "yangzhou",
+        "changan"
+      ],
+      "relatedFigures": [],
+      "relatedComics": []
+    },
+    {
+      "id": "jianzhen-east",
+      "year": 753,
+      "yearLabel": {
+        "zh-HK": "753 年",
+        "zh-CN": "753 年",
+        "en": "753"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "鑑真東渡日本",
+        "zh-CN": "鉴真东渡日本",
+        "en": "Jianzhen’s crossing to Japan"
+      },
+      "summary": {
+        "zh-HK": "唐代僧人鑑真多次渡海失敗，753 年終於到達日本，後來在奈良傳授戒律。逆風、風暴和船隻損壞都可能令行程延誤多年。揚州是他長期居住和講學的地方。",
+        "zh-CN": "唐代僧人鉴真多次渡海失败，753 年终于到达日本，后来在奈良传授戒律。逆风、风暴和船只损坏都可能令行程延误多年。扬州是他长期居住和讲学的地方。",
+        "en": "The Tang monk Jianzhen failed several crossings, reached Japan in 753, and later taught monastic rules at Nara. Adverse winds, storms and damaged ships could delay the voyage for years. Yangzhou was where he lived and taught for a long period."
+      },
+      "keyTakeaway": {
+        "zh-HK": "東渡把戒律和佛教藝術帶到日本，海路因此也是文化交流的通道。",
+        "zh-CN": "东渡把戒律和佛教艺术带到日本，海路因此也是文化交流的通道。",
+        "en": "The crossing carried monastic rules and Buddhist art to Japan, so the sea route was also a channel of cultural exchange."
+      },
+      "ownership": {
+        "tang-core": "tang",
+        "hexi-xiyu": "tang",
+        "tibet": "tibet",
+        "india": "india",
+        "jiangnan-port": "tang",
+        "japan": "japan"
+      },
+      "arrows": [
+        {
+          "id": "jianzhen-nara",
+          "from": [
+            692.4,
+            262
+          ],
+          "to": [
+            840.6,
+            195.5
+          ],
+          "controlPoint": [
+            752.6,
+            197.7
+          ],
+          "label": {
+            "zh-HK": "鑑真東渡",
+            "zh-CN": "鉴真东渡",
+            "en": "Jianzhen"
+          },
+          "labelOffset": {
+            "x": 42,
+            "y": 64
+          },
+          "labelOffsetEn": {
+            "x": 48,
+            "y": 70
+          },
+          "kind": "canal"
+        }
+      ],
+      "highlightCapitals": [
+        "yangzhou",
+        "nara"
+      ],
+      "relatedFigures": [
+        "jianzhen"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "open-network",
+      "year": 753,
+      "yearLabel": {
+        "zh-HK": "貞觀至天寶",
+        "zh-CN": "贞观至天宝",
+        "en": "Zhenguan to Tianbao"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "陸海並用的文化交流網",
+        "zh-CN": "陆海并用的文化交流网",
+        "en": "A cultural network by land and sea"
+      },
+      "summary": {
+        "zh-HK": "玄奘西行、文成公主入藏、遣唐使和鑑真東渡，分別走西域陸路、唐蕃方向和東海航線。把它們放在同一張圖上，可以看到唐代對外往來並不只一條路。",
+        "zh-CN": "玄奘西行、文成公主入藏、遣唐使和鉴真东渡，分别走西域陆路、唐蕃方向和东海航线。把它们放在同一张图上，可以看到唐代对外往来并不只一条路。",
+        "en": "Xuanzang’s westward journey, Wencheng’s entry into Tibet, the Japanese missions and Jianzhen’s crossing used the Western Regions, the Tang–Tibet direction and the eastern sea. Placed together, they show that Tang exchange did not follow a single route."
+      },
+      "keyTakeaway": {
+        "zh-HK": "讀路線時要分辨課題寫明的地點，以及圖上為了閱讀而簡化的示意連線。",
+        "zh-CN": "读路线时要分辨课题写明的地点，以及图上为了阅读而简化的示意连线。",
+        "en": "When reading the routes, separate the places named in the lesson from the simplified lines drawn for the map."
+      },
+      "ownership": {
+        "tang-core": "tang",
+        "hexi-xiyu": "tang",
+        "tibet": "tibet",
+        "india": "india",
+        "jiangnan-port": "tang",
+        "japan": "japan"
+      },
+      "arrows": [
+        {
+          "id": "xuanzang-again",
+          "from": [
+            587.8,
+            254.1
+          ],
+          "to": [
+            351,
+            367.3
+          ],
+          "controlPoint": [
+            451.3,
+            272.8
+          ],
+          "label": {
+            "zh-HK": "玄奘",
+            "zh-CN": "玄奘",
+            "en": "Xuanzang"
+          },
+          "labelOffset": {
+            "x": -88,
+            "y": -18
+          },
+          "labelOffsetEn": {
+            "x": -108,
+            "y": -22
+          }
+        },
+        {
+          "id": "wencheng-again",
+          "from": [
+            587.8,
+            254.1
+          ],
+          "to": [
+            413.5,
+            315.8
+          ],
+          "controlPoint": [
+            492,
+            260.4
+          ],
+          "label": {
+            "zh-HK": "文成",
+            "zh-CN": "文成",
+            "en": "Wencheng"
+          },
+          "labelOffset": {
+            "x": 78,
+            "y": 58
+          },
+          "labelOffsetEn": {
+            "x": 82,
+            "y": 62
+          }
+        },
+        {
+          "id": "japan-again",
+          "from": [
+            692.4,
+            262
+          ],
+          "to": [
+            840.6,
+            195.5
+          ],
+          "controlPoint": [
+            753.4,
+            199.6
+          ],
+          "label": {
+            "zh-HK": "日本往來",
+            "zh-CN": "日本往来",
+            "en": "Japan link"
+          },
+          "labelOffset": {
+            "x": 42,
+            "y": 64
+          },
+          "labelOffsetEn": {
+            "x": 48,
+            "y": 70
+          },
+          "kind": "canal"
+        }
+      ],
+      "highlightCapitals": [
+        "changan",
+        "nalanda",
+        "lhasa",
+        "yangzhou",
+        "nara"
+      ],
+      "relatedFigures": [
+        "xuanzang",
+        "princess-wencheng",
+        "jianzhen"
+      ],
+      "relatedComics": []
+    }
+  ]
+}
