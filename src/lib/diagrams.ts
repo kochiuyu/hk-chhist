@@ -1,0 +1,112 @@
+import westernZhouFeudalism from '../data/s1/diagrams/western-zhou-feudalism.json';
+import qinCentralCommandery from '../data/s1/diagrams/qin-central-commandery.json';
+import tangThreeDepartments from '../data/s1/diagrams/tang-three-departments.json';
+import nineRankVsImperialExam from '../data/s1/diagrams/nine-rank-vs-imperial-exam.json';
+import type {
+  DiagramAnchor,
+  DiagramEdge,
+  DiagramNode,
+  InstitutionalDiagramData,
+  Locale,
+} from './types';
+
+export const institutionalDiagrams: InstitutionalDiagramData[] = [
+  westernZhouFeudalism as unknown as InstitutionalDiagramData,
+  qinCentralCommandery as unknown as InstitutionalDiagramData,
+  nineRankVsImperialExam as unknown as InstitutionalDiagramData,
+  tangThreeDepartments as unknown as InstitutionalDiagramData,
+];
+
+export const diagramsById = new Map(institutionalDiagrams.map((item) => [item.id, item]));
+export const diagramsByTopic = new Map<string, InstitutionalDiagramData[]>();
+for (const diagram of institutionalDiagrams) {
+  for (const topicId of [diagram.topicId, ...(diagram.alsoTopicIds ?? [])]) {
+    const list = diagramsByTopic.get(topicId) ?? [];
+    list.push(diagram);
+    diagramsByTopic.set(topicId, list);
+  }
+}
+
+export function getInstitutionalDiagram(id: string): InstitutionalDiagramData {
+  const diagram = diagramsById.get(id);
+  if (!diagram) throw new Error(`Unknown institutional diagram: ${id}`);
+  return diagram;
+}
+
+export function nodeAnchor(node: DiagramNode, anchor: DiagramAnchor): [number, number] {
+  if (anchor === 'top') return [node.x + node.w / 2, node.y];
+  if (anchor === 'bottom') return [node.x + node.w / 2, node.y + node.h];
+  if (anchor === 'left') return [node.x, node.y + node.h / 2];
+  return [node.x + node.w, node.y + node.h / 2];
+}
+
+function inset(point: [number, number], toward: [number, number], amount: number): [number, number] {
+  const dx = toward[0] - point[0];
+  const dy = toward[1] - point[1];
+  const len = Math.hypot(dx, dy) || 1;
+  return [point[0] + (dx / len) * amount, point[1] + (dy / len) * amount];
+}
+
+export function edgeGeometry(
+  edge: DiagramEdge,
+  nodes: Map<string, DiagramNode>,
+): { d: string; labelX: number; labelY: number; tip: [number, number]; neck: [number, number] } {
+  const from = nodes.get(edge.from);
+  const to = nodes.get(edge.to);
+  if (!from || !to) throw new Error(`Edge ${edge.id} references a missing node`);
+  const start = nodeAnchor(from, edge.fromAnchor);
+  const end = nodeAnchor(to, edge.toAnchor);
+  let points: [number, number][];
+  if (edge.route === 'curve') {
+    const curve = edge.curve ?? 48;
+    const bendLeft = edge.fromAnchor === 'left' || edge.toAnchor === 'left' || (edge.fromAnchor === 'bottom' && edge.toAnchor === 'bottom');
+    const mx = (start[0] + end[0]) / 2 + (bendLeft ? -curve : curve);
+    const my = (start[1] + end[1]) / 2 + (edge.fromAnchor === 'bottom' && edge.toAnchor === 'bottom' ? curve : 0);
+    const samples: [number, number][] = [];
+    for (let i = 0; i <= 16; i++) {
+      const t = i / 16;
+      const mt = 1 - t;
+      samples.push([
+        mt * mt * start[0] + 2 * mt * t * mx + t * t * end[0],
+        mt * mt * start[1] + 2 * mt * t * my + t * t * end[1],
+      ]);
+    }
+    points = samples;
+  } else if (edge.route === 'orthogonal') {
+    const vertical = edge.fromAnchor === 'top' || edge.fromAnchor === 'bottom';
+    if (vertical) {
+      const midY = edge.mid ?? (start[1] + end[1]) / 2;
+      points = [start, [start[0], midY], [end[0], midY], end];
+    } else {
+      const midX = edge.mid ?? (start[0] + end[0]) / 2;
+      points = [start, [midX, start[1]], [midX, end[1]], end];
+    }
+  } else {
+    points = [start, end];
+  }
+  const tip = points[points.length - 1];
+  const prev = points[points.length - 2] ?? points[0];
+  const neck = inset(tip, prev, 11);
+  const trimmed = [...points.slice(0, -1), neck];
+  const d = `M${trimmed.map((point) => `${point[0].toFixed(1)} ${point[1].toFixed(1)}`).join('L')}`;
+  const mid = points[Math.floor(points.length / 2)];
+  return { d, labelX: mid[0], labelY: mid[1], tip, neck };
+}
+
+export function arrowHeadPath(tip: [number, number], neck: [number, number]): string {
+  const dx = tip[0] - neck[0];
+  const dy = tip[1] - neck[1];
+  const len = Math.hypot(dx, dy) || 1;
+  const ux = dx / len;
+  const uy = dy / len;
+  const px = -uy;
+  const py = ux;
+  const headLen = 12.4;
+  const headHalf = 5.1;
+  const base = [tip[0] - ux * headLen, tip[1] - uy * headLen];
+  return `M${tip[0].toFixed(1)} ${tip[1].toFixed(1)}L${(base[0] + px * headHalf).toFixed(1)} ${(base[1] + py * headHalf).toFixed(1)}L${(base[0] - px * headHalf).toFixed(1)} ${(base[1] - py * headHalf).toFixed(1)}Z`;
+}
+
+export function edgeLabelOffset(edge: DiagramEdge, locale: Locale) {
+  return locale === 'en' && edge.labelOffsetEn ? edge.labelOffsetEn : (edge.labelOffset ?? { x: 0, y: -10 });
+}

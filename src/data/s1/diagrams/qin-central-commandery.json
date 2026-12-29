@@ -1,0 +1,380 @@
+{
+  "id": "qin-central-commandery",
+  "grade": "s1",
+  "topicId": "qin-unification",
+  "periodId": "qin-han",
+  "viewBox": "0 0 960 560",
+  "title": {
+    "zh-HK": "秦朝三公九卿與郡縣制",
+    "zh-CN": "秦朝三公九卿与郡县制",
+    "en": "Qin court offices and commanderies"
+  },
+  "subtitle": {
+    "zh-HK": "對照中央官職、地方郡縣，以及分封制與郡縣制的分別。",
+    "zh-CN": "对照中央官职、地方郡县，以及分封制与郡县制的分别。",
+    "en": "Compare court offices, local commanderies, and Zhou grants with Qin counties."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按課文整理三公九卿和郡縣層級，並非秦朝全部官署名單。",
+    "zh-CN": "示意图按课文整理三公九卿和郡县层级，并非秦朝全部官署名单。",
+    "en": "The diagram follows the lesson’s account of senior offices and local districts, not a full Qin staff list."
+  },
+  "nodes": [
+    {
+      "id": "emperor",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 330, "y": 20, "w": 300, "h": 58,
+      "label": { "zh-HK": "皇帝", "zh-CN": "皇帝", "en": "Emperor" },
+      "sublabel": { "zh-HK": "總攬大權", "zh-CN": "总揽大权", "en": "holds central power" },
+      "note": {
+        "zh-HK": "秦統一後，皇帝掌握任用和撤換官員的權力，從而加強中央集權。",
+        "zh-CN": "秦统一后，皇帝掌握任用和撤换官员的权力，从而加强中央集权。",
+        "en": "After unification, the emperor appointed and dismissed officials, drawing power toward the centre."
+      }
+    },
+    {
+      "id": "chancellor",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 168, "w": 276, "h": 78,
+      "label": { "zh-HK": "丞相", "zh-CN": "丞相", "en": "Chancellor" },
+      "sublabel": { "zh-HK": "行政", "zh-CN": "行政", "en": "administration" },
+      "note": {
+        "zh-HK": "丞相協助皇帝處理政務。傳統上，三公指丞相、太尉和御史大夫。",
+        "zh-CN": "丞相协助皇帝处理政务。传统上，三公指丞相、太尉和御史大夫。",
+        "en": "The chancellor helped the emperor run the administration. In the traditional account, the Three Lords were the chancellor, the grand commandant and the imperial counsellor."
+      }
+    },
+    {
+      "id": "commandant",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 342, "y": 168, "w": 276, "h": 78,
+      "label": { "zh-HK": "太尉", "zh-CN": "太尉", "en": "Grand commandant" },
+      "sublabel": { "zh-HK": "軍事", "zh-CN": "军事", "en": "military affairs" },
+      "note": {
+        "zh-HK": "太尉在傳統說法中分管軍事。秦朝把軍事、人事和行政大權集中在皇帝和朝廷手中。",
+        "zh-CN": "太尉在传统说法中分管军事。秦朝把军事、人事和行政大权集中在皇帝和朝廷手中。",
+        "en": "In the traditional account, the grand commandant handled military affairs. Qin kept military, personnel and administrative power at court."
+      }
+    },
+    {
+      "id": "counsellor",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 648, "y": 168, "w": 276, "h": 78,
+      "label": { "zh-HK": "御史大夫", "zh-CN": "御史大夫", "en": "Imperial counsellor" },
+      "sublabel": { "zh-HK": "監察 · 牽制丞相", "zh-CN": "监察 · 牵制丞相", "en": "oversight of officials" },
+      "note": {
+        "zh-HK": "御史大夫負責監察官員。課文以丞相和御史大夫說明中央怎樣分工。",
+        "zh-CN": "御史大夫负责监察官员。课文以丞相和御史大夫说明中央怎样分工。",
+        "en": "The imperial counsellor kept watch over officials. The lesson uses the chancellor and counsellor to show how court work was divided."
+      }
+    },
+    {
+      "id": "nine",
+      "kind": "band",
+      "tone": "ink",
+      "x": 80, "y": 360, "w": 800, "h": 88,
+      "label": { "zh-HK": "九卿", "zh-CN": "九卿", "en": "Nine Ministers" },
+      "sublabel": { "zh-HK": "分理禮儀、司法等專門事務", "zh-CN": "分理礼仪、司法等专门事务", "en": "ritual, justice and other special duties" },
+      "note": {
+        "zh-HK": "九卿分管禮儀、司法等專門事務。例如廷尉主管司法，是九卿之一。",
+        "zh-CN": "九卿分管礼仪、司法等专门事务。例如廷尉主管司法，是九卿之一。",
+        "en": "The Nine Ministers handled special duties such as ritual and justice. The minister of justice was one of them."
+      }
+    },
+    {
+      "id": "centre",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 330, "y": 18, "w": 300, "h": 54,
+      "label": { "zh-HK": "中央直轄", "zh-CN": "中央直辖", "en": "Direct central rule" },
+      "note": {
+        "zh-HK": "秦始皇把全國劃分為若干個郡，每個郡下面再分為若干個縣。地方官由朝廷任免。",
+        "zh-CN": "秦始皇把全国划分为若干个郡，每个郡下面再分为若干个县。地方官由朝廷任免。",
+        "en": "The First Emperor divided the empire into commanderies, and each commandery into counties. The court appointed the local officials."
+      }
+    },
+    {
+      "id": "commandery",
+      "kind": "card",
+      "tone": "jade",
+      "x": 250, "y": 118, "w": 460, "h": 58,
+      "label": { "zh-HK": "郡", "zh-CN": "郡", "en": "Commandery" },
+      "note": {
+        "zh-HK": "管理郡的官員稱為郡守。今天的香港地區當時屬南海郡。",
+        "zh-CN": "管理郡的官员称为郡守。今天的香港地区当时属南海郡。",
+        "en": "A governor ran each commandery. Present-day Hong Kong then lay in Nanhai Commandery."
+      }
+    },
+    {
+      "id": "governor",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 214, "w": 280, "h": 64,
+      "label": { "zh-HK": "郡守", "zh-CN": "郡守", "en": "Governor" },
+      "sublabel": { "zh-HK": "管民政", "zh-CN": "管民政", "en": "civil government" },
+      "note": {
+        "zh-HK": "郡守管理一郡。朝廷可以撤換失職的郡守，另派一人接任。郡守的兒子沒有繼承權。",
+        "zh-CN": "郡守管理一郡。朝廷可以撤换失职的郡守，另派一人接任。郡守的儿子没有继承权。",
+        "en": "The governor ran the commandery. The court could dismiss him and send a replacement. His son had no right to the post."
+      }
+    },
+    {
+      "id": "junwei",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 340, "y": 214, "w": 280, "h": 64,
+      "label": { "zh-HK": "郡尉", "zh-CN": "郡尉", "en": "Commandery commandant" },
+      "sublabel": { "zh-HK": "管軍事", "zh-CN": "管军事", "en": "military affairs" },
+      "note": {
+        "zh-HK": "郡尉協助管治一郡的軍事。郡級官員由朝廷任免，不能把官職傳給子孫。",
+        "zh-CN": "郡尉协助管治一郡的军事。郡级官员由朝廷任免，不能把官职传给子孙。",
+        "en": "The commandery commandant handled military affairs in the district. These posts were appointed by the court and could not be inherited."
+      }
+    },
+    {
+      "id": "jian",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 644, "y": 214, "w": 280, "h": 64,
+      "label": { "zh-HK": "監御史", "zh-CN": "监御史", "en": "Inspector" },
+      "sublabel": { "zh-HK": "監察郡守", "zh-CN": "监察郡守", "en": "watches the governor" },
+      "note": {
+        "zh-HK": "監御史負責監察郡守等地方官。中央既派人管治，也派人監察。",
+        "zh-CN": "监御史负责监察郡守等地方官。中央既派人管治，也派人监察。",
+        "en": "The inspector watched the governor and other local officers. The centre both appointed governors and sent officials to oversee them."
+      }
+    },
+    {
+      "id": "county",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 250, "y": 326, "w": 460, "h": 64,
+      "label": { "zh-HK": "縣", "zh-CN": "县", "en": "County" },
+      "sublabel": { "zh-HK": "縣令或縣長", "zh-CN": "县令或县长", "en": "magistrate" },
+      "note": {
+        "zh-HK": "郡下各縣由縣令或縣長管理。南海是郡，番禺是郡下的一個縣；秦朝把今天的香港地區劃入南海郡番禺縣。",
+        "zh-CN": "郡下各县由县令或县长管理。南海是郡，番禺是郡下的一个县；秦朝把今天的香港地区划入南海郡番禺县。",
+        "en": "A magistrate ran each county. Nanhai was a commandery and Panyu one of its counties. Qin placed present-day Hong Kong in Panyu County."
+      }
+    },
+    {
+      "id": "xiang",
+      "kind": "band",
+      "tone": "ink",
+      "x": 180, "y": 438, "w": 600, "h": 70,
+      "label": { "zh-HK": "鄉、亭、里", "zh-CN": "乡、亭、里", "en": "Township, ting and li" },
+      "sublabel": { "zh-HK": "基層戶籍與賦役", "zh-CN": "基层户籍与赋役", "en": "registers, tax and labour" },
+      "note": {
+        "zh-HK": "縣以下再分鄉、亭、里，登記戶口，徵收賦稅和徵發勞役。長期管治需要官員到任、文書傳遞和糧食供應。",
+        "zh-CN": "县以下再分乡、亭、里，登记户口，征收赋税和征发劳役。长期管治需要官员到任、文书传递和粮食供应。",
+        "en": "Below the county, townships, ting and li registered households and collected tax and labour. Holding territory required officials, documents and supplies."
+      }
+    },
+    {
+      "id": "zhou-head",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 36, "y": 20, "w": 420, "h": 56,
+      "label": { "zh-HK": "西周分封制", "zh-CN": "西周分封制", "en": "Zhou enfeoffment" },
+      "note": {
+        "zh-HK": "西周諸侯通常可以把封國傳給子孫，這叫世襲。管治權留在家族手中。",
+        "zh-CN": "西周诸侯通常可以把封国传给子孙，这叫世袭。管治权留在家族手中。",
+        "en": "Western Zhou lords could usually pass their states to descendants. Power stayed in the family."
+      }
+    },
+    {
+      "id": "qin-head",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 504, "y": 20, "w": 420, "h": 56,
+      "label": { "zh-HK": "秦朝郡縣制", "zh-CN": "秦朝郡县制", "en": "Qin commanderies" },
+      "note": {
+        "zh-HK": "秦統一六國後，改以郡縣管治地方。官員由朝廷任免，不能把官職傳給子孫。",
+        "zh-CN": "秦统一六国后，改以郡县管治地方。官员由朝廷任免，不能把官职传给子孙。",
+        "en": "After conquering the six states, Qin governed through commanderies and counties. Officials were appointed and could not pass on their posts."
+      }
+    },
+    {
+      "id": "zhou-inherit",
+      "kind": "box",
+      "tone": "ochre",
+      "x": 36, "y": 108, "w": 420, "h": 88,
+      "label": { "zh-HK": "世襲割據", "zh-CN": "世袭割据", "en": "Hereditary local rule" },
+      "note": {
+        "zh-HK": "諸侯去世，通常由子孫繼承封國。封國可以在當地徵糧、養兵。",
+        "zh-CN": "诸侯去世，通常由子孙继承封国。封国可以在当地征粮、养兵。",
+        "en": "When a lord died, a descendant usually inherited the state, which collected grain and kept troops of its own."
+      }
+    },
+    {
+      "id": "qin-appoint",
+      "kind": "box",
+      "tone": "cinnabar",
+      "x": 504, "y": 108, "w": 420, "h": 88,
+      "label": { "zh-HK": "皇帝直接任免", "zh-CN": "皇帝直接任免", "en": "Emperor appoints officials" },
+      "note": {
+        "zh-HK": "郡守離任，朝廷另派官員接任。皇帝可以透過任用和撤換官員，直接控制各地。",
+        "zh-CN": "郡守离任，朝廷另派官员接任。皇帝可以透过任用和撤换官员，直接控制各地。",
+        "en": "When a governor left, the court chose a replacement. Control of appointments gave the emperor more power over local affairs."
+      }
+    },
+    {
+      "id": "zhou-split",
+      "kind": "box",
+      "tone": "ochre",
+      "x": 36, "y": 224, "w": 420, "h": 88,
+      "label": { "zh-HK": "權力分散", "zh-CN": "权力分散", "en": "Power spread outward" },
+      "note": {
+        "zh-HK": "諸侯在封國內管治人民，起初保衞王室，後來強大的諸侯也可自行爭勝。",
+        "zh-CN": "诸侯在封国内管治人民，起初保卫王室，后来强大的诸侯也可自行争胜。",
+        "en": "Lords governed their own states. They first shielded the royal house, and later powerful lords could compete on their own."
+      }
+    },
+    {
+      "id": "qin-centre",
+      "kind": "box",
+      "tone": "cinnabar",
+      "x": 504, "y": 224, "w": 420, "h": 88,
+      "label": { "zh-HK": "中央集權", "zh-CN": "中央集权", "en": "Centralisation" },
+      "note": {
+        "zh-HK": "秦朝把軍事、人事和行政大權集中在皇帝和朝廷手中。地方官要執行中央頒布的法令。",
+        "zh-CN": "秦朝把军事、人事和行政大权集中在皇帝和朝廷手中。地方官要执行中央颁布的法令。",
+        "en": "Qin concentrated military, personnel and administrative power at court. Local officials enforced laws issued by the centre."
+      }
+    },
+    {
+      "id": "zhou-duty",
+      "kind": "box",
+      "tone": "ochre",
+      "x": 36, "y": 340, "w": 420, "h": 88,
+      "label": { "zh-HK": "朝覲、納貢、出兵", "zh-CN": "朝觐、纳贡、出兵", "en": "Audience, tribute, troops" },
+      "note": {
+        "zh-HK": "諸侯要向天子朝覲、納貢，戰時帶兵助戰。王室能否號令他們，要看彼此的實力和親屬關係。",
+        "zh-CN": "诸侯要向天子朝觐、纳贡，战时带兵助战。王室能否号令他们，要看彼此的实力和亲属关系。",
+        "en": "Lords owed the king visits, tribute and troops. Whether the court could command them depended on strength and kinship."
+      }
+    },
+    {
+      "id": "qin-noinherit",
+      "kind": "box",
+      "tone": "cinnabar",
+      "x": 504, "y": 340, "w": 420, "h": 88,
+      "label": { "zh-HK": "官職不得世襲", "zh-CN": "官职不得世袭", "en": "Posts not inherited" },
+      "note": {
+        "zh-HK": "郡守、縣令或縣長由朝廷任免，不能把官職傳給子孫。這與西周封國世襲不同。",
+        "zh-CN": "郡守、县令或县长由朝廷任免，不能把官职传给子孙。这与西周封国世袭不同。",
+        "en": "Governors and magistrates were appointed by the court and could not pass their posts to children. This differed from hereditary Zhou grants."
+      }
+    },
+    {
+      "id": "compare-note",
+      "kind": "band",
+      "tone": "ink",
+      "x": 80, "y": 456, "w": 800, "h": 68,
+      "label": { "zh-HK": "誰接管地方？", "zh-CN": "谁接管地方？", "en": "Who takes over locally?" },
+      "sublabel": { "zh-HK": "家族繼承　對　朝廷另派官員", "zh-CN": "家族继承　对　朝廷另派官员", "en": "family succession versus a new court appointment" },
+      "note": {
+        "zh-HK": "比較封建制與郡縣制，關鍵在地方長官離任後由誰接任：子孫繼承，還是朝廷另派官員。",
+        "zh-CN": "比较封建制与郡县制，关键在地方长官离任后由谁接任：子孙继承，还是朝廷另派官员。",
+        "en": "The key contrast is who takes over when a local ruler leaves: a descendant, or an official chosen by the court."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "c-chancellor", "from": "emperor", "to": "chancellor", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 124 },
+    { "id": "c-commandant", "from": "emperor", "to": "commandant", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 124 },
+    { "id": "c-counsellor", "from": "emperor", "to": "counsellor", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 124 },
+    { "id": "c-check", "from": "counsellor", "to": "chancellor", "route": "orthogonal", "style": "dashed", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "bottom", "mid": 292, "label": { "zh-HK": "監察牽制", "zh-CN": "监察牵制", "en": "oversight" }, "labelOffset": { "x": 0, "y": 16 }, "labelOffsetEn": { "x": 0, "y": 16 } },
+    { "id": "c-nine", "from": "commandant", "to": "nine", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "l-commandery", "from": "centre", "to": "commandery", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "l-gov", "from": "commandery", "to": "governor", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 196 },
+    { "id": "l-junwei", "from": "commandery", "to": "junwei", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 196 },
+    { "id": "l-jian", "from": "commandery", "to": "jian", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 196 },
+    { "id": "l-county", "from": "junwei", "to": "county", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "l-xiang", "from": "county", "to": "xiang", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "p-inherit", "from": "zhou-head", "to": "zhou-inherit", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "p-appoint", "from": "qin-head", "to": "qin-appoint", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "p-split", "from": "zhou-inherit", "to": "zhou-split", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "p-centre", "from": "qin-appoint", "to": "qin-centre", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "p-duty", "from": "zhou-split", "to": "zhou-duty", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "p-noinherit", "from": "qin-centre", "to": "qin-noinherit", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top" }
+  ],
+  "modes": [
+    {
+      "id": "court",
+      "label": { "zh-HK": "中央三公九卿", "zh-CN": "中央三公九卿", "en": "Three Lords and Nine Ministers" },
+      "steps": [
+        {
+          "id": "three-lords",
+          "label": { "zh-HK": "皇帝與三公九卿", "zh-CN": "皇帝与三公九卿", "en": "Emperor and senior offices" },
+          "summary": {
+            "zh-HK": "皇帝總攬大權。丞相協助處理政務，太尉分管軍事，御史大夫監察官員並牽制丞相。九卿再分理專門事務。",
+            "zh-CN": "皇帝总揽大权。丞相协助处理政务，太尉分管军事，御史大夫监察官员并牵制丞相。九卿再分理专门事务。",
+            "en": "The emperor held central power. The chancellor ran administration, the grand commandant military affairs, and the imperial counsellor watched officials. The Nine Ministers handled special duties."
+          },
+          "takeaway": {
+            "zh-HK": "三公九卿是協助皇帝分管政務的高級官員的統稱。",
+            "zh-CN": "三公九卿是协助皇帝分管政务的高级官员的统称。",
+            "en": "The Three Lords and Nine Ministers were the senior officials who helped the emperor govern."
+          },
+          "visibleNodes": ["emperor", "chancellor", "commandant", "counsellor", "nine"],
+          "highlightNodes": ["emperor", "counsellor"],
+          "visibleEdges": ["c-chancellor", "c-commandant", "c-counsellor", "c-check", "c-nine"],
+          "highlightEdges": ["c-check"]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "label": { "zh-HK": "地方郡縣制", "zh-CN": "地方郡县制", "en": "Commanderies and counties" },
+      "steps": [
+        {
+          "id": "layers",
+          "label": { "zh-HK": "由中央到鄉里", "zh-CN": "由中央到乡里", "en": "From court to village" },
+          "summary": {
+            "zh-HK": "中央直轄郡縣。郡設郡守、郡尉、監御史；縣由縣令或縣長管理；再下為鄉、亭、里，負責戶籍與賦役。",
+            "zh-CN": "中央直辖郡县。郡设郡守、郡尉、监御史；县由县令或县长管理；再下为乡、亭、里，负责户籍与赋役。",
+            "en": "The centre ruled through commanderies and counties. A commandery had a governor, a commandant and an inspector. Counties had magistrates, with townships, ting and li below for registers, tax and labour."
+          },
+          "takeaway": {
+            "zh-HK": "地方官由朝廷任免，不能把官職傳給子孫。",
+            "zh-CN": "地方官由朝廷任免，不能把官职传给子孙。",
+            "en": "Local officials were appointed by the court and could not pass their posts to their children."
+          },
+          "visibleNodes": ["centre", "commandery", "governor", "junwei", "jian", "county", "xiang"],
+          "highlightNodes": ["commandery", "county"],
+          "visibleEdges": ["l-commandery", "l-gov", "l-junwei", "l-jian", "l-county", "l-xiang"],
+          "highlightEdges": ["l-commandery", "l-county", "l-xiang"]
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "label": { "zh-HK": "分封制 vs 郡縣制", "zh-CN": "分封制 vs 郡县制", "en": "Grants vs commanderies" },
+      "steps": [
+        {
+          "id": "side-by-side",
+          "label": { "zh-HK": "誰接管地方", "zh-CN": "谁接管地方", "en": "Who takes over" },
+          "summary": {
+            "zh-HK": "分封制下，封國世襲，權力分散。郡縣制下，皇帝直接任免官員，官職不得世襲，權力集中在中央。",
+            "zh-CN": "分封制下，封国世袭，权力分散。郡县制下，皇帝直接任免官员，官职不得世袭，权力集中在中央。",
+            "en": "Under enfeoffment, states were hereditary and power spread outward. Under commanderies, the emperor appointed officials, posts were not inherited, and power stayed at the centre."
+          },
+          "takeaway": {
+            "zh-HK": "比較兩制，要看地方長官離任後，權力留在家族，還是回到朝廷。",
+            "zh-CN": "比较两制，要看地方长官离任后，权力留在家族，还是回到朝廷。",
+            "en": "Compare the two systems by asking whether power stayed in the family or returned to the court."
+          },
+          "visibleNodes": ["zhou-head", "qin-head", "zhou-inherit", "qin-appoint", "zhou-split", "qin-centre", "zhou-duty", "qin-noinherit", "compare-note"],
+          "highlightNodes": ["zhou-inherit", "qin-appoint", "zhou-split", "qin-centre"],
+          "visibleEdges": ["p-inherit", "p-appoint", "p-split", "p-centre", "p-duty", "p-noinherit"],
+          "highlightEdges": ["p-inherit", "p-appoint"]
+        }
+      ]
+    }
+  ]
+}

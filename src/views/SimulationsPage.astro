@@ -23,6 +23,9 @@ const base = import.meta.env.BASE_URL;
   <h1>{uiText('simHubTitle', locale)}</h1>
   <p class="lede">{uiText('simHubLede', locale)}</p>
   <p class="note">{uiText('simHubNote', locale)}</p>
+  <p class="note no-print">
+    <a href={localeHref(locale, 'diagrams', base)}>{uiText('diagramHubLink', locale)}</a>
+  </p>
 
   <nav class="sim-tabs no-print" aria-label={uiText('simHubTitle', locale)}>
     {warSimulations.map((simulation, index) => (

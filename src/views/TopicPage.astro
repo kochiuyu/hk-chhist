@@ -12,7 +12,9 @@ import AnnotatedPhoto from '../components/AnnotatedPhoto.astro';
 import LessonVisual from '../components/LessonVisual.astro';
 import ComicStrip from '../components/ComicStrip.astro';
 import WarSimulation from '../components/WarSimulation.astro';
+import InstitutionalDiagram from '../components/InstitutionalDiagram.astro';
 import { simulationsByTopic } from '../lib/simulations';
+import { diagramsByTopic } from '../lib/diagrams';
 import StudyTable from '../components/StudyTable.astro';
 import QuizBlock from '../components/QuizBlock.astro';
 import { localeHref } from '../lib/i18n';
@@ -41,6 +43,7 @@ const terms = allGlossary.filter((term) => termIds.has(term.id));
 const visual = visualsByTopic.get(topicId);
 const comics = comicsByTopic.get(topicId) ?? [];
 const simulations = simulationsByTopic.get(topicId) ?? [];
+const diagrams = diagramsByTopic.get(topicId) ?? [];
 const maps = studyMaps[getPeriodContent(periodId).mapId].filter((map) => map.topicId === topicId);
 const table = tablesByTopic.get(topicId);
 const quiz = getQuizSet(topicQuizId(topicId));
@@ -94,6 +97,9 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
         {simulations.map((simulation) => (
           <a href={`#sim-${simulation.id}`}>{simulation.title[locale]} ↓</a>
         ))}
+        {diagrams.map((diagram) => (
+          <a href={`#diagram-${diagram.id}`}>{diagram.title[locale]} ↓</a>
+        ))}
         {visual && <a href={`#visual-${topicId}`}>{uiText('visualStudy', locale)} ↓</a>}
         {comics.map((comic) => (
           <a href={`#comic-${comic.id}`}>{comic.title[locale]} ↓</a>
@@ -146,6 +152,17 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
           ))}
           <p class="note no-print">
             <a href={localeHref(locale, 'simulations', base)}>{uiText('simHubLink', locale)} →</a>
+          </p>
+        </div>
+      )}
+
+      {diagrams.length > 0 && (
+        <div id="institutional-diagram">
+          {diagrams.map((diagram) => (
+            <InstitutionalDiagram {locale} {diagram} />
+          ))}
+          <p class="note no-print">
+            <a href={localeHref(locale, 'diagrams', base)}>{uiText('diagramHubLink', locale)} →</a>
           </p>
         </div>
       )}

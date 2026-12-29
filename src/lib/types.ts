@@ -434,3 +434,70 @@ export interface WarSimulationData {
   openingLabel?: Localized;
   unifiedNote?: Localized;
 }
+
+export type DiagramNodeKind = 'seal' | 'card' | 'box' | 'band';
+export type DiagramTone = 'cinnabar' | 'jade' | 'ochre' | 'ink' | 'paper';
+export type DiagramAnchor = 'top' | 'bottom' | 'left' | 'right';
+export type DiagramRoute = 'straight' | 'orthogonal' | 'curve';
+export type DiagramEdgeStyle = 'solid' | 'dashed';
+
+export interface DiagramNode {
+  id: string;
+  kind: DiagramNodeKind;
+  tone: DiagramTone;
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+  label: Localized;
+  sublabel?: Localized;
+  note: Localized;
+}
+
+export interface DiagramEdge {
+  id: string;
+  from: string;
+  to: string;
+  route: DiagramRoute;
+  style: DiagramEdgeStyle;
+  tone: DiagramTone;
+  fromAnchor: DiagramAnchor;
+  toAnchor: DiagramAnchor;
+  mid?: number;
+  curve?: number;
+  label?: Localized;
+  labelOffset?: { x: number; y: number };
+  labelOffsetEn?: { x: number; y: number };
+}
+
+export interface DiagramStep {
+  id: string;
+  label: Localized;
+  summary: Localized;
+  takeaway: Localized;
+  visibleNodes: string[];
+  highlightNodes: string[];
+  visibleEdges: string[];
+  highlightEdges: string[];
+}
+
+export interface DiagramMode {
+  id: string;
+  label: Localized;
+  steps: DiagramStep[];
+}
+
+export interface InstitutionalDiagramData {
+  id: string;
+  grade: GradeId;
+  topicId: string;
+  periodId: string;
+  alsoTopicIds?: string[];
+  viewBox: string;
+  title: Localized;
+  subtitle: Localized;
+  disclaimer: Localized;
+  nodes: DiagramNode[];
+  edges: DiagramEdge[];
+  modes: DiagramMode[];
+}

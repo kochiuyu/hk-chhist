@@ -1,0 +1,434 @@
+{
+  "id": "western-zhou-feudalism",
+  "grade": "s1",
+  "topicId": "western-zhou-feudal",
+  "periodId": "prehistoric-xia-shang-zhou",
+  "viewBox": "0 0 960 560",
+  "title": {
+    "zh-HK": "西周宗法與分封等級圖",
+    "zh-CN": "西周宗法与分封等级图",
+    "en": "Western Zhou lineage and enfeoffment"
+  },
+  "subtitle": {
+    "zh-HK": "看等級、繼承、權利義務，以及這套制度後來怎樣鬆動。",
+    "zh-CN": "看等级、继承、权利义务，以及这套制度后来怎样松动。",
+    "en": "Follow rank, succession, duties, and why the grants later weakened."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖只標出課文所述的等級與義務，並非西周全部封國。",
+    "zh-CN": "示意图只标出课文所述的等级与义务，并非西周全部封国。",
+    "en": "The diagram shows the ranks and duties taught in the lesson, not every Western Zhou state."
+  },
+  "nodes": [
+    {
+      "id": "king",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 350, "y": 18, "w": 260, "h": 58,
+      "label": { "zh-HK": "周天子", "zh-CN": "周天子", "en": "Zhou king" },
+      "sublabel": { "zh-HK": "大宗", "zh-CN": "大宗", "en": "senior line" },
+      "note": {
+        "zh-HK": "周天子把土地和管治當地人民的權力授予親族、功臣和先代貴族的後人。受封的人稱為諸侯。",
+        "zh-CN": "周天子把土地和管治当地人民的权力授予亲族、功臣和先代贵族的后人。受封的人称为诸侯。",
+        "en": "The Zhou king granted land and the right to govern its people to relatives, allies and descendants of earlier nobles. The recipients became regional lords."
+      }
+    },
+    {
+      "id": "qi",
+      "kind": "card",
+      "tone": "jade",
+      "x": 28, "y": 128, "w": 140, "h": 52,
+      "label": { "zh-HK": "齊", "zh-CN": "齐", "en": "Qi" },
+      "note": {
+        "zh-HK": "姜太公有助周滅商之功，受封於齊。齊在今天山東一帶。",
+        "zh-CN": "姜太公有助周灭商之功，受封于齐。齐在今天山东一带。",
+        "en": "Jiang Taigong, an ally in the conquest of Shang, received Qi, in present-day Shandong."
+      }
+    },
+    {
+      "id": "lu",
+      "kind": "card",
+      "tone": "jade",
+      "x": 180, "y": 128, "w": 140, "h": 52,
+      "label": { "zh-HK": "魯", "zh-CN": "鲁", "en": "Lu" },
+      "note": {
+        "zh-HK": "周公的封地在魯，由他的兒子伯禽到當地管治。魯與齊同在今天山東一帶。",
+        "zh-CN": "周公的封地在鲁，由他的儿子伯禽到当地管治。鲁与齐同在今天山东一带。",
+        "en": "The Duke of Zhou received Lu, and his son Boqin went there to govern. Lu, like Qi, lay in present-day Shandong."
+      }
+    },
+    {
+      "id": "yan",
+      "kind": "card",
+      "tone": "jade",
+      "x": 332, "y": 128, "w": 140, "h": 52,
+      "label": { "zh-HK": "燕", "zh-CN": "燕", "en": "Yan" },
+      "note": {
+        "zh-HK": "琉璃河出土的克盉、克罍銘文，記載周王命克到燕地為侯。從鎬京到今天北京一帶相距甚遠。",
+        "zh-CN": "琉璃河出土的克盉、克罍铭文，记载周王命克到燕地为侯。从镐京到今天北京一带相距甚远。",
+        "en": "Bronze inscriptions from Liulihe record a Zhou king’s order to Ke to rule Yan. Haojing lay far from the Beijing region."
+      }
+    },
+    {
+      "id": "jin",
+      "kind": "card",
+      "tone": "jade",
+      "x": 484, "y": 128, "w": 140, "h": 52,
+      "label": { "zh-HK": "晉", "zh-CN": "晋", "en": "Jin" },
+      "note": {
+        "zh-HK": "晉是周初受封的諸侯國之一。後來王室東遷，仍要倚賴晉、鄭等國護送。",
+        "zh-CN": "晋是周初受封的诸侯国之一。后来王室东迁，仍要倚赖晋、郑等国护送。",
+        "en": "Jin was one of the states granted in the early Zhou. When the court later moved east, it depended on help from Jin and Zheng."
+      }
+    },
+    {
+      "id": "wey",
+      "kind": "card",
+      "tone": "jade",
+      "x": 636, "y": 128, "w": 140, "h": 52,
+      "label": { "zh-HK": "衞", "zh-CN": "卫", "en": "Wey" },
+      "note": {
+        "zh-HK": "衞是周初分封的諸侯國。課文以齊、魯、燕、晉、衞、宋等國說明受封的範圍。",
+        "zh-CN": "卫是周初分封的诸侯国。课文以齐、鲁、燕、晋、卫、宋等国说明受封的范围。",
+        "en": "Wey was among the early Zhou grants. The lesson uses Qi, Lu, Yan, Jin, Wey and Song as examples of enfeoffed states."
+      }
+    },
+    {
+      "id": "song",
+      "kind": "card",
+      "tone": "jade",
+      "x": 788, "y": 128, "w": 140, "h": 52,
+      "label": { "zh-HK": "宋", "zh-CN": "宋", "en": "Song" },
+      "note": {
+        "zh-HK": "宋是先代貴族後人受封的例子之一。王室既靠同姓親族，也借助異姓功臣和先代之後。",
+        "zh-CN": "宋是先代贵族后人受封的例子之一。王室既靠同姓亲族，也借助异姓功臣和先代之后。",
+        "en": "Song was granted to descendants of an earlier ruling house. The court relied on royal kin, allied lineages and older noble families."
+      }
+    },
+    {
+      "id": "ministers",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 310, "y": 246, "w": 340, "h": 54,
+      "label": { "zh-HK": "卿大夫", "zh-CN": "卿大夫", "en": "Ministers" },
+      "sublabel": { "zh-HK": "受諸侯再分封", "zh-CN": "受诸侯再分封", "en": "granted land by lords" },
+      "note": {
+        "zh-HK": "諸侯又可把部分土地分給卿大夫。這種逐級分封的制度叫封建制。",
+        "zh-CN": "诸侯又可把部分土地分给卿大夫。这种逐级分封的制度叫封建制。",
+        "en": "A lord could grant some land to ministers below him. This graded granting of land is the Zhou feudal system."
+      }
+    },
+    {
+      "id": "shi",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 350, "y": 348, "w": 260, "h": 50,
+      "label": { "zh-HK": "士", "zh-CN": "士", "en": "Shi" },
+      "note": {
+        "zh-HK": "士在卿大夫之下，仍屬貴族等級。典禮中的座位和禮器，讓人看出彼此的等級。",
+        "zh-CN": "士在卿大夫之下，仍属贵族等级。典礼中的座位和礼器，让人看出彼此的等级。",
+        "en": "The shi stood below the ministers and still belonged to the noble ranks. Seating and ritual vessels made rank visible."
+      }
+    },
+    {
+      "id": "commons",
+      "kind": "band",
+      "tone": "ink",
+      "x": 250, "y": 446, "w": 460, "h": 62,
+      "label": { "zh-HK": "庶民", "zh-CN": "庶民", "en": "Commoners" },
+      "sublabel": { "zh-HK": "平民與奴隸", "zh-CN": "平民与奴隶", "en": "farmers and slaves" },
+      "note": {
+        "zh-HK": "庶民包括平民與奴隸，處於等級最下。諸侯受封後，要與當地居民協作，才可取得糧食和兵員。",
+        "zh-CN": "庶民包括平民与奴隶，处于等级最下。诸侯受封后，要与当地居民协作，才可取得粮食和兵员。",
+        "en": "Commoners, including ordinary farmers and slaves, stood at the bottom of the ranks. A lord still needed local people to obtain grain and recruits."
+      }
+    },
+    {
+      "id": "heir",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 48, "y": 128, "w": 300, "h": 70,
+      "label": { "zh-HK": "嫡長子", "zh-CN": "嫡长子", "en": "Eldest son" },
+      "sublabel": { "zh-HK": "繼承大宗地位", "zh-CN": "继承大宗地位", "en": "inherits the senior line" },
+      "note": {
+        "zh-HK": "宗法制按親屬關係規定繼承次序。正妻所生的長子通常優先繼承。",
+        "zh-CN": "宗法制按亲属关系规定继承次序。正妻所生的长子通常优先继承。",
+        "en": "The lineage system set succession by family ties. The eldest son of the principal wife usually came first."
+      }
+    },
+    {
+      "id": "cadets",
+      "kind": "card",
+      "tone": "jade",
+      "x": 612, "y": 128, "w": 300, "h": 70,
+      "label": { "zh-HK": "庶子", "zh-CN": "庶子", "en": "Other sons" },
+      "sublabel": { "zh-HK": "另受分封 · 小宗", "zh-CN": "另受分封 · 小宗", "en": "separate grants · junior lines" },
+      "note": {
+        "zh-HK": "其他子弟可另受分封。他們對天子為小宗，在自己的封地裏又成為本支的中心。",
+        "zh-CN": "其他子弟可另受分封。他们对天子为小宗，在自己的封地里又成为本支的中心。",
+        "en": "Other sons might receive separate grants. They formed junior lines toward the king, yet headed their own branches at home."
+      }
+    },
+    {
+      "id": "lords-minor",
+      "kind": "card",
+      "tone": "jade",
+      "x": 612, "y": 248, "w": 300, "h": 70,
+      "label": { "zh-HK": "諸侯", "zh-CN": "诸侯", "en": "Regional lords" },
+      "sublabel": { "zh-HK": "對天子為小宗", "zh-CN": "对天子为小宗", "en": "junior to the king" },
+      "note": {
+        "zh-HK": "受封的親族對周天子為小宗。各支的親屬關係有助維繫受封各地的周王親族。",
+        "zh-CN": "受封的亲族对周天子为小宗。各支的亲属关系有助维系受封各地的周王亲族。",
+        "en": "Enfeoffed royal relatives formed junior lines toward the Zhou king. Those ties linked royal kin who governed separate territories."
+      }
+    },
+    {
+      "id": "lords-major",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 612, "y": 368, "w": 300, "h": 70,
+      "label": { "zh-HK": "封國內的大宗", "zh-CN": "封国内的大宗", "en": "Senior line at home" },
+      "sublabel": { "zh-HK": "諸侯在本國為大宗", "zh-CN": "诸侯在本国为大宗", "en": "the lord heads his state" },
+      "note": {
+        "zh-HK": "諸侯在自己的封國內又為大宗，由嫡長子繼承封國。封國通常可以世襲。",
+        "zh-CN": "诸侯在自己的封国内又为大宗，由嫡长子继承封国。封国通常可以世袭。",
+        "en": "Inside his own state the lord headed the senior line, and the eldest son usually inherited. Rule of a grant was usually hereditary."
+      }
+    },
+    {
+      "id": "ministers-minor",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 48, "y": 368, "w": 300, "h": 70,
+      "label": { "zh-HK": "卿大夫", "zh-CN": "卿大夫", "en": "Ministers" },
+      "sublabel": { "zh-HK": "對諸侯為小宗", "zh-CN": "对诸侯为小宗", "en": "junior to the lord" },
+      "note": {
+        "zh-HK": "卿大夫受諸侯分封，對諸侯為小宗。宗法制把繼承和分封連在一起。",
+        "zh-CN": "卿大夫受诸侯分封，对诸侯为小宗。宗法制把继承和分封连在一起。",
+        "en": "Ministers received land from a lord and formed junior lines toward him. Lineage rules joined succession to enfeoffment."
+      }
+    },
+    {
+      "id": "grant",
+      "kind": "box",
+      "tone": "cinnabar",
+      "x": 48, "y": 168, "w": 400, "h": 88,
+      "label": { "zh-HK": "下行：授土、授民", "zh-CN": "下行：授土、授民", "en": "Downward: land and people" },
+      "note": {
+        "zh-HK": "天子把土地和管治當地人民的權力授予諸侯。這是封建制度中由上而下的授予。",
+        "zh-CN": "天子把土地和管治当地人民的权力授予诸侯。这是封建制度中由上而下的授予。",
+        "en": "The king granted land and governing authority to the lords. That downward grant was the core of enfeoffment."
+      }
+    },
+    {
+      "id": "duties",
+      "kind": "box",
+      "tone": "jade",
+      "x": 512, "y": 168, "w": 400, "h": 88,
+      "label": { "zh-HK": "上行：朝覲、納貢", "zh-CN": "上行：朝觐、纳贡", "en": "Upward: audience and tribute" },
+      "sublabel": { "zh-HK": "隨軍作戰、拱衛王室", "zh-CN": "随军作战、拱卫王室", "en": "troops and royal defence" },
+      "note": {
+        "zh-HK": "諸侯要親自去拜見天子，稱為朝覲。他們還要進貢財物，戰時帶兵助戰，並拱衛王室。",
+        "zh-CN": "诸侯要亲自去拜见天子，称为朝觐。他们还要进贡财物，战时带兵助战，并拱卫王室。",
+        "en": "Lords had to visit the king in person, send tribute, bring troops in war, and shield the royal house."
+      }
+    },
+    {
+      "id": "lords-duty",
+      "kind": "band",
+      "tone": "jade",
+      "x": 180, "y": 360, "w": 600, "h": 70,
+      "label": { "zh-HK": "諸侯", "zh-CN": "诸侯", "en": "Regional lords" },
+      "sublabel": { "zh-HK": "齊、魯、燕、晉、衞、宋等", "zh-CN": "齐、鲁、燕、晋、卫、宋等", "en": "Qi, Lu, Yan, Jin, Wey, Song…" },
+      "note": {
+        "zh-HK": "諸侯得到土地和管治權，同時負有朝覲、納貢和出兵的義務。富辰後來用「蕃屏」形容諸侯保衞王室的作用。",
+        "zh-CN": "诸侯得到土地和管治权，同时负有朝觐、纳贡和出兵的义务。富辰后来用「蕃屏」形容诸侯保卫王室的作用。",
+        "en": "Lords received land and authority, and owed court visits, tribute and military service. Later, Fu Chen called them a shield around the royal house."
+      }
+    },
+    {
+      "id": "distant",
+      "kind": "box",
+      "tone": "ochre",
+      "x": 28, "y": 150, "w": 210, "h": 120,
+      "label": { "zh-HK": "血緣疏遠", "zh-CN": "血缘疏远", "en": "Kinship thins" },
+      "sublabel": { "zh-HK": "數代之後", "zh-CN": "数代之后", "en": "after generations" },
+      "note": {
+        "zh-HK": "諸侯的子孫一代代在當地徵糧、養兵，與天子的親屬關係卻愈來愈疏遠。",
+        "zh-CN": "诸侯的子孙一代代在当地征粮、养兵，与天子的亲属关系却愈来愈疏远。",
+        "en": "Over the generations, lords collected grain and kept armies while their kinship with the king grew more distant."
+      }
+    },
+    {
+      "id": "strong-lords",
+      "kind": "box",
+      "tone": "jade",
+      "x": 258, "y": 150, "w": 210, "h": 120,
+      "label": { "zh-HK": "諸侯勢大", "zh-CN": "诸侯势大", "en": "Lords grow strong" },
+      "note": {
+        "zh-HK": "封國可以世襲。地方軍隊起初可以迅速保衞王室，後來也可以讓強大的諸侯自行爭勝。",
+        "zh-CN": "封国可以世袭。地方军队起初可以迅速保卫王室，后来也可以让强大的诸侯自行争胜。",
+        "en": "Grants were hereditary. Local armies could defend the king quickly, and later gave powerful lords the means to compete."
+      }
+    },
+    {
+      "id": "weak-court",
+      "kind": "box",
+      "tone": "cinnabar",
+      "x": 488, "y": 150, "w": 210, "h": 120,
+      "label": { "zh-HK": "王室衰微", "zh-CN": "王室衰微", "en": "Royal house weakens" },
+      "note": {
+        "zh-HK": "王室失去西方土地和人口後，能直接徵收的糧食和調用的兵員都減少了。",
+        "zh-CN": "王室失去西方土地和人口后，能直接征收的粮食和调用的兵员都减少了。",
+        "en": "After losing western lands and people, the court could draw on less grain and fewer troops of its own."
+      }
+    },
+    {
+      "id": "eastward",
+      "kind": "box",
+      "tone": "ink",
+      "x": 718, "y": 150, "w": 214, "h": 120,
+      "label": { "zh-HK": "平王東遷", "zh-CN": "平王东迁", "en": "King Ping moves east" },
+      "note": {
+        "zh-HK": "公元前 771 年鎬京失守。翌年周平王把都城東遷到洛邑，要借助諸侯護送。",
+        "zh-CN": "公元前 771 年镐京失守。翌年周平王把都城东迁到洛邑，要借助诸侯护送。",
+        "en": "Haojing fell in 771 BCE. The next year King Ping moved the capital east to Luoyi under the lords’ protection."
+      }
+    },
+    {
+      "id": "hegemony",
+      "kind": "band",
+      "tone": "cinnabar",
+      "x": 160, "y": 360, "w": 640, "h": 78,
+      "label": { "zh-HK": "春秋爭霸", "zh-CN": "春秋争霸", "en": "Contest for hegemony" },
+      "sublabel": { "zh-HK": "王室已難以號令強國", "zh-CN": "王室已难以号令强国", "en": "the king can no longer command the great states" },
+      "note": {
+        "zh-HK": "王室東遷後，已難以號令強國。誰能召集諸侯、主持盟會，就成了春秋各國爭奪的權力。",
+        "zh-CN": "王室东迁后，已难以号令强国。谁能召集诸侯、主持盟会，就成了春秋各国争夺的权力。",
+        "en": "After the move east, the court struggled to command the stronger states. Their rulers competed to call meetings and lead alliances."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "h-qi", "from": "king", "to": "qi", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 102 },
+    { "id": "h-lu", "from": "king", "to": "lu", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 102 },
+    { "id": "h-yan", "from": "king", "to": "yan", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 102 },
+    { "id": "h-jin", "from": "king", "to": "jin", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 102 },
+    { "id": "h-wey", "from": "king", "to": "wey", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 102 },
+    { "id": "h-song", "from": "king", "to": "song", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 102 },
+    { "id": "h-min", "from": "yan", "to": "ministers", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 214 },
+    { "id": "h-shi", "from": "ministers", "to": "shi", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "h-commons", "from": "shi", "to": "commons", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "l-heir", "from": "king", "to": "heir", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 104 },
+    { "id": "l-cadets", "from": "king", "to": "cadets", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 104 },
+    { "id": "l-lords", "from": "cadets", "to": "lords-minor", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "l-major", "from": "lords-minor", "to": "lords-major", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "l-min", "from": "lords-major", "to": "ministers-minor", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "left", "toAnchor": "right", "mid": 480 },
+    { "id": "d-grant", "from": "king", "to": "grant", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 122 },
+    { "id": "d-grant-lords", "from": "grant", "to": "lords-duty", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 300 },
+    { "id": "d-up", "from": "lords-duty", "to": "duties", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "top", "toAnchor": "bottom", "mid": 328 },
+    { "id": "d-up-king", "from": "duties", "to": "king", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "top", "toAnchor": "bottom", "mid": 122 },
+    { "id": "c-1", "from": "distant", "to": "strong-lords", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "c-2", "from": "strong-lords", "to": "weak-court", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "c-3", "from": "weak-court", "to": "eastward", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "c-4", "from": "eastward", "to": "hegemony", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 316 }
+  ],
+  "modes": [
+    {
+      "id": "hierarchy",
+      "label": { "zh-HK": "等級結構", "zh-CN": "等级结构", "en": "Ranks" },
+      "steps": [
+        {
+          "id": "ranks",
+          "label": { "zh-HK": "天子至庶民", "zh-CN": "天子至庶民", "en": "King to commoners" },
+          "summary": {
+            "zh-HK": "西周等級由周天子而下，經過諸侯、卿大夫、士，到達庶民。齊、魯、燕、晉、衞、宋是課文用來說明分封的例子。",
+            "zh-CN": "西周等级由周天子而下，经过诸侯、卿大夫、士，到达庶民。齐、鲁、燕、晋、卫、宋是课文用来说明分封的例子。",
+            "en": "Western Zhou rank ran from the king through lords, ministers and shi to commoners. Qi, Lu, Yan, Jin, Wey and Song are the lesson’s examples of grants."
+          },
+          "takeaway": {
+            "zh-HK": "封建制是逐級授予土地和管治權，不是只有天子與諸侯兩層。",
+            "zh-CN": "封建制是逐级授予土地和管治权，不是只有天子与诸侯两层。",
+            "en": "Enfeoffment granted land and authority in grades, not only between king and lords."
+          },
+          "visibleNodes": ["king", "qi", "lu", "yan", "jin", "wey", "song", "ministers", "shi", "commons"],
+          "highlightNodes": ["king"],
+          "visibleEdges": ["h-qi", "h-lu", "h-yan", "h-jin", "h-wey", "h-song", "h-min", "h-shi", "h-commons"],
+          "highlightEdges": ["h-qi", "h-lu", "h-yan", "h-jin", "h-wey", "h-song"]
+        }
+      ]
+    },
+    {
+      "id": "lineage",
+      "label": { "zh-HK": "宗法制度", "zh-CN": "宗法制度", "en": "Lineage" },
+      "steps": [
+        {
+          "id": "senior-junior",
+          "label": { "zh-HK": "大宗與小宗", "zh-CN": "大宗与小宗", "en": "Senior and junior lines" },
+          "summary": {
+            "zh-HK": "嫡長子繼承大宗地位。庶子另受分封，對天子為小宗；諸侯在自己的封國內又為大宗，卿大夫則為小宗。",
+            "zh-CN": "嫡长子继承大宗地位。庶子另受分封，对天子为小宗；诸侯在自己的封国内又为大宗，卿大夫则为小宗。",
+            "en": "The eldest son of the principal wife inherited the senior line. Other sons received grants and formed junior lines toward the king, while a lord headed the senior line in his own state."
+          },
+          "takeaway": {
+            "zh-HK": "宗法制用血緣安排繼承，也把各地受封的親族連回王室。",
+            "zh-CN": "宗法制用血缘安排继承，也把各地受封的亲族连回王室。",
+            "en": "Lineage rules used kinship to decide succession and to keep granted relatives tied to the royal house."
+          },
+          "visibleNodes": ["king", "heir", "cadets", "lords-minor", "lords-major", "ministers-minor"],
+          "highlightNodes": ["king", "heir", "cadets", "lords-minor"],
+          "visibleEdges": ["l-heir", "l-cadets", "l-lords", "l-major", "l-min"],
+          "highlightEdges": ["l-heir", "l-cadets", "l-lords"]
+        }
+      ]
+    },
+    {
+      "id": "duties",
+      "label": { "zh-HK": "權利與義務", "zh-CN": "权利与义务", "en": "Rights and duties" },
+      "steps": [
+        {
+          "id": "two-way",
+          "label": { "zh-HK": "雙向的授予與回報", "zh-CN": "双向的授予与回报", "en": "Grant and return" },
+          "summary": {
+            "zh-HK": "天子向下授土、授民。諸侯向上朝覲、納貢、隨軍作戰，並拱衛王室。",
+            "zh-CN": "天子向下授土、授民。诸侯向上朝觐、纳贡、随军作战，并拱卫王室。",
+            "en": "The king granted land and people downward. Lords owed court visits, tribute, military help and defence of the royal house."
+          },
+          "takeaway": {
+            "zh-HK": "封建把土地和管治權交給諸侯，諸侯則負有朝覲、納貢和出兵的義務。",
+            "zh-CN": "封建把土地和管治权交给诸侯，诸侯则负有朝觐、纳贡和出兵的义务。",
+            "en": "Lords received land and authority in return for court visits, tribute and military service."
+          },
+          "visibleNodes": ["king", "grant", "duties", "lords-duty"],
+          "highlightNodes": ["grant", "duties"],
+          "visibleEdges": ["d-grant", "d-grant-lords", "d-up", "d-up-king"],
+          "highlightEdges": ["d-grant", "d-up"]
+        }
+      ]
+    },
+    {
+      "id": "decline",
+      "label": { "zh-HK": "分封制為何瓦解", "zh-CN": "分封制为何瓦解", "en": "Why grants weakened" },
+      "steps": [
+        {
+          "id": "unravel",
+          "label": { "zh-HK": "由疏遠到爭霸", "zh-CN": "由疏远到争霸", "en": "From distance to rivalry" },
+          "summary": {
+            "zh-HK": "數代之後血緣疏遠，諸侯勢大，王室衰微。平王東遷後，強大的諸侯轉而爭奪號令天下的地位。",
+            "zh-CN": "数代之后血缘疏远，诸侯势大，王室衰微。平王东迁后，强大的诸侯转而争夺号令天下的地位。",
+            "en": "After several generations kinship thinned, lords grew strong and the royal house weakened. After King Ping moved east, powerful states competed for leadership."
+          },
+          "takeaway": {
+            "zh-HK": "地方軍隊可以迅速保衞王室，也可以讓強大的諸侯自行爭霸。",
+            "zh-CN": "地方军队可以迅速保卫王室，也可以让强大的诸侯自行争霸。",
+            "en": "Local armies could defend the king quickly. They also gave powerful lords the means to compete for leadership."
+          },
+          "visibleNodes": ["distant", "strong-lords", "weak-court", "eastward", "hegemony"],
+          "highlightNodes": ["eastward", "hegemony"],
+          "visibleEdges": ["c-1", "c-2", "c-3", "c-4"],
+          "highlightEdges": ["c-4"]
+        }
+      ]
+    }
+  ]
+}

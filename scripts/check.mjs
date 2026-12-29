@@ -292,6 +292,127 @@ walkLocalized(chinaBaseMap, 'simulations.baseMap');
   }
 }
 
+{
+  const topicIds = new Set(grades.s1.topics.map((topic) => topic.id));
+  const expected = [
+    {
+      file: 'western-zhou-feudalism.json',
+      id: 'western-zhou-feudalism',
+      topicId: 'western-zhou-feudal',
+      periodId: 'prehistoric-xia-shang-zhou',
+      modes: ['hierarchy', 'lineage', 'duties', 'decline'],
+      requiredNodes: ['king', 'qi', 'lu', 'yan', 'jin', 'wey', 'song', 'ministers', 'shi', 'commons', 'heir', 'cadets'],
+      phrases: {
+        'zh-HK': ['授土', '朝覲', '大宗', '小宗', '平王東遷'],
+        'zh-CN': ['授土', '朝觐', '大宗', '小宗', '平王东迁'],
+        en: ['Zhou king', 'audience', 'senior line', 'King Ping'],
+      },
+    },
+    {
+      file: 'qin-central-commandery.json',
+      id: 'qin-central-commandery',
+      topicId: 'qin-unification',
+      periodId: 'qin-han',
+      modes: ['court', 'local', 'compare'],
+      requiredNodes: ['emperor', 'chancellor', 'commandant', 'counsellor', 'nine', 'governor', 'junwei', 'jian', 'county'],
+      phrases: {
+        'zh-HK': ['丞相', '太尉', '御史大夫', '郡守', '不得世襲'],
+        'zh-CN': ['丞相', '太尉', '御史大夫', '郡守', '不得世袭'],
+        en: ['Chancellor', 'Grand commandant', 'Imperial counsellor', 'Governor'],
+      },
+    },
+    {
+      file: 'nine-rank-vs-imperial-exam.json',
+      id: 'nine-rank-vs-imperial-exam',
+      topicId: 'sui-kaihuang',
+      periodId: 'sui-tang',
+      alsoTopicIds: ['wei-jin-culture'],
+      modes: ['nine-rank', 'exam', 'compare'],
+      requiredNodes: ['assessor', 'saying', 'sui-wen', 'sui-yang', 'tang-exams', 'personnel-exam'],
+      phrases: {
+        'zh-HK': ['上品無寒門', '隋文帝', '進士科', '吏部選試'],
+        'zh-CN': ['上品无寒门', '隋文帝', '进士科', '吏部选试'],
+        en: ['Emperor Wen of Sui', 'jinshi', 'Personnel selection'],
+      },
+    },
+    {
+      file: 'tang-three-departments.json',
+      id: 'tang-three-departments',
+      topicId: 'tang-founding-prosperity',
+      periodId: 'sui-tang',
+      modes: ['edict'],
+      requiredNodes: ['emperor', 'hall', 'zhongshu', 'menxia', 'shangshu', 'personnel', 'revenue', 'rites', 'war', 'justice', 'works'],
+      phrases: {
+        'zh-HK': ['中書省', '門下省', '尚書省', '封駁退回', '政事堂'],
+        'zh-CN': ['中书省', '门下省', '尚书省', '封驳退回', '政事堂'],
+        en: ['Secretariat', 'Chancellery', 'returned for revision'],
+      },
+    },
+  ];
+
+  if (!existsSync('src/data/s1/diagrams')) fail('missing src/data/s1/diagrams');
+  const files = existsSync('src/data/s1/diagrams') ? readdirSync('src/data/s1/diagrams').filter((name) => name.endsWith('.json')).sort() : [];
+  if (files.join() !== expected.map((item) => item.file).sort().join()) {
+    fail(`s1 diagrams files mismatch: ${files.join(', ')}`);
+  }
+
+  for (const spec of expected) {
+    const diagram = readJson(`src/data/s1/diagrams/${spec.file}`);
+    walkLocalized(diagram, `s1.diagrams.${spec.id}`);
+    if (diagram.id !== spec.id) fail(`${spec.id} id mismatch`);
+    if (diagram.topicId !== spec.topicId) fail(`${spec.id} topic mismatch`);
+    if (diagram.periodId !== spec.periodId) fail(`${spec.id} period mismatch`);
+    if (diagram.viewBox !== '0 0 960 560') fail(`${spec.id} viewBox must be 0 0 960 560`);
+    if (!topicIds.has(diagram.topicId)) fail(`${spec.id} unknown topic ${diagram.topicId}`);
+    for (const topicId of diagram.alsoTopicIds ?? []) {
+      if (!topicIds.has(topicId)) fail(`${spec.id} unknown alsoTopicId ${topicId}`);
+    }
+    if ((diagram.alsoTopicIds ?? []).join() !== (spec.alsoTopicIds ?? []).join()) {
+      fail(`${spec.id} alsoTopicIds mismatch`);
+    }
+    const nodeIds = diagram.nodes.map((node) => node.id);
+    const edgeIds = diagram.edges.map((edge) => edge.id);
+    if (new Set(nodeIds).size !== nodeIds.length) fail(`${spec.id} duplicate node id`);
+    if (new Set(edgeIds).size !== edgeIds.length) fail(`${spec.id} duplicate edge id`);
+    for (const id of spec.requiredNodes) {
+      if (!nodeIds.includes(id)) fail(`${spec.id} missing node ${id}`);
+    }
+    for (const node of diagram.nodes) {
+      if (node.x < 8 || node.y < 8 || node.x + node.w > 952 || node.y + node.h > 552) {
+        fail(`${spec.id} node ${node.id} sits outside the 960×560 frame`);
+      }
+      if (node.w < 48 || node.h < 40) fail(`${spec.id} node ${node.id} is too small for a label`);
+    }
+    for (const edge of diagram.edges) {
+      if (!nodeIds.includes(edge.from) || !nodeIds.includes(edge.to)) fail(`${spec.id} edge ${edge.id} references a missing node`);
+    }
+    if (diagram.modes.map((mode) => mode.id).join() !== spec.modes.join()) fail(`${spec.id} mode order mismatch`);
+    for (const mode of diagram.modes) {
+      if (!mode.steps.length) fail(`${spec.id} mode ${mode.id} has no steps`);
+      for (const step of mode.steps) {
+        for (const id of [...step.visibleNodes, ...step.highlightNodes]) {
+          if (!nodeIds.includes(id)) fail(`${spec.id} ${step.id} unknown node ${id}`);
+        }
+        for (const id of [...step.visibleEdges, ...step.highlightEdges]) {
+          if (!edgeIds.includes(id)) fail(`${spec.id} ${step.id} unknown edge ${id}`);
+        }
+        for (const id of step.highlightNodes) {
+          if (!step.visibleNodes.includes(id)) fail(`${spec.id} ${step.id} highlights hidden node ${id}`);
+        }
+        for (const id of step.highlightEdges) {
+          if (!step.visibleEdges.includes(id)) fail(`${spec.id} ${step.id} highlights hidden edge ${id}`);
+        }
+      }
+    }
+    const blob = JSON.stringify(diagram);
+    for (const locale of LOCALES) {
+      for (const phrase of spec.phrases[locale]) {
+        if (!blob.includes(phrase)) fail(`${spec.id} missing ${locale} phrase ${phrase}`);
+      }
+    }
+  }
+}
+
 if (curriculum.sources.frameworkBilingual !== 'https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/references-and-resources/chinese-history/chinese_history_framework_bilingual_r.pdf') {
   fail('curriculum framework URL mismatch');
 }
@@ -1361,4 +1482,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log('check: curriculum, S1–S6 data, locales, comics, and quizzes look consistent.');
+console.log('check: curriculum, S1–S6 data, locales, comics, diagrams, and quizzes look consistent.');

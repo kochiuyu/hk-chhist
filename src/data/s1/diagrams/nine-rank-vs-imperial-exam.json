@@ -1,0 +1,391 @@
+{
+  "id": "nine-rank-vs-imperial-exam",
+  "grade": "s1",
+  "topicId": "sui-kaihuang",
+  "periodId": "sui-tang",
+  "alsoTopicIds": ["wei-jin-culture"],
+  "viewBox": "0 0 960 560",
+  "title": {
+    "zh-HK": "九品中正制 vs 隋唐科舉制",
+    "zh-CN": "九品中正制 vs 隋唐科举制",
+    "en": "Nine ranks and the imperial examinations"
+  },
+  "subtitle": {
+    "zh-HK": "比較中正官評品與隋唐考試選官，看家世和考試怎樣影響仕途。",
+    "zh-CN": "比较中正官评品与隋唐考试选官，看家世和考试怎样影响仕途。",
+    "en": "Compare nine-rank assessments with Sui–Tang examinations, and see how birth and tests shaped careers."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按課文整理選官辦法。唐代及第後通常仍要經吏部選拔，家世和人脈仍會影響仕途。",
+    "zh-CN": "示意图按课文整理选官办法。唐代及第后通常仍要经吏部选拔，家世和人脉仍会影响仕途。",
+    "en": "The diagram follows the lesson’s account of selection. A Tang pass still usually required Personnel selection, and family ties still mattered."
+  },
+  "nodes": [
+    {
+      "id": "assessor",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 300, "y": 20, "w": 360, "h": 58,
+      "label": { "zh-HK": "中正官", "zh-CN": "中正官", "en": "Local assessor" },
+      "sublabel": { "zh-HK": "品評本地人才", "zh-CN": "品评本地人才", "en": "rates local candidates" },
+      "note": {
+        "zh-HK": "曹魏推行九品中正制，由稱為中正的官員品評本地人才，分為九等，供朝廷選官參考。",
+        "zh-CN": "曹魏推行九品中正制，由称为中正的官员品评本地人才，分为九等，供朝廷选官参考。",
+        "en": "Cao Wei introduced the nine-rank system. Officials called assessors rated local candidates in nine grades for the court."
+      }
+    },
+    {
+      "id": "nine-grades",
+      "kind": "band",
+      "tone": "jade",
+      "x": 80, "y": 130, "w": 800, "h": 64,
+      "label": { "zh-HK": "九品", "zh-CN": "九品", "en": "Nine grades" },
+      "sublabel": { "zh-HK": "上品較易從較高官職起步", "zh-CN": "上品较易从较高官职起步", "en": "high grades opened senior posts" },
+      "note": {
+        "zh-HK": "一名青年若獲中正官評為上品，便較有機會從較高的官職起步。",
+        "zh-CN": "一名青年若获中正官评为上品，便较有机会从较高的官职起步。",
+        "en": "A young man with a high rating could start his career in a more senior post."
+      }
+    },
+    {
+      "id": "family",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 80, "y": 246, "w": 800, "h": 72,
+      "label": { "zh-HK": "門第愈來愈重要", "zh-CN": "门第愈来愈重要", "en": "Family standing counted for more" },
+      "note": {
+        "zh-HK": "後來評級愈來愈看重一個人的家族出身和地位，也就是門第。士族子弟較易獲評為上品。",
+        "zh-CN": "后来评级愈来愈看重一个人的家族出身和地位，也就是门第。士族子弟较易获评为上品。",
+        "en": "Over time the rating leaned more on family standing. Children of great families were more likely to receive high grades."
+      }
+    },
+    {
+      "id": "saying",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 80, "y": 358, "w": 800, "h": 72,
+      "label": { "zh-HK": "上品無寒門，下品無勢族", "zh-CN": "上品无寒门，下品无势族", "en": "High ranks closed to poor families" },
+      "note": {
+        "zh-HK": "後世用「上品無寒門，下品無勢族」批評這套流弊：高品多歸有勢家族，寒門難以進入上品。這是對制度流弊的概括，不是曹魏當初訂立的條文。",
+        "zh-CN": "后世用「上品无寒门，下品无势族」批评这套流弊：高品多归有势家族，寒门难以进入上品。这是对制度流弊的概括，不是曹魏当初订立的条文。",
+        "en": "Later critics summed up the abuse as high ranks without poor families, and low ranks without powerful clans. This describes the later abuse, not the original Wei rule."
+      }
+    },
+    {
+      "id": "blocked",
+      "kind": "band",
+      "tone": "ink",
+      "x": 160, "y": 468, "w": 640, "h": 58,
+      "label": { "zh-HK": "寒門士子晉升受阻", "zh-CN": "寒门士子晋升受阻", "en": "Able commoners faced a blocked path" },
+      "note": {
+        "zh-HK": "一般家庭出身的人即使有才，也較難獲得相同機會。家世逐漸成為選官的重要依據。",
+        "zh-CN": "一般家庭出身的人即使有才，也较难获得相同机会。家世逐渐成为选官的重要依据。",
+        "en": "Talented people from ordinary families had fewer opportunities. Family background grew increasingly important in selection."
+      }
+    },
+    {
+      "id": "sui-wen",
+      "kind": "card",
+      "tone": "jade",
+      "x": 28, "y": 24, "w": 292, "h": 78,
+      "label": { "zh-HK": "隋文帝", "zh-CN": "隋文帝", "en": "Emperor Wen of Sui" },
+      "sublabel": { "zh-HK": "分科舉人", "zh-CN": "分科举人", "en": "selected by subjects" },
+      "note": {
+        "zh-HK": "隋文帝改革選官，不再單靠中正評品，改以分科取人。這為後來的科舉打開道路。",
+        "zh-CN": "隋文帝改革选官，不再单靠中正评品，改以分科取人。这为后来的科举打开道路。",
+        "en": "Emperor Wen of Sui changed selection so that candidates were no longer chosen only by nine-rank assessment. Subject examinations opened the later examination path."
+      }
+    },
+    {
+      "id": "sui-yang",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 334, "y": 24, "w": 292, "h": 78,
+      "label": { "zh-HK": "隋煬帝", "zh-CN": "隋炀帝", "en": "Emperor Yang of Sui" },
+      "sublabel": { "zh-HK": "設進士科", "zh-CN": "设进士科", "en": "founded the jinshi degree" },
+      "note": {
+        "zh-HK": "隋煬帝時設立進士科。此後進士科在唐代愈受重視。",
+        "zh-CN": "隋炀帝时设立进士科。此后进士科在唐代愈受重视。",
+        "en": "Emperor Yang of Sui established the jinshi examination. Under Tang it grew especially important."
+      }
+    },
+    {
+      "id": "tang-exams",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 640, "y": 24, "w": 292, "h": 78,
+      "label": { "zh-HK": "唐代", "zh-CN": "唐代", "en": "Tang" },
+      "sublabel": { "zh-HK": "完善明經與進士", "zh-CN": "完善明经与进士", "en": "mingjing and jinshi" },
+      "note": {
+        "zh-HK": "唐代考試分為進士、明經等科。明經科着重儒家經典，進士科重視文章，後來也重視詩賦。",
+        "zh-CN": "唐代考试分为进士、明经等科。明经科着重儒家经典，进士科重视文章，后来也重视诗赋。",
+        "en": "Tang examinations included jinshi and mingjing. Mingjing tested the classics. Jinshi valued writing, and later verse."
+      }
+    },
+    {
+      "id": "local-exam",
+      "kind": "card",
+      "tone": "jade",
+      "x": 48, "y": 168, "w": 270, "h": 78,
+      "label": { "zh-HK": "地方報考", "zh-CN": "地方报考", "en": "Local candidacy" },
+      "sublabel": { "zh-HK": "州縣選送", "zh-CN": "州县选送", "en": "sent on by prefectures" },
+      "note": {
+        "zh-HK": "唐代讀書人可從官學獲薦，也可在地方報考，由州縣選送到京城。",
+        "zh-CN": "唐代读书人可从官学获荐，也可在地方报考，由州县选送到京城。",
+        "en": "Tang scholars could be nominated by government schools or qualify locally and be sent to the capital."
+      }
+    },
+    {
+      "id": "capital-exam",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 345, "y": 168, "w": 270, "h": 78,
+      "label": { "zh-HK": "省試", "zh-CN": "省试", "en": "Capital examination" },
+      "sublabel": { "zh-HK": "明經、進士等科", "zh-CN": "明经、进士等科", "en": "mingjing, jinshi and other subjects" },
+      "note": {
+        "zh-HK": "到京城後按科目應考。及第是通過考試的意思，取得官職還要經過選拔。",
+        "zh-CN": "到京城后按科目应考。及第是通过考试的意思，取得官职还要经过选拔。",
+        "en": "Candidates sat the capital examinations by subject. Passing meant success in the examination, not an immediate official post."
+      }
+    },
+    {
+      "id": "personnel-exam",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 642, "y": 168, "w": 270, "h": 78,
+      "label": { "zh-HK": "吏部選試", "zh-CN": "吏部选试", "en": "Personnel selection" },
+      "sublabel": { "zh-HK": "言談、書寫、判斷", "zh-CN": "言谈、书写、判断", "en": "speech, writing, judgement" },
+      "note": {
+        "zh-HK": "取得資格後，通常還要經吏部選拔，考察言談、書寫和判斷事務的能力，才獲委任。",
+        "zh-CN": "取得资格后，通常还要经吏部选拔，考察言谈、书写和判断事务的能力，才获委任。",
+        "en": "Successful candidates generally still faced selection by the Ministry of Personnel, testing speech, handwriting and practical judgement."
+      }
+    },
+    {
+      "id": "office",
+      "kind": "band",
+      "tone": "ink",
+      "x": 180, "y": 300, "w": 600, "h": 64,
+      "label": { "zh-HK": "寒門也可循考試求仕", "zh-CN": "寒门也可循考试求仕", "en": "Examinations opened a path to office" },
+      "note": {
+        "zh-HK": "讀書人可憑考試成績取得入仕資格。家世和人脈仍會影響仕途，但選官不再只看門第。",
+        "zh-CN": "读书人可凭考试成绩取得入仕资格。家世和人脉仍会影响仕途，但选官不再只看门第。",
+        "en": "A scholar could qualify by examination. Family and connections still influenced careers, but selection no longer rested on birth alone."
+      }
+    },
+    {
+      "id": "exam-limit",
+      "kind": "box",
+      "tone": "paper",
+      "x": 80, "y": 412, "w": 800, "h": 88,
+      "label": { "zh-HK": "及第並非立即做官", "zh-CN": "及第并非立即做官", "en": "A pass was not an immediate post" },
+      "note": {
+        "zh-HK": "課文提醒：考中進士並不立即做官，通常還要經吏部選拔。比較九品中正與科舉時，不要把考試寫成唯一的仕途。",
+        "zh-CN": "课文提醒：考中进士并不立即做官，通常还要经吏部选拔。比较九品中正与科举时，不要把考试写成唯一的仕途。",
+        "en": "The lesson notes that passing jinshi did not itself confer office. Personnel selection still followed. Examinations widened the path; they did not make birth irrelevant."
+      }
+    },
+    {
+      "id": "left-head",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 36, "y": 20, "w": 420, "h": 56,
+      "label": { "zh-HK": "魏晉九品中正制", "zh-CN": "魏晋九品中正制", "en": "Wei–Jin nine ranks" },
+      "note": {
+        "zh-HK": "中正官評定品第。流弊演變為只看家世門第，寒門士子晉升受阻。",
+        "zh-CN": "中正官评定品第。流弊演变为只看家世门第，寒门士子晋升受阻。",
+        "en": "Assessors assigned grades. The abuse made family standing decisive, and blocked able people from ordinary families."
+      }
+    },
+    {
+      "id": "right-head",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 504, "y": 20, "w": 420, "h": 56,
+      "label": { "zh-HK": "隋唐科舉制", "zh-CN": "隋唐科举制", "en": "Sui–Tang examinations" },
+      "note": {
+        "zh-HK": "隋唐以分科考試選拔人才。寒門士子可透過考試取得入仕資格。",
+        "zh-CN": "隋唐以分科考试选拔人才。寒门士子可透过考试取得入仕资格。",
+        "en": "Sui and Tang selected candidates by subject examinations. Scholars from ordinary families could qualify by sitting the tests."
+      }
+    },
+    {
+      "id": "left-power",
+      "kind": "box",
+      "tone": "ochre",
+      "x": 36, "y": 108, "w": 420, "h": 88,
+      "label": { "zh-HK": "選官看重門第", "zh-CN": "选官看重门第", "en": "Birth weighed heavily" },
+      "note": {
+        "zh-HK": "士族能為子弟提供書籍、師長和人脈。中正官看重門第時，子弟較易獲評為上品。",
+        "zh-CN": "士族能为子弟提供书籍、师长和人脉。中正官看重门第时，子弟较易获评为上品。",
+        "en": "Great families could give their children books, teachers and contacts. When assessors valued birth, those children more easily earned high grades."
+      }
+    },
+    {
+      "id": "right-power",
+      "kind": "box",
+      "tone": "cinnabar",
+      "x": 504, "y": 108, "w": 420, "h": 88,
+      "label": { "zh-HK": "選官權歸朝廷", "zh-CN": "选官权归朝廷", "en": "The court held selection" },
+      "note": {
+        "zh-HK": "科舉由朝廷主持考試，選官權由世族把持轉歸中央。地方仍要選送人選，但不再由中正評定品第。",
+        "zh-CN": "科举由朝廷主持考试，选官权由世族把持转归中央。地方仍要选送人选，但不再由中正评定品第。",
+        "en": "The court ran the examinations, so selection moved away from great families. Local offices still sent candidates, but assessors no longer assigned the grades."
+      }
+    },
+    {
+      "id": "left-base",
+      "kind": "box",
+      "tone": "ochre",
+      "x": 36, "y": 224, "w": 420, "h": 88,
+      "label": { "zh-HK": "仕途較窄", "zh-CN": "仕途较窄", "en": "A narrower path" },
+      "note": {
+        "zh-HK": "一般家庭出身的人即使有才，也較難獲得相同機會。統治基礎較倚賴士族。",
+        "zh-CN": "一般家庭出身的人即使有才，也较难获得相同机会。统治基础较倚赖士族。",
+        "en": "Talented people from ordinary families had fewer chances. Government relied more heavily on the great families."
+      }
+    },
+    {
+      "id": "right-base",
+      "kind": "box",
+      "tone": "cinnabar",
+      "x": 504, "y": 224, "w": 420, "h": 88,
+      "label": { "zh-HK": "擴大統治基礎", "zh-CN": "扩大统治基础", "en": "A wider base of officials" },
+      "note": {
+        "zh-HK": "寒門士子可透過考試求仕，朝廷可以從更多讀書人中選官，不必只靠少數家族。",
+        "zh-CN": "寒门士子可透过考试求仕，朝廷可以从更多读书人中选官，不必只靠少数家族。",
+        "en": "Scholars from ordinary families could seek office by examination. The court could choose from a wider pool than a few great clans."
+      }
+    },
+    {
+      "id": "left-study",
+      "kind": "box",
+      "tone": "ochre",
+      "x": 36, "y": 340, "w": 420, "h": 88,
+      "label": { "zh-HK": "家學與門第", "zh-CN": "家学与门第", "en": "Family learning and rank" },
+      "note": {
+        "zh-HK": "士族重視家譜和門第相當的婚姻。個人即使很有學問，缺少家族支持仍可能處於劣勢。",
+        "zh-CN": "士族重视家谱和门第相当的婚姻。个人即使很有学问，缺少家族支持仍可能处于劣势。",
+        "en": "Great families kept genealogies and married within similar ranks. Learning alone could still leave a candidate at a disadvantage."
+      }
+    },
+    {
+      "id": "right-study",
+      "kind": "box",
+      "tone": "cinnabar",
+      "x": 504, "y": 340, "w": 420, "h": 88,
+      "label": { "zh-HK": "促進讀書風氣", "zh-CN": "促进读书风气", "en": "Study for the examinations" },
+      "note": {
+        "zh-HK": "考試重視經典和文章，讀書成為求仕的途徑。社會階層流動比只看門第時較有機會。",
+        "zh-CN": "考试重视经典和文章，读书成为求仕的途径。社会阶层流动比只看门第时较有机会。",
+        "en": "The examinations valued classics and writing, so study became a route to office. Movement between ranks became more possible than under birth-based grading."
+      }
+    },
+    {
+      "id": "impact",
+      "kind": "band",
+      "tone": "ink",
+      "x": 80, "y": 456, "w": 800, "h": 68,
+      "label": { "zh-HK": "制度影響", "zh-CN": "制度影响", "en": "Institutional effect" },
+      "sublabel": { "zh-HK": "選官權歸中央 · 擴大基礎 · 較能流動", "zh-CN": "选官权归中央 · 扩大基础 · 较能流动", "en": "selection at court, a wider base, more movement" },
+      "note": {
+        "zh-HK": "從九品中正到科舉，選官權由世族把持轉歸中央朝廷，擴大統治基礎，並促進社會階層流動與讀書風氣。家世仍有影響，但不再是唯一依據。",
+        "zh-CN": "从九品中正到科举，选官权由世族把持转归中央朝廷，扩大统治基础，并促进社会阶层流动与读书风气。家世仍有影响，但不再是唯一依据。",
+        "en": "From nine ranks to examinations, selection moved from great families to the court, widened the ruling base, and encouraged study and social movement. Birth still mattered, but it was no longer the only measure."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "n-grades", "from": "assessor", "to": "nine-grades", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "n-family", "from": "nine-grades", "to": "family", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "n-saying", "from": "family", "to": "saying", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "n-blocked", "from": "saying", "to": "blocked", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "e-yang", "from": "sui-wen", "to": "sui-yang", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-tang", "from": "sui-yang", "to": "tang-exams", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-local", "from": "tang-exams", "to": "local-exam", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 136 },
+    { "id": "e-capital", "from": "local-exam", "to": "capital-exam", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-personnel", "from": "capital-exam", "to": "personnel-exam", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-office", "from": "capital-exam", "to": "office", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "e-limit", "from": "office", "to": "exam-limit", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "k-left", "from": "left-head", "to": "left-power", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "k-right", "from": "right-head", "to": "right-power", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "k-left-2", "from": "left-power", "to": "left-base", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "k-right-2", "from": "right-power", "to": "right-base", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "k-left-3", "from": "left-base", "to": "left-study", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "k-right-3", "from": "right-base", "to": "right-study", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top" }
+  ],
+  "modes": [
+    {
+      "id": "nine-rank",
+      "label": { "zh-HK": "魏晉九品中正制", "zh-CN": "魏晋九品中正制", "en": "Nine-rank system" },
+      "steps": [
+        {
+          "id": "abuse",
+          "label": { "zh-HK": "由評品到看門第", "zh-CN": "由评品到看门第", "en": "From grades to birth" },
+          "summary": {
+            "zh-HK": "中正官評定品第，供朝廷選官參考。後來評級愈來愈看重門第，形成「上品無寒門，下品無勢族」，寒門士子晉升受阻。",
+            "zh-CN": "中正官评定品第，供朝廷选官参考。后来评级愈来愈看重门第，形成「上品无寒门，下品无势族」，寒门士子晋升受阻。",
+            "en": "Assessors graded candidates for the court. Later ratings leaned on family standing, summed up as high ranks closed to poor families, and able commoners found the path blocked."
+          },
+          "takeaway": {
+            "zh-HK": "九品中正制下，家世逐漸成為選官的重要依據。",
+            "zh-CN": "九品中正制下，家世逐渐成为选官的重要依据。",
+            "en": "Family background grew increasingly important in the nine-rank system."
+          },
+          "visibleNodes": ["assessor", "nine-grades", "family", "saying", "blocked"],
+          "highlightNodes": ["family", "saying"],
+          "visibleEdges": ["n-grades", "n-family", "n-saying", "n-blocked"],
+          "highlightEdges": ["n-family", "n-saying"]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "label": { "zh-HK": "隋唐科舉制度", "zh-CN": "隋唐科举制度", "en": "Sui–Tang examinations" },
+      "steps": [
+        {
+          "id": "path",
+          "label": { "zh-HK": "由隋到唐的考試路徑", "zh-CN": "由隋到唐的考试路径", "en": "The Sui–Tang examination path" },
+          "summary": {
+            "zh-HK": "隋文帝分科舉人，隋煬帝設進士科，唐代完善明經與進士。讀書人經地方報考、省試，再經吏部選試，才可能入仕。",
+            "zh-CN": "隋文帝分科举人，隋炀帝设进士科，唐代完善明经与进士。读书人经地方报考、省试，再经吏部选试，才可能入仕。",
+            "en": "Emperor Wen selected by subjects, Emperor Yang founded jinshi, and Tang developed mingjing and jinshi. Candidates went from local candidacy to the capital examination and Personnel selection."
+          },
+          "takeaway": {
+            "zh-HK": "寒門士子可透過考試取得入仕資格；及第後通常仍要經吏部選拔。",
+            "zh-CN": "寒门士子可透过考试取得入仕资格；及第后通常仍要经吏部选拔。",
+            "en": "Scholars from ordinary families could qualify by examination. A pass still usually required Personnel selection."
+          },
+          "visibleNodes": ["sui-wen", "sui-yang", "tang-exams", "local-exam", "capital-exam", "personnel-exam", "office", "exam-limit"],
+          "highlightNodes": ["sui-wen", "sui-yang", "tang-exams"],
+          "visibleEdges": ["e-yang", "e-tang", "e-local", "e-capital", "e-personnel", "e-office", "e-limit"],
+          "highlightEdges": ["e-yang", "e-tang"]
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "label": { "zh-HK": "制度影響對比", "zh-CN": "制度影响对比", "en": "Comparing effects" },
+      "steps": [
+        {
+          "id": "effects",
+          "label": { "zh-HK": "選官權、基礎與流動", "zh-CN": "选官权、基础与流动", "en": "Power, base and movement" },
+          "summary": {
+            "zh-HK": "九品中正後來只看門第。科舉把選官權收歸中央，擴大統治基礎，促進社會階層流動與讀書風氣。",
+            "zh-CN": "九品中正后来只看门第。科举把选官权收归中央，扩大统治基础，促进社会阶层流动与读书风气。",
+            "en": "Nine ranks later rested on birth. Examinations returned selection to the court, widened the ruling base, and encouraged movement and study."
+          },
+          "takeaway": {
+            "zh-HK": "比較兩制，要同時看到考試打開的機會，以及家世仍然存在的影響。",
+            "zh-CN": "比较两制，要同时看到考试打开的机会，以及家世仍然存在的影响。",
+            "en": "Compare the systems by noting both the opening created by examinations and the continued weight of family."
+          },
+          "visibleNodes": ["left-head", "right-head", "left-power", "right-power", "left-base", "right-base", "left-study", "right-study", "impact"],
+          "highlightNodes": ["left-power", "right-power", "impact"],
+          "visibleEdges": ["k-left", "k-right", "k-left-2", "k-right-2", "k-left-3", "k-right-3"],
+          "highlightEdges": ["k-left", "k-right"]
+        }
+      ]
+    }
+  ]
+}

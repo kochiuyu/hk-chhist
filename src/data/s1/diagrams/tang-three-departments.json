@@ -1,0 +1,253 @@
+{
+  "id": "tang-three-departments",
+  "grade": "s1",
+  "topicId": "tang-founding-prosperity",
+  "periodId": "sui-tang",
+  "viewBox": "0 0 960 560",
+  "title": {
+    "zh-HK": "唐代三省六部詔令流程",
+    "zh-CN": "唐代三省六部诏令流程",
+    "en": "Tang edicts through the Three Departments"
+  },
+  "subtitle": {
+    "zh-HK": "按貞觀年間的分工，逐步看一道詔令怎樣草擬、審議和執行。",
+    "zh-CN": "按贞观年间的分工，逐步看一道诏令怎样草拟、审议和执行。",
+    "en": "Follow a Zhenguan order as it is drafted, reviewed and carried out."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按課文所述的三省分工繪製，用來說明詔令流程，並非唐代全部官署。",
+    "zh-CN": "示意图按课文所述的三省分工绘制，用来说明诏令流程，并非唐代全部官署。",
+    "en": "The diagram follows the lesson’s account of the Three Departments. It is a teaching flow, not a full Tang staff list."
+  },
+  "nodes": [
+    {
+      "id": "emperor",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 300, "y": 16, "w": 360, "h": 52,
+      "label": { "zh-HK": "皇帝", "zh-CN": "皇帝", "en": "Emperor" },
+      "sublabel": { "zh-HK": "提出施政意向", "zh-CN": "提出施政意向", "en": "states the policy aim" },
+      "note": {
+        "zh-HK": "假如皇帝要下令減免災區賦稅，誰來草擬、核對和執行這道詔令？唐太宗想知道一道政令是否可行，可以聽取宰相和諫臣的意見。",
+        "zh-CN": "假如皇帝要下令减免灾区赋税，谁来草拟、核对和执行这道诏令？唐太宗想知道一道政令是否可行，可以听取宰相和谏臣的意见。",
+        "en": "Suppose the emperor wanted to cut taxes after a flood. Who would write, check and carry out the order? Taizong could ask advisers whether a policy would work."
+      }
+    },
+    {
+      "id": "hall",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 300, "y": 84, "w": 360, "h": 50,
+      "label": { "zh-HK": "政事堂議政", "zh-CN": "政事堂议政", "en": "Council with chief ministers" },
+      "note": {
+        "zh-HK": "皇帝可與宰相商議施政。唐太宗任用房玄齡、杜如晦等人，又聽取魏徵的直言。",
+        "zh-CN": "皇帝可与宰相商议施政。唐太宗任用房玄龄、杜如晦等人，又听取魏征的直言。",
+        "en": "The emperor could discuss policy with chief ministers. Taizong used advisers such as Fang Xuanling and Du Ruhui, and listened to Wei Zheng’s frank criticism."
+      }
+    },
+    {
+      "id": "zhongshu",
+      "kind": "card",
+      "tone": "jade",
+      "x": 80, "y": 176, "w": 280, "h": 70,
+      "label": { "zh-HK": "中書省", "zh-CN": "中书省", "en": "Secretariat" },
+      "sublabel": { "zh-HK": "取旨草擬詔書", "zh-CN": "取旨草拟诏书", "en": "drafts the edict" },
+      "note": {
+        "zh-HK": "中書省負責草擬詔令。課文以減免災區賦稅為例，說明詔令先要寫成草案。",
+        "zh-CN": "中书省负责草拟诏令。课文以减免灾区赋税为例，说明诏令先要写成草案。",
+        "en": "The Secretariat drafted the order. The lesson uses tax relief after a flood as the example of a draft edict."
+      }
+    },
+    {
+      "id": "menxia",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 340, "y": 286, "w": 280, "h": 70,
+      "label": { "zh-HK": "門下省", "zh-CN": "门下省", "en": "Chancellery" },
+      "sublabel": { "zh-HK": "審核 · 可以封駁", "zh-CN": "审核 · 可以封驳", "en": "reviews and may reject" },
+      "note": {
+        "zh-HK": "門下省負責審議。若發現受災的縣有遺漏，可以把草案退回修改。這就是封駁。",
+        "zh-CN": "门下省负责审议。若发现受灾的县有遗漏，可以把草案退回修改。这就是封驳。",
+        "en": "The Chancellery reviewed the draft. If a flooded county was missing, it could send the draft back. That return is the rejection check."
+      }
+    },
+    {
+      "id": "shangshu",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 600, "y": 176, "w": 280, "h": 70,
+      "label": { "zh-HK": "尚書省", "zh-CN": "尚书省", "en": "Department of State" },
+      "sublabel": { "zh-HK": "分發六部執行", "zh-CN": "分发六部执行", "en": "sends work to ministries" },
+      "note": {
+        "zh-HK": "詔令獲准後，尚書省交由有關部門執行。三省分工，讓官員有機會在政令實施前發現問題。",
+        "zh-CN": "诏令获准后，尚书省交由有关部门执行。三省分工，让官员有机会在政令实施前发现问题。",
+        "en": "Once approved, the Department of State directed the relevant ministry to act. Dividing the work let officials catch mistakes before orders took effect."
+      }
+    },
+    {
+      "id": "personnel",
+      "kind": "card",
+      "tone": "paper",
+      "x": 28, "y": 430, "w": 142, "h": 78,
+      "label": { "zh-HK": "吏部", "zh-CN": "吏部", "en": "Personnel" },
+      "note": {
+        "zh-HK": "吏部是尚書省下的六部之一，負責官員選拔等人事。考中科舉後，通常還要經吏部選拔才獲委任。",
+        "zh-CN": "吏部是尚书省下的六部之一，负责官员选拔等人事。考中科举后，通常还要经吏部选拔才获委任。",
+        "en": "Personnel was one of the six ministries. Successful examination candidates generally still faced selection here before appointment."
+      }
+    },
+    {
+      "id": "revenue",
+      "kind": "card",
+      "tone": "paper",
+      "x": 182, "y": 430, "w": 142, "h": 78,
+      "label": { "zh-HK": "戶部", "zh-CN": "户部", "en": "Revenue" },
+      "note": {
+        "zh-HK": "戶部管戶籍財賦。若要減免災民賦稅，戶部要知道地方能負擔多少。",
+        "zh-CN": "户部管户籍财赋。若要减免灾民赋税，户部要知道地方能负担多少。",
+        "en": "Revenue handled household registers and taxes. Tax relief required knowing what a district could afford."
+      }
+    },
+    {
+      "id": "rites",
+      "kind": "card",
+      "tone": "paper",
+      "x": 336, "y": 430, "w": 142, "h": 78,
+      "label": { "zh-HK": "禮部", "zh-CN": "礼部", "en": "Rites" },
+      "note": {
+        "zh-HK": "禮部管禮儀等事。六部分工，讓不同政務由不同部門落實。",
+        "zh-CN": "礼部管礼仪等事。六部分工，让不同政务由不同部门落实。",
+        "en": "Rites handled ceremonies and related duties. The six ministries divided practical government work."
+      }
+    },
+    {
+      "id": "war",
+      "kind": "card",
+      "tone": "paper",
+      "x": 490, "y": 430, "w": 142, "h": 78,
+      "label": { "zh-HK": "兵部", "zh-CN": "兵部", "en": "War" },
+      "note": {
+        "zh-HK": "兵部管軍政。一道詔令若涉及調兵，便要交兵部執行。",
+        "zh-CN": "兵部管军政。一道诏令若涉及调兵，便要交兵部执行。",
+        "en": "War handled military administration. An order that moved troops went to this ministry."
+      }
+    },
+    {
+      "id": "justice",
+      "kind": "card",
+      "tone": "paper",
+      "x": 644, "y": 430, "w": 142, "h": 78,
+      "label": { "zh-HK": "刑部", "zh-CN": "刑部", "en": "Justice" },
+      "note": {
+        "zh-HK": "刑部管刑法。三省把詔令核對清楚後，才交有關部門執行。",
+        "zh-CN": "刑部管刑法。三省把诏令核对清楚后，才交有关部门执行。",
+        "en": "Justice handled penal affairs. Only after review did an order go to the ministry that would carry it out."
+      }
+    },
+    {
+      "id": "works",
+      "kind": "card",
+      "tone": "paper",
+      "x": 798, "y": 430, "w": 134, "h": 78,
+      "label": { "zh-HK": "工部", "zh-CN": "工部", "en": "Works" },
+      "note": {
+        "zh-HK": "工部管工程。若水災沖毀河堤，工部和戶部要互通消息，才知道修堤需多少人力。",
+        "zh-CN": "工部管工程。若水灾冲毁河堤，工部和户部要互通消息，才知道修堤需多少人力。",
+        "en": "Works handled public works. If a flood breached a dyke, Works and Revenue had to compare labour needs with local resources."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "s1-hall", "from": "emperor", "to": "hall", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "s2-draft", "from": "hall", "to": "zhongshu", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 156 },
+    { "id": "s3-review", "from": "zhongshu", "to": "menxia", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 266 },
+    { "id": "s3-reject", "from": "menxia", "to": "zhongshu", "route": "curve", "style": "dashed", "tone": "cinnabar", "fromAnchor": "left", "toAnchor": "bottom", "curve": 86, "label": { "zh-HK": "封駁退回", "zh-CN": "封驳退回", "en": "returned for revision" }, "labelOffset": { "x": -78, "y": 8 }, "labelOffsetEn": { "x": -92, "y": 10 } },
+    { "id": "s4-pass", "from": "menxia", "to": "shangshu", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "bottom", "mid": 700 },
+    { "id": "s4-personnel", "from": "shangshu", "to": "personnel", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 400 },
+    { "id": "s4-revenue", "from": "shangshu", "to": "revenue", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 400 },
+    { "id": "s4-rites", "from": "shangshu", "to": "rites", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 400 },
+    { "id": "s4-war", "from": "shangshu", "to": "war", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 400 },
+    { "id": "s4-justice", "from": "shangshu", "to": "justice", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 400 },
+    { "id": "s4-works", "from": "shangshu", "to": "works", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 400 }
+  ],
+  "modes": [
+    {
+      "id": "edict",
+      "label": { "zh-HK": "貞觀詔令流程", "zh-CN": "贞观诏令流程", "en": "Zhenguan edict flow" },
+      "steps": [
+        {
+          "id": "step-1",
+          "label": { "zh-HK": "步驟 1 · 議政", "zh-CN": "步骤 1 · 议政", "en": "Step 1 · Council" },
+          "summary": {
+            "zh-HK": "皇帝提出施政意向，或與宰相在政事堂商議。唐太宗想知道一道政令是否可行，可以聽誰的意見？",
+            "zh-CN": "皇帝提出施政意向，或与宰相在政事堂商议。唐太宗想知道一道政令是否可行，可以听谁的意见？",
+            "en": "The emperor stated a policy aim or discussed it with chief ministers. How could Taizong find out whether an order would work?"
+          },
+          "takeaway": {
+            "zh-HK": "詔令流程由皇帝的施政意向開始，而不是由某一官署自行起草後直接執行。",
+            "zh-CN": "诏令流程由皇帝的施政意向开始，而不是由某一官署自行起草后直接执行。",
+            "en": "The flow began with the emperor’s policy aim, not with an office drafting and acting on its own."
+          },
+          "visibleNodes": ["emperor", "hall", "zhongshu", "menxia", "shangshu"],
+          "highlightNodes": ["emperor", "hall"],
+          "visibleEdges": ["s1-hall"],
+          "highlightEdges": ["s1-hall"]
+        },
+        {
+          "id": "step-2",
+          "label": { "zh-HK": "步驟 2 · 草擬", "zh-CN": "步骤 2 · 草拟", "en": "Step 2 · Draft" },
+          "summary": {
+            "zh-HK": "中書省負責起草詔令，取旨草擬。這時詔令仍是草案，尚未交地方執行。",
+            "zh-CN": "中书省负责起草诏令，取旨草拟。这时诏令仍是草案，尚未交地方执行。",
+            "en": "The Secretariat drafted the edict. At this stage it was still a draft, not yet an order for local offices to carry out."
+          },
+          "takeaway": {
+            "zh-HK": "中書省的職責是草擬，不是審議，也不是執行。",
+            "zh-CN": "中书省的职责是草拟，不是审议，也不是执行。",
+            "en": "The Secretariat drafted. It did not review the draft or carry it out."
+          },
+          "visibleNodes": ["emperor", "hall", "zhongshu", "menxia", "shangshu"],
+          "highlightNodes": ["zhongshu"],
+          "visibleEdges": ["s1-hall", "s2-draft"],
+          "highlightEdges": ["s2-draft"]
+        },
+        {
+          "id": "step-3",
+          "label": { "zh-HK": "步驟 3 · 封駁", "zh-CN": "步骤 3 · 封驳", "en": "Step 3 · Review" },
+          "summary": {
+            "zh-HK": "門下省覆核詔書。若認為不妥，例如救災名單漏了一縣，可以封駁退回中書省重議。",
+            "zh-CN": "门下省复核诏书。若认为不妥，例如救灾名单漏了一县，可以封驳退回中书省重议。",
+            "en": "The Chancellery reviewed the edict. If a county was missing from a relief list, it could reject the draft and return it to the Secretariat."
+          },
+          "takeaway": {
+            "zh-HK": "封駁退回是制衡：審議的官署可以把有問題的草案退回，而不是照樣執行。",
+            "zh-CN": "封驳退回是制衡：审议的官署可以把有问题的草案退回，而不是照样执行。",
+            "en": "The return arrow is the check: the reviewing office could send a faulty draft back instead of letting it proceed."
+          },
+          "visibleNodes": ["emperor", "hall", "zhongshu", "menxia", "shangshu"],
+          "highlightNodes": ["menxia", "zhongshu"],
+          "visibleEdges": ["s1-hall", "s2-draft", "s3-review", "s3-reject"],
+          "highlightEdges": ["s3-review", "s3-reject"]
+        },
+        {
+          "id": "step-4",
+          "label": { "zh-HK": "步驟 4 · 執行", "zh-CN": "步骤 4 · 执行", "en": "Step 4 · Execute" },
+          "summary": {
+            "zh-HK": "詔令通過後，交尚書省分發吏、戶、禮、兵、刑、工六部具體落實。點擊各部可看其職責。",
+            "zh-CN": "诏令通过后，交尚书省分发吏、户、礼、兵、刑、工六部具体落实。点击各部可看其职责。",
+            "en": "Once approved, the Department of State sent the order to the ministries of Personnel, Revenue, Rites, War, Justice and Works. Select a ministry to read its duty."
+          },
+          "takeaway": {
+            "zh-HK": "三省分工，讓官員有機會在政令實施前發現問題，再由六部落實。",
+            "zh-CN": "三省分工，让官员有机会在政令实施前发现问题，再由六部落实。",
+            "en": "Dividing the work gave officials a chance to catch mistakes before the six ministries carried the order out."
+          },
+          "visibleNodes": ["emperor", "hall", "zhongshu", "menxia", "shangshu", "personnel", "revenue", "rites", "war", "justice", "works"],
+          "highlightNodes": ["shangshu", "personnel", "revenue", "rites", "war", "justice", "works"],
+          "visibleEdges": ["s1-hall", "s2-draft", "s3-review", "s4-pass", "s4-personnel", "s4-revenue", "s4-rites", "s4-war", "s4-justice", "s4-works"],
+          "highlightEdges": ["s4-pass", "s4-personnel", "s4-revenue", "s4-rites", "s4-war", "s4-justice", "s4-works"]
+        }
+      ]
+    }
+  ]
+}
