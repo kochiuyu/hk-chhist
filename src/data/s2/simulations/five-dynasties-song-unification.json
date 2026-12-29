@@ -1,0 +1,938 @@
+{
+  "id": "five-dynasties-song-unification",
+  "grade": "s2",
+  "topicId": "five-dynasties-song-unification",
+  "periodId": "song-yuan",
+  "baseMapId": "china-warring-states",
+  "showPasses": false,
+  "homeFactionId": "song",
+  "balanceMode": "conflict",
+  "balanceTitle": {
+    "zh-HK": "割據勢力",
+    "zh-CN": "割据势力",
+    "en": "Rival regimes"
+  },
+  "title": {
+    "zh-HK": "五代十國與北宋統一進程",
+    "zh-CN": "五代十国与北宋统一进程",
+    "en": "Five Dynasties, Ten Kingdoms and Song unification"
+  },
+  "subtitle": {
+    "zh-HK": "公元 907–979 年｜從五代更替、陳橋兵變到先南後北與滅北漢",
+    "zh-CN": "公元 907–979 年｜从五代更替、陈桥兵变到先南后北与灭北汉",
+    "en": "907–979 · From Five Dynasties coups and Chenqiao to unifying the south and Northern Han"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，分區邊界貼合黃河、淮河與秦嶺山脊，只顯示相對範圍與進軍方向，並非精確古界。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，分区边界贴合黄河、淮河与秦岭山脊，只显示相对范围与进军方向，并非精确古界。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Theatre zones follow river and ridge lines to show approximate extent and campaign directions, not precise ancient borders."
+  },
+  "openingLabel": {
+    "zh-HK": "907–959 年",
+    "zh-CN": "907–959 年",
+    "en": "907–959"
+  },
+  "unifiedNote": {
+    "zh-HK": "979 年北宋滅北漢，大致結束五代十國分裂，但燕雲一帶仍在遼的控制下。",
+    "zh-CN": "979 年北宋灭北汉，大致结束五代十国分裂，但燕云一带仍在辽的控制下。",
+    "en": "By 979 Northern Song ended the Five Dynasties split by taking Northern Han, while Yanyun remained under Liao."
+  },
+  "factions": [
+    {
+      "id": "song",
+      "name": {
+        "zh-HK": "北宋",
+        "zh-CN": "北宋",
+        "en": "N. Song"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "five",
+      "name": {
+        "zh-HK": "五代",
+        "zh-CN": "五代",
+        "en": "Five Dynasties"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "shu",
+      "name": {
+        "zh-HK": "前蜀／後蜀",
+        "zh-CN": "前蜀／后蜀",
+        "en": "Shu"
+      },
+      "color": "#3d6f78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "south",
+      "name": {
+        "zh-HK": "荊湖南漢",
+        "zh-CN": "荆湖南汉",
+        "en": "Jinghu & South"
+      },
+      "color": "#5c6b54",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "nantang",
+      "name": {
+        "zh-HK": "南唐與吳越",
+        "zh-CN": "南唐与吴越",
+        "en": "S. Tang & Wuyue"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "beihan",
+      "name": {
+        "zh-HK": "北漢",
+        "zh-CN": "北汉",
+        "en": "N. Han"
+      },
+      "color": "#6a4d7a",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "liao",
+      "name": {
+        "zh-HK": "遼（燕雲）",
+        "zh-CN": "辽（燕云）",
+        "en": "Liao (Yanyun)"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "yanyun-liao",
+      "faction": "liao",
+      "annexedYear": null,
+      "d": "M468.6 -22.9L627.7 -28.2L635.1 108.6L470.3 114.1Z",
+      "label": {
+        "x": 534.2,
+        "y": 29.5
+      },
+      "note": {
+        "zh-HK": "燕雲一帶由遼控制。北宋雖滅北漢完成中原與南方統一，卻未能收回燕雲。",
+        "zh-CN": "燕云一带由辽控制。北宋虽灭北汉完成中原与南方统一，却未能收回燕云。",
+        "en": "Liao held the Yanyun region. Even after taking Northern Han, Northern Song did not recover Yanyun."
+      },
+      "name": {
+        "zh-HK": "燕雲",
+        "zh-CN": "燕云",
+        "en": "Yanyun"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "hedong-north",
+      "faction": "beihan",
+      "annexedYear": 979,
+      "d": "M339.8 248L340.2 228.3L336.9 212.7L337 201.4L339 200.7L348.5 186.8L347.1 182.2L351.5 177.1L352.8 171.3L350.7 164.4L343.4 153.7L343.2 144.2L346.2 138.9L357 129.2L361.9 105.7L470.3 114.1L471.8 239.4Z",
+      "label": {
+        "x": 390.5,
+        "y": 131.4
+      },
+      "note": {
+        "zh-HK": "河東太原是十國中唯一在北方的北漢根據地，979 年為宋太宗所滅。",
+        "zh-CN": "河东太原是十国中唯一在北方的北汉根据地，979 年为宋太宗所灭。",
+        "en": "Northern Han around Taiyuan was the lone northern kingdom among the Ten; Song took it in 979."
+      },
+      "name": {
+        "zh-HK": "河東",
+        "zh-CN": "河东",
+        "en": "Hedong"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "central-plains",
+      "faction": "five",
+      "annexedYear": null,
+      "d": "M135 103.8L361.9 105.7L357 129.2L346.2 138.9L343.2 144.2L343.4 153.7L350.7 164.4L352.8 171.3L351.5 177.1L347.1 182.2L348.5 186.8L339 200.7L337 201.4L336.9 212.7L340.2 228.3L339.8 248L471.8 239.4L470.3 114.1L635.1 108.6L661.8 141.5L800.7 167.6L735.9 257.1L693.9 339.1L750.2 321.7L611.1 404L581.6 423.2L575 421.5L569.6 423.8L560.4 418.4L549.4 423.6L547.4 426.3L537.6 426.9L530.1 430.4L526.5 429.9L520.7 433.7L495.7 433.3L486.6 427.7L478.9 435.9L473.2 428.7L468.8 428.1L334.9 370.4L273.5 360.1L208.4 345.4L85.7 334.2Z",
+      "label": {
+        "x": 624.5,
+        "y": 237.1
+      },
+      "note": {
+        "zh-HK": "907–960 年間後梁、後唐、後晉、後漢、後周相繼控制中原；960 年趙匡胤在陳橋兵變後建宋。",
+        "zh-CN": "907–960 年间后梁、后唐、后晋、后汉、后周相继控制中原；960 年赵匡胤在陈桥兵变后建宋。",
+        "en": "Five short dynasties held the Central Plain (907–960) until Zhao Kuangyin founded Song after Chenqiao."
+      },
+      "name": {
+        "zh-HK": "中原",
+        "zh-CN": "中原",
+        "en": "Central Plain"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "shu-west",
+      "faction": "shu",
+      "annexedYear": 965,
+      "d": "M85.7 334.2L208.4 345.4L273.5 360.1L288.8 662.7L16.9 646.3Z",
+      "label": {
+        "x": 157.2,
+        "y": 479.9
+      },
+      "note": {
+        "zh-HK": "前蜀與後蜀先後據守巴蜀盆地，戰亂相對較少，965 年歸北宋。",
+        "zh-CN": "前蜀与后蜀先后据守巴蜀盆地，战乱相对较少，965 年归北宋。",
+        "en": "Former and Later Shu held the Sichuan basin until Song conquered Later Shu in 965."
+      },
+      "name": {
+        "zh-HK": "蜀地",
+        "zh-CN": "蜀地",
+        "en": "Shu"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "jinghu-south",
+      "faction": "south",
+      "annexedYear": 963,
+      "d": "M273.5 360.1L334.9 370.4L468.8 428.1L552.6 662.9L288.8 662.7Z",
+      "label": {
+        "x": 329.9,
+        "y": 563.3
+      },
+      "note": {
+        "zh-HK": "荊湖地區位居長江中游，南漢另控嶺南（包括今香港）。963 年宋軍先取荊湖打開南下通道。",
+        "zh-CN": "荆湖地区位居长江中游，南汉另控岭南（包括今香港）。963 年宋军先取荆湖打开南下通道。",
+        "en": "Jinghu guarded the middle Yangzi, while Southern Han lay farther south (including modern Hong Kong). Song took Jinghu in 963."
+      },
+      "name": {
+        "zh-HK": "荊湖",
+        "zh-CN": "荆湖",
+        "en": "Jinghu"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "jiangnan-tang",
+      "faction": "nantang",
+      "annexedYear": 975,
+      "d": "M468.8 428.1L473.2 428.7L478.9 435.9L486.6 427.7L495.7 433.3L520.7 433.7L526.5 429.9L530.1 430.4L537.6 426.9L547.4 426.3L549.4 423.6L560.4 418.4L569.6 423.8L575 421.5L581.6 423.2L611.1 404L750.2 321.7L707.3 357.9L794.7 430.1L818.5 487.2L790.9 607.8L734 653.9L552.6 662.9Z",
+      "label": {
+        "x": 671.3,
+        "y": 579.3
+      },
+      "note": {
+        "zh-HK": "南唐與吳越農商發達。975 年宋滅南唐，978 年吳越王錢俶納土歸宋。",
+        "zh-CN": "南唐与吴越农商发达。975 年宋灭南唐，978 年吴越王钱俶纳土归宋。",
+        "en": "Southern Tang and Wuyue prospered along the lower Yangzi. Song took Southern Tang in 975; Wuyue submitted in 978."
+      },
+      "name": {
+        "zh-HK": "江南吳越",
+        "zh-CN": "江南吴越",
+        "en": "Jiangnan"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "bianjing",
+      "faction": "song",
+      "name": {
+        "zh-HK": "汴京",
+        "zh-CN": "汴京",
+        "en": "Bianjing"
+      },
+      "lon": 114.31,
+      "lat": 34.79,
+      "x": 491,
+      "y": 311,
+      "label": {
+        "dx": 18,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -16
+      },
+      "note": {
+        "zh-HK": "後周與北宋都城汴京（今開封）。",
+        "zh-CN": "后周与北宋都城汴京（今开封）。",
+        "en": "Capital of Later Zhou and Northern Song (modern Kaifeng)."
+      },
+      "territoryId": "central-plains",
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "luoyang",
+      "faction": "five",
+      "name": {
+        "zh-HK": "洛陽",
+        "zh-CN": "洛阳",
+        "en": "Luoyang"
+      },
+      "lon": 112.45,
+      "lat": 34.62,
+      "x": 416.9,
+      "y": 319.9,
+      "label": {
+        "dx": -18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -20,
+        "dy": 20
+      },
+      "note": {
+        "zh-HK": "五代時期後梁、後唐等屢以此為重鎮或都城。",
+        "zh-CN": "五代时期后梁、后唐等屡以此为重镇或都城。",
+        "en": "Key western capital of the Five Dynasties era."
+      },
+      "territoryId": "central-plains",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "taiyuan",
+      "faction": "beihan",
+      "name": {
+        "zh-HK": "太原",
+        "zh-CN": "太原",
+        "en": "Taiyuan"
+      },
+      "lon": 112.55,
+      "lat": 37.87,
+      "x": 421,
+      "y": 160,
+      "label": {
+        "dx": -18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 20
+      },
+      "note": {
+        "zh-HK": "北漢都城太原，979 年歸宋。",
+        "zh-CN": "北汉都城太原，979 年归宋。",
+        "en": "Capital of Northern Han, taken by Song in 979."
+      },
+      "territoryId": "hedong-north",
+      "phases": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "youzhou",
+      "faction": "liao",
+      "name": {
+        "zh-HK": "幽州",
+        "zh-CN": "幽州",
+        "en": "Youzhou"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 565,
+      "y": 57.8,
+      "label": {
+        "dx": 16,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "燕雲重鎮幽州（遼南京，今北京一帶）。",
+        "zh-CN": "燕云重镇幽州（辽南京，今北京一带）。",
+        "en": "Youzhou, Liao’s southern capital in Yanyun (modern Beijing area)."
+      },
+      "territoryId": "yanyun-liao",
+      "phases": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "chengdu",
+      "faction": "shu",
+      "name": {
+        "zh-HK": "成都",
+        "zh-CN": "成都",
+        "en": "Chengdu"
+      },
+      "lon": 104.07,
+      "lat": 30.67,
+      "x": 66.8,
+      "y": 499.5,
+      "label": {
+        "dx": 18,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "前蜀、後蜀都城成都。",
+        "zh-CN": "前蜀、后蜀都城成都。",
+        "en": "Capital of Former and Later Shu."
+      },
+      "territoryId": "shu-west",
+      "phases": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "jiangling",
+      "faction": "south",
+      "name": {
+        "zh-HK": "江陵",
+        "zh-CN": "江陵",
+        "en": "Jiangling"
+      },
+      "lon": 112.19,
+      "lat": 30.35,
+      "x": 405.7,
+      "y": 529.9,
+      "label": {
+        "dx": 18,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "長江中游要衝江陵，963 年歸宋。",
+        "zh-CN": "长江中游要冲江陵，963 年归宋。",
+        "en": "Middle Yangzi gateway taken by Song in 963."
+      },
+      "territoryId": "jinghu-south",
+      "phases": [
+        2
+      ]
+    },
+    {
+      "id": "jinling",
+      "faction": "nantang",
+      "name": {
+        "zh-HK": "金陵",
+        "zh-CN": "金陵",
+        "en": "Jinling"
+      },
+      "lon": 118.79,
+      "lat": 32.06,
+      "x": 677.3,
+      "y": 438.3,
+      "label": {
+        "dx": -18,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "南唐都城金陵（今南京），975 年歸宋。",
+        "zh-CN": "南唐都城金陵（今南京），975 年归宋。",
+        "en": "Southern Tang capital (modern Nanjing), conquered in 975."
+      },
+      "territoryId": "jiangnan-tang",
+      "phases": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "hangzhou",
+      "faction": "nantang",
+      "name": {
+        "zh-HK": "杭州",
+        "zh-CN": "杭州",
+        "en": "Hangzhou"
+      },
+      "lon": 120.15,
+      "lat": 30.27,
+      "x": 739.6,
+      "y": 522.3,
+      "label": {
+        "dx": -18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 20
+      },
+      "note": {
+        "zh-HK": "吳越都城杭州，978 年錢俶納土歸宋。",
+        "zh-CN": "吴越都城杭州，978 年钱俶纳土归宋。",
+        "en": "Wuyue capital; Qian Chu submitted peacefully in 978."
+      },
+      "territoryId": "jiangnan-tang",
+      "phases": [
+        3
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "five-dynasties-split",
+      "year": 907,
+      "yearLabel": {
+        "zh-HK": "907–959 年",
+        "zh-CN": "907–959 年",
+        "en": "907–959"
+      },
+      "stepLabel": {
+        "zh-HK": "五代十國",
+        "zh-CN": "五代十国",
+        "en": "907–959"
+      },
+      "balanceNote": {
+        "zh-HK": "中原五代更替，南方諸國與北方北漢並存，遼另控燕雲。",
+        "zh-CN": "中原五代更替，南方诸国与北方北汉并存，辽另控燕云。",
+        "en": "Five dynasties succeeded in the North while Ten Kingdoms overlapped alongside Liao."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "五代更替與十國並存",
+        "zh-CN": "五代更替与十国并存",
+        "en": "Five Dynasties and Ten Kingdoms"
+      },
+      "summary": {
+        "zh-HK": "907 年朱溫取代唐朝建後梁，此後中原依次出現後梁、後唐、後晉、後漢、後周。同期南方先後有南唐、吳越、前後蜀、南漢（含今香港）等政權，北方河東則有北漢，年代互相重疊。",
+        "zh-CN": "907 年朱温取代唐朝建后梁，此后中原依次出现后梁、后唐、后晋、后汉、后周。同期南方先后有南唐、吴越、前后蜀、南汉（含今香港）等政权，北方河东则有北汉，年代互相重叠。",
+        "en": "After Zhu Wen replaced Tang in 907, five dynasties succeeded each other on the Central Plain. Meanwhile overlapping kingdoms ruled the South (including Southern Han over modern Hong Kong) and Northern Han in Hedong."
+      },
+      "keyTakeaway": {
+        "zh-HK": "五代是中原先後更替，十國則多與五代同時並存。",
+        "zh-CN": "五代是中原先后更替，十国则多与五代同时并存。",
+        "en": "The Five Dynasties were sequential; the Ten Kingdoms largely overlapped alongside them."
+      },
+      "ownership": {
+        "yanyun-liao": "liao",
+        "hedong-north": "beihan",
+        "central-plains": "five",
+        "shu-west": "shu",
+        "jinghu-south": "south",
+        "jiangnan-tang": "nantang"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "luoyang",
+        "bianjing",
+        "chengdu",
+        "jinling",
+        "youzhou"
+      ],
+      "relatedFigures": [
+        "zhou-shizong"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "chenqiao-960",
+      "year": 960,
+      "yearLabel": {
+        "zh-HK": "960 年",
+        "zh-CN": "960 年",
+        "en": "960"
+      },
+      "stepLabel": {
+        "zh-HK": "陳橋建宋",
+        "zh-CN": "陈桥建宋",
+        "en": "960 Song"
+      },
+      "balanceNote": {
+        "zh-HK": "趙匡胤陳橋兵變建北宋，定都汴京並着手防止武將奪權。",
+        "zh-CN": "赵匡胤陈桥兵变建北宋，定都汴京并着手防止武将夺权。",
+        "en": "Zhao Kuangyin founds Song at Bianjing after Chenqiao."
+      },
+      "fallen": "five",
+      "label": {
+        "zh-HK": "陳橋兵變與北宋建立",
+        "zh-CN": "陈桥兵变与北宋建立",
+        "en": "Chenqiao Mutiny and founding of Song"
+      },
+      "summary": {
+        "zh-HK": "960 年，後周將領趙匡胤領兵抵陳橋時獲部下擁立為帝，史稱陳橋兵變。他建立宋朝（北宋），是為宋太祖。吸取五代兵變頻仍的教訓，宋初推行「強幹弱枝」與「重文輕武」。",
+        "zh-CN": "960 年，后周将领赵匡胤领兵抵陈桥时获部下拥立为帝，史称陈桥兵变。他建立宋朝（北宋），是为宋太祖。吸取五代兵变频仍的教训，宋初推行「强干弱枝」与「重文轻武」。",
+        "en": "In 960 Later Zhou general Zhao Kuangyin was acclaimed emperor at Chenqiao and founded Song as Emperor Taizu, quickly adopting policies to restrain military coups."
+      },
+      "keyTakeaway": {
+        "zh-HK": "宋初集權政策直接回應五代將領擁兵奪位的教訓。",
+        "zh-CN": "宋初集权政策直接回应五代将领拥兵夺位的教训。",
+        "en": "Early Song centralisation directly answered the lesson of Five Dynasties military coups."
+      },
+      "ownership": {
+        "yanyun-liao": "liao",
+        "hedong-north": "beihan",
+        "central-plains": "song",
+        "shu-west": "shu",
+        "jinghu-south": "south",
+        "jiangnan-tang": "nantang"
+      },
+      "arrows": [
+        {
+          "id": "chenqiao-bianjing",
+          "from": [
+            496,
+            302.5
+          ],
+          "to": [
+            491,
+            311
+          ],
+          "controlPoint": [
+            514.2,
+            318.9
+          ],
+          "label": {
+            "zh-HK": "陳橋入汴",
+            "zh-CN": "陈桥入汴",
+            "en": "Chenqiao"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 544,
+            "y": 268
+          },
+          "labelPosEn": {
+            "x": 548,
+            "y": 268
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "bianjing"
+      ],
+      "relatedFigures": [
+        "zhao-kuangyin",
+        "zhou-shizong"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "south-first-963",
+      "year": 965,
+      "yearLabel": {
+        "zh-HK": "963–965 年",
+        "zh-CN": "963–965 年",
+        "en": "963–965"
+      },
+      "stepLabel": {
+        "zh-HK": "先南後北",
+        "zh-CN": "先南后北",
+        "en": "South first"
+      },
+      "balanceNote": {
+        "zh-HK": "北宋先取荊湖與後蜀，避免過早與北方遼朝正面衝突。",
+        "zh-CN": "北宋先取荆湖与后蜀，避免过早与北方辽朝正面冲突。",
+        "en": "Song takes Jinghu and Shu first before turning north."
+      },
+      "fallen": "shu",
+      "label": {
+        "zh-HK": "先南後北：平定荊湖與後蜀",
+        "zh-CN": "先南后北：平定荆湖与后蜀",
+        "en": "South first: Jinghu and Later Shu"
+      },
+      "summary": {
+        "zh-HK": "北宋採納先南後北的方針，963 年先取長江中游的荊湖，965 年攻滅後蜀。穩定西南與長江水道後，朝廷才進一步向東南與北方推進。",
+        "zh-CN": "北宋采纳先南后北的方针，963 年先取长江中游的荆湖，965 年攻灭后蜀。稳定西南与长江水道后，朝廷才进一步向东南与北方推进。",
+        "en": "Following a south-first strategy, Song secured Jinghu in 963 and conquered Later Shu in 965 before moving on the southeast and north."
+      },
+      "keyTakeaway": {
+        "zh-HK": "先易後難的策略讓北宋先掌握南方糧賦與長江航道。",
+        "zh-CN": "先易后难的策略让北宋先掌握南方粮赋与长江航道。",
+        "en": "Taking weaker southern states first secured grain revenues and the Yangzi route."
+      },
+      "ownership": {
+        "yanyun-liao": "liao",
+        "hedong-north": "beihan",
+        "central-plains": "song",
+        "shu-west": "song",
+        "jinghu-south": "song",
+        "jiangnan-tang": "nantang"
+      },
+      "arrows": [
+        {
+          "id": "bianjing-jiangling",
+          "from": [
+            491,
+            311
+          ],
+          "to": [
+            405.7,
+            529.9
+          ],
+          "controlPoint": [
+            465.1,
+            427
+          ],
+          "label": {
+            "zh-HK": "先取荊湖",
+            "zh-CN": "先取荆湖",
+            "en": "Take Jinghu"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 484,
+            "y": 404
+          },
+          "labelPosEn": {
+            "x": 488,
+            "y": 402
+          }
+        },
+        {
+          "id": "jiangling-chengdu",
+          "from": [
+            405.7,
+            529.9
+          ],
+          "to": [
+            66.8,
+            499.5
+          ],
+          "controlPoint": [
+            237.9,
+            496.8
+          ],
+          "label": {
+            "zh-HK": "西入滅蜀",
+            "zh-CN": "西入灭蜀",
+            "en": "To Shu"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 248,
+            "y": 540
+          },
+          "labelPosEn": {
+            "x": 252,
+            "y": 542
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "bianjing",
+        "jiangling",
+        "chengdu"
+      ],
+      "relatedFigures": [
+        "zhao-kuangyin"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "nantang-wuyue",
+      "year": 975,
+      "yearLabel": {
+        "zh-HK": "975–978 年",
+        "zh-CN": "975–978 年",
+        "en": "975–978"
+      },
+      "stepLabel": {
+        "zh-HK": "南唐吳越",
+        "zh-CN": "南唐吴越",
+        "en": "975–978"
+      },
+      "balanceNote": {
+        "zh-HK": "975 年滅南唐，978 年吳越納土歸宋，東南繁庶之地盡歸宋廷。",
+        "zh-CN": "975 年灭南唐，978 年吴越纳土归宋，东南繁庶之地尽归宋廷。",
+        "en": "Southern Tang falls in 975 and Wuyue submits peacefully in 978."
+      },
+      "fallen": "nantang",
+      "label": {
+        "zh-HK": "滅南唐與吳越納土歸宋",
+        "zh-CN": "灭南唐与吴越纳土归宋",
+        "en": "Conquest of Southern Tang and Wuyue’s submission"
+      },
+      "summary": {
+        "zh-HK": "971 年滅南漢後，975 年宋軍攻滅南唐，李煜歸降。978 年吳越王錢俶主動納土歸宋，免於戰火。江南與東南富庶的農業、商貿與港口陸續併入北宋。",
+        "zh-CN": "971 年灭南汉后，975 年宋军攻灭南唐，李煜归降。978 年吴越王钱俶主动纳土归宋，免于战火。江南与东南富庶的农业、商贸与港口陆续并入北宋。",
+        "en": "After taking Southern Han (971), Song defeated Southern Tang in 975. In 978 Wuyue ruler Qian Chu submitted peacefully, bringing Jiangnan’s wealth under Song without siege."
+      },
+      "keyTakeaway": {
+        "zh-HK": "軍事進逼與和平歸附並行，加速結束南方割據。",
+        "zh-CN": "军事进逼与和平归附并行，加速结束南方割据。",
+        "en": "Force paired with peaceful submission quickly ended southern fragmentation."
+      },
+      "ownership": {
+        "yanyun-liao": "liao",
+        "hedong-north": "beihan",
+        "central-plains": "song",
+        "shu-west": "song",
+        "jinghu-south": "song",
+        "jiangnan-tang": "song"
+      },
+      "arrows": [
+        {
+          "id": "bianjing-jinling",
+          "from": [
+            491,
+            311
+          ],
+          "to": [
+            677.3,
+            438.3
+          ],
+          "controlPoint": [
+            595.4,
+            358.1
+          ],
+          "label": {
+            "zh-HK": "南征南唐",
+            "zh-CN": "南征南唐",
+            "en": "To Jinling"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 616,
+            "y": 368
+          },
+          "labelPosEn": {
+            "x": 620,
+            "y": 366
+          }
+        },
+        {
+          "id": "hangzhou-bianjing",
+          "from": [
+            739.6,
+            522.3
+          ],
+          "to": [
+            491,
+            311
+          ],
+          "controlPoint": [
+            585.5,
+            451.7
+          ],
+          "label": {
+            "zh-HK": "吳越納土",
+            "zh-CN": "吴越纳土",
+            "en": "Wuyue submits"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 628,
+            "y": 472
+          },
+          "labelPosEn": {
+            "x": 636,
+            "y": 476
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "bianjing",
+        "jinling",
+        "hangzhou"
+      ],
+      "relatedFigures": [
+        "zhao-kuangyin",
+        "li-yu",
+        "qian-chu"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "northern-han-979",
+      "year": 979,
+      "yearLabel": {
+        "zh-HK": "979 年",
+        "zh-CN": "979 年",
+        "en": "979"
+      },
+      "stepLabel": {
+        "zh-HK": "滅北漢定局",
+        "zh-CN": "灭北汉定局",
+        "en": "979 N. Han"
+      },
+      "balanceNote": {
+        "zh-HK": "979 年宋滅北漢結束五代十國分裂，惟燕雲仍在遼手中。",
+        "zh-CN": "979 年宋灭北汉结束五代十国分裂，惟燕云仍在辽手中。",
+        "en": "Northern Han falls in 979, leaving Yanyun in Liao hands."
+      },
+      "fallen": "beihan",
+      "label": {
+        "zh-HK": "979 年滅北漢與遼對峙",
+        "zh-CN": "979 年灭北汉与辽对峙",
+        "en": "Fall of Northern Han (979) and the Liao frontier"
+      },
+      "summary": {
+        "zh-HK": "979 年宋太宗滅北漢，大致結束五代十國的分裂局面。不過，北方強敵遼朝仍控制燕雲一帶，西北後來又有西夏興起，使北宋長期面對多邊並立的局勢。",
+        "zh-CN": "979 年宋太宗灭北汉，大致结束五代十国的分裂局面。不过，北方强敌辽朝仍控制燕云一带，西北后来又有西夏兴起，使北宋长期面对多边并立的局势。",
+        "en": "In 979 Emperor Taizong conquered Northern Han, largely closing the Five Dynasties era. Yet Liao still held Yanyun, setting up a multi-state balance in the north."
+      },
+      "keyTakeaway": {
+        "zh-HK": "北宋結束十國分裂，但並未重現漢唐對北方邊境的全面掌控。",
+        "zh-CN": "北宋结束十国分裂，但并未重现汉唐对北方边境的全面掌控。",
+        "en": "Song ended the Ten Kingdoms split without recovering the northern Yanyun frontier."
+      },
+      "ownership": {
+        "yanyun-liao": "liao",
+        "hedong-north": "song",
+        "central-plains": "song",
+        "shu-west": "song",
+        "jinghu-south": "song",
+        "jiangnan-tang": "song"
+      },
+      "arrows": [
+        {
+          "id": "bianjing-taiyuan",
+          "from": [
+            491,
+            311
+          ],
+          "to": [
+            421,
+            160
+          ],
+          "controlPoint": [
+            432.4,
+            246.4
+          ],
+          "label": {
+            "zh-HK": "北伐太原",
+            "zh-CN": "北伐太原",
+            "en": "To Taiyuan"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 472,
+            "y": 214
+          },
+          "labelPosEn": {
+            "x": 476,
+            "y": 212
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "bianjing",
+        "taiyuan",
+        "youzhou"
+      ],
+      "relatedFigures": [
+        "zhao-kuangyin"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

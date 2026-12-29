@@ -30,6 +30,9 @@ const simIds = [
   'tang-cultural-diplomacy-map',
   'tang-guangzhou-tuen-mun',
   'an-lushan-rebellion',
+  'five-dynasties-song-unification',
+  'song-liao-jin-mongol',
+  'mongol-yuan-eurasia',
 ];
 
 const locales = [
@@ -64,6 +67,9 @@ const keyShots = {
   'tang-cultural-diplomacy-map': [0, 2, 4],
   'tang-guangzhou-tuen-mun': [0, 1, 3, 4],
   'an-lushan-rebellion': [1, 4],
+  'five-dynasties-song-unification': [0, 2, 4],
+  'song-liao-jin-mongol': [0, 2, 4],
+  'mongol-yuan-eurasia': [0, 2, 4],
 };
 
 // Pure-Node polygon geometry helpers for territory self-intersection and overlap checks.
@@ -186,7 +192,13 @@ function pointInMulti(x, y, rings) {
 function checkStaticGeometry() {
   const issues = [];
   for (const simId of simIds) {
-    const file = path.join('src/data/s1/simulations', `${simId}.json`);
+    const file = ['s1', 's2', 's3']
+      .map((g) => path.join(`src/data/${g}/simulations`, `${simId}.json`))
+      .find(existsSync);
+    if (!file) {
+      issues.push(`missing simulation json for ${simId}`);
+      continue;
+    }
     const sim = JSON.parse(readFileSync(file, 'utf8'));
     const parsed = sim.territories.map((t) => {
       const rings = parsePolygonRings(t.d);
@@ -563,7 +575,10 @@ async function auditInteractions(page, simId, locale, annexedYears) {
 
 const staticIssues = checkStaticGeometry();
 const annexedBySim = Object.fromEntries(simIds.map((simId) => {
-  const sim = JSON.parse(readFileSync(path.join('src/data/s1/simulations', `${simId}.json`), 'utf8'));
+  const file = ['s1', 's2', 's3']
+    .map((g) => path.join(`src/data/${g}/simulations`, `${simId}.json`))
+    .find(existsSync);
+  const sim = JSON.parse(readFileSync(file, 'utf8'));
   return [simId, Object.fromEntries(sim.territories.map((t) => [t.id, t.annexedYear]))];
 }));
 

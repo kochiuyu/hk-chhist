@@ -84,6 +84,9 @@ const simulations = [
   JSON.parse(readFileSync('src/data/s1/simulations/tang-cultural-diplomacy-map.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s1/simulations/tang-guangzhou-tuen-mun.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s1/simulations/an-lushan-rebellion.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s2/simulations/five-dynasties-song-unification.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s2/simulations/song-liao-jin-mongol.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s2/simulations/mongol-yuan-eurasia.json', 'utf8')),
 ];
 for (const prefix of localePrefixes) {
   const locale = prefix === 'en/' ? 'en' : prefix === 'zh-cn/' ? 'zh-CN' : 'zh-HK';
@@ -155,6 +158,9 @@ for (const prefix of localePrefixes) {
     JSON.parse(readFileSync('src/data/s1/diagrams/wei-jin-gentry-pedigree.json', 'utf8')),
     JSON.parse(readFileSync('src/data/s1/diagrams/sui-grand-canal-waterways.json', 'utf8')),
     JSON.parse(readFileSync('src/data/s1/diagrams/late-tang-central-weakness.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s2/diagrams/song-centralization-policy.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s2/diagrams/song-jiaozi-commerce.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s2/diagrams/yuan-provinces-four-classes.json', 'utf8')),
   ];
   const diagramHub = join(DIST, `${prefix}diagrams/index.html`);
   if (existsSync(diagramHub)) {

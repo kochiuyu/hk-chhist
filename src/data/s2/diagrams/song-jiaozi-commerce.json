@@ -1,0 +1,248 @@
+{
+  "id": "song-jiaozi-commerce",
+  "grade": "s2",
+  "topicId": "song-politics-economy",
+  "periodId": "song-yuan",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "經濟與信用示意",
+    "zh-CN": "经济与信用示意",
+    "en": "Credit & commerce"
+  },
+  "title": {
+    "zh-HK": "宋代交子、市鎮經濟與海上貿易圖",
+    "zh-CN": "宋代交子、市镇经济与海上贸易图",
+    "en": "How Jiaozi, city markets and coastal trade connected"
+  },
+  "subtitle": {
+    "zh-HK": "看四川商人為何願意收下紙券交子，並串連汴京夜市與南渡後的市舶司和香港沿岸生業。",
+    "zh-CN": "看四川商人为何愿意收下纸券交子，并串连汴京夜市与南渡后的市舶司和香港沿岸生业。",
+    "en": "See why merchants trusted early paper money (jiaozi), alongside Bianjing’s night markets, maritime offices and Hong Kong’s coastal trades."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按中二課文「商人為甚麼願意收一張紙？」及海上貿易段落整理因果與例子，屬教學示意。",
+    "zh-CN": "此图按中二课文「商人为什么要收一张纸？」及海上贸易段落整理因果与例子，属教学示意。",
+    "en": "This schematic follows the S2 lesson on paper currency, urban markets and Song maritime trade."
+  },
+  "nodes": [
+    {
+      "id": "iron-coin-burden",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 36, "y": 26, "w": 268, "h": 88,
+      "label": { "zh-HK": "四川鐵錢沉重不便", "zh-CN": "四川铁钱沉重不便", "en": "Heavy iron coins" },
+      "sublabel": { "zh-HK": "遠途買布難搬成串鐵錢", "zh-CN": "远途买布难搬成串铁钱", "en": "costly to carry in bulk" },
+      "note": {
+        "zh-HK": "商人在四川買大批布匹時，要搬運的鐵錢既重又不安全，因此急需更輕便的交易方式。",
+        "zh-CN": "商人在四川买大批布匹时，要搬运的铁钱既重又不安全，因此急需更轻便的交易方式。",
+        "en": "Merchants buying bolts of cloth in Sichuan struggled to haul heavy strings of iron coins."
+      }
+    },
+    {
+      "id": "deposit-receipt",
+      "kind": "card",
+      "tone": "jade",
+      "x": 348, "y": 26, "w": 268, "h": 88,
+      "label": { "zh-HK": "存錢換取兌換紙券", "zh-CN": "存钱换取兑换纸券", "en": "Deposit receipt" },
+      "sublabel": { "zh-HK": "憑券可向商戶兌回現錢", "zh-CN": "凭券可向商户兑回现钱", "en": "redeemable for coins" },
+      "note": {
+        "zh-HK": "有人把鐵錢存到商戶，換取可兌回現錢的紙券。只要賣布者肯收這張券，買家便毋須運送沉重銅鐵錢。",
+        "zh-CN": "有人把铁钱存到商户，换取可兑回现钱的纸券。只要卖布者肯收这张券，买家便毋须运送沉重铜铁钱。",
+        "en": "Depositing coins with trusted shops earned paper receipts redeemable for cash, sparing buyers heavy transport."
+      }
+    },
+    {
+      "id": "official-jiaozi",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 660, "y": 26, "w": 264, "h": 88,
+      "label": { "zh-HK": "演變為官發行交子", "zh-CN": "演变为官发行交子", "en": "Official jiaozi notes" },
+      "sublabel": { "zh-HK": "早期紙幣取代部分運錢", "zh-CN": "早期纸币取代部分运钱", "en": "early paper currency" },
+      "note": {
+        "zh-HK": "這種商戶紙券逐漸發展成早期紙幣「交子」，後來改由官府發行，提高信用與流通範圍。",
+        "zh-CN": "这种商户纸券逐渐发展成早期纸币「交子」，后来改由官府发行，提高信用与流通范围。",
+        "en": "Private vouchers evolved into jiaozi, early paper money later issued by the government."
+      }
+    },
+    {
+      "id": "trust-key",
+      "kind": "band",
+      "tone": "ink",
+      "x": 140, "y": 168, "w": 680, "h": 68,
+      "label": { "zh-HK": "紙券行得通的關鍵：大家都信它能換回實物或現錢", "zh-CN": "纸券行得通的关键：大家都信它能换回实物或现钱", "en": "Why paper worked: shared trust in redemption" },
+      "sublabel": { "zh-HK": "紙本身不值錢，交易靠的是兌付信用", "zh-CN": "纸本身不值钱，交易靠的是兑付信用", "en": "trust backed value, not paper itself" },
+      "note": {
+        "zh-HK": "賣家之所以肯收一張紙，是因為相信它日後能兌換現錢或用來買貨；交易的根基是信用與制度保障。",
+        "zh-CN": "卖家之所以肯收一张纸，是因为相信它日后能兑换现钱或用来买货；交易的根基是信用与制度保障。",
+        "en": "Sellers accepted a slip of paper only because they trusted others and issuers would honour it for coin or goods."
+      }
+    },
+    {
+      "id": "bianjing-markets",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 36, "y": 300, "w": 268, "h": 98,
+      "label": { "zh-HK": "汴京市坊放寬與夜市", "zh-CN": "汴京市坊放宽与夜市", "en": "Bianjing open markets" },
+      "sublabel": { "zh-HK": "曉市、夜市與瓦舍娛樂", "zh-CN": "晓市、夜市与瓦舍娱乐", "en": "dawn/night trade & washe" },
+      "note": {
+        "zh-HK": "北宋汴京靠汴河運糧貨，《清明上河圖》畫出橋上行人與沿岸店舖；住宅與市場界限放寬，出現曉市、夜市與瓦舍。",
+        "zh-CN": "北宋汴京靠汴河运粮货，《清明上河图》画出桥上行人与沿岸店铺；住宅与市场界限放宽，出现晓市、夜市与瓦舍。",
+        "en": "Bianjing eased older ward-market limits, developing dawn and night markets and washe theatres as shown in Along the River During the Qingming Festival."
+      }
+    },
+    {
+      "id": "maritime-shibosi",
+      "kind": "card",
+      "tone": "jade",
+      "x": 348, "y": 300, "w": 268, "h": 98,
+      "label": { "zh-HK": "泉州、廣州與市舶司", "zh-CN": "泉州、广州与市舶司", "en": "Quanzhou, Guangzhou & ports" },
+      "sublabel": { "zh-HK": "查貨徵稅；茶絲瓷出口", "zh-CN": "查货征税；茶丝瓷出口", "en": "shibosi taxed tea, silk, porcelain" },
+      "note": {
+        "zh-HK": "南渡後南方貿易更盛，泉州與廣州等港口輸出茶葉、絲綢與瓷器，由市舶司負責檢查貨物和徵稅。",
+        "zh-CN": "南渡后南方贸易更盛，泉州与广州等港口输出茶叶、丝绸与瓷器，由市舶司负责检查货物和征税。",
+        "en": "After 1127, maritime trade surged through Quanzhou and Guangzhou, supervised and taxed by the shibosi office."
+      }
+    },
+    {
+      "id": "hk-coast",
+      "kind": "card",
+      "tone": "paper",
+      "x": 660, "y": 300, "w": 264, "h": 98,
+      "label": { "zh-HK": "香港沿岸製鹽與採珠", "zh-CN": "香港沿岸制盐与采珠", "en": "HK coast: salt & pearls" },
+      "sublabel": { "zh-HK": "參與海上經濟與南宋史蹟", "zh-CN": "参与海上经济与南宋史迹", "en": "maritime livelihoods & Sung Wong Toi" },
+      "note": {
+        "zh-HK": "今天香港的沿岸居民亦參與宋代海上經濟，包括利用海水取鹽的製鹽業與潛水採蚌的採珠業；九龍宋王臺亦繫宋末南逃傳說。",
+        "zh-CN": "今天香港的沿岸居民亦参与宋代海上经济，包括利用海水取盐的制盐业与潜水采蚌的采珠业；九龙宋王台亦系宋末南逃传说。",
+        "en": "Coastal residents in Hong Kong engaged in salt production and pearl diving; Kowloon’s Sung Wong Toi recalls late-Song retreat traditions."
+      }
+    },
+    {
+      "id": "credit-trade",
+      "kind": "band",
+      "tone": "ink",
+      "x": 100, "y": 452, "w": 760, "h": 72,
+      "label": { "zh-HK": "信用工具、城市市場與海上貿易互相支撐", "zh-CN": "信用工具、城市市场与海上贸易互相支撑", "en": "Credit, urban markets and sea routes reinforced growth" },
+      "sublabel": { "zh-HK": "兩宋經濟重心進一步南移", "zh-CN": "两宋经济重心进一步南移", "en": "economic centre shifted firmly south" },
+      "note": {
+        "zh-HK": "紙券解決遠途交易不便，坊市放寬擴大消費，加上南渡移民與海上港口，推動宋代成為商業與海洋經濟興盛的時代。",
+        "zh-CN": "纸券解决远途交易不便，坊市放宽扩大消费，加上南渡移民与海上港口，推动宋代成为商业与海洋经济兴盛的时代。",
+        "en": "Paper vouchers, open urban markets, southern migration and overseas ports together propelled Song commerce and maritime prosperity."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-iron-dep", "from": "iron-coin-burden", "to": "deposit-receipt", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-dep-jz", "from": "deposit-receipt", "to": "official-jiaozi", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-jz-trust", "from": "official-jiaozi", "to": "trust-key", "route": "orthogonal", "style": "dashed", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 141, "label": { "zh-HK": "官府背書", "zh-CN": "官府背书", "en": "state backing" }, "labelOffset": { "x": 130, "y": -8 }, "labelOffsetEn": { "x": 136, "y": -8 } },
+    { "id": "e-trust-bj", "from": "trust-key", "to": "bianjing-markets", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 268, "label": { "zh-HK": "城市商業", "zh-CN": "城市商业", "en": "city trade" }, "labelOffset": { "x": 96, "y": -8 }, "labelOffsetEn": { "x": 96, "y": -8 } },
+    { "id": "e-trust-sea", "from": "trust-key", "to": "maritime-shibosi", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "e-sea-hk", "from": "maritime-shibosi", "to": "hk-coast", "route": "straight", "style": "dashed", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-bj-sum", "from": "bianjing-markets", "to": "credit-trade", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 426 },
+    { "id": "e-sea-sum", "from": "maritime-shibosi", "to": "credit-trade", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "e-hk-sum", "from": "hk-coast", "to": "credit-trade", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 426 }
+  ],
+  "modes": [
+    {
+      "id": "jiaozi",
+      "label": { "zh-HK": "交子為何行得通", "zh-CN": "交子为何行得通", "en": "Why jiaozi worked" },
+      "steps": [
+        {
+          "id": "step-heavy",
+          "label": { "zh-HK": "1. 鐵錢太重", "zh-CN": "1. 铁钱太重", "en": "1. Heavy coins" },
+          "summary": {
+            "zh-HK": "商人在四川買大批布匹時，鐵錢沉重難以長途搬運。",
+            "zh-CN": "商人在四川买大批布匹时，铁钱沉重难以长途搬运。",
+            "en": "Bulk cloth purchases in Sichuan made carrying strings of iron coins impractical."
+          },
+          "takeaway": {
+            "zh-HK": "紙券最初是為解決實際搬運成本而生。",
+            "zh-CN": "纸券最初是为解决实际搬运成本而生。",
+            "en": "Paper vouchers began as a practical fix for heavy transport costs."
+          },
+          "visibleNodes": ["iron-coin-burden", "deposit-receipt", "official-jiaozi", "trust-key", "bianjing-markets", "maritime-shibosi", "hk-coast", "credit-trade"],
+          "highlightNodes": ["iron-coin-burden"],
+          "visibleEdges": ["e-iron-dep", "e-dep-jz", "e-jz-trust", "e-trust-bj", "e-trust-sea", "e-sea-hk", "e-bj-sum", "e-sea-sum", "e-hk-sum"],
+          "highlightEdges": []
+        },
+        {
+          "id": "step-voucher",
+          "label": { "zh-HK": "2. 商戶憑券兌錢", "zh-CN": "2. 商户凭券兑钱", "en": "2. Deposit & receipt" },
+          "summary": {
+            "zh-HK": "買家存錢換紙券，只要賣家亦肯接受，便可免去長途運錢；其後發展為官府發行的交子。",
+            "zh-CN": "买家存钱换纸券，只要卖家亦肯接受，便可免去长途运钱；其后发展为官府发行的交子。",
+            "en": "Deposited coins yielded redeemable vouchers, which eventually evolved into state-issued jiaozi."
+          },
+          "takeaway": {
+            "zh-HK": "能廣泛流通的不是紙張本身，而是可兌付的信用。",
+            "zh-CN": "能广泛流通的不是纸张本身，而是可兑付的信用。",
+            "en": "Redemption trust, not paper itself, kept jiaozi circulating."
+          },
+          "visibleNodes": ["iron-coin-burden", "deposit-receipt", "official-jiaozi", "trust-key", "bianjing-markets", "maritime-shibosi", "hk-coast", "credit-trade"],
+          "highlightNodes": ["deposit-receipt", "official-jiaozi", "trust-key"],
+          "visibleEdges": ["e-iron-dep", "e-dep-jz", "e-jz-trust", "e-trust-bj", "e-trust-sea", "e-sea-hk", "e-bj-sum", "e-sea-sum", "e-hk-sum"],
+          "highlightEdges": ["e-iron-dep", "e-dep-jz", "e-jz-trust"]
+        },
+        {
+          "id": "step-connected",
+          "label": { "zh-HK": "3. 帶動市鎮與海貿", "zh-CN": "3. 带动市镇与海贸", "en": "3. Wider trade" },
+          "summary": {
+            "zh-HK": "信用工具與汴京曉市、夜市，以及南渡後泉州、廣州與香港沿岸的海上經濟相互推動。",
+            "zh-CN": "信用工具与汴京晓市、夜市，以及南渡后泉州、广州与香港沿岸的海上经济相互推动。",
+            "en": "Reliable exchange worked alongside Bianjing’s open markets and southern ports under the shibosi."
+          },
+          "takeaway": {
+            "zh-HK": "商業繁榮有賴貨幣信用、城市市場與交通網絡互相配合。",
+            "zh-CN": "商业繁荣有赖货币信用、城市市场与交通网络互相配合。",
+            "en": "Commerce thrived where credit, open markets and sea routes reinforced one another."
+          },
+          "visibleNodes": ["iron-coin-burden", "deposit-receipt", "official-jiaozi", "trust-key", "bianjing-markets", "maritime-shibosi", "hk-coast", "credit-trade"],
+          "highlightNodes": ["bianjing-markets", "maritime-shibosi", "hk-coast", "credit-trade"],
+          "visibleEdges": ["e-iron-dep", "e-dep-jz", "e-jz-trust", "e-trust-bj", "e-trust-sea", "e-sea-hk", "e-bj-sum", "e-sea-sum", "e-hk-sum"],
+          "highlightEdges": ["e-trust-bj", "e-trust-sea", "e-sea-hk"]
+        }
+      ]
+    },
+    {
+      "id": "south-trade",
+      "label": { "zh-HK": "市鎮與海上貿易", "zh-CN": "市镇与海上贸易", "en": "Markets & coast" },
+      "steps": [
+        {
+          "id": "step-bianjing",
+          "label": { "zh-HK": "1. 北宋汴京夜市", "zh-CN": "1. 北宋汴京夜市", "en": "1. Bianjing markets" },
+          "summary": {
+            "zh-HK": "北宋放寬住宅與市場界限，汴京出現曉市、夜市與瓦舍，呈現《清明上河圖》的繁華。",
+            "zh-CN": "北宋放宽住宅与市场界限，汴京出现晓市、夜市与瓦舍，呈现《清明上河图》的繁华。",
+            "en": "Loosened market rules in Bianjing fostered dawn and night stalls plus washe entertainment quarters."
+          },
+          "takeaway": {
+            "zh-HK": "坊市制度鬆動讓城市商業時間與空間大幅擴張。",
+            "zh-CN": "坊市制度松动让城市商业时间与空间大幅扩张。",
+            "en": "Relaxing ward rules expanded both when and where urban trade took place."
+          },
+          "visibleNodes": ["trust-key", "bianjing-markets", "credit-trade"],
+          "highlightNodes": ["bianjing-markets"],
+          "visibleEdges": ["e-trust-bj", "e-bj-sum"],
+          "highlightEdges": ["e-trust-bj"]
+        },
+        {
+          "id": "step-ports-hk",
+          "label": { "zh-HK": "2. 市舶司與香港沿岸", "zh-CN": "2. 市舶司与香港沿岸", "en": "2. Ports & HK coast" },
+          "summary": {
+            "zh-HK": "南渡後茶、絲、瓷經泉州與廣州出口，市舶司查貨徵稅；今香港沿岸亦有製鹽與採珠生業。",
+            "zh-CN": "南渡后茶、丝、瓷经泉州与广州出口，市舶司查货征税；今香港沿岸亦有制盐与采珠生业。",
+            "en": "Southern ports shipped tea, silk and porcelain taxed by the shibosi, while Hong Kong coasts practised salt making and pearl diving."
+          },
+          "takeaway": {
+            "zh-HK": "香港沿岸在宋代已融入華南的海上經濟網絡。",
+            "zh-CN": "香港沿岸在宋代已融入华南的海上经济网络。",
+            "en": "Song-era Hong Kong coasts were already tied into South China’s maritime economy."
+          },
+          "visibleNodes": ["trust-key", "bianjing-markets", "maritime-shibosi", "hk-coast", "credit-trade"],
+          "highlightNodes": ["maritime-shibosi", "hk-coast", "credit-trade"],
+          "visibleEdges": ["e-trust-bj", "e-trust-sea", "e-sea-hk", "e-bj-sum", "e-sea-sum", "e-hk-sum"],
+          "highlightEdges": ["e-sea-hk", "e-sea-sum", "e-hk-sum"]
+        }
+      ]
+    }
+  ]
+}

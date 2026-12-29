@@ -1,0 +1,262 @@
+{
+  "id": "yuan-provinces-four-classes",
+  "grade": "s2",
+  "topicId": "yuan-governance",
+  "periodId": "song-yuan",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "元朝統治示意",
+    "zh-CN": "元朝统治示意",
+    "en": "Yuan governance"
+  },
+  "title": {
+    "zh-HK": "元朝行省制、驛站與四等人制示意圖",
+    "zh-CN": "元朝行省制、驿站与四等人制示意图",
+    "en": "Yuan provinces, relay stations and four-class hierarchy"
+  },
+  "subtitle": {
+    "zh-HK": "看元朝怎樣憑行省、驛站與宣政院管轄遼闊疆域，以及「四等人制」如何影響仕途待遇。",
+    "zh-CN": "看元朝怎样凭行省、驿站与宣政院管辖辽阔疆域，以及「四等人制」如何影响仕途待遇。",
+    "en": "See how provinces, relay stations and the Xuanzhengyuan governed Yuan territory—and how four status groups shaped office holding."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按中二課文「誰替大都管地方？誰有機會做官？」整理，「四等人制」為後世史家概括不同群體待遇的說法。",
+    "zh-CN": "此图按中二课文「谁替大都管地方？谁有机会做官？」整理，「四等人制」为后世史家概括不同群体待遇的说法。",
+    "en": "This teaching schematic follows the S2 Yuan governance lesson; “four classes” is a later historians’ summary of differing status and treatment."
+  },
+  "nodes": [
+    {
+      "id": "dadu-zhongshu",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 160, "y": 22, "w": 640, "h": 70,
+      "label": { "zh-HK": "大都中書省：中央政務中樞", "zh-CN": "大都中书省：中央政务中枢", "en": "Dadu Zhongshusheng: central hub" },
+      "sublabel": { "zh-HK": "1271 年建元，1272 年定名大都", "zh-CN": "1271 年建元，1272 年定名大都", "en": "Yuan named 1271; Dadu 1272" },
+      "note": {
+        "zh-HK": "元朝中央設中書省處理全國政務。但疆域遼闊，若各地救災與軍政全等候大都回覆，便會嚴重延誤。",
+        "zh-CN": "元朝中央设中书省处理全国政务。但疆域辽阔，若各地救灾与军政全等候大都回复，便会严重延误。",
+        "en": "The Zhongshusheng handled central affairs at Dadu, yet across such vast territory local relief and defence could not wait on every reply from the capital."
+      }
+    },
+    {
+      "id": "xingsheng",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 146, "w": 268, "h": 94,
+      "label": { "zh-HK": "地方設行中書省（行省）", "zh-CN": "地方设行中书省（行省）", "en": "Branch Secretariats" },
+      "sublabel": { "zh-HK": "管理地方錢糧與軍政", "zh-CN": "管理地方钱粮与军政", "en": "provincial finance & troops" },
+      "note": {
+        "zh-HK": "許多地區設行中書省，簡稱行省，就地管理錢糧、軍政等事務。這套「行省制」成為中國後世省制的源頭。",
+        "zh-CN": "许多地区设行中书省，简称行省，就地管理钱粮、军政等事务。这套「行省制」成为中国后世省制的源头。",
+        "en": "Regional branches (xingsheng) oversaw taxes and military affairs locally, laying the foundation for China’s later provinces."
+      }
+    },
+    {
+      "id": "yizhan",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 348, "y": 146, "w": 268, "h": 94,
+      "label": { "zh-HK": "沿路設驛站網絡", "zh-CN": "沿路设驿站网络", "en": "Postal relay stations" },
+      "sublabel": { "zh-HK": "換馬休息、快傳公文", "zh-CN": "换马休息、快传公文", "en": "fresh horses & fast orders" },
+      "note": {
+        "zh-HK": "元朝沿幹道廣設驛站，讓使者換馬與休息，把大都公文迅速送達各行省，亦方便歐亞商旅往來。",
+        "zh-CN": "元朝沿干道广设驿站，让使者换马与休息，把大都公文迅速送达各行省，亦方便欧亚商旅往来。",
+        "en": "Relay stations supplied fresh horses and lodging so edicts moved rapidly from Dadu to distant provinces."
+      }
+    },
+    {
+      "id": "xuanzheng",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 660, "y": 146, "w": 264, "h": 94,
+      "label": { "zh-HK": "另設宣政院", "zh-CN": "另设宣政院", "en": "Xuanzhengyuan" },
+      "sublabel": { "zh-HK": "管理佛教與西藏事務", "zh-CN": "管理佛教与西藏事务", "en": "Buddhism & Tibet affairs" },
+      "note": {
+        "zh-HK": "除行省外，元朝另設宣政院專責處理佛教和西藏地區事務，反映元廷對不同地區採用相應管治安排。",
+        "zh-CN": "除行省外，元朝另设宣政院专责处理佛教和西藏地区事务，反映元廷对不同地区采用相应管治安排。",
+        "en": "Separate from the provinces, the Xuanzhengyuan supervised Buddhist institutions and Tibetan affairs."
+      }
+    },
+    {
+      "id": "class-mongol",
+      "kind": "box",
+      "tone": "cinnabar",
+      "x": 32, "y": 300, "w": 204, "h": 88,
+      "label": { "zh-HK": "1. 蒙古人", "zh-CN": "1. 蒙古人", "en": "1. Mongols" },
+      "sublabel": { "zh-HK": "掌重要軍政要職", "zh-CN": "掌重要军政要职", "en": "top military & court posts" },
+      "note": {
+        "zh-HK": "在「四等人制」中居首，掌握朝廷與地方最重要的軍政職位。",
+        "zh-CN": "在「四等人制」中居首，掌握朝廷与地方最重要的军政职位。",
+        "en": "Ranked highest, holding key military and political appointments."
+      }
+    },
+    {
+      "id": "class-semu",
+      "kind": "box",
+      "tone": "ochre",
+      "x": 262, "y": 300, "w": 204, "h": 88,
+      "label": { "zh-HK": "2. 色目人", "zh-CN": "2. 色目人", "en": "2. Semu" },
+      "sublabel": { "zh-HK": "中亞、西亞人較易任職", "zh-CN": "中亚、西亚人较易任职", "en": "Central/West Asian elites" },
+      "note": {
+        "zh-HK": "包括不少中亞與西亞人，往往熟悉財務、商貿或曆算，較有機會出任要職。",
+        "zh-CN": "包括不少中亚与西亚人，往往熟悉财务、商贸或历算，较有机会出任要职。",
+        "en": "Included many Central and West Asians who frequently held senior financial or administrative posts."
+      }
+    },
+    {
+      "id": "class-han",
+      "kind": "box",
+      "tone": "paper",
+      "x": 492, "y": 300, "w": 204, "h": 88,
+      "label": { "zh-HK": "3. 漢人", "zh-CN": "3. 汉人", "en": "3. Hanren" },
+      "sublabel": { "zh-HK": "多指原金朝治下居民", "zh-CN": "多指原金朝治下居民", "en": "former Jin subjects" },
+      "note": {
+        "zh-HK": "「漢人」並非單純指單一族群，在元代多指原金朝治下的人（北方各族均可能計入）。",
+        "zh-CN": "「汉人」并非单纯指单一族群，在元代多指原金朝治下的人（北方各族均可能计入）。",
+        "en": "Largely denoted former subjects of the Jin dynasty in the north, rather than ethnicity alone."
+      }
+    },
+    {
+      "id": "class-nan",
+      "kind": "box",
+      "tone": "paper",
+      "x": 722, "y": 300, "w": 206, "h": 88,
+      "label": { "zh-HK": "4. 南人", "zh-CN": "4. 南人", "en": "4. Nanren" },
+      "sublabel": { "zh-HK": "原南宋治下，待遇最低", "zh-CN": "原南宋治下，待遇最低", "en": "former S. Song subjects" },
+      "note": {
+        "zh-HK": "「南人」多指最後歸附的原南宋治下居民，在仕途與待遇上受到較多限制。",
+        "zh-CN": "「南人」多指最后归附的原南宋治下居民，在仕途与待遇上受到较多限制。",
+        "en": "Referred mostly to former Southern Song subjects—conquered last—who faced the sharpest limits in office holding."
+      }
+    },
+    {
+      "id": "yuan-rule-summary",
+      "kind": "band",
+      "tone": "ink",
+      "x": 80, "y": 446, "w": 800, "h": 74,
+      "label": { "zh-HK": "行省與驛站維繫廣大疆域；四等人制按歸附次序劃分待遇", "zh-CN": "行省与驿站维系广大疆域；四等人制按归附次序划分待遇", "en": "Provinces held territory; four classes ranked status by conquest order" },
+      "sublabel": { "zh-HK": "這些稱呼同時反映先前由誰統治", "zh-CN": "这些称呼同时反映先前由谁统治", "en": "labels reflected earlier dynastic rule" },
+      "note": {
+        "zh-HK": "行省制與驛站讓元朝得以管理遼闊多族的帝國；而「四等人制」除了身分層級，亦與各群體先前屬於金或南宋有關。",
+        "zh-CN": "行省制与驿站让元朝得以管理辽阔多族的帝国；而「四等人制」除了身分层级，亦与各群体先前属于金或南宋有关。",
+        "en": "Provinces and relays kept the vast empire connected, while status labels reflected prior rule under Jin or Southern Song."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-zs-xs", "from": "dadu-zhongshu", "to": "xingsheng", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 118, "label": { "zh-HK": "派駐地方", "zh-CN": "派驻地方", "en": "branches" }, "labelOffset": { "x": 96, "y": -8 }, "labelOffsetEn": { "x": 96, "y": -8 } },
+    { "id": "e-zs-yz", "from": "dadu-zhongshu", "to": "yizhan", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "e-zs-xz", "from": "dadu-zhongshu", "to": "xuanzheng", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 118, "label": { "zh-HK": "專責管轄", "zh-CN": "专责管辖", "en": "special office" }, "labelOffset": { "x": -96, "y": -8 }, "labelOffsetEn": { "x": -96, "y": -8 } },
+    { "id": "e-xs-mg", "from": "xingsheng", "to": "class-mongol", "route": "orthogonal", "style": "dashed", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 272 },
+    { "id": "e-yz-sm", "from": "yizhan", "to": "class-semu", "route": "orthogonal", "style": "dashed", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 272 },
+    { "id": "e-mg-sm", "from": "class-mongol", "to": "class-semu", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-sm-hn", "from": "class-semu", "to": "class-han", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-hn-nr", "from": "class-han", "to": "class-nan", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-mg-sum", "from": "class-mongol", "to": "yuan-rule-summary", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 418 },
+    { "id": "e-nr-sum", "from": "class-nan", "to": "yuan-rule-summary", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 418 }
+  ],
+  "modes": [
+    {
+      "id": "admin",
+      "label": { "zh-HK": "行省、驛站與宣政院", "zh-CN": "行省、驿站与宣政院", "en": "Provinces & relays" },
+      "steps": [
+        {
+          "id": "step-central",
+          "label": { "zh-HK": "1. 大都中書省", "zh-CN": "1. 大都中书省", "en": "1. Central hub" },
+          "summary": {
+            "zh-HK": "元朝定都大都並設中書省。但疆域太大，救災與地方政務不能事事等候大都回覆。",
+            "zh-CN": "元朝定都大都并设中书省。但疆域太大，救灾与地方政务不能事事等候大都回复。",
+            "en": "From Dadu, the Zhongshusheng oversaw an empire too vast to wait on capital replies for every local crisis."
+          },
+          "takeaway": {
+            "zh-HK": "疆域規模迫使元朝發展分區管治與快速傳遞網絡。",
+            "zh-CN": "疆域规模迫使元朝发展分区管治与快速传递网络。",
+            "en": "Scale pushed Yuan to pair regional administration with rapid communications."
+          },
+          "visibleNodes": ["dadu-zhongshu", "xingsheng", "yizhan", "xuanzheng", "yuan-rule-summary"],
+          "highlightNodes": ["dadu-zhongshu"],
+          "visibleEdges": ["e-zs-xs", "e-zs-yz", "e-zs-xz"],
+          "highlightEdges": []
+        },
+        {
+          "id": "step-branches",
+          "label": { "zh-HK": "2. 行省與驛站", "zh-CN": "2. 行省与驿站", "en": "2. Provinces & relays" },
+          "summary": {
+            "zh-HK": "地方設行省就近處理錢糧軍政，沿路設驛站換馬快傳公文，兩者共同連繫中央與地方。",
+            "zh-CN": "地方设行省就近处理钱粮军政，沿路设驿站换马快传公文，两者共同连系中央与地方。",
+            "en": "Branch Secretariats handled local taxes and defence while postal relays kept orders flowing fast."
+          },
+          "takeaway": {
+            "zh-HK": "行省制奠定後世省制雛形，驛站亦方便商旅與技術交流。",
+            "zh-CN": "行省制奠定后世省制雏形，驿站亦方便商旅与技术交流。",
+            "en": "Provinces became a lasting model while relays aided trade and cultural exchange."
+          },
+          "visibleNodes": ["dadu-zhongshu", "xingsheng", "yizhan", "xuanzheng", "yuan-rule-summary"],
+          "highlightNodes": ["xingsheng", "yizhan"],
+          "visibleEdges": ["e-zs-xs", "e-zs-yz", "e-zs-xz"],
+          "highlightEdges": ["e-zs-xs", "e-zs-yz"]
+        },
+        {
+          "id": "step-xuanzheng",
+          "label": { "zh-HK": "3. 宣政院專管西藏", "zh-CN": "3. 宣政院专管西藏", "en": "3. Xuanzhengyuan" },
+          "summary": {
+            "zh-HK": "元朝另設宣政院專責處理佛教與西藏事務，顯示不同區域有不同的管治機關。",
+            "zh-CN": "元朝另设宣政院专责处理佛教与西藏事务，显示不同区域有不同的管治机关。",
+            "en": "The Xuanzhengyuan separately oversaw Buddhism and Tibet, showing tailored regional governance."
+          },
+          "takeaway": {
+            "zh-HK": "把行省、驛站與宣政院並讀，便看清元朝怎樣管轄多元疆域。",
+            "zh-CN": "把行省、驿站与宣政院并读，便看清元朝怎样管辖多元疆域。",
+            "en": "Together these three institutions show how Yuan governed diverse regions."
+          },
+          "visibleNodes": ["dadu-zhongshu", "xingsheng", "yizhan", "xuanzheng", "yuan-rule-summary"],
+          "highlightNodes": ["xuanzheng", "yuan-rule-summary"],
+          "visibleEdges": ["e-zs-xs", "e-zs-yz", "e-zs-xz"],
+          "highlightEdges": ["e-zs-xz"]
+        }
+      ]
+    },
+    {
+      "id": "four-classes",
+      "label": { "zh-HK": "四等人制與仕途", "zh-CN": "四等人制与仕途", "en": "Four-class hierarchy" },
+      "steps": [
+        {
+          "id": "step-top-two",
+          "label": { "zh-HK": "1. 蒙古人與色目人", "zh-CN": "1. 蒙古人与色目人", "en": "1. Mongols & Semu" },
+          "summary": {
+            "zh-HK": "史家以「四等人制」概括元朝不同群體的待遇：蒙古人與色目人（含不少中亞、西亞人）較易出任要職。",
+            "zh-CN": "史家以「四等人制」概括元朝不同群体的待遇：蒙古人与色目人（含不少中亚、西亚人）较易出任要职。",
+            "en": "Mongols and Semu—including many Central and West Asians—held the best access to high office."
+          },
+          "takeaway": {
+            "zh-HK": "要職機會不等同純粹按才學分配。",
+            "zh-CN": "要职机会不等同纯粹按才学分配。",
+            "en": "Senior appointments depended heavily on status group rather than exams alone."
+          },
+          "visibleNodes": ["dadu-zhongshu", "xingsheng", "yizhan", "class-mongol", "class-semu"],
+          "highlightNodes": ["class-mongol", "class-semu"],
+          "visibleEdges": ["e-zs-xs", "e-zs-yz", "e-xs-mg", "e-yz-sm", "e-mg-sm"],
+          "highlightEdges": ["e-xs-mg", "e-yz-sm"]
+        },
+        {
+          "id": "step-han-nan",
+          "label": { "zh-HK": "2. 「漢人」與「南人」", "zh-CN": "2. 「汉人」与「南人」", "en": "2. Hanren & Nanren" },
+          "summary": {
+            "zh-HK": "「漢人」多指原金朝治下居民，「南人」多指最後歸附的原南宋治下居民，仕途與待遇均受較多限制。",
+            "zh-CN": "「汉人」多指原金朝治下居民，「南人」多指最后归附的原南宋治下居民，仕途与待遇均受较多限制。",
+            "en": "Hanren denoted former Jin subjects and Nanren denoted former Southern Song subjects—conquered last and most restricted."
+          },
+          "takeaway": {
+            "zh-HK": "元代的群體分類亦反映先前政權與歸附先後。",
+            "zh-CN": "元代的群体分类亦反映先前政权与归附先后。",
+            "en": "These categories reflected prior Jin vs. Song rule and order of conquest."
+          },
+          "visibleNodes": ["class-mongol", "class-semu", "class-han", "class-nan", "yuan-rule-summary"],
+          "highlightNodes": ["class-han", "class-nan", "yuan-rule-summary"],
+          "visibleEdges": ["e-mg-sm", "e-sm-hn", "e-hn-nr", "e-mg-sum", "e-nr-sum"],
+          "highlightEdges": ["e-sm-hn", "e-hn-nr", "e-nr-sum"]
+        }
+      ]
+    }
+  ]
+}

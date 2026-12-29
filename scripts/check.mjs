@@ -110,9 +110,6 @@ if (
   fail('batch 3 base maps must use viewBox 0 0 960 640');
 }
 {
-  const figureIds = new Set(grades.s1.figures.map((figure) => figure.id));
-  const comicIds = new Set(grades.s1.comics.map((comic) => comic.id));
-  const topicIds = new Set(grades.s1.topics.map((topic) => topic.id));
   const expected = [
     {
       file: 'neolithic-xia-shang-zhou.json',
@@ -440,6 +437,62 @@ if (
         caizhou: [114.36, 33.00],
       },
     },
+    {
+      grade: 's2',
+      file: 'five-dynasties-song-unification.json',
+      id: 'five-dynasties-song-unification',
+      topicId: 'five-dynasties-song-unification',
+      periodId: 'song-yuan',
+      phases: 5,
+      factions: 'song,five,shu,south,nantang,beihan,liao',
+      places: {
+        bianjing: [114.31, 34.79],
+        luoyang: [112.45, 34.62],
+        taiyuan: [112.55, 37.87],
+        youzhou: [116.40, 39.90],
+        chengdu: [104.07, 30.67],
+        jiangling: [112.19, 30.35],
+        jinling: [118.79, 32.06],
+        hangzhou: [120.15, 30.27],
+      },
+    },
+    {
+      grade: 's2',
+      file: 'song-liao-jin-mongol.json',
+      id: 'song-liao-jin-mongol',
+      topicId: 'song-politics-economy',
+      periodId: 'song-yuan',
+      phases: 5,
+      factions: 'song,liao,xixia,jin,mongol',
+      places: {
+        youzhou: [116.40, 39.90],
+        xingqing: [106.27, 38.47],
+        chanyuan: [115.03, 35.76],
+        bianjing: [114.31, 34.79],
+        xiangyang: [112.14, 32.01],
+        linan: [120.15, 30.27],
+      },
+    },
+    {
+      grade: 's2',
+      file: 'mongol-yuan-eurasia.json',
+      id: 'mongol-yuan-eurasia',
+      topicId: 'yuan-governance',
+      periodId: 'song-yuan',
+      baseMapId: 'eurasia-silk-road',
+      phases: 5,
+      factions: 'yuan,xiajin,west,tibet,song',
+      places: {
+        karakoram: [102.85, 47.21],
+        samarkand: [66.96, 39.65],
+        xingqing: [106.27, 38.47],
+        dadu: [116.40, 39.90],
+        lhasa: [91.17, 29.65],
+        linan: [120.15, 30.27],
+        quanzhou: [118.67, 24.87],
+        yamen: [113.07, 22.18],
+      },
+    },
   ];
 
   function rad(deg) { return (deg * Math.PI) / 180; }
@@ -462,14 +515,19 @@ if (
   }
 
   for (const spec of expected) {
-    const sim = readJson(`src/data/s1/simulations/${spec.file}`);
-    walkLocalized(sim, `s1.simulations.${spec.id}`);
+    const grade = spec.grade ?? 's1';
+    const gTopics = new Set(grades[grade].topics.map((topic) => topic.id));
+    const gFigures = new Set(grades[grade].figures.map((figure) => figure.id));
+    const gComics = new Set(grades[grade].comics.map((comic) => comic.id));
+    const sim = readJson(`src/data/${grade}/simulations/${spec.file}`);
+    walkLocalized(sim, `${grade}.simulations.${spec.id}`);
     const factionIds = sim.factions.map((faction) => faction.id);
     const territoryIds = sim.territories.map((territory) => territory.id);
     if (sim.id !== spec.id) fail(`${spec.id} id mismatch`);
+    if (sim.grade !== grade) fail(`${spec.id} grade mismatch`);
     if (sim.topicId !== spec.topicId) fail(`${spec.id} topic mismatch`);
     if (sim.periodId !== spec.periodId) fail(`${spec.id} period mismatch`);
-    if (!topicIds.has(sim.topicId)) fail(`${spec.id} unknown topic ${sim.topicId}`);
+    if (!gTopics.has(sim.topicId)) fail(`${spec.id} unknown topic ${sim.topicId}`);
     const expectedMapId = spec.baseMapId ?? 'china-warring-states';
     if ((sim.baseMapId ?? 'china-warring-states') !== expectedMapId) fail(`${spec.id} base map mismatch`);
     const baseMap = simulationMaps[expectedMapId];
@@ -509,17 +567,16 @@ if (
         if (!sim.capitals.some((capital) => capital.id === id)) fail(`${spec.id} ${phase.id} unknown capital ${id}`);
       }
       for (const id of phase.relatedFigures) {
-        if (!figureIds.has(id)) fail(`${spec.id} unknown figure ${id}`);
+        if (!gFigures.has(id)) fail(`${spec.id} unknown figure ${id}`);
       }
       for (const id of phase.relatedComics) {
-        if (!comicIds.has(id)) fail(`${spec.id} unknown comic ${id}`);
+        if (!gComics.has(id)) fail(`${spec.id} unknown comic ${id}`);
       }
     }
   }
 }
 
 {
-  const topicIds = new Set(grades.s1.topics.map((topic) => topic.id));
   const expected = [
     {
       file: 'western-zhou-feudalism.json',
@@ -1081,24 +1138,74 @@ if (
         en: ['fanzhen', 'eunuch', 'Niu–Li', 'Huang Chao', 'Zhu Wen', '907'],
       },
     },
+    {
+      file: 'song-centralization-policy.json',
+      id: 'song-centralization-policy',
+      grade: 's2',
+      topicId: 'five-dynasties-song-unification',
+      periodId: 'song-yuan',
+      modes: ['measures', 'tradeoff'],
+      requiredNodes: ['chenqiao-960', 'central-guards', 'central-tax', 'civil-officials', 'trunk-branch', 'no-coups', 'slow-response'],
+      phrases: {
+        'zh-HK': ['陳橋兵變', '禁軍', '強幹弱枝', '重文輕武', '知州', '冗費'],
+        'zh-CN': ['陈桥兵变', '禁军', '强干弱枝', '重文轻武', '知州', '冗费'],
+        en: ['Chenqiao', 'imperial guards', 'strong trunk, weak branches', 'civil over the military', 'Bianjing'],
+      },
+    },
+    {
+      file: 'song-jiaozi-commerce.json',
+      id: 'song-jiaozi-commerce',
+      grade: 's2',
+      topicId: 'song-politics-economy',
+      periodId: 'song-yuan',
+      modes: ['jiaozi', 'south-trade'],
+      requiredNodes: ['iron-coin-burden', 'deposit-receipt', 'official-jiaozi', 'trust-key', 'bianjing-markets', 'maritime-shibosi', 'hk-coast', 'credit-trade'],
+      phrases: {
+        'zh-HK': ['交子', '鐵錢', '清明上河圖', '夜市', '市舶司', '製鹽', '採珠', '宋王臺'],
+        'zh-CN': ['交子', '铁钱', '清明上河图', '夜市', '市舶司', '制盐', '采珠', '宋王台'],
+        en: ['jiaozi', 'iron coins', 'Bianjing', 'shibosi', 'Quanzhou', 'Guangzhou', 'Sung Wong Toi'],
+      },
+    },
+    {
+      file: 'yuan-provinces-four-classes.json',
+      id: 'yuan-provinces-four-classes',
+      grade: 's2',
+      topicId: 'yuan-governance',
+      periodId: 'song-yuan',
+      modes: ['admin', 'four-classes'],
+      requiredNodes: ['dadu-zhongshu', 'xingsheng', 'yizhan', 'xuanzheng', 'class-mongol', 'class-semu', 'class-han', 'class-nan', 'yuan-rule-summary'],
+      phrases: {
+        'zh-HK': ['中書省', '行中書省', '驛站', '宣政院', '四等人制', '色目人', '南人'],
+        'zh-CN': ['中书省', '行中书省', '驿站', '宣政院', '四等人制', '色目人', '南人'],
+        en: ['Zhongshusheng', 'xingsheng', 'Xuanzhengyuan', 'Semu', 'Hanren', 'Nanren'],
+      },
+    },
   ];
 
-  if (!existsSync('src/data/s1/diagrams')) fail('missing src/data/s1/diagrams');
-  const files = existsSync('src/data/s1/diagrams') ? readdirSync('src/data/s1/diagrams').filter((name) => name.endsWith('.json')).sort() : [];
-  if (files.join() !== expected.map((item) => item.file).sort().join()) {
-    fail(`s1 diagrams files mismatch: ${files.join(', ')}`);
+  const activeGrades = [...new Set(expected.map((item) => item.grade ?? 's1'))];
+  for (const grade of activeGrades) {
+    const dir = `src/data/${grade}/diagrams`;
+    if (!existsSync(dir)) fail(`missing ${dir}`);
+    const files = existsSync(dir) ? readdirSync(dir).filter((name) => name.endsWith('.json')).sort() : [];
+    const expectedFiles = expected.filter((item) => (item.grade ?? 's1') === grade).map((item) => item.file).sort();
+    if (files.join() !== expectedFiles.join()) {
+      fail(`${grade} diagrams files mismatch: ${files.join(', ')}`);
+    }
   }
 
   for (const spec of expected) {
-    const diagram = readJson(`src/data/s1/diagrams/${spec.file}`);
-    walkLocalized(diagram, `s1.diagrams.${spec.id}`);
+    const grade = spec.grade ?? 's1';
+    const gTopics = new Set(grades[grade].topics.map((topic) => topic.id));
+    const diagram = readJson(`src/data/${grade}/diagrams/${spec.file}`);
+    walkLocalized(diagram, `${grade}.diagrams.${spec.id}`);
     if (diagram.id !== spec.id) fail(`${spec.id} id mismatch`);
+    if (diagram.grade !== grade) fail(`${spec.id} grade mismatch`);
     if (diagram.topicId !== spec.topicId) fail(`${spec.id} topic mismatch`);
     if (diagram.periodId !== spec.periodId) fail(`${spec.id} period mismatch`);
     if (diagram.viewBox !== '0 0 960 560') fail(`${spec.id} viewBox must be 0 0 960 560`);
-    if (!topicIds.has(diagram.topicId)) fail(`${spec.id} unknown topic ${diagram.topicId}`);
+    if (!gTopics.has(diagram.topicId)) fail(`${spec.id} unknown topic ${diagram.topicId}`);
     for (const topicId of diagram.alsoTopicIds ?? []) {
-      if (!topicIds.has(topicId)) fail(`${spec.id} unknown alsoTopicId ${topicId}`);
+      if (!gTopics.has(topicId)) fail(`${spec.id} unknown alsoTopicId ${topicId}`);
     }
     if ((diagram.alsoTopicIds ?? []).join() !== (spec.alsoTopicIds ?? []).join()) {
       fail(`${spec.id} alsoTopicIds mismatch`);
