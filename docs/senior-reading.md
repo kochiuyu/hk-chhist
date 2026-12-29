@@ -26,3 +26,13 @@ The [fourth volume corrections](https://www.hkep.com/nss/CHIST2/misc/SRCHIST_Cor
 | 6 | [C21](https://kochiuyu.github.io/hk-chhist/en/studies/s6/c21/#turning-points) household income and personal control | Work-point registers, time diaries and expenditure decisions |
 
 The evidence column suggests what a student should seek. Some of these records may never have been kept or may not survive.
+
+## Using the four-mark source exercises
+
+Each [source evaluation](https://kochiuyu.github.io/hk-chhist/en/studies/s5/b12/#source-test) pairs a short excerpt with a reading clue and a paraphrase. The quoted text keeps the linked Wikisource edition's script and punctuation. The paraphrases are teaching aids. They should not be cited as original wording.
+
+For the first two marks, connect an exact detail with an inference. For the other two, address the second question, often by identifying a limit and giving a specific check. Each marking row names two points separated by a slash. Self-assessment scores stay on the page. Written responses participate in the same backup and restore process as essays.
+
+An ancient event described centuries later by a dynastic historian is evidence of a later reconstruction. A novel supplies a crafted voice. An edict sets out an intention. Check who was speaking, to whom, under what conditions and how far the text can answer the question. For constitutional and legal questions about a historical period, use the version in force at the stated date.
+
+To maintain the exercises, review the cited text at each entry's URL in `src/data/dse/witnesses.json`, allowing for whitespace and excluding editorial footnotes. Check the source language, title, context and date. Recheck the reading clue, paraphrase, two-part question, two paragraphs and four scoring points together.

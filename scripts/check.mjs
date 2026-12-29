@@ -2554,6 +2554,19 @@ for (const [code, task] of Object.entries(electives)) {
   }
 }
 
+const witnesses = dse('witnesses');
+if (Object.keys(witnesses).length !== enrolled.size) fail('incomplete source evaluation coverage');
+for (const [code, reading] of Object.entries(witnesses)) {
+  if (!enrolled.has(code) || seenExtracts.has(reading.original) || !reading.original.trim()
+      || !['zh-Hans', 'zh-Hant'].includes(reading.lang) || !reading.url.startsWith('https://zh.wikisource.org/wiki/')
+      || reading.marks.length !== 2 || reading.model.length !== 2
+      || ![reading.citation, reading.question, reading.reading, reading.sense, ...reading.model, ...reading.marks].every(isLocalized)
+      || reading.marks.some(mark => LOCALES.some(locale => mark[locale].split(/[／/]/).filter(s => s.trim()).length !== 2))) {
+    fail('invalid source evaluation ' + code);
+  }
+  seenExtracts.add(reading.original);
+}
+
 if (remainingChallenges.size) fail('orphan data-based exercise ' + [...remainingChallenges].join(', '));
 
 if (errors.length) {

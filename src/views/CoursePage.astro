@@ -1,6 +1,7 @@
 ---
 import biographies from '../data/dse/profiles.json';
 import RevisionClinic from '../components/RevisionClinic.astro';
+import SourceTest from '../components/SourceTest.astro';
 import SourceWorkshop from '../components/SourceWorkshop.astro';
 import { seminarFor } from '../lib/seminar';
 import DraftControls from '../components/DraftControls.astro';
@@ -69,6 +70,7 @@ const assessment = elective ? t('paper2') : t('paper1');
           <a href="#workshop">{t('workshop')}</a>
           <a href="#sources">{t('docs')} ({lesson.sources.length})</a>
           {seminar.documents.length > 0 && <a href="#seminar">{t(seminar.task ? 'extension' : 'closeReading')}</a>}
+          <a href="#source-test">{t('shortSource')}</a>
           <a href="#dbq">{t('dbq')}</a>
           <a href="#essay">{t('essay')} ↓</a>
         </> : <>
@@ -159,6 +161,7 @@ const assessment = elective ? t('paper2') : t('paper1');
         </div>
         <CourseTask {locale} id="analysis" kind="analyse" prompt={lesson.question[locale]} response={[lesson.answer[locale]]} />
       </section>
+      <SourceTest {locale} {code} />
       <SourceWorkshop {locale} {code} />
       <DataQuestion {locale} {lesson} />
       <CourseTask {locale} id="essay" kind="essay" focus={chapter.focus.map((item) => item[locale])} prompt={lesson.essay[locale]} response={lesson.model.map((p) => p[locale])} />

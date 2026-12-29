@@ -727,6 +727,17 @@ async function checkSeniorPractice(page, root) {
   await path.locator('summary').press('Enter');
   assert(await path.locator('details p').isVisible());
   await checkWidth(page);
+  await page.locator('.jump a[href="#source-test"]').click();
+  const evidence = page.locator('#source-test:target');
+  assert.equal(await evidence.locator('blockquote[cite]').count(), 1);
+  await evidence.locator('textarea').fill('Check the speaker');
+  await page.reload();
+  assert.equal(await evidence.locator('textarea').inputValue(), 'Check the speaker');
+  await evidence.locator('summary').click();
+  for (const field of await evidence.locator('select').all()) await field.selectOption('2');
+  assert.equal(await evidence.locator('output').textContent(), '4 / 4');
+  await evidence.locator('textarea').fill('');
+  await checkWidth(page);
   await page.goto(root + 'studies/exams/');
   assert.equal(await page.locator('#revise > details').count(), 12);
   await page.locator('#revise-b11 > summary').click();
