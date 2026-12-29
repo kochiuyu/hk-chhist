@@ -221,3 +221,219 @@ Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp
 ```text
 Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 solemn yet sobering aftermath scene of the 119 BCE northern steppe expedition: Huo Qubing performing the mountain sacrifice rite while exhausted horses and empty supply carts reveal the enormous cost. Reference images: image 1 is young Huo Qubing (late teens/early 20s, lean clean-shaven youthful face, bronze-and-leather helmet, dark teal-and-iron light armour, crimson scarf); image 2 is veteran Wei Qing (40s, broad square weathered face, short dark beard, Han iron helmet, dark lamellar armour, ochre cloak). Composition staging: LEFT (x=10-42%, Huo Qubing's head strictly in middle band y=26-50%) stands Huo Qubing on a windswept rocky height before a simple piled bare earth-and-stone ritual mound/altar (COMPLETELY bare uncarved rocks — ZERO inscriptions, ZERO stele writing, ZERO banners with text), offering a quiet bronze ritual vessel. RIGHT (x=54-92%) slopes down to weary spent warhorses with drooping heads, empty cracked wooden fodder carts, tired varied soldiers, and a smaller Wei Qing standing beside the distant second column. Wide cold pale northern sky across top strip (y=0-16%) and upper corners (y=8-28%); quiet stony slope along bottom margin (y=78-100%). Classroom-safe, zero graphic gore. STRICTLY NO text, NO Chinese characters, NO English letters, NO calligraphy, NO writing, seals, or symbols on banners, maps, slips, tallies, tablets, oracle bones, steles, palm leaves, scrolls, shop signs, or armour, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames.
 ```
+
+---
+
+## Strip 34: `huoguang-yellow-turbans` — 霍光輔政至東漢黃巾起義
+
+### `huoguang-yellow-turbans/panel-01.jpg` — 幼主即位 / A child on the throne
+- **Slug / Filename:** `huoguang-yellow-turbans` / `public/images/comics/huoguang-yellow-turbans/panel-01.jpg`
+- **Date (HKT):** `2026-12-29 20:03 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/huo-guang.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 solemn Western Han Chang'an palace court scene, 87 BCE: regent-minister Huo Guang guiding a very young child emperor. Reference image: image 1 is Huo Guang (50s, heavy solemn lined face, firm composed gaze, neat grey-streaked beard, tall black Han official court cap, dark plum-and-ink official court robes, holding a completely blank unlettered ivory-and-wood court tablet). Composition staging: LEFT (x=12-40%, head strictly in middle band y=26-50%) stands Huo Guang authoritative and steady holding his blank tablet. RIGHT (x=54-88%, head y=32-58%) sits a much smaller unnamed child emperor (boy around 8-10 in oversized muted Han imperial robes and small flat-topped crown, distinct youthful face) flanked by varied unnamed older ministers bowing quietly in the hall background. Leave top strip (y=0-16%) and upper-right corner (x=66-98%, y=8-28%) as calm shadowed timber hall beams and empty plaster wall; quiet stone floor across bottom margin (y=78-100%). Classroom-safe, zero graphic gore. STRICTLY NO text, NO Chinese characters, NO English letters, NO calligraphy, NO writing, seals, or symbols on banners, maps, slips, tallies, tablets, oracle bones, steles, palm leaves, scrolls, shop signs, or armour, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `huoguang-yellow-turbans/panel-02.jpg` — 廢立之權 / Replacing an emperor
+- **Slug / Filename:** `huoguang-yellow-turbans` / `public/images/comics/huoguang-yellow-turbans/panel-02.jpg`
+- **Date (HKT):** `2026-12-29 20:02 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/huo-guang.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 tense Western Han Chang'an throne-hall politics scene: Huo Guang orchestrating the deposition of one prince and elevation of another. Reference image: image 1 is Huo Guang (50s, heavy solemn lined face, firm composed gaze, neat grey-streaked beard, tall black Han official court cap, dark plum-and-ink official court robes). Composition staging: LEFT (x=12-38%, head strictly in middle band y=26-50%) stands Huo Guang gravely presenting a completely blank unrolled memorial scroll beside stern palace guards in shadow. RIGHT (x=48-90%, heads y=28-56%) shows two completely distinct unnamed Han princes: one slightly heavier young prince turning away down a shadowed hall corridor leaving the court, and another composed younger prince stepping forward in plain noble robes (neither copying Huo Guang's face). Leave top strip (y=0-16%) and upper corners (y=8-28%) as open shadowed hall rafters; quiet stone floor across bottom margin (y=78-100%). Classroom-safe, zero graphic gore. STRICTLY NO text, NO Chinese characters, NO English letters, NO calligraphy, NO writing, seals, or symbols on banners, maps, slips, tallies, tablets, oracle bones, steles, palm leaves, scrolls, shop signs, or armour, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `huoguang-yellow-turbans/panel-03.jpg` — 東漢末年民怨 / Late Eastern Han distress
+- **Slug / Filename:** `huoguang-yellow-turbans` / `public/images/comics/huoguang-yellow-turbans/panel-03.jpg`
+- **Date (HKT):** `2026-12-29 20:02 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** None
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 bleak late Eastern Han rural village scene centuries after Huo Guang showing land concentration, drought, disease, and hardship (NO named figures, NO Huo Guang, NO court officials). Composition staging: CENTRE (x=16-84%, y=30-74%) depicts a dusty crowded village lane flanked by weathered thatched huts and dry parched fields with thin stunted crops; tired poor farming families, elderly villagers resting weakly on wooden stools, and worried parents carrying small empty grain baskets move quietly along the lane (all varied ages, faces, worn hemp clothes). Keep LEFT and RIGHT edges as quiet earthen margins and leaning fences. Wide pale grey overcast sky across top strip (y=0-16%) and upper corners (y=8-28%); quiet dusty lane foreground across bottom margin (y=78-100%). Classroom-safe, zero graphic gore. STRICTLY NO text, NO Chinese characters, NO English letters, NO calligraphy, NO writing, seals, or symbols on banners, maps, slips, tallies, tablets, oracle bones, steles, palm leaves, scrolls, shop signs, or armour, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `huoguang-yellow-turbans/panel-04.jpg` — 張角與太平道 / Zhang Jue and the Way of Great Peace
+- **Slug / Filename:** `huoguang-yellow-turbans` / `public/images/comics/huoguang-yellow-turbans/panel-04.jpg`
+- **Date (HKT):** `2026-12-29 20:02 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/zhang-jiao.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 dramatic late Eastern Han rain-dusk gathering scene, 184 CE: Zhang Jue rallying followers of the Way of Great Peace outside a modest rural shrine. Reference image: image 1 is Zhang Jue (40s-50s, intense gaunt hollow-cheeked face, fervent piercing eyes, longer slightly unkempt dark beard with grey strands, weathered muted-yellow cloth head-wrap tied around head, coarse patched ochre-and-hemp robes — NO official cap, NO court tablet, NO armour). Composition staging: LEFT (x=12-38%, head strictly in middle band y=26-50%) stands Zhang Jue raising one hand in fervent address under slanting light rain beside a plain weathered rural shrine. RIGHT (x=46-92%, heads y=32-62%) gathers a dense varied crowd of impoverished farmers and followers wearing plain blank yellow cloth headbands (distinct ages, faces, rough tunics, carrying plain wooden staves — ZERO talisman papers, ZERO slogans, ZERO written banners). Moody rainy overcast dusk sky across top strip (y=0-16%) and upper-right corner (x=66-98%, y=8-28%); quiet wet dirt ground across bottom margin (y=78-100%). Classroom-safe, zero graphic gore. STRICTLY NO text, NO Chinese characters, NO English letters, NO calligraphy, NO writing, seals, or symbols on banners, maps, slips, tallies, tablets, oracle bones, steles, palm leaves, scrolls, shop signs, or armour, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `huoguang-yellow-turbans/panel-05.jpg` — 地方將領坐大 / Regional commanders gain armies
+- **Slug / Filename:** `huoguang-yellow-turbans` / `public/images/comics/huoguang-yellow-turbans/panel-05.jpg`
+- **Date (HKT):** `2026-12-29 20:02 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** None
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 late Eastern Han military-power-shift scene (NO named figures, Zhang Jue absent): regional commanders growing strong while raising local armies to suppress unrest. Composition staging: LEFT (x=10-42%, head strictly in middle band y=26-50%) shows a stern unnamed regional Han commander (distinct bearded face, Han iron helmet, dark lamellar armour, crimson cloak) standing on a wooden review platform inspecting newly recruited local troops forming ranks below with completely blank unlettered banners. RIGHT (x=54-92%) opens over hazy rural hills with distant drifting grey smoke above faraway settlements and quiet dusk sky (classroom-safe, no fighting or gore). Wide pale smoky sky across top strip (y=0-16%) and upper-left corner (x=2-34%, y=8-28%); quiet packed-earth camp yard across bottom margin (y=78-100%). Classroom-safe, zero graphic gore. STRICTLY NO text, NO Chinese characters, NO English letters, NO calligraphy, NO writing, seals, or symbols on banners, maps, slips, tallies, tablets, oracle bones, steles, palm leaves, scrolls, shop signs, or armour, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+---
+
+## Strip 35: `sunquan-three-kingdoms` — 孫權定江東與三國鼎立
+
+### `sunquan-three-kingdoms/panel-01.jpg` — 繼承江東 / Inheriting Jiangdong
+- **Slug / Filename:** `sunquan-three-kingdoms` / `public/images/comics/sunquan-three-kingdoms/panel-01.jpg`
+- **Date (HKT):** `2026-12-29 20:04 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/sun-quan.jpg`, `public/images/figures/zhou-yu.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 misty Jiangdong Yangtze command scene: Sun Quan inheriting leadership and consulting his trusted commander Zhou Yu on defending the lower river. Reference images: image 1 is Sun Quan (30s, broad square confident face, neat dark trimmed beard, Eastern Wu noble dark silk cap with pale flowing ribbons, indigo-and-muted-crimson Wu court robes); image 2 is Zhou Yu (early 30s, refined noble features, clean-shaven, high neat topknot with silver-bronze hairpiece, crisp off-white and deep crimson silk cloak over silver-bronze lamellar armour). Keep both faces, builds, and outfits unmistakably distinct. Composition staging: LEFT (x=12-38%, head strictly in middle band y=26-50%) stands Sun Quan poised overlooking the river. RIGHT (x=54-84%, head y=26-50%) stands Zhou Yu beside varied unnamed Wu officers gesturing calmly toward the distant misty upstream Yangtze channels behind them. Wide pale river haze sky across top strip (y=0-16%) and upper-right corner (x=66-98%, y=8-28%); quiet timber terrace along bottom margin (y=78-100%). Classroom-safe, zero graphic gore. STRICTLY NO text, NO Chinese characters, NO English letters, NO calligraphy, NO writing, seals, or symbols on banners, maps, slips, tallies, tablets, oracle bones, steles, palm leaves, scrolls, shop signs, or armour, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `sunquan-three-kingdoms/panel-02.jpg` — 赤壁之後保住江東 / After Red Cliffs
+- **Slug / Filename:** `sunquan-three-kingdoms` / `public/images/comics/sunquan-three-kingdoms/panel-02.jpg`
+- **Date (HKT):** `2026-12-29 20:04 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/sun-quan.jpg`, `public/images/figures/zhou-yu.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 fresh riverside hilltop command-post scene AFTER the 208 CE Battle of Red Cliffs (calm aftermath perspective from land — NOT a close-up blazing fire-ship battle shot). Reference images: image 1 is Sun Quan (30s, broad square confident face, neat dark trimmed beard, Eastern Wu dark silk cap with pale ribbons, indigo-and-crimson robes); image 2 is Zhou Yu (early 30s, refined noble clean-shaven face, high neat topknot with silver-bronze hairpiece, off-white and deep crimson cloak over silver-bronze armour). Keep both faces unmistakably distinct. Composition staging: LEFT (x=10-34%, head strictly in middle band y=26-50%) stands Sun Quan steadying the southern shore command post. CENTRE (x=38-60%, head y=28-52%) stands Zhou Yu watching the river calmly alongside varied unnamed Wu sailors and officers. RIGHT (x=62-94%) reveals the wide misty Yangtze far below with small distant northern ships retreating north under fading smoke clouds. Wide pale sky across top strip (y=0-16%) and both upper corners (y=8-28%); quiet grassy ridge across bottom margin (y=78-100%). Classroom-safe, zero graphic gore. STRICTLY NO text, NO Chinese characters, NO English letters, NO calligraphy, NO writing, seals, or symbols on banners, maps, slips, tallies, tablets, oracle bones, steles, palm leaves, scrolls, shop signs, or armour, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `sunquan-three-kingdoms/panel-03.jpg` — 曹丕代漢 / Cao Pi replaces Han
+- **Slug / Filename:** `sunquan-three-kingdoms` / `public/images/comics/sunquan-three-kingdoms/panel-03.jpg`
+- **Date (HKT):** `2026-12-29 20:04 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/cao-pi.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 solemn formal Luoyang palace hall scene, 220 CE: Cao Pi replacing the last Han emperor and founding Wei. Reference image: image 1 is Cao Pi (30s, leaner scholarly-imperial oval face, poised cool eyes, neat short dark beard, formal Wei imperial cap crown, dark charcoal-black and muted-gold court robes — clearly distinct from Cao Cao, NO battlefield cloak or armour). Composition staging: LEFT (x=12-40%, head strictly in middle band y=26-50%) stands Cao Pi poised and formal in the elevated Wei court position, flanked by varied unnamed Wei officials in dark court caps. RIGHT (x=54-88%, head y=30-56%) shows the unnamed last Han emperor (younger tired face, muted pale Han robes, smaller humbled posture — distinct from Cao Pi) calmly stepping aside and bowing slightly to yield the hall. Leave top strip (y=0-16%) and upper-right corner (x=66-98%, y=8-28%) as calm shadowed timber hall beams and empty plaster wall; quiet stone floor along bottom margin (y=78-100%). Classroom-safe, zero graphic gore. STRICTLY NO text, NO Chinese characters, NO English letters, NO calligraphy, NO writing, seals, or symbols on banners, maps, slips, tallies, tablets, oracle bones, steles, palm leaves, scrolls, shop signs, or armour, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `sunquan-three-kingdoms/panel-04.jpg` — 稱帝有先後 / Imperial titles came later
+- **Slug / Filename:** `sunquan-three-kingdoms` / `public/images/comics/sunquan-three-kingdoms/panel-04.jpg`
+- **Date (HKT):** `2026-12-29 20:04 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/sun-quan.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 measured Jiangdong river-fortress scene showing Sun Quan ruling Wuchang as King of Wu before taking the imperial title years later (do NOT show other emperors in this panel). Reference image: image 1 is Sun Quan (30s, broad square confident face, neat dark trimmed beard, Eastern Wu noble dark silk cap with pale flowing ribbons, indigo-and-muted-crimson Wu court robes). Composition staging: LEFT (x=12-38%, head strictly in middle band y=26-50%) stands Sun Quan calm and watchful on a riverside stone balcony beside varied unnamed Wu civil officials holding blank tablets. RIGHT (x=48-94%) reveals the broad Yangtze fleet moored in orderly ranks with completely blank unlettered sails and pennants under steady coastal clouds. Wide pale sky across top strip (y=0-16%) and upper-left corner (x=2-34%, y=8-28%); quiet stone balustrade along bottom margin (y=78-100%). Classroom-safe, zero graphic gore. STRICTLY NO text, NO Chinese characters, NO English letters, NO calligraphy, NO writing, seals, or symbols on banners, maps, slips, tallies, tablets, oracle bones, steles, palm leaves, scrolls, shop signs, or armour, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `sunquan-three-kingdoms/panel-05.jpg` — 229 年三國並立 / Three emperors by 229
+- **Slug / Filename:** `sunquan-three-kingdoms` / `public/images/comics/sunquan-three-kingdoms/panel-05.jpg`
+- **Date (HKT):** `2026-12-29 20:04 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/sun-quan.jpg`, `public/images/figures/cao-pi.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 atmospheric soft-blend split composition illustrating the established Three Kingdoms imperial standoff by 229 CE (soft misty ink-wash transition down the centre, NO hard black divider line). Reference images: image 1 is Sun Quan (30s, broad square confident face, neat dark trimmed beard, Eastern Wu noble dark silk cap with pale ribbons, indigo-and-muted-crimson robes); image 2 is Cao Pi (30s, leaner scholarly-imperial oval face, cool discerning eyes, neat short dark beard, Wei imperial flat-topped crown, dark charcoal-black and muted-gold court robes). Keep the two rulers unmistakably distinct in face, headgear, and palette. Composition staging: LEFT half (x=8-44%, Sun Quan's head strictly in middle band y=26-50%) shows Sun Quan presiding solemnly at his southern Jianye court terrace with misty river sails behind him. RIGHT half (x=58-92%, slightly smaller in recessed northern light, Cao Pi's head y=30-54%) shows Cao Pi standing composed inside a shadowed northern Luoyang hall. Wide open pale sky across top strip (y=0-16%), both upper corners (y=8-28%), and central mist divider; quiet low stone terrace along bottom margin (y=78-100%). Classroom-safe, zero graphic gore. STRICTLY NO text, NO Chinese characters, NO English letters, NO calligraphy, NO writing, seals, or symbols on banners, maps, slips, tallies, tablets, oracle bones, steles, palm leaves, scrolls, shop signs, or armour, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+---
+
+## Strip 36: `western-jin-unification` — 晉武帝統一與八王之亂
+
+### `western-jin-unification/panel-01.jpg` — 魏滅蜀漢 / Wei conquers Shu Han
+- **Slug / Filename:** `western-jin-unification` / `public/images/comics/western-jin-unification/panel-01.jpg`
+- **Date (HKT):** `2026-12-29 20:06 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** None
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 solemn 263 CE military transition scene: Wei forces receiving the peaceful surrender of Chengdu from Shu Han (NO Emperor Wu of Jin, NO Jin imperial dress). Composition staging: CENTRE (x=22-78%, y=30-72%) depicts the open city gate of Chengdu framed by misty wooden walls where varied unnamed Wei officers in dark grey-black armour accept a folded blank document from subdued unnamed Shu defenders in muted jade-and-brown robes laying down plain wooden spears (classroom-safe, zero fighting or gore, blank banners). LEFT and RIGHT margins show steep winding misty Sichuan mountain roads disappearing into haze. Wide pale overcast sky across top strip (y=0-16%) and upper corners (y=8-28%); quiet dusty gate approach along bottom margin (y=78-100%). Classroom-safe, zero graphic gore. STRICTLY NO text, NO Chinese characters, NO English letters, NO calligraphy, NO writing, seals, or symbols on banners, maps, slips, tallies, tablets, oracle bones, steles, palm leaves, scrolls, shop signs, or armour, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `western-jin-unification/panel-02.jpg` — 代魏建晉 / Founding Jin
+- **Slug / Filename:** `western-jin-unification` / `public/images/comics/western-jin-unification/panel-02.jpg`
+- **Date (HKT):** `2026-12-29 20:06 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/emperor-wu-jin.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 grand yet restrained Luoyang palace hall scene, 265/266 CE: Sima Yan founding the Western Jin dynasty as Emperor Wu of Jin. Reference image: image 1 is Emperor Wu of Jin / Sima Yan (30s-40s, composed square-oval face, dignified assured gaze, neat full dark beard, formal Jin flat-topped imperial crown, muted deep-crimson-and-gold court robes — clearly distinct from Cao Pi's leaner black-gold Wei look). Composition staging: LEFT (x=12-40%, head strictly in middle band y=26-50%) stands Emperor Wu of Jin poised and dignified on a low stone dais. RIGHT (x=50-90%, heads y=30-58%) shows the warm timber Luoyang throne hall lined with varied unnamed Wei-Jin civil and military officials bowing politely in quiet formal robes. Leave top strip (y=0-16%) and upper-right corner (x=66-98%, y=8-28%) as calm shadowed timber hall beams and plain plaster wall; quiet stone floor along bottom margin (y=78-100%). Classroom-safe, zero graphic gore. STRICTLY NO text, NO Chinese characters, NO English letters, NO calligraphy, NO writing, seals, or symbols on banners, maps, slips, tallies, tablets, oracle bones, steles, palm leaves, scrolls, shop signs, or armour, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `western-jin-unification/panel-03.jpg` — 準備攻吳 / Preparing against Wu
+- **Slug / Filename:** `western-jin-unification` / `public/images/comics/western-jin-unification/panel-03.jpg`
+- **Date (HKT):** `2026-12-29 20:06 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/emperor-wu-jin.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 industrious Western Jin military preparation scene: Emperor Wu of Jin overseeing river shipyard construction ahead of the campaign against Wu. Reference image: image 1 is Emperor Wu of Jin (30s-40s, composed square-oval face, dignified assured gaze, neat full dark beard, formal Jin flat-topped imperial crown, muted deep-crimson-and-gold court robes). Composition staging: LEFT (x=12-38%, head strictly in middle band y=26-50%) stands Emperor Wu of Jin on a wooden overlook beside two varied unnamed Jin officers pointing down toward the yards. RIGHT (x=46-94%) sweeps across bustling wooden riverbank shipyards where towering timber warship hulls sit on scaffolding while varied shipwrights hammer planks, carry beams, and raise completely blank unlettered sails and pennants. Wide pale overcast sky across top strip (y=0-16%) and upper-left corner (x=2-34%, y=8-28%); quiet dirt bank across bottom margin (y=78-100%). Classroom-safe, zero graphic gore. STRICTLY NO text, NO Chinese characters, NO English letters, NO calligraphy, NO writing, seals, or symbols on banners, maps, slips, tallies, tablets, oracle bones, steles, palm leaves, scrolls, shop signs, or armour, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `western-jin-unification/panel-04.jpg` — 滅吳統一 / Conquering Wu
+- **Slug / Filename:** `western-jin-unification` / `public/images/comics/western-jin-unification/panel-04.jpg`
+- **Date (HKT):** `2026-12-29 20:06 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/emperor-wu-jin.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 sweeping 280 CE unification scene: Western Jin ending the Three Kingdoms as forces cross the Yangtze to conquer Wu. Reference image: image 1 is Emperor Wu of Jin (30s-40s, composed square-oval face, dignified assured gaze, neat full dark beard, formal Jin flat-topped imperial crown, muted deep-crimson-and-gold court robes). Composition staging: LEFT (x=12-38%, head strictly in middle band y=26-50%) stands Emperor Wu of Jin calm and resolute on a raised river terrace. RIGHT (x=46-94%) opens onto the broad misty Yangtze where orderly Jin transport boats and soldiers (varied faces, blank crimson-and-ochre banners) cross smoothly toward an open southern walled city gate in the distance (classroom-safe, zero combat or gore). Wide pale sky across top strip (y=0-16%) and upper-right corner (x=66-98%, y=8-28%); quiet stone landing along bottom margin (y=78-100%). Classroom-safe, zero graphic gore. STRICTLY NO text, NO Chinese characters, NO English letters, NO calligraphy, NO writing, seals, or symbols on banners, maps, slips, tallies, tablets, oracle bones, steles, palm leaves, scrolls, shop signs, or armour, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `western-jin-unification/panel-05.jpg` — 八王之亂 / War of the Eight Princes
+- **Slug / Filename:** `western-jin-unification` / `public/images/comics/western-jin-unification/panel-05.jpg`
+- **Date (HKT):** `2026-12-29 20:06 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** None
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 tense sobering Western Jin civil-strife landscape, 291 CE onward: the War of the Eight Princes weakening northern defences and damaging farmland (NO Emperor Wu of Jin — he died in 290; NO living figure copying his face). Composition staging: CENTRE (x=16-84%, y=30-74%) depicts two rival unnamed Jin princely military camps facing off across a broad trampled plain, each headed by distinct unnamed aristocratic commanders (varied ages, beards, helmets/caps) surrounded by spear-bearing troops under completely blank unlettered banners of differing muted tones (slate-blue vs rust-ochre). LEFT and RIGHT margins show torn trampled wheat fields, overturned carts, and thin distant smoke haze drifting calmly (classroom-safe, zero fighting or gore). Wide moody pale grey sky across top strip (y=0-16%) and upper corners (y=8-28%); quiet rutted field margin along bottom (y=78-100%). Classroom-safe, zero graphic gore. STRICTLY NO text, NO Chinese characters, NO English letters, NO calligraphy, NO writing, seals, or symbols on banners, maps, slips, tallies, tablets, oracle bones, steles, palm leaves, scrolls, shop signs, or armour, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+---
+
+## Strip 37: `late-sui-rebellions` — 楊玄感反隋與瓦崗軍起義
+
+### `late-sui-rebellions/panel-01.jpg` — 楊素出上游 / Yang Su on the upper Yangzi
+- **Slug / Filename:** `late-sui-rebellions` / `public/images/comics/late-sui-rebellions/panel-01.jpg`
+- **Date (HKT):** `2026-12-29 20:08 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/yang-su.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 sweeping 588 CE Sui upper Yangtze river campaign scene: veteran admiral Yang Su advancing east against Chen aboard large river warships. Reference image: image 1 is Yang Su (50s, broad weathered commanding face, full grey-streaked dark beard, Sui iron field helmet, dark iron lamellar armour, slate-blue river-campaign cloak). Composition staging: LEFT (x=12-38%, head strictly in middle band y=26-50%) stands Yang Su resolute on the forward wooden deck of a flagship alongside varied unnamed Sui sailors and oarsmen. RIGHT (x=46-94%) sweeps down the misty upper Yangtze gorges lined with towering multi-deck wooden Sui warships under completely blank unlettered sails and pennants. Wide pale river sky across top strip (y=0-16%) and upper-right corner (x=66-98%, y=8-28%); quiet deck rail along bottom margin (y=78-100%). Classroom-safe, zero graphic gore. STRICTLY NO text, NO Chinese characters, NO English letters, NO calligraphy, NO writing, seals, or symbols on banners, maps, slips, tallies, tablets, oracle bones, steles, palm leaves, scrolls, shop signs, or armour, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `late-sui-rebellions/panel-02.jpg` — 江南再亂 / Jiangnan rises again
+- **Slug / Filename:** `late-sui-rebellions` / `public/images/comics/late-sui-rebellions/panel-02.jpg`
+- **Date (HKT):** `2026-12-29 20:08 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/yang-su.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 tense 590 CE Jiangnan campaign scene after the fall of Chen: veteran Sui commander Yang Su sent back into the field to pacify southern local resistance. Reference image: image 1 is Yang Su (50s, broad weathered commanding face, full grey-streaked dark beard, Sui iron field helmet, dark iron lamellar armour, slate-blue river-campaign cloak). Composition staging: LEFT (x=12-38%, head strictly in middle band y=26-50%) stands Yang Su watchful along a stone canal bank with Sui soldiers carrying blank banners. RIGHT (x=48-92%) shows southern whitewashed canal-town roofs, stone arch bridges, distant thin rising smoke, and scattered unnamed local fighters retreating across mist (classroom-safe, zero fighting or gore). Wide pale overcast sky across top strip (y=0-16%) and upper-left corner (x=2-34%, y=8-28%); quiet canal bank along bottom margin (y=78-100%). Classroom-safe, zero graphic gore. STRICTLY NO text, NO Chinese characters, NO English letters, NO calligraphy, NO writing, seals, or symbols on banners, maps, slips, tallies, tablets, oracle bones, steles, palm leaves, scrolls, shop signs, or armour, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `late-sui-rebellions/panel-03.jpg` — 黎陽督運 / Supplies at Liyang
+- **Slug / Filename:** `late-sui-rebellions` / `public/images/comics/late-sui-rebellions/panel-03.jpg`
+- **Date (HKT):** `2026-12-29 20:08 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/yang-xuangan.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 busy 613 CE Sui logistics-depot scene at Liyang granary: ambitious young official Yang Xuangan overseeing concentrated workers and military grain carts (clearly distinct from his grey-bearded father Yang Su's river fleet). Reference image: image 1 is Yang Xuangan (30s, narrower sharp angular face, restless ambitious eyes, short dark trimmed beard, Sui official-military lacquered dark cap, dark teal-and-bronze robes over light breast armour). Composition staging: LEFT (x=12-38%, head strictly in middle band y=26-50%) stands Yang Xuangan calculating and watchful beside a stack of blank unlettered supply tallies. RIGHT (x=46-94%) spreads out sprawling walled Liyang granary yards packed with timber storehouses, lined wooden grain carts, piled hemp sacks, and crowded varied grain porters hauling loads at dusk. Wide pale dusk sky across top strip (y=0-16%) and upper-right corner (x=66-98%, y=8-28%); quiet dusty granary lane along bottom margin (y=78-100%). Classroom-safe, zero graphic gore. STRICTLY NO text, NO Chinese characters, NO English letters, NO calligraphy, NO writing, seals, or symbols on banners, maps, slips, tallies, tablets, oracle bones, steles, palm leaves, scrolls, shop signs, or armour, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `late-sui-rebellions/panel-04.jpg` — 楊玄感起兵 / Yang Xuangan revolts
+- **Slug / Filename:** `late-sui-rebellions` / `public/images/comics/late-sui-rebellions/panel-04.jpg`
+- **Date (HKT):** `2026-12-29 20:08 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/yang-xuangan.jpg`, `public/images/figures/li-mi-wagang.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 urgent 613 CE revolt scene: Yang Xuangan revolting at Liyang with his adviser Li Mi looking toward distant Luoyang walls. Reference images: image 1 is Yang Xuangan (30s, narrower sharp angular face, short dark beard, Sui official-military lacquered dark cap, dark teal-and-bronze robes over light breast armour); image 2 is Li Mi (30s, lean calculating planning face, alert brows, light neat beard, practical dark cloth-and-leather cap, ash-brown-and-ochre layered field robes — clearly distinct from Yang Xuangan). Composition staging: LEFT (x=10-38%, Yang Xuangan's head strictly in middle band y=26-50%) shows Yang Xuangan gesturing determinedly as varied armed supply workers and rebel recruits rally beneath completely blank unlettered banners. RIGHT (x=54-86%, Li Mi's head strictly in middle band y=26-50%) shows adviser Li Mi holding a blank wooden tally and looking intently toward the distant fortified walls of Luoyang under moody dusk clouds. Wide pale dusk sky across top strip (y=0-16%) and both upper corners (y=8-28%); quiet dusty road across bottom margin (y=78-100%). Classroom-safe, zero graphic gore. STRICTLY NO text, NO Chinese characters, NO English letters, NO calligraphy, NO writing, seals, or symbols on banners, maps, slips, tallies, tablets, oracle bones, steles, palm leaves, scrolls, shop signs, or armour, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
+
+### `late-sui-rebellions/panel-05.jpg` — 瓦崗開倉 / Wagang opens the granary
+- **Slug / Filename:** `late-sui-rebellions` / `public/images/comics/late-sui-rebellions/panel-05.jpg`
+- **Date (HKT):** `2026-12-29 20:08 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`, `centering=(0.5, 0.50)`)
+- **Reference Portrait(s):** `public/images/figures/li-mi-wagang.jpg`
+- **Verbatim Prompt:**
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Wide 4:3 dramatic 617 CE Wagang uprising scene: Li Mi at Xingluo Granary distributing grain to hungry crowds (NO Sui official splendour, distinct from both Yangs). Reference image: image 1 is Li Mi (30s, lean calculating planning face, alert brows, light neat dark beard, practical dark cloth-and-leather rebel commander cap, ash-brown-and-ochre layered field robes). Composition staging: LEFT (x=12-40%, head strictly in middle band y=26-50%) stands Li Mi directing grain distribution alongside an unnamed rugged bearded rebel chief (for Zhai Rang, completely different older broad face and rough leather coat). RIGHT (x=48-94%) shows massive open wooden granary doors piled with overflowing sacks of millet and grain being ladled out to crowds of relieved hungry commoners, women, elderly, and young recruits carrying cloth bags and baskets (varied ages and faces). Wide pale overcast sky across top strip (y=0-16%) and upper-right corner (x=66-98%, y=8-28%); quiet earthen yard across bottom margin (y=78-100%). Classroom-safe, zero graphic gore. STRICTLY NO text, NO Chinese characters, NO English letters, NO calligraphy, NO writing, seals, or symbols on banners, maps, slips, tallies, tablets, oracle bones, steles, palm leaves, scrolls, shop signs, or armour, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames.
+```
