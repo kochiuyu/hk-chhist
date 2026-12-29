@@ -1,0 +1,505 @@
+{
+  "id": "tang-guangzhou-tuen-mun",
+  "grade": "s1",
+  "topicId": "tang-open-society",
+  "periodId": "sui-tang",
+  "baseMapId": "pearl-river-estuary",
+  "showPasses": false,
+  "homeFactionId": "tang",
+  "title": {
+    "zh-HK": "廣州港口與屯門軍鎮",
+    "zh-CN": "广州港口与屯门军镇",
+    "en": "Guangzhou port and the Tuen Mun garrison"
+  },
+  "subtitle": {
+    "zh-HK": "唐代｜商船入珠江口，軍隊駐守屯門",
+    "zh-CN": "唐代｜商船入珠江口，军队驻守屯门",
+    "en": "Tang dynasty · Ships enter the Pearl estuary; troops guard Tuen Mun"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸與西江按真實地理投影繪製。珠江水道與海路只標示相對走向，屯門軍鎮確切位置仍有爭議。",
+    "zh-CN": "此图为历史示意图：海岸与西江按真实地理投影绘制。珠江水道与海路只标示相对走向，屯门军镇确切位置仍有争议。",
+    "en": "This schematic historical map uses a real geographic projection for coasts and the West River. The Pearl River channel and sea routes show relative directions. The exact site of the Tuen Mun garrison remains uncertain."
+  },
+  "openingLabel": {
+    "zh-HK": "唐代",
+    "zh-CN": "唐代",
+    "en": "Tang"
+  },
+  "unifiedNote": {
+    "zh-HK": "屯門靠近珠江口，駐軍可在商船抵達廣州以前守衞航道。",
+    "zh-CN": "屯门靠近珠江口，驻军可在商船抵达广州以前守卫航道。",
+    "en": "Tuen Mun lay near the Pearl estuary, where a garrison could guard the route before ships reached Guangzhou."
+  },
+  "factions": [
+    {
+      "id": "tang",
+      "name": {
+        "zh-HK": "唐",
+        "zh-CN": "唐",
+        "en": "Tang"
+      },
+      "color": "#8c2f2a",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "overseas",
+      "name": {
+        "zh-HK": "海外商船",
+        "zh-CN": "海外商船",
+        "en": "Overseas ships"
+      },
+      "color": "#3d6f78",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "guangzhou-shore",
+      "faction": "tang",
+      "annexedYear": null,
+      "d": "M65.9 -33.6L73.4 -33.6L80.9 -33.5L88.4 -33.5L95.9 -33.5L103.4 -33.4L110.9 -33.4L118.3 -33.4L125.8 -33.3L133.3 -33.3L140.8 -33.3L148.3 -33.2L155.8 -33.2L163.3 -33.2L170.8 -33.1L178.3 -33.1L185.8 -33.1L193.3 -33L200.8 -33L208.2 -33L215.7 -32.9L223.2 -32.9L230.7 -32.9L238.2 -32.8L245.7 -32.8L253.2 -32.7L260.7 -32.7L268.2 -32.7L275.7 -32.6L283.2 -32.6L290.7 -32.6L298.2 -32.5L305.6 -32.5L313.1 -32.5L320.6 -32.4L328.1 -32.4L335.6 -32.4L343.1 -32.3L350.6 -32.3L358.1 -32.3L365.6 -32.2L373.1 -32.2L380.6 -32.2L388.1 -32.1L395.5 -32.1L403 -32.1L410.5 -32L418 -32L425.5 -32L433 -31.9L440.5 -31.9L442 -24.6L443.5 -17.4L445 -10.1L446.5 -2.9L448.1 4.4L449.6 11.7L451.1 18.9L452.6 26.2L454.1 33.4L455.6 40.7L457.1 48L458.6 55.2L460.1 62.5L461.6 69.7L463.2 77L464.7 84.3L466.2 91.5L467.7 98.8L469.2 106L470.7 113.3L468.3 120.6L466 128L463.6 135.3L461.3 142.6L458.9 150L456.5 157.3L454.2 164.6L451.8 172L449.5 179.3L447.1 186.6L444.7 194L442.4 201.3L440 208.6L437.6 216L435.3 223.3L432.9 230.6L430.6 238L428.2 245.3L423.2 250.7L418.3 256L413.3 261.4L408.4 266.7L403.4 272.1L398.5 277.4L393.5 282.8L388.5 288.2L383.6 293.5L378.6 298.9L373.7 304.2L368.7 309.6L363.8 314.9L358.8 320.3L353.9 325.6L348.9 331L341.3 331.6L333.7 332.3L326.1 332.9L318.4 333.5L310.8 334.1L303.2 334.8L295.6 335.4L288 336L280.4 336.6L272.8 337.3L265.1 337.9L257.5 338.5L249.9 339.1L242.3 339.8L234.7 340.4L227.1 341L219.4 341.6L211.8 342.3L204.2 342.9L196.6 343.5L190.8 338.7L185.1 334L179.3 329.2L173.6 324.5L167.8 319.7L162 315L156.3 310.2L150.5 305.4L144.7 300.7L139 295.9L133.2 291.2L127.5 286.4L121.7 281.7L115.9 276.9L110.2 272.1L104.4 267.4L98.6 262.6L92.9 257.9L87.1 253.1L81.4 248.4L75.6 243.6L74.1 236.3L72.7 229.1L71.2 221.8L69.8 214.5L68.3 207.3L66.9 200L65.4 192.7L64 185.4L62.5 178.2L61.1 170.9L59.6 163.6L58.1 156.4L56.7 149.1L55.2 141.8L53.8 134.6L52.3 127.3L50.9 120L49.4 112.7L48 105.5L46.5 98.2L47.6 90.9L48.7 83.6L49.7 76.2L50.8 68.9L51.9 61.6L53 54.3L54 46.9L55.1 39.6L56.2 32.3L57.3 25L58.4 17.7L59.4 10.3L60.5 3L61.6 -4.3L62.7 -11.6L63.7 -19L64.8 -26.3L65.9 -33.6Z",
+      "label": {
+        "x": 228,
+        "y": 248
+      },
+      "note": {
+        "zh-HK": "廣州在珠江水道內側。海外商船抵達珠江口後，還要沿水道向內航行，才能到達港口。",
+        "zh-CN": "广州在珠江水道内侧。海外商船抵达珠江口后，还要沿水道向内航行，才能到达港口。",
+        "en": "Guangzhou lay inland on the Pearl River channel. After reaching the estuary, overseas ships still had to sail upriver to the port."
+      }
+    },
+    {
+      "id": "tuen-mun-shore",
+      "faction": "tang",
+      "annexedYear": null,
+      "d": "M562.1 344.2L569.5 343.5L576.8 342.8L584.2 342L591.6 341.3L599 340.6L606.3 339.9L613.7 339.2L621.1 338.4L628.5 337.7L635.8 337L643.2 336.3L650.6 335.5L658 334.8L665.3 334.1L672.7 333.4L680.1 332.7L687.5 331.9L694.8 331.2L702.2 330.5L705.8 337.1L709.4 343.7L713 350.2L716.6 356.8L720.2 363.4L723.8 370L727.3 376.5L730.9 383.1L734.5 389.7L738.1 396.3L741.7 402.8L745.3 409.4L741.1 416L736.8 422.7L732.6 429.3L728.3 435.9L724.1 442.6L719.9 449.2L715.6 455.8L711.4 462.4L707.1 469.1L702.9 475.7L695.3 476.3L687.6 476.9L680 477.5L672.4 478L664.7 478.6L657.1 479.2L649.5 479.8L641.8 480.4L634.2 481L626.6 481.5L618.9 482.1L611.3 482.7L606.4 477.4L601.5 472.2L596.6 466.9L591.7 461.6L586.8 456.4L581.9 451.1L577 445.8L572.1 440.5L567.2 435.3L562.3 430L562.3 422.2L562.3 414.4L562.2 406.6L562.2 398.8L562.2 391L562.2 383.2L562.2 375.4L562.2 367.6L562.1 359.8L562.1 352L562.1 344.2Z",
+      "label": {
+        "x": 768,
+        "y": 498
+      },
+      "note": {
+        "zh-HK": "今天香港的屯門一帶靠近珠江口。唐朝在這裏設屯門鎮，駐兵守衞進出廣州的航道。",
+        "zh-CN": "今天香港的屯门一带靠近珠江口。唐朝在这里设屯门镇，驻兵守卫进出广州的航道。",
+        "en": "The Tuen Mun area of present-day Hong Kong lies near the Pearl estuary. Tang stationed troops at the Tuen Mun garrison to guard the approaches to Guangzhou."
+      }
+    }
+  ],
+  "capitals": [
+    {
+      "id": "guangzhou",
+      "faction": "tang",
+      "name": {
+        "zh-HK": "廣州",
+        "zh-CN": "广州",
+        "en": "Guangzhou"
+      },
+      "lon": 113.26,
+      "lat": 23.13,
+      "x": 391.8,
+      "y": 162.8,
+      "label": {
+        "dx": 16,
+        "dy": -18
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -20
+      },
+      "note": {
+        "zh-HK": "唐代廣州是海外商船雲集的港口。阿拉伯和波斯商人循海路來華。",
+        "zh-CN": "唐代广州是海外商船云集的港口。阿拉伯和波斯商人循海路来华。",
+        "en": "Tang Guangzhou attracted overseas shipping. Arab and Persian merchants sailed to China."
+      }
+    },
+    {
+      "id": "tuenmun",
+      "faction": "tang",
+      "name": {
+        "zh-HK": "屯門",
+        "zh-CN": "屯门",
+        "en": "Tuen Mun"
+      },
+      "lon": 113.97,
+      "lat": 22.39,
+      "x": 608,
+      "y": 406.8,
+      "label": {
+        "dx": -16,
+        "dy": -18
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": -20
+      },
+      "note": {
+        "zh-HK": "今天香港屯門一帶靠近珠江口。當時的「鎮」指軍事據點。確切軍營位置仍有爭議。",
+        "zh-CN": "今天香港屯门一带靠近珠江口。当时的「镇」指军事据点。确切军营位置仍有争议。",
+        "en": "Present-day Tuen Mun lies near the Pearl estuary. The word zhen meant a military post. The exact camp site is still debated."
+      }
+    },
+    {
+      "id": "hongkong",
+      "faction": "tang",
+      "name": {
+        "zh-HK": "今香港",
+        "zh-CN": "今香港",
+        "en": "Hong Kong"
+      },
+      "lon": 114.17,
+      "lat": 22.28,
+      "x": 669.2,
+      "y": 442.9,
+      "label": {
+        "dx": 16,
+        "dy": 20
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 22
+      },
+      "note": {
+        "zh-HK": "現代地名只幫助定位。香港地區在唐代海上貿易中，擔當了守衞航道的角色。",
+        "zh-CN": "现代地名只帮助定位。香港地区在唐代海上贸易中，担当了守卫航道的角色。",
+        "en": "The modern name is only a locator. In Tang maritime trade, the Hong Kong area helped guard the sea route."
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "guangzhou-port",
+      "year": 700,
+      "yearLabel": {
+        "zh-HK": "唐代",
+        "zh-CN": "唐代",
+        "en": "Tang dynasty"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "廣州是海外商船雲集的港口",
+        "zh-CN": "广州是海外商船云集的港口",
+        "en": "Guangzhou, a port for overseas ships"
+      },
+      "summary": {
+        "zh-HK": "唐代廣州是海外商船雲集的港口，阿拉伯和波斯商人循海路來華。唐朝與日本、新羅之間也有使節和商旅往來。本圖把視線收窄到珠江口，方便看清廣州和屯門的相對位置。",
+        "zh-CN": "唐代广州是海外商船云集的港口，阿拉伯和波斯商人循海路来华。唐朝与日本、新罗之间也有使节和商旅往来。本图把视线收窄到珠江口，方便看清广州和屯门的相对位置。",
+        "en": "Tang Guangzhou attracted Arab and Persian merchants who sailed to China. Envoys and traders also travelled between Tang China, Japan and Silla. This map narrows the view to the Pearl estuary so that Guangzhou and Tuen Mun can be seen in relation to each other."
+      },
+      "keyTakeaway": {
+        "zh-HK": "要理解屯門，先要找到廣州這座內河港口。",
+        "zh-CN": "要理解屯门，先要找到广州这座内河港口。",
+        "en": "To understand Tuen Mun, first locate Guangzhou as an inland river port."
+      },
+      "ownership": {
+        "guangzhou-shore": "tang",
+        "tuen-mun-shore": "tang"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "guangzhou"
+      ],
+      "relatedFigures": [
+        "yijing"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "south-sea-approach",
+      "year": 700,
+      "yearLabel": {
+        "zh-HK": "唐代",
+        "zh-CN": "唐代",
+        "en": "Tang dynasty"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "商船從南海駛向珠江口",
+        "zh-CN": "商船从南海驶向珠江口",
+        "en": "Ships sail from the South China Sea to the estuary"
+      },
+      "summary": {
+        "zh-HK": "對一艘從南海駛往廣州的商船來說，先要進入珠江口。南海航行受季候風影響：來自東南亞方向的商船可借夏季西南風北上。圖中海路只標示相對走向。",
+        "zh-CN": "对一艘从南海驶往广州的商船来说，先要进入珠江口。南海航行受季候风影响：来自东南亚方向的商船可借夏季西南风北上。图中海路只标示相对走向。",
+        "en": "A ship bound for Guangzhou from the South China Sea first had to enter the Pearl estuary. Voyages depended on the monsoon: ships from Southeast Asia could use southwesterly summer winds to sail north. The sea route shows relative direction only."
+      },
+      "keyTakeaway": {
+        "zh-HK": "抵達珠江口，只是前往廣州航程的一部分。",
+        "zh-CN": "抵达珠江口，只是前往广州航程的一部分。",
+        "en": "Reaching the estuary was only part of the voyage to Guangzhou."
+      },
+      "ownership": {
+        "guangzhou-shore": "tang",
+        "tuen-mun-shore": "tang"
+      },
+      "arrows": [
+        {
+          "id": "sea-to-estuary",
+          "from": [
+            480,
+            608.3
+          ],
+          "to": [
+            501.2,
+            397.1
+          ],
+          "controlPoint": [
+            518.5,
+            505.5
+          ],
+          "label": {
+            "zh-HK": "南海來船示意",
+            "zh-CN": "南海来船示意",
+            "en": "South China Sea approach, schematic"
+          },
+          "labelOffset": {
+            "x": -92,
+            "y": 18
+          },
+          "labelOffsetEn": {
+            "x": -118,
+            "y": 20
+          },
+          "kind": "canal"
+        }
+      ],
+      "highlightCapitals": [
+        "guangzhou",
+        "tuenmun"
+      ],
+      "relatedFigures": [],
+      "relatedComics": []
+    },
+    {
+      "id": "sail-upriver",
+      "year": 700,
+      "yearLabel": {
+        "zh-HK": "唐代",
+        "zh-CN": "唐代",
+        "en": "Tang dynasty"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "入珠江口後，還要沿水道北上",
+        "zh-CN": "入珠江口后，还要沿水道北上",
+        "en": "After the estuary, ships still sail upriver"
+      },
+      "summary": {
+        "zh-HK": "商船抵達珠江口後，還要沿水道向內航行才能到達廣州港口。唐人記述由廣州通海的航程，會用島嶼、海峽和沿岸地點標示路線。",
+        "zh-CN": "商船抵达珠江口后，还要沿水道向内航行才能到达广州港口。唐人记述由广州通海的航程，会用岛屿、海峡和沿岸地点标示路线。",
+        "en": "After reaching the Pearl estuary, ships still had to sail upriver to the port of Guangzhou. Tang sailing accounts identified islands, straits and coastal landmarks along routes from Guangzhou."
+      },
+      "keyTakeaway": {
+        "zh-HK": "廣州不在入海口，而在水道內側。",
+        "zh-CN": "广州不在入海口，而在水道内侧。",
+        "en": "Guangzhou stood inland on the channel, not at the river mouth."
+      },
+      "ownership": {
+        "guangzhou-shore": "tang",
+        "tuen-mun-shore": "tang"
+      },
+      "arrows": [
+        {
+          "id": "estuary-to-port",
+          "from": [
+            501.2,
+            397.1
+          ],
+          "to": [
+            391.8,
+            162.8
+          ],
+          "controlPoint": [
+            413.9,
+            295.2
+          ],
+          "label": {
+            "zh-HK": "沿水道北上示意",
+            "zh-CN": "沿水道北上示意",
+            "en": "Upriver to Guangzhou, schematic"
+          },
+          "labelOffset": {
+            "x": 78,
+            "y": 8
+          },
+          "labelOffsetEn": {
+            "x": 102,
+            "y": 10
+          },
+          "kind": "canal"
+        }
+      ],
+      "highlightCapitals": [
+        "guangzhou"
+      ],
+      "relatedFigures": [],
+      "relatedComics": []
+    },
+    {
+      "id": "tuen-mun-garrison",
+      "year": 700,
+      "yearLabel": {
+        "zh-HK": "唐代",
+        "zh-CN": "唐代",
+        "en": "Tang dynasty"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "屯門鎮守衞進出廣州的航道",
+        "zh-CN": "屯门镇守卫进出广州的航道",
+        "en": "The Tuen Mun garrison guards the Guangzhou route"
+      },
+      "summary": {
+        "zh-HK": "今天香港的屯門一帶靠近珠江口。唐朝在這裏設屯門鎮，駐兵守衞進出廣州的航道。當時的「鎮」指軍事據點。屯門一帶也是進出珠江口的航標之一。圖中標示今天的屯門一帶，唐代軍鎮的確切位置仍有爭議。",
+        "zh-CN": "今天香港的屯门一带靠近珠江口。唐朝在这里设屯门镇，驻兵守卫进出广州的航道。当时的「镇」指军事据点。屯门一带也是进出珠江口的航标之一。图中标示今天的屯门一带，唐代军镇的确切位置仍有争议。",
+        "en": "The Tuen Mun area of present-day Hong Kong lies near the mouth of the Pearl River. The Tang court stationed troops at the Tuen Mun garrison to guard the approaches to Guangzhou. The word zhen meant a military post. The Tuen Mun area also helped mark the approach to the estuary. The marker shows the modern Tuen Mun area; the precise Tang site remains uncertain."
+      },
+      "keyTakeaway": {
+        "zh-HK": "屯門靠近珠江口，適合在船隻抵港前監察海上動靜。",
+        "zh-CN": "屯门靠近珠江口，适合在船只抵港前监察海上动静。",
+        "en": "Tuen Mun lay near the estuary, where troops could watch shipping before it reached the port."
+      },
+      "ownership": {
+        "guangzhou-shore": "tang",
+        "tuen-mun-shore": "tang"
+      },
+      "arrows": [
+        {
+          "id": "garrison-watch",
+          "from": [
+            608,
+            406.8
+          ],
+          "to": [
+            501.2,
+            397.1
+          ],
+          "controlPoint": [
+            556.6,
+            380
+          ],
+          "label": {
+            "zh-HK": "守衞航道示意",
+            "zh-CN": "守卫航道示意",
+            "en": "Guard the route, schematic"
+          },
+          "labelOffset": {
+            "x": -8,
+            "y": 42
+          },
+          "labelOffsetEn": {
+            "x": -12,
+            "y": 48
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "tuenmun",
+        "guangzhou",
+        "hongkong"
+      ],
+      "relatedFigures": [
+        "jia-dan"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "why-tuen-mun",
+      "year": 700,
+      "yearLabel": {
+        "zh-HK": "唐代",
+        "zh-CN": "唐代",
+        "en": "Tang dynasty"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "為何駐軍離廣州一段距離？",
+        "zh-CN": "为何驻军离广州一段距离？",
+        "en": "Why station troops some distance from Guangzhou?"
+      },
+      "summary": {
+        "zh-HK": "若把海上航線和廣州城的位置放在一起看，就知道朝廷為何在離城一段距離的地方設防。屯門離廣州還有一段水路，卻靠近商船進入珠江口的航道。從它的位置可以看出，香港地區在唐代海上貿易中擔當了守衞航道的角色。",
+        "zh-CN": "若把海上航线和广州城的位置放在一起看，就知道朝廷为何在离城一段距离的地方设防。屯门离广州还有一段水路，却靠近商船进入珠江口的航道。从它的位置可以看出，香港地区在唐代海上贸易中担当了守卫航道的角色。",
+        "en": "Locating the sea route together with the city explains why guards were stationed some distance from the port. Tuen Mun still lay a water journey from Guangzhou, yet close to the estuary approach. Its position helps explain Hong Kong’s role in protecting maritime trade."
+      },
+      "keyTakeaway": {
+        "zh-HK": "駐軍不在廣州城內，而在商船進入珠江口的門戶。",
+        "zh-CN": "驻军不在广州城内，而在商船进入珠江口的门户。",
+        "en": "The garrison stood at the estuary gateway, not inside Guangzhou itself."
+      },
+      "ownership": {
+        "guangzhou-shore": "tang",
+        "tuen-mun-shore": "tang"
+      },
+      "arrows": [
+        {
+          "id": "sea-keep",
+          "from": [
+            480,
+            608.3
+          ],
+          "to": [
+            501.2,
+            397.1
+          ],
+          "controlPoint": [
+            518.5,
+            505.5
+          ],
+          "label": {
+            "zh-HK": "南海來船示意",
+            "zh-CN": "南海来船示意",
+            "en": "South China Sea approach, schematic"
+          },
+          "labelOffset": {
+            "x": -92,
+            "y": 18
+          },
+          "labelOffsetEn": {
+            "x": -118,
+            "y": 20
+          },
+          "kind": "canal"
+        },
+        {
+          "id": "channel-keep",
+          "from": [
+            501.2,
+            397.1
+          ],
+          "to": [
+            391.8,
+            162.8
+          ],
+          "controlPoint": [
+            413.9,
+            295.2
+          ],
+          "label": {
+            "zh-HK": "沿水道北上示意",
+            "zh-CN": "沿水道北上示意",
+            "en": "Upriver to Guangzhou, schematic"
+          },
+          "labelOffset": {
+            "x": 78,
+            "y": 8
+          },
+          "labelOffsetEn": {
+            "x": 102,
+            "y": 10
+          },
+          "kind": "canal"
+        }
+      ],
+      "highlightCapitals": [
+        "guangzhou",
+        "tuenmun",
+        "hongkong"
+      ],
+      "relatedFigures": [
+        "jia-dan",
+        "yijing"
+      ],
+      "relatedComics": []
+    }
+  ]
+}
