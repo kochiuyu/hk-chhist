@@ -55,25 +55,27 @@ These five strips keep their current wired filenames. Do not rename them to `pan
 
 All required portraits are already on `main`. Output path for every new strip: `public/images/comics/<slug>/panel-01.jpg` … `panel-05.jpg`.
 
-| # | Slug | Spec | Covers | Figures |
-| --- | --- | --- | --- | --- |
-| 1 | `wuding-fuhao` | [`comics/wuding-fuhao.md`](./comics/wuding-fuhao.md) | 武丁與婦好出征（殷墟甲骨） | `wu-ding`, `fu-hao` |
-| 2 | `zhou-feudal-rites` | [`comics/zhou-feudal-rites.md`](./comics/zhou-feudal-rites.md) | 武王克商與周公輔成王 | `king-wu-zhou`, `duke-of-zhou`, `king-cheng-zhou` |
-| 3 | `guanzhong-kuaiqiu` | [`comics/guanzhong-kuaiqiu.md`](./comics/guanzhong-kuaiqiu.md) | 管仲相齊與葵丘會盟 | `duke-huan-qi`, `guan-zhong` |
-| 4 | `shangyang-reform` | [`comics/shangyang-reform.md`](./comics/shangyang-reform.md) | 商鞅立木為信與變法 | `shang-yang`, `duke-xiao-qin` |
-| 5 | `hongmen-banquet` | [`comics/hongmen-banquet.md`](./comics/hongmen-banquet.md) | 楚漢相爭：鴻門宴 | `liu-bang`, `xiang-yu`, `zhang-liang`, `fan-zeng`, `fan-kuai` |
-| 6 | `zhangqian-western-regions` | [`comics/zhangqian-western-regions.md`](./comics/zhangqian-western-regions.md) | 張騫出使西域 | `emperor-wu`, `zhang-qian` |
-| 7 | `cailun-papermaking` | [`comics/cailun-papermaking.md`](./comics/cailun-papermaking.md) | 蔡倫改進造紙術 | `cai-lun`, `emperor-he-han` |
-| 8 | `banchao-western-regions` | [`comics/banchao-western-regions.md`](./comics/banchao-western-regions.md) | 班超投筆從戎、經營西域 | `ban-chao` |
-| 9 | `three-visits-cottage` | [`comics/three-visits-cottage.md`](./comics/three-visits-cottage.md) | 三顧草廬 | `liu-bei`, `zhuge-liang`, `guan-yu`, `zhang-fei` |
-| 10 | `xiaowen-luoyang` | [`comics/xiaowen-luoyang.md`](./comics/xiaowen-luoyang.md) | 北魏孝文帝遷都洛陽與漢化 | `emperor-xiaowen`, `feng-dowager` |
-| 11 | `sui-grand-canal` | [`comics/sui-grand-canal.md`](./comics/sui-grand-canal.md) | 隋煬帝開鑿大運河與營建東都 | `emperor-yang-sui`, `yuwen-kai` |
-| 12 | `zhenguan-remonstrance` | [`comics/zhenguan-remonstrance.md`](./comics/zhenguan-remonstrance.md) | 貞觀之治：唐太宗納諫魏徵 | `tang-taizong`, `wei-zheng` |
-| 13 | `princess-wencheng-tibet` | [`comics/princess-wencheng-tibet.md`](./comics/princess-wencheng-tibet.md) | 文成公主入藏 | `tang-taizong`, `princess-wencheng`, `songtsen-gampo` |
-| 14 | `an-lushan-rebellion` | [`comics/an-lushan-rebellion.md`](./comics/an-lushan-rebellion.md) | 安史之亂：漁陽鼙鼓與睢陽保衛戰 | `tang-xuanzong`, `an-lushan`, `guo-ziyi`, `zhang-xun` |
-| 15 | `xuanzang-journey-west` | [`comics/xuanzang-journey-west.md`](./comics/xuanzang-journey-west.md) | 玄奘西行天竺取經 | `xuanzang` |
+| # | Slug | Spec | Covers | Figures | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | `wuding-fuhao` | [`comics/wuding-fuhao.md`](./comics/wuding-fuhao.md) | 武丁與婦好出征（殷墟甲骨） | `wu-ding`, `fu-hao` | Wired in `src/data/s1/comics.json` |
+| 2 | `zhou-feudal-rites` | [`comics/zhou-feudal-rites.md`](./comics/zhou-feudal-rites.md) | 武王克商與周公輔成王 | `king-wu-zhou`, `duke-of-zhou`, `king-cheng-zhou` | Wired in `src/data/s1/comics.json` |
+| 3 | `guanzhong-kuaiqiu` | [`comics/guanzhong-kuaiqiu.md`](./comics/guanzhong-kuaiqiu.md) | 管仲相齊與葵丘會盟 | `duke-huan-qi`, `guan-zhong` | Wired in `src/data/s1/comics.json` |
+| 4 | `shangyang-reform` | [`comics/shangyang-reform.md`](./comics/shangyang-reform.md) | 商鞅立木為信與變法 | `shang-yang`, `duke-xiao-qin` | Wired in `src/data/s1/comics.json` |
+| 5 | `hongmen-banquet` | [`comics/hongmen-banquet.md`](./comics/hongmen-banquet.md) | 楚漢相爭：鴻門宴 | `liu-bang`, `xiang-yu`, `zhang-liang`, `fan-zeng`, `fan-kuai` | Wired in `src/data/s1/comics.json` |
+| 6 | `zhangqian-western-regions` | [`comics/zhangqian-western-regions.md`](./comics/zhangqian-western-regions.md) | 張騫出使西域 | `emperor-wu`, `zhang-qian` | Wired in `src/data/s1/comics.json` |
+| 7 | `cailun-papermaking` | [`comics/cailun-papermaking.md`](./comics/cailun-papermaking.md) | 蔡倫改進造紙術 | `cai-lun`, `emperor-he-han` | Panels incomplete on `art/s1-wave1-comics` |
+| 8 | `banchao-western-regions` | [`comics/banchao-western-regions.md`](./comics/banchao-western-regions.md) | 班超投筆從戎、經營西域 | `ban-chao` | Spec ready |
+| 9 | `three-visits-cottage` | [`comics/three-visits-cottage.md`](./comics/three-visits-cottage.md) | 三顧草廬 | `liu-bei`, `zhuge-liang`, `guan-yu`, `zhang-fei` | Spec ready |
+| 10 | `xiaowen-luoyang` | [`comics/xiaowen-luoyang.md`](./comics/xiaowen-luoyang.md) | 北魏孝文帝遷都洛陽與漢化 | `emperor-xiaowen`, `feng-dowager` | Spec ready |
+| 11 | `sui-grand-canal` | [`comics/sui-grand-canal.md`](./comics/sui-grand-canal.md) | 隋煬帝開鑿大運河與營建東都 | `emperor-yang-sui`, `yuwen-kai` | Spec ready |
+| 12 | `zhenguan-remonstrance` | [`comics/zhenguan-remonstrance.md`](./comics/zhenguan-remonstrance.md) | 貞觀之治：唐太宗納諫魏徵 | `tang-taizong`, `wei-zheng` | Spec ready |
+| 13 | `princess-wencheng-tibet` | [`comics/princess-wencheng-tibet.md`](./comics/princess-wencheng-tibet.md) | 文成公主入藏 | `tang-taizong`, `princess-wencheng`, `songtsen-gampo` | Spec ready |
+| 14 | `an-lushan-rebellion` | [`comics/an-lushan-rebellion.md`](./comics/an-lushan-rebellion.md) | 安史之亂：漁陽鼙鼓與睢陽保衛戰 | `tang-xuanzong`, `an-lushan`, `guo-ziyi`, `zhang-xun` | Spec ready |
+| 15 | `xuanzang-journey-west` | [`comics/xuanzang-journey-west.md`](./comics/xuanzang-journey-west.md) | 玄奘西行天竺取經 | `xuanzang` | Spec ready |
 
 Wave 1 Antigravity branch: `art/s1-wave1-comics`, or `art/comic-<slug>` for a single strip. Prompt log: `docs/art-prompts/comics/s1-wave1-prompts-log.md`.
+
+The first six Wave 1 strips are wired with trilingual overlays. `cailun-papermaking` stays unwired until panels 2–5 exist.
 
 ### S1 Wave 2 comic specs (14 — ready after `art/s1-wave2-portraits` is merged)
 
