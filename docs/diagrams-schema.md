@@ -18,6 +18,10 @@ The interactive SVG diagrams on this site and the later `video-factory` renderer
 | `src/data/s1/diagrams/lingqu-flash-locks.json` | Lingqu Ploughshare split and four-step flash-lock sequence. Topic: `qin-unification`. |
 | `src/data/s1/diagrams/zhangheng-seismoscope.json` | Scholarly reconstruction of Zhang Heng’s seismoscope (132). Topic: `han-politics-exchange`. |
 | `src/data/s1/diagrams/tang-changan-grid.json` | Tang Chang’an axis, wards, markets and curfew. Topic: `tang-open-society`. |
+| `src/data/s1/diagrams/chinese-script-evolution.json` | Early Chinese scripts from oracle bones to clerical forms. Topic: `origin-of-chinese-ethnicities`. |
+| `src/data/s1/diagrams/well-field-shangyang.json` | Iron ploughs, older field bounds, private land and Shang Yang’s reforms. Topic: `spring-autumn-warring-states`. |
+| `src/data/s1/diagrams/hundred-schools-matrix.json` | Confucian, Daoist, Legalist and Mohist comparison. Topic: `spring-autumn-warring-states`. |
+| `src/data/s1/diagrams/han-tui-en-ling.json` | Western Han commanderies and kingdoms, the Seven States, and the decree of extended grace. Topic: `han-politics-exchange`. |
 | `src/data/s1/diagrams/xiaowen-sinicization.json` | Emperor Xiaowen’s move from Pingcheng to Luoyang and the sinicisation measures taught in S1. Topic: `north-politics-jiangnan`. |
 | `src/data/s1/diagrams/jiangnan-development.json` | Southward migration, Jiangnan waterworks, rice and silk, and Jiankang trade. Topic: `north-politics-jiangnan`. |
 | `src/data/s1/diagrams/tang-juntian-fubing-shift.json` | Tang equal fields, zu-yong-diao and fubing, then the twice-yearly tax, paid troops and military governors. Topic: `an-lushan-tang-decline`. |

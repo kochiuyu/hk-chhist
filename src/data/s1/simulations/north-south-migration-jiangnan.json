@@ -1,0 +1,694 @@
+{
+  "id": "north-south-migration-jiangnan",
+  "grade": "s1",
+  "topicId": "north-politics-jiangnan",
+  "periodId": "three-kingdoms-jin-nb",
+  "baseMapId": "china-warring-states",
+  "showPasses": false,
+  "homeFactionId": "han",
+  "title": {
+    "zh-HK": "胡人內徙、衣冠南渡與江南開發",
+    "zh-CN": "胡人内徙、衣冠南渡与江南开发",
+    "en": "Northern migration, the southern crossing and Jiangnan development"
+  },
+  "subtitle": {
+    "zh-HK": "東漢至南朝｜由五胡內遷到建康與太湖流域",
+    "zh-CN": "东汉至南朝｜由五胡内迁到建康与太湖流域",
+    "en": "Eastern Han to the Southern Dynasties · From inward migration to Jiankang and Taihu"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，疆域只顯示相對範圍與進軍方向，並非精確古界。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，疆域只显示相对范围与进军方向，并非精确古界。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Territories show approximate relative extent and campaign directions, not precise ancient borders."
+  },
+  "openingLabel": {
+    "zh-HK": "內徙",
+    "zh-CN": "内徙",
+    "en": "Inward"
+  },
+  "unifiedNote": {
+    "zh-HK": "人口南遷帶來人手和農耕經驗，江南稻作與養蠶業逐漸發展。",
+    "zh-CN": "人口南迁带来人手和农耕经验，江南稻作与养蚕业逐渐发展。",
+    "en": "Southward migration brought labour and farming skills. Rice and silk production in Jiangnan expanded."
+  },
+  "factions": [
+    {
+      "id": "han",
+      "name": {
+        "zh-HK": "漢晉",
+        "zh-CN": "汉晋",
+        "en": "Han–Jin"
+      },
+      "color": "#8c2f2a",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "hu",
+      "name": {
+        "zh-HK": "五胡",
+        "zh-CN": "五胡",
+        "en": "Five Hu"
+      },
+      "color": "#3d5a4c",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "south",
+      "name": {
+        "zh-HK": "南朝",
+        "zh-CN": "南朝",
+        "en": "South"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "wei",
+      "name": {
+        "zh-HK": "北魏",
+        "zh-CN": "北魏",
+        "en": "N. Wei"
+      },
+      "color": "#3d5a80",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "steppe-north",
+      "faction": "hu",
+      "annexedYear": 439,
+      "d": "M270 94.2L275.5 89.5L281 84.7L286.5 80L292 75.3L297.5 70.5L303 65.8L308.5 61.1L313.9 56.3L319.4 51.6L324.9 46.8L330.4 42.1L335.9 37.4L341.4 32.6L346.9 27.9L353.8 25.5L360.6 23.1L367.5 20.7L374.4 18.3L381.3 15.9L388.1 13.5L395 11.1L401.9 8.8L408.7 6.4L415.6 4L422.5 1.6L429.4 -0.8L436.2 -3.2L443.1 -5.6L450.5 -5.4L457.8 -5.2L465.2 -5.1L472.5 -4.9L479.9 -4.7L487.3 -4.5L494.6 -4.3L502 -4.2L509.3 -4L516.7 -3.8L524.1 -3.6L531.4 -3.4L538.8 -3.3L546.1 -3.1L553.5 -2.9L559.5 2.3L565.5 7.5L571.4 12.7L577.4 17.9L583.4 23L589.4 28.2L595.3 33.4L601.3 38.6L607.3 43.8L603.8 50.3L600.3 56.8L596.9 63.4L593.4 69.9L589.9 76.4L586.4 82.9L582.9 89.4L579.5 96L576 102.5L572.5 109L564.9 110.4L557.4 111.9L549.8 113.3L542.3 114.7L534.7 116.2L527.2 117.6L519.6 119L512 120.5L504.5 121.9L496.9 123.3L489.4 124.8L481.8 126.2L474.2 125.1L466.6 124L459 122.9L451.4 121.7L443.8 120.6L436.2 119.5L428.7 118.4L421.1 117.3L413.5 116.2L405.9 115L398.3 113.9L390.7 112.8L383.1 111.7L375.5 112.8L367.9 113.8L360.3 114.9L352.6 115.9L345 117L337.4 118.1L329.8 119.1L322.2 120.2L314.6 121.2L306.9 122.3L299.3 123.3L291.7 124.4L287.4 118.4L283 112.3L278.7 106.3L274.3 100.2L270 94.2Z",
+      "label": {
+        "x": 512,
+        "y": 36
+      },
+      "note": {
+        "zh-HK": "東漢以來，匈奴、鮮卑、羯、氐、羌陸續遷入邊郡和中原。北緣箭頭只標示南移方向，並非精確路線。",
+        "zh-CN": "东汉以来，匈奴、鲜卑、羯、氐、羌陆续迁入边郡和中原。北缘箭头只标示南移方向，并非精确路线。",
+        "en": "From Eastern Han onwards, Xiongnu, Xianbei, Jie, Di and Qiang moved into frontier districts and the Central Plains. Northern arrows show direction only, not a precise route."
+      }
+    },
+    {
+      "id": "guanzhong",
+      "faction": "han",
+      "annexedYear": 316,
+      "d": "M184.2 267.1L191.6 265.4L199.1 263.7L206.5 262L213.9 260.2L221.3 258.5L228.8 256.8L236.2 255.1L243.4 257.5L250.6 259.9L257.8 262.3L265.1 264.6L272.3 267L279.5 269.4L286.7 271.8L292.5 276.3L298.4 280.8L304.2 285.2L310 289.7L315.8 294.2L321.7 298.7L327.5 303.1L333.3 307.6L334.8 314.5L336.2 321.4L337.7 328.4L339.1 335.3L340.6 342.2L333.8 345.3L327 348.4L320.3 351.5L313.5 354.7L306.7 357.8L299.9 360.9L293.1 362.3L286.3 363.7L279.5 365.2L272.8 366.6L266 368L259.2 369.4L252.6 365.8L246.1 362.2L239.5 358.7L232.9 355.1L226.4 351.5L219.8 347.9L212.6 344.2L205.5 340.6L198.3 336.9L191.1 333.2L184 329.6L176.8 325.9L177.7 318.5L178.7 311.2L179.6 303.9L180.5 296.5L181.4 289.2L182.4 281.8L183.3 274.5L184.2 267.1Z",
+      "label": {
+        "x": 198,
+        "y": 292
+      },
+      "note": {
+        "zh-HK": "長安是西晉末年都城之一。316 年長安陷落。氐、羌等族後來也在關中活動。",
+        "zh-CN": "长安是西晋末年都城之一。316 年长安陷落。氐、羌等族后来也在关中活动。",
+        "en": "Chang’an was one of Western Jin’s later capitals and fell in 316. Di and Qiang groups later operated in Guanzhong."
+      }
+    },
+    {
+      "id": "heluo",
+      "faction": "han",
+      "annexedYear": 311,
+      "d": "M340.6 342.2L345.7 336.1L350.8 330.1L355.8 324L360.9 317.9L366 311.8L371.1 305.8L376.1 299.7L381.2 293.6L388.2 292L395.3 290.4L402.3 288.7L409.4 287.1L416.4 285.5L423.5 283.9L430.5 282.2L437.6 280.6L444.6 279L451.6 280.8L458.5 282.5L465.5 284.3L472.4 286.1L479.4 287.8L486.3 289.6L493.3 291.3L500.2 293.1L504.3 299.6L508.5 306L512.6 312.5L516.7 319L520.9 325.4L525 331.9L521.1 338.5L517.2 345.2L513.4 351.9L509.5 358.5L505.6 365.2L501.7 371.8L494.6 373.7L487.6 375.7L480.5 377.6L473.5 379.6L466.4 381.5L459.3 383.4L452.3 385.4L445.2 387.3L438 386.2L430.8 385.1L423.6 384L416.4 382.9L409.2 381.7L402 380.6L394.8 379.5L387.6 378.4L380.4 377.3L374.7 372.3L369 367.3L363.3 362.3L357.7 357.2L352 352.2L346.3 347.2L340.6 342.2Z",
+      "label": {
+        "x": 392,
+        "y": 278
+      },
+      "note": {
+        "zh-HK": "洛陽是西晉都城。永嘉之亂後，北方士族和百姓渡江避難。494 年北魏孝文帝再遷都洛陽。",
+        "zh-CN": "洛阳是西晋都城。永嘉之乱后，北方士族和百姓渡江避难。494 年北魏孝文帝再迁都洛阳。",
+        "en": "Luoyang was Western Jin’s capital. After the Yongjia crisis, northern families fled across the Yangzi. In 494 Emperor Xiaowen of Northern Wei moved the capital here."
+      }
+    },
+    {
+      "id": "jianghuai",
+      "faction": "south",
+      "annexedYear": null,
+      "d": "M542.1 370.9L549.7 373.4L557.3 376L564.9 378.5L572.6 381.1L580.2 383.6L587.8 386.2L595.4 388.7L602.5 391.3L609.5 393.9L616.6 396.5L623.7 399.1L630.8 401.8L637.8 404.4L644.9 407L652 409.6L659 412.2L666.1 414.8L673.1 417.7L680.1 420.5L687.2 423.4L694.2 426.2L701.2 429.1L708.2 431.9L703.4 437.1L698.5 442.4L693.7 447.6L688.9 452.8L684 458L679.2 463.3L674.3 468.5L669.5 473.7L661.6 473L653.8 472.3L645.9 471.6L638 470.9L630.2 470.2L622.3 469.5L614.4 468.8L606.6 468.1L598.7 467.4L592.6 463.2L586.5 459.1L580.4 454.9L574.3 450.7L568.2 446.6L562.1 442.4L556 438.2L549.9 434.1L543.8 429.9L543.6 422.5L543.4 415.2L543.2 407.8L543 400.4L542.7 393L542.5 385.7L542.3 378.3L542.1 370.9Z",
+      "label": {
+        "x": 618,
+        "y": 408
+      },
+      "note": {
+        "zh-HK": "江淮是南渡的過渡地帶。許多人渡過長江，才到達江南。",
+        "zh-CN": "江淮是南渡的过渡地带。许多人渡过长江，才到达江南。",
+        "en": "The Jiang–Huai belt was a passage zone. Many migrants crossed the Yangzi before reaching Jiangnan."
+      }
+    },
+    {
+      "id": "jiangnan",
+      "faction": "south",
+      "annexedYear": null,
+      "d": "M667.2 434.4L674 436.9L680.8 439.4L687.5 442L694.3 444.5L701.1 447L707.9 449.5L714.7 452L721.4 454.6L728.2 457.1L735 459.6L741 464.6L746.9 469.6L752.9 474.6L758.8 479.6L764.8 484.6L770.7 489.6L776.7 494.6L782.6 499.6L788.6 504.6L788 511.7L787.4 518.8L786.8 525.9L786.1 532.9L785.5 540L784.9 547.1L784.3 554.2L776.8 554.8L769.3 555.3L761.8 555.9L754.3 556.5L746.8 557L739.3 557.6L731.8 558.2L724.3 558.7L716.8 559.3L710.9 554.2L704.9 549.1L699 544L693.1 538.9L687.1 533.8L681.2 528.7L675.3 523.6L669.3 518.5L663.4 513.4L661.8 506.5L660.3 499.5L658.7 492.6L657.1 485.6L655.5 478.7L654 471.7L652.4 464.8L655.4 458.7L658.3 452.6L661.3 446.6L664.2 440.5L667.2 434.4Z",
+      "label": {
+        "x": 688,
+        "y": 548
+      },
+      "note": {
+        "zh-HK": "建康是東晉和南朝都城。京口聚居北方移民。太湖流域稻米可運往市鎮，供應建康。",
+        "zh-CN": "建康是东晋和南朝都城。京口聚居北方移民。太湖流域稻米可运往市镇，供应建康。",
+        "en": "Jiankang was the capital of Eastern Jin and the southern dynasties. Northern migrants gathered at Jingkou. Rice from the Taihu basin moved to towns and supplied Jiankang."
+      }
+    }
+  ],
+  "capitals": [
+    {
+      "id": "pingcheng",
+      "faction": "wei",
+      "name": {
+        "zh-HK": "平城",
+        "zh-CN": "平城",
+        "en": "Pingcheng"
+      },
+      "lon": 113.3,
+      "lat": 40.08,
+      "x": 449,
+      "y": 51.5,
+      "label": {
+        "dx": -18,
+        "dy": 20
+      },
+      "labelEn": {
+        "dx": -22,
+        "dy": 22
+      },
+      "note": {
+        "zh-HK": "平城在今天大同。北魏以此為都，439 年統一北方。舊都離中原農業區較遠。",
+        "zh-CN": "平城在今天大同。北魏以此为都，439 年统一北方。旧都离中原农业区较远。",
+        "en": "Pingcheng lay at modern Datong. Northern Wei ruled from here and united the north in 439. The old capital lay far from Central Plains farmland."
+      }
+    },
+    {
+      "id": "luoyang",
+      "faction": "han",
+      "name": {
+        "zh-HK": "洛陽",
+        "zh-CN": "洛阳",
+        "en": "Luoyang"
+      },
+      "lon": 112.45,
+      "lat": 34.62,
+      "x": 416.9,
+      "y": 319.9,
+      "label": {
+        "dx": -18,
+        "dy": 20
+      },
+      "labelEn": {
+        "dx": -22,
+        "dy": 22
+      },
+      "note": {
+        "zh-HK": "洛陽是西晉都城，後來成為北魏新都。",
+        "zh-CN": "洛阳是西晋都城，后来成为北魏新都。",
+        "en": "Luoyang was Western Jin’s capital and later Northern Wei’s new capital."
+      }
+    },
+    {
+      "id": "changan",
+      "faction": "han",
+      "name": {
+        "zh-HK": "長安",
+        "zh-CN": "长安",
+        "en": "Chang’an"
+      },
+      "lon": 108.94,
+      "lat": 34.26,
+      "x": 276.2,
+      "y": 335,
+      "label": {
+        "dx": 18,
+        "dy": -20
+      },
+      "labelEn": {
+        "dx": 20,
+        "dy": -22
+      },
+      "note": {
+        "zh-HK": "長安是西晉末年另一座都城。",
+        "zh-CN": "长安是西晋末年另一座都城。",
+        "en": "Chang’an was Western Jin’s later capital."
+      }
+    },
+    {
+      "id": "jiankang",
+      "faction": "south",
+      "name": {
+        "zh-HK": "建康",
+        "zh-CN": "建康",
+        "en": "Jiankang"
+      },
+      "lon": 118.79,
+      "lat": 32.06,
+      "x": 677.3,
+      "y": 438.3,
+      "label": {
+        "dx": -22,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -26,
+        "dy": 20
+      },
+      "note": {
+        "zh-HK": "建康在今天南京。永嘉南渡後，司馬睿在此建立東晉。",
+        "zh-CN": "建康在今天南京。永嘉南渡后，司马睿在此建立东晋。",
+        "en": "Jiankang lay at modern Nanjing. After the Yongjia crossing, Sima Rui founded Eastern Jin here."
+      }
+    },
+    {
+      "id": "jingkou",
+      "faction": "south",
+      "name": {
+        "zh-HK": "京口",
+        "zh-CN": "京口",
+        "en": "Jingkou"
+      },
+      "lon": 119.45,
+      "lat": 32.2,
+      "x": 704,
+      "y": 429.7,
+      "label": {
+        "dx": 16,
+        "dy": -18
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -20
+      },
+      "note": {
+        "zh-HK": "京口在今天鎮江一帶。北方移民聚居，後來出現南徐州。",
+        "zh-CN": "京口在今天镇江一带。北方移民聚居，后来出现南徐州。",
+        "en": "Jingkou lay near modern Zhenjiang. Northern migrants gathered here, and Southern Xu later appeared."
+      }
+    },
+    {
+      "id": "gusu",
+      "faction": "south",
+      "name": {
+        "zh-HK": "吳／蘇州",
+        "zh-CN": "吴／苏州",
+        "en": "Wu / Suzhou"
+      },
+      "lon": 120.62,
+      "lat": 31.3,
+      "x": 755.3,
+      "y": 470.3,
+      "label": {
+        "dx": 16,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "太湖東岸。江南河道密布，農戶可用小船運稻米到附近市鎮。",
+        "zh-CN": "太湖东岸。江南河道密布，农户可用小船运稻米到附近市镇。",
+        "en": "On the east side of Taihu. Dense Jiangnan waterways let farmers boat rice to nearby towns."
+      }
+    },
+    {
+      "id": "kuaiji",
+      "faction": "south",
+      "name": {
+        "zh-HK": "會稽",
+        "zh-CN": "会稽",
+        "en": "Kuaiji"
+      },
+      "lon": 120.58,
+      "lat": 30,
+      "x": 758.6,
+      "y": 534.2,
+      "label": {
+        "dx": -18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -22,
+        "dy": 20
+      },
+      "note": {
+        "zh-HK": "會稽在今天紹興一帶，是江南開發的重要節點。",
+        "zh-CN": "会稽在今天绍兴一带，是江南开发的重要节点。",
+        "en": "Kuaiji lay near modern Shaoxing, a node in Jiangnan’s development."
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "hu-inward",
+      "year": 100,
+      "yearLabel": {
+        "zh-HK": "東漢以來",
+        "zh-CN": "东汉以来",
+        "en": "From Eastern Han"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "五胡內遷與胡人內徙",
+        "zh-CN": "五胡内迁与胡人内徙",
+        "en": "Inward migration of the Five Hu"
+      },
+      "summary": {
+        "zh-HK": "東漢以來，匈奴、鮮卑、羯、氐、羌等族群陸續遷入邊郡和中原，與漢人雜居。史書合稱為「五胡」，課題稱這個過程為「胡人內徙」。同一條南移路線，背後可能有歸附、爭戰、牧地不足或強制遷徙等不同原因。",
+        "zh-CN": "东汉以来，匈奴、鲜卑、羯、氐、羌等族群陆续迁入边郡和中原，与汉人杂居。史书合称为「五胡」，课题称这个过程为「胡人内徙」。同一条南移路线，背后可能有归附、争战、牧地不足或强制迁徙等不同原因。",
+        "en": "From Eastern Han onwards, Xiongnu, Xianbei, Jie, Di and Qiang moved into frontier districts and the Central Plains. Texts group them as the Five Hu; the lesson calls this inward migration. Similar southward routes could hide submission, war, pasture shortage or forced resettlement."
+      },
+      "keyTakeaway": {
+        "zh-HK": "內徙改變了北方的人口和政治，也為後來的政權更替埋下背景。",
+        "zh-CN": "内徙改变了北方的人口和政治，也为后来的政权更替埋下背景。",
+        "en": "Inward migration changed northern population and politics, and set the background for later regime change."
+      },
+      "ownership": {
+        "steppe-north": "hu",
+        "guanzhong": "han",
+        "heluo": "han",
+        "jianghuai": "han",
+        "jiangnan": "han"
+      },
+      "arrows": [
+        {
+          "id": "hu-south",
+          "from": [
+            449,
+            51.5
+          ],
+          "to": [
+            416.9,
+            319.9
+          ],
+          "controlPoint": [
+            415.1,
+            183.6
+          ],
+          "label": {
+            "zh-HK": "五胡內遷",
+            "zh-CN": "五胡内迁",
+            "en": "Five Hu move south"
+          },
+          "labelOffset": {
+            "x": 72,
+            "y": 22
+          },
+          "labelOffsetEn": {
+            "x": 86,
+            "y": 24
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "luoyang",
+        "changan",
+        "pingcheng"
+      ],
+      "relatedFigures": [],
+      "relatedComics": []
+    },
+    {
+      "id": "yiguan-south",
+      "year": 317,
+      "yearLabel": {
+        "zh-HK": "311–317 年",
+        "zh-CN": "311–317 年",
+        "en": "311–317"
+      },
+      "fallen": "han",
+      "label": {
+        "zh-HK": "永嘉之亂與衣冠南渡",
+        "zh-CN": "永嘉之乱与衣冠南渡",
+        "en": "Yongjia crisis and the elite crossing south"
+      },
+      "summary": {
+        "zh-HK": "永嘉之亂後，許多北方士族和百姓渡江避難，史稱衣冠南渡或人口南遷。司馬睿在王導輔佐下定都建康，建立東晉。南來的人與當地居民一起築堤、挖渠。",
+        "zh-CN": "永嘉之乱后，许多北方士族和百姓渡江避难，史称衣冠南渡或人口南迁。司马睿在王导辅佐下定都建康，建立东晋。南来的人与当地居民一起筑堤、挖渠。",
+        "en": "After the Yongjia crisis, many northern great families and ordinary people fled across the Yangzi. This is called the elite crossing, or southward migration. Sima Rui, aided by Wang Dao, made Jiankang the capital of Eastern Jin. Newcomers and local people built banks and dug channels together."
+      },
+      "keyTakeaway": {
+        "zh-HK": "政權與人口重心移到長江以南，江南得到開墾的人手。",
+        "zh-CN": "政权与人口重心移到长江以南，江南得到开垦的人手。",
+        "en": "The political and demographic centre shifted south of the Yangzi, and Jiangnan gained labour for reclamation."
+      },
+      "ownership": {
+        "steppe-north": "hu",
+        "guanzhong": "hu",
+        "heluo": "hu",
+        "jianghuai": "south",
+        "jiangnan": "south"
+      },
+      "arrows": [
+        {
+          "id": "south-crossing",
+          "from": [
+            416.9,
+            319.9
+          ],
+          "to": [
+            677.3,
+            438.3
+          ],
+          "controlPoint": [
+            533.9,
+            408.2
+          ],
+          "label": {
+            "zh-HK": "衣冠南渡",
+            "zh-CN": "衣冠南渡",
+            "en": "Crossing south"
+          },
+          "labelOffset": {
+            "x": -24,
+            "y": -70
+          },
+          "labelOffsetEn": {
+            "x": -36,
+            "y": -80
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "luoyang",
+        "jiankang",
+        "jingkou"
+      ],
+      "relatedFigures": [
+        "wang-dao",
+        "emperor-yuan-jin"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "wei-unify-north",
+      "year": 439,
+      "yearLabel": {
+        "zh-HK": "439 年",
+        "zh-CN": "439 年",
+        "en": "439"
+      },
+      "fallen": "hu",
+      "label": {
+        "zh-HK": "北魏定都平城與統一北方",
+        "zh-CN": "北魏定都平城与统一北方",
+        "en": "Northern Wei at Pingcheng unites the north"
+      },
+      "summary": {
+        "zh-HK": "西晉內戰削弱朝廷後，北方出現多個政權。鮮卑拓跋部建立北魏，以平城為都，439 年統一北方。戰場獲勝之後，還要安置人口、徵收賦稅和任用熟悉地方事務的人才。",
+        "zh-CN": "西晋内战削弱朝廷后，北方出现多个政权。鲜卑拓跋部建立北魏，以平城为都，439 年统一北方。战场获胜之后，还要安置人口、征收赋税和任用熟悉地方事务的人才。",
+        "en": "Civil war weakened Western Jin, and rival states shared the north. The Tuoba Xianbei founded Northern Wei, ruled from Pingcheng, and united the north in 439. After victory, the court still had to settle households, collect taxes and recruit people who understood local affairs."
+      },
+      "keyTakeaway": {
+        "zh-HK": "平城離中原主要農業區較遠，這成為後來遷都的背景之一。",
+        "zh-CN": "平城离中原主要农业区较远，这成为后来迁都的背景之一。",
+        "en": "Pingcheng lay far from the main Central Plains farming areas, one background to the later move of capital."
+      },
+      "ownership": {
+        "steppe-north": "wei",
+        "guanzhong": "wei",
+        "heluo": "wei",
+        "jianghuai": "south",
+        "jiangnan": "south"
+      },
+      "arrows": [
+        {
+          "id": "wei-heluo",
+          "from": [
+            449,
+            51.5
+          ],
+          "to": [
+            416.9,
+            319.9
+          ],
+          "controlPoint": [
+            417.1,
+            183.8
+          ],
+          "label": {
+            "zh-HK": "南向中原",
+            "zh-CN": "南向中原",
+            "en": "South to the plains"
+          },
+          "labelOffset": {
+            "x": 44,
+            "y": 16
+          },
+          "labelOffsetEn": {
+            "x": 56,
+            "y": 18
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "pingcheng",
+        "luoyang",
+        "jiankang"
+      ],
+      "relatedFigures": [
+        "taiwu"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "xiaowen-luoyang",
+      "year": 494,
+      "yearLabel": {
+        "zh-HK": "494 年",
+        "zh-CN": "494 年",
+        "en": "494"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "孝文帝遷都洛陽",
+        "zh-CN": "孝文帝迁都洛阳",
+        "en": "Emperor Xiaowen moves to Luoyang"
+      },
+      "summary": {
+        "zh-HK": "494 年，孝文帝遷都洛陽，讓朝廷更接近糧食產地，也更接近中原士族。他要求朝臣改穿漢服、在朝廷說漢語，又把皇室姓氏由拓跋改為元，並鼓勵鮮卑貴族與漢人士族通婚。這些改革稱為漢化措施。",
+        "zh-CN": "494 年，孝文帝迁都洛阳，让朝廷更接近粮食产地，也更接近中原士族。他要求朝臣改穿汉服、在朝廷说汉语，又把皇室姓氏由拓跋改为元，并鼓励鲜卑贵族与汉人士族通婚。这些改革称为汉化措施。",
+        "en": "In 494 Emperor Xiaowen moved the capital to Luoyang, closer to grain supplies and Central Plains great families. He required Han dress and speech at court, changed the imperial surname from Tuoba to Yuan, and encouraged marriages between Xianbei nobles and Han families. These policies are called sinicisation measures."
+      },
+      "keyTakeaway": {
+        "zh-HK": "遷都和漢化促進民族融和，也使北方邊鎮軍人離政治中心更遠。",
+        "zh-CN": "迁都和汉化促进民族融和，也使北方边镇军人离政治中心更远。",
+        "en": "The move and the reforms promoted ethnic mixing, and left northern garrison soldiers farther from the political centre."
+      },
+      "ownership": {
+        "steppe-north": "wei",
+        "guanzhong": "wei",
+        "heluo": "wei",
+        "jianghuai": "south",
+        "jiangnan": "south"
+      },
+      "arrows": [
+        {
+          "id": "move-luoyang",
+          "from": [
+            449,
+            51.5
+          ],
+          "to": [
+            416.9,
+            319.9
+          ],
+          "controlPoint": [
+            452.8,
+            188.1
+          ],
+          "label": {
+            "zh-HK": "遷都洛陽",
+            "zh-CN": "迁都洛阳",
+            "en": "Move to Luoyang"
+          },
+          "labelOffset": {
+            "x": -48,
+            "y": 12
+          },
+          "labelOffsetEn": {
+            "x": -62,
+            "y": 14
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "pingcheng",
+        "luoyang"
+      ],
+      "relatedFigures": [
+        "emperor-xiaowen"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "jiangnan-growth",
+      "year": 317,
+      "yearLabel": {
+        "zh-HK": "東晉至南朝",
+        "zh-CN": "东晋至南朝",
+        "en": "Eastern Jin to Southern Dynasties"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "江南水利、稻作與僑置",
+        "zh-CN": "江南水利、稻作与侨置",
+        "en": "Jiangnan waterworks, rice and migrant commanderies"
+      },
+      "summary": {
+        "zh-HK": "江南低窪，種稻既要引水，也要排水。南來的人與當地居民一起築堤挖渠。太湖流域可用小船運米。東晉為南遷人口設置沿用原籍名稱的州郡，稱為僑置；京口一帶後來出現南徐州。朝廷又多次推行土斷，按現居地編戶。",
+        "zh-CN": "江南低洼，种稻既要引水，也要排水。南来的人与当地居民一起筑堤挖渠。太湖流域可用小船运米。东晋为南迁人口设置沿用原籍名称的州郡，称为侨置；京口一带后来出现南徐州。朝廷又多次推行土断，按现居地编户。",
+        "en": "Jiangnan is low-lying, so rice farmers had to bring water in and drain it after rain. Newcomers and locals built banks and channels. Taihu rice moved by small boat. Eastern Jin organised migrants into units named after their old homes; Southern Xu later appeared around Jingkou. Registration drives known as tuduan enrolled people where they lived."
+      },
+      "keyTakeaway": {
+        "zh-HK": "人口南遷推動江南經濟發展，也迫使政府改變登記和徵稅的方法。",
+        "zh-CN": "人口南迁推动江南经济发展，也迫使政府改变登记和征税的方法。",
+        "en": "Southward migration drove Jiangnan’s economy and forced the government to change how it registered and taxed households."
+      },
+      "ownership": {
+        "steppe-north": "wei",
+        "guanzhong": "wei",
+        "heluo": "wei",
+        "jianghuai": "south",
+        "jiangnan": "south"
+      },
+      "arrows": [
+        {
+          "id": "taihu-jiankang",
+          "from": [
+            755.3,
+            470.3
+          ],
+          "to": [
+            677.3,
+            438.3
+          ],
+          "controlPoint": [
+            723.1,
+            437.6
+          ],
+          "label": {
+            "zh-HK": "運米建康",
+            "zh-CN": "运米建康",
+            "en": "Rice to Jiankang"
+          },
+          "labelOffset": {
+            "x": 8,
+            "y": 28
+          },
+          "labelOffsetEn": {
+            "x": 12,
+            "y": 32
+          },
+          "kind": "canal"
+        }
+      ],
+      "highlightCapitals": [
+        "jiankang",
+        "jingkou",
+        "gusu",
+        "kuaiji"
+      ],
+      "relatedFigures": [
+        "wang-dao"
+      ],
+      "relatedComics": []
+    }
+  ]
+}
