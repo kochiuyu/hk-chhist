@@ -5609,6 +5609,438 @@
     ]
   },
   {
+    "id": "dazexiang-uprising",
+    "grade": "s1",
+    "periodId": "qin-han",
+    "topicId": "qin-unification",
+    "section": "qin-fall",
+    "timelineEventId": "qin-uprising-209",
+    "title": {
+      "zh-HK": "陳勝吳廣大澤鄉起義（公元前 209 年）",
+      "zh-CN": "陈胜吴广大泽乡起义（公元前 209 年）",
+      "en": "Chen Sheng and Wu Guang Rise at Dazexiang (209 BCE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，重溫戍卒北上漁陽、大澤鄉遇雨誤期、兩名屯長起事、各地響應，以及領袖死後反秦浪潮仍未停止。圖中沒有虛構對白，也不寫《史記》裏的演說。兩人同為屯長，起事並非只有一名領袖。",
+      "zh-CN": "五格港漫，重温戍卒北上渔阳、大泽乡遇雨误期、两名屯长起事、各地响应，以及领袖死后反秦浪潮仍未停止。图中没有虚构对白，也不写《史记》里的演说。两人同为屯长，起事并非只有一名领袖。",
+      "en": "Five comic panels follow conscripts bound for Yuyang, the rain delay at Dazexiang, the rising led by two company commanders, later revolts, and the risings that continued after the leaders died. There is no invented dialogue and no Shiji speech on the panels. Both men were company commanders; the rising had two leaders."
+    },
+    "panels": [
+      {
+        "id": "bound-for-yuyang",
+        "image": "images/comics/dazexiang-uprising/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "陳勝在左側、吳廣在右側，率領戍卒走在北上泥路上。旗幟上沒有文字。",
+          "zh-CN": "陈胜在左侧、吴广在右侧，率领戍卒走在北上泥路上。旗帜上没有文字。",
+          "en": "Chen Sheng at left and Wu Guang at right lead conscripts along a muddy northern road. Banners carry no writing."
+        },
+        "narration": {
+          "zh-HK": "陳勝、吳廣率領戍卒北上漁陽。秦法嚴，誤期會受重罰。",
+          "zh-CN": "陈胜、吴广率领戍卒北上渔阳。秦法严，误期会受重罚。",
+          "en": "Chen Sheng and Wu Guang lead conscripts north toward Yuyang. Qin law punished missed deadlines harshly."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "赴漁陽",
+            "zh-CN": "赴渔阳",
+            "en": "Bound for Yuyang"
+          },
+          "text": {
+            "zh-HK": "兩人都是屯長。隊伍要按期到達漁陽，路上的延誤本身已構成危險。",
+            "zh-CN": "两人都是屯长。队伍要按期到达渔阳，路上的延误本身已构成危险。",
+            "en": "Both men were company commanders. The column had to reach Yuyang on time, so delay on the road was already dangerous."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              },
+              {
+                "x": 88,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              },
+              {
+                "x": 78,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "chen-sheng",
+            "name": {
+              "zh-HK": "陳勝",
+              "zh-CN": "陈胜",
+              "en": "Chen Sheng"
+            },
+            "role": {
+              "zh-HK": "屯長",
+              "zh-CN": "屯长",
+              "en": "Commander"
+            }
+          },
+          {
+            "figureId": "wu-guang",
+            "name": {
+              "zh-HK": "吳廣",
+              "zh-CN": "吴广",
+              "en": "Wu Guang"
+            },
+            "role": {
+              "zh-HK": "屯長",
+              "zh-CN": "屯长",
+              "en": "Commander"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rain-at-dazexiang",
+        "image": "images/comics/dazexiang-uprising/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "陳勝與吳廣在雨中的大澤鄉，身後是積水的澤地道路，戍卒擠在一起避雨。",
+          "zh-CN": "陈胜与吴广在雨中的大泽乡，身后是积水的泽地道路，戍卒挤在一起避雨。",
+          "en": "Chen Sheng and Wu Guang stand in rain at Dazexiang, with a flooded marsh road behind them and conscripts sheltering together."
+        },
+        "narration": {
+          "zh-HK": "公元前 209 年，隊伍在大澤鄉遇雨誤期。",
+          "zh-CN": "公元前 209 年，队伍在大泽乡遇雨误期。",
+          "en": "In 209 BCE rain stops the column at Dazexiang and the deadline is missed."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "大澤遇雨",
+            "zh-CN": "大泽遇雨",
+            "en": "Rain at Dazexiang"
+          },
+          "text": {
+            "zh-HK": "誤期之後，按秦法可能受重罰。起事的直接壓力，來自這次延誤和嚴刑。",
+            "zh-CN": "误期之后，按秦法可能受重罚。起事的直接压力，来自这次延误和严刑。",
+            "en": "After the missed deadline, Qin law threatened harsh punishment. The immediate pressure came from that delay and the penalties."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              },
+              {
+                "x": 88,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              },
+              {
+                "x": 78,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "chen-sheng",
+            "name": {
+              "zh-HK": "陳勝",
+              "zh-CN": "陈胜",
+              "en": "Chen Sheng"
+            },
+            "role": {
+              "zh-HK": "屯長",
+              "zh-CN": "屯长",
+              "en": "Commander"
+            }
+          },
+          {
+            "figureId": "wu-guang",
+            "name": {
+              "zh-HK": "吳廣",
+              "zh-CN": "吴广",
+              "en": "Wu Guang"
+            },
+            "role": {
+              "zh-HK": "屯長",
+              "zh-CN": "屯长",
+              "en": "Commander"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rising-at-dazexiang",
+        "image": "images/comics/dazexiang-uprising/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "陳勝在左側向戍卒說話，吳廣在右側，眾人舉起農具。空白旗幟上沒有口號。",
+          "zh-CN": "陈胜在左侧向戍卒说话，吴广在右侧，众人举起农具。空白旗帜上没有口号。",
+          "en": "Chen Sheng speaks to conscripts at left, Wu Guang stands at right, and men raise tools. Blank banners carry no slogans."
+        },
+        "narration": {
+          "zh-HK": "戍卒在大澤鄉起事。兩人同為屯長，起事並非只有一名領袖。",
+          "zh-CN": "戍卒在大泽乡起事。两人同为屯长，起事并非只有一名领袖。",
+          "en": "The conscripts rise at Dazexiang. Both men were company commanders; the rising had two leaders."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "大澤鄉起事",
+            "zh-CN": "大泽乡起事",
+            "en": "Rising at Dazexiang"
+          },
+          "text": {
+            "zh-HK": "《史記》記兩人同為屯長。只記陳勝，會漏掉吳廣後來西征的一路兵力。",
+            "zh-CN": "《史记》记两人同为屯长。只记陈胜，会漏掉吴广后来西征的一路兵力。",
+            "en": "The Records of the Grand Historian name both as company commanders. Recording only Chen would leave out Wu Guang’s later western force."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              },
+              {
+                "x": 88,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              },
+              {
+                "x": 78,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "chen-sheng",
+            "name": {
+              "zh-HK": "陳勝",
+              "zh-CN": "陈胜",
+              "en": "Chen Sheng"
+            },
+            "role": {
+              "zh-HK": "屯長",
+              "zh-CN": "屯长",
+              "en": "Commander"
+            }
+          },
+          {
+            "figureId": "wu-guang",
+            "name": {
+              "zh-HK": "吳廣",
+              "zh-CN": "吴广",
+              "en": "Wu Guang"
+            },
+            "role": {
+              "zh-HK": "屯長",
+              "zh-CN": "屯长",
+              "en": "Commander"
+            }
+          }
+        ]
+      },
+      {
+        "id": "revolts-spread",
+        "image": "images/comics/dazexiang-uprising/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "陳勝在左側陳縣一帶，吳廣在右側率軍西行。各地另有武裝，旗幟上沒有文字。",
+          "zh-CN": "陈胜在左侧陈县一带，吴广在右侧率军西行。各地另有武装，旗帜上没有文字。",
+          "en": "Chen Sheng stands near Chen at left, while Wu Guang leads a western column at right. Other armed groups appear, and banners carry no writing."
+        },
+        "narration": {
+          "zh-HK": "各地相繼響應。陳勝在陳縣稱王。秦朝要同時應付多處反抗。",
+          "zh-CN": "各地相继响应。陈胜在陈县称王。秦朝要同时应付多处反抗。",
+          "en": "Other risings follow. Chen Sheng declares himself king at Chen. Qin must face resistance in many places at once."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "各地響應",
+            "zh-CN": "各地响应",
+            "en": "Revolts Spread"
+          },
+          "text": {
+            "zh-HK": "大澤鄉之後，舊六國地區也有勢力招兵。各支反秦軍的目標並不完全一致。",
+            "zh-CN": "大泽乡之后，旧六国地区也有势力招兵。各支反秦军的目标并不完全一致。",
+            "en": "After Dazexiang, forces in the former six states also recruited followers. The opponents of Qin did not all share one aim."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              },
+              {
+                "x": 88,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              },
+              {
+                "x": 78,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "chen-sheng",
+            "name": {
+              "zh-HK": "陳勝",
+              "zh-CN": "陈胜",
+              "en": "Chen Sheng"
+            },
+            "role": {
+              "zh-HK": "屯長",
+              "zh-CN": "屯长",
+              "en": "Commander"
+            }
+          },
+          {
+            "figureId": "wu-guang",
+            "name": {
+              "zh-HK": "吳廣",
+              "zh-CN": "吴广",
+              "en": "Wu Guang"
+            },
+            "role": {
+              "zh-HK": "屯長",
+              "zh-CN": "屯长",
+              "en": "Commander"
+            }
+          }
+        ]
+      },
+      {
+        "id": "wave-continues",
+        "image": "images/comics/dazexiang-uprising/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "後來的反秦隊伍仍分路前進，秦的據點受到壓力。畫面沒有展示死亡場面。",
+          "zh-CN": "后来的反秦队伍仍分路前进，秦的据点受到压力。画面没有展示死亡场面。",
+          "en": "Later rebel columns still move on separate roads, and Qin posts come under pressure. The scene shows no deaths."
+        },
+        "narration": {
+          "zh-HK": "吳廣在圍滎陽時被部將所殺；陳勝其後也被部下所殺。反秦浪潮並未因此停止。",
+          "zh-CN": "吴广在围荥阳时被部将所杀；陈胜其后也被部下所杀。反秦浪潮并未因此停止。",
+          "en": "Wu Guang is killed by subordinates while attacking Xingyang; Chen Sheng is later killed by a follower. The risings against Qin continue."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "浪潮未止",
+            "zh-CN": "浪潮未止",
+            "en": "The Wave Continues"
+          },
+          "text": {
+            "zh-HK": "一個領袖死亡，不等於各地戍卒、舊六國勢力和徭役怨恨同時消失。",
+            "zh-CN": "一个领袖死亡，不等于各地戍卒、旧六国势力和徭役怨恨同时消失。",
+            "en": "One leader’s death did not remove conscript anger, former-state networks or resentment of labour service."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            }
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 50
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
     "id": "hongmen-banquet",
     "grade": "s1",
     "periodId": "qin-han",
@@ -6611,6 +7043,402 @@
     ]
   },
   {
+    "id": "zhaojun-frontier",
+    "grade": "s1",
+    "periodId": "qin-han",
+    "topicId": "han-politics-exchange",
+    "section": "western-regions",
+    "timelineEventId": "zhaojun-marriage",
+    "title": {
+      "zh-HK": "昭君出塞與漢匈和親（公元前 33 年）",
+      "zh-CN": "昭君出塞与汉匈和亲（公元前 33 年）",
+      "en": "Wang Zhaojun Goes North: Han–Xiongnu Marriage Alliance (33 BCE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，重溫呼韓邪請親、公元前 33 年選定王昭君、離開長安、塞外行程，以及和親之後邊境仍受力量消長影響。圖中沒有虛構對白。呼韓邪沒有獨立人物條目。後世詩歌寫思鄉，不能直接當作她本人的日記。",
+      "zh-CN": "五格港漫，重温呼韩邪请亲、公元前 33 年选定王昭君、离开长安、塞外行程，以及和亲之后边境仍受力量消长影响。图中没有虚构对白。呼韩邪没有独立人物条目。后世诗歌写思乡，不能直接当作她本人的日记。",
+      "en": "Five comic panels follow Huhanye’s request, the choice of Wang Zhaojun in 33 BCE, the departure from Chang’an, the frontier road, and a marriage that still left the border dependent on power. There is no invented dialogue. Huhanye has no figure entry. Later homesick poems are not her diary."
+    },
+    "panels": [
+      {
+        "id": "huhanye-seeks-marriage",
+        "image": "images/comics/zhaojun-frontier/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "漢元帝在長安殿上左側，右側是衣着不同的匈奴使者。簡冊上沒有文字。",
+          "zh-CN": "汉元帝在长安殿上左侧，右侧是衣着不同的匈奴使者。简册上没有文字。",
+          "en": "Emperor Yuan of Han sits at left in a Chang’an hall, with a Xiongnu envoy in different dress at right. Slips carry no writing."
+        },
+        "narration": {
+          "zh-HK": "匈奴內部分裂後，呼韓邪單于向漢朝尋求支持，並請求結親。",
+          "zh-CN": "匈奴内部分裂后，呼韩邪单于向汉朝寻求支持，并请求结亲。",
+          "en": "After a Xiongnu split, Huhanye seeks Han support and asks for a marriage."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "呼韓邪請親",
+            "zh-CN": "呼韩邪请亲",
+            "en": "Huhanye Seeks a Marriage"
+          },
+          "text": {
+            "zh-HK": "呼韓邪沒有獨立人物條目，畫面中只作無名使者。請親發生在匈奴分裂、他需要漢朝支持的時候。",
+            "zh-CN": "呼韩邪没有独立人物条目，画面中只作无名使者。请亲发生在匈奴分裂、他需要汉朝支持的时候。",
+            "en": "Huhanye has no figure entry and appears only as an unnamed envoy. The request came after the Xiongnu split, when he needed Han support."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "emperor-yuan-han",
+            "name": {
+              "zh-HK": "漢元帝",
+              "zh-CN": "汉元帝",
+              "en": "Emperor Yuan of Han"
+            },
+            "role": {
+              "zh-HK": "西漢皇帝",
+              "zh-CN": "西汉皇帝",
+              "en": "Han emperor"
+            }
+          }
+        ]
+      },
+      {
+        "id": "zhaojun-chosen",
+        "image": "images/comics/zhaojun-frontier/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "漢元帝在左側，王昭君在右側，其他宮人在旁。兩人面貌清楚可辨。",
+          "zh-CN": "汉元帝在左侧，王昭君在右侧，其他宫人在旁。两人面貌清楚可辨。",
+          "en": "Emperor Yuan of Han stands at left and Wang Zhaojun at right, with other palace women nearby. Both faces are distinct."
+        },
+        "narration": {
+          "zh-HK": "公元前 33 年，漢元帝把宮人王昭君嫁給呼韓邪。",
+          "zh-CN": "公元前 33 年，汉元帝把宫人王昭君嫁给呼韩邪。",
+          "en": "In 33 BCE Emperor Yuan gives palace woman Wang Zhaojun in marriage to Huhanye."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "宮中選定",
+            "zh-CN": "宫中选定",
+            "en": "Zhaojun Is Chosen"
+          },
+          "text": {
+            "zh-HK": "《漢書》把這樁婚事放在雙方往來中記述。她當時的身分是宮人，不是公主。",
+            "zh-CN": "《汉书》把这桩婚事放在双方往来中记述。她当时的身分是宫人，不是公主。",
+            "en": "The Book of Han places the marriage among ongoing contacts. She was a palace woman, not a princess."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              },
+              {
+                "x": 88,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              },
+              {
+                "x": 58,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "emperor-yuan-han",
+            "name": {
+              "zh-HK": "漢元帝",
+              "zh-CN": "汉元帝",
+              "en": "Emperor Yuan of Han"
+            },
+            "role": {
+              "zh-HK": "西漢皇帝",
+              "zh-CN": "西汉皇帝",
+              "en": "Han emperor"
+            }
+          },
+          {
+            "figureId": "wang-zhaojun",
+            "name": {
+              "zh-HK": "王昭君",
+              "zh-CN": "王昭君",
+              "en": "Wang Zhaojun"
+            },
+            "role": {
+              "zh-HK": "宮人",
+              "zh-CN": "宫人",
+              "en": "Palace woman"
+            }
+          }
+        ]
+      },
+      {
+        "id": "leaving-changan",
+        "image": "images/comics/zhaojun-frontier/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "王昭君披旅行斗篷，與漢朝護送隊伍離開長安，踏上北路。",
+          "zh-CN": "王昭君披旅行斗篷，与汉朝护送队伍离开长安，踏上北路。",
+          "en": "Wang Zhaojun in a travelling cloak leaves Chang’an with a Han escort and takes the northern road."
+        },
+        "narration": {
+          "zh-HK": "王昭君離開長安，踏上北路。",
+          "zh-CN": "王昭君离开长安，踏上北路。",
+          "en": "Wang Zhaojun leaves Chang’an and takes the northern road."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "長安出發",
+            "zh-CN": "长安出发",
+            "en": "Leaving Chang’an"
+          },
+          "text": {
+            "zh-HK": "出塞是一次有護送的遠行。要了解她本人的感受，還要查後來詩歌的年代和作者。",
+            "zh-CN": "出塞是一次有护送的远行。要了解她本人的感受，还要查后来诗歌的年代和作者。",
+            "en": "Going beyond the frontier was a long escorted journey. Judging what she herself felt requires the date and authorship of later poems."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 48,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 46,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "wang-zhaojun",
+            "name": {
+              "zh-HK": "王昭君",
+              "zh-CN": "王昭君",
+              "en": "Wang Zhaojun"
+            },
+            "role": {
+              "zh-HK": "宮人",
+              "zh-CN": "宫人",
+              "en": "Palace woman"
+            }
+          }
+        ]
+      },
+      {
+        "id": "frontier-road",
+        "image": "images/comics/zhaojun-frontier/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "王昭君走在草原與邊塞路上，漢朝和匈奴護送分成兩組。畫面沒有詩句。",
+          "zh-CN": "王昭君走在草原与边塞路上，汉朝和匈奴护送分成两组。画面没有诗句。",
+          "en": "Wang Zhaojun travels a steppe and frontier road, with Han and Xiongnu escorts as two distinct groups. No poem is written on the scene."
+        },
+        "narration": {
+          "zh-HK": "出塞路上是草原與邊塞。後世詩歌常從離鄉女子的角度想像她的心情；史書則把婚事放在雙方往來中記述。",
+          "zh-CN": "出塞路上是草原与边塞。后世诗歌常从离乡女子的角度想象她的心情；史书则把婚事放在双方往来中记述。",
+          "en": "The road runs through steppe and frontier. Later poems imagine a woman leaving home; the histories set the marriage among ongoing contacts."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "塞外行程",
+            "zh-CN": "塞外行程",
+            "en": "The Frontier Road"
+          },
+          "text": {
+            "zh-HK": "詩歌能顯示後人怎樣理解和親。把詩和《漢書》對讀，才分得清文學想像和外交記錄。",
+            "zh-CN": "诗歌能显示后人怎样理解和亲。把诗和《汉书》对读，才分得清文学想象和外交记录。",
+            "en": "Poems show how later generations understood marriage alliances. Reading them with the Book of Han separates literary imagination from the diplomatic record."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "wang-zhaojun",
+            "name": {
+              "zh-HK": "王昭君",
+              "zh-CN": "王昭君",
+              "en": "Wang Zhaojun"
+            },
+            "role": {
+              "zh-HK": "宮人",
+              "zh-CN": "宫人",
+              "en": "Palace woman"
+            }
+          }
+        ]
+      },
+      {
+        "id": "after-the-marriage",
+        "image": "images/comics/zhaojun-frontier/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "王昭君在左側北方營地，右側是無名的匈奴首領。兩邊營地仍有武裝，但場面平靜。",
+          "zh-CN": "王昭君在左侧北方营地，右侧是无名的匈奴首领。两边营地仍有武装，但场面平静。",
+          "en": "Wang Zhaojun stands in a northern camp at left, with an unnamed Xiongnu leader at right. Both camps remain armed, yet the scene is calm."
+        },
+        "narration": {
+          "zh-HK": "這樁婚事鞏固了已有的往來，邊境局勢仍受雙方力量消長影響。",
+          "zh-CN": "这桩婚事巩固了已有的往来，边境局势仍受双方力量消长影响。",
+          "en": "The marriage consolidated existing contacts. The frontier still depended on the balance of power."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "和親之後",
+            "zh-CN": "和亲之后",
+            "en": "After the Marriage"
+          },
+          "text": {
+            "zh-HK": "一次和親可以確認盟友關係，卻不能保證邊境從此無事。還要看匈奴內部是否再分裂，以及漢朝能否維持北邊的兵力。",
+            "zh-CN": "一次和亲可以确认盟友关系，却不能保证边境从此无事。还要看匈奴内部是否再分裂，以及汉朝能否维持北边的兵力。",
+            "en": "One marriage could confirm an alliance. It could not guarantee a quiet frontier. Later calm still depended on Xiongnu unity and Han strength in the north."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "wang-zhaojun",
+            "name": {
+              "zh-HK": "王昭君",
+              "zh-CN": "王昭君",
+              "en": "Wang Zhaojun"
+            },
+            "role": {
+              "zh-HK": "宮人",
+              "zh-CN": "宫人",
+              "en": "Palace woman"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "banchao-western-regions",
     "grade": "s1",
     "periodId": "qin-han",
@@ -7351,6 +8179,381 @@
             ]
           }
         }
+      }
+    ]
+  },
+  {
+    "id": "zhangheng-seismoscope",
+    "grade": "s1",
+    "periodId": "qin-han",
+    "topicId": "han-politics-exchange",
+    "section": "han-extended",
+    "timelineEventId": "han-extended-132",
+    "title": {
+      "zh-HK": "張衡發明候風地動儀（公元 132 年）",
+      "zh-CN": "张衡发明候风地动仪（公元 132 年）",
+      "en": "Zhang Heng Makes the Seismoscope (132 CE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，重溫渾天儀演示天體運行、籌思遠方地震、公元 132 年製作候風地動儀、龍口吐珠指示方向，以及兩器用途不同。圖中沒有虛構對白。原器沒有保存下來，畫面不是現代標註圖，也不宣稱看見原物。",
+      "zh-CN": "五格港漫，重温浑天仪演示天体运行、筹思远方地震、公元 132 年制作候风地动仪、龙口吐珠指示方向，以及两器用途不同。图中没有虚构对白。原器没有保存下来，画面不是现代标注图，也不宣称看见原物。",
+      "en": "Five comic panels follow the armillary sphere, the problem of distant earthquakes, the seismoscope of 132 CE, a falling ball that shows direction, and the different jobs of the two instruments. There is no invented dialogue. The original device is lost; the panels are not a labelled modern diagram and do not claim a surviving original."
+    },
+    "panels": [
+      {
+        "id": "watching-the-heavens",
+        "image": "images/comics/zhangheng-seismoscope/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "張衡在洛陽觀測處左側，手持沒有文字的銅環渾天儀，右側是夜空。",
+          "zh-CN": "张衡在洛阳观测处左侧，手持没有文字的铜环浑天仪，右侧是夜空。",
+          "en": "Zhang Heng stands at left in a Luoyang observatory, holding an unmarked bronze armillary sphere, with night sky at right."
+        },
+        "narration": {
+          "zh-HK": "張衡研製渾天儀，用來演示天體運行。",
+          "zh-CN": "张衡研制浑天仪，用来演示天体运行。",
+          "en": "Zhang Heng makes an armillary sphere to demonstrate the motion of the heavens."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "觀測天象",
+            "zh-CN": "观测天象",
+            "en": "Watching the Heavens"
+          },
+          "text": {
+            "zh-HK": "渾天儀用來說明天體怎樣運行。它和後來的地動儀是兩件不同的儀器。",
+            "zh-CN": "浑天仪用来说明天体怎样运行。它和后来的地动仪是两件不同的仪器。",
+            "en": "The armillary sphere modelled how the heavens moved. It was a different instrument from the later seismoscope."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "zhang-heng",
+            "name": {
+              "zh-HK": "張衡",
+              "zh-CN": "张衡",
+              "en": "Zhang Heng"
+            },
+            "role": {
+              "zh-HK": "科學家",
+              "zh-CN": "科学家",
+              "en": "Scientist"
+            }
+          }
+        ]
+      },
+      {
+        "id": "thinking-about-quakes",
+        "image": "images/comics/zhangheng-seismoscope/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "張衡在作坊中央，周圍是沒有文字的銅件和木杆，旁邊有工匠。",
+          "zh-CN": "张衡在作坊中央，周围是没有文字的铜件和木杆，旁边有工匠。",
+          "en": "Zhang Heng stands among unmarked bronze parts and rods in a workshop, with metalworkers nearby."
+        },
+        "narration": {
+          "zh-HK": "遠方地震傳到京師往往已遲。張衡要製作能察覺遠方地震方向的儀器。",
+          "zh-CN": "远方地震传到京师往往已迟。张衡要制作能察觉远方地震方向的仪器。",
+          "en": "News of a distant earthquake often reached the capital late. Zhang Heng works on an instrument that can show the direction of such a shock."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "籌思地動",
+            "zh-CN": "筹思地动",
+            "en": "Thinking about Distant Quakes"
+          },
+          "text": {
+            "zh-HK": "驛使把消息送到京師需要時間。儀器若能先察覺震動，朝廷便可較早知道遠方出事。",
+            "zh-CN": "驿使把消息送到京师需要时间。仪器若能先察觉震动，朝廷便可较早知道远方出事。",
+            "en": "A messenger needed time to reach the capital. If an instrument could sense the shaking first, the court could learn of a distant shock sooner."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 48,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 46,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "zhang-heng",
+            "name": {
+              "zh-HK": "張衡",
+              "zh-CN": "张衡",
+              "en": "Zhang Heng"
+            },
+            "role": {
+              "zh-HK": "科學家",
+              "zh-CN": "科学家",
+              "en": "Scientist"
+            }
+          }
+        ]
+      },
+      {
+        "id": "the-seismoscope",
+        "image": "images/comics/zhangheng-seismoscope/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "張衡在左側，中央是銅尊形候風地動儀，八方有龍頭和蟾蜍，器上沒有文字。",
+          "zh-CN": "张衡在左侧，中央是铜尊形候风地动仪，八方有龙头和蟾蜍，器上没有文字。",
+          "en": "Zhang Heng stands at left beside a bronze seismoscope with dragons and toads in eight directions. The vessel carries no writing."
+        },
+        "narration": {
+          "zh-HK": "公元 132 年，張衡製作候風地動儀。據《後漢書》記載，儀器可指示遠方地震的方向。",
+          "zh-CN": "公元 132 年，张衡制作候风地动仪。据《后汉书》记载，仪器可指示远方地震的方向。",
+          "en": "In 132 CE Zhang Heng makes the seismoscope. The Book of the Later Han describes a device that could indicate a distant earthquake’s direction."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "候風地動儀",
+            "zh-CN": "候风地动仪",
+            "en": "The Seismoscope"
+          },
+          "text": {
+            "zh-HK": "今天看到的復原模型，涉及研究者對文字記載的不同理解。不能把模型直接當成原器。",
+            "zh-CN": "今天看到的复原模型，涉及研究者对文字记载的不同理解。不能把模型直接当成原器。",
+            "en": "Modern reconstructions reflect different readings of the written description. A model is not the lost original."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "zhang-heng",
+            "name": {
+              "zh-HK": "張衡",
+              "zh-CN": "张衡",
+              "en": "Zhang Heng"
+            },
+            "role": {
+              "zh-HK": "科學家",
+              "zh-CN": "科学家",
+              "en": "Scientist"
+            }
+          }
+        ]
+      },
+      {
+        "id": "a-ball-falls",
+        "image": "images/comics/zhangheng-seismoscope/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "張衡在左側觀看，中央一方龍口吐出銅丸，落入蟾蜍口中。官員在旁觀看。",
+          "zh-CN": "张衡在左侧观看，中央一方龙口吐出铜丸，落入蟾蜍口中。官员在旁观看。",
+          "en": "Zhang Heng watches at left as one dragon drops a bronze ball into a toad’s mouth. Officials look on."
+        },
+        "narration": {
+          "zh-HK": "儀器察覺遠方震動後，一方龍口吐珠，指示方向。",
+          "zh-CN": "仪器察觉远方震动后，一方龙口吐珠，指示方向。",
+          "en": "When the instrument senses a distant shock, a ball drops from one dragon mouth and shows a direction."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "龍口吐珠",
+            "zh-CN": "龙口吐珠",
+            "en": "A Ball Falls"
+          },
+          "text": {
+            "zh-HK": "它記錄的是已經發生的震動，不能預報下一次地震。即使朝廷較早得知，地震仍已發生。",
+            "zh-CN": "它记录的是已经发生的震动，不能预报下一次地震。即使朝廷较早得知，地震仍已发生。",
+            "en": "The device responded to shaking that had already occurred. It could not predict the next earthquake. Earlier news still came after the event."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "zhang-heng",
+            "name": {
+              "zh-HK": "張衡",
+              "zh-CN": "张衡",
+              "en": "Zhang Heng"
+            },
+            "role": {
+              "zh-HK": "科學家",
+              "zh-CN": "科学家",
+              "en": "Scientist"
+            }
+          }
+        ]
+      },
+      {
+        "id": "two-instruments",
+        "image": "images/comics/zhangheng-seismoscope/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "張衡站在中央，左側是渾天儀，右側是候風地動儀。兩器上都沒有文字。",
+          "zh-CN": "张衡站在中央，左侧是浑天仪，右侧是候风地动仪。两器上都没有文字。",
+          "en": "Zhang Heng stands in the centre, with the armillary sphere at left and the seismoscope at right. Neither instrument carries writing."
+        },
+        "narration": {
+          "zh-HK": "渾天儀演示天體運行，地動儀指示遠方地震方向。兩器用途不同。",
+          "zh-CN": "浑天仪演示天体运行，地动仪指示远方地震方向。两器用途不同。",
+          "en": "The armillary sphere shows heavenly motion; the seismoscope indicates a distant earthquake’s direction. The two instruments do different jobs."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "兩儀分工",
+            "zh-CN": "两仪分工",
+            "en": "Two Instruments, Two Jobs"
+          },
+          "text": {
+            "zh-HK": "讀張衡的成就時，要把觀測天象和察覺地震分開。一件儀器不能同時解釋兩項工作。",
+            "zh-CN": "读张衡的成就时，要把观测天象和察觉地震分开。一件仪器不能同时解释两项工作。",
+            "en": "When reading Zhang Heng’s work, keep sky observation apart from earthquake detection. One instrument cannot explain both tasks."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "zhang-heng",
+            "name": {
+              "zh-HK": "張衡",
+              "zh-CN": "张衡",
+              "en": "Zhang Heng"
+            },
+            "role": {
+              "zh-HK": "科學家",
+              "zh-CN": "科学家",
+              "en": "Scientist"
+            }
+          }
+        ]
       }
     ]
   },
@@ -8777,6 +9980,819 @@
     ]
   },
   {
+    "id": "eastern-jin-feishui",
+    "grade": "s1",
+    "periodId": "three-kingdoms-jin-nb",
+    "topicId": "wei-jin-division",
+    "section": "jin-nanbeichao",
+    "timelineEventId": "eastern-jin-317",
+    "title": {
+      "zh-HK": "東晉立國與淝水之戰（317 年與 383 年）",
+      "zh-CN": "东晋立国与淝水之战（317 年与 383 年）",
+      "en": "Eastern Jin Founded, and the Battle of Fei River (317 and 383 CE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，重溫永嘉之後南渡建康、317 年東晉建立、383 年苻堅南下、謝安在建康運籌，以及淝水之勝。圖中沒有虛構對白。謝石、謝玄沒有獨立人物條目。要把運籌的宰相和前線將領分開。",
+      "zh-CN": "五格港漫，重温永嘉之后南渡建康、317 年东晋建立、383 年苻坚南下、谢安在建康运筹，以及淝水之胜。图中没有虚构对白。谢石、谢玄没有独立人物条目。要把运筹的宰相和前线将领分开。",
+      "en": "Five comic panels follow the crossing to Jiankang after Yongjia, the founding of Eastern Jin in 317, Fu Jian’s southern campaign in 383, Xie An directing the court, and the Fei River victory. There is no invented dialogue. Xie Shi and Xie Xuan have no figure entries. Keep the planner separate from the field commanders."
+    },
+    "panels": [
+      {
+        "id": "crossing-to-jiankang",
+        "image": "images/comics/eastern-jin-feishui/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "王導在左側，司馬睿在右側，後方有南渡家庭渡過長江。",
+          "zh-CN": "王导在左侧，司马睿在右侧，后方有南渡家庭渡过长江。",
+          "en": "Wang Dao stands at left and Sima Rui at right, with migrant families crossing the Yangzi behind them."
+        },
+        "narration": {
+          "zh-HK": "永嘉之亂後人口南遷。司馬睿在南方士族和南來士族支持下，準備在建康立足。",
+          "zh-CN": "永嘉之乱后人口南迁。司马睿在南方士族和南来士族支持下，准备在建康立足。",
+          "en": "After Yongjia, people move south. Sima Rui, supported by southern and migrant families, prepares to stand at Jiankang."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "南渡建康",
+            "zh-CN": "南渡建康",
+            "en": "Crossing South to Jiankang"
+          },
+          "text": {
+            "zh-HK": "南來政權要在江南立足，仍須士族的人脈、兵員和地方承認。名號本身還不夠。",
+            "zh-CN": "南来政权要在江南立足，仍须士族的人脉、兵员和地方承认。名号本身还不够。",
+            "en": "A court newly arrived in the south still needed elite networks, recruits and local recognition. A title alone was not enough."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              },
+              {
+                "x": 88,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              },
+              {
+                "x": 42,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "wang-dao",
+            "name": {
+              "zh-HK": "王導",
+              "zh-CN": "王导",
+              "en": "Wang Dao"
+            },
+            "role": {
+              "zh-HK": "東晉重臣",
+              "zh-CN": "东晋重臣",
+              "en": "Jin minister"
+            }
+          },
+          {
+            "figureId": "emperor-yuan-jin",
+            "name": {
+              "zh-HK": "晉元帝（司馬睿）",
+              "zh-CN": "晋元帝（司马睿）",
+              "en": "Emperor Yuan of Jin (Sima Rui)"
+            },
+            "role": {
+              "zh-HK": "東晉君主",
+              "zh-CN": "东晋君主",
+              "en": "Jin emperor"
+            }
+          }
+        ]
+      },
+      {
+        "id": "eastern-jin-founded",
+        "image": "images/comics/eastern-jin-feishui/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "晉元帝在建康殿上左側，王導在右側手持空白手板。簡冊上沒有文字。",
+          "zh-CN": "晋元帝在建康殿上左侧，王导在右侧手持空白手板。简册上没有文字。",
+          "en": "Emperor Yuan of Jin stands at left in a Jiankang hall, while Wang Dao holds a blank tablet at right. Slips carry no writing."
+        },
+        "narration": {
+          "zh-HK": "317 年司馬睿稱晉王，318 年稱帝，史稱東晉。時人有「王與馬，共天下」的說法。",
+          "zh-CN": "317 年司马睿称晋王，318 年称帝，史称东晋。时人有「王与马，共天下」的说法。",
+          "en": "In 317 Sima Rui becomes king of Jin and in 318 emperor: Eastern Jin. A saying spoke of Wang and Sima sharing the realm."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "東晉建立",
+            "zh-CN": "东晋建立",
+            "en": "Eastern Jin Founded"
+          },
+          "text": {
+            "zh-HK": "「王與馬，共天下」點出皇室對琅邪王氏等家族的倚重。要把稱帝和實際依靠的力量分開看。",
+            "zh-CN": "「王与马，共天下」点出皇室对琅邪王氏等家族的倚重。要把称帝和实际依靠的力量分开看。",
+            "en": "The saying that Wang and Sima shared the realm points to dependence on families such as the Wangs of Langya. Imperial title and real support should be read apart."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              },
+              {
+                "x": 88,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              },
+              {
+                "x": 72,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "emperor-yuan-jin",
+            "name": {
+              "zh-HK": "晉元帝（司馬睿）",
+              "zh-CN": "晋元帝（司马睿）",
+              "en": "Emperor Yuan of Jin (Sima Rui)"
+            },
+            "role": {
+              "zh-HK": "東晉君主",
+              "zh-CN": "东晋君主",
+              "en": "Jin emperor"
+            }
+          },
+          {
+            "figureId": "wang-dao",
+            "name": {
+              "zh-HK": "王導",
+              "zh-CN": "王导",
+              "en": "Wang Dao"
+            },
+            "role": {
+              "zh-HK": "東晉重臣",
+              "zh-CN": "东晋重臣",
+              "en": "Jin minister"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fu-jian-marches-south",
+        "image": "images/comics/eastern-jin-feishui/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "苻堅在左側率領南下隊伍，右側是淮水、淝水一帶河川。旗幟上沒有文字。",
+          "zh-CN": "苻坚在左侧率领南下队伍，右侧是淮水、淝水一带河川。旗帜上没有文字。",
+          "en": "Fu Jian leads the southbound host at left, with the Huai and Fei river country at right. Banners carry no writing."
+        },
+        "narration": {
+          "zh-HK": "前秦在苻堅時統一北方。383 年他大舉南下。",
+          "zh-CN": "前秦在苻坚时统一北方。383 年他大举南下。",
+          "en": "Under Fu Jian, Former Qin united the north. In 383 he launches a huge southern campaign."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "苻堅南下",
+            "zh-CN": "苻坚南下",
+            "en": "Fu Jian Marches South"
+          },
+          "text": {
+            "zh-HK": "北方統一之後，前秦仍要面對南方的東晉。南下是一場大規模出兵，不是邊境小衝突。",
+            "zh-CN": "北方统一之后，前秦仍要面对南方的东晋。南下是一场大规模出兵，不是边境小冲突。",
+            "en": "After uniting the north, Former Qin still faced Eastern Jin in the south. The campaign was a large invasion, not a small frontier clash."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 48,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 46,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "fu-jian",
+            "name": {
+              "zh-HK": "苻堅",
+              "zh-CN": "苻坚",
+              "en": "Fu Jian"
+            },
+            "role": {
+              "zh-HK": "前秦君主",
+              "zh-CN": "前秦君主",
+              "en": "Qin ruler"
+            }
+          }
+        ]
+      },
+      {
+        "id": "xie-an-directs",
+        "image": "images/comics/eastern-jin-feishui/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "謝安在建康殿上左側，身穿白袍而非甲冑，右側使者準備前往前線。",
+          "zh-CN": "谢安在建康殿上左侧，身穿白袍而非甲胄，右侧使者准备前往前线。",
+          "en": "Xie An sits in the Jiankang hall at left in white robes rather than armour, while messengers prepare to leave for the front at right."
+        },
+        "narration": {
+          "zh-HK": "淝水之戰時，謝安在建康主持朝政，謝石、謝玄等率北府兵出戰。",
+          "zh-CN": "淝水之战时，谢安在建康主持朝政，谢石、谢玄等率北府兵出战。",
+          "en": "During the Fei River battle Xie An directs the court at Jiankang; Xie Shi and Xie Xuan lead Beifu troops."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "謝安運籌",
+            "zh-CN": "谢安运筹",
+            "en": "Xie An Directs from Jiankang"
+          },
+          "text": {
+            "zh-HK": "謝石、謝玄沒有獨立人物條目。謝安負責朝中運籌，並不是在戰場上親自衝鋒的將領。",
+            "zh-CN": "谢石、谢玄没有独立人物条目。谢安负责朝中运筹，并不是在战场上亲自冲锋的将领。",
+            "en": "Xie Shi and Xie Xuan have no figure entries. Xie An directed the court; he was not a general charging on the battlefield."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "xie-an",
+            "name": {
+              "zh-HK": "謝安",
+              "zh-CN": "谢安",
+              "en": "Xie An"
+            },
+            "role": {
+              "zh-HK": "東晉宰相",
+              "zh-CN": "东晋宰相",
+              "en": "Chancellor"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fei-river-victory",
+        "image": "images/comics/eastern-jin-feishui/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "淝水南岸由晉軍守住，右側北方軍隊後撤。場面克制，沒有血腥特寫。",
+          "zh-CN": "淝水南岸由晋军守住，右侧北方军队后撤。场面克制，没有血腥特写。",
+          "en": "Jin troops hold the south bank of the Fei River, while northern forces withdraw at right. The battle is restrained, without graphic injury."
+        },
+        "narration": {
+          "zh-HK": "383 年前秦在淝水被東晉擊敗。戰後北方再度分裂，東晉保住南方。",
+          "zh-CN": "383 年前秦在淝水被东晋击败。战后北方再度分裂，东晋保住南方。",
+          "en": "In 383 Former Qin is defeated at the Fei River. The north splits again; Eastern Jin holds the south."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "淝水之勝",
+            "zh-CN": "淝水之胜",
+            "en": "Victory at the Fei River"
+          },
+          "text": {
+            "zh-HK": "這場勝仗讓東晉保住南方，北方則再分裂。要把戰場結果和建康朝中的運籌一起看。",
+            "zh-CN": "这场胜仗让东晋保住南方，北方则再分裂。要把战场结果和建康朝中的运筹一起看。",
+            "en": "The victory let Eastern Jin hold the south, while the north divided again. Read the battlefield result together with planning at Jiankang."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "fu-jian",
+            "name": {
+              "zh-HK": "苻堅",
+              "zh-CN": "苻坚",
+              "en": "Fu Jian"
+            },
+            "role": {
+              "zh-HK": "前秦君主",
+              "zh-CN": "前秦君主",
+              "en": "Qin ruler"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "weijin-culture-yungang",
+    "grade": "s1",
+    "periodId": "three-kingdoms-jin-nb",
+    "topicId": "wei-jin-culture",
+    "section": "gentry-life",
+    "timelineEventId": "orchid-353",
+    "title": {
+      "zh-HK": "蘭亭雅集、歸去來兮與雲岡石窟（353–約 460 年）",
+      "zh-CN": "兰亭雅集、归去来兮与云冈石窟（353–约 460 年）",
+      "en": "Orchid Pavilion, Tao Yuanming’s Return, and Yungang Caves (353–c. 460 CE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，重溫 353 年蘭亭雅集、405 年陶淵明辭彭澤令、田園鄰里、北魏禁佛與恢復，以及約 460 年曇曜五窟。圖中沒有虛構對白。紙上不寫《蘭亭集序》或〈歸去來兮辭〉。太武帝與曇曜並非同場會面。",
+      "zh-CN": "五格港漫，重温 353 年兰亭雅集、405 年陶渊明辞彭泽令、田园邻里、北魏禁佛与恢复，以及约 460 年昙曜五窟。图中没有虚构对白。纸上不写《兰亭集序》或〈归去来兮辞〉。太武帝与昙曜并非同场会面。",
+      "en": "Five comic panels follow the 353 Orchid Pavilion gathering, Tao Yuanming’s 405 resignation, farm life and neighbours, the Northern Wei ban and later restoration of Buddhism, and the Tanyao caves of about 460. There is no invented dialogue. Papers do not carry the Lanting preface or the Return. Taiwu and Tanyao are not shown meeting."
+    },
+    "panels": [
+      {
+        "id": "orchid-pavilion",
+        "image": "images/comics/weijin-culture-yungang/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "王羲之在左側曲水旁持筆，紙上沒有字，右側友人讓酒杯順流而下。",
+          "zh-CN": "王羲之在左侧曲水旁持笔，纸上没有字，右侧友人让酒杯顺流而下。",
+          "en": "Wang Xizhi sits by a winding stream at left with a brush and blank paper, while friends at right float wine cups downstream."
+        },
+        "narration": {
+          "zh-HK": "353 年王羲之與友人沿水而坐，讓酒杯順流而下，飲酒賦詩。他為詩集寫序。",
+          "zh-CN": "353 年王羲之与友人沿水而坐，让酒杯顺流而下，饮酒赋诗。他为诗集写序。",
+          "en": "In 353 Wang Xizhi and friends sit by a stream, float wine cups, and compose poems. He writes the preface."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "蘭亭雅集",
+            "zh-CN": "兰亭雅集",
+            "en": "Orchid Pavilion, 353"
+          },
+          "text": {
+            "zh-HK": "這是東晉士人的聚會。紙上保持空白，序文內容要從傳世文獻另讀，不能從畫面抄字。",
+            "zh-CN": "这是东晋士人的聚会。纸上保持空白，序文内容要从传世文献另读，不能从画面抄字。",
+            "en": "This was a gathering of Eastern Jin gentry. The paper stays blank; the preface has to be read from later texts, not copied from the picture."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "wang-xizhi",
+            "name": {
+              "zh-HK": "王羲之",
+              "zh-CN": "王羲之",
+              "en": "Wang Xizhi"
+            },
+            "role": {
+              "zh-HK": "書法家",
+              "zh-CN": "书法家",
+              "en": "Calligrapher"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tao-resigns-pengze",
+        "image": "images/comics/weijin-culture-yungang/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "陶淵明離開左側簡樸官署，右側是田地和茅屋。畫面沒有詩句。",
+          "zh-CN": "陶渊明离开左侧简朴官署，右侧是田地和茅屋。画面没有诗句。",
+          "en": "Tao Yuanming walks away from a modest office at left, with fields and a thatched roof at right. No poem is written on the scene."
+        },
+        "narration": {
+          "zh-HK": "405 年陶淵明辭去彭澤令，回到潯陽柴桑一帶。",
+          "zh-CN": "405 年陶渊明辞去彭泽令，回到浔阳柴桑一带。",
+          "en": "In 405 Tao Yuanming resigns as Pengze magistrate and returns toward Xunyang and Chaisang."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "辭彭澤令",
+            "zh-CN": "辞彭泽令",
+            "en": "Tao Resigns Pengze"
+          },
+          "text": {
+            "zh-HK": "辭官之後，他回到鄉里。這一步要和後來詩中寫的耕種生活連起來看。",
+            "zh-CN": "辞官之后，他回到乡里。这一步要和后来诗中写的耕种生活连起来看。",
+            "en": "After resigning he returned to his home district. That step should be read with the farming life described in his later poems."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 48,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 46,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "tao-yuanming",
+            "name": {
+              "zh-HK": "陶淵明",
+              "zh-CN": "陶渊明",
+              "en": "Tao Yuanming"
+            },
+            "role": {
+              "zh-HK": "田園詩人",
+              "zh-CN": "田园诗人",
+              "en": "Poet"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fields-and-neighbours",
+        "image": "images/comics/weijin-culture-yungang/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "陶淵明在左側田中，手持空白酒杯，右側是鄰里農人。",
+          "zh-CN": "陶渊明在左侧田中，手持空白酒杯，右侧是邻里农人。",
+          "en": "Tao Yuanming stands among crops at left with a blank wine cup, while neighbouring farmers work at right."
+        },
+        "narration": {
+          "zh-HK": "陶淵明把耕種、飲酒和鄰里往來寫入詩中，讓我們聽到退隱文人如何看待勞動。",
+          "zh-CN": "陶渊明把耕种、饮酒和邻里往来写入诗中，让我们听到退隐文人如何看待劳动。",
+          "en": "Tao writes of farming, wine, and neighbours, showing how a retired scholar saw labour."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "田園生活",
+            "zh-CN": "田园生活",
+            "en": "Fields and Neighbours"
+          },
+          "text": {
+            "zh-HK": "詩可以反映他怎樣寫退隱，卻仍是文學作品。要了解當時農家生活，還要對照其他材料。",
+            "zh-CN": "诗可以反映他怎样写退隐，却仍是文学作品。要了解当时农家生活，还要对照其他材料。",
+            "en": "The poems show how he wrote about withdrawal, yet they remain literature. Farm life of the time still needs other sources."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "tao-yuanming",
+            "name": {
+              "zh-HK": "陶淵明",
+              "zh-CN": "陶渊明",
+              "en": "Tao Yuanming"
+            },
+            "role": {
+              "zh-HK": "田園詩人",
+              "zh-CN": "田园诗人",
+              "en": "Poet"
+            }
+          }
+        ]
+      },
+      {
+        "id": "ban-and-restoration",
+        "image": "images/comics/weijin-culture-yungang/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "北魏太武帝在左側平城神情嚴厲，右側較後時間的曇曜站在恢復後的僧眾之間。兩人並非在對話。",
+          "zh-CN": "北魏太武帝在左侧平城神情严厉，右侧较后时间的昙曜站在恢复后的僧众之间。两人并非在对话。",
+          "en": "Emperor Taiwu of Northern Wei stands sternly at Pingcheng on the left; later, Tanyao stands among restored monks on the right. They are not shown talking."
+        },
+        "narration": {
+          "zh-HK": "北魏太武帝統一北方後，446 年下令禁佛。其後佛教活動恢復，曇曜負責管理僧眾。",
+          "zh-CN": "北魏太武帝统一北方后，446 年下令禁佛。其后佛教活动恢复，昙曜负责管理僧众。",
+          "en": "After uniting the north, Emperor Taiwu bans Buddhism in 446. Buddhist activity later resumes, and Tanyao oversees the monks."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "禁佛與恢復",
+            "zh-CN": "禁佛与恢复",
+            "en": "Ban and Restoration"
+          },
+          "text": {
+            "zh-HK": "439 年統一北方之後，還有 446 年的禁佛。恢復發生在較後的君主時期，不能畫成太武帝與曇曜當面對談。",
+            "zh-CN": "439 年统一北方之后，还有 446 年的禁佛。恢复发生在较后的君主时期，不能画成太武帝与昙曜当面对谈。",
+            "en": "Unification in 439 was followed by the 446 ban. Restoration came under later rulers, so Taiwu and Tanyao should not be drawn as meeting."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              },
+              {
+                "x": 88,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              },
+              {
+                "x": 78,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "taiwu",
+            "name": {
+              "zh-HK": "北魏太武帝",
+              "zh-CN": "北魏太武帝",
+              "en": "Emperor Taiwu of Northern Wei"
+            },
+            "role": {
+              "zh-HK": "北魏君主",
+              "zh-CN": "北魏君主",
+              "en": "Wei emperor"
+            }
+          },
+          {
+            "figureId": "tanyao",
+            "name": {
+              "zh-HK": "曇曜",
+              "zh-CN": "昙曜",
+              "en": "Tanyao"
+            },
+            "role": {
+              "zh-HK": "僧官",
+              "zh-CN": "僧官",
+              "en": "Monk-official"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tanyao-five-caves",
+        "image": "images/comics/weijin-culture-yungang/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "曇曜在左側山崖前，中央和右側是開鑿中的洞窟與大佛，佛像上沒有刻字。",
+          "zh-CN": "昙曜在左侧山崖前，中央和右侧是开凿中的洞窟与大佛，佛像上没有刻字。",
+          "en": "Tanyao stands before the cliff at left, with caves and a colossal Buddha in progress at centre and right. The figures carry no carved inscriptions."
+        },
+        "narration": {
+          "zh-HK": "約公元 460 年雲岡大規模開鑿。曇曜建議在平城以西山崖開五窟，即今第 16 至 20 窟。",
+          "zh-CN": "约公元 460 年云冈大规模开凿。昙曜建议在平城以西山崖开五窟，即今第 16 至 20 窟。",
+          "en": "About 460 Yungang is cut on a large scale. Tanyao proposes five caves west of Pingcheng, today’s caves 16–20."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "曇曜五窟",
+            "zh-CN": "昙曜五窟",
+            "en": "The Tanyao Five Caves"
+          },
+          "text": {
+            "zh-HK": "雲岡石窟把佛教恢復之後的營造留下來。讀石窟時，要把它和先前的禁佛分開，也要分清倡議者和後來各朝的續鑿。",
+            "zh-CN": "云冈石窟把佛教恢复之后的营造留下来。读石窟时，要把它和先前的禁佛分开，也要分清倡议者和后来各朝的续凿。",
+            "en": "Yungang preserves building after Buddhism resumed. Read the caves apart from the earlier ban, and separate the proposer from later continued cutting."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 48,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 46,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "tanyao",
+            "name": {
+              "zh-HK": "曇曜",
+              "zh-CN": "昙曜",
+              "en": "Tanyao"
+            },
+            "role": {
+              "zh-HK": "僧官",
+              "zh-CN": "僧官",
+              "en": "Monk-official"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "xiaowen-luoyang",
     "grade": "s1",
     "periodId": "three-kingdoms-jin-nb",
@@ -9142,6 +11158,402 @@
             }
           }
         }
+      }
+    ]
+  },
+  {
+    "id": "sui-kaihuang-rule",
+    "grade": "s1",
+    "periodId": "sui-tang",
+    "topicId": "sui-kaihuang",
+    "section": "sui-unify",
+    "timelineEventId": "sui-581",
+    "title": {
+      "zh-HK": "隋文帝統一與開皇之治（581–589 年及其後）",
+      "zh-CN": "隋文帝统一与开皇之治（581–589 年及其后）",
+      "en": "Emperor Wen Founds Sui, Conquers Chen, and Rules in Kaihuang (581–589 CE and after)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，重溫 581 年建隋、588 年分路伐陳、589 年建康陷落、大索貌閱，以及授田與義倉。圖中沒有虛構對白，也不寫戰場上的虛構對話。戶口增加也可能是登記比以前完備。",
+      "zh-CN": "五格港漫，重温 581 年建隋、588 年分路伐陈、589 年建康陷落、大索貌阅，以及授田与义仓。图中没有虚构对白，也不写战场上的虚构对话。户口增加也可能是登记比以前完备。",
+      "en": "Five comic panels follow the founding of Sui in 581, the multi-route attack on Chen in 588, the fall of Jiankang in 589, the household checks, and equal-field allotment with granaries. There is no invented dialogue and no invented battlefield speech. A rise in registered households may also mean better recording."
+    },
+    "panels": [
+      {
+        "id": "founding-sui",
+        "image": "images/comics/sui-kaihuang-rule/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "隋文帝在大興殿上左側，高熲在右側。牌匾上沒有文字。長江以南仍有陳朝。",
+          "zh-CN": "隋文帝在大兴殿上左侧，高颎在右侧。牌匾上没有文字。长江以南仍有陈朝。",
+          "en": "Emperor Wen of Sui stands at left in the Daxing hall, with Gao Jiong at right. Plaques carry no writing. Chen still rules south of the Yangzi."
+        },
+        "narration": {
+          "zh-HK": "581 年楊堅取代北周，建立隋朝，年號開皇。長江以南仍有陳朝。",
+          "zh-CN": "581 年杨坚取代北周，建立隋朝，年号开皇。长江以南仍有陈朝。",
+          "en": "In 581 Yang Jian replaces Northern Zhou and founds Sui, reign title Kaihuang. Chen still rules south of the Yangzi."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "建隋開皇",
+            "zh-CN": "建隋开皇",
+            "en": "Founding Sui"
+          },
+          "text": {
+            "zh-HK": "建隋之後，南北仍未統一。開皇是文帝的年號，後來的滅陳和整頓戶籍都在這個時期。",
+            "zh-CN": "建隋之后，南北仍未统一。开皇是文帝的年号，后来的灭陈和整顿户籍都在这个时期。",
+            "en": "After Sui was founded, north and south were still divided. Kaihuang was Wen’s reign title; the later conquest of Chen and register checks belong to that era."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              },
+              {
+                "x": 88,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              },
+              {
+                "x": 58,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "emperor-wen-sui",
+            "name": {
+              "zh-HK": "隋文帝",
+              "zh-CN": "隋文帝",
+              "en": "Emperor Wen of Sui"
+            },
+            "role": {
+              "zh-HK": "隋朝皇帝",
+              "zh-CN": "隋朝皇帝",
+              "en": "Sui emperor"
+            }
+          },
+          {
+            "figureId": "gao-jiong",
+            "name": {
+              "zh-HK": "高熲",
+              "zh-CN": "高颎",
+              "en": "Gao Jiong"
+            },
+            "role": {
+              "zh-HK": "隋初重臣",
+              "zh-CN": "隋初重臣",
+              "en": "Sui minister"
+            }
+          }
+        ]
+      },
+      {
+        "id": "crossing-several-routes",
+        "image": "images/comics/sui-kaihuang-rule/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "高熲在左側手持沒有地名的長江圖，右側隋軍船隊在江上。",
+          "zh-CN": "高颎在左侧手持没有地名的长江图，右侧隋军船队在江上。",
+          "en": "Gao Jiong holds an unlabelled Yangzi plan at left, while Sui fleets move on the river at right."
+        },
+        "narration": {
+          "zh-HK": "588 年隋軍分路伐陳。上游船隊順江而下，下游部隊渡江進逼建康。",
+          "zh-CN": "588 年隋军分路伐陈。上游船队顺江而下，下游部队渡江进逼建康。",
+          "en": "In 588 Sui attacks Chen on several routes: ships downstream from the upper river, and crossings nearer Jiankang."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "分路伐陳",
+            "zh-CN": "分路伐陈",
+            "en": "Crossing on Several Routes"
+          },
+          "text": {
+            "zh-HK": "分路進攻使陳軍難以把兵力集中在一個渡口。地圖保持空白，路線要從文字說明來讀。",
+            "zh-CN": "分路进攻使陈军难以把兵力集中在一个渡口。地图保持空白，路线要从文字说明来读。",
+            "en": "Attacks on several routes made it hard for Chen to concentrate at one crossing. The map stays blank; the routes have to be read from the caption."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "gao-jiong",
+            "name": {
+              "zh-HK": "高熲",
+              "zh-CN": "高颎",
+              "en": "Gao Jiong"
+            },
+            "role": {
+              "zh-HK": "隋初重臣",
+              "zh-CN": "隋初重臣",
+              "en": "Sui minister"
+            }
+          }
+        ]
+      },
+      {
+        "id": "jiankang-falls",
+        "image": "images/comics/sui-kaihuang-rule/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "陳後主在左側陷落的南方宮殿中，右側隋軍到達宮門。場面沒有血腥。",
+          "zh-CN": "陈后主在左侧陷落的南方宫殿中，右侧隋军到达宫门。场面没有血腥。",
+          "en": "The last emperor of Chen stands in the fallen southern palace at left, while Sui troops reach the gate at right. There is no gore."
+        },
+        "narration": {
+          "zh-HK": "589 年隋軍攻入建康，陳後主被俘，陳亡。南北再由同一個朝廷管治。",
+          "zh-CN": "589 年隋军攻入建康，陈后主被俘，陈亡。南北再由同一个朝廷管治。",
+          "en": "In 589 Sui enters Jiankang, the last Chen emperor is captured, and Chen ends. One court again rules north and south."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "建康陷落",
+            "zh-CN": "建康陷落",
+            "en": "Jiankang Falls"
+          },
+          "text": {
+            "zh-HK": "只用君主沉迷享樂來解釋亡國，會漏掉雙方人口、糧食、造船和渡江地點。這些因素有助解釋陳軍為何難以增援。",
+            "zh-CN": "只用君主沉迷享乐来解释亡国，会漏掉双方人口、粮食、造船和渡江地点。这些因素有助解释陈军为何难以增援。",
+            "en": "Blaming only the emperor’s pursuit of pleasure would miss people, supplies, shipbuilding and the choice of crossings. These help explain why Chen struggled to send reinforcements."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 48,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 46,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "chen-houzhu",
+            "name": {
+              "zh-HK": "陳後主",
+              "zh-CN": "陈后主",
+              "en": "Last emperor of Chen"
+            },
+            "role": {
+              "zh-HK": "陳朝皇帝",
+              "zh-CN": "陈朝皇帝",
+              "en": "Chen emperor"
+            }
+          }
+        ]
+      },
+      {
+        "id": "checking-registers",
+        "image": "images/comics/sui-kaihuang-rule/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "隋文帝在左側鄉間，右側官員核對民戶。戶籍簿冊上沒有文字。",
+          "zh-CN": "隋文帝在左侧乡间，右侧官员核对民户。户籍簿册上没有文字。",
+          "en": "Emperor Wen of Sui stands at left in a village lane, while officials check households at right. Registers carry no writing."
+        },
+        "narration": {
+          "zh-HK": "隋文帝命官員核對年齡、相貌和戶籍，查出漏報人口。戶口增加也可能是登記比以前完備。",
+          "zh-CN": "隋文帝命官员核对年龄、相貌和户籍，查出漏报人口。户口增加也可能是登记比以前完备。",
+          "en": "Emperor Wen orders officials to match ages and faces to the registers. A rise in registered population may also mean better recording."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "大索貌閱",
+            "zh-CN": "大索貌阅",
+            "en": "Checking the Registers"
+          },
+          "text": {
+            "zh-HK": "大索貌閱是按外貌核對戶籍。讀戶口數字時，要同時考慮實際人口和登記是否比以前完整。",
+            "zh-CN": "大索貌阅是按外貌核对户籍。读户口数字时，要同时考虑实际人口和登记是否比以前完整。",
+            "en": "The inspection matched faces to household registers. When reading population totals, consider both real numbers and whether recording had become more complete."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "emperor-wen-sui",
+            "name": {
+              "zh-HK": "隋文帝",
+              "zh-CN": "隋文帝",
+              "en": "Emperor Wen of Sui"
+            },
+            "role": {
+              "zh-HK": "隋朝皇帝",
+              "zh-CN": "隋朝皇帝",
+              "en": "Sui emperor"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fields-and-granaries",
+        "image": "images/comics/sui-kaihuang-rule/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "隋文帝在左側，衣着簡樸；中央是沒有標記的義倉糧袋，右側是授田後的農地。",
+          "zh-CN": "隋文帝在左侧，衣着简朴；中央是没有标记的义仓粮袋，右侧是授田后的农地。",
+          "en": "Emperor Wen of Sui stands at left in austere dress, with unmarked granary sacks in the centre and allotted fields at right."
+        },
+        "narration": {
+          "zh-HK": "朝廷沿用均田，按戶籍徵稅徵役，各地設義倉備荒。這些措施和文帝節儉作風是開皇之治的重要內容。",
+          "zh-CN": "朝廷沿用均田，按户籍征税征役，各地设义仓备荒。这些措施和文帝节俭作风是开皇之治的重要内容。",
+          "en": "The court continues equal-field allotment, taxes from registers, and local granaries for famine. These measures and Wen’s frugality mark Kaihuang rule."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "授田與義倉",
+            "zh-CN": "授田与义仓",
+            "en": "Fields and Granaries"
+          },
+          "text": {
+            "zh-HK": "知道一戶有多少人和耕地，才較容易核對應分配的土地和應負擔的租役。義倉則用來防備荒年。",
+            "zh-CN": "知道一户有多少人和耕地，才较容易核对应分配的土地和应负担的租役。义仓则用来防备荒年。",
+            "en": "Household size and landholdings helped officials work out allotments, taxes and labour duties. Granaries were kept against famine years."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "emperor-wen-sui",
+            "name": {
+              "zh-HK": "隋文帝",
+              "zh-CN": "隋文帝",
+              "en": "Emperor Wen of Sui"
+            },
+            "role": {
+              "zh-HK": "隋朝皇帝",
+              "zh-CN": "隋朝皇帝",
+              "en": "Sui emperor"
+            }
+          }
+        ]
       }
     ]
   },
@@ -10337,6 +12749,402 @@
     ]
   },
   {
+    "id": "wuzetian-direnjie",
+    "grade": "s1",
+    "periodId": "sui-tang",
+    "topicId": "tang-founding-prosperity",
+    "section": "wu-kaiyuan",
+    "timelineEventId": "wu-690",
+    "title": {
+      "zh-HK": "武則天稱帝與狄仁傑輔政（690–705 年）",
+      "zh-CN": "武则天称帝与狄仁杰辅政（690–705 年）",
+      "en": "Wu Zetian Takes the Throne; Di Renjie Serves as Chancellor (690–705 CE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，重溫 690 年稱帝改周、科舉取士、狄仁傑被貶再相、勸定皇嗣，以及 705 年神龍政變後恢復唐號。圖中沒有虛構對白。李顯沒有獨立人物條目。狄仁傑在 700 年已去世，705 年政變由其他人發動。",
+      "zh-CN": "五格港漫，重温 690 年称帝改周、科举取士、狄仁杰被贬再相、劝定皇嗣，以及 705 年神龙政变后恢复唐号。图中没有虚构对白。李显没有独立人物条目。狄仁杰在 700 年已去世，705 年政变由其他人发动。",
+      "en": "Five comic panels follow the 690 imperial title and Zhou name, examinations, Di Renjie’s demotion and return, advice on the heir, and the restoration of the Tang name after the Shenlong coup of 705. There is no invented dialogue. Li Xian has no figure entry. Di died in 700; others carried out the 705 coup."
+    },
+    "panels": [
+      {
+        "id": "taking-the-imperial-title",
+        "image": "images/comics/wuzetian-direnjie/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "武則天坐在洛陽殿上中央，兩側是朝臣。殿上沒有寫國號的牌匾。",
+          "zh-CN": "武则天坐在洛阳殿上中央，两侧是朝臣。殿上没有写国号的牌匾。",
+          "en": "Wu Zetian sits on the Luoyang throne at centre, with courtiers on both sides. No plaque names the dynasty."
+        },
+        "narration": {
+          "zh-HK": "武則天先以皇后、太后身分掌權。690 年稱帝，改國號為周。",
+          "zh-CN": "武则天先以皇后、太后身分掌权。690 年称帝，改国号为周。",
+          "en": "Wu Zetian first held power as empress and empress dowager. In 690 she takes the imperial title and names the dynasty Zhou."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "稱帝改周",
+            "zh-CN": "称帝改周",
+            "en": "Taking the Imperial Title"
+          },
+          "text": {
+            "zh-HK": "她早已參與朝政。690 年她正式以皇帝的名義統治。把掌握實權和取得名號分開看，就能辨別這個轉變。她是中國歷史上唯一以皇帝身分統治全國的女性。",
+            "zh-CN": "她早已参与朝政。690 年她正式以皇帝的名义统治。把掌握实权和取得名号分开看，就能辨别这个转变。她是中国历史上唯一以皇帝身分统治全国的女性。",
+            "en": "She already exercised political power. In 690 she formally ruled as emperor. Distinguishing authority from title shows what changed. She was the only woman to rule China as emperor."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "wu-zetian",
+            "name": {
+              "zh-HK": "武則天（武后）",
+              "zh-CN": "武则天（武后）",
+              "en": "Wu Zetian (Empress Wu)"
+            },
+            "role": {
+              "zh-HK": "女皇帝",
+              "zh-CN": "女皇帝",
+              "en": "Emperor"
+            }
+          }
+        ]
+      },
+      {
+        "id": "examinations",
+        "image": "images/comics/wuzetian-direnjie/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "武則天在左側觀看，右側考生手持空白試卷。試卷上沒有文字。",
+          "zh-CN": "武则天在左侧观看，右侧考生手持空白试卷。试卷上没有文字。",
+          "en": "Wu Zetian watches at left, while candidates hold blank examination papers at right. The papers carry no writing."
+        },
+        "narration": {
+          "zh-HK": "武則天重視科舉，讓更多士人經考試入仕，提拔舊貴族以外的人才。",
+          "zh-CN": "武则天重视科举，让更多士人经考试入仕，提拔旧贵族以外的人才。",
+          "en": "Wu Zetian stresses examinations so more scholars can enter office, including men outside the old great families."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "科舉取士",
+            "zh-CN": "科举取士",
+            "en": "Examinations"
+          },
+          "text": {
+            "zh-HK": "她需要建立支持自己的官員隊伍。來自不同家族的讀書人也多了晉身機會，關隴貴族的勢力因而受到削弱。",
+            "zh-CN": "她需要建立支持自己的官员队伍。来自不同家族的读书人也多了晋身机会，关陇贵族的势力因而受到削弱。",
+            "en": "She needed officials who supported her. Men from different families gained more chances to enter office, and the power of northwestern aristocrats was weakened."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 48,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 46,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "wu-zetian",
+            "name": {
+              "zh-HK": "武則天（武后）",
+              "zh-CN": "武则天（武后）",
+              "en": "Wu Zetian (Empress Wu)"
+            },
+            "role": {
+              "zh-HK": "女皇帝",
+              "zh-CN": "女皇帝",
+              "en": "Emperor"
+            }
+          }
+        ]
+      },
+      {
+        "id": "demotion-and-return",
+        "image": "images/comics/wuzetian-direnjie/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "狄仁傑回到洛陽朝廷，白鬚面貌不變，右側放着空白召回文書。",
+          "zh-CN": "狄仁杰回到洛阳朝廷，白须面貌不变，右侧放着空白召回文书。",
+          "en": "Di Renjie returns to the Luoyang court, the same white-bearded face, with a blank recall document at right."
+        },
+        "narration": {
+          "zh-HK": "狄仁傑曾因誣告被貶，692 年一度為彭澤令，後來再度拜相。",
+          "zh-CN": "狄仁杰曾因诬告被贬，692 年一度为彭泽令，后来再度拜相。",
+          "en": "Di Renjie was demoted after false accusations, including a spell as Pengze magistrate in 692, and later became chancellor again."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "被貶再相",
+            "zh-CN": "被贬再相",
+            "en": "Demotion and Return"
+          },
+          "text": {
+            "zh-HK": "被貶不等於永遠離開朝廷。他後來再任宰相，才能在立儲問題上提出勸告。",
+            "zh-CN": "被贬不等于永远离开朝廷。他后来再任宰相，才能在立储问题上提出劝告。",
+            "en": "Demotion did not end his career. Only after he returned as chancellor could he advise on the choice of heir."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "di-renjie",
+            "name": {
+              "zh-HK": "狄仁傑",
+              "zh-CN": "狄仁杰",
+              "en": "Di Renjie"
+            },
+            "role": {
+              "zh-HK": "宰相",
+              "zh-CN": "宰相",
+              "en": "Chancellor"
+            }
+          }
+        ]
+      },
+      {
+        "id": "advice-on-the-heir",
+        "image": "images/comics/wuzetian-direnjie/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "狄仁傑在左側進言，武則天在右側聽取。若有第三人，只作無名配角。",
+          "zh-CN": "狄仁杰在左侧进言，武则天在右侧听取。若有第三人，只作无名配角。",
+          "en": "Di Renjie remonstrates at left while Wu Zetian listens at right. Any third figure remains an unnamed extra."
+        },
+        "narration": {
+          "zh-HK": "狄仁傑勸武則天選擇兒子為皇嗣。698 年李顯從房陵回朝，再立為太子。",
+          "zh-CN": "狄仁杰劝武则天选择儿子为皇嗣。698 年李显从房陵回朝，再立为太子。",
+          "en": "Di Renjie urges Wu Zetian to choose a son as heir. In 698 Li Xian returns from Fangling and is again named crown prince."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "勸定皇嗣",
+            "zh-CN": "劝定皇嗣",
+            "en": "Advice on the Heir"
+          },
+          "text": {
+            "zh-HK": "李顯沒有獨立人物條目。狄仁傑影響的是較早的立儲決定，不能把他寫成 705 年政變的發動者。",
+            "zh-CN": "李显没有独立人物条目。狄仁杰影响的是较早的立储决定，不能把他写成 705 年政变的发动者。",
+            "en": "Li Xian has no figure entry. Di influenced the earlier choice of heir; he should not be written as the leader of the 705 coup."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              },
+              {
+                "x": 82,
+                "y": 56
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 52
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              },
+              {
+                "x": 48,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "di-renjie",
+            "name": {
+              "zh-HK": "狄仁傑",
+              "zh-CN": "狄仁杰",
+              "en": "Di Renjie"
+            },
+            "role": {
+              "zh-HK": "宰相",
+              "zh-CN": "宰相",
+              "en": "Chancellor"
+            }
+          },
+          {
+            "figureId": "wu-zetian",
+            "name": {
+              "zh-HK": "武則天（武后）",
+              "zh-CN": "武则天（武后）",
+              "en": "Wu Zetian (Empress Wu)"
+            },
+            "role": {
+              "zh-HK": "女皇帝",
+              "zh-CN": "女皇帝",
+              "en": "Emperor"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tang-restored",
+        "image": "images/comics/wuzetian-direnjie/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "武則天在左側，仍可辨認，離開權力中心。洛陽朝廷正在恢復秩序，沒有政變口號。",
+          "zh-CN": "武则天在左侧，仍可辨认，离开权力中心。洛阳朝廷正在恢复秩序，没有政变口号。",
+          "en": "Wu Zetian remains recognisable at left as she leaves the centre of power. The Luoyang court is restoring order, with no coup slogans."
+        },
+        "narration": {
+          "zh-HK": "705 年神龍政變後，唐中宗復位，唐朝國號恢復。",
+          "zh-CN": "705 年神龙政变后，唐中宗复位，唐朝国号恢复。",
+          "en": "After the Shenlong coup in 705, Emperor Zhongzong is restored and the Tang name returns."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "神龍復唐",
+            "zh-CN": "神龙复唐",
+            "en": "Tang Restored"
+          },
+          "text": {
+            "zh-HK": "狄仁傑在 700 年已去世。五年後的政變由其他人發動。要把立儲勸告和後來的政變分開。",
+            "zh-CN": "狄仁杰在 700 年已去世。五年后的政变由其他人发动。要把立储劝告和后来的政变分开。",
+            "en": "Di Renjie died in 700. Others carried out the coup five years later. Keep the advice on the heir apart from the later coup."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "wu-zetian",
+            "name": {
+              "zh-HK": "武則天（武后）",
+              "zh-CN": "武则天（武后）",
+              "en": "Wu Zetian (Empress Wu)"
+            },
+            "role": {
+              "zh-HK": "女皇帝",
+              "zh-CN": "女皇帝",
+              "en": "Emperor"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "an-lushan-rebellion",
     "grade": "s1",
     "periodId": "sui-tang",
@@ -10708,6 +13516,327 @@
             ]
           }
         }
+      }
+    ]
+  },
+  {
+    "id": "tang-pingyang-tuenmun",
+    "grade": "s1",
+    "periodId": "sui-tang",
+    "topicId": "tang-open-society",
+    "section": "tang-women",
+    "timelineEventId": "pingyang-hu",
+    "title": {
+      "zh-HK": "平陽公主娘子軍與唐代屯門軍鎮（617 年與唐代海路）",
+      "zh-CN": "平阳公主娘子军与唐代屯门军镇（617 年与唐代海路）",
+      "en": "Princess Pingyang’s Army and the Tang Garrison at Tuen Mun (617 CE and the Tang sea route)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，重溫 617 年平陽公主在關中起兵、史書所記軍功、623 年軍禮送葬，以及後來廣州海路、屯門鎮和賈耽的地理記錄。圖中沒有虛構對白。平陽公主和賈耽生活在不同世紀，畫面不安排他們會面。公主的軍功也不能代表一般婦女的生活。",
+      "zh-CN": "五格港漫，重温 617 年平阳公主在关中起兵、史书所记军功、623 年军礼送葬，以及后来广州海路、屯门镇和贾耽的地理记录。图中没有虚构对白。平阳公主和贾耽生活在不同世纪，画面不安排他们会面。公主的军功也不能代表一般妇女的生活。",
+      "en": "Five comic panels follow Princess Pingyang’s 617 rising in Guanzhong, the military record in the histories, her 623 funeral with military rites, and the later Guangzhou sea route, Tuen Mun garrison and Jia Dan’s geography. There is no invented dialogue. Pingyang and Jia Dan lived in different centuries and are not shown meeting. A princess’s military record cannot represent ordinary women’s lives."
+    },
+    "panels": [
+      {
+        "id": "rising-in-guanzhong",
+        "image": "images/comics/tang-pingyang-tuenmun/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "平陽公主在左側檢閱關中新兵，右側是關中山嶺。旗幟上沒有文字。",
+          "zh-CN": "平阳公主在左侧检阅关中新兵，右侧是关中山岭。旗帜上没有文字。",
+          "en": "Princess Pingyang reviews Guanzhong recruits at left, with Guanzhong hills at right. Banners carry no writing."
+        },
+        "narration": {
+          "zh-HK": "617 年，平陽公主在關中招兵，聯絡各地武裝。她能動用家族財富和人際關係。",
+          "zh-CN": "617 年，平阳公主在关中招兵，联络各地武装。她能动用家族财富和人际关系。",
+          "en": "In 617 Princess Pingyang recruits troops in Guanzhong and contacts local armed groups, using family wealth and connections."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "關中起兵",
+            "zh-CN": "关中起兵",
+            "en": "Rising in Guanzhong"
+          },
+          "text": {
+            "zh-HK": "她是李淵之女，能夠招兵，靠的是家族資源。這和普通家庭婦女能否帶兵，不是同一回事。",
+            "zh-CN": "她是李渊之女，能够招兵，靠的是家族资源。这和普通家庭妇女能否带兵，不是同一回事。",
+            "en": "As Li Yuan’s daughter she could recruit because of family resources. That is not the same as asking whether ordinary women could lead troops."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "princess-pingyang",
+            "name": {
+              "zh-HK": "平陽公主",
+              "zh-CN": "平阳公主",
+              "en": "Princess Pingyang"
+            },
+            "role": {
+              "zh-HK": "領兵公主",
+              "zh-CN": "领兵公主",
+              "en": "Commander"
+            }
+          }
+        ]
+      },
+      {
+        "id": "the-womens-army",
+        "image": "images/comics/tang-pingyang-tuenmun/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "平陽公主騎馬走在隊伍中央，士兵面貌各不相同。畫面表現她領兵，不是一般婦女的日常。",
+          "zh-CN": "平阳公主骑马走在队伍中央，士兵面貌各不相同。画面表现她领兵，不是一般妇女的日常。",
+          "en": "Princess Pingyang rides at the centre of her force, with soldiers of varied faces. The scene shows her command, not ordinary women’s daily life."
+        },
+        "narration": {
+          "zh-HK": "史書記錄了她的軍功。畫面表現她領兵，不要把普通唐代婦女的生活都看成與她相同。",
+          "zh-CN": "史书记录了她的军功。画面表现她领兵，不要把普通唐代妇女的生活都看成与她相同。",
+          "en": "The histories record her military achievements. Show her command; do not treat ordinary Tang women’s lives as the same as hers."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "娘子軍",
+            "zh-CN": "娘子军",
+            "en": "The Women’s Army"
+          },
+          "text": {
+            "zh-HK": "騎馬女俑和公主傳記都能說明部分女性走出家門的可能。女俑本身不能證明騎馬者是軍人。",
+            "zh-CN": "骑马女俑和公主传记都能说明部分女性走出家门的可能。女俑本身不能证明骑马者是军人。",
+            "en": "A rider figurine and Pingyang’s biography both show possibilities beyond the household. A figurine alone cannot identify a rider as a soldier."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 48,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 46,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "princess-pingyang",
+            "name": {
+              "zh-HK": "平陽公主",
+              "zh-CN": "平阳公主",
+              "en": "Princess Pingyang"
+            },
+            "role": {
+              "zh-HK": "領兵公主",
+              "zh-CN": "领兵公主",
+              "en": "Commander"
+            }
+          }
+        ]
+      },
+      {
+        "id": "military-funeral",
+        "image": "images/comics/tang-pingyang-tuenmun/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "長安城前，軍禮儀仗持空白旗幟送葬。畫面不展示遺體。",
+          "zh-CN": "长安城前，军礼仪仗持空白旗帜送葬。画面不展示遗体。",
+          "en": "An honour guard with blank banners holds a military funeral before Chang’an. No body is shown."
+        },
+        "narration": {
+          "zh-HK": "623 年，平陽公主以軍禮送葬。朝廷曾爭論女子喪禮規格。",
+          "zh-CN": "623 年，平阳公主以军礼送葬。朝廷曾争论女子丧礼规格。",
+          "en": "In 623 Princess Pingyang is buried with military rites. The court debated the proper funeral rank for a woman."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "軍禮送葬",
+            "zh-CN": "军礼送葬",
+            "en": "Military Funeral Rites"
+          },
+          "text": {
+            "zh-HK": "軍禮說明朝廷承認她的軍功，同時也顯示女子喪禮規格並非沒有爭議。",
+            "zh-CN": "军礼说明朝廷承认她的军功，同时也显示女子丧礼规格并非没有争议。",
+            "en": "Military rites show that the court recognised her service, and also that funeral rank for a woman was disputed."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            }
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "guangzhou-sea-route",
+        "image": "images/comics/tang-pingyang-tuenmun/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "左側是珠江口的海船，右側是通往廣州的內河，岸上是屯門一帶山丘。沒有現代城市標籤。",
+          "zh-CN": "左侧是珠江口的海船，右侧是通往广州的内河，岸上是屯门一带山丘。没有现代城市标签。",
+          "en": "Ocean-going ships lie at the Pearl River estuary on the left, the inner river toward Guangzhou is on the right, and Tuen Mun hills rise on the shore. There are no modern city labels."
+        },
+        "narration": {
+          "zh-HK": "唐代廣州是海外商船雲集的港口。商船到珠江口後，還要沿水道內航。今天香港的屯門靠近珠江口。",
+          "zh-CN": "唐代广州是海外商船云集的港口。商船到珠江口后，还要沿水道内航。今天香港的屯门靠近珠江口。",
+          "en": "Tang Guangzhou drew overseas ships. After the Pearl River mouth, ships still had to sail inland. Tuen Mun in today’s Hong Kong lies near that estuary."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "廣州海路",
+            "zh-CN": "广州海路",
+            "en": "The Guangzhou Sea Route"
+          },
+          "text": {
+            "zh-HK": "抵達珠江口只是航程的一部分。還要沿水道向內航行，才能到達廣州港口。",
+            "zh-CN": "抵达珠江口只是航程的一部分。还要沿水道向内航行，才能到达广州港口。",
+            "en": "Reaching the Pearl River estuary was only part of the journey. Ships still had to sail upriver to the Guangzhou port."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 24,
+              "y": 1.6,
+              "w": 52
+            }
+          },
+          "english": {
+            "narration": {
+              "x": 24,
+              "y": 1.8,
+              "w": 52
+            }
+          }
+        }
+      },
+      {
+        "id": "tuen-mun-and-jia-dan",
+        "image": "images/comics/tang-pingyang-tuenmun/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "左側屯門鎮士兵守望航道，右側賈耽手持空白圖卷。平陽公主不在這幅較晚的畫面中。",
+          "zh-CN": "左侧屯门镇士兵守望航道，右侧贾耽手持空白图卷。平阳公主不在这幅较晚的画面中。",
+          "en": "Tuen Mun garrison soldiers watch the channel at left, while Jia Dan holds a blank rolled map at right. Princess Pingyang does not appear in this later scene."
+        },
+        "narration": {
+          "zh-HK": "唐朝在屯門設鎮，駐兵守衞進出廣州的航道。賈耽整理中外交通資料，801 年呈上地圖。",
+          "zh-CN": "唐朝在屯门设镇，驻兵守卫进出广州的航道。贾耽整理中外交通资料，801 年呈上地图。",
+          "en": "Tang stationed troops at Tuen Mun to guard the Guangzhou route. Jia Dan compiled travel geography and presented a map in 801."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "屯門鎮與賈耽",
+            "zh-CN": "屯门镇与贾耽",
+            "en": "Tuen Mun Garrison and Jia Dan"
+          },
+          "text": {
+            "zh-HK": "當時的「鎮」指軍事據點。《新唐書》所記廣州出海路線經過屯門山。航路提到山名，仍不能單憑這一點確定軍營的準確位置。",
+            "zh-CN": "当时的「镇」指军事据点。《新唐书》所记广州出海路线经过屯门山。航路提到山名，仍不能单凭这一点确定军营的准确位置。",
+            "en": "A Tang zhen was a military post. The Guangzhou itinerary in the New Book of Tang passes Tuen Mun Shan. A hill name on a sailing route still cannot locate the exact garrison site by itself."
+          }
+        },
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 68
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 50
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 80
+              }
+            ]
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "jia-dan",
+            "name": {
+              "zh-HK": "賈耽",
+              "zh-CN": "贾耽",
+              "en": "Jia Dan"
+            },
+            "role": {
+              "zh-HK": "地理學者",
+              "zh-CN": "地理学者",
+              "en": "Geographer"
+            }
+          }
+        ]
       }
     ]
   },
