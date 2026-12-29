@@ -139,7 +139,7 @@ npm run check:nameplates
 
 `npm run check` validates curriculum data, locale completeness, comic schema, and artwork paths. `npm run check:dist` checks the built locale routes. `npm run check:nameplates` uses Playwright/Chromium to confirm every comic nameplate stays inside its gold border and clear of sibling plates, on desktop (`1280×900`) and mobile (`390×844`), for `zh-HK`, `zh-CN`, and `en`.
 
-If Chromium is missing locally, install it and set `CHROMIUM_PATH` when the binary is outside `/usr/bin/chromium` or `/usr/bin/google-chrome`. Skip `check:nameplates` only when Playwright cannot run; GitHub Actions still runs `npm run check:nameplates` on every pull request, including Antigravity pull requests.
+If Chromium is missing locally, install it and set `CHROMIUM_PATH` when the binary is outside `/usr/bin/chromium` or `/usr/bin/google-chrome`. Skip `check:nameplates` only when Playwright cannot run; GitHub Actions still runs `npm run check:nameplates`, `npm run check:simulations`, and `npm run check:diagrams` on every pull request, including Antigravity pull requests.
 
 Fix every failure on the feature branch before `gh pr create --base main`.
 
