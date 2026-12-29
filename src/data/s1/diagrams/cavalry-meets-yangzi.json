@@ -1,0 +1,527 @@
+{
+  "id": "cavalry-meets-yangzi",
+  "grade": "s1",
+  "topicId": "wei-jin-division",
+  "periodId": "three-kingdoms-jin-nb",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "騎兵與長江示意",
+    "zh-CN": "骑兵与长江示意",
+    "en": "Cavalry at the Yangzi"
+  },
+  "title": {
+    "zh-HK": "騎兵遇到長江怎麼辦圖",
+    "zh-CN": "骑兵遇到长江怎么办图",
+    "en": "What happens when cavalry meet the Yangzi"
+  },
+  "subtitle": {
+    "zh-HK": "按延伸研習，看北方騎兵在平原的優勢，到了長江為何要靠船，以及西晉怎樣用水軍渡江。",
+    "zh-CN": "按延伸研习，看北方骑兵在平原的优势，到了长江为何要靠船，以及西晋怎样用水军渡江。",
+    "en": "Follow the further-study section: cavalry strength on the plains, why boats matter at the Yangzi, and how Western Jin used a fleet to cross."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按課文延伸部分「武備的演進（南方水軍與北方騎兵）」整理。陶馬只能幫助辨認馬具形狀，不能單憑一件文物判斷當時有多少人配備雙鐙。本圖不是戰場地圖，也不取代赤壁與淝水戰術模擬。",
+    "zh-CN": "示意图按课文延伸部分「武备的演进（南方水军与北方骑兵）」整理。陶马只能帮助辨认马具形状，不能单凭一件文物判断当时有多少人配备双镫。本图不是战场地图，也不取代赤壁与淝水战术模拟。",
+    "en": "The diagram follows the extended topic on southern navies and northern cavalry. A pottery horse can show the shape of equipment; it cannot by itself tell how many riders used paired stirrups. This is not a battlefield map and does not replace the Red Cliffs and Fei River simulation."
+  },
+  "nodes": [
+    {
+      "id": "plains",
+      "kind": "card",
+      "tone": "paper",
+      "x": 36, "y": 28, "w": 280, "h": 72,
+      "label": { "zh-HK": "開闊平原", "zh-CN": "开阔平原", "en": "Open plains" },
+      "sublabel": { "zh-HK": "北方草原與平原", "zh-CN": "北方草原与平原", "en": "northern grasslands" },
+      "note": {
+        "zh-HK": "北方平原和草原適合騎兵快速移動。詞彙表指出，騎兵可以偵察和包抄敵軍。",
+        "zh-CN": "北方平原和草原适合骑兵快速移动。词汇表指出，骑兵可以侦察和包抄敌军。",
+        "en": "Northern plains and grasslands suited fast mounted movement. The glossary notes that cavalry could scout and outflank an enemy."
+      }
+    },
+    {
+      "id": "cavalry",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 340, "y": 28, "w": 280, "h": 72,
+      "label": { "zh-HK": "北方騎兵", "zh-CN": "北方骑兵", "en": "Northern cavalry" },
+      "sublabel": { "zh-HK": "騎馬作戰的部隊", "zh-CN": "骑马作战的部队", "en": "mounted soldiers" },
+      "note": {
+        "zh-HK": "北方騎兵在開闊的平原上能快速繞到敵軍側面。詞彙表又寫，騎兵可以截斷運糧的隊伍。",
+        "zh-CN": "北方骑兵在开阔的平原上能快速绕到敌军侧面。词汇表又写，骑兵可以截断运粮的队伍。",
+        "en": "On open plains, northern cavalry could ride quickly around the side of an enemy army. The glossary adds that riders could cut off supply wagons."
+      }
+    },
+    {
+      "id": "flank",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 644, "y": 28, "w": 280, "h": 72,
+      "label": { "zh-HK": "繞到敵軍側面", "zh-CN": "绕到敌军侧面", "en": "Ride around the flank" },
+      "sublabel": { "zh-HK": "陸上快速包抄", "zh-CN": "陆上快速包抄", "en": "fast land outflanking" },
+      "note": {
+        "zh-HK": "在開闊平原上，騎兵的優勢是快速移動和包抄。這套打法到了大江邊，便不能照樣使用。",
+        "zh-CN": "在开阔平原上，骑兵的优势是快速移动和包抄。这套打法到了大江边，便不能照样使用。",
+        "en": "On open plains the cavalry advantage was speed and flanking. That method could not be used in the same way at a broad river."
+      }
+    },
+    {
+      "id": "yangzi",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 36, "y": 148, "w": 280, "h": 76,
+      "label": { "zh-HK": "騎兵遇到長江", "zh-CN": "骑兵遇到长江", "en": "Cavalry meet the Yangzi" },
+      "sublabel": { "zh-HK": "大江阻隔陸上優勢", "zh-CN": "大江阻隔陆上优势", "en": "river blocks land strength" },
+      "note": {
+        "zh-HK": "到了長江邊，戰馬、士兵和糧草都要靠船運送。詞彙表寫，遇到大江時則要靠船隻或渡口。",
+        "zh-CN": "到了长江边，战马、士兵和粮草都要靠船运送。词汇表写，遇到大江时则要靠船只或渡口。",
+        "en": "At the Yangzi, horses, soldiers and supplies needed boats. The glossary says a broad river required boats or a ford."
+      }
+    },
+    {
+      "id": "boats",
+      "kind": "card",
+      "tone": "jade",
+      "x": 340, "y": 148, "w": 280, "h": 76,
+      "label": { "zh-HK": "人馬糧草靠船", "zh-CN": "人马粮草靠船", "en": "Boats for men and grain" },
+      "sublabel": { "zh-HK": "渡江與補給難題", "zh-CN": "渡江与补给难题", "en": "crossing and supply" },
+      "note": {
+        "zh-HK": "北方軍隊即使在陸上佔優，仍須解決渡江和補給的難題。沒有船隻，騎兵的陸上優勢難以延伸到江南。",
+        "zh-CN": "北方军队即使在陆上占优，仍须解决渡江和补给的难题。没有船只，骑兵的陆上优势难以延伸到江南。",
+        "en": "Even an army strong on land had to solve crossing and supply. Without boats, cavalry strength on land could not simply continue into Jiangnan."
+      }
+    },
+    {
+      "id": "navy",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 644, "y": 148, "w": 280, "h": 76,
+      "label": { "zh-HK": "南方水軍", "zh-CN": "南方水军", "en": "Southern navy" },
+      "sublabel": { "zh-HK": "熟悉水道 · 沿江調兵", "zh-CN": "熟悉水道 · 沿江调兵", "en": "knows channels; moves by river" },
+      "note": {
+        "zh-HK": "南方水軍熟悉水道，既可沿江調兵，也可攔截渡江的船隊。詞彙表寫，水軍可運送糧食和士兵、控制渡口，也能阻截敵軍渡江。",
+        "zh-CN": "南方水军熟悉水道，既可沿江调兵，也可拦截渡江的船队。词汇表写，水军可运送粮食和士兵、控制渡口，也能阻截敌军渡江。",
+        "en": "The southern navy knew the channels and could move troops along the river or intercept a crossing. River fleets carried grain and soldiers, held crossings and could stop an army trying to cross."
+      }
+    },
+    {
+      "id": "pottery",
+      "kind": "card",
+      "tone": "paper",
+      "x": 36, "y": 268, "w": 280, "h": 72,
+      "label": { "zh-HK": "晉墓陶馬", "zh-CN": "晋墓陶马", "en": "Jin tomb pottery horse" },
+      "sublabel": { "zh-HK": "可辨馬具形狀", "zh-CN": "可辨马具形状", "en": "shows gear shape" },
+      "note": {
+        "zh-HK": "從晉代墓葬出土的陶馬，可以見到有的馬鞍旁只掛一個腳踏，方便騎手上馬，另一些則兩側都有馬鐙。陶馬能幫助我們辨認裝備的形狀。",
+        "zh-CN": "从晋代墓葬出土的陶马，可以见到有的马鞍旁只挂一个脚踏，方便骑手上马，另一些则两侧都有马镫。陶马能帮助我们辨认装备的形状。",
+        "en": "Pottery horses from Jin tombs show either a single mounting step or stirrups on both sides. A pottery horse helps identify the shape of the equipment."
+      }
+    },
+    {
+      "id": "stirrups",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 340, "y": 268, "w": 280, "h": 72,
+      "label": { "zh-HK": "雙鐙較易平衡", "zh-CN": "双镫较易平衡", "en": "Paired stirrups" },
+      "sublabel": { "zh-HK": "轉身射箭較穩", "zh-CN": "转身射箭较稳", "en": "steadier turning shots" },
+      "note": {
+        "zh-HK": "騎手雙腳有支點，轉身射箭或用長兵器時較易保持平衡。馬具的改進，改變了人在馬背上可以做的動作。要判斷當時有多少人配備雙鐙，還要找更多實物或軍隊物資記錄。",
+        "zh-CN": "骑手双脚有支点，转身射箭或用长兵器时较易保持平衡。马具的改进，改变了人在马背上可以做的动作。要判断当时有多少人配备双镫，还要找更多实物或军队物资记录。",
+        "en": "With support for both feet, a rider could balance more easily while turning to shoot or wielding a long weapon. Estimating how many soldiers used paired stirrups would need more finds or supply records."
+      }
+    },
+    {
+      "id": "supply",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 644, "y": 268, "w": 280, "h": 72,
+      "label": { "zh-HK": "陸上佔優仍不足", "zh-CN": "陆上占优仍不足", "en": "Land strength is not enough" },
+      "sublabel": { "zh-HK": "仍要渡江和補給", "zh-CN": "仍要渡江和补给", "en": "crossing still needed" },
+      "note": {
+        "zh-HK": "因此，北方軍隊即使在陸上佔優，仍須解決渡江和補給的難題。南方水軍則可攔截渡江船隊。",
+        "zh-CN": "因此，北方军队即使在陆上占优，仍须解决渡江和补给的难题。南方水军则可拦截渡江船队。",
+        "en": "A northern army that was stronger on land still had to solve the Yangzi crossing and supply. The southern navy could intercept the boats."
+      }
+    },
+    {
+      "id": "upper",
+      "kind": "card",
+      "tone": "paper",
+      "x": 36, "y": 384, "w": 210, "h": 70,
+      "label": { "zh-HK": "取得長江上游", "zh-CN": "取得长江上游", "en": "Upper Yangzi held" },
+      "sublabel": { "zh-HK": "魏滅蜀後西晉承接", "zh-CN": "魏灭蜀后西晋承接", "en": "Jin inherits after Shu" },
+      "note": {
+        "zh-HK": "魏滅蜀後取得長江上游，西晉承接了這個優勢。掌握上游，船隊便可順流而下。",
+        "zh-CN": "魏灭蜀后取得长江上游，西晋承接了这个优势。掌握上游，船队便可顺流而下。",
+        "en": "By conquering Shu, Wei acquired the upper Yangzi. Western Jin inherited that advantage. A fleet upstream could then sail downstream."
+      }
+    },
+    {
+      "id": "wangjun",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 262, "y": 384, "w": 220, "h": 70,
+      "label": { "zh-HK": "王濬造大船", "zh-CN": "王濬造大船", "en": "Wang Jun builds ships" },
+      "sublabel": { "zh-HK": "益州訓練水軍", "zh-CN": "益州训练水军", "en": "trains crews in Yizhou" },
+      "note": {
+        "zh-HK": "晉將王濬在益州造大船，訓練水軍。西晉要突破長江，靠的是船隻和水軍，而不只是騎兵。",
+        "zh-CN": "晋将王濬在益州造大船，训练水军。西晋要突破长江，靠的是船只和水军，而不只是骑兵。",
+        "en": "Jin commander Wang Jun built large ships and trained crews in Yizhou. Breaking the Yangzi barrier depended on ships and a navy, not cavalry alone."
+      }
+    },
+    {
+      "id": "campaign",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 498, "y": 384, "w": 210, "h": 70,
+      "label": { "zh-HK": "279 分路攻吳", "zh-CN": "279 分路攻吴", "en": "279 multi-route attack" },
+      "sublabel": { "zh-HK": "船隊順流清障礙", "zh-CN": "船队顺流清障碍", "en": "fleet clears the river" },
+      "note": {
+        "zh-HK": "279 年晉軍分多路攻吳，王濬的船隊順流東下，沿途還要清除吳軍在江中設下的障礙。吳軍若集中守一處渡口，便難同時應付上游船隊和北岸陸軍。",
+        "zh-CN": "279 年晋军分多路攻吴，王濬的船队顺流东下，沿途还要清除吴军在江中设下的障碍。吴军若集中守一处渡口，便难同时应付上游船队和北岸陆军。",
+        "en": "In 279 Jin attacked Wu on several fronts. Wang Jun’s fleet sailed downstream and cleared obstacles in the river. Defending one crossing left Wu exposed to ships from upstream and troops on the northern bank."
+      }
+    },
+    {
+      "id": "wu-fall",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 724, "y": 384, "w": 200, "h": 70,
+      "label": { "zh-HK": "280 吳主投降", "zh-CN": "280 吴主投降", "en": "280 Sun Hao yields" },
+      "sublabel": { "zh-HK": "水軍突破長江", "zh-CN": "水军突破长江", "en": "fleet breaks the river" },
+      "note": {
+        "zh-HK": "280 年吳主孫皓投降。西晉用水軍突破長江，完成滅吳。",
+        "zh-CN": "280 年吴主孙皓投降。西晋用水军突破长江，完成灭吴。",
+        "en": "Sun Hao of Wu surrendered in 280. Western Jin used a river fleet to overcome the Yangzi and complete the conquest of Wu."
+      }
+    },
+    {
+      "id": "dual",
+      "kind": "band",
+      "tone": "ink",
+      "x": 36, "y": 478, "w": 888, "h": 58,
+      "label": { "zh-HK": "長江既能阻隔，也能讓船隊進兵", "zh-CN": "长江既能阻隔，也能让船队进兵", "en": "Yangzi: barrier or fleet route" },
+      "note": {
+        "zh-HK": "課文結論：長江既能阻隔敵軍，也能讓掌握上游和船隻的一方快速進兵。騎兵遇到長江，關鍵在船、水軍和補給，而不只在陸上騎術。",
+        "zh-CN": "课文结论：长江既能阻隔敌军，也能让掌握上游和船只的一方快速进兵。骑兵遇到长江，关键在船、水军和补给，而不只在陆上骑术。",
+        "en": "The lesson concludes that the same river that blocked an army could speed the advance of a side that held the upper river and ships. When cavalry met the Yangzi, boats, fleets and supply mattered as much as riding skill."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "plains-cavalry",
+      "from": "plains",
+      "to": "cavalry",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "cavalry-flank",
+      "from": "cavalry",
+      "to": "flank",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "label": { "zh-HK": "包抄", "zh-CN": "包抄", "en": "flank" },
+      "labelOffset": { "x": 0, "y": -12 },
+      "labelOffsetEn": { "x": 0, "y": -12 }
+    },
+    {
+      "id": "flank-yangzi",
+      "from": "flank",
+      "to": "yangzi",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 124
+    },
+    {
+      "id": "yangzi-boats",
+      "from": "yangzi",
+      "to": "boats",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "boats-navy",
+      "from": "boats",
+      "to": "navy",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "label": { "zh-HK": "攔截", "zh-CN": "拦截", "en": "block" },
+      "labelOffset": { "x": 0, "y": -12 },
+      "labelOffsetEn": { "x": 0, "y": -12 }
+    },
+    {
+      "id": "cavalry-pottery",
+      "from": "cavalry",
+      "to": "pottery",
+      "route": "orthogonal",
+      "style": "dashed",
+      "tone": "paper",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 246
+    },
+    {
+      "id": "pottery-stirrups",
+      "from": "pottery",
+      "to": "stirrups",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "navy-supply",
+      "from": "navy",
+      "to": "supply",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "boats-supply",
+      "from": "boats",
+      "to": "supply",
+      "route": "orthogonal",
+      "style": "dashed",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "left",
+      "mid": 246
+    },
+    {
+      "id": "upper-wang",
+      "from": "upper",
+      "to": "wangjun",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "wang-campaign",
+      "from": "wangjun",
+      "to": "campaign",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "campaign-wu",
+      "from": "campaign",
+      "to": "wu-fall",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "wu-dual",
+      "from": "wu-fall",
+      "to": "dual",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 466
+    },
+    {
+      "id": "supply-dual",
+      "from": "supply",
+      "to": "dual",
+      "route": "orthogonal",
+      "style": "dashed",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 466
+    }
+  ],
+  "modes": [
+    {
+      "id": "plains",
+      "label": { "zh-HK": "平原騎兵", "zh-CN": "平原骑兵", "en": "Cavalry on plains" },
+      "steps": [
+        {
+          "id": "plains-move",
+          "label": { "zh-HK": "平原適合騎兵", "zh-CN": "平原适合骑兵", "en": "Plains suit riders" },
+          "summary": {
+            "zh-HK": "北方平原和草原適合騎兵快速移動。北方騎兵是騎馬作戰的部隊。",
+            "zh-CN": "北方平原和草原适合骑兵快速移动。北方骑兵是骑马作战的部队。",
+            "en": "Northern plains and grasslands suited fast mounted movement. Northern cavalry were mounted soldiers."
+          },
+          "takeaway": {
+            "zh-HK": "先看騎兵在陸上能做甚麼，再看長江怎樣改變戰場。",
+            "zh-CN": "先看骑兵在陆上能做什么，再看长江怎样改变战场。",
+            "en": "First see what cavalry could do on land, then how the Yangzi changed the fight."
+          },
+          "visibleNodes": ["plains", "cavalry"],
+          "highlightNodes": ["plains", "cavalry"],
+          "visibleEdges": ["plains-cavalry"],
+          "highlightEdges": ["plains-cavalry"]
+        },
+        {
+          "id": "plains-flank",
+          "label": { "zh-HK": "快速繞到側面", "zh-CN": "快速绕到侧面", "en": "Flanking ride" },
+          "summary": {
+            "zh-HK": "北方騎兵在開闊的平原上能快速繞到敵軍側面，也可截斷運糧隊伍。",
+            "zh-CN": "北方骑兵在开阔的平原上能快速绕到敌军侧面，也可截断运粮队伍。",
+            "en": "On open plains, northern cavalry could ride quickly around an enemy and cut off supply wagons."
+          },
+          "takeaway": {
+            "zh-HK": "騎兵的陸上優勢，來自快速移動和包抄。",
+            "zh-CN": "骑兵的陆上优势，来自快速移动和包抄。",
+            "en": "The land advantage of cavalry came from speed and flanking."
+          },
+          "visibleNodes": ["plains", "cavalry", "flank"],
+          "highlightNodes": ["flank"],
+          "visibleEdges": ["plains-cavalry", "cavalry-flank"],
+          "highlightEdges": ["cavalry-flank"]
+        }
+      ]
+    },
+    {
+      "id": "river",
+      "label": { "zh-HK": "長江與水軍", "zh-CN": "长江与水军", "en": "River and navy" },
+      "steps": [
+        {
+          "id": "river-boats",
+          "label": { "zh-HK": "到江邊要靠船", "zh-CN": "到江边要靠船", "en": "Boats at the river" },
+          "summary": {
+            "zh-HK": "到了長江邊，戰馬、士兵和糧草都要靠船運送。陸上包抄不能直接越過大江。",
+            "zh-CN": "到了长江边，战马、士兵和粮草都要靠船运送。陆上包抄不能直接越过大江。",
+            "en": "At the Yangzi, horses, soldiers and supplies needed boats. A flanking ride on land could not simply cross the river."
+          },
+          "takeaway": {
+            "zh-HK": "騎兵遇到長江，首先要解決渡江。",
+            "zh-CN": "骑兵遇到长江，首先要解决渡江。",
+            "en": "When cavalry met the Yangzi, the first problem was the crossing."
+          },
+          "visibleNodes": ["flank", "yangzi", "boats"],
+          "highlightNodes": ["yangzi", "boats"],
+          "visibleEdges": ["flank-yangzi", "yangzi-boats"],
+          "highlightEdges": ["yangzi-boats"]
+        },
+        {
+          "id": "river-navy",
+          "label": { "zh-HK": "南方水軍攔截", "zh-CN": "南方水军拦截", "en": "Southern navy intercepts" },
+          "summary": {
+            "zh-HK": "南方水軍熟悉水道，既可沿江調兵，也可攔截渡江的船隊。",
+            "zh-CN": "南方水军熟悉水道，既可沿江调兵，也可拦截渡江的船队。",
+            "en": "The southern navy knew the channels and could move troops along the river or intercept a crossing."
+          },
+          "takeaway": {
+            "zh-HK": "陸上佔優，仍要面對熟悉水道的南方水軍。",
+            "zh-CN": "陆上占优，仍要面对熟悉水道的南方水军。",
+            "en": "Land superiority still faced a southern navy that knew the river."
+          },
+          "visibleNodes": ["yangzi", "boats", "navy", "supply"],
+          "highlightNodes": ["navy", "supply"],
+          "visibleEdges": ["yangzi-boats", "boats-navy", "navy-supply"],
+          "highlightEdges": ["boats-navy", "navy-supply"]
+        },
+        {
+          "id": "river-gear",
+          "label": { "zh-HK": "陶馬與雙鐙", "zh-CN": "陶马与双镫", "en": "Pottery horses and stirrups" },
+          "summary": {
+            "zh-HK": "晉墓陶馬顯示單邊腳踏或兩側馬鐙。雙鐙讓騎手較易保持平衡，但一件陶馬不能說明全軍裝備。",
+            "zh-CN": "晋墓陶马显示单边脚踏或两侧马镫。双镫让骑手较易保持平衡，但一件陶马不能说明全军装备。",
+            "en": "Jin pottery horses show a single step or paired stirrups. Paired stirrups helped balance, but one figurine cannot describe a whole army’s equipment."
+          },
+          "takeaway": {
+            "zh-HK": "武備演進要看實物，也要避免把一件文物說成全軍的情況。",
+            "zh-CN": "武备演进要看实物，也要避免把一件文物说成全军的情况。",
+            "en": "Changes in arms can be read from objects, without treating one find as the whole army."
+          },
+          "visibleNodes": ["cavalry", "pottery", "stirrups"],
+          "highlightNodes": ["pottery", "stirrups"],
+          "visibleEdges": ["cavalry-pottery", "pottery-stirrups"],
+          "highlightEdges": ["pottery-stirrups"]
+        }
+      ]
+    },
+    {
+      "id": "jin-fleet",
+      "label": { "zh-HK": "西晉水軍", "zh-CN": "西晋水军", "en": "Western Jin fleet" },
+      "steps": [
+        {
+          "id": "fleet-build",
+          "label": { "zh-HK": "上游造船練兵", "zh-CN": "上游造船练兵", "en": "Ships on the upper river" },
+          "summary": {
+            "zh-HK": "魏滅蜀後取得長江上游，西晉承接這個優勢。王濬在益州造大船，訓練水軍。",
+            "zh-CN": "魏灭蜀后取得长江上游，西晋承接这个优势。王濬在益州造大船，训练水军。",
+            "en": "Western Jin inherited the upper Yangzi after Wei conquered Shu. Wang Jun built ships and trained crews in Yizhou."
+          },
+          "takeaway": {
+            "zh-HK": "要過長江，北方也要建立自己的水軍。",
+            "zh-CN": "要过长江，北方也要建立自己的水军。",
+            "en": "To cross the Yangzi, the northern power also needed a fleet."
+          },
+          "visibleNodes": ["upper", "wangjun"],
+          "highlightNodes": ["upper", "wangjun"],
+          "visibleEdges": ["upper-wang"],
+          "highlightEdges": ["upper-wang"]
+        },
+        {
+          "id": "fleet-attack",
+          "label": { "zh-HK": "279 分路東下", "zh-CN": "279 分路东下", "en": "Downstream in 279" },
+          "summary": {
+            "zh-HK": "279 年晉軍分多路攻吳。王濬船隊順流東下，清除江中障礙。吳軍難以同時守住上游和北岸。",
+            "zh-CN": "279 年晋军分多路攻吴。王濬船队顺流东下，清除江中障碍。吴军难以同时守住上游和北岸。",
+            "en": "In 279 Jin attacked on several fronts. Wang Jun’s fleet sailed downstream and cleared obstacles. Wu could not easily hold both the upper river and the northern bank."
+          },
+          "takeaway": {
+            "zh-HK": "分路進攻，使守一處渡口的吳軍難以應付。",
+            "zh-CN": "分路进攻，使守一处渡口的吴军难以应付。",
+            "en": "A multi-route attack made it hard for Wu to defend a single crossing."
+          },
+          "visibleNodes": ["wangjun", "campaign", "wu-fall"],
+          "highlightNodes": ["campaign", "wu-fall"],
+          "visibleEdges": ["wang-campaign", "campaign-wu"],
+          "highlightEdges": ["campaign-wu"]
+        },
+        {
+          "id": "fleet-dual",
+          "label": { "zh-HK": "長江的兩面", "zh-CN": "长江的两面", "en": "Two uses of the river" },
+          "summary": {
+            "zh-HK": "280 年吳主孫皓投降。長江既能阻隔敵軍，也能讓掌握上游和船隻的一方快速進兵。",
+            "zh-CN": "280 年吴主孙皓投降。长江既能阻隔敌军，也能让掌握上游和船只的一方快速进兵。",
+            "en": "Sun Hao surrendered in 280. The Yangzi could block an army, or speed a side that held the upper river and ships."
+          },
+          "takeaway": {
+            "zh-HK": "騎兵遇到長江，要同時看阻隔和船運這兩面。",
+            "zh-CN": "骑兵遇到长江，要同时看阻隔和船运这两面。",
+            "en": "When cavalry met the Yangzi, the river was both a barrier and a route for fleets."
+          },
+          "visibleNodes": ["supply", "wu-fall", "dual"],
+          "highlightNodes": ["dual"],
+          "visibleEdges": ["wu-dual", "supply-dual"],
+          "highlightEdges": ["wu-dual"]
+        }
+      ]
+    }
+  ]
+}
