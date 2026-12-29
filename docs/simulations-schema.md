@@ -8,8 +8,12 @@ The interactive maps on this site and the later `video-factory` SVG/Manim render
 | --- | --- |
 | `src/data/simulations/china-base-map.json` | Reusable projected base map: land fill, coastline, lakes, rivers, terrain, passes, sea labels, north mark, disclaimer. |
 | `src/data/s1/simulations/qin-unification-war.json` | First prototype: Qin’s conquest of the six states, 230–221 BCE. |
+| `src/data/s1/simulations/chu-han-contention.json` | Chu–Han contention, 206–202 BCE. |
+| `src/data/s1/simulations/three-kingdoms-jin.json` | Warlords, Three Kingdoms and Western Jin, 190–280. |
+| `src/data/s1/simulations/an-lushan-rebellion.json` | An Lushan Rebellion and late-Tang fanzhen, 755–907. |
 | `scripts/build-china-base-map.mjs` | Deterministic generator. Downloads Natural Earth 1:10m land, coastline, rivers and lakes into `scripts/.cache/natural-earth/` and writes the base map. |
 | `scripts/project-qin-territories.mjs` | Projects the seven Warring States polygons, capitals and campaign arrows into the same coordinate space. |
+| `scripts/project-s1-batch1-simulations.mjs` | Projects the Batch 1 S1 simulations, including verified city and battlefield lat/lon. |
 
 Later S1/S2/S3 simulations should add another file under `src/data/s1/simulations/` (or the matching grade folder) and register it in `src/lib/simulations.ts`.
 
@@ -37,6 +41,7 @@ Rebuild with:
 ```bash
 node scripts/build-china-base-map.mjs
 node scripts/project-qin-territories.mjs
+node scripts/project-s1-batch1-simulations.mjs
 ```
 
 ## War simulation
@@ -76,6 +81,16 @@ The seven verified steps are:
 7. 221 BCE — Linzi falls; King Zheng takes the title First Emperor.
 
 Do not invent dates, quotations or extra campaigns in these files.
+
+## Batch 1 S1 simulations
+
+Verified projected places for the later S1 maps use the same Albers fit.
+
+Chu–Han contention (`han-politics-exchange`): 咸陽／長安 34.34°N, 108.71°E; 漢中 33.07°N, 107.02°E; 彭城 34.26°N, 117.18°E; 滎陽 34.79°N, 113.38°E; 井陘 38.03°N, 114.14°E; 垓下 33.32°N, 117.56°E.
+
+Three Kingdoms to Western Jin (`wei-jin-division`): 洛陽 34.62°N, 112.45°E; 許昌 34.04°N, 113.85°E; 官渡 34.72°N, 114.01°E; 鄴城 36.26°N, 114.51°E; 赤壁 29.87°N, 113.62°E; 成都 30.67°N, 104.07°E; 建業 32.06°N, 118.79°E.
+
+An Lushan Rebellion (`an-lushan-tang-decline`): 范陽 39.90°N, 116.40°E; 洛陽 34.62°N, 112.45°E; 潼關 34.55°N, 110.24°E; 長安 34.26°N, 108.94°E; 成都 30.67°N, 104.07°E; 睢陽 34.39°N, 115.65°E; 靈武 38.10°N, 106.33°E; 蔡州 33.00°N, 114.36°E.
 
 Verified projected places:
 

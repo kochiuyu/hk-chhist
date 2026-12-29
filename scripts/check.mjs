@@ -80,28 +80,141 @@ for (const grade of ['s1', 's2', 's3']) {
   walkLocalized(grades[grade].comics, `${grade}.comics`);
 }
 
-walkLocalized(readJson('src/data/simulations/china-base-map.json'), 'simulations.baseMap');
-const qinWar = readJson('src/data/s1/simulations/qin-unification-war.json');
-walkLocalized(qinWar, 's1.simulations.qin-unification-war');
+const chinaBaseMap = readJson('src/data/simulations/china-base-map.json');
+walkLocalized(chinaBaseMap, 'simulations.baseMap');
 {
   const figureIds = new Set(grades.s1.figures.map((figure) => figure.id));
   const comicIds = new Set(grades.s1.comics.map((comic) => comic.id));
-  const factionIds = qinWar.factions.map((faction) => faction.id);
-  const territoryIds = qinWar.territories.map((territory) => territory.id);
-  if (qinWar.id !== 'qin-unification-war') fail('qin-unification-war id mismatch');
-  if (qinWar.baseMapId !== 'china-warring-states') fail('qin-unification-war base map mismatch');
-  if (qinWar.phases.length !== 7) fail('qin-unification-war must have 7 phases');
-  if (factionIds.join() !== 'qin,han,zhao,wei,chu,yan,qi') fail('qin-unification-war faction order mismatch');
-  if (territoryIds.join() !== factionIds.join()) fail('qin-unification-war territories must match factions');
-  for (const phase of qinWar.phases) {
-    for (const id of territoryIds) {
-      if (!factionIds.includes(phase.ownership[id])) fail(`qin-unification-war ${phase.id} ownership missing ${id}`);
+  const topicIds = new Set(grades.s1.topics.map((topic) => topic.id));
+  const expected = [
+    {
+      file: 'qin-unification-war.json',
+      id: 'qin-unification-war',
+      topicId: 'qin-unification',
+      periodId: 'qin-han',
+      phases: 7,
+      factions: 'qin,han,zhao,wei,chu,yan,qi',
+      territoriesMatchFactions: true,
+    },
+    {
+      file: 'chu-han-contention.json',
+      id: 'chu-han-contention',
+      topicId: 'han-politics-exchange',
+      periodId: 'qin-han',
+      phases: 5,
+      factions: 'han,chu,lords',
+      places: {
+        xianyang: [108.71, 34.34],
+        hanzhong: [107.02, 33.07],
+        pengcheng: [117.18, 34.26],
+        xingyang: [113.38, 34.79],
+        jingxing: [114.14, 38.03],
+        gaixia: [117.56, 33.32],
+      },
+    },
+    {
+      file: 'three-kingdoms-jin.json',
+      id: 'three-kingdoms-jin',
+      topicId: 'wei-jin-division',
+      periodId: 'three-kingdoms-jin-nb',
+      phases: 5,
+      factions: 'cao,yuan,liu-biao,sun,yi,liu-bei,jin',
+      places: {
+        luoyang: [112.45, 34.62],
+        xuchang: [113.85, 34.04],
+        guandu: [114.01, 34.72],
+        yecheng: [114.51, 36.26],
+        chibi: [113.62, 29.87],
+        chengdu: [104.07, 30.67],
+        jianye: [118.79, 32.06],
+      },
+    },
+    {
+      file: 'an-lushan-rebellion.json',
+      id: 'an-lushan-rebellion',
+      topicId: 'an-lushan-tang-decline',
+      periodId: 'sui-tang',
+      phases: 5,
+      factions: 'tang,yan,fanzhen,huang',
+      places: {
+        fanyang: [116.40, 39.90],
+        luoyang: [112.45, 34.62],
+        tongguan: [110.24, 34.55],
+        changan: [108.94, 34.26],
+        chengdu: [104.07, 30.67],
+        suiyang: [115.65, 34.39],
+        lingwu: [106.33, 38.10],
+        caizhou: [114.36, 33.00],
+      },
+    },
+  ];
+
+  function rad(deg) { return (deg * Math.PI) / 180; }
+  function round1(n) { return Math.round(n * 10) / 10; }
+  function project(lon, lat) {
+    const { lon0, lat0, standardParallels, fit } = chinaBaseMap.projection;
+    const [lat1, lat2] = standardParallels;
+    const phi = rad(lat);
+    const phi0 = rad(lat0);
+    const phi1 = rad(lat1);
+    const phi2 = rad(lat2);
+    const n = (Math.sin(phi1) + Math.sin(phi2)) / 2;
+    const c = Math.cos(phi1) ** 2 + 2 * n * Math.sin(phi1);
+    const rho0 = Math.sqrt(c - 2 * n * Math.sin(phi0)) / n;
+    const rho = Math.sqrt(Math.max(0, c - 2 * n * Math.sin(phi))) / n;
+    const theta = n * rad(lon - lon0);
+    const x = rho * Math.sin(theta);
+    const y = rho0 - rho * Math.cos(theta);
+    return [round1(fit.ox + (x - fit.minX) * fit.scale), round1(fit.oy + (fit.maxY - y) * fit.scale)];
+  }
+
+  for (const spec of expected) {
+    const sim = readJson(`src/data/s1/simulations/${spec.file}`);
+    walkLocalized(sim, `s1.simulations.${spec.id}`);
+    const factionIds = sim.factions.map((faction) => faction.id);
+    const territoryIds = sim.territories.map((territory) => territory.id);
+    if (sim.id !== spec.id) fail(`${spec.id} id mismatch`);
+    if (sim.topicId !== spec.topicId) fail(`${spec.id} topic mismatch`);
+    if (sim.periodId !== spec.periodId) fail(`${spec.id} period mismatch`);
+    if (!topicIds.has(sim.topicId)) fail(`${spec.id} unknown topic ${sim.topicId}`);
+    if (sim.baseMapId !== 'china-warring-states') fail(`${spec.id} base map mismatch`);
+    if (sim.phases.length !== spec.phases) fail(`${spec.id} must have ${spec.phases} phases`);
+    if (factionIds.join() !== spec.factions) fail(`${spec.id} faction order mismatch`);
+    if (spec.territoriesMatchFactions && territoryIds.join() !== factionIds.join()) {
+      fail(`${spec.id} territories must match factions`);
     }
-    for (const id of phase.relatedFigures) {
-      if (!figureIds.has(id)) fail(`qin-unification-war unknown figure ${id}`);
+    for (const territory of sim.territories) {
+      if (!factionIds.includes(territory.faction)) fail(`${spec.id} territory ${territory.id} has unknown faction`);
+      if (!territory.d?.startsWith('M')) fail(`${spec.id} territory ${territory.id} missing path`);
     }
-    for (const id of phase.relatedComics) {
-      if (!comicIds.has(id)) fail(`qin-unification-war unknown comic ${id}`);
+    for (const capital of sim.capitals) {
+      if (!factionIds.includes(capital.faction)) fail(`${spec.id} capital ${capital.id} has unknown faction`);
+      if (spec.places?.[capital.id]) {
+        const [lon, lat] = spec.places[capital.id];
+        if (capital.lon !== lon || capital.lat !== lat) fail(`${spec.id} ${capital.id} lat/lon mismatch`);
+        const [x, y] = project(lon, lat);
+        if (capital.x !== x || capital.y !== y) fail(`${spec.id} ${capital.id} projection mismatch`);
+      }
+    }
+    if (spec.places) {
+      for (const id of Object.keys(spec.places)) {
+        if (!sim.capitals.some((capital) => capital.id === id)) fail(`${spec.id} missing place ${id}`);
+      }
+    }
+    for (const phase of sim.phases) {
+      for (const id of territoryIds) {
+        if (!factionIds.includes(phase.ownership[id])) fail(`${spec.id} ${phase.id} ownership missing ${id}`);
+      }
+      if (phase.fallen && !factionIds.includes(phase.fallen)) fail(`${spec.id} ${phase.id} unknown fallen faction`);
+      for (const id of phase.highlightCapitals) {
+        if (!sim.capitals.some((capital) => capital.id === id)) fail(`${spec.id} ${phase.id} unknown capital ${id}`);
+      }
+      for (const id of phase.relatedFigures) {
+        if (!figureIds.has(id)) fail(`${spec.id} unknown figure ${id}`);
+      }
+      for (const id of phase.relatedComics) {
+        if (!comicIds.has(id)) fail(`${spec.id} unknown comic ${id}`);
+      }
     }
   }
 }

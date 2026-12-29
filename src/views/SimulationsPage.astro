@@ -10,7 +10,6 @@ import type { Locale } from '../lib/types';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const featured = warSimulations[0];
 ---
 
 <Base
@@ -25,7 +24,23 @@ const featured = warSimulations[0];
   <p class="lede">{uiText('simHubLede', locale)}</p>
   <p class="note">{uiText('simHubNote', locale)}</p>
 
-  {featured && <WarSimulation locale={locale} simulation={featured} />}
+  <nav class="sim-tabs no-print" aria-label={uiText('simHubTitle', locale)}>
+    {warSimulations.map((simulation, index) => (
+      <a
+        href={`#sim-${simulation.id}`}
+        data-sim-tab={simulation.id}
+        aria-current={index === 0 ? 'true' : undefined}
+      >
+        {simulation.title[locale]}
+      </a>
+    ))}
+  </nav>
+
+  {warSimulations.map((simulation, index) => (
+    <div class="sim-panel" data-sim-panel={simulation.id} hidden={index !== 0}>
+      <WarSimulation locale={locale} simulation={simulation} />
+    </div>
+  ))}
 
   <ul class="grid">
     {warSimulations.map((simulation) => (
@@ -34,6 +49,8 @@ const featured = warSimulations[0];
         <h2>{simulation.title[locale]}</h2>
         <p>{simulation.subtitle[locale]}</p>
         <p>
+          <a href={`#sim-${simulation.id}`}>{uiText('simShowMap', locale)}</a>
+          {' · '}
           <a href={localeHref(locale, `${simulation.grade}/${simulation.periodId}/${simulation.topicId}`, base)}>
             {uiText('simOpenLesson', locale)} →
           </a>
@@ -49,7 +66,55 @@ const featured = warSimulations[0];
   </div>
 </Base>
 
+<script>
+  const tabs = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-sim-tab]'));
+  const panels = Array.from(document.querySelectorAll<HTMLElement>('[data-sim-panel]'));
+  function show(id: string) {
+    for (const tab of tabs) {
+      if (tab.dataset.simTab === id) tab.setAttribute('aria-current', 'true');
+      else tab.removeAttribute('aria-current');
+    }
+    for (const panel of panels) panel.hidden = panel.dataset.simPanel !== id;
+  }
+  function fromHash() {
+    const id = location.hash.replace(/^#sim-/, '');
+    if (tabs.some((tab) => tab.dataset.simTab === id)) show(id);
+  }
+  tabs.forEach((tab) => {
+    tab.addEventListener('click', (event) => {
+      event.preventDefault();
+      const id = tab.dataset.simTab!;
+      history.replaceState(null, '', `#sim-${id}`);
+      show(id);
+    });
+  });
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+</script>
+
 <style>
   .sim-hub h1 { margin-bottom: 0.35rem; }
   .sim-hub .lede, .sim-hub .note { margin: 0.3rem 0 0.55rem; }
+  .sim-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.8rem 0 0.4rem;
+  }
+  .sim-tabs a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.35rem 0.75rem;
+    border: 1px solid var(--line);
+    background: var(--paper);
+    text-decoration: none;
+    font-weight: 650;
+  }
+  .sim-tabs a[aria-current] {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: var(--on-teal);
+  }
+  .sim-panel[hidden] { display: none; }
 </style>

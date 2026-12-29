@@ -19,6 +19,15 @@ const figures = new Map(allFigures.map((figure) => [figure.id, figure]));
 const comics = new Map(allComics.map((comic) => [comic.id, comic]));
 const first = simulation.phases[0];
 const uid = `sim-${simulation.id}`;
+const homeFactionId = simulation.homeFactionId ?? simulation.factions[0]?.id;
+const openingLabel = simulation.openingLabel ?? first.label;
+const startCount = new Set(Object.values(first.ownership)).size;
+const firstSeats = new Map<string, string>();
+for (const faction of simulation.factions) {
+  const owned = simulation.territories.filter((territory) => first.ownership[territory.id] === faction.id);
+  const seat = owned.find((territory) => territory.faction === faction.id) ?? owned[0];
+  if (seat) firstSeats.set(seat.id, faction.id);
+}
 
 const payload = {
   locale,
@@ -28,12 +37,12 @@ const payload = {
     play: uiText('simPlay', locale),
     pause: uiText('simPause', locale),
     remaining: uiText('simRemaining', locale),
-    unified: uiText('simUnified', locale),
+    unified: simulation.unifiedNote?.[locale] ?? uiText('simUnified', locale),
     capital: uiText('simCapital', locale),
-    annexed: uiText('simAnnexed', locale),
-    stillIndependent: uiText('simIndependent', locale),
+    annexed: homeFactionId === 'qin' ? uiText('simAnnexed', locale) : uiText('simAnnexedGeneric', locale),
+    stillIndependent: homeFactionId === 'qin' ? uiText('simIndependent', locale) : uiText('simIndependentGeneric', locale),
     close: uiText('simCloseCard', locale),
-    yearUnknown: uiText('simBeforeWars', locale),
+    yearUnknown: homeFactionId === 'qin' ? uiText('simBeforeWars', locale) : uiText('simHomeBase', locale),
   },
   figures: Object.fromEntries(
     [...new Set(simulation.phases.flatMap((phase) => phase.relatedFigures))].map((id) => {
@@ -135,6 +144,8 @@ const coast = map.land.coast ?? map.land.d;
   id={uid}
   data-war-sim={simulation.id}
   data-phase="0"
+  data-home-faction={homeFactionId}
+  style={`--faction-count:${simulation.factions.length};--phase-count:${simulation.phases.length}`}
   aria-labelledby={`${uid}-title`}
 >
   <header class="war-sim-head">
@@ -253,15 +264,18 @@ const coast = map.land.coast ?? map.land.d;
         </g>
 
         <g class="territory-labels" clip-path={`url(#${uid}-land)`} aria-hidden="true">
-          {simulation.territories.map((territory) => (
+          {simulation.territories.map((territory) => {
+            const seatFaction = firstSeats.get(territory.id);
+            return (
             <text class="state-label" data-territory-label={territory.id} data-label-x={territory.label.x} data-label-y={territory.label.y} x={territory.label.x} y={territory.label.y} text-anchor="middle" font-size={locale === 'en' ? 20 : 26}>
-              {factions.get(first.ownership[territory.id])!.name[locale]}
+              {seatFaction ? factions.get(seatFaction)!.name[locale] : ''}
             </text>
-          ))}
+            );
+          })}
         </g>
 
         <g class="passes">
-          {map.passes.map((pass) => (
+          {(simulation.id === 'qin-unification-war' ? map.passes : []).map((pass) => (
             <g transform={`translate(${pass.x} ${pass.y})`}>
               <path d="M-6 5.5 L0 -6.5 L6 5.5 Z"></path>
               <text
@@ -339,7 +353,7 @@ const coast = map.land.coast ?? map.land.d;
       <div class="balance" aria-label={uiText('simBalance', locale)}>
         <div class="balance-head">
           <strong>{uiText('simBalance', locale)}</strong>
-          <span data-balance-count>7 → 7</span>
+          <span data-balance-count>{startCount} → {startCount}</span>
         </div>
         <ol class="balance-bar">
           {simulation.factions.map((faction) => (
@@ -348,7 +362,7 @@ const coast = map.land.coast ?? map.land.d;
             </li>
           ))}
         </ol>
-        <p class="note" data-balance-note>{uiText('simRemaining', locale).replace('{n}', '7')}</p>
+        <p class="note" data-balance-note>{uiText('simRemaining', locale).replace('{n}', String(startCount))}</p>
       </div>
 
       <aside class="info-card" data-info-card hidden>
@@ -384,7 +398,7 @@ const coast = map.land.coast ?? map.land.d;
             aria-current={index === 0 ? 'step' : undefined}
           >
             <span class="phase-step-year">{phase.yearLabel[locale]}</span>
-            <span class="phase-step-label">{phase.fallen ? factions.get(phase.fallen)!.name[locale] : uiText('simSeven', locale)}</span>
+            <span class="phase-step-label">{phase.fallen ? factions.get(phase.fallen)!.name[locale] : openingLabel[locale]}</span>
           </button>
         </li>
       ))}
@@ -416,6 +430,7 @@ const coast = map.land.coast ?? map.land.d;
       factions: { id: string; name: Record<string, string>; color: string; ink: string }[];
       territories: { id: string; faction: string; annexedYear: number | null; note: Record<string, string> }[];
       unifiedLabel?: { x: number; y: number };
+      homeFactionId?: string;
       capitals: { id: string; faction: string; name: Record<string, string>; note: Record<string, string> }[];
       phases: LocalizedPhase[];
     };
@@ -503,6 +518,8 @@ const coast = map.land.coast ?? map.land.d;
     const factions = new Map(simulation.factions.map((faction) => [faction.id, faction]));
     const territories = new Map(simulation.territories.map((territory) => [territory.id, territory]));
     const capitals = new Map(simulation.capitals.map((capital) => [capital.id, capital]));
+    const homeFactionId = simulation.homeFactionId ?? simulation.factions[0]?.id;
+    const startCount = new Set(Object.values(simulation.phases[0].ownership)).size;
     const playBtn = root.querySelector<HTMLButtonElement>('[data-sim-play]')!;
     const arrowsGroup = root.querySelector<SVGGElement>('[data-arrows]')!;
     const svg = root.querySelector('svg')!;
@@ -621,10 +638,12 @@ const coast = map.land.coast ?? map.land.d;
         const label = root.querySelector(`[data-territory-label="${territory.id}"]`);
         if (label) {
           const remain = remainingCount(phase);
-          const independent = ownerId === territory.faction;
-          const showUnified = remain === 1 && territory.id === 'qin' && simulation.unifiedLabel;
-          label.textContent = independent || showUnified ? owner.name[locale] : '';
-          label.toggleAttribute('hidden', !(independent || showUnified));
+          const owned = simulation.territories.filter((item) => phase.ownership[item.id] === ownerId);
+          const seat = owned.find((item) => item.faction === ownerId) ?? owned[0];
+          const showSeat = seat?.id === territory.id;
+          const showUnified = remain === 1 && showSeat && simulation.unifiedLabel;
+          label.textContent = showSeat || showUnified ? owner.name[locale] : '';
+          label.toggleAttribute('hidden', !(showSeat || showUnified));
           if (showUnified && simulation.unifiedLabel) {
             label.setAttribute('x', String(simulation.unifiedLabel.x));
             label.setAttribute('y', String(simulation.unifiedLabel.y));
@@ -643,17 +662,19 @@ const coast = map.land.coast ?? map.land.d;
       renderArrows(phase);
 
       const remain = remainingCount(phase);
-      root.querySelector('[data-balance-count]')!.textContent = `7 → ${remain}`;
+      root.querySelector('[data-balance-count]')!.textContent = `${startCount} → ${remain}`;
       root.querySelector('[data-balance-note]')!.textContent = remain === 1
         ? ui.unified
         : ui.remaining.replace('{n}', String(remain));
+      const remainingOwner = remain === 1 ? Object.values(phase.ownership)[0] : homeFactionId;
       for (const faction of simulation.factions) {
         const item = root.querySelector<HTMLElement>(`[data-balance="${faction.id}"]`)!;
         const stillHolds = Object.values(phase.ownership).includes(faction.id);
-        item.classList.toggle('is-fallen', faction.id !== 'qin' && !stillHolds);
-        const swatch = stillHolds ? faction.color : factions.get('qin')!.color;
+        item.classList.toggle('is-fallen', !stillHolds);
+        const winner = factions.get(remainingOwner) ?? factions.get(homeFactionId)!;
+        const swatch = stillHolds ? faction.color : winner.color;
         item.style.setProperty('--swatch', swatch);
-        item.style.color = stillHolds ? faction.ink : factions.get('qin')!.ink;
+        item.style.color = stillHolds ? faction.ink : winner.ink;
       }
 
       root.querySelectorAll<HTMLButtonElement>('[data-phase-step]').forEach((button) => {
@@ -699,7 +720,7 @@ const coast = map.land.coast ?? map.land.d;
       const capital = simulation.capitals.find((item) => item.faction === territory.faction);
       const year = territory.annexedYear == null
         ? ui.yearUnknown
-        : (territory.annexedYear <= phase.year && phase.ownership[id] === 'qin' && id !== 'qin'
+        : (territory.annexedYear <= phase.year && phase.ownership[id] === homeFactionId && territory.faction !== homeFactionId
           ? ui.annexed.replace('{year}', String(Math.abs(territory.annexedYear)))
           : ui.stillIndependent);
       showCard(
@@ -852,7 +873,7 @@ const coast = map.land.coast ?? map.land.d;
   .balance-head { display: flex; justify-content: space-between; gap: 0.6rem; align-items: baseline; }
   .balance-bar {
     display: grid;
-    grid-template-columns: repeat(7, minmax(0, 1fr));
+    grid-template-columns: repeat(var(--faction-count, 7), minmax(0, 1fr));
     gap: 0.28rem;
     margin: 0.45rem 0;
     padding: 0;
@@ -883,7 +904,7 @@ const coast = map.land.coast ?? map.land.d;
   .war-sim-controls { margin-top: 1rem; }
   .phase-scrubber {
     display: grid;
-    grid-template-columns: repeat(7, minmax(0, 1fr));
+    grid-template-columns: repeat(var(--phase-count, 7), minmax(0, 1fr));
     gap: 0.35rem;
     margin: 0.75rem 0 0;
     padding: 0;
