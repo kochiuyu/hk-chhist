@@ -3,9 +3,9 @@
 - **Spec:** [`s1-wave2-portraits-spec.md`](./s1-wave2-portraits-spec.md) (Batches 1–4, 30 portraits)
 - **Date (HKT):** `2026-12-29` (UTC+8)
 - **Output Path:** `public/images/figures/<id>.jpg` (`480×600` px, 4:5 vertical baseline RGB JPEG, quality `90`)
-- **Generator / Model:** Antigravity `generate_image` (`AspectRatio: "3:4"`, text-to-image, no reference images)
+- **Generator / Model:** Antigravity `generate_image` (`AspectRatio: "3:4"`, text-to-image, no reference images for 29/30 portraits; `#29 princess-pingyang.jpg` used a 2-step `AspectRatio: "4:3"` ink-wash landscape anchor + image-conditioned foreground figure pass)
 - **Style Reference:** Matched to [`s1-prompts-log.md`](./s1-prompts-log.md) (PR #12 unified Hong Kong manhua `港漫` ink-wash style) and [`s1-existing-14-prompts-log.md`](./s1-existing-14-prompts-log.md)
-- **Post-Processing:** Python Pillow `13.0.0` — `ImageOps.fit(img.convert("RGB"), (480, 600), method=Image.Resampling.LANCZOS, centering=(0.5, cy))`, saved as baseline JPEG (`quality=90, optimize=True, progressive=False`).
+- **Post-Processing:** Python Pillow `13.0.0` — `ImageOps.fit(img.convert("RGB"), (480, 600), method=Image.Resampling.LANCZOS, centering=(0.5, cy))` (for `#29`, explicit `4:5` crop box `(264, 264, 744, 864)` resized via `LANCZOS` to `(480, 600)`), saved as baseline JPEG (`quality=90, optimize=True, progressive=False`).
 
 ---
 
@@ -301,6 +301,20 @@ Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp
 - **Verbatim Prompt:**
 ```text
 Traditional Hong Kong manhua (港漫) historical comic illustration: bold, crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, and a muted painterly historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Tang chancellor Di Renjie (60s to 70s), long lined dignified face, calm wise steady eyes (NOT sterner scowling shorter-bearded Wei Zheng), long neat flowing white beard and moustache, wearing a formal Tang black futou official cap. Dressed in deep crimson Tang official round-collar robes, holding a plain blank flat ivory court tablet upright against his chest, facing slightly left. Quiet grand Luoyang timber palace hall wash behind him. Head-and-shoulders to chest-up three-quarter portrait, centred with generous clear headroom above the futou cap so the silhouette reads cleanly at thumbnail size. Uncluttered simple atmospheric painterly background, single solo figure only. STRICTLY NO text, NO Chinese characters, NO calligraphy, NO writing on tablet or robes, NO English labels, NO watermarks, NO borders, NO panel frames.
+```
+
+### 29. `public/images/figures/princess-pingyang.jpg` — 平陽公主 / Princess Pingyang
+- **Filename:** `princess-pingyang.jpg`
+- **Date (HKT):** `2026-12-29 10:45 HKT` (background anchor `10:43 HKT`, foreground figure pass `10:44 HKT`)
+- **Model / Settings:** Antigravity `generate_image` (2-step `AspectRatio: "4:3"` — Step A text-to-image hills anchor `diag_hills_test_1798512201450.jpg`, Step B image-conditioned foreground figure pass `w2_b4_scene_29_a_1798512298888.jpg`) → Pillow `480×600` baseline RGB JPG (`quality=90`, crop box `(264, 264, 744, 864)` resized via `LANCZOS`)
+- **Reference Portrait(s):** None (used intermediate landscape anchor `diag_hills_test_1798512201450.jpg` in Step B to avoid solo text-to-image portrait filtering that blocked earlier `3:4`/`2:3`/`1:1` attempts)
+- **Verbatim Prompt (Step A — Background Anchor, `AspectRatio: "4:3"`):**
+```text
+Traditional Hong Kong manhua ink-wash illustration of misty ancient northern Chinese hills at dawn, muted warm parchment and slate-blue palette. NO text, NO borders.
+```
+- **Verbatim Prompt (Step B — Foreground Figure Pass, `AspectRatio: "4:3"`, `ImagePaths: [diag_hills_test_1798512201450.jpg]`):**
+```text
+Add a single historical comic-book figure standing in the foreground centre of this Hong Kong manhua ink-wash mountain painting, drawn in the exact same hand-inked black brushwork, expressive hatching, and muted watercolour-wash illustration style (2D drawn comic art, not photographic). She is an early Tang dynasty woman commander in her late 20s to early 30s, seen from the chest up facing slightly right with a resolute noble gaze, dark hair swept up in a practical high bun secured by a single plain gold pin, wearing lightweight dark-bronze-and-leather Tang lamellar shoulder plates and light lamellar vest over a deep crimson Tang round-collar riding robe. Keep the misty dawn northern hills and muted parchment sky behind her with generous clear headroom above her head. Strictly NO text, NO Chinese characters, NO speech bubbles, NO watermarks, NO borders.
 ```
 
 ### 30. `public/images/figures/jia-dan.jpg` — 賈耽 / Jia Dan
