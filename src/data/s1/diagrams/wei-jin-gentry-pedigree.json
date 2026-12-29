@@ -1,0 +1,248 @@
+{
+  "id": "wei-jin-gentry-pedigree",
+  "grade": "s1",
+  "topicId": "wei-jin-culture",
+  "periodId": "three-kingdoms-jin-nb",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "門第與生活示意",
+    "zh-CN": "门第与生活示意",
+    "en": "Pedigree & gentry life"
+  },
+  "title": {
+    "zh-HK": "魏晉門第與士族仕途生活圖",
+    "zh-CN": "魏晋门第与士族仕途生活图",
+    "en": "Family pedigree, office and gentry life in Wei–Jin"
+  },
+  "subtitle": {
+    "zh-HK": "看九品中正制如何令門第代代延續，並串連家譜、莊園、清談與 353 年蘭亭雅集。",
+    "zh-CN": "看九品中正制如何令门第代代延续，并串连家谱、庄园、清谈与 353 年兰亭雅集。",
+    "en": "See how the Nine-Rank System reinforced family pedigree across generations and shaped gentry estates, pure conversation and the 353 Lanting gathering."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按課文「選教　家世如何影響仕途和生活？」整理；「上品無寒門，下品無勢族」見晉人劉毅評議，屬後世史書引述。",
+    "zh-CN": "此图按课文「选教　家世如何影响仕途和生活？」整理；「上品无寒门，下品无势族」见晋人刘毅评议，属后世史书引述。",
+    "en": "This schematic follows the optional lesson on family background and gentry life. The Jin critique “no commoners in upper ranks, no great clans in lower ranks” is attributed to Liu Yi in later histories."
+  },
+  "nodes": [
+    {
+      "id": "nine-rank",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 240, "y": 24, "w": 480, "h": 72,
+      "label": { "zh-HK": "曹魏九品中正制", "zh-CN": "曹魏九品中正制", "en": "Cao Wei Nine-Rank System" },
+      "sublabel": { "zh-HK": "中正分九等評人才，漸重門第", "zh-CN": "中正分九等评人才，渐重门第", "en": "assessors graded talent, then pedigree" },
+      "note": {
+        "zh-HK": "曹魏推行九品中正制，由稱為「中正」的官員品評本地人才，分為九等，供朝廷選官參考。後來評級愈來愈看重家族出身和地位，也就是門第。",
+        "zh-CN": "曹魏推行九品中正制，由称为「中正」的官员品评本地人才，分为九等，供朝廷选官参考。后来评级愈来愈看重家族出身和地位，也就是门第。",
+        "en": "Cao Wei created the Nine-Rank System so local assessors ranked candidates in nine grades for office. Over time, family standing—pedigree—counted far more than ability."
+      }
+    },
+    {
+      "id": "clan-resources",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 36, "y": 156, "w": 268, "h": 86,
+      "label": { "zh-HK": "士族提供資源", "zh-CN": "士族提供资源", "en": "Clan resources" },
+      "sublabel": { "zh-HK": "書籍、師長與人脈", "zh-CN": "书籍、师长与人脉", "en": "books, tutors and networks" },
+      "note": {
+        "zh-HK": "世代做官的士族能為子弟提供書籍、師長與人脈，令下一代在讀書和仕途起點上已佔明顯優勢。",
+        "zh-CN": "世代做官的士族能为子弟提供书籍、师长与人脉，令下一代在读书和仕途起点上已占明显优势。",
+        "en": "Families long in office supplied their children with books, teachers and political connections long before they entered service."
+      }
+    },
+    {
+      "id": "high-post",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 348, "y": 156, "w": 268, "h": 86,
+      "label": { "zh-HK": "子弟獲高評入仕", "zh-CN": "子弟获高评入仕", "en": "High rank and office" },
+      "sublabel": { "zh-HK": "世代為官，鞏固門第", "zh-CN": "世代为官，巩固门第", "en": "generations hold high posts" },
+      "note": {
+        "zh-HK": "憑家世與人脈，士族子弟較容易獲得高品級並出任高位，取得官職後又能回頭扶持下一代。",
+        "zh-CN": "凭家世与人脉，士族子弟较容易获得高品级并出任高位，取得官职后又能回头扶持下一代。",
+        "en": "With pedigree and networks, gentry sons secured higher grades and senior offices, helping the next generation repeat the climb."
+      }
+    },
+    {
+      "id": "commoner-gap",
+      "kind": "card",
+      "tone": "paper",
+      "x": 660, "y": 156, "w": 264, "h": 86,
+      "label": { "zh-HK": "寒門有才亦難進", "zh-CN": "寒门有才亦难进", "en": "Barriers for commoners" },
+      "sublabel": { "zh-HK": "缺少家世與人脈支持", "zh-CN": "缺少家世与人脉支持", "en": "talent without pedigree" },
+      "note": {
+        "zh-HK": "若兩個青年才學相近，出身一般家庭者因缺少顯赫門第與薦舉網絡，即使有才也較難獲同樣機會。",
+        "zh-CN": "若两个青年才学相近，出身一般家庭者因缺少显赫门第与荐举网络，即使有才也较难获同样机会。",
+        "en": "Given two youths of equal talent, one from an ordinary family lacked pedigree and sponsors, facing steep barriers to equal opportunity."
+      }
+    },
+    {
+      "id": "genealogy-marriage",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 312, "w": 268, "h": 88,
+      "label": { "zh-HK": "家譜、聯姻與莊園", "zh-CN": "家谱、联姻与庄园", "en": "Genealogy, marriage, manors" },
+      "sublabel": { "zh-HK": "門當戶對維繫族勢", "zh-CN": "门当户对维系族势", "en": "status-matched kin and estates" },
+      "note": {
+        "zh-HK": "士族重視家譜與門第相當的婚姻，藉此確認身分並鞏固聯盟；有些家族亦擁有莊園，支撐世代生活。",
+        "zh-CN": "士族重视家谱与门第相当的婚姻，藉此确认身分并巩固联盟；有些家族亦拥有庄园，支撑世代生活。",
+        "en": "Gentry clans kept genealogies, arranged status-matched marriages, and in many cases held estates that sustained their standing."
+      }
+    },
+    {
+      "id": "qingtan-arts",
+      "kind": "card",
+      "tone": "jade",
+      "x": 348, "y": 312, "w": 268, "h": 88,
+      "label": { "zh-HK": "清談玄學與詩畫", "zh-CN": "清谈玄学与诗画", "en": "Pure conversation & arts" },
+      "sublabel": { "zh-HK": "士人聚會議論與創作", "zh-CN": "士人聚会议论与创作", "en": "philosophy, poetry, painting" },
+      "note": {
+        "zh-HK": "部分士人喜愛清談，在聚會中討論玄學，同時也寫詩作畫，形成魏晉獨特的文人風氣與交往方式。",
+        "zh-CN": "部分士人喜爱清谈，在聚会中讨论玄学，同时也写诗作画，形成魏晋独特的文人风气与交往方式。",
+        "en": "Many literati gathered for pure conversation on metaphysics alongside poetry and painting, defining Wei–Jin cultural life."
+      }
+    },
+    {
+      "id": "lanting-353",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 660, "y": 312, "w": 264, "h": 88,
+      "label": { "zh-HK": "353 年王羲之蘭亭雅集", "zh-CN": "353 年王羲之兰亭雅集", "en": "Wang Xizhi at Lanting (353)" },
+      "sublabel": { "zh-HK": "曲水流觴與《蘭亭集序》", "zh-CN": "曲水流觞与《兰亭集序》", "en": "floating cups & Lanting Preface" },
+      "note": {
+        "zh-HK": "353 年王羲之與友人在蘭亭沿水而坐，讓酒杯順流而下，飲酒賦詩。他寫下的《蘭亭集序》讓我們看見士族文人怎樣交往。",
+        "zh-CN": "353 年王羲之与友人在兰亭沿水而坐，让酒杯顺流而下，饮酒赋诗。他写下的《兰亭集序》让我们看见士族文人怎样交往。",
+        "en": "In 353 Wang Xizhi and friends sat by a stream at Lanting, floating wine cups and composing poems. His Lanting Preface offers a window into gentry sociability."
+      }
+    },
+    {
+      "id": "summary-band",
+      "kind": "band",
+      "tone": "ink",
+      "x": 90, "y": 454, "w": 780, "h": 72,
+      "label": { "zh-HK": "家世同時左右仕途機會與文人生活圈", "zh-CN": "家世同时左右仕途机会与文人生活圈", "en": "Pedigree shaped both office and literati life" },
+      "sublabel": { "zh-HK": "上品無寒門，下品無勢族", "zh-CN": "上品无寒门，下品无势族", "en": "top ranks for great clans, low ranks for commoners" },
+      "note": {
+        "zh-HK": "當門第決定評級與資源分配，仕途、婚姻和文化交往便緊密扣連。「上品無寒門，下品無勢族」正概括了這種流弊，也解釋了後世為何改行科舉。",
+        "zh-CN": "当门第决定评级与资源分配，仕途、婚姻和文化交往便紧密扣连。「上品无寒门，下品无势族」正概括了这种流弊，也解释了后世为何改行科举。",
+        "en": "When pedigree drove both grades and resources, office, marriage and culture interlocked—captured in Liu Yi’s line and explaining later reforms toward exams."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-nr-clan", "from": "nine-rank", "to": "clan-resources", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 126, "label": { "zh-HK": "評級重門第", "zh-CN": "评级重门第", "en": "favours pedigree" }, "labelOffset": { "x": 110, "y": -8 }, "labelOffsetEn": { "x": 114, "y": -8 } },
+    { "id": "e-nr-commoner", "from": "nine-rank", "to": "commoner-gap", "route": "orthogonal", "style": "dashed", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 126, "label": { "zh-HK": "寒門受限", "zh-CN": "寒门受限", "en": "limits commoners" }, "labelOffset": { "x": -110, "y": -8 }, "labelOffsetEn": { "x": -114, "y": -8 } },
+    { "id": "e-clan-post", "from": "clan-resources", "to": "high-post", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-post-gen", "from": "high-post", "to": "genealogy-marriage", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 274, "label": { "zh-HK": "家世與聯姻", "zh-CN": "家世与联姻", "en": "estates & kin" }, "labelOffset": { "x": 150, "y": -8 }, "labelOffsetEn": { "x": 150, "y": -8 } },
+    { "id": "e-gen-clan", "from": "genealogy-marriage", "to": "clan-resources", "route": "straight", "style": "dashed", "tone": "cinnabar", "fromAnchor": "top", "toAnchor": "bottom", "label": { "zh-HK": "再助下一代", "zh-CN": "再助下一代", "en": "lifts next gen" }, "labelOffset": { "x": -64, "y": 34 }, "labelOffsetEn": { "x": -64, "y": 34 } },
+    { "id": "e-post-qingtan", "from": "high-post", "to": "qingtan-arts", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "label": { "zh-HK": "士人交往", "zh-CN": "士人交往", "en": "literati life" }, "labelOffset": { "x": 64, "y": -30 }, "labelOffsetEn": { "x": 64, "y": -30 } },
+    { "id": "e-qingtan-lanting", "from": "qingtan-arts", "to": "lanting-353", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-gen-summary", "from": "genealogy-marriage", "to": "summary-band", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 427 },
+    { "id": "e-lanting-summary", "from": "lanting-353", "to": "summary-band", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 427 }
+  ],
+  "modes": [
+    {
+      "id": "career",
+      "label": { "zh-HK": "門第循環", "zh-CN": "门第循环", "en": "Pedigree loop" },
+      "steps": [
+        {
+          "id": "nine-rank-shift",
+          "label": { "zh-HK": "1. 評級漸重門第", "zh-CN": "1. 评级渐重门第", "en": "1. Pedigree rises" },
+          "summary": {
+            "zh-HK": "曹魏設九品中正制原為評核人才，但中正評級漸漸看重家族出身，令士族子弟佔得先機。",
+            "zh-CN": "曹魏设九品中正制原为评核人才，但中正评级渐渐看重家族出身，令士族子弟占得先机。",
+            "en": "The Nine-Rank System began as talent assessment, but assessors increasingly graded candidates by family standing."
+          },
+          "takeaway": {
+            "zh-HK": "同一套制度，執行標準改變便會左右誰能出仕。",
+            "zh-CN": "同一套制度，执行标准改变便会左右谁能出仕。",
+            "en": "Shifting how a system was applied reshaped who could reach office."
+          },
+          "visibleNodes": ["nine-rank", "clan-resources", "high-post"],
+          "highlightNodes": ["nine-rank", "clan-resources", "high-post"],
+          "visibleEdges": ["e-nr-clan", "e-clan-post"],
+          "highlightEdges": ["e-nr-clan", "e-clan-post"]
+        },
+        {
+          "id": "generation-loop",
+          "label": { "zh-HK": "2. 世代循環鞏固", "zh-CN": "2. 世代循环巩固", "en": "2. Generational loop" },
+          "summary": {
+            "zh-HK": "子弟入仕取得高位後，靠家譜、聯姻與莊園積累的資源又可栽培下一代，形成門第循環。",
+            "zh-CN": "子弟入仕取得高位后，靠家谱、联姻与庄园积累的资源又可栽培下一代，形成门第循环。",
+            "en": "High office fed back into estates, genealogies and marriage ties, lifting the next generation in turn."
+          },
+          "takeaway": {
+            "zh-HK": "家世優勢會透過資源與婚姻不斷累積，難以靠單一才學打破。",
+            "zh-CN": "家世优势会透过资源与婚姻不断累积，难以靠单一才学打破。",
+            "en": "Inherited resources and marriage alliances compounded advantages across generations."
+          },
+          "visibleNodes": ["nine-rank", "clan-resources", "high-post", "genealogy-marriage"],
+          "highlightNodes": ["clan-resources", "high-post", "genealogy-marriage"],
+          "visibleEdges": ["e-nr-clan", "e-clan-post", "e-post-gen", "e-gen-clan"],
+          "highlightEdges": ["e-post-gen", "e-gen-clan"]
+        },
+        {
+          "id": "commoner-contrast",
+          "label": { "zh-HK": "3. 寒門與士族落差", "zh-CN": "3. 寒门与士族落差", "en": "3. Gap & critique" },
+          "summary": {
+            "zh-HK": "一般家庭子弟即使才學相近，仍因缺乏門第與人脈難以躋身前列，因而出現「上品無寒門，下品無勢族」之嘆。",
+            "zh-CN": "一般家庭子弟即使才学相近，仍因缺乏门第与人脉难以跻身前列，因而出现「上品无寒门，下品无势族」之叹。",
+            "en": "Ordinary candidates lacked pedigree and sponsors, prompting Liu Yi’s line: no commoners in top ranks, no great clans below."
+          },
+          "takeaway": {
+            "zh-HK": "看清九品中正制的門第化，便明白隋唐為何改推科舉。",
+            "zh-CN": "看清九品中正制的门第化，便明白隋唐为何改推科举。",
+            "en": "Understanding how nine-rank hardened into pedigree explains why Sui–Tang later turned to exams."
+          },
+          "visibleNodes": ["nine-rank", "clan-resources", "high-post", "commoner-gap", "genealogy-marriage", "summary-band"],
+          "highlightNodes": ["commoner-gap", "summary-band"],
+          "visibleEdges": ["e-nr-clan", "e-nr-commoner", "e-clan-post", "e-post-gen", "e-gen-clan", "e-gen-summary"],
+          "highlightEdges": ["e-nr-commoner", "e-gen-summary"]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "label": { "zh-HK": "清談與蘭亭", "zh-CN": "清谈与兰亭", "en": "Gentry life & Lanting" },
+      "steps": [
+        {
+          "id": "estates-and-qingtan",
+          "label": { "zh-HK": "1. 莊園與清談", "zh-CN": "1. 庄园与清谈", "en": "1. Estates & talk" },
+          "summary": {
+            "zh-HK": "士族靠家譜、聯姻與莊園維繫地位，部分士人聚會清談玄學，並以詩畫往來。",
+            "zh-CN": "士族靠家谱、联姻与庄园维系地位，部分士人聚会清谈玄学，并以诗画往来。",
+            "en": "Backed by genealogies, marriage and estates, literati gathered for metaphysics, poetry and painting."
+          },
+          "takeaway": {
+            "zh-HK": "政治身分與文化聚會彼此支撐，形成門第社交圈。",
+            "zh-CN": "政治身分与文化聚会彼此支撑，形成门第社交圈。",
+            "en": "Political standing and cultural gatherings reinforced a close-knit gentry circle."
+          },
+          "visibleNodes": ["high-post", "genealogy-marriage", "qingtan-arts"],
+          "highlightNodes": ["genealogy-marriage", "qingtan-arts"],
+          "visibleEdges": ["e-post-gen", "e-post-qingtan"],
+          "highlightEdges": ["e-post-qingtan"]
+        },
+        {
+          "id": "lanting-gathering",
+          "label": { "zh-HK": "2. 353 年蘭亭雅集", "zh-CN": "2. 353 年兰亭雅集", "en": "2. Lanting (353)" },
+          "summary": {
+            "zh-HK": "353 年王羲之在蘭亭與友人曲水流觴、飲酒賦詩，《蘭亭集序》記錄了士族文人的生活片段。",
+            "zh-CN": "353 年王羲之在兰亭与友人曲水流觞、饮酒赋诗，《兰亭集序》记录了士族文人的生活片段。",
+            "en": "In 353 Wang Xizhi and companions floated cups along a stream at Lanting; his Preface captures how gentry literati socialised."
+          },
+          "takeaway": {
+            "zh-HK": "讀《蘭亭集序》不只賞書法，也可窺見士族如何交往。",
+            "zh-CN": "读《兰亭集序》不只赏书法，也可窥见士族如何交往。",
+            "en": "Read the Lanting Preface as evidence of gentry social life, not just calligraphy."
+          },
+          "visibleNodes": ["high-post", "genealogy-marriage", "qingtan-arts", "lanting-353", "summary-band"],
+          "highlightNodes": ["lanting-353", "summary-band"],
+          "visibleEdges": ["e-post-gen", "e-post-qingtan", "e-qingtan-lanting", "e-gen-summary", "e-lanting-summary"],
+          "highlightEdges": ["e-qingtan-lanting", "e-lanting-summary"]
+        }
+      ]
+    }
+  ]
+}

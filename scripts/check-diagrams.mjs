@@ -47,6 +47,10 @@ const diagrams = [
   'xia-shang-zhou-succession-evidence',
   'four-choices-in-disorder',
   'tang-horse-riding-woman-figurine',
+  'chibi-three-kingdoms-balance',
+  'wei-jin-gentry-pedigree',
+  'sui-grand-canal-waterways',
+  'late-tang-central-weakness',
 ];
 const locales = [
   ['zh-HK', ''],

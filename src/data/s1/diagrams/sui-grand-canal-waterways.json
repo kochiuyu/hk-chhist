@@ -1,0 +1,306 @@
+{
+  "id": "sui-grand-canal-waterways",
+  "grade": "s1",
+  "topicId": "sui-grand-canal",
+  "periodId": "sui-tang",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "水系接駁示意",
+    "zh-CN": "水系接驳示意",
+    "en": "Waterway linkage"
+  },
+  "title": {
+    "zh-HK": "隋大運河四大河段與五大水系接駁圖",
+    "zh-CN": "隋大运河四大河段与五大水系接驳图",
+    "en": "How the Grand Canal linked five river basins"
+  },
+  "subtitle": {
+    "zh-HK": "看糧船怎樣從餘杭出發，經四大河段跨越五大水系，以洛陽為樞紐北達涿郡。",
+    "zh-CN": "看粮船怎样从余杭出发，经四大河段跨越五大水系，以洛阳为枢纽北达涿郡。",
+    "en": "Trace how grain boats sailed north from Yuhang through four canal sections across five river basins around Luoyang."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按課文「從餘杭到涿郡，糧船要經過哪些水道？」整理水系接駁，屬結構示意，不取代地理投影的大運河地圖模擬。",
+    "zh-CN": "此图按课文「从余杭到涿郡，粮船要经过哪些水道？」整理水系接驳，属结构示意，不取代地理投影的大运河地图模拟。",
+    "en": "This structural diagram follows the lesson question on which waterways linked Yuhang and Zhuojun. It complements rather than replaces the projected Grand Canal atlas simulation."
+  },
+  "nodes": [
+    {
+      "id": "west-east-problem",
+      "kind": "band",
+      "tone": "ochre",
+      "x": 48, "y": 22, "w": 864, "h": 66,
+      "label": { "zh-HK": "東部大河由西向東流，開鑿運河打通南北", "zh-CN": "东部大河由西向东流，开凿运河打通南北", "en": "East-flowing rivers linked into a north–south network" },
+      "sublabel": { "zh-HK": "隋煬帝大業年間連通五大水系，以洛陽為樞紐", "zh-CN": "隋炀帝大业年间连通五大水系，以洛阳为枢纽", "en": "Emperor Yang linked five basins around Luoyang" },
+      "note": {
+        "zh-HK": "中國東部多條大河由西向東流，沿河航行方便，但南北運輸要跨越水系。隋煬帝在大業年間開鑿與疏通水道，接通錢塘江、長江、淮河、黃河與海河。",
+        "zh-CN": "中国东部多条大河由西向东流，沿河航行方便，但南北运输要跨越水系。隋炀帝在大业年间开凿与疏通水道，接通钱塘江、长江、淮河、黄河与海河。",
+        "en": "Eastern China’s major rivers ran west to east, forcing northbound goods to cross watersheds. Emperor Yang dug and cleared channels connecting five basins into one network."
+      }
+    },
+    {
+      "id": "jiangnan-canal",
+      "kind": "card",
+      "tone": "jade",
+      "x": 32, "y": 138, "w": 204, "h": 86,
+      "label": { "zh-HK": "1. 江南河", "zh-CN": "1. 江南河", "en": "1. Jiangnan Canal" },
+      "sublabel": { "zh-HK": "餘杭 → 長江", "zh-CN": "余杭 → 长江", "en": "Yuhang to Yangzi" },
+      "note": {
+        "zh-HK": "從南往北出發，江南河把南端起點餘杭與長江連起來，方便江南稻米與物資進入幹線。",
+        "zh-CN": "从南往北出发，江南河把南端起点余杭与长江连起来，方便江南稻米与物资进入干线。",
+        "en": "Starting in the south, the Jiangnan Canal joined Yuhang to the Yangzi so southern grain could enter the trunk route."
+      }
+    },
+    {
+      "id": "hangou-canal",
+      "kind": "card",
+      "tone": "jade",
+      "x": 262, "y": 138, "w": 204, "h": 86,
+      "label": { "zh-HK": "2. 邗溝", "zh-CN": "2. 邗沟", "en": "2. Hangou Canal" },
+      "sublabel": { "zh-HK": "江都 → 淮河", "zh-CN": "江都 → 淮河", "en": "Jiangdu to Huai" },
+      "note": {
+        "zh-HK": "糧船渡過長江後，從江都沿邗溝北上便可到達淮河，這一段疏通並擴寬了舊有水道。",
+        "zh-CN": "粮船渡过长江后，从江都沿邗沟北上便可到达淮河，这一段疏通并扩宽了旧有水道。",
+        "en": "After crossing the Yangzi at Jiangdu, boats followed the Hangou Canal north to the Huai River."
+      }
+    },
+    {
+      "id": "tongji-canal",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 492, "y": 138, "w": 204, "h": 86,
+      "label": { "zh-HK": "3. 通濟渠", "zh-CN": "3. 通济渠", "en": "3. Tongji Canal" },
+      "sublabel": { "zh-HK": "淮河 → 黃河／洛陽", "zh-CN": "淮河 → 黄河／洛阳", "en": "Huai to Yellow/Luoyang" },
+      "note": {
+        "zh-HK": "通濟渠把淮河接通至黃河與洛陽一帶，是把江淮糧食送抵洛陽樞紐的關鍵水道。",
+        "zh-CN": "通济渠把淮河接通至黄河与洛阳一带，是把江淮粮食送抵洛阳枢纽的关键水道。",
+        "en": "The Tongji Canal connected the Huai directly to the Yellow River and Luoyang, serving as the key grain link."
+      }
+    },
+    {
+      "id": "yongji-canal",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 722, "y": 138, "w": 206, "h": 86,
+      "label": { "zh-HK": "4. 永濟渠", "zh-CN": "4. 永济渠", "en": "4. Yongji Canal" },
+      "sublabel": { "zh-HK": "黃河 → 涿郡", "zh-CN": "黄河 → 涿郡", "en": "Yellow R. to Zhuojun" },
+      "note": {
+        "zh-HK": "若要繼續北運前往東北前線，糧船可從黃河轉入永濟渠，一路北抵涿郡，也方便轉運軍糧。",
+        "zh-CN": "若要继续北运前往东北前线，粮船可从黄河转入永济渠，一路北抵涿郡，也方便转运军粮。",
+        "en": "From the Yellow River, boats turned into the Yongji Canal to reach Zhuojun in the north, supporting frontier supply."
+      }
+    },
+    {
+      "id": "qiantang-basin",
+      "kind": "box",
+      "tone": "paper",
+      "x": 32, "y": 292, "w": 164, "h": 80,
+      "label": { "zh-HK": "錢塘江", "zh-CN": "钱塘江", "en": "Qiantang R." },
+      "sublabel": { "zh-HK": "南端起點餘杭", "zh-CN": "南端起点余杭", "en": "south end Yuhang" },
+      "note": {
+        "zh-HK": "錢塘江水系位於大運河最南端，餘杭是糧船北上的出發點。",
+        "zh-CN": "钱塘江水系位于大运河最南端，余杭是粮船北上的出发点。",
+        "en": "The Qiantang basin anchored the southern end of the canal around Yuhang."
+      }
+    },
+    {
+      "id": "yangzi-basin",
+      "kind": "box",
+      "tone": "paper",
+      "x": 214, "y": 292, "w": 164, "h": 80,
+      "label": { "zh-HK": "長江", "zh-CN": "长江", "en": "Yangzi R." },
+      "sublabel": { "zh-HK": "江都渡江轉運", "zh-CN": "江都渡江转运", "en": "cross at Jiangdu" },
+      "note": {
+        "zh-HK": "長江水量充沛，糧船於江都一帶渡江北轉，連接江南河與邗溝。",
+        "zh-CN": "长江水量充沛，粮船于江都一带渡江北转，连接江南河与邗沟。",
+        "en": "Boats crossed the broad Yangzi at Jiangdu to transfer from the Jiangnan Canal into the Hangou Canal."
+      }
+    },
+    {
+      "id": "huai-basin",
+      "kind": "box",
+      "tone": "paper",
+      "x": 396, "y": 292, "w": 166, "h": 80,
+      "label": { "zh-HK": "淮河", "zh-CN": "淮河", "en": "Huai R." },
+      "sublabel": { "zh-HK": "江淮糧食匯聚", "zh-CN": "江淮粮食汇聚", "en": "Jiang-Huai grain" },
+      "note": {
+        "zh-HK": "淮河位處長江與黃河之間，是江淮稻米轉運北上、進入通濟渠的中段節點。",
+        "zh-CN": "淮河位处长江与黄河之间，是江淮稻米转运北上、进入通济渠的中段节点。",
+        "en": "Lying between the Yangzi and Yellow rivers, the Huai acted as the middle link into the Tongji Canal."
+      }
+    },
+    {
+      "id": "yellow-basin",
+      "kind": "box",
+      "tone": "cinnabar",
+      "x": 580, "y": 292, "w": 166, "h": 80,
+      "label": { "zh-HK": "黃河", "zh-CN": "黄河", "en": "Yellow R." },
+      "sublabel": { "zh-HK": "鄰近洛陽樞紐", "zh-CN": "邻近洛阳枢纽", "en": "near Luoyang hub" },
+      "note": {
+        "zh-HK": "黃河一帶鄰近洛陽樞紐，既承接通濟渠南來的物資，又分流轉入永濟渠北運。",
+        "zh-CN": "黄河一带邻近洛阳枢纽，既承接通济渠南来的物资，又分流转入永济渠北运。",
+        "en": "The Yellow River junction beside Luoyang received southbound and northbound cargoes between the Tongji and Yongji canals."
+      }
+    },
+    {
+      "id": "hai-basin",
+      "kind": "box",
+      "tone": "paper",
+      "x": 764, "y": 292, "w": 164, "h": 80,
+      "label": { "zh-HK": "海河", "zh-CN": "海河", "en": "Hai R." },
+      "sublabel": { "zh-HK": "北達涿郡前線", "zh-CN": "北达涿郡前线", "en": "north to Zhuojun" },
+      "note": {
+        "zh-HK": "海河水系位於運河最北端，連結永濟渠與涿郡，讓物資能抵近北方邊防。",
+        "zh-CN": "海河水系位于运河最北端，连结永济渠与涿郡，让物资能抵近北方边防。",
+        "en": "The Hai basin formed the northernmost reach, connecting the Yongji Canal to Zhuojun."
+      }
+    },
+    {
+      "id": "luoyang-hub",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 200, "y": 444, "w": 560, "h": 80,
+      "label": { "zh-HK": "洛陽：全國運河與轉運樞紐", "zh-CN": "洛阳：全国运河与转运枢纽", "en": "Luoyang: hub of the canal network" },
+      "sublabel": { "zh-HK": "南糧北運集中再轉送京師與邊軍", "zh-CN": "南粮北运集中再转送京师与边军", "en": "collects southern grain for capital & frontier" },
+      "note": {
+        "zh-HK": "整個大運河網絡呈「以洛陽為中心」的格局：南方徵收的稻米先運抵洛陽，再轉送長安京師與北方邊軍。",
+        "zh-CN": "整个大运河网络呈「以洛阳为中心」的格局：南方征收的稻米先运抵洛阳，再转送长安京师与北方边军。",
+        "en": "Luoyang stood at the hub of the whole system: rice collected in the south was concentrated there before moving to Chang’an or frontier troops."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-jn-hg", "from": "jiangnan-canal", "to": "hangou-canal", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-hg-tj", "from": "hangou-canal", "to": "tongji-canal", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-tj-yj", "from": "tongji-canal", "to": "yongji-canal", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-jn-qt", "from": "jiangnan-canal", "to": "qiantang-basin", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 258 },
+    { "id": "e-hg-yz", "from": "hangou-canal", "to": "yangzi-basin", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 258 },
+    { "id": "e-hg-huai", "from": "hangou-canal", "to": "huai-basin", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 258 },
+    { "id": "e-tj-yr", "from": "tongji-canal", "to": "yellow-basin", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 258 },
+    { "id": "e-yj-hai", "from": "yongji-canal", "to": "hai-basin", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 258 },
+    { "id": "e-yz-ly", "from": "yangzi-basin", "to": "luoyang-hub", "route": "orthogonal", "style": "dashed", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 408, "label": { "zh-HK": "南糧北運", "zh-CN": "南粮北运", "en": "northbound grain" }, "labelOffset": { "x": -116, "y": -8 }, "labelOffsetEn": { "x": -120, "y": -8 } },
+    { "id": "e-yr-ly", "from": "yellow-basin", "to": "luoyang-hub", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 408, "label": { "zh-HK": "匯聚洛陽", "zh-CN": "汇聚洛阳", "en": "meets at Luoyang" }, "labelOffset": { "x": 112, "y": -8 }, "labelOffsetEn": { "x": 116, "y": -8 } }
+  ],
+  "modes": [
+    {
+      "id": "south-to-north",
+      "label": { "zh-HK": "南糧北運路線", "zh-CN": "南粮北运路线", "en": "South to north" },
+      "steps": [
+        {
+          "id": "leg-jiangnan",
+          "label": { "zh-HK": "1. 江南河出發", "zh-CN": "1. 江南河出发", "en": "1. Jiangnan Canal" },
+          "summary": {
+            "zh-HK": "糧船從錢塘江畔的餘杭出發，經江南河往北駛抵長江。",
+            "zh-CN": "粮船从钱塘江畔的余杭出发，经江南河往北驶抵长江。",
+            "en": "Grain boats started at Yuhang on the Qiantang River and sailed north up the Jiangnan Canal to the Yangzi."
+          },
+          "takeaway": {
+            "zh-HK": "運河先接通最南端的錢塘江與長江，把江南糧產納入幹線。",
+            "zh-CN": "运河先接通最南端的钱塘江与长江，把江南粮产纳入干线。",
+            "en": "Linking the Qiantang and Yangzi brought Jiangnan rice onto the trunk route."
+          },
+          "visibleNodes": ["west-east-problem", "jiangnan-canal", "qiantang-basin", "yangzi-basin"],
+          "highlightNodes": ["jiangnan-canal", "qiantang-basin"],
+          "visibleEdges": ["e-jn-qt"],
+          "highlightEdges": ["e-jn-qt"]
+        },
+        {
+          "id": "leg-hangou",
+          "label": { "zh-HK": "2. 邗溝連江淮", "zh-CN": "2. 邗沟连江淮", "en": "2. Hangou Canal" },
+          "summary": {
+            "zh-HK": "渡過長江後，船隊由江都轉入邗溝北上，接通淮河。",
+            "zh-CN": "渡过长江后，船队由江都转入邗沟北上，接通淮河。",
+            "en": "Crossing the Yangzi at Jiangdu, boats took the Hangou Canal north into the Huai basin."
+          },
+          "takeaway": {
+            "zh-HK": "江都位於長江與邗溝交界，成為重要的轉運節點。",
+            "zh-CN": "江都位于长江与邗沟交界，成为重要的转运节点。",
+            "en": "Jiangdu anchored the crucial crossing between the Yangzi and the Huai."
+          },
+          "visibleNodes": ["west-east-problem", "jiangnan-canal", "hangou-canal", "qiantang-basin", "yangzi-basin", "huai-basin"],
+          "highlightNodes": ["hangou-canal", "yangzi-basin", "huai-basin"],
+          "visibleEdges": ["e-jn-hg", "e-jn-qt", "e-hg-yz", "e-hg-huai"],
+          "highlightEdges": ["e-jn-hg", "e-hg-yz", "e-hg-huai"]
+        },
+        {
+          "id": "leg-tongji",
+          "label": { "zh-HK": "3. 通濟渠抵洛陽", "zh-CN": "3. 通济渠抵洛阳", "en": "3. Tongji & Luoyang" },
+          "summary": {
+            "zh-HK": "從淮河駛入通濟渠，直通黃河與洛陽一帶，南糧在此匯聚並轉運。",
+            "zh-CN": "从淮河驶入通济渠，直通黄河与洛阳一带，南粮在此汇聚并转运。",
+            "en": "From the Huai, the Tongji Canal reached the Yellow River and Luoyang, the central transfer hub."
+          },
+          "takeaway": {
+            "zh-HK": "洛陽是整個大運河網絡的樞紐，南糧北運須在此集中再分送。",
+            "zh-CN": "洛阳是整个大运河网络的枢纽，南粮北运须在此集中再分送。",
+            "en": "Luoyang acted as the hub where southern grain gathered before onward dispatch."
+          },
+          "visibleNodes": ["west-east-problem", "jiangnan-canal", "hangou-canal", "tongji-canal", "qiantang-basin", "yangzi-basin", "huai-basin", "yellow-basin", "luoyang-hub"],
+          "highlightNodes": ["tongji-canal", "yellow-basin", "luoyang-hub"],
+          "visibleEdges": ["e-jn-hg", "e-hg-tj", "e-jn-qt", "e-hg-yz", "e-hg-huai", "e-tj-yr", "e-yz-ly", "e-yr-ly"],
+          "highlightEdges": ["e-hg-tj", "e-tj-yr", "e-yr-ly"]
+        },
+        {
+          "id": "leg-yongji",
+          "label": { "zh-HK": "4. 永濟渠達涿郡", "zh-CN": "4. 永济渠达涿郡", "en": "4. Yongji to Zhuojun" },
+          "summary": {
+            "zh-HK": "由黃河轉入永濟渠，一路北達海河水系的涿郡，完成從南到北的連通。",
+            "zh-CN": "由黄河转入永济渠，一路北达海河水系的涿郡，完成从南到北的连通。",
+            "en": "From the Yellow River, boats entered the Yongji Canal and sailed north to Zhuojun in the Hai basin."
+          },
+          "takeaway": {
+            "zh-HK": "四段運河把原本東西向的五大水系織成一條南北運輸幹線。",
+            "zh-CN": "四段运河把原本东西向的五大水系织成一条南北运输干线。",
+            "en": "Four canal sections stitched five east-flowing basins into a single north–south spine."
+          },
+          "visibleNodes": ["west-east-problem", "jiangnan-canal", "hangou-canal", "tongji-canal", "yongji-canal", "qiantang-basin", "yangzi-basin", "huai-basin", "yellow-basin", "hai-basin", "luoyang-hub"],
+          "highlightNodes": ["yongji-canal", "hai-basin"],
+          "visibleEdges": ["e-jn-hg", "e-hg-tj", "e-tj-yj", "e-jn-qt", "e-hg-yz", "e-hg-huai", "e-tj-yr", "e-yj-hai", "e-yz-ly", "e-yr-ly"],
+          "highlightEdges": ["e-tj-yj", "e-yj-hai"]
+        }
+      ]
+    },
+    {
+      "id": "five-basins",
+      "label": { "zh-HK": "連通五大水系", "zh-CN": "连通五大水系", "en": "Five river basins" },
+      "steps": [
+        {
+          "id": "east-west-barrier",
+          "label": { "zh-HK": "1. 五大水系東西分流", "zh-CN": "1. 五大水系东西分流", "en": "1. Five basins" },
+          "summary": {
+            "zh-HK": "錢塘江、長江、淮河、黃河與海河大多由西向東流，天然水路難以直接南北相通。",
+            "zh-CN": "钱塘江、长江、淮河、黄河与海河大多由西向东流，天然水路难以直接南北相通。",
+            "en": "The Qiantang, Yangzi, Huai, Yellow and Hai rivers all flowed east, leaving no single natural north–south route."
+          },
+          "takeaway": {
+            "zh-HK": "大運河解決的是「跨水系南北運輸」的地理難題。",
+            "zh-CN": "大运河解决的是「跨水系南北运输」的地理难题。",
+            "en": "The canal solved a geographic problem: linking east–west rivers for north–south transport."
+          },
+          "visibleNodes": ["west-east-problem", "qiantang-basin", "yangzi-basin", "huai-basin", "yellow-basin", "hai-basin"],
+          "highlightNodes": ["west-east-problem", "qiantang-basin", "yangzi-basin", "huai-basin", "yellow-basin", "hai-basin"],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "hub-network",
+          "label": { "zh-HK": "2. 洛陽樞紐聯網", "zh-CN": "2. 洛阳枢纽联网", "en": "2. Hub network" },
+          "summary": {
+            "zh-HK": "隋代把四大河段串連起來，以洛陽為中心協調南糧北運，既支撐朝廷，也帶動沿線商貿。",
+            "zh-CN": "隋代把四大河段串连起来，以洛阳为中心协调南粮北运，既支撑朝廷，也带动沿线商贸。",
+            "en": "Connecting the four canals around Luoyang coordinated grain shipments north and boosted trade along the corridor."
+          },
+          "takeaway": {
+            "zh-HK": "把四大河段和五大水系對讀，便能記清整條大運河的走向。",
+            "zh-CN": "把四大河段和五大水系对读，便能记清整条大运河的走向。",
+            "en": "Pair the four canal sections with the five river basins to see the whole network at a glance."
+          },
+          "visibleNodes": ["west-east-problem", "jiangnan-canal", "hangou-canal", "tongji-canal", "yongji-canal", "qiantang-basin", "yangzi-basin", "huai-basin", "yellow-basin", "hai-basin", "luoyang-hub"],
+          "highlightNodes": ["luoyang-hub", "tongji-canal", "yellow-basin"],
+          "visibleEdges": ["e-jn-hg", "e-hg-tj", "e-tj-yj", "e-jn-qt", "e-hg-yz", "e-hg-huai", "e-tj-yr", "e-yj-hai", "e-yz-ly", "e-yr-ly"],
+          "highlightEdges": ["e-yz-ly", "e-yr-ly"]
+        }
+      ]
+    }
+  ]
+}
