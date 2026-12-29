@@ -31,6 +31,10 @@ const diagrams = [
   'qin-rapid-collapse',
   'han-recovery-to-emperor-wu',
   'shu-cloth-western-regions',
+  'cave-temples-cultural-exchange',
+  'sui-founding-to-unification',
+  'grand-canal-benefit-burden',
+  'tang-guangzhou-tuen-mun',
 ];
 const locales = [
   ['zh-HK', ''],
@@ -157,4 +161,4 @@ if (failures.length) {
   process.exit(1);
 }
 
-console.log('diagram QA: 0 overlaps and 0 clips across 24 diagrams, all modes/steps, 3 locales, desktop and mobile.');
+console.log('diagram QA: 0 overlaps and 0 clips across 28 diagrams, all modes/steps, 3 locales, desktop and mobile.');
