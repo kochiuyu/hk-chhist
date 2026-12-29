@@ -30,6 +30,10 @@ import pluralUnityArtefacts from '../data/s1/diagrams/plural-unity-artefacts.jso
 import zhouLordsLaterHegemony from '../data/s1/diagrams/zhou-lords-later-hegemony.json';
 import northernPeoplesComingTogether from '../data/s1/diagrams/northern-peoples-coming-together.json';
 import liShiminThrone from '../data/s1/diagrams/li-shimin-throne.json';
+import westernJinNorthSouthRegimes from '../data/s1/diagrams/western-jin-north-south-regimes.json';
+import cavalryMeetsYangzi from '../data/s1/diagrams/cavalry-meets-yangzi.json';
+import wuZetianToKaiyuan from '../data/s1/diagrams/wu-zetian-to-kaiyuan.json';
+import xuanzangBroughtBack from '../data/s1/diagrams/xuanzang-brought-back.json';
 import type {
   DiagramAnchor,
   DiagramEdge,
@@ -71,6 +75,10 @@ export const institutionalDiagrams: InstitutionalDiagramData[] = [
   zhouLordsLaterHegemony as unknown as InstitutionalDiagramData,
   northernPeoplesComingTogether as unknown as InstitutionalDiagramData,
   liShiminThrone as unknown as InstitutionalDiagramData,
+  westernJinNorthSouthRegimes as unknown as InstitutionalDiagramData,
+  cavalryMeetsYangzi as unknown as InstitutionalDiagramData,
+  wuZetianToKaiyuan as unknown as InstitutionalDiagramData,
+  xuanzangBroughtBack as unknown as InstitutionalDiagramData,
 ];
 
 export const diagramsById = new Map(institutionalDiagrams.map((item) => [item.id, item]));
