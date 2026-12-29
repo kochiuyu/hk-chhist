@@ -2481,6 +2481,7 @@ for (const { id, title, sets, comparison, alternative } of papers) {
 // Senior supplements share chapter IDs, audio files and the lesson draft store.
 const entryQuestions = dse('entry-questions');
 const paths = dse('paths');
+if (Object.keys(paths).length !== Object.keys(chapters).length) fail('incomplete Turning points coverage');
 for (const [code, path] of Object.entries(paths)) {
   if (!Object.hasOwn(chapters, code) || !Number.isInteger(path.page) || path.page < 12 || path.page > 34
     || ![path.title, path.question, path.answer].every(isLocalized)

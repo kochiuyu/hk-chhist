@@ -13,3 +13,16 @@ The [HKEAA assessment framework](https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subje
 The [third core volume corrections](https://www.hkep.com/nss/CHIST2/misc/SRCHIST_Core_bk3_corrigenda.pdf) distinguish the start of Allied counterattacks in Burma from the outcome of the campaign (textbook p. 162). [B7](https://kochiuyu.github.io/hk-chhist/en/studies/s5/b7/#turning-points) separates the loss of a port, a railway link, parallel campaigns, construction and the arrival of a convoy. The [US Army account of the China–Burma–India theatre](https://www.ibiblio.org/hyperwar/USA/USA-CBI-Time/) offers a military perspective on the campaign.
 
 The [fourth volume corrections](https://www.hkep.com/nss/CHIST2/misc/SRCHIST_Core_bk4_corrigenda.pdf) include industrial output series. In [B11](https://kochiuyu.github.io/hk-chhist/en/studies/s5/b11/#turning-points) compare the five output series in the chapter with the example of a garment order. Students distinguish the value shipped, the processing fee and the worker’s real earnings. For [B12](https://kochiuyu.github.io/hk-chhist/en/studies/s5/b12/#turning-points), check the constitutional example against [Article 154](https://www.basiclaw.gov.hk/en/basiclaw/chapter7.html).
+
+## Elective enquiries
+
+| Unit | A useful contrast | Evidence to look for |
+|---|---|---|
+| 1 | [C2](https://kochiuyu.github.io/hk-chhist/en/studies/s6/c2/#turning-points) recording a song and standardising it | Differences between transcriptions, singers and occasions |
+| 2 | [C6](https://kochiuyu.github.io/hk-chhist/en/studies/s6/c6/#turning-points) kiln, workshop and export port | Excavated fragments, workshop accounts and shipping orders |
+| 3 | [C10](https://kochiuyu.github.io/hk-chhist/en/studies/s6/c10/#turning-points) running an institution and influencing another government | Hospital records, reprints and citations in memorials |
+| 4 | [C14](https://kochiuyu.github.io/hk-chhist/en/studies/s6/c14/#turning-points) background of graduates and likelihood of passing | Registers of successful candidates plus entry records |
+| 5 | [C17](https://kochiuyu.github.io/hk-chhist/en/studies/s6/c17/#turning-points) foundation date and later rebuilding | Inscription, masonry, patronage and burial evidence |
+| 6 | [C21](https://kochiuyu.github.io/hk-chhist/en/studies/s6/c21/#turning-points) household income and personal control | Work-point registers, time diaries and expenditure decisions |
+
+The evidence column suggests what a student should seek. Some of these records may never have been kept or may not survive.
