@@ -1,0 +1,438 @@
+{
+  "id": "four-choices-in-disorder",
+  "grade": "s1",
+  "topicId": "spring-autumn-warring-states",
+  "periodId": "prehistoric-xia-shang-zhou",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "亂世人物示意",
+    "zh-CN": "乱世人物示意",
+    "en": "Four responses diagram"
+  },
+  "title": {
+    "zh-HK": "四個人在亂世中的選擇圖",
+    "zh-CN": "四个人在乱世中的选择图",
+    "en": "Four people’s choices in a time of disorder"
+  },
+  "subtitle": {
+    "zh-HK": "按延伸研習，比較孔子、勾踐、蘇秦和荊軻怎樣回應戰亂。課程建議人物就是這四位。",
+    "zh-CN": "按延伸研习，比较孔子、勾践、苏秦和荆轲怎样回应战乱。课程建议人物就是这四位。",
+    "en": "Follow the further-study section: Confucius, Goujian, Su Qin and Jing Ke. The curriculum names these four for the case study."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按中一延伸研習「四個人在亂世中的選擇」整理。四個人是課程建議的孔子、勾踐、蘇秦、荊軻，沒有改用其他人物。燕太子丹派荊軻入秦，圖中把他放在荊軻選擇的背景，不另算第五人。「臥薪嘗膽」是後人的形容。《史記》寫成於漢代，私人談話很難逐字核實。",
+    "zh-CN": "示意图按中一延伸研习「四个人在乱世中的选择」整理。四个人是课程建议的孔子、勾践、苏秦、荆轲，没有改用其他人物。燕太子丹派荆轲入秦，图中把他放在荆轲选择的背景，不另算第五人。「卧薪尝胆」是后人的形容。《史记》写成于汉代，私人谈话很难逐字核实。",
+    "en": "The diagram follows the S1 further study of four responses to conflict. The four people are the curriculum suggestions: Confucius, Goujian, Su Qin and Jing Ke. Crown Prince Dan of Yan sent Jing Ke; he is background to that choice, not a fifth case. “Sleeping on brushwood and tasting gall” is a later description. The Records of the Grand Historian were written under the Han, and private speech is hard to verify word for word."
+  },
+  "nodes": [
+    {
+      "id": "disorder",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 180, "y": 22, "w": 600, "h": 54,
+      "label": { "zh-HK": "亂世中的四種選擇", "zh-CN": "乱世中的四种选择", "en": "Four choices in a time of disorder" },
+      "note": {
+        "zh-HK": "春秋戰國戰事頻仍。延伸研習選了四個人：孔子周遊講學，勾踐敗後復國，蘇秦遊說合縱，荊軻受燕太子丹所派出使刺秦。比較他們，是看不同身分的人怎樣回應同一個亂世。",
+        "zh-CN": "春秋战国战事频仍。延伸研习选了四个人：孔子周游讲学，勾践败后复国，苏秦游说合纵，荆轲受燕太子丹所派出使刺秦。比较他们，是看不同身份的人怎样回应同一个乱世。",
+        "en": "The Spring and Autumn and Warring States years were full of war. The further study chooses four people: Confucius travelled and taught, Goujian rebuilt after defeat, Su Qin urged a vertical alliance, and Jing Ke went to Qin at Crown Prince Dan’s sending. Compare how people of different positions answered the same disorder."
+      }
+    },
+    {
+      "id": "confucius",
+      "kind": "card",
+      "tone": "jade",
+      "x": 28, "y": 100, "w": 214, "h": 86,
+      "label": { "zh-HK": "孔子", "zh-CN": "孔子", "en": "Confucius" },
+      "sublabel": { "zh-HK": "公元前 551 至前 479 年", "zh-CN": "公元前 551 至前 479 年", "en": "551–479 BCE" },
+      "note": {
+        "zh-HK": "孔子周遊列國，向國君講述仁與禮，又藉教學把主張傳給弟子。他重視統治者以身作則，讓人懂得甚麼行為可恥。",
+        "zh-CN": "孔子周游列国，向国君讲述仁与礼，又藉教学把主张传给弟子。他重视统治者以身作则，让人懂得什么行为可耻。",
+        "en": "Confucius travelled among the states, urging rulers to practise humaneness and ritual, and taught those ideas to his pupils. He wanted rulers to set an example so people would recognise shameful conduct."
+      }
+    },
+    {
+      "id": "goujian",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 258, "y": 100, "w": 214, "h": 86,
+      "label": { "zh-HK": "勾踐", "zh-CN": "勾践", "en": "Goujian" },
+      "sublabel": { "zh-HK": "越王 · 敗後復國", "zh-CN": "越王 · 败后复国", "en": "King of Yue · rebuilt" },
+      "note": {
+        "zh-HK": "越王勾踐敗於吳國後，集中力量恢復國力，最終滅吳。後人以「臥薪嘗膽」形容他的忍耐和決心。",
+        "zh-CN": "越王勾践败于吴国后，集中力量恢复国力，最终灭吴。后人以「卧薪尝胆」形容他的忍耐和决心。",
+        "en": "After losing to Wu, King Goujian of Yue rebuilt his state and eventually conquered Wu. Later writers used “sleeping on brushwood and tasting gall” for his patience and resolve."
+      }
+    },
+    {
+      "id": "suqin",
+      "kind": "card",
+      "tone": "paper",
+      "x": 488, "y": 100, "w": 214, "h": 86,
+      "label": { "zh-HK": "蘇秦", "zh-CN": "苏秦", "en": "Su Qin" },
+      "sublabel": { "zh-HK": "遊說六國合縱", "zh-CN": "游说六国合纵", "en": "urged six states to ally" },
+      "note": {
+        "zh-HK": "面對秦國兼併六國的威脅，蘇秦遊說六國聯手抗秦，稱為合縱。這種做法要說服多國合作。",
+        "zh-CN": "面对秦国兼并六国的威胁，苏秦游说六国联手抗秦，称为合纵。这种做法要说服多国合作。",
+        "en": "Faced with Qin’s annexations, Su Qin urged six states to stand together against Qin. This was the vertical alliance. The plan depended on persuading several rulers to cooperate."
+      }
+    },
+    {
+      "id": "jingke",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 718, "y": 100, "w": 214, "h": 86,
+      "label": { "zh-HK": "荊軻", "zh-CN": "荆轲", "en": "Jing Ke" },
+      "sublabel": { "zh-HK": "公元前 227 年刺秦", "zh-CN": "公元前 227 年刺秦", "en": "attempt in 227 BCE" },
+      "note": {
+        "zh-HK": "燕太子丹派荊軻在公元前 227 年刺殺秦王。事敗，荊軻被殺。這種做法把成敗押在一次行動上。",
+        "zh-CN": "燕太子丹派荆轲在公元前 227 年刺杀秦王。事败，荆轲被杀。这种做法把成败押在一次行动上。",
+        "en": "Crown Prince Dan of Yan sent Jing Ke to assassinate the king of Qin in 227 BCE. The attempt failed and Jing Ke was killed. The plan staked success on a single encounter."
+      }
+    },
+    {
+      "id": "teach",
+      "kind": "box",
+      "tone": "jade",
+      "x": 28, "y": 214, "w": 214, "h": 78,
+      "label": { "zh-HK": "講仁與禮", "zh-CN": "讲仁与礼", "en": "Teach ritual and care" },
+      "sublabel": { "zh-HK": "說服國君，傳給弟子", "zh-CN": "说服国君，传给弟子", "en": "rulers and pupils" },
+      "note": {
+        "zh-HK": "孔子的選擇不是出兵兼併，而是周遊講述仁與禮，並用教學保存主張。課文把這放在亂世中士人可以怎樣回應秩序崩壞。",
+        "zh-CN": "孔子的选择不是出兵兼并，而是周游讲述仁与礼，并用教学保存主张。课文把这放在乱世中士人可以怎样回应秩序崩坏。",
+        "en": "Confucius did not answer disorder by annexing states. He travelled to speak of humaneness and ritual, and teaching carried the ideas onward."
+      }
+    },
+    {
+      "id": "endure",
+      "kind": "box",
+      "tone": "ochre",
+      "x": 258, "y": 214, "w": 214, "h": 78,
+      "label": { "zh-HK": "忍辱再滅吳", "zh-CN": "忍辱再灭吴", "en": "Endure, then defeat Wu" },
+      "sublabel": { "zh-HK": "前 494 年和，前 473 年滅吳", "zh-CN": "前 494 年和，前 473 年灭吴", "en": "peace 494; Wu fell 473" },
+      "note": {
+        "zh-HK": "公元前 494 年，勾踐在會稽受困，向吳求和，取得喘息。其後恢復生產和兵力。吳王夫差北上爭霸，軍力分散，越國乘機進攻，公元前 473 年滅吳。除了決心，資源消長和用兵時機同樣重要。",
+        "zh-CN": "公元前 494 年，勾践在会稽受困，向吴求和，取得喘息。其后恢复生产和兵力。吴王夫差北上争霸，军力分散，越国乘机进攻，公元前 473 年灭吴。除了决心，资源消长和用兵时机同样重要。",
+        "en": "Trapped at Kuaiji in 494 BCE, Goujian sought peace and gained time. Yue rebuilt production and troops. As Fuchai campaigned north, Wu’s forces dispersed. Yue attacked and destroyed Wu in 473 BCE. Resolve mattered, and so did resources and timing."
+      }
+    },
+    {
+      "id": "hezong",
+      "kind": "box",
+      "tone": "paper",
+      "x": 488, "y": 214, "w": 214, "h": 78,
+      "label": { "zh-HK": "合縱聯手抗秦", "zh-CN": "合纵联手抗秦", "en": "Vertical alliance" },
+      "sublabel": { "zh-HK": "要說服多國合作", "zh-CN": "要说服多国合作", "en": "needs several rulers" },
+      "note": {
+        "zh-HK": "合縱要一國出兵救鄰國，自己負擔軍費，其他國家卻同樣受惠。秦又可逐一利誘或威嚇各國，遊說它們單獨與秦結盟，稱為連橫。所以共同怕秦的國家仍難長期合作。",
+        "zh-CN": "合纵要一国出兵救邻国，自己负担军费，其他国家却同样受惠。秦又可逐一利诱或威吓各国，游说它们单独与秦结盟，称为连横。所以共同怕秦的国家仍难长期合作。",
+        "en": "In a vertical alliance, a state that rescued a neighbour paid the costs while others shared the gain. Qin could also induce or threaten states into separate pacts, called lianheng. A common fear of Qin still left cooperation fragile."
+      }
+    },
+    {
+      "id": "strike",
+      "kind": "box",
+      "tone": "cinnabar",
+      "x": 718, "y": 214, "w": 214, "h": 78,
+      "label": { "zh-HK": "一次行動刺秦", "zh-CN": "一次行动刺秦", "en": "One strike at Qin" },
+      "sublabel": { "zh-HK": "太子丹所派，事敗", "zh-CN": "太子丹所派，事败", "en": "sent by Dan; it failed" },
+      "note": {
+        "zh-HK": "據《史記．刺客列傳》，荊軻帶着樊於期的首級和督亢地圖入秦，才有機會接近秦王。「圖窮匕見」說的是地圖展開到盡頭，藏着的匕首露出來。課文提醒：年代和秦軍行動可以比對，臨別私語卻很難逐字核實。",
+        "zh-CN": "据《史记．刺客列传》，荆轲带着樊於期的首级和督亢地图入秦，才有机会接近秦王。「图穷匕见」说的是地图展开到尽头，藏着的匕首露出来。课文提醒：年代和秦军行动可以比对，临别私语却很难逐字核实。",
+        "en": "In the Records of the Grand Historian, Jing Ke took Fan Yuqi’s head and the Dukang map to gain an audience. “The dagger appears as the map unrolls” comes from the concealed weapon. Dates and later Qin troop movements can be checked; farewell speeches are much harder to verify."
+      }
+    },
+    {
+      "id": "compare-pair",
+      "kind": "band",
+      "tone": "ink",
+      "x": 28, "y": 322, "w": 904, "h": 78,
+      "label": { "zh-HK": "蘇秦要多國合作，荊軻押在一次行動", "zh-CN": "苏秦要多国合作，荆轲押在一次行动", "en": "Su Qin needed allies; Jing Ke staked one meeting" },
+      "sublabel": { "zh-HK": "孔子靠講學，勾踐靠復國；四人都在回應戰亂", "zh-CN": "孔子靠讲学，勾践靠复国；四人都在回应战乱", "en": "Confucius taught; Goujian rebuilt; all four answered war" },
+      "note": {
+        "zh-HK": "課文特別比較蘇秦和荊軻：一種要說服多國合作，另一種把成敗押在一次行動上。孔子和勾踐則分別用講學和復國來回應春秋的亂局。比較時要看各人的身分、可用的力量，以及後人怎樣記述他們。",
+        "zh-CN": "课文特别比较苏秦和荆轲：一种要说服多国合作，另一种把成败押在一次行动上。孔子和勾践则分别用讲学和复国来回应春秋的乱局。比较时要看各人的身份、可用的力量，以及后人怎样记述他们。",
+        "en": "The lesson especially compares Su Qin and Jing Ke: one needed several states to cooperate, the other staked everything on one encounter. Confucius and Goujian answered Spring and Autumn disorder by teaching and by rebuilding. Compare each person’s position, available power, and how later writers told the story."
+      }
+    },
+    {
+      "id": "sources",
+      "kind": "card",
+      "tone": "paper",
+      "x": 28, "y": 424, "w": 904, "h": 104,
+      "label": { "zh-HK": "後人記述要分開查證", "zh-CN": "后人记述要分开查证", "en": "Later accounts need separate checks" },
+      "sublabel": { "zh-HK": "臥薪嘗膽是後人形容 · 《史記》成於漢代 · 私語難逐字核實", "zh-CN": "卧薪尝胆是后人形容 · 《史记》成于汉代 · 私语难逐字核实", "en": "later idiom for Goujian · Records written under Han · private speech hard to verify" },
+      "note": {
+        "zh-HK": "「臥薪嘗膽」是後人形容勾踐的忍耐，不能單靠這個故事解釋越國為何滅吳。司馬遷在漢代才寫成荊軻列傳。行刺年代和秦軍隨後行動可以和各國紀年比對，私人談話卻很難逐字核實。",
+        "zh-CN": "「卧薪尝胆」是后人形容勾践的忍耐，不能单靠这个故事解释越国为何灭吴。司马迁在汉代才写成荆轲列传。行刺年代和秦军随后行动可以和各国纪年比对，私人谈话却很难逐字核实。",
+        "en": "The brushwood-and-gall story is a later description of Goujian’s endurance; it cannot by itself explain Yue’s victory. Sima Qian wrote Jing Ke’s biography under the Han. The date of the attempt and later Qin campaigns can be checked against chronicles. Private conversations cannot be verified word for word."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "d-confucius",
+      "from": "disorder",
+      "to": "confucius",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 88
+    },
+    {
+      "id": "d-goujian",
+      "from": "disorder",
+      "to": "goujian",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 88
+    },
+    {
+      "id": "d-suqin",
+      "from": "disorder",
+      "to": "suqin",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "paper",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 88
+    },
+    {
+      "id": "d-jingke",
+      "from": "disorder",
+      "to": "jingke",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 88
+    },
+    {
+      "id": "confucius-teach",
+      "from": "confucius",
+      "to": "teach",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "goujian-endure",
+      "from": "goujian",
+      "to": "endure",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "suqin-hezong",
+      "from": "suqin",
+      "to": "hezong",
+      "route": "straight",
+      "style": "solid",
+      "tone": "paper",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "jingke-strike",
+      "from": "jingke",
+      "to": "strike",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "teach-compare",
+      "from": "teach",
+      "to": "compare-pair",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "endure-compare",
+      "from": "endure",
+      "to": "compare-pair",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "hezong-compare",
+      "from": "hezong",
+      "to": "compare-pair",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "strike-compare",
+      "from": "strike",
+      "to": "compare-pair",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "compare-sources",
+      "from": "compare-pair",
+      "to": "sources",
+      "route": "straight",
+      "style": "dashed",
+      "tone": "paper",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "label": { "zh-HK": "查證", "zh-CN": "查证", "en": "check" },
+      "labelOffset": { "x": 28, "y": 4 },
+      "labelOffsetEn": { "x": 32, "y": 4 }
+    }
+  ],
+  "modes": [
+    {
+      "id": "four",
+      "label": { "zh-HK": "四人各自的選擇", "zh-CN": "四人各自的选择", "en": "Each person’s choice" },
+      "steps": [
+        {
+          "id": "four-confucius-goujian",
+          "label": { "zh-HK": "孔子與勾踐", "zh-CN": "孔子与勾践", "en": "Confucius and Goujian" },
+          "summary": {
+            "zh-HK": "孔子周遊列國講仁與禮，又教學傳弟子。勾踐敗於吳後恢復國力，最終滅吳。後人以臥薪嘗膽形容他。",
+            "zh-CN": "孔子周游列国讲仁与礼，又教学传弟子。勾践败于吴后恢复国力，最终灭吴。后人以卧薪尝胆形容他。",
+            "en": "Confucius travelled to teach humaneness and ritual. Goujian rebuilt Yue after defeat and later conquered Wu. Later writers described his endurance with a famous idiom."
+          },
+          "takeaway": {
+            "zh-HK": "一個士人用講學回應亂世，一個君主用復國回應戰敗。",
+            "zh-CN": "一个士人用讲学回应乱世，一个君主用复国回应战败。",
+            "en": "A scholar answered disorder by teaching; a king answered defeat by rebuilding."
+          },
+          "visibleNodes": ["disorder", "confucius", "goujian", "teach", "endure"],
+          "highlightNodes": ["confucius", "goujian"],
+          "visibleEdges": ["d-confucius", "d-goujian", "confucius-teach", "goujian-endure"],
+          "highlightEdges": ["confucius-teach", "goujian-endure"]
+        },
+        {
+          "id": "four-suqin-jingke",
+          "label": { "zh-HK": "蘇秦與荊軻", "zh-CN": "苏秦与荆轲", "en": "Su Qin and Jing Ke" },
+          "summary": {
+            "zh-HK": "蘇秦遊說六國合縱抗秦。燕太子丹派荊軻於公元前 227 年刺秦，事敗被殺。",
+            "zh-CN": "苏秦游说六国合纵抗秦。燕太子丹派荆轲于公元前 227 年刺秦，事败被杀。",
+            "en": "Su Qin urged six states to ally against Qin. Crown Prince Dan sent Jing Ke in 227 BCE; the attempt failed and Jing Ke died."
+          },
+          "takeaway": {
+            "zh-HK": "面對秦的兼併，一種選擇是聯合，一種選擇是行刺。",
+            "zh-CN": "面对秦的兼并，一种选择是联合，一种选择是行刺。",
+            "en": "Against Qin’s annexations, one choice was alliance and the other was assassination."
+          },
+          "visibleNodes": ["disorder", "suqin", "jingke", "hezong", "strike"],
+          "highlightNodes": ["suqin", "jingke"],
+          "visibleEdges": ["d-suqin", "d-jingke", "suqin-hezong", "jingke-strike"],
+          "highlightEdges": ["suqin-hezong", "jingke-strike"]
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "label": { "zh-HK": "比較四種做法", "zh-CN": "比较四种做法", "en": "Compare the four responses" },
+      "steps": [
+        {
+          "id": "compare-alliance-strike",
+          "label": { "zh-HK": "合縱對刺秦", "zh-CN": "合纵对刺秦", "en": "Alliance against assassination" },
+          "summary": {
+            "zh-HK": "蘇秦要說服多國合作，但各國利害不同，秦又可用連橫拆散同盟。荊軻把成敗押在一次朝見上。",
+            "zh-CN": "苏秦要说服多国合作，但各国利害不同，秦又可用连横拆散同盟。荆轲把成败押在一次朝见上。",
+            "en": "Su Qin needed several rulers to cooperate, yet their interests differed and Qin could break the league with separate pacts. Jing Ke staked the outcome on one audience."
+          },
+          "takeaway": {
+            "zh-HK": "合作難維持，一次行動也未必能扭轉兼併。",
+            "zh-CN": "合作难维持，一次行动也未必能扭转兼并。",
+            "en": "Cooperation was hard to keep, and a single strike might not stop annexation."
+          },
+          "visibleNodes": ["suqin", "jingke", "hezong", "strike", "compare-pair"],
+          "highlightNodes": ["hezong", "strike", "compare-pair"],
+          "visibleEdges": ["suqin-hezong", "jingke-strike", "hezong-compare", "strike-compare"],
+          "highlightEdges": ["hezong-compare", "strike-compare"]
+        },
+        {
+          "id": "compare-all",
+          "label": { "zh-HK": "四人放在一起", "zh-CN": "四人放在一起", "en": "Place all four together" },
+          "summary": {
+            "zh-HK": "孔子講學，勾踐復國，蘇秦合縱，荊軻刺秦。四人的身分和可用力量不同，回應亂世的方法也不同。",
+            "zh-CN": "孔子讲学，勾践复国，苏秦合纵，荆轲刺秦。四人的身份和可用力量不同，回应乱世的方法也不同。",
+            "en": "Confucius taught, Goujian rebuilt, Su Qin allied and Jing Ke struck. Their positions and available power differed, so their answers to disorder differed."
+          },
+          "takeaway": {
+            "zh-HK": "延伸研習要比較選擇，不是只記四個名字。",
+            "zh-CN": "延伸研习要比较选择，不是只记四个名字。",
+            "en": "The further study asks for a comparison of choices, not a list of four names."
+          },
+          "visibleNodes": ["disorder", "confucius", "goujian", "suqin", "jingke", "teach", "endure", "hezong", "strike", "compare-pair"],
+          "highlightNodes": ["compare-pair"],
+          "visibleEdges": ["d-confucius", "d-goujian", "d-suqin", "d-jingke", "confucius-teach", "goujian-endure", "suqin-hezong", "jingke-strike", "teach-compare", "endure-compare", "hezong-compare", "strike-compare"],
+          "highlightEdges": ["teach-compare", "endure-compare", "hezong-compare", "strike-compare"]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "label": { "zh-HK": "怎樣讀後人記述", "zh-CN": "怎样读后人记述", "en": "How to read later accounts" },
+      "steps": [
+        {
+          "id": "sources-goujian",
+          "label": { "zh-HK": "臥薪嘗膽不夠解釋", "zh-CN": "卧薪尝胆不够解释", "en": "The idiom is not enough" },
+          "summary": {
+            "zh-HK": "勾踐在會稽求和後恢復生產和兵力。夫差北上爭霸，軍力分散。滅吳還要看資源和時機，不能只講忍耐故事。",
+            "zh-CN": "勾践在会稽求和后恢复生产和兵力。夫差北上争霸，军力分散。灭吴还要看资源和时机，不能只讲忍耐故事。",
+            "en": "After seeking peace at Kuaiji, Goujian restored production and troops. Fuchai’s northern campaigns dispersed Wu’s forces. Victory also depended on resources and timing."
+          },
+          "takeaway": {
+            "zh-HK": "後人的形容可以幫助記憶，解釋勝負仍要看兩國條件。",
+            "zh-CN": "后人的形容可以帮助记忆，解释胜负仍要看两国条件。",
+            "en": "A later idiom can aid memory. Explaining the victory still needs both states’ conditions."
+          },
+          "visibleNodes": ["goujian", "endure", "sources"],
+          "highlightNodes": ["endure", "sources"],
+          "visibleEdges": ["goujian-endure"],
+          "highlightEdges": ["goujian-endure"]
+        },
+        {
+          "id": "sources-jingke",
+          "label": { "zh-HK": "《史記》與查證", "zh-CN": "《史记》与查证", "en": "The Records and checking" },
+          "summary": {
+            "zh-HK": "《刺客列傳》寫荊軻獻樊於期首級和督亢地圖。司馬遷在漢代成書。年代可對紀年，私語難逐字核實。",
+            "zh-CN": "《刺客列传》写荆轲献樊於期首级和督亢地图。司马迁在汉代成书。年代可对纪年，私语难逐字核实。",
+            "en": "The Assassins chapter says Jing Ke offered Fan Yuqi’s head and the Dukang map. Sima Qian wrote under the Han. Dates can be checked; private speech cannot be verified word for word."
+          },
+          "takeaway": {
+            "zh-HK": "讀四個人的故事，要分開事蹟、年代和後來寫成的敘事。",
+            "zh-CN": "读四个人的故事，要分开事迹、年代和后来写成的叙事。",
+            "en": "When reading these four lives, separate the deeds, the dates and the later narrative."
+          },
+          "visibleNodes": ["jingke", "strike", "compare-pair", "sources"],
+          "highlightNodes": ["sources"],
+          "visibleEdges": ["jingke-strike", "strike-compare", "compare-sources"],
+          "highlightEdges": ["compare-sources"]
+        }
+      ]
+    }
+  ]
+}

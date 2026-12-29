@@ -34,6 +34,9 @@ The interactive SVG diagrams on this site and the later `video-factory` renderer
 | `src/data/s1/diagrams/sui-founding-to-unification.json` | Why founding Sui in 581 and conquering Chen in 589 were eight years apart. Topic: `sui-kaihuang`. |
 | `src/data/s1/diagrams/grand-canal-benefit-burden.json` | Cause and effect of the Grand Canal’s help and burden. Topic: `sui-grand-canal`. |
 | `src/data/s1/diagrams/tang-guangzhou-tuen-mun.json` | Why the army guarding Guangzhou was stationed at Tuen Mun. Topic: `tang-open-society`. |
+| `src/data/s1/diagrams/xia-shang-zhou-succession-evidence.json` | Evidence left by the rise and fall of Xia, Shang and Zhou. Topic: `origin-of-chinese-ethnicities`. |
+| `src/data/s1/diagrams/four-choices-in-disorder.json` | Confucius, Goujian, Su Qin and Jing Ke: four choices in a time of disorder. Topic: `spring-autumn-warring-states`. |
+| `src/data/s1/diagrams/tang-horse-riding-woman-figurine.json` | What a Tang horse-riding figurine of a woman can tell us. Topic: `tang-open-society`. |
 | `src/lib/diagrams.ts` | Loads the registered diagram files, indexes them by topic, and computes edge paths from node boxes. |
 | `src/components/InstitutionalDiagram.astro` | Publication-grade SVG renderer with mode tabs, Prev / Next / Play, and clickable node notes. |
 
