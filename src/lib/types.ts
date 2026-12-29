@@ -433,6 +433,7 @@ export interface WarSimulationData {
   homeFactionId?: string;
   openingLabel?: Localized;
   unifiedNote?: Localized;
+  showPasses?: boolean;
 }
 
 export type DiagramNodeKind = 'seal' | 'card' | 'box' | 'band';

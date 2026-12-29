@@ -1,0 +1,763 @@
+{
+  "id": "chibi-feishui-tactical",
+  "grade": "s1",
+  "topicId": "wei-jin-division",
+  "periodId": "three-kingdoms-jin-nb",
+  "baseMapId": "middle-yangtze-huai",
+  "homeFactionId": "cao",
+  "title": {
+    "zh-HK": "赤壁與淝水：以少勝多戰術對照",
+    "zh-CN": "赤壁与淝水：以少胜多战术对照",
+    "en": "Red Cliffs and Feishui: two river battles"
+  },
+  "subtitle": {
+    "zh-HK": "208 / 383 年｜同一長江—淮河戰場上的兩次南下受挫",
+    "zh-CN": "208 / 383 年｜同一长江—淮河战场上的两次南下受挫",
+    "en": "208 / 383 · Two northern advances checked on the Yangtze–Huai theatre"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：長江、漢水、淮河與湖泊按真實地理投影繪製。赤壁確切戰場仍有不同說法，圖上標示長江中游相對位置。",
+    "zh-CN": "此图为历史示意图：长江、汉水、淮河与湖泊按真实地理投影绘制。赤壁确切战场仍有不同说法，图上标示长江中游相对位置。",
+    "en": "This schematic map projects the Yangtze, Han and Huai rivers and the lakes. The exact Red Cliffs battlefield is still debated; the marker shows the middle Yangtze location used in this lesson."
+  },
+  "openingLabel": {
+    "zh-HK": "赤壁前夕",
+    "zh-CN": "赤壁前夕",
+    "en": "Before Red Cliffs"
+  },
+  "unifiedNote": {
+    "zh-HK": "兩戰之後，南方政權都保住了長江防線。",
+    "zh-CN": "两战之后，南方政权都保住了长江防线。",
+    "en": "After both battles, southern regimes kept the Yangtze line."
+  },
+  "factions": [
+    {
+      "id": "cao",
+      "name": {
+        "zh-HK": "曹軍",
+        "zh-CN": "曹军",
+        "en": "Cao Cao"
+      },
+      "color": "#8c2f2a",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "sun-liu",
+      "name": {
+        "zh-HK": "孫劉",
+        "zh-CN": "孙刘",
+        "en": "Sun–Liu"
+      },
+      "color": "#3d6f78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "qin",
+      "name": {
+        "zh-HK": "前秦",
+        "zh-CN": "前秦",
+        "en": "Former Qin"
+      },
+      "color": "#6a4d7a",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "jin",
+      "name": {
+        "zh-HK": "東晉",
+        "zh-CN": "东晋",
+        "en": "Eastern Jin"
+      },
+      "color": "#3d5a4c",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "jingzhou",
+      "faction": "cao",
+      "annexedYear": null,
+      "d": "M52.8 521.5L60.3 522.3L67.8 523.1L75.4 523.9L82.9 524.7L90.4 525.4L97.9 526.2L105.5 527L113 527.8L120.5 528.6L128 529.4L135.5 530.2L143.1 531L150.6 531.8L158.1 532.5L165.6 533.3L173.1 534.1L180.7 534.9L188.2 535.7L195.7 536.5L203.2 537.3L210.8 538.1L218.3 538.9L225.8 539.7L233.3 540.4L240.8 541.2L248.4 542L255.9 542.8L263.4 543.6L270.9 544.4L278.4 545.2L286 546L293.5 546.8L301 547.5L308.5 548.3L316.1 549.1L323.6 549.9L331.1 550.7L333.6 543.6L336.2 536.5L338.7 529.4L341.2 522.4L343.8 515.3L346.3 508.2L348.8 501.1L351.4 494L353.9 486.9L356.4 479.8L359 472.7L361.5 465.7L364 458.6L366.6 451.5L369.1 444.4L371.6 437.3L374.2 430.2L376.7 423.1L379.2 416.1L381.8 409L384.3 401.9L386.8 394.8L389.4 387.7L391.9 380.6L394.4 373.5L397 366.4L399.5 359.4L402 352.3L404.6 345.2L407.1 338.1L401.6 333.1L396.1 328.1L390.6 323.1L385.1 318.1L379.6 313.1L374.1 308.1L368.6 303L363.1 298L357.6 293L352.1 288L346.6 283L341.1 278L335.6 273L330.1 268L324.6 263L319.1 258L313.6 253L308.1 248L302.6 243L297.1 237.9L291.6 232.9L286.1 227.9L280.6 222.9L275.1 217.9L269.6 212.9L264.1 207.9L257.1 210.2L250.1 212.4L243 214.7L236 216.9L229 219.2L222 221.4L215 223.7L207.9 225.9L200.9 228.2L193.9 230.4L186.9 232.7L179.9 234.9L172.9 237.2L165.8 239.4L158.8 241.7L151.8 243.9L144.8 246.2L137.8 248.4L130.7 250.7L123.7 252.9L116.7 255.2L109.7 257.4L102.7 259.7L95.6 261.9L88.6 264.2L81.6 266.4Z",
+      "label": {
+        "x": 151.9,
+        "y": 333
+      },
+      "note": {
+        "zh-HK": "江陵／荊州扼漢水與長江交匯的上游。208 年劉琮投降，曹操接收荊州部分水軍。",
+        "zh-CN": "江陵／荆州扼汉水与长江交汇的上游。208 年刘琮投降，曹操接收荆州部分水军。",
+        "en": "Jiangling / Jingzhou controlled the upper middle Yangtze. Liu Cong’s surrender in 208 gave Cao Cao part of the Jingzhou fleet."
+      }
+    },
+    {
+      "id": "south-bank",
+      "faction": "sun-liu",
+      "annexedYear": null,
+      "d": "M311 635.7L318.5 635.4L326 635.2L333.5 634.9L341 634.7L348.5 634.4L356 634.2L363.6 633.9L371.1 633.7L378.6 633.4L386.1 633.2L393.6 632.9L401.1 632.7L408.6 632.4L416.1 632.2L423.6 631.9L431.1 631.7L438.6 631.4L446.1 631.2L453.6 630.9L461.2 630.7L468.7 630.4L476.2 630.1L483.7 629.9L491.2 629.6L498.7 629.4L506.2 629.1L513.7 628.9L521.2 628.6L528.7 628.4L536.2 628.1L543.7 627.9L551.2 627.6L558.7 627.4L566.3 627.1L573.8 626.9L581.3 626.6L588.8 626.4L596.3 626.1L603.8 625.9L611.3 625.6L612.7 618.3L614.1 611L615.4 603.8L616.8 596.5L618.2 589.2L619.6 581.9L621 574.7L622.3 567.4L623.7 560.1L625.1 552.8L626.5 545.6L627.9 538.3L629.2 531L630.6 523.7L632 516.5L633.4 509.2L634.8 501.9L636.1 494.6L637.5 487.4L638.9 480.1L640.3 472.8L641.7 465.5L643 458.3L644.4 451L645.8 443.7L638.4 442.3L631.1 440.9L623.7 439.6L616.4 438.2L609 436.8L601.6 435.4L594.3 434L586.9 432.7L579.6 431.3L572.2 429.9L564.8 428.5L557.5 427.1L550.1 425.8L542.8 424.4L535.4 423L528 421.6L520.7 420.2L513.3 418.9L506 417.5L498.6 416.1L491.2 414.7L483.9 413.3L476.5 412L469.2 410.6L461.8 409.2L454.4 407.8L447.1 406.4L439.7 405.1L432.4 403.7L425 402.3L418.8 406.3L412.6 410.3L406.4 414.3L400.2 418.3L394 422.3L387.9 426.2L381.7 430.2L375.5 434.2L369.3 438.2L363.1 442.2L356.9 446.2L350.7 450.2L344.5 454.2L338.3 458.2L332.1 462.2L326 466.1L319.8 470.1L313.6 474.1L307.4 478.1L301.2 482.1L295 486.1Z",
+      "label": {
+        "x": 517.4,
+        "y": 594.4
+      },
+      "note": {
+        "zh-HK": "赤壁一帶在長江南岸。孫劉聯軍隔江駐守，利用水戰與火攻。",
+        "zh-CN": "赤壁一带在长江南岸。孙刘联军隔江驻守，利用水战与火攻。",
+        "en": "The Red Cliffs area lay on the south bank. The Sun–Liu allies held the river line and used fire against the northern fleet."
+      }
+    },
+    {
+      "id": "jiangdong",
+      "faction": "sun-liu",
+      "annexedYear": null,
+      "d": "M645.5 422.4L653 421.6L660.6 420.7L668.1 419.9L675.7 419L683.2 418.2L690.7 417.3L698.3 416.5L705.8 415.6L713.3 414.8L720.9 413.9L728.4 413.1L736 412.2L743.5 411.4L751 410.5L758.6 409.7L766.1 408.8L773.7 408L781.2 407.2L788.7 406.3L796.3 405.5L803.8 404.6L811.3 403.8L818.9 402.9L826.4 402.1L834 401.2L841.5 400.4L849 399.5L856.6 398.7L864.1 397.8L871.6 397L879.2 396.1L886.7 395.3L894.3 394.4L901.8 393.6L901.8 386L901.7 378.4L901.7 370.9L901.7 363.3L901.7 355.7L901.6 348.1L901.6 340.5L901.6 333L901.6 325.4L901.5 317.8L901.5 310.2L901.5 302.6L901.5 295.1L901.4 287.5L901.4 279.9L901.4 272.3L901.4 264.7L901.3 257.1L901.3 249.6L901.3 242L901.3 234.4L901.2 226.8L901.2 219.2L901.2 211.7L901.2 204.1L901.1 196.5L901.1 188.9L901.1 181.3L901.1 173.8L901 166.2L901 158.6L893.7 159.6L886.3 160.6L879 161.6L871.6 162.6L864.3 163.6L857 164.6L849.6 165.6L842.3 166.6L834.9 167.6L827.6 168.6L820.3 169.6L812.9 170.6L805.6 171.6L798.3 172.6L790.9 173.6L783.6 174.6L776.2 175.6L768.9 176.6L761.6 177.6L754.2 178.6L746.9 179.6L739.5 180.6L732.2 181.6L724.9 182.6L717.5 183.6L710.2 184.6L702.8 185.6L695.5 186.6L692 193.1L688.5 199.5L685 206L681.5 212.5L678 219L674.5 225.4L671 231.9L667.5 238.4L664 244.8L660.5 251.3L657 257.8L653.5 264.2L650 270.7L646.5 277.2L643 283.7L639.5 290.1L636 296.6L632.5 303.1L629 309.5L625.5 316Z",
+      "label": {
+        "x": 827.8,
+        "y": 375
+      },
+      "note": {
+        "zh-HK": "建業／建康在江東。孫權保住江東；後來東晉也以建康為根本。",
+        "zh-CN": "建业／建康在江东。孙权保住江东；后来东晋也以建康为根本。",
+        "en": "Jianye / Jiankang lay in Jiangdong. Sun Quan kept this base; Eastern Jin later ruled from Jiankang."
+      }
+    },
+    {
+      "id": "huainan",
+      "faction": "cao",
+      "annexedYear": null,
+      "d": "M461.9 274.3L469.4 273.9L476.9 273.6L484.4 273.2L491.9 272.8L499.4 272.5L506.9 272.1L514.4 271.8L521.9 271.4L529.4 271L536.9 270.7L544.4 270.3L551.9 269.9L559.4 269.6L566.9 269.2L574.4 268.8L581.9 268.5L589.4 268.1L596.9 267.8L604.4 267.4L611.9 267L619.5 266.7L627 266.3L634.5 265.9L642 265.6L649.5 265.2L657 264.9L664.5 264.5L672 264.1L679.5 263.8L687 263.4L694.5 263L702 262.7L709.5 262.3L717 261.9L724.5 261.6L732 261.2L739.5 260.9L747 260.5L754.5 260.1L762 259.8L769.5 259.4L770.4 252L771.3 244.7L772.2 237.3L773.1 229.9L773.9 222.6L774.8 215.2L775.7 207.8L776.6 200.5L777.5 193.1L778.4 185.7L779.3 178.4L780.2 171L781 163.6L781.9 156.3L782.8 148.9L783.7 141.5L784.6 134.2L785.5 126.8L786.4 119.5L787.3 112.1L788.1 104.7L789 97.4L789.9 90L790.8 82.6L791.7 75.3L792.6 67.9L793.5 60.5L794.4 53.2L795.2 45.8L796.1 38.4L797 31.1L797.9 23.7L790.4 23.6L782.9 23.4L775.4 23.3L767.9 23.2L760.4 23L752.9 22.9L745.3 22.8L737.8 22.6L730.3 22.5L722.8 22.4L715.3 22.2L707.8 22.1L700.3 21.9L692.8 21.8L685.3 21.7L677.8 21.5L670.3 21.4L662.8 21.3L655.3 21.1L647.8 21L640.2 20.9L632.7 20.7L625.2 20.6L617.7 20.5L610.2 20.3L602.7 20.2L595.2 20.1L587.7 19.9L580.2 19.8L572.7 19.7L565.2 19.5L557.7 19.4L550.2 19.2L542.6 19.1L535.1 19L527.6 18.8L520.1 18.7L512.6 18.6L505.1 18.4L497.6 18.3L494.6 25.4L491.7 32.5L488.7 39.6L485.7 46.7L482.8 53.8L479.8 60.9L476.8 68L473.9 75.1L470.9 82.3L467.9 89.4L465 96.5L462 103.6L459 110.7L456.1 117.8L453.1 124.9L450.1 132L447.2 139.1L444.2 146.2Z",
+      "label": {
+        "x": 533.2,
+        "y": 60.8
+      },
+      "note": {
+        "zh-HK": "淮河流域的壽陽是南北爭奪的重鎮。383 年前秦大軍南下至此。",
+        "zh-CN": "淮河流域的寿阳是南北争夺的重镇。383 年前秦大军南下至此。",
+        "en": "Shouyang on the Huai was a contested stronghold. Former Qin’s army reached it in 383."
+      }
+    },
+    {
+      "id": "han-valley",
+      "faction": "cao",
+      "annexedYear": null,
+      "d": "M62.6 286.9L70.1 287.7L77.5 288.6L85 289.4L92.4 290.3L99.9 291.1L107.4 292L114.8 292.8L122.3 293.7L129.8 294.5L137.2 295.4L144.7 296.2L152.1 297.1L159.6 297.9L167.1 298.8L174.5 299.6L182 300.5L189.5 301.3L196.9 302.1L204.4 303L211.8 303.8L219.3 304.7L226.8 305.5L234.2 306.4L241.7 307.2L249.1 308.1L256.6 308.9L264.1 309.8L271.5 310.6L279 311.5L286.5 312.3L293.9 313.2L301.4 314L308.8 314.9L316.3 315.7L317.5 308.4L318.8 301.1L320 293.7L321.2 286.4L322.5 279.1L323.7 271.8L324.9 264.5L326.2 257.2L327.4 249.8L328.6 242.5L329.8 235.2L331.1 227.9L332.3 220.6L333.5 213.2L334.8 205.9L336 198.6L337.2 191.3L338.5 184L339.7 176.6L340.9 169.3L342.2 162L343.4 154.7L344.6 147.4L345.9 140.1L347.1 132.7L348.3 125.4L349.5 118.1L350.8 110.8L352 103.5L353.2 96.1L354.5 88.8L355.7 81.5L348.5 79.7L341.4 77.8L334.2 76L327.1 74.1L319.9 72.3L312.8 70.4L305.6 68.6L298.5 66.8L291.3 64.9L284.2 63.1L277 61.2L269.9 59.4L262.7 57.5L255.6 55.7L248.4 53.8L241.3 52L234.1 50.2L226.9 48.3L219.8 46.5L212.6 44.6L205.5 42.8L198.3 40.9L191.2 39.1L184 37.3L176.9 35.4L169.7 33.6L162.6 31.7L155.4 29.9L148.3 28L141.1 26.2L134 24.3L126.8 22.5L123.4 29.3L120 36.1L116.6 42.9L113.2 49.7L109.9 56.5L106.5 63.3L103.1 70.1L99.7 76.9L96.3 83.7L92.9 90.6L89.5 97.4L86.1 104.2L82.7 111L79.3 117.8L76 124.6L72.6 131.4L69.2 138.2L65.8 145L62.4 151.8L59 158.6Z",
+      "label": {
+        "x": 142.6,
+        "y": 76.4
+      },
+      "note": {
+        "zh-HK": "漢水谷地可北通中原，是荊州對北方的門戶。",
+        "zh-CN": "汉水谷地可北通中原，是荆州对北方的门户。",
+        "en": "The Han River valley led north towards the Central Plains and was Jingzhou’s northern gate."
+      }
+    }
+  ],
+  "capitals": [
+    {
+      "id": "jiangling",
+      "faction": "cao",
+      "name": {
+        "zh-HK": "江陵",
+        "zh-CN": "江陵",
+        "en": "Jiangling"
+      },
+      "lon": 112.19,
+      "lat": 30.35,
+      "x": 221.6,
+      "y": 425.8,
+      "label": {
+        "dx": -22,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": -28,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "荊州治所一帶。曹操南下先取江陵。",
+        "zh-CN": "荆州治所一带。曹操南下先取江陵。",
+        "en": "Jingzhou’s seat. Cao Cao took Jiangling as he moved south."
+      }
+    },
+    {
+      "id": "wulin",
+      "faction": "cao",
+      "name": {
+        "zh-HK": "烏林",
+        "zh-CN": "乌林",
+        "en": "Wulin"
+      },
+      "lon": 113.57,
+      "lat": 29.88,
+      "x": 347.8,
+      "y": 478.4,
+      "label": {
+        "dx": -42,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -54,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "長江南岸相對的北岸營地。曹軍屯兵烏林，與南岸赤壁隔江相對。",
+        "zh-CN": "长江南岸相对的北岸营地。曹军屯兵乌林，与南岸赤壁隔江相对。",
+        "en": "A north-bank camp opposite the southern shore. Cao Cao’s army lay at Wulin, facing Red Cliffs across the river."
+      }
+    },
+    {
+      "id": "chibi",
+      "faction": "sun-liu",
+      "name": {
+        "zh-HK": "赤壁",
+        "zh-CN": "赤壁",
+        "en": "Red Cliffs"
+      },
+      "lon": 113.62,
+      "lat": 29.87,
+      "x": 352.4,
+      "y": 479.5,
+      "label": {
+        "dx": 28,
+        "dy": 20
+      },
+      "labelEn": {
+        "dx": 36,
+        "dy": 20
+      },
+      "note": {
+        "zh-HK": "208 年孫劉聯軍在長江中游以火攻破曹。確切戰場仍有不同說法。",
+        "zh-CN": "208 年孙刘联军在长江中游以火攻破曹。确切战场仍有不同说法。",
+        "en": "In 208 the Sun–Liu allies used fire against Cao Cao on the middle Yangtze. The exact battlefield is still debated."
+      }
+    },
+    {
+      "id": "xiakou",
+      "faction": "sun-liu",
+      "name": {
+        "zh-HK": "夏口",
+        "zh-CN": "夏口",
+        "en": "Xiakou"
+      },
+      "lon": 114.3,
+      "lat": 30.59,
+      "x": 415.8,
+      "y": 403.3,
+      "label": {
+        "dx": 18,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 22,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "漢水入江處，即今武漢一帶，是中游水陸交通樞紐。",
+        "zh-CN": "汉水入江处，即今武汉一带，是中游水陆交通枢纽。",
+        "en": "Where the Han enters the Yangtze, today’s Wuhan area, a middle-river hub."
+      }
+    },
+    {
+      "id": "jianye",
+      "faction": "sun-liu",
+      "name": {
+        "zh-HK": "建業／建康",
+        "zh-CN": "建业／建康",
+        "en": "Jianye / Jiankang"
+      },
+      "lon": 118.79,
+      "lat": 32.06,
+      "x": 822.2,
+      "y": 240.7,
+      "label": {
+        "dx": 18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": 24,
+        "dy": 20
+      },
+      "note": {
+        "zh-HK": "孫吳都城；東晉仍都建康。淝水戰前，建康依靠淮西前線。",
+        "zh-CN": "孙吴都城；东晋仍都建康。淝水战前，建康依靠淮西前线。",
+        "en": "Wu’s capital, later Eastern Jin’s Jiankang. Before Feishui, Jiankang depended on the Huai frontier."
+      }
+    },
+    {
+      "id": "shouyang",
+      "faction": "qin",
+      "name": {
+        "zh-HK": "壽陽",
+        "zh-CN": "寿阳",
+        "en": "Shouyang"
+      },
+      "lon": 116.79,
+      "lat": 32.57,
+      "x": 640.8,
+      "y": 190.9,
+      "label": {
+        "dx": -40,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": -52,
+        "dy": -16
+      },
+      "note": {
+        "zh-HK": "即壽春／壽縣一帶。383 年前秦軍抵壽陽。",
+        "zh-CN": "即寿春／寿县一带。383 年前秦军抵寿阳。",
+        "en": "The Shouchun / Shou County area. Former Qin’s army reached Shouyang in 383."
+      }
+    },
+    {
+      "id": "luojian",
+      "faction": "jin",
+      "name": {
+        "zh-HK": "洛澗",
+        "zh-CN": "洛涧",
+        "en": "Luojiàn"
+      },
+      "lon": 117.13,
+      "lat": 32.65,
+      "x": 671.1,
+      "y": 181.8,
+      "label": {
+        "dx": 28,
+        "dy": -20
+      },
+      "labelEn": {
+        "dx": 36,
+        "dy": -20
+      },
+      "note": {
+        "zh-HK": "淝水前哨。晉將劉牢之在此擊敗前秦前鋒。",
+        "zh-CN": "淝水前哨。晋将刘牢之在此击败前秦前锋。",
+        "en": "A Feishui outpost. Jin general Liu Laozhi defeated the Former Qin vanguard here."
+      }
+    },
+    {
+      "id": "bagong",
+      "faction": "jin",
+      "name": {
+        "zh-HK": "八公山",
+        "zh-CN": "八公山",
+        "en": "Bagong Hills"
+      },
+      "lon": 116.99,
+      "lat": 32.63,
+      "x": 658.6,
+      "y": 184.1,
+      "label": {
+        "dx": 22,
+        "dy": 28
+      },
+      "labelEn": {
+        "dx": 28,
+        "dy": 30
+      },
+      "note": {
+        "zh-HK": "壽陽附近山地。淝水敗後，苻堅北逃，望見八公山草木，以為皆是晉兵。",
+        "zh-CN": "寿阳附近山地。淝水败后，苻坚北逃，望见八公山草木，以为皆是晋兵。",
+        "en": "Hills near Shouyang. After the Feishui collapse, Fu Jian fled north and took the grass and trees on Bagong Hills for Jin troops."
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "chibi-standoff",
+      "year": 208,
+      "yearLabel": {
+        "zh-HK": "208 年冬",
+        "zh-CN": "208 年冬",
+        "en": "Winter 208"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "赤壁對峙",
+        "zh-CN": "赤壁对峙",
+        "en": "Standoff at Red Cliffs"
+      },
+      "summary": {
+        "zh-HK": "208 年曹操南下，先取江陵，屯兵長江北岸烏林。北兵不習水戰，船艦以鐵索相連。孫權和劉備若各自迎戰，便可能被逐一擊破，於是聯手隔江駐守。",
+        "zh-CN": "208 年曹操南下，先取江陵，屯兵长江北岸乌林。北兵不习水战，船舰以铁索相连。孙权和刘备若各自迎战，便可能被逐一击破，于是联手隔江驻守。",
+        "en": "In 208 Cao Cao moved south, took Jiangling and camped at Wulin on the north bank. Northern troops were unused to river fighting and chained their ships. Sun Quan and Liu Bei might have been defeated one by one, so they joined forces across the river."
+      },
+      "keyTakeaway": {
+        "zh-HK": "曹操已控制北方，仍要爭荊州，因為從荊州可沿江東下。",
+        "zh-CN": "曹操已控制北方，仍要争荆州，因为从荆州可沿江东下。",
+        "en": "Cao Cao already held the north, yet still needed Jingzhou, from which fleets could move downriver."
+      },
+      "ownership": {
+        "jingzhou": "cao",
+        "south-bank": "sun-liu",
+        "jiangdong": "sun-liu",
+        "huainan": "cao",
+        "han-valley": "cao"
+      },
+      "arrows": [
+        {
+          "id": "cao-jiangling",
+          "from": [
+            221.6,
+            425.8
+          ],
+          "to": [
+            347.8,
+            478.4
+          ],
+          "controlPoint": [
+            270.9,
+            485.3
+          ],
+          "label": {
+            "zh-HK": "曹軍沿江東下",
+            "zh-CN": "曹军沿江东下",
+            "en": "Cao Cao downriver"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -36
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -38
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "jiangling",
+        "wulin",
+        "chibi"
+      ],
+      "relatedFigures": [
+        "cao-cao",
+        "liu-bei",
+        "zhou-yu"
+      ],
+      "relatedComics": [
+        "chibi-red-cliffs"
+      ]
+    },
+    {
+      "id": "chibi-fire",
+      "year": 208,
+      "yearLabel": {
+        "zh-HK": "208 年冬",
+        "zh-CN": "208 年冬",
+        "en": "Winter 208"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "赤壁火攻",
+        "zh-CN": "赤壁火攻",
+        "en": "Fire attack at Red Cliffs"
+      },
+      "summary": {
+        "zh-HK": "黃蓋詐降，率蒙衝鬥艦順風衝入曹軍船陣縱火。曹軍大亂北退。赤壁一戰讓南方勢力有時間壯大，其後才形成魏、蜀、吳三國鼎立。",
+        "zh-CN": "黄盖诈降，率蒙冲斗舰顺风冲入曹军船阵纵火。曹军大乱北退。赤壁一战让南方势力有时间壮大，其后才形成魏、蜀、吴三国鼎立。",
+        "en": "Huang Gai feigned surrender and drove fire ships into Cao Cao’s chained fleet. Cao Cao’s army broke and withdrew north. Defeat at Red Cliffs gave the southern powers time to grow, before Wei, Shu and Wu emerged."
+      },
+      "keyTakeaway": {
+        "zh-HK": "長江天險加上風向與火攻，使不習水戰的北方大軍難以發揮人數優勢。",
+        "zh-CN": "长江天险加上风向与火攻，使不习水战的北方大军难以发挥人数优势。",
+        "en": "The Yangtze barrier, wind and fire kept a larger northern army from using its numbers on the water."
+      },
+      "ownership": {
+        "jingzhou": "cao",
+        "south-bank": "sun-liu",
+        "jiangdong": "sun-liu",
+        "huainan": "cao",
+        "han-valley": "cao"
+      },
+      "arrows": [
+        {
+          "id": "huang-gai",
+          "from": [
+            352.4,
+            479.5
+          ],
+          "to": [
+            347.8,
+            478.4
+          ],
+          "controlPoint": [
+            355.2,
+            457.6
+          ],
+          "label": {
+            "zh-HK": "黃蓋火攻",
+            "zh-CN": "黄盖火攻",
+            "en": "Huang Gai’s fire ships"
+          },
+          "labelOffset": {
+            "x": 24,
+            "y": 16
+          },
+          "labelOffsetEn": {
+            "x": 28,
+            "y": 18
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "chibi",
+        "wulin",
+        "xiakou"
+      ],
+      "relatedFigures": [
+        "huang-gai",
+        "zhou-yu",
+        "cao-cao",
+        "zhuge-liang"
+      ],
+      "relatedComics": [
+        "chibi-red-cliffs"
+      ]
+    },
+    {
+      "id": "feishui-prelude",
+      "year": 383,
+      "yearLabel": {
+        "zh-HK": "383 年秋",
+        "zh-CN": "383 年秋",
+        "en": "Autumn 383"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "淝水前哨與洛澗首捷",
+        "zh-CN": "淝水前哨与洛涧首捷",
+        "en": "Feishui outposts and Luojiàn"
+      },
+      "summary": {
+        "zh-HK": "383 年前秦苻堅率軍南下，前鋒抵壽陽。東晉謝安主持朝政，謝玄遣劉牢之奇襲洛澗，擊敗前秦前鋒，穩住建康方面的信心。",
+        "zh-CN": "383 年前秦苻坚率军南下，前锋抵寿阳。东晋谢安主持朝政，谢玄遣刘牢之奇袭洛涧，击败前秦前锋，稳住建康方面的信心。",
+        "en": "In 383 Fu Jian of Former Qin marched south and the vanguard reached Shouyang. Xie An directed the Eastern Jin court. Xie Xuan sent Liu Laozhi to raid Luojiàn and beat the Qin vanguard, steadying Jiankang."
+      },
+      "keyTakeaway": {
+        "zh-HK": "淝水決戰前，晉軍先在洛澗挫敗前秦前鋒。",
+        "zh-CN": "淝水决战前，晋军先在洛涧挫败前秦前锋。",
+        "en": "Before the main Feishui clash, Jin first checked the Qin vanguard at Luojiàn."
+      },
+      "ownership": {
+        "jingzhou": "qin",
+        "south-bank": "jin",
+        "jiangdong": "jin",
+        "huainan": "qin",
+        "han-valley": "qin"
+      },
+      "arrows": [
+        {
+          "id": "qin-shouyang",
+          "from": [
+            515.4,
+            60.9
+          ],
+          "to": [
+            640.8,
+            190.9
+          ],
+          "controlPoint": [
+            563.7,
+            139.8
+          ],
+          "label": {
+            "zh-HK": "前秦南下",
+            "zh-CN": "前秦南下",
+            "en": "Former Qin south"
+          },
+          "labelOffset": {
+            "x": -22,
+            "y": -18
+          },
+          "labelOffsetEn": {
+            "x": -26,
+            "y": -20
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "shouyang",
+        "luojian",
+        "jianye"
+      ],
+      "relatedFigures": [
+        "fu-jian",
+        "xie-an"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "feishui-battle",
+      "year": 383,
+      "yearLabel": {
+        "zh-HK": "383 年冬",
+        "zh-CN": "383 年冬",
+        "en": "Winter 383"
+      },
+      "fallen": "qin",
+      "label": {
+        "zh-HK": "淝水決戰",
+        "zh-CN": "淝水决战",
+        "en": "Battle of the Fei River"
+      },
+      "summary": {
+        "zh-HK": "晉軍請秦軍稍退，讓晉兵渡淝水決戰。秦軍一退即亂。降晉的朱序在陣後呼喊秦軍已敗。苻堅北逃時，望見八公山草木，以為都是晉兵。東晉在淝水取勝，阻止前秦統一南北。",
+        "zh-CN": "晋军请秦军稍退，让晋兵渡淝水决战。秦军一退即乱。降晋的朱序在阵后呼喊秦军已败。苻坚北逃时，望见八公山草木，以为都是晋兵。东晋在淝水取胜，阻止前秦统一南北。",
+        "en": "Jin asked Qin to draw back so Jin troops could cross the Fei River. Once Qin began to withdraw, the army broke. Zhu Xu, who had gone over to Jin, shouted from the rear that Qin had lost. As Fu Jian fled north he took the grass and trees on Bagong Hills for Jin soldiers. Eastern Jin stopped Former Qin from uniting north and south."
+      },
+      "keyTakeaway": {
+        "zh-HK": "秦軍人數雖多，內部並不穩固；半渡而擊與陣後驚呼，使撤退變成潰敗。",
+        "zh-CN": "秦军人数虽多，内部并不稳固；半渡而击与阵后惊呼，使撤退变成溃败。",
+        "en": "Qin’s army was large but not cohesive. A requested withdrawal and panic in the rear turned retreat into collapse."
+      },
+      "ownership": {
+        "jingzhou": "qin",
+        "south-bank": "jin",
+        "jiangdong": "jin",
+        "huainan": "jin",
+        "han-valley": "qin"
+      },
+      "arrows": [
+        {
+          "id": "jin-feishui",
+          "from": [
+            822.2,
+            240.7
+          ],
+          "to": [
+            640.8,
+            190.9
+          ],
+          "controlPoint": [
+            722,
+            250.5
+          ],
+          "label": {
+            "zh-HK": "晉軍迎戰",
+            "zh-CN": "晋军迎战",
+            "en": "Jin counter-attack"
+          },
+          "labelOffset": {
+            "x": 8,
+            "y": 30
+          },
+          "labelOffsetEn": {
+            "x": 10,
+            "y": 32
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "shouyang",
+        "bagong",
+        "luojian"
+      ],
+      "relatedFigures": [
+        "fu-jian",
+        "xie-an"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "two-battles",
+      "year": 383,
+      "yearLabel": {
+        "zh-HK": "戰術對照",
+        "zh-CN": "战术对照",
+        "en": "Comparing the battles"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "地理、天時與軍心",
+        "zh-CN": "地理、天时与军心",
+        "en": "Rivers, timing and morale"
+      },
+      "summary": {
+        "zh-HK": "赤壁依長江天險與風向火攻；淝水借淮河支流的水線與前秦內部不穩。兩戰相隔一百七十多年，戰場都在長江—淮河水網。北方大軍南下，若不習水戰或軍心不齊，人數優勢便難以在水網地帶發揮。",
+        "zh-CN": "赤壁依长江天险与风向火攻；淝水借淮河支流的水线与前秦内部不稳。两战相隔一百七十多年，战场都在长江—淮河水网。北方大军南下，若不习水战或军心不齐，人数优势便难以在水网地带发挥。",
+        "en": "Red Cliffs used the Yangtze barrier, wind and fire. Feishui used a Huai tributary and Former Qin’s unstable ranks. More than 170 years apart, both battles were fought in the Yangtze–Huai river country. A northern army that could not fight on water, or whose troops were not united, struggled to use superior numbers there."
+      },
+      "keyTakeaway": {
+        "zh-HK": "讀這兩戰，要同時看河流、季節風向和軍隊是否齊心，不能只比較兵力多少。",
+        "zh-CN": "读这两战，要同时看河流、季节风向和军队是否齐心，不能只比较兵力多少。",
+        "en": "To read both battles, look at rivers, seasonal winds and whether an army held together, not only at troop numbers."
+      },
+      "ownership": {
+        "jingzhou": "qin",
+        "south-bank": "jin",
+        "jiangdong": "jin",
+        "huainan": "jin",
+        "han-valley": "qin"
+      },
+      "arrows": [
+        {
+          "id": "compare-chibi",
+          "from": [
+            352.4,
+            479.5
+          ],
+          "to": [
+            347.8,
+            478.4
+          ],
+          "controlPoint": [
+            355.2,
+            457.6
+          ],
+          "label": {
+            "zh-HK": "赤壁",
+            "zh-CN": "赤壁",
+            "en": "Red Cliffs"
+          },
+          "labelOffset": {
+            "x": -28,
+            "y": 18
+          },
+          "labelOffsetEn": {
+            "x": -32,
+            "y": 20
+          }
+        },
+        {
+          "id": "compare-feishui",
+          "from": [
+            671.1,
+            181.8
+          ],
+          "to": [
+            658.6,
+            184.1
+          ],
+          "controlPoint": [
+            660.9,
+            161.3
+          ],
+          "label": {
+            "zh-HK": "淝水",
+            "zh-CN": "淝水",
+            "en": "Feishui"
+          },
+          "labelOffset": {
+            "x": 28,
+            "y": -28
+          },
+          "labelOffsetEn": {
+            "x": 32,
+            "y": -30
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "chibi",
+        "shouyang",
+        "bagong"
+      ],
+      "relatedFigures": [
+        "cao-cao",
+        "zhou-yu",
+        "fu-jian",
+        "xie-an"
+      ],
+      "relatedComics": [
+        "chibi-red-cliffs"
+      ]
+    }
+  ]
+}

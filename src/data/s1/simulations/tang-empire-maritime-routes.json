@@ -1,0 +1,820 @@
+{
+  "id": "tang-empire-maritime-routes",
+  "grade": "s1",
+  "topicId": "tang-open-society",
+  "periodId": "sui-tang",
+  "baseMapId": "eurasia-silk-road",
+  "showPasses": false,
+  "homeFactionId": "tang",
+  "title": {
+    "zh-HK": "唐朝盛世疆域與海陸交通",
+    "zh-CN": "唐朝盛世疆域与海陆交通",
+    "en": "Tang routes by land and sea"
+  },
+  "subtitle": {
+    "zh-HK": "618–755 年｜由貞觀開放到廣州與屯門海路",
+    "zh-CN": "618–755 年｜由贞观开放到广州与屯门海路",
+    "en": "618–755 · From the Zhenguan opening to Guangzhou and Tuen Mun"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，疆域只顯示相對範圍與進軍方向，並非精確古界。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，疆域只显示相对范围与进军方向，并非精确古界。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Territories show approximate relative extent and campaign directions, not precise ancient borders."
+  },
+  "openingLabel": {
+    "zh-HK": "唐初",
+    "zh-CN": "唐初",
+    "en": "Early Tang"
+  },
+  "unifiedNote": {
+    "zh-HK": "海陸並用：長安、西域、天竺、廣州、屯門與日本都在唐代交通網中。",
+    "zh-CN": "海陆并用：长安、西域、天竺、广州、屯门与日本都在唐代交通网中。",
+    "en": "Tang routes by land and sea linked Chang’an, the Western Regions, India, Guangzhou, Tuen Mun and Japan."
+  },
+  "factions": [
+    {
+      "id": "tang",
+      "name": {
+        "zh-HK": "唐",
+        "zh-CN": "唐",
+        "en": "Tang"
+      },
+      "color": "#8c2f2a",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "turk",
+      "name": {
+        "zh-HK": "東突厥",
+        "zh-CN": "东突厥",
+        "en": "Eastern Turks"
+      },
+      "color": "#3d5a4c",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "tibet",
+      "name": {
+        "zh-HK": "吐蕃",
+        "zh-CN": "吐蕃",
+        "en": "Tibet"
+      },
+      "color": "#6a4d7a",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "overseas",
+      "name": {
+        "zh-HK": "海外",
+        "zh-CN": "海外",
+        "en": "Overseas"
+      },
+      "color": "#3d6f78",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "tang-core",
+      "faction": "tang",
+      "annexedYear": null,
+      "d": "M528 327.9L535.6 327.2L543.2 326.6L550.9 325.9L558.5 325.3L566.1 324.6L573.7 324L581.3 323.3L588.9 322.7L596.6 322L604.2 321.4L611.8 320.7L619.4 320L627 319.4L634.7 318.7L642.3 318.1L649.9 317.4L657.5 316.8L665.1 316.1L672.7 315.5L680.4 314.8L688 314.2L695.6 313.5L696 305.8L696.4 298.1L696.8 290.4L697.2 282.7L697.6 275L698 267.3L698.4 259.6L698.7 251.9L699.1 244.2L699.5 236.5L699.9 228.8L700.3 221.1L700.7 213.4L701.1 205.7L694.3 202L687.5 198.3L680.8 194.6L674 190.9L667.2 187.2L660.4 183.6L653.6 179.9L646.8 176.2L640.1 172.5L633.3 168.8L626.5 165.1L619.4 166.7L612.2 168.2L605.1 169.8L597.9 171.3L590.8 172.9L583.7 174.4L576.5 176L569.4 177.5L562.2 179L555.1 180.6L547.9 182.1L540.8 183.7L538 190.6L535.2 197.5L532.3 204.5L529.5 211.4L526.7 218.3L523.9 225.2L521.1 232.1L518.2 239.1L515.4 246L512.6 252.9Z",
+      "label": {
+        "x": 655.7,
+        "y": 221.4
+      },
+      "note": {
+        "zh-HK": "唐都長安。貞觀年間擊敗東突厥後，北方形勢改變。",
+        "zh-CN": "唐都长安。贞观年间击败东突厥后，北方形势改变。",
+        "en": "Tang ruled from Chang’an. Defeat of the Eastern Turks in the Zhenguan era changed the northern balance."
+      }
+    },
+    {
+      "id": "north-steppe",
+      "faction": "turk",
+      "annexedYear": 630,
+      "d": "M462.5 172.1L470.1 171.6L477.7 171.1L485.3 170.7L492.9 170.2L500.6 169.7L508.2 169.2L515.8 168.8L523.4 168.3L531 167.8L538.6 167.3L546.2 166.9L553.8 166.4L561.5 165.9L569.1 165.4L576.7 164.9L584.3 164.5L591.9 164L599.5 163.5L607.1 163L614.7 162.6L622.3 162.1L630 161.6L637.6 161.1L645.2 160.7L652.8 160.2L660.4 159.7L661.4 152.1L662.4 144.5L663.3 137L664.3 129.4L665.3 121.8L666.3 114.2L667.2 106.7L668.2 99.1L669.2 91.5L661.8 92.1L654.3 92.8L646.9 93.4L639.4 94.1L632 94.7L624.6 95.3L617.1 96L609.7 96.6L602.2 97.3L594.8 97.9L587.4 98.5L579.9 99.2L572.5 99.8L565.1 100.4L557.6 101.1L550.2 101.7L542.7 102.4L535.3 103L527.9 103.6L520.4 104.3L513 104.9L505.5 105.6L498.1 106.2Z",
+      "label": {
+        "x": 552.2,
+        "y": 121.6
+      },
+      "note": {
+        "zh-HK": "東突厥在唐初仍是北方強敵。630 年唐軍擊敗東突厥。",
+        "zh-CN": "东突厥在唐初仍是北方强敌。630 年唐军击败东突厥。",
+        "en": "The Eastern Turks remained a northern power early in Tang. Tang armies defeated them in 630."
+      }
+    },
+    {
+      "id": "tibet",
+      "faction": "tibet",
+      "annexedYear": null,
+      "d": "M302.5 324.6L310.1 325.2L317.8 325.7L325.4 326.3L333.1 326.8L340.7 327.4L348.4 328L356 328.5L363.7 329.1L371.3 329.6L379 330.2L386.6 330.8L394.2 331.3L401.9 331.9L409.5 332.4L417.2 333L424.8 333.5L432.5 334.1L440.1 334.7L447.8 335.2L455.4 335.8L463.1 336.3L470.7 336.9L472.2 329.3L473.7 321.7L475.1 314L476.6 306.4L478.1 298.8L479.6 291.2L481 283.5L482.5 275.9L484 268.3L476.5 266.3L468.9 264.2L461.4 262.2L453.9 260.1L446.4 258.1L438.8 256L431.3 254L423.8 251.9L416.2 249.9L408.7 247.8L401.5 249.1L394.3 250.3L387 251.6L379.8 252.9L372.6 254.1L365.4 255.4L358.1 256.7L350.9 257.9L343.7 259.2L336.5 260.5L329.2 261.7L322 263Z",
+      "label": {
+        "x": 350.5,
+        "y": 273.2
+      },
+      "note": {
+        "zh-HK": "吐蕃在青藏高原。641 年文成公主經唐蕃古道入拉薩。",
+        "zh-CN": "吐蕃在青藏高原。641 年文成公主经唐蕃古道入拉萨。",
+        "en": "Tibet occupied the plateau. In 641 Princess Wencheng travelled the Tang–Tibet route to Lhasa."
+      }
+    },
+    {
+      "id": "western",
+      "faction": "tang",
+      "annexedYear": null,
+      "d": "M273 222L280.5 222.4L288 222.9L295.5 223.3L303 223.7L310.5 224.2L318 224.6L325.5 225L333 225.4L340.5 225.9L348 226.3L355.5 226.7L362.9 227.2L370.4 227.6L377.9 228L385.4 228.5L392.9 228.9L400.4 229.3L407.9 229.7L415.4 230.2L422.9 230.6L430.4 231L437.9 231.5L445.4 231.9L446.6 224.5L447.8 217.1L448.9 209.7L450.1 202.3L451.3 194.9L452.5 187.5L453.7 180.1L454.8 172.7L456 165.3L457.2 157.9L450.1 156.7L442.9 155.5L435.8 154.3L428.6 153.1L421.5 151.9L414.3 150.7L407.2 149.6L400 148.4L392.9 147.2L385.7 146L378.6 144.8L371.4 143.6L364.3 142.4L357.1 141.2L350.1 142.9L343 144.7L336 146.4L328.9 148.1L321.9 149.9L314.9 151.6L307.8 153.3L300.8 155L293.7 156.8L286.7 158.5Z",
+      "label": {
+        "x": 395.7,
+        "y": 206
+      },
+      "note": {
+        "zh-HK": "唐在西域設安西都護府。玄奘西行經河西與中亞前往天竺。",
+        "zh-CN": "唐在西域设安西都护府。玄奘西行经河西与中亚前往天竺。",
+        "en": "Tang set the Anxi Protectorate in the Western Regions. Xuanzang travelled through Hexi and Central Asia towards India."
+      }
+    },
+    {
+      "id": "lingnan",
+      "faction": "tang",
+      "annexedYear": null,
+      "d": "M598.8 420.6L606.4 419.4L614 418.2L621.6 417L629.2 415.8L636.8 414.6L644.5 413.4L652.1 412.1L659.7 410.9L667.3 409.7L674.9 408.5L682.5 407.3L690.1 406.1L689.4 398.1L688.7 390.1L688 382.1L687.2 374.1L686.5 366.1L685.8 358.1L685.1 350.1L677.7 350.6L670.4 351.2L663 351.7L655.6 352.3L648.3 352.8L640.9 353.3L633.5 353.9L626.1 354.4L618.8 355L611.4 355.5Z",
+      "label": {
+        "x": 617.4,
+        "y": 408.8
+      },
+      "note": {
+        "zh-HK": "廣州是海外商船雲集的港口。珠江口外的屯門一帶駐軍，守衞進出廣州的航道。",
+        "zh-CN": "广州是海外商船云集的港口。珠江口外的屯门一带驻军，守卫进出广州的航道。",
+        "en": "Guangzhou drew overseas shipping. Troops in the Tuen Mun area guarded the sea approach through the Pearl River estuary."
+      }
+    },
+    {
+      "id": "japan",
+      "faction": "overseas",
+      "annexedYear": null,
+      "d": "M802 251.5L808.4 247.4L814.8 243.4L821.2 239.3L827.6 235.2L834 231.1L840.4 227.1L846.8 223L853.2 218.9L859.6 214.9L866 210.8L872.4 206.7L878.8 202.6L885.2 198.6L891.6 194.5L889.9 187.4L888.1 180.3L886.4 173.2L884.7 166.1L882.9 159L881.2 151.9L879.5 144.8L877.7 137.7L876 130.6L870 135.2L864 139.9L858 144.5L852 149.2L846 153.8L840 158.5L834 163.1L829.8 169.8L825.6 176.5L821.4 183.1L817.2 189.8L813 196.5L808.8 203.2L804.6 209.8L800.4 216.5Z",
+      "label": {
+        "x": 859.8,
+        "y": 180
+      },
+      "note": {
+        "zh-HK": "日本多次遣唐使。753 年鑑真到達日本，後來在奈良傳授戒律。",
+        "zh-CN": "日本多次遣唐使。753 年鉴真到达日本，后来在奈良传授戒律。",
+        "en": "Japan sent missions to Tang. In 753 Jianzhen reached Japan and later taught monastic rules at Nara."
+      }
+    },
+    {
+      "id": "india",
+      "faction": "overseas",
+      "annexedYear": null,
+      "d": "M266.8 415.9L274.4 416L282.1 416.1L289.7 416.2L297.4 416.4L305 416.5L312.7 416.6L320.3 416.7L328 416.8L335.6 416.9L343.3 417L350.9 417.1L358.6 417.3L366.2 417.4L373.9 417.5L381.5 417.6L382.8 410.3L384 403.1L385.3 395.8L386.5 388.5L387.8 381.3L389 374L390.3 366.7L391.5 359.4L392.8 352.2L394 344.9L386.7 343.1L379.4 341.3L372 339.5L364.7 337.8L357.4 336L350.1 334.2L342.7 332.4L335.4 330.6L328.1 328.8L320.8 327.1L313.4 325.3L306.1 323.5L298.8 321.7Z",
+      "label": {
+        "x": 308.9,
+        "y": 396.7
+      },
+      "note": {
+        "zh-HK": "天竺那爛陀寺是玄奘、義淨求學之地。",
+        "zh-CN": "天竺那烂陀寺是玄奘、义净求学之地。",
+        "en": "Nalanda in India was a centre where Xuanzang and Yijing studied."
+      }
+    }
+  ],
+  "capitals": [
+    {
+      "id": "changan",
+      "faction": "tang",
+      "name": {
+        "zh-HK": "長安",
+        "zh-CN": "长安",
+        "en": "Chang’an"
+      },
+      "lon": 108.94,
+      "lat": 34.26,
+      "x": 587.8,
+      "y": 254.1,
+      "label": {
+        "dx": -16,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "唐都。玄奘由此西行，645 年回到長安譯經。",
+        "zh-CN": "唐都。玄奘由此西行，645 年回到长安译经。",
+        "en": "Tang capital. Xuanzang left from here and returned in 645 to translate texts."
+      }
+    },
+    {
+      "id": "dunhuang",
+      "faction": "tang",
+      "name": {
+        "zh-HK": "敦煌",
+        "zh-CN": "敦煌",
+        "en": "Dunhuang"
+      },
+      "lon": 94.66,
+      "lat": 40.14,
+      "x": 450.3,
+      "y": 189.4,
+      "label": {
+        "dx": 16,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "河西重鎮。西行者出玉門關後，經綠洲繼續西進。",
+        "zh-CN": "河西重镇。西行者出玉门关后，经绿洲继续西进。",
+        "en": "A Hexi hub. Westbound travellers passed Yumen and continued by oasis stages."
+      }
+    },
+    {
+      "id": "lhasa",
+      "faction": "tibet",
+      "name": {
+        "zh-HK": "邏些／拉薩",
+        "zh-CN": "逻些／拉萨",
+        "en": "Lhasa"
+      },
+      "lon": 91.17,
+      "lat": 29.65,
+      "x": 413.5,
+      "y": 315.8,
+      "label": {
+        "dx": 16,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": 20,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "吐蕃都城一帶。文成公主入藏後，唐蕃使節與工匠往來增加。",
+        "zh-CN": "吐蕃都城一带。文成公主入藏后，唐蕃使节与工匠往来增加。",
+        "en": "The Tibetan royal centre. After Wencheng’s marriage, envoys and craftspeople travelled more often."
+      }
+    },
+    {
+      "id": "nalanda",
+      "faction": "overseas",
+      "name": {
+        "zh-HK": "那爛陀",
+        "zh-CN": "那烂陀",
+        "en": "Nalanda"
+      },
+      "lon": 85.44,
+      "lat": 25.14,
+      "x": 351,
+      "y": 367.3,
+      "label": {
+        "dx": -18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -22,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "天竺寺院。玄奘在此跟隨戒賢學習；義淨後來也到那爛陀求學。",
+        "zh-CN": "天竺寺院。玄奘在此跟随戒贤学习；义净后来也到那烂陀求学。",
+        "en": "An Indian monastery. Xuanzang studied here under Shilabhadra; Yijing later studied at Nalanda as well."
+      }
+    },
+    {
+      "id": "yangzhou",
+      "faction": "tang",
+      "name": {
+        "zh-HK": "揚州",
+        "zh-CN": "扬州",
+        "en": "Yangzhou"
+      },
+      "lon": 119.41,
+      "lat": 32.39,
+      "x": 692.4,
+      "y": 262,
+      "label": {
+        "dx": 18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": 22,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "長江下游港口。鑑真多次從這一帶出發東渡。",
+        "zh-CN": "长江下游港口。鉴真多次从这一带出发东渡。",
+        "en": "A lower Yangtze port. Jianzhen set out from this region on repeated attempts to reach Japan."
+      }
+    },
+    {
+      "id": "nara",
+      "faction": "overseas",
+      "name": {
+        "zh-HK": "奈良",
+        "zh-CN": "奈良",
+        "en": "Nara"
+      },
+      "lon": 135.8,
+      "lat": 34.69,
+      "x": 840.6,
+      "y": 195.5,
+      "label": {
+        "dx": -20,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -24,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "日本都城。鑑真 753 年抵日後，在奈良傳授戒律。",
+        "zh-CN": "日本都城。鉴真 753 年抵日后，在奈良传授戒律。",
+        "en": "Japanese capital. After arriving in 753, Jianzhen taught monastic rules at Nara."
+      }
+    },
+    {
+      "id": "guangzhou",
+      "faction": "tang",
+      "name": {
+        "zh-HK": "廣州",
+        "zh-CN": "广州",
+        "en": "Guangzhou"
+      },
+      "lon": 113.26,
+      "lat": 23.13,
+      "x": 647.8,
+      "y": 383.8,
+      "label": {
+        "dx": -28,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": -36,
+        "dy": -16
+      },
+      "note": {
+        "zh-HK": "唐代海外商船雲集的港口。671 年義淨從廣州乘商船出海。",
+        "zh-CN": "唐代海外商船云集的港口。671 年义净从广州乘商船出海。",
+        "en": "A Tang port crowded with overseas ships. In 671 Yijing sailed from Guangzhou."
+      }
+    },
+    {
+      "id": "tuenmun",
+      "faction": "tang",
+      "name": {
+        "zh-HK": "屯門",
+        "zh-CN": "屯门",
+        "en": "Tuen Mun"
+      },
+      "lon": 113.97,
+      "lat": 22.39,
+      "x": 656.6,
+      "y": 391.7,
+      "label": {
+        "dx": 22,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": 28,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "今天香港屯門一帶靠近珠江口。唐朝在這裏設屯門鎮，駐兵守衞進出廣州的航道。確切軍營位置仍有爭議。",
+        "zh-CN": "今天香港屯门一带靠近珠江口。唐朝在这里设屯门镇，驻兵守卫进出广州的航道。确切军营位置仍有争议。",
+        "en": "Present-day Tuen Mun lies near the Pearl River estuary. Tang stationed troops at the Tuen Mun garrison to guard the approach to Guangzhou. The exact camp site is still debated."
+      }
+    },
+    {
+      "id": "kedah",
+      "faction": "overseas",
+      "name": {
+        "zh-HK": "吉打航路",
+        "zh-CN": "吉打航路",
+        "en": "Kedah route"
+      },
+      "lon": 100.49,
+      "lat": 5.65,
+      "x": 518.2,
+      "y": 603.3,
+      "label": {
+        "dx": 18,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 22,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "南海通往印度洋的海峽北口。義淨先在東南亞的室利佛逝學習梵文，再往印度。室利佛逝中心在今巨港，位於本圖南框之外，故以海峽北口標示海路。",
+        "zh-CN": "南海通往印度洋的海峡北口。义净先在东南亚的室利佛逝学习梵文，再往印度。室利佛逝中心在今巨港，位于本图南框之外，故以海峡北口标示海路。",
+        "en": "The northern mouth of the strait between the South China Sea and the Indian Ocean. Yijing studied Sanskrit at Srivijaya before going to India. Srivijaya’s centre at Palembang lies south of this crop, so the northern strait marks the sea route."
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "founding-turks",
+      "year": 618,
+      "yearLabel": {
+        "zh-HK": "618–630 年",
+        "zh-CN": "618–630 年",
+        "en": "618–630"
+      },
+      "fallen": "turk",
+      "label": {
+        "zh-HK": "李淵建唐與平定東突厥",
+        "zh-CN": "李渊建唐与平定东突厥",
+        "en": "Tang founding and the Eastern Turks"
+      },
+      "summary": {
+        "zh-HK": "618 年李淵建唐。唐太宗時，唐軍於 630 年擊敗東突厥，朝廷又在西域設安西都護府。貞觀年間社會漸趨安定，國力增強。",
+        "zh-CN": "618 年李渊建唐。唐太宗时，唐军于 630 年击败东突厥，朝廷又在西域设安西都护府。贞观年间社会渐趋安定，国力增强。",
+        "en": "Li Yuan founded Tang in 618. Under Taizong, Tang armies defeated the Eastern Turks in 630 and the court set the Anxi Protectorate. The Zhenguan years brought greater stability and growing power."
+      },
+      "keyTakeaway": {
+        "zh-HK": "北方軍事形勢改變後，唐朝更能經營西域與對外交通。",
+        "zh-CN": "北方军事形势改变后，唐朝更能经营西域与对外交通。",
+        "en": "Once the northern threat eased, Tang could invest more in the Western Regions and long-distance routes."
+      },
+      "ownership": {
+        "tang-core": "tang",
+        "north-steppe": "tang",
+        "tibet": "tibet",
+        "western": "tang",
+        "lingnan": "tang",
+        "japan": "overseas",
+        "india": "overseas"
+      },
+      "arrows": [
+        {
+          "id": "defeat-turks",
+          "from": [
+            587.8,
+            254.1
+          ],
+          "to": [
+            567.3,
+            134.2
+          ],
+          "controlPoint": [
+            605.1,
+            189.4
+          ],
+          "label": {
+            "zh-HK": "北滅東突厥",
+            "zh-CN": "北灭东突厥",
+            "en": "Against the Turks"
+          },
+          "labelOffset": {
+            "x": 36,
+            "y": 8
+          },
+          "labelOffsetEn": {
+            "x": 42,
+            "y": 10
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "changan"
+      ],
+      "relatedFigures": [
+        "li-yuan",
+        "tang-taizong",
+        "li-jing"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "xuanzang",
+      "year": 629,
+      "yearLabel": {
+        "zh-HK": "629–645 年",
+        "zh-CN": "629–645 年",
+        "en": "629–645"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "玄奘西行天竺取經",
+        "zh-CN": "玄奘西行天竺取经",
+        "en": "Xuanzang’s journey to India"
+      },
+      "summary": {
+        "zh-HK": "玄奘在貞觀初年離開長安，經河西、西域與中亞前往天竺，在那爛陀寺等地學習。645 年他帶着佛經回到長安，與其他僧人合作翻譯，並留下《大唐西域記》。",
+        "zh-CN": "玄奘在贞观初年离开长安，经河西、西域与中亚前往天竺，在那烂陀寺等地学习。645 年他带着佛经回到长安，与其他僧人合作翻译，并留下《大唐西域记》。",
+        "en": "Early in the Zhenguan era Xuanzang left Chang’an, travelled through Hexi, the Western Regions and Central Asia, and studied at Nalanda and elsewhere. In 645 he returned with texts, translated them with other monks, and left the Great Tang Records on the Western Regions."
+      },
+      "keyTakeaway": {
+        "zh-HK": "陸路取經依靠綠洲補給與寺院網絡，不是一條無人支援的直線。",
+        "zh-CN": "陆路取经依靠绿洲补给与寺院网络，不是一条无人支援的直线。",
+        "en": "The overland pilgrimage depended on oasis supplies and monastic networks, not an unsupported straight line."
+      },
+      "ownership": {
+        "tang-core": "tang",
+        "north-steppe": "tang",
+        "tibet": "tibet",
+        "western": "tang",
+        "lingnan": "tang",
+        "japan": "overseas",
+        "india": "overseas"
+      },
+      "arrows": [
+        {
+          "id": "xuanzang-west",
+          "from": [
+            587.8,
+            254.1
+          ],
+          "to": [
+            351,
+            367.3
+          ],
+          "controlPoint": [
+            447,
+            263.8
+          ],
+          "label": {
+            "zh-HK": "玄奘西行",
+            "zh-CN": "玄奘西行",
+            "en": "Xuanzang west"
+          },
+          "labelOffset": {
+            "x": -18,
+            "y": 24
+          },
+          "labelOffsetEn": {
+            "x": -22,
+            "y": 26
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "changan",
+        "dunhuang",
+        "nalanda"
+      ],
+      "relatedFigures": [
+        "xuanzang",
+        "tang-taizong"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "wencheng",
+      "year": 641,
+      "yearLabel": {
+        "zh-HK": "641 年",
+        "zh-CN": "641 年",
+        "en": "641"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "文成公主入藏",
+        "zh-CN": "文成公主入藏",
+        "en": "Princess Wencheng enters Tibet"
+      },
+      "summary": {
+        "zh-HK": "641 年，唐太宗以文成公主和親吐蕃松贊干布。公主經唐蕃古道入邏些。這次婚姻為唐蕃使節、工匠和物品往來提供機會。",
+        "zh-CN": "641 年，唐太宗以文成公主和亲吐蕃松赞干布。公主经唐蕃古道入逻些。这次婚姻为唐蕃使节、工匠和物品往来提供机会。",
+        "en": "In 641 Taizong sent Princess Wencheng to marry Songtsen Gampo of Tibet. She travelled the Tang–Tibet route to Lhasa. The marriage encouraged exchanges of envoys, craftspeople and goods."
+      },
+      "keyTakeaway": {
+        "zh-HK": "唐廷對吐蕃用和親，對東突厥用兵，兩種做法回應不同的邊疆局勢。",
+        "zh-CN": "唐廷对吐蕃用和亲，对东突厥用兵，两种做法回应不同的边疆局势。",
+        "en": "Tang used marriage with Tibet and war against the Eastern Turks. Each answered a different frontier situation."
+      },
+      "ownership": {
+        "tang-core": "tang",
+        "north-steppe": "tang",
+        "tibet": "tibet",
+        "western": "tang",
+        "lingnan": "tang",
+        "japan": "overseas",
+        "india": "overseas"
+      },
+      "arrows": [
+        {
+          "id": "wencheng-tibet",
+          "from": [
+            587.8,
+            254.1
+          ],
+          "to": [
+            413.5,
+            315.8
+          ],
+          "controlPoint": [
+            488,
+            249.1
+          ],
+          "label": {
+            "zh-HK": "唐蕃古道",
+            "zh-CN": "唐蕃古道",
+            "en": "Tang–Tibet route"
+          },
+          "labelOffset": {
+            "x": 28,
+            "y": 18
+          },
+          "labelOffsetEn": {
+            "x": 34,
+            "y": 20
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "changan",
+        "lhasa"
+      ],
+      "relatedFigures": [
+        "princess-wencheng",
+        "songtsen-gampo",
+        "tang-taizong"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "sea-pilgrims",
+      "year": 671,
+      "yearLabel": {
+        "zh-HK": "671–753 年",
+        "zh-CN": "671–753 年",
+        "en": "671–753"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "義淨海路求法與鑑真東渡",
+        "zh-CN": "义净海路求法与鉴真东渡",
+        "en": "Yijing by sea and Jianzhen to Japan"
+      },
+      "summary": {
+        "zh-HK": "671 年，義淨從廣州乘商船出海，先在東南亞的室利佛逝學習梵文，再往印度。鑑真多次渡海失敗，753 年終於到達日本，後來在奈良傳授戒律。",
+        "zh-CN": "671 年，义净从广州乘商船出海，先在东南亚的室利佛逝学习梵文，再往印度。鉴真多次渡海失败，753 年终于到达日本，后来在奈良传授戒律。",
+        "en": "In 671 Yijing sailed from Guangzhou, studied Sanskrit at Srivijaya, then continued to India. After repeated failed crossings, Jianzhen reached Japan in 753 and later taught monastic rules at Nara."
+      },
+      "keyTakeaway": {
+        "zh-HK": "求法者與遣唐使都依靠商人使用的海港和航線。",
+        "zh-CN": "求法者与遣唐使都依靠商人使用的海港和航线。",
+        "en": "Pilgrims and Japanese missions used the same ports and sea lanes as merchants."
+      },
+      "ownership": {
+        "tang-core": "tang",
+        "north-steppe": "tang",
+        "tibet": "tibet",
+        "western": "tang",
+        "lingnan": "tang",
+        "japan": "overseas",
+        "india": "overseas"
+      },
+      "arrows": [
+        {
+          "id": "yijing-sea",
+          "from": [
+            647.8,
+            383.8
+          ],
+          "to": [
+            518.2,
+            603.3
+          ],
+          "controlPoint": [
+            552,
+            475.2
+          ],
+          "label": {
+            "zh-HK": "義淨海路",
+            "zh-CN": "义净海路",
+            "en": "Yijing by sea"
+          },
+          "labelOffset": {
+            "x": -22,
+            "y": 12
+          },
+          "labelOffsetEn": {
+            "x": -26,
+            "y": 14
+          },
+          "kind": "canal"
+        },
+        {
+          "id": "jianzhen-east",
+          "from": [
+            692.4,
+            262
+          ],
+          "to": [
+            840.6,
+            195.5
+          ],
+          "controlPoint": [
+            750.9,
+            194.1
+          ],
+          "label": {
+            "zh-HK": "鑑真東渡",
+            "zh-CN": "鉴真东渡",
+            "en": "Jianzhen east"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -22
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -24
+          },
+          "kind": "canal"
+        }
+      ],
+      "highlightCapitals": [
+        "guangzhou",
+        "kedah",
+        "yangzhou",
+        "nara"
+      ],
+      "relatedFigures": [
+        "yijing",
+        "jianzhen"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "tuen-mun",
+      "year": 736,
+      "yearLabel": {
+        "zh-HK": "開元至貞元",
+        "zh-CN": "开元至贞元",
+        "en": "Kaiyuan to Zhenyuan"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "廣州通海夷道與屯門軍鎮",
+        "zh-CN": "广州通海夷道与屯门军镇",
+        "en": "Guangzhou sea route and Tuen Mun"
+      },
+      "summary": {
+        "zh-HK": "唐代廣州是海外商船雲集的港口。今天香港的屯門一帶靠近珠江口，唐朝在這裏設屯門鎮，駐兵守衞進出廣州的航道。後來《新唐書》保存的海路記述提到船從廣州經屯門山出海。賈耽整理中外交通資料，編製地圖和地理著作。",
+        "zh-CN": "唐代广州是海外商船云集的港口。今天香港的屯门一带靠近珠江口，唐朝在这里设屯门镇，驻兵守卫进出广州的航道。后来《新唐书》保存的海路记述提到船从广州经屯门山出海。贾耽整理中外交通资料，编制地图和地理著作。",
+        "en": "Tang Guangzhou attracted overseas shipping. The Tuen Mun area of present-day Hong Kong lies near the Pearl River estuary, where Tang stationed the Tuen Mun garrison. The sea itinerary preserved in the New Book of Tang mentions vessels sailing from Guangzhou past Tuen Mun Shan. Jia Dan compiled maps and geographical works from such route accounts."
+      },
+      "keyTakeaway": {
+        "zh-HK": "屯門離廣州還有一段距離，卻靠近商船進入珠江口的航道，適合在船隻抵港前監察海上動靜。",
+        "zh-CN": "屯门离广州还有一段距离，却靠近商船进入珠江口的航道，适合在船只抵港前监察海上动静。",
+        "en": "Tuen Mun stood some distance from Guangzhou, yet close to the estuary route, where a garrison could watch shipping before it reached the port."
+      },
+      "ownership": {
+        "tang-core": "tang",
+        "north-steppe": "tang",
+        "tibet": "tibet",
+        "western": "tang",
+        "lingnan": "tang",
+        "japan": "overseas",
+        "india": "overseas"
+      },
+      "arrows": [
+        {
+          "id": "gz-tuenmun",
+          "from": [
+            647.8,
+            383.8
+          ],
+          "to": [
+            656.6,
+            391.7
+          ],
+          "controlPoint": [
+            640.2,
+            401.1
+          ],
+          "label": {
+            "zh-HK": "珠江口航道",
+            "zh-CN": "珠江口航道",
+            "en": "Estuary route"
+          },
+          "labelOffset": {
+            "x": 28,
+            "y": -8
+          },
+          "labelOffsetEn": {
+            "x": 34,
+            "y": -10
+          },
+          "kind": "canal"
+        }
+      ],
+      "highlightCapitals": [
+        "guangzhou",
+        "tuenmun"
+      ],
+      "relatedFigures": [
+        "jia-dan"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

@@ -12,6 +12,7 @@ interface Props {
 
 const { locale, simulation, headingLevel = 'h2' } = Astro.props;
 const map = getSimulationMap(simulation.baseMapId);
+const showPasses = simulation.showPasses ?? simulation.id === 'qin-unification-war';
 const base = import.meta.env.BASE_URL;
 const Heading = headingLevel;
 const factions = new Map(simulation.factions.map((faction) => [faction.id, faction]));
@@ -275,7 +276,7 @@ const coast = map.land.coast ?? map.land.d;
         </g>
 
         <g class="passes">
-          {(simulation.id === 'qin-unification-war' ? map.passes : []).map((pass) => (
+          {(showPasses ? map.passes : []).map((pass) => (
             <g transform={`translate(${pass.x} ${pass.y})`}>
               <path d="M-6 5.5 L0 -6.5 L6 5.5 Z"></path>
               <text

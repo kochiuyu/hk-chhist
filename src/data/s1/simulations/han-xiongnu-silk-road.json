@@ -1,0 +1,757 @@
+{
+  "id": "han-xiongnu-silk-road",
+  "grade": "s1",
+  "topicId": "han-politics-exchange",
+  "periodId": "qin-han",
+  "baseMapId": "eurasia-silk-road",
+  "showPasses": false,
+  "homeFactionId": "han",
+  "title": {
+    "zh-HK": "漢匈戰爭與陸上絲綢之路",
+    "zh-CN": "汉匈战争与陆上丝绸之路",
+    "en": "Han–Xiongnu wars and the overland Silk Road"
+  },
+  "subtitle": {
+    "zh-HK": "前 138–公元 97 年｜由張騫鑿空到班超再通西域",
+    "zh-CN": "前 138–公元 97 年｜由张骞凿空到班超再通西域",
+    "en": "138 BCE–97 CE · From Zhang Qian’s opening of the routes to Ban Chao"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，疆域只顯示相對範圍與進軍方向，並非精確古界。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，疆域只显示相对范围与进军方向，并非精确古界。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Territories show approximate relative extent and campaign directions, not precise ancient borders."
+  },
+  "openingLabel": {
+    "zh-HK": "漢與匈奴",
+    "zh-CN": "汉与匈奴",
+    "en": "Han and Xiongnu"
+  },
+  "unifiedNote": {
+    "zh-HK": "絲路貫通：長安經河西、塔里木綠洲連到中亞與安息方向。",
+    "zh-CN": "丝路贯通：长安经河西、塔里木绿洲连到中亚与安息方向。",
+    "en": "The routes linked Chang’an through Hexi and the Tarim oases towards Central Asia and Parthia."
+  },
+  "factions": [
+    {
+      "id": "han",
+      "name": {
+        "zh-HK": "漢",
+        "zh-CN": "汉",
+        "en": "Han"
+      },
+      "color": "#8c2f2a",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "xiongnu",
+      "name": {
+        "zh-HK": "匈奴",
+        "zh-CN": "匈奴",
+        "en": "Xiongnu"
+      },
+      "color": "#3d5a4c",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "western",
+      "name": {
+        "zh-HK": "西域",
+        "zh-CN": "西域",
+        "en": "Western Regions"
+      },
+      "color": "#3d6f78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "central-asia",
+      "name": {
+        "zh-HK": "中亞",
+        "zh-CN": "中亚",
+        "en": "Central Asia"
+      },
+      "color": "#6a4d7a",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "guanzhong",
+      "faction": "han",
+      "annexedYear": null,
+      "d": "M543.4 280.5L550.8 279.6L558.3 278.6L565.7 277.7L573.2 276.7L580.6 275.8L588 274.8L595.5 273.9L602.9 272.9L610.4 272L617.8 271L621.4 264L625 256.9L628.7 249.9L632.3 242.9L635.9 235.8L639.5 228.8L635.5 223.1L631.4 217.4L627.4 211.7L623.4 205.9L619.4 200.2L615.3 194.5L611.3 188.8L603.7 189.9L596.2 191.1L588.6 192.2L581.1 193.4L573.5 194.5L566 195.7L558.4 196.8L555.1 203.3L551.8 209.7L548.5 216.2L545.1 222.6L541.8 229.1L538.5 235.5L535.2 242Z",
+      "label": {
+        "x": 618.1,
+        "y": 212.2
+      },
+      "note": {
+        "zh-HK": "關中以長安為中心，是漢廷遣使與出兵西域的起點。",
+        "zh-CN": "关中以长安为中心，是汉廷遣使与出兵西域的起点。",
+        "en": "Guanzhong, centred on Chang’an, was the starting point for Han missions and armies going west."
+      }
+    },
+    {
+      "id": "hexi",
+      "faction": "xiongnu",
+      "annexedYear": -121,
+      "d": "M436.2 222.1L443.8 222.8L451.3 223.5L458.9 224.2L466.4 224.8L474 225.5L481.6 226.2L489.1 226.9L496.7 227.6L504.2 228.3L511.8 228.9L519.3 229.6L526.9 230.3L529 223.8L531.1 217.2L533.2 210.7L535.3 204.1L537.4 197.6L539.5 191L533 187.8L526.4 184.5L519.9 181.3L513.4 178L506.8 174.8L500.3 171.5L492.8 172.3L485.4 173L477.9 173.8L470.4 174.5L462.9 175.3L455.5 176L448 176.8Z",
+      "label": {
+        "x": 515.6,
+        "y": 233.3
+      },
+      "note": {
+        "zh-HK": "河西走廊介於祁連山與北面沙漠之間，是中原通往西域的門戶。",
+        "zh-CN": "河西走廊介于祁连山与北面沙漠之间，是中原通往西域的门户。",
+        "en": "The Hexi Corridor, between the Qilian mountains and the northern desert, was the gateway from the Central Plains to the Western Regions."
+      }
+    },
+    {
+      "id": "tarim",
+      "faction": "western",
+      "annexedYear": -60,
+      "d": "M275.3 219.9L283 220.4L290.6 220.8L298.3 221.3L306 221.8L313.6 222.3L321.3 222.7L328.9 223.2L336.6 223.7L344.3 224.2L351.9 224.6L359.6 225.1L367.3 225.6L374.9 226.1L382.6 226.5L390.2 227L397.9 227.5L405.6 228L413.2 228.4L420.9 228.9L422.9 221.5L425 214.1L427 206.7L429.1 199.3L431.1 192L433.2 184.6L435.2 177.2L437.3 169.8L439.3 162.4L432.3 160.5L425.3 158.6L418.3 156.7L411.3 154.8L404.2 152.8L397.2 150.9L390.2 149L383.2 147.1L376.2 145.2L369 145.9L361.7 146.6L354.5 147.3L347.3 148L340.1 148.7L332.8 149.4L325.6 150.1L318.4 150.8L311.2 151.5L303.9 152.2L296.7 152.9Z",
+      "label": {
+        "x": 356.5,
+        "y": 227.4
+      },
+      "note": {
+        "zh-HK": "塔里木盆地南北緣有綠洲城邦，商旅沿水源前進。",
+        "zh-CN": "塔里木盆地南北缘有绿洲城邦，商旅沿水源前进。",
+        "en": "Oasis states lined the Tarim Basin. Travellers moved from water source to water source."
+      }
+    },
+    {
+      "id": "steppe",
+      "faction": "xiongnu",
+      "annexedYear": null,
+      "d": "M462.5 162.7L469.9 162.6L477.3 162.4L484.7 162.3L492.1 162.2L499.5 162L506.8 161.9L514.2 161.8L521.6 161.7L529 161.5L536.4 161.4L543.8 161.3L551.2 161.1L558.6 161L566 160.9L573.3 160.8L580.7 160.6L588.1 160.5L595.5 160.4L602.9 160.2L610.3 160.1L611.8 152.8L613.3 145.6L614.9 138.3L616.4 131L617.9 123.7L619.5 116.5L621 109.2L622.5 101.9L614.8 102.2L607.2 102.4L599.5 102.7L591.8 103L584.2 103.2L576.5 103.5L568.8 103.8L561.2 104.1L553.5 104.3L545.8 104.6L538.1 104.9L530.5 105.1L522.8 105.4L515.1 105.7L507.5 105.9L499.8 106.2L493.2 109.4L486.6 112.7L480 115.9L473.4 119.2L466.7 122.4L460.1 125.6L453.5 128.9L446.9 132.1Z",
+      "label": {
+        "x": 572.1,
+        "y": 112.8
+      },
+      "note": {
+        "zh-HK": "匈奴控制漠南漠北，漢初主要以和親與財物減少衝突。",
+        "zh-CN": "匈奴控制漠南漠北，汉初主要以和亲与财物减少冲突。",
+        "en": "The Xiongnu held the steppe. Early Han rulers used marriage alliances and gifts to limit conflict."
+      }
+    },
+    {
+      "id": "central-asia",
+      "faction": "central-asia",
+      "annexedYear": null,
+      "d": "M143.4 206.6L151 207.9L158.5 209.3L166.1 210.6L173.6 211.9L181.2 213.3L188.7 214.6L196.3 215.9L203.9 217.3L211.4 218.6L219 219.9L226.5 221.2L234.1 222.6L241.6 223.9L249.2 225.2L256.7 226.6L264.3 227.9L266.6 220.7L268.9 213.6L271.1 206.4L273.4 199.2L275.7 192.1L278 184.9L280.3 177.7L282.5 170.5L284.8 163.4L287.1 156.2L280.7 152.9L274.2 149.7L267.8 146.4L261.4 143.1L254.9 139.9L248.5 136.6L242 133.4L235.6 130.1L228.6 131.9L221.5 133.6L214.5 135.4L207.4 137.1L200.4 138.9L193.3 140.6L186.3 142.4L179.2 144.1L172.1 145.9L165.1 147.6Z",
+      "label": {
+        "x": 150.3,
+        "y": 188.4
+      },
+      "note": {
+        "zh-HK": "大宛、大月氏在蔥嶺以西。張騫西使原為聯絡大月氏。",
+        "zh-CN": "大宛、大月氏在葱岭以西。张骞西使原为联络大月氏。",
+        "en": "Dayuan and the Yuezhi lay west of the Pamirs. Zhang Qian’s first mission sought an alliance with the Yuezhi."
+      }
+    }
+  ],
+  "capitals": [
+    {
+      "id": "changan",
+      "faction": "han",
+      "name": {
+        "zh-HK": "長安",
+        "zh-CN": "长安",
+        "en": "Chang’an"
+      },
+      "lon": 108.94,
+      "lat": 34.26,
+      "x": 587.8,
+      "y": 254.1,
+      "label": {
+        "dx": 16,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "西漢都城。張騫由此出發西使。",
+        "zh-CN": "西汉都城。张骞由此出发西使。",
+        "en": "Western Han capital. Zhang Qian set out from here."
+      }
+    },
+    {
+      "id": "dunhuang",
+      "faction": "han",
+      "name": {
+        "zh-HK": "敦煌／玉門關",
+        "zh-CN": "敦煌／玉门关",
+        "en": "Dunhuang / Yumen"
+      },
+      "lon": 94.66,
+      "lat": 40.14,
+      "x": 450.3,
+      "y": 189.4,
+      "label": {
+        "dx": 16,
+        "dy": -18
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -20
+      },
+      "note": {
+        "zh-HK": "河西西端。漢在此設郡，並以玉門關控扼通往西域的道路。",
+        "zh-CN": "河西西端。汉在此设郡，并以玉门关控扼通往西域的道路。",
+        "en": "Western end of Hexi. Han set a commandery here and guarded the road west at Yumen Pass."
+      }
+    },
+    {
+      "id": "loulan",
+      "faction": "western",
+      "name": {
+        "zh-HK": "樓蘭",
+        "zh-CN": "楼兰",
+        "en": "Loulan"
+      },
+      "lon": 89.91,
+      "lat": 40.52,
+      "x": 407.1,
+      "y": 183.6,
+      "label": {
+        "dx": 34,
+        "dy": 28
+      },
+      "labelEn": {
+        "dx": 38,
+        "dy": 30
+      },
+      "note": {
+        "zh-HK": "塔里木東緣綠洲，是出敦煌後南北道分途前後的重要據點。",
+        "zh-CN": "塔里木东缘绿洲，是出敦煌后南北道分途前后的重要据点。",
+        "en": "An oasis on the eastern Tarim, important after the routes left Dunhuang."
+      }
+    },
+    {
+      "id": "qiuci",
+      "faction": "western",
+      "name": {
+        "zh-HK": "龜茲",
+        "zh-CN": "龟兹",
+        "en": "Qiuci"
+      },
+      "lon": 82.96,
+      "lat": 41.72,
+      "x": 345.5,
+      "y": 164.7,
+      "label": {
+        "dx": 14,
+        "dy": -18
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -20
+      },
+      "note": {
+        "zh-HK": "天山南麓綠洲，位於塔里木北道。",
+        "zh-CN": "天山南麓绿洲，位于塔里木北道。",
+        "en": "An oasis south of the Tian Shan on the northern Tarim route."
+      }
+    },
+    {
+      "id": "shule",
+      "faction": "western",
+      "name": {
+        "zh-HK": "疏勒",
+        "zh-CN": "疏勒",
+        "en": "Shule"
+      },
+      "lon": 75.99,
+      "lat": 39.47,
+      "x": 279.1,
+      "y": 183,
+      "label": {
+        "dx": -14,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "塔里木西緣綠洲，近蔥嶺東口。",
+        "zh-CN": "塔里木西缘绿洲，近葱岭东口。",
+        "en": "A western Tarim oasis near the eastern approach to the Pamirs."
+      }
+    },
+    {
+      "id": "dayuan",
+      "faction": "central-asia",
+      "name": {
+        "zh-HK": "大宛",
+        "zh-CN": "大宛",
+        "en": "Dayuan"
+      },
+      "lon": 71.78,
+      "lat": 40.38,
+      "x": 243,
+      "y": 165.7,
+      "label": {
+        "dx": 18,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 22,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "費爾干納一帶。張騫副使曾到大宛。",
+        "zh-CN": "费尔干纳一带。张骞副使曾到大宛。",
+        "en": "The Fergana region. Zhang Qian’s deputies visited Dayuan."
+      }
+    },
+    {
+      "id": "yuezhi",
+      "faction": "central-asia",
+      "name": {
+        "zh-HK": "大月氏",
+        "zh-CN": "大月氏",
+        "en": "Yuezhi"
+      },
+      "lon": 66.9,
+      "lat": 36.76,
+      "x": 189.6,
+      "y": 198.7,
+      "label": {
+        "dx": 16,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": 20,
+        "dy": 20
+      },
+      "note": {
+        "zh-HK": "張騫西使原欲聯絡大月氏。他抵達時，大月氏已在西面找到新的牧地。",
+        "zh-CN": "张骞西使原欲联络大月氏。他抵达时，大月氏已在西面找到新的牧地。",
+        "en": "Zhang Qian first sought the Yuezhi. By the time he arrived they had settled farther west."
+      }
+    },
+    {
+      "id": "parthia",
+      "faction": "central-asia",
+      "name": {
+        "zh-HK": "安息方向",
+        "zh-CN": "安息方向",
+        "en": "Parthia"
+      },
+      "lon": 51.39,
+      "lat": 35.69,
+      "x": 44.7,
+      "y": 169,
+      "label": {
+        "dx": 16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "圖上標示通往安息的方向。公元 97 年甘英西行，止於大海，未再前進。",
+        "zh-CN": "图上标示通往安息的方向。公元 97 年甘英西行，止于大海，未再前进。",
+        "en": "The marker shows the direction of Parthia. In 97 CE Gan Ying travelled west, reached the sea and turned back."
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "zhang-qian-first",
+      "year": -138,
+      "yearLabel": {
+        "zh-HK": "前 138–126 年",
+        "zh-CN": "前 138–126 年",
+        "en": "138–126 BCE"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "張騫首使西域",
+        "zh-CN": "张骞首使西域",
+        "en": "Zhang Qian’s first western mission"
+      },
+      "summary": {
+        "zh-HK": "漢武帝遣張騫出長安，原為聯絡大月氏夾擊匈奴。張騫被匈奴扣留多年，雖未結盟，卻帶回西域地理與交通消息。史家稱此行「鑿空」。",
+        "zh-CN": "汉武帝遣张骞出长安，原为联络大月氏夹击匈奴。张骞被匈奴扣留多年，虽未结盟，却带回西域地理与交通消息。史家称此行「凿空」。",
+        "en": "Emperor Wu sent Zhang Qian from Chang’an to seek a Yuezhi alliance against the Xiongnu. Detained for years, Zhang Qian failed to secure the alliance but brought back news of routes and places. Historians call this opening of the routes zao kong."
+      },
+      "keyTakeaway": {
+        "zh-HK": "一次尋求軍事盟友的出使，帶回了後來商路與外交所依據的地理知識。",
+        "zh-CN": "一次寻求军事盟友的出使，带回了后来商路与外交所依据的地理知识。",
+        "en": "A mission meant to find a military ally brought back the geographic knowledge later routes and diplomacy relied on."
+      },
+      "ownership": {
+        "guanzhong": "han",
+        "hexi": "xiongnu",
+        "tarim": "western",
+        "steppe": "xiongnu",
+        "central-asia": "central-asia"
+      },
+      "arrows": [
+        {
+          "id": "zhang-west",
+          "from": [
+            587.8,
+            254.1
+          ],
+          "to": [
+            189.6,
+            198.7
+          ],
+          "controlPoint": [
+            403.6,
+            119.4
+          ],
+          "label": {
+            "zh-HK": "張騫西使",
+            "zh-CN": "张骞西使",
+            "en": "Zhang Qian west"
+          },
+          "labelOffset": {
+            "x": -14,
+            "y": 82
+          },
+          "labelOffsetEn": {
+            "x": -18,
+            "y": 84
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "changan",
+        "yuezhi"
+      ],
+      "relatedFigures": [
+        "emperor-wu",
+        "zhang-qian"
+      ],
+      "relatedComics": [
+        "zhangqian-western-regions"
+      ]
+    },
+    {
+      "id": "hexi-mobei",
+      "year": -121,
+      "yearLabel": {
+        "zh-HK": "前 121–119 年",
+        "zh-CN": "前 121–119 年",
+        "en": "121–119 BCE"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "收復河西與漠北之戰",
+        "zh-CN": "收复河西与漠北之战",
+        "en": "Hexi recovered and the Mobei campaign"
+      },
+      "summary": {
+        "zh-HK": "前 121 年霍去病進軍河西。漢廷其後在河西設郡、駐兵和屯田。前 119 年衞青、霍去病分路深入漠北。河西走廊打通後，中原通往西域的門戶不再由匈奴獨控。",
+        "zh-CN": "前 121 年霍去病进军河西。汉廷其后在河西设郡、驻兵和屯田。前 119 年卫青、霍去病分路深入漠北。河西走廊打通后，中原通往西域的门户不再由匈奴独控。",
+        "en": "In 121 BCE Huo Qubing campaigned in Hexi. Han then set commanderies, garrisons and farm colonies there. In 119 BCE Wei Qing and Huo Qubing advanced separately north of the Gobi. After Hexi was secured, the Xiongnu no longer solely controlled the gateway to the Western Regions."
+      },
+      "keyTakeaway": {
+        "zh-HK": "河西四郡把長安與西域綠洲連成一條較穩定的通道。",
+        "zh-CN": "河西四郡把长安与西域绿洲连成一条较稳定的通道。",
+        "en": "The Hexi commanderies linked Chang’an to the Western Region oases by a more stable corridor."
+      },
+      "ownership": {
+        "guanzhong": "han",
+        "hexi": "han",
+        "tarim": "western",
+        "steppe": "xiongnu",
+        "central-asia": "central-asia"
+      },
+      "arrows": [
+        {
+          "id": "huo-hexi",
+          "from": [
+            587.8,
+            254.1
+          ],
+          "to": [
+            450.3,
+            189.4
+          ],
+          "controlPoint": [
+            534.4,
+            189.2
+          ],
+          "label": {
+            "zh-HK": "霍去病出河西",
+            "zh-CN": "霍去病出河西",
+            "en": "Huo Qubing to Hexi"
+          },
+          "labelOffset": {
+            "x": -8,
+            "y": -32
+          },
+          "labelOffsetEn": {
+            "x": -10,
+            "y": -34
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "changan",
+        "dunhuang"
+      ],
+      "relatedFigures": [
+        "emperor-wu",
+        "wei-qing",
+        "huo-qubing"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "protectorate",
+      "year": -60,
+      "yearLabel": {
+        "zh-HK": "前 119–前 60 年",
+        "zh-CN": "前 119–前 60 年",
+        "en": "119–60 BCE"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "再使西域與設西域都護",
+        "zh-CN": "再使西域与设西域都护",
+        "en": "Second mission and the Protectorate"
+      },
+      "summary": {
+        "zh-HK": "張騫第二次出使以烏孫為主要對象，又派副使分赴大宛、安息等地。漢與西域往來增加。漢宣帝神爵二年，即公元前 60 年，設西域都護，漢廷能更持續地與綠洲各國交涉。",
+        "zh-CN": "张骞第二次出使以乌孙为主要对象，又派副使分赴大宛、安息等地。汉与西域往来增加。汉宣帝神爵二年，即公元前 60 年，设西域都护，汉廷能更持续地与绿洲各国交涉。",
+        "en": "Zhang Qian’s second mission went chiefly to the Wusun, with deputies to Dayuan, Parthia and other places. Contact increased. In 60 BCE, the second year of Shenjue under Emperor Xuan, Han established the Protectorate of the Western Regions."
+      },
+      "keyTakeaway": {
+        "zh-HK": "西域都護使漢廷能較持續地保護往來，而不只靠一次出使。",
+        "zh-CN": "西域都护使汉廷能较持续地保护往来，而不只靠一次出使。",
+        "en": "The Protectorate let the Han court deal with the oasis states more continuously than a single mission could."
+      },
+      "ownership": {
+        "guanzhong": "han",
+        "hexi": "han",
+        "tarim": "han",
+        "steppe": "xiongnu",
+        "central-asia": "central-asia"
+      },
+      "arrows": [
+        {
+          "id": "to-tarim",
+          "from": [
+            450.3,
+            189.4
+          ],
+          "to": [
+            345.5,
+            164.7
+          ],
+          "controlPoint": [
+            412.1,
+            116.7
+          ],
+          "label": {
+            "zh-HK": "北道綠洲",
+            "zh-CN": "北道绿洲",
+            "en": "Northern oases"
+          },
+          "labelOffset": {
+            "x": -28,
+            "y": 92
+          },
+          "labelOffsetEn": {
+            "x": -32,
+            "y": 94
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "dunhuang",
+        "loulan",
+        "qiuci",
+        "shule"
+      ],
+      "relatedFigures": [
+        "zhang-qian",
+        "emperor-wu"
+      ],
+      "relatedComics": [
+        "zhangqian-western-regions"
+      ]
+    },
+    {
+      "id": "ban-chao",
+      "year": 73,
+      "yearLabel": {
+        "zh-HK": "公元 73–97 年",
+        "zh-CN": "公元 73–97 年",
+        "en": "73–97 CE"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "班超經營西域與甘英西行",
+        "zh-CN": "班超经营西域与甘英西行",
+        "en": "Ban Chao and Gan Ying"
+      },
+      "summary": {
+        "zh-HK": "東漢班超投筆從戎，在西域聯合當地勢力，恢復與多地的聯繫。公元 97 年，班超派甘英出使大秦。甘英到了大海邊，聽說航程漫長而折返。",
+        "zh-CN": "东汉班超投笔从戎，在西域联合当地势力，恢复与多地的联系。公元 97 年，班超派甘英出使大秦。甘英到了大海边，听说航程漫长而折返。",
+        "en": "Under Eastern Han, Ban Chao left clerical work for the Western Regions and rebuilt ties with local powers. In 97 CE he sent Gan Ying towards Daqin. Gan Ying reached the sea, heard how long the voyage could be, and turned back."
+      },
+      "keyTakeaway": {
+        "zh-HK": "東漢再通西域，使陸上往來重新活躍，但甘英並未抵達大秦本土。",
+        "zh-CN": "东汉再通西域，使陆上往来重新活跃，但甘英并未抵达大秦本土。",
+        "en": "Eastern Han restored overland contact. Gan Ying did not reach the Roman heartland."
+      },
+      "ownership": {
+        "guanzhong": "han",
+        "hexi": "han",
+        "tarim": "han",
+        "steppe": "xiongnu",
+        "central-asia": "central-asia"
+      },
+      "arrows": [
+        {
+          "id": "gan-ying",
+          "from": [
+            279.1,
+            183
+          ],
+          "to": [
+            44.7,
+            169
+          ],
+          "controlPoint": [
+            167.1,
+            88.2
+          ],
+          "label": {
+            "zh-HK": "甘英西行",
+            "zh-CN": "甘英西行",
+            "en": "Gan Ying west"
+          },
+          "labelOffset": {
+            "x": 18,
+            "y": 72
+          },
+          "labelOffsetEn": {
+            "x": 22,
+            "y": 74
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "shule",
+        "parthia",
+        "changan"
+      ],
+      "relatedFigures": [
+        "ban-chao"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "silk-exchange",
+      "year": 97,
+      "yearLabel": {
+        "zh-HK": "絲路交流",
+        "zh-CN": "丝路交流",
+        "en": "Silk Road exchange"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "絲綢、良馬與佛教往來",
+        "zh-CN": "丝绸、良马与佛教往来",
+        "en": "Silk, horses and Buddhist teaching"
+      },
+      "summary": {
+        "zh-HK": "陸上絲路貫通長安、河西走廊、塔里木南北道至中亞與安息方向。絲綢、漆器向西流傳；葡萄、苜蓿、良馬向東傳入。佛教也隨僧侶和商旅逐漸東傳。一匹蜀布可以幾經轉手，每個商人只走一段路。",
+        "zh-CN": "陆上丝路贯通长安、河西走廊、塔里木南北道至中亚与安息方向。丝绸、漆器向西流传；葡萄、苜蓿、良马向东传入。佛教也随僧侣和商旅逐渐东传。一匹蜀布可以几经转手，每个商人只走一段路。",
+        "en": "The overland routes linked Chang’an, Hexi and the Tarim oases towards Central Asia and Parthia. Silk and lacquerware travelled west. Grapes, alfalfa and horses travelled east, as did Buddhist teachings. A length of cloth could change hands many times."
+      },
+      "keyTakeaway": {
+        "zh-HK": "絲綢之路是多條商路連成的網絡，不是單一次遠行就能走完的直線。",
+        "zh-CN": "丝绸之路是多条商路连成的网络，不是单一次远行就能走完的直线。",
+        "en": "The Silk Road was a network of connected routes, not a single unbroken journey."
+      },
+      "ownership": {
+        "guanzhong": "han",
+        "hexi": "han",
+        "tarim": "han",
+        "steppe": "xiongnu",
+        "central-asia": "central-asia"
+      },
+      "arrows": [
+        {
+          "id": "silk-west",
+          "from": [
+            587.8,
+            254.1
+          ],
+          "to": [
+            279.1,
+            183
+          ],
+          "controlPoint": [
+            423.6,
+            261.4
+          ],
+          "label": {
+            "zh-HK": "絲綢西行",
+            "zh-CN": "丝绸西行",
+            "en": "Silk west"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": 30
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": 32
+          }
+        },
+        {
+          "id": "horses-east",
+          "from": [
+            243,
+            165.7
+          ],
+          "to": [
+            587.8,
+            254.1
+          ],
+          "controlPoint": [
+            400.5,
+            268
+          ],
+          "label": {
+            "zh-HK": "良馬東來",
+            "zh-CN": "良马东来",
+            "en": "Horses east"
+          },
+          "labelOffset": {
+            "x": 0,
+            "y": -36
+          },
+          "labelOffsetEn": {
+            "x": 0,
+            "y": -38
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "changan",
+        "dunhuang",
+        "dayuan"
+      ],
+      "relatedFigures": [
+        "zhang-qian",
+        "ban-chao",
+        "emperor-wu"
+      ],
+      "relatedComics": []
+    }
+  ]
+}
