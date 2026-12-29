@@ -2,6 +2,10 @@ import westernZhouFeudalism from '../data/s1/diagrams/western-zhou-feudalism.jso
 import qinCentralCommandery from '../data/s1/diagrams/qin-central-commandery.json';
 import tangThreeDepartments from '../data/s1/diagrams/tang-three-departments.json';
 import nineRankVsImperialExam from '../data/s1/diagrams/nine-rank-vs-imperial-exam.json';
+import dujiangyanIrrigation from '../data/s1/diagrams/dujiangyan-irrigation.json';
+import lingquFlashLocks from '../data/s1/diagrams/lingqu-flash-locks.json';
+import zhanghengSeismoscope from '../data/s1/diagrams/zhangheng-seismoscope.json';
+import tangChanganGrid from '../data/s1/diagrams/tang-changan-grid.json';
 import type {
   DiagramAnchor,
   DiagramEdge,
@@ -15,6 +19,10 @@ export const institutionalDiagrams: InstitutionalDiagramData[] = [
   qinCentralCommandery as unknown as InstitutionalDiagramData,
   nineRankVsImperialExam as unknown as InstitutionalDiagramData,
   tangThreeDepartments as unknown as InstitutionalDiagramData,
+  dujiangyanIrrigation as unknown as InstitutionalDiagramData,
+  lingquFlashLocks as unknown as InstitutionalDiagramData,
+  zhanghengSeismoscope as unknown as InstitutionalDiagramData,
+  tangChanganGrid as unknown as InstitutionalDiagramData,
 ];
 
 export const diagramsById = new Map(institutionalDiagrams.map((item) => [item.id, item]));

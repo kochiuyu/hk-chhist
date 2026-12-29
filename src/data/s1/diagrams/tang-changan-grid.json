@@ -1,0 +1,404 @@
+{
+  "id": "tang-changan-grid",
+  "grade": "s1",
+  "topicId": "tang-open-society",
+  "periodId": "sui-tang",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "城市佈局示意",
+    "zh-CN": "城市布局示意",
+    "en": "City-plan diagram"
+  },
+  "title": {
+    "zh-HK": "唐代長安城坊市佈局圖",
+    "zh-CN": "唐代长安城坊市布局图",
+    "en": "Tang Chang’an wards and markets"
+  },
+  "subtitle": {
+    "zh-HK": "看宮城、皇城、朱雀大街、一百零八坊，以及東市西市怎樣分開住宅與買賣。",
+    "zh-CN": "看宫城、皇城、朱雀大街、一百零八坊，以及东市西市怎样分开住宅与买卖。",
+    "en": "See the palace city, government city, Vermilion Bird Avenue, the 108 wards, and how the two markets kept trade apart from housing."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按課文所述長安坊市整理：大街把住宅區劃成坊，東市和西市是集中交易的地方。宮城、皇城、朱雀大街、一百零八坊和晨鼓暮鐘，用來說明都城格局，並非按比例繪製的考古實測圖。",
+    "zh-CN": "示意图按课文所述长安坊市整理：大街把住宅区划成坊，东市和西市是集中交易的地方。宫城、皇城、朱雀大街、一百零八坊和晨鼓暮钟，用来说明都城格局，并非按比例绘制的考古实测图。",
+    "en": "The diagram follows the lesson: broad streets divided Chang’an into residential wards, and trade centred on the Eastern and Western Markets. The palace city, government city, Vermilion Bird Avenue, 108 wards and the dawn and dusk drums explain the capital’s plan. This is not a scaled archaeological survey."
+  },
+  "nodes": [
+    {
+      "id": "daming",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 620, "y": 20, "w": 292, "h": 52,
+      "label": { "zh-HK": "大明宮", "zh-CN": "大明宫", "en": "Daming Palace" },
+      "sublabel": { "zh-HK": "後增於城東北", "zh-CN": "后增于城东北", "en": "later, northeast" },
+      "note": {
+        "zh-HK": "唐長安北面先有宮城太極宮。後來又在城東北增建大明宮，成為另一處朝會宮殿。本圖只標位置關係，不畫宮殿細部。",
+        "zh-CN": "唐长安北面先有宫城太极宫。后来又在城东北增建大明宫，成为另一处朝会宫殿。本图只标位置关系，不画宫殿细部。",
+        "en": "The palace city on the north side of Tang Chang’an was the Taiji Palace. Later the Daming Palace was added to the northeast as another court centre. This diagram only shows the relation of places, not palace details."
+      }
+    },
+    {
+      "id": "palace",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 300, "y": 20, "w": 292, "h": 52,
+      "label": { "zh-HK": "宮城 · 太極宮", "zh-CN": "宫城 · 太极宫", "en": "Palace · Taiji" },
+      "sublabel": { "zh-HK": "皇帝居所與朝會", "zh-CN": "皇帝居所与朝会", "en": "court and residence" },
+      "note": {
+        "zh-HK": "長安北面為宮城，即太極宮，是皇帝居所和朝會所在。都城以北為尊，宮城壓在全城北端。",
+        "zh-CN": "长安北面为宫城，即太极宫，是皇帝居所和朝会所在。都城以北为尊，宫城压在全城北端。",
+        "en": "The palace city on the north side of Chang’an was the Taiji Palace, where the emperor lived and held court. The capital honoured the north, so the palace stood at the northern end."
+      }
+    },
+    {
+      "id": "imperial-city",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 300, "y": 90, "w": 292, "h": 52,
+      "label": { "zh-HK": "皇城", "zh-CN": "皇城", "en": "Imperial City" },
+      "sublabel": { "zh-HK": "中央官署", "zh-CN": "中央官署", "en": "central offices" },
+      "note": {
+        "zh-HK": "宮城之南是皇城，中央官署集中在這裏。官署與居民的坊分開，顯示都城把政事和居住區劃開。",
+        "zh-CN": "宫城之南是皇城，中央官署集中在这里。官署与居民的坊分开，显示都城把政事和居住区划开。",
+        "en": "South of the palace city stood the Imperial City, where the central offices were gathered. Offices were kept apart from the residential wards."
+      }
+    },
+    {
+      "id": "west-market",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 168, "w": 230, "h": 70,
+      "label": { "zh-HK": "西市", "zh-CN": "西市", "en": "Western Market" },
+      "sublabel": { "zh-HK": "胡商與西域貨品", "zh-CN": "胡商与西域货品", "en": "Silk Road traders" },
+      "note": {
+        "zh-HK": "課文指出，西市靠近通往西域的道路，外來商人可在附近住宿、找翻譯和洽談買賣。這裏匯聚絲路胡商、波斯與西域貨品，是國際貿易中心。",
+        "zh-CN": "课文指出，西市靠近通往西域的道路，外来商人可在附近住宿、找翻译和洽谈买卖。这里汇聚丝路胡商、波斯与西域货品，是国际贸易中心。",
+        "en": "The lesson notes that the Western Market lay near the roads to the Western Regions. Visiting merchants could find lodging, interpreters and trading partners nearby. Silk Road traders and goods from Persia and the west gathered here, making it a centre of international trade."
+      }
+    },
+    {
+      "id": "avenue",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 330, "y": 168, "w": 300, "h": 168,
+      "label": { "zh-HK": "朱雀大街", "zh-CN": "朱雀大街", "en": "Vermilion Bird Ave." },
+      "sublabel": { "zh-HK": "中軸貫通南北", "zh-CN": "中轴贯通南北", "en": "north–south axis" },
+      "note": {
+        "zh-HK": "朱雀大街是長安中軸，貫通南北，把全城大致分成東西兩半。大街再把住宅區劃成整齊的坊。",
+        "zh-CN": "朱雀大街是长安中轴，贯通南北，把全城大致分成东西两半。大街再把住宅区划成整齐的坊。",
+        "en": "Vermilion Bird Avenue was Chang’an’s north–south axis and split the city into eastern and western halves. Cross streets then divided the housing into regular wards."
+      }
+    },
+    {
+      "id": "east-market",
+      "kind": "card",
+      "tone": "jade",
+      "x": 694, "y": 168, "w": 230, "h": 70,
+      "label": { "zh-HK": "東市", "zh-CN": "东市", "en": "Eastern Market" },
+      "sublabel": { "zh-HK": "多服務城東居民", "zh-CN": "多服务城东居民", "en": "eastern city trade" },
+      "note": {
+        "zh-HK": "東市與西市都是集中交易的地方。東市較近城東住宅和官宦第宅，買賣多供應都城日常所需。課文強調兩市由官員管理開市、閉市和度量衡。",
+        "zh-CN": "东市与西市都是集中交易的地方。东市较近城东住宅和官宦第宅，买卖多供应都城日常所需。课文强调两市由官员管理开市、闭市和度量衡。",
+        "en": "The Eastern Market, like the Western Market, was a place of concentrated trade. It stood nearer the eastern wards and official residences, and much of its business served daily needs in the capital. The lesson stresses that officials regulated opening hours and inspected scales and measures."
+      }
+    },
+    {
+      "id": "west-wards",
+      "kind": "box",
+      "tone": "paper",
+      "x": 36, "y": 258, "w": 230, "h": 78,
+      "label": { "zh-HK": "西城諸坊", "zh-CN": "西城诸坊", "en": "Western wards" },
+      "sublabel": { "zh-HK": "住宅區，坊門啟閉", "zh-CN": "住宅区，坊门启闭", "en": "housing with ward gates" },
+      "note": {
+        "zh-HK": "唐長安城內，大街把住宅區劃成一個個坊。坊是居住地方，買賣集中在市，兩者嚴格分開。",
+        "zh-CN": "唐长安城内，大街把住宅区划成一个个坊。坊是居住地方，买卖集中在市，两者严格分开。",
+        "en": "Broad streets divided Tang Chang’an into residential wards. People lived in the wards; buying and selling belonged in the markets. The two were kept apart."
+      }
+    },
+    {
+      "id": "east-wards",
+      "kind": "box",
+      "tone": "paper",
+      "x": 694, "y": 258, "w": 230, "h": 78,
+      "label": { "zh-HK": "東城諸坊", "zh-CN": "东城诸坊", "en": "Eastern wards" },
+      "sublabel": { "zh-HK": "住宅區，坊門啟閉", "zh-CN": "住宅区，坊门启闭", "en": "housing with ward gates" },
+      "note": {
+        "zh-HK": "東城諸坊同樣是住宅區。居民日間可出坊門，日落後坊門關閉，不得任意往來。",
+        "zh-CN": "东城诸坊同样是住宅区。居民日间可出坊门，日落后坊门关闭，不得任意往来。",
+        "en": "The eastern wards were also housing. Residents could pass the ward gates by day. After sunset the gates closed, and movement was restricted."
+      }
+    },
+    {
+      "id": "wards-108",
+      "kind": "band",
+      "tone": "ink",
+      "x": 36, "y": 360, "w": 888, "h": 58,
+      "label": { "zh-HK": "棋盤式一百零八坊", "zh-CN": "棋盘式一百零八坊", "en": "Grid of 108 wards" },
+      "sublabel": { "zh-HK": "中軸對稱，坊與市分開", "zh-CN": "中轴对称，坊与市分开", "en": "axial plan; wards apart from markets" },
+      "note": {
+        "zh-HK": "長安以朱雀大街為中軸，街道縱橫，把住宅區劃成整齊的坊，傳統說法是一百零八坊。坊與市分開，是唐代都城管理的特色。",
+        "zh-CN": "长安以朱雀大街为中轴，街道纵横，把住宅区划成整齐的坊，传统说法是一百零八坊。坊与市分开，是唐代都城管理的特色。",
+        "en": "Chang’an used Vermilion Bird Avenue as its axis. Crossing streets cut the housing into a regular grid, traditionally counted as 108 wards. Keeping wards apart from markets was a mark of Tang capital management."
+      }
+    },
+    {
+      "id": "dawn-drum",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 444, "w": 420, "h": 76,
+      "label": { "zh-HK": "晨鼓 · 開市開坊", "zh-CN": "晨鼓 · 开市开坊", "en": "Dawn drum · gates open" },
+      "sublabel": { "zh-HK": "日間擊鼓，坊門開啟", "zh-CN": "日间击鼓，坊门开启", "en": "drums by day, wards open" },
+      "note": {
+        "zh-HK": "日間擊鼓開市，坊門開啟，居民可以出入，兩市開始買賣。官員同時管理開市時間，並檢查秤和量器。",
+        "zh-CN": "日间击鼓开市，坊门开启，居民可以出入，两市开始买卖。官员同时管理开市时间，并检查秤和量器。",
+        "en": "By day the drums sounded, the markets opened and the ward gates stood open. People could go out, and trade began. Officials also kept the market hours and inspected scales and measures."
+      }
+    },
+    {
+      "id": "dusk-drum",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 504, "y": 444, "w": 420, "h": 76,
+      "label": { "zh-HK": "暮鼓 · 閉坊宵禁", "zh-CN": "暮鼓 · 闭坊宵禁", "en": "Dusk drum · curfew" },
+      "sublabel": { "zh-HK": "日落閉坊門，限制夜行", "zh-CN": "日落闭坊门，限制夜行", "en": "gates close at sunset" },
+      "note": {
+        "zh-HK": "日落擊暮鼓，坊門關閉，實施宵禁。唐代長安既有開放的市集貿易，也有嚴密的坊門管理。課文提醒，繁華市景並不代表普通家庭都能同樣享用。",
+        "zh-CN": "日落击暮鼓，坊门关闭，实施宵禁。唐代长安既有开放的市集贸易，也有严密的坊门管理。课文提醒，繁华市景并不代表普通家庭都能同样享用。",
+        "en": "At sunset the evening drums sounded, the ward gates closed and a curfew began. Tang Chang’an combined open market trade with tight control of the wards. The lesson also warns that a busy market did not mean every ordinary family shared the same comforts."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "palace-imperial",
+      "from": "palace",
+      "to": "imperial-city",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "daming-palace",
+      "from": "daming",
+      "to": "palace",
+      "route": "straight",
+      "style": "dashed",
+      "tone": "ochre",
+      "fromAnchor": "left",
+      "toAnchor": "right"
+    },
+    {
+      "id": "imperial-avenue",
+      "from": "imperial-city",
+      "to": "avenue",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "avenue-west-wards",
+      "from": "avenue",
+      "to": "west-wards",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "left",
+      "toAnchor": "right"
+    },
+    {
+      "id": "avenue-east-wards",
+      "from": "avenue",
+      "to": "east-wards",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "west-market-wards",
+      "from": "west-market",
+      "to": "west-wards",
+      "route": "straight",
+      "style": "dashed",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "east-market-wards",
+      "from": "east-market",
+      "to": "east-wards",
+      "route": "straight",
+      "style": "dashed",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "wards-grid",
+      "from": "west-wards",
+      "to": "wards-108",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "east-grid",
+      "from": "east-wards",
+      "to": "wards-108",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "avenue-grid",
+      "from": "avenue",
+      "to": "wards-108",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "grid-dawn",
+      "from": "wards-108",
+      "to": "dawn-drum",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "grid-dusk",
+      "from": "wards-108",
+      "to": "dusk-drum",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "axis",
+      "label": { "zh-HK": "中軸對稱佈局", "zh-CN": "中轴对称布局", "en": "Axial plan" },
+      "steps": [
+        {
+          "id": "axis-palaces",
+          "label": { "zh-HK": "宮城與皇城", "zh-CN": "宫城与皇城", "en": "Palaces" },
+          "summary": {
+            "zh-HK": "北面為宮城太極宮，後增東北大明宮；宮城之南是皇城，中央官署集中在這裏。",
+            "zh-CN": "北面为宫城太极宫，后增东北大明宫；宫城之南是皇城，中央官署集中在这里。",
+            "en": "On the north stood the palace city, the Taiji Palace, with the Daming Palace later added to the northeast. South of it lay the Imperial City, where the central offices were gathered."
+          },
+          "takeaway": {
+            "zh-HK": "都城北面先安排宮廷和官署，再向南展開居民區。",
+            "zh-CN": "都城北面先安排宫廷和官署，再向南展开居民区。",
+            "en": "The capital placed court and offices in the north, then opened the residential city to the south."
+          },
+          "visibleNodes": ["palace", "daming", "imperial-city", "avenue", "west-wards", "east-wards", "wards-108"],
+          "highlightNodes": ["palace", "imperial-city"],
+          "visibleEdges": ["palace-imperial", "daming-palace", "imperial-avenue", "avenue-west-wards", "avenue-east-wards", "wards-grid", "east-grid", "avenue-grid"],
+          "highlightEdges": ["palace-imperial"]
+        },
+        {
+          "id": "axis-grid",
+          "label": { "zh-HK": "朱雀大街與坊", "zh-CN": "朱雀大街与坊", "en": "Avenue and wards" },
+          "summary": {
+            "zh-HK": "中軸朱雀大街貫通南北，將全城劃分為整齊棋盤式一百零八坊。",
+            "zh-CN": "中轴朱雀大街贯通南北，将全城划分为整齐棋盘式一百零八坊。",
+            "en": "Vermilion Bird Avenue ran north to south on the axis and divided the city into a regular grid of 108 wards."
+          },
+          "takeaway": {
+            "zh-HK": "中軸對稱和棋盤街道，讓長安看起來整齊，也方便管制出入。",
+            "zh-CN": "中轴对称和棋盘街道，让长安看起来整齐，也方便管制出入。",
+            "en": "The axis and the grid made Chang’an look ordered, and they also made movement easier to control."
+          },
+          "visibleNodes": ["palace", "daming", "imperial-city", "avenue", "west-wards", "east-wards", "wards-108"],
+          "highlightNodes": ["avenue", "wards-108"],
+          "visibleEdges": ["palace-imperial", "daming-palace", "imperial-avenue", "avenue-west-wards", "avenue-east-wards", "wards-grid", "east-grid", "avenue-grid"],
+          "highlightEdges": ["imperial-avenue", "avenue-grid"]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "label": { "zh-HK": "坊市分離（東市與西市）", "zh-CN": "坊市分离（东市与西市）", "en": "Wards and markets" },
+      "steps": [
+        {
+          "id": "markets-split",
+          "label": { "zh-HK": "坊與市分開", "zh-CN": "坊与市分开", "en": "Keep trade apart" },
+          "summary": {
+            "zh-HK": "住宅坊與商業市嚴格分開。東市多供應城東日常買賣；西市匯聚絲路胡商、波斯與西域貨品，為國際貿易中心。",
+            "zh-CN": "住宅坊与商业市严格分开。东市多供应城东日常买卖；西市汇聚丝路胡商、波斯与西域货品，为国际贸易中心。",
+            "en": "Residential wards and commercial markets were kept strictly apart. The Eastern Market served much of the eastern city’s daily trade. The Western Market gathered Silk Road merchants and goods from Persia and the west, and became a centre of international trade."
+          },
+          "takeaway": {
+            "zh-HK": "課文指出西市靠近西域道路，外來商人可在附近住宿、找翻譯和洽談買賣。",
+            "zh-CN": "课文指出西市靠近西域道路，外来商人可在附近住宿、找翻译和洽谈买卖。",
+            "en": "The lesson notes that the Western Market lay near the western roads, where visiting merchants could find lodging, interpreters and trading partners."
+          },
+          "visibleNodes": ["palace", "daming", "imperial-city", "avenue", "west-market", "east-market", "west-wards", "east-wards", "wards-108"],
+          "highlightNodes": ["west-market", "east-market", "west-wards", "east-wards"],
+          "visibleEdges": ["palace-imperial", "daming-palace", "imperial-avenue", "avenue-west-wards", "avenue-east-wards", "west-market-wards", "east-market-wards", "wards-grid", "east-grid", "avenue-grid"],
+          "highlightEdges": ["west-market-wards", "east-market-wards"]
+        }
+      ]
+    },
+    {
+      "id": "curfew",
+      "label": { "zh-HK": "晨鼓暮鐘（宵禁制度）", "zh-CN": "晨鼓暮钟（宵禁制度）", "en": "Drums and curfew" },
+      "steps": [
+        {
+          "id": "curfew-day",
+          "label": { "zh-HK": "晨鼓開市", "zh-CN": "晨鼓开市", "en": "Dawn drums" },
+          "summary": {
+            "zh-HK": "日間擊鼓開市，坊門開啟。官員管理開市、閉市的時間，並檢查秤和量器。",
+            "zh-CN": "日间击鼓开市，坊门开启。官员管理开市、闭市的时间，并检查秤和量器。",
+            "en": "By day the drums sounded, the markets opened and the ward gates stood open. Officials regulated opening and closing times and inspected scales and measures."
+          },
+          "takeaway": {
+            "zh-HK": "日間的長安可以出入坊門、進入兩市買賣。",
+            "zh-CN": "日间的长安可以出入坊门、进入两市买卖。",
+            "en": "By day people could leave the wards and trade in the two markets."
+          },
+          "visibleNodes": ["palace", "imperial-city", "avenue", "west-market", "east-market", "west-wards", "east-wards", "wards-108", "dawn-drum"],
+          "highlightNodes": ["dawn-drum", "west-market", "east-market"],
+          "visibleEdges": ["palace-imperial", "imperial-avenue", "avenue-west-wards", "avenue-east-wards", "west-market-wards", "east-market-wards", "wards-grid", "east-grid", "avenue-grid", "grid-dawn"],
+          "highlightEdges": ["grid-dawn"]
+        },
+        {
+          "id": "curfew-night",
+          "label": { "zh-HK": "暮鼓閉坊", "zh-CN": "暮鼓闭坊", "en": "Dusk drums" },
+          "summary": {
+            "zh-HK": "日落擊暮鼓，閉坊門，實施宵禁。唐代長安兼具開放貿易與嚴密治安管理。",
+            "zh-CN": "日落击暮鼓，闭坊门，实施宵禁。唐代长安兼具开放贸易与严密治安管理。",
+            "en": "At sunset the evening drums sounded, the ward gates closed and a curfew began. Tang Chang’an combined open trade with tight control of movement."
+          },
+          "takeaway": {
+            "zh-HK": "開放的市集和關閉的坊門，同時出現在同一座都城。",
+            "zh-CN": "开放的市集和关闭的坊门，同时出现在同一座都城。",
+            "en": "Open markets and closed ward gates belonged to the same capital."
+          },
+          "visibleNodes": ["palace", "imperial-city", "avenue", "west-market", "east-market", "west-wards", "east-wards", "wards-108", "dawn-drum", "dusk-drum"],
+          "highlightNodes": ["dusk-drum", "west-wards", "east-wards"],
+          "visibleEdges": ["palace-imperial", "imperial-avenue", "avenue-west-wards", "avenue-east-wards", "west-market-wards", "east-market-wards", "wards-grid", "east-grid", "avenue-grid", "grid-dawn", "grid-dusk"],
+          "highlightEdges": ["grid-dusk"]
+        }
+      ]
+    }
+  ]
+}

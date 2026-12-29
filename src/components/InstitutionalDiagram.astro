@@ -40,7 +40,7 @@ function visible(ids: string[], id: string) {
   aria-labelledby={`${uid}-title`}
 >
   <header class="inst-diagram-head">
-    <p class="kicker">{uiText('diagramKicker', locale)}</p>
+    <p class="kicker">{diagram.kicker?.[locale] ?? uiText('diagramKicker', locale)}</p>
     <Heading id={`${uid}-title`}>{diagram.title[locale]}</Heading>
     <p class="lede">{diagram.subtitle[locale]}</p>
     <p class="note">{diagram.disclaimer[locale]}</p>

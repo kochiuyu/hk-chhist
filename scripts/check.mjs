@@ -423,6 +423,58 @@ if (eurasiaBaseMap.viewBox !== '0 0 960 640' || yangtzeHuaiBaseMap.viewBox !== '
         en: ['Secretariat', 'Chancellery', 'returned for revision'],
       },
     },
+    {
+      file: 'dujiangyan-irrigation.json',
+      id: 'dujiangyan-irrigation',
+      topicId: 'spring-autumn-warring-states',
+      periodId: 'prehistoric-xia-shang-zhou',
+      modes: ['parts', 'dry-season', 'flood-season', 'no-dam'],
+      requiredNodes: ['min-river', 'fish-mouth', 'inner-river', 'outer-river', 'bottle-neck', 'flying-sand', 'chengdu', 'no-dam'],
+      phrases: {
+        'zh-HK': ['魚嘴', '飛沙堰', '寶瓶口', '四六分水', '二八排沙', '無壩引水'],
+        'zh-CN': ['鱼嘴', '飞沙堰', '宝瓶口', '四六分水', '二八排沙', '无坝引水'],
+        en: ['Fish Mouth', 'Flying Sand Weir', 'Bottle-Neck', 'Chengdu'],
+      },
+    },
+    {
+      file: 'lingqu-flash-locks.json',
+      id: 'lingqu-flash-locks',
+      topicId: 'qin-unification',
+      periodId: 'qin-han',
+      modes: ['locks'],
+      requiredNodes: ['xiang', 'huazui', 'tianping', 'south-canal', 'north-canal', 'lower-gate', 'chamber', 'upper-gate', 'grain-boat', 'li-pearl', 'lingnan'],
+      phrases: {
+        'zh-HK': ['鏵嘴', '陡門', '史祿', '漓江', '嶺南'],
+        'zh-CN': ['铧嘴', '陡门', '史禄', '漓江', '岭南'],
+        en: ['Ploughshare', 'flash-lock', 'Shi Lu', 'Lingnan'],
+      },
+    },
+    {
+      file: 'zhangheng-seismoscope.json',
+      id: 'zhangheng-seismoscope',
+      topicId: 'han-politics-exchange',
+      periodId: 'qin-han',
+      modes: ['layout', 'trigger', 'report'],
+      requiredNodes: ['recon', 'vessel', 'dir-n', 'dir-s', 'dir-e', 'dir-w', 'pillar', 'lever', 'toad', 'longxi'],
+      phrases: {
+        'zh-HK': ['現代學者復原示意圖', '候風地動儀', '都柱', '牙機', '隴西', '後漢書'],
+        'zh-CN': ['现代学者复原示意图', '候风地动仪', '都柱', '牙机', '陇西', '后汉书'],
+        en: ['Scholarly reconstruction', 'Zhang Heng', '132', 'Longxi'],
+      },
+    },
+    {
+      file: 'tang-changan-grid.json',
+      id: 'tang-changan-grid',
+      topicId: 'tang-open-society',
+      periodId: 'sui-tang',
+      modes: ['axis', 'markets', 'curfew'],
+      requiredNodes: ['palace', 'daming', 'imperial-city', 'avenue', 'west-market', 'east-market', 'wards-108', 'dawn-drum', 'dusk-drum'],
+      phrases: {
+        'zh-HK': ['朱雀大街', '太極宮', '大明宮', '西市', '東市', '宵禁'],
+        'zh-CN': ['朱雀大街', '太极宫', '大明宫', '西市', '东市', '宵禁'],
+        en: ['Vermilion Bird', 'Western Market', 'Eastern Market', 'curfew'],
+      },
+    },
   ];
 
   if (!existsSync('src/data/s1/diagrams')) fail('missing src/data/s1/diagrams');

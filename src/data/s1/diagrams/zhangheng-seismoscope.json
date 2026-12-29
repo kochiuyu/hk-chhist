@@ -1,0 +1,410 @@
+{
+  "id": "zhangheng-seismoscope",
+  "grade": "s1",
+  "topicId": "han-politics-exchange",
+  "periodId": "qin-han",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "現代學者復原示意圖",
+    "zh-CN": "现代学者复原示意图",
+    "en": "Scholarly reconstruction"
+  },
+  "title": {
+    "zh-HK": "張衡候風地動儀復原示意圖（132 年）",
+    "zh-CN": "张衡候风地动仪复原示意图（132 年）",
+    "en": "Zhang Heng’s seismoscope, 132 CE"
+  },
+  "subtitle": {
+    "zh-HK": "按《後漢書》所述外觀與報震方向，對照現代學者的復原理解。原器沒有保存下來。",
+    "zh-CN": "按《后汉书》所述外观与报震方向，对照现代学者的复原理解。原器没有保存下来。",
+    "en": "Follow the Book of the Later Han on the vessel, the eight directions and the falling ball. The original is lost, so this is a scholarly reconstruction."
+  },
+  "disclaimer": {
+    "zh-HK": "現代學者復原示意圖。據《後漢書》，張衡在 132 年製作候風地動儀。原器沒有保存下來，今天看到的模型涉及研究者對文字記載的不同理解。本圖只用來說明課文所述的報震方向，並非漢代原圖。",
+    "zh-CN": "现代学者复原示意图。据《后汉书》，张衡在 132 年制作候风地动仪。原器没有保存下来，今天看到的模型涉及研究者对文字记载的不同理解。本图只用来说明课文所述的报震方向，并非汉代原图。",
+    "en": "Scholarly reconstruction. The Book of the Later Han describes a device made by Zhang Heng in 132. The original is lost, so modern models reflect different readings of the text. This diagram only teaches the direction report described in the lesson. It is not a Han drawing."
+  },
+  "nodes": [
+    {
+      "id": "recon",
+      "kind": "band",
+      "tone": "cinnabar",
+      "x": 180, "y": 20, "w": 600, "h": 46,
+      "label": { "zh-HK": "現代學者復原示意圖", "zh-CN": "现代学者复原示意图", "en": "Scholarly reconstruction" },
+      "note": {
+        "zh-HK": "課文寫明：原器沒有保存下來，今天看到的復原模型涉及研究者對文字記載的不同理解。閱讀本圖時，應把它當作教學復原，而不是張衡留下的原圖。",
+        "zh-CN": "课文写明：原器没有保存下来，今天看到的复原模型涉及研究者对文字记载的不同理解。阅读本图时，应把它当作教学复原，而不是张衡留下的原图。",
+        "en": "The lesson states that the original is lost, and that modern models reflect different readings of the written description. Read this diagram as a teaching reconstruction, not as a drawing left by Zhang Heng."
+      }
+    },
+    {
+      "id": "dir-n",
+      "kind": "box",
+      "tone": "ink",
+      "x": 400, "y": 78, "w": 160, "h": 46,
+      "label": { "zh-HK": "北", "zh-CN": "北", "en": "North" },
+      "note": {
+        "zh-HK": "儀器外設八方。北方是其中一個方位。若該方龍口吐丸，便提示震動來自北方。",
+        "zh-CN": "仪器外设八方。北方是其中一个方位。若该方龙口吐丸，便提示震动来自北方。",
+        "en": "The vessel faces eight directions. North is one of them. If the dragon of that quarter drops its ball, the tremor is reported from the north."
+      }
+    },
+    {
+      "id": "dir-ne",
+      "kind": "box",
+      "tone": "ink",
+      "x": 628, "y": 78, "w": 160, "h": 46,
+      "label": { "zh-HK": "東北", "zh-CN": "东北", "en": "Northeast" },
+      "note": {
+        "zh-HK": "東北方是八方之一。八龍各對一方，用來指示震動來自哪一個方向。",
+        "zh-CN": "东北方是八方之一。八龙各对一方，用来指示震动来自哪一个方向。",
+        "en": "Northeast is one of the eight directions. Each dragon faces one quarter and can show which way the tremor came from."
+      }
+    },
+    {
+      "id": "dir-nw",
+      "kind": "box",
+      "tone": "ink",
+      "x": 172, "y": 78, "w": 160, "h": 46,
+      "label": { "zh-HK": "西北", "zh-CN": "西北", "en": "Northwest" },
+      "note": {
+        "zh-HK": "西北方是八方之一。隴西在漢朝都城洛陽的西方一帶，史書所記驗震與這個方向有關。",
+        "zh-CN": "西北方是八方之一。陇西在汉朝都城洛阳的西方一带，史书所记验震与这个方向有关。",
+        "en": "Northwest is one of the eight directions. Longxi lay west of Luoyang, the Han capital, and the recorded test of the device is tied to that western quarter."
+      }
+    },
+    {
+      "id": "dir-w",
+      "kind": "box",
+      "tone": "ink",
+      "x": 36, "y": 196, "w": 150, "h": 50,
+      "label": { "zh-HK": "西", "zh-CN": "西", "en": "West" },
+      "note": {
+        "zh-HK": "西方是八方之一。儀器要指出的是已發生震動的方向，並非預報下一次地震。",
+        "zh-CN": "西方是八方之一。仪器要指出的是已发生震动的方向，并非预报下一次地震。",
+        "en": "West is one of the eight directions. The device indicated the direction of a tremor that had already happened. It could not predict the next earthquake."
+      }
+    },
+    {
+      "id": "dir-e",
+      "kind": "box",
+      "tone": "ink",
+      "x": 774, "y": 196, "w": 150, "h": 50,
+      "label": { "zh-HK": "東", "zh-CN": "东", "en": "East" },
+      "note": {
+        "zh-HK": "東方是八方之一。八龍口中各含銅丸，下方各有仰首蟾蜍承接。",
+        "zh-CN": "东方是八方之一。八龙口中各含铜丸，下方各有仰首蟾蜍承接。",
+        "en": "East is one of the eight directions. Each of the eight dragons held a bronze ball, with a toad looking up below to catch it."
+      }
+    },
+    {
+      "id": "vessel",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 300, "y": 168, "w": 360, "h": 100,
+      "label": { "zh-HK": "候風地動儀", "zh-CN": "候风地动仪", "en": "Seismoscope" },
+      "sublabel": { "zh-HK": "東漢張衡 · 132 年 · 銅壺形", "zh-CN": "东汉张衡 · 132 年 · 铜壶形", "en": "Zhang Heng · 132 · bronze vessel" },
+      "note": {
+        "zh-HK": "據《後漢書》，張衡在 132 年製作候風地動儀。外形如銅壺，用來指示遠方地震的方向。它記錄的是已發生的震動，不能預報下一次地震。",
+        "zh-CN": "据《后汉书》，张衡在 132 年制作候风地动仪。外形如铜壶，用来指示远方地震的方向。它记录的是已发生的震动，不能预报下一次地震。",
+        "en": "The Book of the Later Han describes a device made by Zhang Heng in 132. It was shaped like a bronze vessel and indicated the direction of a distant earthquake. It responded to shaking that had already occurred. It could not predict an earthquake."
+      }
+    },
+    {
+      "id": "dir-sw",
+      "kind": "box",
+      "tone": "ink",
+      "x": 172, "y": 292, "w": 160, "h": 46,
+      "label": { "zh-HK": "西南", "zh-CN": "西南", "en": "Southwest" },
+      "note": {
+        "zh-HK": "西南方是八方之一。只有對應震源方向的一龍吐丸，其餘七龍不動。",
+        "zh-CN": "西南方是八方之一。只有对应震源方向的一龙吐丸，其余七龙不动。",
+        "en": "Southwest is one of the eight directions. Only the dragon facing the tremor drops its ball. The other seven stay still."
+      }
+    },
+    {
+      "id": "dir-s",
+      "kind": "box",
+      "tone": "ink",
+      "x": 400, "y": 292, "w": 160, "h": 46,
+      "label": { "zh-HK": "南", "zh-CN": "南", "en": "South" },
+      "note": {
+        "zh-HK": "南方是八方之一。八方合起來，就是東、南、西、北和東南、東北、西南、西北。",
+        "zh-CN": "南方是八方之一。八方合起来，就是东、南、西、北和东南、东北、西南、西北。",
+        "en": "South is one of the eight directions. Together they are east, south, west, north, and the four corners."
+      }
+    },
+    {
+      "id": "dir-se",
+      "kind": "box",
+      "tone": "ink",
+      "x": 628, "y": 292, "w": 160, "h": 46,
+      "label": { "zh-HK": "東南", "zh-CN": "东南", "en": "Southeast" },
+      "note": {
+        "zh-HK": "東南方是八方之一。龍口吐丸後，朝廷可以按方位派人了解災情。",
+        "zh-CN": "东南方是八方之一。龙口吐丸后，朝廷可以按方位派人了解灾情。",
+        "en": "Southeast is one of the eight directions. After a ball fell, the court could send people to learn what had happened in that quarter."
+      }
+    },
+    {
+      "id": "pillar",
+      "kind": "card",
+      "tone": "jade",
+      "x": 80, "y": 368, "w": 250, "h": 58,
+      "label": { "zh-HK": "都柱", "zh-CN": "都柱", "en": "Central column" },
+      "sublabel": { "zh-HK": "復原：擺向震源傾側", "zh-CN": "复原：摆向震源倾侧", "en": "leans toward the source" },
+      "note": {
+        "zh-HK": "《後漢書》提到儀內有都柱。現代學者復原時，常把它理解為懸垂或倒立的擺：遠方地震波傳來時，都柱向震源方向傾側。這是對失傳機關的一種解釋，並非唯一說法。",
+        "zh-CN": "《后汉书》提到仪内有都柱。现代学者复原时，常把它理解为悬垂或倒立的摆：远方地震波传来时，都柱向震源方向倾侧。这是对失传机关的一种解释，并非唯一说法。",
+        "en": "The Book of the Later Han mentions a central column inside the vessel. Many modern reconstructions treat it as a suspended or inverted pendulum that leans toward the source when distant waves arrive. That is one reading of a lost mechanism, not the only one."
+      }
+    },
+    {
+      "id": "lever",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 355, "y": 368, "w": 250, "h": 58,
+      "label": { "zh-HK": "牙機", "zh-CN": "牙机", "en": "Trigger lever" },
+      "sublabel": { "zh-HK": "推動對應方位機關", "zh-CN": "推动对应方位机关", "en": "trips one direction" },
+      "note": {
+        "zh-HK": "復原模型認為，都柱傾側後推動對應方位的牙機槓桿，使該方龍口張開。內部怎樣咬合，史書沒有留下圖樣。",
+        "zh-CN": "复原模型认为，都柱倾侧后推动对应方位的牙机杠杆，使该方龙口张开。内部怎样咬合，史书没有留下图样。",
+        "en": "In reconstruction models, the leaning column trips the lever of the matching quarter and opens that dragon’s mouth. The histories leave no drawing of how the inner parts locked together."
+      }
+    },
+    {
+      "id": "toad",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 630, "y": 368, "w": 250, "h": 58,
+      "label": { "zh-HK": "龍口吐丸", "zh-CN": "龙口吐丸", "en": "Dragon drops ball" },
+      "sublabel": { "zh-HK": "銅丸落入蟾蜍口", "zh-CN": "铜丸落入蟾蜍口", "en": "ball falls to the toad" },
+      "note": {
+        "zh-HK": "該方位龍口張開，銅丸落入下方蟾蜍口中發聲。餘七龍不動，朝廷即可得知災情方向。課文指出，發生地震時機關可使銅丸落下，提示震動來自哪個方向。",
+        "zh-CN": "该方位龙口张开，铜丸落入下方蟾蜍口中发声。余七龙不动，朝廷即可得知灾情方向。课文指出，发生地震时机关可使铜丸落下，提示震动来自哪个方向。",
+        "en": "That dragon’s mouth opens, and the bronze ball falls into the toad below with a sound. The other seven dragons stay still, so the court can tell the direction. The lesson records that a tremor could release a bronze ball to indicate a direction."
+      }
+    },
+    {
+      "id": "longxi",
+      "kind": "band",
+      "tone": "paper",
+      "x": 80, "y": 456, "w": 800, "h": 68,
+      "label": { "zh-HK": "《後漢書》記隴西地震得驗", "zh-CN": "《后汉书》记陇西地震得验", "en": "Later Han record: Longxi tremor" },
+      "sublabel": { "zh-HK": "只報方向，不能預報下一次地震", "zh-CN": "只报方向，不能预报下一次地震", "en": "reports direction, does not predict" },
+      "note": {
+        "zh-HK": "《後漢書》記載，有一次龍口吐丸，京師並無震感，後來使者從隴西來報地震，於是朝臣信服。這是史書對儀器效用的記述。課文同時提醒：它記錄已發生的震動，不能預報下一次地震。",
+        "zh-CN": "《后汉书》记载，有一次龙口吐丸，京师并无震感，后来使者从陇西来报地震，于是朝臣信服。这是史书对仪器效用的记述。课文同时提醒：它记录已发生的震动，不能预报下一次地震。",
+        "en": "The Book of the Later Han records that a ball once fell when the capital felt no shaking, and that a messenger later arrived from Longxi to report an earthquake. That is the history’s account of a test. The lesson also reminds readers that the device recorded shaking that had already occurred and could not predict the next quake."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "vessel-n",
+      "from": "vessel",
+      "to": "dir-n",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "top",
+      "toAnchor": "bottom"
+    },
+    {
+      "id": "vessel-s",
+      "from": "vessel",
+      "to": "dir-s",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "vessel-w",
+      "from": "vessel",
+      "to": "dir-w",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "left",
+      "toAnchor": "right"
+    },
+    {
+      "id": "vessel-e",
+      "from": "vessel",
+      "to": "dir-e",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "vessel-ne",
+      "from": "vessel",
+      "to": "dir-ne",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "top",
+      "toAnchor": "bottom"
+    },
+    {
+      "id": "vessel-nw",
+      "from": "vessel",
+      "to": "dir-nw",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "top",
+      "toAnchor": "bottom"
+    },
+    {
+      "id": "vessel-se",
+      "from": "vessel",
+      "to": "dir-se",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "vessel-sw",
+      "from": "vessel",
+      "to": "dir-sw",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "quake-pillar",
+      "from": "dir-w",
+      "to": "pillar",
+      "route": "orthogonal",
+      "style": "dashed",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 352
+    },
+    {
+      "id": "pillar-lever",
+      "from": "pillar",
+      "to": "lever",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "lever-toad",
+      "from": "lever",
+      "to": "toad",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "toad-west",
+      "from": "toad",
+      "to": "dir-w",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "top",
+      "toAnchor": "bottom",
+      "mid": 352
+    },
+    {
+      "id": "toad-longxi",
+      "from": "toad",
+      "to": "longxi",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "layout",
+      "label": { "zh-HK": "外觀與八方佈局", "zh-CN": "外观与八方布局", "en": "Vessel and eight sides" },
+      "steps": [
+        {
+          "id": "layout-vessel",
+          "label": { "zh-HK": "銅壺與八方", "zh-CN": "铜壶与八方", "en": "Vessel and sides" },
+          "summary": {
+            "zh-HK": "東漢張衡在 132 年造銅壺形儀器。外設八方：東、南、西、北、東南、東北、西南、西北。本圖是現代學者復原示意圖。",
+            "zh-CN": "东汉张衡在 132 年造铜壶形仪器。外设八方：东、南、西、北、东南、东北、西南、西北。本图是现代学者复原示意图。",
+            "en": "In 132 Zhang Heng of the Eastern Han made a bronze vessel facing eight directions: east, south, west, north and the four corners. This drawing is a scholarly reconstruction."
+          },
+          "takeaway": {
+            "zh-HK": "先認清八方，再看銅丸怎樣報出其中一方。",
+            "zh-CN": "先认清八方，再看铜丸怎样报出其中一方。",
+            "en": "First learn the eight directions. Then see how a falling ball names one of them."
+          },
+          "visibleNodes": ["recon", "vessel", "dir-n", "dir-ne", "dir-e", "dir-se", "dir-s", "dir-sw", "dir-w", "dir-nw", "toad"],
+          "highlightNodes": ["recon", "vessel"],
+          "visibleEdges": ["vessel-n", "vessel-s", "vessel-w", "vessel-e", "vessel-ne", "vessel-nw", "vessel-se", "vessel-sw"],
+          "highlightEdges": []
+        }
+      ]
+    },
+    {
+      "id": "trigger",
+      "label": { "zh-HK": "遠方地震觸發", "zh-CN": "远方地震触发", "en": "Distant tremor" },
+      "steps": [
+        {
+          "id": "trigger-west",
+          "label": { "zh-HK": "都柱與牙機", "zh-CN": "都柱与牙机", "en": "Column and lever" },
+          "summary": {
+            "zh-HK": "遠方傳來地震波時，復原模型認為儀內都柱向震源方向傾側，推動對應方位的牙機。圖中以西方為例。內部機關已失傳，這是學者的一種理解。",
+            "zh-CN": "远方传来地震波时，复原模型认为仪内都柱向震源方向倾侧，推动对应方位的牙机。图中以西方为例。内部机关已失传，这是学者的一种理解。",
+            "en": "When distant waves arrive, reconstruction models have the central column lean toward the source and trip the lever of that quarter. The west is used here as the example. The inner mechanism is lost; this is one scholarly reading."
+          },
+          "takeaway": {
+            "zh-HK": "儀器感應的是已經傳來的震動，不是預先算出地震。",
+            "zh-CN": "仪器感应的是已经传来的震动，不是预先算出地震。",
+            "en": "The device responded to waves that had already arrived. It did not calculate a future earthquake."
+          },
+          "visibleNodes": ["recon", "vessel", "dir-n", "dir-ne", "dir-e", "dir-se", "dir-s", "dir-sw", "dir-w", "dir-nw", "pillar", "lever", "toad"],
+          "highlightNodes": ["dir-w", "pillar", "lever"],
+          "visibleEdges": ["vessel-n", "vessel-s", "vessel-w", "vessel-e", "vessel-ne", "vessel-nw", "vessel-se", "vessel-sw", "quake-pillar", "pillar-lever"],
+          "highlightEdges": ["quake-pillar", "pillar-lever"]
+        }
+      ]
+    },
+    {
+      "id": "report",
+      "label": { "zh-HK": "龍口吐丸報方", "zh-CN": "龙口吐丸报方", "en": "Ball names the side" },
+      "steps": [
+        {
+          "id": "report-ball",
+          "label": { "zh-HK": "吐丸報方", "zh-CN": "吐丸报方", "en": "Ball falls" },
+          "summary": {
+            "zh-HK": "該方位龍口張開，銅丸落入蟾蜍口中發聲，餘七龍不動。朝廷即可得知災情方向。《後漢書》記隴西地震得驗。",
+            "zh-CN": "该方位龙口张开，铜丸落入蟾蜍口中发声，余七龙不动。朝廷即可得知灾情方向。《后汉书》记陇西地震得验。",
+            "en": "That dragon opens its mouth and the bronze ball falls into the toad with a sound. The other seven dragons stay still, so the court learns the direction. The Book of the Later Han records a Longxi tremor that matched such a report."
+          },
+          "takeaway": {
+            "zh-HK": "吐丸只指出方向。原器已失，本圖仍是現代學者復原示意圖。",
+            "zh-CN": "吐丸只指出方向。原器已失，本图仍是现代学者复原示意图。",
+            "en": "The falling ball only names a direction. The original is lost, so this remains a scholarly reconstruction."
+          },
+          "visibleNodes": ["recon", "vessel", "dir-w", "dir-e", "dir-n", "dir-s", "dir-ne", "dir-nw", "dir-se", "dir-sw", "pillar", "lever", "toad", "longxi"],
+          "highlightNodes": ["dir-w", "toad", "longxi"],
+          "visibleEdges": ["vessel-n", "vessel-s", "vessel-w", "vessel-e", "vessel-ne", "vessel-nw", "vessel-se", "vessel-sw", "quake-pillar", "pillar-lever", "lever-toad", "toad-west", "toad-longxi"],
+          "highlightEdges": ["lever-toad", "toad-west", "toad-longxi"]
+        }
+      ]
+    }
+  ]
+}

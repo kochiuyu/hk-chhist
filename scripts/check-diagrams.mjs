@@ -11,6 +11,10 @@ const diagrams = [
   'qin-central-commandery',
   'nine-rank-vs-imperial-exam',
   'tang-three-departments',
+  'dujiangyan-irrigation',
+  'lingqu-flash-locks',
+  'zhangheng-seismoscope',
+  'tang-changan-grid',
 ];
 const locales = [
   ['zh-HK', ''],
@@ -137,4 +141,4 @@ if (failures.length) {
   process.exit(1);
 }
 
-console.log('diagram QA: 0 overlaps and 0 clips across 4 diagrams, all modes/steps, 3 locales, desktop and mobile.');
+console.log('diagram QA: 0 overlaps and 0 clips across 8 diagrams, all modes/steps, 3 locales, desktop and mobile.');
