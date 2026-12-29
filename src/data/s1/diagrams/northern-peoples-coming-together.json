@@ -1,0 +1,424 @@
+{
+  "id": "northern-peoples-coming-together",
+  "grade": "s1",
+  "topicId": "north-politics-jiangnan",
+  "periodId": "three-kingdoms-jin-nb",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "北方政局示意",
+    "zh-CN": "北方政局示意",
+    "en": "Northern politics"
+  },
+  "title": {
+    "zh-HK": "北方各族如何走到一起",
+    "zh-CN": "北方各族如何走到一起",
+    "en": "How northern peoples came together"
+  },
+  "subtitle": {
+    "zh-HK": "由胡人內徙說起，看雜居中的交流與衝突，再看十六國分立和北魏統一北方。",
+    "zh-CN": "由胡人内徙说起，看杂居中的交流与冲突，再看十六国分立和北魏统一北方。",
+    "en": "Start with inward migration, then see exchange and conflict in mixed settlements, the Sixteen Kingdoms, and Northern Wei’s unification of the north."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按中一課文「北方各族如何走到一起？」整理。孝文帝遷都洛陽與漢化措施另見專圖。439 年是課文寫明北魏統一北方的年份。遷徙原因不一，不能把所有南移寫成同一種經歷。",
+    "zh-CN": "示意图按中一课文「北方各族如何走到一起？」整理。孝文帝迁都洛阳与汉化措施另见专图。439 年是课文写明北魏统一北方的年份。迁徙原因不一，不能把所有南移写成同一种经历。",
+    "en": "The diagram follows the S1 lesson on how northern groups came to share the north. Xiaowen’s move to Luoyang is shown on a separate diagram. The lesson dates Northern Wei’s unification of the north to 439. Similar routes south could conceal different experiences."
+  },
+  "nodes": [
+    {
+      "id": "head",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 180, "y": 20, "w": 600, "h": 52,
+      "label": { "zh-HK": "北方各族怎樣走到一起", "zh-CN": "北方各族怎样走到一起", "en": "How northern groups came together" },
+      "note": {
+        "zh-HK": "東漢以來，匈奴、鮮卑、羯、氐、羌等族群陸續遷入邊郡和中原，與漢人雜居。後來軍事首領建立政權，北魏在 439 年統一北方。一起生活既有交流，也有衝突。",
+        "zh-CN": "东汉以来，匈奴、鲜卑、羯、氐、羌等族群陆续迁入边郡和中原，与汉人杂居。后来军事首领建立政权，北魏在 439 年统一北方。一起生活既有交流，也有冲突。",
+        "en": "From Eastern Han onwards, Xiongnu, Xianbei, Jie, Di and Qiang communities moved into frontier districts and the Central Plains and lived among Han communities. Later military leaders set up states, and Northern Wei united the north in 439. Living together brought both exchange and conflict."
+      }
+    },
+    {
+      "id": "five-hu",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 28, "y": 92, "w": 280, "h": 76,
+      "label": { "zh-HK": "五胡內徙", "zh-CN": "五胡内徙", "en": "Five Hu move inward" },
+      "sublabel": { "zh-HK": "匈奴鮮卑羯氐羌", "zh-CN": "匈奴鲜卑羯氐羌", "en": "Xiongnu, Xianbei, Jie, Di, Qiang" },
+      "note": {
+        "zh-HK": "東漢以來，匈奴、鮮卑、羯、氐、羌等族群陸續遷入邊郡和中原。史書常把這些族群合稱為「五胡」，把這個遷移過程稱為「胡人內徙」。",
+        "zh-CN": "东汉以来，匈奴、鲜卑、羯、氐、羌等族群陆续迁入边郡和中原。史书常把这些族群合称为「五胡」，把这个迁移过程称为「胡人内徙」。",
+        "en": "From Eastern Han onwards, Xiongnu, Xianbei, Jie, Di and Qiang communities moved into frontier districts and the Central Plains. Historical accounts group them as the Five Hu and call this movement the inward migration of northern peoples."
+      }
+    },
+    {
+      "id": "mixed",
+      "kind": "card",
+      "tone": "jade",
+      "x": 340, "y": 92, "w": 280, "h": 76,
+      "label": { "zh-HK": "與漢人雜居", "zh-CN": "与汉人杂居", "en": "Living among Han people" },
+      "sublabel": { "zh-HK": "邊郡和中原", "zh-CN": "边郡和中原", "en": "frontiers and Central Plains" },
+      "note": {
+        "zh-HK": "遷來的族群與漢人雜居。北方不再只是單一群體的生活範圍，各族開始在同一地區共同生活。",
+        "zh-CN": "迁来的族群与汉人杂居。北方不再只是单一群体的生活范围，各族开始在同一地区共同生活。",
+        "en": "The newcomers lived mixed with Han communities. The north was no longer the home of one group alone. Different peoples began to share the same districts."
+      }
+    },
+    {
+      "id": "reasons",
+      "kind": "card",
+      "tone": "paper",
+      "x": 652, "y": 92, "w": 280, "h": 76,
+      "label": { "zh-HK": "遷徙原因不一", "zh-CN": "迁徙原因不一", "en": "Many reasons to move" },
+      "sublabel": { "zh-HK": "歸附 · 牧地 · 強遷", "zh-CN": "归附 · 牧地 · 强迁", "en": "submit, pasture, force" },
+      "note": {
+        "zh-HK": "東漢初年匈奴分裂，南匈奴歸附漢朝，部分部眾遷到長城沿線，漢廷希望借助他們防守邊境。另一些群體因部族交戰、牧地不足而遷徙，也有人在戰敗後被強行遷往別處。同一條南移路線，背後可能有好幾種原因。",
+        "zh-CN": "东汉初年匈奴分裂，南匈奴归附汉朝，部分部众迁到长城沿线，汉廷希望借助他们防守边境。另一些群体因部族交战、牧地不足而迁徙，也有人在战败后被强行迁往别处。同一条南移路线，背后可能有好几种原因。",
+        "en": "The Xiongnu split early in Eastern Han. The southern group submitted, and some settled along the Great Wall to help with defence. Others moved because of conflict or lack of pasture. Some were forcibly resettled after defeat. Similar routes south could conceal different experiences."
+      }
+    },
+    {
+      "id": "farm-army",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 28, "y": 196, "w": 280, "h": 76,
+      "label": { "zh-HK": "務農或從軍", "zh-CN": "务农或从军", "en": "Farm or serve in arms" },
+      "sublabel": { "zh-HK": "遷來的人各有生計", "zh-CN": "迁来的人各有生计", "en": "newcomers took different work" },
+      "note": {
+        "zh-HK": "遷來的人有些務農，有些從軍。內徙不只是路過，也改變了北方的勞動和軍隊組成。",
+        "zh-CN": "迁来的人有些务农，有些从军。内徙不只是路过，也改变了北方的劳动和军队组成。",
+        "en": "Some newcomers farmed and others served in the army. Inward migration was not a passing movement. It changed who farmed and who fought in the north."
+      }
+    },
+    {
+      "id": "exchange",
+      "kind": "card",
+      "tone": "jade",
+      "x": 340, "y": 196, "w": 280, "h": 76,
+      "label": { "zh-HK": "互相學習", "zh-CN": "互相学习", "en": "Learning from neighbours" },
+      "sublabel": { "zh-HK": "耕作漢文 · 騎射乳食", "zh-CN": "耕作汉文 · 骑射乳食", "en": "farming, script, riding, dairy" },
+      "note": {
+        "zh-HK": "內徙者學習耕作和使用漢文，北方漢人也逐漸熟悉騎射、畜牧和乳製食品。一起生活帶來交流。",
+        "zh-CN": "内徙者学习耕作和使用汉文，北方汉人也逐渐熟悉骑射、畜牧和乳制食品。一起生活带来交流。",
+        "en": "Some newcomers learned to farm and use written Chinese. Northern Han communities became more familiar with mounted archery, herding and dairy foods. Living together encouraged exchange."
+      }
+    },
+    {
+      "id": "conflict",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 652, "y": 196, "w": 280, "h": 76,
+      "label": { "zh-HK": "土地徵役衝突", "zh-CN": "土地征役冲突", "en": "Disputes over land and service" },
+      "sublabel": { "zh-HK": "待遇不平也會出事", "zh-CN": "待遇不平也会出事", "en": "unequal treatment also hurt" },
+      "note": {
+        "zh-HK": "一起生活既帶來交流，也會因土地、徵役和待遇不平而產生衝突。走到一起，並不表示沒有爭執。",
+        "zh-CN": "一起生活既带来交流，也会因土地、征役和待遇不平而产生冲突。走到一起，并不表示没有争执。",
+        "en": "Living together encouraged exchange but also brought disputes over land, compulsory service and unequal treatment. Coming together did not mean an end to conflict."
+      }
+    },
+    {
+      "id": "jin-weak",
+      "kind": "card",
+      "tone": "ink",
+      "x": 28, "y": 300, "w": 280, "h": 76,
+      "label": { "zh-HK": "西晉內戰削弱", "zh-CN": "西晋内战削弱", "en": "Jin civil war weakens court" },
+      "sublabel": { "zh-HK": "朝廷難以約束各地", "zh-CN": "朝廷难以约束各地", "en": "the court loses its grip" },
+      "note": {
+        "zh-HK": "西晉內戰削弱朝廷後，各地軍事首領相繼建立政權。北方政局從此進入分立的局面。",
+        "zh-CN": "西晋内战削弱朝廷后，各地军事首领相继建立政权。北方政局从此进入分立的局面。",
+        "en": "Civil war weakened the Western Jin court, and military leaders set up rival states. Northern politics then entered a period of division."
+      }
+    },
+    {
+      "id": "sixteen",
+      "kind": "card",
+      "tone": "ink",
+      "x": 340, "y": 300, "w": 280, "h": 76,
+      "label": { "zh-HK": "十六國分立", "zh-CN": "十六国分立", "en": "Sixteen Kingdoms" },
+      "sublabel": { "zh-HK": "統治者與居民來源不一", "zh-CN": "统治者与居民来源不一", "en": "rulers and subjects often differed" },
+      "note": {
+        "zh-HK": "西晉末年以來，北方先後出現許多政權，史稱「十六國」。各國的統治者和居民往往來自不同族群。",
+        "zh-CN": "西晋末年以来，北方先后出现许多政权，史称「十六国」。各国的统治者和居民往往来自不同族群。",
+        "en": "Many northern states emerged from the late Western Jin onwards in the period known as the Sixteen Kingdoms. Rulers and subjects often had different origins."
+      }
+    },
+    {
+      "id": "former-qin",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 652, "y": 300, "w": 280, "h": 76,
+      "label": { "zh-HK": "前秦一度統一", "zh-CN": "前秦一度统一", "en": "Former Qin unites, then splits" },
+      "sublabel": { "zh-HK": "苻堅 · 淝水後瓦解", "zh-CN": "苻坚 · 淝水后瓦解", "en": "Fu Jian · collapse after Fei River" },
+      "note": {
+        "zh-HK": "氐族建立的前秦在苻堅時一度統一北方，卻在淝水戰敗後迅速瓦解，原先歸附的勢力相繼自立。北方統一因此不只一次。",
+        "zh-CN": "氐族建立的前秦在苻坚时一度统一北方，却在淝水战败后迅速瓦解，原先归附的势力相继自立。北方统一因此不只一次。",
+        "en": "Former Qin, founded by people of Di origin, united the north under Fu Jian. Defeat at the Fei River was followed by breakaway rulers and renewed fragmentation. The north was united more than once."
+      }
+    },
+    {
+      "id": "nwei",
+      "kind": "band",
+      "tone": "cinnabar",
+      "x": 28, "y": 404, "w": 444, "h": 80,
+      "label": { "zh-HK": "北魏 439 年統一北方", "zh-CN": "北魏 439 年统一北方", "en": "Northern Wei unites the north, 439" },
+      "sublabel": { "zh-HK": "鮮卑拓跋部 · 都平城", "zh-CN": "鲜卑拓跋部 · 都平城", "en": "Tuoba Xianbei · capital Pingcheng" },
+      "note": {
+        "zh-HK": "鮮卑拓跋部建立的北魏在 439 年統一北方。北魏以平城為都，當年攻滅北涼，再次統一北方。戰場獲勝只解決誰掌兵權的問題。",
+        "zh-CN": "鲜卑拓跋部建立的北魏在 439 年统一北方。北魏以平城为都，当年攻灭北凉，再次统一北方。战场获胜只解决谁掌兵权的问题。",
+        "en": "Northern Wei, founded by the Tuoba branch of the Xianbei, united the north in 439. Ruling from Pingcheng, they conquered Northern Liang that year. Victory in war settled who held military power. It did not by itself make the new rule last."
+      }
+    },
+    {
+      "id": "govern",
+      "kind": "band",
+      "tone": "jade",
+      "x": 488, "y": 404, "w": 444, "h": 80,
+      "label": { "zh-HK": "安置、徵稅、用人", "zh-CN": "安置、征税、用人", "en": "Settle, tax, and recruit" },
+      "sublabel": { "zh-HK": "統一之後還要維持", "zh-CN": "统一之后还要维持", "en": "unity still had to be kept" },
+      "note": {
+        "zh-HK": "如何安置人口、徵收賦稅和任用熟悉地方事務的人才，決定了新政權能否長期維持。各族走到一起之後，還要解決共同生活和管治的問題。",
+        "zh-CN": "如何安置人口、征收赋税和任用熟悉地方事务的人才，决定了新政权能否长期维持。各族走到一起之后，还要解决共同生活和管治的问题。",
+        "en": "Settling households, collecting taxes and recruiting people who understood local affairs decided whether the new regime could last. After the groups came together, living and governing together still had to be worked out."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "five-mixed",
+      "from": "five-hu",
+      "to": "mixed",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "label": { "zh-HK": "雜居", "zh-CN": "杂居", "en": "mix" },
+      "labelOffset": { "x": 0, "y": -12 },
+      "labelOffsetEn": { "x": 0, "y": -12 }
+    },
+    {
+      "id": "mixed-reasons",
+      "from": "mixed",
+      "to": "reasons",
+      "route": "straight",
+      "style": "dashed",
+      "tone": "paper",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "label": { "zh-HK": "原因", "zh-CN": "原因", "en": "why" },
+      "labelOffset": { "x": 0, "y": -12 },
+      "labelOffsetEn": { "x": 0, "y": -12 }
+    },
+    {
+      "id": "mixed-farm",
+      "from": "mixed",
+      "to": "exchange",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "farm-exchange",
+      "from": "farm-army",
+      "to": "exchange",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "exchange-conflict",
+      "from": "exchange",
+      "to": "conflict",
+      "route": "straight",
+      "style": "dashed",
+      "tone": "cinnabar",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "label": { "zh-HK": "也有", "zh-CN": "也有", "en": "also" },
+      "labelOffset": { "x": 0, "y": -12 },
+      "labelOffsetEn": { "x": 0, "y": -12 }
+    },
+    {
+      "id": "farm-jin",
+      "from": "farm-army",
+      "to": "jin-weak",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "jin-sixteen",
+      "from": "jin-weak",
+      "to": "sixteen",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "sixteen-qin",
+      "from": "sixteen",
+      "to": "former-qin",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "qin-nwei",
+      "from": "former-qin",
+      "to": "nwei",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 390
+    },
+    {
+      "id": "nwei-govern",
+      "from": "nwei",
+      "to": "govern",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    }
+  ],
+  "modes": [
+    {
+      "id": "migrate",
+      "label": { "zh-HK": "胡人內徙", "zh-CN": "胡人内徙", "en": "Inward migration" },
+      "steps": [
+        {
+          "id": "mig-five",
+          "label": { "zh-HK": "五胡與雜居", "zh-CN": "五胡与杂居", "en": "Five Hu and mixed settlement" },
+          "summary": {
+            "zh-HK": "東漢以來，匈奴、鮮卑、羯、氐、羌陸續遷入邊郡和中原，與漢人雜居。史書合稱五胡，遷移過程稱為胡人內徙。",
+            "zh-CN": "东汉以来，匈奴、鲜卑、羯、氐、羌陆续迁入边郡和中原，与汉人杂居。史书合称五胡，迁移过程称为胡人内徙。",
+            "en": "From Eastern Han, Xiongnu, Xianbei, Jie, Di and Qiang moved into frontier districts and the Central Plains and lived among Han people. Accounts call them the Five Hu, and the movement inward migration."
+          },
+          "takeaway": {
+            "zh-HK": "北方各族走到一起，先從遷入和雜居開始。",
+            "zh-CN": "北方各族走到一起，先从迁入和杂居开始。",
+            "en": "Coming together began with movement inward and mixed settlement."
+          },
+          "visibleNodes": ["head", "five-hu", "mixed"],
+          "highlightNodes": ["five-hu", "mixed"],
+          "visibleEdges": ["five-mixed"],
+          "highlightEdges": ["five-mixed"]
+        },
+        {
+          "id": "mig-why",
+          "label": { "zh-HK": "遷徙原因不一", "zh-CN": "迁徙原因不一", "en": "Different reasons to move" },
+          "summary": {
+            "zh-HK": "南匈奴歸附後有人遷到長城沿線助守。也有人因交戰、牧地不足而遷，或在戰敗後被強遷。同一條南移路線，經歷可以很不同。",
+            "zh-CN": "南匈奴归附后有人迁到长城沿线助守。也有人因交战、牧地不足而迁，或在战败后被强迁。同一条南移路线，经历可以很不同。",
+            "en": "After the Southern Xiongnu submitted, some settled along the Wall to help defend it. Others moved because of war or lack of pasture, or were forced to resettle after defeat. One route south could hide several experiences."
+          },
+          "takeaway": {
+            "zh-HK": "讀內徙，要分開歸附、求生和被強遷。",
+            "zh-CN": "读内徙，要分开归附、求生和被强迁。",
+            "en": "Read inward migration as submission, flight, or forced resettlement, not as one story."
+          },
+          "visibleNodes": ["head", "five-hu", "mixed", "reasons"],
+          "highlightNodes": ["reasons"],
+          "visibleEdges": ["five-mixed", "mixed-reasons"],
+          "highlightEdges": ["mixed-reasons"]
+        }
+      ]
+    },
+    {
+      "id": "living",
+      "label": { "zh-HK": "雜居中的交流與衝突", "zh-CN": "杂居中的交流与冲突", "en": "Exchange and conflict" },
+      "steps": [
+        {
+          "id": "live-learn",
+          "label": { "zh-HK": "務農從軍與互相學習", "zh-CN": "务农从军与互相学习", "en": "Work, arms, and learning" },
+          "summary": {
+            "zh-HK": "遷來的人有些務農，有些從軍。內徙者學習耕作和使用漢文，北方漢人也逐漸熟悉騎射、畜牧和乳製食品。",
+            "zh-CN": "迁来的人有些务农，有些从军。内徙者学习耕作和使用汉文，北方汉人也逐渐熟悉骑射、畜牧和乳制食品。",
+            "en": "Some newcomers farmed and others served as soldiers. Newcomers learned farming and written Chinese. Northern Han people grew familiar with riding, herding and dairy foods."
+          },
+          "takeaway": {
+            "zh-HK": "一起生活，讓不同習俗互相進入對方的日常。",
+            "zh-CN": "一起生活，让不同习俗互相进入对方的日常。",
+            "en": "Shared daily life carried customs in both directions."
+          },
+          "visibleNodes": ["head", "mixed", "farm-army", "exchange"],
+          "highlightNodes": ["farm-army", "exchange"],
+          "visibleEdges": ["mixed-farm", "farm-exchange"],
+          "highlightEdges": ["farm-exchange"]
+        },
+        {
+          "id": "live-conflict",
+          "label": { "zh-HK": "土地徵役與待遇", "zh-CN": "土地征役与待遇", "en": "Land, service, and treatment" },
+          "summary": {
+            "zh-HK": "一起生活也會因土地、徵役和待遇不平而產生衝突。交流和爭執可以同時存在。",
+            "zh-CN": "一起生活也会因土地、征役和待遇不平而产生冲突。交流和争执可以同时存在。",
+            "en": "Living together also brought disputes over land, compulsory service and unequal treatment. Exchange and conflict could happen at the same time."
+          },
+          "takeaway": {
+            "zh-HK": "走到一起，並不表示北方從此沒有爭執。",
+            "zh-CN": "走到一起，并不表示北方从此没有争执。",
+            "en": "Coming together did not mean the north became free of disputes."
+          },
+          "visibleNodes": ["head", "farm-army", "exchange", "conflict"],
+          "highlightNodes": ["conflict"],
+          "visibleEdges": ["farm-exchange", "exchange-conflict"],
+          "highlightEdges": ["exchange-conflict"]
+        }
+      ]
+    },
+    {
+      "id": "states",
+      "label": { "zh-HK": "從十六國到北魏", "zh-CN": "从十六国到北魏", "en": "From Sixteen Kingdoms to Northern Wei" },
+      "steps": [
+        {
+          "id": "st-split",
+          "label": { "zh-HK": "內戰後十六國", "zh-CN": "内战后十六国", "en": "After civil war, Sixteen Kingdoms" },
+          "summary": {
+            "zh-HK": "西晉內戰削弱朝廷後，各地軍事首領相繼建立政權，史稱十六國。統治者和居民往往來自不同族群。前秦在苻堅時一度統一北方，淝水戰敗後迅速瓦解。",
+            "zh-CN": "西晋内战削弱朝廷后，各地军事首领相继建立政权，史称十六国。统治者和居民往往来自不同族群。前秦在苻坚时一度统一北方，淝水战败后迅速瓦解。",
+            "en": "After Jin civil war weakened the court, military leaders set up states known as the Sixteen Kingdoms. Rulers and subjects often differed in origin. Former Qin united the north under Fu Jian, then broke apart after the Fei River defeat."
+          },
+          "takeaway": {
+            "zh-HK": "北方先經歷分立，前秦的統一也沒有維持下去。",
+            "zh-CN": "北方先经历分立，前秦的统一也没有维持下去。",
+            "en": "The north first split into rival states, and Former Qin’s unity did not last."
+          },
+          "visibleNodes": ["head", "farm-army", "jin-weak", "sixteen", "former-qin"],
+          "highlightNodes": ["jin-weak", "sixteen", "former-qin"],
+          "visibleEdges": ["farm-jin", "jin-sixteen", "sixteen-qin"],
+          "highlightEdges": ["jin-sixteen", "sixteen-qin"]
+        },
+        {
+          "id": "st-nwei",
+          "label": { "zh-HK": "北魏統一與維持", "zh-CN": "北魏统一与维持", "en": "Northern Wei unity and rule" },
+          "summary": {
+            "zh-HK": "鮮卑拓跋部建立的北魏在 439 年統一北方，都平城。戰場獲勝之後，還要安置人口、徵收賦稅和任用熟悉地方事務的人才。",
+            "zh-CN": "鲜卑拓跋部建立的北魏在 439 年统一北方，都平城。战场获胜之后，还要安置人口、征收赋税和任用熟悉地方事务的人才。",
+            "en": "Northern Wei of the Tuoba Xianbei united the north in 439 and ruled from Pingcheng. After victory, the regime still had to settle households, collect taxes and recruit people who knew local affairs."
+          },
+          "takeaway": {
+            "zh-HK": "各族走到一起之後，統一還要靠安置和管治來維持。",
+            "zh-CN": "各族走到一起之后，统一还要靠安置和管治来维持。",
+            "en": "After the groups came together, unity still depended on settlement and government."
+          },
+          "visibleNodes": ["head", "five-hu", "mixed", "farm-army", "exchange", "conflict", "jin-weak", "sixteen", "former-qin", "nwei", "govern"],
+          "highlightNodes": ["nwei", "govern"],
+          "visibleEdges": ["five-mixed", "mixed-farm", "farm-exchange", "exchange-conflict", "farm-jin", "jin-sixteen", "sixteen-qin", "qin-nwei", "nwei-govern"],
+          "highlightEdges": ["qin-nwei", "nwei-govern"]
+        }
+      ]
+    }
+  ]
+}
