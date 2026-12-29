@@ -1,0 +1,534 @@
+{
+  "id": "shu-cloth-western-regions",
+  "grade": "s1",
+  "topicId": "han-politics-exchange",
+  "periodId": "qin-han",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "交流過程示意",
+    "zh-CN": "交流过程示意",
+    "en": "Exchange process"
+  },
+  "title": {
+    "zh-HK": "一匹蜀布西行示意圖",
+    "zh-CN": "一匹蜀布西行示意图",
+    "en": "How Shu cloth reached the Western Regions"
+  },
+  "subtitle": {
+    "zh-HK": "跟着張騫在大夏所見的蜀布，看貨物怎樣幾經轉手，以及絲綢之路怎樣連成網絡。",
+    "zh-CN": "跟着张骞在大夏所见的蜀布，看货物怎样几经转手，以及丝绸之路怎样连成网络。",
+    "en": "Follow the Shu cloth Zhang Qian saw in Bactria, and see how goods changed hands and how the Silk Road formed a network."
+  },
+  "disclaimer": {
+    "zh-HK": "這是過程與交流示意圖，不是地圖。陸上進軍路線與綠洲位置見本課題的絲綢之路地圖模擬。課文只寫張騫在大夏見到蜀布，當地人說商人從身毒買來；圖中不補寫課文沒有的轉運細節。",
+    "zh-CN": "这是过程与交流示意图，不是地图。陆上进军路线与绿洲位置见本课题的丝绸之路地图模拟。课文只写张骞在大夏见到蜀布，当地人说商人从身毒买来；图中不补写课文没有的转运细节。",
+    "en": "This is a process and exchange diagram, not a map. Campaign routes and oasis positions belong to the Silk Road atlas simulation for this topic. The lesson says only that Zhang Qian saw Shu cloth in Bactria and was told merchants bought it in Shendu. The drawing does not add transfer details the lesson does not give."
+  },
+  "nodes": [
+    {
+      "id": "f-head",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 180, "y": 20, "w": 600, "h": 52,
+      "label": { "zh-HK": "張騫在大夏見到蜀布", "zh-CN": "张骞在大夏见到蜀布", "en": "Zhang Qian sees Shu cloth in Bactria" },
+      "note": {
+        "zh-HK": "張騫兩次出使西域。第一次出使原為聯絡大月氏夾擊匈奴，雖未能結盟，卻帶回各地物產和交通的消息。",
+        "zh-CN": "张骞两次出使西域。第一次出使原为联络大月氏夹击匈奴，虽未能结盟，却带回各地物产和交通的消息。",
+        "en": "Zhang Qian made two missions to the Western Regions. The first failed to secure a Yuezhi alliance against the Xiongnu, but he brought back news of goods and routes."
+      }
+    },
+    {
+      "id": "first-mission",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 28, "y": 96, "w": 288, "h": 82,
+      "label": { "zh-HK": "第一次出使", "zh-CN": "第一次出使", "en": "First mission" },
+      "sublabel": { "zh-HK": "原為聯絡大月氏", "zh-CN": "原为联络大月氏", "en": "seek Yuezhi alliance" },
+      "note": {
+        "zh-HK": "第一次出使原為聯絡大月氏夾擊匈奴。張騫抵達時，大月氏已在西方找到耕牧之地，無意再東返作戰。",
+        "zh-CN": "第一次出使原为联络大月氏夹击匈奴。张骞抵达时，大月氏已在西方找到耕牧之地，无意再东返作战。",
+        "en": "The first mission sought a Yuezhi alliance against the Xiongnu. By the time Zhang Qian arrived, the Yuezhi had found farmland and pasture in the west and had little reason to fight east again."
+      }
+    },
+    {
+      "id": "no-alliance",
+      "kind": "card",
+      "tone": "ink",
+      "x": 336, "y": 96, "w": 288, "h": 82,
+      "label": { "zh-HK": "未能結盟", "zh-CN": "未能结盟", "en": "No alliance made" },
+      "sublabel": { "zh-HK": "軍事目標沒有達成", "zh-CN": "军事目标没有达成", "en": "military aim not met" },
+      "note": {
+        "zh-HK": "雖未能結盟，張騫卻帶回各地物產和交通的消息。一次尋求軍事合作的行動，後來發展為外交和商貿往來。",
+        "zh-CN": "虽未能结盟，张骞却带回各地物产和交通的消息。一次寻求军事合作的行动，后来发展为外交和商贸往来。",
+        "en": "The alliance failed, yet Zhang Qian brought back news of products and routes. A search for military partners later grew into diplomacy and trade."
+      }
+    },
+    {
+      "id": "news-back",
+      "kind": "card",
+      "tone": "jade",
+      "x": 644, "y": 96, "w": 288, "h": 82,
+      "label": { "zh-HK": "帶回物產消息", "zh-CN": "带回物产消息", "en": "News of goods and routes" },
+      "sublabel": { "zh-HK": "交通與各地物產", "zh-CN": "交通与各地物产", "en": "products and communications" },
+      "note": {
+        "zh-HK": "張騫帶回各地物產和交通的消息。這些見聞讓漢廷知道西方還有可以往來的地方和貨物。",
+        "zh-CN": "张骞带回各地物产和交通的消息。这些见闻让汉廷知道西方还有可以往来的地方和货物。",
+        "en": "Zhang Qian brought back news of goods and routes. The Han court learned that lands and products farther west could be reached."
+      }
+    },
+    {
+      "id": "bactria-find",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 28, "y": 206, "w": 440, "h": 86,
+      "label": { "zh-HK": "大夏市集見蜀布", "zh-CN": "大夏市集见蜀布", "en": "Shu cloth seen in Bactria" },
+      "sublabel": { "zh-HK": "蜀地的布出現在西方", "zh-CN": "蜀地的布出现在西方", "en": "cloth from Shu appears in the west" },
+      "note": {
+        "zh-HK": "他在大夏見到蜀布。蜀布出現在大夏，說明西南貨物可以到達西域一帶。課文沒有寫這匹布由哪一條官道運出。",
+        "zh-CN": "他在大夏见到蜀布。蜀布出现在大夏，说明西南货物可以到达西域一带。课文没有写这匹布由哪一条官道运出。",
+        "en": "In Bactria he saw cloth from Shu. Its presence showed that southwestern goods could reach the western lands. The lesson does not name an official road that carried that cloth."
+      }
+    },
+    {
+      "id": "from-shendu",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 492, "y": 206, "w": 440, "h": 86,
+      "label": { "zh-HK": "商人從身毒買來", "zh-CN": "商人从身毒买来", "en": "Bought by way of Shendu" },
+      "sublabel": { "zh-HK": "身毒即古印度", "zh-CN": "身毒即古印度", "en": "Shendu means ancient India" },
+      "note": {
+        "zh-HK": "當地人告訴他，商人從身毒（古印度）買來這些貨物。蜀布不是張騫親眼看見從蜀地直運到大夏，而是經商人轉述的買賣路線。",
+        "zh-CN": "当地人告诉他，商人从身毒（古印度）买来这些货物。蜀布不是张骞亲眼看见从蜀地直运到大夏，而是经商人转述的买卖路线。",
+        "en": "Local people told him their merchants bought such goods in Shendu, ancient India. Zhang Qian did not watch the cloth travel straight from Shu to Bactria. The route is known from what traders reported."
+      }
+    },
+    {
+      "id": "f-band",
+      "kind": "band",
+      "tone": "jade",
+      "x": 48, "y": 324, "w": 864, "h": 76,
+      "label": { "zh-HK": "出使未結盟，卻發現貨物已在西方流通", "zh-CN": "出使未结盟，却发现货物已在西方流通", "en": "No alliance, yet goods already moved west" },
+      "note": {
+        "zh-HK": "張騫的軍事任務沒有完成，但他在大夏見到蜀布，證明在漢使到達之前，西南貨物已可經商人轉到西方。",
+        "zh-CN": "张骞的军事任务没有完成，但他在大夏见到蜀布，证明在汉使到达之前，西南货物已可经商人转到西方。",
+        "en": "Zhang Qian’s military task failed. The Shu cloth in Bactria showed that southwestern goods could already reach the west through merchants before a Han envoy arrived."
+      }
+    },
+    {
+      "id": "p-head",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 180, "y": 20, "w": 600, "h": 52,
+      "label": { "zh-HK": "一匹布可以幾經轉手", "zh-CN": "一匹布可以几经转手", "en": "A bolt of cloth can change hands" },
+      "note": {
+        "zh-HK": "一匹布可以幾經轉手，每個商人只走一段路。沒有一個商人需要獨自走完全程。",
+        "zh-CN": "一匹布可以几经转手，每个商人只走一段路。没有一个商人需要独自走完全程。",
+        "en": "A length of cloth could change hands many times, each trader covering only part of the journey. No single merchant had to travel the whole way."
+      }
+    },
+    {
+      "id": "shu",
+      "kind": "card",
+      "tone": "jade",
+      "x": 28, "y": 100, "w": 200, "h": 86,
+      "label": { "zh-HK": "蜀布", "zh-CN": "蜀布", "en": "Shu cloth" },
+      "sublabel": { "zh-HK": "西南物產", "zh-CN": "西南物产", "en": "southwestern goods" },
+      "note": {
+        "zh-HK": "課文以一匹蜀布提問：它如何去到西域？蜀布是西南的物產，後來出現在大夏市集。",
+        "zh-CN": "课文以一匹蜀布提问：它如何去到西域？蜀布是西南的物产，后来出现在大夏市集。",
+        "en": "The lesson asks how a bolt of Shu cloth could reach the Western Regions. It was a southwestern product that later appeared in a Bactrian market."
+      }
+    },
+    {
+      "id": "relay-1",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 260, "y": 100, "w": 200, "h": 86,
+      "label": { "zh-HK": "商人走一段", "zh-CN": "商人走一段", "en": "One trader’s stretch" },
+      "sublabel": { "zh-HK": "只負責一段路", "zh-CN": "只负责一段路", "en": "covers only part" },
+      "note": {
+        "zh-HK": "每個商人只走一段路。貨物在途中轉手，下一段由另一隊商人接手。",
+        "zh-CN": "每个商人只走一段路。货物在途中转手，下一段由另一队商人接手。",
+        "en": "Each trader covered only one stretch. Goods changed hands, and another party carried them farther."
+      }
+    },
+    {
+      "id": "shendu",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 492, "y": 100, "w": 200, "h": 86,
+      "label": { "zh-HK": "身毒", "zh-CN": "身毒", "en": "Shendu" },
+      "sublabel": { "zh-HK": "古印度", "zh-CN": "古印度", "en": "ancient India" },
+      "note": {
+        "zh-HK": "大夏人告訴張騫，商人從身毒買來這些貨物。身毒是課文對古印度的稱呼。",
+        "zh-CN": "大夏人告诉张骞，商人从身毒买来这些货物。身毒是课文对古印度的称呼。",
+        "en": "People in Bactria told Zhang Qian that merchants bought these goods in Shendu. The lesson uses Shendu for ancient India."
+      }
+    },
+    {
+      "id": "bactria",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 724, "y": 100, "w": 208, "h": 86,
+      "label": { "zh-HK": "大夏", "zh-CN": "大夏", "en": "Bactria" },
+      "sublabel": { "zh-HK": "張騫見到蜀布", "zh-CN": "张骞见到蜀布", "en": "where Zhang Qian saw it" },
+      "note": {
+        "zh-HK": "張騫在大夏見到蜀布。大夏位於今天中亞一帶。蜀布在這裏出現，是幾經轉手之後的結果。",
+        "zh-CN": "张骞在大夏见到蜀布。大夏位于今天中亚一带。蜀布在这里出现，是几经转手之后的结果。",
+        "en": "Zhang Qian saw Shu cloth in Bactria, in the region of today’s Central Asia. The cloth arrived there after changing hands."
+      }
+    },
+    {
+      "id": "not-one-road",
+      "kind": "card",
+      "tone": "ink",
+      "x": 28, "y": 220, "w": 440, "h": 86,
+      "label": { "zh-HK": "不是一人走完全程", "zh-CN": "不是一人走完全程", "en": "Not one traveller’s whole road" },
+      "sublabel": { "zh-HK": "轉手把遠路接起來", "zh-CN": "转手把远路接起来", "en": "handoffs join long distances" },
+      "note": {
+        "zh-HK": "若以為一匹布必須由同一隊人從蜀地直運到大夏，便忽略了課文所說的轉手。遠距離交流可以靠多段短途買賣完成。",
+        "zh-CN": "若以为一匹布必须由同一队人从蜀地直运到大夏，便忽略了课文所说的转手。远距离交流可以靠多段短途买卖完成。",
+        "en": "If one party had to carry the cloth straight from Shu to Bactria, the lesson’s point about changing hands would be missed. Long-distance exchange could work through several shorter trades."
+      }
+    },
+    {
+      "id": "reported-route",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 492, "y": 220, "w": 440, "h": 86,
+      "label": { "zh-HK": "路線來自商人轉述", "zh-CN": "路线来自商人转述", "en": "The route is reported by traders" },
+      "sublabel": { "zh-HK": "張騫並未逐步跟蹤", "zh-CN": "张骞并未逐步跟踪", "en": "Zhang Qian did not track each hop" },
+      "note": {
+        "zh-HK": "張騫見到的是大夏市集上的蜀布，聽到的是商人從身毒買來。讀這條材料時，要分開親眼所見和轉述所得。",
+        "zh-CN": "张骞见到的是大夏市集上的蜀布，听到的是商人从身毒买来。读这条材料时，要分开亲眼所见和转述所得。",
+        "en": "Zhang Qian saw Shu cloth in the Bactrian market and heard that merchants bought it in Shendu. Readers should separate what he saw from what traders reported."
+      }
+    },
+    {
+      "id": "p-band",
+      "kind": "band",
+      "tone": "ochre",
+      "x": 48, "y": 340, "w": 864, "h": 76,
+      "label": { "zh-HK": "蜀布西行：轉手、身毒、大夏", "zh-CN": "蜀布西行：转手、身毒、大夏", "en": "Shu cloth west: handoff, Shendu, Bactria" },
+      "note": {
+        "zh-HK": "一匹蜀布去到西域，靠的是商人分段轉運。課文用這個例子說明遠方貨物可以幾經轉手到達。",
+        "zh-CN": "一匹蜀布去到西域，靠的是商人分段转运。课文用这个例子说明远方货物可以几经转手到达。",
+        "en": "Shu cloth reached the western lands through merchants who carried it in stages. The lesson uses this example to show that distant goods could arrive after changing hands."
+      }
+    },
+    {
+      "id": "n-head",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 180, "y": 20, "w": 600, "h": 50,
+      "label": { "zh-HK": "絲綢之路是多條商路網絡", "zh-CN": "丝绸之路是多条商路网络", "en": "The Silk Road is a network of routes" },
+      "note": {
+        "zh-HK": "「絲綢之路」就是多條商路連成的網絡。本圖只整理交流過程，不代替課題中的地圖模擬。",
+        "zh-CN": "「丝绸之路」就是多条商路连成的网络。本图只整理交流过程，不代替课题中的地图模拟。",
+        "en": "The Silk Road was a network of connected routes. This diagram sets out the exchange process. It does not replace the topic’s map simulation."
+      }
+    },
+    {
+      "id": "hexi",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 28, "y": 88, "w": 288, "h": 74,
+      "label": { "zh-HK": "河西走廊", "zh-CN": "河西走廊", "en": "Hexi Corridor" },
+      "sublabel": { "zh-HK": "長安向西的通道", "zh-CN": "长安向西的通道", "en": "westward from Chang’an" },
+      "note": {
+        "zh-HK": "從長安向西，先經狹長的河西走廊，到敦煌附近再分道。公元前 121 年霍去病進軍河西後，漢廷設郡、駐兵和屯田。",
+        "zh-CN": "从长安向西，先经狭长的河西走廊，到敦煌附近再分道。公元前 121 年霍去病进军河西后，汉廷设郡、驻兵和屯田。",
+        "en": "West of Chang’an, travellers followed the Hexi Corridor and split near Dunhuang. After Huo Qubing’s Hexi campaign in 121 BCE, Han set up commanderies, garrisons and farm colonies."
+      }
+    },
+    {
+      "id": "oases",
+      "kind": "card",
+      "tone": "jade",
+      "x": 336, "y": 88, "w": 288, "h": 74,
+      "label": { "zh-HK": "綠洲補給", "zh-CN": "绿洲补给", "en": "Oasis stops" },
+      "sublabel": { "zh-HK": "塔里木南北邊緣", "zh-CN": "塔里木南北边缘", "en": "Tarim north and south" },
+      "note": {
+        "zh-HK": "旅人沿塔里木盆地南北邊緣的綠洲前進。融雪河流供應食水，綠洲可換取糧草、牲畜和嚮導。遠行的人寧可繞路經過水源。",
+        "zh-CN": "旅人沿塔里木盆地南北边缘的绿洲前进。融雪河流供应食水，绿洲可换取粮草、牲畜和向导。远行的人宁可绕路经过水源。",
+        "en": "Travellers followed oases on the northern and southern edges of the Tarim Basin. Snow-fed streams gave water. A longer route with water was often safer."
+      }
+    },
+    {
+      "id": "network",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 644, "y": 88, "w": 288, "h": 74,
+      "label": { "zh-HK": "絲綢之路", "zh-CN": "丝绸之路", "en": "Silk Road" },
+      "sublabel": { "zh-HK": "多條商路連成網絡", "zh-CN": "多条商路连成网络", "en": "many routes joined" },
+      "note": {
+        "zh-HK": "絲綢之路是連接中國、中亞和更遠地區的多條商路。貨物可以沿途多次轉手，宗教和技術也隨人群往來而傳播。",
+        "zh-CN": "丝绸之路是连接中国、中亚和更远地区的多条商路。货物可以沿途多次转手，宗教和技术也随人群往来而传播。",
+        "en": "The Silk Road was a network linking China with Central Asia and lands farther west. Goods changed hands repeatedly. Beliefs and skills also travelled with people."
+      }
+    },
+    {
+      "id": "west-goods",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 28, "y": 184, "w": 288, "h": 74,
+      "label": { "zh-HK": "絲綢、漆器西傳", "zh-CN": "丝绸、漆器西传", "en": "Silk and lacquer west" },
+      "sublabel": { "zh-HK": "中原物產向西", "zh-CN": "中原物产向西", "en": "Central Plains goods go west" },
+      "note": {
+        "zh-HK": "絲綢、漆器向西流傳。蜀布西行是同一類貨物交流的例子。",
+        "zh-CN": "丝绸、漆器向西流传。蜀布西行是同一类货物交流的例子。",
+        "en": "Silk and lacquerware travelled west. Shu cloth moving west is another example of the same kind of exchange."
+      }
+    },
+    {
+      "id": "east-goods",
+      "kind": "card",
+      "tone": "jade",
+      "x": 336, "y": 184, "w": 288, "h": 74,
+      "label": { "zh-HK": "葡萄、苜蓿、良馬", "zh-CN": "葡萄、苜蓿、良马", "en": "Grapes, alfalfa, horses" },
+      "sublabel": { "zh-HK": "向東傳入", "zh-CN": "向东传入", "en": "travel eastward" },
+      "note": {
+        "zh-HK": "葡萄、苜蓿、良馬向東傳入。交流是雙向的，不是只有中原貨物西運。",
+        "zh-CN": "葡萄、苜蓿、良马向东传入。交流是双向的，不是只有中原货物西运。",
+        "en": "Grapes, alfalfa and horses travelled east. Exchange ran both ways, not only with Central Plains goods moving west."
+      }
+    },
+    {
+      "id": "buddhism",
+      "kind": "card",
+      "tone": "ink",
+      "x": 644, "y": 184, "w": 288, "h": 74,
+      "label": { "zh-HK": "佛教隨人東傳", "zh-CN": "佛教随人东传", "en": "Buddhism travels east" },
+      "sublabel": { "zh-HK": "僧侶和商旅", "zh-CN": "僧侣和商旅", "en": "monks and traders" },
+      "note": {
+        "zh-HK": "佛教也隨僧侶和商旅逐漸東傳。商路運送的不只是貨物，還有信仰。",
+        "zh-CN": "佛教也随僧侣和商旅逐渐东传。商路运送的不只是货物，还有信仰。",
+        "en": "Buddhist teachings also moved east with monks and traders. The routes carried beliefs as well as goods."
+      }
+    },
+    {
+      "id": "protectorate",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 28, "y": 280, "w": 288, "h": 74,
+      "label": { "zh-HK": "西域都護", "zh-CN": "西域都护", "en": "Western Regions protectorate" },
+      "sublabel": { "zh-HK": "公元前 60 年", "zh-CN": "公元前 60 年", "en": "60 BCE" },
+      "note": {
+        "zh-HK": "西漢設西域都護。公元前 60 年設西域都護後，漢廷能更持續地與綠洲各國交涉。",
+        "zh-CN": "西汉设西域都护。公元前 60 年设西域都护后，汉廷能更持续地与绿洲各国交涉。",
+        "en": "Western Han set up a Protectorate of the Western Regions. After 60 BCE the Han court could deal more steadily with the oasis states."
+      }
+    },
+    {
+      "id": "ban-chao",
+      "kind": "card",
+      "tone": "jade",
+      "x": 336, "y": 280, "w": 288, "h": 74,
+      "label": { "zh-HK": "班超再通西域", "zh-CN": "班超再通西域", "en": "Ban Chao renews ties" },
+      "sublabel": { "zh-HK": "東漢恢復聯繫", "zh-CN": "东汉恢复联系", "en": "Eastern Han restores contact" },
+      "note": {
+        "zh-HK": "東漢班超又恢復與西域多地的聯繫。他在西域聯合當地勢力。公元 97 年派甘英出使大秦，甘英到了大海邊折返。",
+        "zh-CN": "东汉班超又恢复与西域多地的联系。他在西域联合当地势力。公元 97 年派甘英出使大秦，甘英到了大海边折返。",
+        "en": "Under Eastern Han, Ban Chao renewed ties with many places in the Western Regions. In 97 CE he sent Gan Ying towards Daqin; Gan Ying reached the sea and turned back."
+      }
+    },
+    {
+      "id": "second-mission",
+      "kind": "card",
+      "tone": "ink",
+      "x": 644, "y": 280, "w": 288, "h": 74,
+      "label": { "zh-HK": "第二次出使烏孫", "zh-CN": "第二次出使乌孙", "en": "Second mission to Wusun" },
+      "sublabel": { "zh-HK": "副使分赴大宛、安息", "zh-CN": "副使分赴大宛、安息", "en": "deputies to Dayuan, Parthia" },
+      "note": {
+        "zh-HK": "張騫第二次出使以烏孫為主要對象，又派副使分赴大宛、安息等地。各國後來回派使者，軍事尋盟發展為外交和商貿往來。",
+        "zh-CN": "张骞第二次出使以乌孙为主要对象，又派副使分赴大宛、安息等地。各国后来回派使者，军事寻盟发展为外交和商贸往来。",
+        "en": "Zhang Qian’s second mission went mainly to the Wusun. Deputies visited Dayuan and Parthia. Return missions helped turn a search for allies into diplomacy and trade."
+      }
+    },
+    {
+      "id": "n-band",
+      "kind": "band",
+      "tone": "jade",
+      "x": 48, "y": 378, "w": 864, "h": 70,
+      "label": { "zh-HK": "貨物、良馬與佛教沿商路雙向往來", "zh-CN": "货物、良马与佛教沿商路双向往来", "en": "Goods, horses and Buddhism move both ways" },
+      "note": {
+        "zh-HK": "兩漢通西域與中外文化交流，包括絲綢漆器西傳、葡萄苜蓿良馬東來，以及佛教東傳。蜀布的故事是這張交流網中的一個例子。",
+        "zh-CN": "两汉通西域与中外文化交流，包括丝绸漆器西传、葡萄苜蓿良马东来，以及佛教东传。蜀布的故事是这张交流网中的一个例子。",
+        "en": "Han contact with the Western Regions brought silk and lacquer west, grapes, alfalfa and horses east, and Buddhism eastward. The Shu cloth story is one example inside that exchange network."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "f-first-no", "from": "first-mission", "to": "no-alliance", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "未成", "zh-CN": "未成", "en": "fails" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "f-no-news", "from": "no-alliance", "to": "news-back", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "仍有收穫", "zh-CN": "仍有收获", "en": "still learns" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -14 } },
+    { "id": "f-first-bact", "from": "first-mission", "to": "bactria-find", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "f-news-shendu", "from": "news-back", "to": "from-shendu", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 192 },
+    { "id": "f-bact-shendu", "from": "bactria-find", "to": "from-shendu", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "轉述", "zh-CN": "转述", "en": "told" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "f-bact-band", "from": "bactria-find", "to": "f-band", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 310 },
+    { "id": "f-shendu-band", "from": "from-shendu", "to": "f-band", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 310 },
+    { "id": "p-shu-r1", "from": "shu", "to": "relay-1", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "轉手", "zh-CN": "转手", "en": "handoff" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "p-r1-shendu", "from": "relay-1", "to": "shendu", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "再轉", "zh-CN": "再转", "en": "again" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "p-shendu-bac", "from": "shendu", "to": "bactria", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "買來", "zh-CN": "买来", "en": "bought" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "p-shu-not", "from": "shu", "to": "not-one-road", "route": "straight", "style": "dashed", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "p-bac-rep", "from": "bactria", "to": "reported-route", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 206 },
+    { "id": "p-not-band", "from": "not-one-road", "to": "p-band", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 324 },
+    { "id": "p-rep-band", "from": "reported-route", "to": "p-band", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 324 },
+    { "id": "n-hexi-oas", "from": "hexi", "to": "oases", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "分道", "zh-CN": "分道", "en": "split" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "n-oas-net", "from": "oases", "to": "network", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "連成", "zh-CN": "连成", "en": "join" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "n-net-west", "from": "network", "to": "west-goods", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 174 },
+    { "id": "n-net-east", "from": "network", "to": "east-goods", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 174 },
+    { "id": "n-net-bud", "from": "network", "to": "buddhism", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "n-hexi-prot", "from": "hexi", "to": "protectorate", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "n-oas-ban", "from": "oases", "to": "ban-chao", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "n-bud-sec", "from": "buddhism", "to": "second-mission", "route": "straight", "style": "dashed", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "n-prot-band", "from": "protectorate", "to": "n-band", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 366 },
+    { "id": "n-ban-band", "from": "ban-chao", "to": "n-band", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 366 },
+    { "id": "n-sec-band", "from": "second-mission", "to": "n-band", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 366 }
+  ],
+  "modes": [
+    {
+      "id": "find",
+      "label": { "zh-HK": "大夏見蜀布", "zh-CN": "大夏见蜀布", "en": "Cloth in Bactria" },
+      "steps": [
+        {
+          "id": "f-mission",
+          "label": { "zh-HK": "出使與見聞", "zh-CN": "出使与见闻", "en": "Mission and news" },
+          "summary": {
+            "zh-HK": "張騫第一次出使未能與大月氏結盟，卻帶回各地物產和交通的消息。",
+            "zh-CN": "张骞第一次出使未能与大月氏结盟，却带回各地物产和交通的消息。",
+            "en": "Zhang Qian’s first mission failed to ally with the Yuezhi, but he brought back news of goods and routes."
+          },
+          "takeaway": {
+            "zh-HK": "軍事目標沒有達成，見聞本身卻打開了對西方的認識。",
+            "zh-CN": "军事目标没有达成，见闻本身却打开了对西方的认识。",
+            "en": "The military aim failed, yet the journey still opened knowledge of the west."
+          },
+          "visibleNodes": ["f-head", "first-mission", "no-alliance", "news-back"],
+          "highlightNodes": ["no-alliance", "news-back"],
+          "visibleEdges": ["f-first-no", "f-no-news"],
+          "highlightEdges": ["f-no-news"]
+        },
+        {
+          "id": "f-cloth",
+          "label": { "zh-HK": "蜀布與身毒", "zh-CN": "蜀布与身毒", "en": "Shu cloth and Shendu" },
+          "summary": {
+            "zh-HK": "張騫在大夏見到蜀布。當地人說商人從身毒買來這些貨物。",
+            "zh-CN": "张骞在大夏见到蜀布。当地人说商人从身毒买来这些货物。",
+            "en": "In Bactria Zhang Qian saw Shu cloth. Locals said merchants bought such goods in Shendu."
+          },
+          "takeaway": {
+            "zh-HK": "漢使到達之前，西南貨物已可經商人出現在西方市集。",
+            "zh-CN": "汉使到达之前，西南货物已可经商人出现在西方市集。",
+            "en": "Before the Han envoy arrived, southwestern goods could already appear in western markets through merchants."
+          },
+          "visibleNodes": ["f-head", "first-mission", "no-alliance", "news-back", "bactria-find", "from-shendu", "f-band"],
+          "highlightNodes": ["bactria-find", "from-shendu", "f-band"],
+          "visibleEdges": ["f-first-no", "f-no-news", "f-first-bact", "f-news-shendu", "f-bact-shendu", "f-bact-band", "f-shendu-band"],
+          "highlightEdges": ["f-bact-shendu", "f-shendu-band"]
+        }
+      ]
+    },
+    {
+      "id": "relay",
+      "label": { "zh-HK": "轉手過程", "zh-CN": "转手过程", "en": "Changing hands" },
+      "steps": [
+        {
+          "id": "p-hops",
+          "label": { "zh-HK": "分段轉運", "zh-CN": "分段转运", "en": "Stage by stage" },
+          "summary": {
+            "zh-HK": "一匹布可以幾經轉手，每個商人只走一段路。蜀布經身毒出現在大夏。",
+            "zh-CN": "一匹布可以几经转手，每个商人只走一段路。蜀布经身毒出现在大夏。",
+            "en": "A bolt of cloth could change hands many times. Each trader covered one stretch. Shu cloth appeared in Bactria by way of Shendu."
+          },
+          "takeaway": {
+            "zh-HK": "遠路靠多段短途買賣接起來。",
+            "zh-CN": "远路靠多段短途买卖接起来。",
+            "en": "A long journey was joined together by several shorter trades."
+          },
+          "visibleNodes": ["p-head", "shu", "relay-1", "shendu", "bactria"],
+          "highlightNodes": ["shu", "shendu", "bactria"],
+          "visibleEdges": ["p-shu-r1", "p-r1-shendu", "p-shendu-bac"],
+          "highlightEdges": ["p-r1-shendu", "p-shendu-bac"]
+        },
+        {
+          "id": "p-read",
+          "label": { "zh-HK": "怎樣讀這條材料", "zh-CN": "怎样读这条材料", "en": "How to read the report" },
+          "summary": {
+            "zh-HK": "張騫看見大夏的蜀布，聽到商人從身毒買來。不要把轉手過程畫成一人走完全程。",
+            "zh-CN": "张骞看见大夏的蜀布，听到商人从身毒买来。不要把转手过程画成一人走完全程。",
+            "en": "Zhang Qian saw the cloth in Bactria and heard that traders bought it in Shendu. The handoffs should not be drawn as one person’s whole journey."
+          },
+          "takeaway": {
+            "zh-HK": "分開親眼所見與商人轉述，才能準確理解蜀布西行。",
+            "zh-CN": "分开亲眼所见与商人转述，才能准确理解蜀布西行。",
+            "en": "Separate what Zhang Qian saw from what traders reported in order to understand how the cloth travelled."
+          },
+          "visibleNodes": ["p-head", "shu", "relay-1", "shendu", "bactria", "not-one-road", "reported-route", "p-band"],
+          "highlightNodes": ["not-one-road", "reported-route", "p-band"],
+          "visibleEdges": ["p-shu-r1", "p-r1-shendu", "p-shendu-bac", "p-shu-not", "p-bac-rep", "p-not-band", "p-rep-band"],
+          "highlightEdges": ["p-not-band", "p-rep-band"]
+        }
+      ]
+    },
+    {
+      "id": "network",
+      "label": { "zh-HK": "交流網絡", "zh-CN": "交流网络", "en": "Exchange network" },
+      "steps": [
+        {
+          "id": "n-routes",
+          "label": { "zh-HK": "走廊與綠洲", "zh-CN": "走廊与绿洲", "en": "Corridor and oases" },
+          "summary": {
+            "zh-HK": "從長安向西經河西走廊，再沿塔里木綠洲前進。絲綢之路是多條商路連成的網絡。",
+            "zh-CN": "从长安向西经河西走廊，再沿塔里木绿洲前进。丝绸之路是多条商路连成的网络。",
+            "en": "West of Chang’an the route followed Hexi, then Tarim oases. The Silk Road was a network of connected routes."
+          },
+          "takeaway": {
+            "zh-HK": "本圖說明交流過程；綠洲位置請對照課題地圖模擬。",
+            "zh-CN": "本图说明交流过程；绿洲位置请对照课题地图模拟。",
+            "en": "This diagram explains the exchange process. Oasis positions belong on the topic’s map simulation."
+          },
+          "visibleNodes": ["n-head", "hexi", "oases", "network"],
+          "highlightNodes": ["hexi", "oases", "network"],
+          "visibleEdges": ["n-hexi-oas", "n-oas-net"],
+          "highlightEdges": ["n-oas-net"]
+        },
+        {
+          "id": "n-exchange",
+          "label": { "zh-HK": "雙向交流", "zh-CN": "双向交流", "en": "Two-way exchange" },
+          "summary": {
+            "zh-HK": "絲綢、漆器向西，葡萄、苜蓿、良馬向東，佛教也隨僧侶和商旅東傳。",
+            "zh-CN": "丝绸、漆器向西，葡萄、苜蓿、良马向东，佛教也随僧侣和商旅东传。",
+            "en": "Silk and lacquer went west. Grapes, alfalfa and horses came east, as did Buddhist teachings with monks and traders."
+          },
+          "takeaway": {
+            "zh-HK": "商路運送貨物，也運送信仰。",
+            "zh-CN": "商路运送货物，也运送信仰。",
+            "en": "The routes carried beliefs as well as goods."
+          },
+          "visibleNodes": ["n-head", "hexi", "oases", "network", "west-goods", "east-goods", "buddhism"],
+          "highlightNodes": ["west-goods", "east-goods", "buddhism"],
+          "visibleEdges": ["n-hexi-oas", "n-oas-net", "n-net-west", "n-net-east", "n-net-bud"],
+          "highlightEdges": ["n-net-west", "n-net-east", "n-net-bud"]
+        },
+        {
+          "id": "n-han",
+          "label": { "zh-HK": "都護與再通", "zh-CN": "都护与再通", "en": "Protectorate and return" },
+          "summary": {
+            "zh-HK": "西漢設西域都護，張騫第二次出使烏孫。東漢班超又恢復與西域的聯繫。",
+            "zh-CN": "西汉设西域都护，张骞第二次出使乌孙。东汉班超又恢复与西域的联系。",
+            "en": "Western Han set up the protectorate, and Zhang Qian’s second mission went to the Wusun. Ban Chao later renewed Eastern Han ties."
+          },
+          "takeaway": {
+            "zh-HK": "蜀布西行是兩漢通西域與中外文化交流中的一個例子。",
+            "zh-CN": "蜀布西行是两汉通西域与中外文化交流中的一个例子。",
+            "en": "Shu cloth travelling west is one example of Han contact and cultural exchange with the Western Regions."
+          },
+          "visibleNodes": ["n-head", "hexi", "oases", "network", "west-goods", "east-goods", "buddhism", "protectorate", "ban-chao", "second-mission", "n-band"],
+          "highlightNodes": ["protectorate", "ban-chao", "second-mission", "n-band"],
+          "visibleEdges": ["n-hexi-oas", "n-oas-net", "n-net-west", "n-net-east", "n-net-bud", "n-hexi-prot", "n-oas-ban", "n-bud-sec", "n-prot-band", "n-ban-band", "n-sec-band"],
+          "highlightEdges": ["n-prot-band", "n-ban-band", "n-sec-band"]
+        }
+      ]
+    }
+  ]
+}

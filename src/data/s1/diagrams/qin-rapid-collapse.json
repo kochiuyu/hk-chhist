@@ -1,0 +1,493 @@
+{
+  "id": "qin-rapid-collapse",
+  "grade": "s1",
+  "topicId": "qin-unification",
+  "periodId": "qin-han",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "秦亡示意",
+    "zh-CN": "秦亡示意",
+    "en": "Qin collapse"
+  },
+  "title": {
+    "zh-HK": "秦朝迅速滅亡示意圖",
+    "zh-CN": "秦朝迅速灭亡示意图",
+    "en": "Why Qin rule collapsed quickly"
+  },
+  "subtitle": {
+    "zh-HK": "由繁重徭役、苛刑和壓制異議說起，再看大澤鄉起義、秦亡與楚漢相爭。",
+    "zh-CN": "由繁重徭役、苛刑和压制异议说起，再看大泽乡起义、秦亡与楚汉相争。",
+    "en": "Start with heavy labour, harsh penalties and silenced criticism, then follow the Dazexiang rising, Qin’s fall and the Chu–Han struggle."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按中一課文整理秦亡原因。課文指出苛政與繁重工程，其後是楚漢相爭。圖中年代只取課文已寫明的年份，並非秦末全部戰事。",
+    "zh-CN": "示意图按中一课文整理秦亡原因。课文指出苛政与繁重工程，其后是楚汉相争。图中年代只取课文已写明的年份，并非秦末全部战事。",
+    "en": "The diagram follows the S1 lesson on Qin’s fall. The lesson names harsh rule and exhausting works, then the Chu–Han struggle. Dates appear only where the lesson gives them. The drawing is not a full record of every late-Qin campaign."
+  },
+  "nodes": [
+    {
+      "id": "b-head",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 180, "y": 20, "w": 600, "h": 52,
+      "label": { "zh-HK": "秦朝為何迅速滅亡？", "zh-CN": "秦朝为何迅速灭亡？", "en": "Why did Qin fall so quickly?" },
+      "note": {
+        "zh-HK": "課文從徭役、刑罰和壓制異議說明秦的苛政，再寫到起義、秦亡和楚漢相爭。統一措施本身不是本圖要重講的內容。",
+        "zh-CN": "课文从徭役、刑罚和压制异议说明秦的苛政，再写到起义、秦亡和楚汉相争。统一措施本身不是本图要重讲的内容。",
+        "en": "The lesson explains Qin’s harsh rule through labour, penalties and silenced criticism, then turns to revolt, collapse and the Chu–Han struggle. Unification measures are taught elsewhere."
+      }
+    },
+    {
+      "id": "great-wall",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 28, "y": 96, "w": 288, "h": 78,
+      "label": { "zh-HK": "修長城", "zh-CN": "修长城", "en": "Great Wall works" },
+      "sublabel": { "zh-HK": "徵召百姓出力", "zh-CN": "征召百姓出力", "en": "people called to labour" },
+      "note": {
+        "zh-HK": "秦朝徵召百姓修長城、建阿房宮和驪山陵。百姓按政府要求出力做工，叫做服徭役。",
+        "zh-CN": "秦朝征召百姓修长城、建阿房宫和骊山陵。百姓按政府要求出力做工，叫做服徭役。",
+        "en": "Qin called people away to build the Great Wall, Epang Palace and the tomb at Mount Li. This compulsory work was corvée labour."
+      }
+    },
+    {
+      "id": "epang",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 336, "y": 96, "w": 288, "h": 78,
+      "label": { "zh-HK": "建阿房宮", "zh-CN": "建阿房宫", "en": "Epang Palace" },
+      "sublabel": { "zh-HK": "大型工程之一", "zh-CN": "大型工程之一", "en": "one of the great works" },
+      "note": {
+        "zh-HK": "阿房宮是課文列出的秦朝大型工程之一。百姓被徵召離家做工，農戶人手因而減少。",
+        "zh-CN": "阿房宫是课文列出的秦朝大型工程之一。百姓被征召离家做工，农户人手因而减少。",
+        "en": "Epang Palace is one of the great works named in the lesson. Calling people away from home reduced the workers left on farms."
+      }
+    },
+    {
+      "id": "mount-li",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 644, "y": 96, "w": 288, "h": 78,
+      "label": { "zh-HK": "驪山陵", "zh-CN": "骊山陵", "en": "Mount Li tomb" },
+      "sublabel": { "zh-HK": "帝王陵墓工程", "zh-CN": "帝王陵墓工程", "en": "imperial tomb works" },
+      "note": {
+        "zh-HK": "驪山陵與長城、阿房宮同屬課文所列的繁重工程。這些工程都要徵召百姓服徭役。",
+        "zh-CN": "骊山陵与长城、阿房宫同属课文所列的繁重工程。这些工程都要征召百姓服徭役。",
+        "en": "The Mount Li tomb stands with the Great Wall and Epang Palace among the exhausting works named in the lesson. All of them required compulsory labour."
+      }
+    },
+    {
+      "id": "corvee",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 28, "y": 198, "w": 288, "h": 82,
+      "label": { "zh-HK": "徭役", "zh-CN": "徭役", "en": "Compulsory labour" },
+      "sublabel": { "zh-HK": "按政府要求做工", "zh-CN": "按政府要求做工", "en": "work required by the state" },
+      "note": {
+        "zh-HK": "百姓按政府要求出力做工，叫做服徭役。服役的人要離家一段時間，農忙時缺少人手尤其影響收成。",
+        "zh-CN": "百姓按政府要求出力做工，叫做服徭役。服役的人要离家一段时间，农忙时缺少人手尤其影响收成。",
+        "en": "Work that the government required people to do was corvée. Time away from home could cost a harvest, especially in the busy farming season."
+      }
+    },
+    {
+      "id": "harvest-tax",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 336, "y": 198, "w": 288, "h": 82,
+      "label": { "zh-HK": "農忙缺人仍要稅", "zh-CN": "农忙缺人仍要税", "en": "Fewer hands, tax still due" },
+      "sublabel": { "zh-HK": "收成可能減少", "zh-CN": "收成可能减少", "en": "harvests could shrink" },
+      "note": {
+        "zh-HK": "一戶人家若在農忙時少了人手，收成可能減少，仍要繳稅。繁重工程因此直接打擊農戶生計。",
+        "zh-CN": "一户人家若在农忙时少了人手，收成可能减少，仍要缴税。繁重工程因此直接打击农户生计。",
+        "en": "A family short of workers at harvest time might gather less grain and still owe taxes. Exhausting works struck farming households directly."
+      }
+    },
+    {
+      "id": "harsh-law",
+      "kind": "card",
+      "tone": "ink",
+      "x": 644, "y": 198, "w": 288, "h": 82,
+      "label": { "zh-HK": "刑罰嚴苛", "zh-CN": "刑罚严苛", "en": "Harsh penalties" },
+      "sublabel": { "zh-HK": "厲行法治的一面", "zh-CN": "厉行法治的一面", "en": "strict Legalist rule" },
+      "note": {
+        "zh-HK": "秦朝刑罰嚴苛。課程綱要把厲行法治列為秦的統治措施之一。嚴刑與繁重徭役一起加重百姓負擔。",
+        "zh-CN": "秦朝刑罚严苛。课程纲要把厉行法治列为秦的统治措施之一。严刑与繁重徭役一起加重百姓负担。",
+        "en": "Qin imposed harsh penalties. The curriculum lists enforcement of Legalist rule among Qin’s measures. Severe punishments and heavy labour increased the burden on ordinary people."
+      }
+    },
+    {
+      "id": "burning-books",
+      "kind": "card",
+      "tone": "ink",
+      "x": 28, "y": 304, "w": 440, "h": 82,
+      "label": { "zh-HK": "焚書坑儒", "zh-CN": "焚书坑儒", "en": "Books burned; scholars killed" },
+      "sublabel": { "zh-HK": "限制《詩》《書》等典籍", "zh-CN": "限制《诗》《书》等典籍", "en": "private Odes and Documents restricted" },
+      "note": {
+        "zh-HK": "據史書記載，秦始皇限制民間收藏《詩》《書》等典籍，又處死一批讀書人，後世合稱這些事件為「焚書坑儒」。朝廷藉此壓制異議。",
+        "zh-CN": "据史书记载，秦始皇限制民间收藏《诗》《书》等典籍，又处死一批读书人，后世合称这些事件为「焚书坑儒」。朝廷借此压制异议。",
+        "en": "Historical accounts describe restrictions on private copies of the Odes and Documents and the execution of scholars. Later writers called these acts book burning and the execution of scholars. The court used them to silence criticism."
+      }
+    },
+    {
+      "id": "b-band",
+      "kind": "band",
+      "tone": "cinnabar",
+      "x": 492, "y": 304, "w": 440, "h": 82,
+      "label": { "zh-HK": "苛政與繁重工程", "zh-CN": "苛政与繁重工程", "en": "Harsh rule and exhausting works" },
+      "sublabel": { "zh-HK": "課文所列秦亡原因", "zh-CN": "课文所列秦亡原因", "en": "causes named in the lesson" },
+      "note": {
+        "zh-HK": "課文重點：秦亡原因包括苛政與繁重工程。徭役、欠收仍要繳稅、嚴刑和壓制異議，合起來說明百姓難以承受。",
+        "zh-CN": "课文重点：秦亡原因包括苛政与繁重工程。徭役、欠收仍要缴税、严刑和压制异议，合起来说明百姓难以承受。",
+        "en": "The lesson’s key point: Qin fell through harsh rule and exhausting works. Labour service, taxes after a poorer harvest, harsh penalties and silenced criticism together made the burden hard to bear."
+      }
+    },
+    {
+      "id": "r-head",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 180, "y": 20, "w": 600, "h": 52,
+      "label": { "zh-HK": "秦末：二世與大澤鄉起義", "zh-CN": "秦末：二世与大泽乡起义", "en": "Late Qin: Second Emperor and Dazexiang" },
+      "note": {
+        "zh-HK": "公元前 210 年秦始皇病逝，胡亥繼位。朝廷內部爭權，民間徭役負擔未減。公元前 209 年陳勝、吳廣起義。",
+        "zh-CN": "公元前 210 年秦始皇病逝，胡亥继位。朝廷内部争权，民间徭役负担未减。公元前 209 年陈胜、吴广起义。",
+        "en": "The First Emperor died in 210 BCE and Huhai succeeded. Court struggles continued, and labour demands did not ease. Chen Sheng and Wu Guang rose in 209 BCE."
+      }
+    },
+    {
+      "id": "death-210",
+      "kind": "card",
+      "tone": "ink",
+      "x": 28, "y": 100, "w": 288, "h": 82,
+      "label": { "zh-HK": "始皇巡行病逝", "zh-CN": "始皇巡行病逝", "en": "First Emperor dies on tour" },
+      "sublabel": { "zh-HK": "公元前 210 年", "zh-CN": "公元前 210 年", "en": "210 BCE" },
+      "note": {
+        "zh-HK": "公元前 210 年，秦始皇巡行途中病逝。統一帝國在他死後迅速面對繼承和民變的壓力。",
+        "zh-CN": "公元前 210 年，秦始皇巡行途中病逝。统一帝国在他死后迅速面对继承和民变的压力。",
+        "en": "The First Emperor died on tour in 210 BCE. After his death the unified empire quickly faced a succession struggle and popular revolt."
+      }
+    },
+    {
+      "id": "ershi",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 336, "y": 100, "w": 288, "h": 82,
+      "label": { "zh-HK": "胡亥繼位", "zh-CN": "胡亥继位", "en": "Huhai succeeds" },
+      "sublabel": { "zh-HK": "秦二世", "zh-CN": "秦二世", "en": "Second Emperor of Qin" },
+      "note": {
+        "zh-HK": "胡亥繼位，是為秦二世。朝廷內部爭權，民間徭役負擔未減。",
+        "zh-CN": "胡亥继位，是为秦二世。朝廷内部争权，民间徭役负担未减。",
+        "en": "Huhai succeeded as the Second Emperor. Struggles continued at court, while labour demands on ordinary people remained."
+      }
+    },
+    {
+      "id": "labour-continues",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 644, "y": 100, "w": 288, "h": 82,
+      "label": { "zh-HK": "徭役負擔未減", "zh-CN": "徭役负担未减", "en": "Labour burden continues" },
+      "sublabel": { "zh-HK": "民間壓力仍在", "zh-CN": "民间压力仍在", "en": "pressure on households remains" },
+      "note": {
+        "zh-HK": "二世時民間徭役負擔未減。課文把這一點和朝廷爭權並列，作為大澤鄉起義前的背景。",
+        "zh-CN": "二世时民间徭役负担未减。课文把这一点和朝廷争权并列，作为大泽乡起义前的背景。",
+        "en": "Under the Second Emperor, labour demands continued. The lesson places that burden beside court struggles as background to the Dazexiang rising."
+      }
+    },
+    {
+      "id": "dazexiang",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 28, "y": 214, "w": 440, "h": 86,
+      "label": { "zh-HK": "陳勝、吳廣起義", "zh-CN": "陈胜、吴广起义", "en": "Chen Sheng and Wu Guang rise" },
+      "sublabel": { "zh-HK": "公元前 209 年 · 大澤鄉", "zh-CN": "公元前 209 年 · 大泽乡", "en": "209 BCE · Dazexiang" },
+      "note": {
+        "zh-HK": "公元前 209 年，陳勝、吳廣起義，各地相繼響應。課文把這次起義寫成秦末動亂的開端。",
+        "zh-CN": "公元前 209 年，陈胜、吴广起义，各地相继响应。课文把这次起义写成秦末动乱的开端。",
+        "en": "Chen Sheng and Wu Guang rebelled in 209 BCE, and revolts spread. The lesson treats this rising as the start of the late-Qin upheaval."
+      }
+    },
+    {
+      "id": "spread",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 492, "y": 214, "w": 440, "h": 86,
+      "label": { "zh-HK": "各地相繼響應", "zh-CN": "各地相继响应", "en": "Revolts spread" },
+      "sublabel": { "zh-HK": "舊六國也有人招兵", "zh-CN": "旧六国也有人招兵", "en": "former states also raised troops" },
+      "note": {
+        "zh-HK": "大澤鄉起義後，舊六國地區也有勢力借恢復故國的名義招兵，各支反秦軍的目標並不完全一致。",
+        "zh-CN": "大泽乡起义后，旧六国地区也有势力借恢复故国的名义招兵，各支反秦军的目标并不完全一致。",
+        "en": "After Dazexiang, some leaders in the former six states recruited followers by promising to restore those states. The opponents of Qin did not all share one aim."
+      }
+    },
+    {
+      "id": "r-band",
+      "kind": "band",
+      "tone": "ochre",
+      "x": 48, "y": 340, "w": 864, "h": 78,
+      "label": { "zh-HK": "苛政未解，起義迅速蔓延", "zh-CN": "苛政未解，起义迅速蔓延", "en": "Harsh rule unresolved; revolt spreads" },
+      "note": {
+        "zh-HK": "始皇死後，二世時徭役未減，陳勝、吳廣一起義，各地和舊六國勢力相繼而起。秦的統治很快失去穩定。",
+        "zh-CN": "始皇死后，二世时徭役未减，陈胜、吴广一起义，各地和旧六国势力相继而起。秦的统治很快失去稳定。",
+        "en": "After the First Emperor died, labour demands continued under the Second Emperor. Once Chen Sheng and Wu Guang rose, other regions and former-state forces followed. Qin’s rule quickly lost stability."
+      }
+    },
+    {
+      "id": "f-head",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 180, "y": 20, "w": 600, "h": 52,
+      "label": { "zh-HK": "秦亡與楚漢相爭", "zh-CN": "秦亡与楚汉相争", "en": "Qin falls; Chu and Han contend" },
+      "note": {
+        "zh-HK": "項羽在巨鹿擊破秦軍主力，劉邦向西進入關中。公元前 207 年秦王子嬰投降。其後項羽與劉邦爭奪天下。",
+        "zh-CN": "项羽在巨鹿击破秦军主力，刘邦向西进入关中。公元前 207 年秦王子婴投降。其后项羽与刘邦争夺天下。",
+        "en": "Xiang Yu broke a major Qin army at Julu. Liu Bang marched west into Guanzhong. Ziying surrendered in 207 BCE. Xiang Yu and Liu Bang then fought for control."
+      }
+    },
+    {
+      "id": "julu",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 28, "y": 100, "w": 288, "h": 82,
+      "label": { "zh-HK": "巨鹿之戰", "zh-CN": "巨鹿之战", "en": "Battle of Julu" },
+      "sublabel": { "zh-HK": "項羽擊破秦軍主力", "zh-CN": "项羽击破秦军主力", "en": "Xiang Yu breaks Qin’s main force" },
+      "note": {
+        "zh-HK": "項羽在巨鹿擊破秦軍主力。這是課文用來說明反秦軍事形勢轉變的一役。",
+        "zh-CN": "项羽在巨鹿击破秦军主力。这是课文用来说明反秦军事形势转变的一役。",
+        "en": "Xiang Yu defeated a major Qin army at Julu. The lesson uses this battle to show the military turn against Qin."
+      }
+    },
+    {
+      "id": "liu-pass",
+      "kind": "card",
+      "tone": "jade",
+      "x": 336, "y": 100, "w": 288, "h": 82,
+      "label": { "zh-HK": "劉邦入關中", "zh-CN": "刘邦入关中", "en": "Liu Bang enters Guanzhong" },
+      "sublabel": { "zh-HK": "先抵咸陽附近受降", "zh-CN": "先抵咸阳附近受降", "en": "surrender near Xianyang" },
+      "note": {
+        "zh-HK": "劉邦向西進入關中，先抵咸陽附近受降。共同敵人消失後，誰可控制關中便成為爭端。",
+        "zh-CN": "刘邦向西进入关中，先抵咸阳附近受降。共同敌人消失后，谁可控制关中便成为争端。",
+        "en": "Liu Bang marched west into Guanzhong and accepted the surrender near Xianyang. Once the common enemy was gone, control of Guanzhong became the dispute."
+      }
+    },
+    {
+      "id": "ziying",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 644, "y": 100, "w": 288, "h": 82,
+      "label": { "zh-HK": "子嬰投降", "zh-CN": "子婴投降", "en": "Ziying surrenders" },
+      "sublabel": { "zh-HK": "公元前 207 年", "zh-CN": "公元前 207 年", "en": "207 BCE" },
+      "note": {
+        "zh-HK": "公元前 207 年，秦王子嬰投降。秦朝作為統一王朝至此結束，但天下並未立即安定。",
+        "zh-CN": "公元前 207 年，秦王子婴投降。秦朝作为统一王朝至此结束，但天下并未立即安定。",
+        "en": "The Qin ruler Ziying surrendered in 207 BCE. Qin as a unified dynasty ended, but the realm was not yet settled."
+      }
+    },
+    {
+      "id": "chu-han",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 28, "y": 214, "w": 440, "h": 86,
+      "label": { "zh-HK": "楚漢相爭", "zh-CN": "楚汉相争", "en": "Chu–Han struggle" },
+      "sublabel": { "zh-HK": "項羽與劉邦爭奪天下", "zh-CN": "项羽与刘邦争夺天下", "en": "Xiang Yu and Liu Bang contend" },
+      "note": {
+        "zh-HK": "秦亡後，項羽與劉邦爭奪天下，史稱「楚漢相爭」。項羽分封諸王，封劉邦為漢王。",
+        "zh-CN": "秦亡后，项羽与刘邦争夺天下，史称「楚汉相争」。项羽分封诸王，封刘邦为汉王。",
+        "en": "After Qin fell, Xiang Yu and Liu Bang fought for control in the Chu–Han struggle. Xiang Yu distributed kingdoms and made Liu king of Han."
+      }
+    },
+    {
+      "id": "han-202",
+      "kind": "card",
+      "tone": "jade",
+      "x": 492, "y": 214, "w": 440, "h": 86,
+      "label": { "zh-HK": "劉邦建漢", "zh-CN": "刘邦建汉", "en": "Liu Bang founds Han" },
+      "sublabel": { "zh-HK": "公元前 202 年", "zh-CN": "公元前 202 年", "en": "202 BCE" },
+      "note": {
+        "zh-HK": "公元前 202 年劉邦勝出，建立漢朝。劉邦後來重返關中，利用當地糧食和人口補充軍需，又聯合其他將領，終在垓下擊敗項羽。",
+        "zh-CN": "公元前 202 年刘邦胜出，建立汉朝。刘邦后来重返关中，利用当地粮食和人口补充军需，又联合其他将领，终在垓下击败项羽。",
+        "en": "Liu Bang won in 202 BCE and founded Han. He later returned to Guanzhong, used its grain and recruits, allied with other commanders, and defeated Xiang Yu at Gaixia."
+      }
+    },
+    {
+      "id": "f-band",
+      "kind": "band",
+      "tone": "ink",
+      "x": 48, "y": 340, "w": 864, "h": 78,
+      "label": { "zh-HK": "秦亡之後，是楚漢相爭，不是立即太平", "zh-CN": "秦亡之后，是楚汉相争，不是立即太平", "en": "After Qin: Chu–Han war, not immediate peace" },
+      "note": {
+        "zh-HK": "課程綱要要求認識秦朝滅亡的原因與其後的楚漢相爭。秦迅速滅亡之後，天下仍要經過項羽與劉邦的爭奪，才由漢朝重新統一。",
+        "zh-CN": "课程纲要要求认识秦朝灭亡的原因与其后的楚汉相争。秦迅速灭亡之后，天下仍要经过项羽与刘邦的争夺，才由汉朝重新统一。",
+        "en": "The curriculum asks for the reasons for Qin’s collapse and the later Chu–Han struggle. After Qin fell quickly, Xiang Yu and Liu Bang still fought before Han reunified the realm."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "b-wall-corvee", "from": "great-wall", "to": "corvee", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "b-epang-tax", "from": "epang", "to": "harvest-tax", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "b-li-law", "from": "mount-li", "to": "harsh-law", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "b-corvee-tax", "from": "corvee", "to": "harvest-tax", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "農戶", "zh-CN": "农户", "en": "farms" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "b-tax-law", "from": "harvest-tax", "to": "harsh-law", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "b-corvee-books", "from": "corvee", "to": "burning-books", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 292 },
+    { "id": "b-law-band", "from": "harsh-law", "to": "b-band", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 292 },
+    { "id": "b-books-band", "from": "burning-books", "to": "b-band", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "r-death-ershi", "from": "death-210", "to": "ershi", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "繼位", "zh-CN": "继位", "en": "succeeds" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "r-ershi-lab", "from": "ershi", "to": "labour-continues", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "r-lab-daze", "from": "labour-continues", "to": "dazexiang", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 200 },
+    { "id": "r-ershi-daze", "from": "ershi", "to": "dazexiang", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 200 },
+    { "id": "r-daze-spread", "from": "dazexiang", "to": "spread", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "響應", "zh-CN": "响应", "en": "spread" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "r-daze-band", "from": "dazexiang", "to": "r-band", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 322 },
+    { "id": "r-spread-band", "from": "spread", "to": "r-band", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 322 },
+    { "id": "f-julu-liu", "from": "julu", "to": "liu-pass", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "兩路", "zh-CN": "两路", "en": "two routes" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "f-liu-ziying", "from": "liu-pass", "to": "ziying", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "受降", "zh-CN": "受降", "en": "surrender" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "f-ziying-chu", "from": "ziying", "to": "chu-han", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 200 },
+    { "id": "f-julu-chu", "from": "julu", "to": "chu-han", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "f-chu-han", "from": "chu-han", "to": "han-202", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "勝出", "zh-CN": "胜出", "en": "Liu wins" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "f-chu-band", "from": "chu-han", "to": "f-band", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 322 },
+    { "id": "f-han-band", "from": "han-202", "to": "f-band", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 322 }
+  ],
+  "modes": [
+    {
+      "id": "burdens",
+      "label": { "zh-HK": "苛政與工程", "zh-CN": "苛政与工程", "en": "Harsh rule" },
+      "steps": [
+        {
+          "id": "b-works",
+          "label": { "zh-HK": "三大工程", "zh-CN": "三大工程", "en": "Three great works" },
+          "summary": {
+            "zh-HK": "秦朝徵召百姓修長城、建阿房宮和驪山陵。這些工程都要百姓離家服徭役。",
+            "zh-CN": "秦朝征召百姓修长城、建阿房宫和骊山陵。这些工程都要百姓离家服徭役。",
+            "en": "Qin called people to build the Great Wall, Epang Palace and the Mount Li tomb. Each work took labourers away from home."
+          },
+          "takeaway": {
+            "zh-HK": "繁重工程首先表現為大規模徵召徭役。",
+            "zh-CN": "繁重工程首先表现为大规模征召徭役。",
+            "en": "The exhausting works first appear as large-scale compulsory labour."
+          },
+          "visibleNodes": ["b-head", "great-wall", "epang", "mount-li"],
+          "highlightNodes": ["great-wall", "epang", "mount-li"],
+          "visibleEdges": [],
+          "highlightEdges": []
+        },
+        {
+          "id": "b-farm",
+          "label": { "zh-HK": "徭役與稅收", "zh-CN": "徭役与税收", "en": "Labour and tax" },
+          "summary": {
+            "zh-HK": "農忙時少了人手，收成可能減少，仍要繳稅。秦朝刑罰又嚴苛。",
+            "zh-CN": "农忙时少了人手，收成可能减少，仍要缴税。秦朝刑罚又严苛。",
+            "en": "Fewer hands at harvest could mean a smaller crop, yet taxes were still due. Qin’s penalties were also harsh."
+          },
+          "takeaway": {
+            "zh-HK": "徭役打擊收成，稅收卻沒有因此減輕。",
+            "zh-CN": "徭役打击收成，税收却没有因此减轻。",
+            "en": "Labour service hurt harvests, while the tax demand did not ease."
+          },
+          "visibleNodes": ["b-head", "great-wall", "epang", "mount-li", "corvee", "harvest-tax", "harsh-law"],
+          "highlightNodes": ["corvee", "harvest-tax", "harsh-law"],
+          "visibleEdges": ["b-wall-corvee", "b-epang-tax", "b-li-law", "b-corvee-tax", "b-tax-law"],
+          "highlightEdges": ["b-corvee-tax"]
+        },
+        {
+          "id": "b-silence",
+          "label": { "zh-HK": "壓制異議", "zh-CN": "压制异议", "en": "Silencing criticism" },
+          "summary": {
+            "zh-HK": "焚書坑儒用來壓制異議。苛政與繁重工程合起來，構成課文所說的秦亡原因。",
+            "zh-CN": "焚书坑儒用来压制异议。苛政与繁重工程合起来，构成课文所说的秦亡原因。",
+            "en": "Book burning and the execution of scholars silenced criticism. Harsh rule and exhausting works together are the causes named in the lesson."
+          },
+          "takeaway": {
+            "zh-HK": "秦亡原因包括苛政與繁重工程。",
+            "zh-CN": "秦亡原因包括苛政与繁重工程。",
+            "en": "Qin fell through harsh rule and exhausting works."
+          },
+          "visibleNodes": ["b-head", "great-wall", "epang", "mount-li", "corvee", "harvest-tax", "harsh-law", "burning-books", "b-band"],
+          "highlightNodes": ["burning-books", "b-band"],
+          "visibleEdges": ["b-wall-corvee", "b-epang-tax", "b-li-law", "b-corvee-tax", "b-tax-law", "b-corvee-books", "b-law-band", "b-books-band"],
+          "highlightEdges": ["b-books-band"]
+        }
+      ]
+    },
+    {
+      "id": "revolt",
+      "label": { "zh-HK": "大澤鄉起義", "zh-CN": "大泽乡起义", "en": "Dazexiang rising" },
+      "steps": [
+        {
+          "id": "r-succession",
+          "label": { "zh-HK": "二世繼位", "zh-CN": "二世继位", "en": "Second Emperor" },
+          "summary": {
+            "zh-HK": "公元前 210 年始皇病逝，胡亥繼位。朝廷爭權，民間徭役負擔未減。",
+            "zh-CN": "公元前 210 年始皇病逝，胡亥继位。朝廷争权，民间徭役负担未减。",
+            "en": "The First Emperor died in 210 BCE and Huhai succeeded. Court struggles continued, and labour demands did not ease."
+          },
+          "takeaway": {
+            "zh-HK": "統一者死後，苛政並沒有隨之結束。",
+            "zh-CN": "统一者死后，苛政并没有随之结束。",
+            "en": "Harsh demands did not end with the First Emperor’s death."
+          },
+          "visibleNodes": ["r-head", "death-210", "ershi", "labour-continues"],
+          "highlightNodes": ["ershi", "labour-continues"],
+          "visibleEdges": ["r-death-ershi", "r-ershi-lab"],
+          "highlightEdges": ["r-ershi-lab"]
+        },
+        {
+          "id": "r-daze",
+          "label": { "zh-HK": "陳勝吳廣", "zh-CN": "陈胜吴广", "en": "Chen Sheng, Wu Guang" },
+          "summary": {
+            "zh-HK": "公元前 209 年陳勝、吳廣起義，各地相繼響應。舊六國也有人借復國名義招兵。",
+            "zh-CN": "公元前 209 年陈胜、吴广起义，各地相继响应。旧六国也有人借复国名义招兵。",
+            "en": "Chen Sheng and Wu Guang rose in 209 BCE, and revolts spread. Some forces in the former states recruited in the name of restoration."
+          },
+          "takeaway": {
+            "zh-HK": "起義一開，反秦力量迅速增多，目標卻不完全一致。",
+            "zh-CN": "起义一开，反秦力量迅速增多，目标却不完全一致。",
+            "en": "Once the rising began, anti-Qin forces multiplied, though their aims were not identical."
+          },
+          "visibleNodes": ["r-head", "death-210", "ershi", "labour-continues", "dazexiang", "spread", "r-band"],
+          "highlightNodes": ["dazexiang", "spread", "r-band"],
+          "visibleEdges": ["r-death-ershi", "r-ershi-lab", "r-lab-daze", "r-ershi-daze", "r-daze-spread", "r-daze-band", "r-spread-band"],
+          "highlightEdges": ["r-daze-spread", "r-spread-band"]
+        }
+      ]
+    },
+    {
+      "id": "fall",
+      "label": { "zh-HK": "秦亡與楚漢", "zh-CN": "秦亡与楚汉", "en": "Fall and Chu–Han" },
+      "steps": [
+        {
+          "id": "f-two-routes",
+          "label": { "zh-HK": "巨鹿與入關", "zh-CN": "巨鹿与入关", "en": "Julu and the passes" },
+          "summary": {
+            "zh-HK": "項羽在巨鹿擊破秦軍主力，劉邦西入關中受降。公元前 207 年子嬰投降。",
+            "zh-CN": "项羽在巨鹿击破秦军主力，刘邦西入关中受降。公元前 207 年子婴投降。",
+            "en": "Xiang Yu broke Qin’s main force at Julu. Liu Bang entered Guanzhong and accepted surrender. Ziying yielded in 207 BCE."
+          },
+          "takeaway": {
+            "zh-HK": "秦亡有兩條進軍路線：巨鹿破主力，關中接受投降。",
+            "zh-CN": "秦亡有两条进军路线：巨鹿破主力，关中接受投降。",
+            "en": "Qin’s fall followed two routes: the main army broken at Julu, and surrender accepted in Guanzhong."
+          },
+          "visibleNodes": ["f-head", "julu", "liu-pass", "ziying"],
+          "highlightNodes": ["julu", "liu-pass", "ziying"],
+          "visibleEdges": ["f-julu-liu", "f-liu-ziying"],
+          "highlightEdges": ["f-liu-ziying"]
+        },
+        {
+          "id": "f-chu-han",
+          "label": { "zh-HK": "楚漢相爭", "zh-CN": "楚汉相争", "en": "Chu–Han struggle" },
+          "summary": {
+            "zh-HK": "秦亡後項羽與劉邦爭奪天下。公元前 202 年劉邦勝出，建立漢朝。",
+            "zh-CN": "秦亡后项羽与刘邦争夺天下。公元前 202 年刘邦胜出，建立汉朝。",
+            "en": "After Qin fell, Xiang Yu and Liu Bang fought for control. Liu Bang won in 202 BCE and founded Han."
+          },
+          "takeaway": {
+            "zh-HK": "秦迅速滅亡之後，還有楚漢相爭，天下才再歸統一。",
+            "zh-CN": "秦迅速灭亡之后，还有楚汉相争，天下才再归统一。",
+            "en": "Qin’s quick collapse was followed by the Chu–Han struggle before the realm was unified again."
+          },
+          "visibleNodes": ["f-head", "julu", "liu-pass", "ziying", "chu-han", "han-202", "f-band"],
+          "highlightNodes": ["chu-han", "han-202", "f-band"],
+          "visibleEdges": ["f-julu-liu", "f-liu-ziying", "f-ziying-chu", "f-julu-chu", "f-chu-han", "f-chu-band", "f-han-band"],
+          "highlightEdges": ["f-chu-han", "f-han-band"]
+        }
+      ]
+    }
+  ]
+}
