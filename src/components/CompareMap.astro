@@ -1,0 +1,31 @@
+---
+import maps from '../data/dse/comparison-maps.json';
+import MapDrawing from './MapDrawing.astro';
+import type { Locale, StudyMap } from '../lib/types';
+interface Props { locale: Locale; code: string }
+const { locale, code } = Astro.props;
+const item = maps[code as keyof typeof maps];
+const id = 'paired-map';
+---
+{item && <details class="paired-map">
+  <summary>{item.title[locale]}</summary>
+  <figure>
+    <div>
+      <h4 id={id+'-title'}>{item.title[locale]}</h4>
+      <MapDrawing {locale} {id} map={item as Pick<StudyMap,'base'|'points'|'paths'|'reading'>} />
+    </div>
+    <figcaption>
+      <p>{item.reading[locale]}</p>
+      <strong>{item.question[locale]}</strong>
+      <small>{{'zh-HK':'位置為約數。現代地貌底圖不表示當時疆界。','zh-CN':'位置为约数。现代地貌底图不表示当时疆界。',en:'Locations are approximate. The modern base shows no historical boundaries.'}[locale]} <a href="https://www.naturalearthdata.com/">Natural Earth ↗</a></small>
+    </figcaption>
+  </figure>
+</details>}
+<style>
+  summary { color: var(--teal-deep); font-weight:700; padding:.75rem 0; cursor:pointer; border-block:1px solid var(--line); }
+  figure { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:1rem; align-items:center; margin:.75rem 0; }
+  h4 { margin:0 0 .5rem; }
+  small { display:block; margin-top:.75rem; }
+  @media (max-width:42rem) { figure { display:block; } }
+  @media print { figure { break-inside:avoid; } }
+</style>

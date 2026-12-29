@@ -86,16 +86,6 @@ function visible(ids: string[], id: string) {
                   <path class="edge-halo" d={geometry.d}></path>
                   <path class="edge-stem" d={geometry.d}></path>
                   <path class="edge-head" d={arrowHeadPath(geometry.tip, geometry.neck)}></path>
-                  {edge.label && (
-                    <text
-                      class="edge-label"
-                      x={geometry.labelX + offset.x}
-                      y={geometry.labelY + offset.y}
-                      text-anchor="middle"
-                    >
-                      {edge.label[locale]}
-                    </text>
-                  )}
                 </g>
               );
             })}
@@ -118,18 +108,55 @@ function visible(ids: string[], id: string) {
                 >
                   <rect class="node-card" x={node.x} y={node.y} width={node.w} height={node.h} rx={node.kind === 'seal' ? 3 : 2}></rect>
                   <rect class="node-inner" x={node.x + 4} y={node.y + 4} width={node.w - 8} height={node.h - 8} rx="1"></rect>
-                  <text class="node-label" x={cx} y={textLayout.labelYs[0]} text-anchor="middle" dominant-baseline="central">
+                  <text
+                    class="node-label"
+                    x={cx}
+                    y={textLayout.labelYs[0]}
+                    text-anchor="middle"
+                    dominant-baseline="central"
+                    style={`font-size:${textLayout.labelFontSize}px`}
+                  >
                     {textLayout.labelLines.map((line, i) => (
                       <tspan x={cx} y={textLayout.labelYs[i]}>{line}</tspan>
                     ))}
                   </text>
                   {textLayout.subLines.length > 0 && (
-                    <text class="node-sublabel" x={cx} y={textLayout.subYs[0]} text-anchor="middle" dominant-baseline="central">
+                    <text
+                      class="node-sublabel"
+                      x={cx}
+                      y={textLayout.subYs[0]}
+                      text-anchor="middle"
+                      dominant-baseline="central"
+                      style={`font-size:${textLayout.subFontSize}px`}
+                    >
                       {textLayout.subLines.map((line, i) => (
                         <tspan x={cx} y={textLayout.subYs[i]}>{line}</tspan>
                       ))}
                     </text>
                   )}
+                </g>
+              );
+            })}
+          </g>
+          <g class="edge-labels">
+            {diagram.edges.filter((edge) => edge.label).map((edge) => {
+              const geometry = edgeGeometry(edge, nodes);
+              const offset = edgeLabelOffset(edge, locale);
+              const shown = visible(firstStep.visibleEdges, edge.id);
+              const hot = visible(firstStep.highlightEdges, edge.id);
+              return (
+                <g
+                  class:list={['diagram-edge-label', { 'is-hot': hot, 'is-off': !shown }]}
+                  data-edge-label={edge.id}
+                >
+                  <text
+                    class="edge-label"
+                    x={geometry.labelX + offset.x}
+                    y={geometry.labelY + offset.y}
+                    text-anchor="middle"
+                  >
+                    {edge.label![locale]}
+                  </text>
                 </g>
               );
             })}
@@ -269,6 +296,11 @@ function visible(ids: string[], id: string) {
         edge.classList.toggle('is-off', !step.visibleEdges.includes(id));
         edge.classList.toggle('is-hot', step.highlightEdges.includes(id));
       });
+      root.querySelectorAll<SVGGElement>('[data-edge-label]').forEach((label) => {
+        const id = label.dataset.edgeLabel!;
+        label.classList.toggle('is-off', !step.visibleEdges.includes(id));
+        label.classList.toggle('is-hot', step.highlightEdges.includes(id));
+      });
       root.querySelectorAll<HTMLButtonElement>('[data-diagram-step]').forEach((button) => {
         const current = Number(button.dataset.diagramStep) === stepIndex;
         button.classList.toggle('is-current', current);
@@ -393,7 +425,7 @@ function visible(ids: string[], id: string) {
   .paper { fill: #f7f1e4; }
   .neatline { fill: none; stroke: #8e8575; stroke-width: 1.3; }
   .diagram-node { cursor: pointer; }
-  .diagram-node.is-off, .diagram-edge.is-off { display: none; }
+  .diagram-node.is-off, .diagram-edge.is-off, .diagram-edge-label.is-off { display: none; }
   .node-card { fill: #fffdf8; stroke: #7a2e24; stroke-width: 1.6; }
   .node-inner { fill: none; stroke: #d5cbbd; stroke-width: 0.9; }
   .tone-jade .node-card { stroke: #0e3d4a; }
@@ -468,7 +500,7 @@ function visible(ids: string[], id: string) {
   }
   @media (max-width: 28rem) {
     .inst-diagram-svg-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
-    .inst-diagram-figure svg { min-width: 44rem; }
+    .inst-diagram-figure svg { min-width: 46rem; }
     .scroll-hint { display: inline; }
   }
 </style>

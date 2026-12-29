@@ -2,7 +2,7 @@
 import { uiText } from '../lib/data';
 import type { FigureRecord, GlossaryTerm, Locale } from '../lib/types';
 
-interface Props { entry: GlossaryTerm | FigureRecord; locale: Locale }
+interface Props { entry: GlossaryTerm | Pick<FigureRecord, 'id' | 'name' | 'jyutping' | 'pinyin' | 'audioId'>; locale: Locale }
 const { entry, locale } = Astro.props;
 const title = 'name' in entry ? entry.name : entry.term;
 const chinese = title[locale === 'zh-CN' ? 'zh-CN' : 'zh-HK'];

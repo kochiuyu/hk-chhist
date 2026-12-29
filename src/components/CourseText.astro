@@ -1,0 +1,28 @@
+---
+import type { GlossaryTerm, Locale } from '../lib/types';
+import { localeHref } from '../lib/i18n';
+
+interface Props { text: string; terms: GlossaryTerm[]; locale: Locale; anchor: string }
+const { text, terms, locale, anchor } = Astro.props;
+const glossary = localeHref(locale, 'glossary', import.meta.env.BASE_URL);
+// Match complete English words and prefer longer names at the same position.
+// Only this chapter's curated entries are eligible. Leave quotations untouched.
+const matches = terms.flatMap(({ term, id }) => {
+  const label = term[locale].replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/[’']/g, "[’']");
+  const pattern = locale === 'en' ? new RegExp('\\b' + label + '\\b', 'iu') : new RegExp(label);
+  const match = pattern.exec(text);
+  return match ? [{ id, start: match.index, label: match[0] }] : [];
+}).sort((a,b) => a.start - b.start || b.label.length - a.label.length);
+let cursor = 0;
+const parts = matches.flatMap(({start, label, id}) => {
+  if (start < cursor) return [];
+  const before = text.slice(cursor, start);
+  cursor = start + label.length;
+  return [{before, label, id}];
+});
+---
+{parts.map(({before, label, id}) => <>{before}<a id={anchor+'-'+id} data-term={id} href={glossary+'#term-'+id}>{label}</a></>)}{text.slice(cursor)}
+<style>
+  a { text-decoration: underline dotted .1em; text-underline-offset: .2em; }
+  a:hover, a:focus-visible { background: var(--sand); text-decoration-style: solid; }
+</style>

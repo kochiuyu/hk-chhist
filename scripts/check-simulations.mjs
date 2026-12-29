@@ -11,6 +11,7 @@ const shotsDir = process.env.SIM_SHOTS_DIR || '';
 const reportOut = process.env.SIM_REPORT_OUT || (shotsDir ? path.join(shotsDir, 'sim-qa-failures.txt') : '');
 
 const simIds = [
+  'neolithic-xia-shang-zhou',
   'western-zhou-spring-autumn',
   'qin-unification-war',
   'qin-expansion-collapse',
@@ -19,8 +20,12 @@ const simIds = [
   'three-kingdoms-jin',
   'chibi-feishui-tactical',
   'yongjia-feishui-southern-northern',
+  'north-south-migration-jiangnan',
+  'sui-founding-conquest-chen',
   'sui-grand-canal',
   'tang-empire-maritime-routes',
+  'tang-cultural-diplomacy-map',
+  'tang-guangzhou-tuen-mun',
   'an-lushan-rebellion',
 ];
 
@@ -37,6 +42,7 @@ const viewports = [
 
 // Representative phases to screenshot when SIM_SHOTS_DIR is set (desktop zh-HK).
 const keyShots = {
+  'neolithic-xia-shang-zhou': [0, 2, 4],
   'western-zhou-spring-autumn': [0, 3],
   'qin-unification-war': [0, 6],
   'qin-expansion-collapse': [1, 4],
@@ -45,8 +51,12 @@ const keyShots = {
   'three-kingdoms-jin': [2, 4],
   'chibi-feishui-tactical': [0, 1, 2, 3, 4],
   'yongjia-feishui-southern-northern': [1, 3],
+  'north-south-migration-jiangnan': [0, 1, 3, 4],
+  'sui-founding-conquest-chen': [1, 3, 4],
   'sui-grand-canal': [0, 4],
   'tang-empire-maritime-routes': [0, 2, 4],
+  'tang-cultural-diplomacy-map': [0, 2, 4],
+  'tang-guangzhou-tuen-mun': [0, 1, 3, 4],
   'an-lushan-rebellion': [1, 4],
 };
 
@@ -608,6 +618,11 @@ try {
             || (simId === 'chibi-feishui-tactical' && step === 4)
             || (simId === 'qin-unification-war' && step === 0)
             || (simId === 'sui-grand-canal' && step === 4)
+            || (simId === 'neolithic-xia-shang-zhou' && step === 0)
+            || (simId === 'north-south-migration-jiangnan' && step === 1)
+            || (simId === 'sui-founding-conquest-chen' && step === 3)
+            || (simId === 'tang-cultural-diplomacy-map' && step === 4)
+            || (simId === 'tang-guangzhou-tuen-mun' && step === 4)
           )) {
             await root.scrollIntoViewIfNeeded();
             await page.waitForTimeout(40);
@@ -619,6 +634,11 @@ try {
             || (simId === 'tang-empire-maritime-routes' && step === 4)
             || (simId === 'chibi-feishui-tactical' && step === 4)
             || (simId === 'qin-expansion-collapse' && step === 1)
+            || (simId === 'neolithic-xia-shang-zhou' && step === 0)
+            || (simId === 'north-south-migration-jiangnan' && step === 1)
+            || (simId === 'sui-founding-conquest-chen' && step === 3)
+            || (simId === 'tang-cultural-diplomacy-map' && step === 4)
+            || (simId === 'tang-guangzhou-tuen-mun' && step === 4)
           )) {
             await root.scrollIntoViewIfNeeded();
             await page.waitForTimeout(40);
