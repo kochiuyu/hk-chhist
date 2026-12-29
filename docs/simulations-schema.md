@@ -39,6 +39,10 @@ The interactive maps on this site and the later `video-factory` SVG/Manim render
 | `src/data/s1/simulations/wei-jin-grotto-transmission.json` | Buddhist cave-temple art moving east from Gandhara to Dunhuang, Yungang and Longmen (4th–6th centuries). |
 | `src/data/s1/simulations/tang-founding-unification-frontier.json` | Li Yuan’s founding of Tang, Hulao, Yangzi pacification, Zhenguan frontiers and Kaiyuan era, 617–741. |
 | `scripts/project-s1-batch-l-simulations.mjs` | Projects the Batch L S1 simulations onto the China or Silk Road overland maps. |
+| `src/data/s2/simulations/five-dynasties-song-unification.json` | S2 Song–Yuan: Five Dynasties, Ten Kingdoms and Northern Song unification, 907–979. |
+| `src/data/s2/simulations/song-liao-jin-mongol.json` | S2 Song–Yuan: Song vs. Liao, Western Xia, Jin and Mongols, 1005–1276. |
+| `src/data/s2/simulations/mongol-yuan-eurasia.json` | S2 Song–Yuan: Mongol rise, Yuan unification, postal relays and technologies moving west (1206–14th c.). |
+| `scripts/project-s2-batch1-simulations.mjs` | Projects the S2 Unit 1 (Song–Yuan) simulations onto the China or Eurasia Silk Road maps. |
 
 Later S1/S2/S3 simulations should add another file under `src/data/s1/simulations/` (or the matching grade folder) and register it in `src/lib/simulations.ts`.
 
@@ -74,6 +78,7 @@ node scripts/project-s1-batch-e-simulations.mjs
 node scripts/build-s1-batch-h-base-map.mjs
 node scripts/project-s1-batch-h-simulations.mjs
 node scripts/project-s1-batch-l-simulations.mjs
+node scripts/project-s2-batch1-simulations.mjs
 ```
 
 ## War simulation
@@ -165,6 +170,14 @@ From hegemony to annexation (`spring-autumn-warring-states`): 咸陽 34.34°N, 1
 Cave-temple art moving east (`wei-jin-culture`, `silk-road-overland`): 犍陀羅 33.75°N, 72.83°E; 龜茲 41.72°N, 82.96°E; 敦煌 40.04°N, 94.80°E; 炳靈寺 35.81°N, 103.05°E; 麥積山 34.35°N, 106.00°E; 長安 34.26°N, 108.94°E; 雲岡 40.11°N, 113.13°E; 龍門 34.55°N, 112.47°E.
 
 Founding Tang and Zhenguan frontiers (`tang-founding-prosperity`): 太原 37.87°N, 112.55°E; 長安 34.26°N, 108.94°E; 洛陽 34.62°N, 112.45°E; 虎牢 34.84°N, 113.21°E; 江都 32.39°N, 119.41°E; 江陵 30.35°N, 112.19°E; 丹陽 32.00°N, 119.57°E; 馬邑方向 39.33°N, 112.43°E.
+
+## Batch 1 S2 simulations
+
+Five Dynasties, Ten Kingdoms and Song unification (`five-dynasties-song-unification`): 汴京 34.79°N, 114.31°E; 洛陽 34.62°N, 112.45°E; 太原 37.87°N, 112.55°E; 幽州 39.90°N, 116.40°E; 成都 30.67°N, 104.07°E; 江陵 30.35°N, 112.19°E; 金陵 32.06°N, 118.79°E; 杭州 30.27°N, 120.15°E; 陳橋 34.96°N, 114.44°E.
+
+Song, Liao, Western Xia, Jin and Mongols (`song-politics-economy`): 幽州／燕京 39.90°N, 116.40°E; 興慶 38.47°N, 106.27°E; 澶淵 35.76°N, 115.03°E; 汴京 34.79°N, 114.31°E; 襄陽 32.01°N, 112.14°E; 臨安 30.27°N, 120.15°E.
+
+Mongol rise, Yuan unification and Eurasian exchange (`yuan-governance`, `eurasia-silk-road`): 和林 47.21°N, 102.85°E; 撒馬爾罕 39.65°N, 66.96°E; 興慶 38.47°N, 106.27°E; 大都 39.90°N, 116.40°E; 拉薩 29.65°N, 91.17°E; 臨安 30.27°N, 120.15°E; 泉州 24.87°N, 118.67°E; 崖山 22.18°N, 113.07°E.
 
 Verified projected places:
 

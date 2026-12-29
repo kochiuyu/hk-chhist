@@ -1,0 +1,234 @@
+{
+  "id": "song-centralization-policy",
+  "grade": "s2",
+  "topicId": "five-dynasties-song-unification",
+  "periodId": "song-yuan",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "宋初集權示意",
+    "zh-CN": "宋初集权示意",
+    "en": "Early Song centralisation"
+  },
+  "title": {
+    "zh-HK": "宋太祖強幹弱枝與重文輕武示意圖",
+    "zh-CN": "宋太祖强干弱枝与重文轻武示意图",
+    "en": "How early Song prevented military takeovers"
+  },
+  "subtitle": {
+    "zh-HK": "看宋朝怎樣收回兵權與財權、重用文官，同時面對辦事牽制與戰機延誤的兩面。",
+    "zh-CN": "看宋朝怎样收回兵权与财权、重用文官，同时面对办事牵制与战机延误的两面。",
+    "en": "See how Song pulled troops and tax revenues to the capital under civil officials—and the trade-offs that followed."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按中二課文「宋太祖怎樣防止將領奪位？」整理制度安排與利弊，屬教學示意。",
+    "zh-CN": "此图按中二课文「宋太祖怎样防止将领夺位？」整理制度安排与利弊，属教学示意。",
+    "en": "This teaching schematic follows the S2 lesson question on how Song guarded against military coups."
+  },
+  "nodes": [
+    {
+      "id": "chenqiao-960",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 160, "y": 22, "w": 640, "h": 70,
+      "label": { "zh-HK": "960 年陳橋兵變建宋與五代教訓", "zh-CN": "960 年陈桥兵变建宋与五代教训", "en": "Chenqiao (960) & Five Dynasties lesson" },
+      "sublabel": { "zh-HK": "藩鎮將領既收稅又養兵，易起兵奪位", "zh-CN": "藩镇将领既收税又养兵，易起兵夺位", "en": "commanders with tax and troops staged coups" },
+      "note": {
+        "zh-HK": "五代中原多次發生兵變。960 年趙匡胤在陳橋獲部下擁立建立宋朝，深知若將領既能收稅又能養兵，便足以再度奪位。",
+        "zh-CN": "五代中原多次发生兵变。960 年赵匡胤在陈桥获部下拥立建立宋朝，深知若将领既能收税又能养兵，便足以再度夺位。",
+        "en": "Five Dynasties rulers repeatedly fell to coups. Having taken power at Chenqiao in 960, Zhao Kuangyin knew commanders holding both taxes and armies could topple the court."
+      }
+    },
+    {
+      "id": "central-guards",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 36, "y": 148, "w": 268, "h": 92,
+      "label": { "zh-HK": "精兵編入中央禁軍", "zh-CN": "精兵编入中央禁军", "en": "Best troops to capital" },
+      "sublabel": { "zh-HK": "削弱地方軍隊實力", "zh-CN": "削弱地方军队实力", "en": "weakens regional armies" },
+      "note": {
+        "zh-HK": "宋初把各地精兵調編入中央禁軍，讓最強兵力掌握在朝廷手上，避免地方將領擁重兵自立。",
+        "zh-CN": "宋初把各地精兵调编入中央禁军，让最强兵力掌握在朝廷手上，避免地方将领拥重兵自立。",
+        "en": "Early Song transferred elite soldiers into the central imperial guards, keeping decisive force under the court rather than regional generals."
+      }
+    },
+    {
+      "id": "central-tax",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 348, "y": 148, "w": 268, "h": 92,
+      "label": { "zh-HK": "地方餘稅運往京城", "zh-CN": "地方余税运往京城", "en": "Surplus tax to capital" },
+      "sublabel": { "zh-HK": "斷絕武將私養軍隊財源", "zh-CN": "断绝武将私养军队财源", "en": "limits local war chests" },
+      "note": {
+        "zh-HK": "朝廷把地方多餘的稅收運往京城集中管理，地方不再能隨意截留錢糧來擴軍備戰。",
+        "zh-CN": "朝廷把地方多余的税收运往京城集中管理，地方不再能随意截留钱粮来扩军备战。",
+        "en": "Surplus regional taxes were sent to Bianjing, leaving local officials without spare funds to recruit private armies."
+      }
+    },
+    {
+      "id": "civil-officials",
+      "kind": "card",
+      "tone": "jade",
+      "x": 660, "y": 148, "w": 264, "h": 92,
+      "label": { "zh-HK": "擴大科舉、文官主政", "zh-CN": "扩大科举、文官主政", "en": "Exams & civil officials" },
+      "sublabel": { "zh-HK": "知州管地方、文臣參軍務", "zh-CN": "知州管地方、文臣参军务", "en": "prefects & military review" },
+      "note": {
+        "zh-HK": "宋廷擴大科舉取士，派文官出任知州主持地方政務，並讓文臣參與軍事決策，防止武將獨攬大權。",
+        "zh-CN": "宋廷扩大科举取士，派文官出任知州主持地方政务，并让文臣参与军事决策，防止武将独揽大权。",
+        "en": "Song expanded examinations, appointed civil officials as local prefects, and brought civil ministers into military decisions."
+      }
+    },
+    {
+      "id": "trunk-branch",
+      "kind": "band",
+      "tone": "ink",
+      "x": 120, "y": 296, "w": 720, "h": 68,
+      "label": { "zh-HK": "強幹弱枝 · 重文輕武", "zh-CN": "强干弱枝 · 重文轻武", "en": "Strong trunk, weak branches · Civil over military" },
+      "sublabel": { "zh-HK": "朝廷如樹幹，地方如樹枝，文臣牽制武將", "zh-CN": "朝廷如树干，地方如树枝，文臣牵制武将", "en": "court as trunk, regions as branches" },
+      "note": {
+        "zh-HK": "史家以「強幹弱枝」比喻宋初中央強、地方弱的格局，並以「重文輕武」概括文臣地位高於武將的方針。",
+        "zh-CN": "史家以「强干弱枝」比喻宋初中央强、地方弱的格局，并以「重文轻武」概括文臣地位高于武将的方针。",
+        "en": "Historians describe early Song’s balance as “strong trunk, weak branches” and “favouring the civil over the military”."
+      }
+    },
+    {
+      "id": "no-coups",
+      "kind": "card",
+      "tone": "jade",
+      "x": 60, "y": 424, "w": 392, "h": 94,
+      "label": { "zh-HK": "成效：遏止將領奪位", "zh-CN": "成效：遏止将领夺位", "en": "Gain: halted military coups" },
+      "sublabel": { "zh-HK": "穩定中央政權與士大夫議政", "zh-CN": "稳定中央政权与士大夫议政", "en": "stable court & literati politics" },
+      "note": {
+        "zh-HK": "武將不再同時掌握財稅與重兵，兩宋政權得以擺脫五代式頻繁兵變，並孕育出蓬勃的科舉士大夫階層。",
+        "zh-CN": "武将不再同时掌握财税与重兵，两宋政权得以摆脱五代式频繁兵变，并孕育出蓬勃的科举士大夫阶层。",
+        "en": "Because generals lost combined tax and troop power, Song avoided Five Dynasties-style coups and fostered active literati governance."
+      }
+    },
+    {
+      "id": "slow-response",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 508, "y": 424, "w": 392, "h": 94,
+      "label": { "zh-HK": "代價：調兵遲緩與冗費", "zh-CN": "代价：调兵迟缓与冗费", "en": "Cost: slow response & bloat" },
+      "sublabel": { "zh-HK": "多署審批易延誤戰機", "zh-CN": "多署审批易延误战机", "en": "checks could delay urgent wars" },
+      "note": {
+        "zh-HK": "調兵須經過多個官署層層審批，遇上遼與西夏的緊急戰事可能耽誤戰機；日後亦衍生冗官、冗兵與冗費問題。",
+        "zh-CN": "调兵须经过多个官署层层审批，遇上辽与西夏的紧急战事可能耽误战机；日后亦衍生冗官、冗兵与冗费问题。",
+        "en": "Splitting command across multiple offices risked delays in border emergencies, and later contributed to swollen payrolls and expenses."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-960-guards", "from": "chenqiao-960", "to": "central-guards", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 120, "label": { "zh-HK": "收兵權", "zh-CN": "收兵权", "en": "troops" }, "labelOffset": { "x": 96, "y": -8 }, "labelOffsetEn": { "x": 96, "y": -8 } },
+    { "id": "e-960-tax", "from": "chenqiao-960", "to": "central-tax", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "e-960-civil", "from": "chenqiao-960", "to": "civil-officials", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 120, "label": { "zh-HK": "用文臣", "zh-CN": "用文臣", "en": "civil rule" }, "labelOffset": { "x": -96, "y": -8 }, "labelOffsetEn": { "x": -96, "y": -8 } },
+    { "id": "e-guards-tb", "from": "central-guards", "to": "trunk-branch", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 268 },
+    { "id": "e-tax-tb", "from": "central-tax", "to": "trunk-branch", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "e-civil-tb", "from": "civil-officials", "to": "trunk-branch", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 268 },
+    { "id": "e-tb-good", "from": "trunk-branch", "to": "no-coups", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 394, "label": { "zh-HK": "正面效果", "zh-CN": "正面效果", "en": "benefit" }, "labelOffset": { "x": 86, "y": -8 }, "labelOffsetEn": { "x": 86, "y": -8 } },
+    { "id": "e-tb-cost", "from": "trunk-branch", "to": "slow-response", "route": "orthogonal", "style": "dashed", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 394, "label": { "zh-HK": "連帶代價", "zh-CN": "连带代价", "en": "trade-off" }, "labelOffset": { "x": -86, "y": -8 }, "labelOffsetEn": { "x": -86, "y": -8 } }
+  ],
+  "modes": [
+    {
+      "id": "measures",
+      "label": { "zh-HK": "強幹弱枝與重文輕武", "zh-CN": "强干弱枝与重文轻武", "en": "Centralising measures" },
+      "steps": [
+        {
+          "id": "step-lesson",
+          "label": { "zh-HK": "1. 五代兵變教訓", "zh-CN": "1. 五代兵变教训", "en": "1. Coup problem" },
+          "summary": {
+            "zh-HK": "五代將領掌握地方軍隊與稅收，屢次奪位。趙匡胤 960 年建宋後，決心把兵權與財權收回朝廷。",
+            "zh-CN": "五代将领掌握地方军队与税收，屡次夺位。赵匡胤 960 年建宋后，决心把兵权与财权收回朝廷。",
+            "en": "After repeated Five Dynasties coups, Zhao Kuangyin sought to separate local officials from army and tax power."
+          },
+          "takeaway": {
+            "zh-HK": "看宋初制度，先問它想解決甚麼舊問題。",
+            "zh-CN": "看宋初制度，先问它想解决什么旧问题。",
+            "en": "Early Song policies were designed directly against military usurpation."
+          },
+          "visibleNodes": ["chenqiao-960", "central-guards", "central-tax", "civil-officials", "trunk-branch", "no-coups", "slow-response"],
+          "highlightNodes": ["chenqiao-960"],
+          "visibleEdges": ["e-960-guards", "e-960-tax", "e-960-civil", "e-guards-tb", "e-tax-tb", "e-civil-tb", "e-tb-good", "e-tb-cost"],
+          "highlightEdges": []
+        },
+        {
+          "id": "step-three-pillars",
+          "label": { "zh-HK": "2. 收兵、收稅、用文臣", "zh-CN": "2. 收兵、收税、用文臣", "en": "2. Three levers" },
+          "summary": {
+            "zh-HK": "各地精兵編入禁軍，地方餘稅運往京城，並擴大科舉、派文官任知州與參與軍務決策。",
+            "zh-CN": "各地精兵编入禁军，地方余税运往京城，并扩大科举、派文官任知州与参与军务决策。",
+            "en": "Elite troops joined the capital guards, surplus taxes moved to Bianjing, and civil officials took over prefectures and military review."
+          },
+          "takeaway": {
+            "zh-HK": "軍事、財政與人事三方面同時集權，形成強幹弱枝。",
+            "zh-CN": "军事、财政与人事三方面同时集权，形成强干弱枝。",
+            "en": "Troops, revenue and appointments moved together toward the throne."
+          },
+          "visibleNodes": ["chenqiao-960", "central-guards", "central-tax", "civil-officials", "trunk-branch", "no-coups", "slow-response"],
+          "highlightNodes": ["central-guards", "central-tax", "civil-officials", "trunk-branch"],
+          "visibleEdges": ["e-960-guards", "e-960-tax", "e-960-civil", "e-guards-tb", "e-tax-tb", "e-civil-tb", "e-tb-good", "e-tb-cost"],
+          "highlightEdges": ["e-960-guards", "e-960-tax", "e-960-civil"]
+        },
+        {
+          "id": "step-outcomes",
+          "label": { "zh-HK": "3. 穩定與牽制並存", "zh-CN": "3. 稳定与牵制并存", "en": "3. Gains & costs" },
+          "summary": {
+            "zh-HK": "這些措施令武將難以奪權，卻也因多署審批而令調兵較慢，遇上邊患容易延誤戰機。",
+            "zh-CN": "这些措施令武将难以夺权，却也因多署审批而令调兵较慢，遇上边患容易延误战机。",
+            "en": "The system curbed coups, yet multi-office review slowed urgent troop dispatches and fed later fiscal strain."
+          },
+          "takeaway": {
+            "zh-HK": "同一項設計既能防內亂，也可能削弱應變速度。",
+            "zh-CN": "同一项设计既能防内乱，也可能削弱应变速度。",
+            "en": "Controls that deterred coups could also hamper rapid defence."
+          },
+          "visibleNodes": ["chenqiao-960", "central-guards", "central-tax", "civil-officials", "trunk-branch", "no-coups", "slow-response"],
+          "highlightNodes": ["no-coups", "slow-response"],
+          "visibleEdges": ["e-960-guards", "e-960-tax", "e-960-civil", "e-guards-tb", "e-tax-tb", "e-civil-tb", "e-tb-good", "e-tb-cost"],
+          "highlightEdges": ["e-tb-good", "e-tb-cost"]
+        }
+      ]
+    },
+    {
+      "id": "tradeoff",
+      "label": { "zh-HK": "利弊對照", "zh-CN": "利弊对照", "en": "Trade-off check" },
+      "steps": [
+        {
+          "id": "gain-side",
+          "label": { "zh-HK": "防內亂成效", "zh-CN": "防内乱成效", "en": "Stops coups" },
+          "summary": {
+            "zh-HK": "收兵、收稅與文官主政，令宋代不再像五代般頻繁出現將領兵變。",
+            "zh-CN": "收兵、收税与文官主政，令宋代不再像五代般频繁出现将领兵变。",
+            "en": "Separating revenue from command ended the rapid Five Dynasties cycle of military takeovers."
+          },
+          "takeaway": {
+            "zh-HK": "內部長期穩定，為科舉文化與經濟發展創造條件。",
+            "zh-CN": "内部长期稳定，为科举文化与经济发展创造条件。",
+            "en": "Internal stability supported civil culture and economic growth."
+          },
+          "visibleNodes": ["trunk-branch", "no-coups"],
+          "highlightNodes": ["no-coups"],
+          "visibleEdges": ["e-tb-good"],
+          "highlightEdges": ["e-tb-good"]
+        },
+        {
+          "id": "cost-side",
+          "label": { "zh-HK": "邊防與財政壓力", "zh-CN": "边防与财政压力", "en": "Slow & costly" },
+          "summary": {
+            "zh-HK": "調兵層層牽制易誤戰機，加上官員和士兵人數膨脹，為仁宗後的變法埋下伏筆。",
+            "zh-CN": "调兵层层牵制易误战机，加上官员和士兵人数膨胀，为仁宗后的变法埋下伏笔。",
+            "en": "Multi-layer checks slowed defence, and expanding ranks later sparked Wang Anshi’s reform debates."
+          },
+          "takeaway": {
+            "zh-HK": "評估制度時，要同時看它解決的問題和帶來的新難題。",
+            "zh-CN": "评估制度时，要同时看它解决的问题和带来的新难题。",
+            "en": "Evaluate policies by both the risk they solved and the costs they created."
+          },
+          "visibleNodes": ["trunk-branch", "no-coups", "slow-response"],
+          "highlightNodes": ["slow-response"],
+          "visibleEdges": ["e-tb-good", "e-tb-cost"],
+          "highlightEdges": ["e-tb-cost"]
+        }
+      ]
+    }
+  ]
+}

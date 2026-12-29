@@ -22,6 +22,9 @@ import tangEmpireMaritimeRoutes from '../data/s1/simulations/tang-empire-maritim
 import tangCulturalDiplomacy from '../data/s1/simulations/tang-cultural-diplomacy-map.json';
 import tangGuangzhouTuenMun from '../data/s1/simulations/tang-guangzhou-tuen-mun.json';
 import anLushanRebellion from '../data/s1/simulations/an-lushan-rebellion.json';
+import fiveDynastiesSongUnification from '../data/s2/simulations/five-dynasties-song-unification.json';
+import songLiaoJinMongol from '../data/s2/simulations/song-liao-jin-mongol.json';
+import mongolYuanEurasia from '../data/s2/simulations/mongol-yuan-eurasia.json';
 import type { SimulationBaseMap, WarSimulationData } from './types';
 
 export const DEFAULT_SIMULATION_MAP_ID = 'china-warring-states';
@@ -54,6 +57,9 @@ export const warSimulations: WarSimulationData[] = [
   tangCulturalDiplomacy as unknown as WarSimulationData,
   tangGuangzhouTuenMun as unknown as WarSimulationData,
   anLushanRebellion as unknown as WarSimulationData,
+  fiveDynastiesSongUnification as unknown as WarSimulationData,
+  songLiaoJinMongol as unknown as WarSimulationData,
+  mongolYuanEurasia as unknown as WarSimulationData,
 ];
 
 export const simulationsById = new Map(warSimulations.map((item) => [item.id, item]));

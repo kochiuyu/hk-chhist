@@ -1,0 +1,979 @@
+{
+  "id": "mongol-yuan-eurasia",
+  "grade": "s2",
+  "topicId": "yuan-governance",
+  "periodId": "song-yuan",
+  "baseMapId": "eurasia-silk-road",
+  "showPasses": false,
+  "homeFactionId": "yuan",
+  "balanceMode": "network",
+  "balanceTitle": {
+    "zh-HK": "元朝疆域與路線",
+    "zh-CN": "元朝疆域与路线",
+    "en": "Empire & links"
+  },
+  "title": {
+    "zh-HK": "蒙古崛起、元朝統一與歐亞技術交流",
+    "zh-CN": "蒙古崛起、元朝统一与欧亚技术交流",
+    "en": "Mongol rise, Yuan unification and Eurasian exchange"
+  },
+  "subtitle": {
+    "zh-HK": "公元 1206–14 世紀｜由成吉思汗統一草原、忽必烈建元到行省驛站與四大發明西傳",
+    "zh-CN": "公元 1206–14 世纪｜由成吉思汗统一草原、忽必烈建元到行省驿站与四大发明西传",
+    "en": "1206–14th c. · From Genghis Khan and Dadu to postal relays and technologies moving west"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，政區方塊與路線只標示相對位置與走向，並非精確古界或古道。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，政区方块与路线只标示相对位置与走向，并非精确古界或古道。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Region zones and routes show relative locations and directions, not precise ancient borders or roads."
+  },
+  "openingLabel": {
+    "zh-HK": "1206 年",
+    "zh-CN": "1206 年",
+    "en": "1206"
+  },
+  "unifiedNote": {
+    "zh-HK": "元朝以大都為都，設行省、驛站與宣政院，歐亞商旅與工匠往來促成技術交流。",
+    "zh-CN": "元朝以大都为都，设行省、驿站与宣政院，欧亚商旅与工匠往来促成技术交流。",
+    "en": "Ruling from Dadu with provinces, relay stations and the Xuanzhengyuan, Yuan linked overland and maritime exchange."
+  },
+  "factions": [
+    {
+      "id": "yuan",
+      "name": {
+        "zh-HK": "蒙古／元",
+        "zh-CN": "蒙古／元",
+        "en": "Mongol / Yuan"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "xiajin",
+      "name": {
+        "zh-HK": "西夏與金",
+        "zh-CN": "西夏与金",
+        "en": "W. Xia & Jin"
+      },
+      "color": "#b56e35",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "west",
+      "name": {
+        "zh-HK": "中亞西亞",
+        "zh-CN": "中亚西亚",
+        "en": "Central/W. Asia"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "tibet",
+      "name": {
+        "zh-HK": "吐蕃",
+        "zh-CN": "吐蕃",
+        "en": "Tibet"
+      },
+      "color": "#6a4d7a",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "song",
+      "name": {
+        "zh-HK": "南宋",
+        "zh-CN": "南宋",
+        "en": "Southern Song"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "mongol-steppe",
+      "faction": "yuan",
+      "annexedYear": null,
+      "d": "M364.8 59.5L624.9 51.4L637.4 130.1L357.3 138.9Z",
+      "label": {
+        "x": 445.8,
+        "y": 86.3
+      },
+      "note": {
+        "zh-HK": "1206 年鐵木真統一蒙古各部，獲尊為成吉思汗。",
+        "zh-CN": "1206 年铁木真统一蒙古各部，获尊为成吉思汗。",
+        "en": "In 1206 Temujin united the Mongol tribes and became Genghis Khan."
+      },
+      "name": {
+        "zh-HK": "蒙古草原",
+        "zh-CN": "蒙古草原",
+        "en": "Steppe"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "central-west-asia",
+      "faction": "west",
+      "annexedYear": 1221,
+      "d": "M173.7 81.7L291.3 107.1L272.7 224.4L123.9 191Z",
+      "label": {
+        "x": 242.9,
+        "y": 138.8
+      },
+      "note": {
+        "zh-HK": "蒙古西征打通中亞通道，造紙術等技術經中亞傳入西亞再達歐洲。",
+        "zh-CN": "蒙古西征打通中亚通道，造纸术等技术经中亚传入西亚再达欧洲。",
+        "en": "Mongol campaigns linked Central Asia, along which papermaking and other crafts spread west."
+      },
+      "name": {
+        "zh-HK": "中亞通道",
+        "zh-CN": "中亚通道",
+        "en": "Central Asia"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "north-yuan",
+      "faction": "xiajin",
+      "annexedYear": 1234,
+      "d": "M480.2 149.6L716.3 120.6L734.7 243.3L482.1 273.2Z",
+      "label": {
+        "x": 653.1,
+        "y": 229.1
+      },
+      "note": {
+        "zh-HK": "蒙古先滅西夏（1227）與金（1234）；1271 年忽必烈建元，翌年定都大都（今北京）。",
+        "zh-CN": "蒙古先灭西夏（1227）与金（1234）；1271 年忽必烈建元，翌年定都大都（今北京）。",
+        "en": "Mongols took Western Xia (1227) and Jin (1234); Kublai named the dynasty Yuan (1271) and Dadu (1272)."
+      },
+      "name": {
+        "zh-HK": "大都北方",
+        "zh-CN": "大都北方",
+        "en": "Dadu & North"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "tibet-xuanzheng",
+      "faction": "tibet",
+      "annexedYear": 1271,
+      "d": "M300.9 228.5L472 239.3L472.8 343L287.1 331.3Z",
+      "label": {
+        "x": 356.8,
+        "y": 268.9
+      },
+      "note": {
+        "zh-HK": "元朝設宣政院，專責處理佛教與西藏地區事務。",
+        "zh-CN": "元朝设宣政院，专责处理佛教与西藏地区事务。",
+        "en": "Yuan created the Xuanzhengyuan to handle Buddhist and Tibetan affairs."
+      },
+      "name": {
+        "zh-HK": "西藏",
+        "zh-CN": "西藏",
+        "en": "Tibet"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "south-song-coast",
+      "faction": "song",
+      "annexedYear": 1279,
+      "d": "M502 281.3L731.7 252.7L747 399.2L506.6 427.7Z",
+      "label": {
+        "x": 543.3,
+        "y": 395.6
+      },
+      "note": {
+        "zh-HK": "1271 年建元時南宋仍存於臨安；1276 年元軍入臨安，1279 年崖山之戰後南宋滅亡。",
+        "zh-CN": "1271 年建元时南宋仍存于临安；1276 年元军入临安，1279 年崖山之战后南宋灭亡。",
+        "en": "Southern Song still ruled in 1271; Yuan entered Lin’an (1276) and defeated Song at Yamen (1279)."
+      },
+      "name": {
+        "zh-HK": "南宋東南",
+        "zh-CN": "南宋东南",
+        "en": "South Coast"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "karakoram",
+      "faction": "yuan",
+      "name": {
+        "zh-HK": "和林",
+        "zh-CN": "和林",
+        "en": "Karakorum"
+      },
+      "lon": 102.85,
+      "lat": 47.21,
+      "x": 520.6,
+      "y": 105.2,
+      "label": {
+        "dx": 16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "蒙古帝國早期政治中心哈拉和林。",
+        "zh-CN": "蒙古帝国早期政治中心哈拉和林。",
+        "en": "Early Mongol capital of Karakorum."
+      },
+      "territoryId": "mongol-steppe",
+      "phases": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "samarkand",
+      "faction": "west",
+      "name": {
+        "zh-HK": "撒馬爾罕",
+        "zh-CN": "撒马尔罕",
+        "en": "Samarkand"
+      },
+      "lon": 66.96,
+      "lat": 39.65,
+      "x": 198.1,
+      "y": 165,
+      "label": {
+        "dx": -18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 20
+      },
+      "note": {
+        "zh-HK": "中亞陸上商貿與造紙技術轉傳重鎮。",
+        "zh-CN": "中亚陆上商贸与造纸技术转传重镇。",
+        "en": "Major Central Asian relay hub for overland trade and papermaking."
+      },
+      "territoryId": "central-west-asia",
+      "phases": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "xingqing",
+      "faction": "xiajin",
+      "name": {
+        "zh-HK": "興慶",
+        "zh-CN": "兴庆",
+        "en": "Xingqing"
+      },
+      "lon": 106.27,
+      "lat": 38.47,
+      "x": 557.9,
+      "y": 205.6,
+      "label": {
+        "dx": -16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "西夏都城興慶府，1227 年滅亡。",
+        "zh-CN": "西夏都城兴庆府，1227 年灭亡。",
+        "en": "Western Xia capital, conquered in 1227."
+      },
+      "territoryId": "north-yuan",
+      "phases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "dadu",
+      "faction": "yuan",
+      "name": {
+        "zh-HK": "大都",
+        "zh-CN": "大都",
+        "en": "Dadu"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 648.6,
+      "y": 177.4,
+      "label": {
+        "dx": 16,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "1272 年命名的元朝都城大都（今北京），設中書省。",
+        "zh-CN": "1272 年命名的元朝都城大都（今北京），设中书省。",
+        "en": "Yuan capital Dadu (modern Beijing), seat of the Zhongshusheng."
+      },
+      "territoryId": "north-yuan",
+      "phases": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "lhasa",
+      "faction": "tibet",
+      "name": {
+        "zh-HK": "西藏方向",
+        "zh-CN": "西藏方向",
+        "en": "Tibet"
+      },
+      "lon": 91.17,
+      "lat": 29.65,
+      "x": 413.5,
+      "y": 315.8,
+      "label": {
+        "dx": 16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "元朝宣政院兼管西藏與佛教事務。",
+        "zh-CN": "元朝宣政院兼管西藏与佛教事务。",
+        "en": "Region overseen by the Yuan Xuanzhengyuan."
+      },
+      "territoryId": "tibet-xuanzheng",
+      "phases": [
+        2
+      ]
+    },
+    {
+      "id": "linan",
+      "faction": "song",
+      "name": {
+        "zh-HK": "臨安",
+        "zh-CN": "临安",
+        "en": "Lin’an"
+      },
+      "lon": 120.15,
+      "lat": 30.27,
+      "x": 704.5,
+      "y": 286.1,
+      "label": {
+        "dx": 18,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "南宋都城臨安，1276 年元軍進入。",
+        "zh-CN": "南宋都城临安，1276 年元军进入。",
+        "en": "Southern Song capital, entered by Yuan in 1276."
+      },
+      "territoryId": "south-song-coast",
+      "phases": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "quanzhou",
+      "faction": "song",
+      "name": {
+        "zh-HK": "泉州",
+        "zh-CN": "泉州",
+        "en": "Quanzhou"
+      },
+      "lon": 118.67,
+      "lat": 24.87,
+      "x": 701.5,
+      "y": 353.8,
+      "label": {
+        "dx": 18,
+        "dy": 12
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "宋元重要海上貿易港泉州。",
+        "zh-CN": "宋元重要海上贸易港泉州。",
+        "en": "Key Song–Yuan maritime trading port."
+      },
+      "territoryId": "south-song-coast",
+      "phases": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "yamen",
+      "faction": "song",
+      "name": {
+        "zh-HK": "崖山",
+        "zh-CN": "崖山",
+        "en": "Yamen"
+      },
+      "lon": 113.07,
+      "lat": 22.18,
+      "x": 647.3,
+      "y": 395.6,
+      "label": {
+        "dx": -18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 20
+      },
+      "note": {
+        "zh-HK": "1279 年崖山之戰，南宋滅亡。",
+        "zh-CN": "1279 年崖山之战，南宋灭亡。",
+        "en": "Site of the 1279 Battle of Yamen, ending Southern Song."
+      },
+      "territoryId": "south-song-coast",
+      "phases": [
+        3
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "temujin-1206",
+      "year": 1206,
+      "yearLabel": {
+        "zh-HK": "1206 年",
+        "zh-CN": "1206 年",
+        "en": "1206"
+      },
+      "stepLabel": {
+        "zh-HK": "統一蒙古",
+        "zh-CN": "统一蒙古",
+        "en": "1206 Steppe"
+      },
+      "balanceNote": {
+        "zh-HK": "鐵木真統一蒙古各部稱成吉思汗，中原與南方仍分由西夏、金與南宋統治。",
+        "zh-CN": "铁木真统一蒙古各部称成吉思汗，中原与南方仍分由西夏、金与南宋统治。",
+        "en": "Genghis Khan unites the steppe while Western Xia, Jin and Southern Song still rule."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1206 年鐵木真統一蒙古",
+        "zh-CN": "1206 年铁木真统一蒙古",
+        "en": "Temujin unites the Mongols (1206)"
+      },
+      "summary": {
+        "zh-HK": "1206 年，鐵木真統一蒙古各部，獲尊為成吉思汗。此時北方仍有西夏與金，南方仍是南宋，歐亞陸上與海上商路各自運作。",
+        "zh-CN": "1206 年，铁木真统一蒙古各部，获尊为成吉思汗。此时北方仍有西夏与金，南方仍是南宋，欧亚陆上与海上商路各自运作。",
+        "en": "In 1206 Temujin united the Mongol tribes as Genghis Khan, while Western Xia, Jin and Southern Song still held China."
+      },
+      "keyTakeaway": {
+        "zh-HK": "蒙古崛起於草原，統一中國與西征均在往後數十年間分階段進行。",
+        "zh-CN": "蒙古崛起于草原，统一中国与西征均在往后数十年间分阶段进行。",
+        "en": "Mongol unification of the steppe preceded decades of separate campaigns."
+      },
+      "ownership": {
+        "mongol-steppe": "yuan",
+        "central-west-asia": "west",
+        "north-yuan": "xiajin",
+        "tibet-xuanzheng": "tibet",
+        "south-song-coast": "song"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "karakoram",
+        "xingqing",
+        "linan"
+      ],
+      "relatedFigures": [
+        "temujin"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "west-and-jin-1234",
+      "year": 1234,
+      "yearLabel": {
+        "zh-HK": "1219–1234 年",
+        "zh-CN": "1219–1234 年",
+        "en": "1219–1234"
+      },
+      "stepLabel": {
+        "zh-HK": "西征滅夏金",
+        "zh-CN": "西征灭夏金",
+        "en": "1219–1234"
+      },
+      "balanceNote": {
+        "zh-HK": "蒙古西征打通中亞，並先後滅西夏（1227）與金（1234）。",
+        "zh-CN": "蒙古西征打通中亚，并先后灭西夏（1227）与金（1234）。",
+        "en": "Mongols reach Central Asia and conquer Western Xia (1227) and Jin (1234)."
+      },
+      "fallen": "xiajin",
+      "label": {
+        "zh-HK": "西征中亞與滅西夏、金",
+        "zh-CN": "西征中亚与灭西夏、金",
+        "en": "Western campaigns and fall of Xia and Jin"
+      },
+      "summary": {
+        "zh-HK": "成吉思汗與繼承者向西到達中亞和東歐，又於 1227 年滅西夏、1234 年滅金，並重用耶律楚材等人協助整頓稅制與管治北方。",
+        "zh-CN": "成吉思汗与继承者向西到达中亚和东欧，又于 1227 年灭西夏、1234 年灭金，并重用耶律楚材等人协助整顿税制与管治北方。",
+        "en": "Genghis Khan and his heirs drove across Central Asia, conquered Western Xia (1227) and Jin (1234), and turned to advisers like Yelü Chucai to govern northern tax systems."
+      },
+      "keyTakeaway": {
+        "zh-HK": "跨區域版圖既靠軍事擴張，也需倚靠官員整頓賦稅與驛站。",
+        "zh-CN": "跨区域版图既靠军事扩张，也需倚靠官员整顿赋税与驿站。",
+        "en": "Holding a vast realm demanded tax advisers and administration, not conquest alone."
+      },
+      "ownership": {
+        "mongol-steppe": "yuan",
+        "central-west-asia": "yuan",
+        "north-yuan": "yuan",
+        "tibet-xuanzheng": "tibet",
+        "south-song-coast": "song"
+      },
+      "arrows": [
+        {
+          "id": "kara-samarkand",
+          "from": [
+            520.6,
+            105.2
+          ],
+          "to": [
+            198.1,
+            165
+          ],
+          "controlPoint": [
+            364.5,
+            162.6
+          ],
+          "label": {
+            "zh-HK": "西征中亞",
+            "zh-CN": "西征中亚",
+            "en": "To Central Asia"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 356,
+            "y": 108
+          },
+          "labelPosEn": {
+            "x": 356,
+            "y": 106
+          }
+        },
+        {
+          "id": "kara-xingqing",
+          "from": [
+            520.6,
+            105.2
+          ],
+          "to": [
+            557.9,
+            205.6
+          ],
+          "controlPoint": [
+            518.6,
+            163.1
+          ],
+          "label": {
+            "zh-HK": "滅西夏金",
+            "zh-CN": "灭西夏金",
+            "en": "Xia & Jin"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 472,
+            "y": 172
+          },
+          "labelPosEn": {
+            "x": 474,
+            "y": 172
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "karakoram",
+        "samarkand",
+        "xingqing"
+      ],
+      "relatedFigures": [
+        "temujin",
+        "yelu-chucai"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "dadu-1271",
+      "year": 1271,
+      "yearLabel": {
+        "zh-HK": "1271–1272 年",
+        "zh-CN": "1271–1272 年",
+        "en": "1271–1272"
+      },
+      "stepLabel": {
+        "zh-HK": "建元定都",
+        "zh-CN": "建元定都",
+        "en": "1271 Yuan"
+      },
+      "balanceNote": {
+        "zh-HK": "1271 年忽必烈定國號大元、1272 年定都大都；此時南宋仍在臨安。",
+        "zh-CN": "1271 年忽必烈定国号大元、1272 年定都大都；此时南宋仍在临安。",
+        "en": "Kublai founds Yuan (1271) and Dadu (1272) while Southern Song still exists."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1271 年建元定都大都與宣政院",
+        "zh-CN": "1271 年建元定都大都与宣政院",
+        "en": "Founding of Yuan (1271), Dadu and Tibet"
+      },
+      "summary": {
+        "zh-HK": "1271 年忽必烈定國號「大元」，1272 年把今北京一帶的都城定名為大都，並以宣政院管理佛教與西藏事務。必須留意：建元之時，南宋仍在臨安發號施令。",
+        "zh-CN": "1271 年忽必烈定国号「大元」，1272 年把今北京一带的都城定名为大都，并以宣政院管理佛教与西藏事务。必须留意：建元之时，南宋仍在临安发号施令。",
+        "en": "In 1271 Kublai named the dynasty Da Yuan and in 1272 named Dadu, while overseeing Tibet via the Xuanzhengyuan. Crucially, Southern Song still ruled in Lin’an."
+      },
+      "keyTakeaway": {
+        "zh-HK": "元朝建立（1271）不等於南宋已經滅亡（1279）。",
+        "zh-CN": "元朝建立（1271）不等于南宋已经灭亡（1279）。",
+        "en": "Yuan’s founding in 1271 happened eight years before Southern Song fell in 1279."
+      },
+      "ownership": {
+        "mongol-steppe": "yuan",
+        "central-west-asia": "yuan",
+        "north-yuan": "yuan",
+        "tibet-xuanzheng": "yuan",
+        "south-song-coast": "song"
+      },
+      "arrows": [
+        {
+          "id": "kara-dadu",
+          "from": [
+            520.6,
+            105.2
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            597.4,
+            118.7
+          ],
+          "label": {
+            "zh-HK": "遷都大都",
+            "zh-CN": "迁都大都",
+            "en": "Move to Dadu"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 604,
+            "y": 112
+          },
+          "labelPosEn": {
+            "x": 608,
+            "y": 110
+          }
+        },
+        {
+          "id": "dadu-lhasa",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            413.5,
+            315.8
+          ],
+          "controlPoint": [
+            543.2,
+            267.3
+          ],
+          "label": {
+            "zh-HK": "宣政院管轄",
+            "zh-CN": "宣政院管辖",
+            "en": "Xuanzhengyuan"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 525,
+            "y": 312
+          },
+          "labelPosEn": {
+            "x": 525,
+            "y": 312
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "karakoram",
+        "dadu",
+        "lhasa",
+        "linan"
+      ],
+      "relatedFigures": [
+        "kublai",
+        "guo-shoujing"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "yamen-1279",
+      "year": 1279,
+      "yearLabel": {
+        "zh-HK": "1276–1279 年",
+        "zh-CN": "1276–1279 年",
+        "en": "1276–1279"
+      },
+      "stepLabel": {
+        "zh-HK": "臨安至崖山",
+        "zh-CN": "临安至崖山",
+        "en": "1276–1279"
+      },
+      "balanceNote": {
+        "zh-HK": "1276 年元軍進入臨安，宋室沿海撤退經今香港一帶，1279 年崖山滅宋。",
+        "zh-CN": "1276 年元军进入临安，宋室沿海撤退经今香港一带，1279 年崖山灭宋。",
+        "en": "Yuan takes Lin’an (1276) and ends Southern Song at Yamen (1279)."
+      },
+      "fallen": "song",
+      "label": {
+        "zh-HK": "從臨安到 1279 年崖山之戰",
+        "zh-CN": "从临安到 1279 年崖山之战",
+        "en": "From Lin’an (1276) to Yamen (1279)"
+      },
+      "summary": {
+        "zh-HK": "1276 年元軍進入臨安，部分宋臣帶着幼主經泉州沿海向南撤退抵抗（九龍宋王臺即與此有關）。至 1279 年崖山海戰宋軍戰敗，元朝才完成全國統一。",
+        "zh-CN": "1276 年元军进入临安，部分宋臣带着幼主经泉州沿海向南撤退抵抗（九龙宋王台即与此有关）。至 1279 年崖山海战宋军战败，元朝才完成全国统一。",
+        "en": "Yuan took Lin’an in 1276; loyalists retreated down the coast past Quanzhou and Kowloon until the 1279 Battle of Yamen completed Yuan unification."
+      },
+      "keyTakeaway": {
+        "zh-HK": "全國統一完成於 1279 年崖山，而非 1271 年改號大元。",
+        "zh-CN": "全国统一完成于 1279 年崖山，而非 1271 年改号大元。",
+        "en": "Yuan completed unification at Yamen in 1279, not when declaring the dynasty in 1271."
+      },
+      "ownership": {
+        "mongol-steppe": "yuan",
+        "central-west-asia": "yuan",
+        "north-yuan": "yuan",
+        "tibet-xuanzheng": "yuan",
+        "south-song-coast": "yuan"
+      },
+      "arrows": [
+        {
+          "id": "dadu-linan-yamen",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            647.3,
+            395.6
+          ],
+          "controlPoint": [
+            701.5,
+            353.8
+          ],
+          "waypoints": [
+            [
+              648.6,
+              177.4
+            ],
+            [
+              704.5,
+              286.1
+            ],
+            [
+              701.5,
+              353.8
+            ],
+            [
+              647.3,
+              395.6
+            ]
+          ],
+          "label": {
+            "zh-HK": "南下至崖山",
+            "zh-CN": "南下至崖山",
+            "en": "To Yamen"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 752,
+            "y": 248
+          },
+          "labelPosEn": {
+            "x": 756,
+            "y": 246
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "dadu",
+        "linan",
+        "quanzhou",
+        "yamen"
+      ],
+      "relatedFigures": [
+        "kublai",
+        "wen-tianxiang"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "relays-exchange",
+      "year": 1300,
+      "yearLabel": {
+        "zh-HK": "13–14 世紀",
+        "zh-CN": "13–14 世纪",
+        "en": "13th–14th c."
+      },
+      "stepLabel": {
+        "zh-HK": "驛站與西傳",
+        "zh-CN": "驿站与西传",
+        "en": "Relays & exchange"
+      },
+      "balanceNote": {
+        "zh-HK": "行省與驛站連通陸上商路，泉州等港口接通海路，推動技術西傳。",
+        "zh-CN": "行省与驿站连通陆上商路，泉州等港口接通海路，推动技术西传。",
+        "en": "Relay stations and ports carried crafts, paper and maritime navigation across Eurasia."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "驛站網絡與四大發明西傳",
+        "zh-CN": "驿站网络与四大发明西传",
+        "en": "Postal relays and technology moving west"
+      },
+      "summary": {
+        "zh-HK": "元朝以行省管理地方，沿路設驛站快傳公文與招待使者。商旅與工匠頻繁往來：造紙術經中亞傳至西亞與歐洲，指南針、火藥與印刷術亦各經不同途徑與時期向外傳播並獲改良。",
+        "zh-CN": "元朝以行省管理地方，沿路设驿站快传公文与招待使者。商旅与工匠频繁往来：造纸术经中亚传至西亚与欧洲，指南针、火药与印刷术亦各经不同途径与时期向外传播并获改良。",
+        "en": "Provincial rule and relay stations supported bustling overland and sea travel: papermaking reached West Asia and Europe via Central Asia, while printing, gunpowder and the compass spread by distinct routes and dates."
+      },
+      "keyTakeaway": {
+        "zh-HK": "討論四大發明西傳，應分開看不同技術的時間、路線與在地改良。",
+        "zh-CN": "讨论四大发明西传，应分开看不同技术的时间、路线与在地改良。",
+        "en": "Treat each invention’s westward spread separately by date, route and local adaptation."
+      },
+      "ownership": {
+        "mongol-steppe": "yuan",
+        "central-west-asia": "yuan",
+        "north-yuan": "yuan",
+        "tibet-xuanzheng": "yuan",
+        "south-song-coast": "yuan"
+      },
+      "arrows": [
+        {
+          "id": "overland-tech-west",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            198.1,
+            165
+          ],
+          "controlPoint": [
+            336.2,
+            169.9
+          ],
+          "waypoints": [
+            [
+              648.6,
+              177.4
+            ],
+            [
+              453.4,
+              188.7
+            ],
+            [
+              336.2,
+              169.9
+            ],
+            [
+              198.1,
+              165
+            ]
+          ],
+          "label": {
+            "zh-HK": "驛站與技術西傳",
+            "zh-CN": "驿站与技术西传",
+            "en": "Overland relay & crafts"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 430,
+            "y": 170
+          },
+          "labelPosEn": {
+            "x": 428,
+            "y": 168
+          }
+        },
+        {
+          "id": "sea-compass-west",
+          "from": [
+            701.5,
+            353.8
+          ],
+          "to": [
+            413,
+            599.5
+          ],
+          "controlPoint": [
+            561.8,
+            602.9
+          ],
+          "waypoints": [
+            [
+              701.5,
+              353.8
+            ],
+            [
+              670.9,
+              449.5
+            ],
+            [
+              561.8,
+              602.9
+            ],
+            [
+              413,
+              599.5
+            ]
+          ],
+          "label": {
+            "zh-HK": "泉州海路西行",
+            "zh-CN": "泉州海路西行",
+            "en": "Quanzhou sea route"
+          },
+          "kind": "sea",
+          "labelPos": {
+            "x": 642,
+            "y": 454
+          },
+          "labelPosEn": {
+            "x": 646,
+            "y": 458
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "dadu",
+        "samarkand",
+        "quanzhou"
+      ],
+      "relatedFigures": [
+        "kublai",
+        "guo-shoujing"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

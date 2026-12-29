@@ -1,0 +1,935 @@
+{
+  "id": "song-liao-jin-mongol",
+  "grade": "s2",
+  "topicId": "song-politics-economy",
+  "periodId": "song-yuan",
+  "baseMapId": "china-warring-states",
+  "showPasses": false,
+  "homeFactionId": "song",
+  "balanceMode": "conflict",
+  "balanceTitle": {
+    "zh-HK": "並立政權",
+    "zh-CN": "并立政权",
+    "en": "Competing powers"
+  },
+  "title": {
+    "zh-HK": "兩宋與遼、西夏、金、蒙古的戰和演變",
+    "zh-CN": "两宋与辽、西夏、金、蒙古的战和演变",
+    "en": "Song vs. Liao, Western Xia, Jin and the Mongols"
+  },
+  "subtitle": {
+    "zh-HK": "公元 1005–1276 年｜從澶淵之盟、靖康南渡、紹興和議到元軍入臨安",
+    "zh-CN": "公元 1005–1276 年｜从澶渊之盟、靖康南渡、绍兴和议到元军入临安",
+    "en": "1005–1276 · From Chanyuan and the southern crossing to Shaoxing and the fall of Lin’an"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，分區邊界貼合黃河、淮河與秦嶺山脊，只顯示相對範圍與進軍方向，並非精確古界。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，分区边界贴合黄河、淮河与秦岭山脊，只显示相对范围与进军方向，并非精确古界。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Theatre zones follow river and ridge lines to show approximate extent and campaign directions, not precise ancient borders."
+  },
+  "openingLabel": {
+    "zh-HK": "1005 年",
+    "zh-CN": "1005 年",
+    "en": "1005"
+  },
+  "unifiedNote": {
+    "zh-HK": "1276 年元軍入臨安，宋室成員沿海撤退；至 1279 年崖山戰敗，南宋滅亡。",
+    "zh-CN": "1276 年元军入临安，宋室成员沿海撤退；至 1279 年崖山战败，南宋灭亡。",
+    "en": "Yuan entered Lin’an in 1276; Song remnants retreated south by sea until the 1279 Battle of Yamen."
+  },
+  "factions": [
+    {
+      "id": "song",
+      "name": {
+        "zh-HK": "宋",
+        "zh-CN": "宋",
+        "en": "Song"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "liao",
+      "name": {
+        "zh-HK": "遼",
+        "zh-CN": "辽",
+        "en": "Liao"
+      },
+      "color": "#6a4d7a",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "xixia",
+      "name": {
+        "zh-HK": "西夏",
+        "zh-CN": "西夏",
+        "en": "W. Xia"
+      },
+      "color": "#b56e35",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "jin",
+      "name": {
+        "zh-HK": "金",
+        "zh-CN": "金",
+        "en": "Jin"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "mongol",
+      "name": {
+        "zh-HK": "蒙古／元",
+        "zh-CN": "蒙古／元",
+        "en": "Mongol / Yuan"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "yanyun-north",
+      "faction": "liao",
+      "annexedYear": null,
+      "d": "M459.5 -22.8L649.6 -29.5L657.8 107.3L460.8 114.2Z",
+      "label": {
+        "x": 534.2,
+        "y": 29.5
+      },
+      "note": {
+        "zh-HK": "燕雲一帶由遼、金先後控制，成為北方南下中原的門戶。",
+        "zh-CN": "燕云一带由辽、金先后控制，成为北方南下中原的门户。",
+        "en": "Liao and later Jin held Yanyun, the northern gateway onto the Central Plain."
+      },
+      "name": {
+        "zh-HK": "燕雲",
+        "zh-CN": "燕云",
+        "en": "Yanyun"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "northwest-xia",
+      "faction": "xixia",
+      "annexedYear": 1227,
+      "d": "M90.3 -37.3L357 -23.2L361.9 105.7L357 129.2L346.2 138.9L343.2 144.2L343.4 153.7L350.7 164.4L352.8 171.3L351.5 177.1L347.1 182.2L348.5 186.8L339 200.7L337 201.4L336.9 212.7L340.2 228.3L339.8 248L67.2 224Z",
+      "label": {
+        "x": 268.4,
+        "y": 86.8
+      },
+      "note": {
+        "zh-HK": "西夏據守西北河套與興慶一帶，與北宋時戰時和，1227 年為蒙古所滅。",
+        "zh-CN": "西夏据守西北河套与兴庆一带，与北宋时战时和，1227 年为蒙古所灭。",
+        "en": "Western Xia held the northwest bend around Xingqing until conquered by the Mongols in 1227."
+      },
+      "name": {
+        "zh-HK": "西夏",
+        "zh-CN": "西夏",
+        "en": "W. Xia"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "north-china",
+      "faction": "song",
+      "annexedYear": 1127,
+      "d": "M67.2 224L339.8 248L340.2 228.3L336.9 212.7L337 201.4L339 200.7L348.5 186.8L347.1 182.2L351.5 177.1L352.8 171.3L350.7 164.4L343.4 153.7L343.2 144.2L346.2 138.9L357 129.2L361.9 105.7L460.8 114.2L657.8 107.3L661.8 141.5L800.7 167.6L735.9 257.1L693.9 339.1L750.2 321.7L611.1 404L581.6 423.2L575 421.5L569.6 423.8L560.4 418.4L549.4 423.6L547.4 426.3L537.6 426.9L530.1 430.4L526.5 429.9L520.7 433.7L495.7 433.3L486.6 427.7L478.9 435.9L473.2 428.7L468.8 428.1L339.9 378.1L334.9 370.4L273.5 360.1L208.4 345.4L57.7 331.8Z",
+      "label": {
+        "x": 680.2,
+        "y": 219.1
+      },
+      "note": {
+        "zh-HK": "北宋初期據有中原與黃河中下游；1127 年金軍攻陷汴京後，淮水以北歸金，1234 年蒙古滅金。",
+        "zh-CN": "北宋初期据有中原与黄河中下游；1127 年金军攻陷汴京后，淮水以北归金，1234 年蒙古灭金。",
+        "en": "Northern Song held North China until Jin captured Bianjing (1127), making the Huai River the later frontier."
+      },
+      "name": {
+        "zh-HK": "中原河北",
+        "zh-CN": "中原河北",
+        "en": "North China"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "huai-han-front",
+      "faction": "song",
+      "annexedYear": 1276,
+      "d": "M57.7 331.8L208.4 345.4L273.5 360.1L334.9 370.4L339.9 378.1L468.8 428.1L552.6 662.9L29.8 647.4Z",
+      "label": {
+        "x": 189.3,
+        "y": 501.5
+      },
+      "note": {
+        "zh-HK": "漢水與襄陽防線屏蔽長江中游，南宋與金、蒙古在此長期拉鋸。",
+        "zh-CN": "汉水与襄阳防线屏蔽长江中游，南宋与金、蒙古在此长期拉锯。",
+        "en": "The Han River and Xiangyang screened the middle Yangzi against Jin and Mongol drives."
+      },
+      "name": {
+        "zh-HK": "漢水荊襄",
+        "zh-CN": "汉水荆襄",
+        "en": "Xiangyang"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "jiangnan-song",
+      "faction": "song",
+      "annexedYear": 1276,
+      "d": "M468.8 428.1L473.2 428.7L478.9 435.9L486.6 427.7L495.7 433.3L520.7 433.7L526.5 429.9L530.1 430.4L537.6 426.9L547.4 426.3L549.4 423.6L560.4 418.4L569.6 423.8L575 421.5L581.6 423.2L611.1 404L750.2 321.7L707.3 357.9L794.7 430.1L818.5 487.2L790.9 607.8L734 653.9L552.6 662.9Z",
+      "label": {
+        "x": 671.3,
+        "y": 579.3
+      },
+      "note": {
+        "zh-HK": "1127 年後南宋定都臨安（今杭州），泉州與廣州等港口海上貿易繁盛，1276 年元軍入臨安。",
+        "zh-CN": "1127 年后南宋定都临安（今杭州），泉州与广州等港口海上贸易繁盛，1276 年元军入临安。",
+        "en": "Southern Song ruled from Lin’an with thriving ports until Yuan troops entered in 1276."
+      },
+      "name": {
+        "zh-HK": "江南臨安",
+        "zh-CN": "江南临安",
+        "en": "Jiangnan"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "youzhou",
+      "faction": "liao",
+      "name": {
+        "zh-HK": "幽州",
+        "zh-CN": "幽州",
+        "en": "Youzhou"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 565,
+      "y": 57.8,
+      "label": {
+        "dx": 16,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "遼南京／金中都／元大都方向（今北京一帶）。",
+        "zh-CN": "辽南京／金中都／元大都方向（今北京一带）。",
+        "en": "Liao, Jin and Yuan northern capital area (modern Beijing)."
+      },
+      "territoryId": "yanyun-north",
+      "phases": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "xingqing",
+      "faction": "xixia",
+      "name": {
+        "zh-HK": "興慶",
+        "zh-CN": "兴庆",
+        "en": "Xingqing"
+      },
+      "lon": 106.27,
+      "lat": 38.47,
+      "x": 182,
+      "y": 123.2,
+      "label": {
+        "dx": -16,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "西夏都城興慶府（今銀川）。",
+        "zh-CN": "西夏都城兴庆府（今银川）。",
+        "en": "Western Xia capital (modern Yinchuan)."
+      },
+      "territoryId": "northwest-xia",
+      "phases": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "chanyuan",
+      "faction": "song",
+      "name": {
+        "zh-HK": "澶淵",
+        "zh-CN": "澶渊",
+        "en": "Chanyuan"
+      },
+      "lon": 115.03,
+      "lat": 35.76,
+      "x": 518.5,
+      "y": 262.7,
+      "label": {
+        "dx": 16,
+        "dy": -10
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -10
+      },
+      "note": {
+        "zh-HK": "1005 年宋遼訂立澶淵之盟之地。",
+        "zh-CN": "1005 年宋辽订立澶渊之盟之地。",
+        "en": "Site of the 1005 Treaty of Chanyuan between Song and Liao."
+      },
+      "territoryId": "north-china",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "bianjing",
+      "faction": "song",
+      "name": {
+        "zh-HK": "汴京",
+        "zh-CN": "汴京",
+        "en": "Bianjing"
+      },
+      "lon": 114.31,
+      "lat": 34.79,
+      "x": 491,
+      "y": 311,
+      "label": {
+        "dx": -18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 20
+      },
+      "note": {
+        "zh-HK": "北宋都城汴京，1127 年遭金軍攻陷。",
+        "zh-CN": "北宋都城汴京，1127 年遭金军攻陷。",
+        "en": "Northern Song capital; fell to Jin in 1127."
+      },
+      "territoryId": "north-china",
+      "phases": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "xiangyang",
+      "faction": "song",
+      "name": {
+        "zh-HK": "襄陽",
+        "zh-CN": "襄阳",
+        "en": "Xiangyang"
+      },
+      "lon": 112.14,
+      "lat": 32.01,
+      "x": 403.9,
+      "y": 448.3,
+      "label": {
+        "dx": -16,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 20
+      },
+      "note": {
+        "zh-HK": "漢水要衝襄陽，南宋北防重鎮。",
+        "zh-CN": "汉水要冲襄阳，南宋北防重镇。",
+        "en": "Strategic Han River fortress defending Southern Song."
+      },
+      "territoryId": "huai-han-front",
+      "phases": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "linan",
+      "faction": "song",
+      "name": {
+        "zh-HK": "臨安",
+        "zh-CN": "临安",
+        "en": "Lin’an"
+      },
+      "lon": 120.15,
+      "lat": 30.27,
+      "x": 739.6,
+      "y": 522.3,
+      "label": {
+        "dx": -18,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "南宋都城臨安（今杭州），1276 年元軍進入。",
+        "zh-CN": "南宋都城临安（今杭州），1276 年元军进入。",
+        "en": "Southern Song capital (modern Hangzhou); entered by Yuan in 1276."
+      },
+      "territoryId": "jiangnan-song",
+      "phases": [
+        1,
+        2,
+        4
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "chanyuan-1005",
+      "year": 1005,
+      "yearLabel": {
+        "zh-HK": "1005 年",
+        "zh-CN": "1005 年",
+        "en": "1005"
+      },
+      "stepLabel": {
+        "zh-HK": "澶淵之盟",
+        "zh-CN": "澶渊之盟",
+        "en": "1005 Treaty"
+      },
+      "balanceNote": {
+        "zh-HK": "宋遼訂立澶淵之盟，宋交歲幣換取邊境長期安定與往來。",
+        "zh-CN": "宋辽订立澶渊之盟，宋交岁币换取边境长期安定与往来。",
+        "en": "Song paid annual silk and silver for lasting peace and trade with Liao."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1005 年澶淵之盟與歲幣",
+        "zh-CN": "1005 年澶渊之盟与岁币",
+        "en": "Treaty of Chanyuan (1005)"
+      },
+      "summary": {
+        "zh-HK": "1005 年，北宋與遼訂立澶淵之盟，約定宋每年交給遼銀和絹，稱為「歲幣」。此後宋遼邊境長期較為安定，商旅往來亦增加；北宋與西北的西夏則時戰時和。",
+        "zh-CN": "1005 年，北宋与辽订立澶渊之盟，约定宋每年交给辽银和绢，称为「岁币」。此后宋辽边境长期较为安定，商旅往来亦增加；北宋与西北的西夏则时战时和。",
+        "en": "In 1005 Northern Song and Liao signed the Treaty of Chanyuan: Song paid annual silver and silk, bringing long border stability and trade while alternating war and peace with Western Xia."
+      },
+      "keyTakeaway": {
+        "zh-HK": "澶淵之盟反映北宋以財政換取和平，同時須面對西夏與內部財政壓力。",
+        "zh-CN": "澶渊之盟反映北宋以财政换取和平，同时须面对西夏与内部财政压力。",
+        "en": "Chanyuan traded annual payments for peace while fiscal strains persisted."
+      },
+      "ownership": {
+        "yanyun-north": "liao",
+        "northwest-xia": "xixia",
+        "north-china": "song",
+        "huai-han-front": "song",
+        "jiangnan-song": "song"
+      },
+      "arrows": [
+        {
+          "id": "liao-chanyuan",
+          "from": [
+            565,
+            57.8
+          ],
+          "to": [
+            518.5,
+            262.7
+          ],
+          "controlPoint": [
+            565.2,
+            165.6
+          ],
+          "label": {
+            "zh-HK": "遼軍南壓",
+            "zh-CN": "辽军南压",
+            "en": "Liao push"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 598,
+            "y": 158
+          },
+          "labelPosEn": {
+            "x": 602,
+            "y": 156
+          }
+        },
+        {
+          "id": "bianjing-chanyuan",
+          "from": [
+            491,
+            311
+          ],
+          "to": [
+            518.5,
+            262.7
+          ],
+          "controlPoint": [
+            525.6,
+            298.7
+          ],
+          "label": {
+            "zh-HK": "歲幣邊貿",
+            "zh-CN": "岁币边贸",
+            "en": "Treaty trade"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 580,
+            "y": 296
+          },
+          "labelPosEn": {
+            "x": 586,
+            "y": 296
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "youzhou",
+        "chanyuan",
+        "bianjing",
+        "xingqing"
+      ],
+      "relatedFigures": [
+        "zhao-kuangyin",
+        "fan-zhongyan"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "jingkang-1127",
+      "year": 1127,
+      "yearLabel": {
+        "zh-HK": "1125–1127 年",
+        "zh-CN": "1125–1127 年",
+        "en": "1125–1127"
+      },
+      "stepLabel": {
+        "zh-HK": "靖康南渡",
+        "zh-CN": "靖康南渡",
+        "en": "1127 South"
+      },
+      "balanceNote": {
+        "zh-HK": "1125 年金滅遼，1127 年攻陷汴京，宋室南渡建立南宋。",
+        "zh-CN": "1125 年金灭辽，1127 年攻陷汴京，宋室南渡建立南宋。",
+        "en": "Jin destroys Liao (1125) and takes Bianjing (1127); Song moves south."
+      },
+      "fallen": "liao",
+      "label": {
+        "zh-HK": "金滅遼與 1127 年宋室南渡",
+        "zh-CN": "金灭辽与 1127 年宋室南渡",
+        "en": "Fall of Bianjing and southern crossing (1127)"
+      },
+      "summary": {
+        "zh-HK": "1125 年金滅遼，兩年後（1127 年）攻陷汴京，北宋滅亡。宋高宗在南方重建朝廷，後來定都臨安（今杭州），史稱「南渡」。北方移民也帶來農耕與手工業技術。",
+        "zh-CN": "1125 年金灭辽，两年后（1127 年）攻陷汴京，北宋灭亡。宋高宗在南方重建朝廷，后来定都临安（今杭州），史称「南渡」。北方移民也带来农耕与手工业技术。",
+        "en": "Jin toppled Liao in 1125 and took Bianjing in 1127, ending Northern Song. Emperor Gaozong rebuilt the court in the south at Lin’an as migrants carried farming and craft skills."
+      },
+      "keyTakeaway": {
+        "zh-HK": "南渡既改變政治疆界，也推動南方經濟與海上貿易起飛。",
+        "zh-CN": "南渡既改变政治疆界，也推动南方经济与海上贸易起飞。",
+        "en": "The 1127 crossing redrew borders and accelerated southern economic growth."
+      },
+      "ownership": {
+        "yanyun-north": "jin",
+        "northwest-xia": "xixia",
+        "north-china": "jin",
+        "huai-han-front": "song",
+        "jiangnan-song": "song"
+      },
+      "arrows": [
+        {
+          "id": "jin-bianjing",
+          "from": [
+            565,
+            57.8
+          ],
+          "to": [
+            491,
+            311
+          ],
+          "controlPoint": [
+            553,
+            191.7
+          ],
+          "label": {
+            "zh-HK": "金軍南下",
+            "zh-CN": "金军南下",
+            "en": "Jin south"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 598,
+            "y": 174
+          },
+          "labelPosEn": {
+            "x": 602,
+            "y": 172
+          }
+        },
+        {
+          "id": "song-south-crossing",
+          "from": [
+            491,
+            311
+          ],
+          "to": [
+            739.6,
+            522.3
+          ],
+          "controlPoint": [
+            630.8,
+            398.4
+          ],
+          "label": {
+            "zh-HK": "宋室南渡",
+            "zh-CN": "宋室南渡",
+            "en": "Court south"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 678,
+            "y": 386
+          },
+          "labelPosEn": {
+            "x": 682,
+            "y": 384
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "youzhou",
+        "bianjing",
+        "linan"
+      ],
+      "relatedFigures": [
+        "wang-anshi",
+        "sima-guang"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "shaoxing-1141",
+      "year": 1141,
+      "yearLabel": {
+        "zh-HK": "1141 年",
+        "zh-CN": "1141 年",
+        "en": "1141"
+      },
+      "stepLabel": {
+        "zh-HK": "紹興和議",
+        "zh-CN": "绍兴和议",
+        "en": "1141 Peace"
+      },
+      "balanceNote": {
+        "zh-HK": "1141 年宋金達成紹興和議，東段大致以淮水為界形成南北對峙。",
+        "zh-CN": "1141 年宋金达成绍兴和议，东段大致以淮水为界形成南北对峙。",
+        "en": "The 1141 Shaoxing accord roughly sets the eastern border along the Huai River."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1141 年紹興和議與淮水為界",
+        "zh-CN": "1141 年绍兴和议与淮水为界",
+        "en": "Shaoxing Accord (1141) and the Huai frontier"
+      },
+      "summary": {
+        "zh-HK": "南宋抗金名將岳飛等曾北伐牽制金軍，但朝廷最終於 1141 年與金達成紹興和議，東段大致以淮水為界，形成宋金南北對峙，南方得以相對安定發展海外貿易。",
+        "zh-CN": "南宋抗金名将岳飞等曾北伐牵制金军，但朝廷最终于 1141 年与金达成绍兴和议，东段大致以淮水为界，形成宋金南北对峙，南方得以相对安定发展海外贸易。",
+        "en": "After campaigns including Yue Fei’s defence, Southern Song and Jin signed the 1141 Shaoxing Accord, roughly setting the eastern line along the Huai River."
+      },
+      "keyTakeaway": {
+        "zh-HK": "淮水防線分隔南北政權，也讓東南港口在和平間隙興盛。",
+        "zh-CN": "淮水防线分隔南北政权，也让东南港口在和平间隙兴盛。",
+        "en": "The Huai River divided Jin and Song, giving southern ports room to expand trade."
+      },
+      "ownership": {
+        "yanyun-north": "jin",
+        "northwest-xia": "xixia",
+        "north-china": "jin",
+        "huai-han-front": "song",
+        "jiangnan-song": "song"
+      },
+      "arrows": [
+        {
+          "id": "xiangyang-bianjing",
+          "from": [
+            403.9,
+            448.3
+          ],
+          "to": [
+            491,
+            311
+          ],
+          "controlPoint": [
+            427.2,
+            366.8
+          ],
+          "label": {
+            "zh-HK": "北伐牽制",
+            "zh-CN": "北伐牵制",
+            "en": "Northern push"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 400,
+            "y": 368
+          },
+          "labelPosEn": {
+            "x": 396,
+            "y": 366
+          }
+        },
+        {
+          "id": "huai-border-line",
+          "from": [
+            513.1,
+            430.7
+          ],
+          "to": [
+            677.7,
+            369.7
+          ],
+          "controlPoint": [
+            594.2,
+            408.5
+          ],
+          "waypoints": [
+            [
+              513.1,
+              430.7
+            ],
+            [
+              594.2,
+              408.5
+            ],
+            [
+              677.7,
+              369.7
+            ]
+          ],
+          "label": {
+            "zh-HK": "淮水為界",
+            "zh-CN": "淮水为界",
+            "en": "Huai border"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 644,
+            "y": 404
+          },
+          "labelPosEn": {
+            "x": 648,
+            "y": 402
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "bianjing",
+        "xiangyang",
+        "linan"
+      ],
+      "relatedFigures": [
+        "yue-fei"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "mongol-xia-jin",
+      "year": 1234,
+      "yearLabel": {
+        "zh-HK": "1227–1234 年",
+        "zh-CN": "1227–1234 年",
+        "en": "1227–1234"
+      },
+      "stepLabel": {
+        "zh-HK": "蒙古滅夏金",
+        "zh-CN": "蒙古灭夏金",
+        "en": "1227–1234"
+      },
+      "balanceNote": {
+        "zh-HK": "蒙古先後滅西夏（1227）與金（1234），直接威脅南宋。",
+        "zh-CN": "蒙古先后灭西夏（1227）与金（1234），直接威胁南宋。",
+        "en": "Mongols conquer Western Xia (1227) and Jin (1234), confronting Song directly."
+      },
+      "fallen": "jin",
+      "label": {
+        "zh-HK": "蒙古先後滅西夏與金",
+        "zh-CN": "蒙古先后灭西夏与金",
+        "en": "Mongols conquer Western Xia and Jin"
+      },
+      "summary": {
+        "zh-HK": "13 世紀初蒙古崛起後，於 1227 年滅西夏、1234 年滅金，南宋失去北方緩衝，必須直接面對蒙古軍隊沿漢水與長江中下游的壓力。",
+        "zh-CN": "13 世纪初蒙古崛起后，于 1227 年灭西夏、1234 年灭金，南宋失去北方缓冲，必须直接面对蒙古军队沿汉水与长江中下游的压力。",
+        "en": "After conquering Western Xia (1227) and Jin (1234), the Mongols erased Song’s northern buffer and pressed toward the Han and Yangzi lines."
+      },
+      "keyTakeaway": {
+        "zh-HK": "金亡之後，南宋直面更強大的蒙古政權。",
+        "zh-CN": "金亡之后，南宋直面更强大的蒙古政权。",
+        "en": "Once Jin fell, Southern Song faced the Mongol Empire with no northern buffer."
+      },
+      "ownership": {
+        "yanyun-north": "mongol",
+        "northwest-xia": "mongol",
+        "north-china": "mongol",
+        "huai-han-front": "song",
+        "jiangnan-song": "song"
+      },
+      "arrows": [
+        {
+          "id": "xia-bianjing",
+          "from": [
+            182,
+            123.2
+          ],
+          "to": [
+            491,
+            311
+          ],
+          "controlPoint": [
+            347.9,
+            198.3
+          ],
+          "label": {
+            "zh-HK": "西路滅夏",
+            "zh-CN": "西路灭夏",
+            "en": "West drive"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 356,
+            "y": 184
+          },
+          "labelPosEn": {
+            "x": 360,
+            "y": 182
+          }
+        },
+        {
+          "id": "youzhou-bianjing",
+          "from": [
+            565,
+            57.8
+          ],
+          "to": [
+            491,
+            311
+          ],
+          "controlPoint": [
+            551,
+            191.1
+          ],
+          "label": {
+            "zh-HK": "南下滅金",
+            "zh-CN": "南下灭金",
+            "en": "End Jin"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 598,
+            "y": 174
+          },
+          "labelPosEn": {
+            "x": 602,
+            "y": 172
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "xingqing",
+        "youzhou",
+        "bianjing"
+      ],
+      "relatedFigures": [
+        "kublai"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "linan-1276",
+      "year": 1276,
+      "yearLabel": {
+        "zh-HK": "1276–1279 年",
+        "zh-CN": "1276–1279 年",
+        "en": "1276–1279"
+      },
+      "stepLabel": {
+        "zh-HK": "臨安陷落",
+        "zh-CN": "临安陷落",
+        "en": "1276–1279"
+      },
+      "balanceNote": {
+        "zh-HK": "1276 年元軍進入臨安；宋室沿海撤退經今香港一帶，1279 年崖山戰敗。",
+        "zh-CN": "1276 年元军进入临安；宋室沿海撤退经今香港一带，1279 年崖山战败。",
+        "en": "Yuan takes Lin’an (1276); coastal retreat leads past Hong Kong to Yamen (1279)."
+      },
+      "fallen": "song",
+      "label": {
+        "zh-HK": "1276 年元軍入臨安至 1279 年崖山",
+        "zh-CN": "1276 年元军入临安至 1279 年崖山",
+        "en": "Fall of Lin’an (1276) and retreat toward Yamen (1279)"
+      },
+      "summary": {
+        "zh-HK": "1271 年忽必烈建「大元」時，南宋仍在臨安。1276 年元軍攻入臨安，部分宋臣帶着幼主沿海撤退，九龍宋王臺便與這段傳說有關；至 1279 年崖山海戰失利，南宋滅亡。",
+        "zh-CN": "1271 年忽必烈建「大元」时，南宋仍在临安。1276 年元军攻入临安，部分宋臣带着幼主沿海撤退，九龙宋王台便与这段传说有关；至 1279 年崖山海战失利，南宋灭亡。",
+        "en": "Even after Kublai proclaimed Yuan in 1271, Southern Song held Lin’an until 1276. Loyalist remnants retreated south past Kowloon (Sung Wong Toi tradition) before falling at Yamen in 1279."
+      },
+      "keyTakeaway": {
+        "zh-HK": "建元（1271）與滅宋（1279）相隔八年，不可混為同一年。",
+        "zh-CN": "建元（1271）与灭宋（1279）相隔八年，不可混为同一年。",
+        "en": "Founding Yuan (1271) and ending Southern Song (1279) were eight years apart."
+      },
+      "ownership": {
+        "yanyun-north": "mongol",
+        "northwest-xia": "mongol",
+        "north-china": "mongol",
+        "huai-han-front": "mongol",
+        "jiangnan-song": "mongol"
+      },
+      "arrows": [
+        {
+          "id": "xiangyang-linan",
+          "from": [
+            403.9,
+            448.3
+          ],
+          "to": [
+            739.6,
+            522.3
+          ],
+          "controlPoint": [
+            576.9,
+            461.9
+          ],
+          "label": {
+            "zh-HK": "元軍入臨安",
+            "zh-CN": "元军入临安",
+            "en": "To Lin’an"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 582,
+            "y": 454
+          },
+          "labelPosEn": {
+            "x": 586,
+            "y": 452
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "xiangyang",
+        "linan"
+      ],
+      "relatedFigures": [
+        "wen-tianxiang",
+        "kublai"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

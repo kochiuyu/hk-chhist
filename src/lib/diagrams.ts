@@ -41,6 +41,9 @@ import chibiThreeKingdomsBalance from '../data/s1/diagrams/chibi-three-kingdoms-
 import weiJinGentryPedigree from '../data/s1/diagrams/wei-jin-gentry-pedigree.json';
 import suiGrandCanalWaterways from '../data/s1/diagrams/sui-grand-canal-waterways.json';
 import lateTangCentralWeakness from '../data/s1/diagrams/late-tang-central-weakness.json';
+import songCentralizationPolicy from '../data/s2/diagrams/song-centralization-policy.json';
+import songJiaoziCommerce from '../data/s2/diagrams/song-jiaozi-commerce.json';
+import yuanProvincesFourClasses from '../data/s2/diagrams/yuan-provinces-four-classes.json';
 import type {
   DiagramAnchor,
   DiagramEdge,
@@ -93,6 +96,9 @@ export const institutionalDiagrams: InstitutionalDiagramData[] = [
   weiJinGentryPedigree as unknown as InstitutionalDiagramData,
   suiGrandCanalWaterways as unknown as InstitutionalDiagramData,
   lateTangCentralWeakness as unknown as InstitutionalDiagramData,
+  songCentralizationPolicy as unknown as InstitutionalDiagramData,
+  songJiaoziCommerce as unknown as InstitutionalDiagramData,
+  yuanProvincesFourClasses as unknown as InstitutionalDiagramData,
 ];
 
 export const diagramsById = new Map(institutionalDiagrams.map((item) => [item.id, item]));

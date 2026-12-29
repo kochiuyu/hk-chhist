@@ -49,6 +49,9 @@ The interactive SVG diagrams on this site and the later `video-factory` renderer
 | `src/data/s1/diagrams/wei-jin-gentry-pedigree.json` | How the Nine-Rank System reinforced pedigree across generations alongside estates, pure conversation and the 353 Lanting gathering. Topic: `wei-jin-culture`. |
 | `src/data/s1/diagrams/sui-grand-canal-waterways.json` | How the four Sui Grand Canal sections linked five east-flowing river basins around Luoyang. Topic: `sui-grand-canal`. |
 | `src/data/s1/diagrams/late-tang-central-weakness.json` | Why Tang remained weak after recovering the capitals: fanzhen, eunuch guards, Niu–Li factionalism, Huang Chao and 907 fall. Topic: `an-lushan-tang-decline`. |
+| `src/data/s2/diagrams/song-centralization-policy.json` | S2 Song–Yuan: early Song strong-trunk / weak-branches and civil-over-military policy and trade-offs. Topic: `five-dynasties-song-unification`. |
+| `src/data/s2/diagrams/song-jiaozi-commerce.json` | S2 Song–Yuan: early paper money (jiaozi), Bianjing open markets, shibosi ports and Hong Kong coastal trades. Topic: `song-politics-economy`. |
+| `src/data/s2/diagrams/yuan-provinces-four-classes.json` | S2 Song–Yuan: Branch Secretariats (xingsheng), relay stations, Xuanzhengyuan and four-class hierarchy. Topic: `yuan-governance`. |
 | `src/lib/diagrams.ts` | Loads the registered diagram files, indexes them by topic, and computes edge paths from node boxes. |
 | `src/components/InstitutionalDiagram.astro` | Publication-grade SVG renderer with mode tabs, Prev / Next / Play, and clickable node notes. |
 

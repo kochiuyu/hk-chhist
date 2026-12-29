@@ -51,6 +51,9 @@ const diagrams = [
   'wei-jin-gentry-pedigree',
   'sui-grand-canal-waterways',
   'late-tang-central-weakness',
+  'song-centralization-policy',
+  'song-jiaozi-commerce',
+  'yuan-provinces-four-classes',
 ];
 const locales = [
   ['zh-HK', ''],
