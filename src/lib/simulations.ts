@@ -1,16 +1,25 @@
 import chinaBaseMap from '../data/simulations/china-base-map.json';
+import eurasiaSilkRoadBaseMap from '../data/simulations/eurasia-silk-road-base-map.json';
+import middleYangtzeHuaiBaseMap from '../data/simulations/middle-yangtze-huai-base-map.json';
 import westernZhouSpringAutumn from '../data/s1/simulations/western-zhou-spring-autumn.json';
 import qinUnificationWar from '../data/s1/simulations/qin-unification-war.json';
 import qinExpansionCollapse from '../data/s1/simulations/qin-expansion-collapse.json';
 import chuHanContention from '../data/s1/simulations/chu-han-contention.json';
+import hanXiongnuSilkRoad from '../data/s1/simulations/han-xiongnu-silk-road.json';
 import threeKingdomsJin from '../data/s1/simulations/three-kingdoms-jin.json';
+import chibiFeishuiTactical from '../data/s1/simulations/chibi-feishui-tactical.json';
 import yongjiaFeishui from '../data/s1/simulations/yongjia-feishui-southern-northern.json';
 import suiGrandCanal from '../data/s1/simulations/sui-grand-canal.json';
+import tangEmpireMaritimeRoutes from '../data/s1/simulations/tang-empire-maritime-routes.json';
 import anLushanRebellion from '../data/s1/simulations/an-lushan-rebellion.json';
 import type { SimulationBaseMap, WarSimulationData } from './types';
 
+export const DEFAULT_SIMULATION_MAP_ID = 'china-warring-states';
+
 export const simulationMaps: Record<string, SimulationBaseMap> = {
   [chinaBaseMap.id]: chinaBaseMap as unknown as SimulationBaseMap,
+  [eurasiaSilkRoadBaseMap.id]: eurasiaSilkRoadBaseMap as unknown as SimulationBaseMap,
+  [middleYangtzeHuaiBaseMap.id]: middleYangtzeHuaiBaseMap as unknown as SimulationBaseMap,
 };
 
 export const warSimulations: WarSimulationData[] = [
@@ -18,9 +27,12 @@ export const warSimulations: WarSimulationData[] = [
   qinUnificationWar as unknown as WarSimulationData,
   qinExpansionCollapse as unknown as WarSimulationData,
   chuHanContention as unknown as WarSimulationData,
+  hanXiongnuSilkRoad as unknown as WarSimulationData,
   threeKingdomsJin as unknown as WarSimulationData,
+  chibiFeishuiTactical as unknown as WarSimulationData,
   yongjiaFeishui as unknown as WarSimulationData,
   suiGrandCanal as unknown as WarSimulationData,
+  tangEmpireMaritimeRoutes as unknown as WarSimulationData,
   anLushanRebellion as unknown as WarSimulationData,
 ];
 
@@ -32,8 +44,8 @@ for (const simulation of warSimulations) {
   simulationsByTopic.set(simulation.topicId, list);
 }
 
-export function getSimulationMap(id: string): SimulationBaseMap {
-  const map = simulationMaps[id];
+export function getSimulationMap(id?: string): SimulationBaseMap {
+  const map = simulationMaps[id || DEFAULT_SIMULATION_MAP_ID];
   if (!map) throw new Error(`Unknown simulation map: ${id}`);
   return map;
 }

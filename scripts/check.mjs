@@ -81,7 +81,21 @@ for (const grade of ['s1', 's2', 's3']) {
 }
 
 const chinaBaseMap = readJson('src/data/simulations/china-base-map.json');
+const eurasiaBaseMap = readJson('src/data/simulations/eurasia-silk-road-base-map.json');
+const yangtzeHuaiBaseMap = readJson('src/data/simulations/middle-yangtze-huai-base-map.json');
 walkLocalized(chinaBaseMap, 'simulations.baseMap');
+walkLocalized(eurasiaBaseMap, 'simulations.eurasiaBaseMap');
+walkLocalized(yangtzeHuaiBaseMap, 'simulations.yangtzeHuaiBaseMap');
+const simulationMaps = {
+  'china-warring-states': chinaBaseMap,
+  'eurasia-silk-road': eurasiaBaseMap,
+  'middle-yangtze-huai': yangtzeHuaiBaseMap,
+};
+if (eurasiaBaseMap.id !== 'eurasia-silk-road') fail('eurasia base map id mismatch');
+if (yangtzeHuaiBaseMap.id !== 'middle-yangtze-huai') fail('yangtze-huai base map id mismatch');
+if (eurasiaBaseMap.viewBox !== '0 0 960 640' || yangtzeHuaiBaseMap.viewBox !== '0 0 960 640') {
+  fail('batch 3 base maps must use viewBox 0 0 960 640');
+}
 {
   const figureIds = new Set(grades.s1.figures.map((figure) => figure.id));
   const comicIds = new Set(grades.s1.comics.map((comic) => comic.id));
@@ -149,6 +163,25 @@ walkLocalized(chinaBaseMap, 'simulations.baseMap');
       },
     },
     {
+      file: 'han-xiongnu-silk-road.json',
+      id: 'han-xiongnu-silk-road',
+      topicId: 'han-politics-exchange',
+      periodId: 'qin-han',
+      baseMapId: 'eurasia-silk-road',
+      phases: 5,
+      factions: 'han,xiongnu,western,central-asia',
+      places: {
+        changan: [108.94, 34.26],
+        dunhuang: [94.66, 40.14],
+        loulan: [89.91, 40.52],
+        qiuci: [82.96, 41.72],
+        shule: [75.99, 39.47],
+        dayuan: [71.78, 40.38],
+        yuezhi: [66.90, 36.76],
+        parthia: [51.39, 35.69],
+      },
+    },
+    {
       file: 'three-kingdoms-jin.json',
       id: 'three-kingdoms-jin',
       topicId: 'wei-jin-division',
@@ -163,6 +196,25 @@ walkLocalized(chinaBaseMap, 'simulations.baseMap');
         chibi: [113.62, 29.87],
         chengdu: [104.07, 30.67],
         jianye: [118.79, 32.06],
+      },
+    },
+    {
+      file: 'chibi-feishui-tactical.json',
+      id: 'chibi-feishui-tactical',
+      topicId: 'wei-jin-division',
+      periodId: 'three-kingdoms-jin-nb',
+      baseMapId: 'middle-yangtze-huai',
+      phases: 5,
+      factions: 'cao,sun-liu,qin,jin',
+      places: {
+        jiangling: [112.19, 30.35],
+        wulin: [113.57, 29.88],
+        chibi: [113.62, 29.87],
+        xiakou: [114.30, 30.59],
+        jianye: [118.79, 32.06],
+        shouyang: [116.79, 32.57],
+        luojian: [117.13, 32.65],
+        bagong: [116.99, 32.63],
       },
     },
     {
@@ -200,6 +252,26 @@ walkLocalized(chinaBaseMap, 'simulations.baseMap');
       },
     },
     {
+      file: 'tang-empire-maritime-routes.json',
+      id: 'tang-empire-maritime-routes',
+      topicId: 'tang-open-society',
+      periodId: 'sui-tang',
+      baseMapId: 'eurasia-silk-road',
+      phases: 5,
+      factions: 'tang,turk,tibet,overseas',
+      places: {
+        changan: [108.94, 34.26],
+        dunhuang: [94.66, 40.14],
+        lhasa: [91.17, 29.65],
+        nalanda: [85.44, 25.14],
+        yangzhou: [119.41, 32.39],
+        nara: [135.80, 34.69],
+        guangzhou: [113.26, 23.13],
+        tuenmun: [113.97, 22.39],
+        kedah: [100.49, 5.65],
+      },
+    },
+    {
       file: 'an-lushan-rebellion.json',
       id: 'an-lushan-rebellion',
       topicId: 'an-lushan-tang-decline',
@@ -221,8 +293,8 @@ walkLocalized(chinaBaseMap, 'simulations.baseMap');
 
   function rad(deg) { return (deg * Math.PI) / 180; }
   function round1(n) { return Math.round(n * 10) / 10; }
-  function project(lon, lat) {
-    const { lon0, lat0, standardParallels, fit } = chinaBaseMap.projection;
+  function project(map, lon, lat) {
+    const { lon0, lat0, standardParallels, fit } = map.projection;
     const [lat1, lat2] = standardParallels;
     const phi = rad(lat);
     const phi0 = rad(lat0);
@@ -247,7 +319,10 @@ walkLocalized(chinaBaseMap, 'simulations.baseMap');
     if (sim.topicId !== spec.topicId) fail(`${spec.id} topic mismatch`);
     if (sim.periodId !== spec.periodId) fail(`${spec.id} period mismatch`);
     if (!topicIds.has(sim.topicId)) fail(`${spec.id} unknown topic ${sim.topicId}`);
-    if (sim.baseMapId !== 'china-warring-states') fail(`${spec.id} base map mismatch`);
+    const expectedMapId = spec.baseMapId ?? 'china-warring-states';
+    if ((sim.baseMapId ?? 'china-warring-states') !== expectedMapId) fail(`${spec.id} base map mismatch`);
+    const baseMap = simulationMaps[expectedMapId];
+    if (!baseMap) fail(`${spec.id} unknown base map ${expectedMapId}`);
     if (sim.phases.length !== spec.phases) fail(`${spec.id} must have ${spec.phases} phases`);
     if (factionIds.join() !== spec.factions) fail(`${spec.id} faction order mismatch`);
     if (spec.territoriesMatchFactions && territoryIds.join() !== factionIds.join()) {
@@ -265,7 +340,7 @@ walkLocalized(chinaBaseMap, 'simulations.baseMap');
       if (spec.places?.[capital.id]) {
         const [lon, lat] = spec.places[capital.id];
         if (capital.lon !== lon || capital.lat !== lat) fail(`${spec.id} ${capital.id} lat/lon mismatch`);
-        const [x, y] = project(lon, lat);
+        const [x, y] = project(baseMap, lon, lat);
         if (capital.x !== x || capital.y !== y) fail(`${spec.id} ${capital.id} projection mismatch`);
       }
     }
