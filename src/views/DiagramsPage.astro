@@ -1,0 +1,118 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import InstitutionalDiagram from '../components/InstitutionalDiagram.astro';
+import { localeHref } from '../lib/i18n';
+import { uiText } from '../lib/data';
+import { institutionalDiagrams } from '../lib/diagrams';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<Base
+  locale={locale}
+  title={`${uiText('diagramHubTitle', locale)} · ${uiText('siteTitle', locale)}`}
+  description={uiText('diagramHubLede', locale)}
+>
+  <div class="diagram-hub">
+    <Crumbs locale={locale} items={[{ label: uiText('diagramHubTitle', locale) }]} />
+    <p class="kicker">{uiText('diagramKicker', locale)}</p>
+    <h1>{uiText('diagramHubTitle', locale)}</h1>
+    <p class="lede">{uiText('diagramHubLede', locale)}</p>
+    <p class="note">{uiText('diagramHubNote', locale)}</p>
+    <p class="note no-print">
+      <a href={localeHref(locale, 'simulations', base)}>{uiText('simHubLink', locale)}</a>
+    </p>
+
+    <nav class="diagram-tabs no-print" aria-label={uiText('diagramHubTitle', locale)}>
+      {institutionalDiagrams.map((diagram, index) => (
+        <a
+          href={`#diagram-${diagram.id}`}
+          data-diagram-tab={diagram.id}
+          aria-current={index === 0 ? 'true' : undefined}
+        >
+          {diagram.title[locale]}
+        </a>
+      ))}
+    </nav>
+
+    {institutionalDiagrams.map((diagram, index) => (
+      <div class="diagram-panel" data-diagram-panel={diagram.id} hidden={index !== 0}>
+        <InstitutionalDiagram locale={locale} diagram={diagram} />
+      </div>
+    ))}
+
+    <ul class="grid">
+      {institutionalDiagrams.map((diagram) => (
+        <li class="card">
+          <p class="kicker">{uiText(diagram.grade, locale)}</p>
+          <h2>{diagram.title[locale]}</h2>
+          <p>{diagram.subtitle[locale]}</p>
+          <p>
+            <a href={`#diagram-${diagram.id}`}>{uiText('diagramShow', locale)}</a>
+            {' · '}
+            <a href={localeHref(locale, `${diagram.grade}/${diagram.periodId}/${diagram.topicId}`, base)}>
+              {uiText('diagramOpenLesson', locale)} →
+            </a>
+          </p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</Base>
+
+<script>
+  const tabs = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-diagram-tab]'));
+  const panels = Array.from(document.querySelectorAll<HTMLElement>('[data-diagram-panel]'));
+  function show(id: string) {
+    for (const tab of tabs) {
+      if (tab.dataset.diagramTab === id) tab.setAttribute('aria-current', 'true');
+      else tab.removeAttribute('aria-current');
+    }
+    for (const panel of panels) panel.hidden = panel.dataset.diagramPanel !== id;
+  }
+  function fromHash() {
+    const id = location.hash.replace(/^#diagram-/, '');
+    if (tabs.some((tab) => tab.dataset.diagramTab === id)) show(id);
+  }
+  tabs.forEach((tab) => {
+    tab.addEventListener('click', (event) => {
+      event.preventDefault();
+      const id = tab.dataset.diagramTab!;
+      history.replaceState(null, '', `#diagram-${id}`);
+      show(id);
+    });
+  });
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+</script>
+
+<style>
+  .diagram-hub h1 { margin-bottom: 0.35rem; }
+  .diagram-hub .lede, .diagram-hub .note { margin: 0.3rem 0 0.55rem; }
+  .diagram-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.8rem 0 0.4rem;
+  }
+  .diagram-tabs a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.35rem 0.75rem;
+    border: 1px solid var(--line);
+    background: var(--paper);
+    text-decoration: none;
+    font-weight: 650;
+  }
+  .diagram-tabs a[aria-current] {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: var(--on-teal);
+  }
+  .diagram-panel[hidden] { display: none; }
+</style>

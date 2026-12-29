@@ -61,6 +61,7 @@ for (const prefix of localePrefixes) {
   expected.push(`${prefix}revision/`);
   expected.push(`${prefix}revision/missed/`);
   expected.push(`${prefix}simulations/`);
+  expected.push(`${prefix}diagrams/`);
 }
 
 const simulations = [
@@ -98,6 +99,37 @@ for (const prefix of localePrefixes) {
     if (!html.includes(`data-war-sim="${simulation.id}"`)) fail(`${file} does not embed simulation ${simulation.id}`);
     if (!html.includes(`id="sim-${simulation.id}"`)) fail(`${file} missing simulation anchor sim-${simulation.id}`);
     if (!html.includes('id="war-simulation"')) fail(`${file} missing war-simulation anchor`);
+  }
+  const diagrams = [
+    JSON.parse(readFileSync('src/data/s1/diagrams/western-zhou-feudalism.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s1/diagrams/qin-central-commandery.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s1/diagrams/nine-rank-vs-imperial-exam.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s1/diagrams/tang-three-departments.json', 'utf8')),
+  ];
+  const diagramHub = join(DIST, `${prefix}diagrams/index.html`);
+  if (existsSync(diagramHub)) {
+    const html = readFileSync(diagramHub, 'utf8');
+    for (const diagram of diagrams) {
+      if (!html.includes(`data-inst-diagram="${diagram.id}"`)) fail(`${diagramHub} missing diagram ${diagram.id}`);
+      if (!html.includes(diagram.title[locale])) fail(`${diagramHub} missing ${locale} title for ${diagram.id}`);
+    }
+  }
+  for (const diagram of diagrams) {
+    const topics = [diagram.topicId, ...(diagram.alsoTopicIds ?? [])];
+    for (const topicId of topics) {
+      const periodId = topicId === 'wei-jin-culture' ? 'three-kingdoms-jin-nb' : diagram.periodId;
+      const route = `${prefix}${diagram.grade}/${periodId}/${topicId}/`;
+      const file = join(DIST, route, 'index.html');
+      if (!existsSync(file)) {
+        fail(`missing diagram lesson route ${BASE}/${route}`);
+        continue;
+      }
+      const html = readFileSync(file, 'utf8');
+      if (!html.includes(`data-inst-diagram="${diagram.id}"`)) fail(`${file} does not embed diagram ${diagram.id}`);
+      if (!html.includes(`id="diagram-${diagram.id}"`)) fail(`${file} missing diagram anchor diagram-${diagram.id}`);
+      if (!html.includes('id="institutional-diagram"')) fail(`${file} missing institutional-diagram anchor`);
+      if (!html.includes(diagram.title[locale])) fail(`${file} missing ${locale} diagram title ${diagram.id}`);
+    }
   }
   for (const path of ['', 'paper/', 'exams/', 's4/', 's5/', 's6/']) expected.push(prefix + 'studies/' + path);
   for (const period of curriculum.periods) {

@@ -1,0 +1,77 @@
+# Institutional diagram JSON schema
+
+The interactive SVG diagrams on this site and the later `video-factory` renderer share the same JSON files under `src/data/s1/diagrams/`. Coordinates live in a fixed `960 × 560` viewBox. The website draws nodes, edges, step highlights and the inspection panel from these fields. A later renderer can read the same nodes, edges and trilingual strings without scraping HTML.
+
+## Files
+
+| File | Role |
+| --- | --- |
+| `src/data/s1/diagrams/western-zhou-feudalism.json` | Western Zhou lineage, ranks, reciprocal duties and the weakening of enfeoffment. Topic: `western-zhou-feudal`. |
+| `src/data/s1/diagrams/qin-central-commandery.json` | Qin Three Lords and Nine Ministers, commanderies and counties, compared with Zhou enfeoffment. Topic: `qin-unification`. |
+| `src/data/s1/diagrams/nine-rank-vs-imperial-exam.json` | Nine-rank assessments compared with Sui–Tang examinations. Topic: `sui-kaihuang`. Also embedded on `wei-jin-culture`. |
+| `src/data/s1/diagrams/tang-three-departments.json` | Zhenguan edict workflow through the Three Departments and Six Ministries. Topic: `tang-founding-prosperity`. |
+| `src/lib/diagrams.ts` | Loads the four files, indexes them by topic, and computes edge paths from node boxes. |
+| `src/components/InstitutionalDiagram.astro` | Publication-grade SVG renderer with mode tabs, Prev / Next / Play, and clickable node notes. |
+
+Register a later diagram by adding another JSON file and importing it in `src/lib/diagrams.ts`. Keep `viewBox` at `"0 0 960 560"`.
+
+## Top-level fields
+
+- `id`, `grade`, `topicId`, `periodId`
+- optional `alsoTopicIds[]` for a second lesson that should embed the same diagram
+- `viewBox`: always `"0 0 960 560"`
+- trilingual `title`, `subtitle`, `disclaimer` (`zh-HK`, `zh-CN`, `en`)
+- `nodes[]`, `edges[]`, `modes[]`
+
+Do not invent dates, quotations or offices that the S1 lessons and glossary do not support. The one named historical judgement used here is the Jin assessment of the nine-rank abuse, 「上品無寒門，下品無勢族」, which later histories attribute to Liu Yi.
+
+## Nodes
+
+Each node is an archival card in viewBox space:
+
+- `id`
+- `kind`: `seal` (imperial or ritual authority), `card` (office or rank), `box` (stage or comparison cell), `band` (wide summary bar)
+- `tone`: `cinnabar`, `jade`, `ochre`, `ink`, `paper`
+- `x`, `y`, `w`, `h`: top-left corner and size. Keep at least 8 units inside the viewBox. Leave gutters so labels and arrows do not collide.
+- trilingual `label`
+- optional trilingual `sublabel` for a second line
+- trilingual `note`: the inspection-panel explanation shown when a reader clicks or focuses the node
+
+Keep labels short. Put the teaching sentence in `note`, not in the SVG card.
+
+## Edges
+
+Each edge is an arrow between two node ids:
+
+- `id`, `from`, `to`
+- `route`: `straight`, `orthogonal` or `curve`
+- `style`: `solid` or `dashed` (use dashed for a return or check, such as 封駁退回)
+- `tone`
+- `fromAnchor` / `toAnchor`: `top`, `bottom`, `left`, `right`
+- optional `mid`: shared y for vertical orthogonal elbows, or shared x for horizontal elbows
+- optional `curve`: horizontal bend in viewBox units for `curve` routes
+- optional trilingual `label`, `labelOffset` `{x, y}`, and English `labelOffsetEn`
+
+`video-factory` can recompute the same path: take the named anchors, insert the orthogonal mid-line or quadratic control point, then stop the stem short of a triangular arrowhead.
+
+## Modes and steps
+
+`modes[]` are the tab labels, such as 等級結構 or 對比模式. Each mode has one or more `steps[]`.
+
+Each step contains:
+
+- `id`
+- trilingual `label`, `summary`, `takeaway`
+- `visibleNodes[]`, `highlightNodes[]`
+- `visibleEdges[]`, `highlightEdges[]`
+
+Playback walks the steps of the current mode. Hidden nodes and edges stay in the file so a renderer can fade them rather than rebuild the layout. Highlighted items use the cinnabar or jade accent; other visible items stay in ink.
+
+## Interaction contract
+
+1. Mode tabs switch the teaching frame.
+2. Prev / Next / Play move through that mode’s steps.
+3. Clicking or pressing Enter on a node opens the trilingual `note`.
+4. The inspection panel sits beside the SVG on a wide screen and below it on a narrow screen.
+
+The website uses these rules for classroom playback. `video-factory` can ignore the controls and treat `modes[].steps[]` as a shot list.
