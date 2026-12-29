@@ -174,9 +174,10 @@ npm run dev
 npm run check
 npm run build
 npm run check:dist
+npm run check:nameplates
 ```
 
-`npm run check` validates curriculum and S1–S3 data, locale completeness, quiz integrity, comic-strip schema and artwork files, figure portrait paths, and TypeScript. `npm run check:dist` confirms the built locale routes and internal links under the `/hk-chhist` base path, including fragment targets. It also checks each document’s language, main heading, duplicate IDs and links between controls and their labels, that every comic series renders on its lesson page in all three locales with working image and nameplate links, and that figure portraits appear on the directory and profile pages.
+`npm run check` validates curriculum and S1–S3 data, locale completeness, quiz integrity, comic-strip schema and artwork files, figure portrait paths, and TypeScript. `npm run check:dist` confirms the built locale routes and internal links under the `/hk-chhist` base path, including fragment targets. It also checks each document’s language, main heading, duplicate IDs and links between controls and their labels, that every comic series renders on its lesson page in all three locales with working image and nameplate links, and that figure portraits appear on the directory and profile pages. `npm run check:nameplates` uses Chromium to confirm comic nameplates stay inside their gold borders on desktop and mobile in all three locales. GitHub Actions runs that nameplate check on every pull request. Antigravity’s portrait and comic handoff is in [`docs/antigravity-comic-workflow.md`](docs/antigravity-comic-workflow.md).
 
 After building, run `npm run check:browser` for the optional local Chromium checks. They start and stop an Astro preview on the loopback interface, exercise navigation, term lookups, map recall, filters, quiz retries, draft transfer across browser profiles and print modes, and check glossary links and manual answers with JavaScript disabled. The development dependency `playwright-core` uses an existing browser. Set `CHROMIUM_PATH` if Chromium or Chrome is installed outside the usual Linux paths.
 
@@ -188,4 +189,4 @@ The automated checks run locally. For changes to an excerpt, follow the citation
 
 ## Deployment
 
-Pushes to `main` run `.github/workflows/deploy.yml` and publish `dist/` with GitHub Pages Actions.
+Pushes to `main` run `.github/workflows/deploy.yml` and publish `dist/` with GitHub Pages Actions. Pull requests run the same data, type, build, and dist checks, plus `npm run check:nameplates`.

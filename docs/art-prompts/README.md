@@ -4,9 +4,9 @@ This folder is the GitHub record for historical figure portraits and comic-panel
 
 ## Division of labor
 
-**Antigravity** generates canonical historical figure portraits and raw, text-free 4:3 comic panels. It pushes both the images and the exact prompts used to feature branches. It never pushes directly to `main`.
+**Antigravity** follows the end-to-end procedure in [`docs/antigravity-comic-workflow.md`](../antigravity-comic-workflow.md): pull latest `main`, work on `art/<wave-slug>`, generate portraits and text-free comic panels, log verbatim prompts, wire `figures.json` / `comics.json`, run the verification commands, push the feature branch, and open a pull request against `main` with `gh pr create --base main`. It never pushes directly to `main` and never merges.
 
-**HK-ChHist-Web** authors specs, inspects artwork, wires `figures.json` / `comics.json`, builds trilingual overlays (`zh-HK`, `zh-CN`, `en`), runs Playwright QA (`npm run check:nameplates`), and manages pull requests.
+**HK-ChHist-Web** authors specs, reviews artwork and wiring, and inspects the pull request. GitHub Actions runs `npm run check:nameplates` on every pull request.
 
 ## Canonical file paths
 
@@ -144,7 +144,7 @@ Wave 4 Antigravity branch: `art/s1-wave4-comics`, or `art/comic-<slug>` for a si
 
 ## Antigravity quick start — S1 Wave 1, Wave 2, Wave 3, and Wave 4 comics
 
-Copy one of the blocks below. Never push to `main`.
+Copy one of the blocks below. Follow [`docs/antigravity-comic-workflow.md`](../antigravity-comic-workflow.md) for branch, JSON wiring, verification, and pull-request rules. Never push to `main`. Never merge.
 
 **Whole Wave 1 (portraits already on `main`):**
 
