@@ -5,7 +5,7 @@ import { studyText } from '../lib/studies';
 
 interface Props {
   locale: Locale;
-  kind: 'mapQ' | 'imageTask' | 'analyse' | 'essay' | 'dbqA' | 'dbqB' | 'dbqC';
+  kind: 'mapQ' | 'imageTask' | 'analyse' | 'essay' | 'dbqA' | 'dbqB' | 'dbqC' | 'extension';
   id: string;
   prompt: string;
   response: string[];
@@ -28,7 +28,7 @@ const total = scheme.reduce((sum, [, points]) => sum + points, 0);
   <p class="kicker">{t(kind)} · {total} {t('point')}{essay && ' · ' + t('timing')}</p>
   <h3><label for={id + '-entry'}>{prompt}</label></h3>
   {instruction && <p>{instruction}</p>}
-  {criteria && <a class="no-print note" href="#dbq">↑ {t('dbqReturn')}</a>}
+  {criteria && <a class="no-print note" href={kind === 'extension' ? '#seminar' : '#dbq'}>↑ {t('dbqReturn')}</a>}
   {!short && <p class="note no-print">{t('write')}</p>}
   <textarea id={id + '-entry'} rows={essay ? 12 : total === 8 ? 9 : short ? 2 : 5} class="no-print" autocomplete="off" placeholder={t('answer')}></textarea>
   <div class="paper-lines" aria-hidden="true">

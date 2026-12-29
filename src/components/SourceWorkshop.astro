@@ -1,0 +1,52 @@
+---
+import { lessons, mapFor, courseText } from '../lib/dse';
+import { studyText } from '../lib/studies';
+import type { Locale } from '../lib/types';
+import { seminarFor } from '../lib/seminar';
+import AnnotatedPhoto from './AnnotatedPhoto.astro';
+import CourseTask from './CourseTask.astro';
+import MapDrawing from './MapDrawing.astro';
+interface Props { code: string; locale: Locale }
+const { code, locale } = Astro.props;
+const t = courseText(locale);
+const s = studyText(locale);
+const { documents, task } = seminarFor(code);
+const chart = task && mapFor(task.map);
+const photo = task && lessons.find(l => l.code === task.image)!.workshop.photo;
+---
+{documents.length > 0 && <section id="seminar" aria-labelledby="seminar-title">
+  <p class="kicker">{t('supplement')}</p>
+  <h2 id="seminar-title">{task ? t('extension') : t('closeReading')}</h2>
+  {task && chart && photo && <>
+    <p>{t('extensionTip')}</p>
+    <div class="visual-pair">
+      <figure>
+        <h3 id="seminar-map-title">A · {chart.era[locale]}</h3>
+        <MapDrawing {locale} id="seminar-map" map={{...chart,reading:chart.era}} />
+        <small><a href="https://www.naturalearthdata.com/">Natural Earth ↗</a></small>
+      </figure>
+      <div>
+        <h3>B · {s('photo')}</h3>
+        <AnnotatedPhoto {locale} photo={{...photo,caption:task.caption,notes:undefined}} />
+      </div>
+    </div>
+  </>}
+  {documents.map(doc => <figure class="passage">
+    <figcaption>{task && 'C · '}<a href={doc.url}>{doc.citation[locale]} ↗</a></figcaption>
+    <blockquote lang={doc.lang} cite={doc.url}>{doc.original}</blockquote>
+    <details class="no-print"><summary>{t('sourceLimit')}</summary><p>{doc.reading[locale]}</p></details>
+  </figure>)}
+  {task && <CourseTask {locale} kind="extension" id="elective" prompt={task.prompt[locale]}
+    response={task.model.map(p => p[locale])}
+    criteria={task.criteria.map(row => [row[locale], 2])} />}
+</section>}
+<style>
+  section { margin-block:1.6rem; padding-top:1rem; border-top:3px solid var(--teal); }
+  figure { margin:0; }
+  .passage, .visual-pair > * { background:var(--sheet); padding:clamp(.65rem,2vw,1.2rem); border:1px solid var(--line); overflow-wrap:anywhere; min-width:0; }
+  .passage { margin-top:.85rem; }
+  blockquote { border-inline-start:3px solid var(--brick); padding-inline-start:.85rem; margin:.75rem 0; font:600 1.16rem/1.75 var(--serif); }
+  summary { color:var(--teal-deep); cursor:pointer; padding:.45rem 0; }
+  h3 { margin-top:0; font-size:1rem; }
+  @media print { section:has(.visual-pair) { break-before:page; } figure { break-inside:avoid; } }
+</style>

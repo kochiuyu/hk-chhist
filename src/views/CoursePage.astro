@@ -1,4 +1,8 @@
 ---
+import biographies from '../data/dse/profiles.json';
+import RevisionClinic from '../components/RevisionClinic.astro';
+import SourceWorkshop from '../components/SourceWorkshop.astro';
+import { seminarFor } from '../lib/seminar';
 import DraftControls from '../components/DraftControls.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
@@ -23,6 +27,7 @@ const lesson = lessons[index];
 const lab = lesson && workshopFor(lesson);
 const chapter = lesson && chapterFor(lesson);
 const title = lesson?.title[locale] ?? t('paperHub');
+const seminar = seminarFor(code);
 const grade = stages.find((id) => id === lesson?.grade);
 const stageName = grade ? s(grade) : '';
 const elective = grade === 's6';
@@ -53,7 +58,7 @@ const assessment = elective ? t('paper2') : t('paper1');
       <nav class="jump no-print" aria-label={uiText('contents', locale)}>
         {lesson ? <>
           <a href="#in-depth">{t('deep')}</a>
-          <a href="#compare">{{"zh-HK":"比較與因果","zh-CN":"比较与因果",en:"Cause and comparison"}[locale]}</a>
+          <a href="#compare">{t('compare')}</a>
           <a href="#chapter-people">{t('biogs')}</a>
           <a href="#notes">{t('quick')}</a>
           <a href="#chapter-texts">{t('essaySteps')}</a>
@@ -61,11 +66,15 @@ const assessment = elective ? t('paper2') : t('paper1');
           <a href="#cases">{t('case')}</a>
           <a href="#workshop">{t('workshop')}</a>
           <a href="#sources">{t('docs')} ({lesson.sources.length})</a>
+          {seminar.documents.length > 0 && <a href="#seminar">{t(seminar.task ? 'extension' : 'closeReading')}</a>}
           <a href="#dbq">{t('dbq')}</a>
           <a href="#essay">{t('essay')} ↓</a>
         </> : <>
           <a href="#papers">{s('paperLink')}</a>
           <a href="#questions">{t('dbq')}</a>
+          <a href="#electives">{t("extension")}</a>
+          <a href="#biographies">{t('profiles')}</a>
+          <a href="#revise">{t("repair")}</a>
           <a href="#paper1">{t('paper1')} ↓</a>
           <a href="#paper2">{t('paper2')} ↓</a>
         </>}
@@ -148,6 +157,7 @@ const assessment = elective ? t('paper2') : t('paper1');
         </div>
         <CourseTask {locale} id="analysis" kind="analyse" prompt={lesson.question[locale]} response={[lesson.answer[locale]]} />
       </section>
+      <SourceWorkshop {locale} {code} />
       <DataQuestion {locale} {lesson} />
       <CourseTask {locale} id="essay" kind="essay" focus={chapter.focus.map((item) => item[locale])} prompt={lesson.essay[locale]} response={lesson.model.map((p) => p[locale])} />
       <div class="page-actions">
@@ -171,6 +181,22 @@ const assessment = elective ? t('paper2') : t('paper1');
             <a href={courseLink(item, locale) + '#dbq'}>{item.code.toUpperCase()} · {item.title[locale]} →</a>)}
         </details>)}
       </section>
+      <section id="electives" class="no-print">
+        <h2>{t('extension')}</h2>
+        <p>{t('extensionTip')}</p>
+        {lessons.filter(l => seminarFor(l.code).task).map(l => <p><a href={courseLink(l, locale)+'#seminar'}>{unitName(l.unit,locale)} · {l.title[locale]} →</a></p>)}
+      </section>
+      <section id="biographies" class="no-print">
+        <h2>{t('profiles')}</h2>
+        {stages.map(stage => <details>
+          <summary>{s(stage)} · {s(`${stage}title`)}</summary>
+          {biographies.map(person => {
+            const item = lessons.find(l => l.grade === stage && person.lessons.includes(l.code));
+            return item && <p><a href={courseLink(item,locale)+'#profile-'+person.id}>{person.name[locale]} · {item.code.toUpperCase()} →</a> {person.question[locale]}</p>;
+          })}
+        </details>)}
+      </section>
+      <RevisionClinic {locale} />
       {examGroups.map((id,i) => <>
         {(i === 0 || i === 2) && <section id={i === 0 ? 'paper1' : 'paper2'} class="paper">
           <h2>{t(i === 0 ? 'paper1' : 'paper2')}</h2>

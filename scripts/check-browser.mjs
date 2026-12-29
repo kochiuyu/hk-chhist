@@ -718,6 +718,44 @@ async function checkWrittenDrafts(page, root) {
   assert.equal(await page.locator('textarea').first().inputValue(), '');
 }
 
+async function checkSeniorPractice(page, root) {
+  await page.goto(root + 'studies/exams/');
+  assert.equal(await page.locator('#revise > details').count(), 12);
+  await page.locator('#revise-b11 > summary').click();
+  await page.locator('#revise-b11 details summary').click();
+  assert.match(await page.locator('#revise-b11 .solution').innerText(), /150/);
+  await page.locator('#revise-b11 a').click();
+  const chart = page.locator('#compare');
+  assert.equal(await chart.locator('.bar').count(), 25);
+  await chart.locator('.cover input').check();
+  assert(await chart.locator('.effect span').first().isHidden());
+  await chart.locator('.cover input').uncheck();
+  assert(await chart.locator('.effect span').first().isVisible());
+  await chart.locator('.paired-map summary').click();
+  assert(await chart.locator('svg').isVisible());
+  await checkWidth(page);
+  await page.locator('#entry-term').click();
+  const dialog = page.locator('dialog.lookup[open]');
+  assert.equal(await dialog.locator('[data-pronunciation]').count(), 2);
+  await page.keyboard.press('Escape');
+  assert(await page.locator('#entry-term').evaluate(node => document.activeElement === node));
+  await page.goto(root + 'studies/s6/c10/');
+  await page.locator('#chapter-people > summary').click();
+  assert.equal(await page.locator('#profile-ho-kai [data-pronunciation]').count(), 2);
+  await page.goto(root + 'studies/exams/#electives');
+  assert.equal(await page.locator('#electives a').count(), 6);
+  await page.locator('#electives a').first().click();
+  assert.equal(await page.locator('#seminar blockquote[cite]').count(), 1);
+  await page.locator('#elective-entry').fill('Revision exercise');
+  await page.reload();
+  assert.equal(await page.locator('#elective-entry').inputValue(), 'Revision exercise');
+  await page.locator('#elective summary').click();
+  for (const field of await page.locator('#elective select').all()) await field.selectOption('2');
+  assert.equal(await page.locator('#elective output').textContent(), '8 / 8');
+  await checkWidth(page);
+  await page.locator('#elective-entry').fill('');
+}
+
 async function checkDraftPrivacy() {
   const context = await browser.newContext({ viewport: { width: 375, height: 830 } });
   context.setDefaultTimeout(5000);
@@ -980,6 +1018,7 @@ try {
     await checkPrinting(page, root);
     await checkWrittenPractice(page, root);
     await checkWrittenDrafts(page, root);
+    await checkSeniorPractice(page, root);
     await checkGradeNavigation(page, root);
     await checkEventPractice(page, root);
     await checkReasoningPractice(page, root);

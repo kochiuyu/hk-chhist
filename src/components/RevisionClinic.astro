@@ -1,0 +1,35 @@
+---
+import examples from '../data/dse/revisions.json';
+import { courseText, courseLink, lessons } from '../lib/dse';
+import type { Locale } from '../lib/types';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = courseText(locale);
+---
+<section class="no-print" id="revise">
+  <h2>{t('repair')}</h2>
+  <p>{t('fix')}</p>
+  {examples.map(example => {
+    const lesson = lessons.find(l => l.code === example.code)!;
+    return <details id={'revise-'+example.code}>
+      <summary>{example.code.toUpperCase()} · {example.skill[locale]}</summary>
+      <p><b>{t('weak')}</b> {example.weak[locale]}</p>
+      <details>
+        <summary>{t('fix')}</summary>
+        <p>{example.issue[locale]}</p>
+        <p class="solution"><b>{t('better')}</b> {example.improved[locale]}</p>
+      </details>
+      <a href={courseLink(lesson, locale)+'#compare'}>{t('retry')} · {lesson.title[locale]} →</a>
+    </details>;
+  })}
+</section>
+<style>
+  section { margin-block:2rem; }
+  section > details { border-top:1px solid var(--line); padding:.35rem .75rem; }
+  summary { padding:.55rem 0; color:var(--teal-deep); font-weight:bold; cursor:pointer; }
+  details[open] { background:var(--sheet); }
+  p { margin:.35rem 0; }
+  b { display:block; color:var(--brick); }
+  .solution { padding:.8rem; background:#e4eeeb; }
+  a { display:inline-block; margin-block:.5rem; }
+</style>

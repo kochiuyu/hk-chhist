@@ -3,10 +3,11 @@ import OutputCharts from './OutputCharts.astro';
 import CompareMap from './CompareMap.astro';
 import comparisons from '../data/dse/comparisons.json';
 import type { Locale } from '../lib/types';
-import { courseLink, lessons } from '../lib/dse';
+import { courseLink, lessons, courseText } from '../lib/dse';
 interface Props { locale: Locale; code: string }
 const { locale, code } = Astro.props;
 const item = comparisons[code as keyof typeof comparisons];
+const t = courseText(locale);
 const current = lessons.find(l => l.code === code)!;
 const peers = lessons.filter(l => l.unit === current.unit && l.code !== code);
 const labels = {
@@ -30,6 +31,10 @@ const labels = {
   </table>
   <CompareMap {locale} {code} />
   {(code === "b11" || code === "c21") && <OutputCharts {locale} {code} />}
+  <div class="no-print response-box">
+    <label for="compare-entry">{t('writeCompare')}</label>
+    <textarea id="compare-entry" rows="4" autocomplete="off" placeholder={t('answer')}></textarea>
+  </div>
   <details>
     <summary>{labels[6]}</summary>
     <ol>{item.model.map((line,i) => <li><b>{labels[i+7]}</b> {line[locale]}</li>)}</ol>
@@ -53,6 +58,8 @@ const labels = {
   tbody th { background:var(--paper); color:var(--brick); }
   .effect { background:#e4eeeb; position:relative; }
   .effect::before { content:'→'; position:absolute; left:0; top:50%; transform:translate(-50%,-50%); border-radius:50%; background:var(--teal-deep); color:white; width:1.35rem; text-align:center; line-height:1.35rem; }
+  .response-box { margin-block:1rem; }
+  textarea { display:block; width:100%; font:inherit; color:inherit; background:var(--paper); resize:vertical; border:1px solid var(--muted); padding:.6rem; }
   .cover { font-weight:bold; color:var(--teal-deep); }
   summary { padding:.7rem 0; font-weight:bold; color:var(--teal-deep); cursor:pointer; }
   ol { padding:0; list-style:none; }

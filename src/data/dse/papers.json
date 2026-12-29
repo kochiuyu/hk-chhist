@@ -2272,5 +2272,763 @@
       "zh-CN": "可把仪式视为向国内外展示威信的重要成果，须解释如何判断受众反应，并回应武力冲突或建交时差。",
       "en": "Credit prestige as a goal of ceremony if reception by audiences is tested against conflict or delayed recognition."
     }
+  },
+  {
+    "id": "learning",
+    "title": {
+      "zh-HK": "學習、批判與社會變革",
+      "zh-CN": "学习、批判与社会变革",
+      "en": "Learning, criticism and social change"
+    },
+    "sets": [
+      {
+        "title": {
+          "zh-HK": "春秋末年的求學與孔子的後世地位",
+          "zh-CN": "春秋末年的求学与孔子的后世地位",
+          "en": "Learning in the late Spring and Autumn period and the later standing of Confucius"
+        },
+        "map": "confucius",
+        "picture": "c7",
+        "caption": {
+          "zh-HK": "山東曲阜孔廟石柱的後世雕刻",
+          "zh-CN": "山东曲阜孔庙石柱的后世雕刻",
+          "en": "Later carving on a stone pillar at the Temple of Confucius, Qufu"
+        },
+        "documents": [
+          {
+            "original": "溫故而知新，可以爲師矣。",
+            "citation": {
+              "zh-HK": "《論語．為政》",
+              "zh-CN": "《论语．为政》",
+              "en": "Analects, Governing"
+            },
+            "lang": "zh-Hant",
+            "url": "https://zh.wikisource.org/wiki/論語/為政第二",
+            "reading": {
+              "zh-HK": "溫習已有的知識，從中得到新的理解，就可以當老師。",
+              "zh-CN": "温习已有的知识，从中得到新的理解，就可以当老师。",
+              "en": "Someone who draws new understanding from earlier learning can teach."
+            }
+          },
+          {
+            "original": "三人行，必有我師焉。擇其善者而從之，其不善者而改之。",
+            "citation": {
+              "zh-HK": "《論語．述而》",
+              "zh-CN": "《论语．述而》",
+              "en": "Analects, Transmitting"
+            },
+            "lang": "zh-Hant",
+            "url": "https://zh.wikisource.org/wiki/論語/述而第七",
+            "reading": {
+              "zh-HK": "同行者中總有人值得我學習。我會學習他們的優點，見到缺點便反省自己。",
+              "zh-CN": "同行者中总有人值得我学习。我会学习他们的优点，见到缺点便反省自己。",
+              "en": "Among companions I can always find a teacher. I follow their strengths and correct similar faults in myself."
+            }
+          }
+        ],
+        "parts": [
+          {
+            "prompt": {
+              "zh-HK": "從A指出孔子活動環境的一個政治特徵。B可否證明他在當時已獲各國君主尊崇？",
+              "zh-CN": "从A指出孔子活动环境的一个政治特征。B可否证明他在当时已获各国君主尊崇？",
+              "en": "Identify one political feature of Confucius’s setting from A. Can B establish that rulers throughout the region honoured him in his lifetime?"
+            },
+            "points": [
+              {
+                "zh-HK": "A把曲阜列於魯，帝丘列於衞，宛丘又屬陳，顯示相距不遠的城邑分屬多個政治中心。遊說一國成功也不保證別國採納。",
+                "zh-CN": "A把曲阜列于鲁，帝丘列于衞，宛丘又属陈，显示相距不远的城邑分属多个政治中心。游说一国成功也不保证别国采纳。",
+                "en": "A assigns Qufu to Lu, Diqiu to Wei and Wanqiu to Chen. Nearby centres belonged to different polities. Acceptance at one court would not secure adoption at others."
+              },
+              {
+                "zh-HK": "B的盤龍石柱反映後人有資源把孔廟建成莊嚴的紀念場所。雕刻年代晚於孔子，不能代表春秋各國在世時給他的待遇。",
+                "zh-CN": "B的盘龙石柱反映后人有资源把孔庙建成庄严的纪念场所。雕刻年代晚于孔子，不能代表春秋各国在世时给他的待遇。",
+                "en": "The carved dragon pillar in B shows that later patrons invested in a place of honour. It postdates Confucius and cannot establish how rulers in those states treated him."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "兩地及所屬國／分立含義",
+                "zh-CN": "两地及所属国／分立含义",
+                "en": "Two places and states / implication of division"
+              },
+              {
+                "zh-HK": "雕刻線索／年代限制",
+                "zh-CN": "雕刻线索／年代限制",
+                "en": "Carving detail / chronological limit"
+              }
+            ]
+          },
+          {
+            "prompt": {
+              "zh-HK": "據C、D及所知，解釋為何孔子即使未能長期執政，仍能影響政治思想。舉出一項限制。",
+              "zh-CN": "据C、D及所知，解释为何孔子即使未能长期执政，仍能影响政治思想。举出一项限制。",
+              "en": "Use C, D and your knowledge to explain how Confucius influenced political thought despite limited tenure in office. Give one qualification."
+            },
+            "points": [
+              {
+                "zh-HK": "C說「知新」才可以為師。把古代禮制放到新的處境重新理解，令周代規範可以用來評議當時君主的行為。",
+                "zh-CN": "C说「知新」才可以为师。把古代礼制放到新的处境重新理解，令周代规范可以用来评议当时君主的行为。",
+                "en": "C makes fresh understanding a condition of teaching. Reinterpreting ritual in new circumstances made Zhou standards available for judging contemporary rulers."
+              },
+              {
+                "zh-HK": "D把普通同行者視為老師，既可取法也能反省。從政者可觀察他人失誤修正自身，把修身帶入施政。",
+                "zh-CN": "D把普通同行者视为老师，既可取法也能反省。从政者可观察他人失误修正自身，把修身带入施政。",
+                "en": "D finds teachers in ordinary companions. Officials could learn from another’s mistakes, bringing the discipline of self-correction into government."
+              },
+              {
+                "zh-HK": "孔子教導弟子，弟子及後學傳述問答。傳授不必等到一國實行全部主張，故思想可跨地域延續。",
+                "zh-CN": "孔子教导弟子，弟子及后学传述问答。传授不必等到一国实行全部主张，故思想可跨地域延续。",
+                "en": "Confucius taught pupils who, with later followers, transmitted dialogues. A state did not have to adopt his entire programme for his ideas to travel."
+              },
+              {
+                "zh-HK": "但諸侯爭霸重視短期兵力與收入，修德未必立即獲用。漢代太學等制度後來擴大儒學影響，不能把後世地位都歸於本人游說。",
+                "zh-CN": "但诸侯争霸重视短期兵力与收入，修德未必立即获用。汉代太学等制度后来扩大儒学影响，不能把后世地位都归于本人游说。",
+                "en": "Competing rulers sought troops and revenue quickly. Moral cultivation offered less immediate advantage. Later institutions such as the Han Imperial Academy extended influence beyond the effects of his persuasion."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "知新的含義／政治用途",
+                "zh-CN": "知新的含义／政治用途",
+                "en": "Fresh insight / political application"
+              },
+              {
+                "zh-HK": "同行者兩面作用／修身與施政",
+                "zh-CN": "同行者两面作用／修身与施政",
+                "en": "Examples and faults / link to government"
+              },
+              {
+                "zh-HK": "師生傳述／跨越任期",
+                "zh-CN": "师生传述／跨越任期",
+                "en": "Transmission by pupils / survival beyond office"
+              },
+              {
+                "zh-HK": "列國需求／後世制度的作用",
+                "zh-CN": "列国需求／后世制度的作用",
+                "en": "Rulers’ priorities / later institutional support"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh-HK": "新文化運動的出版與青年",
+          "zh-CN": "新文化运动的出版与青年",
+          "en": "Print and youth in the New Culture Movement"
+        },
+        "map": "journals",
+        "picture": "c1",
+        "caption": {
+          "zh-HK": "1915年《青年雜誌》封面，該刊翌年改名《新青年》",
+          "zh-CN": "1915年《青年杂志》封面，该刊翌年改名《新青年》",
+          "en": "Cover of Youth Magazine in 1915. Its title changed to New Youth the following year."
+        },
+        "documents": [
+          {
+            "original": "不進則退，中國之恆言也。自宇宙之根本大法言之，森羅萬象，無日不在演進之途",
+            "citation": {
+              "zh-HK": "陳獨秀《敬告青年》，1915",
+              "zh-CN": "陈独秀《敬告青年》，1915",
+              "en": "Chen Duxiu, Call to Youth, 1915"
+            },
+            "lang": "zh-Hant",
+            "url": "https://zh.wikisource.org/wiki/敬告青年",
+            "reading": {
+              "zh-HK": "陳獨秀引用「不進則退」的常言，說世間萬物每天都在變化。",
+              "zh-CN": "陈独秀引用「不进则退」的常言，说世间万物每天都在变化。",
+              "en": "Chen Duxiu cites the saying that failure to advance means retreat and describes continual evolution."
+            }
+          },
+          {
+            "original": "一曰，須言之有物。二曰，不摹倣古人。三曰，須講求文法。四曰，不作無病之呻吟。",
+            "citation": {
+              "zh-HK": "胡適《文學改良芻議》，1917",
+              "zh-CN": "胡适《文学改良刍议》，1917",
+              "en": "Hu Shi, Tentative Proposals for Literary Reform, 1917"
+            },
+            "lang": "zh-Hant",
+            "url": "https://zh.wikisource.org/wiki/文學改良芻議",
+            "reading": {
+              "zh-HK": "胡適要求文章有內容、重文法，反對模仿古人和空泛感嘆。",
+              "zh-CN": "胡适要求文章有内容、重文法，反对模仿古人和空泛感叹。",
+              "en": "Hu Shi asks for substance and grammar and opposes imitation of the ancients and empty lament."
+            }
+          }
+        ],
+        "parts": [
+          {
+            "prompt": {
+              "zh-HK": "比較E與F，指出發行刊物可能突破的一項地域限制和仍然存在的一項社會限制。",
+              "zh-CN": "比较E与F，指出发行刊物可能突破的一项地域限制和仍然存在的一项社会限制。",
+              "en": "Compare E and F. Identify one geographical barrier that periodicals might overcome and one social barrier that remained."
+            },
+            "points": [
+              {
+                "zh-HK": "E同時標示上海、北京和橫濱等地。刊物可經城市書店或郵路轉送，讀者毋須親赴作者講學之地。",
+                "zh-CN": "E同时标示上海、北京和横滨等地。刊物可经城市书店或邮路转送，读者毋须亲赴作者讲学之地。",
+                "en": "E marks Shanghai, Beijing and Yokohama. Bookshops and post could connect distant readers without requiring them to travel to a lecture."
+              },
+              {
+                "zh-HK": "F用中文刊名和外文吸引青年，但要讀懂文章仍需識字並能取得刊物。封面無從顯示未入學青年的閱讀機會。",
+                "zh-CN": "F用中文刊名和外文吸引青年，但要读懂文章仍需识字并能取得刊物。封面无从显示未入学青年的阅读机会。",
+                "en": "The Chinese title and foreign lettering in F address young readers. Literacy and access still mattered. The cover says little about opportunities for youths outside school."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "兩處地點／傳遞機制",
+                "zh-CN": "两处地点／传递机制",
+                "en": "Two locations / mechanism of circulation"
+              },
+              {
+                "zh-HK": "封面線索／接觸門檻",
+                "zh-CN": "封面线索／接触门槛",
+                "en": "Cover feature / barrier to access"
+              }
+            ]
+          },
+          {
+            "prompt": {
+              "zh-HK": "G與H是否足以證明新文化倡議者主張拋棄全部傳統？須引述兩項資料及一個相關史例，並交代史料限制。",
+              "zh-CN": "G与H是否足以证明新文化倡议者主张抛弃全部传统？须引述两项资料及一个相关史例，并交代史料限制。",
+              "en": "Do G and H establish that New Culture advocates rejected all tradition? Cite both texts, one relevant historical example and a limitation."
+            },
+            "points": [
+              {
+                "zh-HK": "G用演進說強調世界不斷改變，質疑因循守舊的合理性。改變成為青年應主動接受的準則。",
+                "zh-CN": "G用演进说强调世界不断改变，质疑因循守旧的合理性。改变成为青年应主动接受的准则。",
+                "en": "G invokes evolution to challenge inertia. Continuous change becomes a standard that young people should actively embrace."
+              },
+              {
+                "zh-HK": "陳獨秀同時稱「不進則退」為中國恆言。他仍藉熟悉的說法取得讀者認同，傳統語言可成為改革工具。",
+                "zh-CN": "陈独秀同时称「不进则退」为中国恒言。他仍藉熟悉的说法取得读者认同，传统语言可成为改革工具。",
+                "en": "Yet Chen calls the warning against standing still a Chinese saying. Familiar language remained a resource for persuading readers to reform."
+              },
+              {
+                "zh-HK": "H反對模仿古人，理由連着內容和表達。胡適其後又提倡整理國故，古書可用新的考證方法研究。",
+                "zh-CN": "H反对模仿古人，理由连着内容和表达。胡适其后又提倡整理国故，古书可用新的考证方法研究。",
+                "en": "H attacks imitation in the context of substance and expression. Hu later advocated critical study of the national heritage. Old books remained subjects for new methods."
+              },
+              {
+                "zh-HK": "兩篇是勸說性文章，足以否定作者只想照搬舊文的說法，卻不足以代表整個運動。若要估量各種立場，須再比較其他刊物與論戰。",
+                "zh-CN": "两篇是劝说性文章，足以否定作者只想照搬旧文的说法，却不足以代表整个运动。若要估量各种立场，须再比较其他刊物与论战。",
+                "en": "These persuasive essays demonstrate criticism of imitation, but cannot represent an entire movement. Other journals and debates are needed to estimate the range of opinion. Total rejection is too broad a verdict."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "演進觀／對青年的要求",
+                "zh-CN": "演进观／对青年的要求",
+                "en": "Evolution / demand on youth"
+              },
+              {
+                "zh-HK": "常言／與全盤否定的張力",
+                "zh-CN": "常言／与全盘否定的张力",
+                "en": "Old saying / tension with total rejection"
+              },
+              {
+                "zh-HK": "胡適主張／整理國故例證",
+                "zh-CN": "胡适主张／整理国故例证",
+                "en": "Hu’s proposal / later critical scholarship"
+              },
+              {
+                "zh-HK": "文類和代表性／明確結論",
+                "zh-CN": "文类和代表性／明确结论",
+                "en": "Genre and reach / explicit verdict"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "comparison": [
+      {
+        "prompt": {
+          "zh-HK": "比較C、D與G、H對「向別人學習」的看法。指出一項相同、兩項不同，每項均須兼及兩組。",
+          "zh-CN": "比较C、D与G、H对「向别人学习」的看法。指出一项相同、两项不同，每项均须兼及两组。",
+          "en": "Compare C and D with G and H on learning from others. Give one similarity and two differences, referring to both sets in each comparison."
+        },
+        "points": [
+          {
+            "zh-HK": "兩組都要求判斷。D教人擇善改過，H要求有內容而不盲從古人，兩者都把選擇責任交給學習者。",
+            "zh-CN": "两组都要求判断。D教人择善改过，H要求有内容而不盲从古人，两者都把选择责任交给学习者。",
+            "en": "Both demand judgement. D selects strengths and corrects faults. H requires substance instead of copying. Each places responsibility on the learner."
+          },
+          {
+            "zh-HK": "兩者對過去的出發點不同。C從溫故獲得新知，G則把演進看作常態，舊習要面對變化的考驗。",
+            "zh-CN": "两者对过去的出发点不同。C从温故获得新知，G则把演进看作常态，旧习要面对变化的考验。",
+            "en": "Their starting points differ. C begins with earlier learning to gain insight. G treats change as normal and requires inherited habits to face its test."
+          },
+          {
+            "zh-HK": "D以觀察身邊人的善惡改善品德，H以文法和內容改善公共表達，學習成效的判準不同。",
+            "zh-CN": "D以观察身边人的善恶改善品德，H以文法和内容改善公共表达，学习成效的判准不同。",
+            "en": "D aims at personal conduct through watching companions. H tests public expression through grammar and content. They measure improvement differently."
+          }
+        ],
+        "criteria": [
+          {
+            "zh-HK": "D的選擇／H的判斷",
+            "zh-CN": "D的选择／H的判断",
+            "en": "Selection in D / judgement in H"
+          },
+          {
+            "zh-HK": "溫故起點／演進尺度",
+            "zh-CN": "温故起点／演进尺度",
+            "en": "Prior learning / evolution as a test"
+          },
+          {
+            "zh-HK": "個人修養／寫作標準",
+            "zh-CN": "个人修养／写作标准",
+            "en": "Conduct / writing standard"
+          }
+        ]
+      },
+      {
+        "prompt": {
+          "zh-HK": "「思想能否改變社會，傳播途徑比思想內容更重要。」以兩個時期的資料及所知評價，須回應反方。",
+          "zh-CN": "「思想能否改变社会，传播途径比思想内容更重要。」以两个时期的资料及所知评价，须回应反方。",
+          "en": "“The channels of transmission mattered more than the content of ideas in changing society.” Evaluate this claim across both periods, answering a counterargument."
+        },
+        "points": [
+          {
+            "zh-HK": "我以思想能否跨越原有圈子並改變行為為準。渠道決定接觸機會，內容若能解答讀者的困難，才較容易轉成行動。",
+            "zh-CN": "我以思想能否跨越原有圈子并改变行为为准。渠道决定接触机会，内容若能解答读者的困难，才较容易转成行动。",
+            "en": "I judge impact by whether ideas travelled outside their first circle and altered conduct. Channels determined access, but ideas answering a practical difficulty were more likely to change behaviour."
+          },
+          {
+            "zh-HK": "A中的列國分立限制單一朝廷的影響。師生傳授使D的反省方法在日常相處中重複使用，故即使沒有統一政令也能延續。",
+            "zh-CN": "A中的列国分立限制单一朝廷的影响。师生传授使D的反省方法在日常相处中重复使用，故即使没有统一政令也能延续。",
+            "en": "Division in A limited a single court’s influence. Teaching enabled people to repeat D’s practice of reflection in ordinary encounters. A unified decree was unnecessary for survival."
+          },
+          {
+            "zh-HK": "到漢代，朝廷設太學和選用經生，讀經又連上仕途。B所示後世崇敬與這種長期制度支持相容，卻不能單獨證明因果。",
+            "zh-CN": "到汉代，朝廷设太学和选用经生，读经又连上仕途。B所示后世崇敬与这种长期制度支持相容，却不能单独证明因果。",
+            "en": "Under Han, the academy and official recruitment linked classical learning to careers. The later honours in B fit such institutional support without proving causality alone."
+          },
+          {
+            "zh-HK": "近代E和F顯示刊物可跨城市召喚青年。1918年魯迅以白話小說表達禮教批判，讓讀者代入人物，正說明媒介和表達方式相互加強。",
+            "zh-CN": "近代E和F显示刊物可跨城市召唤青年。1918年鲁迅以白话小说表达礼教批判，让读者代入人物，正说明媒介和表达方式相互加强。",
+            "en": "E and F suggest an urban public for journals. Lu Xun’s vernacular fiction in 1918 invited identification with a critic of ritual. Medium and expression reinforced each other."
+          },
+          {
+            "zh-HK": "反方可說印刷品再多也不能令守舊讀者信服，G借舊語說新理正承認這點。因此渠道較能解釋傳播範圍，持續改變觀念則要看內容與受眾經驗是否相合。",
+            "zh-CN": "反方可说印刷品再多也不能令守旧读者信服，G借旧语说新理正承认这点。因此渠道较能解释传播范围，持续改变观念则要看内容与受众经验是否相合。",
+            "en": "One objection is that plentiful print cannot compel belief. G’s appeal to a familiar saying concedes this. Channels better explain reach, but durable change also depends on the fit between ideas and experience."
+          }
+        ],
+        "criteria": [
+          {
+            "zh-HK": "界定社會影響／提出立場",
+            "zh-CN": "界定社会影响／提出立场",
+            "en": "Define impact / position"
+          },
+          {
+            "zh-HK": "列國環境／傳授如何生效",
+            "zh-CN": "列国环境／传授如何生效",
+            "en": "Divided setting / teaching mechanism"
+          },
+          {
+            "zh-HK": "漢代制度／審慎使用B",
+            "zh-CN": "汉代制度／审慎使用B",
+            "en": "Han institution / cautious use of B"
+          },
+          {
+            "zh-HK": "刊物與城市／魯迅例證",
+            "zh-CN": "刊物与城市／鲁迅例证",
+            "en": "Print network / Lu Xun example"
+          },
+          {
+            "zh-HK": "反證／分層裁決",
+            "zh-CN": "反证／分层裁决",
+            "en": "Counterargument / differentiated verdict"
+          }
+        ]
+      }
+    ],
+    "alternative": {
+      "zh-HK": "也可主張渠道較重要。師徒和學校決定儒學跨代的機會，報刊決定新文學能否跨城。仍須解釋為何共用一種渠道的見解獲得不同回應。",
+      "zh-CN": "也可主张渠道较重要。师徒和学校决定儒学跨代的机会，报刊决定新文学能否跨城。仍须解释为何共用一种渠道的见解获得不同回应。",
+      "en": "A defensible alternative gives channels priority. Pupils and schools carried Confucian learning across generations while journals carried writing between cities. Explain why arguments using the same channel could still receive different responses."
+    }
+  },
+  {
+    "id": "households",
+    "title": {
+      "zh-HK": "戰爭、糧食與農戶的選擇",
+      "zh-CN": "战争、粮食与农户的选择",
+      "en": "War, grain and household choices"
+    },
+    "sets": [
+      {
+        "title": {
+          "zh-HK": "唐代戰亂與家庭生計",
+          "zh-CN": "唐代战乱与家庭生计",
+          "en": "War and household livelihoods in Tang China"
+        },
+        "map": "detail-an-lushan-tang-decline",
+        "picture": "a8",
+        "caption": {
+          "zh-HK": "顏真卿《祭姪文稿》，758年，追悼在常山遇害的姪兒。",
+          "zh-CN": "颜真卿《祭姪文稿》，758年，追悼在常山遇害的姪儿。",
+          "en": "Yan Zhenqing’s draft lament of 758 for a nephew killed at Changshan."
+        },
+        "documents": [
+          {
+            "original": "縣官急索租，租稅從何出？",
+            "citation": {
+              "zh-HK": "杜甫《兵車行》",
+              "zh-CN": "杜甫《兵车行》",
+              "en": "Du Fu, Ballad of the Army Carts"
+            },
+            "lang": "zh-Hant",
+            "url": "https://zh.wikisource.org/wiki/兵車行",
+            "reading": {
+              "zh-HK": "《兵車行》中的說話者問，官府急着徵租，租稅又可從哪裏來？",
+              "zh-CN": "《兵车行》中的说话者问，官府急着征租，租税又可从哪里来？",
+              "en": "In Ballad of the Army Carts a speaker asks where taxes can come from when the authorities press for them."
+            }
+          },
+          {
+            "original": "賤子因陣敗，歸來尋舊蹊。久行見空巷，日瘦氣慘淒，但對狐與狸，豎毛怒我啼。",
+            "citation": {
+              "zh-HK": "杜甫《無家別》",
+              "zh-CN": "杜甫《无家别》",
+              "en": "Du Fu, Farewell of a Homeless Man"
+            },
+            "lang": "zh-Hant",
+            "url": "https://zh.wikisource.org/wiki/無家別",
+            "reading": {
+              "zh-HK": "《無家別》中一名敗兵尋路回家，見街巷空無一人，只有狐狸野獸。",
+              "zh-CN": "《无家别》中一名败兵寻路回家，见街巷空无一人，只有狐狸野兽。",
+              "en": "In Farewell of a Homeless Man a defeated soldier returns to lanes empty of people and encounters only wild animals."
+            }
+          }
+        ],
+        "parts": [
+          {
+            "prompt": {
+              "zh-HK": "據A指出安祿山起兵時可利用的一項地理條件。B能補充地圖哪一方面的不足？",
+              "zh-CN": "据A指出安禄山起兵时可利用的一项地理条件。B能补充地图哪一方面的不足？",
+              "en": "Identify one geographical advantage available to An Lushan from A. What deficiency in the map can B address?"
+            },
+            "points": [
+              {
+                "zh-HK": "范陽、平盧和河東位於洛陽以北或東北。安祿山兼掌多鎮，能從北面調集兵力南下，向東都施壓。",
+                "zh-CN": "范阳、平卢和河东位于洛阳以北或东北。安禄山兼掌多镇，能从北面调集兵力南下，向东都施压。",
+                "en": "Fanyang, Pinglu and Hedong lay north or northeast of Luoyang. Holding several commands enabled An to assemble troops in the north for pressure on the eastern capital."
+              },
+              {
+                "zh-HK": "B是失去親人的官員留下的祭文草稿。密集行字間多處修改，可以追查一個家庭怎樣處理傷亡，補足軍鎮地圖沒有呈現的個人經歷。",
+                "zh-CN": "B是失去亲人的官员留下的祭文草稿。密集行字间多处修改，可以追查一个家庭怎样处理伤亡，补足军镇地图没有呈现的个人经历。",
+                "en": "B is a bereaved official’s draft with visible revisions among dense lines. It places personal loss beside the military geography of A, which contains no family testimony."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "位置關係／軍事推論",
+                "zh-CN": "位置关系／军事推论",
+                "en": "Spatial relationship / military inference"
+              },
+              {
+                "zh-HK": "手稿細節／補充家庭經歷",
+                "zh-CN": "手稿细节／补充家庭经历",
+                "en": "Manuscript detail / family experience"
+              }
+            ]
+          },
+          {
+            "prompt": {
+              "zh-HK": "「唐代戰事形成徵發與生產互相牽制的循環。」結合B至D及所知解釋。使用杜詩時要注意甚麼？",
+              "zh-CN": "「唐代战事形成征发与生产互相牵制的循环。」结合B至D及所知解释。使用杜诗时要注意甚么？",
+              "en": "“Warfare under Tang produced a cycle linking mobilisation and declining production.” Explain with B–D and your knowledge. What precautions are needed when using Du Fu?"
+            },
+            "points": [
+              {
+                "zh-HK": "C的反問把徵租與繳付能力放在一起。成丁出征令播種收割人手減少，若官府維持原有要求，留家者可用的糧食便受壓。",
+                "zh-CN": "C的反问把征租与缴付能力放在一起。成丁出征令播种收割人手减少，若官府维持原有要求，留家者可用的粮食便受压。",
+                "en": "C contrasts tax demands with capacity to pay. Taking adults away reduced labour at sowing and harvest. Unchanged obligations squeezed grain available at home."
+              },
+              {
+                "zh-HK": "D的空巷把問題推前一步。戰敗後家庭離散，田地可能荒廢，下一次徵兵、徵糧便集中在仍留原籍的人身上。",
+                "zh-CN": "D的空巷把问题推前一步。战败后家庭离散，田地可能荒废，下一次征兵、征粮便集中在仍留原籍的人身上。",
+                "en": "The empty lanes in D take the problem further. Dispersion after defeat could leave fields untilled, concentrating later demands for men and grain on those still registered locally."
+              },
+              {
+                "zh-HK": "B記錄安史之亂中的實際喪親，證明武力衝突的代價跨越階層。但顏氏是官宦家族，祭文無法量出普通佃戶欠租多少。",
+                "zh-CN": "B记录安史之乱中的实际丧亲，证明武力冲突的代价跨越阶层。但颜氏是官宦家族，祭文无法量出普通佃户欠租多少。",
+                "en": "B documents a particular bereavement in the rebellion. Costs crossed social groups. Yet the Yan family belonged to official circles, and a lament cannot measure tenants’ arrears."
+              },
+              {
+                "zh-HK": "《兵車行》通常繫於安史之亂前的征戍，《無家別》則寫亂中困境。兩首詩可比較壓力的延續，但同一詩人塑造的聲音不能當作兩份獨立調查，須對照戶籍和賦役文書。",
+                "zh-CN": "《兵车行》通常系于安史之乱前的征戍，《无家别》则写乱中困境。两首诗可比较压力的延续，但同一诗人塑造的声音不能当作两份独立调查，须对照户籍和赋役文书。",
+                "en": "The ballad is generally linked to campaigns before the rebellion and the second poem to hardship during it. They suggest continuity, but two voices constructed by one poet are not independent surveys. Check household and service records."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "反問所指／人力與收成",
+                "zh-CN": "反问所指／人力与收成",
+                "en": "Meaning of the question / labour and harvest"
+              },
+              {
+                "zh-HK": "空巷推論／負擔循環",
+                "zh-CN": "空巷推论／负担循环",
+                "en": "Infer displacement / cumulative burden"
+              },
+              {
+                "zh-HK": "手稿年代和身份／證據限度",
+                "zh-CN": "手稿年代和身份／证据限度",
+                "en": "Date and status / evidential limit"
+              },
+              {
+                "zh-HK": "分辨年代／同作者及互證",
+                "zh-CN": "分辨年代／同作者及互证",
+                "en": "Distinguish dates / shared author and corroboration"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh-HK": "土地、收購價格與改革",
+          "zh-CN": "土地、收购价格与改革",
+          "en": "Land, procurement prices and reform"
+        },
+        "map": "explore-reform-opening",
+        "picture": "q-photo-reform-opening",
+        "caption": {
+          "zh-HK": "1982年的深圳街道與工程。",
+          "zh-CN": "1982年的深圳街道与工程。",
+          "en": "A street and construction work in Shenzhen, 1982."
+        },
+        "documents": [
+          {
+            "original": "沒收地主的土地、耕畜、農具、多餘的糧食及其在農村中多餘的房屋。但地主的其他財產不予沒收。",
+            "citation": {
+              "zh-HK": "《土地改革法》第二條，1950",
+              "zh-CN": "《土地改革法》第二条，1950",
+              "en": "Land Reform Law, article 2, 1950"
+            },
+            "lang": "zh-Hant",
+            "url": "https://zh.wikisource.org/wiki/中華人民共和國土地改革法",
+            "reading": {
+              "zh-HK": "法律要求沒收地主的土地、耕畜、農具、多餘糧食和在農村多餘的房屋，其餘財產除外。",
+              "zh-CN": "法律要求没收地主的土地、耕畜、农具、多余粮食和在农村多余的房屋，其余财产除外。",
+              "en": "The law orders confiscation of landlords’ land, draught animals, implements, surplus food and surplus rural housing, excluding other property."
+            }
+          },
+          {
+            "original": "粮食统购价格从一九七九年夏粮上市的时候起提高百分之二十，超购部分在这个基础上再加价百分之五十",
+            "citation": {
+              "zh-HK": "十一屆三中全會公報，1978",
+              "zh-CN": "十一届三中全会公报，1978",
+              "en": "Third Plenum communiqué, 1978"
+            },
+            "lang": "zh-Hans",
+            "url": "https://zh.wikisource.org/wiki/中国共产党第十一届中央委员会第三次全体会议公报",
+            "reading": {
+              "zh-HK": "公報提出1979年夏糧上市起，統購價增加20%，超購部分按調高後的價格再加50%。",
+              "zh-CN": "公报提出1979年夏粮上市起，统购价增加20%，超购部分按调高后的价格再加50%。",
+              "en": "The communiqué proposes raising the state purchase price by 20% from the summer harvest of 1979, with 50% above the new price for grain beyond quota."
+            }
+          }
+        ],
+        "parts": [
+          {
+            "prompt": {
+              "zh-HK": "根據E、F，指出深圳與小崗村所代表的改革有何空間差異。為何不能以F量度農村改革成效？",
+              "zh-CN": "根据E、F，指出深圳与小岗村所代表的改革有何空间差异。为何不能以F量度农村改革成效？",
+              "en": "Use E and F to distinguish the geographical settings of Shenzhen and Xiaogang. Why can F not measure the success of rural reform?"
+            },
+            "points": [
+              {
+                "zh-HK": "E把深圳置於南方沿海，小崗村在內陸安徽。前者較易接觸外資及出口市場，後者的家庭承包則首先涉及耕地和農業生產安排。",
+                "zh-CN": "E把深圳置于南方沿海，小岗村在内陆安徽。前者较易接触外资及出口市场，后者的家庭承包则首先涉及耕地和农业生产安排。",
+                "en": "E places Shenzhen on the southern coast and Xiaogang inland in Anhui. The former had access to investment and export markets. Household contracts in the latter first concerned farmland and production."
+              },
+              {
+                "zh-HK": "F呈現道路旁施工和管道，只記錄一個城市在1982年的建設。照片既沒有小崗村農戶，也沒有改革前的收入作基準。",
+                "zh-CN": "F呈现道路旁施工和管道，只记录一个城市在1982年的建设。照片既没有小岗村农户，也没有改革前的收入作基准。",
+                "en": "F shows work beside a road and pipes in one city in 1982. It includes neither Xiaogang households nor a baseline for income before reform."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "兩地位置／改革重點",
+                "zh-CN": "两地位置／改革重点",
+                "en": "Locations / distinct reforms"
+              },
+              {
+                "zh-HK": "可見細節／缺乏農戶與基準",
+                "zh-CN": "可见细节／缺乏农户与基准",
+                "en": "Visible detail / missing rural baseline"
+              }
+            ]
+          },
+          {
+            "prompt": {
+              "zh-HK": "G與H用甚麼不同方法改變農業生產？假設原統購價為每單位100元，算出新統購價和超購價，並說明計算的限度。",
+              "zh-CN": "G与H用甚么不同方法改变农业生产？假设原统购价为每单位100元，算出新统购价和超购价，并说明计算的限度。",
+              "en": "How did G and H seek to change agriculture by different means? Given a hypothetical old price of 100 per unit, calculate the new regular and above-quota prices and explain the limits of this calculation."
+            },
+            "points": [
+              {
+                "zh-HK": "G把土地、耕畜與農具一併列入沒收範圍，改變農業資產的控制。保留其他財產的規定說明沒收有法律界線。",
+                "zh-CN": "G把土地、耕畜与农具一并列入没收范围，改变农业资产的控制。保留其他财产的规定说明没收有法律界线。",
+                "en": "G lists land, animals and implements together, changing control over productive assets. Protecting other property sets a legal boundary to confiscation."
+              },
+              {
+                "zh-HK": "H從收購條件入手。原價100元增加20%為120元，超購部分按120元再加一半，為180元。兩次加價基數不同，不能簡單相加。",
+                "zh-CN": "H从收购条件入手。原价100元增加20%为120元，超购部分按120元再加一半，为180元。两次加价基数不同，不能简单相加。",
+                "en": "H changes purchasing terms. Increasing 100 by 20% gives 120. Adding half of 120 for an additional unit gives 180. The percentages have different bases."
+              },
+              {
+                "zh-HK": "若農戶能保留部分增產收益，額外一單位的高價會增加多種糧食的誘因。1978年後逐步推行的家庭承包加強了勞動與家庭收益的聯繫。",
+                "zh-CN": "若农户能保留部分增产收益，额外一单位的高价会增加多种粮食的诱因。1978年后逐步推行的家庭承包加强了劳动与家庭收益的联系。",
+                "en": "If families could retain more of the surplus, the higher marginal price encouraged extra production. Household contracting after 1978 strengthened the link between labour and household returns."
+              },
+              {
+                "zh-HK": "180元只適用於超購部分。未知道交售量、成本、天氣及收益分配，就不能推斷每戶實際收入上升八成。",
+                "zh-CN": "180元只适用于超购部分。未知道交售量、成本、天气及收益分配，就不能推断每户实际收入上升八成。",
+                "en": "The 180 applies only above quota. Without quantities sold, costs, weather and distribution of proceeds, an 80% rise in household income cannot be inferred."
+              }
+            ],
+            "criteria": [
+              {
+                "zh-HK": "兩種資產／沒收界線",
+                "zh-CN": "两种资产／没收界线",
+                "en": "Two assets / legal boundary"
+              },
+              {
+                "zh-HK": "新統購價120／超購價180",
+                "zh-CN": "新统购价120／超购价180",
+                "en": "Regular price 120 / additional price 180"
+              },
+              {
+                "zh-HK": "邊際誘因／聯繫家庭承包",
+                "zh-CN": "边际诱因／联系家庭承包",
+                "en": "Marginal incentive / household contracting"
+              },
+              {
+                "zh-HK": "適用範圍／收入所需資料",
+                "zh-CN": "适用范围／收入所需资料",
+                "en": "Scope / data needed for earnings"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "comparison": [
+      {
+        "prompt": {
+          "zh-HK": "比較C、D和G、H所呈現的國家與農戶關係。從政策工具、家庭反應、材料性質各作一項比較。",
+          "zh-CN": "比较C、D和G、H所呈现的国家与农户关系。从政策工具、家庭反应、材料性质各作一项比较。",
+          "en": "Compare state–household relations in C and D with G and H. Address policy instruments, household responses and the nature of the sources."
+        },
+        "points": [
+          {
+            "zh-HK": "C表達官府急於取得租稅的壓力，H則以不同收購價增加交售誘因。兩者都牽涉取得農業產出，前者靠義務，後者加入價格差額。",
+            "zh-CN": "C表达官府急于取得租税的压力，H则以不同收购价增加交售诱因。两者都牵涉取得农业产出，前者靠义务，后者加入价格差额。",
+            "en": "C conveys pressure to deliver taxes. H offers a higher rate for additional deliveries. Both concern access to output, but obligation in C contrasts with a price differential in H."
+          },
+          {
+            "zh-HK": "D的農戶可能因戰亂而離開生產地。G重新分配生產資料的政策則試圖讓無地少地者具備耕作條件，改變留鄉生產的可能。",
+            "zh-CN": "D的农户可能因战乱而离开生产地。G重新分配生产资料的政策则试图让无地少地者具备耕作条件，改变留乡生产的可能。",
+            "en": "D suggests families driven away from production by war. Redistribution under G sought to equip land-poor households for cultivation, altering the prospects of working locally."
+          },
+          {
+            "zh-HK": "C、D讓讀者從詩中人物感受壓力，G、H由政策制定者說明應如何執行。前者難計普遍程度，後者尤其缺少執行後的家庭反應。",
+            "zh-CN": "C、D让读者从诗中人物感受压力，G、H由政策制定者说明应如何执行。前者难计普遍程度，后者尤其缺少执行后的家庭反应。",
+            "en": "C and D construct experiences of pressure. G and H prescribe action from above. Poetry cannot establish prevalence, while policy texts particularly lack subsequent household responses."
+          }
+        ],
+        "criteria": [
+          {
+            "zh-HK": "唐代義務／收購誘因",
+            "zh-CN": "唐代义务／收购诱因",
+            "en": "Tang obligation / purchase incentive"
+          },
+          {
+            "zh-HK": "離散的影響／資產轉移的影響",
+            "zh-CN": "离散的影响／资产转移的影响",
+            "en": "Effects of displacement / asset transfer"
+          },
+          {
+            "zh-HK": "詩歌局限／政策文本局限",
+            "zh-CN": "诗歌局限／政策文本局限",
+            "en": "Poetic limits / prescriptive limits"
+          }
+        ]
+      },
+      {
+        "prompt": {
+          "zh-HK": "「國家能取得更多資源，便表示農戶生活有所改善。」你在多大程度上同意？結合兩時期的資料、所知及反證。",
+          "zh-CN": "「国家能取得更多资源，便表示农户生活有所改善。」你在多大程度上同意？结合两时期的资料、所知及反证。",
+          "en": "“Greater state access to resources indicates improving household welfare.” How far do you agree? Use both periods, relevant knowledge and counterevidence."
+        },
+        "points": [
+          {
+            "zh-HK": "我只在農戶保留的實際收入及生活保障同時增加的條件下同意。政府取得糧食的能力與農戶扣除稅費後的消費能力是兩個指標。",
+            "zh-CN": "我只在农户保留的实际收入及生活保障同时增加的条件下同意。政府取得粮食的能力与农户扣除税费后的消费能力是两个指标。",
+            "en": "I agree only where households also retain greater real income and security. Government command over grain and consumption after obligations measure different things."
+          },
+          {
+            "zh-HK": "唐代軍事調動使徵收有迫切需要，C卻質疑租從何來。即使官府一時收足，家庭也可能動用種糧或借貸，削弱來年生產。",
+            "zh-CN": "唐代军事调动使征收有迫切需要，C却质疑租从何来。即使官府一时收足，家庭也可能动用种粮或借贷，削弱来年生产。",
+            "en": "Tang campaigns made supplies urgent, yet C asks how rent could be found. Even full collection might require households to consume seed stocks or borrow, jeopardising future output."
+          },
+          {
+            "zh-HK": "D的空巷又提示勞力流失。亂後兩稅法改用現居和資產等條件徵收，有利重建稅源，但重新登記也可能只是讓舊有生產變得可見。",
+            "zh-CN": "D的空巷又提示劳力流失。乱后两税法改用现居和资产等条件征收，有利重建税源，但重新登记也可能只是让旧有生产变得可见。",
+            "en": "D suggests lost labour. The later two-tax system used residence and wealth to rebuild revenue. Registration might simply make existing production more visible."
+          },
+          {
+            "zh-HK": "反方最強的例子是H。若提高收購價配合家庭承包，政府可取得更多糧食，農戶也可分享收益。這種共同得益有賴價格、成本及合約安排。",
+            "zh-CN": "反方最强的例子是H。若提高收购价配合家庭承包，政府可取得更多粮食，农户也可分享收益。这种共同得益有赖价格、成本及合约安排。",
+            "en": "H offers the strongest counterexample. Better procurement terms alongside household contracts could bring the state more grain and families greater returns. Shared gains depend on costs, prices and contracts."
+          },
+          {
+            "zh-HK": "因此，G的資產規定或F的城市建設都不能代替農戶帳本。比較相近地區人均口糧、負債和實質收入，才可區分增產共享與加重徵收。",
+            "zh-CN": "因此，G的资产规定或F的城市建设都不能代替农户帐本。比较相近地区人均口粮、负债和实质收入，才可区分增产共享与加重征收。",
+            "en": "Neither G’s asset provisions nor F’s urban construction substitutes for household accounts. Compare food per head, debts and real incomes in similar districts to distinguish shared growth from heavier extraction."
+          }
+        ],
+        "criteria": [
+          {
+            "zh-HK": "福利準則／區分兩個指標",
+            "zh-CN": "福利准则／区分两个指标",
+            "en": "Welfare criterion / distinguish measures"
+          },
+          {
+            "zh-HK": "軍需與C／短期徵收代價",
+            "zh-CN": "军需与C／短期征收代价",
+            "en": "Demand and C / costs of collection"
+          },
+          {
+            "zh-HK": "制度背景／替代解釋",
+            "zh-CN": "制度背景／替代解释",
+            "en": "Institutional context / alternative explanation"
+          },
+          {
+            "zh-HK": "互利機制／成立條件",
+            "zh-CN": "互利机制／成立条件",
+            "en": "Mutual benefit / conditions"
+          },
+          {
+            "zh-HK": "排除不當證據／驗證並總結",
+            "zh-CN": "排除不当证据／验证并总结",
+            "en": "Reject weak proxies / test and conclude"
+          }
+        ]
+      }
+    ],
+    "alternative": {
+      "zh-HK": "也可較同意，但須證明政府增加的資源用於水利、救荒或保護運輸，並說明這些收益怎樣抵銷農戶眼前負擔。",
+      "zh-CN": "也可较同意，但须证明政府增加的资源用于水利、救荒或保护运输，并说明这些收益怎样抵销农户眼前负担。",
+      "en": "A stronger case for agreement would trace public resources into irrigation, famine relief or protected transport and show how the benefit outweighed immediate household burdens."
+    }
   }
 ]

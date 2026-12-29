@@ -1,4 +1,7 @@
 ---
+import chapters from '../data/dse/chapters.json';
+import { lessons, courseLink } from '../lib/dse';
+import { studyText } from '../lib/studies';
 import Pronunciation from '../components/Pronunciation.astro';
 import FigurePortrait from '../components/FigurePortrait.astro';
 import Base from '../layouts/Base.astro';
@@ -11,6 +14,7 @@ interface Props { locale: Locale; figureId: string }
 const { locale, figureId } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const figure = getFigure(figureId);
+const seniorLessons = lessons.filter(l => chapters[l.code as keyof typeof chapters].people.includes(figureId));
 const period = getPeriod(figure.periodId);
 const events = allTimeline.filter((event) => event.periodId === period.id && figuresForEvent(event).includes(figure));
 const timeline = localeHref(locale, 'timeline', base);
@@ -61,6 +65,15 @@ const profile = (id: string) => localeHref(locale, `figures/${id}`, base);
         </ul>
       </section>
     )}
+    {seniorLessons.length > 0 && <section>
+      <h2>{studyText(locale)('senior')} · HKDSE</h2>
+      <ul>
+        {seniorLessons.map(l => <li>
+          <a href={courseLink(l,locale)+'#compare'}>{l.code.toUpperCase()} · {l.title[locale]} →</a>
+          <p>{l.essay[locale]}</p>
+        </li>)}
+      </ul>
+    </section>}
     {comics.length > 0 && (
       <section>
         <h2>{uiText('comicStrip', locale)}</h2>

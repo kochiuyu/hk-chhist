@@ -2098,6 +2098,65 @@ for (const { id, title, sets, comparison, alternative } of papers) {
     row[l].split(/[／/]/).filter((x) => x.trim()).length !== 2))) fail('invalid marking in ' + id);
 }
 
+// Senior supplements share chapter IDs, audio files and the lesson draft store.
+const entryQuestions = dse('entry-questions');
+const comparisons = dse('comparisons');
+const seniorProfiles = dse('profiles');
+const pairedMaps = dse('comparison-maps');
+const seminarSources = dse('seminar-sources');
+const electives = dse('elective-practice');
+const enrolled = new Map(['s4','s5','s6'].flatMap(g => dse(g).map(l => [l.code, l.unit])));
+for (const [code, chapter] of Object.entries(chapters)) {
+  const entry = entryQuestions[code];
+  if (!chapter.terms.includes(entry?.term) || !entry.english || !isLocalized(entry.text)
+      || LOCALES.some(locale => entry.text[locale].split('#').length !== 2)) fail('invalid entry question ' + code);
+  const topic = comparisons[code];
+  if (!isLocalized(topic?.question) || topic.cases.length !== 3 || topic.model.length !== 3
+      || [...topic.cases, topic.model].some(row => row.length !== 3 || !row.every(isLocalized))) {
+    fail('incomplete senior comparison ' + code);
+  }
+}
+for (const person of seniorProfiles) {
+  if (!person.lessons.length || person.lessons.some(k => !enrolled.has(k))
+      || ![person.name, person.dates, person.bio, person.question].every(isLocalized)) fail('invalid profile ' + person.id);
+  validateReading(person, person.name['zh-HK'], 'figures/' + person.id);
+}
+for (const [code, map] of Object.entries(pairedMaps)) {
+  if (!enrolled.has(code) || !existsSync('public/maps/' + map.base + '.svg')
+      || ![map.title, map.reading, map.question, ...map.points.map(p => p.label)].every(isLocalized)
+      || map.points.some(p => !(p.x >= 0 && p.x <= 400 && p.y >= 0 && p.y <= 310))) fail('invalid paired map ' + code);
+}
+const outputData = dse('output');
+for (const series of outputData.series) {
+  if (!series.url.startsWith('https://www.stats.gov.cn/') || series.values.length !== outputData.years.length
+      || !series.values.every(n => Number.isFinite(n) && n >= 0)
+      || ![series.label, series.note, series.unit].every(isLocalized)) fail('invalid output chart ' + series.url);
+}
+for (const revision of dse('revisions')) {
+  if (!enrolled.has(revision.code) || ![revision.skill, revision.weak, revision.issue, revision.improved].every(isLocalized)) {
+    fail('invalid paragraph revision ' + revision.code);
+  }
+}
+const seenExtracts = new Set();
+for (const [key, doc] of Object.entries(seminarSources)) {
+  if (seenExtracts.has(doc.original) || !doc.original.trim() || !isLocalized(doc.citation) || !isLocalized(doc.reading)
+      || !doc.url.startsWith('https://zh.wikisource.org/wiki/') || !doc.lessons.length
+      || doc.lessons.some(k => !enrolled.has(k))) fail('invalid close reading ' + key);
+  seenExtracts.add(doc.original);
+}
+if (new Set(Object.keys(electives).map(k => enrolled.get(k))).size !== 6) fail('expected practice for six electives');
+for (const [code, task] of Object.entries(electives)) {
+  if (!enrolled.get(code)?.startsWith('s6-') || !enrolled.has(task.image)
+      || (!mapped.has(task.map) && !Object.hasOwn(charts, task.map))
+      || !seminarSources[task.document]?.lessons.includes(code)
+      || Object.values(seminarSources).filter(doc => doc.lessons.includes(code)).length !== 1
+      || task.model.length !== 4 || task.criteria.length !== 4
+      || ![task.prompt, task.caption, ...task.model, ...task.criteria].every(isLocalized)
+      || task.criteria.some(row => LOCALES.some(lang => row[lang].split(/[／/]/).length !== 2))) {
+    fail('invalid elective source challenge ' + code);
+  }
+}
+
 if (remainingChallenges.size) fail('orphan data-based exercise ' + [...remainingChallenges].join(', '));
 
 if (errors.length) {
