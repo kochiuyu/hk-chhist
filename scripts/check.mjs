@@ -82,22 +82,31 @@ for (const grade of ['s1', 's2', 's3']) {
 
 const chinaBaseMap = readJson('src/data/simulations/china-base-map.json');
 const eurasiaBaseMap = readJson('src/data/simulations/eurasia-silk-road-base-map.json');
+const silkRoadBaseMap = readJson('src/data/simulations/silk-road-overland-base-map.json');
 const yangtzeHuaiBaseMap = readJson('src/data/simulations/middle-yangtze-huai-base-map.json');
 const pearlEstuaryBaseMap = readJson('src/data/simulations/pearl-river-estuary-base-map.json');
 walkLocalized(chinaBaseMap, 'simulations.baseMap');
 walkLocalized(eurasiaBaseMap, 'simulations.eurasiaBaseMap');
+walkLocalized(silkRoadBaseMap, 'simulations.silkRoadBaseMap');
 walkLocalized(yangtzeHuaiBaseMap, 'simulations.yangtzeHuaiBaseMap');
 walkLocalized(pearlEstuaryBaseMap, 'simulations.pearlEstuaryBaseMap');
 const simulationMaps = {
   'china-warring-states': chinaBaseMap,
   'eurasia-silk-road': eurasiaBaseMap,
+  'silk-road-overland': silkRoadBaseMap,
   'middle-yangtze-huai': yangtzeHuaiBaseMap,
   'pearl-river-estuary': pearlEstuaryBaseMap,
 };
 if (eurasiaBaseMap.id !== 'eurasia-silk-road') fail('eurasia base map id mismatch');
+if (silkRoadBaseMap.id !== 'silk-road-overland') fail('silk road overland base map id mismatch');
 if (yangtzeHuaiBaseMap.id !== 'middle-yangtze-huai') fail('yangtze-huai base map id mismatch');
 if (pearlEstuaryBaseMap.id !== 'pearl-river-estuary') fail('pearl-estuary base map id mismatch');
-if (eurasiaBaseMap.viewBox !== '0 0 960 640' || yangtzeHuaiBaseMap.viewBox !== '0 0 960 640' || pearlEstuaryBaseMap.viewBox !== '0 0 960 640') {
+if (
+  eurasiaBaseMap.viewBox !== '0 0 960 640'
+  || silkRoadBaseMap.viewBox !== '0 0 960 640'
+  || yangtzeHuaiBaseMap.viewBox !== '0 0 960 640'
+  || pearlEstuaryBaseMap.viewBox !== '0 0 960 640'
+) {
   fail('batch 3 base maps must use viewBox 0 0 960 640');
 }
 {
@@ -191,7 +200,7 @@ if (eurasiaBaseMap.viewBox !== '0 0 960 640' || yangtzeHuaiBaseMap.viewBox !== '
       id: 'han-xiongnu-silk-road',
       topicId: 'han-politics-exchange',
       periodId: 'qin-han',
-      baseMapId: 'eurasia-silk-road',
+      baseMapId: 'silk-road-overland',
       phases: 5,
       factions: 'han,xiongnu,western,central-asia',
       places: {

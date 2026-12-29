@@ -575,12 +575,17 @@ async function main() {
   const yangtze = yangtzeMain.concat(YANGTZE_MOUTH);
   const huai = (collectRiver(rivers.features, ['Huai'])[0] ?? []).concat(HUAI_EAST);
   const wei = collectRiver(rivers.features, ['Wei'])[0] ?? [];
+  const hanRaw = collectRiver(rivers.features, ['Han Shui', 'Hanshui', 'Han'])[0] ?? [];
+  const han = hanRaw.length ? hanRaw.concat([[114.30, 30.59]]) : [];
+  const fen = collectRiver(rivers.features, ['Fen'])[0] ?? [];
 
   const riverDefs = [
     { id: 'yellow-river', name: { 'zh-HK': '黃河', 'zh-CN': '黄河', en: 'Yellow River' }, points: huang, widths: [1.55, 2.15, 2.85, 3.55], labelT: 0.56, offset: [-18, -16], labelEnT: 0.58, labelEnOffset: [-8, -20], tolerance: 1.05 },
     { id: 'yangtze-river', name: { 'zh-HK': '長江', 'zh-CN': '长江', en: 'Yangtze River' }, points: yangtze, widths: [1.85, 2.5, 3.2, 3.9], labelT: 0.8, offset: [10, 22], labelEnT: 0.24, labelEnOffset: [-18, 26], tolerance: 1.2 },
-    { id: 'huai-river', name: { 'zh-HK': '淮河', 'zh-CN': '淮河', en: 'Huai River' }, points: huai, widths: [1.35, 1.85, 2.4], labelT: 0.18, offset: [-10, 20], labelEnT: 0.42, labelEnOffset: [8, -18], tolerance: 1.35 },
+    { id: 'huai-river', name: { 'zh-HK': '淮河', 'zh-CN': '淮河', en: 'Huai River' }, points: huai, widths: [1.35, 1.85, 2.4], labelT: 0.18, offset: [-10, 20], labelEnT: 0.16, labelEnOffset: [-20, 28], tolerance: 1.35 },
     { id: 'wei-river', name: { 'zh-HK': '渭水', 'zh-CN': '渭水', en: 'Wei River' }, points: wei, widths: [1.3, 1.75, 2.3], labelT: 0.12, offset: [-22, 18], labelEnT: 0.42, labelEnOffset: [8, 28], tolerance: 0.95 },
+    { id: 'han-river', name: { 'zh-HK': '漢水', 'zh-CN': '汉水', en: 'Han River' }, points: han, widths: [1.15, 1.55, 1.95], labelT: 0.5, offset: [0, 0], labelEnT: 0.5, labelEnOffset: [0, 0], tolerance: 0.95, hideLabel: true },
+    { id: 'fen-river', name: { 'zh-HK': '汾水', 'zh-CN': '汾水', en: 'Fen River' }, points: fen, widths: [1.0, 1.35], labelT: 0.5, offset: [0, 0], labelEnT: 0.5, labelEnOffset: [0, 0], tolerance: 0.9, hideLabel: true },
   ];
 
   const riverOut = riverDefs.map((river) => {
@@ -592,23 +597,26 @@ async function main() {
       d: built.d,
       segments: built.segments,
       label: river.id === 'wei-river'
-        ? (() => { const [x, y] = projection.project(107.55, 34.42); return { x: round1(x), y: round1(y + 16), angle: 8 }; })()
+        ? (() => { const [x, y] = projection.project(106.05, 34.58); return { x: round1(x), y: round1(y - 12), angle: 6 }; })()
         : river.id === 'yellow-river'
           ? (() => { const [x, y] = projection.project(108.15, 38.55); return { x: round1(x - 18), y: round1(y), angle: 68 }; })()
           : labelAlong(built.labelPoints, river.labelT, river.offset),
       labelEn: river.id === 'wei-river'
-        ? (() => { const [x, y] = projection.project(106.45, 34.22); return { x: round1(x - 8), y: round1(y + 18), angle: 4 }; })()
+        ? (() => { const [x, y] = projection.project(104.3, 34.95); return { x: round1(x), y: round1(y), angle: 4 }; })()
         : river.id === 'yangtze-river'
-          ? (() => { const [x, y] = projection.project(117.55, 30.55); return { x: round1(x), y: round1(y + 18), angle: 18 }; })()
-          : river.id === 'yellow-river'
-            ? (() => { const [x, y] = projection.project(108.35, 38.15); return { x: round1(x + 26), y: round1(y + 6), angle: 74 }; })()
-            : labelAlong(built.labelPoints, river.labelEnT, river.labelEnOffset),
+          ? (() => { const [x, y] = projection.project(115.2, 30.4); return { x: round1(x), y: round1(y), angle: 26 }; })()
+          : river.id === 'huai-river'
+            ? (() => { const [x, y] = projection.project(113.1, 32.15); return { x: round1(x - 10), y: round1(y + 16), angle: 4 }; })()
+            : river.id === 'yellow-river'
+              ? (() => { const [x, y] = projection.project(107.6, 39.0); return { x: round1(x - 22), y: round1(y - 4), angle: 66 }; })()
+              : labelAlong(built.labelPoints, river.labelEnT, river.labelEnOffset),
+      ...(river.hideLabel ? { hideLabel: true } : {}),
     };
   });
 
   const terrain = [
     { id: 'qinling', name: { 'zh-HK': '秦嶺', 'zh-CN': '秦岭', en: 'Qinling' }, points: RIDGES.qinling, labelT: 0.34, offset: [0, 20], labelEnT: 0.30, labelEnOffset: [0, 22], tickEvery: 5, tickScale: 3.1 },
-    { id: 'taihang', name: { 'zh-HK': '太行山', 'zh-CN': '太行山', en: 'Taihang' }, points: RIDGES.taihang, labelT: 0.42, offset: [22, 2], labelEnT: 0.55, labelEnOffset: [26, 8], tickEvery: 6, tickScale: 2.8 },
+    { id: 'taihang', name: { 'zh-HK': '太行山', 'zh-CN': '太行山', en: 'Taihang' }, points: RIDGES.taihang, labelT: 0.72, offset: [-14, 14], labelEnT: 0.72, labelEnOffset: [-14, 14], tickEvery: 6, tickScale: 2.8 },
     { id: 'yanshan', name: { 'zh-HK': '燕山', 'zh-CN': '燕山', en: 'Yanshan' }, points: RIDGES.yanshan, labelT: 0.62, offset: [0, -14], labelEnT: 0.68, labelEnOffset: [0, -15], tickEvery: 5, tickScale: 2.9 },
   ].map((item) => {
     const ridge = ridgeGeometry(item.points, projection, item.tickEvery, item.tickScale);
@@ -658,9 +666,9 @@ async function main() {
       source: 'Natural Earth 1:10m land, coastline, rivers and lakes (public domain)',
     },
     disclaimer: {
-      'zh-HK': '歷史示意圖：海岸、河流與山川按真實地理投影繪製；戰國疆域只標示相對範圍，並非精確古界。',
-      'zh-CN': '历史示意图：海岸、河流与山川按真实地理投影绘制；战国疆域只标示相对范围，并非精确古界。',
-      en: 'Schematic historical map: coasts, rivers and mountains use a real geographic projection. Warring States territories show approximate relative extent, not precise ancient borders.',
+      'zh-HK': '歷史示意圖：海岸、河流與山川按真實地理投影繪製；疆域與路線只標示相對範圍，並非精確古界。',
+      'zh-CN': '历史示意图：海岸、河流与山川按真实地理投影绘制；疆域与路线只标示相对范围，并非精确古界。',
+      en: 'Schematic historical map: coasts, rivers and mountains use a real geographic projection. Territories and routes show approximate relative extent, not precise ancient borders.',
     },
     badge: {
       'zh-HK': '歷史示意圖',

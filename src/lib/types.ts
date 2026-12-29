@@ -338,6 +338,7 @@ export interface SimulationBaseMap {
     segments?: { d: string; strokeWidth: number }[];
     label: SimulationMapLabel;
     labelEn?: SimulationMapLabel;
+    hideLabel?: boolean;
   }[];
   terrain: {
     id: string;
@@ -346,6 +347,7 @@ export interface SimulationBaseMap {
     ticks?: string;
     label: SimulationMapLabel;
     labelEn?: SimulationMapLabel;
+    hideLabel?: boolean;
   }[];
   waters?: { id: string; name: Localized; x: number; y: number }[];
   passes: {
@@ -373,15 +375,21 @@ export interface SimulationFaction {
 export interface SimulationTerritory {
   id: string;
   faction: string;
+  name?: Localized;
+  capitalId?: string | null;
   annexedYear: number | null;
   d: string;
   label: SimulationPoint;
+  labelEn?: SimulationPoint;
+  showLabel?: boolean;
   note: Localized;
 }
 
 export interface SimulationCapital {
   id: string;
   faction: string;
+  territoryId?: string;
+  phases?: number[];
   name: Localized;
   x: number;
   y: number;
@@ -390,21 +398,75 @@ export interface SimulationCapital {
   note: Localized;
 }
 
+export type SimulationArrowKind = 'campaign' | 'canal' | 'sea' | 'trade' | 'migration';
+
 export interface SimulationArrow {
   id: string;
   from: [number, number];
   to: [number, number];
   controlPoint: [number, number];
+  waypoints?: [number, number][];
   label: Localized;
   labelOffset?: SimulationPoint;
   labelOffsetEn?: SimulationPoint;
-  kind?: 'campaign' | 'canal';
+  labelPos?: SimulationPoint;
+  labelPosEn?: SimulationPoint;
+  trimStart?: boolean;
+  trimEnd?: boolean;
+  muted?: boolean;
+  kind?: SimulationArrowKind;
 }
+
+export interface SimulationWallOverlay {
+  id: string;
+  type: 'wall';
+  d: string;
+  label?: Localized;
+  labelPos?: SimulationPoint;
+  labelPosEn?: SimulationPoint;
+  style?: 'wall' | 'divider';
+  phases?: number[];
+}
+
+export interface SimulationInsetItem {
+  kind: 'dot' | 'arrow' | 'label' | 'river';
+  x?: number;
+  y?: number;
+  d?: string;
+  from?: [number, number];
+  to?: [number, number];
+  controlPoint?: [number, number];
+  waypoints?: [number, number][];
+  arrowKind?: SimulationArrowKind;
+  text?: Localized;
+  dx?: number;
+  dy?: number;
+  anchor?: 'start' | 'middle' | 'end';
+  hot?: boolean;
+  fontSize?: number;
+  strokeWidth?: number;
+  color?: string;
+}
+
+export interface SimulationInsetOverlay {
+  id: string;
+  type: 'inset';
+  title: Localized;
+  box: { x: number; y: number; w: number; h: number };
+  viewBox: string;
+  anchor?: [number, number];
+  phases?: number[];
+  items?: SimulationInsetItem[];
+}
+
+export type SimulationOverlay = SimulationWallOverlay | SimulationInsetOverlay;
 
 export interface SimulationPhase {
   id: string;
   year: number;
   yearLabel: Localized;
+  stepLabel?: Localized;
+  balanceNote?: Localized;
   fallen: string | null;
   label: Localized;
   summary: Localized;
@@ -434,6 +496,9 @@ export interface WarSimulationData {
   openingLabel?: Localized;
   unifiedNote?: Localized;
   showPasses?: boolean;
+  balanceMode?: 'conquest' | 'conflict' | 'network';
+  balanceTitle?: Localized;
+  overlays?: SimulationOverlay[];
 }
 
 export type DiagramNodeKind = 'seal' | 'card' | 'box' | 'band';

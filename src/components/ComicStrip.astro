@@ -127,12 +127,13 @@ function zhColumns(line: string, cut: number) {
                       <span class="name">{plate.name[locale]}</span>
                     </>
                   );
+                  const endsParen = locale !== 'en' && /[）)]$/.test(plate.name[locale]);
                   return href ? (
-                    <a class:list={['nameplate', locale === 'en' ? 'plate-en' : 'plate-zh']} href={href} style={boxStyle(place)}>
+                    <a class:list={['nameplate', locale === 'en' ? 'plate-en' : 'plate-zh', endsParen && 'plate-end-paren']} href={href} style={boxStyle(place)}>
                       {inner}
                     </a>
                   ) : (
-                    <p class:list={['nameplate', locale === 'en' ? 'plate-en' : 'plate-zh']} style={boxStyle(place)}>
+                    <p class:list={['nameplate', locale === 'en' ? 'plate-en' : 'plate-zh', endsParen && 'plate-end-paren']} style={boxStyle(place)}>
                       {inner}
                     </p>
                   );
@@ -403,6 +404,7 @@ function zhColumns(line: string, cut: number) {
   .plate-zh .name { white-space: nowrap; }
   .plate-zh .role { color: #e2b15a; font-size: 0.72em; letter-spacing: 0.12em; }
   .plate-zh .name { font-size: 1.15em; font-weight: 800; letter-spacing: 0.18em; }
+  .plate-zh.plate-end-paren { padding-top: 1.05em; padding-bottom: 0.34em; }
   .plate-en {
     writing-mode: horizontal-tb;
     flex-direction: column;

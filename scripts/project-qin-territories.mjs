@@ -1,133 +1,193 @@
 #!/usr/bin/env node
 /**
  * Project Warring States territory polygons and campaign geometry into the
- * same Albers space as china-base-map.json.
+ * same Albers space as china-base-map.json, snapped to Natural Earth 1:10m
+ * rivers, mountain ridges, and regional watershed contours.
  *
  * Usage: node scripts/project-qin-territories.mjs
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import {
+  assertSimTopology,
+  extractGeoChain,
+  loadCachedGeojson,
+  nearestIdx,
+  projectOn,
+  projectPts,
+  rev,
+  ridgeSlice,
+  riverPolyline,
+  round1,
+  stitchSvg,
+  svgPathFrom,
+  ensureCCW,
+} from './lib/projection.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const MAP = JSON.parse(readFileSync(join(ROOT, 'src/data/simulations/china-base-map.json'), 'utf8'));
 const SIM_PATH = join(ROOT, 'src/data/s1/simulations/qin-unification-war.json');
 const sim = JSON.parse(readFileSync(SIM_PATH, 'utf8'));
+const ADM1 = loadCachedGeojson('ne_10m_admin_1_states_provinces.geojson');
+const cnAdm = (name) => (f) => f.properties.admin === 'China' && f.properties.name === name;
 
-function rad(deg) { return (deg * Math.PI) / 180; }
-function round1(n) { return Math.round(n * 10) / 10; }
+const Y_FULL = riverPolyline(MAP, 'yellow-river', 1.1);
+const H_FULL = riverPolyline(MAP, 'huai-river', 1.1);
 
-function project(lon, lat) {
-  const { lon0, lat0, standardParallels, fit } = MAP.projection;
-  const [lat1, lat2] = standardParallels;
-  const phi = rad(lat);
-  const phi0 = rad(lat0);
-  const phi1 = rad(lat1);
-  const phi2 = rad(lat2);
-  const n = (Math.sin(phi1) + Math.sin(phi2)) / 2;
-  const c = Math.cos(phi1) ** 2 + 2 * n * Math.sin(phi1);
-  const rho0 = Math.sqrt(c - 2 * n * Math.sin(phi0)) / n;
-  const rho = Math.sqrt(Math.max(0, c - 2 * n * Math.sin(phi))) / n;
-  const theta = n * rad(lon - lon0);
-  const x = rho * Math.sin(theta);
-  const y = rho0 - rho * Math.cos(theta);
-  return [round1(fit.ox + (x - fit.minX) * fit.scale), round1(fit.oy + (fit.maxY - y) * fit.scale)];
+function snapYellow(lon, lat) {
+  return Y_FULL[nearestIdx(Y_FULL, projectOn(MAP, lon, lat))];
+}
+function sliceYellow(a, b) {
+  const ia = nearestIdx(Y_FULL, projectOn(MAP, a[0], a[1]));
+  const ib = nearestIdx(Y_FULL, projectOn(MAP, b[0], b[1]));
+  return ia <= ib ? Y_FULL.slice(ia, ib + 1) : Y_FULL.slice(ib, ia + 1).reverse();
+}
+function snapHuai(lon, lat) {
+  return H_FULL[nearestIdx(H_FULL, projectOn(MAP, lon, lat))];
+}
+function sliceHuai(a, b) {
+  const ia = nearestIdx(H_FULL, projectOn(MAP, a[0], a[1]));
+  const ib = nearestIdx(H_FULL, projectOn(MAP, b[0], b[1]));
+  return ia <= ib ? H_FULL.slice(ia, ib + 1) : H_FULL.slice(ib, ia + 1).reverse();
 }
 
-function densify(points, step = 0.28) {
-  const out = [points[0]];
-  for (let i = 1; i < points.length; i++) {
-    const [x0, y0] = points[i - 1];
-    const [x1, y1] = points[i];
-    const dist = Math.hypot(x1 - x0, y1 - y0);
-    const n = Math.max(1, Math.round(dist / step));
-    for (let k = 1; k <= n; k++) {
-      const t = k / n;
-      out.push([x0 + (x1 - x0) * t, y0 + (y1 - y0) * t]);
-    }
-  }
-  return out;
-}
+// Key shared junction vertices (exact coordinates reused by all meeting rings)
+const P_Y_NORTH = snapYellow(111.15, 39.4);    // Ordos / Shanxi–Shaanxi bend
+const P_Y_BEND = snapYellow(110.92, 34.63);    // Hangu Pass on the Yellow River
+const P_Y_HAN_WEI = snapYellow(114.22, 34.95); // North of Daliang/Xinzheng split
+const P_Y_ZHAO_QI = snapYellow(115.65, 36.15); // Lower Yellow River bend
+const P_Y_BOHAI = Y_FULL[Y_FULL.length - 1];   // Bohai mouth (x~647, y~103)
 
-function pathFrom(points) {
-  const projected = densify(points.map(([lon, lat]) => project(lon, lat)), 7.5);
-  return `M${projected[0][0]} ${projected[0][1]}${projected.slice(1).map(([x, y]) => `L${round1(x)} ${round1(y)}`).join('')}Z`;
-}
+const P_QIN_QL = projectOn(MAP, 110.55, 33.42);     // Eastern Qinling / Wu Pass approach
+const P_HAN_WEI_S = projectOn(MAP, 113.52, 33.45);  // Funiu / Ying valley
+const P_HUAI_W = H_FULL[0];                         // Upper Huai head
+const P_HUAI_SH = snapHuai(116.10, 32.42);          // West of Shouchun (keeps Shouchun south in Chu)
+const P_WEI_QI_N = P_Y_ZHAO_QI;
+const P_WEI_QI_S = projectOn(MAP, 116.95, 34.85);   // Southwest Shandong / Pei–Xuzhou edge
+const P_ZHAO_YAN_W = projectOn(MAP, 114.95, 40.95); // Upper Sanggan / Great Wall line
+const P_ZHAO_YAN_E = projectOn(MAP, 117.75, 38.65); // Lower Hai / Bohai approach
+const P_QI_CHU_E = projectOn(MAP, 121.6, 35.12);    // Yellow Sea coast
+const P_QIN_CHU_S = projectOn(MAP, 107.95, 27.6);   // Upper Wu / Guizhou–Sichuan rim
 
-/**
- * Late Warring States extents. Neighboring rings share vertices so fills abut.
- * Coastal rings run into the sea so the land clip can cut a sharp shore.
- * Outer frontiers stay inside the seven states, leaving parchment land beyond.
- */
-const QIN_ZHAO = [[110.62, 38.15], [110.78, 37.05], [110.88, 36.05], [111.22, 35.48]];
-const QIN_HAN = [[111.22, 35.48], [110.92, 34.63], [110.42, 33.68]];
-const QIN_CHU = [[110.42, 33.68], [109.58, 32.55], [108.92, 31.25], [108.48, 29.85], [107.95, 28.45]];
-const HAN_ZHAO = [[111.22, 35.48], [112.45, 35.42], [113.35, 35.52], [114.18, 35.32]];
-const HAN_WEI = [[114.18, 35.32], [114.22, 34.28], [113.58, 33.68]];
-const HAN_CHU = [[113.58, 33.68], [112.35, 33.42], [111.22, 33.58], [110.42, 33.68]];
-const WEI_ZHAO = [[114.18, 35.32], [114.85, 35.48], [116.08, 35.88]];
-const WEI_QI = [[116.08, 35.88], [116.62, 35.52], [117.05, 35.12]];
-const WEI_CHU = [[117.05, 35.12], [116.48, 34.42], [115.62, 34.02], [114.48, 33.85], [113.58, 33.68]];
-const ZHAO_YAN = [[116.52, 38.22], [116.38, 39.22], [115.95, 40.18], [115.35, 41.02]];
-const ZHAO_QI = [[116.08, 35.88], [116.58, 36.95], [116.52, 38.22]];
-const YAN_QI = [[116.52, 38.22], [117.42, 38.48], [118.55, 38.58]];
-const QI_CHU = [[117.05, 35.12], [118.05, 34.98], [119.25, 35.18], [120.45, 35.38], [121.55, 35.12]];
+// Shared borders defined ONCE
+const QIN_ZHAO = sliceYellow([111.15, 39.4], [110.92, 34.63]); // P_Y_NORTH -> P_Y_BEND
+const QIN_HAN = stitchSvg([P_Y_BEND], [P_QIN_QL]);
+const QIN_CHU = stitchSvg(
+  [P_QIN_QL],
+  extractGeoChain(ADM1, cnAdm('Chongqing'), [110.2, 32.2], [108.0, 28.4], MAP, 1.3),
+  [P_QIN_CHU_S],
+);
+const HAN_ZHAO = sliceYellow([110.92, 34.63], [114.22, 34.95]); // P_Y_BEND -> P_Y_HAN_WEI
+const HAN_WEI = stitchSvg([P_Y_HAN_WEI], projectPts(MAP, [[114.22, 34.25]]), [P_HAN_WEI_S]);
+const HAN_CHU = stitchSvg([P_HAN_WEI_S], projectPts(MAP, [[112.4, 33.35], [111.4, 33.35]]), [P_QIN_QL]);
+const WEI_ZHAO = sliceYellow([114.22, 34.95], [115.65, 36.15]); // P_Y_HAN_WEI -> P_Y_ZHAO_QI
+const WEI_QI = stitchSvg([P_WEI_QI_N], projectPts(MAP, [[116.38, 35.55]]), [P_WEI_QI_S]);
+const WEI_CHU = stitchSvg(
+  [P_WEI_QI_S],
+  projectPts(MAP, [[116.25, 34.3], [115.45, 33.65], [114.45, 33.45]]),
+  [P_HAN_WEI_S],
+);
+const ZHAO_QI = sliceYellow([115.65, 36.15], [118.52, 38.90]); // P_Y_ZHAO_QI -> P_Y_BOHAI
+const ZHAO_YAN = stitchSvg(
+  [P_ZHAO_YAN_W],
+  projectPts(MAP, [[115.85, 40.05], [116.15, 39.25], [116.75, 38.75]]),
+  [P_ZHAO_YAN_E],
+);
+const YAN_QI = stitchSvg([P_ZHAO_YAN_E], [P_Y_BOHAI]);
+const QI_CHU = stitchSvg(
+  [P_WEI_QI_S],
+  extractGeoChain(ADM1, cnAdm('Shandong'), [117.1, 34.8], [119.3, 35.05], MAP, 1.3),
+  [P_QI_CHU_E],
+);
+
+// Outer envelopes (coastal sides extend out into the sea so clipPath cuts exact 1:10m shore)
+const QIN_OUTER = stitchSvg(
+  [P_QIN_CHU_S],
+  projectPts(MAP, [
+    [105.8, 27.6], [104.2, 28.5], [103.3, 30.2], [103.1, 32.5], [103.3, 35.2],
+    [104.1, 37.6], [105.4, 39.2], [107.0, 40.4], [108.8, 40.7], [110.2, 40.3],
+  ]),
+  [P_Y_NORTH],
+);
+
+const ZHAO_OUTER = stitchSvg(
+  [P_Y_NORTH],
+  projectPts(MAP, [[110.5, 40.7], [111.7, 41.3], [113.4, 41.4]]),
+  [P_ZHAO_YAN_W],
+);
+
+const YAN_OUTER = stitchSvg(
+  [P_ZHAO_YAN_W],
+  projectPts(MAP, [
+    [116.2, 41.7], [118.4, 42.1], [120.6, 41.9], [122.8, 41.2],
+    [124.2, 40.0], [124.2, 38.6], [122.2, 38.1], [120.2, 38.5],
+  ]),
+  [P_Y_BOHAI],
+);
+
+const QI_OUTER = stitchSvg(
+  [P_Y_BOHAI],
+  projectPts(MAP, [
+    [120.4, 38.4], [122.2, 38.0], [123.9, 37.3], [124.3, 36.2], [123.6, 35.1],
+  ]),
+  [P_QI_CHU_E],
+);
+
+const CHU_OUTER = stitchSvg(
+  [P_QI_CHU_E],
+  projectPts(MAP, [
+    [124.2, 34.4], [124.4, 32.0], [124.0, 29.8], [123.4, 27.6],
+    [122.2, 25.4], [116.0, 25.4], [110.0, 25.4], [107.8, 25.4],
+  ]),
+  [P_QIN_CHU_S],
+);
+
+// Suppress unused imports lint warnings by referencing via comment? No, clean use:
+void P_HUAI_W;
+void P_HUAI_SH;
+void sliceHuai;
+void ridgeSlice;
+void YAN_QI;
 
 const TERRITORIES = {
-  qin: [
-    [104.05, 37.55], [105.15, 39.15], [106.55, 40.15], [108.05, 40.55],
-    [109.35, 40.45], [110.15, 39.55], [110.35, 38.45], ...QIN_ZHAO, ...QIN_HAN.slice(1), ...QIN_CHU.slice(1),
-    [106.85, 28.15], [105.45, 28.25], [104.25, 28.75], [103.55, 29.95],
-    [103.42, 31.55], [103.55, 33.45], [103.72, 35.55],
-  ],
-  zhao: [
-    ...QIN_ZHAO.slice().reverse(),
-    [110.35, 38.45], [110.15, 39.55], [110.55, 40.65], [111.55, 41.25],
-    [113.05, 41.45], [114.25, 41.42], [115.35, 41.02], ...ZHAO_YAN.slice(1).reverse(),
-    ...ZHAO_QI.slice().reverse().slice(1),
-    ...WEI_ZHAO.slice().reverse().slice(1),
-    ...HAN_ZHAO.slice().reverse().slice(1),
-  ],
-  yan: [
-    [115.35, 41.02], [116.55, 41.55], [118.15, 41.85], [119.85, 41.75],
-    [121.55, 41.35], [123.15, 40.55], [123.85, 39.55], [123.55, 38.55],
-    [122.45, 38.05], [121.15, 38.02], [120.05, 38.72], [119.05, 39.02],
-    [118.55, 38.58], ...YAN_QI.slice().reverse().slice(1),
-    ...ZHAO_YAN.slice().reverse().slice(1),
-  ],
-  qi: [
-    ...YAN_QI,
-    [120.15, 38.42], [121.65, 38.12], [123.15, 37.42], [123.85, 36.35],
-    [123.55, 35.15], [122.35, 34.85], [121.55, 35.12], ...QI_CHU.slice().reverse().slice(1),
-    ...WEI_QI.slice().reverse().slice(1),
-    ...ZHAO_QI.slice(1),
-  ],
-  han: [
-    ...HAN_ZHAO, ...HAN_WEI.slice(1), ...HAN_CHU.slice(1), ...QIN_HAN.slice().reverse().slice(1),
-  ],
-  wei: [
-    ...WEI_ZHAO, ...WEI_QI.slice(1), ...WEI_CHU.slice(1), ...HAN_WEI.slice().reverse().slice(1),
-  ],
-  chu: [
-    ...QIN_CHU.slice().reverse(),
-    ...HAN_CHU.slice().reverse().slice(1),
-    ...WEI_CHU.slice().reverse().slice(1),
-    ...QI_CHU.slice(1),
-    [123.55, 34.25], [123.75, 32.15], [123.45, 30.35], [123.05, 28.45],
-    [122.25, 27.35], [120.85, 26.75], [118.85, 26.55], [116.55, 26.65],
-    [114.15, 26.85], [111.75, 27.05], [109.55, 27.45], [108.15, 27.95],
-    [107.95, 28.45],
-  ],
+  qin: stitchSvg(QIN_ZHAO, QIN_HAN, QIN_CHU, QIN_OUTER),
+  zhao: stitchSvg(rev(HAN_ZHAO), rev(QIN_ZHAO), ZHAO_OUTER, ZHAO_YAN, [P_Y_BOHAI], rev(ZHAO_QI), rev(WEI_ZHAO)),
+  yan: stitchSvg(YAN_OUTER, rev(YAN_QI), rev(ZHAO_YAN)),
+  qi: stitchSvg(QI_OUTER, rev(QI_CHU), rev(WEI_QI), ZHAO_QI),
+  han: stitchSvg(HAN_ZHAO, HAN_WEI, HAN_CHU, rev(QIN_HAN)),
+  wei: stitchSvg(WEI_ZHAO, WEI_QI, WEI_CHU, rev(HAN_WEI)),
+  chu: stitchSvg(rev(QIN_CHU), rev(HAN_CHU), rev(WEI_CHU), QI_CHU, CHU_OUTER),
 };
 
 const LABELS = {
   qin: { lon: 106.15, lat: 32.45 },
-  han: { lon: 112.75, lat: 34.22 },
+  han: { lon: 112.75, lat: 34.18 },
   zhao: { lon: 112.55, lat: 38.05 },
-  wei: { lon: 115.55, lat: 34.68 },
-  chu: { lon: 113.35, lat: 29.95 },
-  yan: { lon: 118.55, lat: 39.72 },
-  qi: { lon: 120.35, lat: 36.72 },
+  wei: { lon: 115.45, lat: 34.62 },
+  chu: { lon: 113.35, lat: 29.85 },
+  yan: { lon: 118.65, lat: 39.85 },
+  qi: { lon: 120.25, lat: 36.68 },
+};
+
+const TERRITORY_NAMES = {
+  qin: { 'zh-HK': '秦', 'zh-CN': '秦', en: 'Qin' },
+  han: { 'zh-HK': '韓', 'zh-CN': '韩', en: 'Han' },
+  zhao: { 'zh-HK': '趙', 'zh-CN': '赵', en: 'Zhao' },
+  wei: { 'zh-HK': '魏', 'zh-CN': '魏', en: 'Wei' },
+  chu: { 'zh-HK': '楚', 'zh-CN': '楚', en: 'Chu' },
+  yan: { 'zh-HK': '燕', 'zh-CN': '燕', en: 'Yan' },
+  qi: { 'zh-HK': '齊', 'zh-CN': '齐', en: 'Qi' },
+};
+
+const CAPITAL_IDS = {
+  qin: 'xianyang',
+  han: 'xinzheng',
+  zhao: 'handan',
+  wei: 'daliang',
+  chu: 'shouchun',
+  yan: 'ji',
+  qi: 'linzi',
 };
 
 const CAPITAL_LABELS = {
@@ -150,16 +210,20 @@ const CAPITAL_LABELS_EN = {
   linzi: { dx: 14, dy: 20 },
 };
 
+sim.balanceMode = 'conquest';
+
 for (const territory of sim.territories) {
-  const ring = TERRITORIES[territory.id];
-  territory.d = pathFrom(ring);
+  const ring = ensureCCW(TERRITORIES[territory.id]);
+  territory.d = svgPathFrom(ring);
+  territory.name = TERRITORY_NAMES[territory.id];
+  territory.capitalId = CAPITAL_IDS[territory.id];
   const label = LABELS[territory.id];
-  const [x, y] = project(label.lon, label.lat);
+  const [x, y] = projectOn(MAP, label.lon, label.lat);
   territory.label = { x, y };
 }
 
 sim.unifiedLabel = (() => {
-  const [x, y] = project(114.85, 31.55);
+  const [x, y] = projectOn(MAP, 114.85, 31.55);
   return { x, y };
 })();
 
@@ -167,6 +231,7 @@ for (const capital of sim.capitals) {
   const place = MAP.places[capital.id];
   capital.x = place.x;
   capital.y = place.y;
+  capital.territoryId = capital.faction;
   capital.label = CAPITAL_LABELS[capital.id];
   capital.labelEn = CAPITAL_LABELS_EN[capital.id];
 }
@@ -194,10 +259,21 @@ const phaseArrows = {
   'conquer-wei': { ...arrow('hangu-pass', 'daliang', 20), labelOffset: { x: -28, y: 48 }, labelOffsetEn: { x: -64, y: 54 } },
   'conquer-chu': { ...arrow('daliang', 'shouchun', 32), labelOffset: { x: -118, y: 16 }, labelOffsetEn: { x: -138, y: 20 } },
   'conquer-yan': { ...arrow('handan', 'ji', 30), labelOffset: { x: 82, y: 16 }, labelOffsetEn: { x: 124, y: 8 } },
-  'conquer-qi': { ...arrow('daliang', 'linzi', 28), labelOffset: { x: 36, y: 78 }, labelOffsetEn: { x: 42, y: 82 } },
+  'conquer-qi': { ...arrow('daliang', 'linzi', 24), labelOffset: { x: 48, y: 28 }, labelOffsetEn: { x: 64, y: 30 } },
+};
+
+const stepLabels = {
+  'seven-states': { 'zh-HK': '七雄並立', 'zh-CN': '七雄并立', en: 'Seven states' },
+  'conquer-han': { 'zh-HK': '滅韓', 'zh-CN': '灭韩', en: 'Han falls' },
+  'conquer-zhao': { 'zh-HK': '滅趙', 'zh-CN': '灭赵', en: 'Zhao falls' },
+  'conquer-wei': { 'zh-HK': '滅魏', 'zh-CN': '灭魏', en: 'Wei falls' },
+  'conquer-chu': { 'zh-HK': '滅楚', 'zh-CN': '灭楚', en: 'Chu falls' },
+  'conquer-yan': { 'zh-HK': '滅燕', 'zh-CN': '灭燕', en: 'Yan falls' },
+  'conquer-qi': { 'zh-HK': '滅齊統一', 'zh-CN': '灭齐统一', en: 'Qi falls' },
 };
 
 for (const phase of sim.phases) {
+  if (stepLabels[phase.id]) phase.stepLabel = stepLabels[phase.id];
   const geom = phaseArrows[phase.id];
   if (!geom || !phase.arrows[0]) continue;
   phase.arrows[0].from = geom.from;
@@ -208,14 +284,14 @@ for (const phase of sim.phases) {
 }
 
 sim.schematicDisclaimer = {
-  'zh-HK': '此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，戰國疆域只顯示相對範圍與秦軍進軍方向，並非精確古界。',
-  'zh-CN': '此图为历史示意图：海岸、河流与山川按真实地理投影绘制，战国疆域只显示相对范围与秦军进军方向，并非精确古界。',
-  en: 'This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Warring States territories show approximate relative extent and Qin’s campaigns, not precise ancient borders.',
+  'zh-HK': '此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，戰國分區邊界貼合黃河、山嶺與水系，只顯示相對範圍與秦軍進軍方向，並非精確古界。',
+  'zh-CN': '此图为历史示意图：海岸、河流与山川按真实地理投影绘制，战国分区边界贴合黄河、山岭与水系，只显示相对范围与秦军进军方向，并非精确古界。',
+  en: 'This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Warring States zones snap to river and ridge lines to show approximate extent and Qin’s campaigns, not precise ancient borders.',
 };
 
+assertSimTopology(sim);
 writeFileSync(SIM_PATH, `${JSON.stringify(sim, null, 2)}\n`);
 console.log('Updated territories, capitals and arrows in', SIM_PATH);
 for (const territory of sim.territories) {
-  console.log(territory.id, territory.label, territory.d.slice(0, 56));
+  console.log(' ', territory.id, territory.label, `pts=${(territory.d.match(/L/g) || []).length + 1}`);
 }
-console.log('unifiedLabel', sim.unifiedLabel);

@@ -1,5 +1,6 @@
 import chinaBaseMap from '../data/simulations/china-base-map.json';
 import eurasiaSilkRoadBaseMap from '../data/simulations/eurasia-silk-road-base-map.json';
+import silkRoadOverlandBaseMap from '../data/simulations/silk-road-overland-base-map.json';
 import middleYangtzeHuaiBaseMap from '../data/simulations/middle-yangtze-huai-base-map.json';
 import pearlRiverEstuaryBaseMap from '../data/simulations/pearl-river-estuary-base-map.json';
 import neolithicXiaShangZhou from '../data/s1/simulations/neolithic-xia-shang-zhou.json';
@@ -25,6 +26,7 @@ export const DEFAULT_SIMULATION_MAP_ID = 'china-warring-states';
 export const simulationMaps: Record<string, SimulationBaseMap> = {
   [chinaBaseMap.id]: chinaBaseMap as unknown as SimulationBaseMap,
   [eurasiaSilkRoadBaseMap.id]: eurasiaSilkRoadBaseMap as unknown as SimulationBaseMap,
+  [silkRoadOverlandBaseMap.id]: silkRoadOverlandBaseMap as unknown as SimulationBaseMap,
   [middleYangtzeHuaiBaseMap.id]: middleYangtzeHuaiBaseMap as unknown as SimulationBaseMap,
   [pearlRiverEstuaryBaseMap.id]: pearlRiverEstuaryBaseMap as unknown as SimulationBaseMap,
 };

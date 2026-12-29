@@ -180,3 +180,103 @@ export function arrowHeadPath(tip: [number, number], neck: [number, number]): st
 export function edgeLabelOffset(edge: DiagramEdge, locale: Locale) {
   return locale === 'en' && edge.labelOffsetEn ? edge.labelOffsetEn : (edge.labelOffset ?? { x: 0, y: -10 });
 }
+
+function estimateCharWidth(ch: string, fontSize: number): number {
+  if (/[\u3000-\u303f\u4e00-\u9fff\uff00-\uffef]/.test(ch)) return fontSize * 1.0;
+  if (ch === ' ') return fontSize * 0.28;
+  if (/[·,.():;!?'"’‘“”\-]/.test(ch)) return fontSize * 0.35;
+  if (/[A-Z]/.test(ch)) return fontSize * 0.68;
+  return fontSize * 0.56;
+}
+
+function estimateTextWidth(text: string, fontSize: number, bold = false): number {
+  let w = 0;
+  for (const ch of text) w += estimateCharWidth(ch, fontSize);
+  return bold ? w * 1.06 : w;
+}
+
+export function wrapDiagramText(
+  text: string,
+  maxWidth: number,
+  fontSize: number,
+  locale: Locale,
+  bold = false,
+): string[] {
+  if (estimateTextWidth(text, fontSize, bold) <= maxWidth) return [text];
+  if (locale === 'en') {
+    const words = text.split(/\s+/).filter(Boolean);
+    if (words.length <= 1) return [text];
+    let bestIdx = 1;
+    let bestScore = Infinity;
+    for (let i = 1; i < words.length; i++) {
+      const a = words.slice(0, i).join(' ');
+      const b = words.slice(i).join(' ');
+      const wa = estimateTextWidth(a, fontSize, bold);
+      const wb = estimateTextWidth(b, fontSize, bold);
+      const overflowPenalty = Math.max(0, wa - maxWidth) + Math.max(0, wb - maxWidth);
+      const score = overflowPenalty * 10 + Math.abs(wa - wb);
+      if (score < bestScore) {
+        bestScore = score;
+        bestIdx = i;
+      }
+    }
+    return [words.slice(0, bestIdx).join(' '), words.slice(bestIdx).join(' ')];
+  }
+  const chars = Array.from(text);
+  const mid = chars.length / 2;
+  let splitAt = -1;
+  let bestDist = Infinity;
+  for (let i = 1; i < chars.length; i++) {
+    if (chars[i - 1] === '·' || chars[i - 1] === '、') {
+      const d = Math.abs(i - mid);
+      if (d < bestDist) {
+        bestDist = d;
+        splitAt = i;
+      }
+    }
+  }
+  if (splitAt < 0) splitAt = Math.ceil(chars.length / 2);
+  return [chars.slice(0, splitAt).join('').trim(), chars.slice(splitAt).join('').trim()].filter(Boolean);
+}
+
+export interface NodeTextLayout {
+  labelLines: string[];
+  subLines: string[];
+  labelYs: number[];
+  subYs: number[];
+}
+
+export function layoutNodeText(node: DiagramNode, locale: Locale): NodeTextLayout {
+  const isEn = locale === 'en';
+  const labelFS = isEn ? 20 : 24;
+  const subFS = isEn ? 15.5 : 17;
+  const maxW = node.w - 22;
+  const labelLines = wrapDiagramText(node.label[locale], maxW, labelFS, locale, true);
+  const subLines = node.sublabel ? wrapDiagramText(node.sublabel[locale], maxW, subFS, locale, false) : [];
+  let labelLH = isEn ? 22 : 26;
+  let subLH = isEn ? 18 : 20;
+  let gap = subLines.length ? 5 : 0;
+
+  let totalH = labelLines.length * labelLH + gap + subLines.length * subLH;
+  if (totalH > node.h - 14 && subLines.length) {
+    gap = 3;
+    subLH = 16;
+    labelLH = Math.min(labelLH, isEn ? 20 : 24);
+    totalH = labelLines.length * labelLH + gap + subLines.length * subLH;
+  }
+
+  const cy = node.y + node.h / 2;
+  let cursor = cy - totalH / 2;
+  const labelYs = labelLines.map(() => {
+    const y = cursor + labelLH / 2;
+    cursor += labelLH;
+    return Number(y.toFixed(1));
+  });
+  cursor += gap;
+  const subYs = subLines.map(() => {
+    const y = cursor + subLH / 2;
+    cursor += subLH;
+    return Number(y.toFixed(1));
+  });
+  return { labelLines, subLines, labelYs, subYs };
+}

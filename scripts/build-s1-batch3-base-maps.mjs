@@ -536,7 +536,7 @@ async function buildMap(spec, geo) {
     const labelEn = river.labelEnLonLat
       ? (() => { const [x, y] = projection.project(river.labelEnLonLat[0], river.labelEnLonLat[1]); return { x: round1(x + (river.labelEnNudge?.[0] ?? 0)), y: round1(y + (river.labelEnNudge?.[1] ?? 0)), angle: river.labelEnAngle ?? river.labelAngle ?? 0 }; })()
       : labelAlong(built.labelPoints, river.labelEnT ?? river.labelT, river.labelEnOffset ?? river.offset);
-    return { id: river.id, name: river.name, d: built.d, segments: built.segments, label, labelEn };
+    return { id: river.id, name: river.name, d: built.d, segments: built.segments, label, labelEn, ...(river.hideLabel ? { hideLabel: true } : {}) };
   }).filter((river) => river.d);
 
   const terrain = spec.ridges.map((item) => {
@@ -548,6 +548,7 @@ async function buildMap(spec, geo) {
       ticks: ridge.ticks,
       label: labelAlong(ridge.spine, item.labelT, item.offset),
       labelEn: labelAlong(ridge.spine, item.labelEnT, item.labelEnOffset),
+      ...(item.hideLabel ? { hideLabel: true } : {}),
     };
   });
 
@@ -635,34 +636,51 @@ const EURASIA = {
   lakeTolerance: 0.4,
   gridLon: 10,
   gridLat: 8,
-  mobileViewBox: '36 10 888 612',
+  mobileViewBox: '20 10 920 612',
   northLonLat: [138.4, 45.6],
   lakeNames: new Set(['Qinghai Hu', 'Dongting Hu', 'Poyang Hu', 'Chao Hu', 'Tai Hu']),
   lakeLabels: {
     'Qinghai Hu': loc('青海湖', '青海湖', 'Qinghai'),
     'Dongting Hu': loc('洞庭', '洞庭', 'Dongting'),
   },
-  lakeOffsets: { 'Qinghai Hu': [18, 16], 'Dongting Hu': [22, 16] },
+  lakeOffsets: { 'Qinghai Hu': [-18, -14], 'Dongting Hu': [22, 16] },
   rivers: [
     { id: 'yellow-river', name: loc('黃河', '黄河', 'Yellow River'), names: ['Huang'], widths: [1.2, 1.7, 2.3, 2.9], labelLonLat: [111.8, 41.2], labelNudge: [8, -12], labelAngle: 12, labelEnLonLat: [112.2, 41.4], labelEnNudge: [10, -14], labelEnAngle: 10, tolerance: 1.2 },
     { id: 'yangtze-river', name: loc('長江', '长江', 'Yangtze River'), names: ['Chang Jiang', 'Yangtze'], widths: [1.3, 1.9, 2.5, 3.1], labelLonLat: [117.6, 30.2], labelNudge: [0, 16], labelAngle: 18, labelEnLonLat: [105.4, 29.2], labelEnNudge: [0, 18], labelEnAngle: 8, tolerance: 1.25 },
-    { id: 'tarim-river', name: loc('塔里木河', '塔里木河', 'Tarim River'), names: ['Tarim'], widths: [1.05, 1.45, 1.9], labelLonLat: [81.4, 41.0], labelNudge: [0, -4], labelAngle: 6, labelEnLonLat: [80.8, 40.8], labelEnNudge: [0, 6], labelEnAngle: 4, tolerance: 1.1 },
+    { id: 'tarim-river', name: loc('塔里木河', '塔里木河', 'Tarim River'), names: ['Tarim'], widths: [1.05, 1.45, 1.9], labelLonLat: [84.2, 39.8], labelNudge: [0, 12], labelAngle: 4, labelEnLonLat: [84.2, 39.8], labelEnNudge: [0, 14], labelEnAngle: 4, tolerance: 1.1 },
     { id: 'amu-darja', name: loc('阿姆河', '阿姆河', 'Amu Darya'), names: ['Amu  Darya', 'Amu Darya', 'Oxus'], widths: [1.05, 1.45, 1.85], labelLonLat: [56.2, 43.4], labelNudge: [-4, -8], labelAngle: 18, labelEnLonLat: [55.6, 43.0], labelEnNudge: [-6, -6], labelEnAngle: 16, tolerance: 1.05 },
     { id: 'ganges', name: loc('恆河', '恒河', 'Ganges'), names: ['Ganges'], widths: [1.15, 1.6, 2.1], labelLonLat: [87.6, 24.8], labelNudge: [0, 16], labelAngle: -8, labelEnLonLat: [88.2, 24.4], labelEnNudge: [0, 16], labelEnAngle: -6, tolerance: 1.1 },
-    { id: 'huai-river', name: loc('淮河', '淮河', 'Huai River'), names: ['Huai'], widths: [1.0, 1.4, 1.8], labelLonLat: [115.4, 33.2], labelNudge: [-8, -10], labelAngle: 8, labelEnLonLat: [114.8, 33.4], labelEnNudge: [-10, -12], labelEnAngle: 6, tolerance: 1.2 },
+    {
+      id: 'huai-river',
+      name: loc('淮河', '淮河', 'Huai River'),
+      names: ['Huai'],
+      append: [
+        [116.76, 32.62], [116.96, 32.69], [117.18, 32.78], [117.56, 32.95],
+        [118.08, 33.16], [118.58, 33.34], [119.12, 33.58], [119.72, 33.85], [120.10, 34.02],
+      ],
+      widths: [1.0, 1.4, 1.8],
+      labelLonLat: [113.8, 32.8],
+      labelNudge: [0, -10],
+      labelAngle: 4,
+      labelEnLonLat: [113.8, 32.8],
+      labelEnNudge: [-26, -6],
+      labelEnAngle: 4,
+      tolerance: 1.2,
+    },
+    { id: 'pearl-river', name: loc('珠江', '珠江', 'Pearl River'), names: ['Xi', 'Pearl'], widths: [0.95, 1.3], labelLonLat: [111.5, 23.2], labelNudge: [0, 0], labelAngle: 0, tolerance: 1.0, hideLabel: true },
   ],
   ridges: [
-    { id: 'tian-shan', name: loc('天山', '天山', 'Tian Shan'), points: [[74.6, 40.4], [78.2, 41.6], [82.0, 42.4], [86.0, 42.8], [90.2, 43.2], [94.0, 43.4]], labelT: 0.78, offset: [0, -20], labelEnT: 0.82, labelEnOffset: [0, -22], tickEvery: 5, tickScale: 2.6 },
+    { id: 'tian-shan', name: loc('天山', '天山', 'Tian Shan'), points: [[74.6, 40.4], [78.2, 41.6], [82.0, 42.4], [86.0, 42.8], [90.2, 43.2], [94.0, 43.4]], labelT: 0.78, offset: [0, -18], labelEnT: 0.82, labelEnOffset: [0, -20], tickEvery: 5, tickScale: 2.6 },
     { id: 'pamirs', name: loc('蔥嶺', '葱岭', 'Pamirs'), points: [[71.4, 39.2], [72.6, 38.4], [73.8, 37.6], [74.8, 36.8], [75.4, 36.0]], labelT: 0.88, offset: [10, 18], labelEnT: 0.9, labelEnOffset: [12, 20], tickEvery: 4, tickScale: 2.5 },
-    { id: 'kunlun', name: loc('崑崙山', '昆仑山', 'Kunlun'), points: [[76.5, 36.4], [80.5, 36.2], [84.5, 36.0], [88.5, 36.2], [92.5, 36.4], [96.0, 36.2]], labelT: 0.72, offset: [0, 18], labelEnT: 0.78, labelEnOffset: [0, 20], tickEvery: 5, tickScale: 2.6 },
-    { id: 'himalaya', name: loc('喜馬拉雅', '喜马拉雅', 'Himalaya'), points: [[78.0, 31.2], [82.0, 29.6], [86.0, 28.4], [90.0, 28.0], [94.0, 28.4], [97.5, 28.8]], labelT: 0.82, offset: [0, -16], labelEnT: 0.86, labelEnOffset: [0, -18], tickEvery: 5, tickScale: 2.7 },
-    { id: 'qinling', name: loc('秦嶺', '秦岭', 'Qinling'), points: [[105.2, 34.38], [107.4, 33.96], [109.55, 33.66], [112.4, 33.42]], labelT: 0.02, offset: [-8, 28], labelEnT: 0.02, labelEnOffset: [-10, 30], tickEvery: 5, tickScale: 2.4 },
+    { id: 'kunlun', name: loc('崑崙山', '昆仑山', 'Kunlun'), points: [[76.5, 36.4], [80.5, 36.2], [84.5, 36.0], [88.5, 36.2], [92.5, 36.4], [96.0, 36.2]], labelT: 0.72, offset: [0, 16], labelEnT: 0.78, labelEnOffset: [0, 18], tickEvery: 5, tickScale: 2.6 },
+    { id: 'himalaya', name: loc('喜馬拉雅', '喜马拉雅', 'Himalaya'), points: [[78.0, 31.2], [82.0, 29.6], [86.0, 28.4], [90.0, 28.0], [94.0, 28.4], [97.5, 28.8]], labelT: 0.35, offset: [0, 18], labelEnT: 0.35, labelEnOffset: [0, 20], tickEvery: 5, tickScale: 2.7 },
+    { id: 'qinling', name: loc('秦嶺', '秦岭', 'Qinling'), points: [[105.2, 34.38], [107.4, 33.96], [109.55, 33.66], [112.4, 33.42]], labelT: 0.35, offset: [0, 20], labelEnT: 0.35, labelEnOffset: [0, 22], tickEvery: 5, tickScale: 2.4 },
   ],
   waters: [
-    { id: 'persian-gulf', name: loc('波斯灣', '波斯湾', 'Persian Gulf'), lon: 54.6, lat: 26.8 },
+    { id: 'persian-gulf', name: loc('波斯灣', '波斯湾', 'Persian Gulf'), lon: 56.2, lat: 26.8 },
     { id: 'arabian-sea', name: loc('阿拉伯海', '阿拉伯海', 'Arabian Sea'), lon: 64.5, lat: 16.5 },
     { id: 'bay-of-bengal', name: loc('孟加拉灣', '孟加拉湾', 'Bay of Bengal'), lon: 89.5, lat: 14.5 },
-    { id: 'south-china-sea', name: loc('南海', '南海', 'South China Sea'), lon: 114.5, lat: 14.8 },
+    { id: 'south-china-sea', name: loc('南海', '南海', 'South China Sea'), lon: 111.5, lat: 13.4 },
     { id: 'east-china-sea', name: loc('東海', '东海', 'East China Sea'), lon: 126.2, lat: 28.6 },
     { id: 'sea-of-japan', name: loc('日本海', '日本海', 'Sea of Japan'), lon: 136.8, lat: 43.2 },
     { id: 'malacca', name: loc('馬六甲海峽', '马六甲海峡', 'Malacca Strait'), lon: 96.4, lat: 6.4 },
@@ -695,6 +713,66 @@ const EURASIA = {
   ),
 };
 
+const SILK_ROAD_OVERLAND = {
+  id: 'silk-road-overland',
+  frame: { lon0: 45.0, lon1: 120.0, lat0: 16.0, lat1: 52.0 },
+  lon0: 82.0,
+  lat0: 36.0,
+  lat1: 26.0,
+  lat2: 45.0,
+  fitScale: 0.96,
+  landTolerance: 0.34,
+  coastTolerance: 0.25,
+  lakeTolerance: 0.35,
+  gridLon: 10,
+  gridLat: 8,
+  mobileViewBox: '18 10 924 616',
+  northLonLat: [115.5, 48.0],
+  lakeNames: new Set(['Qinghai Hu', 'Dongting Hu', 'Poyang Hu', 'Issyk Kul', 'Aral Sea']),
+  lakeLabels: {
+    'Qinghai Hu': loc('青海湖', '青海湖', 'Qinghai'),
+  },
+  lakeOffsets: { 'Qinghai Hu': [0, 18] },
+  rivers: [
+    { id: 'yellow-river', name: loc('黃河', '黄河', 'Yellow River'), names: ['Huang'], widths: [1.3, 1.8, 2.4, 3.0], labelLonLat: [108.5, 41.2], labelNudge: [0, -10], labelAngle: 2, labelEnLonLat: [108.5, 41.2], labelEnNudge: [0, -12], labelEnAngle: 2, tolerance: 1.1 },
+    { id: 'wei-river', name: loc('渭水', '渭水', 'Wei River'), names: ['Wei'], widths: [1.05, 1.4, 1.8], labelLonLat: [105.0, 34.7], labelNudge: [-8, -10], labelAngle: 4, labelEnLonLat: [104.8, 34.7], labelEnNudge: [-10, -12], labelEnAngle: 4, tolerance: 0.95 },
+    { id: 'yangtze-river', name: loc('長江', '长江', 'Yangtze River'), names: ['Chang Jiang', 'Yangtze'], widths: [1.4, 2.0, 2.6, 3.2], labelLonLat: [109.5, 30.2], labelNudge: [0, 18], labelAngle: 10, labelEnLonLat: [109.5, 30.2], labelEnNudge: [0, 20], labelEnAngle: 10, tolerance: 1.15 },
+    { id: 'tarim-river', name: loc('塔里木河', '塔里木河', 'Tarim River'), names: ['Tarim'], widths: [1.15, 1.55, 2.0], labelLonLat: [83.6, 39.4], labelNudge: [0, 0], labelAngle: 4, labelEnLonLat: [83.4, 39.4], labelEnNudge: [0, 0], labelEnAngle: 4, tolerance: 0.95 },
+    { id: 'amu-darja', name: loc('阿姆河', '阿姆河', 'Amu Darya'), names: ['Amu  Darya', 'Amu Darya', 'Oxus'], widths: [1.15, 1.55, 2.0], labelLonLat: [60.8, 42.2], labelNudge: [8, -10], labelAngle: 22, labelEnLonLat: [60.2, 42.0], labelEnNudge: [6, -12], labelEnAngle: 22, tolerance: 1.0 },
+    { id: 'syr-darya', name: loc('錫爾河', '锡尔河', 'Syr Darya'), names: ['Syr  Darya', 'Syr Darya', 'Syr'], widths: [0.95, 1.35], labelLonLat: [66.5, 43.2], labelNudge: [0, 0], labelAngle: 0, tolerance: 1.0, hideLabel: true },
+  ],
+  ridges: [
+    { id: 'tian-shan', name: loc('天山', '天山', 'Tian Shan'), points: [[74.6, 40.8], [78.2, 41.8], [82.0, 42.6], [86.0, 43.0], [90.2, 43.4], [94.0, 43.6]], labelT: 0.56, offset: [0, -16], labelEnT: 0.56, labelEnOffset: [0, -18], tickEvery: 5, tickScale: 2.8 },
+    { id: 'pamirs', name: loc('蔥嶺', '葱岭', 'Pamirs'), points: [[71.4, 39.2], [72.6, 38.4], [73.8, 37.6], [74.8, 36.8], [75.4, 36.0]], labelT: 0.92, offset: [0, 18], labelEnT: 0.92, labelEnOffset: [0, 20], tickEvery: 4, tickScale: 2.6 },
+    { id: 'kunlun', name: loc('崑崙山', '昆仑山', 'Kunlun'), points: [[76.5, 36.4], [80.5, 36.2], [84.5, 36.0], [88.5, 36.2], [92.5, 36.4], [96.0, 36.2]], labelT: 0.5, offset: [0, 18], labelEnT: 0.5, labelEnOffset: [0, 20], tickEvery: 5, tickScale: 2.8 },
+    { id: 'qilian', name: loc('祁連山', '祁连山', 'Qilian'), points: [[95.2, 39.0], [97.4, 38.6], [99.6, 38.0], [101.8, 37.4]], labelT: 0.25, offset: [-14, 22], labelEnT: 0.25, labelEnOffset: [-14, 24], tickEvery: 4, tickScale: 2.5 },
+    { id: 'qinling', name: loc('秦嶺', '秦岭', 'Qinling'), points: [[105.2, 34.38], [107.4, 33.96], [109.55, 33.66], [112.4, 33.42]], labelT: 0.72, offset: [0, 22], labelEnT: 0.74, labelEnOffset: [0, 24], tickEvery: 5, tickScale: 2.5 },
+  ],
+  waters: [
+    { id: 'persian-gulf', name: loc('波斯灣', '波斯湾', 'Persian Gulf'), lon: 53.5, lat: 26.8 },
+    { id: 'bohai', name: loc('渤海', '渤海', 'Bohai Sea'), lon: 118.2, lat: 38.6 },
+  ],
+  places: {
+    changan: [108.94, 34.26],
+    dunhuang: [94.66, 40.14],
+    loulan: [89.91, 40.52],
+    qiuci: [82.96, 41.72],
+    shule: [75.99, 39.47],
+    dayuan: [71.78, 40.38],
+    yuezhi: [66.90, 36.76],
+    parthia: [51.39, 35.69],
+    luoyang: [112.45, 34.62],
+  },
+  passes: [
+    { id: 'yumen-pass', name: loc('玉門關', '玉门关', 'Yumen Pass'), lon: 93.86, lat: 40.35, label: { dx: -16, dy: -16 }, labelEn: { dx: -16, dy: -16 } },
+  ],
+  disclaimer: loc(
+    '歷史示意圖：海岸、河流與山川按真實地理投影繪製，聚焦河西走廊、塔里木綠洲與中亞；疆域與路線只標示相對範圍與走向。',
+    '历史示意图：海岸、河流与山川按真实地理投影绘制，聚焦河西走廊、塔里木绿洲与中亚；疆域与路线只标示相对范围与走向。',
+    'Schematic historical map: real geographic projection focused on Hexi, the Tarim oases and Central Asia. Territories and routes show relative extent and direction.',
+  ),
+};
+
 const YANGTZE_HUAI = {
   id: 'middle-yangtze-huai',
   frame: { lon0: 110.0, lon1: 120.0, lat0: 28.15, lat1: 34.5 },
@@ -708,8 +786,8 @@ const YANGTZE_HUAI = {
   lakeTolerance: 0.28,
   gridLon: 2,
   gridLat: 1,
-  mobileViewBox: '28 8 904 616',
-  northLonLat: [119.2, 34.15],
+  mobileViewBox: '18 8 924 616',
+  northLonLat: [118.95, 33.85],
   lakeNames: new Set(['Dongting Hu', 'Poyang Hu', 'Chao Hu', 'Hongze Hu']),
   lakeLabels: {
     'Dongting Hu': loc('洞庭湖', '洞庭湖', 'Dongting'),
@@ -718,26 +796,42 @@ const YANGTZE_HUAI = {
   },
   lakeOffsets: { 'Dongting Hu': [-18, 18], 'Poyang Hu': [16, 14], 'Chao Hu': [14, -10] },
   rivers: [
-    { id: 'yangtze-river', name: loc('長江', '长江', 'Yangtze River'), names: ['Chang Jiang', 'Yangtze'], widths: [2.1, 2.8, 3.5, 4.2], labelLonLat: [116.4, 30.05], labelNudge: [0, 18], labelAngle: 12, labelEnLonLat: [117.6, 30.55], labelEnNudge: [0, 18], labelEnAngle: 16, tolerance: 0.85 },
+    { id: 'yangtze-river', name: loc('長江', '长江', 'Yangtze River'), names: ['Chang Jiang', 'Yangtze'], widths: [2.1, 2.8, 3.5, 4.2], labelLonLat: [116.4, 30.05], labelNudge: [0, 18], labelAngle: 12, labelEnLonLat: [116.35, 30.05], labelEnNudge: [0, 18], labelEnAngle: 12, tolerance: 0.85 },
     { id: 'han-river', name: loc('漢水', '汉水', 'Han River'), names: ['Han Shui', 'Hanshui', 'Han'], widths: [1.4, 1.9, 2.4], labelLonLat: [112.55, 31.55], labelNudge: [-16, 0], labelAngle: 70, labelEnLonLat: [112.35, 31.85], labelEnNudge: [-18, 0], labelEnAngle: 68, tolerance: 0.8 },
-    { id: 'huai-river', name: loc('淮河', '淮河', 'Huai River'), names: ['Huai'], widths: [1.5, 2.05, 2.6], labelLonLat: [115.4, 32.55], labelNudge: [0, -14], labelAngle: 8, labelEnLonLat: [114.6, 32.35], labelEnNudge: [0, 16], labelEnAngle: 6, tolerance: 0.9 },
+    {
+      id: 'huai-river',
+      name: loc('淮河', '淮河', 'Huai River'),
+      names: ['Huai'],
+      append: [
+        [116.76, 32.62], [116.96, 32.69], [117.18, 32.78], [117.56, 32.95],
+        [118.08, 33.16], [118.58, 33.34], [119.12, 33.58], [119.72, 33.85], [120.10, 34.02],
+      ],
+      widths: [1.5, 2.05, 2.6],
+      labelLonLat: [115.4, 32.55],
+      labelNudge: [0, -14],
+      labelAngle: 8,
+      labelEnLonLat: [114.6, 32.35],
+      labelEnNudge: [0, 16],
+      labelEnAngle: 6,
+      tolerance: 0.9,
+    },
     {
       id: 'fei-river',
       name: loc('淝水', '淝水', 'Fei River'),
-      points: [[116.72, 31.95], [116.76, 32.18], [116.79, 32.38], [116.82, 32.55], [116.88, 32.68]],
+      points: [[116.65, 31.88], [116.72, 32.06], [116.76, 32.24], [116.80, 32.42], [116.85, 32.58], [116.86, 32.65]],
       widths: [1.15, 1.5, 1.85],
-      labelLonLat: [116.18, 31.88],
-      labelNudge: [-12, 8],
-      labelAngle: 74,
-      labelEnLonLat: [116.12, 31.78],
-      labelEnNudge: [-14, 10],
-      labelEnAngle: 72,
+      labelLonLat: [116.72, 32.12],
+      labelNudge: [-18, 6],
+      labelAngle: 78,
+      labelEnLonLat: [116.72, 32.12],
+      labelEnNudge: [-22, 6],
+      labelEnAngle: 78,
       tolerance: 0.7,
     },
   ],
   ridges: [
     { id: 'dabie', name: loc('大別山', '大别山', 'Dabie'), points: [[114.6, 31.55], [115.3, 31.35], [116.0, 31.15], [116.55, 31.05]], labelT: 0.45, offset: [0, 16], labelEnT: 0.55, labelEnOffset: [0, 18], tickEvery: 4, tickScale: 2.8 },
-    { id: 'bagong', name: loc('八公山', '八公山', 'Bagong Hills'), points: [[116.78, 32.52], [116.92, 32.62], [117.05, 32.70]], labelT: 0.9, offset: [52, -36], labelEnT: 0.92, labelEnOffset: [64, -38], tickEvery: 2, tickScale: 2.4 },
+    { id: 'bagong', name: loc('八公山', '八公山', 'Bagong Hills'), points: [[116.78, 32.52], [116.92, 32.62], [117.05, 32.70]], labelT: 0.9, offset: [52, -36], labelEnT: 0.92, labelEnOffset: [64, -38], tickEvery: 2, tickScale: 2.4, hideLabel: true },
   ],
   waters: [],
   places: {
@@ -766,19 +860,17 @@ async function main() {
     lakes: await loadGeojson('ne_10m_lakes', SOURCES.lakes),
   };
 
-  const riverNames = new Set();
-  for (const feature of geo.rivers.features) {
-    const name = feature.properties?.name;
-    if (name) riverNames.add(name);
-  }
-  const interesting = [...riverNames].filter((name) => /huang|yangtze|chang|huai|han|tarim|amu|oxus|ganges|fei|wei/i.test(name));
-  console.log('river names of interest:', interesting.sort().join(', '));
+  const outputs = [
+    [EURASIA, 'eurasia-silk-road-base-map.json'],
+    [SILK_ROAD_OVERLAND, 'silk-road-overland-base-map.json'],
+    [YANGTZE_HUAI, 'middle-yangtze-huai-base-map.json'],
+  ];
 
-  for (const spec of [EURASIA, YANGTZE_HUAI]) {
+  for (const [spec, filename] of outputs) {
     const map = await buildMap(spec, geo);
     const debug = map._debug;
     delete map._debug;
-    const out = join(ROOT, `src/data/simulations/${spec.id === 'eurasia-silk-road' ? 'eurasia-silk-road-base-map.json' : 'middle-yangtze-huai-base-map.json'}`);
+    const out = join(ROOT, `src/data/simulations/${filename}`);
     writeFileSync(out, `${JSON.stringify(map, null, 2)}\n`);
     console.log(`Wrote ${out} (${Math.round(readFileSync(out).length / 1024)} KB)`);
     console.log(' ', debug);

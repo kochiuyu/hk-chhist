@@ -1,7 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310">
-  <!-- Simplified from Natural Earth (public domain), land and river data. -->
+  <!-- Public-domain Natural Earth 1:10m base map (land, coastline, rivers, lakes, physical regions). -->
+  <defs><clipPath id="vp"><rect width="400" height="310"/></clipPath></defs>
   <rect width="400" height="310" fill="#c4dfe0"/>
-  <path fill="#f6efdb" stroke="#7ea49f" stroke-width="1" fill-rule="evenodd" d="M400,0 400,310 0,310 0,0 400,0"/>
-  <path fill="none" stroke="#507873" stroke-opacity=".13" stroke-width=".75" d="M40 0V310M80 0V310M120 0V310M160 0V310M200 0V310M240 0V310M280 0V310M320 0V310M360 0V310M0 35H400M0 75H400M0 115H400M0 155H400M0 195H400M0 235H400M0 275H400"/>
-  <path fill="none" stroke="#5d939f" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" d="M2625.3,710.2 2715.8,775 2827.4,820.1 2947.4,870.8 3014.7,918.7"/>
+  <g clip-path="url(#vp)">
+    <path fill="#f6efdb" fill-rule="evenodd" d="M0,310L0,0L400,0L400,310Z"/>
+    <path fill="none" stroke="#507873" stroke-opacity=".11" stroke-width=".7" d="M31.6,0V310M84.2,0V310M136.8,0V310M189.5,0V310M242.1,0V310M294.7,0V310M347.4,0V310M0,281.8H400M0,211.4H400M0,140.9H400M0,70.5H400"/>
+  </g>
 </svg>

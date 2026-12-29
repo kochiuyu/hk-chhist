@@ -1,6 +1,6 @@
 ---
 import { uiText } from '../lib/data';
-import { arrowHeadPath, edgeGeometry, edgeLabelOffset } from '../lib/diagrams';
+import { arrowHeadPath, edgeGeometry, edgeLabelOffset, layoutNodeText } from '../lib/diagrams';
 import type { InstitutionalDiagramData, Locale } from '../lib/types';
 
 interface Props {
@@ -105,7 +105,7 @@ function visible(ids: string[], id: string) {
               const shown = visible(firstStep.visibleNodes, node.id);
               const hot = visible(firstStep.highlightNodes, node.id);
               const cx = node.x + node.w / 2;
-              const cy = node.y + node.h / 2;
+              const textLayout = layoutNodeText(node, locale);
               return (
                 <g
                   class:list={['diagram-node', `kind-${node.kind}`, `tone-${node.tone}`, { 'is-hot': hot, 'is-off': !shown }]}
@@ -118,12 +118,16 @@ function visible(ids: string[], id: string) {
                 >
                   <rect class="node-card" x={node.x} y={node.y} width={node.w} height={node.h} rx={node.kind === 'seal' ? 3 : 2}></rect>
                   <rect class="node-inner" x={node.x + 4} y={node.y + 4} width={node.w - 8} height={node.h - 8} rx="1"></rect>
-                  <text class="node-label" x={cx} y={node.sublabel ? cy - 6 : cy + 5} text-anchor="middle">
-                    {node.label[locale]}
+                  <text class="node-label" x={cx} y={textLayout.labelYs[0]} text-anchor="middle" dominant-baseline="central">
+                    {textLayout.labelLines.map((line, i) => (
+                      <tspan x={cx} y={textLayout.labelYs[i]}>{line}</tspan>
+                    ))}
                   </text>
-                  {node.sublabel && (
-                    <text class="node-sublabel" x={cx} y={cy + 14} text-anchor="middle">
-                      {node.sublabel[locale]}
+                  {textLayout.subLines.length > 0 && (
+                    <text class="node-sublabel" x={cx} y={textLayout.subYs[0]} text-anchor="middle" dominant-baseline="central">
+                      {textLayout.subLines.map((line, i) => (
+                        <tspan x={cx} y={textLayout.subYs[i]}>{line}</tspan>
+                      ))}
                     </text>
                   )}
                 </g>
@@ -370,11 +374,11 @@ function visible(ids: string[], id: string) {
   }
   .inst-diagram-layout {
     display: grid;
-    grid-template-columns: minmax(0, 1.7fr) minmax(15rem, 0.78fr);
+    grid-template-columns: minmax(0, 1.95fr) minmax(15rem, 0.72fr);
     gap: 1rem 1.15rem;
     align-items: start;
   }
-  .inst-diagram-figure { margin: 0; }
+  .inst-diagram-figure { margin: 0; min-width: 0; }
   .inst-diagram-svg-wrap { overflow-x: auto; }
   .inst-diagram-figure svg {
     display: block;
@@ -390,29 +394,29 @@ function visible(ids: string[], id: string) {
   .neatline { fill: none; stroke: #8e8575; stroke-width: 1.3; }
   .diagram-node { cursor: pointer; }
   .diagram-node.is-off, .diagram-edge.is-off { display: none; }
-  .node-card { fill: #fffdf8; stroke: #7a2e24; stroke-width: 1.5; }
+  .node-card { fill: #fffdf8; stroke: #7a2e24; stroke-width: 1.6; }
   .node-inner { fill: none; stroke: #d5cbbd; stroke-width: 0.9; }
   .tone-jade .node-card { stroke: #0e3d4a; }
   .tone-ochre .node-card { stroke: #8a6230; fill: #f8efd8; }
   .tone-cinnabar .node-card { stroke: #7a2e24; fill: #f8ece6; }
   .tone-ink .node-card { stroke: #1a1814; fill: #efe6d4; }
   .tone-paper .node-card { stroke: #8e8575; }
-  .kind-seal .node-card { stroke-width: 2.1; }
-  .diagram-node.is-hot .node-card { stroke-width: 2.6; filter: drop-shadow(0 0 0.4px #7a2e24); }
+  .kind-seal .node-card { stroke-width: 2.2; }
+  .diagram-node.is-hot .node-card { stroke-width: 2.7; filter: drop-shadow(0 0 0.4px #7a2e24); }
   .diagram-node:focus-visible .node-card { stroke: #0e3d4a; stroke-width: 2.8; }
   .node-label, .node-sublabel, .edge-label {
     font-family: var(--serif);
     fill: #1a1814;
     pointer-events: none;
   }
-  .node-label { font-size: 16px; font-weight: 700; }
-  .node-sublabel { font-size: 12px; fill: #3f3a33; }
-  .edge-label { font-size: 13px; font-weight: 700; fill: #6d1c16; paint-order: stroke; stroke: #f7f1e4; stroke-width: 3px; }
-  .edge-halo { fill: none; stroke: #f7f1e4; stroke-width: 5.2; stroke-linecap: round; stroke-linejoin: round; }
-  .edge-stem { fill: none; stroke: #3f3a33; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .node-label { font-size: 24px; font-weight: 700; }
+  .node-sublabel { font-size: 17px; fill: #2f2a24; }
+  .edge-label { font-size: 18px; font-weight: 700; fill: #6d1c16; paint-order: stroke; stroke: #f7f1e4; stroke-width: 4.5px; stroke-linejoin: round; }
+  .edge-halo { fill: none; stroke: #f7f1e4; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+  .edge-stem { fill: none; stroke: #3f3a33; stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; }
   .edge-head { fill: #3f3a33; stroke: #f7f1e4; stroke-width: 0.4; }
   .diagram-edge.is-dashed .edge-stem { stroke-dasharray: 6 4; }
-  .diagram-edge.is-hot .edge-stem { stroke: #7a2e24; stroke-width: 2.4; }
+  .diagram-edge.is-hot .edge-stem { stroke: #7a2e24; stroke-width: 2.8; }
   .diagram-edge.is-hot .edge-head { fill: #7a2e24; }
   .tone-jade .edge-stem { stroke: #0e3d4a; }
   .tone-jade .edge-head { fill: #0e3d4a; }
@@ -454,19 +458,17 @@ function visible(ids: string[], id: string) {
     border-color: var(--teal);
     color: var(--on-teal);
   }
-  :global(html[lang="en"]) .node-label { font-size: 13px; }
-  :global(html[lang="en"]) .node-sublabel { font-size: 11px; }
-  :global(html[lang="en"]) .edge-label { font-size: 12px; }
+  :global(html[lang="en"]) .node-label { font-size: 20px; }
+  :global(html[lang="en"]) .node-sublabel { font-size: 15.5px; }
+  :global(html[lang="en"]) .edge-label { font-size: 16px; }
   @media (max-width: 58rem) {
     .inst-diagram { padding: 0.75rem 0.7rem 0.9rem; }
-    .inst-diagram-layout { grid-template-columns: 1fr; }
+    .inst-diagram-layout { grid-template-columns: minmax(0, 1fr); }
     .step-scrubber { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   @media (max-width: 28rem) {
     .inst-diagram-svg-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
-    .inst-diagram-figure svg { min-width: 42rem; }
+    .inst-diagram-figure svg { min-width: 44rem; }
     .scroll-hint { display: inline; }
-    .node-label { font-size: 17px; }
-    .node-sublabel { font-size: 13px; }
   }
 </style>

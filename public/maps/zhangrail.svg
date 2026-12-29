@@ -1,7 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310">
-  <!-- Simplified from Natural Earth (public domain), land and river data. -->
+  <!-- Public-domain Natural Earth 1:10m base map (land, coastline, rivers, lakes, physical regions). -->
+  <defs><clipPath id="vp"><rect width="400" height="310"/></clipPath><clipPath id="land"><path clip-rule="evenodd" d="M0,310L0,0L400,0L400,310Z"/></clipPath></defs>
   <rect width="400" height="310" fill="#c4dfe0"/>
-  <path fill="#f6efdb" stroke="#7ea49f" stroke-width="1" fill-rule="evenodd" d="M400,0 400,310 0,310 0,0 400,0"/>
-  <path fill="none" stroke="#507873" stroke-opacity=".13" stroke-width=".75" d="M40 0V310M80 0V310M120 0V310M160 0V310M200 0V310M240 0V310M280 0V310M320 0V310M360 0V310M0 35H400M0 75H400M0 115H400M0 155H400M0 195H400M0 235H400M0 275H400"/>
-  <path fill="none" stroke="#5d939f" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" d="M722.5,1497.5 775.4,1535.2 840.6,1561.5 910.8,1591 950.2,1618.9"/>
+  <g clip-path="url(#vp)">
+    <path fill="#f6efdb" fill-rule="evenodd" d="M0,310L0,0L400,0L400,310Z"/>
+    <path clip-path="url(#land)" fill="#e7dcc1" fill-opacity=".42" d="M0,310L0,0L75,0L82.4,19.4L85.8,44.4L85.3,62.4L78.8,94.1L56.8,152.6L50.4,179.4L49.6,203.5L59.9,267.6L58.5,272.2L53.8,275.1L53.4,296.4L48.3,310Z"/>
+    <path fill="none" stroke="#507873" stroke-opacity=".11" stroke-width=".7" d="M98.5,0V310M221.5,0V310M344.6,0V310M0,305.1H400M0,264.1H400M0,223.1H400M0,182.1H400M0,141.1H400M0,100.1H400M0,59H400M0,18H400"/>
+    <path fill="#b9d6da" stroke="#7aa4aa" stroke-width=".6" fill-rule="evenodd" d="M188.5,164.8L196.5,154.1L197,155.5L196.5,159.7L191.7,165.6L187.4,166.9L176.8,171.9L174.7,173.6L173.3,178.2L169.6,185.7L168.7,174.9L170,173.3L178,168.8L186.3,166.5L188.5,164.8Z"/>
+    <path fill="none" stroke="#5d939f" stroke-opacity=".8" stroke-width=".9" stroke-linecap="round" stroke-linejoin="round" d="M381.3,0L383.6,1.8L386.4,0L387.9,0.2L388.5,1.1L387.2,2.5L388.9,3.5L388.9,4.8L383.8,4.8L384.8,6.4L388.4,8.6L387.5,11.3L387,18.9L388.2,21.5L393.1,26L392.1,27.1L393.1,28.3L394.8,27.5L397.3,27.5M397.3,27.5L400,28.3M0,213.8L22.7,199.6L25.3,199.6L27.5,197.7L46.2,188.1L53.8,181.7M53.8,181.7L60.5,177.4L64.3,176.1L67.8,176L73.5,178L75.6,177.6L87.2,171.1L91.5,170.4L95,166.5L97.7,164.9L105.3,166L115.1,162.8L151.9,165.5L159.6,163.9L162,164.5L163.7,166.2L169.1,174.5M171,183.6L173.8,193.5L180.1,196.9L180.5,200.8L183.5,203L184.2,205.6L183.8,210.3L184.7,212.7L187.1,210.9L192.7,211.4L194,212.7L195.7,217.7L198.2,218.3L197.3,220.4L199.4,219.6L200.8,220.4L205.8,219.4L219.3,227.8L222.2,222.6L223.6,223.3L224.6,226.5L225.6,227.2L226.7,226.7L228.2,223.9L229.6,224.6L235.3,238.4L246.9,249.4L249.8,255.3L249.8,264.3L250.6,266.5L248.1,272.2L246.7,278.9L246.5,285.9L247.2,292.5L249.2,299.2L252.2,304.1L258.9,310"/>
+  </g>
 </svg>

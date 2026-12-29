@@ -1,7 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310">
-  <!-- Simplified from Natural Earth (public domain), land and river data. -->
+  <!-- Public-domain Natural Earth 1:10m base map (land, coastline, rivers, lakes, physical regions). -->
+  <defs><clipPath id="vp"><rect width="400" height="310"/></clipPath><clipPath id="land"><path clip-rule="evenodd" d="M0,310L0,0L400,0L400,310Z"/></clipPath></defs>
   <rect width="400" height="310" fill="#c4dfe0"/>
-  <path fill="#f6efdb" stroke="#7ea49f" stroke-width="1" fill-rule="evenodd" d="M400,0 400,310 0,310 0,0 400,0"/>
-  <path fill="none" stroke="#507873" stroke-opacity=".13" stroke-width=".75" d="M40 0V310M80 0V310M120 0V310M160 0V310M200 0V310M240 0V310M280 0V310M320 0V310M360 0V310M0 35H400M0 75H400M0 115H400M0 155H400M0 195H400M0 235H400M0 275H400"/>
-  <path fill="none" stroke="#5d939f" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" d="M963.9,211 1019.4,238.5 1087.7,257.5 1161.3,279 1202.6,299.3"/>
+  <g clip-path="url(#vp)">
+    <path fill="#f6efdb" fill-rule="evenodd" d="M0,310L0,0L400,0L400,310Z"/>
+    <path clip-path="url(#land)" fill="#e7dcc1" fill-opacity=".42" d="M99.4,0L94.6,2.2L91.3,6.5L91.2,11.4L93.7,16.9L128.7,61.5L202.4,126.2L205.6,131.7L207,136.6L205.1,145.8L179.2,172.8L172.5,175.9L163.9,173.5L21.2,58.1L0,48.2L0,0ZM400,310L56.2,310L41,292.8L33.7,277L29.1,204.4L30.9,195.2L34.3,187.3L39.7,180.9L47.7,175.8L58.7,172.3L93.1,168.8L121.9,169.6L132.5,172.8L171.9,202.4L189.4,210.9L206.9,214.8L326.1,217.3L391.9,227.6L400,230.7Z"/>
+    <path fill="none" stroke="#507873" stroke-opacity=".11" stroke-width=".7" d="M51.6,0V310M180.6,0V310M309.7,0V310M0,238.5H400M0,119.2H400"/>
+    <path fill="#b9d6da" stroke="#7aa4aa" stroke-width=".6" fill-rule="evenodd" d="M210.7,119L207,114.8L208.2,112.8L212.3,110.8L215.4,112.6L216.8,116.5L215.9,123.5L215.3,124.4L214,123.9L210.7,119ZM3.4,77.5L4.9,76.8L3.8,85.5L0.9,86.7L0,86.3L0,81.2L2.3,81.8L2.6,78.6L3.4,77.5Z"/>
+  </g>
 </svg>

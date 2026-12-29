@@ -6,6 +6,7 @@ import { preview } from 'astro';
 import { chromium } from 'playwright-core';
 
 const executablePath = process.env.CHROMIUM_PATH || ['/usr/bin/google-chrome', '/usr/bin/chromium'].find(existsSync);
+const shotsDir = process.env.DIAGRAM_SHOTS_DIR || '';
 const diagrams = [
   'western-zhou-feudalism',
   'qin-central-commandery',
@@ -57,12 +58,13 @@ const viewports = [
   ['mobile', { width: 390, height: 844 }],
 ];
 
-async function report(page, diagramId) {
-  return page.evaluate((id) => {
+async function report(page, diagramId, viewportName) {
+  return page.evaluate(({ id, vp }) => {
     const root = document.querySelector(`[data-inst-diagram="${id}"]`);
     if (!root) return { missing: true, issues: [`missing diagram ${id}`] };
     const svg = root.querySelector('[data-diagram-svg]');
     const svgBox = svg.getBoundingClientRect();
+    const scale = svgBox.width / 960;
     const issues = [];
     const nodes = [...root.querySelectorAll('[data-node]')].filter((node) => !node.classList.contains('is-off'));
     const nodeBoxes = nodes.map((node) => {
@@ -78,6 +80,8 @@ async function report(page, diagramId) {
         if (hit) issues.push(`node overlap ${a.id} / ${b.id}`);
       }
     }
+    const minLabelPx = vp === 'mobile' ? 13 : 14;
+    const minSubPx = vp === 'mobile' ? 11 : 11.5;
     const texts = [...root.querySelectorAll('.node-label, .node-sublabel, .edge-label')].filter((text) => {
       const group = text.closest('.is-off');
       return !group;
@@ -86,9 +90,15 @@ async function report(page, diagramId) {
       text: text.textContent.trim(),
       box: text.getBoundingClientRect(),
       node: text.closest('[data-node]')?.getAttribute('data-node') ?? null,
+      cls: text.classList.contains('node-label') ? 'label' : text.classList.contains('node-sublabel') ? 'sub' : 'edge',
+      px: parseFloat(getComputedStyle(text).fontSize) * scale,
     }));
     for (const item of textBoxes) {
       if (item.box.width < 1 || item.box.height < 1) issues.push(`empty text ${item.text}`);
+      const floor = item.cls === 'label' ? minLabelPx : minSubPx;
+      if (item.px < floor - 0.05) {
+        issues.push(`small ${item.cls} font ${item.px.toFixed(1)}px < ${floor}px: "${item.text}"`);
+      }
       if (item.node) {
         const card = nodeBoxes.find((node) => node.id === item.node)?.box;
         if (card) {
@@ -115,7 +125,7 @@ async function report(page, diagramId) {
       }
     }
     return { missing: false, issues, nodes: nodeBoxes.length, texts: textBoxes.length };
-  }, diagramId);
+  }, { id: diagramId, vp: viewportName });
 }
 
 const probe = createServer().listen(0, '127.0.0.1');
@@ -127,13 +137,14 @@ const server = await preview({ logLevel: 'silent', server: { host: '127.0.0.1', 
 const base = `http://127.0.0.1:${server.port}/hk-chhist/`;
 const browser = await chromium.launch({ executablePath, args: ['--no-sandbox'] });
 const failures = [];
-mkdirSync('/opt/cursor/artifacts', { recursive: true });
+if (shotsDir) mkdirSync(shotsDir, { recursive: true });
 
 try {
   for (const [locale, prefix] of locales) {
     for (const [viewportName, viewport] of viewports) {
       const page = await browser.newPage({ viewport });
       await page.goto(`${base}${prefix}diagrams/`, { waitUntil: 'networkidle' });
+      await page.evaluate(() => document.fonts.ready);
       for (const diagramId of diagrams) {
         await page.locator(`[data-diagram-tab="${diagramId}"]`).click();
         const root = page.locator(`[data-inst-diagram="${diagramId}"]`);
@@ -144,17 +155,28 @@ try {
           const steps = await root.locator('[data-diagram-step]').count();
           for (let step = 0; step < steps; step++) {
             await root.locator(`[data-diagram-step="${step}"]`).click();
-            await page.waitForTimeout(40);
-            const result = await report(page, diagramId);
+            const result = await report(page, diagramId, viewportName);
             if (result.issues.length) {
               failures.push(`${locale} ${viewportName} ${diagramId} ${mode} step ${step}: ${result.issues.join('; ')}`);
             }
+            if (shotsDir && (locale === 'zh-HK' || locale === 'en') && viewportName === 'desktop') {
+              if (diagramId === 'tang-three-departments' && (step === 2 || step === 3)) {
+                await page.waitForTimeout(40);
+                await root.screenshot({ path: `${shotsDir}/${diagramId}-s${step}-${locale}-desktop.png` });
+              }
+            }
           }
         }
-        if (locale === 'zh-HK' && viewportName === 'desktop') {
+        if (shotsDir && (locale === 'zh-HK' || locale === 'en') && viewportName === 'desktop') {
           await root.locator('[data-diagram-mode]').first().click();
           await root.locator('[data-diagram-step="0"]').click();
-          await root.screenshot({ path: `/opt/cursor/artifacts/${diagramId}-desktop.png` });
+          await page.waitForTimeout(40);
+          await root.screenshot({ path: `${shotsDir}/${diagramId}-${locale}-desktop.png` });
+        }
+        if (shotsDir && locale === 'zh-HK' && viewportName === 'mobile' && diagramId === 'tang-three-departments') {
+          await root.locator('[data-diagram-step="3"]').click();
+          await page.waitForTimeout(40);
+          await root.screenshot({ path: `${shotsDir}/${diagramId}-zh-HK-mobile.png` });
         }
       }
       await page.close();
@@ -166,10 +188,10 @@ try {
 }
 
 if (failures.length) {
-  writeFileSync('/opt/cursor/artifacts/diagram-qa-failures.txt', failures.join('\n'));
+  if (shotsDir) writeFileSync(`${shotsDir}/diagram-qa-failures.txt`, failures.join('\n') + '\n');
   console.error(`diagram QA failed with ${failures.length} state(s):`);
   for (const failure of failures.slice(0, 40)) console.error(`- ${failure}`);
   process.exit(1);
 }
 
-console.log('diagram QA: 0 overlaps and 0 clips across 39 diagrams, all modes/steps, 3 locales, desktop and mobile.');
+console.log(`diagram QA: 0 overlaps, 0 clips, readable font sizes across ${diagrams.length} diagrams, all modes/steps, 3 locales, desktop and mobile.`);

@@ -1,7 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310">
-  <!-- Simplified from Natural Earth (public domain), land and river data. -->
+  <!-- Public-domain Natural Earth 1:10m base map (land, coastline, rivers, lakes, physical regions). -->
+  <defs><clipPath id="vp"><rect width="400" height="310"/></clipPath></defs>
   <rect width="400" height="310" fill="#c4dfe0"/>
-  <path fill="#f6efdb" stroke="#7ea49f" stroke-width="1" fill-rule="evenodd" d="M400,0 400,310 0,310 0,0 400,0"/>
-  <path fill="none" stroke="#507873" stroke-opacity=".13" stroke-width=".75" d="M40 0V310M80 0V310M120 0V310M160 0V310M200 0V310M240 0V310M280 0V310M320 0V310M360 0V310M0 35H400M0 75H400M0 115H400M0 155H400M0 195H400M0 235H400M0 275H400"/>
-  <path fill="none" stroke="#5d939f" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" d="M652.7,511.4 730.9,544.7 827.3,567.9 930.9,593.9 989.1,618.6"/>
+  <g clip-path="url(#vp)">
+    <path fill="#f6efdb" fill-rule="evenodd" d="M0,310L0,0L400,0L400,310Z"/>
+    <path fill="none" stroke="#507873" stroke-opacity=".11" stroke-width=".7" d="M94.5,0V310M276.4,0V310M0,255H400M0,110.1H400"/>
+    <path fill="#b9d6da" stroke="#7aa4aa" stroke-width=".6" fill-rule="evenodd" d="M360.3,310L360.4,308.5L361.6,307.2L376,305.6L379,304.5L380.9,306.7L381.6,309.6L381.1,310ZM154.1,164.1L156.2,166.3L156.9,169.3L156.4,170.9L152.4,172.4L150.2,174L141.8,182.6L136.2,183.9L131.2,186.5L130.3,184.5L131.2,180.7L130,178.5L127.3,179L125.3,177.3L118,162.6L117.5,159.3L118.9,153.2L118.9,150.1L116,148L119.1,145.4L121.4,148.6L137.1,153.8L154.1,164.1ZM321.8,239.2L324.6,240.7L325,241.8L319.5,251.6L316.6,252.3L311.8,251.1L304.8,247.7L301.8,245.4L299.4,242.2L301.9,241.2L305.6,235.2L307.9,234.9L313.2,238.1L321.8,239.2Z"/>
+    <path fill="none" stroke="#5d939f" stroke-opacity=".8" stroke-width=".9" stroke-linecap="round" stroke-linejoin="round" d="M400,61.7L397.4,65.3L397.8,67.5L396,69.4L393.3,75.4L392.8,77.9L394.1,82.9L393.6,84.4L388.4,92.3L381,99.7L376,101.5L375,103.5L372.2,104.6L371.5,105.7L372.9,108.1L374.1,132L372.6,135.4L372.9,136.9L377.1,139.4L379.6,143.3L383.7,143.8L392.8,142.9L397.8,144.9L400,144.1"/>
+  </g>
 </svg>
