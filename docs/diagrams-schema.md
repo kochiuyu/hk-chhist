@@ -18,7 +18,11 @@ The interactive SVG diagrams on this site and the later `video-factory` renderer
 | `src/data/s1/diagrams/lingqu-flash-locks.json` | Lingqu Ploughshare split and four-step flash-lock sequence. Topic: `qin-unification`. |
 | `src/data/s1/diagrams/zhangheng-seismoscope.json` | Scholarly reconstruction of Zhang Heng’s seismoscope (132). Topic: `han-politics-exchange`. |
 | `src/data/s1/diagrams/tang-changan-grid.json` | Tang Chang’an axis, wards, markets and curfew. Topic: `tang-open-society`. |
-| `src/lib/diagrams.ts` | Loads the twelve files, indexes them by topic, and computes edge paths from node boxes. |
+| `src/data/s1/diagrams/chinese-script-evolution.json` | Early Chinese scripts from oracle bones to clerical forms. Topic: `origin-of-chinese-ethnicities`. |
+| `src/data/s1/diagrams/well-field-shangyang.json` | Iron ploughs, older field bounds, private land and Shang Yang’s reforms. Topic: `spring-autumn-warring-states`. |
+| `src/data/s1/diagrams/hundred-schools-matrix.json` | Confucian, Daoist, Legalist and Mohist comparison. Topic: `spring-autumn-warring-states`. |
+| `src/data/s1/diagrams/han-tui-en-ling.json` | Western Han commanderies and kingdoms, the Seven States, and the decree of extended grace. Topic: `han-politics-exchange`. |
+| `src/lib/diagrams.ts` | Loads the sixteen files, indexes them by topic, and computes edge paths from node boxes. |
 | `src/components/InstitutionalDiagram.astro` | Publication-grade SVG renderer with mode tabs, Prev / Next / Play, and clickable node notes. |
 
 Register a later diagram by adding another JSON file and importing it in `src/lib/diagrams.ts`. Keep `viewBox` at `"0 0 960 560"`.

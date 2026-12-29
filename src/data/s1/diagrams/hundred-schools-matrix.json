@@ -1,0 +1,389 @@
+{
+  "id": "hundred-schools-matrix",
+  "grade": "s1",
+  "topicId": "spring-autumn-warring-states",
+  "periodId": "prehistoric-xia-shang-zhou",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "思想比較",
+    "zh-CN": "思想比较",
+    "en": "Comparison diagram"
+  },
+  "title": {
+    "zh-HK": "百家爭鳴比較圖（儒、道、法、墨）",
+    "zh-CN": "百家争鸣比较图（儒、道、法、墨）",
+    "en": "Hundred Schools: Ru, Dao, Fa and Mo"
+  },
+  "subtitle": {
+    "zh-HK": "對照儒家、道家、法家和墨家怎樣回答治國問題，再看同一學派內部也可以有不同重點。",
+    "zh-CN": "对照儒家、道家、法家和墨家怎样回答治国问题，再看同一学派内部也可以有不同重点。",
+    "en": "Compare how Confucians, Daoists, Legalists and Mohists answered questions of government, then note differences inside one school."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按中一課文整理四家主張。諸子學說是對戰亂的不同回應，並非當時各國已經採用同一套國策。",
+    "zh-CN": "示意图按中一课文整理四家主张。诸子学说是对战乱的不同回应，并非当时各国已经采用同一套国策。",
+    "en": "The diagram follows the S1 lesson on four schools. Their teachings were different responses to warfare, not a single policy already adopted by every state."
+  },
+  "nodes": [
+    {
+      "id": "hs-head",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 180, "y": 20, "w": 600, "h": 52,
+      "label": { "zh-HK": "百家爭鳴：四家怎樣回應戰亂", "zh-CN": "百家争鸣：四家怎样回应战乱", "en": "Four schools answering disorder" },
+      "note": {
+        "zh-HK": "面對戰亂，國君可以怎樣維持秩序？士人從不同角度提出主張，互相辯論，形成百家爭鳴。課文以儒、道、法、墨為主要例子。",
+        "zh-CN": "面对战乱，国君可以怎样维持秩序？士人从不同角度提出主张，互相辩论，形成百家争鸣。课文以儒、道、法、墨为主要例子。",
+        "en": "How could rulers restore order in wartime? Scholars argued from different starting points. The lesson’s main examples are Confucianism, Daoism, Legalism and Mohism."
+      }
+    },
+    {
+      "id": "ru",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 28, "y": 100, "w": 216, "h": 92,
+      "label": { "zh-HK": "儒家", "zh-CN": "儒家", "en": "Confucianism" },
+      "sublabel": { "zh-HK": "仁與禮", "zh-CN": "仁与礼", "en": "humaneness and ritual" },
+      "note": {
+        "zh-HK": "孔子重視仁與禮，主張統治者以身作則，讓人懂得甚麼行為可恥。孟子、荀子也從儒家立場探討治國。",
+        "zh-CN": "孔子重视仁与礼，主张统治者以身作则，让人懂得什么行为可耻。孟子、荀子也从儒家立场探讨治国。",
+        "en": "Confucius stressed humaneness and ritual. He wanted rulers to set an example so people would recognise shameful conduct. Mencius and Xunzi developed Confucian ideas of government."
+      }
+    },
+    {
+      "id": "dao",
+      "kind": "card",
+      "tone": "jade",
+      "x": 260, "y": 100, "w": 216, "h": 92,
+      "label": { "zh-HK": "道家", "zh-CN": "道家", "en": "Daoism" },
+      "sublabel": { "zh-HK": "順應自然", "zh-CN": "顺应自然", "en": "follow the natural course" },
+      "note": {
+        "zh-HK": "老子、莊子等道家思想家重視順應自然，提醒人們過多干預可能適得其反。",
+        "zh-CN": "老子、庄子等道家思想家重视顺应自然，提醒人们过多干预可能适得其反。",
+        "en": "Daoist thinkers such as Laozi and Zhuangzi urged people to follow the natural course of things. Too much interference could make matters worse."
+      }
+    },
+    {
+      "id": "fa",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 492, "y": 100, "w": 216, "h": 92,
+      "label": { "zh-HK": "法家", "zh-CN": "法家", "en": "Legalism" },
+      "sublabel": { "zh-HK": "法、術、勢", "zh-CN": "法、术、势", "en": "law, method, authority" },
+      "note": {
+        "zh-HK": "法家韓非強調法令、駕馭臣下的方法和君主的權威，合稱「法、術、勢」。",
+        "zh-CN": "法家韩非强调法令、驾驭臣下的方法和君主的权威，合称「法、术、势」。",
+        "en": "The Legalist Han Fei stressed clear laws, methods for managing officials and the authority of the ruler’s position."
+      }
+    },
+    {
+      "id": "mo",
+      "kind": "card",
+      "tone": "ink",
+      "x": 724, "y": 100, "w": 208, "h": 92,
+      "label": { "zh-HK": "墨家", "zh-CN": "墨家", "en": "Mohism" },
+      "sublabel": { "zh-HK": "兼愛、非攻", "zh-CN": "兼爱、非攻", "en": "impartial care, no aggression" },
+      "note": {
+        "zh-HK": "墨子主張「兼愛」，把關懷推及別國的人，因此反對攻打別國，稱為「非攻」。弟子還研究守城方法。",
+        "zh-CN": "墨子主张「兼爱」，把关怀推及别国的人，因此反对攻打别国，称为「非攻」。弟子还研究守城方法。",
+        "en": "Mozi argued that care should extend to people in other states, so he opposed wars of aggression. His followers also studied city defence."
+      }
+    },
+    {
+      "id": "hs-q",
+      "kind": "band",
+      "tone": "paper",
+      "x": 48, "y": 228, "w": 864, "h": 72,
+      "label": { "zh-HK": "同一場戰亂，四種處方", "zh-CN": "同一场战乱，四种处方", "en": "One crisis, four prescriptions" },
+      "sublabel": { "zh-HK": "仁禮 · 順應自然 · 法令權威 · 兼愛非攻", "zh-CN": "仁礼 · 顺应自然 · 法令权威 · 兼爱非攻", "en": "ritual, nature, law, impartial care" },
+      "note": {
+        "zh-HK": "怎樣使百姓守規矩？孔子重視以身作則，韓非強調法令和賞罰。道家提醒過多干預可能適得其反，墨家則把關懷推及別國並反對侵略。",
+        "zh-CN": "怎样使百姓守规矩？孔子重视以身作则，韩非强调法令和赏罚。道家提醒过多干预可能适得其反，墨家则把关怀推及别国并反对侵略。",
+        "en": "How could people be kept in order? Confucius stressed personal example. Han Fei stressed laws, rewards and punishments. Daoists warned against over-interference. Mohists extended care across borders and opposed aggression."
+      }
+    },
+    {
+      "id": "hs-travel",
+      "kind": "box",
+      "tone": "paper",
+      "x": 80, "y": 340, "w": 800, "h": 88,
+      "label": { "zh-HK": "士人可以越境講學和遊說", "zh-CN": "士人可以越境讲学和游说", "en": "Scholars could teach across borders" },
+      "note": {
+        "zh-HK": "戰國各國爭相招攬人才，士人可到別國講學和遊說。君主急於富國強兵，願意聽取新主張，所以不同學說有機會互相辯論。",
+        "zh-CN": "战国各国争相招揽人才，士人可到别国讲学和游说。君主急于富国强兵，愿意听取新主张，所以不同学说有机会互相辩论。",
+        "en": "Competing rulers recruited advisers who could teach and travel. Demand for talent gave different teachings a chance to be debated."
+      }
+    },
+    {
+      "id": "hs-key",
+      "kind": "band",
+      "tone": "ink",
+      "x": 120, "y": 456, "w": 720, "h": 56,
+      "label": { "zh-HK": "百家爭鳴是社會變局下的思想回應", "zh-CN": "百家争鸣是社会变局下的思想回应", "en": "The Hundred Schools answered social upheaval" },
+      "note": {
+        "zh-HK": "課文重點：百家爭鳴是社會變局下的思想回應。比較四家時，先寫各自主張，再說明他們都在回答亂世怎樣維持秩序。",
+        "zh-CN": "课文重点：百家争鸣是社会变局下的思想回应。比较四家时，先写各自的主张，再说明他们都在回答乱世怎样维持秩序。",
+        "en": "The lesson’s key point is that the Hundred Schools were intellectual responses to social upheaval. Compare the four teachings, then note that each answered how to keep order in a disordered age."
+      }
+    },
+    {
+      "id": "cmp-head",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 160, "y": 20, "w": 640, "h": 52,
+      "label": { "zh-HK": "若百姓因飢荒盜糧，各家會怎樣追問？", "zh-CN": "若百姓因饥荒盗粮，各家会怎样追问？", "en": "Theft in famine: four lines of questioning" },
+      "note": {
+        "zh-HK": "課文用一個假設例子：若百姓因飢荒盜糧。這不是史書記載的一宗案件，而是用來比較各家施政重點。",
+        "zh-CN": "课文用一个假设例子：若百姓因饥荒盗粮。这不是史书记载的一宗案件，而是用来比较各家施政重点。",
+        "en": "The lesson uses an imagined case of theft during famine. It is not a recorded lawsuit. It helps compare what each school would ask a ruler to examine."
+      }
+    },
+    {
+      "id": "cmp-ru",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 28, "y": 100, "w": 216, "h": 108,
+      "label": { "zh-HK": "儒家先問生計", "zh-CN": "儒家先问生计", "en": "Ask about livelihood" },
+      "sublabel": { "zh-HK": "農時、賦稅、救濟", "zh-CN": "农时、赋税、救济", "en": "season, tax, relief" },
+      "note": {
+        "zh-HK": "孟子認為百姓要先有穩定生計，才容易維持道德操守。若遇失收，依他的思路，國君應先問有沒有耽誤農時、賦稅是否過重，又有沒有救濟災民。",
+        "zh-CN": "孟子认为百姓要先有稳定生计，才容易维持道德操守。若遇失收，依他的思路，国君应先问有没有耽误农时、赋税是否过重，又有没有救济灾民。",
+        "en": "Mencius argued that people needed a steady livelihood to sustain moral conduct. After a failed harvest, a ruler following him might ask whether labour demands disrupted farming, taxes were excessive or relief arrived too late."
+      }
+    },
+    {
+      "id": "cmp-dao",
+      "kind": "card",
+      "tone": "jade",
+      "x": 260, "y": 100, "w": 216, "h": 108,
+      "label": { "zh-HK": "道家問干預", "zh-CN": "道家问干预", "en": "Ask about interference" },
+      "sublabel": { "zh-HK": "過多干預或適得其反", "zh-CN": "过多干预或适得其反", "en": "too much may backfire" },
+      "note": {
+        "zh-HK": "道家重視順應自然。把這思路放到飢荒例子，可先問官府是否干預過多，以致百姓更難按農時生活。課文沒有寫老子、莊子對這宗假設案件的判詞。",
+        "zh-CN": "道家重视顺应自然。把这思路放到饥荒例子，可先问官府是否干预过多，以致百姓更难按农时生活。课文没有写老子、庄子对这宗假设案件的判词。",
+        "en": "Daoists valued following the natural course. Applied to the famine example, one may ask whether official interference made it harder to live by the farming season. The lesson does not record a Daoist verdict on this imagined case."
+      }
+    },
+    {
+      "id": "cmp-fa",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 492, "y": 100, "w": 216, "h": 108,
+      "label": { "zh-HK": "法家問法令", "zh-CN": "法家问法令", "en": "Ask about the laws" },
+      "sublabel": { "zh-HK": "是否清楚、賞罰一致", "zh-CN": "是否清楚、赏罚一致", "en": "clarity and consistency" },
+      "note": {
+        "zh-HK": "韓非會關心法令是否清楚、官員執行賞罰是否一致。比較時不要把法家寫成只講嚴刑，課文強調的是法令、方法和君主權威。",
+        "zh-CN": "韩非会关心法令是否清楚、官员执行赏罚是否一致。比较时不要把法家写成只讲严刑，课文强调的是法令、方法和君主权威。",
+        "en": "Han Fei would ask whether rules were clear and officials consistent in rewards and punishments. The lesson stresses law, method and authority, not punishment alone."
+      }
+    },
+    {
+      "id": "cmp-mo",
+      "kind": "card",
+      "tone": "ink",
+      "x": 724, "y": 100, "w": 208, "h": 108,
+      "label": { "zh-HK": "墨家問利害", "zh-CN": "墨家问利害", "en": "Ask who is harmed" },
+      "sublabel": { "zh-HK": "兼愛與百姓利害", "zh-CN": "兼爱与百姓利害", "en": "care and common harm" },
+      "note": {
+        "zh-HK": "墨子以百姓利害衡量戰爭，又主張兼愛。放到飢荒例子，可先問政策是否加重平民的傷亡和困苦。課文沒有寫墨子對這宗假設盜糧案的判詞。",
+        "zh-CN": "墨子以百姓利害衡量战争，又主张兼爱。放到饥荒例子，可先问政策是否加重平民的伤亡和困苦。课文没有写墨子对这宗假设盗粮案的判词。",
+        "en": "Mozi judged wars by their effects on ordinary people and urged impartial care. In the famine example, one may ask whether policy increased ordinary hardship. The lesson does not record a Mohist verdict on this imagined theft."
+      }
+    },
+    {
+      "id": "cmp-band",
+      "kind": "band",
+      "tone": "ink",
+      "x": 48, "y": 248, "w": 864, "h": 80,
+      "label": { "zh-HK": "假設例子用來比較，不是補寫判詞", "zh-CN": "假设例子用来比较，不是补写判词", "en": "The case is for comparison, not invented verdicts" },
+      "note": {
+        "zh-HK": "課文寫明：這個假設例子讓我們看出，學派之間有分歧，同一學派內也有不同的施政重點。答題時寫各家會追問甚麼，不要虛構諸子的原話。",
+        "zh-CN": "课文写明：这个假设例子让我们看出，学派之间有分歧，同一学派内也有不同的施政重点。答题时写各家会追问什么，不要虚构诸子的原话。",
+        "en": "The lesson says the imagined case shows differences between schools and inside one school. Write what each teaching would ask. Do not invent quotations from the thinkers."
+      }
+    },
+    {
+      "id": "cmp-xun",
+      "kind": "box",
+      "tone": "paper",
+      "x": 80, "y": 368, "w": 800, "h": 108,
+      "label": { "zh-HK": "荀子同屬儒家，更重學習和禮制", "zh-CN": "荀子同属儒家，更重学习和礼制", "en": "Xunzi, also Confucian, stressed learning and ritual" },
+      "note": {
+        "zh-HK": "荀子同屬儒家，更重視後天學習和禮制的約束。孟子從惻隱之心說仁的開端，荀子則從人會爭取眼前利益出發。兩人都重視教育，對教育要從何處着手卻有不同解釋。",
+        "zh-CN": "荀子同属儒家，更重视后天学习和礼制的约束。孟子从恻隐之心说仁的开端，荀子则从人会争取眼前利益出发。两人都重视教育，对教育要从何处着手却有不同解释。",
+        "en": "Xunzi, also a Confucian, placed greater weight on later learning and ritual. Mencius began from spontaneous concern; Xunzi began from the pursuit of immediate gain. Both valued education, but they explained its starting point differently."
+      }
+    },
+    {
+      "id": "in-head",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 200, "y": 22, "w": 560, "h": 54,
+      "label": { "zh-HK": "同是儒家：孟子與荀子", "zh-CN": "同是儒家：孟子与荀子", "en": "Inside Confucianism: Mencius and Xunzi" },
+      "note": {
+        "zh-HK": "比較百家時，不要把儒家寫成只有一種聲音。課文專門比較孟子和荀子怎樣看人性與教育。",
+        "zh-CN": "比较百家时，不要把儒家写成只有一种声音。课文专门比较孟子和荀子怎样看人性与教育。",
+        "en": "When comparing the schools, do not treat Confucianism as a single voice. The lesson compares how Mencius and Xunzi understood human nature and education."
+      }
+    },
+    {
+      "id": "mencius",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 48, "y": 118, "w": 400, "h": 108,
+      "label": { "zh-HK": "孟子：惻隱之心", "zh-CN": "孟子：恻隐之心", "en": "Mencius: spontaneous concern" },
+      "sublabel": { "zh-HK": "仁的開端", "zh-CN": "仁的开端", "en": "the beginning of benevolence" },
+      "note": {
+        "zh-HK": "孟子以小孩快要掉進井裏為例。旁人突然看見，多會驚慌、不忍。他把這種惻隱之心看作仁的開端。國君若把不忍之心推及百姓，便應避免在農忙時徵發人力。",
+        "zh-CN": "孟子以小孩快要掉进井里为例。旁人突然看见，多会惊慌、不忍。他把这种恻隐之心看作仁的开端。国君若把不忍之心推及百姓，便应避免在农忙时征发人力。",
+        "en": "Mencius asked readers to imagine a child about to fall into a well. A witness would feel alarm and concern. For him, that concern was the beginning of benevolence. A ruler who extended it would avoid calling farmers away in the busy season."
+      }
+    },
+    {
+      "id": "xunzi",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 512, "y": 118, "w": 400, "h": 108,
+      "label": { "zh-HK": "荀子：學習與禮義", "zh-CN": "荀子：学习与礼义", "en": "Xunzi: learning and ritual" },
+      "sublabel": { "zh-HK": "後天教導改變行為", "zh-CN": "后天教导改变行为", "en": "teaching reshapes conduct" },
+      "note": {
+        "zh-HK": "荀子從人會爭取眼前利益出發。若人人都搶先取用有限的糧食，便容易爭鬥。他主張靠師長教導、長期練習和禮義規範來改變行為。",
+        "zh-CN": "荀子从人会争取眼前利益出发。若人人都抢先取用有限的粮食，便容易争斗。他主张靠师长教导、长期练习和礼义规范来改变行为。",
+        "en": "Xunzi began with people’s desire for immediate gain. If everyone rushed to seize limited food, conflict would follow. He looked to teachers, repeated practice and rules of conduct."
+      }
+    },
+    {
+      "id": "in-band",
+      "kind": "band",
+      "tone": "ink",
+      "x": 48, "y": 268, "w": 864, "h": 80,
+      "label": { "zh-HK": "兩人都重視教育，起點不同", "zh-CN": "两人都重视教育，起点不同", "en": "Both valued education, from different starts" },
+      "note": {
+        "zh-HK": "孟子和荀子都重視教育，對教育要從何處着手卻有不同解釋。比較百家時，既要看學派之間的分歧，也要看同一學派內的不同重點。",
+        "zh-CN": "孟子和荀子都重视教育，对教育要从何处着手却有不同解释。比较百家时，既要看学派之间的分歧，也要看同一学派内的不同重点。",
+        "en": "Mencius and Xunzi both valued education, but they understood its starting point differently. Comparison needs differences between schools and differences inside one tradition."
+      }
+    },
+    {
+      "id": "in-mo",
+      "kind": "box",
+      "tone": "paper",
+      "x": 48, "y": 380, "w": 420, "h": 108,
+      "label": { "zh-HK": "孔子與墨子：親疏與兼愛", "zh-CN": "孔子与墨子：亲疏与兼爱", "en": "Graded duties and impartial care" },
+      "note": {
+        "zh-HK": "溫習比較題常問孔子和墨子對人際關係的差別。儒家從家庭倫理推及社會，重親疏有序；墨家希望人們跨越家國界限關愛他人。",
+        "zh-CN": "温习比较题常问孔子和墨子对人际关系的差别。儒家从家庭伦理推及社会，重亲疏有序；墨家希望人们跨越家国界限关爱他人。",
+        "en": "A common comparison asks how Confucius and Mozi differed on human relationships. Confucians extended family ethics outward and valued graded duties. Mohists urged concern across family and state boundaries."
+      }
+    },
+    {
+      "id": "in-fa",
+      "kind": "box",
+      "tone": "paper",
+      "x": 492, "y": 380, "w": 420, "h": 108,
+      "label": { "zh-HK": "孔子與韓非：身教與法令", "zh-CN": "孔子与韩非：身教与法令", "en": "Example and law" },
+      "note": {
+        "zh-HK": "怎樣使百姓守規矩？孔子重視以身作則，讓人懂得羞恥；韓非強調法令和賞罰。這是解釋百家爭鳴時常用的對照。",
+        "zh-CN": "怎样使百姓守规矩？孔子重视以身作则，让人懂得羞耻；韩非强调法令和赏罚。这是解释百家争鸣时常用的对照。",
+        "en": "How could rulers encourage good conduct? Confucius stressed personal example and a sense of shame. Han Fei stressed laws, rewards and punishments. This contrast is a standard way to explain the Hundred Schools."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "h-ru", "from": "hs-head", "to": "ru", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 86 },
+    { "id": "h-dao", "from": "hs-head", "to": "dao", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 86 },
+    { "id": "h-fa", "from": "hs-head", "to": "fa", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 86 },
+    { "id": "h-mo", "from": "hs-head", "to": "mo", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 86 },
+    { "id": "h-q", "from": "dao", "to": "hs-q", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 210 },
+    { "id": "h-q-2", "from": "fa", "to": "hs-q", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 210 },
+    { "id": "h-travel", "from": "hs-q", "to": "hs-travel", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "h-key", "from": "hs-travel", "to": "hs-key", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "c-ru", "from": "cmp-head", "to": "cmp-ru", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 86 },
+    { "id": "c-dao", "from": "cmp-head", "to": "cmp-dao", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 86 },
+    { "id": "c-fa", "from": "cmp-head", "to": "cmp-fa", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 86 },
+    { "id": "c-mo", "from": "cmp-head", "to": "cmp-mo", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 86 },
+    { "id": "c-band", "from": "cmp-dao", "to": "cmp-band", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 226 },
+    { "id": "c-band-2", "from": "cmp-fa", "to": "cmp-band", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 226 },
+    { "id": "c-xun", "from": "cmp-band", "to": "cmp-xun", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "i-men", "from": "in-head", "to": "mencius", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 96 },
+    { "id": "i-xun", "from": "in-head", "to": "xunzi", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 96 },
+    { "id": "i-band", "from": "mencius", "to": "in-band", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 246 },
+    { "id": "i-band-2", "from": "xunzi", "to": "in-band", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 246 },
+    { "id": "i-mo", "from": "in-band", "to": "in-mo", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 364 },
+    { "id": "i-fa", "from": "in-band", "to": "in-fa", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 364 }
+  ],
+  "modes": [
+    {
+      "id": "schools",
+      "label": { "zh-HK": "四家主張", "zh-CN": "四家主张", "en": "Four teachings" },
+      "steps": [
+        {
+          "id": "four-cards",
+          "label": { "zh-HK": "儒、道、法、墨", "zh-CN": "儒、道、法、墨", "en": "Ru, Dao, Fa, Mo" },
+          "summary": {
+            "zh-HK": "孔子重仁與禮，老子、莊子重順應自然，韓非重法、術、勢，墨子重兼愛、非攻。",
+            "zh-CN": "孔子重仁与礼，老子、庄子重顺应自然，韩非重法、术、势，墨子重兼爱、非攻。",
+            "en": "Confucius stressed humaneness and ritual, Laozi and Zhuangzi following nature, Han Fei law, method and authority, and Mozi impartial care and opposition to aggression."
+          },
+          "takeaway": {
+            "zh-HK": "四家都在回答亂世怎樣維持秩序，處方卻不相同。",
+            "zh-CN": "四家都在回答乱世怎样维持秩序，处方却不相同。",
+            "en": "All four answered how to keep order, but their prescriptions differed."
+          },
+          "visibleNodes": ["hs-head", "ru", "dao", "fa", "mo", "hs-q", "hs-travel", "hs-key"],
+          "highlightNodes": ["ru", "dao", "fa", "mo"],
+          "visibleEdges": ["h-ru", "h-dao", "h-fa", "h-mo", "h-q", "h-q-2", "h-travel", "h-key"],
+          "highlightEdges": ["h-ru", "h-dao", "h-fa", "h-mo"]
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "label": { "zh-HK": "飢荒盜糧的追問", "zh-CN": "饥荒盗粮的追问", "en": "Questions in famine" },
+      "steps": [
+        {
+          "id": "famine-case",
+          "label": { "zh-HK": "各家先問甚麼", "zh-CN": "各家先问什么", "en": "What each would ask" },
+          "summary": {
+            "zh-HK": "課文用飢荒盜糧的假設例子，比較孟子問生計、韓非問法令，並提醒同一學派內也有不同重點。",
+            "zh-CN": "课文用饥荒盗粮的假设例子，比较孟子问生计、韩非问法令，并提醒同一学派内也有不同重点。",
+            "en": "The lesson’s famine example compares Mencius on livelihood and Han Fei on law, and notes differences inside one school."
+          },
+          "takeaway": {
+            "zh-HK": "比較時寫各家會追問甚麼，不要虛構諸子原話。",
+            "zh-CN": "比较时写各家会追问什么，不要虚构诸子原话。",
+            "en": "Compare the questions each teaching would raise. Do not invent quotations."
+          },
+          "visibleNodes": ["cmp-head", "cmp-ru", "cmp-dao", "cmp-fa", "cmp-mo", "cmp-band", "cmp-xun"],
+          "highlightNodes": ["cmp-ru", "cmp-fa", "cmp-xun"],
+          "visibleEdges": ["c-ru", "c-dao", "c-fa", "c-mo", "c-band", "c-band-2", "c-xun"],
+          "highlightEdges": ["c-ru", "c-fa"]
+        }
+      ]
+    },
+    {
+      "id": "inner",
+      "label": { "zh-HK": "學派內與學派間", "zh-CN": "学派内与学派间", "en": "Inside and between schools" },
+      "steps": [
+        {
+          "id": "mencius-xunzi",
+          "label": { "zh-HK": "孟子與荀子", "zh-CN": "孟子与荀子", "en": "Mencius and Xunzi" },
+          "summary": {
+            "zh-HK": "孟子以惻隱之心為仁的開端，荀子重視後天學習和禮義。兩人都重視教育，起點不同。",
+            "zh-CN": "孟子以恻隐之心为仁的开端，荀子重视后天学习和礼义。两人都重视教育，起点不同。",
+            "en": "Mencius took spontaneous concern as the start of benevolence. Xunzi stressed later learning and ritual. Both valued education, from different starting points."
+          },
+          "takeaway": {
+            "zh-HK": "同一學派內也可以有不同的施政重點。",
+            "zh-CN": "同一学派内也可以有不同的施政重点。",
+            "en": "One school can still contain different emphases."
+          },
+          "visibleNodes": ["in-head", "mencius", "xunzi", "in-band", "in-mo", "in-fa"],
+          "highlightNodes": ["mencius", "xunzi", "in-band"],
+          "visibleEdges": ["i-men", "i-xun", "i-band", "i-band-2", "i-mo", "i-fa"],
+          "highlightEdges": ["i-men", "i-xun"]
+        }
+      ]
+    }
+  ]
+}

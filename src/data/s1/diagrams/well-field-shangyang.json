@@ -1,0 +1,430 @@
+{
+  "id": "well-field-shangyang",
+  "grade": "s1",
+  "topicId": "spring-autumn-warring-states",
+  "periodId": "prehistoric-xia-shang-zhou",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "變法示意",
+    "zh-CN": "变法示意",
+    "en": "Reform diagram"
+  },
+  "title": {
+    "zh-HK": "鐵犁牛耕、井田瓦解與商鞅變法圖",
+    "zh-CN": "铁犁牛耕、井田瓦解与商鞅变法图",
+    "en": "Iron ploughs, well-fields and Shang Yang’s reforms"
+  },
+  "subtitle": {
+    "zh-HK": "由農具和舊田界說起，再看秦國怎樣承認土地私有，並以耕戰、縣制等措施支持長期作戰。",
+    "zh-CN": "由农具和旧田界说起，再看秦国怎样承认土地私有，并以耕战、县制等措施支持长期作战。",
+    "en": "Start with tools and old field boundaries, then see how Qin recognised private land and used farming, ranks and counties to sustain long wars."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖把溫習常見的鐵犁牛耕、井田制，和中一課文所寫的開阡陌、土地私有、商鞅變法放在同一條線索上。課文本身寫明開阡陌、承認土地私有、獎勵耕戰、縣制和度量衡；鐵犁牛耕與井田是幫助理解這條線索的溫習用語，並非把西周各地畫成整齊的井字田。",
+    "zh-CN": "示意图把温习常见的铁犁牛耕、井田制，和中一课文所写的开阡陌、土地私有、商鞅变法放在同一条线索上。课文本身写明开阡陌、承认土地私有、奖励耕战、县制和度量衡；铁犁牛耕与井田是帮助理解这条线索的温习用语，并非把西周各地画成整齐的井字田。",
+    "en": "The diagram places the revision terms iron ploughs with oxen and the well-field system beside the S1 lesson on opening field boundaries, private land and Shang Yang’s reforms. The lesson itself names those Qin measures. Iron ploughs and well-fields are study labels for that thread, not a claim that every Western Zhou field was a neat well-grid."
+  },
+  "nodes": [
+    {
+      "id": "farm-head",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 180, "y": 22, "w": 600, "h": 54,
+      "label": { "zh-HK": "長期戰爭需要更多糧食", "zh-CN": "长期战争需要更多粮食", "en": "Long wars needed more grain" },
+      "note": {
+        "zh-HK": "戰事拖得愈久，軍隊需要的糧食就愈多。士兵離家後仍要吃飯，後方的糧食產量直接影響前線能支持多久。",
+        "zh-CN": "战事拖得愈久，军队需要的粮食就愈多。士兵离家后仍要吃饭，后方的粮食产量直接影响前线能支持多久。",
+        "en": "The longer a war lasted, the more grain an army needed. Soldiers away from their farms still had to eat, so harvests at home affected how long a campaign could continue."
+      }
+    },
+    {
+      "id": "iron-plough",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 36, "y": 118, "w": 280, "h": 96,
+      "label": { "zh-HK": "鐵犁牛耕", "zh-CN": "铁犁牛耕", "en": "Iron plough and ox" },
+      "sublabel": { "zh-HK": "溫習：提高耕作能力", "zh-CN": "温习：提高耕作能力", "en": "study label: stronger farming" },
+      "note": {
+        "zh-HK": "溫習春秋戰國農業時，常用「鐵犁牛耕」說明鐵製農具和牛力怎樣幫助開墾。中一課文沒有為這項變化寫下年份，這裏只把它當作理解增產的背景，不補寫課文沒有的年代。",
+        "zh-CN": "温习春秋战国农业时，常用「铁犁牛耕」说明铁制农具和牛力怎样帮助开垦。中一课文没有为这项变化写下年份，这里只把它当作理解增产的背景，不补写课文没有的年代。",
+        "en": "Revision of Eastern Zhou farming often uses iron ploughs and ox-drawn tillage to explain stronger cultivation. The S1 lesson does not date that change, so the diagram uses the term as background for higher output and does not add a year."
+      }
+    },
+    {
+      "id": "reclaim",
+      "kind": "card",
+      "tone": "jade",
+      "x": 340, "y": 118, "w": 280, "h": 96,
+      "label": { "zh-HK": "鼓勵開墾和生產", "zh-CN": "鼓励开垦和生产", "en": "Encourage clearing and output" },
+      "sublabel": { "zh-HK": "課文：承認土地私有之後", "zh-CN": "课文：承认土地私有之后", "en": "lesson: after private land" },
+      "note": {
+        "zh-HK": "課文寫明，商鞅承認土地私有，鼓勵開墾和生產。農戶努力增產可獲獎勵，秦國也較容易徵集軍糧。",
+        "zh-CN": "课文写明，商鞅承认土地私有，鼓励开垦和生产。农户努力增产可获奖励，秦国也较容易征集军粮。",
+        "en": "The lesson states that Shang Yang recognised private ownership and encouraged farmers to bring more land into production. Households that raised output could be rewarded, and Qin could collect grain more readily."
+      }
+    },
+    {
+      "id": "army-grain",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 644, "y": 118, "w": 280, "h": 96,
+      "label": { "zh-HK": "支援長期作戰", "zh-CN": "支援长期作战", "en": "Support long campaigns" },
+      "sublabel": { "zh-HK": "糧食與兵員", "zh-CN": "粮食与兵员", "en": "grain and recruits" },
+      "note": {
+        "zh-HK": "戰國的戰事往往持續多月。後方增產，加上官府能徵調物資，前線才較能維持。商鞅變法使秦國富強，是理解秦統一的重要背景。",
+        "zh-CN": "战国的战事往往持续多月。后方增产，加上官府能征调物资，前线才较能维持。商鞅变法使秦国富强，是理解秦统一的重要背景。",
+        "en": "Warring States campaigns could last months. Higher output and official collection of supplies helped an army stay in the field. Shang Yang’s reforms strengthened Qin and are background to later unification."
+      }
+    },
+    {
+      "id": "farm-band",
+      "kind": "band",
+      "tone": "ink",
+      "x": 48, "y": 268, "w": 864, "h": 80,
+      "label": { "zh-HK": "先有糧食，才養得起大軍", "zh-CN": "先有粮食，才养得起大军", "en": "Grain came before a large army" },
+      "sublabel": { "zh-HK": "耕作能力 · 開墾 · 軍糧", "zh-CN": "耕作能力 · 开垦 · 军粮", "en": "tools, clearing, army grain" },
+      "note": {
+        "zh-HK": "溫習時可把鐵犁牛耕放在農業背景，再接到課文的開墾、私有和軍糧。不要把農具變化寫成商鞅一人發明的法令。",
+        "zh-CN": "温习时可以把铁犁牛耕放在农业背景，再接到课文的开垦、私有和军粮。不要把农具变化写成商鞅一人发明的法令。",
+        "en": "For revision, iron ploughs can sit in the farming background, then lead to the lesson’s clearing, private land and army grain. Do not recast a change in tools as a law invented by Shang Yang alone."
+      }
+    },
+    {
+      "id": "farm-ask",
+      "kind": "box",
+      "tone": "paper",
+      "x": 80, "y": 392, "w": 800, "h": 96,
+      "label": { "zh-HK": "秦孝公為何要支持變法？", "zh-CN": "秦孝公为何要支持变法？", "en": "Why did Duke Xiao back reform?" },
+      "note": {
+        "zh-HK": "秦國要與東方強國抗衡，急需糧食和兵員。公元前 356 年起，秦孝公任用商鞅變法。新法要由國君授權才能推行。",
+        "zh-CN": "秦国要与东方强国抗衡，急需粮食和兵员。公元前 356 年起，秦孝公任用商鞅变法。新法要由国君授权才能推行。",
+        "en": "Qin needed grain and recruits to compete with eastern rivals. From 356 BCE Duke Xiao employed Shang Yang. The new laws needed the ruler’s authority."
+      }
+    },
+    {
+      "id": "field-head",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 180, "y": 22, "w": 600, "h": 54,
+      "label": { "zh-HK": "舊田界怎樣被打破", "zh-CN": "旧田界怎样被打破", "en": "How old field boundaries broke" },
+      "note": {
+        "zh-HK": "課文寫商鞅打破舊有的田界，稱為開阡陌，又承認土地私有。溫習時常用井田制說明舊有的田地安排，但不能假定各地田畝本來都劃成整齊的井字。",
+        "zh-CN": "课文写商鞅打破旧有的田界，称为开阡陌，又承认土地私有。温习时常用井田制说明旧有的田地安排，但不能假定各地田亩本来都划成整齐的井字。",
+        "en": "The lesson says Shang Yang removed old field boundaries, a measure called opening the field paths, and recognised private land. Revision often uses the well-field name for the older arrangement, without assuming every district was first laid out as a neat well-grid."
+      }
+    },
+    {
+      "id": "well-field",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 36, "y": 118, "w": 280, "h": 100,
+      "label": { "zh-HK": "井田制", "zh-CN": "井田制", "en": "Well-field system" },
+      "sublabel": { "zh-HK": "溫習：舊有田地安排", "zh-CN": "温习：旧有田地安排", "en": "study label: older fields" },
+      "note": {
+        "zh-HK": "「井田制」是溫習舊田界時常用的名稱。中一課文沒有把西周各地寫成整齊劃一的井字田。讀這張圖時，先記住課文真正寫下的是舊有田界和開阡陌。",
+        "zh-CN": "「井田制」是温习旧田界时常用的名称。中一课文没有把西周各地写成整齐划一的井字田。读这张图时，先记住课文真正写下的是旧有田界和开阡陌。",
+        "en": "The well-field system is a common revision name for older field arrangements. The S1 lesson does not describe every Western Zhou district as a uniform well-grid. Hold on to the lesson’s own words: old boundaries, then opening those paths."
+      }
+    },
+    {
+      "id": "kai-qianmo",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 340, "y": 118, "w": 280, "h": 100,
+      "label": { "zh-HK": "開阡陌", "zh-CN": "开阡陌", "en": "Open the field paths" },
+      "sublabel": { "zh-HK": "打破舊有田界", "zh-CN": "打破旧有田界", "en": "remove old boundaries" },
+      "note": {
+        "zh-HK": "商鞅打破舊有的田界，稱為「開阡陌」。舊界打開之後，田地較容易重新分配和開墾。",
+        "zh-CN": "商鞅打破旧有的田界，称为「开阡陌」。旧界打开之后，田地较容易重新分配和开垦。",
+        "en": "Shang Yang removed old field boundaries, a change called opening the field paths. Once the old lines were broken, land could be reassigned and newly cleared more readily."
+      }
+    },
+    {
+      "id": "private-land",
+      "kind": "card",
+      "tone": "jade",
+      "x": 644, "y": 118, "w": 280, "h": 100,
+      "label": { "zh-HK": "承認土地私有", "zh-CN": "承认土地私有", "en": "Private land recognised" },
+      "sublabel": { "zh-HK": "鼓勵開墾和生產", "zh-CN": "鼓励开垦和生产", "en": "clearing and production" },
+      "note": {
+        "zh-HK": "課文把開阡陌和承認土地私有連在一起。農戶知道增產可以歸自己得益，才較願意開墾。這和獎勵耕織互相配合。",
+        "zh-CN": "课文把开阡陌和承认土地私有连在一起。农户知道增产可以归自己得益，才较愿意开垦。这和奖励耕织互相配合。",
+        "en": "The lesson joins the opening of field boundaries to recognition of private land. Households were more willing to clear land if extra output could benefit them. Rewards for farming and weaving worked with that change."
+      }
+    },
+    {
+      "id": "field-band",
+      "kind": "band",
+      "tone": "ink",
+      "x": 48, "y": 268, "w": 864, "h": 80,
+      "label": { "zh-HK": "舊界打破，私有得到承認", "zh-CN": "旧界打破，私有得到承认", "en": "Old bounds fell; private land was recognised" },
+      "sublabel": { "zh-HK": "井田是溫習名 · 開阡陌是課文用語", "zh-CN": "井田是温习名 · 开阡陌是课文用语", "en": "well-field is a study name; opening paths is the lesson term" },
+      "note": {
+        "zh-HK": "答題時可先寫課文的開阡陌和土地私有，再說明溫習上常用井田瓦解來概括舊田制鬆動。不要把井田寫成課文逐條列出的西周全國制度。",
+        "zh-CN": "答题时可先写课文的开阡陌和土地私有，再说明温习上常用井田瓦解来概括旧田制松动。不要把井田写成课文逐条列出的西周全国制度。",
+        "en": "In an answer, start with the lesson’s opening of boundaries and private land, then note that revision often calls the loosening of older fields the collapse of the well-field system. Do not present well-fields as a nationwide Western Zhou statute listed in the S1 lesson."
+      }
+    },
+    {
+      "id": "field-ask",
+      "kind": "box",
+      "tone": "paper",
+      "x": 80, "y": 392, "w": 800, "h": 96,
+      "label": { "zh-HK": "土地私有怎樣連到軍糧？", "zh-CN": "土地私有怎样连到军粮？", "en": "How did private land connect to army grain?" },
+      "note": {
+        "zh-HK": "承認私有並鼓勵開墾，農戶較願意增產。秦國再以獎勵耕織把個人得益和國家徵糧連起來，才能支持長期戰爭。",
+        "zh-CN": "承认私有并鼓励开垦，农户较愿意增产。秦国再以奖励耕织把个人得益和国家征粮连起来，才能支持长期战争。",
+        "en": "Recognising private land and encouraging clearing made households more willing to raise output. Rewards for farming and weaving then joined personal gain to the state’s need for grain in long wars."
+      }
+    },
+    {
+      "id": "reform-head",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 200, "y": 20, "w": 560, "h": 52,
+      "label": { "zh-HK": "商鞅變法的幾項支柱", "zh-CN": "商鞅变法的几项支柱", "en": "Pillars of Shang Yang’s reforms" },
+      "note": {
+        "zh-HK": "公元前 356 年起，秦孝公任用商鞅變法。課文列出的措施包括開阡陌、土地私有、獎勵耕戰、軍功授爵、縣制、度量衡，以及戶籍和什伍連坐。",
+        "zh-CN": "公元前 356 年起，秦孝公任用商鞅变法。课文列出的措施包括开阡陌、土地私有、奖励耕战、军功授爵、县制、度量衡，以及户籍和什伍连坐。",
+        "en": "From 356 BCE Duke Xiao backed Shang Yang. The lesson lists opening field boundaries, private land, rewards for farming and war, ranks for merit, counties, weights and measures, and household groups with collective liability."
+      }
+    },
+    {
+      "id": "reward-farm",
+      "kind": "card",
+      "tone": "jade",
+      "x": 28, "y": 100, "w": 216, "h": 88,
+      "label": { "zh-HK": "獎勵耕織", "zh-CN": "奖励耕织", "en": "Reward farming" },
+      "sublabel": { "zh-HK": "多生產可獲減免", "zh-CN": "多生产可获减免", "en": "relief for high output" },
+      "note": {
+        "zh-HK": "農戶努力增產可獲獎勵。個人多得糧布，秦國也增加軍糧和衣物供應。",
+        "zh-CN": "农户努力增产可获奖励。个人多得粮布，秦国也增加军粮和衣物供应。",
+        "en": "Households that raised output could be rewarded. Extra grain and cloth helped both the family and Qin’s supplies."
+      }
+    },
+    {
+      "id": "merit-rank",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 260, "y": 100, "w": 216, "h": 88,
+      "label": { "zh-HK": "軍功授爵", "zh-CN": "军功授爵", "en": "Ranks for merit" },
+      "sublabel": { "zh-HK": "平民也可立功", "zh-CN": "平民也可立功", "en": "commoners could rise" },
+      "note": {
+        "zh-HK": "軍中按戰功授爵，平民也能立功取得爵位，舊貴族的特權因而削弱。",
+        "zh-CN": "军中按战功授爵，平民也能立功取得爵位，旧贵族的特权因而削弱。",
+        "en": "Ranks followed success in battle, so ordinary soldiers could earn titles and older noble privilege weakened."
+      }
+    },
+    {
+      "id": "counties",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 492, "y": 100, "w": 216, "h": 88,
+      "label": { "zh-HK": "推行縣制", "zh-CN": "推行县制", "en": "County government" },
+      "sublabel": { "zh-HK": "國君任命官員", "zh-CN": "国君任命官员", "en": "officials appointed" },
+      "note": {
+        "zh-HK": "秦國推行縣制，由國君任命官員管理地方。中央較能直接調動資源，也較易控制新佔領地。",
+        "zh-CN": "秦国推行县制，由国君任命官员管理地方。中央较能直接调动资源，也较易控制新占领地。",
+        "en": "Qin’s ruler appointed officials to run counties. The centre could draw on local resources more directly and hold newly taken land more easily."
+      }
+    },
+    {
+      "id": "measures",
+      "kind": "card",
+      "tone": "ink",
+      "x": 724, "y": 100, "w": 208, "h": 88,
+      "label": { "zh-HK": "統一度量衡", "zh-CN": "统一度量衡", "en": "Common measures" },
+      "sublabel": { "zh-HK": "各縣斗大小相同", "zh-CN": "各县斗大小相同", "en": "same dou in each county" },
+      "note": {
+        "zh-HK": "各縣統一量長度、容量和重量的標準。量糧食的斗大小相同，各縣上報的數字才方便比較，國君也較容易估計有多少軍糧可用。",
+        "zh-CN": "各县统一量长度、容量和重量的标准。量粮食的斗大小相同，各县上报的数字才方便比较，国君也较容易估计有多少军粮可用。",
+        "en": "Counties used the same standards for length, capacity and weight. If every dou held the same amount, reports could be compared and the ruler could estimate army grain."
+      }
+    },
+    {
+      "id": "household",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 80, "y": 220, "w": 380, "h": 84,
+      "label": { "zh-HK": "戶籍與什伍連坐", "zh-CN": "户籍与什伍连坐", "en": "Registers and group liability" },
+      "sublabel": { "zh-HK": "鄰里互相監督", "zh-CN": "邻里互相监督", "en": "neighbours watched one another" },
+      "note": {
+        "zh-HK": "商鞅推行戶籍和什伍制度，把若干戶人家編成小組，要求彼此監督。有人違法，其他人知情不報，也可能受罰，稱為「連坐」。",
+        "zh-CN": "商鞅推行户籍和什伍制度，把若干户人家编成小组，要求彼此监督。有人违法，其他人知情不报，也可能受罚，称为「连坐」。",
+        "en": "Shang Yang registered households and grouped neighbours in fives and tens. Those who knew of a crime and failed to report it could also be punished. This was collective liability."
+      }
+    },
+    {
+      "id": "strict-law",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 500, "y": 220, "w": 380, "h": 84,
+      "label": { "zh-HK": "嚴格執法", "zh-CN": "严格执法", "en": "Strict enforcement" },
+      "sublabel": { "zh-HK": "商鞅後來被殺，新法仍多沿用", "zh-CN": "商鞅后来被杀，新法仍多沿用", "en": "laws outlasted Shang Yang" },
+      "note": {
+        "zh-HK": "商鞅執法嚴格，後來雖被殺，秦國仍保留了多項新法。失去特權的貴族和受嚴刑威脅的百姓，對變法的感受未必相同。",
+        "zh-CN": "商鞅执法严格，后来虽被杀，秦国仍保留了多项新法。失去特权的贵族和受严刑威胁的百姓，对变法的感受未必相同。",
+        "en": "Shang Yang enforced the laws strictly. He was later killed, but many measures remained. Nobles who lost privileges and villagers facing severe penalties had reasons to judge the reforms differently."
+      }
+    },
+    {
+      "id": "reform-band",
+      "kind": "band",
+      "tone": "ink",
+      "x": 48, "y": 336, "w": 864, "h": 72,
+      "label": { "zh-HK": "耕戰、縣制與法令把秦國組織起來", "zh-CN": "耕战、县制与法令把秦国组织起来", "en": "Farming, war, counties and laws organised Qin" },
+      "note": {
+        "zh-HK": "新法把耕織和作戰與個人得益連起來。秦君因而較易徵糧和動員。商鞅變法使秦國富強，是理解後來秦統一的重要背景。",
+        "zh-CN": "新法把耕织和作战与个人得益连起来。秦君因而较易征粮和动员。商鞅变法使秦国富强，是理解后来秦统一的重要背景。",
+        "en": "The new laws tied farming, weaving and fighting to personal gain. The ruler could collect grain and raise troops more readily. The reforms are essential background to Qin’s later unification."
+      }
+    },
+    {
+      "id": "reform-ask",
+      "kind": "box",
+      "tone": "paper",
+      "x": 80, "y": 432, "w": 800, "h": 80,
+      "label": { "zh-HK": "誰因新法得益，誰又失去特權？", "zh-CN": "谁因新法得益，谁又失去特权？", "en": "Who gained, and who lost privilege?" },
+      "note": {
+        "zh-HK": "比較變法時，可問誰因新法蒙受損失，以及支持變法的國君去世後，還有誰願意執行新法。孝公死後，商鞅被殺，但多項新法仍在秦國沿用。",
+        "zh-CN": "比较变法时，可问谁因新法蒙受损失，以及支持变法的国君去世后，还有谁愿意执行新法。孝公死后，商鞅被杀，但多项新法仍在秦国沿用。",
+        "en": "When comparing reforms, ask who lost out, and who still enforced the laws after the supporting ruler died. After Duke Xiao died, Shang Yang was killed, but many of the new laws remained in use."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "f-iron", "from": "farm-head", "to": "iron-plough", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 96 },
+    { "id": "f-reclaim", "from": "farm-head", "to": "reclaim", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 96 },
+    { "id": "f-grain", "from": "farm-head", "to": "army-grain", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 96 },
+    { "id": "f-ir", "from": "iron-plough", "to": "reclaim", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "f-rg", "from": "reclaim", "to": "army-grain", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "f-band", "from": "reclaim", "to": "farm-band", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "f-ask", "from": "farm-band", "to": "farm-ask", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "d-well", "from": "field-head", "to": "well-field", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 96 },
+    { "id": "d-open", "from": "field-head", "to": "kai-qianmo", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 96 },
+    { "id": "d-private", "from": "field-head", "to": "private-land", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 96 },
+    { "id": "d-wo", "from": "well-field", "to": "kai-qianmo", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "d-op", "from": "kai-qianmo", "to": "private-land", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "d-band", "from": "kai-qianmo", "to": "field-band", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "d-ask", "from": "field-band", "to": "field-ask", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "r-farm", "from": "reform-head", "to": "reward-farm", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 86 },
+    { "id": "r-merit", "from": "reform-head", "to": "merit-rank", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 86 },
+    { "id": "r-county", "from": "reform-head", "to": "counties", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 86 },
+    { "id": "r-measure", "from": "reform-head", "to": "measures", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 86 },
+    { "id": "r-house", "from": "reward-farm", "to": "household", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 204 },
+    { "id": "r-law", "from": "counties", "to": "strict-law", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 204 },
+    { "id": "r-band", "from": "household", "to": "reform-band", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 320 },
+    { "id": "r-band-2", "from": "strict-law", "to": "reform-band", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 320 },
+    { "id": "r-ask", "from": "reform-band", "to": "reform-ask", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" }
+  ],
+  "modes": [
+    {
+      "id": "farming",
+      "label": { "zh-HK": "鐵犁牛耕與軍糧", "zh-CN": "铁犁牛耕与军粮", "en": "Ploughs and army grain" },
+      "steps": [
+        {
+          "id": "farm-tools",
+          "label": { "zh-HK": "鐵犁牛耕", "zh-CN": "铁犁牛耕", "en": "Iron and oxen" },
+          "summary": {
+            "zh-HK": "長期戰爭需要糧食。溫習時以鐵犁牛耕說明耕作能力提高，再接到開墾和軍糧。",
+            "zh-CN": "长期战争需要粮食。温习时以铁犁牛耕说明耕作能力提高，再接到开垦和军粮。",
+            "en": "Long wars needed grain. Revision uses iron ploughs and oxen for stronger farming, then turns to clearing land and army supplies."
+          },
+          "takeaway": {
+            "zh-HK": "鐵犁牛耕是溫習背景；課文接着寫的是開墾、私有和徵糧。",
+            "zh-CN": "铁犁牛耕是温习背景；课文接着写的是开垦、私有和征粮。",
+            "en": "Iron ploughs are revision background. The lesson then writes about clearing, private land and collecting grain."
+          },
+          "visibleNodes": ["farm-head", "iron-plough", "reclaim", "army-grain", "farm-band", "farm-ask"],
+          "highlightNodes": ["iron-plough"],
+          "visibleEdges": ["f-iron", "f-reclaim", "f-grain", "f-ir", "f-rg", "f-band", "f-ask"],
+          "highlightEdges": ["f-iron"]
+        },
+        {
+          "id": "farm-output",
+          "label": { "zh-HK": "開墾與軍糧", "zh-CN": "开垦与军粮", "en": "Clearing and grain" },
+          "summary": {
+            "zh-HK": "承認土地私有之後，課文寫鼓勵開墾和生產。後方增產，才能支援持續多月的戰事。",
+            "zh-CN": "承认土地私有之后，课文写鼓励开垦和生产。后方增产，才能支援持续多月的战事。",
+            "en": "After private land was recognised, the lesson records encouragement to clear and produce. Higher output at home supported campaigns that lasted months."
+          },
+          "takeaway": {
+            "zh-HK": "先有糧食和徵調能力，秦國才養得起大軍。",
+            "zh-CN": "先有粮食和征调能力，秦国才养得起大军。",
+            "en": "Qin could support a large army only with grain and the means to collect it."
+          },
+          "visibleNodes": ["farm-head", "iron-plough", "reclaim", "army-grain", "farm-band", "farm-ask"],
+          "highlightNodes": ["reclaim", "army-grain", "farm-band"],
+          "visibleEdges": ["f-iron", "f-reclaim", "f-grain", "f-ir", "f-rg", "f-band", "f-ask"],
+          "highlightEdges": ["f-ir", "f-rg", "f-band"]
+        }
+      ]
+    },
+    {
+      "id": "fields",
+      "label": { "zh-HK": "井田與開阡陌", "zh-CN": "井田与开阡陌", "en": "Well-fields and open paths" },
+      "steps": [
+        {
+          "id": "old-bounds",
+          "label": { "zh-HK": "舊有田界", "zh-CN": "旧有田界", "en": "Old boundaries" },
+          "summary": {
+            "zh-HK": "溫習時用井田制稱呼舊有田地安排。課文則寫商鞅面對的是舊有田界。",
+            "zh-CN": "温习时用井田制称呼旧有田地安排。课文则写商鞅面对的是旧有田界。",
+            "en": "Revision uses the well-field name for older fields. The lesson itself speaks of the old boundaries Shang Yang faced."
+          },
+          "takeaway": {
+            "zh-HK": "先分清溫習名稱和課文用語，再談井田瓦解。",
+            "zh-CN": "先分清温习名称和课文用语，再谈井田瓦解。",
+            "en": "Separate the revision name from the lesson’s wording before describing the collapse of well-fields."
+          },
+          "visibleNodes": ["field-head", "well-field", "kai-qianmo", "private-land", "field-band", "field-ask"],
+          "highlightNodes": ["well-field"],
+          "visibleEdges": ["d-well", "d-open", "d-private", "d-wo", "d-op", "d-band", "d-ask"],
+          "highlightEdges": ["d-well"]
+        },
+        {
+          "id": "open-private",
+          "label": { "zh-HK": "開阡陌與私有", "zh-CN": "开阡陌与私有", "en": "Paths and private land" },
+          "summary": {
+            "zh-HK": "商鞅打破舊有田界，稱為開阡陌，又承認土地私有，鼓勵開墾和生產。",
+            "zh-CN": "商鞅打破旧有田界，称为开阡陌，又承认土地私有，鼓励开垦和生产。",
+            "en": "Shang Yang removed old field boundaries, recognised private ownership and encouraged clearing and production."
+          },
+          "takeaway": {
+            "zh-HK": "課文的核心是開阡陌和承認土地私有。",
+            "zh-CN": "课文的核心是开阡陌和承认土地私有。",
+            "en": "The lesson’s core is the opening of field boundaries and recognition of private land."
+          },
+          "visibleNodes": ["field-head", "well-field", "kai-qianmo", "private-land", "field-band", "field-ask"],
+          "highlightNodes": ["kai-qianmo", "private-land", "field-band"],
+          "visibleEdges": ["d-well", "d-open", "d-private", "d-wo", "d-op", "d-band", "d-ask"],
+          "highlightEdges": ["d-wo", "d-op", "d-band"]
+        }
+      ]
+    },
+    {
+      "id": "reforms",
+      "label": { "zh-HK": "商鞅變法支柱", "zh-CN": "商鞅变法支柱", "en": "Reform pillars" },
+      "steps": [
+        {
+          "id": "pillars",
+          "label": { "zh-HK": "耕戰、縣制、度量衡", "zh-CN": "耕战、县制、度量衡", "en": "Farming, counties, measures" },
+          "summary": {
+            "zh-HK": "商鞅獎勵耕織和軍功，推行縣制和度量衡，又編定戶籍、實行連坐，並嚴格執法。",
+            "zh-CN": "商鞅奖励耕织和军功，推行县制和度量衡，又编定户籍、实行连坐，并严格执法。",
+            "en": "Shang Yang rewarded farming and military merit, extended counties and common measures, registered households, imposed collective liability and enforced the laws strictly."
+          },
+          "takeaway": {
+            "zh-HK": "這些支柱讓秦國較易徵糧、動員，並控制地方。",
+            "zh-CN": "这些支柱让秦国较易征粮、动员，并控制地方。",
+            "en": "These pillars helped Qin collect grain, raise troops and control local districts."
+          },
+          "visibleNodes": ["reform-head", "reward-farm", "merit-rank", "counties", "measures", "household", "strict-law", "reform-band", "reform-ask"],
+          "highlightNodes": ["reward-farm", "merit-rank", "counties", "measures"],
+          "visibleEdges": ["r-farm", "r-merit", "r-county", "r-measure", "r-house", "r-law", "r-band", "r-band-2", "r-ask"],
+          "highlightEdges": ["r-farm", "r-merit", "r-county", "r-measure"]
+        }
+      ]
+    }
+  ]
+}

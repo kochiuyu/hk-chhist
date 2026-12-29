@@ -527,6 +527,58 @@ if (eurasiaBaseMap.viewBox !== '0 0 960 640' || yangtzeHuaiBaseMap.viewBox !== '
         en: ['Vermilion Bird', 'Western Market', 'Eastern Market', 'curfew'],
       },
     },
+    {
+      file: 'chinese-script-evolution.json',
+      id: 'chinese-script-evolution',
+      topicId: 'origin-of-chinese-ethnicities',
+      periodId: 'prehistoric-xia-shang-zhou',
+      modes: ['sequence', 'uses', 'caution'],
+      requiredNodes: ['oracle', 'bronze', 'small-seal', 'clerical'],
+      phrases: {
+        'zh-HK': ['甲骨文', '金文', '小篆', '隸書', '殷墟'],
+        'zh-CN': ['甲骨文', '金文', '小篆', '隶书', '殷墟'],
+        en: ['Oracle-bone script', 'Bronze inscriptions', 'Small seal script', 'Clerical script'],
+      },
+    },
+    {
+      file: 'well-field-shangyang.json',
+      id: 'well-field-shangyang',
+      topicId: 'spring-autumn-warring-states',
+      periodId: 'prehistoric-xia-shang-zhou',
+      modes: ['farming', 'fields', 'reforms'],
+      requiredNodes: ['iron-plough', 'well-field', 'kai-qianmo', 'private-land', 'reward-farm', 'merit-rank', 'counties', 'measures'],
+      phrases: {
+        'zh-HK': ['鐵犁牛耕', '井田制', '開阡陌', '商鞅變法', '土地私有'],
+        'zh-CN': ['铁犁牛耕', '井田制', '开阡陌', '商鞅变法', '土地私有'],
+        en: ['Iron plough', 'Well-field', 'Shang Yang', 'private land'],
+      },
+    },
+    {
+      file: 'hundred-schools-matrix.json',
+      id: 'hundred-schools-matrix',
+      topicId: 'spring-autumn-warring-states',
+      periodId: 'prehistoric-xia-shang-zhou',
+      modes: ['schools', 'compare', 'inner'],
+      requiredNodes: ['ru', 'dao', 'fa', 'mo', 'mencius', 'xunzi'],
+      phrases: {
+        'zh-HK': ['百家爭鳴', '儒家', '道家', '法家', '墨家', '兼愛', '非攻', '法、術、勢'],
+        'zh-CN': ['百家争鸣', '儒家', '道家', '法家', '墨家', '兼爱', '非攻', '法、术、势'],
+        en: ['Confucianism', 'Daoism', 'Legalism', 'Mohism', 'Hundred Schools'],
+      },
+    },
+    {
+      file: 'han-tui-en-ling.json',
+      id: 'han-tui-en-ling',
+      topicId: 'han-politics-exchange',
+      periodId: 'qin-han',
+      modes: ['parallel', 'revolt', 'favour'],
+      requiredNodes: ['commandery', 'kingdom', 'jing', 'seven', 'king-root', 'hou-a', 'small-c'],
+      phrases: {
+        'zh-HK': ['郡國並行', '七國之亂', '推恩令', '主父偃', '公元前 154', '公元前 127'],
+        'zh-CN': ['郡国并行', '七国之乱', '推恩令', '主父偃', '公元前 154', '公元前 127'],
+        en: ['Commanderies and kingdoms', '154 BCE', '127 BCE', 'Zhufu Yan'],
+      },
+    },
   ];
 
   if (!existsSync('src/data/s1/diagrams')) fail('missing src/data/s1/diagrams');
