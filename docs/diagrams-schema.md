@@ -8,9 +8,13 @@ The interactive SVG diagrams on this site and the later `video-factory` renderer
 | --- | --- |
 | `src/data/s1/diagrams/western-zhou-feudalism.json` | Western Zhou lineage, ranks, reciprocal duties and the weakening of enfeoffment. Topic: `western-zhou-feudal`. |
 | `src/data/s1/diagrams/qin-central-commandery.json` | Qin Three Lords and Nine Ministers, commanderies and counties, compared with Zhou enfeoffment. Topic: `qin-unification`. |
+| `src/data/s1/diagrams/qin-unification-standards.json` | Qin unification of writing, cart gauges, banliang coins, weights and measures. Topic: `qin-unification`. |
+| `src/data/s1/diagrams/eastern-han-consort-eunuch.json` | Eastern Han cycle of child emperors, consort families and palace eunuchs. Topic: `han-politics-exchange`. |
+| `src/data/s1/diagrams/cailun-papermaking.json` | Cai Lun’s improved papermaking, study steps and writing-material comparison. Topic: `han-politics-exchange`. |
 | `src/data/s1/diagrams/nine-rank-vs-imperial-exam.json` | Nine-rank assessments compared with Sui–Tang examinations. Topic: `sui-kaihuang`. Also embedded on `wei-jin-culture`. |
+| `src/data/s1/diagrams/sui-census-granary-loop.json` | Sui household registers, equal fields, tax and relief granaries. Topic: `sui-kaihuang`. |
 | `src/data/s1/diagrams/tang-three-departments.json` | Zhenguan edict workflow through the Three Departments and Six Ministries. Topic: `tang-founding-prosperity`. |
-| `src/lib/diagrams.ts` | Loads the four files, indexes them by topic, and computes edge paths from node boxes. |
+| `src/lib/diagrams.ts` | Loads the eight files, indexes them by topic, and computes edge paths from node boxes. |
 | `src/components/InstitutionalDiagram.astro` | Publication-grade SVG renderer with mode tabs, Prev / Next / Play, and clickable node notes. |
 
 Register a later diagram by adding another JSON file and importing it in `src/lib/diagrams.ts`. Keep `viewBox` at `"0 0 960 560"`.
