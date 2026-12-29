@@ -495,6 +495,7 @@ export interface InstitutionalDiagramData {
   periodId: string;
   alsoTopicIds?: string[];
   viewBox: string;
+  kicker?: Localized;
   title: Localized;
   subtitle: Localized;
   disclaimer: Localized;

@@ -14,7 +14,11 @@ The interactive SVG diagrams on this site and the later `video-factory` renderer
 | `src/data/s1/diagrams/nine-rank-vs-imperial-exam.json` | Nine-rank assessments compared with Sui–Tang examinations. Topic: `sui-kaihuang`. Also embedded on `wei-jin-culture`. |
 | `src/data/s1/diagrams/sui-census-granary-loop.json` | Sui household registers, equal fields, tax and relief granaries. Topic: `sui-kaihuang`. |
 | `src/data/s1/diagrams/tang-three-departments.json` | Zhenguan edict workflow through the Three Departments and Six Ministries. Topic: `tang-founding-prosperity`. |
-| `src/lib/diagrams.ts` | Loads the eight files, indexes them by topic, and computes edge paths from node boxes. |
+| `src/data/s1/diagrams/dujiangyan-irrigation.json` | Dujiangyan Fish Mouth, Flying Sand Weir and Bottle-Neck Channel. Topic: `spring-autumn-warring-states`. |
+| `src/data/s1/diagrams/lingqu-flash-locks.json` | Lingqu Ploughshare split and four-step flash-lock sequence. Topic: `qin-unification`. |
+| `src/data/s1/diagrams/zhangheng-seismoscope.json` | Scholarly reconstruction of Zhang Heng’s seismoscope (132). Topic: `han-politics-exchange`. |
+| `src/data/s1/diagrams/tang-changan-grid.json` | Tang Chang’an axis, wards, markets and curfew. Topic: `tang-open-society`. |
+| `src/lib/diagrams.ts` | Loads the twelve files, indexes them by topic, and computes edge paths from node boxes. |
 | `src/components/InstitutionalDiagram.astro` | Publication-grade SVG renderer with mode tabs, Prev / Next / Play, and clickable node notes. |
 
 Register a later diagram by adding another JSON file and importing it in `src/lib/diagrams.ts`. Keep `viewBox` at `"0 0 960 560"`.
@@ -24,10 +28,11 @@ Register a later diagram by adding another JSON file and importing it in `src/li
 - `id`, `grade`, `topicId`, `periodId`
 - optional `alsoTopicIds[]` for a second lesson that should embed the same diagram
 - `viewBox`: always `"0 0 960 560"`
+- optional trilingual `kicker` for the small heading above the title; older files fall back to the institutional kicker
 - trilingual `title`, `subtitle`, `disclaimer` (`zh-HK`, `zh-CN`, `en`)
 - `nodes[]`, `edges[]`, `modes[]`
 
-Do not invent dates, quotations or offices that the S1 lessons and glossary do not support. The one named historical judgement used here is the Jin assessment of the nine-rank abuse, 「上品無寒門，下品無勢族」, which later histories attribute to Liu Yi.
+Do not invent dates, quotations or offices that the S1 lessons and glossary do not support. The one named historical judgement used here is the Jin assessment of the nine-rank abuse, 「上品無寒門，下品無勢族」, which later histories attribute to Liu Yi. Engineering diagrams may name the works taught with the lesson, such as the Fish Mouth or the Lingqu gates, but they must say when a drawing is a later teaching reconstruction. Zhang Heng’s seismoscope original is lost, so that file is labelled as a scholarly reconstruction.
 
 ## Nodes
 

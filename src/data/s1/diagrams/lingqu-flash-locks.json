@@ -1,0 +1,402 @@
+{
+  "id": "lingqu-flash-locks",
+  "grade": "s1",
+  "topicId": "qin-unification",
+  "periodId": "qin-han",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "工程示意",
+    "zh-CN": "工程示意",
+    "en": "Engineering diagram"
+  },
+  "title": {
+    "zh-HK": "靈渠陡門船閘原理圖（湘江 ↔ 漓江）",
+    "zh-CN": "灵渠陡门船闸原理图（湘江 ↔ 漓江）",
+    "en": "Lingqu flash locks: Xiang and Li rivers"
+  },
+  "subtitle": {
+    "zh-HK": "看鏵嘴怎樣分水，以及陡門怎樣把運糧船抬過湘江與漓江之間的分水嶺。",
+    "zh-CN": "看铧嘴怎样分水，以及陡门怎样把运粮船抬过湘江与漓江之间的分水岭。",
+    "en": "See how the Ploughshare splits the Xiang, and how flash-lock gates lift grain boats across the watershed to the Li."
+  },
+  "disclaimer": {
+    "zh-HK": "課文指出秦人修築靈渠，引湘江水經渠道流入漓江，船運可以越過分水嶺。鏵嘴、大小天平、三分七分和陡門，是後世說明這條運河怎樣運作的工程名稱。本圖用陡門講解船隻怎樣通過水位差，並非秦代留下的施工圖。",
+    "zh-CN": "课文指出秦人修筑灵渠，引湘江水经渠道流入漓江，船运可以越过分水岭。铧嘴、大小天平、三分七分和陡门，是后世说明这条运河怎样运作的工程名称。本图用陡门讲解船只怎样通过水位差，并非秦代留下的施工图。",
+    "en": "The lesson records that Qin cut the Lingqu so Xiang water could enter the Li and boats could cross the watershed. Ploughshare, the Tianping weirs, the 30–70 split and the flash-lock gates are later names for how the canal works. This diagram uses the gates to teach the change of water level. It is not a surviving Qin plan."
+  },
+  "nodes": [
+    {
+      "id": "xiang",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 48, "y": 22, "w": 250, "h": 54,
+      "label": { "zh-HK": "湘江", "zh-CN": "湘江", "en": "Xiang River" },
+      "sublabel": { "zh-HK": "向北入長江水系", "zh-CN": "向北入长江水系", "en": "north to the Yangzi" },
+      "note": {
+        "zh-HK": "湘江向北流入長江水系。秦軍越過南嶺時，運糧是最難解決的問題之一。",
+        "zh-CN": "湘江向北流入长江水系。秦军越过南岭时，运粮是最难解决的问题之一。",
+        "en": "The Xiang flows north into the Yangzi system. When Qin armies crossed the Nanling mountains, moving grain was one of the hardest problems."
+      }
+    },
+    {
+      "id": "huazui",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 330, "y": 22, "w": 300, "h": 54,
+      "label": { "zh-HK": "鏵嘴分水", "zh-CN": "铧嘴分水", "en": "Ploughshare split" },
+      "sublabel": { "zh-HK": "興安 · 史祿主持開渠", "zh-CN": "兴安 · 史禄主持开渠", "en": "Xing’an · Shi Lu’s canal" },
+      "note": {
+        "zh-HK": "湘江與漓江上游在今天廣西興安相距不遠，水卻流向不同方向。相傳秦代史祿在興安主持開渠。後世在這裏築鏵嘴，把湘江水分開。",
+        "zh-CN": "湘江与漓江上游在今天广西兴安相距不远，水却流向不同方向。相传秦代史禄在兴安主持开渠。后世在这里筑铧嘴，把湘江水分开。",
+        "en": "The upper Xiang and Li come close together at Xing’an in modern Guangxi, yet they flow in opposite directions. Later accounts name Shi Lu as the Qin officer who directed the canal. A later Ploughshare at this place splits the Xiang."
+      }
+    },
+    {
+      "id": "tianping",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 662, "y": 22, "w": 250, "h": 54,
+      "label": { "zh-HK": "大小天平", "zh-CN": "大小天平", "en": "Tianping weirs" },
+      "sublabel": { "zh-HK": "抬高水位引入渠道", "zh-CN": "抬高水位引入渠道", "en": "raise water into the cut" },
+      "note": {
+        "zh-HK": "大小天平是攔截湘江的石堤，用來抬高水位，把水分入南渠和北渠。它們調節水量，並非把湘江完全截斷。",
+        "zh-CN": "大小天平是拦截湘江的石堤，用来抬高水位，把水分入南渠和北渠。它们调节水量，并非把湘江完全截断。",
+        "en": "The greater and lesser Tianping are stone weirs on the Xiang. They raise the water so it can enter the south and north canals. They regulate the flow; they do not close the Xiang completely."
+      }
+    },
+    {
+      "id": "south-canal",
+      "kind": "card",
+      "tone": "jade",
+      "x": 48, "y": 108, "w": 400, "h": 56,
+      "label": { "zh-HK": "南渠 · 三分水", "zh-CN": "南渠 · 三分水", "en": "South canal · 3/10" },
+      "sublabel": { "zh-HK": "接漓江，通珠江水系", "zh-CN": "接漓江，通珠江水系", "en": "to the Li and Pearl River" },
+      "note": {
+        "zh-HK": "後世工程說法是：湘江水約三分入南渠。南渠接通漓江，漓江往南通向珠江水系，運糧船可以南下嶺南。",
+        "zh-CN": "后世工程说法是：湘江水约三分入南渠。南渠接通漓江，漓江往南通向珠江水系，运粮船可以南下岭南。",
+        "en": "Later engineering accounts say about three-tenths of the Xiang enters the south canal. That canal joins the Li, which runs south towards the Pearl River, so grain boats can go on into Lingnan."
+      }
+    },
+    {
+      "id": "north-canal",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 512, "y": 108, "w": 400, "h": 56,
+      "label": { "zh-HK": "北渠 · 七分水", "zh-CN": "北渠 · 七分水", "en": "North canal · 7/10" },
+      "sublabel": { "zh-HK": "返湘江，通長江水系", "zh-CN": "返湘江，通长江水系", "en": "back to Xiang and Yangzi" },
+      "note": {
+        "zh-HK": "約七分水入北渠，再返回湘江，仍屬長江水系。這樣既保證南渠有水通航，也不把湘江全部截走。",
+        "zh-CN": "约七分水入北渠，再返回湘江，仍属长江水系。这样既保证南渠有水通航，也不把湘江全部截走。",
+        "en": "About seven-tenths enters the north canal and returns to the Xiang, still in the Yangzi system. The south canal keeps enough water for boats, and the Xiang is not wholly diverted."
+      }
+    },
+    {
+      "id": "lower-gate",
+      "kind": "card",
+      "tone": "ink",
+      "x": 48, "y": 196, "w": 220, "h": 62,
+      "label": { "zh-HK": "下游陡門", "zh-CN": "下游陡门", "en": "Lower lock gate" },
+      "sublabel": { "zh-HK": "水位較低一側", "zh-CN": "水位较低一侧", "en": "lower water side" },
+      "note": {
+        "zh-HK": "陡門是渠道上可以啟閉的閘門。糧船先由水位較低的河段，駛入兩道陡門之間。",
+        "zh-CN": "陡门是渠道上可以启闭的闸门。粮船先由水位较低的河段，驶入两道陡门之间。",
+        "en": "A flash-lock gate can be opened or closed on the canal. A grain boat first enters from the lower reach, into the space between two gates."
+      }
+    },
+    {
+      "id": "chamber",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 300, "y": 196, "w": 360, "h": 62,
+      "label": { "zh-HK": "閘室", "zh-CN": "闸室", "en": "Lock chamber" },
+      "sublabel": { "zh-HK": "兩道陡門之間", "zh-CN": "两道陡门之间", "en": "between the two gates" },
+      "note": {
+        "zh-HK": "兩道陡門之間是閘室。關閉下游陡門後，引入上游來水，閘室水位升高，糧船便被抬起。",
+        "zh-CN": "两道陡门之间是闸室。关闭下游陡门后，引入上游来水，闸室水位升高，粮船便被抬起。",
+        "en": "The lock chamber lies between the two gates. After the lower gate is shut, water from upstream fills the chamber, the level rises, and the grain boat is lifted."
+      }
+    },
+    {
+      "id": "upper-gate",
+      "kind": "card",
+      "tone": "ink",
+      "x": 692, "y": 196, "w": 220, "h": 62,
+      "label": { "zh-HK": "上游陡門", "zh-CN": "上游陡门", "en": "Upper lock gate" },
+      "sublabel": { "zh-HK": "水位較高一側", "zh-CN": "水位较高一侧", "en": "higher water side" },
+      "note": {
+        "zh-HK": "閘室水位與上游齊平後，開啟上游陡門，糧船便可駛出，繼續向分水嶺另一側前進。",
+        "zh-CN": "闸室水位与上游齐平后，开启上游陡门，粮船便可驶出，继续向分水岭另一侧前进。",
+        "en": "When the chamber matches the upper level, the upper gate opens and the boat can leave, continuing towards the other side of the watershed."
+      }
+    },
+    {
+      "id": "grain-boat",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 300, "y": 286, "w": 360, "h": 56,
+      "label": { "zh-HK": "秦軍運糧船", "zh-CN": "秦军运粮船", "en": "Qin grain boat" },
+      "sublabel": { "zh-HK": "越過湘漓分水嶺", "zh-CN": "越过湘漓分水岭", "en": "crosses the watershed" },
+      "note": {
+        "zh-HK": "課文指出，靈渠讓船運越過湘江與漓江之間的分水嶺。運糧船因此可以把補給送往嶺南前線。",
+        "zh-CN": "课文指出，灵渠让船运越过湘江与漓江之间的分水岭。运粮船因此可以把补给送往岭南前线。",
+        "en": "The lesson records that the Lingqu let boats cross the watershed between the Xiang and the Li. Grain boats could then carry supplies towards the Lingnan front."
+      }
+    },
+    {
+      "id": "li-pearl",
+      "kind": "card",
+      "tone": "jade",
+      "x": 48, "y": 372, "w": 400, "h": 62,
+      "label": { "zh-HK": "漓江 · 珠江水系", "zh-CN": "漓江 · 珠江水系", "en": "Li · Pearl River" },
+      "sublabel": { "zh-HK": "往南接通嶺南", "zh-CN": "往南接通岭南", "en": "south into Lingnan" },
+      "note": {
+        "zh-HK": "漓江往南接通珠江水系。靈渠把湘江水引入漓江後，長江與珠江兩大水系得以連通。",
+        "zh-CN": "漓江往南接通珠江水系。灵渠把湘江水引入漓江后，长江与珠江两大水系得以连通。",
+        "en": "The Li runs south into the Pearl River system. Once the Lingqu led Xiang water into the Li, the Yangzi and Pearl River systems were joined for boat traffic."
+      }
+    },
+    {
+      "id": "yangzi",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 512, "y": 372, "w": 400, "h": 62,
+      "label": { "zh-HK": "湘江 · 長江水系", "zh-CN": "湘江 · 长江水系", "en": "Xiang · Yangzi" },
+      "sublabel": { "zh-HK": "北渠回流仍入長江", "zh-CN": "北渠回流仍入长江", "en": "north canal stays north" },
+      "note": {
+        "zh-HK": "北渠把多餘的湘江水送回長江水系。靈渠因此既能南運，又維持北面河道。",
+        "zh-CN": "北渠把多余的湘江水送回长江水系。灵渠因此既能南运，又维持北面河道。",
+        "en": "The north canal returns surplus Xiang water to the Yangzi system. The canal can send boats south and still keep the northern river in flow."
+      }
+    },
+    {
+      "id": "lingnan",
+      "kind": "band",
+      "tone": "cinnabar",
+      "x": 48, "y": 462, "w": 864, "h": 62,
+      "label": { "zh-HK": "連通南北 · 嶺南補給", "zh-CN": "连通南北 · 岭南补给", "en": "North–south link · Lingnan supply" },
+      "sublabel": { "zh-HK": "保障秦軍平定嶺南的運糧", "zh-CN": "保障秦军平定岭南的运粮", "en": "grain for the Lingnan campaign" },
+      "note": {
+        "zh-HK": "靈渠貫通長江與珠江水系，改善秦軍越過南嶺的運糧條件。公元前 214 年設郡後，運河仍可供人員和物資往來。今天的香港地區當時屬南海郡。",
+        "zh-CN": "灵渠贯通长江与珠江水系，改善秦军越越南岭的运粮条件。公元前 214 年设郡后，运河仍可供人员和物资往来。今天的香港地区当时属南海郡。",
+        "en": "The Lingqu joined the Yangzi and Pearl River systems and eased Qin grain supply across the Nanling. After the commanderies were set up in 214 BCE, the canal still carried people and goods. Present-day Hong Kong then lay in Nanhai Commandery."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "xiang-huazui",
+      "from": "xiang",
+      "to": "huazui",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "huazui-tianping",
+      "from": "huazui",
+      "to": "tianping",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "huazui-south",
+      "from": "huazui",
+      "to": "south-canal",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 92
+    },
+    {
+      "id": "huazui-north",
+      "from": "huazui",
+      "to": "north-canal",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top",
+      "mid": 92
+    },
+    {
+      "id": "south-lower",
+      "from": "south-canal",
+      "to": "lower-gate",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "lower-chamber",
+      "from": "lower-gate",
+      "to": "chamber",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "chamber-upper",
+      "from": "chamber",
+      "to": "upper-gate",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "right",
+      "toAnchor": "left"
+    },
+    {
+      "id": "chamber-boat",
+      "from": "chamber",
+      "to": "grain-boat",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "south-li",
+      "from": "south-canal",
+      "to": "li-pearl",
+      "route": "orthogonal",
+      "style": "dashed",
+      "tone": "jade",
+      "fromAnchor": "left",
+      "toAnchor": "left",
+      "mid": 28
+    },
+    {
+      "id": "north-yangzi",
+      "from": "north-canal",
+      "to": "yangzi",
+      "route": "orthogonal",
+      "style": "dashed",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "right",
+      "mid": 932
+    },
+    {
+      "id": "boat-li",
+      "from": "grain-boat",
+      "to": "li-pearl",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "left",
+      "toAnchor": "top",
+      "mid": 248
+    },
+    {
+      "id": "li-lingnan",
+      "from": "li-pearl",
+      "to": "lingnan",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "yangzi-lingnan",
+      "from": "yangzi",
+      "to": "lingnan",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "locks",
+      "label": { "zh-HK": "陡門四步", "zh-CN": "陡门四步", "en": "Four lock steps" },
+      "steps": [
+        {
+          "id": "step-split",
+          "label": { "zh-HK": "步驟 1 · 鏵嘴分水", "zh-CN": "步骤 1 · 铧嘴分水", "en": "Step 1 · Split" },
+          "summary": {
+            "zh-HK": "史祿於興安築鏵嘴與大小天平，引湘江水約三分入南渠，接漓江通珠江水系；約七分入北渠，返湘江通長江水系。",
+            "zh-CN": "史禄于兴安筑铧嘴与大小天平，引湘江水约三分入南渠，接漓江通珠江水系；约七分入北渠，返湘江通长江水系。",
+            "en": "At Xing’an, Shi Lu’s canal used the Ploughshare and the Tianping weirs. About three-tenths of the Xiang entered the south canal towards the Li and the Pearl River; about seven-tenths entered the north canal and returned to the Xiang and the Yangzi."
+          },
+          "takeaway": {
+            "zh-HK": "分水之後，南渠才有穩定水量，船隻可以南下。",
+            "zh-CN": "分水之后，南渠才有稳定水量，船只可以南下。",
+            "en": "After the split, the south canal kept enough water for boats to go south."
+          },
+          "visibleNodes": ["xiang", "huazui", "tianping", "south-canal", "north-canal", "lower-gate", "chamber", "upper-gate", "grain-boat", "li-pearl", "yangzi", "lingnan"],
+          "highlightNodes": ["huazui", "south-canal", "north-canal"],
+          "visibleEdges": ["xiang-huazui", "huazui-tianping", "huazui-south", "huazui-north", "south-lower", "lower-chamber", "chamber-upper", "chamber-boat", "south-li", "north-yangzi", "li-lingnan", "yangzi-lingnan"],
+          "highlightEdges": ["huazui-south", "huazui-north"]
+        },
+        {
+          "id": "step-enter",
+          "label": { "zh-HK": "步驟 2 · 糧船入閘", "zh-CN": "步骤 2 · 粮船入闸", "en": "Step 2 · Enter" },
+          "summary": {
+            "zh-HK": "秦軍運糧船由水位較低的河段駛入兩道陡門之間的閘室。",
+            "zh-CN": "秦军运粮船由水位较低的河段驶入两道陡门之间的闸室。",
+            "en": "A Qin grain boat leaves the lower reach and enters the lock chamber between the two flash-lock gates."
+          },
+          "takeaway": {
+            "zh-HK": "入閘時，下游陡門開啟，上游陡門關閉。",
+            "zh-CN": "入闸时，下游陡门开启，上游陡门关闭。",
+            "en": "To enter, the lower gate is open and the upper gate is shut."
+          },
+          "visibleNodes": ["xiang", "huazui", "tianping", "south-canal", "north-canal", "lower-gate", "chamber", "upper-gate", "grain-boat", "li-pearl", "yangzi"],
+          "highlightNodes": ["lower-gate", "chamber", "grain-boat"],
+          "visibleEdges": ["xiang-huazui", "huazui-tianping", "huazui-south", "huazui-north", "south-lower", "lower-chamber", "chamber-upper", "chamber-boat", "south-li", "north-yangzi"],
+          "highlightEdges": ["south-lower", "lower-chamber", "chamber-boat"]
+        },
+        {
+          "id": "step-fill",
+          "label": { "zh-HK": "步驟 3 · 閉閘蓄水", "zh-CN": "步骤 3 · 闭闸蓄水", "en": "Step 3 · Fill" },
+          "summary": {
+            "zh-HK": "關閉下游陡門，引上游來水蓄高閘室水位，把糧船抬升至與上游齊平。",
+            "zh-CN": "关闭下游陡门，引上游来水蓄高闸室水位，把粮船抬升至与上游齐平。",
+            "en": "The lower gate is closed. Water from upstream fills the chamber, raises the level, and lifts the grain boat until it matches the upper reach."
+          },
+          "takeaway": {
+            "zh-HK": "陡門把水位差收在閘室裏，船不必被拖過乾的分水嶺。",
+            "zh-CN": "陡门把水位差收在闸室里，船不必被拖过干的分水岭。",
+            "en": "The gates hold the change of level inside the chamber, so the boat need not be hauled over a dry watershed."
+          },
+          "visibleNodes": ["xiang", "huazui", "south-canal", "north-canal", "lower-gate", "chamber", "upper-gate", "grain-boat", "li-pearl", "yangzi"],
+          "highlightNodes": ["chamber", "grain-boat", "lower-gate"],
+          "visibleEdges": ["xiang-huazui", "huazui-south", "huazui-north", "south-lower", "lower-chamber", "chamber-upper", "chamber-boat", "south-li", "north-yangzi"],
+          "highlightEdges": ["chamber-upper", "chamber-boat"]
+        },
+        {
+          "id": "step-exit",
+          "label": { "zh-HK": "步驟 4 · 開閘前行", "zh-CN": "步骤 4 · 开闸前行", "en": "Step 4 · Go on" },
+          "summary": {
+            "zh-HK": "開啟上游陡門放船通行。靈渠貫通長江與珠江兩大水系，保障秦軍平定嶺南的補給。",
+            "zh-CN": "开启上游陡门放船通行。灵渠贯通长江与珠江两大水系，保障秦军平定岭南的补给。",
+            "en": "The upper gate opens and the boat goes on. The Lingqu joined the Yangzi and Pearl River systems and kept supplies moving for Qin’s campaign in Lingnan."
+          },
+          "takeaway": {
+            "zh-HK": "船運越過分水嶺後，嶺南的糧食和人員往來較有保障。",
+            "zh-CN": "船运越过分水岭后，岭南的粮食和人员往来较有保障。",
+            "en": "Once boats could cross the watershed, grain and people could move more reliably into Lingnan."
+          },
+          "visibleNodes": ["xiang", "huazui", "south-canal", "north-canal", "lower-gate", "chamber", "upper-gate", "grain-boat", "li-pearl", "yangzi", "lingnan"],
+          "highlightNodes": ["upper-gate", "grain-boat", "lingnan"],
+          "visibleEdges": ["huazui-south", "huazui-north", "south-lower", "lower-chamber", "chamber-upper", "chamber-boat", "boat-li", "south-li", "north-yangzi", "li-lingnan", "yangzi-lingnan"],
+          "highlightEdges": ["chamber-upper", "boat-li", "li-lingnan"]
+        }
+      ]
+    }
+  ]
+}

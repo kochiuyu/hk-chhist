@@ -112,6 +112,10 @@ for (const prefix of localePrefixes) {
     JSON.parse(readFileSync('src/data/s1/diagrams/nine-rank-vs-imperial-exam.json', 'utf8')),
     JSON.parse(readFileSync('src/data/s1/diagrams/sui-census-granary-loop.json', 'utf8')),
     JSON.parse(readFileSync('src/data/s1/diagrams/tang-three-departments.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s1/diagrams/dujiangyan-irrigation.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s1/diagrams/lingqu-flash-locks.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s1/diagrams/zhangheng-seismoscope.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s1/diagrams/tang-changan-grid.json', 'utf8')),
   ];
   const diagramHub = join(DIST, `${prefix}diagrams/index.html`);
   if (existsSync(diagramHub)) {

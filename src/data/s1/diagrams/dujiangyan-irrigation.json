@@ -1,0 +1,403 @@
+{
+  "id": "dujiangyan-irrigation",
+  "grade": "s1",
+  "topicId": "spring-autumn-warring-states",
+  "periodId": "prehistoric-xia-shang-zhou",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "工程示意",
+    "zh-CN": "工程示意",
+    "en": "Engineering diagram"
+  },
+  "title": {
+    "zh-HK": "都江堰水利原理圖（魚嘴、飛沙堰、寶瓶口）",
+    "zh-CN": "都江堰水利原理图（鱼嘴、飞沙堰、宝瓶口）",
+    "en": "Dujiangyan: Fish Mouth, weir and channel"
+  },
+  "subtitle": {
+    "zh-HK": "看岷江怎樣分水、溢洪和灌入成都平原，以及枯水、洪水時水量怎樣自行調節。",
+    "zh-CN": "看岷江怎样分水、溢洪和灌入成都平原，以及枯水、洪水时水量怎样自行调节。",
+    "en": "See how the Min is split, spilled and led onto the Chengdu plain, and how the share of water changes in dry and flood seasons."
+  },
+  "disclaimer": {
+    "zh-HK": "示意圖按課文所述李冰等引岷江水灌田、減輕水患來整理。魚嘴、飛沙堰、寶瓶口和四六分水、二八排沙是後世歸納的工程說法，用來說明原理，並非當時留下的施工圖。",
+    "zh-CN": "示意图按课文所述李冰等引岷江水灌田、减轻水患来整理。鱼嘴、飞沙堰、宝瓶口和四六分水、二八排沙是后世归纳的工程说法，用来说明原理，并非当时留下的施工图。",
+    "en": "The diagram follows the lesson: Li Bing and his workers diverted the Min to irrigate fields and reduce flooding. Fish Mouth, Flying Sand Weir, Bottle-Neck Channel, and the 40–60 and 20–80 shares are later teaching names for how the works operate, not a surviving Qin plan."
+  },
+  "nodes": [
+    {
+      "id": "min-river",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 300, "y": 22, "w": 360, "h": 52,
+      "label": { "zh-HK": "岷江上游", "zh-CN": "岷江上游", "en": "Upper Min River" },
+      "sublabel": { "zh-HK": "出山進入成都平原", "zh-CN": "出山进入成都平原", "en": "leaves the hills" },
+      "note": {
+        "zh-HK": "岷江流出山區進入成都平原。雨季水量大增，旱時農田卻又缺水。都江堰就建在岷江出山處。",
+        "zh-CN": "岷江流出山区进入成都平原。雨季水量大增，旱时农田却又缺水。都江堰就建在岷江出山处。",
+        "en": "The Min leaves the mountains for the Chengdu plain. Wet-season floods alternated with dry-season shortages. Dujiangyan stands where the river leaves the hills."
+      }
+    },
+    {
+      "id": "fish-mouth",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 300, "y": 96, "w": 360, "h": 56,
+      "label": { "zh-HK": "魚嘴分水堤", "zh-CN": "鱼嘴分水堤", "en": "Fish Mouth divider" },
+      "sublabel": { "zh-HK": "把江水分為內江與外江", "zh-CN": "把江水分为内江与外江", "en": "splits inner and outer rivers" },
+      "note": {
+        "zh-HK": "魚嘴是伸入岷江的分水堤，把江水分為內江與外江。它引導水流，並非攔河大壩。",
+        "zh-CN": "鱼嘴是伸入岷江的分水堤，把江水分为内江与外江。它引导水流，并非拦河大坝。",
+        "en": "The Fish Mouth is a divider set into the Min. It splits the river into an inner and an outer channel. It guides the flow; it is not a dam across the river."
+      }
+    },
+    {
+      "id": "inner-river",
+      "kind": "card",
+      "tone": "jade",
+      "x": 48, "y": 180, "w": 300, "h": 58,
+      "label": { "zh-HK": "內江", "zh-CN": "内江", "en": "Inner River" },
+      "sublabel": { "zh-HK": "深而窄，通向寶瓶口", "zh-CN": "深而窄，通向宝瓶口", "en": "deep, narrow, to the channel" },
+      "note": {
+        "zh-HK": "內江較深較窄，通向寶瓶口。枯水期水位低時，約六成水量經內江進入灌溉渠道。",
+        "zh-CN": "内江较深较窄，通向宝瓶口。枯水期水位低时，约六成水量经内江进入灌溉渠道。",
+        "en": "The inner channel is deeper and narrower, and leads to the Bottle-Neck. In the dry season, when the river is low, about six-tenths of the water enters this channel for irrigation."
+      }
+    },
+    {
+      "id": "outer-river",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 612, "y": 180, "w": 300, "h": 58,
+      "label": { "zh-HK": "外江", "zh-CN": "外江", "en": "Outer River" },
+      "sublabel": { "zh-HK": "寬而淺，仍循岷江下行", "zh-CN": "宽而浅，仍循岷江下行", "en": "wide, shallow, main stem" },
+      "note": {
+        "zh-HK": "外江較寬較淺，是岷江正流。枯水期約四成水量入外江；洪水暴漲時，約六成水量改由外江排走。",
+        "zh-CN": "外江较宽较浅，是岷江正流。枯水期约四成水量入外江；洪水暴涨时，约六成水量改由外江排走。",
+        "en": "The outer channel is wider and shallower, and remains the main stem of the Min. In the dry season about four-tenths of the water stays here. In flood, about six-tenths is carried away by this channel."
+      }
+    },
+    {
+      "id": "bottle-neck",
+      "kind": "card",
+      "tone": "jade",
+      "x": 48, "y": 268, "w": 300, "h": 58,
+      "label": { "zh-HK": "寶瓶口", "zh-CN": "宝瓶口", "en": "Bottle-Neck Channel" },
+      "sublabel": { "zh-HK": "引水入成都平原", "zh-CN": "引水入成都平原", "en": "leads water to the plain" },
+      "note": {
+        "zh-HK": "寶瓶口是鑿開山岩而成的引水口，把內江水導入成都平原灌溉農田。口門狹窄，洪水時也限制進入平原的水量。",
+        "zh-CN": "宝瓶口是凿开山岩而成的引水口，把内江水导入成都平原灌溉农田。口门狭窄，洪水时也限制进入平原的水量。",
+        "en": "The Bottle-Neck is a channel cut through rock. It leads inner-river water onto the Chengdu plain to irrigate fields. The narrow mouth also limits how much flood water can enter the plain."
+      }
+    },
+    {
+      "id": "flying-sand",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 612, "y": 268, "w": 300, "h": 58,
+      "label": { "zh-HK": "飛沙堰", "zh-CN": "飞沙堰", "en": "Flying Sand Weir" },
+      "sublabel": { "zh-HK": "溢洪並排出泥沙", "zh-CN": "溢洪并排出泥沙", "en": "spills flood and silt" },
+      "note": {
+        "zh-HK": "飛沙堰是內江外側的溢洪道。洪水時多餘水量和大量泥沙可越過堰頂排回外江，減少渠道淤塞。",
+        "zh-CN": "飞沙堰是内江外侧的溢洪道。洪水时多余水量和大量泥沙可越过堰顶排回外江，减少渠道淤塞。",
+        "en": "The Flying Sand Weir is a spillway on the outer side of the inner channel. In flood, surplus water and much of the silt can pass over it back to the outer river, so the irrigation channels silt up less."
+      }
+    },
+    {
+      "id": "chengdu",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 48, "y": 356, "w": 300, "h": 62,
+      "label": { "zh-HK": "成都平原", "zh-CN": "成都平原", "en": "Chengdu Plain" },
+      "sublabel": { "zh-HK": "灌溉農田 · 天府之國", "zh-CN": "灌溉农田 · 天府之国", "en": "irrigated fields" },
+      "note": {
+        "zh-HK": "內江水過寶瓶口後灌入成都平原。課文指出，李冰等引岷江水灌田、減輕水患，成都平原農業因而發展，後世稱這片富庶之地為「天府之國」。",
+        "zh-CN": "内江水过宝瓶口后灌入成都平原。课文指出，李冰等引岷江水灌田、减轻水患，成都平原农业因而发展，后世称这片富庶之地为「天府之国」。",
+        "en": "Water from the inner river passes the Bottle-Neck onto the Chengdu plain. The lesson records that Li Bing and his workers irrigated fields and reduced flooding. Later ages called this fertile plain the Land of Abundance."
+      }
+    },
+    {
+      "id": "discharge",
+      "kind": "card",
+      "tone": "ink",
+      "x": 612, "y": 356, "w": 300, "h": 62,
+      "label": { "zh-HK": "外江下行", "zh-CN": "外江下行", "en": "Outer river continues" },
+      "sublabel": { "zh-HK": "排洪 · 排沙", "zh-CN": "排洪 · 排沙", "en": "flood and silt leave" },
+      "note": {
+        "zh-HK": "外江繼續下行。洪水期約六成水量與約八成泥沙由寬淺的外江及飛沙堰排走，減輕成都平原水患。",
+        "zh-CN": "外江继续下行。洪水期约六成水量与约八成泥沙由宽浅的外江及飞沙堰排走，减轻成都平原水患。",
+        "en": "The outer river continues downstream. In flood, about six-tenths of the water and eight-tenths of the silt leave by the wide, shallow outer channel and the Flying Sand Weir, easing floods on the plain."
+      }
+    },
+    {
+      "id": "no-dam",
+      "kind": "band",
+      "tone": "paper",
+      "x": 48, "y": 448, "w": 864, "h": 72,
+      "label": { "zh-HK": "無壩引水", "zh-CN": "无坝引水", "en": "Diversion without a dam" },
+      "sublabel": { "zh-HK": "灌溉、防洪、航運並行，延用至今逾兩千年", "zh-CN": "灌溉、防洪、航运并行，延用至今逾两千年", "en": "irrigation, flood control and boats, still in use" },
+      "note": {
+        "zh-HK": "都江堰不築攔河大壩截斷江流，兼顧灌溉、防洪與航運。秦國蜀守李冰主持分水引流；工程經後世不斷維修，至今仍有作用，延用已逾兩千年。",
+        "zh-CN": "都江堰不筑拦河大坝截断江流，兼顾灌溉、防洪与航运。秦国蜀守李冰主持分水引流；工程经后世不断维修，至今仍有作用，延用已逾两千年。",
+        "en": "Dujiangyan does not throw a high dam across the river. It serves irrigation, flood control and navigation together. Li Bing, Qin’s governor of Shu, directed the diversion. Later repairs have kept the system working for more than two thousand years."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "river-mouth",
+      "from": "min-river",
+      "to": "fish-mouth",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "mouth-inner",
+      "from": "fish-mouth",
+      "to": "inner-river",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "left",
+      "toAnchor": "top",
+      "mid": 198
+    },
+    {
+      "id": "mouth-outer",
+      "from": "fish-mouth",
+      "to": "outer-river",
+      "route": "orthogonal",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "top",
+      "mid": 762
+    },
+    {
+      "id": "inner-bottle",
+      "from": "inner-river",
+      "to": "bottle-neck",
+      "route": "straight",
+      "style": "solid",
+      "tone": "jade",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "outer-weir",
+      "from": "outer-river",
+      "to": "flying-sand",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ochre",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "bottle-plain",
+      "from": "bottle-neck",
+      "to": "chengdu",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "weir-discharge",
+      "from": "flying-sand",
+      "to": "discharge",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "inner-weir",
+      "from": "inner-river",
+      "to": "flying-sand",
+      "route": "orthogonal",
+      "style": "dashed",
+      "tone": "ochre",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "mid": 480
+    },
+    {
+      "id": "plain-works",
+      "from": "chengdu",
+      "to": "no-dam",
+      "route": "straight",
+      "style": "solid",
+      "tone": "cinnabar",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    },
+    {
+      "id": "discharge-works",
+      "from": "discharge",
+      "to": "no-dam",
+      "route": "straight",
+      "style": "solid",
+      "tone": "ink",
+      "fromAnchor": "bottom",
+      "toAnchor": "top"
+    }
+  ],
+  "modes": [
+    {
+      "id": "parts",
+      "label": { "zh-HK": "工程三部件", "zh-CN": "工程三部件", "en": "Three works" },
+      "steps": [
+        {
+          "id": "parts-river",
+          "label": { "zh-HK": "岷江上游", "zh-CN": "岷江上游", "en": "Upper Min" },
+          "summary": {
+            "zh-HK": "岷江流出山區進入成都平原。雨季水患與旱季缺水，是修築都江堰要處理的難題。",
+            "zh-CN": "岷江流出山区进入成都平原。雨季水患与旱季缺水，是修筑都江堰要处理的难题。",
+            "en": "The Min leaves the hills for the Chengdu plain. Floods in the wet season and shortages in the dry season were the problems Dujiangyan had to meet."
+          },
+          "takeaway": {
+            "zh-HK": "都江堰建在岷江出山處，用來分水引流。",
+            "zh-CN": "都江堰建在岷江出山处，用来分水引流。",
+            "en": "Dujiangyan stands where the Min leaves the hills, and works by dividing the flow."
+          },
+          "visibleNodes": ["min-river", "fish-mouth", "inner-river", "outer-river", "bottle-neck", "flying-sand", "chengdu", "discharge"],
+          "highlightNodes": ["min-river"],
+          "visibleEdges": ["river-mouth", "mouth-inner", "mouth-outer", "inner-bottle", "outer-weir", "bottle-plain", "weir-discharge"],
+          "highlightEdges": ["river-mouth"]
+        },
+        {
+          "id": "parts-mouth",
+          "label": { "zh-HK": "魚嘴分水", "zh-CN": "鱼嘴分水", "en": "Fish Mouth" },
+          "summary": {
+            "zh-HK": "魚嘴分水堤把岷江分為內江與外江。內江通向灌溉渠道，外江仍是岷江正流。",
+            "zh-CN": "鱼嘴分水堤把岷江分为内江与外江。内江通向灌溉渠道，外江仍是岷江正流。",
+            "en": "The Fish Mouth splits the Min into an inner and an outer river. The inner river feeds the irrigation channels; the outer river remains the main stem."
+          },
+          "takeaway": {
+            "zh-HK": "分水堤引導江水，並非把整條江截斷。",
+            "zh-CN": "分水堤引导江水，并非把整条江截断。",
+            "en": "The divider guides the river. It does not cut the whole stream off."
+          },
+          "visibleNodes": ["min-river", "fish-mouth", "inner-river", "outer-river", "bottle-neck", "flying-sand", "chengdu", "discharge"],
+          "highlightNodes": ["fish-mouth", "inner-river", "outer-river"],
+          "visibleEdges": ["river-mouth", "mouth-inner", "mouth-outer", "inner-bottle", "outer-weir", "bottle-plain", "weir-discharge"],
+          "highlightEdges": ["mouth-inner", "mouth-outer"]
+        },
+        {
+          "id": "parts-weir",
+          "label": { "zh-HK": "飛沙堰", "zh-CN": "飞沙堰", "en": "Spill weir" },
+          "summary": {
+            "zh-HK": "飛沙堰設在內江外側，洪水時可把多餘水量和泥沙溢回外江。",
+            "zh-CN": "飞沙堰设在内江外侧，洪水时可以把多余水量和泥沙溢回外江。",
+            "en": "The Flying Sand Weir sits on the outer side of the inner river. In flood it can spill surplus water and silt back to the outer river."
+          },
+          "takeaway": {
+            "zh-HK": "溢洪道讓灌溉渠道不必承受全部洪水和泥沙。",
+            "zh-CN": "溢洪道让灌溉渠道不必承受全部洪水和泥沙。",
+            "en": "The spillway keeps the irrigation channels from taking the whole flood and silt load."
+          },
+          "visibleNodes": ["min-river", "fish-mouth", "inner-river", "outer-river", "bottle-neck", "flying-sand", "chengdu", "discharge"],
+          "highlightNodes": ["flying-sand"],
+          "visibleEdges": ["river-mouth", "mouth-inner", "mouth-outer", "inner-bottle", "outer-weir", "bottle-plain", "weir-discharge", "inner-weir"],
+          "highlightEdges": ["inner-weir", "outer-weir"]
+        },
+        {
+          "id": "parts-channel",
+          "label": { "zh-HK": "寶瓶口灌田", "zh-CN": "宝瓶口灌田", "en": "Bottle-Neck" },
+          "summary": {
+            "zh-HK": "寶瓶口把內江水引入成都平原。李冰等引岷江水灌田，減輕水患，平原農業得以發展。",
+            "zh-CN": "宝瓶口把内江水引入成都平原。李冰等引岷江水灌田，减轻水患，平原农业得以发展。",
+            "en": "The Bottle-Neck leads inner-river water onto the Chengdu plain. Li Bing and his workers irrigated fields and reduced flooding, and farming on the plain expanded."
+          },
+          "takeaway": {
+            "zh-HK": "三部件合起來：魚嘴分水、飛沙堰溢洪、寶瓶口引水。",
+            "zh-CN": "三部件合起来：鱼嘴分水、飞沙堰溢洪、宝瓶口引水。",
+            "en": "Together the three works split the river, spill the flood and lead water to the fields."
+          },
+          "visibleNodes": ["min-river", "fish-mouth", "inner-river", "outer-river", "bottle-neck", "flying-sand", "chengdu", "discharge"],
+          "highlightNodes": ["bottle-neck", "chengdu"],
+          "visibleEdges": ["river-mouth", "mouth-inner", "mouth-outer", "inner-bottle", "outer-weir", "bottle-plain", "weir-discharge", "inner-weir"],
+          "highlightEdges": ["inner-bottle", "bottle-plain"]
+        }
+      ]
+    },
+    {
+      "id": "dry-season",
+      "label": { "zh-HK": "枯水期（四六分水）", "zh-CN": "枯水期（四六分水）", "en": "Dry season 40–60" },
+      "steps": [
+        {
+          "id": "dry-share",
+          "label": { "zh-HK": "六成入內江", "zh-CN": "六成入内江", "en": "Six-tenths inland" },
+          "summary": {
+            "zh-HK": "枯水期水位低。深而窄的內江約得六成水量，經寶瓶口灌溉農田；約四成水量入寬淺的外江。",
+            "zh-CN": "枯水期水位低。深而窄的内江约得六成水量，经宝瓶口灌溉农田；约四成水量入宽浅的外江。",
+            "en": "In the dry season the river is low. The deep, narrow inner channel takes about six-tenths of the water through the Bottle-Neck to the fields. About four-tenths stays in the wide, shallow outer river."
+          },
+          "takeaway": {
+            "zh-HK": "枯水期四六分水：內江六成，外江四成，先保證灌溉。",
+            "zh-CN": "枯水期四六分水：内江六成，外江四成，先保证灌溉。",
+            "en": "The dry-season share is about 40–60: six-tenths to the inner river for irrigation, four-tenths to the outer river."
+          },
+          "visibleNodes": ["min-river", "fish-mouth", "inner-river", "outer-river", "bottle-neck", "flying-sand", "chengdu", "discharge"],
+          "highlightNodes": ["inner-river", "bottle-neck", "chengdu"],
+          "visibleEdges": ["river-mouth", "mouth-inner", "mouth-outer", "inner-bottle", "outer-weir", "bottle-plain", "weir-discharge"],
+          "highlightEdges": ["mouth-inner", "inner-bottle", "bottle-plain"]
+        }
+      ]
+    },
+    {
+      "id": "flood-season",
+      "label": { "zh-HK": "洪水期（四六分水、二八排沙）", "zh-CN": "洪水期（四六分水、二八排沙）", "en": "Flood 40–60 and 20–80" },
+      "steps": [
+        {
+          "id": "flood-share",
+          "label": { "zh-HK": "外江排洪排沙", "zh-CN": "外江排洪排沙", "en": "Outer river spills" },
+          "summary": {
+            "zh-HK": "洪水暴漲時，約六成水量與約八成泥沙自動由寬淺的外江及飛沙堰溢流排走，進入成都平原的水量受到寶瓶口限制。",
+            "zh-CN": "洪水暴涨时，约六成水量与约八成泥沙自动由宽浅的外江及飞沙堰溢流排走，进入成都平原的水量受到宝瓶口限制。",
+            "en": "When the river rises in flood, about six-tenths of the water and eight-tenths of the silt leave by the wide, shallow outer river and the Flying Sand Weir. The Bottle-Neck limits how much water enters the plain."
+          },
+          "takeaway": {
+            "zh-HK": "洪水期仍是四六分水，並以二八排沙把大部分泥沙帶走，免除水患。",
+            "zh-CN": "洪水期仍是四六分水，并以二八排沙把大部分泥沙带走，免除水患。",
+            "en": "In flood the water share reverses, and about eight-tenths of the silt is carried away, so the plain is spared the worst of the flood."
+          },
+          "visibleNodes": ["min-river", "fish-mouth", "inner-river", "outer-river", "bottle-neck", "flying-sand", "chengdu", "discharge"],
+          "highlightNodes": ["outer-river", "flying-sand", "discharge"],
+          "visibleEdges": ["river-mouth", "mouth-inner", "mouth-outer", "inner-bottle", "outer-weir", "bottle-plain", "weir-discharge", "inner-weir"],
+          "highlightEdges": ["mouth-outer", "inner-weir", "outer-weir", "weir-discharge"]
+        }
+      ]
+    },
+    {
+      "id": "no-dam",
+      "label": { "zh-HK": "無壩引水的智慧", "zh-CN": "无坝引水的智慧", "en": "No blocking dam" },
+      "steps": [
+        {
+          "id": "wisdom",
+          "label": { "zh-HK": "兼顧三用", "zh-CN": "兼顾三用", "en": "Three uses" },
+          "summary": {
+            "zh-HK": "都江堰不築攔河大壩截斷江流。分水、溢洪和引水同時照顧灌溉、防洪與航運。",
+            "zh-CN": "都江堰不筑拦河大坝截断江流。分水、溢洪和引水同时照顾灌溉、防洪与航运。",
+            "en": "Dujiangyan does not dam the river shut. Dividing, spilling and leading the water serve irrigation, flood control and navigation together."
+          },
+          "takeaway": {
+            "zh-HK": "李冰主持的這套工程經後世維修，延用至今逾兩千年。",
+            "zh-CN": "李冰主持的这套工程经后世维修，延用至今逾两千年。",
+            "en": "The works directed by Li Bing have been repaired by later generations and are still in use after more than two thousand years."
+          },
+          "visibleNodes": ["min-river", "fish-mouth", "inner-river", "outer-river", "bottle-neck", "flying-sand", "chengdu", "discharge", "no-dam"],
+          "highlightNodes": ["no-dam", "fish-mouth"],
+          "visibleEdges": ["river-mouth", "mouth-inner", "mouth-outer", "inner-bottle", "outer-weir", "bottle-plain", "weir-discharge", "inner-weir", "plain-works", "discharge-works"],
+          "highlightEdges": ["plain-works", "discharge-works"]
+        }
+      ]
+    }
+  ]
+}
