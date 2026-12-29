@@ -264,6 +264,19 @@
       "toAnchor": "top"
     },
     {
+      "id": "exams-harsh",
+      "from": "exams",
+      "to": "harsh",
+      "route": "straight",
+      "style": "dashed",
+      "tone": "cinnabar",
+      "fromAnchor": "right",
+      "toAnchor": "left",
+      "label": { "zh-HK": "兩面", "zh-CN": "两面", "en": "both" },
+      "labelOffset": { "x": 0, "y": -12 },
+      "labelOffsetEn": { "x": 0, "y": -12 }
+    },
+    {
       "id": "harsh-shenlong",
       "from": "harsh",
       "to": "shenlong",
@@ -425,8 +438,8 @@
           },
           "visibleNodes": ["zhou-name", "exams", "harsh"],
           "highlightNodes": ["harsh"],
-          "visibleEdges": ["zhou-harsh"],
-          "highlightEdges": ["zhou-harsh"]
+          "visibleEdges": ["zhou-harsh", "exams-harsh"],
+          "highlightEdges": ["zhou-harsh", "exams-harsh"]
         }
       ]
     },
