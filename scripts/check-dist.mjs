@@ -61,6 +61,35 @@ for (const prefix of localePrefixes) {
   expected.push(`${prefix}revision/`);
   expected.push(`${prefix}revision/missed/`);
   expected.push(`${prefix}simulations/`);
+}
+
+const simulations = [
+  JSON.parse(readFileSync('src/data/s1/simulations/qin-unification-war.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s1/simulations/chu-han-contention.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s1/simulations/three-kingdoms-jin.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s1/simulations/an-lushan-rebellion.json', 'utf8')),
+];
+for (const prefix of localePrefixes) {
+  const locale = prefix === 'en/' ? 'en' : prefix === 'zh-cn/' ? 'zh-CN' : 'zh-HK';
+  const hub = join(DIST, `${prefix}simulations/index.html`);
+  if (existsSync(hub)) {
+    const html = readFileSync(hub, 'utf8');
+    for (const simulation of simulations) {
+      if (!html.includes(`data-war-sim="${simulation.id}"`)) fail(`${hub} missing simulation ${simulation.id}`);
+      if (!html.includes(simulation.title[locale])) fail(`${hub} missing ${locale} title for ${simulation.id}`);
+    }
+  }
+  for (const simulation of simulations) {
+    const route = `${prefix}${simulation.grade}/${simulation.periodId}/${simulation.topicId}/`;
+    const file = join(DIST, route, 'index.html');
+    if (!existsSync(file)) {
+      fail(`missing simulation lesson route ${BASE}/${route}`);
+      continue;
+    }
+    const html = readFileSync(file, 'utf8');
+    if (!html.includes(`data-war-sim="${simulation.id}"`)) fail(`${file} does not embed simulation ${simulation.id}`);
+    if (!html.includes('id="war-simulation"')) fail(`${file} missing war-simulation anchor`);
+  }
   for (const path of ['', 'paper/', 'exams/', 's4/', 's5/', 's6/']) expected.push(prefix + 'studies/' + path);
   for (const period of curriculum.periods) {
     expected.push(`${prefix}${period.grade}/${period.id}/`);

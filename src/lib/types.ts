@@ -429,4 +429,7 @@ export interface WarSimulationData {
   capitals: SimulationCapital[];
   phases: SimulationPhase[];
   unifiedLabel?: SimulationPoint;
+  homeFactionId?: string;
+  openingLabel?: Localized;
+  unifiedNote?: Localized;
 }

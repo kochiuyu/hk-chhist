@@ -1,0 +1,783 @@
+{
+  "id": "three-kingdoms-jin",
+  "grade": "s1",
+  "topicId": "wei-jin-division",
+  "periodId": "three-kingdoms-jin-nb",
+  "baseMapId": "china-warring-states",
+  "homeFactionId": "cao",
+  "title": {
+    "zh-HK": "群雄割據至三國鼎立與西晉統一",
+    "zh-CN": "群雄割据至三国鼎立与西晋统一",
+    "en": "From warlords to the Three Kingdoms and Western Jin"
+  },
+  "subtitle": {
+    "zh-HK": "190–280 年｜由官渡、赤壁到西晉滅吳",
+    "zh-CN": "190–280 年｜由官渡、赤壁到西晋灭吴",
+    "en": "190–280 · From Guandu and Red Cliffs to Jin’s conquest of Wu"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，疆域只顯示相對範圍與進軍方向，並非精確古界。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，疆域只显示相对范围与进军方向，并非精确古界。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Territories show approximate relative extent and campaign directions, not precise ancient borders."
+  },
+  "openingLabel": {
+    "zh-HK": "群雄",
+    "zh-CN": "群雄",
+    "en": "Warlords"
+  },
+  "unifiedNote": {
+    "zh-HK": "西晉統一：280 年滅吳，結束長期分裂。",
+    "zh-CN": "西晋统一：280 年灭吴，结束长期分裂。",
+    "en": "Western Jin unifies the realm: Wu falls in 280 and the long division ends."
+  },
+  "factions": [
+    {
+      "id": "cao",
+      "name": {
+        "zh-HK": "曹魏",
+        "zh-CN": "曹魏",
+        "en": "Cao-Wei"
+      },
+      "color": "#8c2f2a",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "yuan",
+      "name": {
+        "zh-HK": "袁",
+        "zh-CN": "袁",
+        "en": "Yuan"
+      },
+      "color": "#3d5a80",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "liu-biao",
+      "name": {
+        "zh-HK": "劉表",
+        "zh-CN": "刘表",
+        "en": "Liu Biao"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "sun",
+      "name": {
+        "zh-HK": "孫吳",
+        "zh-CN": "孙吴",
+        "en": "Sun-Wu"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "yi",
+      "name": {
+        "zh-HK": "益州",
+        "zh-CN": "益州",
+        "en": "Yi"
+      },
+      "color": "#c4923a",
+      "ink": "#1a1814"
+    },
+    {
+      "id": "liu-bei",
+      "name": {
+        "zh-HK": "蜀漢",
+        "zh-CN": "蜀汉",
+        "en": "Shu Han"
+      },
+      "color": "#b56a2b",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "jin",
+      "name": {
+        "zh-HK": "晉",
+        "zh-CN": "晋",
+        "en": "Jin"
+      },
+      "color": "#6a4d7a",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "hebei",
+      "faction": "yuan",
+      "annexedYear": 200,
+      "d": "M343 224.1L344.9 216.6L346.8 209L348.7 201.5L350.6 194L352.5 186.4L354.4 178.9L356.3 171.4L358.2 163.9L360.1 156.3L362 148.8L363.9 141.3L365.8 133.7L367.7 126.2L371.8 120.2L375.9 114.2L380 108.2L384.1 102.2L388.2 96.2L392.3 90.2L396.4 84.2L400.5 78.2L404.6 72.2L408.7 66.2L412.8 60.2L416.9 54.2L421 48.2L428.4 46.2L435.8 44.1L443.3 42.1L450.7 40.1L458.1 38.1L465.5 36L472.9 34L480.4 32L487.8 29.9L495.2 27.9L502.7 29.7L510.2 31.4L517.7 33.2L525.2 34.9L532.7 36.7L540.1 38.4L547.6 40.2L555.1 41.9L562.6 43.7L570.1 45.4L574 39.3L578 33.2L581.9 27L585.8 20.9L589.8 14.8L593.7 8.7L597.7 2.6L601.6 -3.6L605.5 -9.7L609.5 -15.8L613.4 -21.9L617.3 -28.1L621.3 -34.2L625.2 -40.3L633 -40.2L640.8 -40L648.5 -39.9L656.3 -39.8L664.1 -39.7L671.9 -39.5L679.6 -39.4L687.4 -39.3L694.5 -37.7L701.5 -36.1L708.6 -34.4L715.7 -32.8L722.7 -31.2L729.8 -29.6L736.9 -27.9L743.9 -26.3L751 -24.7L757.9 -21L764.9 -17.3L771.8 -13.6L778.8 -9.9L785.7 -6.2L792.7 -2.5L799.6 1.2L806.6 4.9L813.5 8.6L817.9 15.2L822.4 21.7L826.8 28.3L831.3 34.9L835.7 41.5L840.2 48L844.6 54.6L843.7 61.7L842.9 68.9L842 76L841.2 83.2L840.3 90.3L839.5 97.5L838.6 104.6L832.1 109.4L825.5 114.1L819 118.9L812.4 123.7L805.8 128.4L799.3 133.2L792.2 134L785.2 134.9L778.1 135.7L771.1 136.6L764 137.4L757 138.3L749.9 139.1L743.3 136.3L736.7 133.6L730.1 130.8L723.5 128L716.9 125.3L710.3 122.5L702.7 122.2L695 121.9L687.4 121.6L679.7 121.3L672.1 121L664.4 120.7L656.8 120.4L649.1 120.1L641.9 120.5L634.7 120.8L627.6 121.2L620.4 121.5L613.2 121.9L606 122.2L598.9 122.6L591.7 122.9L584.5 123.3L582.8 130.4L581.2 137.5L579.5 144.6L577.9 151.6L576.2 158.7L574.6 165.8L572.9 172.9L571.2 180L569.6 187.1L567.9 194.2L566.3 201.2L564.6 208.3L563 215.4L561.3 222.5L555.7 227.1L550.1 231.8L544.5 236.4L538.9 241L533.3 245.6L527.8 250.3L522.2 254.9L516.6 259.5L511 264.1L505.4 268.8L499.8 273.4L492.6 272.1L485.5 270.9L478.3 269.6L471.1 268.3L463.9 267L456.8 265.8L449.6 264.5L442.4 263.2L435.2 261.9L428.1 260.7L420.9 259.4L413.8 256.2L406.7 253L399.7 249.8L392.6 246.6L385.5 243.4L378.4 240.1L371.3 236.9L364.2 233.7L357.2 230.5L350.1 227.3L343 224.1Z",
+      "label": {
+        "x": 585.5,
+        "y": 147.8
+      },
+      "note": {
+        "zh-HK": "袁紹據河北，以鄴城為根本。",
+        "zh-CN": "袁绍据河北，以邺城为根本。",
+        "en": "Yuan Shao held Hebei, with Ye as his main base."
+      }
+    },
+    {
+      "id": "zhongyuan",
+      "faction": "cao",
+      "annexedYear": 265,
+      "d": "M332.6 342L333.3 334.6L333.9 327.3L334.6 319.9L335.2 312.5L335.9 305.2L336.5 297.8L337.2 290.4L337.8 283.1L338.5 275.7L339.1 268.3L339.8 260.9L340.4 253.6L341.1 246.2L341.7 238.8L342.4 231.5L343 224.1L350.1 227.3L357.2 230.5L364.2 233.7L371.3 236.9L378.4 240.1L385.5 243.4L392.6 246.6L399.7 249.8L406.7 253L413.8 256.2L420.9 259.4L428.1 260.7L435.2 261.9L442.4 263.2L449.6 264.5L456.8 265.8L463.9 267L471.1 268.3L478.3 269.6L485.5 270.9L492.6 272.1L499.8 273.4L505.4 268.8L511 264.1L516.6 259.5L522.2 254.9L527.8 250.3L533.3 245.6L538.9 241L544.5 236.4L550.1 231.8L555.7 227.1L561.3 222.5L563 230.1L564.7 237.6L566.4 245.2L568.1 252.7L569.8 260.3L571.6 267.8L573.3 275.4L575 282.9L576.7 290.5L578.4 298L580.1 305.6L574.7 310.7L569.2 315.8L563.8 320.9L558.3 326L552.9 331.1L547.4 336.1L542 341.2L536.5 346.3L531.1 351.4L525.6 356.5L518.5 358.8L511.3 361.1L504.2 363.4L497 365.7L489.9 368.1L482.7 370.4L475.6 372.7L468.4 375L461.3 377.3L453.9 376.8L446.6 376.4L439.2 375.9L431.9 375.5L424.5 375L417.2 374.6L409.8 374.1L402.5 373.7L395.1 373.2L387.8 372.8L380.4 372.3L374.4 368.5L368.5 364.7L362.5 360.9L356.5 357.2L350.5 353.4L344.6 349.6L338.6 345.8L332.6 342Z",
+      "label": {
+        "x": 388.8,
+        "y": 342.9
+      },
+      "note": {
+        "zh-HK": "曹操迎漢獻帝到許縣，逐步控制中原。",
+        "zh-CN": "曹操迎汉献帝到许县，逐步控制中原。",
+        "en": "Cao Cao brought Emperor Xian to Xu and gradually controlled the Central Plains."
+      }
+    },
+    {
+      "id": "jing",
+      "faction": "liu-biao",
+      "annexedYear": 208,
+      "d": "M257.3 418.5L264.8 417.4L272.2 416.3L279.7 415.1L287.1 414L294.6 412.9L302 411.8L309.5 410.7L316.9 409.6L324.4 408.4L331.8 407.3L339.3 406.2L346.7 407.6L354.1 409L361.5 410.5L368.9 411.9L376.3 413.3L383.8 414.7L391.2 416.1L398.6 417.5L406 419L413.4 420.4L420.8 421.8L428.3 423.5L435.7 425.2L443.2 427L450.7 428.7L458.2 430.4L465.6 432.1L473.1 433.8L480.6 435.5L488.1 437.3L495.5 439L503 440.7L507.7 446.1L512.4 451.4L517.2 456.8L521.9 462.1L526.6 467.5L531.3 472.8L536.1 478.2L540.8 483.5L545.5 488.9L542.2 495.5L538.8 502.2L535.5 508.8L532.1 515.4L528.8 522L525.5 528.7L522.1 535.3L518.8 541.9L515.4 548.5L512.1 555.2L508.7 561.8L505.4 568.4L498.4 570.1L491.3 571.8L484.3 573.5L477.2 575.2L470.2 576.9L463.1 578.6L456.1 580.3L449 582L442 583.7L434.9 585.4L427.9 587.1L420.8 588.8L413.7 587.1L406.7 585.4L399.6 583.7L392.6 582L385.5 580.3L378.5 578.6L371.4 576.9L364.3 575.2L357.3 573.5L350.2 571.8L343.2 570.1L336.1 568.4L330.3 564.1L324.4 559.9L318.6 555.6L312.7 551.4L306.9 547.1L301.1 542.8L295.2 538.6L289.4 534.3L283.5 530.1L277.7 525.8L271.8 521.6L266 517.3L265.3 509.7L264.7 502.1L264 494.5L263.3 486.9L262.7 479.3L262 471.7L261.3 464.1L260.6 456.5L260 448.9L259.3 441.3L258.6 433.7L258 426.1L257.3 418.5Z",
+      "label": {
+        "x": 391.7,
+        "y": 490.5
+      },
+      "note": {
+        "zh-HK": "劉表據荊州。赤壁在長江南岸，戰後荊州成為多方爭奪之地。",
+        "zh-CN": "刘表据荆州。赤壁在长江南岸，战后荆州成为多方争夺之地。",
+        "en": "Liu Biao held Jingzhou. Red Cliffs lay on the Yangzi; afterwards Jingzhou was contested by several powers."
+      }
+    },
+    {
+      "id": "yi",
+      "faction": "yi",
+      "annexedYear": 263,
+      "d": "M43.6 454.1L48.3 448.7L53 443.2L57.6 437.8L62.3 432.3L67 426.9L71.7 421.4L76.4 416L81.1 410.5L85.7 405.1L90.4 399.6L95.1 394.2L102.4 393.1L109.8 392L117.1 390.8L124.4 389.7L131.8 388.6L139.1 387.5L146.4 386.3L153.8 385.2L161.1 384.1L167.2 387.7L173.4 391.3L179.5 395L185.7 398.6L191.8 402.2L198 405.8L204.1 409.5L210.3 413.1L216.4 416.7L224.6 417.1L232.8 417.4L240.9 417.8L249.1 418.1L257.3 418.5L258 426.1L258.6 433.7L259.3 441.3L260 448.9L260.6 456.5L261.3 464.1L262 471.7L262.7 479.3L263.3 486.9L264 494.5L264.7 502.1L265.3 509.7L266 517.3L263.2 524.1L260.4 530.8L257.5 537.6L254.7 544.3L251.9 551.1L249.1 557.9L246.3 564.6L243.4 571.4L240.6 578.1L237.8 584.9L235 591.7L232.2 598.4L229.3 605.2L226.5 611.9L223.7 618.7L216.9 620.5L210 622.2L203.2 624L196.3 625.7L189.5 627.5L182.6 629.2L175.8 631L168.3 629.9L160.9 628.8L153.4 627.7L146 626.7L138.5 625.6L131 624.5L123.6 623.4L116.1 622.3L109.9 618.8L103.8 615.2L97.6 611.7L91.4 608.2L85.2 604.6L79.1 601.1L72.9 597.5L66.7 594L64 587.2L61.2 580.4L58.5 573.6L55.7 566.8L53 560.1L50.2 553.3L47.5 546.5L44.7 539.7L42 532.9L42.1 525.7L42.3 518.6L42.4 511.4L42.6 504.2L42.7 497.1L42.9 489.9L43 482.8L43.2 475.6L43.3 468.4L43.5 461.3L43.6 454.1Z",
+      "label": {
+        "x": 136.7,
+        "y": 569.7
+      },
+      "note": {
+        "zh-HK": "益州以成都為中心。劉備 214 年取益州，其後建立蜀漢。",
+        "zh-CN": "益州以成都为中心。刘备 214 年取益州，其后建立蜀汉。",
+        "en": "Yizhou centred on Chengdu. Liu Bei took it in 214 and later founded Shu Han."
+      }
+    },
+    {
+      "id": "jiangdong",
+      "faction": "sun",
+      "annexedYear": 280,
+      "d": "M545.5 488.9L550.7 483.8L555.9 478.7L561.1 473.6L566.3 468.5L571.5 463.4L576.7 458.3L581.9 453.2L587.1 448.1L592.3 443L597.5 437.9L604.4 435.6L611.2 433.3L618.1 431L624.9 428.7L631.8 426.4L638.7 424L645.5 421.7L652.4 419.4L659.2 417.1L666.1 414.8L673.7 416.1L681.2 417.4L688.8 418.6L696.3 419.9L703.9 421.2L711.4 422.5L719 423.8L726.5 425.1L734.1 426.3L741.6 427.6L749.2 428.9L754.2 434L759.2 439L764.3 444.1L769.3 449.2L774.3 454.2L779.3 459.3L784.4 464.4L789.4 469.4L794.4 474.5L798.6 480.3L802.8 486.1L807 491.9L811.2 497.7L815.4 503.4L819.6 509.2L823.8 515L828 520.8L831.5 527.4L835 534.1L838.5 540.7L842 547.4L845.5 554L849 560.7L852.4 567.3L855.9 573.9L859.4 580.6L862.9 587.2L866.4 593.9L869.9 600.5L866.7 606.8L863.4 613.1L860.2 619.5L857 625.8L853.7 632.1L850.5 638.4L847.3 644.8L844 651.1L840.8 657.4L834.3 661.2L827.9 665.1L821.4 668.9L814.9 672.7L808.5 676.6L802 680.4L795.5 684.2L789.1 688.1L782.6 691.9L775.4 693.2L768.2 694.6L761 695.9L753.8 697.2L746.6 698.5L739.4 699.8L732.1 701.2L724.9 702.5L717.7 703.8L710.5 705.2L703.3 706.5L696.1 707.8L688.4 707.8L680.6 707.8L672.9 707.8L665.1 707.8L657.4 707.8L649.7 707.8L641.9 707.9L634.2 707.9L626.5 707.9L618.7 707.9L611 707.9L603.2 707.9L595.5 707.9L588.7 704.7L581.9 701.5L575.1 698.3L568.4 695.1L561.6 691.9L554.8 688.7L548 685.6L541.2 682.4L534.4 679.2L527.7 676L520.9 672.8L514.1 669.6L507.3 666.4L507.2 658.9L507 651.3L506.9 643.8L506.7 636.2L506.6 628.7L506.4 621.2L506.3 613.6L506.1 606.1L506 598.6L505.8 591L505.7 583.5L505.5 575.9L505.4 568.4L508.7 561.8L512.1 555.2L515.4 548.5L518.8 541.9L522.1 535.3L525.5 528.7L528.8 522L532.1 515.4L535.5 508.8L538.8 502.2L542.2 495.5L545.5 488.9Z",
+      "label": {
+        "x": 712.2,
+        "y": 618.6
+      },
+      "note": {
+        "zh-HK": "孫策、孫權據江東。孫權後來都建業。",
+        "zh-CN": "孙策、孙权据江东。孙权后来都建业。",
+        "en": "Sun Ce and Sun Quan held Jiangdong. Sun Quan later ruled from Jianye."
+      }
+    },
+    {
+      "id": "northwest",
+      "faction": "cao",
+      "annexedYear": 265,
+      "d": "M94 162.1L98 155.8L102 149.6L106 143.3L110 137.1L114 130.8L118 124.6L121.9 118.3L125.9 112L129.9 105.8L133.9 99.5L137.9 93.3L141.9 87L147.5 82.5L153 77.9L158.6 73.4L164.1 68.8L169.7 64.3L175.3 59.8L180.8 55.2L186.4 50.7L191.9 46.1L197.5 41.6L204.6 39.5L211.7 37.4L218.8 35.3L225.9 33.3L232.9 31.2L240 29.1L247.1 27L254.2 24.9L262.2 26L270.2 27.1L278.2 28.3L286.2 29.4L294.2 30.5L302.2 31.6L309.7 30.2L317.1 28.7L324.5 27.3L332 25.9L339.5 24.4L346.9 23L348.4 30.4L349.9 37.7L351.4 45.1L352.8 52.5L354.3 59.9L355.8 67.2L357.3 74.6L358.8 82L360.3 89.3L361.8 96.7L363.2 104.1L364.7 111.5L366.2 118.8L367.7 126.2L365.8 133.7L363.9 141.3L362 148.8L360.1 156.3L358.2 163.9L356.3 171.4L354.4 178.9L352.5 186.4L350.6 194L348.7 201.5L346.8 209L344.9 216.6L343 224.1L342.1 231.7L341.2 239.3L340.4 246.9L339.5 254.5L338.6 262.1L337.7 269.6L336.8 277.2L335.9 284.8L335.1 292.4L334.2 300L333.3 307.6L327.5 303.1L321.7 298.7L315.8 294.2L310 289.7L304.2 285.2L298.4 280.8L292.5 276.3L286.7 271.8L279.5 269.4L272.3 267L265.1 264.6L257.8 262.3L250.6 259.9L243.4 257.5L236.2 255.1L228.8 256.8L221.3 258.5L213.9 260.2L206.5 262L199.1 263.7L191.6 265.4L184.2 267.1L177.1 269.1L170.1 271.1L163 273.1L156 275.1L148.9 277.1L141.8 279.1L134.8 281.1L127.7 283.1L120.8 280.1L114 277.1L107.1 274.1L100.3 271.1L93.4 268.1L86.5 265.1L79.7 262.1L72.8 259.1L74.4 251.6L76.1 244.2L77.7 236.7L79.3 229.3L81 221.8L82.6 214.3L84.2 206.9L85.8 199.4L87.5 191.9L89.1 184.5L90.7 177L92.4 169.6L94 162.1Z",
+      "label": {
+        "x": 213.1,
+        "y": 170.2
+      },
+      "note": {
+        "zh-HK": "關中與西北在曹操控制北方後逐步歸屬曹魏。",
+        "zh-CN": "关中与西北在曹操控制北方后逐步归属曹魏。",
+        "en": "Guanzhong and the northwest came under Cao Wei as Cao Cao consolidated the north."
+      }
+    },
+    {
+      "id": "qi-east",
+      "faction": "yuan",
+      "annexedYear": 200,
+      "d": "M561.3 222.5L563 215.4L564.6 208.3L566.3 201.2L567.9 194.2L569.6 187.1L571.2 180L572.9 172.9L574.6 165.8L576.2 158.7L577.9 151.6L579.5 144.6L581.2 137.5L582.8 130.4L584.5 123.3L591.7 122.9L598.9 122.6L606 122.2L613.2 121.9L620.4 121.5L627.6 121.2L634.7 120.8L641.9 120.5L649.1 120.1L656.8 120.4L664.4 120.7L672.1 121L679.7 121.3L687.4 121.6L695 121.9L702.7 122.2L710.3 122.5L717.6 123.8L724.8 125L732.1 126.3L739.4 127.6L746.7 128.8L754 130.1L761.2 131.3L768.5 132.6L775.2 135.8L782 139L788.7 142.2L795.4 145.4L802.2 148.6L808.9 151.8L815.6 155L822.4 158.2L829.1 161.4L833.2 167.6L837.3 173.8L841.3 179.9L845.4 186.1L849.5 192.3L853.6 198.5L857.6 204.6L861.7 210.8L861 218.3L860.4 225.8L859.7 233.3L859 240.8L858.3 248.3L857.7 255.8L857 263.3L856.3 270.8L849.7 273.6L843.2 276.4L836.6 279.2L830.1 281.9L823.5 284.7L817 287.5L810.4 290.3L803.2 290.4L796 290.5L788.9 290.7L781.7 290.8L774.5 290.9L767.3 291L760.1 291.1L753 291.3L745.8 291.4L738.6 291.5L731.4 293.5L724.1 295.5L716.9 297.5L709.6 299.5L702.4 301.5L695.2 303.5L687.9 305.4L680.7 307.4L673.5 309.4L666.2 311.4L659 313.4L651.7 315.4L644.5 317.4L637.3 316.1L630.2 314.8L623 313.5L615.9 312.2L608.7 310.8L601.6 309.5L594.4 308.2L587.3 306.9L580.1 305.6L578.4 298L576.7 290.5L575 282.9L573.3 275.4L571.6 267.8L569.8 260.3L568.1 252.7L566.4 245.2L564.7 237.6L563 230.1L561.3 222.5Z",
+      "label": {
+        "x": 717,
+        "y": 214.2
+      },
+      "note": {
+        "zh-HK": "青徐沿海在官渡前後由袁氏勢力轉向曹操。",
+        "zh-CN": "青徐沿海在官渡前后由袁氏势力转向曹操。",
+        "en": "The eastern coast passed from Yuan influence to Cao Cao around the Guandu campaign."
+      }
+    }
+  ],
+  "capitals": [
+    {
+      "id": "luoyang",
+      "faction": "cao",
+      "name": {
+        "zh-HK": "洛陽",
+        "zh-CN": "洛阳",
+        "en": "Luoyang"
+      },
+      "lon": 112.45,
+      "lat": 34.62,
+      "x": 416.9,
+      "y": 319.9,
+      "label": {
+        "dx": -18,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": -22,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "東漢都洛陽。董卓亂政後，洛陽一帶陷入戰亂。",
+        "zh-CN": "东汉都洛阳。董卓乱政后，洛阳一带陷入战乱。",
+        "en": "Eastern Han’s capital was Luoyang. After Dong Zhuo’s coup the region fell into war."
+      }
+    },
+    {
+      "id": "xuchang",
+      "faction": "cao",
+      "name": {
+        "zh-HK": "許昌",
+        "zh-CN": "许昌",
+        "en": "Xu"
+      },
+      "lon": 113.85,
+      "lat": 34.04,
+      "x": 473.1,
+      "y": 348.1,
+      "label": {
+        "dx": 18,
+        "dy": 24
+      },
+      "labelEn": {
+        "dx": 20,
+        "dy": 26
+      },
+      "note": {
+        "zh-HK": "曹操迎漢獻帝到許縣，借皇帝名義號令各地。",
+        "zh-CN": "曹操迎汉献帝到许县，借皇帝名义号令各地。",
+        "en": "Cao Cao brought Emperor Xian to Xu and issued orders in the emperor’s name."
+      }
+    },
+    {
+      "id": "guandu",
+      "faction": "cao",
+      "name": {
+        "zh-HK": "官渡",
+        "zh-CN": "官渡",
+        "en": "Guandu"
+      },
+      "lon": 114.01,
+      "lat": 34.72,
+      "x": 479.1,
+      "y": 314.6,
+      "label": {
+        "dx": 16,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "200 年曹操與袁紹在官渡相持，曹軍夜襲烏巢糧倉。",
+        "zh-CN": "200 年曹操与袁绍在官渡相持，曹军夜袭乌巢粮仓。",
+        "en": "In 200 Cao Cao and Yuan Shao faced each other at Guandu. Cao’s troops raided the Wuchao grain stores by night."
+      }
+    },
+    {
+      "id": "yecheng",
+      "faction": "yuan",
+      "name": {
+        "zh-HK": "鄴城",
+        "zh-CN": "邺城",
+        "en": "Ye"
+      },
+      "lon": 114.51,
+      "lat": 36.26,
+      "x": 497.6,
+      "y": 238.5,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -16
+      },
+      "note": {
+        "zh-HK": "鄴城是袁紹河北根據地的核心，後來也成為曹魏重鎮。",
+        "zh-CN": "邺城是袁绍河北根据地的核心，后来也成为曹魏重镇。",
+        "en": "Ye was the core of Yuan Shao’s Hebei base and later a major Cao Wei centre."
+      }
+    },
+    {
+      "id": "chibi",
+      "faction": "sun",
+      "name": {
+        "zh-HK": "赤壁",
+        "zh-CN": "赤壁",
+        "en": "Red Cliffs"
+      },
+      "lon": 113.62,
+      "lat": 29.87,
+      "x": 465.9,
+      "y": 553.3,
+      "label": {
+        "dx": 16,
+        "dy": 20
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 22
+      },
+      "note": {
+        "zh-HK": "208 年孫權與劉備聯軍在赤壁火攻曹軍。",
+        "zh-CN": "208 年孙权与刘备联军在赤壁火攻曹军。",
+        "en": "In 208 Sun Quan and Liu Bei used fire against Cao Cao’s fleet at Red Cliffs."
+      }
+    },
+    {
+      "id": "chengdu",
+      "faction": "yi",
+      "name": {
+        "zh-HK": "成都",
+        "zh-CN": "成都",
+        "en": "Chengdu"
+      },
+      "lon": 104.07,
+      "lat": 30.67,
+      "x": 66.8,
+      "y": 499.5,
+      "label": {
+        "dx": 16,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "成都是益州中心。劉備 214 年取益州後以此為根據地。",
+        "zh-CN": "成都是益州中心。刘备 214 年取益州后以此为根据地。",
+        "en": "Chengdu was the centre of Yizhou and became Liu Bei’s base after he took the province in 214."
+      }
+    },
+    {
+      "id": "jianye",
+      "faction": "sun",
+      "name": {
+        "zh-HK": "建業",
+        "zh-CN": "建业",
+        "en": "Jianye"
+      },
+      "lon": 118.79,
+      "lat": 32.06,
+      "x": 677.3,
+      "y": 438.3,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -16
+      },
+      "note": {
+        "zh-HK": "孫權稱帝後都建業，即今天南京一帶。",
+        "zh-CN": "孙权称帝后都建业，即今天南京一带。",
+        "en": "After taking the imperial title, Sun Quan ruled from Jianye, near modern Nanjing."
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "warlords",
+      "year": 190,
+      "yearLabel": {
+        "zh-HK": "190–199 年",
+        "zh-CN": "190–199 年",
+        "en": "190–199"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "東漢末年群雄割據",
+        "zh-CN": "东汉末年群雄割据",
+        "en": "Warlords after the late Eastern Han collapse"
+      },
+      "summary": {
+        "zh-HK": "董卓亂政後群雄並起。袁紹據河北，曹操迎漢獻帝都許，劉表據荊州，孫策、孫權據江東。",
+        "zh-CN": "董卓乱政后群雄并起。袁绍据河北，曹操迎汉献帝都许，刘表据荆州，孙策、孙权据江东。",
+        "en": "After Dong Zhuo’s seizure of power, regional commanders rose. Yuan Shao held Hebei, Cao Cao brought Emperor Xian to Xu, Liu Biao held Jingzhou, and Sun Ce and Sun Quan held Jiangdong."
+      },
+      "keyTakeaway": {
+        "zh-HK": "朝廷失去對地方軍隊的控制，統一要先看誰能整合北方。",
+        "zh-CN": "朝廷失去对地方军队的控制，统一要先看谁能整合北方。",
+        "en": "The court lost control of regional armies. Reunification first depended on who could consolidate the north."
+      },
+      "ownership": {
+        "hebei": "yuan",
+        "zhongyuan": "cao",
+        "jing": "liu-biao",
+        "yi": "yi",
+        "jiangdong": "sun",
+        "northwest": "cao",
+        "qi-east": "yuan"
+      },
+      "arrows": [
+        {
+          "id": "cao-to-xu",
+          "from": [
+            416.9,
+            319.9
+          ],
+          "to": [
+            473.1,
+            348.1
+          ],
+          "controlPoint": [
+            435.1,
+            353.7
+          ],
+          "label": {
+            "zh-HK": "迎帝都許",
+            "zh-CN": "迎帝都许",
+            "en": "Emperor moved to Xu"
+          },
+          "labelOffset": {
+            "x": -36,
+            "y": 28
+          },
+          "labelOffsetEn": {
+            "x": -58,
+            "y": 34
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "luoyang",
+        "xuchang",
+        "yecheng",
+        "jianye"
+      ],
+      "relatedFigures": [
+        "cao-cao",
+        "yuan-shao",
+        "sun-quan"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "guandu",
+      "year": 200,
+      "yearLabel": {
+        "zh-HK": "200 年",
+        "zh-CN": "200 年",
+        "en": "200"
+      },
+      "fallen": "yuan",
+      "label": {
+        "zh-HK": "官渡之戰",
+        "zh-CN": "官渡之战",
+        "en": "Battle of Guandu"
+      },
+      "summary": {
+        "zh-HK": "200 年曹操在官渡以少勝多，夜襲烏巢糧倉，擊敗袁紹，逐步統一黃河流域。",
+        "zh-CN": "200 年曹操在官渡以少胜多，夜袭乌巢粮仓，击败袁绍，逐步统一黄河流域。",
+        "en": "In 200 Cao Cao defeated Yuan Shao at Guandu despite smaller numbers, after a night raid on the Wuchao grain stores, and then consolidated the Yellow River basin."
+      },
+      "keyTakeaway": {
+        "zh-HK": "官渡之後，曹操成為北方最強勢力，才有條件南下荊州。",
+        "zh-CN": "官渡之后，曹操成为北方最强势力，才有条件南下荆州。",
+        "en": "After Guandu, Cao Cao was the strongest northern power and could later march into Jingzhou."
+      },
+      "ownership": {
+        "hebei": "cao",
+        "zhongyuan": "cao",
+        "jing": "liu-biao",
+        "yi": "yi",
+        "jiangdong": "sun",
+        "northwest": "cao",
+        "qi-east": "cao"
+      },
+      "arrows": [
+        {
+          "id": "cao-guandu",
+          "from": [
+            473.1,
+            348.1
+          ],
+          "to": [
+            479.1,
+            314.6
+          ],
+          "controlPoint": [
+            493.8,
+            334.5
+          ],
+          "label": {
+            "zh-HK": "官渡破袁",
+            "zh-CN": "官渡破袁",
+            "en": "Defeat Yuan at Guandu"
+          },
+          "labelOffset": {
+            "x": 42,
+            "y": 8
+          },
+          "labelOffsetEn": {
+            "x": 58,
+            "y": 10
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "guandu",
+        "xuchang",
+        "yecheng"
+      ],
+      "relatedFigures": [
+        "cao-cao",
+        "yuan-shao"
+      ],
+      "relatedComics": [
+        "wuchao-night-raid"
+      ]
+    },
+    {
+      "id": "red-cliffs",
+      "year": 208,
+      "yearLabel": {
+        "zh-HK": "208 年",
+        "zh-CN": "208 年",
+        "en": "208"
+      },
+      "fallen": "liu-biao",
+      "label": {
+        "zh-HK": "赤壁之戰",
+        "zh-CN": "赤壁之战",
+        "en": "Battle of Red Cliffs"
+      },
+      "summary": {
+        "zh-HK": "曹操南下荊州。孫權與劉備聯軍在赤壁火攻曹軍，奠定南北分立格局。",
+        "zh-CN": "曹操南下荆州。孙权与刘备联军在赤壁火攻曹军，奠定南北分立格局。",
+        "en": "Cao Cao marched into Jingzhou. Sun Quan and Liu Bei joined forces and used fire at Red Cliffs, setting the north–south division."
+      },
+      "keyTakeaway": {
+        "zh-HK": "赤壁之敗讓南方勢力有時間壯大，短期內難以再由北方一舉統一。",
+        "zh-CN": "赤壁之败让南方势力有时间壮大，短期内难以再由北方一举统一。",
+        "en": "Defeat at Red Cliffs gave the southern powers time to grow, so the north could not quickly reunify the realm."
+      },
+      "ownership": {
+        "hebei": "cao",
+        "zhongyuan": "cao",
+        "jing": "cao",
+        "yi": "yi",
+        "jiangdong": "sun",
+        "northwest": "cao",
+        "qi-east": "cao"
+      },
+      "arrows": [
+        {
+          "id": "cao-south",
+          "from": [
+            473.1,
+            348.1
+          ],
+          "to": [
+            465.9,
+            553.3
+          ],
+          "controlPoint": [
+            427.5,
+            449.2
+          ],
+          "label": {
+            "zh-HK": "南下赤壁",
+            "zh-CN": "南下赤壁",
+            "en": "March south to Red Cliffs"
+          },
+          "labelOffset": {
+            "x": 108,
+            "y": -42
+          },
+          "labelOffsetEn": {
+            "x": 168,
+            "y": 36
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "chibi",
+        "jianye",
+        "xuchang"
+      ],
+      "relatedFigures": [
+        "cao-cao",
+        "sun-quan",
+        "liu-bei",
+        "zhou-yu"
+      ],
+      "relatedComics": [
+        "chibi-red-cliffs"
+      ]
+    },
+    {
+      "id": "three-kingdoms",
+      "year": 220,
+      "yearLabel": {
+        "zh-HK": "220–229 年",
+        "zh-CN": "220–229 年",
+        "en": "220–229"
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "魏、蜀、吳三國鼎立",
+        "zh-CN": "魏、蜀、吴三国鼎立",
+        "en": "Wei, Shu and Wu stand as three kingdoms"
+      },
+      "summary": {
+        "zh-HK": "220 年曹丕代漢建魏，221 年劉備建蜀漢，229 年孫權稱吳帝都建業，三國正式鼎立。",
+        "zh-CN": "220 年曹丕代汉建魏，221 年刘备建蜀汉，229 年孙权称吴帝都建业，三国正式鼎立。",
+        "en": "Cao Pi replaced Han with Wei in 220. Liu Bei founded Shu Han in 221. Sun Quan took the imperial title of Wu at Jianye in 229. The three kingdoms then stood formally."
+      },
+      "keyTakeaway": {
+        "zh-HK": "勢力範圍在赤壁後已經形成；稱帝則是其後十多年的事。",
+        "zh-CN": "势力范围在赤壁后已经形成；称帝则是其后十多年的事。",
+        "en": "The territorial balance formed after Red Cliffs. The imperial titles came more than a decade later."
+      },
+      "ownership": {
+        "hebei": "cao",
+        "zhongyuan": "cao",
+        "jing": "sun",
+        "yi": "liu-bei",
+        "jiangdong": "sun",
+        "northwest": "cao",
+        "qi-east": "cao"
+      },
+      "arrows": [
+        {
+          "id": "liu-chengdu",
+          "from": [
+            465.9,
+            553.3
+          ],
+          "to": [
+            66.8,
+            499.5
+          ],
+          "controlPoint": [
+            269.8,
+            500.6
+          ],
+          "label": {
+            "zh-HK": "劉備據益州",
+            "zh-CN": "刘备据益州",
+            "en": "Liu Bei holds Yizhou"
+          },
+          "labelOffset": {
+            "x": -8,
+            "y": 36
+          },
+          "labelOffsetEn": {
+            "x": -12,
+            "y": 42
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "luoyang",
+        "chengdu",
+        "jianye"
+      ],
+      "relatedFigures": [
+        "cao-pi",
+        "liu-bei",
+        "zhuge-liang",
+        "sun-quan"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "western-jin",
+      "year": 280,
+      "yearLabel": {
+        "zh-HK": "263–280 年",
+        "zh-CN": "263–280 年",
+        "en": "263–280"
+      },
+      "fallen": "sun",
+      "label": {
+        "zh-HK": "滅蜀代魏與西晉統一",
+        "zh-CN": "灭蜀代魏与西晋统一",
+        "en": "Shu falls, Wei yields, Western Jin reunifies"
+      },
+      "summary": {
+        "zh-HK": "263 年魏滅蜀漢。司馬炎代魏建晉，傳統紀年多記 265 年。280 年西晉滅吳，結束東漢末年以來的長期分裂。",
+        "zh-CN": "263 年魏灭蜀汉。司马炎代魏建晋，传统纪年多记 265 年。280 年西晋灭吴，结束东汉末年以来的长期分裂。",
+        "en": "Wei conquered Shu Han in 263. Sima Yan replaced Wei with Jin, usually dated 265 in traditional chronology. In 280 Western Jin conquered Wu and ended the long division that began at the end of Eastern Han."
+      },
+      "keyTakeaway": {
+        "zh-HK": "西晉統一是短暫的。此後仍有八王之亂與南北分裂。",
+        "zh-CN": "西晋统一是短暂的。此后仍有八王之乱与南北分裂。",
+        "en": "Western Jin’s unity was brief. The War of the Eight Princes and a new north–south division followed."
+      },
+      "ownership": {
+        "hebei": "jin",
+        "zhongyuan": "jin",
+        "jing": "jin",
+        "yi": "jin",
+        "jiangdong": "jin",
+        "northwest": "jin",
+        "qi-east": "jin"
+      },
+      "arrows": [
+        {
+          "id": "jin-wu",
+          "from": [
+            416.9,
+            319.9
+          ],
+          "to": [
+            677.3,
+            438.3
+          ],
+          "controlPoint": [
+            531.4,
+            413.7
+          ],
+          "label": {
+            "zh-HK": "滅吳統一",
+            "zh-CN": "灭吴统一",
+            "en": "Wu falls; Jin reunifies"
+          },
+          "labelOffset": {
+            "x": 42,
+            "y": -86
+          },
+          "labelOffsetEn": {
+            "x": 58,
+            "y": -96
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "luoyang",
+        "chengdu",
+        "jianye"
+      ],
+      "relatedFigures": [
+        "emperor-wu-jin",
+        "zhuge-liang",
+        "sun-quan"
+      ],
+      "relatedComics": []
+    }
+  ],
+  "unifiedLabel": {
+    "x": 463,
+    "y": 554.3
+  }
+}
