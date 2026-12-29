@@ -6,6 +6,12 @@
   "baseMapId": "china-warring-states",
   "showPasses": false,
   "homeFactionId": "yangshao",
+  "balanceMode": "network",
+  "balanceTitle": {
+    "zh-HK": "文化與王朝",
+    "zh-CN": "文化与王朝",
+    "en": "Cultures & dynasties"
+  },
   "title": {
     "zh-HK": "新石器文化與夏商周",
     "zh-CN": "新石器文化与夏商周",
@@ -108,91 +114,131 @@
       "id": "wei-yellow",
       "faction": "yangshao",
       "annexedYear": -3000,
-      "d": "M184.2 267.1L191.6 265.4L199.1 263.7L206.5 262L213.9 260.2L221.3 258.5L228.8 256.8L236.2 255.1L243.4 257.5L250.6 259.9L257.8 262.3L265.1 264.6L272.3 267L279.5 269.4L286.7 271.8L292.8 275.8L298.8 279.8L304.9 283.8L311 287.8L317 291.8L323.1 295.8L329.2 299.8L335.2 303.8L341.3 307.8L348 305.4L354.6 303.1L361.3 300.7L367.9 298.3L374.6 296L381.2 293.6L376.1 299.7L371.1 305.8L366 311.8L360.9 317.9L355.8 324L350.8 330.1L345.7 336.1L340.6 342.2L333.8 345.3L327 348.4L320.3 351.5L313.5 354.7L306.7 357.8L299.9 360.9L293.1 362.3L286.3 363.7L279.5 365.2L272.8 366.6L266 368L259.2 369.4L252.6 365.8L246.1 362.2L239.5 358.7L232.9 355.1L226.4 351.5L219.8 347.9L212.6 344.2L205.5 340.6L198.3 336.9L191.1 333.2L184 329.6L176.8 325.9L177.7 318.5L178.7 311.2L179.6 303.9L180.5 296.5L181.4 289.2L182.4 281.8L183.3 274.5L184.2 267.1Z",
+      "d": "M172.7 261.5L264.2 241.5L338.4 253.6L339.8 248L343.8 270.8L341.8 278.1L333 292.1L330.4 301.4L329.7 314.3L331.6 318.1L334.9 370.4L273.5 360.1L208.4 345.4Z",
       "label": {
-        "x": 198,
-        "y": 278
+        "x": 226.5,
+        "y": 291.6
       },
       "note": {
         "zh-HK": "半坡是仰韶文化聚落，靠近渭河。居民種粟，住半地穴式房屋。",
         "zh-CN": "半坡是仰韶文化聚落，靠近渭河。居民种粟，住半地穴式房屋。",
         "en": "Banpo was a Yangshao settlement near the Wei. People grew millet and lived in partly sunken houses."
-      }
+      },
+      "name": {
+        "zh-HK": "關中",
+        "zh-CN": "关中",
+        "en": "Wei"
+      },
+      "showLabel": true
     },
     {
       "id": "east-plain",
       "faction": "longshan",
       "annexedYear": -1900,
-      "d": "M500.2 293.1L505.3 287.2L510.4 281.3L515.5 275.5L520.6 269.6L525.7 263.7L530.8 257.8L535.8 251.9L540.9 246L546 240.2L551.1 234.3L556.2 228.4L561.3 222.5L563.5 215.3L565.7 208L567.8 200.8L570 193.6L572.2 186.3L574.4 179.1L576.6 171.8L578.8 164.6L580.9 157.4L583.1 150.1L585.3 142.9L592.4 141.5L599.6 140L606.7 138.6L613.9 137.1L621 135.7L628.2 134.2L635.3 132.8L642.5 131.3L649.6 129.9L654.3 136.2L659 142.5L663.6 148.7L668.3 155L673 161.3L677.7 167.6L682.3 173.8L687 180.1L691.7 186.4L690.4 193.6L689.2 200.8L687.9 208L686.6 215.2L685.4 222.4L684.1 229.6L682.8 236.8L681.6 244L680.3 251.2L674.2 255L668.1 258.8L661.9 262.6L655.8 266.4L649.7 270.2L643.6 273.9L637.5 277.7L631.3 281.5L625.2 285.3L619.1 289.1L612.2 291.2L605.4 293.4L598.5 295.5L591.6 297.6L584.7 299.7L577.9 301.9L571 304L564.1 306.1L557 304.7L549.9 303.2L542.8 301.8L535.7 300.3L528.6 298.9L521.5 297.4L514.4 296L507.3 294.5L500.2 293.1Z",
+      "d": "M539.9 159.3L600.8 147.2L664.8 143.4L678.7 159.3L678.6 161.5L673.2 158.6L670.1 159.6L667.6 169.1L668.5 180.7L681.6 187.7L700.2 185.7L704.7 180.6L702.9 175.2L718.9 162.4L719 159L715.4 158.4L721.3 157.4L734.9 149.5L742.1 149.6L746.2 154.4L750.7 154.8L752.5 160.7L759.1 159.5L760 157.3L762.3 158.9L760.6 160.6L768.4 166.7L772.5 165.8L769 165.4L770.7 163.9L784.5 165.4L785.5 160.3L789 158.2L792 165.1L794.2 162.8L796.4 164.7L811.5 163.6L807.3 167.3L808.4 169.6L806.6 168.6L810.2 174.5L804.5 179.1L803.7 177L802.3 183.7L807.6 182.9L807.6 188.5L802.9 188.5L804.3 191L801.4 193.3L794.7 192.9L794.9 190.5L797.6 190.2L793.4 188.3L793.2 184.9L792.6 188.3L788.6 191.1L788.9 187L784 186.8L785.2 189.4L773.6 195.7L773.5 200.2L768.4 199L772.4 195.2L766.7 196.4L765 202.3L755.7 205.3L750.8 209.9L743.8 207.1L740.1 209.1L740.4 212.8L744 209.4L748.6 212.6L745.6 220.5L742.9 216.4L739.4 218.4L740.1 223.2L737.1 223.9L739.8 232.5L726.8 238.5L724.3 237.7L726.5 231.1L724.1 227.2L723.6 232.1L715.9 230.3L716.2 235.8L720 241.4L722.7 242.2L724.2 240.2L724.9 242L715.6 248.2L714.2 254.9L710.4 254.3L710.7 260.3L709 261.3L708 258.8L704.5 263.1L703.9 260.9L700.7 263L697.6 273.2L692.9 276.4L690.9 287.6L685.2 289.9L685.5 306.7L691.4 303.2L657.3 331.5L582.5 369.5L528.2 381.1L528.7 319.5L535.3 270.1L541.3 208.4Z",
       "label": {
-        "x": 648,
-        "y": 168
+        "x": 625.2,
+        "y": 175.5
       },
       "note": {
         "zh-HK": "龍山文化以黃河下游黑陶等遺存著稱。城子崖在今天濟南章丘一帶，是重要龍山遺址。文化範圍只顯示相對分布。",
         "zh-CN": "龙山文化以黄河下游黑陶等遗存著称。城子崖在今天济南章丘一带，是重要龙山遗址。文化范围只显示相对分布。",
         "en": "Longshan culture is known from finds such as black pottery on the lower Yellow River. Chengziya, near modern Zhangqiu, is a major Longshan site. The shaded area shows relative distribution only."
-      }
+      },
+      "name": {
+        "zh-HK": "山東",
+        "zh-CN": "山东",
+        "en": "Shandong"
+      },
+      "showLabel": true
     },
     {
       "id": "jiangnan-neo",
       "faction": "liangzhu",
       "annexedYear": -2300,
-      "d": "M667.2 434.4L674 436.9L680.8 439.4L687.5 442L694.3 444.5L701.1 447L707.9 449.5L714.7 452L721.4 454.6L728.2 457.1L735 459.6L741.2 464L747.4 468.5L753.6 472.9L759.8 477.3L766 481.8L772.2 486.2L778.4 490.6L784.6 495L790.8 499.5L797 503.9L799.4 510.7L801.8 517.6L804.2 524.4L806.7 531.2L809.1 538L811.5 544.9L813.9 551.7L806.2 553.8L798.4 555.8L790.7 557.9L783 559.9L775.3 562L767.5 564L759.8 566.1L753 563.8L746.3 561.6L739.5 559.3L732.8 557L726 554.8L719.3 552.5L712.5 550.2L705.8 548L699 545.7L694.5 539.8L689.9 534L685.4 528.1L680.8 522.2L676.3 516.3L671.7 510.5L667.2 504.6L662.6 498.7L663.1 491.6L663.6 484.4L664.1 477.3L664.6 470.1L665.2 463L665.7 455.8L666.2 448.7L666.7 441.5L667.2 434.4Z",
+      "d": "M668.2 451.6L663.3 456.8L671.7 440.7L678.7 432L687.8 429.7L707.5 428.4L732.7 436.5L783.4 457.9L806.3 463.1L828.9 464L832.2 520.4L819.4 566L749.6 571.7L678.5 556.8Z",
       "label": {
-        "x": 678,
-        "y": 468
+        "x": 711.5,
+        "y": 480.9
       },
       "note": {
         "zh-HK": "良渚在長江下游以南，以玉琮、祭壇和水壩著稱。河姆渡更早，居民種稻並建干欄式房屋。",
         "zh-CN": "良渚在长江下游以南，以玉琮、祭坛和水坝著称。河姆渡更早，居民种稻并建干栏式房屋。",
         "en": "Liangzhu lay south of the lower Yangzi and is known for jade cong, altars and dams. Earlier Hemudu grew rice and built raised houses."
-      }
+      },
+      "name": {
+        "zh-HK": "良渚",
+        "zh-CN": "良渚",
+        "en": "Liangzhu"
+      },
+      "showLabel": true
     },
     {
       "id": "heluo",
       "faction": "xia",
       "annexedYear": -1600,
-      "d": "M340.6 342.2L345.7 336.1L350.8 330.1L355.8 324L360.9 317.9L366 311.8L371.1 305.8L376.1 299.7L381.2 293.6L388.2 292L395.3 290.4L402.3 288.7L409.4 287.1L416.4 285.5L423.5 283.9L430.5 282.2L437.6 280.6L444.6 279L451.6 280.8L458.5 282.5L465.5 284.3L472.4 286.1L479.4 287.8L486.3 289.6L493.3 291.3L500.2 293.1L504.3 299.6L508.5 306L512.6 312.5L516.7 319L520.9 325.4L525 331.9L521.1 338.5L517.2 345.2L513.4 351.9L509.5 358.5L505.6 365.2L501.7 371.8L494.6 373.7L487.6 375.7L480.5 377.6L473.5 379.6L466.4 381.5L459.3 383.4L452.3 385.4L445.2 387.3L438 386.2L430.8 385.1L423.6 384L416.4 382.9L409.2 381.7L402 380.6L394.8 379.5L387.6 378.4L380.4 377.3L374.7 372.3L369 367.3L363.3 362.3L357.7 357.2L352 352.2L346.3 347.2L340.6 342.2Z",
+      "d": "M331.6 318.1L335.6 320L342.2 320.1L354.4 316.9L355.8 314.3L361.7 313L365.2 310L379.5 307.6L387.7 300.3L394 297.4L431.1 310.2L444 308.3L444.9 340.5L445.2 392.2L339.7 389Z",
       "label": {
-        "x": 368,
-        "y": 382
+        "x": 402.7,
+        "y": 369.1
       },
       "note": {
         "zh-HK": "二里頭在伊洛河流域，有大型夯土建築和鑄銅作坊。遺址是否即夏都，學者仍有爭議。",
         "zh-CN": "二里头在伊洛河流域，有大型夯土建筑和铸铜作坊。遗址是否即夏都，学者仍有争议。",
         "en": "Erlitou in the Yi–Luo valleys has large rammed-earth buildings and bronze workshops. Whether it was a Xia capital remains disputed."
-      }
+      },
+      "name": {
+        "zh-HK": "伊洛",
+        "zh-CN": "伊洛",
+        "en": "Yi–Luo"
+      },
+      "showLabel": true
     },
     {
       "id": "shang-core",
       "faction": "shang",
       "annexedYear": -1046,
-      "d": "M444.6 279L450 273.5L455.5 268L460.9 262.6L466.3 257.1L471.8 251.6L477.2 246.1L482.6 240.6L488 235.2L493.5 229.7L498.9 224.2L506.8 226L514.6 227.8L522.5 229.5L530.3 231.3L538.2 233.1L540.1 240.1L542 247L543.9 254L545.7 261L547.6 268L549.5 274.9L551.4 281.9L545.9 287.7L540.3 293.5L534.8 299.3L529.3 305L523.8 310.8L518.2 316.6L512.7 322.4L505.3 322.5L497.9 322.6L490.5 322.7L483 322.9L475.6 323L468.2 323.1L460.8 323.2L458.1 315.8L455.4 308.5L452.7 301.1L450 293.7L447.3 286.4L444.6 279Z",
+      "d": "M446.2 210.1L541.3 208.4L535.3 270.1L528.7 319.5L528.2 381.1L445.2 392.2L444.9 340.5L444 308.3Z",
       "label": {
-        "x": 538,
-        "y": 268
+        "x": 505.6,
+        "y": 365.3
       },
       "note": {
         "zh-HK": "鄭州商城有夯土城牆。殷墟在今天安陽，保存晚商宮殿、王陵和甲骨。",
         "zh-CN": "郑州商城有夯土城墙。殷墟在今天安阳，保存晚商宫殿、王陵和甲骨。",
         "en": "The Shang city at Zhengzhou had rammed-earth walls. Yinxu at Anyang preserves late Shang palaces, royal tombs and oracle bones."
-      }
+      },
+      "labelEn": {
+        "x": 519.7,
+        "y": 365
+      },
+      "name": {
+        "zh-HK": "豫北",
+        "zh-CN": "豫北",
+        "en": "N. Henan"
+      },
+      "showLabel": true
     },
     {
       "id": "northeast",
       "faction": "hongshan",
       "annexedYear": null,
-      "d": "M584.5 123.3L588.3 116.6L592 109.9L595.8 103.1L599.6 96.4L603.3 89.7L607.1 83L610.9 76.2L614.6 69.5L618.4 62.8L622.2 56.1L625.9 49.3L629.7 42.6L635.1 36.8L640.5 31.1L646 25.3L651.4 19.5L656.8 13.8L662.2 8L667.7 2.2L673.1 -3.5L678.5 -9.3L685.9 -9.2L693.3 -9.2L700.7 -9.1L708.1 -9.1L715.4 -9L722.8 -9L730.2 -9L737.6 -8.9L742.7 -3.8L747.8 1.3L752.9 6.3L758 11.4L763.1 16.5L768.2 21.6L773.3 26.6L778.4 31.7L776.5 39L774.7 46.3L772.8 53.5L770.9 60.8L769.1 68.1L767.2 75.4L765.3 82.6L763.5 89.9L761.6 97.2L754.9 100L748.2 102.7L741.4 105.5L734.7 108.2L728 111L721.3 113.7L714.6 116.5L707.9 119.2L701.1 122L694.4 124.7L687.7 127.5L680.1 128.4L672.5 129.4L664.9 130.3L657.3 131.2L649.8 132.2L642.2 133.1L634.6 134L627 134.9L619.4 135.9L611.8 136.8L605 133.4L598.2 130.1L591.3 126.7L584.5 123.3Z",
+      "d": "M595.5 113L618 33.4L677.8 -19.1L755.1 -20.2L788.6 20.9L763.7 77.3L690.2 107.7Z",
       "label": {
-        "x": 676.2,
-        "y": 69.3
+        "x": 712.6,
+        "y": 52
       },
       "note": {
         "zh-HK": "遼河流域的紅山文化也有精美玉器。牛河梁在圖幅北緣以外，故只標示東北相對位置，不另釘遺址點。",
         "zh-CN": "辽河流域的红山文化也有精美玉器。牛河梁在图幅北缘以外，故只标示东北相对位置，不另钉遗址点。",
         "en": "Hongshan communities in the Liao basin also made fine jades. Niuheliang lies beyond the northern crop, so the map marks the northeast without a separate site pin."
-      }
+      },
+      "name": {
+        "zh-HK": "紅山",
+        "zh-CN": "红山",
+        "en": "Hongshan"
+      },
+      "showLabel": true
     }
   ],
   "capitals": [
@@ -220,7 +266,12 @@
         "zh-HK": "半坡在今天西安東郊。仰韶彩陶上常見魚紋。",
         "zh-CN": "半坡在今天西安东郊。仰韶彩陶上常见鱼纹。",
         "en": "Banpo lies in the eastern suburbs of modern Xi’an. Yangshao painted pottery often shows fish."
-      }
+      },
+      "territoryId": "wei-yellow",
+      "phases": [
+        0,
+        1
+      ]
     },
     {
       "id": "chengziya",
@@ -246,7 +297,12 @@
         "zh-HK": "城子崖是龍山文化的重要遺址，在今天濟南章丘一帶。",
         "zh-CN": "城子崖是龙山文化的重要遗址，在今天济南章丘一带。",
         "en": "Chengziya is a major Longshan site, near modern Zhangqiu in Jinan."
-      }
+      },
+      "territoryId": "east-plain",
+      "phases": [
+        0,
+        1
+      ]
     },
     {
       "id": "liangzhu",
@@ -272,7 +328,12 @@
         "zh-HK": "良渚古城在今天杭州餘杭一帶。玉琮外方內圓。",
         "zh-CN": "良渚古城在今天杭州余杭一带。玉琮外方内圆。",
         "en": "The Liangzhu city lay near modern Yuhang in Hangzhou. A jade cong has square sides and a round hole."
-      }
+      },
+      "territoryId": "jiangnan-neo",
+      "phases": [
+        0,
+        1
+      ]
     },
     {
       "id": "hemudu",
@@ -298,7 +359,12 @@
         "zh-HK": "河姆渡在今天寧波餘姚一帶。居民種稻，把房屋架離濕地。",
         "zh-CN": "河姆渡在今天宁波余姚一带。居民种稻，把房屋架离湿地。",
         "en": "Hemudu lay near modern Yuyao. People grew rice and raised houses above damp ground."
-      }
+      },
+      "territoryId": "jiangnan-neo",
+      "phases": [
+        0,
+        1
+      ]
     },
     {
       "id": "erlitou",
@@ -324,7 +390,12 @@
         "zh-HK": "二里頭在今天偃師一帶。大型建築顯示有人能調動大批人力。",
         "zh-CN": "二里头在今天偃师一带。大型建筑显示有人能调动大批人力。",
         "en": "Erlitou lay near modern Yanshi. Large buildings show that leaders could organise many workers."
-      }
+      },
+      "territoryId": "heluo",
+      "phases": [
+        1,
+        2
+      ]
     },
     {
       "id": "zhengzhou",
@@ -350,7 +421,11 @@
         "zh-HK": "鄭州商城有夯土城牆，牆外有鑄銅和製骨作坊。",
         "zh-CN": "郑州商城有夯土城墙，墙外有铸铜和制骨作坊。",
         "en": "The Zhengzhou Shang city had rammed-earth walls, with bronze and bone workshops outside."
-      }
+      },
+      "territoryId": "shang-core",
+      "phases": [
+        2
+      ]
     },
     {
       "id": "yinxu",
@@ -376,7 +451,12 @@
         "zh-HK": "殷墟在今天安陽。甲骨文記錄商王占卜。相傳盤庚遷殷。",
         "zh-CN": "殷墟在今天安阳。甲骨文记录商王占卜。相传盘庚迁殷。",
         "en": "Yinxu lay at modern Anyang. Oracle bones record Shang royal divination. Tradition places Pan Geng’s move here."
-      }
+      },
+      "territoryId": "shang-core",
+      "phases": [
+        2,
+        3
+      ]
     },
     {
       "id": "haojing",
@@ -391,18 +471,23 @@
       "x": 276.2,
       "y": 335,
       "label": {
-        "dx": -22,
-        "dy": -20
+        "dx": -20,
+        "dy": -16
       },
       "labelEn": {
-        "dx": -28,
-        "dy": -22
+        "dx": -24,
+        "dy": -18
       },
       "note": {
-        "zh-HK": "西周都鎬京，在今天西安一帶。半坡與鎬京相近，圖上分釘兩點。",
-        "zh-CN": "西周都镐京，在今天西安一带。半坡与镐京相近，图上分钉两点。",
-        "en": "Western Zhou ruled from Haojing, near modern Xi’an. Banpo and Haojing lie close together and are marked separately."
-      }
+        "zh-HK": "西周都鎬京，在今天西安一帶。",
+        "zh-CN": "西周都镐京，在今天西安一带。",
+        "en": "Western Zhou ruled from Haojing, near modern Xi’an."
+      },
+      "territoryId": "wei-yellow",
+      "phases": [
+        3,
+        4
+      ]
     },
     {
       "id": "muye",
@@ -417,18 +502,22 @@
       "x": 474.3,
       "y": 286.1,
       "label": {
-        "dx": -20,
-        "dy": -16
+        "dx": 18,
+        "dy": 18
       },
       "labelEn": {
-        "dx": -24,
-        "dy": -18
+        "dx": 20,
+        "dy": 20
       },
       "note": {
         "zh-HK": "約前 1046 年周武王在牧野擊敗商紂王。",
         "zh-CN": "约前 1046 年周武王在牧野击败商纣王。",
         "en": "Around 1046 BCE King Wu of Zhou defeated the last Shang king at Muye."
-      }
+      },
+      "territoryId": "shang-core",
+      "phases": [
+        3
+      ]
     },
     {
       "id": "luoyi",
@@ -444,17 +533,21 @@
       "y": 319.9,
       "label": {
         "dx": -18,
-        "dy": 22
+        "dy": 20
       },
       "labelEn": {
         "dx": -22,
-        "dy": 24
+        "dy": 22
       },
       "note": {
         "zh-HK": "前 770 年周平王東遷洛邑，西周結束。",
         "zh-CN": "前 770 年周平王东迁洛邑，西周结束。",
         "en": "In 770 BCE King Ping moved the capital to Luoyi, ending Western Zhou."
-      }
+      },
+      "territoryId": "heluo",
+      "phases": [
+        4
+      ]
     }
   ],
   "phases": [
@@ -465,6 +558,16 @@
         "zh-HK": "約前 5000–前 2300 年",
         "zh-CN": "约前 5000–前 2300 年",
         "en": "c. 5000–2300 BCE"
+      },
+      "stepLabel": {
+        "zh-HK": "多元文化",
+        "zh-CN": "多元文化",
+        "en": "Cultures"
+      },
+      "balanceNote": {
+        "zh-HK": "黃河、長江與遼河各見彩陶、黑陶與玉器文化。",
+        "zh-CN": "黄河、长江与辽河各见彩陶、黑陶与玉器文化。",
+        "en": "Regional pottery and jade cultures across three basins."
       },
       "fallen": null,
       "label": {
@@ -506,18 +609,19 @@
             306.9
           ],
           "label": {
-            "zh-HK": "黃河流域示意",
-            "zh-CN": "黄河流域示意",
-            "en": "Schematic corridor"
+            "zh-HK": "黃河流域交流",
+            "zh-CN": "黄河流域交流",
+            "en": "Yellow River contact"
           },
           "labelOffset": {
-            "x": -78,
-            "y": -70
+            "x": -84,
+            "y": -56
           },
           "labelOffsetEn": {
-            "x": -88,
-            "y": -78
-          }
+            "x": -86,
+            "y": -62
+          },
+          "kind": "trade"
         }
       ],
       "highlightCapitals": [
@@ -536,6 +640,16 @@
         "zh-HK": "約前 2070–前 1600 年",
         "zh-CN": "约前 2070–前 1600 年",
         "en": "c. 2070–1600 BCE"
+      },
+      "stepLabel": {
+        "zh-HK": "二里頭",
+        "zh-CN": "二里头",
+        "en": "Erlitou"
+      },
+      "balanceNote": {
+        "zh-HK": "中原伊洛盆地出現早期宮室與鑄銅作坊。",
+        "zh-CN": "中原伊洛盆地出现早期宫室与铸铜作坊。",
+        "en": "Early palaces and bronze workshops in the Yi–Luo basin."
       },
       "fallen": null,
       "label": {
@@ -582,13 +696,14 @@
             "en": "Yi–Luo centre"
           },
           "labelOffset": {
-            "x": -42,
-            "y": -52
+            "x": -16,
+            "y": -34
           },
           "labelOffsetEn": {
-            "x": -56,
-            "y": -58
-          }
+            "x": -18,
+            "y": -38
+          },
+          "kind": "trade"
         }
       ],
       "highlightCapitals": [
@@ -607,6 +722,16 @@
         "zh-HK": "約前 1600–前 1046 年",
         "zh-CN": "约前 1600–前 1046 年",
         "en": "c. 1600–1046 BCE"
+      },
+      "stepLabel": {
+        "zh-HK": "商與殷墟",
+        "zh-CN": "商与殷墟",
+        "en": "Shang"
+      },
+      "balanceNote": {
+        "zh-HK": "鄭州商城與殷墟甲骨文留下晚商實證。",
+        "zh-CN": "郑州商城与殷墟甲骨文留下晚商实证。",
+        "en": "Zhengzhou walls and Yinxu oracle bones attest late Shang."
       },
       "fallen": "xia",
       "label": {
@@ -644,22 +769,23 @@
             245.5
           ],
           "controlPoint": [
-            496.9,
-            286.2
+            500.7,
+            287.5
           ],
           "label": {
             "zh-HK": "遷殷示意",
             "zh-CN": "迁殷示意",
-            "en": "Move to Yin, schematic"
+            "en": "Move to Yin"
           },
           "labelOffset": {
-            "x": 28,
-            "y": 22
+            "x": 46,
+            "y": 12
           },
           "labelOffsetEn": {
-            "x": 36,
-            "y": 26
-          }
+            "x": 58,
+            "y": 14
+          },
+          "kind": "migration"
         }
       ],
       "highlightCapitals": [
@@ -684,6 +810,16 @@
         "zh-HK": "約前 1046 年",
         "zh-CN": "约前 1046 年",
         "en": "c. 1046 BCE"
+      },
+      "stepLabel": {
+        "zh-HK": "牧野克商",
+        "zh-CN": "牧野克商",
+        "en": "Muye"
+      },
+      "balanceNote": {
+        "zh-HK": "周武王東出牧野克商，定都關中鎬京。",
+        "zh-CN": "周武王东出牧野克商，定都关中镐京。",
+        "en": "Zhou defeats Shang at Muye and rules from Haojing."
       },
       "fallen": "shang",
       "label": {
@@ -721,21 +857,22 @@
             286.1
           ],
           "controlPoint": [
-            381.5,
-            335.8
+            382,
+            337.7
           ],
           "label": {
             "zh-HK": "東出牧野",
             "zh-CN": "东出牧野",
             "en": "East to Muye"
           },
-          "labelOffset": {
-            "x": -18,
-            "y": -62
+          "kind": "campaign",
+          "labelPos": {
+            "x": 356,
+            "y": 274
           },
-          "labelOffsetEn": {
-            "x": -28,
-            "y": -68
+          "labelPosEn": {
+            "x": 356,
+            "y": 270
           }
         }
       ],
@@ -757,6 +894,16 @@
         "zh-HK": "前 771–770 年",
         "zh-CN": "前 771–770 年",
         "en": "771–770 BCE"
+      },
+      "stepLabel": {
+        "zh-HK": "東遷洛邑",
+        "zh-CN": "东迁洛邑",
+        "en": "Move east"
+      },
+      "balanceNote": {
+        "zh-HK": "周平王東遷洛邑，歷史進入東周時期。",
+        "zh-CN": "周平王东迁洛邑，历史进入东周时期。",
+        "en": "King Ping moves to Luoyi, opening Eastern Zhou."
       },
       "fallen": null,
       "label": {
@@ -794,22 +941,23 @@
             319.9
           ],
           "controlPoint": [
-            348.9,
-            349.3
+            349.3,
+            353.3
           ],
           "label": {
             "zh-HK": "東遷洛邑",
             "zh-CN": "东迁洛邑",
-            "en": "Move east to Luoyi"
+            "en": "East to Luoyi"
           },
           "labelOffset": {
-            "x": 18,
-            "y": 42
+            "x": 12,
+            "y": 34
           },
           "labelOffsetEn": {
-            "x": 22,
-            "y": 46
-          }
+            "x": 14,
+            "y": 38
+          },
+          "kind": "migration"
         }
       ],
       "highlightCapitals": [
