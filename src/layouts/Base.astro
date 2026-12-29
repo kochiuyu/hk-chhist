@@ -41,7 +41,13 @@ const base = import.meta.env.BASE_URL;
           ·
           <a href={curriculum.sources.curriculumGuide}>{uiText('guideLink', locale)}</a>
         </p>
-        <p><a href={localeHref(locale, '', base)}>{uiText('siteTitle', locale)}</a></p>
+        <p>
+          <a href={localeHref(locale, '', base)}>{uiText('siteTitle', locale)}</a>
+          {' · '}
+          <a href={localeHref(locale, 'simulations', base)}>{uiText('navSimulations', locale)}</a>
+          {' · '}
+          <a href={localeHref(locale, 'diagrams', base)}>{uiText('diagramHubLink', locale)}</a>
+        </p>
       </div>
     </footer>
     <script is:inline src={`${base}site.js`}></script>

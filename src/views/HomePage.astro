@@ -5,12 +5,14 @@ import ResumeLesson from '../components/ResumeLesson.astro';
 import PeriodGuide from '../components/PeriodGuide.astro';
 import Base from '../layouts/Base.astro';
 import { localeHref } from '../lib/i18n';
-import { curriculum, uiText } from '../lib/data';
+import { warSimulations } from '../lib/simulations';
+import { curriculum, periodLabel, periodsByGrade, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const base = import.meta.env.BASE_URL;
+const s1Periods = periodsByGrade('s1');
 ---
 
 <Base locale={locale} title={`${uiText('homeTitle', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('homeLede', locale)}>
@@ -23,6 +25,7 @@ const base = import.meta.env.BASE_URL;
         <a class="button" href={localeHref(locale, 's1', base)}>{uiText('startS1', locale)} →</a>
         <a class="button secondary" href={localeHref(locale, 's2', base)}>{uiText('startS2', locale)}</a>
         <a class="button secondary" href={localeHref(locale, 's3', base)}>{uiText('startS3', locale)}</a>
+        <a class="button secondary" href={localeHref(locale, 'simulations', base)}>{uiText('navSimulations', locale)}</a>
         <a class="button secondary" href={localeHref(locale, 'revision/s1-sources', base)}>{uiText('sourcePractice', locale)}</a>
         <a class="button secondary" href={studyHref(locale)}>{studyText(locale)('allSets')} →</a>
       </div>
@@ -43,6 +46,19 @@ const base = import.meta.env.BASE_URL;
       <PeriodGuide {locale} grade={id} />
     </section>
   ))}
+
+  <section class="sim-spotlight">
+    <p class="kicker">{uiText('simKicker', locale)} · {uiText('s1', locale)}</p>
+    <h2>{uiText('simSectionTitle', locale)}</h2>
+    <p>{uiText('simHomeIntro', locale)}</p>
+    <div class="page-actions">
+      <a class="button" href={localeHref(locale, 'simulations', base)}>{uiText('simAllLink', locale)} ({warSimulations.length}) →</a>
+      {s1Periods.map((period) => (
+        <a href={`${localeHref(locale, `s1/${period.id}`, base)}#simulations`}>{periodLabel(period, locale)} →</a>
+      ))}
+      <a href={localeHref(locale, 'diagrams', base)}>{uiText('diagramHubLink', locale)} →</a>
+    </div>
+  </section>
 
   <section class="senior-study">
     <p class="kicker">{studyText(locale)('seniorShort')} · {studyText(locale)('fromCourse')}</p>
@@ -102,6 +118,9 @@ const base = import.meta.env.BASE_URL;
 </Base>
 
 <style>
+  .sim-spotlight { margin-top: 2.25rem; padding: 1.25rem; border-top: 3px solid var(--brick); background: var(--sheet); }
+  .sim-spotlight h2 { margin-block: .5rem; }
+  .sim-spotlight a { margin-right: 1rem; font-weight: 650; }
   .senior-study { margin-top: 2.5rem; padding: 1.25rem; border-top: 3px solid var(--teal); background: var(--sheet); }
   .senior-study h2 { margin-block: .5rem; }
   .senior-study a { margin-right: 1rem; font-weight: 650; }

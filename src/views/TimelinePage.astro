@@ -20,6 +20,7 @@ const { locale } = Astro.props;
       const set = getQuizSet(`${id}-timeline`);
       return <a href={localeHref(locale, `revision/${set.id}`, import.meta.env.BASE_URL)}>{name[locale]} ({set.questionIds.length}) →</a>;
     })}
+    <a href={localeHref(locale, 'simulations', import.meta.env.BASE_URL)}>{uiText('simSectionTitle', locale)} ↗</a>
   </nav>
   <TimelineList locale={locale} events={allTimeline} />
 </Base>

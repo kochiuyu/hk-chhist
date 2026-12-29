@@ -8,6 +8,7 @@ import MapFigure from '../components/MapFigure.astro';
 import TimelineList from '../components/TimelineList.astro';
 import QuizBlock from '../components/QuizBlock.astro';
 import { localeHref } from '../lib/i18n';
+import { simulationsByPeriod } from '../lib/simulations';
 import {
   getPeriod,
   getQuizSet,
@@ -33,6 +34,7 @@ const period = getPeriod(periodId);
 const content = getPeriodContent(periodId);
 const events = allTimeline.filter((event) => event.periodId === periodId);
 const figures = allFigures.filter((figure) => figure.periodId === periodId);
+const simulations = simulationsByPeriod.get(periodId) ?? [];
 const quiz = getQuizSet(periodQuizId(periodId));
 ---
 
@@ -57,6 +59,7 @@ const quiz = getQuizSet(periodQuizId(periodId));
   <nav class="jump no-print" aria-label={uiText('periodSections', locale)}>
     <a href="#map">{uiText('mapShort', locale)}</a>
     <a href="#topics">{uiText('topics', locale)}</a>
+    {simulations.length > 0 && <a href="#simulations">{uiText('navSimulations', locale)} ({simulations.length})</a>}
     <a href="#timeline">{uiText('navTimeline', locale)}</a>
     <a href="#people">{uiText('navFigures', locale)}</a>
     <a href="#self-check">{uiText('practiceShort', locale)} ({quiz.questionIds.length})</a>
@@ -98,6 +101,28 @@ const quiz = getQuizSet(periodQuizId(periodId));
         </>
       ))}
     </div>
+  )}
+
+  {simulations.length > 0 && (
+    <>
+      <div class="section-title">
+        <h2 id="simulations">{uiText('simSectionTitle', locale)}</h2>
+        <a class="no-print" href={localeHref(locale, 'simulations', base)}>{uiText('simAllLink', locale)} →</a>
+      </div>
+      <ul class="grid sim-cards">
+        {simulations.map((sim) => (
+          <li class="card">
+            <h3>{sim.title[locale]}</h3>
+            <p>{sim.subtitle[locale]}</p>
+            <p class="no-print">
+              <a href={`${localeHref(locale, 'simulations', base)}#sim-${sim.id}`}>{uiText('simShowMap', locale)}</a>
+              {' · '}
+              <a href={`${localeHref(locale, `${period.grade}/${period.id}/${sim.topicId}`, base)}#sim-${sim.id}`}>{uiText('simOpenLesson', locale)} →</a>
+            </p>
+          </li>
+        ))}
+      </ul>
+    </>
   )}
 
   <div class="section-title">

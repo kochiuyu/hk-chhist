@@ -52,10 +52,20 @@ export const warSimulations: WarSimulationData[] = [
 
 export const simulationsById = new Map(warSimulations.map((item) => [item.id, item]));
 export const simulationsByTopic = new Map<string, WarSimulationData[]>();
+export const simulationsByPeriod = new Map<string, WarSimulationData[]>();
 for (const simulation of warSimulations) {
   const list = simulationsByTopic.get(simulation.topicId) ?? [];
   list.push(simulation);
   simulationsByTopic.set(simulation.topicId, list);
+  const periodList = simulationsByPeriod.get(simulation.periodId) ?? [];
+  periodList.push(simulation);
+  simulationsByPeriod.set(simulation.periodId, periodList);
+}
+
+export function simulationsForFigure(figureId: string): WarSimulationData[] {
+  return warSimulations.filter((simulation) =>
+    simulation.phases.some((phase) => phase.relatedFigures?.includes(figureId)),
+  );
 }
 
 export function getSimulationMap(id?: string): SimulationBaseMap {
