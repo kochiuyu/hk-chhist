@@ -175,30 +175,66 @@ const quiz = getQuizSet(periodQuizId(periodId));
 </Base>
 
 <style>
-  .read-more { margin-top: auto; color: var(--teal); text-decoration: underline; font-weight: bold; }
-  .period-head { display: grid; grid-template-columns: 2.15fr 1fr; gap: 2rem; align-items: start; }
+  .read-more { margin-top: auto; color: var(--teal); font-size: 0.92rem; font-weight: 650; }
+  .period-head { display: grid; grid-template-columns: 2.05fr 1fr; gap: 1.75rem; align-items: start; }
   .period-head .lede { margin: 0.55rem 0 0; }
-  .focus { color: var(--teal); padding: 1.25rem; border-inline-start: 1px solid var(--line); }
-  .focus p { margin: 0; }
-  .focus .kicker { margin: 0.25rem 0; }
-  .jump, .section-title { display: flex; align-items: center; flex-wrap: wrap; gap: 0 1.5rem; margin-top: 1.35rem; }
-  .jump { border-block: 1px solid var(--line); font-weight: 600; }
-  .jump a, .section-title a { display: inline-block; padding-block: 0.6rem; }
-  .jump button { margin: 0.4rem 0 0.4rem auto; font-size: 0.95rem; }
-  .section-title { justify-content: space-between; margin-bottom: 0.6rem; }
+  .focus {
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    color: var(--ink);
+    padding: 1.15rem 1.25rem;
+    display: flex;
+    gap: 0.9rem;
+    align-items: center;
+  }
+  .focus :global(svg) { flex-shrink: 0; color: var(--teal); }
+  .focus p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+  .focus .kicker { margin: 0 0 0.25rem; color: var(--brick); }
+  .jump {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.45rem;
+    margin-top: 1.5rem;
+    padding: 0.45rem 0.65rem;
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    box-shadow: var(--shadow-xs);
+    font-weight: 600;
+    font-size: 0.92rem;
+  }
+  .jump a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    padding: 0.28rem 0.72rem;
+    border-radius: var(--radius-pill);
+    color: var(--muted);
+    text-decoration: none;
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+  .jump a:hover { background: var(--surface-subtle); color: var(--ink); }
+  .jump button { margin-inline-start: auto; font-size: 0.88rem; min-height: 36px; padding: 0.25rem 0.85rem; }
+  .section-title { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.4rem 1.5rem; margin: 2rem 0 0.75rem; }
   .section-title h2 { margin: 0; }
+  .section-title a { font-size: 0.92rem; font-weight: 600; text-decoration: none; }
+  .section-title a:hover { text-decoration: underline; }
   h2 { scroll-margin-top: 1.25rem; }
   @media (max-width: 54rem) {
     .period-head { display: block; }
-    .focus { margin-top: 0.85rem; padding: 0; border: none; font-size: 1rem; display: flex; gap: 0.75rem; align-items: center; }
-    .focus :global(svg) { flex-shrink: 0; width: 3rem; height: auto; }
-    .jump { gap: 0 0.95rem; font-size: 1rem; }
-    .jump button { background: transparent; padding: 0; border: 0; margin: 0; color: var(--teal); text-decoration: underline; }
+    .focus { margin-top: 1rem; padding: 0.95rem 1rem; }
+    .focus :global(svg) { width: 2.8rem; height: auto; }
+    .jump { gap: 0.25rem; padding: 0.4rem; }
+    .jump a { min-height: 44px; padding: 0.3rem 0.65rem; }
+    .jump button { background: var(--surface-subtle); border-color: var(--line); color: var(--ink); min-height: 44px; margin: 0; }
   }
   @media print {
     .period-head, .section-title { display: block; }
     .focus :global(svg) { display: none; }
-    .focus { padding: 0; border: none; }
+    .focus { padding: 0; border: none; box-shadow: none; }
     .section-title { break-after: avoid; }
   }
 </style>

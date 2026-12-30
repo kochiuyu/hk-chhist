@@ -269,48 +269,83 @@ const assessment = elective ? t('paper2') : t('paper1');
 </Base>
 <style>
   .course { max-width: 64rem; margin: auto; overflow-wrap: anywhere; }
-  header .lede { font: 500 1.28rem/1.6 var(--serif); color: var(--teal); margin-block: .65rem 1.35rem; }
-  .jump, .neighbours, .themes { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; }
-  .jump, .neighbours { justify-content: space-between; border-block: 1px solid var(--line); padding: .75rem 0; font-weight: 600; }
-  .neighbours { margin-top: 1.6rem; }
+  header .lede { font: 500 1.22rem/1.62 var(--serif); color: var(--muted); margin-block: .65rem 1.35rem; }
+  .jump, .neighbours, .themes { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; }
+  .jump {
+    justify-content: space-between;
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    box-shadow: var(--shadow-xs);
+    padding: .55rem .85rem;
+    font-weight: 600;
+    font-size: 0.92rem;
+  }
+  .jump a { padding: 0.25rem 0.6rem; border-radius: var(--radius-pill); color: var(--muted); text-decoration: none; }
+  .jump a:hover { background: var(--surface-subtle); color: var(--ink); }
+  .neighbours { justify-content: space-between; border-top: 1px solid var(--line); padding: 1.1rem 0; font-weight: 600; margin-top: 1.75rem; }
   .neighbours a { flex: 1 1 12rem; }
   .spread, .sources { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1rem,3vw,2.35rem); align-items: start; }
   .spread > *, .sources > * { min-width: 0; }
   .sources { grid-template-columns: repeat(auto-fit,minmax(min(17.5rem,100%),1fr)); gap: 1rem; align-items: stretch; }
-  .reading { border-top: 1px solid var(--line); }
-  .reading h3 { color: var(--teal); font-size: 1.3rem; }
-  .reading span { margin-right: .35rem; color: var(--brick); font-style: italic; }
+  .reading { border-top: 1px solid var(--line); padding-top: 0.35rem; }
+  .reading h3 { color: var(--ink); font-family: var(--serif); font-size: 1.25rem; }
+  .reading span {
+    display: inline-flex;
+    padding: 0.12rem 0.5rem;
+    border-radius: var(--radius-pill);
+    background: var(--brick-soft);
+    margin-right: .4rem;
+    color: var(--brick);
+    font: 700 0.78rem/1.25 var(--sans);
+    vertical-align: middle;
+  }
   .reading p { line-height: 1.85; margin: .6rem 0 1.5rem; }
-  .atlas, .sources figure, .option, .paper { background: var(--sheet); border: 1px solid var(--line); border-top: 3px solid var(--teal); padding: clamp(.7rem,2vw,1.2rem); }
+  .atlas, .sources figure, .option, .paper {
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    padding: clamp(.9rem,2vw,1.35rem);
+  }
   figure { margin: 0; }
   .atlas { margin-bottom: 1.2rem; }
   .atlas h3, .option h3, .paper h2 { margin-top: 0; }
   .atlas :global(.task) { margin-bottom: 0; }
-  .atlas figcaption, .note, footer { color: var(--muted); font-size: .94rem; }
-  .map-switch { margin: 0 0 .8rem; }
-  .map-switch button { min-width: 2.8rem; margin-right: .45rem; }
-  .map-switch button[aria-pressed=false] { color: var(--teal); border-color: var(--teal); background: var(--sheet); }
+  .atlas figcaption, .note, footer { color: var(--muted); font-size: .92rem; }
+  .map-switch { margin: 0 0 .8rem; display: flex; gap: 0.4rem; }
+  .map-switch button { min-width: 2.8rem; border-radius: var(--radius-pill); }
+  .map-switch button[aria-pressed=false] { color: var(--ink); border-color: var(--line-strong); background: var(--sheet); box-shadow: none; }
   @media screen { .atlas[data-inactive] { display: none; } }
-  .sources figure { border-top-color: var(--brick); }
-  .sources b { display: block; color: var(--brick); margin-bottom: .5rem; }
-  blockquote { font: 600 1.25rem/1.75 var(--serif); margin: .9rem 0; padding-left: .85rem; border-left: .2rem solid var(--brick); }
-  .sources p { font-size: .98rem; margin-bottom: 0; }
+  .sources figure { border-color: rgba(181, 61, 46, 0.16); }
+  .sources b { display: block; color: var(--brick); margin-bottom: .5rem; font-size: 0.85rem; letter-spacing: 0.04em; }
+  blockquote { font: 600 1.18rem/1.78 var(--serif); margin: .9rem 0; padding: 0.75rem 1rem; border-radius: 10px; background: var(--paper); color: var(--ink); }
+  .sources p { font-size: .96rem; margin-bottom: 0; }
   .cases { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(24rem,100%),1fr)); gap: 1.25rem; }
-  .cases section { padding: 1rem 1.2rem .4rem; background: var(--sheet); border-top: 3px solid var(--brick); }
-  .cases h3 { margin-top: 0; color: var(--teal); }
-  .cases span { color: var(--brick); padding-right: .25rem; font-style: italic; }
+  .cases section { padding: 1.2rem 1.35rem .65rem; background: var(--sheet); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); }
+  .cases h3 { margin-top: 0; color: var(--ink); font-family: var(--serif); }
+  .cases span {
+    display: inline-flex;
+    padding: 0.12rem 0.5rem;
+    border-radius: var(--radius-pill);
+    background: var(--brick-soft);
+    color: var(--brick);
+    margin-right: .35rem;
+    font: 700 0.78rem/1.25 var(--sans);
+    vertical-align: middle;
+  }
   .cases p { line-height: 1.85; }
-  .extra { background: #e5eeeb; border-block: 1px solid #b4ccc6; padding: 1rem 1.3rem 0; margin: 1.45rem 0; }
+  .extra { background: var(--teal-soft); border: 1px solid rgba(15, 76, 92, 0.14); border-radius: 14px; padding: 1.1rem 1.3rem 0.4rem; margin: 1.45rem 0; }
   .extra strong { color: var(--brick); }
-  #cases, #workshop, #sources { border-top: 1px solid var(--line); margin-top: 2rem; }
+  #cases, #workshop, #sources { border-top: 1px solid var(--line); margin-top: 2.25rem; padding-top: 0.5rem; }
   #war-simulation, #institutional-diagram { margin-top: 1.8rem; }
-  .course :global(#essay) { margin-top: 2rem; padding-top: 1.5rem; border-top: 2px solid var(--brick); }
-  #questions details { background: var(--sheet); border-bottom: 1px solid var(--line); padding: .75rem 1rem; }
-  #questions summary { cursor: pointer; font-weight: bold; color: var(--teal); }
+  .course :global(#essay) { margin-top: 2.25rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+  #questions details { background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: .75rem 1.1rem; margin-bottom: 0.5rem; box-shadow: var(--shadow-xs); }
+  #questions summary { cursor: pointer; font-weight: 650; color: var(--teal); }
   #questions a { display: block; padding: .4rem; }
   .paper, .option, footer { margin-top: 1.5rem; }
-  .paper { background: #e4eeeb; }
-  .option { border-top-color: var(--brick); }
+  .paper { background: var(--teal-soft); border-color: rgba(15, 76, 92, 0.16); }
+  .option { border-color: rgba(181, 61, 46, 0.16); }
   .option ol { padding-left: 1.5rem; margin-bottom: .5rem; }
   .option p { margin: .8rem 0 .25rem; }
   .option a { font-size: .93rem; }
@@ -323,15 +358,15 @@ const assessment = elective ? t('paper2') : t('paper1');
     :global([data-only-chapter]) .course > :global(:not(#in-depth)) { display: none !important; }
     :global([data-only-question]) .course > :global(:not(#dbq)) { display: none !important; }
     .spread, .sources { display: block; }
-    .atlas, .option, .sources figure { break-inside: avoid; margin: 3mm 0; padding: 2mm; }
+    .atlas, .option, .sources figure { break-inside: avoid; margin: 3mm 0; padding: 2mm; box-shadow: none; border-radius: 0; }
     .atlas figure { display: grid; grid-template-columns: 45% 1fr; gap: 2mm 5mm; }
     .atlas h3 { grid-column: 1/-1; }
     .atlas :global(.legend) { grid-column: 1; }
     .atlas figcaption { grid-area: 2/2; }
     .reading p, .note, .sources p, .atlas figcaption { font-size: 10pt; line-height: 1.35; margin-block: 2mm; }
-    blockquote { font-size: 11pt; margin-block: 2mm; }
+    blockquote { font-size: 11pt; margin-block: 2mm; background: none; padding: 0 0 0 0.5rem; border-left: 2pt solid #999; border-radius: 0; }
     .cases { display: block; }
-    .cases section, .extra { break-inside: avoid; padding: 2mm; }
+    .cases section, .extra { break-inside: avoid; padding: 2mm; box-shadow: none; border-radius: 0; }
     .cases p, #workshop p { font-size: 10pt; line-height: 1.35; margin-block: 2mm; }
     #workshop, #sources, #paper2 { break-before: page; }
     #cases h2 { break-after: avoid; }
@@ -339,7 +374,7 @@ const assessment = elective ? t('paper2') : t('paper1');
     #workshop :global(.photograph ol) { margin: 2mm 0; }
     #workshop h2 { margin: 0; }
     footer { display: none; }
-    .paper { padding: 0; border: none; }
+    .paper { padding: 0; border: none; box-shadow: none; }
     .option p { margin: .3rem 0; }
     .course :global(#essay) { margin-top: 0; padding-top: 1mm; }
   }

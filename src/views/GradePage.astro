@@ -159,45 +159,68 @@ const upcoming = gradeInfo.status === 'upcoming';
 
 <style>
   .study-hubs {
-    background: var(--sheet);
-    border: 1px solid var(--line);
-    border-top: 3px solid var(--brick);
-    padding: 0.9rem 1.15rem;
-    margin: 1rem 0;
+    background: linear-gradient(145deg, #ffffff 0%, #fdf8f5 100%);
+    border: 1px solid rgba(181, 61, 46, 0.14);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    padding: 1.15rem 1.35rem;
+    margin: 1.25rem 0;
   }
-  .study-hub-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; font-weight: 650; }
-  .study-hubs .note { margin: 0.35rem 0 0; }
-  .period-meta { display: flex; flex-wrap: wrap; gap: 0.25rem 1.2rem; justify-content: space-between; align-items: baseline; }
+  .study-hub-links { display: flex; flex-wrap: wrap; gap: 0.5rem; font-weight: 600; }
+  .study-hub-links a {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.38rem 0.85rem;
+    border-radius: var(--radius-pill);
+    background: #ffffff;
+    border: 1px solid var(--line);
+    color: var(--ink);
+    font-size: 0.92rem;
+    text-decoration: none;
+    box-shadow: var(--shadow-xs);
+    transition: border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+  }
+  .study-hub-links a:hover { border-color: rgba(15, 76, 92, 0.35); color: var(--teal); transform: translateY(-1px); }
+  .study-hubs .note { margin: 0.6rem 0 0; font-size: 0.92rem; }
+  .period-meta { display: flex; flex-wrap: wrap; gap: 0.25rem 1.2rem; justify-content: space-between; align-items: baseline; color: var(--muted); font-size: 0.95rem; }
   .period-links { display: inline-flex; flex-wrap: wrap; gap: 0.25rem 1rem; }
-  .period-meta a { font-weight: 600; }
-  .topic-sims { display: flex; flex-direction: column; gap: 0.2rem; margin: 0.35rem 0; font-size: 0.92rem; }
-  .topic-sims a { font-weight: 600; }
+  .period-meta a { font-weight: 600; text-decoration: none; }
+  .period-meta a:hover { text-decoration: underline; }
+  .topic-sims { display: flex; flex-direction: column; gap: 0.25rem; margin: 0.35rem 0; font-size: 0.9rem; }
+  .topic-sims a { font-weight: 600; text-decoration: none; }
+  .topic-sims a:hover { text-decoration: underline; }
   section { scroll-margin-top: 1rem; }
   .lessons { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); align-items: start; }
   .lessons .card { height: auto; }
   summary { cursor: pointer; min-height: 44px; padding: 0.55rem 0; font-weight: 600; color: var(--teal); }
-  details { border-top: 1px solid var(--line); margin-top: 0.35rem; }
-  .lessons details { margin-bottom: -0.7rem; }
+  details { border-top: 1px solid var(--line); margin-top: 0.4rem; }
+  .lessons details { margin-bottom: -0.55rem; }
   .lessons details[open] { padding-bottom: 0.75rem; }
-  .practice { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr)); gap: 1rem; margin: 1.25rem 0 2rem; }
+  .practice { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr)); gap: 1rem; margin: 1.4rem 0 2.2rem; }
   .practice a {
     --accent: var(--brick);
     display: flex;
     flex-direction: column;
     background: var(--sheet);
-    padding: 1.15rem 1.35rem;
+    padding: 1.25rem 1.4rem;
     border: 1px solid var(--line);
-    border-inline-start: 4px solid var(--accent);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
     text-decoration: none;
     color: inherit;
+    transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
   }
   .practice a:nth-child(n+4) { --accent: var(--teal); }
-  .practice a:hover { border-color: var(--accent); }
-  .practice h2 { margin: 0; color: var(--accent); font-size: 1.45rem; }
-  .practice p { margin: 0.4rem 0 0.75rem; }
-  .practice strong { color: var(--teal); text-decoration: underline; margin-top: auto; }
+  .practice a:hover, .practice a:focus-visible {
+    border-color: color-mix(in srgb, var(--accent) 32%, transparent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+  }
+  .practice h2 { margin: 0; color: var(--accent); font-family: var(--serif); font-size: 1.32rem; }
+  .practice p { margin: 0.45rem 0 0.85rem; color: var(--muted); font-size: 0.94rem; }
+  .practice strong { color: var(--teal); font-size: 0.92rem; font-weight: 650; margin-top: auto; }
   @media (max-width: 39rem) {
     .practice { grid-template-columns: 1fr; }
-    .practice a { padding: 0.85rem 1rem; }
+    .practice a { padding: 1rem 1.1rem; }
   }
 </style>

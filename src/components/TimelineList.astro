@@ -91,43 +91,51 @@ function resources(event: TimelineEvent) {
 </div>
 
 <style>
-  .timeline { margin: 1.25rem 0; padding: 0; list-style: none; }
-  li { position: relative; display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 1.5rem; padding-bottom: 0.8rem; scroll-margin-top: 1rem; }
+  .timeline { margin: 1.5rem 0; padding: 0; list-style: none; }
+  li { position: relative; display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 1.5rem; padding-bottom: 0.9rem; scroll-margin-top: 7.5rem; }
   li::before { content: ''; position: absolute; inset: 0 auto 0 13rem; width: 2px; background: var(--line); }
-  li::after { content: ''; position: absolute; top: 1.38rem; left: calc(13rem - 5px); width: 12px; height: 12px; background: var(--brick); box-shadow: 0 0 0 4px var(--paper); transform: rotate(45deg); }
-  .year { padding: 0.8rem 2.5rem 0 0; text-align: right; color: var(--brick); font-weight: 650; }
-  .era { display: block; color: var(--muted); font-weight: 500; font-size: 0.92rem; }
-  details { border: 1px solid var(--line); background: var(--sheet); }
-  details[open], li:target details { border-color: var(--teal); }
-  summary { display: block; position: relative; cursor: pointer; padding: 0.7rem 3rem 0.8rem 1.1rem; list-style: none; }
+  li::after { content: ''; position: absolute; top: 1.4rem; left: calc(13rem - 5px); width: 12px; height: 12px; border-radius: 50%; background: var(--brick); box-shadow: 0 0 0 4px var(--paper); }
+  .year { padding: 0.9rem 2.4rem 0 0; text-align: right; color: var(--brick); font-weight: 700; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+  .era { display: block; color: var(--muted); font-weight: 500; font-size: 0.85rem; margin-top: 0.1rem; }
+  details {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--sheet);
+    box-shadow: var(--shadow-xs);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  details:hover { border-color: rgba(15, 76, 92, 0.25); box-shadow: var(--shadow-sm); }
+  details[open], li:target details { border-color: rgba(15, 76, 92, 0.42); box-shadow: var(--shadow-sm); }
+  summary { display: block; position: relative; cursor: pointer; padding: 0.85rem 3rem 0.9rem 1.2rem; list-style: none; }
   summary::-webkit-details-marker { display: none; }
-  summary::after { content: ''; position: absolute; top: 1.25rem; right: 1.3rem; width: 0.55rem; height: 0.55rem; border: solid var(--teal); border-width: 0 2px 2px 0; transform: rotate(45deg); }
-  details[open] summary::after { transform: rotate(225deg); }
-  .meta, .related { display: flex; align-items: center; gap: 0.2rem 0.9rem; flex-wrap: wrap; font-size: 0.9rem; color: var(--muted); }
-  .core { color: var(--brick); font-weight: 650; }
-  strong { display: block; font: 600 1.27rem/1.4 var(--serif); color: var(--teal); margin-top: 0.25rem; }
-  summary:hover strong { text-decoration: underline; text-underline-offset: 0.18em; }
-  .explanation { margin: 0 1.1rem 0.65rem; border-top: 1px solid var(--line); }
-  p { margin: 0.6rem 0; max-width: var(--measure); }
-  b { color: var(--brick); font-size: 0.93rem; }
-  p b { margin-right: 0.8rem; }
-  .related a { padding-block: 0.4rem; font-size: 0.96rem; font-weight: 600; }
-  .study { border-top: 1px solid var(--line); margin-top: 0.4rem; padding-top: 0.35rem; }
+  summary::after { content: ''; position: absolute; top: 1.35rem; right: 1.35rem; width: 0.5rem; height: 0.5rem; border: solid var(--muted); border-width: 0 1.8px 1.8px 0; transform: rotate(45deg); transition: transform 0.18s ease, border-color 0.15s ease; }
+  details[open] summary::after { transform: rotate(225deg); border-color: var(--teal); top: 1.55rem; }
+  .meta, .related { display: flex; align-items: center; gap: 0.25rem 0.8rem; flex-wrap: wrap; font-size: 0.85rem; color: var(--muted); }
+  .core { color: var(--brick); font-weight: 700; }
+  strong { display: block; font: 700 1.15rem/1.4 var(--serif); color: var(--ink); margin-top: 0.35rem; }
+  summary:hover strong { color: var(--teal); }
+  .explanation { margin: 0 1.2rem 0.85rem; padding-top: 0.25rem; border-top: 1px solid var(--line); }
+  p { margin: 0.65rem 0; max-width: var(--measure); }
+  b { color: var(--brick); font-size: 0.88rem; }
+  p b { margin-right: 0.7rem; }
+  .related a { padding-block: 0.35rem; font-size: 0.9rem; font-weight: 600; text-decoration: none; }
+  .related a:hover { text-decoration: underline; }
+  .study { border-top: 1px solid var(--line); margin-top: 0.5rem; padding-top: 0.4rem; }
   @media (max-width: 48rem) {
-    li { display: block; padding-left: 1.4rem; }
+    li { display: block; padding-left: 1.45rem; }
     li::before { left: 0.5rem; }
-    li::after { left: calc(0.5rem - 5px); top: 0.8rem; }
+    li::after { left: calc(0.5rem - 5px); top: 0.85rem; }
     .year { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.75rem; padding: 0.35rem 0 0.5rem; text-align: left; }
-    summary { padding: 0.75rem 2.25rem 0.75rem 0.8rem; }
-    summary::after { right: 0.95rem; }
-    .explanation { margin-inline: 0.8rem; }
+    summary { padding: 0.8rem 2.35rem 0.85rem 0.95rem; }
+    summary::after { right: 1rem; }
+    .explanation { margin-inline: 0.95rem; }
   }
   @media print {
     li { break-inside: avoid; display: block; padding: 0.6rem 0; border-bottom: 1px solid #ccc; }
     li::before, li::after, summary::after { display: none; }
     .year { padding: 0; text-align: left; }
     .era { display: inline; margin-left: 1rem; }
-    .timeline details { display: block; border: none; }
+    .timeline details { display: block; border: none; box-shadow: none; }
     .meta { display: none; }
     .explanation { margin: 0; border: none; }
     strong { font-size: 11pt; }

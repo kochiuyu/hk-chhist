@@ -88,28 +88,30 @@ const groups = [
 </Base>
 
 <style>
-  .overview { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
-  nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
-  nav a { font-weight: 600; padding: 0.6rem 0; }
-  section { scroll-margin-top: 1rem; }
-  .progress-box { margin: 0; border-top: 3px solid var(--brick); padding: 1rem 1.25rem; }
-  .progress-box h2 { margin-top: 0; font-size: 1.35rem; }
-  .progress-box .note { font-size: 0.95rem; margin: 0.75rem 0 0; }
-  .page-actions { justify-content: space-between; margin-top: 0.6rem; }
-  [data-clear-progress] { border: none; font-size: 0.95rem; background: transparent; color: var(--brick); padding-inline: 0; text-decoration: underline; }
+  .overview { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 2rem; align-items: start; }
+  nav { display: flex; flex-wrap: wrap; gap: 0.35rem 1.25rem; }
+  nav a { font-weight: 600; padding: 0.5rem 0; text-decoration: none; }
+  nav a:hover { text-decoration: underline; }
+  section { scroll-margin-top: 7.5rem; }
+  .progress-box { margin: 0; padding: 1.25rem 1.4rem; }
+  .progress-box h2 { margin-top: 0; font-size: 1.22rem; }
+  .progress-box .note { font-size: 0.9rem; margin: 0.75rem 0 0; }
+  .page-actions { justify-content: space-between; margin-top: 0.75rem; }
+  [data-clear-progress] { border: none; font-size: 0.9rem; background: transparent; color: var(--brick); padding-inline: 0; box-shadow: none; text-decoration: underline; }
+  [data-clear-progress]:hover { background: transparent; color: var(--brick); box-shadow: none; transform: none; }
   [data-erase] { background: var(--brick); border-color: var(--brick); }
   [data-missed-count] { color: var(--brick); }
   .mixed { grid-template-columns: repeat(3, 1fr); }
-  .mixed h3 { font-size: 1.45rem; }
-  .mixed .card { background: #e3ebe7; }
+  .mixed h3 { font-family: var(--serif); font-size: 1.32rem; }
+  .mixed .card { background: linear-gradient(145deg, #f2f8f9 0%, #e8f2f4 100%); border-color: rgba(15, 76, 92, 0.14); }
   .card :global(svg) { color: var(--teal); }
-  .card .kicker { font-size: 0.78rem; letter-spacing: 0.04em; }
-  .total { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; margin-top: auto; color: var(--teal); }
-  .total span:last-child { font-size: 1.3rem; }
-  .card [data-set-progress] { border-top: 1px solid var(--line); padding-top: 0.45rem; font-size: 0.95rem; }
+  .card .kicker { font-size: 0.75rem; letter-spacing: 0.05em; }
+  .total { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; margin-top: auto; color: var(--teal); font-weight: 600; font-size: 0.92rem; }
+  .total span:last-child { font-size: 1.15rem; }
+  .card [data-set-progress] { border-top: 1px solid var(--line); padding-top: 0.5rem; font-size: 0.9rem; }
   @media (max-width: 54rem) {
-    .overview { grid-template-columns: 1fr; gap: 1rem; }
-    .progress-box { padding: 0.85rem; }
+    .overview { grid-template-columns: 1fr; gap: 1.25rem; }
+    .progress-box { padding: 1rem 1.15rem; }
   }
   @media (max-width: 36rem) {
     .mixed { grid-template-columns: 1fr; }

@@ -68,11 +68,27 @@ const [search, conceal, show, reveal] = {
     .filters.noStrand:has(.query) { grid-template-columns: 0.85fr 1.65fr 1.25fr; }
   }
   .filters > div { min-width: 0; }
-  .actions { display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap; grid-column: 1 / -1; }
-  .actions span { margin-right: auto; }
-  button { padding-inline: 0.8rem; font-size: 1rem; }
-  button:disabled { cursor: default; border: 1px solid var(--line); color: var(--muted); background: transparent; }
-  input::placeholder { color: #625e55; }
+  .actions {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    flex-wrap: wrap;
+    grid-column: 1 / -1;
+    padding-top: 0.65rem;
+    border-top: 1px solid var(--line);
+  }
+  .actions span {
+    margin-right: auto;
+    font-size: 0.88rem;
+    color: var(--muted);
+    background: var(--surface-subtle);
+    padding: 0.28rem 0.72rem;
+    border-radius: var(--radius-pill);
+  }
+  .actions b { color: var(--ink); font-variant-numeric: tabular-nums; }
+  button { padding-inline: 0.9rem; font-size: 0.9rem; min-height: 40px; }
+  button:disabled { cursor: default; border: 1px solid var(--line); color: var(--muted); background: var(--surface-subtle); opacity: 0.7; }
+  input::placeholder { color: #7b848c; }
   @media (max-width: 48rem) {
     .filters, .filters:has(.query) { grid-template-columns: 1fr 1fr; gap: 0.65rem; }
     .filters.noStrand > div:nth-child(1),
@@ -80,10 +96,10 @@ const [search, conceal, show, reveal] = {
     .filters.noStrand .query { grid-column: 1 / -1; order: 2; }
     .filters.noStrand .actions { order: 3; }
 
-    .actions span { flex-basis: 100%; }
-    .actions button { flex: 1 1 auto; padding-inline: 0.5rem; font-size: 0.95rem; }
+    .actions span { flex-basis: 100%; width: fit-content; }
+    .actions button { flex: 1 1 auto; padding-inline: 0.5rem; font-size: 0.92rem; min-height: 44px; }
   }
   @media (max-width: 22rem) {
-    .filters, .filters:has(.query) { grid-template-columns: 1fr; padding: 0.7rem; }
+    .filters, .filters:has(.query) { grid-template-columns: 1fr; padding: 0.8rem; }
   }
 </style>

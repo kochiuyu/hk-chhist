@@ -76,30 +76,51 @@ const second = locale === 'en' ? 'zh-HK' : 'en';
     padding: 0;
     background: var(--sheet);
     color: var(--ink);
-    border: 0;
-    border-top: 4px solid var(--teal);
-    box-shadow: 0 0.7rem 3rem #00171f38;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    box-shadow: var(--shadow-lg);
     overflow-wrap: anywhere;
     overscroll-behavior: contain;
   }
   .lookup:not([open]) { display: none; }
-  .lookup::backdrop { background: #0a242e63; }
-  .entry { padding: 1.2rem 1.4rem 0.7rem; }
-  form { float: right; margin: -0.35rem -0.45rem 0.25rem 0.7rem; }
-  button { width: 44px; height: 44px; padding: 0; font: 1.7rem/1 var(--sans); border: 1px solid var(--line); }
-  h2 { margin: 0; color: var(--teal); font-size: 1.55rem; }
-  span { color: var(--muted); font-size: 1rem; }
+  .lookup::backdrop {
+    background: rgba(15, 23, 28, 0.36);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+  }
+  .entry { padding: 1.35rem 1.45rem 0.9rem; }
+  form { float: right; margin: -0.2rem -0.25rem 0.25rem 0.7rem; }
+  button {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    font: 1.5rem/1 var(--sans);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-pill);
+    background: var(--surface-subtle);
+    color: var(--ink);
+    box-shadow: none;
+  }
+  button:hover { background: #e6e3da; border-color: var(--line-strong); color: var(--ink); }
+  h2 { margin: 0; color: var(--ink); font-family: var(--serif); font-size: 1.5rem; }
+  span { color: var(--muted); font-size: 0.95rem; }
   p { margin: 0.8rem 0; }
-  .example { background: var(--paper); border-left: 3px solid var(--brick); padding: 0.6rem 0.9rem; }
-  strong { color: var(--brick); font-size: 0.92rem; }
-  .example p { margin: 0.15rem 0 0; }
-  a { display: inline-block; padding: 0.65rem 0; font-weight: 600; }
+  .example {
+    background: var(--brick-soft);
+    border: 1px solid rgba(181, 61, 46, 0.14);
+    border-radius: 12px;
+    padding: 0.75rem 0.95rem;
+  }
+  strong { color: var(--brick); font-size: 0.84rem; font-weight: 700; letter-spacing: 0.03em; }
+  .example p { margin: 0.2rem 0 0; }
+  a { display: inline-block; padding: 0.65rem 0; font-weight: 600; text-decoration: none; }
+  a:hover { text-decoration: underline; }
   @media screen {
     :global(html:has(dialog.lookup[open])) { overflow: hidden; }
   }
   @media (max-width: 32rem) {
-    .lookup { margin: auto 0 0; width: 100%; max-width: 100%; border-radius: 0.8rem 0.8rem 0 0; }
-    .entry { padding-bottom: max(0.7rem, env(safe-area-inset-bottom)); }
+    .lookup { margin: auto 0 0; width: 100%; max-width: 100%; border-radius: 18px 18px 0 0; }
+    .entry { padding-bottom: max(0.85rem, env(safe-area-inset-bottom)); }
   }
   @media print {
     .lookup::backdrop { display: none; }

@@ -30,11 +30,14 @@ const src = portrait ? import.meta.env.BASE_URL + portrait.file : '';
     height: auto;
     aspect-ratio: 4 / 5;
     object-fit: cover;
-    background: #efe9dd;
+    background: var(--surface-subtle);
     border: 1px solid var(--line);
+    border-radius: 12px;
   }
   .figure-portrait.profile {
     max-width: 16rem;
-    margin: 0.8rem 0 0.4rem;
+    margin: 0.85rem 0 0.5rem;
+    border-radius: 16px;
+    box-shadow: var(--shadow-sm);
   }
 </style>

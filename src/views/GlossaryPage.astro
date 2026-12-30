@@ -60,9 +60,15 @@ const entries = allGlossary.map((term) => {
 </Base>
 
 <style>
-  .card { scroll-margin-top: 1rem; }
-  .card:target { outline: 3px solid var(--brick); outline-offset: 2px; border-top-color: var(--brick); }
+  .card { scroll-margin-top: 7.5rem; }
+  .card:target { border-color: var(--brick); box-shadow: 0 0 0 3px rgba(181, 61, 46, 0.16), var(--shadow-md); }
   [data-memory] p + p { margin-top: 0.65rem; }
-  .example { border-left: 3px solid var(--line); padding-left: 0.75rem; }
-  .example strong { display: block; font-size: 0.93rem; color: var(--brick); }
+  .example {
+    background: var(--brick-soft);
+    border: 1px solid rgba(181, 61, 46, 0.12);
+    border-radius: 10px;
+    padding: 0.65rem 0.85rem;
+    font-size: 0.94rem;
+  }
+  .example strong { display: block; font-size: 0.82rem; font-weight: 700; color: var(--brick); letter-spacing: 0.03em; margin-bottom: 0.15rem; }
 </style>
