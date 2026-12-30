@@ -153,7 +153,7 @@ All 12 Wave 4 strips (60 panels) are merged and wired in `src/data/s1/comics.jso
 
 Wave 4 Antigravity branch: `art/s1-wave4-comics`. Prompt log: [`comics/s1-wave4-prompts-log.md`](./comics/s1-wave4-prompts-log.md). These 12 strips contain 60 panels.
 
-### S2 Wave 1 comic specs (11 — 6/11 Song & Yuan merged on `main`, 5 Ming pending)
+### S2 Wave 1 comic specs (11 — all 11 merged on `main`)
 
 All 38 S2 canonical portraits are already merged on `main`. Output path: `public/images/comics/<slug>/panel-01.jpg` … `panel-05.jpg`.
 
@@ -165,13 +165,13 @@ All 38 S2 canonical portraits are already merged on `main`. Output path: `public
 | 4 | `yuefei-wentianxiang-song` | [`comics/yuefei-wentianxiang-song.md`](./comics/yuefei-wentianxiang-song.md) | 兩宋抗爭：岳飛北伐與文天祥過零丁洋 | `yue-fei`, `wen-tianxiang` | Merged |
 | 5 | `mongol-rise-yelu-chucai` | [`comics/mongol-rise-yelu-chucai.md`](./comics/mongol-rise-yelu-chucai.md) | 鐵木真統一蒙古與耶律楚材理財 | `temujin`, `yelu-chucai` | Merged |
 | 6 | `kublai-yuan-guoshoujing` | [`comics/kublai-yuan-guoshoujing.md`](./comics/kublai-yuan-guoshoujing.md) | 忽必烈建元、行省管治與郭守敬修曆治水 | `kublai`, `guo-shoujing` | Merged |
-| 7 | `zhuyuanzhang-founding-ming` | [`comics/zhuyuanzhang-founding-ming.md`](./comics/zhuyuanzhang-founding-ming.md) | 元末群雄與明朝建立：朱元璋、張士誠與徐達 | `zhu-yuanzhang`, `zhang-shicheng`, `xu-da` | Spec ready |
-| 8 | `jianwen-yongle-jingnan` | [`comics/jianwen-yongle-jingnan.md`](./comics/jianwen-yongle-jingnan.md) | 建文削藩、靖難之役與永樂遷都 | `jianwen`, `yongle` | Spec ready |
-| 9 | `zhenghe-maritime-voyages` | [`comics/zhenghe-maritime-voyages.md`](./comics/zhenghe-maritime-voyages.md) | 鄭和七下西洋 | `yongle`, `zheng-he` | Spec ready |
-| 10 | `yuqian-qijiguang-defence` | [`comics/yuqian-qijiguang-defence.md`](./comics/yuqian-qijiguang-defence.md) | 明代邊防：于謙保衛北京與戚繼光抗倭守長城 | `yu-qian`, `qi-jiguang` | Spec ready |
-| 11 | `zhangjuzheng-ricci-late-ming` | [`comics/zhangjuzheng-ricci-late-ming.md`](./comics/zhangjuzheng-ricci-late-ming.md) | 萬曆改革與西學東漸：張居正一條鞭法與利瑪竇來華 | `zhang-juzheng`, `matteo-ricci` | Spec ready |
+| 7 | `zhuyuanzhang-founding-ming` | [`comics/zhuyuanzhang-founding-ming.md`](./comics/zhuyuanzhang-founding-ming.md) | 元末群雄與明朝建立：朱元璋、張士誠與徐達 | `zhu-yuanzhang`, `zhang-shicheng`, `xu-da` | Merged |
+| 8 | `jianwen-yongle-jingnan` | [`comics/jianwen-yongle-jingnan.md`](./comics/jianwen-yongle-jingnan.md) | 建文削藩、靖難之役與永樂遷都 | `jianwen`, `yongle` | Merged |
+| 9 | `zhenghe-maritime-voyages` | [`comics/zhenghe-maritime-voyages.md`](./comics/zhenghe-maritime-voyages.md) | 鄭和七下西洋 | `yongle`, `zheng-he` | Merged |
+| 10 | `yuqian-qijiguang-defence` | [`comics/yuqian-qijiguang-defence.md`](./comics/yuqian-qijiguang-defence.md) | 明代邊防：于謙保衛北京與戚繼光抗倭守長城 | `yu-qian`, `qi-jiguang` | Merged |
+| 11 | `zhangjuzheng-ricci-late-ming` | [`comics/zhangjuzheng-ricci-late-ming.md`](./comics/zhangjuzheng-ricci-late-ming.md) | 萬曆改革與西學東漸：張居正一條鞭法與利瑪竇來華 | `zhang-juzheng`, `matteo-ricci` | Merged |
 
-S2 Wave 1 branch: `art/s2-wave1-comics`. Prompt log (30/55 so far): [`comics/s2-wave1-prompts-log.md`](./comics/s2-wave1-prompts-log.md). These 11 strips contain 55 panels.
+S2 Wave 1 branch: `main` (originally `art/s2-wave1-comics`). Prompt log (55/55 complete): [`comics/s2-wave1-prompts-log.md`](./comics/s2-wave1-prompts-log.md). These 11 strips contain 55 panels.
 
 ### S2 Wave 2 comic specs (7 — ready to generate)
 

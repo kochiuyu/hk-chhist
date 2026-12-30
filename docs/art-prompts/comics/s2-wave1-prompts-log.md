@@ -1,14 +1,13 @@
-# S2 Wave 1 Comic Panels — Prompt Log (30/55 — Song & Yuan complete)
+# S2 Wave 1 Comic Panels — Prompt Log (55/55 — complete)
 
-- **Specs:** 6 Song & Yuan specs completed (`#1 chenqiao-song-founding` through `#6 kublai-yuan-guoshoujing`, 30 panels) out of 11 Wave 1 specs under `docs/art-prompts/comics/` (`#7`–`#11` Ming, 25 panels remaining)
+- **Specs:** All 11 S2 Wave 1 specs completed (`#1 chenqiao-song-founding` through `#6 kublai-yuan-guoshoujing` Song & Yuan, and `#7 zhuyuanzhang-founding-ming` through `#11 zhangjuzheng-ricci-late-ming` Ming — 55 panels total) under `docs/art-prompts/comics/`
 - **Branch:** `main` (direct push per user instruction)
 - **Date (HKT):** `2026-12-30` (UTC+8)
 - **Output Path:** `public/images/comics/<slug>/panel-01.jpg` … `panel-05.jpg` (`1152×864` px, 4:3 baseline RGB JPEG, quality `90`, `progressive=False`)
 - **Generator / Model:** Antigravity `generate_image` (`AspectRatio: "4:3"`, image-conditioned with canonical portraits in `public/images/figures/<id>.jpg`)
 - **Post-Processing:** Python Pillow — `ImageOps.fit(img.convert("RGB"), (1152, 864), method=Image.Resampling.LANCZOS, centering=(0.5, 0.5))`, saved as baseline JPEG (`quality=90, optimize=True, progressive=False`).
-- **Status:** In progress (`30/55` panels saved, verified, visually inspected on draft safe-zone QA sheets, and wired for `#1`–`#6` Song & Yuan; `#7`–`#11` Ming 25 panels pending image-generation quota reset).
-- **Note on verbatim logs:** 25/30 completed panels (`#1`–`#5`, P1–P5) include exact verbatim prompts directly recorded from the generation calls. The 5 panels of `#6 kublai-yuan-guoshoujing` (P1–P5) were generated immediately before session context compaction and are recorded below with exact artifact filenames, HKT timestamps, model/settings, and canonical portrait references; their original prompt text was not retained on disk after compaction and is not paraphrased as verbatim.
-
+- **Status:** Complete (`55/55` panels saved, visually QA-inspected, verified `1152×864` baseline RGB JPEG, and wired in `src/data/s2/comics.json` with toggleable trilingual dramatised dialogue).
+- **Note on verbatim logs:** 50/55 panels (`#1`–`#5` and `#7`–`#11`, P1–P5) include exact verbatim prompts directly recorded from the generation calls. The 5 panels of `#6 kublai-yuan-guoshoujing` (P1–P5) were generated immediately before session context compaction and are recorded below with exact artifact filenames, HKT timestamps, model/settings, and canonical portrait references; their original prompt text was not retained on disk after compaction and is not paraphrased as verbatim.
 ---
 
 ## #1 `chenqiao-song-founding` — 後周整軍與趙匡胤陳橋建宋（954–963 年） (5/5)
@@ -372,5 +371,325 @@ Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 pa
 - **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
 - **Reference Portrait(s):** `public/images/figures/guo-shoujing.jpg`
 - **Verbatim Prompt:** *(Preceded context compaction; original prompt string not retained on disk. Panel generated in the unified HK manhua `港漫` ink-wash 4:3 text-free style per `docs/art-prompts/comics/kublai-yuan-guoshoujing.md` Panel 5.)*
+
+---
+
+## #7 `zhuyuanzhang-founding-ming` — 元末群雄與明朝建立：朱元璋、張士誠與徐達（1356–1382 年） (5/5)
+
+### 1. `public/images/comics/zhuyuanzhang-founding-ming/panel-01.jpg` — 元末江南爭雄 / Rivals in Jiangnan
+- **Filename:** `zhuyuanzhang-founding-ming/panel-01.jpg`
+- **Source Artifact:** `s2w1_zhuyuanzhang_01_1798609190053.jpg`
+- **Date (HKT):** `2026-12-30 13:39 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/zhu-yuanzhang.jpg`, `public/images/figures/zhang-shicheng.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 borderless split-composition panel with a soft misty vertical atmospheric transition (no hard border or divider frame): bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Match both named figures' faces accurately to the attached reference portraits while keeping them unmistakable from each other. LEFT side: Zhu Yuanzhang (stern heavy craggy naturalistic dignified face, prominent square jaw, austere grey-streaked dark beard, wearing an early plain ochre-and-rust late-Yuan rebel commander tunic and dark cloth commander cap — prior to becoming emperor) standing steadily atop Jiqing's stone city wall gazing across the river, with unnamed river boats and guards of varied ages/faces behind him. RIGHT side: Zhang Shicheng (rounder shrewd merchant-turned-lord face, short dark trimmed beard, rich dark late-Yuan brocade cap with jade clasp, muted plum-and-teal silk robe with light fur trim) overlooking wealthy Pingjiang canal docks with moored wooden cargo junks and unnamed dock guards. Rivals do not share one hall. Leave the top 0–18% strip as open pale-slate sky and mist with zero named faces or clutter in top corners; keep both heads in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. All banners, flags, sails, and stone plaques stay completely blank of writing. Classroom-safe, zero blood and zero gore.
+```
+
+### 2. `public/images/comics/zhuyuanzhang-founding-ming/panel-02.jpg` — 徐達攻克平江 / Xu Da takes Pingjiang
+- **Filename:** `zhuyuanzhang-founding-ming/panel-02.jpg`
+- **Source Artifact:** `s2w1_zhuyuanzhang_02_1798609190688.jpg`
+- **Date (HKT):** `2026-12-30 13:39 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/xu-da.jpg`, `public/images/figures/zhang-shicheng.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 panel: bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Match both named figures accurately to the attached reference portraits. LEFT side: General Xu Da (composed broad dependable military face, neatly trimmed full dark beard, Ming bronze-rimmed iron helmet with crimson tassel, charcoal-iron-and-bronze brigandine armour over deep rust-red tunic) advancing firmly along a breached wet-stone canal-city embankment at Pingjiang, accompanied by unnamed Ming foot soldiers of varied ages/faces advancing past the gate through drifting smoke and dust. RIGHT side: Zhang Shicheng (rounder shrewd face, short dark trimmed beard, dark late-Yuan brocade cap with jade clasp, muted plum-and-teal silk robe with light fur trim) stepping back sombrely in a weary defeated posture before shadowed stone canal arches. Dramatic crisp wet-stone ink washes and drifting pale smoke. Leave the top 0–18% strip as open smoky overcast sky with zero named faces or clutter in top corners; keep both heads in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. All banners, shields, and city gate plaques stay completely blank of writing. Classroom-safe: zero blood, zero gore, zero slaughter, zero burning bodies.
+```
+
+### 3. `public/images/comics/zhuyuanzhang-founding-ming/panel-03.jpg` — 建明與北伐大都 / Founding Ming and taking Dadu
+- **Filename:** `zhuyuanzhang-founding-ming/panel-03.jpg`
+- **Source Artifact:** `s2w1_zhuyuanzhang_03_1798609183499.jpg`
+- **Date (HKT):** `2026-12-30 13:39 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/zhu-yuanzhang.jpg`, `public/images/figures/xu-da.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 borderless split-vista panel blending golden imperial ochre on the left into dusty northern steel-slate mist on the right (no black border or hard frame line): bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Match both named figures accurately to the attached reference portraits. LEFT side: Zhu Yuanzhang as Ming Taizu (stern heavy craggy naturalistic dignified face, prominent square jaw, austere grey-streaked full beard, black Ming yishanguan crown with upturned wings, deep golden-ochre dragon-free plain imperial robe with dark crimson piping) standing resolute atop Nanjing's sunlit palace marble terrace with distant unnamed guards behind him. RIGHT side: General Xu Da (composed broad dependable face, neatly trimmed full dark beard, Ming bronze-rimmed iron helmet with crimson tassel, charcoal-iron-and-bronze brigandine armour over deep rust-red tunic) riding on horseback with advancing columns of unnamed Ming cavalry toward the distant misty monumental stone walls of Yuan Dadu. Leave the top 0–18% strip as open golden-to-slate sky and mist with zero named faces or clutter in top corners; keep both heads in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. All palace plaques, gate plaques, and banners stay completely blank of writing. Classroom-safe, zero blood and zero gore.
+```
+
+### 4. `public/images/comics/zhuyuanzhang-founding-ming/panel-04.jpg` — 廢丞相、六部直屬 / Abolishing the chancellorship
+- **Filename:** `zhuyuanzhang-founding-ming/panel-04.jpg`
+- **Source Artifact:** `s2w1_zhuyuanzhang_04_r1_1798609221945.jpg`
+- **Date (HKT):** `2026-12-30 13:40 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/zhu-yuanzhang.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 panel: bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (warm parchment, slate blue, ochre, deep crimson, bronze, muted jade). Match the named figure accurately to the attached reference portrait. CENTRE-LEFT: Ming Taizu Zhu Yuanzhang (50s–60s, stern heavy craggy naturalistic dignified face, prominent square jaw, austere grey-streaked full beard, black Ming yishanguan crown, deep golden-ochre dragon-free plain imperial robe with dark crimson piping) seated with intense weary focus behind a massive carved dark timber desk piled high with towering stacks of completely blank folded paper memorial booklets, illuminated by a traditional ancient Chinese Ming bronze pedestal candlestick holding a tall red beeswax candle with open flame (strictly no modern glass lamp chimney) against tall dark crimson wooden palace pillars. RIGHT: six unnamed Ming Six-Ministries officials in varied ages/faces wearing black wushamao gauze caps and muted crimson, bronze, or slate robes standing quietly and respectfully below the dais in cool hall shadows, holding blank ivory tablets. Leave the top 0–18% strip as shadowed open upper timber ceiling and warm wall haze with zero named faces in the top corners; keep Zhu Yuanzhang's head in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. Every memorial booklet, scroll, and ivory tablet is completely blank with zero lines of writing. Classroom-safe.
+```
+
+### 5. `public/images/comics/zhuyuanzhang-founding-ming/panel-05.jpg` — 設錦衣衞與集權皇政 / Establishing the Jinyiwei
+- **Filename:** `zhuyuanzhang-founding-ming/panel-05.jpg`
+- **Source Artifact:** `s2w1_zhuyuanzhang_05_1798609181325.jpg`
+- **Date (HKT):** `2026-12-30 13:39 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/zhu-yuanzhang.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 panel: bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (moody Nanjing dusk crimson, charcoal ink wash, warm parchment, slate blue, golden ochre, bronze). Match the named figure accurately to the attached reference portrait. LEFT: Ming Taizu Zhu Yuanzhang (50s–60s, stern heavy craggy naturalistic dignified face, prominent square jaw, austere grey-streaked full beard, black Ming yishanguan crown, deep golden-ochre dragon-free plain imperial robe with dark crimson piping) standing calmly and austerely in front of towering vermilion palace hall doors bathed in twilight shadow. CENTRE and RIGHT: two unnamed Embroidered Uniform Guard (Jinyiwei) officers with distinct faces standing quietly vigilant along the dusk stone courtyard steps wearing dark-crimson plain Ming official coats with modest woven sash belts and black caps (strictly no text badges, no drawn weapons, no swords unsheathed, no chains, no arrest violence). Deep twilight sky overhead. Leave the top 0–18% strip as open dusk slate-crimson sky and quiet upper eaves with zero named faces in top corners; keep Zhu Yuanzhang's head in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. All palace plaques and guard waist tallies remain completely blank. Classroom-safe, zero torture and zero violence.
+```
+
+---
+
+## #8 `jianwen-yongle-jingnan` — 建文削藩、靖難之役與永樂遷都（1398–1421 年） (5/5)
+
+### 1. `public/images/comics/jianwen-yongle-jingnan/panel-01.jpg` — 皇太孫即位削藩 / Jianwen reduces the princes
+- **Filename:** `jianwen-yongle-jingnan/panel-01.jpg`
+- **Source Artifact:** `s2w1_jianwen_01_1798609217619.jpg`
+- **Date (HKT):** `2026-12-30 13:40 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/jianwen.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 panel: bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (gentle morning gold, pale jade, warm parchment, slate blue, soft ink shadow). Match the named figure accurately to the attached reference portrait. LEFT: young Jianwen Emperor Zhu Yunwen (early 20s, smooth clean-shaven earnest youthful face, gentle anxious eyes, tall black Ming yishanguan crown, muted bright-gold and pale jade-trimmed court robe) seated earnestly at a carved palace table in soft morning Nanjing palace light. CENTRE and RIGHT: two unnamed elder Ming civil advisers with distinct faces, greying beards, black wushamao gauze caps, and slate/crimson robes leaning thoughtfully forward holding completely blank rolled silk edicts and pointing quietly across a completely blank wooden frontier table layout (zero writing, zero labels, zero map text). Leave the top 0–18% strip as open soft morning wall haze and quiet upper timber beams with zero named faces in the top corners; keep Jianwen's head in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. Classroom-safe.
+```
+
+### 2. `public/images/comics/jianwen-yongle-jingnan/panel-02.jpg` — 燕王起兵靖難 / Prince of Yan rises
+- **Filename:** `jianwen-yongle-jingnan/panel-02.jpg`
+- **Source Artifact:** `s2w1_jianwen_02_1798609218391.jpg`
+- **Date (HKT):** `2026-12-30 13:40 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/yongle.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 panel: bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (deep crimson, amber-gold, cold winter slate blue, pale parchment snow, bronze). Match the named figure accurately to the attached reference portrait. LEFT: Zhu Di, Prince of Yan (later Yongle Emperor, 50s, broad powerful imposing face, resolute gaze, thick glossy sculpted black beard, black Ming prince cap or iron-trimmed dark cap, dark amber-gold and deep crimson robe worn under a heavy northern sable-trimmed prince war cloak) standing resolutely atop a wintry northern stone rampart gesturing southward against snowy grey Beiping city walls. CENTRE and RIGHT: disciplined ranks of unnamed northern cavalry riders and infantry marching outward from the city gate through cold grey dust and drifting snow flurries, carrying completely blank cloth banners. Leave the top 0–18% strip as open cold wintry slate sky and snow haze with zero named faces or tall banners crowding the top corners; keep Zhu Di's head in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. Classroom-safe: zero blood, zero gore.
+```
+
+### 3. `public/images/comics/jianwen-yongle-jingnan/panel-03.jpg` — 燕軍入金川門 / Entering Jinchuan Gate
+- **Filename:** `jianwen-yongle-jingnan/panel-03.jpg`
+- **Source Artifact:** `s2w1_jianwen_03_1798609220624.jpg`
+- **Date (HKT):** `2026-12-30 13:40 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/yongle.jpg`, `public/images/figures/jianwen.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 panel blending dark crimson urgency on the left into pale ash mist on the right: bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (dark crimson, amber-gold, ash grey, slate blue, pale jade, warm parchment). Match both named figures accurately to the attached reference portraits. LEFT: Zhu Di, Prince of Yan (50s, broad powerful imposing face, thick glossy sculpted black beard, sable-trimmed dark crimson-amber cloak over armour) advancing firmly on horseback or foot through the towering stone archway of Nanjing's Jinchuan Gate (stone gate plaque completely blank) flanked by unnamed soldiers securing the gate calmly without combat carnage. RIGHT: across a distant hazy palace courtyard veiled in drifting grey smoke and mist, the young clean-shaven Jianwen Emperor (early 20s, tall black yishanguan crown, pale jade and bright-gold robe) appears as a faint distant figure pausing and looking back respectfully before fading into the ash mist (keep his fate visually open and mysterious — strictly zero fire deaths, zero flames touching people, zero gore). Leave the top 0–18% strip as open smoky ash sky and pale mist with zero named faces in top corners; keep both heads in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. Classroom-safe.
+```
+
+### 4. `public/images/comics/jianwen-yongle-jingnan/panel-04.jpg` — 內閣初成與疏浚運河 / Grand Secretariat and Huitong Canal
+- **Filename:** `jianwen-yongle-jingnan/panel-04.jpg`
+- **Source Artifact:** `s2w1_jianwen_04_1798609220160.jpg`
+- **Date (HKT):** `2026-12-30 13:40 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/yongle.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 borderless narrative montage panel: bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (warm imperial amber-gold, deep crimson, slate-blue canal water, ochre, warm parchment). Match the named figure accurately to the attached reference portrait. LEFT: the Yongle Emperor Zhu Di (50s, broad powerful imposing face, resolute gaze, thick glossy sculpted black beard, black Ming yishanguan crown, rich dark amber-gold and deep crimson court robe with wide sable trim) conferring calmly beside a timber table piled with completely blank rolled scrolls and folded document stacks, with two unnamed Ming Grand Secretaries (varied ages/faces, wushamao caps, dark crimson/slate robes) listening attentively. CENTRE and RIGHT: opening seamlessly through a wide palace gallery window into a misty slate-blue montage vista of the dredged Huitong Canal where unnamed boatmen steer wooden grain barges northward along neatly banked stone embankments under pale skies. Leave the top 0–18% strip as open soft hall haze and pale sky with zero named faces in top corners; keep Yongle's head in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. All scrolls, barge sails, and canal signs stay completely blank of writing. Classroom-safe.
+```
+
+### 5. `public/images/comics/jianwen-yongle-jingnan/panel-05.jpg` — 營建北京與正式遷都 / Building and moving to Beijing
+- **Filename:** `jianwen-yongle-jingnan/panel-05.jpg`
+- **Source Artifact:** `s2w1_jianwen_05_1798609231265.jpg`
+- **Date (HKT):** `2026-12-30 13:40 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/yongle.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 panel: bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (crisp golden dusk ochre, slate-blue northern sky, warm marble parchment, deep crimson, bronze). Match the named figure accurately to the attached reference portrait. LEFT: the Yongle Emperor Zhu Di (50s, broad powerful imposing face, resolute gaze, thick glossy sculpted black beard, black Ming yishanguan crown, rich dark amber-gold and deep crimson court robe with wide sable trim) standing with commanding poise atop a broad carved white marble palace terrace, looking out across the northern horizon. CENTRE and RIGHT: sweeping tiered golden-glazed palace roofs, vermilion halls, and expansive marble courtyards of the newly completed Ming palace city in Beijing glowing in golden dusk light, with tiny unnamed court attendants standing far back beneath the eaves. Every hall plaque is completely blank. Leave the top 0–18% strip as open crisp slate-blue and golden-dusk sky with zero named faces or tall roof clutter in top corners; keep Yongle's head in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. Classroom-safe.
+```
+
+---
+
+## #9 `zhenghe-maritime-voyages` — 鄭和七下西洋（1405–1433 年） (5/5)
+
+### 1. `public/images/comics/zhenghe-maritime-voyages/panel-01.jpg` — 永樂命使出洋 / Yongle commissions the fleet
+- **Filename:** `zhenghe-maritime-voyages/panel-01.jpg`
+- **Source Artifact:** `s2w1_zhenghe_01_1798609279348.jpg`
+- **Date (HKT):** `2026-12-30 13:41 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/yongle.jpg`, `public/images/figures/zheng-he.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 panel: bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (warm imperial amber-gold, deep crimson, muted jade, slate blue, warm parchment, bronze). Match both named figures accurately to the attached reference portraits with crisp facial contrast (bearded emperor vs clean-shaven admiral). LEFT side: the Yongle Emperor Zhu Di (50s, broad powerful imposing face, thick glossy sculpted black beard, black Ming yishanguan crown, rich dark amber-gold and deep crimson court robe with wide sable trim) standing above carved white marble palace court steps presenting a completely blank rolled yellow silk imperial scroll edict. RIGHT side: Admiral Zheng He (40s–50s, dignified calm commanding completely clean-shaven face, ornate dark crimson-and-gold tall Ming eunuch envoy court hat, deep crimson-and-slate-jade voyage robe with wide bronze-trimmed belt) bowing calmly with composed resolve, reaching to receive the blank scroll. Quiet unnamed Ming court attendants in varied faces stand behind at the flanks. Leave the top 0–18% strip as open pale-gold palace sky and quiet upper eaves with zero named faces in top corners; keep both heads in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. The silk scroll and palace plaques stay completely blank of writing. Classroom-safe.
+```
+
+### 2. `public/images/comics/zhenghe-maritime-voyages/panel-02.jpg` — 寶船啟航南洋 / Setting sail for Southeast Asia
+- **Filename:** `zhenghe-maritime-voyages/panel-02.jpg`
+- **Source Artifact:** `s2w1_zhenghe_02_1798609267997.jpg`
+- **Date (HKT):** `2026-12-30 13:41 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/zheng-he.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 panel: bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (sweeping slate-blue ocean, warm ochre timber, deep crimson cloak, muted jade, parchment sky). Match the named figure accurately to the attached reference portrait. LEFT side: Admiral Zheng He (40s–50s, dignified calm commanding completely clean-shaven face, ornate dark crimson-and-gold tall Ming eunuch envoy court hat, deep crimson-and-slate-jade voyage robe with wide bronze-trimmed belt, crimson outer cloak fluttering in sea breeze) standing steadily at the timber bow rail of a massive Ming treasure ship, looking forward across open sea spray. CENTRE and RIGHT: towering ribbed bamboo-battened canvas sails of multiple multi-masted wooden Ming treasure ships departing misty Yangtze estuary hills across wind-chopped slate-blue water, with unnamed Ming sailors of varied ages/faces hauling rigging across wooden decks. CRITICAL: every single sail, flag, hull, and pennant MUST be 100% solid plain cloth/wood with ZERO Chinese characters (absolutely NO 鄭, NO 明, NO emblems, NO lettering, NO seals). Leave the top 0–18% strip as open pale sea-breeze sky with zero named faces in top corners; keep Zheng He's head in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. Classroom-safe.
+```
+
+### 3. `public/images/comics/zhenghe-maritime-voyages/panel-03.jpg` — 朝貢與互市並行 / Diplomacy and trade aboard
+- **Filename:** `zhenghe-maritime-voyages/panel-03.jpg`
+- **Source Artifact:** `s2w1_zhenghe_03_1798609275832.jpg`
+- **Date (HKT):** `2026-12-30 13:41 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/zheng-he.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 panel: bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (warm sunlight ochre, muted jade and blue-and-white porcelain, deep crimson, warm parchment, bronze, slate blue). Match the named figure accurately to the attached reference portrait. LEFT side: Admiral Zheng He (40s–50s, dignified calm commanding completely clean-shaven face, ornate dark crimson-and-gold tall Ming eunuch envoy court hat, deep crimson-and-slate-jade voyage robe with wide bronze-trimmed belt) extending a gracious welcoming gesture beside Ming attendants displaying folded bolts of unlabelled silk cloth, plain blue-and-white porcelain vases/jars (floral/wave motifs only, no writing), and unlabelled wooden spice chests. RIGHT side: dignified unnamed foreign envoys and merchants from Southeast and South Asia with distinct varied ages/faces wearing rich draped ochre/indigo/emerald textiles and turbans examining the wares warmly beneath sunlit palm-shaded carved stone port arches, with moored treasure ships in the harbour behind. Leave the top 0–18% strip as open warm coastal sky and upper palm fronds haze with zero named faces in top corners; keep Zheng He's head in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. Zero labels on crates, jars, or port signs. Classroom-safe.
+```
+
+### 4. `public/images/comics/zhenghe-maritime-voyages/panel-04.jpg` — 遠航印度洋至東非 / Across the Indian Ocean
+- **Filename:** `zhenghe-maritime-voyages/panel-04.jpg`
+- **Source Artifact:** `s2w1_zhenghe_04_1798609276353.jpg`
+- **Date (HKT):** `2026-12-30 13:41 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/zheng-he.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 panel: bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (dramatic deep indigo twilight ocean, warm brass glow, parchment starlight, ochre timber, deep crimson, slate blue). Match the named figure accurately to the attached reference portrait. LEFT side: Admiral Zheng He (40s–50s, dignified calm commanding completely clean-shaven face, ornate dark crimson-and-gold tall Ming eunuch envoy court hat, deep crimson-and-slate-jade voyage robe with wide bronze-trimmed belt) standing on the ship's upper quarterdeck holding a plain polished wooden-and-brass compass box with a simple needle (CRITICAL: compass ring and dial MUST be completely smooth plain brass/wood with ZERO Chinese characters, ZERO letters, ZERO degree numerals, ZERO engraved markings), with unnamed navigators and lookouts of varied ages scanning the horizon beneath twilight stars. CENTRE and RIGHT: silhouettes of multi-masted Ming treasure ships with completely blank ribbed sails riding a vast deep-indigo Indian Ocean swell against distant arid sandstone coastal cliffs evoking Arabia and East Africa. Leave the top 0–18% strip as open twilight indigo starry sky with zero named faces in top corners; keep Zheng He's head in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. Classroom-safe.
+```
+
+### 5. `public/images/comics/zhenghe-maritime-voyages/panel-05.jpg` — 第七次遠航與明廷轉向 / Seventh voyage and policy shift
+- **Filename:** `zhenghe-maritime-voyages/panel-05.jpg`
+- **Source Artifact:** `s2w1_zhenghe_05_1798609277734.jpg`
+- **Date (HKT):** `2026-12-30 13:41 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/zheng-he.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 panel: bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (reflective late-afternoon dusk golden-slate horizon, muted crimson, weathered ochre timber, slate blue mist, warm parchment). Match the named figure accurately to the attached reference portrait (ONLY Zheng He — strictly DO NOT depict the Yongle Emperor, who died years earlier). LEFT side: Admiral Zheng He (slightly older weathered 50s–60s composure, dignified calm completely clean-shaven face, ornate dark crimson-and-gold tall Ming eunuch envoy court hat, deep crimson-and-slate-jade voyage robe with wide bronze-trimmed belt) standing quietly and reflectively on a weathered wooden harbour pier watching the fleet return home at dusk. CENTRE and RIGHT: anchored multi-masted wooden treasure ships folding their completely blank ribbed sails into harbour mist as unnamed dockhands moor heavy hemp ropes along the stone quay; vast golden-slate sea horizon settling into quiet evening light. All harbour markers, pennants, and sails remain 100% blank. Leave the top 0–18% strip as open golden-slate dusk sky with zero named faces in top corners; keep Zheng He's head in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. Classroom-safe.
+```
+
+---
+
+## #10 `yuqian-qijiguang-defence` — 明代邊防：于謙保衛北京與戚繼光抗倭守長城（1449–1569 年） (5/5)
+
+### 1. `public/images/comics/yuqian-qijiguang-defence/panel-01.jpg` — 土木堡之變與堅守之議 / Tumu Crisis and call to hold Beijing
+- **Filename:** `yuqian-qijiguang-defence/panel-01.jpg`
+- **Source Artifact:** `s2w1_yuqian_01_1798609322039.jpg`
+- **Date (HKT):** `2026-12-30 13:42 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/yu-qian.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 panel: bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (tense slate-grey hall shadow, resolute deep scarlet-vermilion, dark charcoal cloak, warm parchment, bronze). Match the named figure accurately to the attached reference portrait. LEFT side: Ming Minister of War Yu Qian (50s, lean weathered resolute face, neat dark-grey beard, black Ming wushamao gauze cap with horizontal wings, deep scarlet-vermilion Ming official robe worn under a dark wind cloak) standing rock-steady and calm, gesturing firmly downward toward the stone floor to insist on holding Beijing. CENTRE and RIGHT: agitated unnamed Ming courtiers of varied ages/faces in slate, bronze, and muted-crimson robes and wushamao caps leaning anxiously around carved wooden tables holding completely blank rolled memorial scrolls. Leave the top 0–18% strip as open overcast shadowed upper hall beams and pale wall haze with zero named faces in top corners; keep Yu Qian's head in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. All scrolls and plaques remain 100% blank. Classroom-safe.
+```
+
+### 2. `public/images/comics/yuqian-qijiguang-defence/panel-02.jpg` — 北京保衞戰部署 / Defending Beijing’s gates
+- **Filename:** `yuqian-qijiguang-defence/panel-02.jpg`
+- **Source Artifact:** `s2w1_yuqian_02_1798609340692.jpg`
+- **Date (HKT):** `2026-12-30 13:42 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/yu-qian.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 panel: bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (dramatic overcast battlement dusk, slate grey, deep scarlet-vermilion, charcoal cloak, warm ochre grain sacks, parchment). Match the named figure accurately to the attached reference portrait. LEFT side: Ming Minister of War Yu Qian (50s, lean weathered resolute face, neat dark-grey beard, black Ming wushamao gauze cap with horizontal wings, deep scarlet-vermilion Ming official robe with windblown dark cloak) standing atop towering grey-brick Beijing city battlements directing defence with composed resolve. CENTRE and RIGHT: orderly disciplined rows of unnamed Ming defenders armed with plain spears standing outside a massive closed stone Beijing city gate (gate plaque completely blank), alongside wooden supply carts loaded with grain sacks amid northern wind and light dust. Completely blank banners. Leave the top 0–18% strip as open overcast dusk sky with zero named faces in top corners; keep Yu Qian's head in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. Classroom-safe: zero blood, zero gore.
+```
+
+### 3. `public/images/comics/yuqian-qijiguang-defence/panel-03.jpg` — 戚繼光浙江抗倭 / Qi Jiguang defends the coast
+- **Filename:** `yuqian-qijiguang-defence/panel-03.jpg`
+- **Source Artifact:** `s2w1_yuqian_03_1798609327910.jpg`
+- **Date (HKT):** `2026-12-30 13:42 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/qi-jiguang.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 panel: bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (slate-blue sea mist, muted ochre scarf and rice dykes, dark iron-blue brigandine, subtle crimson trim, warm parchment). Match the named figure accurately to the attached reference portrait (ONLY Qi Jiguang — strictly DO NOT depict Yu Qian, who lived a century earlier). LEFT side: Ming general Qi Jiguang (40s–50s, crisp angular weathered face, neat dark moustache and pointed beard, Ming peaked steel helmet with bronze rim, dark-blue-and-iron studded cloth brigandine with ochre scarf and subtle crimson trim) standing along a raised coastal dyke directing cooperative squad drills. CENTRE and RIGHT: a compact disciplined squad of unnamed Ming soldiers of varied ages/faces wearing cloth caps and padded blue/ochre coats drilling together with leafy bamboo-branch poles, round wooden shields, and long halberds along misty Zhejiang coastal rice-field dykes, with faint distant coastal raider ship silhouettes on the foggy horizon. Blank cloth pennants. Leave the top 0–18% strip as open misty coastal sky with zero named faces in top corners; keep Qi Jiguang's head in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. Classroom-safe: training/skirmish stance, zero blood, zero gore.
+```
+
+### 4. `public/images/comics/yuqian-qijiguang-defence/panel-04.jpg` — 整修薊鎮長城與敵臺 / Strengthening the Jizhen Great Wall
+- **Filename:** `yuqian-qijiguang-defence/panel-04.jpg`
+- **Source Artifact:** `s2w1_yuqian_04_1798609320870.jpg`
+- **Date (HKT):** `2026-12-30 13:42 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/qi-jiguang.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 panel: bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (cool northern mountain mist, slate brick grey, warm ochre scarf, dark blue-iron armour, bronze, muted jade ridge pines). Match the named figure accurately to the attached reference portrait (ONLY Qi Jiguang). LEFT side: Ming general Qi Jiguang (40s–50s, crisp angular weathered face, neat dark moustache and pointed beard, Ming peaked steel helmet with bronze rim, dark-blue-and-iron studded cloth brigandine with ochre scarf and subtle crimson trim) pointing thoughtfully along the battlements of a newly reinforced hollow brick Great Wall watchtower. CENTRE and RIGHT: unnamed Ming masons, labourers, and wall sentries lifting carved stone bricks and lime buckets onto the watchtower rampart while the serpentine brick Jizhen Great Wall winds dramatically across steep mist-wrapped northern mountain ridges. All stone bricks and watchtower walls are completely bare with ZERO inscriptions or plaques. Leave the top 0–18% strip as open pale mountain mist and sky with zero named faces in top corners; keep Qi Jiguang's head in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. Classroom-safe.
+```
+
+### 5. `public/images/comics/yuqian-qijiguang-defence/panel-05.jpg` — 京師與邊牆的雙重重擔 / Twin burdens of Ming defence
+- **Filename:** `yuqian-qijiguang-defence/panel-05.jpg`
+- **Source Artifact:** `s2w1_yuqian_05_1798609329335.jpg`
+- **Date (HKT):** `2026-12-30 13:42 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/yu-qian.jpg`, `public/images/figures/qi-jiguang.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 borderless split-era retrospective panel blending dusk crimson mist on the left seamlessly into cool blue-grey mountain haze on the right (no black divider line or frame — they lived a century apart and are NOT meeting in one place): bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (crimson-lit dusk, slate blue, ochre, charcoal iron, warm parchment, bronze). Match both named figures accurately to the attached reference portraits with unmistakable visual distinction (civil wushamao vs iron steel helmet). LEFT side: Minister of War Yu Qian (50s, lean weathered resolute face, neat dark-grey beard, black Ming wushamao gauze cap with horizontal wings, deep scarlet-vermilion robe and dark wind cloak) standing solemnly against towering dusk crimson-lit Beijing battlements. RIGHT side: General Qi Jiguang (40s–50s, crisp angular weathered face, neat dark moustache and pointed beard, Ming peaked steel helmet with bronze rim, dark-blue-and-iron studded cloth brigandine with ochre scarf) standing watch against the sweeping blue-grey serpentine brick Great Wall wrapped in northern mountain mist. Leave the top 0–18% strip as open dusk-to-mist sky with zero named faces in top corners; keep both heads in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. Classroom-safe.
+```
+
+---
+
+## #11 `zhangjuzheng-ricci-late-ming` — 萬曆改革與西學東漸：張居正一條鞭法與利瑪竇來華（1580–1607 年） (5/5)
+
+### 1. `public/images/comics/zhangjuzheng-ricci-late-ming/panel-01.jpg` — 清丈田地整頓吏治 / Land survey and accountability
+- **Filename:** `zhangjuzheng-ricci-late-ming/panel-01.jpg`
+- **Source Artifact:** `s2w1_zhangricci_01_1798609387507.jpg`
+- **Date (HKT):** `2026-12-30 13:43 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/zhang-juzheng.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 borderless interior-to-vista panel: bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (deep crimson-burgundy dusk interior contrasting sunny muted ochre-green farmland, warm parchment, slate blue, bronze). Match the named figure accurately to the attached reference portrait. LEFT side: Senior Grand Secretary Zhang Juzheng (50s, commanding sharp intense face, stern analytical brows, long finely groomed dark beard streaked with silver, formal black Ming wushamao cap, deep crimson-burgundy ministerial robe with jade belt ring) reviewing bundled completely blank paper fiscal ledger rolls inside a shadowed wooden secretariat gallery. CENTRE and RIGHT: opening through a broad window vista onto sunny terraced rural rice fields where unnamed Ming land surveyors of varied ages/faces measure plots using plain wooden measuring rods and taut hemp ropes (zero text, zero written markers). Leave the top 0–18% strip as open shadowed ceiling haze and bright pale sky with zero named faces in top corners; keep Zhang Juzheng's head in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. Every ledger, scroll, and book stays 100% blank. Classroom-safe.
+```
+
+### 2. `public/images/comics/zhangjuzheng-ricci-late-ming/panel-02.jpg` — 一條鞭法推向全國 / Single Whip tax reform
+- **Filename:** `zhangjuzheng-ricci-late-ming/panel-02.jpg`
+- **Source Artifact:** `s2w1_zhangricci_02_1798609389677.jpg`
+- **Date (HKT):** `2026-12-30 13:43 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/zhang-juzheng.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 panel: bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (warm parchment, bronze, deep crimson-burgundy, slate grey, ochre). Match the named figure accurately to the attached reference portrait. LEFT side: Senior Grand Secretary Zhang Juzheng (50s, commanding sharp intense face, stern analytical brows, long finely groomed dark beard streaked with silver, formal black Ming wushamao cap, deep crimson-burgundy ministerial robe with jade belt ring) standing composedly inspecting completely blank treasury balance sheets held in his hands. CENTRE and RIGHT: a clean timber Ming treasury counter with traditional hanging brass balance scales and neat trays of completely smooth plain boat-shaped silver ingots (CRITICAL: silver ingots, brass scale bars, weights, and ledgers MUST be 100% smooth and blank with ZERO stamps, ZERO Chinese characters, ZERO numerals, ZERO inscriptions), while unnamed Ming clerks weigh ingots calmly and ordinary taxpayers wait in an orderly line behind. Leave the top 0–18% strip as open pale shadowed hall wall and upper timber haze with zero named faces in top corners; keep Zhang Juzheng's head in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. Classroom-safe.
+```
+
+### 3. `public/images/comics/zhangjuzheng-ricci-late-ming/panel-03.jpg` — 利瑪竇抵澳習儒學 / Matteo Ricci arrives in Macao
+- **Filename:** `zhangjuzheng-ricci-late-ming/panel-03.jpg`
+- **Source Artifact:** `s2w1_zhangricci_03_1798609399941.jpg`
+- **Date (HKT):** `2026-12-30 13:43 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/matteo-ricci.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 panel: bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (soft coastal ochre, slate-indigo, muted plum, warm parchment, bronze, sea mist). Match the named figure accurately to the attached reference portrait. LEFT side: Italian Jesuit scholar Matteo Ricci (40s–50s, unmistakably European features, curly brown-and-silver beard and moustache, tall dark silk Ming literati fangjin square cap, muted slate-indigo and plum Ming daopao wide-sleeved robe) stepping quietly beside sunlit coastal arched stone cloisters evoking early Macao, cradling a completely smooth unlabelled wooden sphere globe (CRITICAL: zero map text, zero latitude labels, zero numbers, zero lines of writing on globe). CENTRE and RIGHT: misty coastal bay of Macao with distant wooden Ming junks (blank ribbed sails), tiled hillside roofs blending Chinese and southern port stone walls, and unnamed harbour porters of varied ages carrying cargo calmly. Leave the top 0–18% strip as open soft coastal morning sky with zero named faces in top corners; keep Matteo Ricci's head in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. Classroom-safe.
+```
+
+### 4. `public/images/comics/zhangjuzheng-ricci-late-ming/panel-04.jpg` — 居留北京與合譯《幾何原本》 / Beijing and Euclid’s Elements
+- **Filename:** `zhangjuzheng-ricci-late-ming/panel-04.jpg`
+- **Source Artifact:** `s2w1_zhangricci_04_1798609390325.jpg`
+- **Date (HKT):** `2026-12-30 13:43 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/matteo-ricci.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 panel: bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (quiet sunlit warm parchment, slate-indigo, muted plum, teal-grey, ochre timber, bronze). Match the named figure accurately to the attached reference portrait. LEFT side: Italian Jesuit scholar Matteo Ricci (40s–50s, unmistakably European features, curly brown-and-silver beard and moustache, tall dark silk Ming literati fangjin square cap, muted slate-indigo and plum Ming daopao wide-sleeved robe) seated at a broad carved library desk beside a plain unlabelled wooden globe, using a brass-and-wood geometric divider compass over a flat parchment sheet that shows ONLY two very faint abstract unlabelled triangle and circle line sketches (CRITICAL: STRICTLY ZERO letters like A/B/C, ZERO Chinese characters, ZERO numerals, ZERO writing anywhere). RIGHT side: ONE unnamed Ming scholar (middle-aged Chinese gentleman in muted teal-grey daopao robe and dark scholar cap, clearly distinct from Matteo Ricci) leaning thoughtfully forward across the desk beside porcelain brush rests, inkstone, and blank closed thread-bound paper volumes. Soft lattice-window sunlight illuminates the quiet Beijing library interior. Leave the top 0–18% strip as open quiet sunlit wall and upper wooden shelves with zero named faces in top corners; keep both heads in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. Classroom-safe.
+```
+
+### 5. `public/images/comics/zhangjuzheng-ricci-late-ming/panel-05.jpg` — 晚明財政危機與交流餘韻 / Late-Ming strain and scholarly legacy
+- **Filename:** `zhangjuzheng-ricci-late-ming/panel-05.jpg`
+- **Source Artifact:** `s2w1_zhangricci_05_1798609387368.jpg`
+- **Date (HKT):** `2026-12-30 13:43 HKT`
+- **Model / Settings:** Antigravity `generate_image` (`AspectRatio: "4:3"`) → Pillow `1152×864` baseline RGB JPG (`quality=90`)
+- **Reference Portrait(s):** `public/images/figures/zhang-juzheng.jpg`, `public/images/figures/matteo-ricci.jpg`
+- **Verbatim Prompt:**
+
+```text
+Traditional Hong Kong manhua (港漫) historical comic illustration, wide 4:3 borderless split-era retrospective panel blending moody burgundy-and-slate dusk clouds on the left seamlessly into quiet indigo starlit sky on the right (no black divider line or frame — Zhang died in 1582, the year Ricci reached Macao, so they are NOT meeting): bold crisp black ink brushwork linework, expressive hatching, dramatic ink-wash shading, muted historical palette (deep crimson-burgundy, slate-indigo, muted plum, ochre, bronze, parchment starlight). Match both named figures accurately to the attached reference portraits with unmistakable visual contrast in face, beard, hat, and robe. LEFT side: Senior Grand Secretary Zhang Juzheng (50s, sharp intense Chinese features, long silver-streaked dark beard, formal black Ming wushamao winged cap, deep crimson-burgundy ministerial robe) silhouetted sternly against dusk clouds looming over distant northern frontier walls. RIGHT side: Italian Jesuit scholar Matteo Ricci (40s–50s, European features, curly brown-silver beard, tall dark Ming fangjin square cap, slate-indigo and plum daopao robe) standing calmly holding a completely smooth blank wooden globe beside curved starlit Beijing library eaves. Leave the top 0–18% strip as open dusk-to-starlit sky with zero named faces in top corners; keep both heads in the middle band (y 22–72%) with quiet lower-left and lower-right margins. COMPLETELY TEXT-FREE: STRICTLY NO text, NO Chinese characters, NO English letters, NO numerals, NO speech bubbles, NO narration boxes, NO captions, NO sound effects, NO watermarks, NO borders, NO panel frames. Classroom-safe.
+```
 
 ---
