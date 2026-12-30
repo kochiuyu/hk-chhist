@@ -2420,7 +2420,7 @@ for (const topicId of curriculumTopicIds) {
   if (!quizzes.sets.some((set) => set.id === `topic-${topicId}`)) fail(`missing topic quiz ${topicId}`);
 }
 
-const requiredUi = ['navS1', 'navS2', 'navS3', 'navTimeline', 'navFigures', 'navComics', 'navGlossary', 'navSimulations', 'navRevision', 'checkAnswer', 'reset', 'retryMissed', 'clearProgress', 'filterGrade', 'startS2', 'startS3'];
+const requiredUi = ['navS1', 'navS2', 'navS3', 'navTimeline', 'navEvents', 'navFigures', 'navComics', 'navGlossary', 'navSimulations', 'navRevision', 'checkAnswer', 'reset', 'retryMissed', 'clearProgress', 'filterGrade', 'startS2', 'startS3'];
 for (const key of requiredUi) {
   if (!isLocalized(ui[key])) fail(`UI key ${key} incomplete`);
 }
@@ -2940,6 +2940,55 @@ for (const unit of mockGroups) {
   });
 }
 if (remainingChallenges.size) fail('orphan data-based exercise ' + [...remainingChallenges].join(', '));
+
+const importantEvents = readJson('src/data/important-events.json');
+const extraExpected = [
+  'feudal-effects-841bc',
+  'zhao-riding',
+  'qin-fall-207bc',
+  'han-founding-wu-154bc',
+  'nanyue-annexed',
+  'three-kingdoms-196',
+  'battle-yiling',
+  'gaopingling',
+  'yongjia-311',
+  'kumarajiva-changan',
+  'jin-nanbeichao-577',
+  'tang-founding-612',
+  'jiangdu-mutiny',
+  'late-tang-805',
+];
+if (!Array.isArray(importantEvents.extraEventIds) || importantEvents.extraEventIds.join() !== extraExpected.join()) {
+  fail('important-events.json extraEventIds must list the agreed S1 supplementary events in order');
+}
+const timelineById = new Map(
+  ['s1', 's2', 's3'].flatMap((grade) => grades[grade].timeline.map((event) => [event.id, { ...event, grade }])),
+);
+const comicById = new Map(
+  ['s1', 's2', 's3'].flatMap((grade) => grades[grade].comics.map((comic) => [comic.id, comic])),
+);
+const dedicatedComicEvents = new Set(
+  ['s1', 's2', 's3'].flatMap((grade) => grades[grade].comics.map((comic) => comic.timelineEventId).filter(Boolean)),
+);
+for (const id of importantEvents.extraEventIds ?? []) {
+  const event = timelineById.get(id);
+  if (!event) fail(`important extra event ${id} is missing from the timeline`);
+  else if (event.grade !== 's1') fail(`important extra event ${id} must come from the S1 timeline`);
+  else if (event.level !== 'supplement') fail(`important extra event ${id} must remain a supplementary timeline event`);
+}
+if (!importantEvents.relatedComics || typeof importantEvents.relatedComics !== 'object' || Array.isArray(importantEvents.relatedComics)) {
+  fail('important-events.json relatedComics must be an object');
+} else {
+  for (const [eventId, comicId] of Object.entries(importantEvents.relatedComics)) {
+    const event = timelineById.get(eventId);
+    if (!event) fail(`related comic mapping uses unknown event ${eventId}`);
+    else if (event.level !== 'core' && !extraExpected.includes(eventId)) {
+      fail(`related comic mapping ${eventId} is not an important event`);
+    }
+    if (dedicatedComicEvents.has(eventId)) fail(`related comic mapping ${eventId} already has its own strip`);
+    if (!comicById.has(comicId)) fail(`related comic mapping ${eventId} uses unknown comic ${comicId}`);
+  }
+}
 
 if (errors.length) {
   console.error(`check failed with ${errors.length} error(s):`);

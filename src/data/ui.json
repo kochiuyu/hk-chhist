@@ -169,6 +169,7 @@
   "navS2": { "zh-HK": "中二", "zh-CN": "中二", "en": "S2" },
   "navS3": { "zh-HK": "中三", "zh-CN": "中三", "en": "S3" },
   "navTimeline": { "zh-HK": "年表", "zh-CN": "年表", "en": "Timeline" },
+  "navEvents": { "zh-HK": "重要事件", "zh-CN": "重要事件", "en": "Important events" },
   "navFigures": { "zh-HK": "人物", "zh-CN": "人物", "en": "Figures" },
   "navGlossary": { "zh-HK": "詞彙", "zh-CN": "词汇", "en": "Glossary" },
   "navSimulations": { "zh-HK": "地圖模擬", "zh-CN": "地图模拟", "en": "Simulations" },
@@ -362,5 +363,16 @@
   "diagramInspectBody": { "zh-HK": "點擊或用鍵盤選取圖中的等級、官署、工程部件或步驟，這裏會顯示簡短說明。", "zh-CN": "点击或用键盘选取图中的等级、官署、工程部件或步骤，这里会显示简短说明。", "en": "Select a rank, office, work or step in the diagram to read a short note here." },
   "diagramOpenLesson": { "zh-HK": "回到課題", "zh-CN": "回到课题", "en": "Open the lesson" },
   "diagramShow": { "zh-HK": "打開示意圖", "zh-CN": "打开示意图", "en": "Open the diagram" },
-  "diagramScrollHint": { "zh-HK": "窄螢幕可左右滑動查看全圖。", "zh-CN": "窄屏幕可左右滑动查看全图。", "en": "On a narrow screen, swipe sideways to see the full diagram." }
+  "diagramScrollHint": { "zh-HK": "窄螢幕可左右滑動查看全圖。", "zh-CN": "窄屏幕可左右滑动查看全图。", "en": "On a narrow screen, swipe sideways to see the full diagram." },
+  "eventsIntro": { "zh-HK": "按歷史時期列出中一至中三的重點年表事件，以及已補入的中一補充事件。日期和事件名稱取自本站年表，方便對照其後的人物與港漫工作。", "zh-CN": "按历史时期列出中一至中三的重点年表事件，以及已补入的中一补充事件。日期和事件名称取自本站年表，方便对照其后的人物与港漫工作。", "en": "These tables list the core timeline events for each S1–S3 period, together with the extra S1 events added for later figure and comic work. Dates and titles come from the site timeline." },
+  "eventsNote": { "zh-HK": "現有 {n} 項重要事件。港漫一欄標示是否已有漫畫；若事件收錄在相關港漫之內，也會連到該篇。", "zh-CN": "现有 {n} 项重要事件。港漫一栏标示是否已有漫画；若事件收录在相关港漫之内，也会连到该篇。", "en": "There are {n} important events. The comic column shows whether a strip already exists, including when the event is covered inside a related comic." },
+  "eventsPeriodNav": { "zh-HK": "時期導覽", "zh-CN": "时期导览", "en": "Period guide" },
+  "eventsPeriodCount": { "zh-HK": "本時期 {n} 項", "zh-CN": "本时期 {n} 项", "en": "{n} events in this period" },
+  "eventsDate": { "zh-HK": "年份", "zh-CN": "年份", "en": "Date" },
+  "eventsEvent": { "zh-HK": "事件", "zh-CN": "事件", "en": "Event" },
+  "eventsComic": { "zh-HK": "港漫", "zh-CN": "港漫", "en": "Comic" },
+  "eventsComicOwn": { "zh-HK": "已有港漫", "zh-CN": "已有港漫", "en": "Comic available" },
+  "eventsComicRelated": { "zh-HK": "見相關港漫", "zh-CN": "见相关港漫", "en": "Covered in a related comic" },
+  "eventsComicNone": { "zh-HK": "尚未有港漫", "zh-CN": "尚未有港漫", "en": "No comic yet" },
+  "eventsAllLink": { "zh-HK": "重要事件表", "zh-CN": "重要事件表", "en": "Important events tables" }
 }

@@ -387,6 +387,25 @@ async function checkFilters(page, root) {
   }
 }
 
+async function checkEvents(page, root) {
+  const eventsNav = page.locator('#main-menu a[href$="/events/"]');
+  assert.equal(await eventsNav.count(), 1);
+  await page.goto(root + 'events/');
+  assert.equal(await page.locator('#main-menu a[aria-current="page"]').getAttribute('href'), new URL(root + 'events/').pathname);
+  assert.equal(await page.locator('h1').innerText(), root.includes('/en/') ? 'Important events' : '重要事件');
+  assert.equal(await page.locator('.period-block').count(), 9);
+  assert.equal(await page.locator('#event-row-feudal-effects-841bc').count(), 1);
+  assert.equal(await page.locator('#event-row-late-tang-805').count(), 1);
+  assert.equal(await page.locator('#event-row-plural-unity-7000bc').count(), 0);
+  const qingNone = page.locator('#period-qing td').filter({ hasText: root.includes('/en/') ? 'No comic yet' : '尚未有港漫' });
+  assert((await qingNone.count()) > 0);
+  await page.locator('#event-row-xia-start a[href*="/comics/yu-shang-dynasties/"]').first().click();
+  await page.waitForURL(root + 'comics/yu-shang-dynasties/');
+  await page.goto(root + 'events/');
+  await page.locator('#event-row-shang-start a[href*="/comics/yu-shang-dynasties/"]').first().click();
+  await page.waitForURL(root + 'comics/yu-shang-dynasties/');
+}
+
 async function checkTimeline(page, root) {
   await page.goto(root + 'timeline/');
   const rows = page.locator('.timeline [data-item]');
@@ -1083,6 +1102,7 @@ try {
     await checkMaps(page, root);
     await checkFilters(page, root);
     await checkComics(page, root);
+    await checkEvents(page, root);
     await checkTimeline(page, root);
     await checkPronunciation(page, root);
     await checkFigureReadings(page, root);
