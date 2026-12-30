@@ -6,7 +6,7 @@ import PeriodGuide from '../components/PeriodGuide.astro';
 import Base from '../layouts/Base.astro';
 import { localeHref } from '../lib/i18n';
 import { warSimulations } from '../lib/simulations';
-import { curriculum, periodLabel, periodsByGrade, uiText } from '../lib/data';
+import { allComics, curriculum, periodLabel, periodsByGrade, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
@@ -57,6 +57,7 @@ const s1Periods = periodsByGrade('s1');
         <a href={`${localeHref(locale, `s1/${period.id}`, base)}#simulations`}>{periodLabel(period, locale)} →</a>
       ))}
       <a href={localeHref(locale, 'diagrams', base)}>{uiText('diagramHubLink', locale)} →</a>
+      <a href={localeHref(locale, 'comics', base)}>{uiText('comicsAllLink', locale)} ({allComics.length}) →</a>
     </div>
   </section>
 

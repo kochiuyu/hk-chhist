@@ -1,0 +1,194 @@
+---
+import StudyFilters from '../components/StudyFilters.astro';
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import { localeHref } from '../lib/i18n';
+import {
+  allComics,
+  figuresInComic,
+  getPeriod,
+  getTopic,
+  periodLabel,
+  pronunciationSearch,
+  topicPath,
+  uiText,
+} from '../lib/data';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<Base locale={locale} current="comics" title={`${uiText('navComics', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('comicsIntro', locale)}>
+  <Crumbs locale={locale} items={[{ label: uiText('navComics', locale) }]} />
+  <h1>{uiText('navComics', locale)}</h1>
+  <p class="lede">{uiText('comicsIntro', locale)}</p>
+  <div data-filter-root>
+    <StudyFilters locale={locale} kind="comic" count={allComics.length} />
+    <ul class="grid directory comic-directory">
+      {allComics.map((comic) => {
+        const period = getPeriod(comic.periodId);
+        const topic = getTopic(comic.periodId, comic.topicId);
+        const cover = comic.panels[0];
+        const figures = figuresInComic(comic);
+        const detailHref = localeHref(locale, `comics/${comic.id}`, base);
+        const lessonHref = `${localeHref(locale, topicPath(comic.periodId, comic.topicId), base)}#comic-${comic.id}`;
+        const panelCount = uiText('comicPanelsCount', locale).replace('{n}', String(comic.panels.length));
+        const searchText = [
+          ...Object.values(comic.title),
+          ...(comic.lead ? Object.values(comic.lead) : []),
+          ...Object.values(period.name),
+          ...Object.values(topic.name),
+          ...comic.panels.flatMap((panel) => [
+            ...Object.values(panel.caption.title),
+            ...Object.values(panel.caption.text),
+            ...Object.values(panel.narration),
+            ...(panel.bubbles ?? []).flatMap((bubble) => Object.values(bubble.text)),
+          ]),
+          ...figures.flatMap((figure) => [
+            ...Object.values(figure.name),
+            pronunciationSearch(figure),
+          ]),
+        ].join(' ');
+        return (
+          <li
+            class="card comic-card"
+            id={`comic-card-${comic.id}`}
+            data-item
+            data-grade={comic.grade}
+            data-period={comic.periodId}
+            data-search={searchText}
+          >
+            <div class="card-meta">
+              <p class="kicker">{periodLabel(period, locale)}</p>
+              <span class="badge panel-count">{panelCount}</span>
+            </div>
+            <a class="cover-link" href={detailHref}>
+              <img
+                class="comic-cover"
+                src={`${base}${cover.image}`}
+                width={cover.width}
+                height={cover.height}
+                alt={cover.alt[locale]}
+                loading="lazy"
+              />
+            </a>
+            <h2><a href={detailHref}>{comic.title[locale]}</a></h2>
+            <p class="topic-name">{topic.name[locale]}</p>
+            {comic.lead && <p class="summary">{comic.lead[locale]}</p>}
+            {figures.length > 0 && (
+              <p class="cast">
+                <span>{uiText('comicFigures', locale)}{locale === 'en' ? ': ' : '：'}</span>
+                {figures.map((figure) => figure.name[locale]).join(' · ')}
+              </p>
+            )}
+            <div class="card-actions no-print">
+              <a class="more" href={detailHref}>{uiText('comicReadFull', locale)} →</a>
+              <a class="more lesson-link" href={lessonHref}>{uiText('comicOpenLesson', locale)} →</a>
+            </div>
+          </li>
+        );
+      })}
+    </ul>
+    <p data-empty hidden>{uiText('noResults', locale)}</p>
+  </div>
+</Base>
+
+<style>
+  .comic-directory {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+    align-items: stretch;
+  }
+  .comic-card {
+    gap: 0.55rem;
+  }
+  .card-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+  .card-meta .kicker {
+    margin: 0;
+  }
+  .panel-count {
+    flex-shrink: 0;
+    font-size: 0.78rem;
+  }
+  .cover-link {
+    display: block;
+    text-decoration: none;
+    margin: 0.1rem 0 0.15rem;
+  }
+  .comic-cover {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    background: #1a1814;
+    border: 2px solid #1a1814;
+    box-shadow: 2px 2px 0 #1a1814;
+    transition: transform 0.16s ease, box-shadow 0.16s ease;
+  }
+  .cover-link:hover .comic-cover,
+  .cover-link:focus-visible .comic-cover {
+    transform: translate(-1px, -1px);
+    box-shadow: 4px 4px 0 #1a1814;
+  }
+  .comic-card h2 {
+    font-size: 1.25rem;
+    line-height: 1.35;
+  }
+  .comic-card h2 a {
+    text-decoration: none;
+  }
+  .comic-card h2 a:hover,
+  .comic-card h2 a:focus-visible {
+    text-decoration: underline;
+  }
+  .topic-name {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--brick);
+  }
+  .summary {
+    font-size: 0.95rem;
+    color: var(--muted);
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .cast {
+    font-size: 0.88rem;
+    color: var(--muted);
+  }
+  .cast span {
+    color: var(--teal);
+    font-weight: 600;
+  }
+  .card-actions {
+    margin-top: auto;
+    padding-top: 0.55rem;
+    border-top: 1px solid var(--line);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    align-items: center;
+  }
+  .card-actions .more {
+    margin-top: 0;
+    font-weight: 650;
+    font-size: 0.95rem;
+    padding-block: 0.25rem;
+  }
+  .card-actions .lesson-link {
+    font-weight: 500;
+    color: var(--muted);
+  }
+  .card-actions .lesson-link:hover {
+    color: var(--teal-deep);
+  }
+</style>

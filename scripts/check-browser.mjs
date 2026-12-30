@@ -14,6 +14,7 @@ const periods = grades.flatMap((grade) => data('periods', grade).map((period) =>
 const topics = grades.flatMap((grade) => data('topics', grade).map((topic) => ({ ...topic, grade })));
 const visuals = new Map(grades.flatMap((grade) => data('visuals', grade)).map((v) => [v.topicId, v]));
 const figures = grades.flatMap((grade) => data('figures', grade));
+const comics = grades.flatMap((grade) => data('comics', grade));
 const glossary = grades.flatMap((grade) => data('glossary', grade));
 const lookupExamples = [
   ['s1/qin-han/qin-unification/', 'qin-measures', 'commanderies'],
@@ -1020,6 +1021,41 @@ async function checkReview(page, root) {
   assert.equal(await page.locator('[data-progress-checked]').innerText(), '0');
 }
 
+async function checkComics(page, root) {
+  assert.equal(await page.locator('#main-menu a[href$="/comics/"]').count(), 1);
+  await page.goto(root + 'comics/');
+  assert.equal(await page.locator('#main-menu a[aria-current="page"]').getAttribute('href'), new URL(root + 'comics/').pathname);
+  await checkWidth(page);
+  const visible = page.locator('[data-item]:visible');
+  assert.equal(await visible.count(), comics.length);
+  await page.locator('[data-filter=query]').fill('赤壁');
+  await page.reload();
+  const found = await visible.count();
+  assert(found > 0 && found < comics.length, `Expected filtered comics for 赤壁, got ${found}/${comics.length}`);
+  await page.locator('[data-clear-filters]').click();
+  assert.equal(await visible.count(), comics.length);
+  await page.locator('[data-filter=period]').selectOption('qin-han');
+  assert.equal(await visible.count(), comics.filter((comic) => comic.periodId === 'qin-han').length);
+  await page.locator('[data-clear-filters]').click();
+  assert.equal(await visible.count(), comics.length);
+  const firstLink = page.locator('.comic-card .card-actions a.more').first();
+  const href = await firstLink.getAttribute('href');
+  const firstId = href.match(/\/comics\/([^/]+)\/$/)?.[1];
+  assert(firstId, `Unexpected comic link href: ${href}`);
+  const firstComic = comics.find((comic) => comic.id === firstId);
+  await firstLink.click();
+  await page.waitForURL(new RegExp(`/comics/${firstId}/$`));
+  assert.equal(await page.locator('#main-menu a[aria-current="page"]').getAttribute('href'), new URL(root + 'comics/').pathname);
+  await checkWidth(page);
+  const strip = page.locator(`[data-comic="${firstId}"]`);
+  assert.equal(await strip.locator('.comic-panel').count(), firstComic.panels.length);
+  const before = await strip.getAttribute('data-overlays');
+  await strip.locator('[data-comic-toggle]').click();
+  assert.equal(await strip.getAttribute('data-overlays'), before === 'on' ? 'off' : 'on');
+  await strip.locator('[data-comic-toggle]').click();
+  assert.equal(await strip.getAttribute('data-overlays'), before);
+}
+
 try {
   browser = await chromium.launch({ executablePath });
   for (const [prefix, width] of [['', 375], ['zh-cn/', 320], ['en/', 1200]]) {
@@ -1046,6 +1082,7 @@ try {
     assert(await page.locator('[data-resume]').isVisible());
     await checkMaps(page, root);
     await checkFilters(page, root);
+    await checkComics(page, root);
     await checkTimeline(page, root);
     await checkPronunciation(page, root);
     await checkFigureReadings(page, root);

@@ -7,7 +7,7 @@ import FigurePortrait from '../components/FigurePortrait.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
-import { getFigure, getPeriod, getTopic, periodLabel, allFigures, allTimeline, figuresForEvent, comicsForFigure, topicPath, uiText } from '../lib/data';
+import { getFigure, getPeriod, getTopic, periodLabel, allFigures, allTimeline, figuresForEvent, comicsForFigure, uiText } from '../lib/data';
 import { simulationsForFigure } from '../lib/simulations';
 import type { Locale } from '../lib/types';
 
@@ -82,7 +82,7 @@ const profile = (id: string) => localeHref(locale, `figures/${id}`, base);
         <ul>
           {comics.map((comic) => (
             <li>
-              <a href={`${localeHref(locale, topicPath(comic.periodId, comic.topicId), base)}#comic-${comic.id}`}>
+              <a href={localeHref(locale, `comics/${comic.id}`, base)}>
                 {comic.title[locale]} →
               </a>
             </li>

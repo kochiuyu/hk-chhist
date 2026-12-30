@@ -1,0 +1,11 @@
+---
+import ComicPage from '../../../views/ComicPage.astro';
+import { allComics } from '../../../lib/data';
+
+export function getStaticPaths() {
+  return allComics.map((comic) => ({ params: { id: comic.id } }));
+}
+
+const { id } = Astro.params;
+---
+<ComicPage locale="en" comicId={id!} />

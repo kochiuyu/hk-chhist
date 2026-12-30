@@ -63,11 +63,41 @@ for (const comic of allComics) {
   list.push(comic);
   comicsByTopic.set(comic.topicId, list);
 }
+export const comicsByPeriod = new Map<string, ComicSeries[]>();
+for (const comic of allComics) {
+  const list = comicsByPeriod.get(comic.periodId) ?? [];
+  list.push(comic);
+  comicsByPeriod.set(comic.periodId, list);
+}
 export const comicsByEvent = new Map(
   allComics.filter((comic) => comic.timelineEventId).map((comic) => [comic.timelineEventId!, comic]),
 );
 export function comicsForFigure(figureId: string) {
   return allComics.filter((comic) => comic.panels.some((panel) => panel.nameplates?.some((plate) => plate.figureId === figureId)));
+}
+export function getComic(id: string): ComicSeries {
+  const comic = allComics.find((item) => item.id === id);
+  if (!comic) throw new Error(`Unknown comic: ${id}`);
+  return comic;
+}
+export function figuresInComic(comic: ComicSeries): FigureRecord[] {
+  const byId = new Map(allFigures.map((figure) => [figure.id, figure]));
+  const seen = new Set<string>();
+  const result: FigureRecord[] = [];
+  for (const panel of comic.panels) {
+    for (const plate of panel.nameplates ?? []) {
+      if (!plate.figureId || seen.has(plate.figureId)) continue;
+      const figure = byId.get(plate.figureId);
+      if (figure) {
+        seen.add(plate.figureId);
+        result.push(figure);
+      }
+    }
+  }
+  return result;
+}
+export function getTimelineEvent(id: string): TimelineEvent | undefined {
+  return allTimeline.find((event) => event.id === id);
 }
 const tables: LessonTable[] = [...s1Tables, ...s2Tables, ...s3Tables];
 export const tablesByTopic = new Map(tables.map((table) => [table.topicId, table]));

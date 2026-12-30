@@ -2,16 +2,17 @@
 import { periodLabel, curriculum, timelineLevels, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
-interface Props { locale: Locale; kind: 'timeline' | 'figure' | 'glossary' | 'revision'; count: number; periodOnly?: boolean }
+interface Props { locale: Locale; kind: 'timeline' | 'figure' | 'glossary' | 'revision' | 'comic'; count: number; periodOnly?: boolean }
 const { locale, kind, count, periodOnly } = Astro.props;
 const [search, conceal, show, reveal] = {
   revision: ['', '', '', ''],
   timeline: ['searchEvents', 'hideDates', 'showDates', 'showDate'],
   figure: ['searchPeople', 'hideNames', 'showNames', 'showName'],
   glossary: ['searchGlossary', 'hideDefinitions', 'showDefinitions', 'showDefinition'],
+  comic: ['searchComics', '', '', ''],
 }[kind];
 ---
-<form class:list={["filters no-print", { fullTimeline: kind === "timeline" && !periodOnly, periodOnly }]} hidden>
+<form class:list={["filters no-print", { fullTimeline: kind === "timeline" && !periodOnly, periodOnly, noStrand: kind === "comic" }]} hidden>
   {!periodOnly && <div>
     <label for={`${kind}-grade`}>{uiText('filterGrade', locale)}</label>
     <select id={`${kind}-grade`} data-filter="grade">
@@ -30,7 +31,7 @@ const [search, conceal, show, reveal] = {
       {curriculum.periods.map((period) => <option data-grade={period.grade} value={period.id}>{periodLabel(period, locale)}</option>)}
     </select>
   </div>}
-  {kind !== 'revision' && (
+  {kind !== 'revision' && kind !== 'comic' && (
     <div>
       <label for={`${kind}-strand`}>{uiText('filterStrand', locale)}</label>
       <select id={`${kind}-strand`} data-filter="strand">
@@ -64,6 +65,7 @@ const [search, conceal, show, reveal] = {
   @media (min-width: 48.01rem) {
     .filters.fullTimeline:has(.query) { grid-template-columns: 0.75fr 1.4fr 1.2fr 1fr 1fr; }
     .filters.periodOnly:has(.query) { grid-template-columns: 1.5fr 1fr 1fr; }
+    .filters.noStrand:has(.query) { grid-template-columns: 0.85fr 1.65fr 1.25fr; }
   }
   .filters > div { min-width: 0; }
   .actions { display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap; grid-column: 1 / -1; }
@@ -73,6 +75,10 @@ const [search, conceal, show, reveal] = {
   input::placeholder { color: #625e55; }
   @media (max-width: 48rem) {
     .filters, .filters:has(.query) { grid-template-columns: 1fr 1fr; gap: 0.65rem; }
+    .filters.noStrand > div:nth-child(1),
+    .filters.noStrand > div:nth-child(3) { order: 1; }
+    .filters.noStrand .query { grid-column: 1 / -1; order: 2; }
+    .filters.noStrand .actions { order: 3; }
 
     .actions span { flex-basis: 100%; }
     .actions button { flex: 1 1 auto; padding-inline: 0.5rem; font-size: 0.95rem; }

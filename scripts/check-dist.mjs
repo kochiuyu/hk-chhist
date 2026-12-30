@@ -60,6 +60,8 @@ for (const prefix of localePrefixes) {
   expected.push(`${prefix}s3/`);
   expected.push(`${prefix}timeline/`);
   expected.push(`${prefix}figures/`);
+  expected.push(`${prefix}comics/`);
+  for (const comic of comics) expected.push(`${prefix}comics/${comic.id}/`);
   expected.push(`${prefix}glossary/`);
   expected.push(`${prefix}revision/`);
   expected.push(`${prefix}revision/missed/`);
@@ -326,6 +328,32 @@ for (const [prefix] of localeMeta) {
     if (!figure.portrait) continue;
     if (!html.includes(`id="person-${figure.id}"`)) fail(`${directory} missing figure card ${figure.id}`);
     if (!html.includes(`src="${BASE}/${figure.portrait.file}"`)) fail(`${directory} missing portrait ${figure.portrait.file}`);
+  }
+}
+
+for (const [prefix, locale] of localeMeta) {
+  const directory = join(DIST, `${prefix}comics/index.html`);
+  if (existsSync(directory)) {
+    const html = readFileSync(directory, 'utf8');
+    const text = html.replaceAll('&#39;', "'").replaceAll('&apos;', "'").replaceAll('&quot;', '"').replaceAll('&amp;', '&');
+    for (const comic of comics) {
+      if (!html.includes(`id="comic-card-${comic.id}"`)) fail(`${directory} missing comic card ${comic.id}`);
+      if (!text.includes(comic.title[locale])) fail(`${directory} missing ${locale} title for ${comic.id}`);
+      const cover = comic.panels[0];
+      if (!html.includes(`src="${BASE}/${cover.image}"`)) fail(`${directory} missing cover image ${cover.image}`);
+    }
+  }
+  for (const comic of comics) {
+    const detail = join(DIST, `${prefix}comics/${comic.id}/index.html`);
+    if (!existsSync(detail)) continue;
+    const html = readFileSync(detail, 'utf8');
+    const text = html.replaceAll('&#39;', "'").replaceAll('&apos;', "'").replaceAll('&quot;', '"').replaceAll('&amp;', '&');
+    if (!html.includes(`id="comic-${comic.id}"`)) fail(`${detail} missing comic section ${comic.id}`);
+    if (!text.includes(comic.title[locale])) fail(`${detail} missing ${locale} title for ${comic.id}`);
+    for (const panel of comic.panels) {
+      const src = `${BASE}/${panel.image}`;
+      if (!html.includes(`src="${src}"`)) fail(`${detail} missing panel image ${src}`);
+    }
   }
 }
 

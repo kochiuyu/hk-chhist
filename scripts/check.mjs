@@ -2062,7 +2062,7 @@ for (const topicId of curriculumTopicIds) {
   if (!quizzes.sets.some((set) => set.id === `topic-${topicId}`)) fail(`missing topic quiz ${topicId}`);
 }
 
-const requiredUi = ['navS1', 'navS2', 'navS3', 'navTimeline', 'navFigures', 'navGlossary', 'navSimulations', 'navRevision', 'checkAnswer', 'reset', 'retryMissed', 'clearProgress', 'filterGrade', 'startS2', 'startS3'];
+const requiredUi = ['navS1', 'navS2', 'navS3', 'navTimeline', 'navFigures', 'navComics', 'navGlossary', 'navSimulations', 'navRevision', 'checkAnswer', 'reset', 'retryMissed', 'clearProgress', 'filterGrade', 'startS2', 'startS3'];
 for (const key of requiredUi) {
   if (!isLocalized(ui[key])) fail(`UI key ${key} incomplete`);
 }

@@ -10,6 +10,7 @@ import QuizBlock from '../components/QuizBlock.astro';
 import { localeHref } from '../lib/i18n';
 import { simulationsByPeriod } from '../lib/simulations';
 import {
+  comicsByPeriod,
   getPeriod,
   getQuizSet,
   getPeriodContent,
@@ -19,6 +20,7 @@ import {
   questionsForSet,
   allFigures,
   allTimeline,
+  topicPath,
   uiText,
 } from '../lib/data';
 import type { Locale } from '../lib/types';
@@ -35,6 +37,7 @@ const content = getPeriodContent(periodId);
 const events = allTimeline.filter((event) => event.periodId === periodId);
 const figures = allFigures.filter((figure) => figure.periodId === periodId);
 const simulations = simulationsByPeriod.get(periodId) ?? [];
+const comics = comicsByPeriod.get(periodId) ?? [];
 const quiz = getQuizSet(periodQuizId(periodId));
 ---
 
@@ -60,6 +63,7 @@ const quiz = getQuizSet(periodQuizId(periodId));
     <a href="#map">{uiText('mapShort', locale)}</a>
     <a href="#topics">{uiText('topics', locale)}</a>
     {simulations.length > 0 && <a href="#simulations">{uiText('navSimulations', locale)} ({simulations.length})</a>}
+    {comics.length > 0 && <a href="#comics">{uiText('navComics', locale)} ({comics.length})</a>}
     <a href="#timeline">{uiText('navTimeline', locale)}</a>
     <a href="#people">{uiText('navFigures', locale)}</a>
     <a href="#self-check">{uiText('practiceShort', locale)} ({quiz.questionIds.length})</a>
@@ -118,6 +122,28 @@ const quiz = getQuizSet(periodQuizId(periodId));
               <a href={`${localeHref(locale, 'simulations', base)}#sim-${sim.id}`}>{uiText('simShowMap', locale)}</a>
               {' · '}
               <a href={`${localeHref(locale, `${period.grade}/${period.id}/${sim.topicId}`, base)}#sim-${sim.id}`}>{uiText('simOpenLesson', locale)} →</a>
+            </p>
+          </li>
+        ))}
+      </ul>
+    </>
+  )}
+
+  {comics.length > 0 && (
+    <>
+      <div class="section-title">
+        <h2 id="comics">{uiText('navComics', locale)}</h2>
+        <a class="no-print" href={`${localeHref(locale, 'comics', base)}?period=${period.id}`}>{uiText('comicsAllLink', locale)} →</a>
+      </div>
+      <ul class="grid comic-cards">
+        {comics.map((comic) => (
+          <li class="card">
+            <h3><a href={localeHref(locale, `comics/${comic.id}`, base)}>{comic.title[locale]}</a></h3>
+            {comic.lead && <p>{comic.lead[locale]}</p>}
+            <p class="no-print">
+              <a href={localeHref(locale, `comics/${comic.id}`, base)}>{uiText('comicReadFull', locale)}</a>
+              {' · '}
+              <a href={`${localeHref(locale, topicPath(comic.periodId, comic.topicId), base)}#comic-${comic.id}`}>{uiText('comicOpenLesson', locale)} →</a>
             </p>
           </li>
         ))}

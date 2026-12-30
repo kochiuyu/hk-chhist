@@ -4,7 +4,7 @@ import PeriodGuide from '../components/PeriodGuide.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
-import { curriculum, getQuizSet, periodsByGrade, uiText } from '../lib/data';
+import { allComics, curriculum, getQuizSet, periodsByGrade, uiText } from '../lib/data';
 import { simulationsByPeriod, simulationsByTopic, warSimulations } from '../lib/simulations';
 import { institutionalDiagrams } from '../lib/diagrams';
 import type { Locale } from '../lib/types';
@@ -21,6 +21,7 @@ const periods = periodsByGrade(grade);
 const available = gradeInfo.status === 'available';
 const gradeSims = warSimulations.filter((sim) => sim.grade === grade);
 const gradeDiagrams = institutionalDiagrams.filter((diagram) => diagram.grade === grade);
+const gradeComics = allComics.filter((comic) => comic.grade === grade);
 const practice = [
   { set: getQuizSet(`${grade}-sources`), lead: grade === 's1' ? 'sourceLead' : 'readSourceLead' },
   { set: getQuizSet(`${grade}-maps`), lead: grade === 's1' ? 'mapQuizLead' : 'mapLead' },
@@ -45,7 +46,7 @@ const upcoming = gradeInfo.status === 'upcoming';
   <p class="lede">{upcoming ? uiText('upcomingIntro', locale) : uiText(`${grade}Intro`, locale)}</p>
   {available && <ResumeLesson locale={locale} />}
   {available && <div class="no-print"><PeriodGuide {locale} {grade} jump /></div>}
-  {available && (gradeSims.length > 0 || gradeDiagrams.length > 0) && (
+  {available && (gradeSims.length > 0 || gradeDiagrams.length > 0 || gradeComics.length > 0) && (
     <aside class="study-hubs no-print" aria-label={uiText('simSectionTitle', locale)}>
       <div class="study-hub-links">
         {gradeSims.length > 0 && (
@@ -53,6 +54,9 @@ const upcoming = gradeInfo.status === 'upcoming';
         )}
         {gradeDiagrams.length > 0 && (
           <a href={localeHref(locale, 'diagrams', base)}>{uiText('diagramHubLink', locale)} ({gradeDiagrams.length}) →</a>
+        )}
+        {gradeComics.length > 0 && (
+          <a href={`${localeHref(locale, 'comics', base)}?grade=${grade}`}>{uiText('navComics', locale)} ({gradeComics.length}) →</a>
         )}
       </div>
       <p class="note">{uiText('simHomeIntro', locale)}</p>

@@ -7,9 +7,10 @@ import type { ComicLayout, ComicSeries, Locale } from '../lib/types';
 interface Props {
   comic: ComicSeries;
   locale: Locale;
+  standalone?: boolean;
 }
 
-const { comic, locale } = Astro.props;
+const { comic, locale, standalone = false } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const figures = new Map(allFigures.map((figure) => [figure.id, figure]));
 const script = locale === 'en' ? 'english' : 'chinese';
@@ -34,11 +35,15 @@ function zhColumns(line: string, cut: number) {
 }
 ---
 
-<section class="comic-strip" id={`comic-${comic.id}`} data-comic={comic.id} data-overlays="on" aria-labelledby={`comic-${comic.id}-title`}>
+<section class:list={['comic-strip', { standalone }]} id={`comic-${comic.id}`} data-comic={comic.id} data-overlays="on" aria-labelledby={`comic-${comic.id}-title`}>
   <header class="comic-head">
-    <p class="kicker">{uiText('comicStrip', locale)}</p>
-    <h3 id={`comic-${comic.id}-title`}>{comic.title[locale]}</h3>
-    {comic.lead && <p class="lead">{comic.lead[locale]}</p>}
+    {!standalone && (
+      <>
+        <p class="kicker">{uiText('comicStrip', locale)}</p>
+        <h3 id={`comic-${comic.id}-title`}>{comic.title[locale]}</h3>
+        {comic.lead && <p class="lead">{comic.lead[locale]}</p>}
+      </>
+    )}
     <div class="comic-tools no-print">
       <button
         type="button"
@@ -50,6 +55,9 @@ function zhColumns(line: string, cut: number) {
       >
         {uiText('comicHideOverlays', locale)}
       </button>
+      {!standalone && (
+        <a class="comic-all-link" href={localeHref(locale, 'comics', base)}>{uiText('comicsAllLink', locale)} →</a>
+      )}
     </div>
   </header>
 
@@ -265,11 +273,18 @@ function zhColumns(line: string, cut: number) {
     border-block: 2px solid var(--teal);
     scroll-margin-top: 1rem;
   }
+  .comic-strip.standalone {
+    margin-top: 1.2rem;
+    padding-top: 0;
+    border-top: 0;
+    padding-bottom: 1.6rem;
+  }
   .kicker { color: var(--brick); font: 700 0.9rem var(--sans); letter-spacing: 0.05em; margin: 0; }
   .comic-head h3 { color: var(--teal); font: bold 1.35rem/1.4 var(--serif); margin: 0.25rem 0 0.55rem; }
   .lead { max-width: var(--measure); margin: 0 0 0.8rem; }
-  .comic-tools { margin: 0 0 1rem; }
+  .comic-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; margin: 0 0 1rem; }
   .comic-tools button { min-height: 44px; }
+  .comic-all-link { font-size: 0.95rem; font-weight: 600; padding-block: 0.4rem; }
   .comic-panels { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.4rem; }
   .comic-panel { margin: 0; }
   .stage {
