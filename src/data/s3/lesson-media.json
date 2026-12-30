@@ -1,0 +1,94 @@
+{
+  "xinhai-early-republic": [
+    {
+      "section": "revolution-hk",
+      "after": "body-3",
+      "simulations": ["xinhai-may-fourth"],
+      "cue": {
+        "zh-HK": "從籌備革命到民國成立，香港、東京、武昌和南京各自扮演甚麼角色？",
+        "zh-CN": "从筹备革命到民国成立，香港、东京、武昌和南京各自扮演什么角色？",
+        "en": "What roles did Hong Kong, Tokyo, Wuchang and Nanjing play in the revolution and the founding of the Republic?"
+      }
+    },
+    {
+      "section": "diplomacy-may4",
+      "after": "body-2",
+      "diagrams": ["xinhai-warlords-may4"]
+    }
+  ],
+  "kmt-cpc-relations": [
+    {
+      "section": "united-fronts",
+      "after": "explanation-3",
+      "simulations": ["kmt-cpc-long-march"]
+    },
+    {
+      "section": "hk-1920s",
+      "after": "body-2",
+      "diagrams": ["kmt-cpc-two-fronts"],
+      "cue": {
+        "zh-HK": "對照兩次罷工的年份，哪一次發生在第一次國共合作期間？",
+        "zh-CN": "对照两次罢工的年份，哪一次发生在第一次国共合作期间？",
+        "en": "Compare the dates of the two strikes. Which took place during the First United Front?"
+      }
+    }
+  ],
+  "anti-japanese-war": [
+    {
+      "section": "invasion-course",
+      "after": "body-4",
+      "simulations": ["anti-japanese-war-front"]
+    },
+    {
+      "section": "hk-occupation",
+      "after": "body-2",
+      "diagrams": ["anti-japanese-protracted-war"]
+    }
+  ],
+  "civil-war": [
+    {
+      "section": "civil-war-overview",
+      "after": "body-3",
+      "simulations": ["civil-war-cross-strait"]
+    },
+    {
+      "section": "civil-war-overview",
+      "after": "case-2",
+      "diagrams": ["civil-war-turning-point"]
+    }
+  ],
+  "prc-to-1978": [
+    {
+      "section": "founding-socialism",
+      "after": "body-4",
+      "diagrams": ["prc-economy-diplomacy-1949-78"],
+      "cue": {
+        "zh-HK": "圖中哪項政策讓農戶分到土地？哪項政策又把農戶組織成合作社？",
+        "zh-CN": "图中哪项政策让农户分到土地？哪项政策又把农户组织成合作社？",
+        "en": "Which policy in the diagram gave farming families land? Which brought them together in cooperatives?"
+      }
+    },
+    {
+      "section": "foreign-policy",
+      "after": "body-3",
+      "simulations": ["prc-founding-diplomacy-hk"]
+    }
+  ],
+  "reform-opening": [
+    {
+      "section": "hk-reform-role",
+      "after": "body-2",
+      "simulations": ["reform-opening-prd-hk"],
+      "cue": {
+        "zh-HK": "在圖上找出香港、深圳和東莞。三地的位置怎樣方便港商跟進生產？",
+        "zh-CN": "在图上找出香港、深圳和东莞。三地的位置怎样方便港商跟进生产？",
+        "en": "Find Hong Kong, Shenzhen and Dongguan on the map. How did their locations help Hong Kong firms oversee production?"
+      }
+    },
+    {
+      "section": "handover-basic-law",
+      "after": "body-3",
+      "diagrams": ["reform-opening-hk-handover"]
+    }
+  ]
+}

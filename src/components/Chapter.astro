@@ -1,4 +1,6 @@
 ---
+import LessonMedia from './LessonMedia.astro';
+import type { LessonMedia as Media } from '../lib/lesson-media';
 import { lessons, type chapterFor, courseLink, courseText, type Lesson } from '../lib/dse';
 import { localeHref } from '../lib/i18n';
 import type { Locale } from '../lib/types';
@@ -12,8 +14,8 @@ import CourseText from './CourseText.astro';
 import { uiText } from '../lib/data';
 import MapDrawing from './MapDrawing.astro';
 
-interface Props { locale: Locale; lesson: Lesson; chapter: ReturnType<typeof chapterFor> }
-const { locale, lesson, chapter } = Astro.props;
+interface Props { media: Media; locale: Locale; lesson: Lesson; chapter: ReturnType<typeof chapterFor> }
+const { media, locale, lesson, chapter } = Astro.props;
 const t = courseText(locale);
 const sourceLetters = ['A', 'B', 'C'];
 const path = (part: string) => localeHref(locale, part, import.meta.env.BASE_URL);
@@ -37,9 +39,14 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
   <TermLookup {locale} {terms} glossaryHref={path('glossary')} />
   <div class="opening">
     <h3>{chapter.opening.title[locale]}</h3>
-    {chapter.opening.paragraphs.map((para, i) => <p><CourseText {terms} {locale} anchor={"opening-"+i} text={para[locale]} /></p>)}
+    {chapter.opening.paragraphs.map((para, i) => (
+      <>
+        <p><CourseText {terms} {locale} anchor={"opening-"+i} text={para[locale]} /></p>
+        <LessonMedia {locale} {media} after={`opening-${i + 1}`} />
+      </>
+    ))}
   </div>
-  <HistoricalPath {locale} {terms} code={lesson.code} />
+  <HistoricalPath {media} {locale} {terms} code={lesson.code} />
   <table class="argument">
     <thead>
       <tr><th scope="col">{t('compareCases')}</th><th scope="col">{t('evidenceLine')}</th><th scope="col">{t('meaningLine')}</th></tr>
@@ -52,7 +59,9 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
       </tr>)}
     </tbody>
   </table>
+  <LessonMedia {locale} {media} after="cases" />
   <Comparison {locale} code={lesson.code} />
+  <LessonMedia {locale} {media} after="comparison" />
   <section class="claim">
     <p class="kicker">{t('chapterTest')}</p>
     <h3>{chapter.claim[locale]}</h3>
@@ -202,9 +211,10 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
   tbody th { background: #e4eeeb; color: var(--teal-deep); font: 650 1.08rem/1.55 var(--serif); }
   td + td { border-left: 1px solid var(--line); }
   th span, th a { display: block; color: var(--brick); }
-  .opening { max-width: 80ch; margin: 1.25rem auto 1.6rem; }
+  .opening { margin: 1.25rem auto 1.6rem; }
+  .opening > :is(h3,p), .opening > :global(.lesson-media:not(:has(.activity[open]))) { max-width: 80ch; margin-inline: auto; }
   .opening h3 { color: var(--teal-deep); }
-  .opening p { line-height: 1.85; margin: .55rem 0; }
+  .opening p { line-height: 1.85; margin-block: .55rem; }
   article details { margin-top: .6rem; }
   .claim { background: var(--sheet); padding: .85rem 1.2rem; margin: 1.3rem 0; border-left: 3px solid var(--brick); }
   .claim .kicker { margin: 0; }

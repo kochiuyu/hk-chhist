@@ -10,17 +10,14 @@ import Crumbs from '../components/Crumbs.astro';
 import SectionDates from '../components/SectionDates.astro';
 import AnnotatedPhoto from '../components/AnnotatedPhoto.astro';
 import LessonVisual from '../components/LessonVisual.astro';
-import ComicStrip from '../components/ComicStrip.astro';
-import WarSimulation from '../components/WarSimulation.astro';
-import InstitutionalDiagram from '../components/InstitutionalDiagram.astro';
-import { simulationsByTopic } from '../lib/simulations';
-import { diagramsByTopic } from '../lib/diagrams';
+import LessonMedia from '../components/LessonMedia.astro';
+import { lessonMedia } from '../lib/lesson-media';
 import StudyTable from '../components/StudyTable.astro';
 import QuizBlock from '../components/QuizBlock.astro';
 import { localeHref } from '../lib/i18n';
 import {
   getPeriod, getPeriodContent, mapKey, studyMaps, getQuizSet, getTopicContent, getTopic, lessonLabel, periodLabel, periodsByGrade,
-  questionsForSet, allFigures, allGlossary, allTimeline, topicQuizId, tablesByTopic, visualsByTopic, comicsByTopic, uiText,
+  questionsForSet, allFigures, allGlossary, allTimeline, topicQuizId, tablesByTopic, visualsByTopic, uiText,
 } from '../lib/data';
 import type { Locale } from '../lib/types';
 
@@ -41,9 +38,8 @@ const glossaryHref = localeHref(locale, 'glossary', base);
 const termIds = new Set(content.sections.flatMap((section) => Object.keys(section.terms)));
 const terms = allGlossary.filter((term) => termIds.has(term.id));
 const visual = visualsByTopic.get(topicId);
-const comics = comicsByTopic.get(topicId) ?? [];
-const simulations = simulationsByTopic.get(topicId) ?? [];
-const diagrams = diagramsByTopic.get(topicId) ?? [];
+const media = lessonMedia(topicId);
+const { simulations, diagrams, comics } = media;
 const maps = studyMaps[getPeriodContent(periodId).mapId].filter((map) => map.topicId === topicId);
 const table = tablesByTopic.get(topicId);
 const quiz = getQuizSet(topicQuizId(topicId));
@@ -94,19 +90,17 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
         </div>
       </details>
       <div class="links shortcuts">
-        {simulations.map((simulation) => (
-          <a href={`#sim-${simulation.id}`}>{simulation.title[locale]} ↓</a>
-        ))}
-        {diagrams.map((diagram) => (
-          <a href={`#diagram-${diagram.id}`}>{diagram.title[locale]} ↓</a>
+        {[
+          { kind: 'navSimulations', prefix: 'sim', items: simulations },
+          { kind: 'navDiagrams', prefix: 'diagram', items: diagrams },
+          { kind: 'navComics', prefix: 'comic', items: comics },
+        ].map(({ kind, prefix, items }) => items.length > 0 && (
+          <details class="media-shortcuts">
+            <summary>{uiText(kind, locale)} ({items.length})</summary>
+            {items.map(item => <a href={`#${prefix}-${item.id}`}>{item.title[locale]} ↓</a>)}
+          </details>
         ))}
         {visual && <a href={`#visual-${topicId}`}>{uiText('visualStudy', locale)} ↓</a>}
-        {comics.length > 1 ? (
-          <details class="comic-shortcuts">
-            <summary>{uiText('navComics', locale)} ({comics.length})</summary>
-            {comics.map(comic => <a href={`#comic-${comic.id}`}>{comic.title[locale]} ↓</a>)}
-          </details>
-        ) : comics.length === 1 && <a href={`#comic-${comics[0].id}`}>{comics[0].title[locale]} ↓</a>}
         <a href="#photos">{uiText('photoGallery', locale)} ↓</a>
         {maps.map((map) => (
           <a class="map-link" href={`${periodHref}#map-${mapKey(map)}`} title={map.title[locale]}>
@@ -148,57 +142,38 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
         )}
       </details>
 
-      {simulations.length > 0 && (
-        <div id="war-simulation">
-          {simulations.map((simulation) => (
-            <WarSimulation {locale} {simulation} />
-          ))}
-          <p class="note no-print">
-            <a href={localeHref(locale, 'simulations', base)}>{uiText('simAllLink', locale)} →</a>
-          </p>
-        </div>
-      )}
-
-      {diagrams.length > 0 && (
-        <div id="institutional-diagram">
-          {diagrams.map((diagram) => (
-            <InstitutionalDiagram {locale} {diagram} />
-          ))}
-          <p class="note no-print">
-            <a href={localeHref(locale, 'diagrams', base)}>{uiText('diagramHubLink', locale)} →</a>
-          </p>
-        </div>
-      )}
-
       <h2 id="notes">{uiText('studyNotes', locale)}</h2>
       {terms.length > 0 && <p class="term-hint no-print">{uiText('termHint', locale)}</p>}
       {content.sections.map((section, i) => (
         <>
           <section id={section.id}>
             <h3><span aria-hidden="true">0{i + 1}</span>{section.heading[locale]}</h3>
-            {linkTerms(section, locale).map((parts) => (
-              <p>{parts.map(({ id, text }) => id
-                ? <a id={`word-${section.id}-${id}`} data-term={id} href={`${glossaryHref}#term-${id}`}>{text}</a>
-                : text)}</p>
+            {linkTerms(section, locale).map((parts, index) => (
+              <>
+                <p>{parts.map(({ id, text }) => id
+                  ? <a id={`word-${section.id}-${id}`} data-term={id} href={`${glossaryHref}#term-${id}`}>{text}</a>
+                  : text)}</p>
+                <LessonMedia {locale} {media} section={section.id} after={`body-${index + 1}`} />
+              </>
             ))}
             <div class="explanation">
               <h4 id={`explain-${section.id}`}>{section.explanation.title[locale]}</h4>
-              {section.explanation.paragraphs.map((paragraph) => <p>{paragraph[locale]}</p>)}
+              {section.explanation.paragraphs.map((paragraph, index) => (
+                <>
+                  <p>{paragraph[locale]}</p>
+                  <LessonMedia {locale} {media} section={section.id} after={`explanation-${index + 1}`} />
+                </>
+              ))}
             </div>
             {visual?.section === section.id && <LessonVisual {visual} {locale} />}
-            {comics.some(comic => comic.section === section.id) && (
-              <aside class="lesson-comics" aria-label={uiText('navComics', locale)}>
-                <div class="comic-shelf-head no-print">
-                  <strong>{uiText('navComics', locale)}</strong>
-                  <a href={localeHref(locale, 'comics', base)}>{uiText('comicsAllLink', locale)} →</a>
-                </div>
-                {comics.filter(comic => comic.section === section.id).map(comic =>
-                  <ComicStrip {comic} {locale} />)}
-              </aside>
-            )}
             <div class="case-study">
               <h4 id={`case-${section.id}`}>{section.caseStudy.title[locale]}</h4>
-              {section.caseStudy.paragraphs.map((paragraph) => <p>{paragraph[locale]}</p>)}
+              {section.caseStudy.paragraphs.map((paragraph, index) => (
+                <>
+                  <p>{paragraph[locale]}</p>
+                  <LessonMedia {locale} {media} section={section.id} after={`case-${index + 1}`} />
+                </>
+              ))}
             </div>
             {sourceQuestions.map((question, i) => question.noteAnchor === section.id && (
               <a class="reading-source no-print" href={`#${question.id}`}>
@@ -310,10 +285,16 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
     desktop.addEventListener('change', () => { guide.open = desktop.matches; });
 
     const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('.lesson-guide a[href^="#"]'));
+    // Shortcuts are grouped by medium, but the active link follows the text.
+    links.sort((a, b) => {
+      const left = document.getElementById(a.hash.slice(1))!;
+      const right = document.getElementById(b.hash.slice(1))!;
+      return left.compareDocumentPosition(right) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1;
+    });
     const targets = links.map((link) => document.getElementById(link.hash.slice(1))!);
     let active = -1;
     function reflectSection() {
-      const next = targets.findLastIndex((target) => !target.hidden && target.getBoundingClientRect().top < innerHeight * 0.35);
+      const next = targets.findLastIndex((target) => target.getClientRects().length && target.getBoundingClientRect().top < innerHeight * 0.35);
       if (next === active) return;
       links[active]?.removeAttribute('aria-current');
       links[next]?.setAttribute('aria-current', 'location');
@@ -340,7 +321,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
     font-size: 0.92rem;
   }
   @media (min-width: 60rem) and (min-height: 40rem) {
-    .lesson-guide { position: sticky; top: 6.75rem; max-height: calc(100vh - 7.75rem); overflow-y: auto; }
+    .lesson-guide { position: sticky; top: calc(var(--study-offset, 6.25rem) + .5rem); max-height: calc(100vh - var(--study-offset, 6.25rem) - 1rem); overflow-y: auto; }
   }
   .lesson-guide summary {
     display: flex;
@@ -393,8 +374,9 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
     font-size: 0.82rem;
     text-decoration: none;
   }
-  .comic-shortcuts { width: 100%; }
-  .comic-shortcuts a { margin-bottom: .3rem; }
+  .media-shortcuts { flex: 1 1 auto; }
+  .media-shortcuts[open] { flex-basis: 100%; }
+  .media-shortcuts a { margin-bottom: .3rem; }
   .shortcuts a:hover { background: var(--teal-soft); color: var(--teal); }
   .shortcuts .source-link { background: var(--brick-soft); color: var(--brick); }
   .shortcuts .source-link:hover { background: #f6e0d8; color: var(--brick); }
@@ -538,24 +520,8 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
     .more a:not([rel]) { order: 1; }
     .shortcuts { font-size: 0.88rem; }
   }
-  .lesson-comics {
-    margin: 1.2rem 0;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
-    gap: .75rem;
-  }
-  .comic-shelf-head {
-    grid-column: 1 / -1;
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 1rem;
-    color: var(--brick);
-    font-size: .95rem;
-  }
-  .comic-shelf-head a { font-size: .88rem; }
   @media print {
-    .lesson, .lesson-comics { display: block; }
+    .lesson { display: block; }
     .lesson, .reading { max-width: none; }
     section { margin-bottom: 1rem; }
     a[data-term] { color: inherit; text-decoration: none; }

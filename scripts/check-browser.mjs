@@ -223,15 +223,15 @@ async function checkTermLinks(page, root, width) {
         assert.equal(link.short, term.short[locale]);
         assert.equal(link.example, term.example[locale]);
       }
-      assert.deepEqual(await page.locator('.explanation h4:visible').allTextContents(),
+      assert.deepEqual(await page.locator('.explanation > h4:visible').allTextContents(),
         topic.sections.map((s) => s.explanation.title[locale]));
-      assert.deepEqual(await page.locator('.explanation p:visible').allTextContents(),
+      assert.deepEqual(await page.locator('.explanation > p:visible').allTextContents(),
         topic.sections.flatMap((s) => s.explanation.paragraphs.map((p) => p[locale])));
       const readingLinks = await page.locator('.reading-source').evaluateAll((links) =>
         links.map((link) => [link.closest('section').id, link.hash]));
       const sources = lessonSources.filter((q) => q.topicId === topic.id);
       assert.deepEqual(readingLinks.sort(), sources.map((q) => [q.noteAnchor, '#' + q.id]).sort());
-      assert.equal(await page.locator('.case-study h4:visible').count(), topic.sections.length);
+      assert.equal(await page.locator('.case-study > h4:visible').count(), topic.sections.length);
       assert.equal(await page.locator('.section-dates:has(a) summary').count(), topic.sections.length);
       assert.equal(await page.locator('.compare').count(), topic.sections.filter((s) => s.comparison).length);
     }
@@ -813,7 +813,7 @@ async function checkWrittenPractice(page, root) {
   assert.equal(await chapter.locator('blockquote[cite]').count(), 3);
   await chapter.locator('#chapter-dates summary').click();
   await chapter.locator('#chapter-maps > summary').click();
-  assert.equal(await chapter.locator('svg:visible').count(), 2);
+  assert.equal(await chapter.locator('#chapter-maps svg:visible').count(), 2);
   await checkWidth(page);
   await page.locator('.jump a[href="#chapter-texts"]').click();
   const steps = chapter.locator('#chapter-texts:target .step');
@@ -858,6 +858,7 @@ async function checkWrittenPractice(page, root) {
   await page.evaluate(() => window.dispatchEvent(new Event('afterprint')));
   await page.emulateMedia({ media: 'screen' });
   assert.equal(await page.locator('[data-source-sheet]').count(), 0);
+  const openBeforePrint = await chapter.locator('details').evaluateAll(list => list.map(el => el.open));
   await chapter.locator('[data-chapter-print]').click();
   await page.emulateMedia({ media: 'print' });
   assert.equal(await page.locator('.course > :visible').count(), 1);
@@ -866,7 +867,7 @@ async function checkWrittenPractice(page, root) {
   assert.equal(await steps.locator('p:visible').count(), 3);
   await page.evaluate(() => window.dispatchEvent(new Event('afterprint')));
   await page.emulateMedia({ media: 'screen' });
-  assert.equal(await chapter.locator('details[open]').count(), 3);
+  assert.deepEqual(await chapter.locator('details').evaluateAll(list => list.map(el => el.open)), openBeforePrint);
   assert(await preview.isVisible());
   assert.equal(await count.textContent(), '2');
   assert.equal(await steps.locator('p:visible').count(), 1);
@@ -949,10 +950,10 @@ async function checkSeniorPractice(page, root) {
   await page.goto(root + 'studies/s4/a1/');
   await page.locator('.jump a[href="#turning-points"]').click();
   const path = page.locator('#turning-points:target');
-  assert.equal(await path.locator('li').count(), 3);
-  assert(await path.locator('details p').isHidden());
-  await path.locator('summary').press('Enter');
-  assert(await path.locator('details p').isVisible());
+  assert.equal(await path.locator(':scope > ol > li').count(), 3);
+  assert(await path.locator('.challenge details p').isHidden());
+  await path.locator('.challenge summary').press('Enter');
+  assert(await path.locator('.challenge details p').isVisible());
   await checkWidth(page);
   await page.locator('.jump a[href="#source-test"]').click();
   const evidence = page.locator('#source-test:target');
@@ -1198,12 +1199,51 @@ async function checkPrinting(page, root) {
   await page.emulateMedia({ media: 'screen' });
 }
 
+async function checkLessonMedia(page, root) {
+  const lesson = root + 's1/qin-han/qin-unification/';
+  await page.goto(lesson);
+  const index = page.locator('.media-shortcuts:has(a[href="#diagram-lingqu-flash-locks"])');
+  const canal = page.locator('#qin-measures .case-study .lesson-media[data-after="case-1"] [data-lesson-player]');
+  assert.equal(await page.locator('[data-lesson-player][open]').count(), 0);
+  assert.equal(await page.locator('#qin-measures .case-study [data-after="case-2"] #comic-lingqu-lingnan').count(), 1);
+  assert.equal(await page.locator('#qin-measures .explanation #sim-qin-unification-war').count(), 1);
+  assert.equal(await page.locator('#qin-fall #sim-qin-expansion-collapse').count(), 1);
+  await index.locator('summary').press('Enter');
+  await index.locator('a[href="#diagram-lingqu-flash-locks"]').click();
+  await canal.locator('[data-inst-diagram]:visible').waitFor();
+  await canal.locator('[data-diagram-next]').click();
+  await canal.locator(':scope > summary').press('Enter');
+  assert(await canal.locator('[data-inst-diagram]').isHidden());
+  await canal.locator(':scope > summary').press('Enter');
+  assert.equal(await canal.locator('[data-inst-diagram]').getAttribute('data-stage'), '2');
+  await checkWidth(page);
+  await page.goto(lesson + '#war-simulation');
+  assert(await page.locator('#war-simulation #sim-qin-unification-war').isVisible());
+
+  const senior = root + 'studies/s4/a2/';
+  await page.goto(senior);
+  const diagram = page.locator('#in-depth .opening [data-inst-diagram]');
+  const simulation = page.locator('#turning-points [data-war-sim]');
+  assert.equal(await diagram.getAttribute('data-stage'), '2');
+  assert.equal(await simulation.getAttribute('data-phase'), '1');
+  await page.locator('.jump a[href^="#sim-"]').click();
+  assert(await simulation.isVisible());
+  await checkWidth(page);
+  await page.goto(senior + '?step=1#' + await simulation.getAttribute('id'));
+  assert(await simulation.isVisible());
+  assert.equal(await simulation.getAttribute('data-phase'), '0');
+  await page.goto(senior + '?stage=practice#' + await diagram.getAttribute('id'));
+  assert(await diagram.locator('[data-diagram-practice]').isVisible());
+  await checkWidth(page);
+}
+
 async function checkReview(page, root) {
   const source = questions.find((q) => q.source);
   const map = questions.find((q) => q.map && q.periodId !== source.periodId);
   await page.goto(`${root}s1/${source.periodId}/${source.topicId}/#${source.id}`);
   // Diagram practice and map layers have their own inputs, independent of the lesson quiz.
   const diagram = page.locator('[data-inst-diagram]').first();
+  await page.locator('[data-lesson-player]:has([data-inst-diagram]) > summary').first().click();
   await diagram.locator('[data-practice-toggle]').click();
   const practiceChoice = diagram.locator('[data-mc] input').first();
   await practiceChoice.check();
@@ -1423,6 +1463,7 @@ try {
     await checkPronunciation(page, root);
     await checkFigureReadings(page, root);
     await checkTermLinks(page, root, width);
+    await checkLessonMedia(page, root);
     await checkReview(page, root);
     await checkPrinting(page, root);
     await checkWrittenPractice(page, root);

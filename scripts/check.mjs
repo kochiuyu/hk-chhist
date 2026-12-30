@@ -3106,7 +3106,7 @@ if (grades.s1.comics.findIndex((comic) => comic.id === 'qin-unification-standard
 if (![...comicIds].includes('lingqu-lingnan')) fail('missing Lingqu and Lingnan comic series');
 const lingqu = grades.s1.comics.find((comic) => comic.id === 'lingqu-lingnan');
 if (lingqu && (lingqu.topicId !== 'qin-unification' || lingqu.periodId !== 'qin-han'
-    || lingqu.section !== 'qin-effects' || lingqu.timelineEventId !== 'lingnan-214'
+    || lingqu.section !== 'qin-measures' || lingqu.timelineEventId !== 'lingnan-214'
     || lingqu.panels.length !== 5
     || lingqu.title['zh-HK'] !== '開鑿靈渠、平定嶺南（前 214 年）'
     || lingqu.title.en !== 'Digging the Lingqu Canal and Pacifying Lingnan (214 BCE)')) {
@@ -3284,6 +3284,68 @@ for (const [code, path] of Object.entries(paths)) {
     fail('invalid historical sequence ' + code);
   }
 }
+// Each activity belongs to one passage per linked lesson, including secondary
+// topic links. A shared senior player can start on a different step each time.
+const numbered = (name, entries) => entries.map((_, i) => name + '-' + (i + 1));
+const seniorMedia = dse('lesson-media');
+for (const grade of [...Object.keys(grades), ...Object.keys(dseLessons)]) {
+  const junior = grades[grade];
+  const placements = junior ? readJson(`src/data/${grade}/lesson-media.json`) : seniorMedia;
+  const catalogue = { comics: junior?.comics ?? [] };
+  for (const kind of ['simulations', 'diagrams']) {
+    const dir = `src/data/${grade}/${kind}`;
+    catalogue[kind] = readdirSync(dir).filter(file => file.endsWith('.json')).map(file => readJson(join(dir, file)));
+  }
+  for (const key of Object.keys(placements)) {
+    if (junior ? !junior.topics.some(topic => topic.id === key) : !Object.hasOwn(chapters, key)) {
+      fail('Unknown lesson for media ' + key);
+    }
+  }
+  for (const lesson of junior?.topics ?? dseLessons[grade]) {
+    const key = lesson.id ?? lesson.code;
+    const anchors = junior ? lesson.sections.flatMap(section => [
+      ...numbered('body', section.body),
+      ...numbered('explanation', section.explanation.paragraphs),
+      ...numbered('case', section.caseStudy.paragraphs),
+    ].map(anchor => section.id + '/' + anchor)) : [
+      ...numbered('opening', chapters[key].opening.paragraphs),
+      ...numbered('path', paths[key].stages), 'cases', 'comparison',
+    ];
+    const remaining = new Map();
+    for (const [kind, items] of Object.entries(catalogue)) {
+      for (const item of items) {
+        if (item.topicId === key || item.alsoTopicIds?.includes(key)) remaining.set(kind + '/' + item.id, item);
+      }
+    }
+    let previous = -1;
+    for (const entry of placements[key] ?? []) {
+      const anchor = (entry.section ? entry.section + '/' : '') + entry.after;
+      const index = anchors.indexOf(anchor);
+      const label = key + '/' + anchor;
+      if (index <= previous) fail('Missing, repeated or unordered lesson passage ' + label);
+      previous = index;
+      if (entry.cue !== undefined && !isLocalized(entry.cue)) fail('Missing activity translation at ' + label);
+      if (!Object.keys(catalogue).some(kind => entry[kind]?.length)) fail('Empty placement at ' + label);
+      for (const [field, kind] of [['phase', 'simulations'], ['stage', 'diagrams']]) {
+        if (entry[field] === undefined) continue;
+        const item = remaining.get(kind + '/' + entry[kind]?.[0]);
+        const length = item?.phases?.length ?? item?.modes?.flatMap(mode => mode.steps).length ?? 0;
+        if (entry[kind]?.length !== 1 || !Number.isInteger(entry[field]) || entry[field] < 1 || entry[field] > length) {
+          fail(`Invalid ${field} at ${label}`);
+        }
+      }
+      for (const kind of Object.keys(catalogue)) {
+        for (const id of entry[kind] ?? []) {
+          const name = kind + '/' + id;
+          if (kind === 'comics' && remaining.get(name)?.section !== entry.section) fail('Wrong section for ' + name);
+          if (!remaining.delete(name)) fail(`Unexpected or duplicate ${name} at ${label}`);
+        }
+      }
+    }
+    for (const name of remaining.keys()) fail(`Missing placement for ${name} in ${key}`);
+  }
+}
+
 const policyLines = dse('policy-lines');
 for (const [code, diagram] of Object.entries(policyLines)) {
   if (!Object.hasOwn(paths, code) || !isLocalized(diagram.title) || diagram.lines.length !== 2

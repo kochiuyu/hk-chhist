@@ -1,0 +1,75 @@
+---
+import { uiText } from '../lib/data';
+import { localeHref } from '../lib/i18n';
+import type { LessonMedia } from '../lib/lesson-media';
+import type { Locale } from '../lib/types';
+import LessonPlayer from './LessonPlayer.astro';
+import WarSimulation from './WarSimulation.astro';
+import InstitutionalDiagram from './InstitutionalDiagram.astro';
+import ComicStrip from './ComicStrip.astro';
+
+interface Props {
+  locale: Locale;
+  media: LessonMedia;
+  after: string;
+  section?: string;
+}
+
+const { locale, media, after, section } = Astro.props;
+const group = media.at(after, section);
+---
+{group && (
+  <div class="lesson-media" data-after={after}>
+    {group.cue && <p class="cue">{group.cue[locale]}</p>}
+    {group.simulations.map(simulation =>
+      <LessonPlayer {locale} kind="simulations" title={simulation.title[locale]} first={simulation === media.simulations[0]}>
+        <WarSimulation {locale} {simulation} headingLevel="h4" initialPhase={group.phase} />
+      </LessonPlayer>
+    )}
+    {group.diagrams.map(diagram =>
+      <LessonPlayer {locale} kind="diagrams" title={diagram.title[locale]} first={diagram === media.diagrams[0]}>
+        <InstitutionalDiagram {locale} {diagram} headingLevel="h4" initialStage={group.stage} />
+      </LessonPlayer>
+    )}
+    {group.comics.length > 0 && (
+      <aside class="lesson-comics" aria-label={uiText('navComics', locale)}>
+        <div class="comic-shelf-head no-print">
+          <strong>{uiText('navComics', locale)}</strong>
+          <a href={localeHref(locale, 'comics', import.meta.env.BASE_URL)}>{uiText('comicsAllLink', locale)} →</a>
+        </div>
+        {group.comics.map(comic => <ComicStrip {comic} {locale} />)}
+      </aside>
+    )}
+  </div>
+)}
+<style>
+  .lesson-media { margin-block: 1rem 1.3rem; min-width: 0; }
+  .cue {
+    max-width: var(--measure);
+    border-inline-start: 3px solid var(--teal);
+    margin: 0 0 .6rem;
+    padding-inline-start: .8rem;
+    color: var(--teal-deep);
+    font-weight: 550;
+    line-height: 1.65;
+  }
+  .lesson-comics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: .75rem;
+  }
+  .lesson-comics > :global(.comic-strip:only-of-type) { grid-column: 1 / -1; }
+  .comic-shelf-head {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    color: var(--brick);
+    font-size: .95rem;
+  }
+  .comic-shelf-head a { font-size: .88rem; }
+  @media print {
+    .lesson-comics { display: block; }
+  }
+</style>

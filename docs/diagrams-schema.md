@@ -84,7 +84,7 @@ Register a later diagram by adding another JSON file and importing it in `src/li
 ## Top-level fields
 
 - `id`, `grade` (`s1`–`s6` via `AllGradeId`), `topicId`, `periodId` (senior lessons use `s4-1`..`s6-6` unit IDs and `a1`..`c21` codes)
-- optional `alsoTopicIds[]` for a second lesson that should embed the same diagram
+- optional `alsoTopicIds[]` for other lessons that should embed the same diagram. [Place the diagram](lesson-media.md) at the matching passage in each linked lesson.
 - `viewBox`: always `"0 0 960 560"`
 - optional trilingual `kicker` for the small heading above the title; older files fall back to the institutional kicker
 - trilingual `title`, `subtitle`, `disclaimer` (`zh-HK`, `zh-CN`, `en`)

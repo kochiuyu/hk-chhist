@@ -18,7 +18,8 @@ import type {
 interface Props {
   locale: Locale;
   simulation: WarSimulationData;
-  headingLevel?: 'h2' | 'h3';
+  headingLevel?: 'h2' | 'h3' | 'h4';
+  initialPhase?: number;
   groupLabel?: string;
   lessonLinks?: { href: string; title: string }[];
 }
@@ -189,6 +190,7 @@ const initialNorthY = Math.max(32, map.north.y);
 <section
   class="war-sim"
   id={uid}
+  data-initial-phase={Astro.props.initialPhase}
   data-war-sim={simulation.id}
   data-phase="0"
   data-home-faction={homeFactionId}
@@ -1541,7 +1543,9 @@ const initialNorthY = Math.max(32, map.north.y);
       });
     });
 
-    const initial = (location.hash === '#' + root.id || !location.hash && document.querySelector('[data-sim-picker]')) ? Number(new URLSearchParams(location.search).get('step')) : 0;
+    const targeted = location.hash === '#' + root.id || (!location.hash && document.querySelector('[data-sim-picker]'));
+    const step = targeted ? new URLSearchParams(location.search).get('step') : null;
+    const initial = Number(step ?? root.dataset.initialPhase);
     applyPhase(Number.isInteger(initial) && initial > 0 && initial <= simulation.phases.length ? initial - 1 : 0);
     root.dataset.ready = 'true';
   }
