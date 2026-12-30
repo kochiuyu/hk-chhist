@@ -150,12 +150,12 @@
   "qin-unification": [
     {
       "section": "qin-measures",
-      "after": "body-3",
+      "after": "body-5",
       "diagrams": ["qin-central-commandery"]
     },
     {
       "section": "qin-measures",
-      "after": "body-4",
+      "after": "body-7",
       "comics": ["mengtian-great-wall"]
     },
     {
@@ -175,7 +175,7 @@
     },
     {
       "section": "qin-effects",
-      "after": "body-2",
+      "after": "body-6",
       "diagrams": ["qin-unification-standards"]
     },
     {
@@ -190,17 +190,22 @@
     },
     {
       "section": "qin-fall",
-      "after": "body-3",
+      "after": "body-4",
+      "comics": ["shaqiu-plot-huhai"]
+    },
+    {
+      "section": "qin-fall",
+      "after": "body-5",
+      "comics": ["dazexiang-uprising"]
+    },
+    {
+      "section": "qin-fall",
+      "after": "body-6",
       "diagrams": ["qin-rapid-collapse"]
     },
     {
       "section": "qin-fall",
-      "after": "explanation-1",
-      "cue": {
-        "zh-HK": "劉邦受封為漢王之前，曾赴鴻門宴。當時他和項羽的關係已出現甚麼變化？",
-        "zh-CN": "刘邦受封为汉王之前，曾赴鸿门宴。当时他和项羽的关系已出现什么变化？",
-        "en": "Before Liu Bang became king of Han, he met Xiang Yu at Hongmen. How had their relationship changed by then?"
-      },
+      "after": "body-7",
       "comics": ["hongmen-banquet"]
     },
     {
@@ -211,12 +216,11 @@
     {
       "section": "qin-fall",
       "after": "case-1",
-      "comics": ["shaqiu-plot-huhai", "dazexiang-uprising"]
+      "simulations": ["qin-expansion-collapse"]
     },
     {
       "section": "qin-fall",
       "after": "case-2",
-      "simulations": ["qin-expansion-collapse"],
       "comics": ["julu-battle-xiangyu", "qin-fall-xianyang"]
     }
   ],

@@ -54,14 +54,33 @@ export interface CurriculumFile {
 }
 
 interface LessonReading {
+  reference?: { url: string; label: Localized };
   title: Localized;
   paragraphs: Localized[];
 }
 
+// The phrase is quoted verbatim from the learning requirements, while
+// the heading can pose a question in language students use.
+interface StudyPoint {
+  id: string;
+  phrase: Localized;
+  heading: Localized;
+}
+
+export interface SourceCheck {
+  url: string;
+  citation: Localized;
+  original: string;
+  question: Localized;
+  answer: Localized;
+}
+
+type StudyParagraph = Localized & { point?: StudyPoint };
+
 export interface StudySection {
   id: string;
   heading: Localized;
-  body: Localized[];
+  body: (StudyParagraph & { evidence?: SourceCheck })[];
   explanation: LessonReading;
   caseStudy: LessonReading;
   terms: Partial<Record<string, Localized>>;
@@ -76,7 +95,9 @@ export interface TopicContent {
   periodId: string;
   summary: Localized;
   sections: StudySection[];
-  keyPoints: Localized[];
+  keyPoints: StudyParagraph[];
+  reviewLinks?: Record<string, Localized>;
+  frameworkPage?: number;
 }
 
 export interface PeriodContent {

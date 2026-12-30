@@ -1202,6 +1202,25 @@ async function checkPrinting(page, root) {
 async function checkLessonMedia(page, root) {
   const lesson = root + 's1/qin-han/qin-unification/';
   await page.goto(lesson);
+  const outline = page.locator('.outline');
+  await outline.locator('summary').press('Enter');
+  const requirements = outline.locator('a.requirement');
+  assert.equal(await requirements.count(), 16);
+  assert(await requirements.evaluateAll(links => links.every(a => document.getElementById(a.hash.slice(1)))));
+  const review = page.locator('.points a.requirement');
+  assert.deepEqual((await review.evaluateAll(links => links.map(a => a.hash.slice(1)))).sort(),
+    (await page.locator('.study-point').evaluateAll(points => points.map(p => p.id))).sort());
+  assert.equal(await page.locator('.source-check').count(), 9);
+  await outline.locator('a[href="#study-qin-law"]').click();
+  const law = page.locator('#study-qin-law:target');
+  assert(await law.isVisible());
+  const evidence = page.locator('#study-qin-law ~ .source-check').first();
+  await evidence.locator('summary').press('Enter');
+  assert(await evidence.locator('details p').isVisible());
+  await evidence.locator('summary').press('Enter');
+  await law.locator('a[href="#requirements"]').click();
+  assert(await page.locator('#requirements:target').isVisible());
+  await outline.locator('summary').press('Enter');
   const index = page.locator('.media-shortcuts:has(a[href="#diagram-lingqu-flash-locks"])');
   const canal = page.locator('#qin-measures .case-study .lesson-media[data-after="case-1"] [data-lesson-player]');
   assert.equal(await page.locator('[data-lesson-player][open]').count(), 0);

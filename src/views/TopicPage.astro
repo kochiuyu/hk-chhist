@@ -3,7 +3,8 @@ import { studyText, studyHref, furtherReading } from '../lib/studies';
 import FigureCard from '../components/FigureCard.astro';
 import Pronunciation from '../components/Pronunciation.astro';
 import TermLookup from '../components/TermLookup.astro';
-import { linkTerms } from '../lib/term-links.mjs';
+import SourceCheck from '../components/SourceCheck.astro';
+import { linkStudyGuide, linkTerms } from '../lib/term-links.mjs';
 import LocalSources from '../components/LocalSources.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
@@ -16,7 +17,7 @@ import StudyTable from '../components/StudyTable.astro';
 import QuizBlock from '../components/QuizBlock.astro';
 import { localeHref } from '../lib/i18n';
 import {
-  getPeriod, getPeriodContent, mapKey, studyMaps, getQuizSet, getTopicContent, getTopic, lessonLabel, periodLabel, periodsByGrade,
+  curriculum, getPeriod, getPeriodContent, mapKey, studyMaps, getQuizSet, getTopicContent, getTopic, lessonLabel, periodLabel, periodsByGrade,
   questionsForSet, allFigures, allGlossary, allTimeline, topicQuizId, tablesByTopic, visualsByTopic, uiText,
 } from '../lib/data';
 import type { Locale } from '../lib/types';
@@ -32,6 +33,7 @@ const base = import.meta.env.BASE_URL;
 const period = getPeriod(periodId);
 const topic = getTopic(periodId, topicId);
 const content = getTopicContent(topicId);
+const { requirements, keyPoints } = linkStudyGuide(content, topic.expected, locale);
 const events = allTimeline.filter((event) => event.topicId === topicId);
 const figures = allFigures.filter((figure) => figure.topicIds.includes(topicId));
 const glossaryHref = localeHref(locale, 'glossary', base);
@@ -125,8 +127,18 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
         <summary>
           {uiText('outline', locale)} · {uiText('maxLessons', locale)} {topic.maxLessons} {uiText('lessons', locale)}
         </summary>
-        <h2>{uiText('expected', locale)}</h2>
-        <ul>{topic.expected.map((item) => <li>{item[locale]}</li>)}</ul>
+        <h2 id="requirements">{uiText('expected', locale)}</h2>
+        {content.frameworkPage && (
+          <p class="requirement-help no-print">
+            {uiText('requirementLinks', locale)}
+            <a href={`${curriculum.sources.frameworkBilingual}#page=${content.frameworkPage}`}>{uiText('frameworkSource', locale)} ↗</a>
+          </p>
+        )}
+        <ul>{requirements.map(parts => (
+          <li>{parts.map(({ id, text }) => id
+            ? <a class:list={['requirement', { short: text.length <= 8 }]} href={`#study-${id}`}>{text}</a>
+            : text)}</li>
+        ))}</ul>
         {topic.extended && (
           <div class="extended">
             <h2>{uiText('extended', locale)}</h2>
@@ -148,14 +160,22 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
         <>
           <section id={section.id}>
             <h3><span aria-hidden="true">0{i + 1}</span>{section.heading[locale]}</h3>
-            {linkTerms(section, locale).map((parts, index) => (
-              <>
+            {linkTerms(section, locale).map((parts, index) => {
+              const { point, evidence } = section.body[index];
+              return <>
+                {point && (
+                  <div class="study-point" id={`study-${point.id}`}>
+                    <h4>{point.heading[locale]}</h4>
+                    <a class="return no-print" href="#requirements">↑ {uiText('backToRequirements', locale)}</a>
+                  </div>
+                )}
                 <p>{parts.map(({ id, text }) => id
                   ? <a id={`word-${section.id}-${id}`} data-term={id} href={`${glossaryHref}#term-${id}`}>{text}</a>
                   : text)}</p>
                 <LessonMedia {locale} {media} section={section.id} after={`body-${index + 1}`} />
-              </>
-            ))}
+                {evidence && <SourceCheck {locale} {evidence} />}
+              </>;
+            })}
             <div class="explanation">
               <h4 id={`explain-${section.id}`}>{section.explanation.title[locale]}</h4>
               {section.explanation.paragraphs.map((paragraph, index) => (
@@ -174,6 +194,9 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
                   <LessonMedia {locale} {media} section={section.id} after={`case-${index + 1}`} />
                 </>
               ))}
+              {section.caseStudy.reference && (
+                <a class="case-reference" href={section.caseStudy.reference.url}>{section.caseStudy.reference.label[locale]} ↗</a>
+              )}
             </div>
             {sourceQuestions.map((question, i) => question.noteAnchor === section.id && (
               <a class="reading-source no-print" href={`#${question.id}`}>
@@ -214,7 +237,15 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
       </section>
       <div class="points">
         <h2 id="key-points">{uiText('keyPoints', locale)}</h2>
-        <ul>{content.keyPoints.map((item) => <li>{item[locale]}</li>)}</ul>
+        <ul>{content.keyPoints.map((item, index) => (
+          <li id={item.point && `study-${item.point.id}`}>
+            {item.point && <strong>{item.point.heading[locale]}</strong>}
+            {keyPoints[index].map(({ id, text }) => id
+              ? <a class:list={['requirement', { short: text.length <= 8 }]} href={`#study-${id}`}>{text}</a>
+              : text)}
+            {item.point && <a class="return no-print" href="#requirements">↑ {uiText('backToRequirements', locale)}</a>}
+          </li>
+        ))}</ul>
       </div>
 
       {terms.length > 0 && (
@@ -392,7 +423,39 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
   }
   .outline[open] { padding-bottom: 0.85rem; }
   .outline h2 { font-size: 1.08rem; margin-top: 0.5rem; }
-  .reading [id] { scroll-margin-top: 7.5rem; }
+  .requirement-help {
+    margin-block: .5rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: .25rem 1rem;
+    color: var(--muted);
+    font-size: .9rem;
+  }
+  .outline li { line-height: 2; }
+  .requirement { text-underline-offset: .22em; text-decoration-thickness: 1px; }
+  .requirement.short:lang(zh) { word-break: keep-all; overflow-wrap: anywhere; }
+  .requirement:focus-visible, .requirement:hover { background: var(--teal-soft); }
+  .study-point {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+    gap: 0 1rem;
+    break-after: avoid;
+  }
+  section .study-point h4 { margin: 0; }
+  .study-point:target, .points li:target {
+    background: var(--teal-soft);
+    outline: .25rem solid var(--teal-soft);
+    box-shadow: -.25rem 0 0 .25rem var(--teal);
+  }
+  .points li strong { display: block; color: var(--teal-deep); }
+  .return { display: none; width: fit-content; font-size: .9rem; margin-left: auto; padding: .3rem 0; }
+  @media screen {
+    :target > .return { display: block; }
+  }
+  .reading [id] { scroll-margin-top: calc(var(--study-offset, 6.5rem) + 1rem); }
   section { margin-bottom: 2.25rem; }
   section h3 {
     display: flex;
@@ -422,6 +485,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
     color: var(--teal);
     break-after: avoid;
   }
+  .case-reference { font-size: .92rem; }
   .case-study h4 { color: var(--brick); }
   .reading-source {
     display: flex;
@@ -527,6 +591,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
     a[data-term] { color: inherit; text-decoration: none; }
     section h3 { font-size: 13pt; }
     section h4 { font-size: 12pt; margin-top: 0.8rem; }
+    .study-point { margin-top: 0.8rem; }
     .check-header { display: block; break-after: avoid; }
     .points { padding: 0.6rem; border: 1px solid var(--line); box-shadow: none; }
     .outline { border: 1px solid var(--line); box-shadow: none; border-radius: 0; }

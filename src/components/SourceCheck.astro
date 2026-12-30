@@ -1,0 +1,35 @@
+---
+import { uiText } from '../lib/data';
+import type { Locale, SourceCheck } from '../lib/types';
+
+interface Props { locale: Locale; evidence: SourceCheck }
+const { locale, evidence } = Astro.props;
+---
+<div class="source-check">
+  <figure>
+    <blockquote lang="zh-Hant" cite={evidence.url}>{evidence.original}</blockquote>
+    <figcaption><a href={evidence.url}>{evidence.citation[locale]} ↗</a></figcaption>
+  </figure>
+  <p>{evidence.question[locale]}</p>
+  <details data-print-expand>
+    <summary>{uiText('answerKey', locale)}</summary>
+    <p>{evidence.answer[locale]}</p>
+  </details>
+</div>
+
+<style>
+  figure { margin: 0; }
+  .source-check {
+    margin: 1.25rem 0;
+    max-width: var(--measure);
+    padding: 1rem 1.15rem .5rem;
+    border-inline-start: .2rem solid var(--brick);
+    background: var(--sheet);
+    break-inside: avoid;
+  }
+  blockquote { margin: 0; font: 600 1.2rem/1.65 var(--serif); }
+  figcaption { font-size: .88rem; margin-top: .3rem; }
+  p { margin: .65rem 0 .3rem; line-height: 1.75; }
+  summary { cursor: pointer; font-weight: 650; color: var(--teal); padding: .55rem 0; }
+  details[open] p { margin: 0 0 .5rem; }
+</style>

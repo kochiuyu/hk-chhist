@@ -1,4 +1,4 @@
-import { linkTerms } from '../src/lib/term-links.mjs';
+import { linkStudyGuide, linkTerms } from '../src/lib/term-links.mjs';
 import { compareDates, datesAreDistinct } from '../src/lib/chronology.mjs';
 import { hasHorizontalEllipsis, splitVerticalComicSpeech, verticalizeComicSpeech, VERTICAL_DASH } from '../src/lib/comic-speech.mjs';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
@@ -2487,8 +2487,49 @@ for (const term of glossary) {
     }
   }
 }
+function checkRequirements(topic) {
+  const paragraphs = [...topic.sections.flatMap(section => section.body), ...topic.keyPoints];
+  const points = paragraphs.flatMap(p => p.point ? [p.point] : []);
+  const expected = curriculum.periods.find(p => p.id === topic.periodId)?.topics.find(t => t.id === topic.id)?.expected;
+  const hasGuide = points.length || topic.frameworkPage !== undefined || topic.reviewLinks;
+  if (!expected || (hasGuide && (!points.length || !Number.isInteger(topic.frameworkPage) || topic.frameworkPage < 1))) {
+    return fail(`incomplete curriculum references in ${topic.id}`);
+  }
+  if (new Set(points.map(p => p.id)).size !== points.length) fail(`duplicate study point in ${topic.id}`);
+  for (const point of points) {
+    if (!/^[a-z0-9-]+$/.test(point.id ?? '') || !isLocalized(point.phrase) || !isLocalized(point.heading)) {
+      return fail(`invalid study point in ${topic.id}`);
+    }
+  }
+  for (const [id, phrase] of Object.entries(topic.reviewLinks ?? {})) {
+    if (!isLocalized(phrase) || !topic.sections.some(section => section.body.some(p => p.point?.id === id))) {
+      return fail(`invalid review link ${id} in ${topic.id}`);
+    }
+  }
+  for (const locale of LOCALES) {
+    try {
+      const { requirements, keyPoints } = linkStudyGuide(topic, expected, locale);
+      for (const [parts, paragraphs] of [[requirements, expected], [keyPoints, topic.keyPoints]]) {
+        if (parts.some((row, i) => row.map(part => part.text).join('') !== paragraphs[i][locale])) {
+          fail(`study links changed the text for ${topic.id} (${locale})`);
+        }
+      }
+    } catch (error) {
+      fail(error.message);
+    }
+  }
+}
+
 for (const topic of allTopics) {
+  checkRequirements(topic);
   for (const section of topic.sections) {
+    for (const { evidence } of section.body) {
+      if (!evidence) continue;
+      checkCitation(evidence, section.id);
+      if (!isLocalized(evidence.question) || !isLocalized(evidence.answer)) fail(`missing source question or answer in ${section.id}`);
+    }
+    const reference = section.caseStudy?.reference;
+    if (reference && (!isLocalized(reference.label) || !isHttps(reference.url))) fail(`invalid case study reference in ${section.id}`);
     const refs = Object.entries(section.terms ?? {});
     if (!refs.length) fail(`missing glossary links in ${section.id}`);
     for (const [id, phrase] of refs) {
@@ -2673,9 +2714,16 @@ for (const figure of figures) {
     if (!curriculumTopicIds.has(topicId)) fail(`figure ${figure.id} unknown topic ${topicId}`);
   }
 }
+function isHttps(url) {
+  return URL.canParse(url) && new URL(url).protocol === 'https:';
+}
 function checkSource(source, id) {
-  if (!isLocalized(source.citation) || !isLocalized(source.reading)) fail(`${id} missing citation or reading`);
-  if (!source.original?.trim() || !URL.canParse(source.url) || new URL(source.url).protocol !== 'https:') {
+  checkCitation(source, id);
+  if (!isLocalized(source.reading)) fail(`${id} missing reading`);
+}
+function checkCitation(source, id) {
+  if (!isLocalized(source.citation)) fail(`${id} missing citation`);
+  if (!source.original?.trim() || !isHttps(source.url)) {
     fail(`${id} missing original text or HTTPS source link`);
   }
 }

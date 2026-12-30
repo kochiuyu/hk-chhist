@@ -343,35 +343,99 @@
   {
     "id": "qin-unification",
     "periodId": "qin-han",
-    "summary": {
-      "zh-HK": "公元前 221 年，秦滅六國。秦始皇能任命各地官員，還要讓相隔千里的官員讀得懂同一道命令、量得出同樣多的糧食。秦朝怎樣做到這一點，又為何很快滅亡？",
-      "zh-CN": "公元前 221 年，秦灭六国。秦始皇能任命各地官员，还要让相隔千里的官员读得懂同一道命令、量得出同样多的粮食。秦朝怎样做到这一点，又为何很快灭亡？",
-      "en": "In 221 BCE Qin defeated the last of its six rivals. How could officials hundreds of miles apart read the same order and measure out the same amount of grain? Qin solved both problems, yet the dynasty fell within a generation."
-    },
+    "summary": { "zh-HK": "公元前 221 年，秦滅六國，結束戰國時期的分裂。秦廷可以派人到千里之外徵糧，但當地官吏讀得懂命令嗎？他們量的「一斗」有多少？從一份公文、一枚錢到一條運河，看看秦怎樣把各地連在一起，又為何在短短十多年後失去天下。", "zh-CN": "公元前 221 年，秦灭六国，结束战国时期的分裂。秦廷可以派人到千里之外征粮，但当地官吏读得懂命令吗？他们量的「一斗」有多少？从一份公文、一枚钱到一条运河，看看秦怎样把各地连在一起，又为何在短短十多年后失去天下。", "en": "In 221 BCE Qin conquered the last of its six rivals. The court could order a distant county to send grain, but could its clerks read the order? How much grain would they put in a measure? A document, a coin and a canal help explain how Qin held its empire together and why it lost it so soon." },
     "sections": [
       {
         "id": "qin-measures",
-        "heading": { "zh-HK": "秦始皇怎樣管治六國的故地？", "zh-CN": "秦始皇怎样管治六国的故地？", "en": "Who governed the conquered states?" },
+        "heading": { "zh-HK": "秦怎樣統一六國，管治南北各地？", "zh-CN": "秦怎样统一六国，管治南北各地？", "en": "How did Qin conquer the six states and govern its new territories?" },
         "body": [
           {
-            "zh-HK": "西周諸侯通常可以把封國傳給子孫，這叫世襲。秦始皇統一六國後，改變了地方的管治方式。他把全國劃分為若干個郡，每個郡下面再分為若干個縣。這就是郡縣制。",
-            "zh-CN": "西周诸侯通常可以把封国传给子孙，这叫世袭。秦始皇统一六国后，改变了地方的管治方式。他把全国划分为若干个郡，每个郡下面再分为若干个县。这就是郡县制。",
-            "en": "Under the Western Zhou, lords could usually pass their territories to their children. Their rule was hereditary. After conquering the six other states, the First Emperor of Qin divided the empire into large districts called commanderies. Each contained smaller districts called counties. This was the commandery and county system."
+            "zh-HK": "戰國時，秦國據有關中，東面有函谷關可守。商鞅變法後，秦國獎勵農耕和軍功。農戶多產糧食可以得到獎勵，士兵立功可以取得爵位。糧食供應和作戰人手增加，秦國才有條件接連出兵。",
+            "zh-CN": "战国时，秦国据有关中，东面有函谷关可守。商鞅变法后，秦国奖励农耕和军功。农户多产粮食可以得到奖励，士兵立功可以取得爵位。粮食供应和作战人手增加，秦国才有条件接连出兵。",
+            "en": "During the Warring States period, Qin held the Guanzhong basin. Hangu Pass guarded its eastern approach. Shang Yang’s reforms rewarded households that produced more grain and granted higher ranks to soldiers who distinguished themselves in battle. Grain to feed the army and men willing to fight helped Qin sustain one campaign after another.",
+            "point": {
+              "id": "qin-conquest",
+              "phrase": { "zh-HK": "秦朝的統一", "zh-CN": "秦朝的统一", "en": "Unification of China" },
+              "heading": { "zh-HK": "秦國為何有能力接連用兵？", "zh-CN": "秦国为何有能力接连用兵？", "en": "How could Qin sustain a series of campaigns?" }
+            }
+          },
+          { "zh-HK": "秦王政在公元前 230 年先滅韓，打開向東進軍的通道。秦軍相繼攻破趙、魏、楚、燕，公元前 221 年滅齊。秦王政仍以咸陽為都，自稱「始皇帝」。六國的君主已失去政權，但誰來管治他們原有的土地？", "zh-CN": "秦王政在公元前 230 年先灭韩，打开向东进军的通道。秦军相继攻破赵、魏、楚、燕，公元前 221 年灭齐。秦王政仍以咸阳为都，自称「始皇帝」。六国的君主已失去政权，但谁来管治他们原有的土地？", "en": "In 230 BCE King Zheng of Qin conquered Han, opening a route east. Zhao, Wei, Chu and Yan fell in turn. The conquest of Qi in 221 BCE completed unification. From his capital at Xianyang, Zheng took the title First Emperor. Who would now govern the lands of the defeated kings?" },
+          {
+            "zh-HK": "丞相王綰認為燕、齊、楚距離咸陽太遠，主張分封皇子到當地鎮守。李斯反問，西周的諸侯可以把封國傳給子孫，這種世襲權力一旦坐大，天子還能制止他們互相攻伐嗎？秦始皇採納李斯的意見，把郡縣制推行到全國。",
+            "zh-CN": "丞相王绾认为燕、齐、楚距离咸阳太远，主张分封皇子到当地镇守。李斯反问，西周的诸侯可以把封国传给子孙，这种世袭权力一旦坐大，天子还能制止他们互相攻伐吗？秦始皇采纳李斯的意见，把郡县制推行到全国。",
+            "en": "Chancellor Wang Wan wanted imperial sons to guard the distant lands of Yan, Qi and Chu as kings. Li Si pointed to the Western Zhou. Its lords had passed their lands to their children. Once these hereditary rulers grew powerful, could the Zhou king stop them fighting one another? The First Emperor accepted Li Si’s advice and extended the commandery and county system throughout the empire.",
+            "point": {
+              "id": "qin-central",
+              "phrase": { "zh-HK": "中央集權", "zh-CN": "中央集权", "en": "Centralization of Power" },
+              "heading": { "zh-HK": "遠方由誰管治？分封皇子還是派遣官員？", "zh-CN": "远方由谁管治？分封皇子还是派遣官员？", "en": "Who should govern distant lands, princes or appointed officials?" }
+            }
+          },
+          { "zh-HK": "郡下設縣。郡守主管一郡政務，縣令或縣長治理一縣。朝廷掌握官員的任免權，官職不能傳給子孫。例如某縣要徵糧，縣吏按戶籍辦事，向上呈報。上級可以核查數目，更換失職的官員。地方官要向中央負責，這是中央集權的具體表現。", "zh-CN": "郡下设县。郡守主管一郡政务，县令或县长治理一县。朝廷掌握官员的任免权，官职不能传给子孙。例如某县要征粮，县吏按户籍办事，向上呈报。上级可以核查数目，更换失职的官员。地方官要向中央负责，这是中央集权的具体表现。", "en": "A governor ran a commandery, and magistrates ran its counties. The court could appoint and dismiss officials. Their children had no right to succeed them. When collecting grain, county officials used household registers and reported the totals to their superiors. Senior officials could check the figures and replace a negligent magistrate. Making local officers answerable to the centre was one form of centralisation." },
+          {
+            "zh-HK": "中央官制通常概括為「三公九卿」。丞相協助皇帝處理政務，御史大夫負責監察，太尉一職掌軍事。九卿分管專門事務，例如廷尉掌司法。大臣各有職責，重大政令仍由皇帝裁決。",
+            "zh-CN": "中央官制通常概括为「三公九卿」。丞相协助皇帝处理政务，御史大夫负责监察，太尉一职掌军事。九卿分管专门事务，例如廷尉掌司法。大臣各有职责，重大政令仍由皇帝裁决。",
+            "en": "The central offices are traditionally grouped as the Three Lords and Nine Ministers. The chancellor helped administer the empire, the imperial counsellor supervised officials, and the post of grand commandant covered military affairs. The nine ministers had specialised duties. The commandant of justice, for example, dealt with legal matters. The emperor had the final say on major decisions.",
+            "evidence": {
+              "url": "https://zh.wikisource.org/wiki/史記/卷006",
+              "citation": { "zh-HK": "《史記・秦始皇本紀》二十六年", "zh-CN": "《史记・秦始皇本纪》二十六年", "en": "Sima Qian, Records of the Grand Historian, ch. 6, year 26" },
+              "original": "分天下以為三十六郡，郡置守、尉、監。",
+              "question": { "zh-HK": "這段記載中的「三十六郡」能否用來計算秦末的郡數？", "zh-CN": "这段记载中的「三十六郡」能否用来计算秦末的郡数？", "en": "The text lists 36 commanderies, each with a governor, commandant and inspector. Can we use 36 as the total at the end of Qin rule?" },
+              "answer": { "zh-HK": "二十六年是公元前 221 年。「三十六郡」記述統一之初的安排。後來秦又在嶺南設郡，若要知道秦末的郡數，須再查較晚的記錄。", "zh-CN": "二十六年是公元前 221 年。「三十六郡」记述统一之初的安排。后来秦又在岭南设郡，若要知道秦末的郡数，须再查较晚的记录。", "en": "Year 26 was 221 BCE. The figure describes the initial settlement. Qin later established commanderies in Lingnan, so we need later records to count them at the end of the dynasty." }
+            }
           },
           {
-            "zh-HK": "管理郡的官員稱為郡守，管理縣的官員稱為縣令或縣長。這些官員由朝廷任免，不能把官職傳給子孫。皇帝可以透過任用和撤換官員，直接控制各地，從而加強中央集權。",
-            "zh-CN": "管理郡的官员称为郡守，管理县的官员称为县令或县长。这些官员由朝廷任免，不能把官职传给子孙。皇帝可以透过任用和撤换官员，直接控制各地，从而加强中央集权。",
-            "en": "A governor ran each commandery and a magistrate ran each county. The court could appoint and dismiss these officials. They could not pass their posts to their children. Control over who governed each district gave the emperor more power over local affairs. This shift of power to the centre is called centralisation."
+            "zh-HK": "戰國時秦、趙、燕已各自築城防守北境。公元前 215 年，秦始皇派蒙恬北擊匈奴，奪取河套一帶的土地。邊界向北推進，原來分屬幾國的防線，怎樣才能合力守住新佔的土地？",
+            "zh-CN": "战国时秦、赵、燕已各自筑城防守北境。公元前 215 年，秦始皇派蒙恬北击匈奴，夺取河套一带的土地。边界向北推进，原来分属几国的防线，怎样才能合力守住新占的土地？",
+            "en": "Qin, Zhao and Yan had each built walls along their northern frontiers. In 215 BCE the First Emperor sent Meng Tian against the Xiongnu and seized land in the great bend of the Yellow River. With the frontier farther north, how could separate defences protect the newly occupied land?",
+            "point": {
+              "id": "qin-wall",
+              "phrase": { "zh-HK": "修建長城", "zh-CN": "修建长城", "en": "Construction of the Great Wall" },
+              "heading": { "zh-HK": "蒙恬如何利用戰國舊城牆？", "zh-CN": "蒙恬如何利用战国旧城墙？", "en": "How did Meng Tian use earlier frontier walls?" }
+            }
           },
           {
-            "zh-HK": "在中央，協助皇帝分管政務的高級官員，統稱三公九卿。例如丞相協助皇帝處理政務，御史大夫負責監察官員。",
-            "zh-CN": "在中央，协助皇帝分管政务的高级官员，统称三公九卿。例如丞相协助皇帝处理政务，御史大夫负责监察官员。",
-            "en": "At court, senior officials known as the Three Lords and Nine Ministers shared the work of government. The chancellor helped the emperor run the administration. The imperial counsellor kept watch over officials."
+            "zh-HK": "秦軍修補和連接部分舊城牆，利用山嶺和河流布防，在要道設關塞、派兵駐守。城牆可以阻慢騎兵，守軍仍要靠道路運糧和增援。秦廷又命蒙恬從九原向南開闢直道，工程要削山填谷。邊防加強了，徵發民力的負擔也加重了。今天常見的八達嶺磚石城牆，大多是明代所建。",
+            "zh-CN": "秦军修补和连接部分旧城墙，利用山岭和河流布防，在要道设关塞、派兵驻守。城墙可以阻慢骑兵，守军仍要靠道路运粮和增援。秦廷又命蒙恬从九原向南开辟直道，工程要削山填谷。边防加强了，征发民力的负担也加重了。今天常见的八达岭砖石城墙，大多是明代所建。",
+            "en": "Qin troops repaired and linked sections of earlier walls, took advantage of ridges and rivers, and garrisoned key passes. Walls could slow horsemen, but troops still needed supplies and reinforcements. Meng Tian was also ordered to cut the Straight Road south from Jiuyuan. Cutting hillsides and filling valleys put heavy demands on labourers. The familiar brick and stone walls at Badaling largely date from the Ming.",
+            "evidence": {
+              "url": "https://zh.wikisource.org/wiki/史記/卷088",
+              "citation": { "zh-HK": "《史記・蒙恬列傳》", "zh-CN": "《史记・蒙恬列传》", "en": "Records of the Grand Historian, ch. 88, Biography of Meng Tian" },
+              "original": "筑長城，因地形，用制險塞",
+              "question": { "zh-HK": "「因地形」三字如何解釋有些地方只需重點把守山口？", "zh-CN": "「因地形」三字如何解释有些地方只需重点把守山口？", "en": "The account says the builders followed the terrain. Why might troops concentrate on a mountain pass?" },
+              "answer": { "zh-HK": "陡峭山坡已能阻礙騎兵，山口較易通行。在山口築塞駐兵，便可控制對方較容易使用的路線。", "zh-CN": "陡峭山坡已能阻碍骑兵，山口较易通行。在山口筑塞驻兵，便可控制对方较容易使用的路线。", "en": "Steep slopes already hindered horsemen. Fortifying the pass let a garrison control the easier route through the mountains." }
+            }
           },
           {
-            "zh-HK": "北方，秦軍修築和連接長城，防禦匈奴。南方，秦軍進入嶺南，設南海、桂林、象三郡。今天的香港地區當時屬南海郡，從此正式納入中國版圖。",
-            "zh-CN": "北方，秦军修筑和连接长城，防御匈奴。南方，秦军进入岭南，设南海、桂林、象三郡。今天的香港地区当时属南海郡，从此正式纳入中国版图。",
-            "en": "In the north Qin troops built and joined sections of the Great Wall to defend against the Xiongnu. In the south Qin established Nanhai, Guilin and Xiang commanderies in Lingnan. The area of present-day Hong Kong came under Nanhai, bringing it formally into the Chinese empire."
+            "zh-HK": "嶺南指五嶺以南的地區，當時有不同的越人群體聚居。秦軍從北方越嶺，山路難運大批軍糧。開鑿靈渠，接通湘江和漓江，才使糧船可以從長江水系轉入珠江水系。水路在戰時運糧，設郡後也方便官吏和商旅往來。",
+            "zh-CN": "岭南指五岭以南的地区，当时有不同的越人群体聚居。秦军从北方越岭，山路难运大批军粮。开凿灵渠，接通湘江和漓江，才使粮船可以从长江水系转入珠江水系。水路在战时运粮，设郡后也方便官吏和商旅往来。",
+            "en": "Lingnan lay south of the Nanling mountains and was home to different Yue communities. Armies crossing from the north struggled to carry grain along mountain tracks. The Lingqu Canal linked the Xiang and Li rivers, letting supply boats cross from the Yangzi river system into the Pearl River system. The route later served officials and traders too.",
+            "point": {
+              "id": "qin-lingnan",
+              "phrase": { "zh-HK": "開發嶺南", "zh-CN": "开发岭南", "en": "Development of Lingnan [South of the Nanling Mountains] Region" },
+              "heading": { "zh-HK": "秦軍越過南嶺後，糧食怎樣跟上？", "zh-CN": "秦军越过南岭后，粮食怎样跟上？", "en": "How could supplies follow the army across the Nanling mountains?" }
+            }
+          },
+          {
+            "zh-HK": "公元前 214 年，秦廷在嶺南設南海、桂林、象三郡。南海郡的官署設在番禺，今天的香港地區屬南海郡番禺縣。這就是香港正式納入中國版圖的行政依據。「香港」是我們用來指認今天這片地方的名稱，秦代並沒有一個名為「香港」的郡或縣。",
+            "zh-CN": "公元前 214 年，秦廷在岭南设南海、桂林、象三郡。南海郡的官署设在番禺，今天的香港地区属南海郡番禺县。这就是香港正式纳入中国版图的行政依据。「香港」是我们用来指认今天这片地方的名称，秦代并没有一个名为「香港」的郡或县。",
+            "en": "In 214 BCE the Qin court established the commanderies of Nanhai, Guilin and Xiang. Nanhai’s headquarters were at Panyu. Present-day Hong Kong lay in Panyu County within that commandery. This administrative change marks the formal inclusion of the area in Chinese territory. We use the modern name to locate it. Qin had no commandery or county named Hong Kong.",
+            "point": {
+              "id": "qin-hong-kong",
+              "phrase": { "zh-HK": "香港正式成為中國版圖的一部分", "zh-CN": "香港正式成为中国版图的一部分", "en": "Hong Kong officially became a Part of China" },
+              "heading": { "zh-HK": "怎樣從南海郡認識香港的早期歷史？", "zh-CN": "怎样从南海郡认识香港的早期历史？", "en": "What does Nanhai tell us about the early history of Hong Kong?" }
+            }
+          },
+          {
+            "zh-HK": "秦廷又把一批受罰的人遷到嶺南。他們與當地越人雜居，增加了南北居民接觸的機會。要判斷當時香港一帶的居民怎樣生活，還要查看本地遺址和出土器物。郡名本身能告訴我們的有限。",
+            "zh-CN": "秦廷又把一批受罚的人迁到岭南。他们与当地越人杂居，增加了南北居民接触的机会。要判断当时香港一带的居民怎样生活，还要查看本地遗址和出土器物。郡名本身能告诉我们的有限。",
+            "en": "Qin also sent people south as a punishment. Living alongside local Yue communities brought people from different regions into contact. To find out how people in the Hong Kong area actually lived, we would need evidence from local settlements and objects as well as the names of commanderies.",
+            "evidence": {
+              "url": "https://hk.history.museum/documents/Exhibitions/Hong-Kong-Story/Exhibition-leaflet.pdf#page=6",
+              "citation": { "zh-HK": "香港歷史博物館《香港故事》展覽單張，第 9 頁", "zh-CN": "香港历史博物馆《香港故事》展览单张，第 9 页", "en": "Hong Kong Museum of History, The Hong Kong Story, p. 9" },
+              "original": "公元前 214 年秦平嶺南，香港納入秦朝行政體系。",
+              "question": { "zh-HK": "為甚麼秦統一六國和香港納入秦朝行政體系的年份不同？", "zh-CN": "为什么秦统一六国和香港纳入秦朝行政体系的年份不同？", "en": "The museum dates Hong Kong’s incorporation into the Qin administration to 214 BCE. Why does this differ from the date of unification?" },
+              "answer": { "zh-HK": "公元前 221 年，秦滅東方六國。七年後，秦在嶺南設三郡，今天的香港地區歸南海郡管轄。兩個年份指向不同地區的政權變化。", "zh-CN": "公元前 221 年，秦灭东方六国。七年后，秦在岭南设三郡，今天的香港地区归南海郡管辖。两个年份指向不同地区的政权变化。", "en": "In 221 BCE Qin finished conquering its six eastern rivals. Seven years later it established three commanderies in Lingnan, including Nanhai, which governed the Hong Kong area. The two dates refer to different regions." }
+            }
           }
         ],
         "explanation": {
@@ -386,8 +450,12 @@
           "title": { "zh-HK": "一條運河如何改變嶺南的管治？", "zh-CN": "一条运河如何改变岭南的管治？", "en": "A canal and the conquest of Lingnan" },
           "paragraphs": [
             { "zh-HK": "秦軍越過南嶺，最難解決的問題之一是運糧。湘江向北流入長江水系，漓江則往南接通珠江水系。兩河上游在今天廣西興安相距不遠，水卻流向不同方向。秦人修築靈渠，引湘江水經渠道流入漓江，船運因而可以越過分水嶺。", "zh-CN": "秦军越过南岭，最难解决的问题之一是运粮。湘江向北流入长江水系，漓江则往南接通珠江水系。两河上游在今天广西兴安相距不远，水却流向不同方向。秦人修筑灵渠，引湘江水经渠道流入漓江，船运因而可以越过分水岭。", "en": "Supplying troops across the Nanling mountains was difficult. The Xiang flows north into the Yangzi system. The Li runs south towards the Pearl River. Their upper reaches come close together at Xing’an in modern Guangxi. Qin engineers diverted water from the Xiang into the Li through the Lingqu Canal, allowing boats to cross the watershed." },
-            { "zh-HK": "公元前 214 年設郡後，運河仍可供人員和物資往來。征服一地靠軍隊，長期管治還需要官員到任、文書傳遞和糧食供應。地圖上的郡界和連接郡縣的交通線，合起來才能說明秦廷怎樣管治遠方。", "zh-CN": "公元前 214 年设郡后，运河仍可供人员和物资往来。征服一地靠军队，长期管治还需要官员到任、文书传递和粮食供应。地图上的郡界和连接郡县的交通线，合起来才能说明秦廷怎样管治远方。", "en": "After the commanderies were established in 214 BCE, the canal continued to carry people and supplies. Holding territory required officials, correspondence and regular provisioning. A map of political boundaries makes more sense when read alongside the routes connecting those districts." }
-          ]
+            { "zh-HK": "公元前 214 年設郡後，秦廷要讓官員到任，還要調派駐軍、傳送文書和運送糧食。靈渠有助把內地和嶺南連起來。今天沿渠可見的水閘叫「陡門」，歷代曾改建和增修。上面的示意圖解釋船隻怎樣越過水位差，秦代的設施未必與圖中一樣。", "zh-CN": "公元前 214 年设郡后，秦廷要让官员到任，还要调派驻军、传送文书和运送粮食。灵渠有助把内地和岭南连起来。今天沿渠可见的水闸叫「陡门」，历代曾改建和增修。上面的示意图解释船只怎样越过水位差，秦代的设施未必与图中一样。", "en": "After the commanderies were set up in 214 BCE, the court needed to move officials, troops, documents and supplies. The canal kept Lingnan connected to the interior. Generations of builders altered the canal and its gates, known as doumen. The diagram above explains how boats pass between different water levels. The Qin works may have looked different." }
+          ],
+          "reference": {
+            "url": "https://www.museums.gov.hk/documents/2022/12/HKMuseumJournal_vol3.pdf#page=5",
+            "label": { "zh-HK": "鄒興華〈大吉番禺〉，《香港博物館期刊》第 3 卷，頁 6–7", "zh-CN": "邹兴华〈大吉番禺〉，《香港博物馆期刊》第 3 卷，页 6–7", "en": "Hong Kong Museum Journal, vol. 3, pp. 6–7, archaeological evidence for Hong Kong and Panyu" }
+          }
         },
         "terms": {
           "lords": { "zh-HK": "諸侯", "zh-CN": "诸侯", "en": "lords" },
@@ -396,7 +464,8 @@
           "appointments": { "zh-HK": "任免", "zh-CN": "任免", "en": "appoint and dismiss" },
           "centralisation": { "zh-HK": "中央集權", "zh-CN": "中央集权", "en": "centralisation" },
           "three-lords": { "zh-HK": "三公九卿", "zh-CN": "三公九卿", "en": "Three Lords and Nine Ministers" },
-          "lingnan": { "zh-HK": "嶺南", "zh-CN": "岭南", "en": "Lingnan" }
+          "lingnan": { "zh-HK": "嶺南", "zh-CN": "岭南", "en": "Lingnan" },
+          "shang-yang-reform": { "zh-HK": "商鞅變法", "zh-CN": "商鞅变法", "en": "Shang Yang’s reforms" }
         },
         "comparison": {
           "title": { "zh-HK": "封建制與郡縣制｜誰接管地方？", "zh-CN": "封建制与郡县制｜谁接管地方？", "en": "Who takes over when a local ruler leaves office?" },
@@ -414,32 +483,103 @@
       },
       {
         "id": "qin-effects",
-        "heading": { "zh-HK": "統一文字和度量衡怎樣改變日常交易？", "zh-CN": "统一文字和度量衡怎样改变日常交易？", "en": "What difference did common standards make?" },
+        "heading": { "zh-HK": "不同地方的官吏和商人，怎樣按同一套準則辦事？", "zh-CN": "不同地方的官吏和商人，怎样按同一套准则办事？", "en": "How did officials and traders come to use common standards?" },
         "body": [
           {
-            "zh-HK": "假設商人在兩地各買一斤糧食，兩地的「斤」輕重不同，他便很難比較價錢。秦統一度量衡，又通行圓形方孔的半兩錢，買賣雙方便能按相同的重量和貨幣計價。",
-            "zh-CN": "假设商人在两地各买一斤粮食，两地的「斤」轻重不同，他便很难比较价钱。秦统一度量衡，又通行圆形方孔的半两钱，买卖双方便能按相同的重量和货币计价。",
-            "en": "Imagine buying a jin of grain in two towns. If a jin weighs more in one town, how can you tell which price is better? Qin standardised weights and measures and circulated round banliang coins with square holes. Buyers and sellers could now compare prices for the same weight in the same currency."
+            "zh-HK": "戰國各地有時用不同的字形表示同一個字。皇帝頒布的命令稱為詔令。假如咸陽發出徵糧的詔令，接令的縣吏卻看不懂地名或數量，便可能把糧食送錯地方。秦始皇命李斯等人整理文字，以秦國文字為基礎，推行小篆作為標準字體。",
+            "zh-CN": "战国各地有时用不同的字形表示同一个字。皇帝颁布的命令称为诏令。假如咸阳发出征粮的诏令，接令的县吏却看不懂地名或数量，便可能把粮食送错地方。秦始皇命李斯等人整理文字，以秦国文字为基础，推行小篆作为标准字体。",
+            "en": "In the Warring States period, the same character could take different forms from one state to another. A command from the emperor was an imperial edict. Imagine a clerk misreading the place name or quantity on an order for grain. The First Emperor told Li Si and others to regularise the written forms. They took Qin writing as their basis and promoted small seal script as the standard.",
+            "point": {
+              "id": "qin-script",
+              "phrase": { "zh-HK": "統一文字", "zh-CN": "统一文字", "en": "Unification of Chinese Characters" },
+              "heading": { "zh-HK": "「書同文」是否人人都寫小篆、說同一種話？", "zh-CN": "「书同文」是否人人都写小篆、说同一种话？", "en": "Did everyone have to write in small seal script and speak the same language?" }
+            }
           },
           {
-            "zh-HK": "朝廷以小篆為標準字體，又修築連接各地的馳道。皇帝頒布的命令叫「詔令」。使者可以沿馳道傳送詔令，各地官員也較容易讀懂同一份公文。後世王朝沿用了皇帝統領中央、地方分郡縣管治的基本做法。",
-            "zh-CN": "朝廷以小篆为标准字体，又修筑连接各地的驰道。皇帝颁布的命令叫「诏令」。使者可以沿驰道传送诏令，各地官员也较容易读懂同一份公文。后世王朝沿用了皇帝统领中央、地方分郡县管治的基本做法。",
-            "en": "The court made small seal script the standard form of writing and built roads connecting distant regions. An order issued in the emperor’s name was an imperial edict. Messengers could carry it along these roads, and officials in different places could read the same document. Later dynasties kept the basic pattern of an emperor at the centre and officials governing local districts."
+            "zh-HK": "秦代刻石可見工整的篆書，縣吏日常抄寫簿冊，則常用較簡便的隸書。各地官吏有了共同認得的字形，公文、法律和簿冊更便於傳閱。即使兩地居民口音不同，仍可讀懂同一份告示。",
+            "zh-CN": "秦代刻石可见工整的篆书，县吏日常抄写簿册，则常用较简便的隶书。各地官吏有了共同认得的字形，公文、法律和簿册更便于传阅。即使两地居民口音不同，仍可读懂同一份告示。",
+            "en": "Qin stone inscriptions show carefully formed seal script. County clerks often used quicker clerical forms for everyday accounts. Shared written conventions made it easier to circulate orders, laws and records. People who pronounced words differently could still read the same notice.",
+            "evidence": {
+              "url": "https://zh.wikisource.org/wiki/說文解字/15",
+              "citation": { "zh-HK": "許慎《說文解字・敘》", "zh-CN": "许慎《说文解字・叙》", "en": "Xu Shen, Postface to the Shuowen Jiezi" },
+              "original": "言語異聲，文字異形",
+              "question": { "zh-HK": "許慎在東漢回顧戰國情況。兩種差異之中，秦廷的「書同文」直接針對哪一種？", "zh-CN": "许慎在东汉回顾战国情况。两种差异之中，秦廷的「书同文」直接针对哪一种？", "en": "Xu Shen, writing under the Eastern Han, described two earlier differences, in speech and in written forms. Which did the Qin policy address directly?" },
+              "answer": { "zh-HK": "針對「文字異形」。統一字形能幫助官吏看懂異地公文，卻不能據此推斷各地口音已經相同。", "zh-CN": "针对「文字异形」。统一字形能帮助官吏看懂异地公文，却不能据此推断各地口音已经相同。", "en": "It addressed differences in written forms. A clerk could read a document sent from another region. This tells us little about how the two clerks spoke." }
+            }
+          },
+          {
+            "zh-HK": "戰國時，齊、燕等地使用刀幣，趙、魏等地使用形似農具的布幣。商人跨境售貨，收來的錢在下一個市場未必通用，還要先議定兌換的比率。秦廷把原已在秦國使用的半兩錢推廣到各地。",
+            "zh-CN": "战国时，齐、燕等地使用刀币，赵、魏等地使用形似农具的布币。商人跨境售货，收来的钱在下一个市场未必通用，还要先议定兑换的比率。秦廷把原已在秦国使用的半两钱推广到各地。",
+            "en": "In the Warring States period, knife-shaped coins circulated in Qi and Yan. Zhao and Wei used spade-shaped coins. Traders might need to negotiate an exchange rate before they could spend their earnings in another market. The Qin court extended the use of its own banliang currency across the empire.",
+            "point": {
+              "id": "qin-money",
+              "phrase": { "zh-HK": "統一貨幣", "zh-CN": "统一货币", "en": "Implementation of a Uniform Currency" },
+              "heading": { "zh-HK": "商人收了刀幣，到另一地如何買貨？", "zh-CN": "商人收了刀币，到另一地如何买货？", "en": "Could a trader spend knife money in the next market?" }
+            }
+          },
+          {
+            "zh-HK": "半兩錢是圓形方孔銅錢，錢面鑄有「半兩」二字，表示規定的重量。兩地商人都用半兩錢報價結帳，便可減少兌換。不過，同樣收十枚錢，甲地賣的「一斗」米和乙地賣的一樣多嗎？",
+            "zh-CN": "半两钱是圆形方孔铜钱，钱面铸有「半两」二字，表示规定的重量。两地商人都用半两钱报价结账，便可减少兑换。不过，同样收十枚钱，甲地卖的「一斗」米和乙地卖的一样多吗？",
+            "en": "A banliang was a round bronze coin with a square hole. Its two characters, 半兩, named its prescribed weight of half a liang. Traders using the same coin could quote prices and settle bills with fewer exchanges. But if two sellers each asked ten coins for a dou of rice, did their scoops hold the same amount?",
+            "evidence": {
+              "url": "https://zh.wikisource.org/wiki/史記/卷030",
+              "citation": { "zh-HK": "《史記・平準書》", "zh-CN": "《史记・平准书》", "en": "Records of the Grand Historian, ch. 30, Treatise on the Balanced Standard" },
+              "original": "銅錢識曰半兩，重如其文",
+              "question": { "zh-HK": "史書說錢重與銘文相符。只看一張錢幣照片，能否證實這項記載？", "zh-CN": "史书说钱重与铭文相符。只看一张钱币照片，能否证实这项记载？", "en": "The text says the bronze coin weighed what its inscription said, half a liang. Could a photograph alone confirm this?" },
+              "answer": { "zh-HK": "照片可辨認錢文和形狀。要檢驗實重，須稱量多枚年代和出土地點可考的秦錢，考慮磨損，再與當時的重量標準比較。", "zh-CN": "照片可辨认钱文和形状。要检验实重，须称量多枚年代和出土地点可考的秦钱，考虑磨损，再与当时的重量标准比较。", "en": "A photograph can show the inscription and shape. We would need to weigh several securely dated Qin coins from known sites, allow for wear and compare the results with the Qin weight standard." }
+            }
+          },
+          {
+            "zh-HK": "把度量衡三字拆開看。「度」量長短，用尺、丈，例如裁布。「量」量容量，用升、斗，例如量米。「衡」稱輕重，用兩、斤，例如稱金屬。兩地都說「一斤」，實際重量卻可能不同，光是統一貨幣還不足以消除爭議。",
+            "zh-CN": "把度量衡三字拆开看。「度」量长短，用尺、丈，例如裁布。「量」量容量，用升、斗，例如量米。「衡」称轻重，用两、斤，例如称金属。两地都说「一斤」，实际重量却可能不同，光是统一货币还不足以消除争议。",
+            "en": "The Chinese term for weights and measures has three parts. Du (度) measures length, such as cloth in chi or zhang. Liang (量) measures capacity, such as grain in sheng or dou. Heng (衡) measures weight, such as metal in liang or jin. Even a unit with the same name could have different values in different places.",
+            "point": {
+              "id": "qin-measures",
+              "phrase": { "zh-HK": "度量衡", "zh-CN": "度量衡", "en": "Measurement Units" },
+              "heading": { "zh-HK": "買布、買米、買銅，各要統一甚麼？", "zh-CN": "买布、买米、买铜，各要统一什么？", "en": "What would you measure when buying cloth, rice or copper?" }
+            }
+          },
+          { "zh-HK": "商鞅變法時，秦國已整頓度量衡。統一後，秦始皇下令各地採用共同標準。官府用標準器核對地方的尺、量器和秤。這樣，兩縣各交一百斗米，糧倉便可以用同一容量覆核。徵稅、分發軍糧和市場交易都有了共同依據。", "zh-CN": "商鞅变法时，秦国已整顿度量衡。统一后，秦始皇下令各地采用共同标准。官府用标准器核对地方的尺、量器和秤。这样，两县各交一百斗米，粮仓便可以用同一容量复核。征税、分发军粮和市场交易都有了共同依据。", "en": "Qin had already introduced standards under Shang Yang. After unification the First Emperor ordered their wider use. Officials checked local measuring rods, containers and balances against standard instruments. If two counties each delivered a hundred dou of rice, a granary could check both loads with the same vessel. This helped officials assess taxes and issue rations as well as helping traders." },
+          {
+            "zh-HK": "「厲行法治」在這裏指秦廷用成文法律、賞罰和嚴格的考核來貫徹政令。法家重視用明確的規定約束官吏和百姓。皇帝握有最高權力，這和今天強調政府也受法律約束的「法治」含義有別。",
+            "zh-CN": "「厉行法治」在这里指秦廷用成文法律、赏罚和严格的考核来贯彻政令。法家重视用明确的规定约束官吏和百姓。皇帝握有最高权力，这和今天强调政府也受法律约束的「法治」含义有别。",
+            "en": "Qin drew on Legalist ideas. The court used written rules, rewards, punishments and close supervision to make officials and subjects obey its orders. The emperor held supreme authority. The modern idea of the rule of law also requires limits on the powers of the government itself.",
+            "point": {
+              "id": "qin-law",
+              "phrase": { "zh-HK": "厲行法治", "zh-CN": "厉行法治", "en": "Enforcement of the Ruling by Legalism" },
+              "heading": { "zh-HK": "厲行法治，官吏也要受罰嗎？", "zh-CN": "厉行法治，官吏也要受罚吗？", "en": "How did Qin enforce its laws against officials?" }
+            }
+          },
+          {
+            "zh-HK": "湖北雲夢睡虎地出土的秦簡記載，官府衡器失準，主管官吏會按誤差大小受罰。公文也有時限，急件要立即傳送，普通公文也須在當日送出。收發時記下日期和早晚，便可追查哪一站延誤。這些規定使朝廷可以監察遠方官署。",
+            "zh-CN": "湖北云梦睡虎地出土的秦简记载，官府衡器失准，主管官吏会按误差大小受罚。公文也有时限，急件要立即传送，普通公文也须在当日送出。收发时记下日期和早晚，便可追查哪一站延误。这些规定使朝廷可以监察远方官署。",
+            "en": "Bamboo slips excavated at Shuihudi in Yunmeng, Hubei, record penalties for officials whose weighing instruments were inaccurate. The penalty depended on the size of the error. Urgent documents had to be passed on immediately and ordinary ones on the same day. Recording when a dispatch arrived and left helped supervisors trace delays to a particular office.",
+            "evidence": {
+              "url": "https://zh.wikisource.org/wiki/睡虎地秦簡/效律",
+              "citation": { "zh-HK": "睡虎地秦簡《效律》", "zh-CN": "睡虎地秦简《效律》", "en": "Shuihudi Qin slips, Statutes on Checking" },
+              "original": "衡石不正，十六兩以上，貲官嗇夫一甲；不盈十六兩到八兩，貲一盾。",
+              "question": { "zh-HK": "「貲」指罰款，「官嗇夫」是主管官吏。兩處官府用來稱一石的衡器，分別相差十兩和十六兩。哪位官吏要受罰？各罰多少？", "zh-CN": "「赀」指罚款，「官啬夫」是主管官吏。两处官府用来称一石的衡器，分别相差十两和十六两。哪位官吏要受罚？各罚多少？", "en": "The statute fines the official in charge one suit of armour for an error of at least 16 liang, or one shield for 8 to under 16. Two offices check their scales for weighing one shi. One is off by 10 liang and the other by 16. Which officials would be fined, and how much?" },
+              "answer": { "zh-HK": "兩處的主管官吏都要受罰。誤差十兩，罰一盾。誤差十六兩，已達較重的一級，罰一甲。這條律文訂明責任和罰則，單憑它還不知道每次有否執行。", "zh-CN": "两处的主管官吏都要受罚。误差十两，罚一盾。误差十六两，已达较重的一级，罚一甲。这条律文订明责任和罚则，单凭它还不知道每次有否执行。", "en": "Both officials were liable. An error of 10 liang carried a fine of one shield. At 16 liang the higher penalty of one suit of armour applied. The statute sets the rule. It cannot tell us whether every breach was punished." }
+            }
           }
         ],
         "explanation": {
           "title": { "zh-HK": "一道法令怎樣到達縣廷？", "zh-CN": "一道法令怎样到达县廷？", "en": "How did an order reach a county office?" },
           "paragraphs": [
-            { "zh-HK": "湖南里耶出土的秦簡，保存了遷陵縣官署收發的文書。簡上有時記下發文和收文時間、傳遞者姓名，還有催促回覆的記錄。若一批糧食遲遲沒有送到，官員可以沿着這些記錄查問，究竟是命令尚未送達，還是接令後未有照辦。", "zh-CN": "湖南里耶出土的秦简，保存了迁陵县官署收发的文书。简上有时记下发文和收文时间、传递者姓名，还有催促回复的记录。若一批粮食迟迟没有送到，官员可以沿着这些记录查问，究竟是命令尚未送达，还是接令后未有照办。", "en": "Bamboo and wooden slips from Liye in Hunan preserve documents sent and received by the Qianling county office. Some record dispatch and arrival times, the names of messengers and reminders to reply. If a grain delivery was late, officials could trace whether the order had reached the office and whether anyone had acted on it." },
-            { "zh-HK": "秦簡上常見比小篆便於快寫的隸書字形。朝廷要各地使用相通的文字，縣吏每天又要抄寫大量簿冊，字形便會因實際用途而有差異。", "zh-CN": "秦简上常见比小篆便于快写的隶书字形。朝廷要各地使用相通的文字，县吏每天又要抄写大量簿册，字形便会因实际用途而有差异。", "en": "Many slips show clerical forms that were quicker to write than small seal script. The court wanted officials to understand one another’s writing across regions. Clerks also had to copy long registers every day. The forms they used reflect both demands." }
+            { "zh-HK": "朝廷修築以咸陽為中心的馳道，傳遞政令。讀過睡虎地秦簡的傳遞規定，再看湖南里耶出土的遷陵縣文書。簡上有發文和收文時間、傳遞者姓名，也有催促回覆的記錄。前者讓我們知道「應該怎樣做」，後者顯示縣吏「實際做過甚麼」。", "zh-CN": "朝廷修筑以咸阳为中心的驰道，传递政令。读过睡虎地秦简的传递规定，再看湖南里耶出土的迁陵县文书。简上有发文和收文时间、传递者姓名，也有催促回复的记录。前者让我们知道「应该怎样做」，后者显示县吏「实际做过什么」。", "en": "Imperial roads radiated from Xianyang and carried government dispatches. Compare the rules from Shuihudi with documents from Qianling County excavated at Liye in Hunan. The latter record arrival and dispatch times, name messengers and sometimes request overdue replies. The statutes tell us what clerks were meant to do. The documents show what they actually did." },
+            { "zh-HK": "假如一批軍糧遲遲未到，沿途各站留下的記錄能幫我們查明哪一站延遲轉交命令。假如收發公文都準時，還可以查糧倉的出糧簿和押運記錄，看看延誤是否出在備糧或運輸。", "zh-CN": "假如一批军粮迟迟未到，沿途各站留下的记录能帮我们查明哪一站延迟转交命令。假如收发公文都准时，还可以查粮仓的出粮簿和押运记录，看看延误是否出在备粮或运输。", "en": "Suppose a grain convoy was late. Records at each station could reveal whether someone held up the order. If the dispatch arrived on time, granary accounts and transport records might point to delays in assembling or moving the grain." }
           ]
         },
         "caseStudy": {
-          "title": { "zh-HK": "一件秦權怎樣把皇帝的命令帶到市場？", "zh-CN": "一件秦权怎样把皇帝的命令带到市场？", "en": "How a bronze weight carried imperial orders" },
+          "title": { "zh-HK": "一件秦權怎樣把皇帝的命令帶到市場？", "zh-CN": "一件秦权怎样把皇帝的命令带到市场？", "en": "How an iron weight carried the emperor’s order" },
           "paragraphs": [
-            { "zh-HK": "「權」是衡量輕重的砝碼。一些出土秦權刻有始皇二十六年統一度量衡的詔文。官府可以把標準器分發各地，地方官再用它校驗量器。若商人的秤有爭議，雙方才有共同的查核依據。", "zh-CN": "「权」是衡量轻重的砝码。一些出土秦权刻有始皇二十六年统一度量衡的诏文。官府可以把标准器分发各地，地方官再用它校验量器。若商人的秤有争议，双方才有共同的查核依据。", "en": "A quan was a weight used with a balance. Some surviving Qin weights carry the First Emperor’s decree on measurements from his twenty-sixth year. Officials could distribute standard weights and check local instruments against them. A dispute over a merchant’s scales could then be settled by reference to a common standard." },
+            { "zh-HK": "「權」是稱重用的砝碼。中國國家博物館藏有一件重 31.5 公斤的秦代鐵秤錘，側面嵌有始皇二十六年（公元前 221 年）統一度量衡的詔版。官吏把詔文和標準器放在一起，使用者看得見命令，也有實物可供校驗。", "zh-CN": "「权」是称重用的砝码。中国国家博物馆藏有一件重 31.5 公斤的秦代铁秤锤，侧面嵌有始皇二十六年（公元前 221 年）统一度量衡的诏版。官吏把诏文和标准器放在一起，使用者看得见命令，也有实物可供校验。", "en": "A quan was a weight used with a balance. An iron weight in the National Museum of China weighs 31.5 kg. A plate set into its side bears the First Emperor’s decree on common standards from his twenty-sixth year (221 BCE). The instrument brought together a written order and a physical standard against which users could check other weights." },
             { "zh-HK": "同一重量的糧食仍可因運費和收成不同而有不同價格。統一的是計量方法。出土器物上的詔文證明朝廷曾下令，若要知道各地執行得如何，還得實際量度和比較不同地方的秦權。", "zh-CN": "同一重量的粮食仍可因运费和收成不同而有不同价格。统一的是计量方法。出土器物上的诏文证明朝廷曾下令，若要知道各地执行得如何，还得实际量度和比较不同地方的秦权。", "en": "Grain prices could still vary with harvests and freight charges. The reform gave buyers a common unit. The inscriptions establish what the court ordered. Measuring weights from several regions would tell us more about compliance." }
-          ]
+          ],
+          "reference": {
+            "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202110/t20211027_251881.shtml",
+            "label": { "zh-HK": "中國國家博物館藏品「鐵秤錘」", "zh-CN": "中国国家博物馆藏品「铁秤锤」", "en": "National Museum of China, Qin iron weight" }
+          }
         },
         "terms": {
           "measures": { "zh-HK": "度量衡", "zh-CN": "度量衡", "en": "weights and measures" },
@@ -448,36 +588,90 @@
       },
       {
         "id": "qin-fall",
-        "heading": { "zh-HK": "秦朝為何迅速滅亡？", "zh-CN": "秦朝为何迅速灭亡？", "en": "Why did Qin rule collapse so quickly?" },
+        "heading": { "zh-HK": "秦何以速亡，天下又為何歸漢？", "zh-CN": "秦何以速亡，天下又为何归汉？", "en": "Why did Qin fall so quickly, and why did Han prevail?" },
         "body": [
           {
-            "zh-HK": "秦朝徵召百姓修長城、建阿房宮和驪山陵。百姓按政府要求出力做工，叫做服徭役。一戶人家若在農忙時少了人手，收成可能減少，仍要繳稅。",
-            "zh-CN": "秦朝征召百姓修长城、建阿房宫和骊山陵。百姓按政府要求出力做工，叫做服徭役。一户人家若在农忙时少了人手，收成可能减少，仍要缴税。",
-            "en": "Qin called people away from home to build the Great Wall, Epang Palace and the imperial tomb at Mount Li. This work was compulsory labour. A family short of workers at harvest time might gather less grain and still owe taxes."
+            "zh-HK": "公元前 213 年，博士淳于越以古代分封為例，主張封皇子做諸侯。丞相李斯認為，士人拿古代制度批評當時的政令，會削弱皇帝的權威。秦始皇採納李斯的建議，下令焚毀非秦國的史書，以及民間收藏的《詩》《書》和諸子著作。博士官掌管的典籍和部分實用書籍獲豁免。",
+            "zh-CN": "公元前 213 年，博士淳于越以古代分封为例，主张封皇子做诸侯。丞相李斯认为，士人拿古代制度批评当时的政令，会削弱皇帝的权威。秦始皇采纳李斯的建议，下令焚毁非秦国的史书，以及民间收藏的《诗》《书》和诸子著作。博士官掌管的典籍和部分实用书籍获豁免。",
+            "en": "In 213 BCE the court scholar Chunyu Yue cited ancient precedents and urged the emperor to give his sons hereditary territories. Chancellor Li Si argued that using the past to criticise current policies undermined imperial authority. The emperor accepted his proposal to burn histories of the other states and privately held copies of the Odes, Documents and writings of different schools. Works kept by court scholars and certain practical books were exempt.",
+            "point": {
+              "id": "qin-books",
+              "phrase": { "zh-HK": "焚書坑儒", "zh-CN": "焚书坑儒", "en": "Burning of Books and Burying of Confucian Scholars" },
+              "heading": { "zh-HK": "焚書和坑儒是同一年、同一件事嗎？", "zh-CN": "焚书和坑儒是同一年、同一件事吗？", "en": "Did the book burning and the executions happen together?" }
+            }
           },
           {
-            "zh-HK": "秦朝刑罰嚴苛。據史書記載，秦始皇限制民間收藏《詩》《書》等典籍，又處死一批讀書人，後世合稱這些事件為「焚書坑儒」。朝廷藉此壓制異議。",
-            "zh-CN": "秦朝刑罚严苛。据史书记载，秦始皇限制民间收藏《诗》《书》等典籍，又处死一批读书人，后世合称这些事件为「焚书坑儒」。朝廷借此压制异议。",
-            "en": "Qin also imposed harsh penalties. Historical accounts describe how the emperor restricted private copies of the Odes and Documents and put scholars to death. These acts of book burning and execution of scholars helped the court silence criticism."
+            "zh-HK": "公元前 212 年，為始皇求仙的侯生、盧生出走。據《史記》，秦始皇下令查問咸陽的「諸生」，四百六十多人被處死。後世把兩年的事件合稱「焚書坑儒」。《史記》另有篇章稱死者為「術士」，他們的身分仍有爭議。這兩件事令部分典籍散失，也使士人更難公開批評朝政。",
+            "zh-CN": "公元前 212 年，为始皇求仙的侯生、卢生出走。据《史记》，秦始皇下令查问咸阳的「诸生」，四百六十多人被处死。后世把两年的事件合称「焚书坑儒」。《史记》另有篇章称死者为「术士」，他们的身份仍有争议。这两件事令部分典籍散失，也使士人更难公开批评朝政。",
+            "en": "In 212 BCE Hou Sheng and Lu Sheng, who had sought immortals for the emperor, fled. According to Sima Qian, the emperor had scholars in Xianyang investigated and over 460 people were put to death. Later writers paired the two events as the book burning and execution of scholars. Another chapter describes the victims as practitioners of special arts. Historians debate who they were. Texts were lost, and it became riskier to criticise imperial policies in public.",
+            "evidence": {
+              "url": "https://zh.wikisource.org/wiki/史記/卷006",
+              "citation": { "zh-HK": "《史記・秦始皇本紀》三十四年，李斯的奏議", "zh-CN": "《史记・秦始皇本纪》三十四年，李斯的奏议", "en": "Li Si’s proposal in Records of the Grand Historian, ch. 6, year 34" },
+              "original": "所不去者，醫藥卜筮種樹之書。",
+              "question": { "zh-HK": "「所不去者」指獲准保留的書。有人說「秦始皇下令燒掉天下所有書籍」，這句史料如何幫你修正他的說法？", "zh-CN": "「所不去者」指获准保留的书。有人说「秦始皇下令烧掉天下所有书籍」，这句史料如何帮你修正他的说法？", "en": "Li Si listed books on medicine, divination and cultivation among those to keep. How would you correct the claim that the emperor ordered every book to be burnt?" },
+              "answer": { "zh-HK": "焚書令有選擇地限制藏書。醫藥、占卜、農事等書可以保留。結合淳于越與李斯的爭論，可見朝廷尤其防範借古代制度批評時政。", "zh-CN": "焚书令有选择地限制藏书。医药、占卜、农事等书可以保留。结合淳于越与李斯的争论，可见朝廷尤其防范借古代制度批评时政。", "en": "The order targeted particular books. It spared works on medicine, divination and cultivation. The debate with Chunyu Yue helps explain why criticism of present policies through ancient examples particularly worried the court." }
+            }
           },
           {
-            "zh-HK": "公元前 209 年，陳勝、吳廣起義，各地相繼響應。公元前 207 年，秦王子嬰投降。秦亡後，項羽與劉邦爭奪天下，史稱「楚漢相爭」。公元前 202 年劉邦勝出，建立漢朝。",
-            "zh-CN": "公元前 209 年，陈胜、吴广起义，各地相继响应。公元前 207 年，秦王子婴投降。秦亡后，项羽与刘邦争夺天下，史称「楚汉相争」。公元前 202 年刘邦胜出，建立汉朝。",
-            "en": "Chen Sheng and Wu Guang rebelled in 209 BCE. Revolts spread and the Qin ruler Ziying surrendered in 207 BCE. Xiang Yu and Liu Bang then fought for control in the Chu–Han struggle. Liu Bang won in 202 BCE and founded Han."
+            "zh-HK": "秦朝接連用兵，還興建長城、馳道、阿房宮和驪山陵。百姓按官府要求出力做工，叫做徭役。試想一戶農家在播種時少了一名壯丁，收成可能減少，卻仍要繳稅。徭役、兵役和賦稅同時壓在農戶身上，再加上嚴刑，民怨日深。",
+            "zh-CN": "秦朝接连用兵，还兴建长城、驰道、阿房宫和骊山陵。百姓按官府要求出力做工，叫做徭役。试想一户农家在播种时少了一名壮丁，收成可能减少，却仍要缴税。徭役、兵役和赋税同时压在农户身上，再加上严刑，民怨日深。",
+            "en": "Successive campaigns and work on the Great Wall, roads, the Epang Palace and the imperial tomb at Mount Li demanded labour. People owed the state compulsory labour. If a farming family lost a worker at sowing time it might harvest less grain but still owe taxes. Labour service, military service, taxation and harsh penalties together fuelled resentment.",
+            "point": {
+              "id": "qin-collapse",
+              "phrase": { "zh-HK": "秦朝滅亡的原因", "zh-CN": "秦朝灭亡的原因", "en": "Reasons for the Collapse of the Qin Dynasty" },
+              "heading": { "zh-HK": "民怨怎樣變成一場推翻秦朝的戰爭？", "zh-CN": "民怨怎样变成一场推翻秦朝的战争？", "en": "How did widespread grievances turn into a war that brought down Qin?" }
+            }
+          },
+          { "zh-HK": "公元前 210 年，秦始皇在巡行途中病逝。據《史記》記載，趙高、李斯等人擁立胡亥，是為秦二世。朝廷內部爭權，二世又繼續大興土木。皇帝雖然換了，民間的負擔卻沒有減輕。", "zh-CN": "公元前 210 年，秦始皇在巡行途中病逝。据《史记》记载，赵高、李斯等人拥立胡亥，是为秦二世。朝廷内部争权，二世又继续大兴土木。皇帝虽然换了，民间的负担却没有减轻。", "en": "The First Emperor died on tour in 210 BCE. According to Sima Qian, Zhao Gao and Li Si helped Huhai take the throne as the Second Emperor. Rivalries divided the court while the new emperor continued major construction projects. A change of ruler brought little relief to households." },
+          {
+            "zh-HK": "公元前 209 年，陳勝、吳廣率領一批戍卒前往守邊，在大澤鄉遇上大雨。據《史記》，他們擔心不能依期到達而被處死，於是起義。大雨是這一隊人起事的導火線。至於各地為何響應，就要回看民眾長期承受的負擔，以及舊六國勢力復國的願望。",
+            "zh-CN": "公元前 209 年，陈胜、吴广率领一批戍卒前往守边，在大泽乡遇上大雨。据《史记》，他们担心不能依期到达而被处死，于是起义。大雨是这一队人起事的导火线。至于各地为何响应，就要回看民众长期承受的负担，以及旧六国势力复国的愿望。",
+            "en": "In 209 BCE Chen Sheng and Wu Guang were leading men to a frontier garrison when rain blocked their way at Dazexiang. Sima Qian says they feared execution for arriving late and rose in revolt. The rain explains why this group acted when it did. To explain why others joined, consider the burdens on families and the hopes of some former elites of restoring their states.",
+            "evidence": {
+              "url": "https://zh.wikisource.org/wiki/史記/卷048",
+              "citation": { "zh-HK": "《史記・陳涉世家》", "zh-CN": "《史记・陈涉世家》", "en": "Records of the Grand Historian, ch. 48, Chen She" },
+              "original": "會天大雨，道不通，度已失期。",
+              "question": { "zh-HK": "「度」在這裏是估計的意思。這幾句能解釋大澤鄉起義的哪一部分？還欠甚麼資料才能解釋秦亡？", "zh-CN": "「度」在这里是估计的意思。这几句能解释大泽乡起义的哪一部分？还欠什么资料才能解释秦亡？", "en": "Heavy rain blocked the road. The men reckoned they would miss the deadline. Which part of the revolt does this explain? What else would help explain Qin’s fall?" },
+              "answer": { "zh-HK": "它解釋了戍卒眼前的困境。要解釋秦亡，還須了解各地賦役是否沉重、別的反秦軍怎樣興起，以及巨鹿之戰如何削弱秦軍。", "zh-CN": "它解释了戍卒眼前的困境。要解释秦亡，还须了解各地赋役是否沉重、别的反秦军怎样兴起，以及巨鹿之战如何削弱秦军。", "en": "It explains the immediate danger facing one group of soldiers. To explain the fall of the dynasty, we also need evidence about taxation and labour, the growth of other armies and the damage inflicted on Qin forces at Julu." }
+            }
+          },
+          { "zh-HK": "陳勝、吳廣雖然失敗，各地反秦軍已相繼興起。項羽在巨鹿擊破秦軍主力，劉邦則乘機西進關中。公元前 207 年，秦王子嬰向劉邦投降，秦朝滅亡。朝廷既要應付多處戰事，又失去主力，連首都附近也難以保住。", "zh-CN": "陈胜、吴广虽然失败，各地反秦军已相继兴起。项羽在巨鹿击破秦军主力，刘邦则乘机西进关中。公元前 207 年，秦王子婴向刘邦投降，秦朝灭亡。朝廷既要应付多处战事，又失去主力，连首都附近也难以保住。", "en": "The revolt led by Chen Sheng and Wu Guang failed, but other armies had already taken up arms. Xiang Yu defeated a main Qin force at Julu while Liu Bang advanced west into Guanzhong. In 207 BCE the last Qin ruler, Ziying, surrendered to Liu Bang. Fighting on several fronts and deprived of its main forces, the court could no longer defend the approaches to its capital." },
+          {
+            "zh-HK": "反秦時，楚懷王曾與諸將約定，誰先入關平定秦地，誰就可以在關中稱王。劉邦先到，項羽兵力卻更強。鴻門宴上劉邦脫險，雙方的矛盾仍在。項羽分封諸王，自稱西楚霸王，把劉邦封為漢王，令他遠離關中。",
+            "zh-CN": "反秦时，楚怀王曾与诸将约定，谁先入关平定秦地，谁就可以在关中称王。刘邦先到，项羽兵力却更强。鸿门宴上刘邦脱险，双方的矛盾仍在。项羽分封诸王，自称西楚霸王，把刘邦封为汉王，令他远离关中。",
+            "en": "King Huai of Chu had promised his generals that whoever first entered the passes and subdued the Qin heartland could rule Guanzhong. Liu Bang arrived first, but Xiang Yu had the larger army. Liu Bang escaped danger at the Hongmen banquet without resolving the dispute. Xiang Yu divided the lands among kings, styled himself Hegemon-King of Western Chu and made Liu Bang king of Han away from the Guanzhong heartland.",
+            "point": {
+              "id": "qin-chu-han",
+              "phrase": { "zh-HK": "楚漢相爭", "zh-CN": "楚汉相争", "en": "Power Struggle between Chu and Han Regimes" },
+              "heading": { "zh-HK": "昔日的反秦盟友為何反目？劉邦憑甚麼勝出？", "zh-CN": "昔日的反秦盟友为何反目？刘邦凭什么胜出？", "en": "Why did former allies turn on each other, and how did Liu Bang win?" }
+            }
+          },
+          { "zh-HK": "公元前 206 年，劉邦從漢中出兵，重奪關中，楚漢相爭展開。項羽善於在戰場上集中兵力擊敗對手，劉邦卻能靠關中的糧食和人口補充損失，又重用蕭何、張良、韓信，分別處理後勤、謀略和作戰。", "zh-CN": "公元前 206 年，刘邦从汉中出兵，重夺关中，楚汉相争展开。项羽善于在战场上集中兵力击败对手，刘邦却能靠关中的粮食和人口补充损失，又重用萧何、张良、韩信，分别处理后勤、谋略和作战。", "en": "In 206 BCE Liu Bang marched out of Hanzhong and recovered Guanzhong. The Chu–Han struggle began. Xiang Yu excelled at concentrating his troops to win battles. Liu Bang could replace his losses with grain and recruits from Guanzhong. He relied on Xiao He for supplies, Zhang Liang for strategy and Han Xin for military command." },
+          {
+            "zh-HK": "公元前 202 年，劉邦聯合韓信等人，在垓下包圍楚軍。項羽突圍後在烏江自刎。劉邦稱帝，建立漢朝。從秦亡到漢興，要分清兩個問題。推翻秦朝靠各路反秦軍共同作戰，最後能否統一天下，還取決於誰能長期供應軍隊和聯合其他將領。",
+            "zh-CN": "公元前 202 年，刘邦联合韩信等人，在垓下包围楚军。项羽突围后在乌江自刎。刘邦称帝，建立汉朝。从秦亡到汉兴，要分清两个问题。推翻秦朝靠各路反秦军共同作战，最后能否统一天下，还取决于谁能长期供应军队和联合其他将领。",
+            "en": "In 202 BCE Liu Bang, Han Xin and their allies surrounded the Chu army at Gaixia. Xiang Yu broke out and later took his own life at Wujiang. Liu Bang became emperor and founded the Han dynasty. Several armies had helped overthrow Qin. The later struggle for the empire turned on who could keep an army supplied and bring other commanders together.",
+            "evidence": {
+              "url": "https://zh.wikisource.org/wiki/史記/卷008",
+              "citation": { "zh-HK": "《史記・高祖本紀》", "zh-CN": "《史记・高祖本纪》", "en": "Records of the Grand Historian, ch. 8, Emperor Gaozu" },
+              "original": "此三者，皆人傑也，吾能用之，此吾所以取天下也。",
+              "question": { "zh-HK": "劉邦說自己能善用三位人才。從下文找出一件事，說明其中一人怎樣幫他取勝。單憑劉邦這句話，能否斷定這是他取勝的唯一原因？", "zh-CN": "刘邦说自己能善用三位人才。从下文找出一件事，说明其中一人怎样帮他取胜。单凭刘邦这句话，能否断定这是他取胜的唯一原因？", "en": "Liu Bang said he won the empire because he knew how to use the talents of three outstanding men. Find an example in the account below of how one of them helped him. Can his words alone establish that this was the only reason he won?" },
+              "answer": { "zh-HK": "例如劉邦在彭城大敗後，蕭何從關中補充人員和糧食，漢軍才得以重整。這支持劉邦的說法。但劉邦事後回顧，強調自己善於用人。還要考慮關中的資源和楚軍缺糧等因素。", "zh-CN": "例如刘邦在彭城大败后，萧何从关中补充人员和粮食，汉军才得以重整。这支持刘邦的说法。但刘邦事后回顾，强调自己善于用人。还要考虑关中的资源和楚军缺粮等因素。", "en": "After the defeat at Pengcheng, Xiao He sent recruits and grain from Guanzhong so the Han army could regroup. This supports Liu Bang’s claim. Looking back on his victory, he gave himself credit for choosing able men. We also need to consider Guanzhong’s resources and the shortage of food in the Chu army." }
+            }
           }
         ],
         "explanation": {
           "title": { "zh-HK": "劉邦屢敗，為何仍能補充軍隊？", "zh-CN": "刘邦屡败，为何仍能补充军队？", "en": "How could Liu Bang replace his losses?" },
           "paragraphs": [
             { "zh-HK": "項羽分封諸王，劉邦受封為漢王，先以漢中為根據地，再奪取關中。公元前 205 年，劉邦攻入項羽的都城彭城，旋即遭楚軍反擊，損失慘重。留守關中的蕭何依據戶籍徵調人員，運送糧餉，使劉邦可以在滎陽一帶重新布防。", "zh-CN": "项羽分封诸王，刘邦受封为汉王，先以汉中为根据地，再夺取关中。公元前 205 年，刘邦攻入项羽的都城彭城，旋即遭楚军反击，损失惨重。留守关中的萧何依据户籍征调人员，运送粮饷，使刘邦可以在荥阳一带重新布防。", "en": "When Xiang Yu distributed territories, Liu Bang became king of Han. He moved from Hanzhong to take Guanzhong. In 205 BCE he seized Xiang Yu’s capital at Pengcheng, only to suffer a devastating counterattack. In Guanzhong, Xiao He used household registers to raise replacements and sent supplies. Liu Bang could regroup near Xingyang." },
-            { "zh-HK": "劉邦正面牽制項羽時，韓信向北攻魏、趙，再向東取齊。項羽既要保衞後方，又要應付正面戰事。到垓下決戰，劉邦能會合韓信等多路軍隊，楚軍卻糧少援絕。", "zh-CN": "刘邦正面牵制项羽时，韩信向北攻魏、赵，再向东取齐。项羽既要保卫后方，又要应付正面战事。到垓下决战，刘邦能会合韩信等多路军队，楚军却粮少援绝。", "en": "While Liu Bang tied down Xiang Yu, Han Xin campaigned north against Wei and Zhao and then east into Qi. Xiang Yu had to defend his rear as well as his front. At Gaixia, Liu Bang could combine several armies, including Han Xin’s, while the Chu army was running out of food and relief." }
+            { "zh-HK": "劉邦正面牽制項羽時，韓信向北攻魏、趙，再向東取齊。項羽既要保衞後方，又要應付正面戰事。到垓下決戰，劉邦能會合韓信等多路軍隊，楚軍卻糧少援絕。", "zh-CN": "刘邦正面牵制项羽时，韩信向北攻魏、赵，再向东取齐。项羽既要保卫后方，又要应付正面战事。到垓下决战，刘邦能会合韩信等多路军队，楚军却粮少援绝。", "en": "While Liu Bang tied down Xiang Yu, Han Xin campaigned north against Wei and Zhao and then east into Qi. Xiang Yu had to defend his rear as well as his front. At Gaixia, Liu Bang could combine several armies, including Han Xin’s, while the Chu army was short of food, with no reinforcements on the way." }
           ]
         },
         "caseStudy": {
-          "title": { "zh-HK": "兩支反秦軍，兩條進軍路線", "zh-CN": "两支反秦军，两条进军路线", "en": "Two routes to the fall of Qin" },
+          "title": { "zh-HK": "從兩條進軍路線看秦亡與楚漢相爭", "zh-CN": "从两条进军路线看秦亡与楚汉相争", "en": "Two routes to victory and the dispute that followed" },
           "paragraphs": [
-            { "zh-HK": "公元前 210 年，秦始皇巡行途中病逝，胡亥繼位，是為秦二世。朝廷內部爭權，民間徭役負擔未減。大澤鄉起義後，舊六國地區也有勢力借恢復故國的名義招兵，各支反秦軍的目標並不完全一致。", "zh-CN": "公元前 210 年，秦始皇巡行途中病逝，胡亥继位，是为秦二世。朝廷内部争权，民间徭役负担未减。大泽乡起义后，旧六国地区也有势力借恢复故国的名义招兵，各支反秦军的目标并不完全一致。", "en": "The First Emperor died on tour in 210 BCE. His son Huhai succeeded him amid struggles at court, while labour demands continued. After the revolt at Dazexiang, some leaders recruited followers by promising to restore former states. The opponents of Qin had different aims." },
-            { "zh-HK": "項羽在巨鹿擊破秦軍主力，劉邦則向西進入關中，先抵咸陽附近受降。共同敵人消失後，誰可控制關中便成為爭端。項羽分封諸王，封劉邦為漢王。劉邦後來重返關中，利用當地糧食和人口補充軍需，又聯合其他將領，終在垓下擊敗項羽。", "zh-CN": "项羽在巨鹿击破秦军主力，刘邦则向西进入关中，先抵咸阳附近受降。共同敌人消失后，谁可控制关中便成为争端。项羽分封诸王，封刘邦为汉王。刘邦后来重返关中，利用当地粮食和人口补充军需，又联合其他将领，终在垓下击败项羽。", "en": "Xiang Yu defeated a major Qin army at Julu. Liu Bang marched west into Guanzhong and accepted the surrender near Xianyang. The victors then disputed control of Guanzhong. Xiang Yu made Liu king of Han elsewhere, but Liu returned. Its grain and recruits, together with alliances with other commanders, helped him defeat Xiang Yu at Gaixia." }
+            { "zh-HK": "在地圖上先找出秦都咸陽，再找出巨鹿。秦軍圍攻巨鹿時，項羽率軍救趙，在關中以東牽制和擊破秦軍主力。假如只看最後向誰投降，便容易忽略東面戰場如何改變了秦軍保衞關中的能力。", "zh-CN": "在地图上先找出秦都咸阳，再找出巨鹿。秦军围攻巨鹿时，项羽率军救赵，在关中以东牵制和击破秦军主力。假如只看最后向谁投降，便容易忽略东面战场如何改变了秦军保卫关中的能力。", "en": "Locate the Qin capital, Xianyang, then find Julu on the map. When Qin besieged Julu, Xiang Yu came to the aid of Zhao. He tied down and defeated major Qin forces east of Guanzhong. If we ask only who accepted the surrender, we miss how the fighting in the east weakened the defence of the capital." },
+            { "zh-HK": "劉邦選擇另一條路，經武關西進，先到咸陽附近受降。若按誰先入關，劉邦佔先。若按誰擊破秦軍主力，項羽有更強的理由。用兩種標準判斷戰功，結果如何解釋反秦盟友後來的爭執？", "zh-CN": "刘邦选择另一条路，经武关西进，先到咸阳附近受降。若按谁先入关，刘邦占先。若按谁击破秦军主力，项羽有更强的理由。用两种标准判断战功，结果如何解释反秦盟友后来的争执？", "en": "Liu Bang took a different route west through Wu Pass and accepted the surrender near Xianyang. If arriving first in Guanzhong mattered most, Liu Bang had the stronger claim. If defeating the main Qin forces counted most, Xiang Yu did. How do these two measures of military achievement help explain the dispute that followed?" }
           ]
         },
         "terms": {
@@ -488,10 +682,64 @@
       }
     ],
     "keyPoints": [
-      { "zh-HK": "秦統一的年份是公元前 221 年。", "zh-CN": "秦统一的年份是公元前 221 年。", "en": "Qin unification is dated 221 BCE." },
-      { "zh-HK": "開發嶺南使香港正式成為中國版圖的一部分。", "zh-CN": "开发岭南使香港正式成为中国版图的一部分。", "en": "The development of Lingnan made Hong Kong officially part of Chinese territory." },
-      { "zh-HK": "秦亡原因包括苛政與繁重工程；其後是楚漢相爭。", "zh-CN": "秦亡原因包括苛政与繁重工程；其后是楚汉相争。", "en": "Qin fell through harsh rule and exhausting works; Chu–Han contention followed." }
-    ]
+      { "zh-HK": "公元前 221 年，秦王政滅六國，建立以咸陽為都的統一帝國。", "zh-CN": "公元前 221 年，秦王政灭六国，建立以咸阳为都的统一帝国。", "en": "In 221 BCE King Zheng completed the conquest of the six states and ruled a united empire from Xianyang." },
+      {
+        "zh-HK": "皇帝透過郡縣官員調動各地的人力和物資，嚴格的考核使官吏不敢延誤政令。秦二世繼續大興土木，各地官吏照令徵發人手，農戶的負擔也隨之加重。漢初雖兼設封國，仍沿用皇帝制度和郡縣管治。",
+        "zh-CN": "皇帝透过郡县官员调动各地的人力和物资，严格的考核使官吏不敢延误政令。秦二世继续大兴土木，各地官吏照令征发人手，农户的负担也随之加重。汉初虽兼设封国，仍沿用皇帝制度和郡县管治。",
+        "en": "The emperor could mobilise people and supplies through appointed officials. Strict penalties discouraged delays. When the Second Emperor continued large building projects, officials called up workers across the empire, putting pressure on farming families. Early Han emperors kept the commanderies and counties while also granting kingdoms to princes.",
+        "point": {
+          "id": "qin-politics",
+          "phrase": { "zh-HK": "政治", "zh-CN": "政治", "en": "Political" },
+          "heading": { "zh-HK": "政治影響", "zh-CN": "政治影响", "en": "Political effects" }
+        }
+      },
+      {
+        "zh-HK": "統一貨幣減少兌換，統一度量衡方便核對貨量和稅糧，馳道和運河便利運輸。修築和維持這些設施也會佔用農戶的勞力。",
+        "zh-CN": "统一货币减少兑换，统一度量衡方便核对货量和税粮，驰道和运河便利运输。修筑和维持这些设施也会占用农户的劳力。",
+        "en": "Common coins reduced exchange costs. Standard measures made quantities and tax deliveries easier to check. Roads and canals eased transport but took workers away from their farms.",
+        "point": {
+          "id": "qin-economy",
+          "phrase": { "zh-HK": "經濟", "zh-CN": "经济", "en": "Economic" },
+          "heading": { "zh-HK": "經濟影響", "zh-CN": "经济影响", "en": "Economic effects" }
+        }
+      },
+      {
+        "zh-HK": "各地官吏採用共同字形，即使口音不同，也能讀懂同一份詔令。焚書限制部分典籍流傳，處死諸生也使士人更難公開議政。同一個朝廷，既能促進文字交流，也能限制言論。",
+        "zh-CN": "各地官吏采用共同字形，即使口音不同，也能读懂同一份诏令。焚书限制部分典籍流传，处死诸生也使士人更难公开议政。同一个朝廷，既能促进文字交流，也能限制言论。",
+        "en": "Shared written forms helped officials read the same decree even when they spoke differently. The book ban restricted the circulation of certain texts, and executions made public criticism dangerous. Qin made written communication easier while restricting what people could debate.",
+        "point": {
+          "id": "qin-culture",
+          "phrase": { "zh-HK": "文化", "zh-CN": "文化", "en": "Cultural" },
+          "heading": { "zh-HK": "文化影響", "zh-CN": "文化影响", "en": "Cultural effects" }
+        }
+      },
+      {
+        "zh-HK": "北方防線伸展至河套一帶。秦軍利用靈渠運糧，越過南嶺。秦廷在公元前 214 年設三郡，今天的香港地區屬南海郡。從派兵進入到設官管治，交通和補給決定朝廷能否長期維持控制。",
+        "zh-CN": "北方防线伸展至河套一带。秦军利用灵渠运粮，越过南岭。秦廷在公元前 214 年设三郡，今天的香港地区属南海郡。从派兵进入到设官管治，交通和补给决定朝廷能否长期维持控制。",
+        "en": "The northern frontier reached the bend of the Yellow River. The Lingqu Canal helped supply armies crossing the Nanling mountains in the south. Qin set up three commanderies there in 214 BCE. Nanhai included present-day Hong Kong. Roads and supplies helped officials maintain control after the troops arrived.",
+        "point": {
+          "id": "qin-territory",
+          "phrase": { "zh-HK": "版圖", "zh-CN": "版图", "en": "Territorial Aspects" },
+          "heading": { "zh-HK": "版圖影響", "zh-CN": "版图影响", "en": "Territorial effects" }
+        }
+      },
+      { "zh-HK": "長期積怨使起義蔓延，秦軍失利，公元前 207 年秦亡。劉邦再憑後勤和聯盟擊敗項羽，公元前 202 年建立漢朝。", "zh-CN": "长期积怨使起义蔓延，秦军失利，公元前 207 年秦亡。刘邦再凭后勤和联盟击败项羽，公元前 202 年建立汉朝。", "en": "Long-standing grievances helped revolts spread. Military defeats led to Qin’s fall in 207 BCE. Supplies and alliances helped Liu Bang defeat Xiang Yu and found the Han in 202 BCE." }
+    ],
+    "reviewLinks": {
+      "qin-conquest": { "zh-HK": "滅六國", "zh-CN": "灭六国", "en": "conquest of the six states" },
+      "qin-central": { "zh-HK": "郡縣官員", "zh-CN": "郡县官员", "en": "appointed officials" },
+      "qin-law": { "zh-HK": "嚴格的考核", "zh-CN": "严格的考核", "en": "Strict penalties" },
+      "qin-money": { "zh-HK": "統一貨幣", "zh-CN": "统一货币", "en": "Common coins" },
+      "qin-measures": { "zh-HK": "統一度量衡", "zh-CN": "统一度量衡", "en": "Standard measures" },
+      "qin-script": { "zh-HK": "共同字形", "zh-CN": "共同字形", "en": "Shared written forms" },
+      "qin-books": { "zh-HK": "焚書", "zh-CN": "焚书", "en": "book ban" },
+      "qin-wall": { "zh-HK": "北方防線", "zh-CN": "北方防线", "en": "northern frontier" },
+      "qin-lingnan": { "zh-HK": "靈渠運糧", "zh-CN": "灵渠运粮", "en": "Lingqu Canal" },
+      "qin-hong-kong": { "zh-HK": "今天的香港地區", "zh-CN": "今天的香港地区", "en": "present-day Hong Kong" },
+      "qin-collapse": { "zh-HK": "長期積怨", "zh-CN": "长期积怨", "en": "Long-standing grievances" },
+      "qin-chu-han": { "zh-HK": "擊敗項羽", "zh-CN": "击败项羽", "en": "defeat Xiang Yu" }
+    },
+    "frameworkPage": 3
   },
   {
     "id": "han-politics-exchange",
