@@ -2,8 +2,17 @@
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
-import { curriculum, periodLabel, topicPath, uiText } from '../lib/data';
-import { comicCoverage, extraEventIds, importantEventCount, importantEventsByGrade } from '../lib/events';
+import { curriculum, periodLabel, uiText } from '../lib/data';
+import {
+  comicLessonPath,
+  diagramLessonPath,
+  extraEventIds,
+  importantEventCount,
+  importantEventsByGrade,
+  importantEventVisualCounts,
+  simulationLessonPath,
+  visualCoverage,
+} from '../lib/events';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
@@ -14,6 +23,14 @@ const grades = curriculum.grades.map((grade) => ({
   grade,
   periods: importantEventsByGrade(grade.id),
 }));
+const counts = importantEventVisualCounts();
+const comicLabel = uiText('eventsVisualComic', locale);
+const diagramLabel = uiText('eventsVisualDiagram', locale);
+const simulationLabel = uiText('eventsVisualSimulation', locale);
+const lessonHref = (pathWithHash: string) => {
+  const [path, hash] = pathWithHash.split('#');
+  return `${localeHref(locale, path, base)}#${hash}`;
+};
 ---
 
 <Base
@@ -27,6 +44,34 @@ const grades = curriculum.grades.map((grade) => ({
   <h1>{uiText('navEvents', locale)}</h1>
   <p class="lede">{uiText('eventsIntro', locale)}</p>
   <p class="note">{uiText('eventsNote', locale).replace('{n}', String(importantEventCount))}</p>
+
+  <div class="visual-filters no-print" data-events-filters hidden>
+    <p class="visual-filters-label" id="events-filter-label">{uiText('eventsVisualFilter', locale)}</p>
+    <div class="visual-filter-bar" role="toolbar" aria-labelledby="events-filter-label">
+      <button type="button" data-events-filter="all" aria-pressed="true">
+        {uiText('filterAll', locale)} <span data-count="all">{counts.total}</span>
+      </button>
+      <button type="button" data-events-filter="comic" aria-pressed="false">
+        {uiText('eventsFilterComic', locale)} <span data-count="comic">{counts.comic}</span>
+      </button>
+      <button type="button" data-events-filter="diagram" aria-pressed="false">
+        {uiText('eventsFilterDiagram', locale)} <span data-count="diagram">{counts.diagram}</span>
+      </button>
+      <button type="button" data-events-filter="simulation" aria-pressed="false">
+        {uiText('eventsFilterSimulation', locale)} <span data-count="simulation">{counts.simulation}</span>
+      </button>
+      <button type="button" data-events-filter="needs-comic" aria-pressed="false">
+        {uiText('eventsFilterNeedsComic', locale)} <span data-count="needs-comic">{counts.needsComic}</span>
+      </button>
+    </div>
+    <p
+      class="note visual-filter-status"
+      data-events-filter-status
+      data-template={uiText('eventsFilterStatus', locale)}
+    >
+      {uiText('eventsFilterStatus', locale).replace('{n}', String(counts.total))}
+    </p>
+  </div>
 
   <nav class="period-jump no-print" aria-label={uiText('eventsPeriodNav', locale)}>
     {grades.map(({ grade, periods }) => (
@@ -55,53 +100,65 @@ const grades = curriculum.grades.map((grade) => ({
                 <tr>
                   <th scope="col">{uiText('eventsDate', locale)}</th>
                   <th scope="col">{uiText('eventsEvent', locale)}</th>
-                  <th scope="col">{uiText('eventsComic', locale)}</th>
+                  <th scope="col">{uiText('eventsVisuals', locale)}</th>
                 </tr>
               </thead>
               <tbody>
                 {events.map((event) => {
-                  const coverage = comicCoverage(event);
-                  const comicHref = coverage.comic
-                    ? localeHref(locale, `comics/${coverage.comic.id}`, base)
-                    : undefined;
-                  const lessonHref = coverage.comic
-                    ? `${localeHref(locale, topicPath(coverage.comic.periodId, coverage.comic.topicId), base)}#comic-${coverage.comic.id}`
+                  const coverage = visualCoverage(event);
+                  const hasComic = coverage.comic.kind !== 'none';
+                  const hasDiagram = coverage.diagrams.length > 0;
+                  const hasSimulation = coverage.simulations.length > 0;
+                  const comicHref = coverage.comic.comic
+                    ? lessonHref(comicLessonPath(coverage.comic.comic))
                     : undefined;
                   return (
-                    <tr id={`event-row-${event.id}`}>
-                      <th scope="row">{event.yearLabel[locale]}</th>
-                      <td>
+                    <tr
+                      id={`event-row-${event.id}`}
+                      data-event-row
+                      data-has-comic={hasComic ? '1' : '0'}
+                      data-has-diagram={hasDiagram ? '1' : '0'}
+                      data-has-simulation={hasSimulation ? '1' : '0'}
+                      data-needs-comic={hasComic ? '0' : '1'}
+                    >
+                      <th scope="row" data-label={uiText('eventsDate', locale)}>{event.yearLabel[locale]}</th>
+                      <td data-label={uiText('eventsEvent', locale)}>
                         <a href={`${localeHref(locale, 'timeline', base)}#event-${event.id}`}>{event.title[locale]}</a>
                         {extraIds.has(event.id) && <span class="badge">{uiText('timelineSupplement', locale)}</span>}
                       </td>
-                      <td>
-                        {coverage.kind === 'none' && uiText('eventsComicNone', locale)}
-                        {coverage.kind === 'own' && coverage.comic && comicHref && (
-                          <>
-                            <a href={comicHref}>{uiText('eventsComicOwn', locale)}</a>
-                            {' · '}
-                            <a href={comicHref}>{coverage.comic.title[locale]}</a>
-                            {lessonHref && (
-                              <>
-                                {' · '}
-                                <a href={lessonHref}>{uiText('comicOpenLesson', locale)}</a>
-                              </>
-                            )}
-                          </>
-                        )}
-                        {coverage.kind === 'related' && coverage.comic && comicHref && (
-                          <>
-                            <a href={comicHref}>{uiText('eventsComicRelated', locale)}</a>
-                            {' · '}
-                            <a href={comicHref}>{coverage.comic.title[locale]}</a>
-                            {lessonHref && (
-                              <>
-                                {' · '}
-                                <a href={lessonHref}>{uiText('comicOpenLesson', locale)}</a>
-                              </>
-                            )}
-                          </>
-                        )}
+                      <td class="visuals" data-label={uiText('eventsVisuals', locale)}>
+                        <div class="visual-pills">
+                          {coverage.comic.comic && comicHref && (
+                            <a
+                              class="pill pill-comic"
+                              href={comicHref}
+                              title={coverage.comic.comic.title[locale]}
+                            >
+                              {comicLabel}
+                            </a>
+                          )}
+                          {coverage.diagrams.map((diagram) => (
+                            <a
+                              class="pill pill-diagram"
+                              href={lessonHref(diagramLessonPath(diagram))}
+                              title={diagram.title[locale]}
+                            >
+                              {diagramLabel}
+                            </a>
+                          ))}
+                          {coverage.simulations.map((simulation) => (
+                            <a
+                              class="pill pill-simulation"
+                              href={lessonHref(simulationLessonPath(simulation))}
+                              title={simulation.title[locale]}
+                            >
+                              {simulationLabel}
+                            </a>
+                          ))}
+                          {!hasComic && !hasDiagram && !hasSimulation && (
+                            <span class="pill pill-none">{uiText('eventsVisualNone', locale)}</span>
+                          )}
+                        </div>
                       </td>
                     </tr>
                   );
@@ -115,7 +172,91 @@ const grades = curriculum.grades.map((grade) => ({
   ))}
 </Base>
 
+<script>
+  const root = document.querySelector<HTMLElement>('[data-events-filters]');
+  if (root) {
+    root.hidden = false;
+    const buttons = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-events-filter]'));
+    const rows = Array.from(document.querySelectorAll<HTMLTableRowElement>('[data-event-row]'));
+    const status = root.querySelector<HTMLElement>('[data-events-filter-status]');
+    const statusTemplate = status?.dataset.template ?? status?.textContent ?? '';
+    const apply = (filter: string) => {
+      let visible = 0;
+      for (const row of rows) {
+        const show =
+          filter === 'all' ||
+          (filter === 'comic' && row.dataset.hasComic === '1') ||
+          (filter === 'diagram' && row.dataset.hasDiagram === '1') ||
+          (filter === 'simulation' && row.dataset.hasSimulation === '1') ||
+          (filter === 'needs-comic' && row.dataset.needsComic === '1');
+        row.hidden = !show;
+        if (show) visible += 1;
+      }
+      for (const period of document.querySelectorAll<HTMLElement>('.period-block')) {
+        const any = Array.from(period.querySelectorAll<HTMLTableRowElement>('[data-event-row]')).some((row) => !row.hidden);
+        period.hidden = !any;
+      }
+      for (const grade of document.querySelectorAll<HTMLElement>('.grade-block')) {
+        const any = Array.from(grade.querySelectorAll<HTMLElement>('.period-block')).some((period) => !period.hidden);
+        grade.hidden = !any;
+      }
+      for (const button of buttons) {
+        button.setAttribute('aria-pressed', button.dataset.eventsFilter === filter ? 'true' : 'false');
+      }
+      if (status) status.textContent = statusTemplate.replace('{n}', String(visible));
+    };
+    for (const button of buttons) {
+      button.addEventListener('click', () => apply(button.dataset.eventsFilter ?? 'all'));
+    }
+  }
+</script>
+
 <style>
+  .visual-filters {
+    margin: 0.9rem 0 0.4rem;
+    padding: 0.95rem 1.15rem;
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+  }
+  .visual-filters-label {
+    margin: 0 0 0.55rem;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--brick);
+  }
+  .visual-filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .visual-filter-bar button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    min-height: 36px;
+    padding: 0.28rem 0.78rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-pill);
+    background: var(--paper);
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.86rem;
+    font-weight: 550;
+    cursor: pointer;
+  }
+  .visual-filter-bar button[aria-pressed="true"] {
+    border-color: rgba(15, 76, 92, 0.4);
+    background: var(--teal-soft);
+    color: var(--teal);
+  }
+  .visual-filter-bar span {
+    font-variant-numeric: tabular-nums;
+    color: var(--muted);
+    font-weight: 650;
+  }
+  .visual-filter-status { margin: 0.55rem 0 0; }
   .period-jump {
     display: flex;
     flex-direction: column;
@@ -221,23 +362,69 @@ const grades = curriculum.grades.map((grade) => ({
     color: var(--teal);
     text-decoration-color: var(--teal);
   }
-  tbody td:last-child { font-size: 0.92rem; color: var(--muted); }
-  tbody td:last-child a { font-weight: 550; }
   td .badge { margin-inline-start: 0.45rem; vertical-align: baseline; }
+  .visual-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    min-height: 28px;
+    padding: 0.12rem 0.62rem;
+    border-radius: var(--radius-pill);
+    font-size: 0.78rem;
+    font-weight: 650;
+    line-height: 1.3;
+    text-decoration: none;
+    border: 1px solid transparent;
+  }
+  .pill-comic { background: #f3e6da; color: var(--brick); }
+  .pill-diagram { background: var(--teal-soft); color: var(--teal); }
+  .pill-simulation { background: #e8f1ea; color: #24543a; }
+  .pill-none {
+    background: var(--surface-subtle);
+    color: var(--muted);
+    border-color: var(--line);
+    font-weight: 550;
+  }
+  a.pill:hover { filter: brightness(0.97); }
   @media (max-width: 48rem) {
     .period-jump-group { grid-template-columns: 1fr; gap: 0.28rem; }
     .period-jump-label { padding-top: 0; }
-    .period-jump a { min-height: 44px; }
+    .period-jump a, .visual-filter-bar button { min-height: 44px; }
   }
   @media (max-width: 40rem) {
-    table { font-size: 0.92rem; }
-    th, td { padding: 0.55rem 0.6rem; }
-    tbody th { white-space: normal; }
+    .events-table { overflow: visible; }
+    table, thead, tbody, th, td, tr { display: block; width: 100%; }
+    thead { display: none; }
+    tbody tr {
+      padding: 0.7rem 0.8rem 0.8rem;
+      border-bottom: 1px solid var(--line);
+    }
+    tbody tr:last-child { border-bottom: none; }
+    tbody th, tbody td {
+      border-bottom: none;
+      padding: 0.18rem 0;
+      white-space: normal;
+    }
+    tbody td::before, tbody th::before {
+      content: attr(data-label);
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 0.12rem;
+    }
+    tbody th::before { color: var(--muted); }
   }
   @media print {
     .events-table { break-inside: avoid; overflow: visible; border-radius: 0; box-shadow: none; }
     thead { color: black; background: none; }
     tbody tr:nth-child(even) { background: none; }
     th, td { padding: 0.25rem; }
+    [data-event-row][hidden], .period-block[hidden], .grade-block[hidden] { display: revert; }
   }
 </style>
