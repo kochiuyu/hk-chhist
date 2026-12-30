@@ -33,7 +33,7 @@ const base = import.meta.env.BASE_URL;
 const period = getPeriod(periodId);
 const topic = getTopic(periodId, topicId);
 const content = getTopicContent(topicId);
-const { requirements, keyPoints } = linkStudyGuide(content, topic.expected, locale);
+const { requirements, extended, hongKong, keyPoints } = linkStudyGuide(content, topic, locale);
 const events = allTimeline.filter((event) => event.topicId === topicId);
 const figures = allFigures.filter((figure) => figure.topicIds.includes(topicId));
 const glossaryHref = localeHref(locale, 'glossary', base);
@@ -85,6 +85,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
           ))}
         </ol>
         <div class="links">
+          <a href="#requirements">{uiText('expected', locale)}</a>
           {localTopic && <a href="#local-sources">{uiText('localHistory', locale)}</a>}
           <a href="#key-points">{uiText('keyPoints', locale)}</a>
           {terms.length > 0 && <a href="#terms">{uiText('terms', locale)}</a>}
@@ -128,28 +129,38 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
           {uiText('outline', locale)} · {uiText('maxLessons', locale)} {topic.maxLessons} {uiText('lessons', locale)}
         </summary>
         <h2 id="requirements">{uiText('expected', locale)}</h2>
-        {content.frameworkPage && (
-          <p class="requirement-help no-print">
-            {uiText('requirementLinks', locale)}
-            <a href={`${curriculum.sources.frameworkBilingual}#page=${content.frameworkPage}`}>{uiText('frameworkSource', locale)} ↗</a>
-          </p>
-        )}
-        <ul>{requirements.map(parts => (
-          <li>{parts.map(({ id, text }) => id
-            ? <a class:list={['requirement', { short: text.length <= 8 }]} href={`#study-${id}`}>{text}</a>
-            : text)}</li>
-        ))}</ul>
-        {topic.extended && (
-          <div class="extended">
-            <h2>{uiText('extended', locale)}</h2>
-            <p class="note">{uiText('extendedNote', locale)}</p>
-            <ul>{topic.extended.map((item) => <li>{item[locale]}</li>)}</ul>
+        <p class="requirement-help no-print">
+          {uiText('requirementLinks', locale)}
+          <a href={`${curriculum.sources.frameworkBilingual}#page=${content.frameworkPage}`}>{uiText('frameworkSource', locale)} ↗</a>
+        </p>
+        {[
+          { id: 'expected', rows: requirements },
+          { id: 'hongKong', rows: hongKong },
+          { id: 'extended', rows: extended },
+        ].map(({ id, rows }) => rows.length > 0 && (
+          <div class={id}>
+            {id !== 'expected' && <h2 id={`requirements-${id}`}>{uiText(id, locale)}</h2>}
+            {id === 'extended' && <p class="note">{uiText('extendedNote', locale)}</p>}
+            <ul>{rows.map(parts => (
+              <li>{parts.map(({ id, text }, i) => id
+                ? <a class:list={['requirement', {
+                    short: text.length <= 8,
+                    single: text.length === 1,
+                    adjacent: !!parts[i - 1]?.id,
+                  }]} href={`#study-${id}`}>{text}</a>
+                : text)}</li>
+            ))}</ul>
           </div>
-        )}
+        ))}
         {topic.electives && (
           <div class="elective">
             <h2>{uiText('elective', locale)}</h2>
-            <ul>{topic.electives.map((item) => <li>{item.name[locale]}{item.hongKong ? ` · ${uiText('hongKong', locale)}` : ''}</li>)}</ul>
+            <ul>{topic.electives.map((item) => (
+              <li>
+                <a href={`#study-${content.electiveLinks?.[item.id]}`}>{item.name[locale]}</a>
+                {item.hongKong ? ` · ${uiText('hongKong', locale)}` : ''}
+              </li>
+            ))}</ul>
           </div>
         )}
       </details>
@@ -161,14 +172,15 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
           <section id={section.id}>
             <h3><span aria-hidden="true">0{i + 1}</span>{section.heading[locale]}</h3>
             {linkTerms(section, locale).map((parts, index) => {
-              const { point, evidence } = section.body[index];
+              const { point, subheading, evidence } = section.body[index];
               return <>
                 {point && (
                   <div class="study-point" id={`study-${point.id}`}>
-                    <h4>{point.heading[locale]}</h4>
-                    <a class="return no-print" href="#requirements">↑ {uiText('backToRequirements', locale)}</a>
+                    <h4>{point.scope === 'extended' && <small>{uiText('extended', locale)} · </small>}{point.heading[locale]}</h4>
+                    <a class="return no-print" href={point.scope ? `#requirements-${point.scope}` : '#requirements'}>↑ {uiText('backToRequirements', locale)}</a>
                   </div>
                 )}
+                {subheading && <h5>{subheading[locale]}</h5>}
                 <p>{parts.map(({ id, text }) => id
                   ? <a id={`word-${section.id}-${id}`} data-term={id} href={`${glossaryHref}#term-${id}`}>{text}</a>
                   : text)}</p>
@@ -435,6 +447,17 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
   .outline li { line-height: 2; }
   .requirement { text-underline-offset: .22em; text-decoration-thickness: 1px; }
   .requirement.short:lang(zh) { word-break: keep-all; overflow-wrap: anywhere; }
+  .outline .requirement.adjacent:lang(zh) { margin-inline-start: .22em; }
+  /* Give individual characters in lists such as 農工商業改革 separate touch targets. */
+  .outline .requirement.single:lang(zh) {
+    display: inline-block;
+    min-width: 1.75em;
+    line-height: 1.75;
+    margin-inline: .06em;
+    text-align: center;
+    border-radius: .25em;
+    background: var(--teal-soft);
+  }
   .requirement:focus-visible, .requirement:hover { background: var(--teal-soft); }
   .study-point {
     display: flex;
@@ -445,6 +468,12 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
     break-after: avoid;
   }
   section .study-point h4 { margin: 0; }
+  section h5 { margin: 1.1rem 0 0; font: 650 1.04rem/1.5 var(--sans); break-after: avoid; }
+  .study-point small { color: var(--brick); }
+  .outline .extended, .outline .hongKong, .outline .elective {
+    border-top: 1px solid var(--line);
+    padding-top: .25rem;
+  }
   .study-point:target, .points li:target {
     background: var(--teal-soft);
     outline: .25rem solid var(--teal-soft);

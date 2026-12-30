@@ -63,24 +63,38 @@ interface LessonReading {
 // the heading can pose a question in language students use.
 interface StudyPoint {
   id: string;
+  // A repeated word such as 影響 can refer to different rows.
+  scope?: 'expected' | 'extended' | 'hongKong';
+  row?: number;
   phrase: Localized;
   heading: Localized;
 }
 
-export interface SourceCheck {
+export interface LessonPassage {
+  lang?: 'zh-Hant' | 'zh-Hans';
+  reading?: Localized;
   url: string;
   citation: Localized;
   original: string;
+}
+
+// A source can be cited here or shared with a quiz or senior source collection.
+// Each written prompt and model answer is specific to this lesson.
+export type SourceCheck = {
   question: Localized;
   answer: Localized;
-}
+} & (LessonPassage | {
+  collection: 'quiz' | 'sources' | 'seminar-sources' | 'witnesses';
+  sourceId: string;
+  reading?: Localized;
+});
 
 type StudyParagraph = Localized & { point?: StudyPoint };
 
 export interface StudySection {
   id: string;
   heading: Localized;
-  body: (StudyParagraph & { evidence?: SourceCheck })[];
+  body: (StudyParagraph & { subheading?: Localized; evidence?: SourceCheck })[];
   explanation: LessonReading;
   caseStudy: LessonReading;
   terms: Partial<Record<string, Localized>>;
@@ -96,8 +110,9 @@ export interface TopicContent {
   summary: Localized;
   sections: StudySection[];
   keyPoints: StudyParagraph[];
-  reviewLinks?: Record<string, Localized>;
-  frameworkPage?: number;
+  reviewLinks: Partial<Record<string, Localized>>;
+  electiveLinks?: Partial<Record<string, string>>;
+  frameworkPage: number;
 }
 
 export interface PeriodContent {

@@ -10,14 +10,29 @@ export function linkTerms(section, locale) {
 
 /**
  * @param {import('./types').TopicContent} topic
- * @param {import('./types').Localized[]} requirements
+ * @param {import('./types').CurriculumTopic} curriculum
  * @param {import('./types').Locale} locale
  */
-export function linkStudyGuide(topic, requirements, locale) {
+export function linkStudyGuide(topic, curriculum, locale) {
   const paragraphs = [...topic.sections.flatMap(section => section.body), ...topic.keyPoints];
-  const labels = Object.fromEntries(paragraphs.flatMap(({ point }) => point ? [[point.id, point.phrase]] : []));
+  const points = paragraphs.flatMap(p => p.point ? [p.point] : []);
+
+  // Keep each match inside the indicated row, even if an earlier bullet uses
+  // the same words. Hong Kong notes duplicated in the core text need no extra row.
+  /**
+   * @param {'expected'|'extended'|'hongKong'} scope
+   * @param {import('./types').Localized[]} items
+   */
+  const rows = (scope, items) => items.map((item, index) => {
+    const targets = points.filter(p => (p.scope ?? 'expected') === scope && (p.row ?? 0) === index);
+    const labels = Object.fromEntries(targets.map(p => [p.id, p.phrase]));
+    return linkPhrases([item], labels, topic.id, locale)[0];
+  });
+  const local = points.some(p => p.scope === 'hongKong') && curriculum.hongKong;
   return {
-    requirements: linkPhrases(requirements, labels, topic.id, locale),
+    requirements: rows('expected', curriculum.expected),
+    extended: rows('extended', curriculum.extended ?? []),
+    hongKong: rows('hongKong', local ? [local] : []),
     keyPoints: linkPhrases(topic.keyPoints, topic.reviewLinks ?? {}, topic.id, locale),
   };
 }

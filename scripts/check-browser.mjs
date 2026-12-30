@@ -170,6 +170,23 @@ async function checkLessonVisual(page, topic, locale) {
   assert.equal(await panel.locator('details[open] p:visible').textContent(), answer[locale]);
 }
 
+async function checkStudyGuide(page, topic, locale) {
+  const body = topic.sections.flatMap(section => section.body);
+  const targets = [...body, ...topic.keyPoints].flatMap(p => p.point ? ['#study-' + p.point.id] : []);
+  const exercises = body.flatMap(p => p.evidence ? [p.evidence] : []);
+  const guide = page.locator('.outline');
+  assert.deepEqual((await guide.locator('a.requirement').evaluateAll(nodes => nodes.map(a => a.hash))).sort(),
+    targets.sort(), page.url());
+  assert.deepEqual(await guide.locator('.elective a').evaluateAll(nodes => nodes.map(a => a.hash).sort()),
+    Object.values(topic.electiveLinks ?? {}).map(id => '#study-' + id).sort(), page.url());
+  assert(await page.locator('.outline a[href^="#"], .points a.requirement, .study-point a.return')
+    .evaluateAll(nodes => nodes.every(a => document.getElementById(a.hash.slice(1)))), page.url());
+  assert.deepEqual(await page.locator('.source-check > p:last-of-type').allTextContents(),
+    exercises.map(e => e.question[locale]), page.url());
+  assert.deepEqual(await page.locator('.source-check details p').allTextContents(),
+    exercises.map(e => e.answer[locale]), page.url());
+}
+
 async function checkTermLinks(page, root, width) {
   const locale = await page.locator('html').getAttribute('lang');
   for (const size of [width, width < 800 ? 1200 : 320]) {
@@ -177,6 +194,7 @@ async function checkTermLinks(page, root, width) {
     for (const topic of topics) {
       await page.goto(`${root}${topic.grade}/${topic.periodId}/${topic.id}/`);
       await checkWidth(page);
+      await checkStudyGuide(page, topic, locale);
       await checkLessonVisual(page, topic, locale);
       assert.equal(await page.locator('.study-table tbody tr').count(), 3);
       assert((await page.locator('[data-quiz-q]').count()) >= 23);
