@@ -1,0 +1,796 @@
+{
+  "id": "s4-wei-jin-north-south-shift",
+  "grade": "s4",
+  "topicId": "a5",
+  "alsoTopicIds": [
+    "a4",
+    "a6"
+  ],
+  "periodId": "s4-2",
+  "baseMapId": "china-warring-states",
+  "showPasses": false,
+  "homeFactionId": "northern-wei",
+  "balanceMode": "conflict",
+  "balanceTitle": {
+    "zh-HK": "權力重組",
+    "zh-CN": "权力重组",
+    "en": "Power realignment"
+  },
+  "title": {
+    "zh-HK": "兩漢戚宦、北魏遷都與東晉南朝門第",
+    "zh-CN": "两汉戚宦、北魏迁都与东晋南朝门第",
+    "en": "Han Courts, Northern Wei Reform and Southern Elites"
+  },
+  "subtitle": {
+    "zh-HK": "公元前 87–公元 534 年｜189 年洛陽危機、平城遷洛與士族寒門消長",
+    "zh-CN": "公元前 87–公元 534 年｜189 年洛阳危机、平城迁洛与士族寒门消长",
+    "en": "87 BCE–534 CE · Court factions, 189 CE, Luoyang relocation and elite politics"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，政區方塊與路線只標示相對位置與走向，並非精確古界或軍線。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，政区方块与路线只标示相对位置与走向，并非精确古界或军线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Region zones and routes show relative positions and directions, not exact ancient borders."
+  },
+  "openingLabel": {
+    "zh-HK": "兩漢戚宦",
+    "zh-CN": "两汉戚宦",
+    "en": "Han courts"
+  },
+  "unifiedNote": {
+    "zh-HK": "無論外戚、宦官、北魏門第或南朝寒門，背後都反映名義授權與實際軍政控制之間的張力。",
+    "zh-CN": "无论外戚、宦官、北魏门第或南朝寒门，背后都反映名义授权与实际军政控制之间的张力。",
+    "en": "Across Han courts, Northern Wei and the South, formal titles repeatedly diverged from real command."
+  },
+  "factions": [
+    {
+      "id": "han-court",
+      "name": {
+        "zh-HK": "兩漢朝廷",
+        "zh-CN": "两汉朝廷",
+        "en": "Han court"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "northern-wei",
+      "name": {
+        "zh-HK": "北魏／北朝",
+        "zh-CN": "北魏／北朝",
+        "en": "Northern Wei"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "eastern-jin",
+      "name": {
+        "zh-HK": "東晉／南朝",
+        "zh-CN": "东晋／南朝",
+        "en": "Southern courts"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "garrison",
+      "name": {
+        "zh-HK": "軍鎮／外軍",
+        "zh-CN": "军镇／外军",
+        "en": "Garrisons"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "north-wei",
+      "faction": "han-court",
+      "annexedYear": null,
+      "d": "M254.6 -26.4L638.7 -28.8L647.7 130L354.2 135.8L247.5 132.5Z",
+      "label": {
+        "x": 333,
+        "y": 64.3
+      },
+      "note": {
+        "zh-HK": "北魏初都平城，靠近北方鮮卑邊鎮；494 年遷都洛陽後，留守北鎮軍戶地位下降，伏下六鎮之亂隱憂。",
+        "zh-CN": "北魏初都平城，靠近北方鲜卑边镇；494 年迁都洛阳后，留守北镇军户地位下降，伏下六镇之乱隐忧。",
+        "en": "Pingcheng lay close to northern garrisons. Moving south in 494 left garrison households feeling sidelined."
+      },
+      "name": {
+        "zh-HK": "平城北鎮",
+        "zh-CN": "平城北镇",
+        "en": "North Garrisons"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "west-han",
+      "faction": "han-court",
+      "annexedYear": null,
+      "d": "M26.2 123.8L354.1 143.2L349.2 423.6L-2 402.8Z",
+      "label": {
+        "x": 124.1,
+        "y": 250.8
+      },
+      "note": {
+        "zh-HK": "西漢長安見證霍光輔政與王莽外戚奪權；東漢末董卓亦將漢廷西挾長安。",
+        "zh-CN": "西汉长安见证霍光辅政与王莽外戚夺权；东汉末董卓亦将汉廷西挟长安。",
+        "en": "Western Han’s Chang’an saw regents like Huo Guang and Wang Mang’s usurpation."
+      },
+      "name": {
+        "zh-HK": "關中長安",
+        "zh-CN": "关中长安",
+        "en": "Chang’an"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "central-luoyang",
+      "faction": "han-court",
+      "annexedYear": null,
+      "d": "M354.1 143.2L648.2 137.4L686.3 135L705 414.8L349.2 423.6Z",
+      "label": {
+        "x": 572.4,
+        "y": 259.1
+      },
+      "note": {
+        "zh-HK": "洛陽既是 189 年東漢戚宦流血與董卓入京之地，也是 494 年北魏孝文帝遷都定姓族的舞台。",
+        "zh-CN": "洛阳既是 189 年东汉戚宦流血与董卓入京之地，也是 494 年北魏孝文帝迁都定姓族的舞台。",
+        "en": "Luoyang hosted both the 189 CE Han court collapse and Emperor Xiaowen’s 494 CE capital move."
+      },
+      "name": {
+        "zh-HK": "洛陽中原",
+        "zh-CN": "洛阳中原",
+        "en": "Luoyang Plains"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "shu-west",
+      "faction": "han-court",
+      "annexedYear": null,
+      "d": "M-2.7 410.2L295.8 429.7L289.1 653L-25.2 632.4Z",
+      "label": {
+        "x": 144.5,
+        "y": 548
+      },
+      "note": {
+        "zh-HK": "巴蜀相對獨立，與長江中下游軍政勢力互相牽制。",
+        "zh-CN": "巴蜀相对独立，与长江中下游军政势力互相牵制。",
+        "en": "Sichuan formed a strategic upper-Yangzi basin alongside eastern regimes."
+      },
+      "name": {
+        "zh-HK": "巴蜀",
+        "zh-CN": "巴蜀",
+        "en": "Sichuan"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "south-jin",
+      "faction": "eastern-jin",
+      "annexedYear": null,
+      "d": "M295.8 429.7L349.1 431L705.5 422.2L799.5 414.8L819.4 637.3L289.1 653Z",
+      "label": {
+        "x": 685.9,
+        "y": 573.6
+      },
+      "note": {
+        "zh-HK": "建康倚賴門閥士族與上游荊州軍鎮；南朝劉裕以軍功代晉後，君主起用寒門中書舍人牽制高門。",
+        "zh-CN": "建康倚赖门阀士族与上游荆州军镇；南朝刘裕以军功代晋后，君主起用寒门中书舍人牵制高门。",
+        "en": "Eastern Jin balanced Jiankang elites with Jingzhou troops; later Southern emperors used lesser-lineage clerks to bypass great families."
+      },
+      "name": {
+        "zh-HK": "江東建康",
+        "zh-CN": "江东建康",
+        "en": "Jiankang South"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "changan",
+      "faction": "han-court",
+      "name": {
+        "zh-HK": "長安",
+        "zh-CN": "长安",
+        "en": "Chang’an"
+      },
+      "lon": 108.94,
+      "lat": 34.26,
+      "x": 276.2,
+      "y": 335,
+      "label": {
+        "dx": -16,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "西漢都城，見證外戚攝政與代漢。",
+        "zh-CN": "西汉都城，见证外戚摄政与代汉。",
+        "en": "Western Han capital of consort regencies."
+      },
+      "territoryId": "west-han",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "luoyang",
+      "faction": "han-court",
+      "name": {
+        "zh-HK": "洛陽",
+        "zh-CN": "洛阳",
+        "en": "Luoyang"
+      },
+      "lon": 112.45,
+      "lat": 34.62,
+      "x": 416.9,
+      "y": 319.9,
+      "label": {
+        "dx": 18,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "189 年宦官外戚衝突與 494 年北魏遷都中心。",
+        "zh-CN": "189 年宦官外戚冲突与 494 年北魏迁都中心。",
+        "en": "Pivot of both 189 CE and 494 CE."
+      },
+      "territoryId": "central-luoyang",
+      "phases": [
+        0,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "pingcheng",
+      "faction": "northern-wei",
+      "name": {
+        "zh-HK": "平城",
+        "zh-CN": "平城",
+        "en": "Pingcheng"
+      },
+      "lon": 113.3,
+      "lat": 40.08,
+      "x": 449,
+      "y": 51.5,
+      "label": {
+        "dx": 18,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "北魏早期都城，馮太后與孝文帝推行三長均田。",
+        "zh-CN": "北魏早期都城，冯太后与孝文帝推行三长均田。",
+        "en": "Early Northern Wei capital."
+      },
+      "territoryId": "north-wei",
+      "phases": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "taiyuan",
+      "faction": "garrison",
+      "name": {
+        "zh-HK": "晉陽方向",
+        "zh-CN": "晋阳方向",
+        "en": "Jinyang"
+      },
+      "lon": 112.55,
+      "lat": 37.87,
+      "x": 421,
+      "y": 160,
+      "label": {
+        "dx": -18,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "北鎮軍戶與後來北朝軍鎮力量崛起方向。",
+        "zh-CN": "北镇军户与后来北朝军镇力量崛起方向。",
+        "en": "Northern military heartland."
+      },
+      "territoryId": "central-luoyang",
+      "phases": [
+        4
+      ]
+    },
+    {
+      "id": "jiankang",
+      "faction": "eastern-jin",
+      "name": {
+        "zh-HK": "建康",
+        "zh-CN": "建康",
+        "en": "Jiankang"
+      },
+      "lon": 118.79,
+      "lat": 32.06,
+      "x": 677.3,
+      "y": 438.3,
+      "label": {
+        "dx": -16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "東晉南朝都城，士族與寒門權力消長中心。",
+        "zh-CN": "东晋南朝都城，士族与寒门权力消长中心。",
+        "en": "Eastern Jin and Southern Dynasties capital."
+      },
+      "territoryId": "south-jin",
+      "phases": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "jingzhou",
+      "faction": "garrison",
+      "name": {
+        "zh-HK": "荊州軍鎮",
+        "zh-CN": "荆州军镇",
+        "en": "Jingzhou"
+      },
+      "lon": 112.24,
+      "lat": 30.33,
+      "x": 407.8,
+      "y": 530.9,
+      "label": {
+        "dx": -16,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "長江上游重兵所在，常與建康朝廷形成制衡。",
+        "zh-CN": "长江上游重兵所在，常与建康朝廷形成制衡。",
+        "en": "Upper Yangzi military command balancing Jiankang."
+      },
+      "territoryId": "south-jin",
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "chengdu",
+      "faction": "han-court",
+      "name": {
+        "zh-HK": "成都",
+        "zh-CN": "成都",
+        "en": "Chengdu"
+      },
+      "lon": 104.07,
+      "lat": 30.67,
+      "x": 66.8,
+      "y": 499.5,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "蜀中盆地，牽制長江上游形勢。",
+        "zh-CN": "蜀中盆地，牵制长江上游形势。",
+        "en": "Upper-basin city in Sichuan."
+      },
+      "territoryId": "shu-west",
+      "phases": [
+        1
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "han-189-crisis",
+      "year": 189,
+      "yearLabel": {
+        "zh-HK": "前 87–189 年",
+        "zh-CN": "前 87–189 年",
+        "en": "87 BCE–189 CE"
+      },
+      "stepLabel": {
+        "zh-HK": "兩漢戚宦",
+        "zh-CN": "两汉戚宦",
+        "en": "Han factions"
+      },
+      "balanceNote": {
+        "zh-HK": "189 年何進受制太后而召外軍入洛陽，結果董卓奪兵廢立。",
+        "zh-CN": "189 年何进受制太后而召外军入洛阳，结果董卓夺兵废立。",
+        "en": "189 CE proves titles, regent consent and troops are three distinct powers."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "西漢外戚、東漢宦官與 189 年洛陽失控",
+        "zh-CN": "西汉外戚、东汉宦官与 189 年洛阳失控",
+        "en": "Han consorts, eunuchs and the 189 CE crisis"
+      },
+      "summary": {
+        "zh-HK": "西漢外戚霍光等憑輔政掌握朝政，王莽更進而代漢。東漢幼主頻立，皇帝依靠宦官對抗外戚。189 年大將軍何進接受袁紹建議召外軍施壓，反遭宦官先殺，最終由董卓入京接管軍隊。",
+        "zh-CN": "西汉外戚霍光等凭辅政掌握朝政，王莽更进而代汉。东汉幼主频立，皇帝依靠宦官对抗外戚。189 年大将军何进接受袁绍建议召外军施压，反遭宦官先杀，最终由董卓入京接管军队。",
+        "en": "Western Han saw regents and Wang Mang take over; Eastern Han emperors leaned on eunuchs. In 189 CE He Jin called outside troops to pressure eunuchs, only to be slain—handing control to Dong Zhuo."
+      },
+      "keyTakeaway": {
+        "zh-HK": "掌管傳令、太后同意與實控士卒是三種不同力量，召外軍反而引狼入室。",
+        "zh-CN": "掌管传令、太后同意与实控士卒是三种不同力量，召外军反而引狼入室。",
+        "en": "Formal command, court consent and troop loyalty split fatally in 189 CE."
+      },
+      "ownership": {
+        "north-wei": "han-court",
+        "west-han": "han-court",
+        "central-luoyang": "garrison",
+        "shu-west": "han-court",
+        "south-jin": "han-court"
+      },
+      "arrows": [
+        {
+          "id": "ca-ly-189",
+          "from": [
+            276.2,
+            335
+          ],
+          "to": [
+            416.9,
+            319.9
+          ],
+          "controlPoint": [
+            344.6,
+            309.6
+          ],
+          "label": {
+            "zh-HK": "外軍入京",
+            "zh-CN": "外军入京",
+            "en": "Troops enter"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 350,
+            "y": 288
+          },
+          "labelPosEn": {
+            "x": 350,
+            "y": 288
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "changan",
+        "luoyang"
+      ],
+      "relatedFigures": [
+        "huo-guang",
+        "yuan-shao",
+        "cao-cao"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "eastern-jin-jiankang",
+      "year": 317,
+      "yearLabel": {
+        "zh-HK": "317–420 年",
+        "zh-CN": "317–420 年",
+        "en": "317–420 CE"
+      },
+      "stepLabel": {
+        "zh-HK": "東晉門閥",
+        "zh-CN": "东晋门阀",
+        "en": "Eastern Jin"
+      },
+      "balanceNote": {
+        "zh-HK": "王導協助司馬睿定都建康，朝廷既靠高門維持政局，又忌憚上游荊州軍鎮。",
+        "zh-CN": "王导协助司马睿定都建康，朝廷既靠高门维持政局，又忌惮上游荆州军镇。",
+        "en": "Jiankang depends on great families while balancing Jingzhou armies."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "東晉建康：門第延續與荊州軍權",
+        "zh-CN": "东晋建康：门第延续与荆州军权",
+        "en": "Eastern Jin Jiankang: elite lineages and Jingzhou"
+      },
+      "summary": {
+        "zh-HK": "永嘉之亂後司馬睿在建康建立東晉，倚賴王導等北方南渡士族協調江南大姓。同時重兵駐守荊州防備北方，朝廷內外形成皇權、士族與軍鎮互相牽制的格局。",
+        "zh-CN": "永嘉之乱后司马睿在建康建立东晋，依赖王导等北方南渡士族协调江南大姓。同时重兵驻守荆州防备北方，朝廷内外形成皇权、士族与军镇互相牵制的格局。",
+        "en": "After migrating south, Emperor Yuan relied on Wang Dao and northern noble families alongside Jiangnan clans, while Jingzhou’s armies checked court authority from upriver."
+      },
+      "keyTakeaway": {
+        "zh-HK": "九品中正與婚宦網絡支撐高門，使君主難以單獨號令天下。",
+        "zh-CN": "九品中正与婚宦网络支撑高门，使君主难以单独号令天下。",
+        "en": "Office ranking and intermarriage kept noble clans entrenched."
+      },
+      "ownership": {
+        "north-wei": "garrison",
+        "west-han": "garrison",
+        "central-luoyang": "garrison",
+        "shu-west": "eastern-jin",
+        "south-jin": "eastern-jin"
+      },
+      "arrows": [
+        {
+          "id": "jz-jk-jin",
+          "from": [
+            407.8,
+            530.9
+          ],
+          "to": [
+            677.3,
+            438.3
+          ],
+          "controlPoint": [
+            536.7,
+            467.6
+          ],
+          "label": {
+            "zh-HK": "上游牽制",
+            "zh-CN": "上游牵制",
+            "en": "Upriver check"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 540,
+            "y": 468
+          },
+          "labelPosEn": {
+            "x": 540,
+            "y": 468
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "jiankang",
+        "jingzhou",
+        "chengdu"
+      ],
+      "relatedFigures": [
+        "wang-dao",
+        "wang-xizhi",
+        "tao-yuanming"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "northern-wei-pingcheng",
+      "year": 485,
+      "yearLabel": {
+        "zh-HK": "439–485 年",
+        "zh-CN": "439–485 年",
+        "en": "439–485 CE"
+      },
+      "stepLabel": {
+        "zh-HK": "北魏編戶均田",
+        "zh-CN": "北魏编户均田",
+        "en": "N. Wei reforms"
+      },
+      "balanceNote": {
+        "zh-HK": "北魏統一北方後，馮太后與孝文帝藉三長制與均田制重建戶籍與稅收。",
+        "zh-CN": "北魏统一北方后，冯太后与孝文帝借三长制与均田制重建户籍与税收。",
+        "en": "Three Elders and Equal-field rebuild north China’s tax base."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "平城時期：三長制、均田制與雲岡石窟",
+        "zh-CN": "平城时期：三长制、均田制与云冈石窟",
+        "en": "Pingcheng era: Three Elders, Equal-field and Yungang"
+      },
+      "summary": {
+        "zh-HK": "北魏太武帝統一北方後面臨宗主督護隱匿戶口的問題。馮太后與孝文帝推行三長制清查民戶，配合均田制與租調法穩定農業收入，同時開鑿雲岡石窟展現雙向文化交流。",
+        "zh-CN": "北魏太武帝统一北方后面临宗主督护隐匿户口的问题。冯太后与孝文帝推行三长制清查民户，配合均田制与租调法稳定农业收入，同时开凿云冈石窟展现双向文化交流。",
+        "en": "Facing hidden households under strongmen, Empress Dowager Feng and Xiaowen launched Three Elders registration and Equal-field land grants while sponsoring Yungang grottoes."
+      },
+      "keyTakeaway": {
+        "zh-HK": "重建編戶與財政基礎，比單純遷都更能支撐北魏統治。",
+        "zh-CN": "重建编户与财政基础，比单纯迁都更能支撑北魏统治。",
+        "en": "Fiscal registration preceded and enabled the later move to Luoyang."
+      },
+      "ownership": {
+        "north-wei": "northern-wei",
+        "west-han": "northern-wei",
+        "central-luoyang": "northern-wei",
+        "shu-west": "eastern-jin",
+        "south-jin": "eastern-jin"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "pingcheng"
+      ],
+      "relatedFigures": [
+        "taiwu",
+        "feng-dowager",
+        "tanyao"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "xiaowen-luoyang-494",
+      "year": 494,
+      "yearLabel": {
+        "zh-HK": "494–499 年",
+        "zh-CN": "494–499 年",
+        "en": "494–499 CE"
+      },
+      "stepLabel": {
+        "zh-HK": "遷都洛陽",
+        "zh-CN": "迁都洛阳",
+        "en": "494 Move"
+      },
+      "balanceNote": {
+        "zh-HK": "遷都並改姓定姓族，加深鮮卑勳貴與中原高門通婚，同時拉大階層差距。",
+        "zh-CN": "迁都并改姓定姓族，加深鲜卑勋贵与中原高门通婚，同时拉大阶层差距。",
+        "en": "Noble surnames merged across ethnic lines—yet class walls hardened."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "494 年遷都洛陽與重定姓族",
+        "zh-CN": "494 年迁都洛阳与重定姓族",
+        "en": "494 CE move to Luoyang and elite surname ranking"
+      },
+      "summary": {
+        "zh-HK": "孝文帝遷都洛陽，推行漢服、漢語及改漢姓。定姓族時把鮮卑勳貴列入高門與中原崔、盧、李、鄭通婚，使上層聯繫加深，但低階軍戶卻更難進入同一圈子。",
+        "zh-CN": "孝文帝迁都洛阳，推行汉服、汉语及改汉姓。定姓族时把鲜卑勋贵列入高门与中原崔、卢、李、郑通婚，使上层联系加深，但低阶军户却更难进入同一圈子。",
+        "en": "Xiaowen moved to Luoyang, adopting Han dress, language and surnames. Ranking Xianbei nobles alongside top Han clans fused the elite while shutting out ordinary soldiers."
+      },
+      "keyTakeaway": {
+        "zh-HK": "族群界線變淡不等於階層界線也變淡——改革兼有融合與排斥兩面。",
+        "zh-CN": "族群界线变淡不等于阶层界线也变淡——改革兼有融合与排斥两面。",
+        "en": "Blurred ethnic lines coexisted with sharper social barriers."
+      },
+      "ownership": {
+        "north-wei": "northern-wei",
+        "west-han": "northern-wei",
+        "central-luoyang": "northern-wei",
+        "shu-west": "eastern-jin",
+        "south-jin": "eastern-jin"
+      },
+      "arrows": [
+        {
+          "id": "pc-ly-494",
+          "from": [
+            449,
+            51.5
+          ],
+          "to": [
+            416.9,
+            319.9
+          ],
+          "controlPoint": [
+            415.1,
+            183.6
+          ],
+          "label": {
+            "zh-HK": "494 遷洛",
+            "zh-CN": "494 迁洛",
+            "en": "Move 494"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 488,
+            "y": 184
+          },
+          "labelPosEn": {
+            "x": 488,
+            "y": 184
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "pingcheng",
+        "luoyang"
+      ],
+      "relatedFigures": [
+        "emperor-xiaowen"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "hanmen-and-six-garrisons",
+      "year": 523,
+      "yearLabel": {
+        "zh-HK": "420–534 年",
+        "zh-CN": "420–534 年",
+        "en": "420–534 CE"
+      },
+      "stepLabel": {
+        "zh-HK": "寒門與北鎮",
+        "zh-CN": "寒门与北镇",
+        "en": "Lesser elites"
+      },
+      "balanceNote": {
+        "zh-HK": "南朝寒門掌機要卻仍受門第歧視；北魏北鎮軍戶不滿則動搖政權。",
+        "zh-CN": "南朝寒门掌机要却仍受门第歧视；北魏北镇军户不满则动摇政权。",
+        "en": "Southern clerks wield real power; northern garrisons rebel."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "南朝寒門掌機要與北鎮軍戶矛盾",
+        "zh-CN": "南朝寒门掌机要与北镇军户矛盾",
+        "en": "Southern clerks and Northern Wei garrison unrest"
+      },
+      "summary": {
+        "zh-HK": "劉裕以軍功代晉建立劉宋，南朝君主起用寒門擔任中書舍人經手詔令，繞過士族壟斷，但士族社會聲望仍在。北方留守北鎮的鮮卑軍戶則因待遇低落爆發反抗，最終導致北魏分裂。",
+        "zh-CN": "刘裕以军功代晋建立刘宋，南朝君主起用寒门担任中书舍人经手诏令，绕过士族垄断，但士族社会声望仍在。北方留守北镇的鲜卑军户则因待遇低落爆发反抗，最终导致北魏分裂。",
+        "en": "Southern emperors empowered lesser-lineage secretaries (zhongshu sheren) to bypass great clans, though noble prestige persisted. Meanwhile sidelined northern garrison households revolted, splitting Northern Wei."
+      },
+      "keyTakeaway": {
+        "zh-HK": "「寒門掌權」並不等於士族社會地位立刻崩塌；政權裂變往往源於被邊緣化的軍人。",
+        "zh-CN": "“寒门掌权”并不等于士族社会地位立刻崩塌；政权裂变往往源于被边缘化的军人。",
+        "en": "Rising clerks did not instantly erase aristocratic prestige; alienated troops fractured the north."
+      },
+      "ownership": {
+        "north-wei": "garrison",
+        "west-han": "northern-wei",
+        "central-luoyang": "garrison",
+        "shu-west": "eastern-jin",
+        "south-jin": "eastern-jin"
+      },
+      "arrows": [
+        {
+          "id": "pc-ty-revolt",
+          "from": [
+            449,
+            51.5
+          ],
+          "to": [
+            421,
+            160
+          ],
+          "controlPoint": [
+            417.6,
+            101.3
+          ],
+          "label": {
+            "zh-HK": "北鎮叛亂",
+            "zh-CN": "北镇叛乱",
+            "en": "Revolt"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 478,
+            "y": 112
+          },
+          "labelPosEn": {
+            "x": 478,
+            "y": 112
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "pingcheng",
+        "taiyuan",
+        "luoyang",
+        "jiankang"
+      ],
+      "relatedFigures": [
+        "emperor-xiaowen",
+        "tao-yuanming"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

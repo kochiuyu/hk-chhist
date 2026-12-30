@@ -16,17 +16,25 @@ import MockList from '../components/MockList.astro';
 import PaperList from '../components/PaperList.astro';
 import DataQuestion from '../components/DataQuestion.astro';
 import CourseTask from '../components/CourseTask.astro';
+import WarSimulation from '../components/WarSimulation.astro';
+import InstitutionalDiagram from '../components/InstitutionalDiagram.astro';
+import { simulationsByTopic } from '../lib/simulations';
+import { diagramsByTopic } from '../lib/diagrams';
+import { localeHref } from '../lib/i18n';
 import { assessments, chapterFor, choices, lessons, mapFor, sourceFor, courseLink, courseText, unitName, workshopFor } from '../lib/dse';
 import { studyText, studyHref, stages, frameworks } from '../lib/studies';
 import { uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 interface Props { locale: Locale; code: string }
 const { locale, code } = Astro.props;
+const base = import.meta.env.BASE_URL;
 const t = courseText(locale);
 const s = studyText(locale);
 const index = lessons.findIndex((item) => item.code === code);
 if (index < 0 && code !== 'exams') throw new Error('Unknown lesson ' + code);
 const lesson = lessons[index];
+const simulations = lesson ? (simulationsByTopic.get(lesson.code) ?? []) : [];
+const diagrams = lesson ? (diagramsByTopic.get(lesson.code) ?? []) : [];
 const lab = lesson && workshopFor(lesson);
 const chapter = lesson && chapterFor(lesson);
 const title = lesson?.title[locale] ?? t('paperHub');
@@ -61,6 +69,8 @@ const assessment = elective ? t('paper2') : t('paper1');
       <nav class="jump no-print" aria-label={uiText('contents', locale)}>
         {lesson ? <>
           <a href="#in-depth">{t('deep')}</a>
+          {simulations.length > 0 && <a href="#war-simulation">{uiText('simSectionTitle', locale)} ({simulations.length})</a>}
+          {diagrams.length > 0 && <a href="#institutional-diagram">{uiText('diagramLessonLink', locale)} ({diagrams.length})</a>}
           {Object.hasOwn(paths, code) && <a href="#turning-points">{{'zh-HK':'歷史轉折','zh-CN':'历史转折',en:'Turning points'}[locale]}</a>}
           <a href="#compare">{t('compare')}</a>
           <a href="#chapter-people">{t('biogs')}</a>
@@ -90,6 +100,26 @@ const assessment = elective ? t('paper2') : t('paper1');
     {lesson ? <>
       <DraftControls {locale} />
       <Chapter {chapter} {lesson} {locale} />
+      {simulations.length > 0 && (
+        <div id="war-simulation">
+          {simulations.map((simulation) => (
+            <WarSimulation {locale} {simulation} />
+          ))}
+          <p class="note no-print">
+            <a href={localeHref(locale, 'simulations', base)}>{uiText('simAllLink', locale)} →</a>
+          </p>
+        </div>
+      )}
+      {diagrams.length > 0 && (
+        <div id="institutional-diagram">
+          {diagrams.map((diagram) => (
+            <InstitutionalDiagram {locale} {diagram} />
+          ))}
+          <p class="note no-print">
+            <a href={localeHref(locale, 'diagrams', base)}>{uiText('diagramHubLink', locale)} →</a>
+          </p>
+        </div>
+      )}
       <div class="spread">
         <section id="notes">
           <h2>{t('quick')} · {t('chapter')}</h2>
@@ -273,6 +303,7 @@ const assessment = elective ? t('paper2') : t('paper1');
   .extra { background: #e5eeeb; border-block: 1px solid #b4ccc6; padding: 1rem 1.3rem 0; margin: 1.45rem 0; }
   .extra strong { color: var(--brick); }
   #cases, #workshop, #sources { border-top: 1px solid var(--line); margin-top: 2rem; }
+  #war-simulation, #institutional-diagram { margin-top: 1.8rem; }
   .course :global(#essay) { margin-top: 2rem; padding-top: 1.5rem; border-top: 2px solid var(--brick); }
   #questions details { background: var(--sheet); border-bottom: 1px solid var(--line); padding: .75rem 1rem; }
   #questions summary { cursor: pointer; font-weight: bold; color: var(--teal); }

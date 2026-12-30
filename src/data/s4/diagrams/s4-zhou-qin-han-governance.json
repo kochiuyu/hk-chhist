@@ -1,0 +1,202 @@
+{
+  "id": "s4-zhou-qin-han-governance",
+  "grade": "s4",
+  "topicId": "a1",
+  "alsoTopicIds": ["a2", "a3"],
+  "periodId": "s4-1",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "中四單元一比較示意",
+    "zh-CN": "中四单元一比较示意",
+    "en": "S4 Unit 1 comparison"
+  },
+  "title": {
+    "zh-HK": "西周分封、戰國變法與秦漢集權比較圖",
+    "zh-CN": "西周分封、战国变法与秦汉集权比较图",
+    "en": "Zhou Enfeoffment, Warring States Reform and Qin–Han Rule"
+  },
+  "subtitle": {
+    "zh-HK": "對照兩次分封與冊命、商鞅什伍量器，以及秦始皇與漢武帝如何運用儒法與財政工具。",
+    "zh-CN": "对照两次分封与册命、商鞅什伍量器，以及秦始皇与汉武帝如何运用儒法与财政工具。",
+    "en": "Compare two rounds of enfeoffment, Shang Yang’s registration and measures, and Qin–Han governing choices."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按高中中四課程（a1–a3）整理核心機制與比較角度，屬教學示意。",
+    "zh-CN": "此图按高中中四课程（a1–a3）整理核心机制与比较角度，属教学示意。",
+    "en": "This teaching schematic summarises the core mechanisms and essay comparisons in S4 lessons a1–a3."
+  },
+  "nodes": [
+    {
+      "id": "zhou-1",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 36, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "第一次分封與冊命", "zh-CN": "第一次分封与册命", "en": "First enfeoffment" },
+      "sublabel": { "zh-HK": "安撫功臣殷後 · 青銅禮器", "zh-CN": "安抚功臣殷后 · 青铜礼器", "en": "pacify conquest · bronze rite" },
+      "note": {
+        "zh-HK": "武王克商後封授功臣與商王後裔穩定新征服地。金文「冊命」保存王室任命與家族記憶，但賞賜禮器不等同於分封土地。",
+        "zh-CN": "武王克商后封授功臣与商王后裔稳定新征服地。金文“册命”保存王室任命与家族记忆，但赏赐礼器不等同于分封土地。",
+        "en": "King Wu enfeoffed allies and Shang descendants to stabilize the conquest. Bronze appointment texts preserved mandates, though gifting vessels did not always grant land."
+      }
+    },
+    {
+      "id": "zhou-2",
+      "kind": "card",
+      "tone": "jade",
+      "x": 342, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "第二次分封與洛邑", "zh-CN": "第二次分封与洛邑", "en": "Second enfeoffment" },
+      "sublabel": { "zh-HK": "營建洛邑 · 東封齊魯燕", "zh-CN": "营建洛邑 · 东封齐鲁燕", "en": "Luoyi base · Qi, Lu, Yan" },
+      "note": {
+        "zh-HK": "周公東征後行第二次分封，營建洛邑並把親族與功臣封往齊、魯、燕，目的由初期安撫轉向長期監控東方與跨族群防務。",
+        "zh-CN": "周公东征后行第二次分封，营建洛邑并把亲族与功臣封往齐、鲁、燕，目的由初期安抚转向长期监控东方与跨族群防务。",
+        "en": "After eastern rebellions, the Duke of Zhou built Luoyi and planted Qi, Lu and Yan—shifting from pacification to long-term regional supervision."
+      }
+    },
+    {
+      "id": "shang-yang",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 648, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "商鞅變法與養士", "zh-CN": "商鞅变法与养士", "en": "Shang Yang & thinkers" },
+      "sublabel": { "zh-HK": "什伍編戶 · 統一「升」量器", "zh-CN": "什伍编户 · 统一“升”量器", "en": "registers · uniform measures" },
+      "note": {
+        "zh-HK": "戰國戰爭深入農村，商鞅把百姓編入什伍、鼓勵分戶並統一量器「升」，將戶籍、徵糧與出兵相連；列國亦競相養士促成百家爭鳴。",
+        "zh-CN": "战国战争深入农村，商鞅把百姓编入什伍、鼓励分户并统一量器“升”，将户籍、征粮与出兵相连；列国亦竞相养士促成百家争鸣。",
+        "en": "Total war drove household registers, small-family splits and uniform measures so states could audit grain and troops while competing to hire thinkers."
+      }
+    },
+    {
+      "id": "qin-rule",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 86, "y": 212, "w": 368, "h": 116,
+      "label": { "zh-HK": "秦始皇：郡縣動員與倉簿追責", "zh-CN": "秦始皇：郡县动员与仓簿追责", "en": "Qin: commanderies & grain logs" },
+      "sublabel": { "zh-HK": "廢分封 · 統一文字度衡 · 循文書核實", "zh-CN": "废分封 · 统一文字度衡 · 循文书核实", "en": "written standards · strict Legalist accountability" },
+      "note": {
+        "zh-HK": "秦廢除世襲分封改設郡縣。秦簡倉儲法規定穀物收支、封存與經手人責任；帳實不符即循文書追責，便利中央比較各地，亦加重基層壓力。",
+        "zh-CN": "秦废除世袭分封改设郡县。秦简仓储法规定谷物收支、封存与经手人责任；账实不符即循文书追责，便利中央比较各地，亦加重基层压力。",
+        "en": "Qin replaced fiefs with appointed officials. Surviving Qin bamboo slips tied sealed grain stores directly to written audits—maximizing reach at steep social cost."
+      }
+    },
+    {
+      "id": "han-wu",
+      "kind": "card",
+      "tone": "jade",
+      "x": 506, "y": 212, "w": 368, "h": 116,
+      "label": { "zh-HK": "漢武帝：外儒內法與戰爭財政", "zh-CN": "汉武帝：外儒内法与战争财政", "en": "Han Wu: Confucian office & finance" },
+      "sublabel": { "zh-HK": "太學察舉 · 鹽鐵專賣 · 均輸平準", "zh-CN": "太学察举 · 盐铁专卖 · 均输平准", "en": "classics + state monopolies pay for war" },
+      "note": {
+        "zh-HK": "漢武帝以經學選官提供政治正當性，同時保留法家控管並靠鹽鐵專賣、均輸掌握各地物產價差以籌措北伐軍費，並非「只靠儒」。",
+        "zh-CN": "汉武帝以经学选官提供政治正当性，同时保留法家控管并靠盐铁专卖、均输掌握各地物产价差以筹措北伐军费，并非“只靠儒”。",
+        "en": "Emperor Wu recruited via Confucian classics while deploying state monopolies and price equalization to fund frontier campaigns."
+      }
+    },
+    {
+      "id": "outcome",
+      "kind": "band",
+      "tone": "ink",
+      "x": 96, "y": 416, "w": 768, "h": 92,
+      "label": { "zh-HK": "從血緣禮制走向文書財政集權，但須平衡動員與財政代價", "zh-CN": "从血缘礼制走向文书财政集权，但须平衡动员与财政代价", "en": "From kinship ritual to fiscal bureaucracy—balancing reach against cost" },
+      "sublabel": { "zh-HK": "比較秦漢集權須並看用人名義與徵稅工具，不能簡化為非儒即法", "zh-CN": "比较秦汉集权须并看用人名义与征税工具，不能简化为非儒即法", "en": "Compare recruitment ideology and fiscal machinery together rather than “Qin = Law, Han = Ritual”" },
+      "note": {
+        "zh-HK": "回應論文題時，指出秦漢皆依賴統一標準與核實資料，差別在於漢武帝以儒學緩和對抗並將財政壟斷轉為軍費來源。",
+        "zh-CN": "回应论文题时，指出秦汉皆依赖统一标准与核实资料，差别在于汉武帝以儒学缓和对抗并将财政垄断转为军费来源。",
+        "en": "For essay evaluation, both empires relied on standardized accounting; Han Wu broadened legitimacy through Confucian education while keeping tight fiscal control."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-z1-z2", "from": "zhou-1", "to": "zhou-2", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-z2-sy", "from": "zhou-2", "to": "shang-yang", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-sy-qin", "from": "shang-yang", "to": "qin-rule", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 166 },
+    { "id": "e-qin-han", "from": "qin-rule", "to": "han-wu", "route": "straight", "style": "dashed", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-qin-out", "from": "qin-rule", "to": "outcome", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 },
+    { "id": "e-han-out", "from": "han-wu", "to": "outcome", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 }
+  ],
+  "modes": [
+    {
+      "id": "zhou-warring",
+      "label": { "zh-HK": "兩次分封與變法", "zh-CN": "两次分封与变法", "en": "Enfeoffment & reform" },
+      "steps": [
+        {
+          "id": "s-zhou",
+          "label": { "zh-HK": "1. 兩次分封比較", "zh-CN": "1. 两次分封比较", "en": "1. Two Zhou rounds" },
+          "summary": {
+            "zh-HK": "第一次重安撫穩局，第二次建洛邑東封齊魯燕；金文「冊命」反映王室任命，須慎分禮器與分封土地。",
+            "zh-CN": "第一次重安抚稳局，第二次建洛邑东封齐鲁燕；金文“册命”反映王室任命，须慎分礼器与分封土地。",
+            "en": "Round 1 pacified conquest; Round 2 built Luoyi and eastern garrisons. Bronze inscriptions record appointments, not always land grants."
+          },
+          "takeaway": {
+            "zh-HK": "比較目的與效果須兼看血緣距離與東方軍政壓力。",
+            "zh-CN": "比较目的与效果须兼看血缘距离与东方军政压力。",
+            "en": "Read both rounds against eastern security needs and kinship reach."
+          },
+          "visibleNodes": ["zhou-1", "zhou-2", "shang-yang", "qin-rule", "han-wu", "outcome"],
+          "highlightNodes": ["zhou-1", "zhou-2"],
+          "visibleEdges": ["e-z1-z2", "e-z2-sy", "e-sy-qin", "e-qin-han", "e-qin-out", "e-han-out"],
+          "highlightEdges": ["e-z1-z2"]
+        },
+        {
+          "id": "s-warring",
+          "label": { "zh-HK": "2. 戰爭推動變法", "zh-CN": "2. 战争推动变法", "en": "2. War drives reform" },
+          "summary": {
+            "zh-HK": "商鞅藉什伍、分戶與統一「升」量器精準徵糧徵兵；戰爭同時擴大養士競爭與社會流動。",
+            "zh-CN": "商鞅借什伍、分户与统一“升”量器精准征粮征兵；战争同时扩大养士竞争与社会流动。",
+            "en": "Shang Yang linked household registers and standard measures to grain accounting while rivalry fostered scholarly patronage."
+          },
+          "takeaway": {
+            "zh-HK": "統一量器是把編戶、稅糧與軍事動員連起的關鍵條件。",
+            "zh-CN": "统一量器是把编户、税粮与军事动员连起的关键条件。",
+            "en": "Uniform measures bridged household registration and military logistics."
+          },
+          "visibleNodes": ["zhou-1", "zhou-2", "shang-yang", "qin-rule", "han-wu", "outcome"],
+          "highlightNodes": ["shang-yang"],
+          "visibleEdges": ["e-z1-z2", "e-z2-sy", "e-sy-qin", "e-qin-han", "e-qin-out", "e-han-out"],
+          "highlightEdges": ["e-z2-sy", "e-sy-qin"]
+        }
+      ]
+    },
+    {
+      "id": "qin-han-compare",
+      "label": { "zh-HK": "秦漢集權對照", "zh-CN": "秦汉集权对照", "en": "Qin vs. Han Wu" },
+      "steps": [
+        {
+          "id": "s-qin",
+          "label": { "zh-HK": "1. 秦的倉簿動員", "zh-CN": "1. 秦的仓簿动员", "en": "1. Qin granary audits" },
+          "summary": {
+            "zh-HK": "秦始皇以郡縣與秦簡倉儲追責制強化中央控制，統一標準便利比較各地，但法度嚴苛令民力耗損。",
+            "zh-CN": "秦始皇以郡县与秦简仓储追责制强化中央控制，统一标准便利比较各地，但法度严苛令民力耗损。",
+            "en": "Qin’s commandery archives traced discrepancies up the chain, empowering centralization at heavy human cost."
+          },
+          "takeaway": {
+            "zh-HK": "書面標準提升效率，卻不能保證基層誠實申報。",
+            "zh-CN": "书面标准提升效率，却不能保证基层诚实申报。",
+            "en": "Written norms boosted control without eliminating misreporting."
+          },
+          "visibleNodes": ["shang-yang", "qin-rule", "han-wu", "outcome"],
+          "highlightNodes": ["qin-rule"],
+          "visibleEdges": ["e-sy-qin", "e-qin-han", "e-qin-out", "e-han-out"],
+          "highlightEdges": ["e-sy-qin", "e-qin-out"]
+        },
+        {
+          "id": "s-han",
+          "label": { "zh-HK": "2. 漢武外儒內法", "zh-CN": "2. 汉武外儒内法", "en": "2. Han Wu synthesis" },
+          "summary": {
+            "zh-HK": "漢武帝以經學選官包裝政權，卻依賴鹽鐵專賣與均輸平準應付北伐軍費，展現「儒法並用」。",
+            "zh-CN": "汉武帝以经学选官包装政权，却依赖盐铁专卖与均输平准应付北伐军费，展现“儒法并用”。",
+            "en": "Han Wu paired Confucian recruitment with monopolies and price equalization to finance frontier wars."
+          },
+          "takeaway": {
+            "zh-HK": "論文宜辨析「秦靠法、漢靠儒」忽略了漢武帝的財政法家手段。",
+            "zh-CN": "论文宜辨析“秦靠法、汉靠儒”忽略了汉武帝的财政法家手段。",
+            "en": "Challenge the slogan by weighing Confucian legitimacy alongside Legalist taxation."
+          },
+          "visibleNodes": ["shang-yang", "qin-rule", "han-wu", "outcome"],
+          "highlightNodes": ["han-wu", "outcome"],
+          "visibleEdges": ["e-sy-qin", "e-qin-han", "e-qin-out", "e-han-out"],
+          "highlightEdges": ["e-qin-han", "e-han-out"]
+        }
+      ]
+    }
+  ]
+}

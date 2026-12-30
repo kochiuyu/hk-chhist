@@ -1,0 +1,202 @@
+{
+  "id": "s4-song-to-qing-autocracy-empire",
+  "grade": "s4",
+  "topicId": "a9",
+  "alsoTopicIds": ["a10", "a11"],
+  "periodId": "s4-4",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "中四單元四比較示意",
+    "zh-CN": "中四单元四比较示意",
+    "en": "S4 Unit 4 comparison"
+  },
+  "title": {
+    "zh-HK": "宋元集權、明清決策與清初多族群管治圖",
+    "zh-CN": "宋元集权、明清决策与清初多族群管治图",
+    "en": "Song–Yuan Central Power, Ming–Qing Decisions and Frontier Rule"
+  },
+  "subtitle": {
+    "zh-HK": "比較宋「分權」與元「合權」，剖析票擬批紅與軍機處，並總結清初因地制宜的統一目標。",
+    "zh-CN": "比较宋“分权”与元“合权”，剖析票拟批红与军机处，并总结清初因地制宜的统一目标。",
+    "en": "Compare Song division vs. Yuan provinces, Ming–Qing decree channels, and Qing adaptive frontier governance."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按高中中四課程（a9–a11）整理中央與邊疆控權邏輯，屬教學示意。",
+    "zh-CN": "此图按高中中四课程（a9–a11）整理中央与边疆控权逻辑，属教学示意。",
+    "en": "This teaching schematic synthesises S4 lessons a9–a11 on centralization and frontier governance."
+  },
+  "nodes": [
+    {
+      "id": "song-split",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 36, "y": 28, "w": 424, "h": 92,
+      "label": { "zh-HK": "宋：強幹弱枝（分權防變）", "zh-CN": "宋：强干弱枝（分权防变）", "en": "Song: split offices to block coups" },
+      "sublabel": { "zh-HK": "二府三司 · 通判牽制 · 應變較慢", "zh-CN": "二府三司 · 通判牵制 · 应变较慢", "en": "separate civil, army & tax · slower response" },
+      "note": {
+        "zh-HK": "宋代收禁軍並拆開軍令、行政與財政，地方以通判監知州。內亂大減，卻令邊防調度更趨遲緩。",
+        "zh-CN": "宋代收禁军并拆开军令、行政与财政，地方以通判监知州。内乱大减，却令边防调度更趋迟缓。",
+        "en": "Song separated civil, military and fiscal command to prevent rebellions—trading speed along northern frontiers."
+      }
+    },
+    {
+      "id": "yuan-province",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 500, "y": 28, "w": 424, "h": 92,
+      "label": { "zh-HK": "元：行省統籌與中央調運", "zh-CN": "元：行省统筹与中央调运", "en": "Yuan: consolidated Branch Secretariats" },
+      "sublabel": { "zh-HK": "境內徵集 · 江南海運漕糧歸中央", "zh-CN": "境内征集 · 江南海运漕粮归中央", "en": "provinces collect · centre allocates grain" },
+      "note": {
+        "zh-HK": "元行省合管錢糧與軍務，但江南經劉家港海運抵直沽北送大都的漕糧用途仍歸中央決定。",
+        "zh-CN": "元行省合管钱粮与军务，但江南经刘家港海运抵直沽北送大都的漕粮用途仍归中央决定。",
+        "en": "Yuan grouped duties in provinces, yet cross-regional sea grain to Dadu stayed strictly under central allocation."
+      }
+    },
+    {
+      "id": "ming-cabinet",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 36, "y": 212, "w": 276, "h": 116,
+      "label": { "zh-HK": "明：廢相、票擬與批紅", "zh-CN": "明：废相、票拟与批红", "en": "Ming: piaoni & pihong" },
+      "sublabel": { "zh-HK": "內閣草擬 · 皇帝或司禮監代批", "zh-CN": "内阁草拟 · 皇帝或司礼监代批", "en": "draft slips vs. red-ink consent" },
+      "note": {
+        "zh-HK": "明廢丞相後，內閣「票擬」只是建議，裁決在皇帝「批紅」；司禮監代筆源於皇權委託，萬曆留中不發則顯示不作為也可癱瘓政務。",
+        "zh-CN": "明废丞相后，内阁“票拟”只是建议，裁决在皇帝“批红”；司礼监代笔源于皇权委托，万历留中不发则显示不作为也可瘫痪政务。",
+        "en": "After abolishing the chancellor, Cabinet drafts required imperial red-ink approval; inaction (“withholding memorials”) could stall appointments."
+      }
+    },
+    {
+      "id": "qing-council",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 342, "y": 212, "w": 276, "h": 116,
+      "label": { "zh-HK": "清：密摺與軍機處", "zh-CN": "清：密摺与军机处", "en": "Qing: Grand Council" },
+      "sublabel": { "zh-HK": "直通地方 · 機密迅速但圈子收窄", "zh-CN": "直通地方 · 机密迅速但圈子收窄", "en": "secret memorials · narrow circle" },
+      "note": {
+        "zh-HK": "雍正設軍機處配合密摺制度，大幅縮短文書流程與保密，但同時收窄朝臣公開商議空間。",
+        "zh-CN": "雍正设军机处配合密摺制度，大幅缩短文书流程与保密，但同时收窄朝臣公开商议空间。",
+        "en": "Secret memorials and the Grand Council sped urgent decisions inside a smaller, closed imperial circle."
+      }
+    },
+    {
+      "id": "frontier-adapt",
+      "kind": "card",
+      "tone": "jade",
+      "x": 648, "y": 212, "w": 276, "h": 116,
+      "label": { "zh-HK": "清初：因地制宜管治", "zh-CN": "清初：因地制宜管治", "en": "Early Qing: frontier mix" },
+      "sublabel": { "zh-HK": "盟旗駐藏伊犁 · 西南改土歸流", "zh-CN": "盟旗驻藏伊犁 · 西南改土归流", "en": "banners, ambans & gaitu guiliu" },
+      "note": {
+        "zh-HK": "蒙古王公爵位承襲仍須朝廷確認，西南改土歸流以流官取代土司；措施形式各異，卻同為審定地方權力來源。",
+        "zh-CN": "蒙古王公爵位承袭仍须朝廷确认，西南改土归流以流官取代土司；措施形式各异，却同为审定地方权力来源。",
+        "en": "Mongol league confirmations, ambans, General of Ili and southwest gaitu guiliu varied in form yet anchored power in Beijing."
+      }
+    },
+    {
+      "id": "central-verdict",
+      "kind": "band",
+      "tone": "ink",
+      "x": 96, "y": 416, "w": 768, "h": 92,
+      "label": { "zh-HK": "分權與合權皆服務集權；效率提升不等於監督健全", "zh-CN": "分权与合权皆服务集权；效率提升不等于监督健全", "en": "Both division and consolidation served central control—at different trade-offs" },
+      "sublabel": { "zh-HK": "追問「誰收取、誰決定用途、誰確認承襲」，比單貼「權大」標籤更精準", "zh-CN": "追问“谁收取、谁决定用途、谁确认承袭”，比单贴“权大”标签更精准", "en": "Ask who collects, who allocates and who confirms local authority across Song–Qing" },
+      "note": {
+        "zh-HK": "貫通 a9–a11：宋元看中央與地方權責配置，明清看君主決策通道，清初看多族群邊疆的授權確認。",
+        "zh-CN": "贯通 a9–a11：宋元看中央与地方权责配置，明清看君主决策通道，清初看多族群边疆的授权确认。",
+        "en": "Tie a9–a11 together by tracking power allocation, confidential decree channels and frontier confirmation."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-sg-yn", "from": "song-split", "to": "yuan-province", "route": "straight", "style": "dashed", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-sg-mg", "from": "song-split", "to": "ming-cabinet", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 166 },
+    { "id": "e-mg-qg", "from": "ming-cabinet", "to": "qing-council", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-qg-fr", "from": "qing-council", "to": "frontier-adapt", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-mg-cv", "from": "ming-cabinet", "to": "central-verdict", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 },
+    { "id": "e-fr-cv", "from": "frontier-adapt", "to": "central-verdict", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 }
+  ],
+  "modes": [
+    {
+      "id": "song-yuan-central",
+      "label": { "zh-HK": "宋分權與元行省", "zh-CN": "宋分权与元行省", "en": "Song vs. Yuan" },
+      "steps": [
+        {
+          "id": "s-song",
+          "label": { "zh-HK": "1. 宋代強幹弱枝", "zh-CN": "1. 宋代强干弱枝", "en": "1. Song divides power" },
+          "summary": {
+            "zh-HK": "宋拆開兵權財權並以通判牽制地方，有效防範兵變，但邊防調度較遲緩。",
+            "zh-CN": "宋拆开兵权财权并以通判牵制地方，有效防范兵变，但边防调度较迟缓。",
+            "en": "Song split offices at court and local levels, stopping coups while slowing frontier response."
+          },
+          "takeaway": {
+            "zh-HK": "防內部奪權與求外部效率之間往往存在取捨。",
+            "zh-CN": "防内部夺权与求外部效率之间往往存在取舍。",
+            "en": "Preventing coups involved a clear operational trade-off."
+          },
+          "visibleNodes": ["song-split", "yuan-province", "ming-cabinet", "qing-council", "frontier-adapt", "central-verdict"],
+          "highlightNodes": ["song-split"],
+          "visibleEdges": ["e-sg-yn", "e-sg-mg", "e-mg-qg", "e-qg-fr", "e-mg-cv", "e-fr-cv"],
+          "highlightEdges": ["e-sg-yn"]
+        },
+        {
+          "id": "s-yuan",
+          "label": { "zh-HK": "2. 元行省與海運", "zh-CN": "2. 元行省与海运", "en": "2. Yuan consolidation" },
+          "summary": {
+            "zh-HK": "元行省集中軍政錢糧徵收，但跨區漕糧海運北送大都並決定用途仍歸中央。",
+            "zh-CN": "元行省集中军政钱粮征收，但跨区漕粮海运北送大都并决定用途仍归中央。",
+            "en": "Consolidated provinces still depended on Beijing/Dadu to decide cross-regional grain allocation."
+          },
+          "takeaway": {
+            "zh-HK": "分清「收取權」與「分配決定權」，便看清元代仍屬中央集權。",
+            "zh-CN": "分清“收取权”与“分配决定权”，便看清元代仍属中央集权。",
+            "en": "Separate local collection from central allocation decisions."
+          },
+          "visibleNodes": ["song-split", "yuan-province", "ming-cabinet", "qing-council", "frontier-adapt", "central-verdict"],
+          "highlightNodes": ["yuan-province", "central-verdict"],
+          "visibleEdges": ["e-sg-yn", "e-sg-mg", "e-mg-qg", "e-qg-fr", "e-mg-cv", "e-fr-cv"],
+          "highlightEdges": ["e-sg-yn"]
+        }
+      ]
+    },
+    {
+      "id": "ming-qing-frontier",
+      "label": { "zh-HK": "明清決策與邊疆", "zh-CN": "明清决策与边疆", "en": "Ming–Qing & frontier" },
+      "steps": [
+        {
+          "id": "s-decisions",
+          "label": { "zh-HK": "1. 票擬批紅與軍機處", "zh-CN": "1. 票拟批红与军机处", "en": "1. Imperial decision loops" },
+          "summary": {
+            "zh-HK": "明廢相後票擬須憑批紅；清雍正以密摺與軍機處提升保密速度，但決策圈更窄。",
+            "zh-CN": "明废相后票拟须凭批红；清雍正以密摺与军机处提升保密速度，但决策圈更窄。",
+            "en": "Ming drafts required red-ink approval; Qing’s Grand Council sped secret decisions while narrowing oversight."
+          },
+          "takeaway": {
+            "zh-HK": "決策快與留中癱瘓，都是權力過度集中於君主的一體兩面。",
+            "zh-CN": "决策快与留中瘫痪，都是权力过度集中于君主的一体两面。",
+            "en": "Speed and paralysis were flip sides of unchecked royal concentration."
+          },
+          "visibleNodes": ["ming-cabinet", "qing-council", "frontier-adapt", "central-verdict"],
+          "highlightNodes": ["ming-cabinet", "qing-council"],
+          "visibleEdges": ["e-mg-qg", "e-qg-fr", "e-mg-cv", "e-fr-cv"],
+          "highlightEdges": ["e-mg-qg", "e-mg-cv"]
+        },
+        {
+          "id": "s-frontier",
+          "label": { "zh-HK": "2. 多族群因地制宜", "zh-CN": "2. 多族群因地制宜", "en": "2. Adaptive frontier rule" },
+          "summary": {
+            "zh-HK": "蒙古盟旗承襲須朝廷確認，西南改土歸流以流官代土司，展現多元形式與統一控權。",
+            "zh-CN": "蒙古盟旗承袭须朝廷确认，西南改土归流以流官代土司，展现多元形式与统一控权。",
+            "en": "Varied frontier forms—from Mongol leagues to gaitu guiliu—all kept confirmation of authority in Beijing."
+          },
+          "takeaway": {
+            "zh-HK": "形式不同，朝廷審定地方權力來源的目標卻一致。",
+            "zh-CN": "形式不同，朝廷审定地方权力来源的目标却一致。",
+            "en": "Distinct regional policies shared one centralizing purpose."
+          },
+          "visibleNodes": ["ming-cabinet", "qing-council", "frontier-adapt", "central-verdict"],
+          "highlightNodes": ["frontier-adapt", "central-verdict"],
+          "visibleEdges": ["e-mg-qg", "e-qg-fr", "e-mg-cv", "e-fr-cv"],
+          "highlightEdges": ["e-qg-fr", "e-fr-cv"]
+        }
+      ]
+    }
+  ]
+}

@@ -5,6 +5,7 @@ export type Localized = Record<Locale, string>;
 
 export type StrandId = 'political' | 'cultural' | 'hongkong';
 export type GradeId = 's1' | 's2' | 's3';
+export type AllGradeId = GradeId | 's4' | 's5' | 's6';
 
 export type TopicKind = 'core' | 'elective';
 
@@ -480,8 +481,9 @@ export interface SimulationPhase {
 
 export interface WarSimulationData {
   id: string;
-  grade: GradeId;
+  grade: AllGradeId;
   topicId: string;
+  alsoTopicIds?: string[];
   periodId: string;
   baseMapId: string;
   title: Localized;
@@ -556,7 +558,7 @@ export interface DiagramMode {
 
 export interface InstitutionalDiagramData {
   id: string;
-  grade: GradeId;
+  grade: AllGradeId;
   topicId: string;
   periodId: string;
   alsoTopicIds?: string[];

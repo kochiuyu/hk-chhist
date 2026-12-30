@@ -44,6 +44,10 @@ const simIds = [
   'civil-war-cross-strait',
   'prc-founding-diplomacy-hk',
   'reform-opening-prd-hk',
+  's4-enfeoffment-to-commanderies',
+  's4-wei-jin-north-south-shift',
+  's4-sui-tang-prosperity-rebellion',
+  's4-song-yuan-ming-qing-centralization',
 ];
 
 const locales = [
@@ -92,6 +96,10 @@ const keyShots = {
   'civil-war-cross-strait': [0, 2, 4],
   'prc-founding-diplomacy-hk': [0, 2, 4],
   'reform-opening-prd-hk': [0, 2, 4],
+  's4-enfeoffment-to-commanderies': [0, 2, 4],
+  's4-wei-jin-north-south-shift': [0, 2, 4],
+  's4-sui-tang-prosperity-rebellion': [0, 2, 4],
+  's4-song-yuan-ming-qing-centralization': [0, 2, 4],
 };
 
 // Pure-Node polygon geometry helpers for territory self-intersection and overlap checks.
@@ -214,7 +222,7 @@ function pointInMulti(x, y, rings) {
 function checkStaticGeometry() {
   const issues = [];
   for (const simId of simIds) {
-    const file = ['s1', 's2', 's3']
+    const file = ['s1', 's2', 's3', 's4', 's5', 's6']
       .map((g) => path.join(`src/data/${g}/simulations`, `${simId}.json`))
       .find(existsSync);
     if (!file) {
@@ -597,7 +605,7 @@ async function auditInteractions(page, simId, locale, annexedYears) {
 
 const staticIssues = checkStaticGeometry();
 const annexedBySim = Object.fromEntries(simIds.map((simId) => {
-  const file = ['s1', 's2', 's3']
+  const file = ['s1', 's2', 's3', 's4', 's5', 's6']
     .map((g) => path.join(`src/data/${g}/simulations`, `${simId}.json`))
     .find(existsSync);
   const sim = JSON.parse(readFileSync(file, 'utf8'));
