@@ -13,23 +13,27 @@ const base = import.meta.env.BASE_URL;
 
 <Base locale={locale} current="timeline" title={`${uiText('navTimeline', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('timelineIntro', locale)}>
   <Crumbs locale={locale} items={[{ label: uiText('navTimeline', locale) }]} />
-  <p class="kicker">{uiText('timelineExplorerKicker', locale)}</p>
-  <h1>{uiText('navTimeline', locale)}</h1>
-  <p class="lede">{uiText('timelineIntro', locale)}</p>
-  <nav class="practice no-print" aria-label={uiText('timelinePractice', locale)}>
-    <strong>{uiText('timelinePractice', locale)}</strong>
-    {curriculum.grades.map(({ id, name }) => {
-      const set = getQuizSet(`${id}-timeline`);
-      return <a href={localeHref(locale, `revision/${set.id}`, base)}>{name[locale]} ({set.questionIds.length}) →</a>;
-    })}
-    <a href={localeHref(locale, 'simulations', base)}>{uiText('simSectionTitle', locale)} ↗</a>
-    <a href={localeHref(locale, 'events', base)}>{uiText('navEvents', locale)} →</a>
-  </nav>
-  <TimelineExplorer locale={locale} events={allTimeline} />
+  <div class="heading">
+    <h1>{uiText('navTimeline', locale)}</h1>
+    <p class="lede">{uiText('timelineIntro', locale)}</p>
+  </div>
+  <TimelineExplorer locale={locale} events={allTimeline}>
+    <nav class="practice no-print" aria-label={uiText('timelinePractice', locale)}>
+      <strong>{uiText('timelinePractice', locale)}</strong>
+      {curriculum.grades.map(({ id, name }) => {
+        const set = getQuizSet(`${id}-timeline`);
+        return <a href={localeHref(locale, `revision/${set.id}`, base)}>{name[locale]} ({set.questionIds.length}) →</a>;
+      })}
+      <a href={localeHref(locale, 'simulations', base)}>{uiText('simSectionTitle', locale)} ↗</a>
+      <a href={localeHref(locale, 'events', base)}>{uiText('navEvents', locale)} →</a>
+    </nav>
+  </TimelineExplorer>
 </Base>
 
 <style>
-  .lede { margin-bottom: 0.6rem; }
+  .heading { display: flex; gap: .4rem 1.4rem; flex-wrap: wrap; align-items: center; margin-bottom: 1.1rem; }
+  h1, .lede { margin: 0; }
+  .lede { max-width: 64ch; font-size: 1.04rem; }
   .practice { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.25rem; margin-bottom: 0.4rem; }
   .practice a { padding-block: 0.35rem; font-weight: 600; }
   @media (max-width: 36rem) {

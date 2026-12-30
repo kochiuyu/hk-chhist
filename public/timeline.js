@@ -1,312 +1,439 @@
 (function () {
   const root = document.querySelector('[data-timeline-explorer]');
   if (!root) return;
-  const payloadNode = root.querySelector('[data-timeline-payload]');
-  const svg = root.querySelector('[data-ruler]');
-  const nodesLayer = svg.querySelector('[data-nodes]');
-  const inspectorBody = root.querySelector('[data-inspector-body]');
-  const inspectorEmpty = root.querySelector('[data-inspector-empty]');
-  const form = root.querySelector('.filters');
-  if (!payloadNode || !svg || !nodesLayer || !form) return;
+  const find = selector => root.querySelector(selector);
+  const chart = find('#chart');
+  const svg = find('[data-ruler]');
+  const grid = find('[data-grid]');
+  const nodes = find('[data-nodes]');
+  const jump = find('[data-jump-select]');
+  const slider = find('[data-zoom-slider]');
+  const panel = find('[data-inspector]');
+  const heading = find('[data-panel-title]');
+  const choices = find('[data-cluster]');
+  const body = find('[data-inspector-body]');
+  const form = find('.filters');
+  const level = find('#timeline-level');
+  const payload = JSON.parse(find('[data-timeline-payload]').textContent);
+  const { labels, locale } = payload;
+  const rows = { political: 60, cultural: 115, hongkong: 170 };
+  const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
 
-  const payload = JSON.parse(payloadNode.textContent);
-  const NS = 'http://www.w3.org/2000/svg';
-  const fullStart = payload.spanStart - 1;
-  const fullEnd = payload.spanEnd + 1;
-  const minSpan = 8;
-  let viewStart = fullStart;
-  let viewEnd = fullEnd;
-  let selectedId = '';
-  let drag = null;
-  let anim = 0;
+  // Continuous coordinates, with adjacent years 1 BCE and 1 CE. The right
+  // boundary is exclusive so a one-year window includes all twelve months.
+  const coordinate = year => year < 0 ? year + 1 : year;
+  const formatYear = year => year <= 0 ? labels.before.replace('{n}', 1 - year) : String(year);
+  const first = coordinate(payload.spanStart);
+  const last = coordinate(payload.spanEnd) + 1;
+  const extent = last - first;
+  const months = Array.from({ length: 12 }, (_, i) =>
+    new Date(2000, i, 1).toLocaleString(locale, { month: 'short' }));
+  const events = payload.events.map(event => ({
+    ...event,
+    item: document.getElementById('event-' + event.id),
+    time: coordinate(event.year) + (event.month - 1 + (event.day - 1) / 31) / 12,
+  }));
+  const byId = new Map(events.map(event => [event.id, event]));
+  const bands = Array.from(svg.querySelectorAll('[data-regime]'), group => ({
+    group, rect: group.querySelector('rect'), label: group.querySelector('text'),
+    lane: Number(group.dataset.lane),
+    from: coordinate(Number(group.dataset.from)),
+    to: Number(group.dataset.to) === payload.spanEnd ? last : coordinate(Number(group.dataset.to)),
+  }));
+  let matches = [];
+  let selected;
+  let start = first;
+  let span = extent;
+  let left, width;
+  const x = time => left + (time - start) / span * width;
+  const inView = event => event.time >= start && event.time < start + span;
+  const countLabel = n => labels.count.replace('{n}', n);
+  function rangeLabel(begin, end) {
+    const from = formatYear(Math.floor(begin));
+    const to = formatYear(Math.floor(end));
+    return from === to ? from : from + ' – ' + to;
+  }
 
-  const strandY = { political: 52, cultural: 74, hongkong: 96 };
-  const strandFill = { political: '#b53d2e', cultural: '#0f4c5c', hongkong: '#b8860b' };
+  function attrs(element, values) {
+    for (const [key, value] of Object.entries(values)) element.setAttribute(key, String(value));
+  }
 
-  function clampView(start, end) {
-    let span = Math.max(minSpan, end - start);
-    span = Math.min(span, fullEnd - fullStart);
-    if (start < fullStart) {
-      start = fullStart;
-      end = start + span;
+  function draw(parent, tag, attributes, text) {
+    const element = document.createElementNS('http://www.w3.org/2000/svg', tag);
+    attrs(element, attributes);
+    if (text !== undefined) element.textContent = text;
+    parent.appendChild(element);
+    return element;
+  }
+
+  function drawBands() {
+    const height = bands.some(b => b.lane === 3 && b.to > start && b.from < start + span) ? 23 : 31;
+    for (const { group, rect, label, lane, from, to } of bands) {
+      const a = Math.max(start, from);
+      const b = Math.min(start + span, to);
+      if (a >= b) {
+        group.setAttribute('display', 'none');
+        continue;
+      }
+      group.removeAttribute('display');
+      const y = 202 + lane * height;
+      const w = x(b) - x(a);
+      attrs(rect, { x: x(a), y, width: w, height: height - 2 });
+      attrs(label, { x: x(a) + w / 2, y: y + height / 2 + 3, 'text-anchor': 'middle' });
+      label.style.visibility = label.getComputedTextLength() + 8 <= w ? 'visible' : 'hidden';
     }
-    if (end > fullEnd) {
-      end = fullEnd;
-      start = end - span;
-    }
-    return [start, end];
   }
 
-  function yearValue(event) {
-    return event.year + ((event.month || 1) - 1) / 12 + ((event.day || 1) - 1) / 365;
-  }
-
-  function xOf(year) {
-    return payload.plotLeft + ((year - viewStart) / (viewEnd - viewStart)) * (payload.plotRight - payload.plotLeft);
-  }
-
-  function visibleItem(id) {
-    const item = document.getElementById('event-' + id);
-    return item && !item.hidden;
-  }
-
-  function axisTicks() {
-    const span = viewEnd - viewStart;
-    const step = span > 4000 ? 1000 : span > 1500 ? 500 : span > 600 ? 100 : span > 200 ? 50 : span > 80 ? 20 : span > 30 ? 10 : span > 12 ? 5 : 1;
+  // Choose a calendar interval that leaves room for the actual locale's
+  // labels. Never force a second endpoint label into an occupied space.
+  function drawGrid() {
+    grid.replaceChildren();
+    const showMonths = span < 2;
+    const spacing = showMonths ? 49 : start < 1 ? 78 : 55;
+    const target = span * (showMonths ? 12 : 1) * spacing / width;
+    const steps = showMonths ? [1, 2, 3, 4, 6, 12] : [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 5000];
+    const step = steps.find(value => value >= target) ?? steps.at(-1);
     const ticks = [];
-    const first = Math.ceil(viewStart / step) * step;
-    for (let year = first; year <= viewEnd; year += step) ticks.push(year);
-    if (!ticks.includes(Math.round(viewStart))) ticks.unshift(Math.round(viewStart));
-    if (!ticks.includes(Math.round(viewEnd))) ticks.push(Math.round(viewEnd));
-    return ticks;
+    function tick(time, text) {
+      const px = x(time);
+      if (time < start || time >= start + span || ticks.some(other => Math.abs(other - px) < spacing - 1)) return;
+      ticks.push(px);
+      draw(grid, 'line', { class: 'grid-line', x1: px, x2: px, y1: 30, y2: 196 });
+      const labelX = Math.min(px, svg.clientWidth - (time < 1 && !showMonths ? 38 : 24));
+      draw(grid, 'text', { x: labelX, y: 21, 'text-anchor': 'middle' }, text);
+    }
+    if (showMonths) {
+      for (let i = Math.ceil(start * 12 / step) * step; i < (start + span) * 12; i += step) {
+        tick(i / 12, months[(i % 12 + 12) % 12]);
+      }
+    } else {
+      // Include the CE boundary instead of a year zero.
+      tick(1, '1');
+      const begin = Math.floor(start - 1);
+      for (let year = Math.ceil(begin / step) * step; year < start + span; year += step) {
+        if (year !== 0) tick(coordinate(year), formatYear(coordinate(year)));
+      }
+    }
+    if (!showMonths) {
+      tick(Math.ceil(start), formatYear(Math.ceil(start)));
+      tick(Math.ceil(start + span) - 1, formatYear(Math.ceil(start + span) - 1));
+    }
+    for (const [strand, cy] of Object.entries(rows)) {
+      draw(grid, 'line', { class: 'track ' + strand, x1: left, x2: left + width, y1: cy, y2: cy });
+      draw(grid, 'text', { x: 12, y: cy + 4, class: 'row-label' }, labels[strand]);
+    }
+    draw(grid, 'text', { x: 12, y: 220, class: 'row-label' }, labels.regimes);
   }
 
-  function setText(node, text) {
-    node.textContent = text;
+  // Merge neighbours within a touch target, separately for each strand.
+  // Keep the full membership so even two events on the same day can be read.
+  function groupEvents(entries) {
+    const groups = [];
+    for (const event of entries) {
+      let group = { x: x(event.time), events: [event] };
+      while (groups.length && group.x - groups.at(-1).x < 46) {
+        const previous = groups.pop();
+        previous.events.push(...group.events);
+        previous.x = (x(previous.events[0].time) + x(event.time)) / 2;
+        group = previous;
+      }
+      groups.push(group);
+    }
+    return groups;
+  }
+
+  function drawMarker({ x: cx, events: members }, strand, cy) {
+    const event = members[0];
+    const n = members.length;
+    const description = n === 1
+      ? event.item.querySelector('[data-memory]').textContent + ' · ' + event.title
+      : rangeLabel(event.time, members.at(-1).time) + ' · ' + countLabel(n);
+    const marker = draw(nodes, 'g', {
+      class: strand, transform: 'translate(' + cx + ' ' + cy + ')',
+      'data-timeline-node': (n === 1 ? '' : 'group-') + event.id,
+      'data-strand': strand, 'data-count': n, tabindex: 0, role: 'button',
+      'aria-label': labels[strand] + ' · ' + description,
+      'aria-pressed': members.includes(selected),
+    });
+    draw(marker, 'title', {}, description);
+    draw(marker, 'circle', { r: 22, fill: 'transparent' });
+    draw(marker, 'circle', { r: n === 1 ? 12 : 20, class: 'ring' });
+    draw(marker, 'circle', { r: n === 1 ? 8 : n < 10 ? 15 : 18, class: 'marker' });
+    if (n > 1) draw(marker, 'text', { class: 'number', y: 4.5, 'text-anchor': 'middle' }, n);
+    marker.addEventListener('click', () => {
+      if (n === 1) showEvent(event, true);
+      else showGroup(members);
+    });
   }
 
   function render() {
-    svg.querySelectorAll('[data-regime], [data-tick]').forEach((node) => node.remove());
-    nodesLayer.replaceChildren();
-
-    payload.regimes.forEach((regime) => {
-      const start = Math.max(regime.start, viewStart);
-      const end = Math.min(regime.end, viewEnd);
-      if (end <= viewStart || start >= viewEnd) return;
-      const x = xOf(start);
-      const w = Math.max(2, xOf(end) - x);
-      const y = payload.laneY[regime.lane];
-      const group = document.createElementNS(NS, 'g');
-      group.setAttribute('data-regime', regime.id);
-      group.setAttribute('data-lane', String(regime.lane));
-      const rect = document.createElementNS(NS, 'rect');
-      rect.setAttribute('class', 'band lane-' + regime.lane);
-      rect.setAttribute('fill', regime.lane === 1 ? '#ead9c8' : regime.lane === 2 ? '#e4dfc8' : '#d9e6ea');
-      rect.setAttribute('x', String(x));
-      rect.setAttribute('y', String(y));
-      rect.setAttribute('width', String(w));
-      rect.setAttribute('height', String(payload.bandH));
-      rect.setAttribute('rx', '4');
-      group.appendChild(rect);
-      const labelWidth = regime.name.length * (/[A-Za-z]/.test(regime.name) ? 6.4 : 12);
-      if (w > labelWidth + 10) {
-        const label = document.createElementNS(NS, 'text');
-        label.setAttribute('class', 'band-label');
-        label.setAttribute('x', String(x + 6));
-        label.setAttribute('y', String(y + 17));
-        setText(label, regime.name);
-        group.appendChild(label);
-      }
-      svg.insertBefore(group, nodesLayer);
-    });
-
-    axisTicks().forEach((year) => {
-      const x = xOf(year);
-      if (x < payload.plotLeft - 2 || x > payload.plotRight + 2) return;
-      const group = document.createElementNS(NS, 'g');
-      group.setAttribute('class', 'tick');
-      group.setAttribute('data-tick', String(year));
-      const line = document.createElementNS(NS, 'line');
-      line.setAttribute('x1', String(x));
-      line.setAttribute('y1', '218');
-      line.setAttribute('x2', String(x));
-      line.setAttribute('y2', '226');
-      const text = document.createElementNS(NS, 'text');
-      text.setAttribute('x', String(x));
-      text.setAttribute('y', '240');
-      text.setAttribute('text-anchor', 'middle');
-      setText(text, year < 0 ? Math.abs(year) + ' BCE' : String(year));
-      group.append(line, text);
-      svg.insertBefore(group, nodesLayer);
-    });
-
-    const buckets = new Map();
-    payload.events.forEach((event) => {
-      if (!visibleItem(event.id)) return;
-      const year = yearValue(event);
-      if (year < viewStart - 0.2 || year > viewEnd + 0.2) return;
-      const x = xOf(year);
-      const key = event.strand + ':' + Math.round(x / 8);
-      const stack = buckets.get(key) || 0;
-      buckets.set(key, stack + 1);
-      const y = (strandY[event.strand] || 52) - Math.min(stack, 4) * 8;
-      const hit = document.createElementNS(NS, 'circle');
-      hit.setAttribute('class', 'event-hit');
-      hit.setAttribute('data-timeline-node', event.id);
-      hit.setAttribute('data-strand', event.strand);
-      hit.setAttribute('cx', String(x));
-      hit.setAttribute('cy', String(y));
-      hit.setAttribute('r', '7');
-      hit.setAttribute('tabindex', '0');
-      hit.setAttribute('role', 'button');
-      hit.setAttribute('aria-label', event.title);
-      hit.setAttribute('aria-pressed', event.id === selectedId ? 'true' : 'false');
-      const node = document.createElementNS(NS, 'circle');
-      node.setAttribute('class', 'event-node strand-' + event.strand + (event.id === selectedId ? ' is-selected' : ''));
-      node.setAttribute('cx', String(x));
-      node.setAttribute('cy', String(y));
-      node.setAttribute('r', event.id === selectedId ? '7' : '5.5');
-      node.setAttribute('fill', strandFill[event.strand] || '#b53d2e');
-      node.setAttribute('pointer-events', 'none');
-      nodesLayer.append(hit, node);
-    });
-
-    svg.dataset.viewStart = String(Math.round(viewStart));
-    svg.dataset.viewEnd = String(Math.round(viewEnd));
-  }
-
-  function animateTo(start, end) {
-    const [nextStart, nextEnd] = clampView(start, end);
-    const fromStart = viewStart;
-    const fromEnd = viewEnd;
-    const began = performance.now();
-    cancelAnimationFrame(anim);
-    function frame(now) {
-      const t = Math.min(1, (now - began) / 280);
-      const ease = 1 - Math.pow(1 - t, 3);
-      viewStart = fromStart + (nextStart - fromStart) * ease;
-      viewEnd = fromEnd + (nextEnd - fromEnd) * ease;
-      render();
-      if (t < 1) anim = requestAnimationFrame(frame);
+    if (chart.hidden) return;
+    const frame = svg.clientWidth;
+    if (!frame) return;
+    left = locale === 'en' ? 100 : 63;
+    width = Math.max(1, frame - left - 30);
+    const visible = matches.filter(inView);
+    const heldFocus = nodes.contains(document.activeElement);
+    nodes.replaceChildren();
+    drawGrid();
+    drawBands();
+    for (const [strand, cy] of Object.entries(rows)) {
+      const groups = groupEvents(visible.filter(event => event.strand === strand));
+      groups.forEach(group => drawMarker(group, strand, cy));
     }
-    anim = requestAnimationFrame(frame);
+    if (heldFocus) svg.focus({ preventScroll: true });
+    const range = rangeLabel(start, Math.ceil(start + span) - 1);
+    svg.dataset.viewStart = String(start);
+    svg.dataset.viewEnd = String(start + span);
+    find('[data-span]').textContent = range;
+    find('[data-in-view]').textContent = visible.length;
+    find('[data-empty-view]').hidden = visible.length > 0;
+    find('[data-fit]').hidden = !matches.length;
+    find('[data-zoom="in"]').disabled = span <= 1;
+    find('[data-zoom="out"]').disabled = span >= extent;
+    find('[data-pan="-1"]').disabled = start <= first;
+    find('[data-pan="1"]').disabled = start + span >= last;
+    slider.value = String(Math.round(Math.log(extent / span) / Math.log(extent) * Number(slider.max)));
+    slider.setAttribute('aria-valuetext', range);
   }
 
-  function jumpTo(start, end) {
-    const pad = Math.max(4, (end - start) * 0.08);
-    animateTo(start - pad, end + pad);
-  }
-
-  function fillInspector(id) {
-    const item = document.getElementById('event-' + id);
-    if (!item) return;
-    selectedId = id;
-    root.querySelectorAll('.timeline [data-item]').forEach((row) => row.classList.toggle('is-selected', row.id === 'event-' + id));
-    const year = item.querySelector('.year')?.innerText.trim() || '';
-    const title = item.querySelector('strong')?.textContent || '';
-    const explanation = item.querySelector('.explanation');
-    inspectorEmpty.hidden = true;
-    inspectorBody.hidden = false;
-    inspectorBody.replaceChildren();
-    const heading = document.createElement('p');
-    heading.className = 'inspector-date';
-    heading.textContent = year;
-    const name = document.createElement('h3');
-    name.textContent = title;
-    inspectorBody.append(heading, name);
-    if (explanation) inspectorBody.appendChild(explanation.cloneNode(true));
-    const details = item.querySelector('details');
-    if (details) details.open = true;
+  function move(begin, size, preset = '') {
+    span = clamp(size, 1, extent);
+    start = clamp(begin, first, last - span);
+    jump.value = preset;
+    if (!choices.hidden || (selected && !inView(selected))) dismiss();
     render();
   }
 
-  function selectEvent(id, updateHash) {
-    fillInspector(id);
-    const event = payload.events.find((entry) => entry.id === id);
-    if (event) {
-      const year = yearValue(event);
-      if (year < viewStart || year > viewEnd) jumpTo(year - 20, year + 20);
-    }
-    if (updateHash) history.replaceState(history.state, '', '#event-' + id);
+  function fit(items, maxSpan = extent) {
+    if (!items.length) return move(first, extent);
+    const from = Math.floor(items[0].time);
+    const to = Math.floor(items.at(-1).time) + 1;
+    if (to - from <= maxSpan) move(from, to - from);
   }
 
-  root.querySelectorAll('[data-jump]').forEach((button) => {
-    button.addEventListener('click', () => {
-      if (button.dataset.jump === 'full') animateTo(fullStart, fullEnd);
-      else jumpTo(Number(button.dataset.start), Number(button.dataset.end));
+  function zoom(size) {
+    size = clamp(size, 1, extent);
+    // At overview the midpoint is prehistoric. Follow the recent edge until
+    // the student pans, jumps to a period or picks an event.
+    const followRecent = span > 4000 || start + span === last;
+    const anchor = selected ? (selected.time - start) / span : followRecent ? 1 : .5;
+    let begin = start + (span - size) * anchor;
+    if (size === 1) begin = selected ? Math.floor(selected.time) : Math.round(begin);
+    move(begin, size);
+  }
+
+  function pan(direction) {
+    move(start + direction * Math.max(1, Math.round(span / 3)), span);
+  }
+
+  function dismiss() {
+    if (selected) {
+      selected.item.classList.remove('is-selected');
+      if (location.hash === '#' + selected.item.id) {
+        history.replaceState(history.state, '', location.pathname + location.search);
+      }
+    }
+    selected = undefined;
+    panel.hidden = body.hidden = choices.hidden = true;
+    choices.replaceChildren();
+    body.replaceChildren();
+  }
+
+  function openPanel(title, isGroup) {
+    heading.textContent = title;
+    choices.hidden = !isGroup;
+    body.hidden = isGroup;
+    panel.hidden = false;
+    heading.focus({ preventScroll: true });
+    if (heading.getBoundingClientRect().bottom > innerHeight - 165) {
+      heading.scrollIntoView({ block: 'center' });
+    }
+  }
+
+  function showEvent(event, fromChart) {
+    if (!event || event.item.hidden || chart.hidden) return;
+    if (selected) selected.item.classList.remove('is-selected');
+    selected = event;
+    const item = event.item;
+    item.classList.add('is-selected');
+    const title = document.createElement('h3');
+    title.textContent = event.title;
+    body.replaceChildren(title, item.querySelector('.explanation').cloneNode(true));
+    const date = item.querySelector('[data-memory]').textContent;
+    const era = item.querySelector('.era').textContent;
+    choices.hidden = true;
+    if (!fromChart) {
+      // Links from maps and profiles should open a useful local scale.
+      const size = Math.min(Math.ceil(span), 40);
+      move(Math.floor(event.time) - Math.floor(size / 2), size);
+      heading.textContent = [date, era].filter(Boolean).join(' · ');
+      panel.hidden = body.hidden = false;
+    } else {
+      item.querySelector('details').open = true;
+      history.replaceState(history.state, '', '#' + item.id);
+      render();
+      openPanel([date, era].filter(Boolean).join(' · '), false);
+    }
+  }
+
+  function showGroup(members) {
+    const containsSelection = members.includes(selected);
+    dismiss();
+    const previousSpan = span;
+    fit(members, span);
+    // A large group is a zoom target. Offer a chooser for small groups
+    // and whenever zoom alone can no longer separate the events.
+    if (!containsSelection && members.length > 12 && span < previousSpan) return;
+    const buttons = members.map(event => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'secondary';
+      button.dataset.pickEvent = event.id;
+      const date = document.createElement('b');
+      date.textContent = event.item.querySelector('[data-memory]').textContent;
+      button.append(date, event.title);
+      button.addEventListener('click', () => showEvent(event, true));
+      return button;
     });
+    choices.replaceChildren(...buttons);
+    openPanel(labels[members[0].strand] + ' · ' + countLabel(members.length), true);
+    choices.scrollTop = 0;
+  }
+
+  function closePanel() {
+    dismiss();
+    render();
+    svg.focus();
+  }
+
+  find('[data-close-panel]').addEventListener('click', closePanel);
+  find('.back').addEventListener('click', event => {
+    event.preventDefault();
+    chart.scrollIntoView({ block: 'start' });
+    svg.focus({ preventScroll: true });
   });
-  root.querySelector('[data-zoom="in"]')?.addEventListener('click', () => {
-    const mid = (viewStart + viewEnd) / 2;
-    const span = (viewEnd - viewStart) * 0.6;
-    animateTo(mid - span / 2, mid + span / 2);
+  panel.addEventListener('keydown', event => {
+    if (event.key === 'Escape') closePanel();
   });
-  root.querySelector('[data-zoom="out"]')?.addEventListener('click', () => {
-    const mid = (viewStart + viewEnd) / 2;
-    const span = (viewEnd - viewStart) / 0.6;
-    animateTo(mid - span / 2, mid + span / 2);
+  find('[data-jump="full"]').addEventListener('click', () => {
+    dismiss();
+    move(first, extent);
   });
-  root.querySelectorAll('[data-level-set]').forEach((button) => {
+  jump.addEventListener('change', () => {
+    const { start: from, end: to } = jump.selectedOptions[0].dataset;
+    if (!from) return;
+    dismiss();
+    const begin = coordinate(Number(from));
+    move(begin, coordinate(Number(to)) + 1 - begin, jump.value);
+  });
+  find('[data-fit]').addEventListener('click', () => fit(matches));
+  find('[data-zoom="in"]').addEventListener('click', () => zoom(span / 2));
+  find('[data-zoom="out"]').addEventListener('click', () => zoom(span * 2));
+  slider.addEventListener('input', () => zoom(extent ** (1 - slider.valueAsNumber / Number(slider.max))));
+  root.querySelectorAll('[data-pan]').forEach(button => {
+    button.addEventListener('click', () => pan(Number(button.dataset.pan)));
+  });
+  svg.addEventListener('keydown', event => {
+    if (event.ctrlKey || event.metaKey || event.altKey) return;
+    const marker = event.target.closest('[data-timeline-node]');
+    switch (event.key) {
+      case 'ArrowLeft': pan(-1); break;
+      case 'ArrowRight': pan(1); break;
+      case '+': case '=': zoom(span / 2); break;
+      case '-': case '_': zoom(span * 2); break;
+      case 'Home': move(first, extent); break;
+      case 'Enter': case ' ':
+        if (!marker) return;
+        marker.dispatchEvent(new MouseEvent('click', { bubbles: true }));
+        break;
+      default: return;
+    }
+    event.preventDefault();
+  });
+
+  // Track a drag or a two-finger pinch from its initial scale. Capture only
+  // after movement so a simple tap still reaches the marker under the finger.
+  const pointers = new Map();
+  let gesture;
+  function position() {
+    const [a, b = a] = pointers.values();
+    return {
+      center: (a.clientX + b.clientX) / 2,
+      distance: Math.max(10, Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY)),
+    };
+  }
+  function fraction(clientX) {
+    return (clientX - svg.getBoundingClientRect().left - left) / width;
+  }
+  function beginGesture() {
+    const { center, distance } = position();
+    gesture = { center, distance, anchor: start + span * fraction(center), span, moving: pointers.size === 2 };
+  }
+  svg.addEventListener('pointerdown', event => {
+    if (event.button !== 0 || pointers.size >= 2) return;
+    pointers.set(event.pointerId, event);
+    beginGesture();
+    if (pointers.size === 2) for (const id of pointers.keys()) svg.setPointerCapture(id);
+  });
+  svg.addEventListener('pointermove', event => {
+    if (!pointers.has(event.pointerId)) return;
+    pointers.set(event.pointerId, event);
+    const { center, distance } = position();
+    if (!gesture.moving) {
+      if (Math.abs(center - gesture.center) < 5) return;
+      gesture.moving = true;
+      svg.setPointerCapture(event.pointerId);
+    }
+    const size = clamp(gesture.span * gesture.distance / distance, 1, extent);
+    move(gesture.anchor - fraction(center) * size, size);
+  });
+  function release(event) {
+    if (pointers.delete(event.pointerId) && pointers.size) beginGesture();
+  }
+  for (const type of ['pointercancel', 'pointerup', 'lostpointercapture', 'pointerleave']) {
+    svg.addEventListener(type, release);
+  }
+
+  // The list is the source of truth for search, strand, level and grade.
+  // Zooming changes the ruler only. Filtering also refits the visible range.
+  function filter() {
+    dismiss();
+    matches = events.filter(event => !event.item.hidden);
+    for (const button of root.querySelectorAll('[data-level-set]')) {
+      button.setAttribute('aria-pressed', String(level.value === button.dataset.levelSet));
+    }
+    fit(matches);
+  }
+  root.querySelectorAll('[data-level-set]').forEach(button => {
     button.addEventListener('click', () => {
-      const level = form.querySelector('#timeline-level');
-      if (!level) return;
       level.value = button.dataset.levelSet;
       form.dispatchEvent(new Event('input', { bubbles: true }));
     });
   });
-
-  svg.addEventListener('pointerdown', (event) => {
-    if (event.target.closest('[data-timeline-node]')) return;
-    drag = { x: event.clientX, start: viewStart, end: viewEnd };
-    svg.setPointerCapture(event.pointerId);
-  });
-  svg.addEventListener('pointermove', (event) => {
-    if (!drag) return;
-    const width = svg.getBoundingClientRect().width || 1;
-    const delta = ((drag.x - event.clientX) / width) * (drag.end - drag.start);
-    [viewStart, viewEnd] = clampView(drag.start + delta, drag.end + delta);
+  form.addEventListener('input', filter);
+  find('[data-clear-filters]').addEventListener('click', filter);
+  find('[data-recall]').addEventListener('click', () => {
+    chart.hidden = !chart.hidden;
+    dismiss();
     render();
   });
-  function endDrag() { drag = null; }
-  svg.addEventListener('pointerup', endDrag);
-  svg.addEventListener('pointercancel', endDrag);
-
-  svg.addEventListener('keydown', (event) => {
-    const span = viewEnd - viewStart;
-    if (event.key === 'ArrowLeft') {
-      event.preventDefault();
-      [viewStart, viewEnd] = clampView(viewStart - span * 0.12, viewEnd - span * 0.12);
-      render();
-    } else if (event.key === 'ArrowRight') {
-      event.preventDefault();
-      [viewStart, viewEnd] = clampView(viewStart + span * 0.12, viewEnd + span * 0.12);
-      render();
-    } else if (event.key === '+' || event.key === '=') {
-      event.preventDefault();
-      root.querySelector('[data-zoom="in"]')?.click();
-    } else if (event.key === '-' || event.key === '_') {
-      event.preventDefault();
-      root.querySelector('[data-zoom="out"]')?.click();
+  find('.timeline').addEventListener('click', event => {
+    const summary = event.target.closest('summary');
+    if (summary && !summary.parentElement.open) {
+      showEvent(byId.get(summary.closest('[data-item]').id.slice(6)), false);
     }
   });
-
-  nodesLayer.addEventListener('click', (event) => {
-    const node = event.target.closest('[data-timeline-node]');
-    if (node) selectEvent(node.getAttribute('data-timeline-node'), true);
-  });
-  nodesLayer.addEventListener('keydown', (event) => {
-    if (event.key !== 'Enter' && event.key !== ' ') return;
-    const node = event.target.closest('[data-timeline-node]');
-    if (!node) return;
-    event.preventDefault();
-    selectEvent(node.getAttribute('data-timeline-node'), true);
-  });
-
-  root.querySelector('.timeline')?.addEventListener('click', (event) => {
-    const item = event.target.closest('[data-item]');
-    if (item) fillInspector(item.id.slice('event-'.length));
-  });
-
-  form.addEventListener('input', () => requestAnimationFrame(render));
-  form.addEventListener('change', () => requestAnimationFrame(render));
-  root.querySelector('[data-clear-filters]')?.addEventListener('click', () => requestAnimationFrame(render));
-
-  const grade = form.querySelector('[data-filter="grade"]');
-  const period = form.querySelector('[data-filter="period"]');
-  grade?.addEventListener('change', () => {
-    const jump = payload.jumps.find((entry) => entry.id === grade.value);
-    if (jump) jumpTo(jump.start, jump.end);
-  });
-  period?.addEventListener('change', () => {
-    const jump = payload.jumps.find((entry) => entry.id === period.value);
-    if (jump) jumpTo(jump.start, jump.end);
-  });
-
   function openHash() {
-    const id = location.hash.startsWith('#event-') ? location.hash.slice('#event-'.length) : '';
-    if (id) selectEvent(id, false);
+    if (location.hash.startsWith('#event-')) showEvent(byId.get(location.hash.slice(7)), false);
   }
   window.addEventListener('hashchange', openHash);
-  render();
+  window.addEventListener('popstate', () => {
+    filter();
+    openHash();
+  });
+  chart.hidden = find('.level-switch').hidden = false;
+  filter();
   openHash();
+  new ResizeObserver(render).observe(svg);
 })();

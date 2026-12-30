@@ -41,16 +41,6 @@ function resources(event: TimelineEvent) {
 const years = events.map((event) => event.year);
 const spanStart = Math.min(...years);
 const spanEnd = Math.max(...years);
-const plotLeft = 88;
-const plotRight = 948;
-const plotWidth = plotRight - plotLeft;
-const laneY = [126, 158, 190];
-const bandH = 26;
-
-function xOf(year: number) {
-  return plotLeft + ((year - spanStart) / (spanEnd - spanStart)) * plotWidth;
-}
-
 function periodSpan(periodId: string) {
   const subset = events.filter((event) => event.periodId === periodId);
   return { start: Math.min(...subset.map((event) => event.year)), end: Math.max(...subset.map((event) => event.year)) };
@@ -66,106 +56,116 @@ const jumps = [
   ...curriculum.periods.map((period) => ({ id: period.id, label: periodLabel(period, locale), ...periodSpan(period.id) })),
 ];
 
+// A fourth lane is needed where the Southern Song, Jin, Western Xia
+// and Mongols overlap. Keep each regime in one lane at every zoom level.
+const occupiedUntil: number[] = [];
+const bands = [...dynastyRegimes].sort((a,b) => a.start - b.start).map(regime => {
+  let lane = regime.lane;
+  if (occupiedUntil[lane] > regime.start) {
+    lane = 0;
+    while (occupiedUntil[lane] > regime.start) lane++;
+  }
+  occupiedUntil[lane] = regime.end;
+  return { ...regime, lane };
+});
+
 const payload = {
   spanStart,
   spanEnd,
-  plotLeft,
-  plotRight,
-  laneY,
-  bandH,
-  regimes: dynastyRegimes.map((regime) => ({
-    id: regime.id,
-    lane: regime.lane,
-    start: regime.start,
-    end: regime.end,
-    name: regime.name[locale],
-  })),
+  locale,
+  labels: {
+    before: uiText('timelineBCE', locale),
+    count: uiText('timelineCount', locale),
+    regimes: uiText('timelineDynasties', locale),
+    political: uiText('timelinePolitics', locale),
+    cultural: uiText('timelineCulture', locale),
+    hongkong: uiText('timelineHK', locale),
+  },
   events: events.map((event) => ({
     id: event.id,
     year: event.year,
     month: event.month ?? 1,
     day: event.day ?? 1,
     strand: event.strand,
-    grade: getPeriod(event.periodId).grade,
-    periodId: event.periodId,
-    level: event.level,
     title: event.title[locale],
   })),
-  jumps,
 };
 
-const axisYears = [spanStart, -2000, -1000, 1, 500, 1000, 1500, 1800, spanEnd]
-  .filter((year, index, list) => year >= spanStart && year <= spanEnd && list.indexOf(year) === index);
+const t = (key: Parameters<typeof uiText>[0]) => uiText(key, locale);
 ---
 
 <div data-filter-root data-timeline-explorer>
-  <StudyFilters locale={locale} kind="timeline" count={events.length} />
-  <div class="explorer no-print">
-    <div class="level-switch" role="group" aria-label={uiText('timelineLevel', locale)}>
-      <button type="button" class="secondary" data-level-set="core">{uiText('timelineCoreOnly', locale)}</button>
-      <button type="button" class="secondary" data-level-set="all">{uiText('timelineAllEvents', locale)}</button>
-    </div>
-
-    <div class="jump" role="toolbar" aria-label={uiText('timelineJump', locale)}>
-      <button type="button" class="secondary" data-jump="full">{uiText('timelineResetView', locale)}</button>
-      {jumps.map((jump) => (
-        <button type="button" class="secondary" data-jump={jump.id} data-start={jump.start} data-end={jump.end}>{jump.label}</button>
-      ))}
-      <button type="button" class="secondary" data-zoom="in">{uiText('timelineZoomIn', locale)}</button>
-      <button type="button" class="secondary" data-zoom="out">{uiText('timelineZoomOut', locale)}</button>
-    </div>
-    <p class="hint">{uiText('timelinePanHint', locale)}</p>
-
-    <div class="stage">
-    <div class="stage-main">
-    <div class="ruler-frame" data-ruler-frame>
-      <svg class="ruler" viewBox="0 0 980 248" preserveAspectRatio="xMidYMid meet" role="img" aria-label={uiText('timelineRulerLabel', locale)} data-ruler tabindex="0">
-        <title>{uiText('timelineRulerLabel', locale)}</title>
-        <rect class="ruler-bg" x="0" y="0" width="980" height="248"></rect>
-        {dynastyRegimes.map((regime) => {
-          const x = xOf(regime.start);
-          const w = Math.max(2, xOf(regime.end) - x);
-          const y = laneY[regime.lane];
-          return (
-            <g data-regime={regime.id} data-lane={regime.lane}>
-              <rect class={`band lane-${regime.lane}`} x={x} y={y} width={w} height={bandH} rx="4"></rect>
-              {w > 36 && <text class="band-label" x={x + 6} y={y + 17}>{regime.name[locale]}</text>}
-            </g>
-          );
-        })}
-        {axisYears.map((year) => (
-          <g class="tick" data-tick={year}>
-            <line x1={xOf(year)} y1="218" x2={xOf(year)} y2="226"></line>
-            <text x={xOf(year)} y="240" text-anchor="middle">{year < 0 ? `${Math.abs(year)} BCE` : year}</text>
-          </g>
+  <section id="chart" class="explorer no-print" aria-label={t('timelineRulerLabel')} hidden>
+    <div class="tools">
+      <select data-jump-select aria-label={t('timelineJump')}>
+        <option value="">{t('timelineJump')}</option>
+        {jumps.map((jump) => (
+          <option value={jump.id} data-start={jump.start} data-end={jump.end}>{jump.label}</option>
         ))}
+      </select>
+      <div class="period">
+        <button type="button" class="secondary" data-pan="-1" title={t('timelineEarlier')} aria-label={t('timelineEarlier')}>←</button>
+        <strong data-span></strong>
+        <button type="button" class="secondary" data-pan="1" title={t('timelineLater')} aria-label={t('timelineLater')}>→</button>
+      </div>
+      <div class="scale">
+        <button type="button" class="secondary" data-zoom="out" title={t('timelineZoomOut')} aria-label={t('timelineZoomOut')}>−</button>
+        <input type="range" min="0" max="100" value="0" data-zoom-slider aria-label={t('timelineZoom')} />
+        <button type="button" data-zoom="in" title={t('timelineZoomIn')} aria-label={t('timelineZoomIn')}>+</button>
+      </div>
+      <button type="button" class="secondary reset" data-jump="full"
+        aria-label={t('timelineResetView')} title={t('timelineResetView')}>
+        <span aria-hidden="true">↺</span><span class="reset-text">{t('timelineResetView')}</span>
+      </button>
+    </div>
+    <div class="ruler-frame" data-ruler-frame>
+      <svg class="ruler" role="group" aria-label={t('timelineRulerLabel')} aria-describedby="timeline-hint" data-ruler tabindex="0">
+        <title>{t('timelineRulerLabel')}</title>
+        <g data-bands>
+          {bands.map((regime) => (
+            <g data-regime={regime.id} data-lane={regime.lane} data-from={regime.start} data-to={regime.end}>
+              <rect class={`band lane-${regime.lane}`} rx="4"></rect>
+              <text class="band-label">{regime.name[locale]}</text>
+              <title>{regime.name[locale]}</title>
+            </g>
+          ))}
+        </g>
+        <g data-grid aria-hidden="true"></g>
         <g data-nodes></g>
       </svg>
+      <div class="empty-view" data-empty-view hidden>
+        <p>{t('timelineEmptyView')}</p>
+        <button type="button" class="secondary" data-fit>{t('timelineFit')}</button>
+      </div>
     </div>
-    <ul class="legend">
-      <li><span class="swatch political"></span>{uiText('political', locale)}</li>
-      <li><span class="swatch cultural"></span>{uiText('cultural', locale)}</li>
-      <li><span class="swatch hongkong"></span>{uiText('hongKong', locale)}</li>
-    </ul>
-    <noscript><p class="note">{uiText('timelineNoJs', locale)}</p></noscript>
+    <div class="chart-footer">
+      <span id="timeline-hint">{t('timelinePanHint')}</span>
+      <span role="status">{t('timelineInView')} <b data-in-view></b></span>
     </div>
-
-  <aside class="inspector" data-inspector aria-live="polite">
-    <h2>{uiText('timelineInspector', locale)}</h2>
-    <p class="empty" data-inspector-empty>{uiText('timelineInspectorEmpty', locale)}</p>
+  </section>
+  <noscript><p class="note">{t('timelineNoJs')}</p></noscript>
+  <section class="inspector no-print" data-inspector hidden>
+    <div class="inspector-header">
+      <h2 data-panel-title tabindex="-1"></h2>
+      <button class="secondary" type="button" data-close-panel aria-label={t('timelineClose')}>×</button>
+    </div>
+    <div data-cluster hidden></div>
     <div data-inspector-body hidden></div>
-  </aside>
+    <a href="#chart" class="back">{t('timelineBack')} ↑</a>
+  </section>
+
+  <div class="list-heading">
+    <h2 id="event-list">{t('timelineListHeading')}</h2>
+    <div class="level-switch no-print" role="group" aria-label={t('timelineLevel')} hidden>
+      <button type="button" data-level-set="all">{t('timelineAllEvents')}</button>
+      <button type="button" data-level-set="core">{t('timelineCoreOnly')}</button>
     </div>
   </div>
-
-  <p class="note no-print">{uiText('timelineExplorerGuide', locale)}</p>
-  <p class="note">{dynastyRulerNote[locale]}</p>
-  <p class="events-link">
-    <a href={href('events')}>{uiText('timelineEventsLink', locale)}</a>
-  </p>
-
-  <details class="list-panel" open>
-    <summary>{uiText('timelineListHeading', locale)}</summary>
+  <StudyFilters locale={locale} kind="timeline" count={events.length} />
+  <slot />
+  <div class="notes">{dynastyRulerNote[locale]} <span class="no-print">{t('timelineExplorerGuide')}</span></div>
+  <details class="list-panel" open data-print-expand>
+    <summary>{t('timelineListToggle')}</summary>
     <ol class="timeline">
       {events.map((event) => {
         const { lesson, map, source, figures, terms, comic, diagram, simulation } = resources(event);
@@ -218,63 +218,98 @@ const axisYears = [spanStart, -2000, -1000, 1, 500, 1000, 1500, 1800, spanEnd]
     </ol>
   </details>
   <p data-empty hidden>{uiText('noResults', locale)}</p>
+  <p class="events-link"><a href={href('events')}>{t('timelineEventsLink')}</a></p>
   <script type="application/json" data-timeline-payload set:html={JSON.stringify(payload)} />
 </div>
 
 <style>
-  .explorer { margin: 0.6rem 0 1rem; }
-  .stage { display: grid; gap: 0.85rem; }
-  .stage-main { min-width: 0; }
-  .level-switch, .jump { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.45rem 0; }
-  .level-switch button, .jump button { min-height: 38px; padding-inline: 0.7rem; font-size: 0.86rem; }
-  .hint { margin: 0.15rem 0 0.45rem; color: var(--muted); font-size: 0.86rem; }
-  .ruler-frame {
-    scroll-margin-top: 7.5rem;
-    overflow-x: auto;
-    overflow-y: hidden;
-    border: 1px solid var(--line);
-    border-radius: 16px;
-    background: var(--sheet);
-    box-shadow: var(--shadow-sm);
-    touch-action: pan-x pan-y;
+  .explorer, .inspector {
+    border: 1px solid var(--line); border-radius: var(--radius-lg);
+    background: var(--sheet); box-shadow: var(--shadow-sm);
+    margin-bottom: 1rem;
   }
-  .ruler { display: block; width: 100%; min-width: 42rem; height: 260px; cursor: grab; }
+  .tools {
+    display: grid;
+    grid-template-columns: minmax(10rem, 1fr) minmax(15rem, 2fr) minmax(13rem, 1fr) auto;
+    gap: 1rem; align-items: center;
+    padding: .9rem 1.2rem; border-bottom: 1px solid var(--line);
+  }
+  .tools select { font-weight: 600; color: var(--teal); }
+  .period, .scale, .chart-footer, .inspector-header, .list-heading {
+    display: flex; align-items: center; justify-content: space-between; gap: .5rem;
+  }
+  .tools button, .inspector-header button { min-width: 44px; padding: .25rem; font-size: 1.3rem; }
+  .period { justify-content: center; }
+  .period strong { min-width: min(11rem,100% - 104px); text-align: center; font: 700 1.15rem/1.25 var(--serif); }
+  .period button { border-color: transparent; color: var(--teal); box-shadow: none; }
+  .tools .reset { padding-inline: .75rem; font-size: .92rem; }
+  .reset span[aria-hidden] { font-size: 1.2rem; }
+  .scale input { appearance: auto; accent-color: var(--teal); min-width: 0; padding: 0; margin: 0; border: none; box-shadow: none; cursor: pointer; }
+  .scale input:focus-visible { outline: 2px solid var(--teal); }
+  .ruler-frame { position: relative; }
+  .ruler { display: block; width: 100%; height: 302px; touch-action: pan-y; user-select: none; cursor: grab; }
   .ruler:active { cursor: grabbing; }
-  .ruler-bg, :global(.ruler-bg) { fill: #fbfaf6; }
-  :global(.band) { stroke: rgba(20, 24, 27, 0.12); stroke-width: 0.6; }
-  :global(.lane-0) { fill: #d9e6ea; }
-  :global(.lane-1) { fill: #ead9c8; }
-  :global(.lane-2) { fill: #e4dfc8; }
-  :global(.band-label) { fill: var(--ink); font: 600 11px var(--sans); pointer-events: none; }
-  :global(.tick line) { stroke: var(--line-strong); }
-  :global(.tick text) { fill: var(--muted); font: 11px var(--sans); }
-  :global(.event-node) { cursor: pointer; stroke: #fff; stroke-width: 1.2; }
-  :global(.event-hit) { fill: transparent; cursor: pointer; }
-  :global(.event-node.is-selected) { stroke: #14181b; stroke-width: 2; }
-  :global(.inspector-date) { margin: 0; color: var(--brick); font-weight: 700; }
-  :global([data-inspector-body] h3) { margin: 0.25rem 0 0.6rem; font: 700 1.2rem/1.35 var(--serif); }
-  .legend { display: flex; flex-wrap: wrap; gap: 0.8rem 1.2rem; margin: 0.7rem 0 0; padding: 0; list-style: none; color: var(--muted); font-size: 0.88rem; }
-  .swatch { display: inline-block; width: 0.7rem; height: 0.7rem; margin-right: 0.35rem; border-radius: 50%; vertical-align: -0.05rem; }
-  .swatch.political { background: var(--brick); }
-  .swatch.cultural { background: var(--teal); }
-  .swatch.hongkong { background: #b8860b; }
-  .inspector {
-    margin: 0;
-    padding: 0.9rem 1rem 1rem;
-    border: 1px solid var(--line);
-    border-radius: 16px;
-    background: var(--sheet);
-    box-shadow: var(--shadow-xs);
-    max-height: 28rem;
-    overflow: auto;
+  .ruler:focus-visible { outline-offset: -3px; }
+  .ruler :global(text) { font: 500 13px var(--sans); fill: var(--muted); pointer-events: none; }
+  .ruler :global(.row-label) { font-weight: 700; fill: var(--ink); }
+  .ruler :global(.grid-line) { stroke: var(--line-strong); stroke-dasharray: 3 5; }
+  .ruler :global(.track) { stroke: currentColor; opacity: .25; stroke-width: 1.5; }
+  .ruler :global(.political) { color: var(--brick); }
+  .ruler :global(.cultural) { color: var(--teal); }
+  .ruler :global(.hongkong) { color: #93640b; }
+  .band { stroke: #fff; stroke-width: 1; }
+  .lane-0 { fill: #d8e8ec; }
+  .lane-1 { fill: #f1dccd; }
+  .lane-2 { fill: #ece6c6; }
+  .lane-3 { fill: #dfdcef; }
+  .ruler .band-label { fill: var(--ink); font-weight: 600; }
+  .ruler :global([data-timeline-node]) { cursor: pointer; }
+  .ruler :global(.marker) { fill: currentColor; stroke: white; stroke-width: 2; }
+  .ruler :global(.number) { fill: #fff; font-size: 13px; font-weight: 700; }
+  .ruler :global(.ring) { fill: transparent; stroke-width: 2; }
+  .ruler :global([data-timeline-node]:is(:hover,[aria-pressed="true"]) .ring) { stroke: currentColor; }
+  .ruler :global([data-timeline-node]:focus-visible .ring) { stroke: var(--ink); stroke-width: 3; }
+  .empty-view { position: absolute; inset: 2rem 0 auto; min-height: 9rem; padding: .6rem; text-align: center; background: var(--sheet); }
+  .empty-view p { margin-block: .5rem; }
+  .chart-footer { flex-wrap: wrap; padding: .75rem 1.25rem; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); }
+  .chart-footer b { color: var(--teal); }
+  .inspector { padding: .75rem 1.25rem 1rem; border-top: 3px solid var(--teal); }
+  .back { display: inline-block; padding-top: .7rem; font-weight: 600; }
+  .inspector-header h2 { margin: 0; font-size: 1rem; color: var(--teal); }
+  [data-cluster] { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(21rem, 100%), 1fr)); gap: .4rem; max-height: 15rem; overflow-y: auto; padding: .35rem; }
+  [data-cluster] :global(button) { justify-content: start; text-align: left; gap: 1rem; padding: .5rem .75rem; }
+  [data-cluster] :global(b) { font-variant-numeric: tabular-nums; color: var(--brick); }
+  [data-inspector-body] :global(h3) { margin: .4rem 0; font: 700 1.25rem/1.4 var(--serif); }
+  [data-inspector-body] :global(.explanation) { margin: .4rem 0 0; }
+  .list-heading { flex-wrap: wrap; margin: 1.4rem 0 .7rem; }
+  .list-heading h2 { margin: 0; }
+  .level-switch { display: flex; gap: .35rem; }
+  .level-switch button { padding: .3rem .85rem; font-size: .88rem; }
+  .level-switch button[aria-pressed="false"] { background: var(--sheet); color: var(--teal); border-color: var(--line-strong); }
+  .notes { font-size: .87rem; color: var(--muted); }
+  @media (max-width: 60rem) {
+    .tools { grid-template-columns: minmax(0,1fr) minmax(0,1fr) auto; gap: .4rem 1rem; }
+    .period { grid-column: 1/-1; grid-row: 2; }
   }
-  .inspector h2 { margin: 0 0 0.5rem; font-size: 1.05rem; }
-  .inspector .empty { margin: 0; color: var(--muted); }
+  @media (max-width: 40rem) {
+    .tools { grid-template-columns: minmax(0,1fr) auto; gap: .3rem .65rem; padding: .7rem .85rem .4rem; }
+    .period { justify-content: space-between; }
+    .period strong { font-size: 1.06rem; min-width: 0; }
+    .tools .reset { grid-row: 1; grid-column: 2; }
+    .scale { grid-column: 1/-1; gap: 1rem; }
+    .ruler :global(text) { font-size: 12px; }
+    .chart-footer { padding: .6rem .85rem; gap: .25rem .6rem; font-size: .82rem; }
+    .inspector { padding-inline: .85rem; }
+  }
+  @media (max-width: 25rem) {
+    .reset-text { display: none; }
+    .tools .reset { padding: .25rem; }
+  }
   .events-link { margin: 0.4rem 0 1rem; }
   .events-link a { font-weight: 600; }
   .list-panel { margin: 0.5rem 0 1rem; }
   .list-panel > summary { cursor: pointer; font-weight: 700; padding: 0.4rem 0; }
-  .timeline { margin: 1.5rem 0; padding: 0; list-style: none; }
+  .timeline { margin: .5rem 0; padding: 0; list-style: none; }
   li { position: relative; display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 1.5rem; padding-bottom: 0.9rem; scroll-margin-top: 7.5rem; }
   li::before { content: ''; position: absolute; inset: 0 auto 0 13rem; width: 2px; background: var(--line); }
   li::after { content: ''; position: absolute; top: 1.4rem; left: calc(13rem - 5px); width: 12px; height: 12px; border-radius: 50%; background: var(--brick); box-shadow: 0 0 0 4px var(--paper); }
@@ -300,19 +335,13 @@ const axisYears = [spanStart, -2000, -1000, 1, 500, 1000, 1500, 1800, spanEnd]
   .explanation b { color: var(--brick); font-size: 0.88rem; margin-right: 0.7rem; }
   .related a { padding-block: 0.35rem; font-size: 0.9rem; font-weight: 600; text-decoration: none; }
   .study { border-top: 1px solid var(--line); margin-top: 0.5rem; padding-top: 0.4rem; }
-  @media (min-width: 64rem) {
-    .stage { grid-template-columns: minmax(0, 1.7fr) minmax(16rem, 0.85fr); align-items: start; }
-    .inspector { max-height: 22rem; }
-  }
   @media (max-width: 48rem) {
-    .ruler { height: 240px; min-width: 36rem; }
     li { display: block; padding-left: 1.45rem; }
     li::before { left: 0.5rem; }
     li::after { left: calc(0.5rem - 5px); top: 0.85rem; }
     .year { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.75rem; padding: 0.35rem 0 0.5rem; text-align: left; }
     .timeline summary { padding: 0.8rem 2.35rem 0.85rem 0.95rem; }
     .explanation { margin-inline: 0.95rem; }
-    .level-switch button, .jump button { min-height: 44px; }
   }
   @media print {
     .explorer, .inspector, .events-link, .list-panel > summary { display: none; }

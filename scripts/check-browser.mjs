@@ -571,39 +571,83 @@ async function checkTimelineExplorer(page, root) {
   assert.equal(await page.locator('[data-regime="wei"]').count(), 1);
   assert.equal(await page.locator('[data-regime="shu-han"]').count(), 1);
   assert.equal(await page.locator('[data-regime="wu"]').count(), 1);
-  await page.locator('[data-timeline-node]').first().waitFor();
-  assert.equal(await page.locator('[data-timeline-node]').count(), timeline.length);
-  const fullStart = await svg.getAttribute('data-view-start');
-  await page.locator('[data-jump="qing"]').click();
-  await page.waitForFunction(() => {
-    const ruler = document.querySelector('svg[data-ruler]');
-    return ruler && Number(ruler.dataset.viewStart) > 1500;
-  });
-  assert.notEqual(await svg.getAttribute('data-view-start'), fullStart);
-  await page.locator('[data-jump="full"]').click();
+  const nodes = svg.locator('[data-timeline-node]');
+  const span = () => svg.evaluate(({ dataset }) => Number(dataset.viewEnd) - Number(dataset.viewStart));
+  const reset = page.locator('[data-jump="full"]');
+  const period = page.locator('[data-jump-select]');
+  await nodes.first().waitFor();
+  const counts = await nodes.evaluateAll(items => items.map(item => Number(item.dataset.count)));
+  assert(counts.every(count => Number.isInteger(count) && count > 0));
+  assert.equal(counts.reduce((sum, n) => sum + n, 0), timeline.length);
+  const fullSpan = await span();
+  // Count the events, but also verify that every marker can be targeted.
+  assert(await nodes.evaluateAll(items => items.every((item, i) => {
+    const box = item.getBoundingClientRect();
+    return box.width >= 43 && items.slice(i + 1).every(other => {
+      const next = other.getBoundingClientRect();
+      return box.right <= next.left || next.right <= box.left ||
+        box.bottom <= next.top || next.bottom <= box.top;
+    });
+  })));
+  const largest = Math.max(...counts);
+  assert(largest > 1, 'The overview should group crowded events');
+  await nodes.nth(counts.indexOf(largest)).click();
+  assert(await span() < fullSpan, 'Selecting a cluster should zoom in');
+  await reset.click();
+  assert.equal(await span(), fullSpan);
+
+  await period.selectOption('qing');
+  assert(Number(await svg.getAttribute('data-view-start')) > 1500);
+  const qingSpan = await span();
+  await page.locator('[data-zoom="in"]').click();
+  const closer = await span();
+  assert(closer > 0 && closer < qingSpan);
+  await page.locator('[data-zoom="out"]').click();
+  assert(await span() > closer);
+  const slider = page.locator('[data-zoom-slider]');
+  await slider.press('End');
+  const narrowest = await span();
+  assert.equal(narrowest, 1);
+  assert(await page.locator('[data-zoom="in"]').isDisabled());
+  const year = Number(await svg.getAttribute('data-view-start'));
+  await svg.press('ArrowRight');
+  assert.equal(Number(await svg.getAttribute('data-view-start')), year + 1);
+  await svg.press('ArrowLeft');
+  assert.equal(Number(await svg.getAttribute('data-view-start')), year);
+  await svg.press('-');
+  assert(await span() > narrowest);
+  await slider.press('Home');
+  assert.equal(await span(), fullSpan);
   await page.locator('#timeline-strand').selectOption('cultural');
-  await page.waitForFunction(() => document.querySelectorAll('[data-timeline-node]').length > 0);
-  const strands = await page.locator('[data-timeline-node]').evaluateAll((nodes) =>
-    [...new Set(nodes.map((node) => node.getAttribute('data-strand')))]);
-  assert.deepEqual(strands, ['cultural']);
+  await page.waitForFunction(() => !document.querySelector('[data-timeline-node]:not([data-strand="cultural"])'));
+  assert.equal(await nodes.evaluateAll(items => items.reduce((sum, item) => sum + Number(item.dataset.count), 0)),
+    timeline.filter(event => event.strand === 'cultural').length);
   await page.locator('[data-clear-filters]').click();
-  await page.locator('[data-jump="qin-han"]').click();
-  await page.waitForFunction(() => {
-    const ruler = document.querySelector('svg[data-ruler]');
-    return ruler && Number(ruler.dataset.viewStart) < 0 && Number(ruler.dataset.viewEnd) < 400;
-  });
-  const qin = page.locator('[data-timeline-node="qin-221"]');
-  await qin.waitFor({ state: 'attached' });
-  await page.waitForTimeout(320);
-  await qin.evaluate((node) => node.dispatchEvent(new MouseEvent('click', { bubbles: true })));
-  await page.locator('[data-inspector-body]').waitFor({ state: 'visible' });
-  assert(await page.locator('[data-inspector-body]').isVisible());
-  assert.match(await page.locator('[data-inspector-body]').innerText(), /221|秦|Qin/);
-  assert(await page.locator('#event-qin-221 details').evaluate((panel) => panel.open));
+  await period.selectOption('qin-han');
+  assert(Number(await svg.getAttribute('data-view-start')) < 0);
+  assert(Number(await svg.getAttribute('data-view-end')) < 400);
   await page.locator('[data-level-set="core"]').click();
   assert.equal(await page.locator('#timeline-level').inputValue(), 'core');
   assert.equal(await page.locator('.timeline [data-item]:visible').count(),
     timeline.filter((event) => event.level === 'core').length);
+
+  // These events share a strand and start on the same day, even at maximum zoom.
+  await page.goto(root + 'timeline/#event-peace-draft');
+  await svg.locator('[data-timeline-node][aria-pressed="true"]').click();
+  const cluster = page.locator('[data-cluster]');
+  await cluster.locator('[data-pick-event="peace-draft"]').waitFor();
+  await cluster.locator('[data-pick-event="civil-war-overview-1949"]').click();
+  assert.equal(new URL(page.url()).hash, '#event-civil-war-overview-1949');
+  const row = page.locator('#event-civil-war-overview-1949');
+  assert(await row.locator('details').evaluate(panel => panel.open));
+  const inspector = page.locator('[data-inspector-body]');
+  assert(await inspector.isVisible());
+  assert((await inspector.innerText()).includes(await row.locator('strong').innerText()));
+  await page.locator('[data-recall]').click();
+  assert(await inspector.isHidden());
+  assert(await svg.isHidden());
+  await page.locator('[data-recall]').click();
+  assert(await svg.isVisible());
   await checkWidth(page);
 }
 
