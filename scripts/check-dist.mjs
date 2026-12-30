@@ -323,6 +323,34 @@ for (const [prefix, locale] of localeMeta) {
   }
 }
 
+const dynastyRuler = JSON.parse(readFileSync('src/data/dynasty-ruler.json', 'utf8'));
+for (const [prefix, locale] of localeMeta) {
+  const file = join(DIST, `${prefix}timeline/index.html`);
+  if (!existsSync(file)) {
+    fail(`missing route ${BASE}/${prefix}timeline/`);
+    continue;
+  }
+  const html = readFileSync(file, 'utf8');
+  const text = html.replaceAll('&#39;', "'").replaceAll('&apos;', "'").replaceAll('&quot;', '"').replaceAll('&amp;', '&');
+  if (!html.includes('data-timeline-explorer') || !html.includes('data-ruler')) {
+    fail(`${file} missing interactive timeline ruler`);
+  }
+  if (!html.includes('timeline.js')) {
+    fail(`${file} missing timeline.js`);
+  }
+  for (const regime of dynastyRuler.regimes) {
+    if (!html.includes(`data-regime="${regime.id}"`)) fail(`${file} missing regime band ${regime.id}`);
+    if (!text.includes(regime.name[locale])) fail(`${file} missing ${locale} regime name ${regime.id}`);
+  }
+  for (const grade of ['s1', 's2', 's3']) {
+    for (const event of timelines[grade]) {
+      if (!html.includes(`id="event-${event.id}"`)) fail(`${file} missing timeline event ${event.id}`);
+    }
+  }
+  const eventsHref = `${BASE}/${prefix}events/`;
+  if (!html.includes(`href="${eventsHref}"`)) fail(`${file} missing important events link`);
+}
+
 for (const figure of figures) {
   if (!figure.portrait) continue;
   const image = join(DIST, figure.portrait.file);
