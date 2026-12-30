@@ -1,0 +1,848 @@
+{
+  "id": "prc-founding-diplomacy-hk",
+  "grade": "s3",
+  "topicId": "prc-to-1978",
+  "periodId": "prc",
+  "baseMapId": "eurasia-silk-road",
+  "showPasses": false,
+  "homeFactionId": "prc",
+  "balanceMode": "network",
+  "balanceTitle": {
+    "zh-HK": "建設與外交",
+    "zh-CN": "建设与外交",
+    "en": "State & diplomacy"
+  },
+  "title": {
+    "zh-HK": "建國初期建設、外交轉向與香港聯繫",
+    "zh-CN": "建国初期建设、外交转向与香港联系",
+    "en": "PRC Founding, Diplomacy and Hong Kong Links (1949–1978)"
+  },
+  "subtitle": {
+    "zh-HK": "公元 1949–1978 年｜由土改、一五計劃與「一邊倒」到東江供水、聯合國席位與中美破冰",
+    "zh-CN": "公元 1949–1978 年｜由土改、一五计划与“一边倒”到东江供水、联合国席位与中美破冰",
+    "en": "1949–1978 · From Land Reform and “Lean to One Side” to UN 2758 and 1972"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，政區方塊與路線只標示相對位置與走向，並非精確古界或軍線。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，政区方块与路线只标示相对位置与走向，并非精确古界或军线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Region zones and routes show relative locations and directions, not exact frontlines or borders."
+  },
+  "openingLabel": {
+    "zh-HK": "1949–1955 年",
+    "zh-CN": "1949–1955 年",
+    "en": "1949–1955"
+  },
+  "unifiedNote": {
+    "zh-HK": "從冷戰「一邊倒」聯蘇，到六十年代中蘇分歧與七十年代聯合國席位恢復、中美破冰。",
+    "zh-CN": "从冷战“一边倒”联苏，到六十年代中苏分歧与七十年代联合国席位恢复、中美破冰。",
+    "en": "Diplomacy shifted from the 1950 Soviet alliance through the 1969 border clash to UN Res. 2758 and 1972."
+  },
+  "factions": [
+    {
+      "id": "prc",
+      "name": {
+        "zh-HK": "中華人民共和國",
+        "zh-CN": "中华人民共和国",
+        "en": "PRC"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "soviet",
+      "name": {
+        "zh-HK": "蘇聯方向",
+        "zh-CN": "苏联方向",
+        "en": "USSR"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "asia-pacific",
+      "name": {
+        "zh-HK": "亞非／外聯",
+        "zh-CN": "亚非／外联",
+        "en": "Diplomacy"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "hongkong",
+      "name": {
+        "zh-HK": "香港聯繫",
+        "zh-CN": "香港联系",
+        "en": "HK Link"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "north-beijing",
+      "faction": "prc",
+      "annexedYear": null,
+      "d": "M498.5 172.7L695.2 149.4L714.8 243.8L501.6 269.1Z",
+      "label": {
+        "x": 525.9,
+        "y": 247.4
+      },
+      "note": {
+        "zh-HK": "1949 年 10 月北京建國，推行土改、三反五反、社會主義改造及第一個五年計劃。",
+        "zh-CN": "1949 年 10 月北京建国，推行土改、三反五反、社会主义改造及第一个五年计划。",
+        "en": "Beijing led Land Reform, the First Five-Year Plan and socialist transformation after 1949."
+      },
+      "name": {
+        "zh-HK": "華北北京",
+        "zh-CN": "华北北京",
+        "en": "N. China"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "ne-industry",
+      "faction": "prc",
+      "annexedYear": null,
+      "d": "M681.2 82.1L786.1 54.8L810.3 131.7L697.6 161.1Z",
+      "label": {
+        "x": 715.3,
+        "y": 124.5
+      },
+      "note": {
+        "zh-HK": "東北是重工業基地，大慶油田亦成為工業建設代表；1969 年中蘇邊境爆發武裝衝突。",
+        "zh-CN": "东北是重工业基地，大庆油田亦成为工业建设代表；1969 年中苏边境爆发武装冲突。",
+        "en": "Heavy industry anchor including Daqing oilfield; 1969 border clash near the Ussuri."
+      },
+      "name": {
+        "zh-HK": "東北工業",
+        "zh-CN": "东北工业",
+        "en": "NE Ind."
+      },
+      "showLabel": true
+    },
+    {
+      "id": "south-guangdong",
+      "faction": "prc",
+      "annexedYear": null,
+      "d": "M571.6 285.7L719 264.1L745.8 393.3L583 417.1Z",
+      "label": {
+        "x": 606.5,
+        "y": 378.2
+      },
+      "note": {
+        "zh-HK": "內地供應香港蔬肉並經轉口賺取外匯；1965 年東江水經東深工程輸港解旱。",
+        "zh-CN": "内地供应香港蔬肉并经转口赚取外汇；1965 年东江水经东深工程输港解旱。",
+        "en": "Mainland food and entrepôt trade linked to HK; Dongjiang water began flowing in 1965."
+      },
+      "name": {
+        "zh-HK": "華南與粵港",
+        "zh-CN": "华南与粤港",
+        "en": "S. China"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "soviet-north",
+      "faction": "soviet",
+      "annexedYear": null,
+      "d": "M535.4 55L734.7 20.9L747.1 66.3L538.7 101.9Z",
+      "label": {
+        "x": 602.8,
+        "y": 70.3
+      },
+      "note": {
+        "zh-HK": "1950 年中蘇簽署友好同盟條約，至六十年代分歧加深。",
+        "zh-CN": "1950 年中苏签署友好同盟条约，至六十年代分歧加深。",
+        "en": "Allied in 1950 before ideological and border rifts deepened in the 1960s."
+      },
+      "name": {
+        "zh-HK": "蘇聯方向",
+        "zh-CN": "苏联方向",
+        "en": "USSR Dir."
+      },
+      "showLabel": true
+    },
+    {
+      "id": "japan-east",
+      "faction": "asia-pacific",
+      "annexedYear": null,
+      "d": "M809.6 123.2L871 101.8L905.3 192L838.7 215.2Z",
+      "label": {
+        "x": 853.5,
+        "y": 133.6
+      },
+      "note": {
+        "zh-HK": "1972 年美國總統尼克遜訪華，同年中日建交。",
+        "zh-CN": "1972 年美国总统尼克松访华，同年中日建交。",
+        "en": "1972 saw Nixon’s visit and China–Japan diplomatic normalisation."
+      },
+      "name": {
+        "zh-HK": "日本",
+        "zh-CN": "日本",
+        "en": "Japan"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "beijing",
+      "faction": "prc",
+      "name": {
+        "zh-HK": "北京",
+        "zh-CN": "北京",
+        "en": "Beijing"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 648.6,
+      "y": 177.4,
+      "label": {
+        "dx": 18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "1949 年 10 月 1 日宣告建國及中央決策所在。",
+        "zh-CN": "1949 年 10 月 1 日宣告建国及中央决策所在。",
+        "en": "Seat of central government proclaimed 1 Oct 1949."
+      },
+      "territoryId": "north-beijing",
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "daqing",
+      "faction": "prc",
+      "name": {
+        "zh-HK": "大慶方向",
+        "zh-CN": "大庆方向",
+        "en": "Daqing"
+      },
+      "lon": 125.1,
+      "lat": 46.59,
+      "x": 709,
+      "y": 85.5,
+      "label": {
+        "dx": 18,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "王進喜等工人代表東北重工業與石油建設。",
+        "zh-CN": "王进喜等工人代表东北重工业与石油建设。",
+        "en": "Model oilfield illustrating early industrial construction."
+      },
+      "territoryId": "ne-industry",
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "pyongyang",
+      "faction": "soviet",
+      "name": {
+        "zh-HK": "朝鮮半島",
+        "zh-CN": "朝鲜半岛",
+        "en": "Korea"
+      },
+      "lon": 125.76,
+      "lat": 39.04,
+      "x": 735.1,
+      "y": 170.6,
+      "label": {
+        "dx": 18,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "1950–1953 年抗美援朝（韓戰）。",
+        "zh-CN": "1950–1953 年抗美援朝（韩战）。",
+        "en": "Korean War theatre (1950–1953)."
+      },
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "ussuri",
+      "faction": "soviet",
+      "name": {
+        "zh-HK": "邊境衝突區",
+        "zh-CN": "边境冲突区",
+        "en": "Ussuri border"
+      },
+      "lon": 133.85,
+      "lat": 46.49,
+      "x": 781.5,
+      "y": 67.1,
+      "label": {
+        "dx": -16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "1969 年中蘇發生邊境武裝衝突。",
+        "zh-CN": "1969 年中苏发生边境武装冲突。",
+        "en": "Site of the 1969 Sino-Soviet border clash."
+      },
+      "territoryId": "ne-industry",
+      "phases": [
+        3
+      ]
+    },
+    {
+      "id": "tokyo",
+      "faction": "asia-pacific",
+      "name": {
+        "zh-HK": "東京",
+        "zh-CN": "东京",
+        "en": "Tokyo"
+      },
+      "lon": 139.69,
+      "lat": 35.68,
+      "x": 872.1,
+      "y": 172.1,
+      "label": {
+        "dx": -16,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "1972 年中日建交。",
+        "zh-CN": "1972 年中日建交。",
+        "en": "China–Japan diplomatic ties established in 1972."
+      },
+      "territoryId": "japan-east",
+      "phases": [
+        4
+      ]
+    },
+    {
+      "id": "hongkong",
+      "faction": "hongkong",
+      "name": {
+        "zh-HK": "香港",
+        "zh-CN": "香港",
+        "en": "Hong Kong"
+      },
+      "lon": 114.17,
+      "lat": 22.28,
+      "x": 659,
+      "y": 392.7,
+      "label": {
+        "dx": 18,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "轉口貿易、1965 年東江供水及 1967 年社會衝擊。",
+        "zh-CN": "转口贸易、1965 年东江供水及 1967 年社会冲击。",
+        "en": "Entrepôt trade, 1965 Dongjiang water and 1967 unrest."
+      },
+      "territoryId": "south-guangdong",
+      "phases": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "newDelhi",
+      "faction": "asia-pacific",
+      "name": {
+        "zh-HK": "亞非外交方向",
+        "zh-CN": "亚非外交方向",
+        "en": "Afro-Asian"
+      },
+      "lon": 77.21,
+      "lat": 28.61,
+      "x": 270.8,
+      "y": 315.3,
+      "label": {
+        "dx": -16,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "和平共處五項原則與 1955 年萬隆會議接觸亞非國家。",
+        "zh-CN": "和平共处五项原则与 1955 年万隆会议接触亚非国家。",
+        "en": "Five Principles of Peaceful Coexistence and 1955 Bandung outreach."
+      },
+      "phases": [
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "founding-1950s",
+      "year": 1950,
+      "yearLabel": {
+        "zh-HK": "1949–1955 年",
+        "zh-CN": "1949–1955 年",
+        "en": "1949–1955"
+      },
+      "stepLabel": {
+        "zh-HK": "建國與一邊倒",
+        "zh-CN": "建国与一边倒",
+        "en": "1949–1955"
+      },
+      "balanceNote": {
+        "zh-HK": "土改、鎮反與抗美援朝；外交「一邊倒」聯蘇，並於 1955 年參與萬隆會議。",
+        "zh-CN": "土改、镇反与抗美援朝；外交“一边倒”联苏，并于 1955 年参与万隆会议。",
+        "en": "Land Reform, Korean War, Soviet alliance and 1955 Bandung diplomacy."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "建國初期運動、「一邊倒」與萬隆會議",
+        "zh-CN": "建国初期运动、“一边倒”与万隆会议",
+        "en": "Founding movements, Soviet alliance and Bandung"
+      },
+      "summary": {
+        "zh-HK": "1950 年推行土改並啟動鎮反、三反五反，同時派志願軍參加韓戰。外交上「一邊倒」靠向蘇聯，亦提出和平共處五項原則並於 1955 年出席萬隆會議接觸亞非國家。",
+        "zh-CN": "1950 年推行土改并启动镇反、三反五反，同时派志愿军参加韩战。外交上“一边倒”靠向苏联，亦提出和平共处五项原则并于 1955 年出席万隆会议接触亚非国家。",
+        "en": "Following 1950 Land Reform, political campaigns and Korean War entry, Beijing leaned toward the Soviet Union while articulating the Five Principles and joining the 1955 Bandung Conference."
+      },
+      "keyTakeaway": {
+        "zh-HK": "冷戰陣營對峙影響了建國初年的經濟支援與外交路線。",
+        "zh-CN": "冷战阵营对峙影响了建国初年的经济支援与外交路线。",
+        "en": "Cold War alignment shaped both early security and diplomacy."
+      },
+      "ownership": {
+        "north-beijing": "prc",
+        "ne-industry": "prc",
+        "south-guangdong": "prc",
+        "soviet-north": "soviet",
+        "japan-east": "asia-pacific"
+      },
+      "arrows": [
+        {
+          "id": "bj-py-1950",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            735.1,
+            170.6
+          ],
+          "controlPoint": [
+            690.4,
+            156.1
+          ],
+          "label": {
+            "zh-HK": "抗美援朝",
+            "zh-CN": "抗美援朝",
+            "en": "Korean War"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 744,
+            "y": 214
+          },
+          "labelPosEn": {
+            "x": 744,
+            "y": 214
+          }
+        },
+        {
+          "id": "bj-nd-1955",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            270.8,
+            315.3
+          ],
+          "controlPoint": [
+            467.2,
+            267
+          ],
+          "label": {
+            "zh-HK": "和平共處",
+            "zh-CN": "和平共处",
+            "en": "Five Principles"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 462,
+            "y": 204
+          },
+          "labelPosEn": {
+            "x": 462,
+            "y": 204
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "pyongyang",
+        "newDelhi"
+      ],
+      "relatedFigures": [
+        "mao-zedong-prc",
+        "zhou-enlai"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "fyp-glf-1958",
+      "year": 1958,
+      "yearLabel": {
+        "zh-HK": "1953–1962 年",
+        "zh-CN": "1953–1962 年",
+        "en": "1953–1962"
+      },
+      "stepLabel": {
+        "zh-HK": "一五與大躍進",
+        "zh-CN": "一五与大跃进",
+        "en": "1953–1962"
+      },
+      "balanceNote": {
+        "zh-HK": "一五計劃重工業起飛；1958 年大躍進與人民公社失誤引發饑荒與調整。",
+        "zh-CN": "一五计划重工业起飞；1958 年大跃进与人民公社失误引发饥荒与调整。",
+        "en": "Heavy industry under 1st Plan; 1958 Great Leap sparks famine & adjustment."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "第一個五年計劃、大躍進與六十年代調整",
+        "zh-CN": "第一个五年计划、大跃进与六十年代调整",
+        "en": "First Five-Year Plan, Great Leap Forward and adjustment"
+      },
+      "summary": {
+        "zh-HK": "1953–1957 年一五計劃優先發展鋼鐵機械等重工業，並推行合作化與公私合營。1958 年大躍進目標過高、人民公社虛報高徵，加上天災導致嚴重饑荒，六十年代初逐步調整。",
+        "zh-CN": "1953–1957 年一五计划优先发展钢铁机械等重工业，并推行合作化与公私合营。1958 年大跃进目标过高、人民公社虚报高征，加上天灾导致严重饥荒，六十年代初逐步调整。",
+        "en": "The First Five-Year Plan prioritised heavy industry alongside collectivisation. In 1958 excessive Great Leap targets, overstated yields and disasters caused severe famine, forcing early-1960s adjustments."
+      },
+      "keyTakeaway": {
+        "zh-HK": "誇大指標會扭曲徵糧與資源分配，導致民生重大代價。",
+        "zh-CN": "夸大指标会扭曲征粮与资源分配，导致民生重大代价。",
+        "en": "Inflated production targets distorted grain procurement with severe human cost."
+      },
+      "ownership": {
+        "north-beijing": "prc",
+        "ne-industry": "prc",
+        "south-guangdong": "prc",
+        "soviet-north": "soviet",
+        "japan-east": "asia-pacific"
+      },
+      "arrows": [
+        {
+          "id": "bj-dq-1958",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            709,
+            85.5
+          ],
+          "controlPoint": [
+            662.1,
+            120.5
+          ],
+          "label": {
+            "zh-HK": "重工業建設",
+            "zh-CN": "重工业建设",
+            "en": "Heavy industry"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 604,
+            "y": 116
+          },
+          "labelPosEn": {
+            "x": 604,
+            "y": 116
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "daqing"
+      ],
+      "relatedFigures": [
+        "mao-zedong-prc",
+        "liu-shaoqi",
+        "wang-jinxi"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "hk-dongjiang-1965",
+      "year": 1965,
+      "yearLabel": {
+        "zh-HK": "1950s–1967 年",
+        "zh-CN": "1950s–1967 年",
+        "en": "1950s–1967"
+      },
+      "stepLabel": {
+        "zh-HK": "粵港供水貿易",
+        "zh-CN": "粤港供水贸易",
+        "en": "1950s–1967"
+      },
+      "balanceNote": {
+        "zh-HK": "香港轉口貿易替內地賺取外匯；1965 年東江水輸港解決四日供水四小時旱情。",
+        "zh-CN": "香港转口贸易替内地赚取外汇；1965 年东江水输港解决四日供水四小时旱情。",
+        "en": "HK entrepôt trade earns forex; 1965 Dongjiang water relieves drought."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "香港轉口貿易、1965 年東江供水與 1967 年風波",
+        "zh-CN": "香港转口贸易、1965 年东江供水与 1967 年风波",
+        "en": "Entrepôt trade, Dongjiang water (1965) and 1967"
+      },
+      "summary": {
+        "zh-HK": "香港藉轉口貿易為內地賺取外匯，內地供應香港蔬肉。1963 年嚴重缺水，一度每四天供水四小時，1965 年東深供水工程輸入東江水。1967 年文革亦影響香港引發暴動。",
+        "zh-CN": "香港藉转口贸易为内地赚取外汇，内地供应香港蔬肉。1963 年严重缺水，一度每四天供水四小时，1965 年东深供水工程输入东江水。1967 年文革亦影响香港引发暴动。",
+        "en": "Hong Kong’s entrepôt trade earned foreign exchange while the mainland supplied produce. After 1963 water rationing (4 hours every 4 days), Dongjiang water arrived in 1965; 1967 brought riots shaped by the Cultural Revolution."
+      },
+      "keyTakeaway": {
+        "zh-HK": "水源、糧食與貿易讓跨境兩地日常生活緊密相連。",
+        "zh-CN": "水源、粮食与贸易让跨境两地日常生活紧密相连。",
+        "en": "Water, food and trade closely bound Hong Kong and mainland daily life."
+      },
+      "ownership": {
+        "north-beijing": "prc",
+        "ne-industry": "prc",
+        "south-guangdong": "hongkong",
+        "soviet-north": "soviet",
+        "japan-east": "asia-pacific"
+      },
+      "arrows": [
+        {
+          "id": "bj-hk-1965",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            659,
+            392.7
+          ],
+          "controlPoint": [
+            673.8,
+            284.1
+          ],
+          "label": {
+            "zh-HK": "東江水與蔬肉",
+            "zh-CN": "东江水与蔬肉",
+            "en": "Water & trade"
+          },
+          "kind": "sea",
+          "labelPos": {
+            "x": 634,
+            "y": 314
+          },
+          "labelPosEn": {
+            "x": 634,
+            "y": 314
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "hongkong",
+        "beijing"
+      ],
+      "relatedFigures": [
+        "zhou-enlai"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "cr-ussuri-1969",
+      "year": 1969,
+      "yearLabel": {
+        "zh-HK": "1966–1969 年",
+        "zh-CN": "1966–1969 年",
+        "en": "1966–1969"
+      },
+      "stepLabel": {
+        "zh-HK": "文革與中蘇衝突",
+        "zh-CN": "文革与中苏冲突",
+        "en": "1966–1969"
+      },
+      "balanceNote": {
+        "zh-HK": "1966 年文革衝擊教育法制；1969 年中蘇邊境武裝衝突改變外交考慮。",
+        "zh-CN": "1966 年文革冲击教育法制；1969 年中苏边境武装冲突改变外交考虑。",
+        "en": "Cultural Revolution disrupts schools; 1969 border clash alters Cold War ties."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "文化大革命與 1969 年中蘇邊境衝突",
+        "zh-CN": "文化大革命与 1969 年中苏边境冲突",
+        "en": "Cultural Revolution and 1969 Sino-Soviet clash"
+      },
+      "summary": {
+        "zh-HK": "1966 年毛澤東發動文革，紅衛兵運動與批鬥令學校停課、法制與生產受重創。同期中蘇意識形態與國家利益分歧加深，1969 年爆發邊境武裝衝突，促使中國重估戰略。",
+        "zh-CN": "1966 年毛泽东发动文革，红卫兵运动与批斗令学校停课、法制与生产受重创。同期中苏意识形态与国家利益分歧加深，1969 年爆发边境武装冲突，促使中国重估战略。",
+        "en": "Launched in 1966, the Cultural Revolution disrupted schools, law and production. Deepening rifts with Moscow led to armed border clashes in 1969, prompting a strategic reassessment."
+      },
+      "keyTakeaway": {
+        "zh-HK": "中蘇關係破裂是七十年代中美改善關係的重要背景。",
+        "zh-CN": "中苏关系破裂是七十年代中美改善关系的重要背景。",
+        "en": "The Sino-Soviet split directly set the stage for 1970s diplomacy."
+      },
+      "ownership": {
+        "north-beijing": "prc",
+        "ne-industry": "prc",
+        "south-guangdong": "prc",
+        "soviet-north": "soviet",
+        "japan-east": "asia-pacific"
+      },
+      "arrows": [
+        {
+          "id": "bj-us-1969",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            781.5,
+            67.1
+          ],
+          "controlPoint": [
+            703.6,
+            108.4
+          ],
+          "label": {
+            "zh-HK": "1969 邊境衝突",
+            "zh-CN": "1969 边境冲突",
+            "en": "1969 clash"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 604,
+            "y": 116
+          },
+          "labelPosEn": {
+            "x": 604,
+            "y": 116
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "ussuri"
+      ],
+      "relatedFigures": [
+        "mao-zedong-prc",
+        "liu-shaoqi"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "diplomacy-1972",
+      "year": 1972,
+      "yearLabel": {
+        "zh-HK": "1971–1976 年",
+        "zh-CN": "1971–1976 年",
+        "en": "1971–1976"
+      },
+      "stepLabel": {
+        "zh-HK": "重返聯合國破冰",
+        "zh-CN": "重返联合国破冰",
+        "en": "1971–1976"
+      },
+      "balanceNote": {
+        "zh-HK": "1971 年聯大 2758 號決議、1972 年尼克遜訪華與中日建交；1976 年文革結束。",
+        "zh-CN": "1971 年联大 2758 号决议、1972 年尼克松访华与中日建交；1976 年文革结束。",
+        "en": "UN Res. 2758 (1971), Nixon visit & Japan ties (1972), 1976 CR ends."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1971 年聯合國席位、1972 年破冰與 1976 年轉折",
+        "zh-CN": "1971 年联合国席位、1972 年破冰与 1976 年转折",
+        "en": "UN Res. 2758 (1971), 1972 openings and 1976"
+      },
+      "summary": {
+        "zh-HK": "1971 年聯大通過第 2758 號決議恢復中華人民共和國在聯合國的合法代表權。1972 年尼克遜訪華、同年中日建交（中美 1979 年正式建交）。1976 年毛澤東逝世與「四人幫」被捕，文革結束。",
+        "zh-CN": "1971 年联大通过第 2758 号决议恢复中华人民共和国在联合国的合法代表权。1972 年尼克松访华、同年中日建交（中美 1979 年正式建交）。1976 年毛泽东逝世与“四人帮”被捕，文革结束。",
+        "en": "In 1971 UN Resolution 2758 restored Beijing’s UN seat. Nixon visited and China–Japan ties opened in 1972 (US–China formalised in 1979). In 1976 the Cultural Revolution ended."
+      },
+      "keyTakeaway": {
+        "zh-HK": "外交格局轉變為 1978 年後的對外開放創造了條件。",
+        "zh-CN": "外交格局转变为 1978 年后的对外开放创造了条件。",
+        "en": "Diplomatic openings in 1971–72 helped pave the way for post-1978 reform."
+      },
+      "ownership": {
+        "north-beijing": "prc",
+        "ne-industry": "prc",
+        "south-guangdong": "prc",
+        "soviet-north": "soviet",
+        "japan-east": "asia-pacific"
+      },
+      "arrows": [
+        {
+          "id": "bj-tk-1972",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            872.1,
+            172.1
+          ],
+          "controlPoint": [
+            759.9,
+            156.8
+          ],
+          "label": {
+            "zh-HK": "中日建交",
+            "zh-CN": "中日建交",
+            "en": "1972 Japan ties"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 766,
+            "y": 170
+          },
+          "labelPosEn": {
+            "x": 766,
+            "y": 170
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "tokyo",
+        "hongkong"
+      ],
+      "relatedFigures": [
+        "zhou-enlai",
+        "hua-guofeng",
+        "mao-zedong-prc"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

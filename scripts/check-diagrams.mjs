@@ -59,6 +59,12 @@ const diagrams = [
   'qing-multiethnic-governance',
   'late-qing-treaty-impact',
   'late-qing-three-reforms',
+  'xinhai-warlords-may4',
+  'kmt-cpc-two-fronts',
+  'anti-japanese-protracted-war',
+  'civil-war-turning-point',
+  'prc-economy-diplomacy-1949-78',
+  'reform-opening-hk-handover',
 ];
 const locales = [
   ['zh-HK', ''],

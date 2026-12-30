@@ -1,0 +1,912 @@
+{
+  "id": "anti-japanese-war-front",
+  "grade": "s3",
+  "topicId": "anti-japanese-war",
+  "periodId": "republic-of-china",
+  "baseMapId": "eurasia-silk-road",
+  "showPasses": false,
+  "homeFactionId": "china-rear",
+  "balanceMode": "conflict",
+  "balanceTitle": {
+    "zh-HK": "戰局對照",
+    "zh-CN": "战局对照",
+    "en": "War fronts"
+  },
+  "title": {
+    "zh-HK": "抗日戰爭、持久抗戰與香港淪陷",
+    "zh-CN": "抗日战争、持久抗战与香港沦陷",
+    "en": "The Anti-Japanese War and Wartime Hong Kong"
+  },
+  "subtitle": {
+    "zh-HK": "公元 1931–1945 年｜從九一八、七七事變與西遷重慶到香港淪陷與抗戰勝利",
+    "zh-CN": "公元 1931–1945 年｜从九一八、七七事变与西迁重庆到香港沦陷与抗战胜利",
+    "en": "1931–1945 · From Sept 18 and July 7 to Chongqing, Hong Kong and victory"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，政區方塊與路線只標示相對位置與走向，並非精確古界或軍線。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，政区方块与路线只标示相对位置与走向，并非精确古界或军线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Region zones and routes show relative locations and directions, not exact frontlines or borders."
+  },
+  "openingLabel": {
+    "zh-HK": "1931 年",
+    "zh-CN": "1931 年",
+    "en": "1931"
+  },
+  "unifiedNote": {
+    "zh-HK": "1945 年日本投降、香港重光、台灣光復；中國成為聯合國創始會員國及安理會常任理事國。",
+    "zh-CN": "1945 年日本投降、香港重光、台湾光复；中国成为联合国创始会员国及安理会常任理事国。",
+    "en": "Japan surrendered in August 1945; Hong Kong was liberated, Taiwan restored, and China became a UN founding member."
+  },
+  "factions": [
+    {
+      "id": "china-rear",
+      "name": {
+        "zh-HK": "正面／後方",
+        "zh-CN": "正面／后方",
+        "en": "Front/Rear"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "guerrilla",
+      "name": {
+        "zh-HK": "敵後抗戰",
+        "zh-CN": "敌后抗战",
+        "en": "Guerrilla"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "japan",
+      "name": {
+        "zh-HK": "日軍佔領",
+        "zh-CN": "日军占领",
+        "en": "Occupied"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "hk-front",
+      "name": {
+        "zh-HK": "香港游擊",
+        "zh-CN": "香港游击",
+        "en": "HK Brigade"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "northeast-manchuria",
+      "faction": "japan",
+      "annexedYear": null,
+      "d": "M682.1 86.6L756.5 68.4L777.2 141.6L697.6 161.1Z",
+      "label": {
+        "x": 713.6,
+        "y": 109.2
+      },
+      "note": {
+        "zh-HK": "1931 年九一八事變後日軍迅速佔領東北，1932 年扶植「滿洲國」。",
+        "zh-CN": "1931 年九一八事变后日军迅速占领东北，1932 年扶植“满洲国”。",
+        "en": "Occupied after the Sept 18, 1931 Incident, followed by puppet “Manchukuo” in 1932."
+      },
+      "name": {
+        "zh-HK": "東北佔領區",
+        "zh-CN": "东北占领区",
+        "en": "NE China"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "north-china",
+      "faction": "china-rear",
+      "annexedYear": 1937,
+      "d": "M489.5 173L693.4 149.8L711.6 238.2L491.7 263.3Z",
+      "label": {
+        "x": 525.9,
+        "y": 247.4
+      },
+      "note": {
+        "zh-HK": "1937 年七七事變後華北戰火擴大，敵後游擊隊在華北等區破壞日軍補給線。",
+        "zh-CN": "1937 年七七事变后华北战火扩大，敌后游击队在华北等区破坏日军补给线。",
+        "en": "Site of the July 7, 1937 clash and later behind-the-lines guerrilla disruption."
+      },
+      "name": {
+        "zh-HK": "華北敵後",
+        "zh-CN": "华北敌后",
+        "en": "N. China"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "east-coast",
+      "faction": "china-rear",
+      "annexedYear": 1938,
+      "d": "M639.2 253.4L721.7 238.6L754.4 391.5L637.6 411.3L628.7 341.1L651.4 338.1Z",
+      "label": {
+        "x": 660.7,
+        "y": 372.5
+      },
+      "note": {
+        "zh-HK": "日軍先後佔領上海、南京與沿海口岸，1941 年 12 月 25 日香港淪陷。",
+        "zh-CN": "日军先后占领上海、南京与沿海口岸，1941 年 12 月 25 日香港沦陷。",
+        "en": "Shanghai, Nanjing and coastal ports fell; Hong Kong fell on 25 December 1941."
+      },
+      "name": {
+        "zh-HK": "東南沿海",
+        "zh-CN": "东南沿海",
+        "en": "SE Coast"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "southwest-rear",
+      "faction": "china-rear",
+      "annexedYear": null,
+      "d": "M501.5 265.4L613.1 256.9L629.5 390.3L505.7 399.8Z",
+      "label": {
+        "x": 524.2,
+        "y": 379.5
+      },
+      "note": {
+        "zh-HK": "國民政府西遷重慶，工廠與學校內遷，以空間換取時間堅持持久戰。",
+        "zh-CN": "国民政府西迁重庆，工厂与学校内迁，以空间换取时间坚持持久战。",
+        "en": "Chongqing became the wartime capital, receiving relocated factories and universities."
+      },
+      "name": {
+        "zh-HK": "西南後方",
+        "zh-CN": "西南后方",
+        "en": "SW Rear"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "japan-islands",
+      "faction": "japan",
+      "annexedYear": null,
+      "d": "M809.6 123.2L871 101.8L905.3 192L838.7 215.2Z",
+      "label": {
+        "x": 853.5,
+        "y": 133.6
+      },
+      "note": {
+        "zh-HK": "1941 年太平洋戰爭爆發後，日本戰線拉長，終在 1945 年 8 月宣布投降。",
+        "zh-CN": "1941 年太平洋战争爆发后，日本战线拉长，终在 1945 年 8 月宣布投降。",
+        "en": "Japan widened the Pacific War in 1941 and surrendered in August 1945."
+      },
+      "name": {
+        "zh-HK": "日本",
+        "zh-CN": "日本",
+        "en": "Japan"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "shenyang",
+      "faction": "japan",
+      "name": {
+        "zh-HK": "瀋陽",
+        "zh-CN": "沈阳",
+        "en": "Shenyang"
+      },
+      "lon": 123.43,
+      "lat": 41.8,
+      "x": 707,
+      "y": 143.3,
+      "label": {
+        "dx": 18,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "1931 年九一八事變爆發地。",
+        "zh-CN": "1931 年九一八事变爆发地。",
+        "en": "Site of the 18 September 1931 Incident."
+      },
+      "territoryId": "northeast-manchuria",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "beijing",
+      "faction": "japan",
+      "name": {
+        "zh-HK": "北平／盧溝橋",
+        "zh-CN": "北平／卢沟桥",
+        "en": "Beiping"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 648.6,
+      "y": 177.4,
+      "label": {
+        "dx": 18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "1937 年 7 月 7 日盧溝橋交火開啟全面抗戰。",
+        "zh-CN": "1937 年 7 月 7 日卢沟桥交火开启全面抗战。",
+        "en": "Lugouqiao clash on 7 July 1937 triggered full-scale war."
+      },
+      "territoryId": "north-china",
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "nanjing",
+      "faction": "japan",
+      "name": {
+        "zh-HK": "南京",
+        "zh-CN": "南京",
+        "en": "Nanjing"
+      },
+      "lon": 118.79,
+      "lat": 32.06,
+      "x": 687.1,
+      "y": 267.1,
+      "label": {
+        "dx": 18,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "1937 年 12 月南京陷落，發生南京大屠殺。",
+        "zh-CN": "1937 年 12 月南京陷落，发生南京大屠杀。",
+        "en": "Fell in December 1937; site of the Nanjing Massacre."
+      },
+      "territoryId": "east-coast",
+      "phases": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "chongqing",
+      "faction": "china-rear",
+      "name": {
+        "zh-HK": "重慶",
+        "zh-CN": "重庆",
+        "en": "Chongqing"
+      },
+      "lon": 106.55,
+      "lat": 29.56,
+      "x": 569.5,
+      "y": 313.4,
+      "label": {
+        "dx": -16,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "戰時陪都，工廠與學校內遷支援持久抗戰。",
+        "zh-CN": "战时陪都，工厂与学校内迁支援持久抗战。",
+        "en": "Wartime capital receiving relocated factories and schools."
+      },
+      "territoryId": "southwest-rear",
+      "phases": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "yanan",
+      "faction": "guerrilla",
+      "name": {
+        "zh-HK": "延安",
+        "zh-CN": "延安",
+        "en": "Yan’an"
+      },
+      "lon": 109.49,
+      "lat": 36.6,
+      "x": 590.1,
+      "y": 225.3,
+      "label": {
+        "dx": 18,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "敵後抗日根據地與游擊戰協調中心。",
+        "zh-CN": "敌后抗日根据地与游击战协调中心。",
+        "en": "Hub coordinating behind-the-lines guerrilla resistance."
+      },
+      "territoryId": "north-china",
+      "phases": [
+        2
+      ]
+    },
+    {
+      "id": "hongkong",
+      "faction": "hk-front",
+      "name": {
+        "zh-HK": "香港",
+        "zh-CN": "香港",
+        "en": "Hong Kong"
+      },
+      "lon": 114.17,
+      "lat": 22.28,
+      "x": 659,
+      "y": 392.7,
+      "label": {
+        "dx": 18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "1941 年 12 月 25 日淪陷；港九大隊／東江縱隊營救人員，1945 年重光。",
+        "zh-CN": "1941 年 12 月 25 日沦陷；港九大队／东江纵队营救人员，1945 年重光。",
+        "en": "Fell Dec 1941; East River Column rescued people until 1945 liberation."
+      },
+      "territoryId": "east-coast",
+      "phases": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "taipei",
+      "faction": "china-rear",
+      "name": {
+        "zh-HK": "台灣",
+        "zh-CN": "台湾",
+        "en": "Taiwan"
+      },
+      "lon": 121.56,
+      "lat": 25.03,
+      "x": 731.2,
+      "y": 346.1,
+      "label": {
+        "dx": 18,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "1945 年日本投降後由中華民國政府接管。",
+        "zh-CN": "1945 年日本投降后由中华民国政府接管。",
+        "en": "Returned to Republic of China administration in 1945."
+      },
+      "territoryId": "east-coast",
+      "phases": [
+        4
+      ]
+    },
+    {
+      "id": "tokyo",
+      "faction": "japan",
+      "name": {
+        "zh-HK": "東京",
+        "zh-CN": "东京",
+        "en": "Tokyo"
+      },
+      "lon": 139.69,
+      "lat": 35.68,
+      "x": 872.1,
+      "y": 172.1,
+      "label": {
+        "dx": -16,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "1945 年 8 月日本宣布投降，9 月簽署降書。",
+        "zh-CN": "1945 年 8 月日本宣布投降，9 月签署降书。",
+        "en": "Japan announced surrender in August 1945."
+      },
+      "territoryId": "japan-islands",
+      "phases": [
+        0,
+        3,
+        4
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "sept18-1931",
+      "year": 1931,
+      "yearLabel": {
+        "zh-HK": "1931–1932 年",
+        "zh-CN": "1931–1932 年",
+        "en": "1931–1932"
+      },
+      "stepLabel": {
+        "zh-HK": "九一八東北",
+        "zh-CN": "九一八东北",
+        "en": "1931–1932"
+      },
+      "balanceNote": {
+        "zh-HK": "九一八事變後東北淪陷，1932 年日本扶植「滿洲國」。",
+        "zh-CN": "九一八事变后东北沦陷，1932 年日本扶植“满洲国”。",
+        "en": "Sept 18 Incident leads to Japanese occupation of the northeast."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1931 年九一八事變與東北淪陷",
+        "zh-CN": "1931 年九一八事变与东北沦陷",
+        "en": "Sept 18 Incident (1931) and Manchuria occupied"
+      },
+      "summary": {
+        "zh-HK": "日本軍方欲奪取東北資源與鐵路。1931 年 9 月 18 日關東軍在瀋陽附近炸毀鐵路嫁禍中國軍隊，迅速佔領東北，翌年扶植受日本控制的「滿洲國」。",
+        "zh-CN": "日本军方欲夺取东北资源与铁路。1931 年 9 月 18 日关东军在沈阳附近炸毁铁路嫁祸中国军队，迅速占领东北，翌年扶植受日本控制的“满洲国”。",
+        "en": "Seeking northeast railways and resources, Japan’s Kwantung Army sabotaged track near Shenyang on 18 September 1931, seized Manchuria and set up puppet “Manchukuo” in 1932."
+      },
+      "keyTakeaway": {
+        "zh-HK": "局部侵略先從東北資源與鐵路要衝開始，逐步升溫。",
+        "zh-CN": "局部侵略先从东北资源与铁路要冲开始，逐步升温。",
+        "en": "Regional aggression began with railways and resources before becoming nationwide war."
+      },
+      "ownership": {
+        "northeast-manchuria": "japan",
+        "north-china": "china-rear",
+        "east-coast": "china-rear",
+        "southwest-rear": "china-rear",
+        "japan-islands": "japan"
+      },
+      "arrows": [
+        {
+          "id": "tk-sy-1931",
+          "from": [
+            872.1,
+            172.1
+          ],
+          "to": [
+            707,
+            143.3
+          ],
+          "controlPoint": [
+            785.4,
+            181.3
+          ],
+          "label": {
+            "zh-HK": "關東軍擴張",
+            "zh-CN": "关东军扩张",
+            "en": "Kwantung push"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 780,
+            "y": 180
+          },
+          "labelPosEn": {
+            "x": 780,
+            "y": 180
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "tokyo",
+        "shenyang"
+      ],
+      "relatedFigures": [
+        "zhang-xueliang"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "july7-1937",
+      "year": 1937,
+      "yearLabel": {
+        "zh-HK": "1937 年",
+        "zh-CN": "1937 年",
+        "en": "1937"
+      },
+      "stepLabel": {
+        "zh-HK": "七七全面抗戰",
+        "zh-CN": "七七全面抗战",
+        "en": "1937 War"
+      },
+      "balanceNote": {
+        "zh-HK": "盧溝橋交火後戰火擴至上海、南京，國民政府西遷重慶。",
+        "zh-CN": "卢沟桥交火后战火扩至上海、南京，国民政府西迁重庆。",
+        "en": "After Lugouqiao, war hits Shanghai & Nanjing; capital moves to Chongqing."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1937 年七七事變、南京大屠殺與西遷重慶",
+        "zh-CN": "1937 年七七事变、南京大屠杀与西迁重庆",
+        "en": "July 7 (1937), Nanjing Massacre and move to Chongqing"
+      },
+      "summary": {
+        "zh-HK": "1937 年 7 月 7 日盧溝橋交火引發全面抗戰。戰火迅速擴至上海和南京，日軍在南京大屠殺殺害大批平民與放下武器的軍人；國民政府西遷重慶繼續抗戰。",
+        "zh-CN": "1937 年 7 月 7 日卢沟桥交火引发全面抗战。战火迅速扩至上海和南京，日军在南京大屠杀杀害大批平民与放下武器的军人；国民政府西迁重庆继续抗战。",
+        "en": "Fighting at Lugouqiao on 7 July 1937 triggered full-scale war. After capturing Shanghai and committing the Nanjing Massacre, Japanese forces drove the government inland to Chongqing."
+      },
+      "keyTakeaway": {
+        "zh-HK": "失去沿海大城後，中國轉以內陸空間爭取時間。",
+        "zh-CN": "失去沿海大城后，中国转以内陆空间争取时间。",
+        "en": "Trading coastal space for time kept organised resistance alive inland."
+      },
+      "ownership": {
+        "northeast-manchuria": "japan",
+        "north-china": "japan",
+        "east-coast": "japan",
+        "southwest-rear": "china-rear",
+        "japan-islands": "japan"
+      },
+      "arrows": [
+        {
+          "id": "bj-nj-1937",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            687.1,
+            267.1
+          ],
+          "controlPoint": [
+            647.6,
+            230.9
+          ],
+          "label": {
+            "zh-HK": "戰火南擴",
+            "zh-CN": "战火南扩",
+            "en": "Push south"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 750,
+            "y": 222
+          },
+          "labelPosEn": {
+            "x": 754,
+            "y": 222
+          }
+        },
+        {
+          "id": "nj-cq-1937",
+          "from": [
+            687.1,
+            267.1
+          ],
+          "to": [
+            569.5,
+            313.4
+          ],
+          "controlPoint": [
+            635.6,
+            308.9
+          ],
+          "label": {
+            "zh-HK": "政府工廠西遷",
+            "zh-CN": "政府工厂西迁",
+            "en": "Move west"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 626,
+            "y": 310
+          },
+          "labelPosEn": {
+            "x": 626,
+            "y": 310
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "nanjing",
+        "chongqing"
+      ],
+      "relatedFigures": [
+        "chiang-kai-shek",
+        "li-zongren",
+        "zhang-zizhong"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "protracted-1938",
+      "year": 1939,
+      "yearLabel": {
+        "zh-HK": "1938–1941 年",
+        "zh-CN": "1938–1941 年",
+        "en": "1938–1941"
+      },
+      "stepLabel": {
+        "zh-HK": "持久抗戰",
+        "zh-CN": "持久抗战",
+        "en": "1938–1941"
+      },
+      "balanceNote": {
+        "zh-HK": "正面戰場阻擊日軍，敵後游擊隊襲擊交通補給線，形成持久戰。",
+        "zh-CN": "正面战场阻击日军，敌后游击队袭击交通补给线，形成持久战。",
+        "en": "Frontline armies and behind-the-lines guerrillas sustain protracted resistance."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "正面戰場與敵後游擊的持久戰",
+        "zh-CN": "正面战场与敌后游击的持久战",
+        "en": "Frontline resistance and guerrilla warfare"
+      },
+      "summary": {
+        "zh-HK": "工廠與學校向內地遷移以延續生產教學。國民政府軍隊在正面戰場阻擊日軍，中共領導的部隊等在敵後襲擊鐵路與補給線後迅速撤離，拖長戰事消耗敵軍。",
+        "zh-CN": "工厂与学校向内地迁移以延续生产教学。国民政府军队在正面战场阻击日军，中共领导的部队等在敌后袭击铁路与补给线后迅速撤离，拖长战事消耗敌军。",
+        "en": "Relocated industry and schools backed the rear while frontline battles and behind-the-lines guerrillas disrupted railways and supply columns."
+      },
+      "keyTakeaway": {
+        "zh-HK": "正面阻擊與敵後擾襲互相配合，令對方無法迅速結束戰事。",
+        "zh-CN": "正面阻击与敌后扰袭互相配合，令对方无法迅速结束战事。",
+        "en": "Both regular fronts and guerrilla disruption prevented a quick Japanese victory."
+      },
+      "ownership": {
+        "northeast-manchuria": "japan",
+        "north-china": "guerrilla",
+        "east-coast": "japan",
+        "southwest-rear": "china-rear",
+        "japan-islands": "japan"
+      },
+      "arrows": [
+        {
+          "id": "ya-cq-link",
+          "from": [
+            590.1,
+            225.3
+          ],
+          "to": [
+            569.5,
+            313.4
+          ],
+          "controlPoint": [
+            599.3,
+            273.9
+          ],
+          "label": {
+            "zh-HK": "前後呼應",
+            "zh-CN": "前后呼应",
+            "en": "Two fronts"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 540,
+            "y": 294
+          },
+          "labelPosEn": {
+            "x": 540,
+            "y": 294
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "yanan",
+        "chongqing"
+      ],
+      "relatedFigures": [
+        "li-zongren",
+        "zhang-zizhong",
+        "mao-zedong"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "hk-fall-1941",
+      "year": 1941,
+      "yearLabel": {
+        "zh-HK": "1941–1945 年",
+        "zh-CN": "1941–1945 年",
+        "en": "1941–1945"
+      },
+      "stepLabel": {
+        "zh-HK": "香港淪陷與營救",
+        "zh-CN": "香港沦陷与营救",
+        "en": "1941–1945"
+      },
+      "balanceNote": {
+        "zh-HK": "1941 年 12 月 25 日香港淪陷，糧食配給；港九大隊／東江縱隊傳情報並營救人員。",
+        "zh-CN": "1941 年 12 月 25 日香港沦陷，粮食配给；港九大队／东江纵队传情报并营救人员。",
+        "en": "Hong Kong falls 25 Dec 1941; guerrillas rescue civilians & Allied airmen."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "香港「三年零八個月」與秘密營救",
+        "zh-CN": "香港“三年零八个月”与秘密营救",
+        "en": "Occupied Hong Kong (1941–1945) and secret rescues"
+      },
+      "summary": {
+        "zh-HK": "1941 年 12 月 8 日太平洋戰爭爆發，日軍進攻香港，12 月 25 日淪陷。日佔期間實行物資統制與配給。港九大隊（後編入東江縱隊）利用山路村落傳情報並護送文化人士與盟軍人員脫險。",
+        "zh-CN": "1941 年 12 月 8 日太平洋战争爆发，日军进攻香港，12 月 25 日沦陷。日占期间实行物资统制与配给。港九大队（后编入东江纵队）利用山路村落传情报并护送文化人士与盟军人员脱险。",
+        "en": "Japan attacked Hong Kong on 8 Dec 1941; it surrendered on 25 Dec. Under strict rationing, the HK–Kowloon Brigade (later in the East River Column) gathered intelligence and rescued writers and Allied personnel."
+      },
+      "keyTakeaway": {
+        "zh-HK": "香港並非戰事旁觀者：居民面對配給困境，亦有人冒險營救。",
+        "zh-CN": "香港并非战事旁观者：居民面对配给困境，亦有人冒险营救。",
+        "en": "Hong Kong endured strict occupation rationing while local fighters aided rescues."
+      },
+      "ownership": {
+        "northeast-manchuria": "japan",
+        "north-china": "guerrilla",
+        "east-coast": "hk-front",
+        "southwest-rear": "china-rear",
+        "japan-islands": "japan"
+      },
+      "arrows": [
+        {
+          "id": "tk-hk-1941",
+          "from": [
+            872.1,
+            172.1
+          ],
+          "to": [
+            659,
+            392.7
+          ],
+          "controlPoint": [
+            746.9,
+            264.3
+          ],
+          "label": {
+            "zh-HK": "太平洋戰爭",
+            "zh-CN": "太平洋战争",
+            "en": "Pacific War"
+          },
+          "kind": "sea",
+          "labelPos": {
+            "x": 786,
+            "y": 344
+          },
+          "labelPosEn": {
+            "x": 790,
+            "y": 344
+          }
+        },
+        {
+          "id": "hk-cq-rescue",
+          "from": [
+            659,
+            392.7
+          ],
+          "to": [
+            569.5,
+            313.4
+          ],
+          "controlPoint": [
+            601,
+            368
+          ],
+          "label": {
+            "zh-HK": "情報營救網",
+            "zh-CN": "情报营救网",
+            "en": "Rescue link"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 608,
+            "y": 414
+          },
+          "labelPosEn": {
+            "x": 608,
+            "y": 414
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "hongkong",
+        "chongqing",
+        "tokyo"
+      ],
+      "relatedFigures": [
+        "mao-dun"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "victory-1945",
+      "year": 1945,
+      "yearLabel": {
+        "zh-HK": "1945 年",
+        "zh-CN": "1945 年",
+        "en": "1945"
+      },
+      "stepLabel": {
+        "zh-HK": "抗戰勝利重光",
+        "zh-CN": "抗战胜利重光",
+        "en": "1945 Victory"
+      },
+      "balanceNote": {
+        "zh-HK": "1945 年 8 月日本投降，香港重光、台灣光復，中國成為聯合國創始會員國。",
+        "zh-CN": "1945 年 8 月日本投降，香港重光、台湾光复，中国成为联合国创始会员国。",
+        "en": "Japan surrenders (Aug 1945); HK liberated, Taiwan restored, UN seat."
+      },
+      "fallen": "japan",
+      "label": {
+        "zh-HK": "1945 年日本投降、香港重光與國際地位",
+        "zh-CN": "1945 年日本投降、香港重光与国际地位",
+        "en": "Victory (1945), Hong Kong liberation and UN role"
+      },
+      "summary": {
+        "zh-HK": "1945 年 8 月日本宣布投降，9 月簽署降書。香港重光結束「三年零八個月」，台灣由中華民國政府接管；中國成為聯合國創始會員國與安理會常任理事國。",
+        "zh-CN": "1945 年 8 月日本宣布投降，9 月签署降书。香港重光结束“三年零八个月”，台湾由中华民国政府接管；中国成为联合国创始会员国与安理会常任理事国。",
+        "en": "After Japan surrendered in August 1945, Hong Kong was liberated, Taiwan was returned, and China became a founding member and permanent Security Council member of the United Nations."
+      },
+      "keyTakeaway": {
+        "zh-HK": "長期抗戰與盟國合作換來勝利，戰後重建隨即成為新考驗。",
+        "zh-CN": "长期抗战与盟国合作换来胜利，战后重建随即成为新考验。",
+        "en": "Endurance and Allied cooperation brought victory—followed swiftly by rebuilding."
+      },
+      "ownership": {
+        "northeast-manchuria": "china-rear",
+        "north-china": "china-rear",
+        "east-coast": "china-rear",
+        "southwest-rear": "china-rear",
+        "japan-islands": "japan"
+      },
+      "arrows": [
+        {
+          "id": "cq-nj-1945",
+          "from": [
+            569.5,
+            313.4
+          ],
+          "to": [
+            687.1,
+            267.1
+          ],
+          "controlPoint": [
+            635.6,
+            308.9
+          ],
+          "label": {
+            "zh-HK": "勝利復員",
+            "zh-CN": "胜利复员",
+            "en": "Return east"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 626,
+            "y": 310
+          },
+          "labelPosEn": {
+            "x": 626,
+            "y": 310
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "chongqing",
+        "nanjing",
+        "hongkong",
+        "taipei"
+      ],
+      "relatedFigures": [
+        "chiang-kai-shek",
+        "mao-zedong"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

@@ -95,6 +95,12 @@ const simulations = [
   JSON.parse(readFileSync('src/data/s2/simulations/qing-multiethnic-consolidation.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s2/simulations/opium-wars-hong-kong-treaties.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s2/simulations/late-qing-reforms-network.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s3/simulations/xinhai-may-fourth.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s3/simulations/kmt-cpc-long-march.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s3/simulations/anti-japanese-war-front.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s3/simulations/civil-war-cross-strait.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s3/simulations/prc-founding-diplomacy-hk.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s3/simulations/reform-opening-prd-hk.json', 'utf8')),
 ];
 for (const prefix of localePrefixes) {
   const locale = prefix === 'en/' ? 'en' : prefix === 'zh-cn/' ? 'zh-CN' : 'zh-HK';
@@ -174,6 +180,12 @@ for (const prefix of localePrefixes) {
     JSON.parse(readFileSync('src/data/s2/diagrams/qing-multiethnic-governance.json', 'utf8')),
     JSON.parse(readFileSync('src/data/s2/diagrams/late-qing-treaty-impact.json', 'utf8')),
     JSON.parse(readFileSync('src/data/s2/diagrams/late-qing-three-reforms.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s3/diagrams/xinhai-warlords-may4.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s3/diagrams/kmt-cpc-two-fronts.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s3/diagrams/anti-japanese-protracted-war.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s3/diagrams/civil-war-turning-point.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s3/diagrams/prc-economy-diplomacy-1949-78.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s3/diagrams/reform-opening-hk-handover.json', 'utf8')),
   ];
   const diagramHub = join(DIST, `${prefix}diagrams/index.html`);
   if (existsSync(diagramHub)) {

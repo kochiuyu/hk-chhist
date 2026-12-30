@@ -1,0 +1,773 @@
+{
+  "id": "reform-opening-prd-hk",
+  "grade": "s3",
+  "topicId": "reform-opening",
+  "periodId": "prc",
+  "baseMapId": "pearl-river-estuary",
+  "showPasses": false,
+  "homeFactionId": "hongkong",
+  "balanceMode": "network",
+  "balanceTitle": {
+    "zh-HK": "開放網絡",
+    "zh-CN": "开放网络",
+    "en": "Delta links"
+  },
+  "title": {
+    "zh-HK": "改革開放、前店後廠與香港回歸",
+    "zh-CN": "改革开放、前店后厂与香港回归",
+    "en": "Reform & Opening, the PRD and Hong Kong’s Handover"
+  },
+  "subtitle": {
+    "zh-HK": "公元 1978–2018 年｜從經濟特區、前店後廠到 1997 回歸、入世及港珠澳大橋",
+    "zh-CN": "公元 1978–2018 年｜从经济特区、前店后厂到 1997 回归、入世及港珠澳大桥",
+    "en": "1978–2018 · From SEZs and “Front Shop, Back Factory” to 1997, WTO and 2018"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸與西江按真實地理投影繪製。廣州、東莞、深圳、珠海及香港分區只標示相對範圍與合作走向，並非精確行政界線。",
+    "zh-CN": "此图为历史示意图：海岸与西江按真实地理投影绘制。广州、东莞、深圳、珠海及香港分区只标示相对范围与合作走向，并非精确行政界线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts and the West River. Zones show approximate areas and cross-border links across the Pearl River Delta, not exact administrative boundaries."
+  },
+  "openingLabel": {
+    "zh-HK": "1978–1980 年",
+    "zh-CN": "1978–1980 年",
+    "en": "1978–1980"
+  },
+  "unifiedNote": {
+    "zh-HK": "汕頭與廈門另位於本圖東界以外；香港與珠三角從「前店後廠」走向多元合作與跨境互通。",
+    "zh-CN": "汕头与厦门另位于本图东界以外；香港与珠三角从“前店后厂”走向多元合作与跨境互通。",
+    "en": "Shantou and Xiamen lie east of this crop. Hong Kong and the PRD deepened from “Front Shop, Back Factory” to cross-border links."
+  },
+  "factions": [
+    {
+      "id": "prd-inland",
+      "name": {
+        "zh-HK": "珠三角腹地",
+        "zh-CN": "珠三角腹地",
+        "en": "PRD inland"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "sez",
+      "name": {
+        "zh-HK": "經濟特區",
+        "zh-CN": "经济特区",
+        "en": "SEZ"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "hongkong",
+      "name": {
+        "zh-HK": "香港",
+        "zh-CN": "香港",
+        "en": "Hong Kong"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "gba-link",
+      "name": {
+        "zh-HK": "跨境融合",
+        "zh-CN": "跨境融合",
+        "en": "Cross-border"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "guangzhou-west",
+      "faction": "prd-inland",
+      "annexedYear": null,
+      "d": "M27 -80.2L470.7 -78L470.7 331.1L23.1 329Z",
+      "label": {
+        "x": 216.3,
+        "y": 79.6
+      },
+      "note": {
+        "zh-HK": "廣州為華南行政交通中心，與珠三角西岸聯通海外市場。",
+        "zh-CN": "广州为华南行政交通中心，与珠三角西岸联通海外市场。",
+        "en": "Guangzhou anchored transport and administration across the western delta."
+      },
+      "name": {
+        "zh-HK": "廣州與西岸",
+        "zh-CN": "广州与西岸",
+        "en": "Guangzhou"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "dongguan-east",
+      "faction": "prd-inland",
+      "annexedYear": null,
+      "d": "M470.7 -78L932.4 -80.5L936.7 328.7L470.7 331.1Z",
+      "label": {
+        "x": 722.1,
+        "y": 79.6
+      },
+      "note": {
+        "zh-HK": "東莞等珠三角東岸地區承接港商設廠與製造工序北移。",
+        "zh-CN": "东莞等珠三角东岸地区承接港商设厂与制造工序北移。",
+        "en": "Dongguan and the eastern delta absorbed manufacturing orders from Hong Kong."
+      },
+      "name": {
+        "zh-HK": "東莞與東岸",
+        "zh-CN": "东莞与东岸",
+        "en": "Dongguan"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "shenzhen-sez",
+      "faction": "sez",
+      "annexedYear": null,
+      "d": "M556 331L805.7 329.8L806.1 382.6L556.1 383.8Z",
+      "label": {
+        "x": 745,
+        "y": 353.3
+      },
+      "note": {
+        "zh-HK": "1980 年深圳設立經濟特區，鄰近香港便於引進資金、機器與管理經驗。",
+        "zh-CN": "1980 年深圳设立经济特区，邻近香港便于引进资金、机器与管理经验。",
+        "en": "Named a Special Economic Zone in 1980 right across from Hong Kong."
+      },
+      "name": {
+        "zh-HK": "深圳特區",
+        "zh-CN": "深圳特区",
+        "en": "Shenzhen"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "zhuhai-macao",
+      "faction": "sez",
+      "annexedYear": null,
+      "d": "M357.9 390.4L513.4 390.5L513.6 519.2L357.6 519.1Z",
+      "label": {
+        "x": 385.2,
+        "y": 489.4
+      },
+      "note": {
+        "zh-HK": "1980 年珠海設經濟特區；汕頭、廈門特區位於本圖東界以外。",
+        "zh-CN": "1980 年珠海设经济特区；汕头、厦门特区位于本图东界以外。",
+        "en": "Named an SEZ in 1980 alongside Shenzhen (Shantou and Xiamen lie east)."
+      },
+      "name": {
+        "zh-HK": "珠海特區",
+        "zh-CN": "珠海特区",
+        "en": "Zhuhai"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "hongkong-sar",
+      "faction": "hongkong",
+      "annexedYear": null,
+      "d": "M568.3 383.8L775.6 382.8L776.4 488.4L568.5 489.4Z",
+      "label": {
+        "x": 825,
+        "y": 461.7
+      },
+      "note": {
+        "zh-HK": "1984 年簽署《中英聯合聲明》，1990 年通過《基本法》，1997 年 7 月 1 日香港特別行政區成立。",
+        "zh-CN": "1984 年签署《中英联合声明》，1990 年通过《基本法》，1997 年 7 月 1 日香港特别行政区成立。",
+        "en": "1984 Joint Declaration, 1990 Basic Law, and 1 July 1997 HKSAR under “One Country, Two Systems”."
+      },
+      "name": {
+        "zh-HK": "香港特區",
+        "zh-CN": "香港特区",
+        "en": "Hong Kong"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "guangzhou",
+      "faction": "prd-inland",
+      "name": {
+        "zh-HK": "廣州",
+        "zh-CN": "广州",
+        "en": "Guangzhou"
+      },
+      "lon": 113.26,
+      "lat": 23.13,
+      "x": 391.8,
+      "y": 162.8,
+      "label": {
+        "dx": 18,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "華南貿易與交通樞紐。",
+        "zh-CN": "华南贸易与交通枢纽。",
+        "en": "Major South China transport and trade hub."
+      },
+      "territoryId": "guangzhou-west",
+      "phases": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "dongguan",
+      "faction": "prd-inland",
+      "name": {
+        "zh-HK": "東莞",
+        "zh-CN": "东莞",
+        "en": "Dongguan"
+      },
+      "lon": 113.75,
+      "lat": 23.02,
+      "x": 540.6,
+      "y": 199.1,
+      "label": {
+        "dx": 18,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "珠三角「後廠」重要加工製造城市。",
+        "zh-CN": "珠三角“后厂”重要加工制造城市。",
+        "en": "Key PRD manufacturing centre in “Back Factory”."
+      },
+      "territoryId": "dongguan-east",
+      "phases": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "shenzhen",
+      "faction": "sez",
+      "name": {
+        "zh-HK": "深圳",
+        "zh-CN": "深圳",
+        "en": "Shenzhen"
+      },
+      "lon": 114.06,
+      "lat": 22.54,
+      "x": 635.3,
+      "y": 357.2,
+      "label": {
+        "dx": -18,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "1980 年經濟特區，緊鄰香港。",
+        "zh-CN": "1980 年经济特区，紧邻香港。",
+        "en": "1980 SEZ directly bordering Hong Kong."
+      },
+      "territoryId": "shenzhen-sez",
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "zhuhai",
+      "faction": "sez",
+      "name": {
+        "zh-HK": "珠海",
+        "zh-CN": "珠海",
+        "en": "Zhuhai"
+      },
+      "lon": 113.57,
+      "lat": 22.27,
+      "x": 486,
+      "y": 446.6,
+      "label": {
+        "dx": 18,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "1980 年經濟特區及 2018 年港珠澳大橋西岸落腳點。",
+        "zh-CN": "1980 年经济特区及 2018 年港珠澳大桥西岸落脚点。",
+        "en": "1980 SEZ and western landing of the 2018 HZMB."
+      },
+      "territoryId": "zhuhai-macao",
+      "phases": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "hongkong",
+      "faction": "hongkong",
+      "name": {
+        "zh-HK": "香港",
+        "zh-CN": "香港",
+        "en": "Hong Kong"
+      },
+      "lon": 114.17,
+      "lat": 22.28,
+      "x": 669.2,
+      "y": 442.9,
+      "label": {
+        "dx": 18,
+        "dy": 24
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 24
+      },
+      "note": {
+        "zh-HK": "「前店」接單融資與航運中心；1997 年成立特區。",
+        "zh-CN": "“前店”接单融资与航运中心；1997 年成立特区。",
+        "en": "“Front Shop” finance & shipping hub; HKSAR established 1997."
+      },
+      "territoryId": "hongkong-sar",
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "sez-1980",
+      "year": 1980,
+      "yearLabel": {
+        "zh-HK": "1978–1980 年",
+        "zh-CN": "1978–1980 年",
+        "en": "1978–1980"
+      },
+      "stepLabel": {
+        "zh-HK": "經濟特區",
+        "zh-CN": "经济特区",
+        "en": "1978–1980"
+      },
+      "balanceNote": {
+        "zh-HK": "1978 年轉向經濟建設，農村家庭聯產承包；1980 年設深圳珠海等特區。",
+        "zh-CN": "1978 年转向经济建设，农村家庭联产承包；1980 年设深圳珠海等特区。",
+        "en": "1978 shift to economy; 1980 Shenzhen & Zhuhai SEZs."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1978 年改革開放與 1980 年經濟特區",
+        "zh-CN": "1978 年改革开放与 1980 年经济特区",
+        "en": "Reform & Opening (1978) and 1980 SEZs"
+      },
+      "summary": {
+        "zh-HK": "1978 年十一屆三中全會轉向經濟建設。農村推行家庭聯產承包責任制；1980 年深圳、珠海（及圖東的汕頭、廈門）設立經濟特區，試行吸引外資、技術與管理辦法。",
+        "zh-CN": "1978 年十一届三中全会转向经济建设。农村推行家庭联产承包责任制；1980 年深圳、珠海（及图东的汕头、厦门）设立经济特区，试行吸引外资、技术与管理办法。",
+        "en": "The 1978 Third Plenum shifted focus to economic development, rural household contracts, and in 1980 four Special Economic Zones—Shenzhen and Zhuhai here (Shantou and Xiamen east)."
+      },
+      "keyTakeaway": {
+        "zh-HK": "「改革」調整管理機制，「開放」引進外部資金、技術與市場。",
+        "zh-CN": "“改革”调整管理机制，“开放”引进外部资金、技术与市场。",
+        "en": "Reform changed domestic incentives; opening invited outside capital and trade."
+      },
+      "ownership": {
+        "guangzhou-west": "prd-inland",
+        "dongguan-east": "prd-inland",
+        "shenzhen-sez": "sez",
+        "zhuhai-macao": "sez",
+        "hongkong-sar": "hongkong"
+      },
+      "arrows": [
+        {
+          "id": "hk-sz-1980",
+          "from": [
+            669.2,
+            442.9
+          ],
+          "to": [
+            635.3,
+            357.2
+          ],
+          "controlPoint": [
+            631.8,
+            408.1
+          ],
+          "label": {
+            "zh-HK": "港資北上",
+            "zh-CN": "港资北上",
+            "en": "HK capital"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 562,
+            "y": 392
+          },
+          "labelPosEn": {
+            "x": 558,
+            "y": 392
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "shenzhen",
+        "zhuhai",
+        "hongkong"
+      ],
+      "relatedFigures": [
+        "deng-xiaoping",
+        "henry-fok"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "front-shop-1980s",
+      "year": 1985,
+      "yearLabel": {
+        "zh-HK": "1980s–1990s 年",
+        "zh-CN": "1980s–1990s 年",
+        "en": "1980s–1990s"
+      },
+      "stepLabel": {
+        "zh-HK": "前店後廠",
+        "zh-CN": "前店后厂",
+        "en": "Front/Back"
+      },
+      "balanceNote": {
+        "zh-HK": "香港接單設計融資付運，東莞深圳廠房生產，形成「前店後廠」分工。",
+        "zh-CN": "香港接单设计融资付运，东莞深圳厂房生产，形成“前店后厂”分工。",
+        "en": "Hong Kong handles orders & finance; PRD factories manufacture."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "香港與珠三角的「前店後廠」分工",
+        "zh-CN": "香港与珠三角的“前店后厂”分工",
+        "en": "“Front Shop, Back Factory” across Hong Kong and the PRD"
+      },
+      "summary": {
+        "zh-HK": "港商在深圳、東莞等地設廠，香港負責接單、設計、融資與付運，珠三角提供廠房與勞動力，形成「前店後廠」。兩地互惠共贏，但部分製造工序北移亦令本地工人須轉職。",
+        "zh-CN": "港商在深圳、东莞等地设厂，香港负责接单、设计、融资与付运，珠三角提供厂房与劳动力，形成“前店后厂”。两地互惠共赢，但部分制造工序北移亦令本地工人须转职。",
+        "en": "Hong Kong offices handled design, orders, finance and shipping while Shenzhen and Dongguan factories produced the goods—boosting trade while shifting HK factory jobs toward services."
+      },
+      "keyTakeaway": {
+        "zh-HK": "跨境分工提升生產與轉口效率，同時改變香港就業結構。",
+        "zh-CN": "跨境分工提升生产与转口效率，同时改变香港就业结构。",
+        "en": "Regional division raised trade volume and reshaped Hong Kong’s workforce."
+      },
+      "ownership": {
+        "guangzhou-west": "prd-inland",
+        "dongguan-east": "gba-link",
+        "shenzhen-sez": "gba-link",
+        "zhuhai-macao": "sez",
+        "hongkong-sar": "hongkong"
+      },
+      "arrows": [
+        {
+          "id": "hk-dg-1985",
+          "from": [
+            669.2,
+            442.9
+          ],
+          "to": [
+            540.6,
+            199.1
+          ],
+          "controlPoint": [
+            585.4,
+            331.3
+          ],
+          "label": {
+            "zh-HK": "前店後廠",
+            "zh-CN": "前店后厂",
+            "en": "Orders north"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 540,
+            "y": 312
+          },
+          "labelPosEn": {
+            "x": 538,
+            "y": 312
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "hongkong",
+        "shenzhen",
+        "dongguan",
+        "guangzhou"
+      ],
+      "relatedFigures": [
+        "deng-xiaoping",
+        "henry-fok"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "handover-1997",
+      "year": 1997,
+      "yearLabel": {
+        "zh-HK": "1982–1997 年",
+        "zh-CN": "1982–1997 年",
+        "en": "1982–1997"
+      },
+      "stepLabel": {
+        "zh-HK": "基本法與回歸",
+        "zh-CN": "基本法与回归",
+        "en": "1984–1997"
+      },
+      "balanceNote": {
+        "zh-HK": "1984 聯合聲明、1990《基本法》、1997 年 7 月 1 日成立香港特區。",
+        "zh-CN": "1984 联合声明、1990《基本法》、1997 年 7 月 1 日成立香港特区。",
+        "en": "1984 Joint Declaration, 1990 Basic Law, 1997 HKSAR established."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1984 聲明、1990《基本法》與 1997 香港回歸",
+        "zh-CN": "1984 声明、1990《基本法》与 1997 香港回归",
+        "en": "Joint Declaration (1984), Basic Law (1990) and 1997"
+      },
+      "summary": {
+        "zh-HK": "因 1898 年新界租期將於 1997 年屆滿，1982 年中英展開談判，1984 年簽署《中英聯合聲明》，1990 年全國人大通過《基本法》。1997 年 7 月 1 日香港特區成立，實行「一國兩制」。",
+        "zh-CN": "因 1898 年新界租期将于 1997 年届满，1982 年中英展开谈判，1984 年签署《中英联合声明》，1990 年全国人大通过《基本法》。1997 年 7 月 1 日香港特区成立，实行“一国两制”。",
+        "en": "With the 1898 New Territories lease expiring in 1997, talks opened in 1982. The 1984 Joint Declaration and 1990 Basic Law anchored “One Country, Two Systems” when the HKSAR began on 1 July 1997."
+      },
+      "keyTakeaway": {
+        "zh-HK": "區分三個年份：1984 協議、1990 憲制法律、1997 主權回歸。",
+        "zh-CN": "区分三个年份：1984 协议、1990 宪制法律、1997 主权回归。",
+        "en": "Keep the three milestones clear: 1984 declaration, 1990 law, 1997 handover."
+      },
+      "ownership": {
+        "guangzhou-west": "prd-inland",
+        "dongguan-east": "gba-link",
+        "shenzhen-sez": "gba-link",
+        "zhuhai-macao": "sez",
+        "hongkong-sar": "gba-link"
+      },
+      "arrows": [
+        {
+          "id": "sz-hk-1997",
+          "from": [
+            635.3,
+            357.2
+          ],
+          "to": [
+            669.2,
+            442.9
+          ],
+          "controlPoint": [
+            629.9,
+            408.9
+          ],
+          "label": {
+            "zh-HK": "一國兩制",
+            "zh-CN": "一国两制",
+            "en": "1997 HKSAR"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 562,
+            "y": 392
+          },
+          "labelPosEn": {
+            "x": 558,
+            "y": 392
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "hongkong",
+        "shenzhen"
+      ],
+      "relatedFigures": [
+        "deng-xiaoping",
+        "margaret-thatcher",
+        "murray-maclehose",
+        "tung-chee-hwa"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "wto-2001",
+      "year": 2001,
+      "yearLabel": {
+        "zh-HK": "2001 年",
+        "zh-CN": "2001 年",
+        "en": "2001"
+      },
+      "stepLabel": {
+        "zh-HK": "加入世貿",
+        "zh-CN": "加入世贸",
+        "en": "2001 WTO"
+      },
+      "balanceNote": {
+        "zh-HK": "2001 年加入世界貿易組織，關稅更可預測，並更多參與多邊外交與維和。",
+        "zh-CN": "2001 年加入世界贸易组织，关税更可预测，并更多参与多边外交与维和。",
+        "en": "WTO entry (2001) brought common trade rules and multilateral engagement."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "2001 年加入世界貿易組織與多邊貿易",
+        "zh-CN": "2001 年加入世界贸易组织与多边贸易",
+        "en": "Joining the WTO (2001) and multilateral trade"
+      },
+      "summary": {
+        "zh-HK": "2001 年中國加入世界貿易組織，承諾按共同規則降低部分關稅與開放市場。海外買家更容易估算進口成本，工廠訂單與香港轉口航運進一步擴大，但企業也面對更多競爭。",
+        "zh-CN": "2001 年中国加入世界贸易组织，承诺按共同规则降低部分关税与开放市场。海外买家更容易估算进口成本，工厂订单与香港转口航运进一步扩大，但企业也面对更多竞争。",
+        "en": "WTO membership in 2001 set predictable tariff rules, boosting orders for PRD factories and Hong Kong’s shipping and financial services while raising competition."
+      },
+      "keyTakeaway": {
+        "zh-HK": "共同貿易規則令長途訂單風險降低，推動雙邊與多邊合作。",
+        "zh-CN": "共同贸易规则令长途订单风险降低，推动双边与多边合作。",
+        "en": "Shared rules reduced trade uncertainty and expanded global supply links."
+      },
+      "ownership": {
+        "guangzhou-west": "gba-link",
+        "dongguan-east": "gba-link",
+        "shenzhen-sez": "gba-link",
+        "zhuhai-macao": "gba-link",
+        "hongkong-sar": "gba-link"
+      },
+      "arrows": [
+        {
+          "id": "dg-hk-2001",
+          "from": [
+            540.6,
+            199.1
+          ],
+          "to": [
+            669.2,
+            442.9
+          ],
+          "controlPoint": [
+            585.4,
+            331.3
+          ],
+          "label": {
+            "zh-HK": "世貿出口",
+            "zh-CN": "世贸出口",
+            "en": "Global exports"
+          },
+          "kind": "sea",
+          "labelPos": {
+            "x": 540,
+            "y": 312
+          },
+          "labelPosEn": {
+            "x": 538,
+            "y": 312
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "guangzhou",
+        "dongguan",
+        "shenzhen",
+        "hongkong"
+      ],
+      "relatedFigures": [
+        "deng-xiaoping",
+        "tung-chee-hwa"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "hzmb-2018",
+      "year": 2018,
+      "yearLabel": {
+        "zh-HK": "1997–2018 年",
+        "zh-CN": "1997–2018 年",
+        "en": "1997–2018"
+      },
+      "stepLabel": {
+        "zh-HK": "跨境大橋與民生",
+        "zh-CN": "跨境大桥与民生",
+        "en": "1997–2018"
+      },
+      "balanceNote": {
+        "zh-HK": "經歷亞洲金融風暴與 2003 沙士後，2018 年港珠澳大橋直接連通珠江口東西兩岸。",
+        "zh-CN": "经历亚洲金融风暴与 2003 沙士后，2018 年港珠澳大桥直接连通珠江口东西两岸。",
+        "en": "2018 HZMB links Hong Kong directly with Zhuhai and Macao."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "2018 年港珠澳大橋與票證退場的民生變遷",
+        "zh-CN": "2018 年港珠澳大桥与票证退场的民生变迁",
+        "en": "HZMB (2018) and changing daily life"
+      },
+      "summary": {
+        "zh-HK": "特區經歷金融風暴與 2003 年沙士後維持金融航運優勢。內地方面，糧布票證隨供應增加逐步退出，商品房與高鐵普及；2018 年港珠澳大橋通車，直接連通香港與珠江口西岸。",
+        "zh-CN": "特区经历金融风暴与 2003 年沙士后维持金融航运优势。内地方面，粮布票证随供应增加逐步退出，商品房与高铁普及；2018 年港珠澳大桥通车，直接连通香港与珠江口西岸。",
+        "en": "After the Asian financial crisis and 2003 SARS, Hong Kong kept its hub role. Mainland rationing coupons phased out as markets grew, and in 2018 the Hong Kong–Zhuhai–Macao Bridge directly linked both banks of the estuary."
+      },
+      "keyTakeaway": {
+        "zh-HK": "基建連通與市場供應同時改變衣食住行，但不同家庭感受仍有差異。",
+        "zh-CN": "基建连通与市场供应同时改变衣食住行，但不同家庭感受仍有差异。",
+        "en": "Cross-border links and rising supply reshaped daily life across income groups."
+      },
+      "ownership": {
+        "guangzhou-west": "gba-link",
+        "dongguan-east": "gba-link",
+        "shenzhen-sez": "gba-link",
+        "zhuhai-macao": "gba-link",
+        "hongkong-sar": "gba-link"
+      },
+      "arrows": [
+        {
+          "id": "hk-zh-2018",
+          "from": [
+            669.2,
+            442.9
+          ],
+          "to": [
+            486,
+            446.6
+          ],
+          "controlPoint": [
+            577.1,
+            420.8
+          ],
+          "label": {
+            "zh-HK": "港珠澳大橋",
+            "zh-CN": "港珠澳大桥",
+            "en": "HZMB 2018"
+          },
+          "kind": "sea",
+          "labelPos": {
+            "x": 560,
+            "y": 492
+          },
+          "labelPosEn": {
+            "x": 560,
+            "y": 492
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "hongkong",
+        "zhuhai",
+        "shenzhen"
+      ],
+      "relatedFigures": [
+        "tung-chee-hwa",
+        "henry-fok"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

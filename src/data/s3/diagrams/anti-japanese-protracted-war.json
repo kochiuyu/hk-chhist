@@ -1,0 +1,228 @@
+{
+  "id": "anti-japanese-protracted-war",
+  "grade": "s3",
+  "topicId": "anti-japanese-war",
+  "periodId": "republic-of-china",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "抗日戰爭示意",
+    "zh-CN": "抗日战争示意",
+    "en": "Anti-Japanese War"
+  },
+  "title": {
+    "zh-HK": "持久抗戰兩大戰場與香港淪陷營救圖",
+    "zh-CN": "持久抗战两大战场与香港沦陷营救图",
+    "en": "Protracted Resistance and Occupied Hong Kong (1931–1945)"
+  },
+  "subtitle": {
+    "zh-HK": "對照九一八與七七事變的升級過程、正面與敵後配合，以及香港「三年零八個月」的配給與營救。",
+    "zh-CN": "对照九一八与七七事变的升级过程、正面与敌后配合，以及香港“三年零八个月”的配给与营救。",
+    "en": "Compare the escalation from 1931 to 1937, regular and guerrilla fronts, and Hong Kong under occupation (1941–1945)."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按中三課文整理抗日戰爭與日佔香港重點，屬教學示意。",
+    "zh-CN": "此图按中三课文整理抗日战争与日占香港重点，属教学示意。",
+    "en": "This teaching schematic follows the S3 lesson on the Anti-Japanese War and Hong Kong’s occupation."
+  },
+  "nodes": [
+    {
+      "id": "sept-18",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 36, "y": 24, "w": 424, "h": 76,
+      "label": { "zh-HK": "1931 九一八事變（局部侵略）", "zh-CN": "1931 九一八事变（局部侵略）", "en": "1931 Sept 18 (Regional)" },
+      "sublabel": { "zh-HK": "佔領東北 · 1932「滿洲國」", "zh-CN": "占领东北 · 1932“满洲国”", "en": "Manchuria seized · puppet state" },
+      "note": {
+        "zh-HK": "日本關東軍在瀋陽附近炸毀鐵路嫁禍中國，迅速佔領東北，1932 年扶植「滿洲國」。",
+        "zh-CN": "日本关东军在沈阳附近炸毁铁路嫁祸中国，迅速占领东北，1932 年扶植“满洲国”。",
+        "en": "Japan’s Kwantung Army sabotaged track near Shenyang, seized Manchuria, and set up puppet “Manchukuo”."
+      }
+    },
+    {
+      "id": "july-7",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 500, "y": 24, "w": 424, "h": 76,
+      "label": { "zh-HK": "1937 七七事變（全面抗戰）", "zh-CN": "1937 七七事变（全面抗战）", "en": "1937 July 7 (Full-Scale War)" },
+      "sublabel": { "zh-HK": "盧溝橋 · 南京大屠殺 · 遷重慶", "zh-CN": "卢沟桥 · 南京大屠杀 · 迁重庆", "en": "Lugouqiao · Nanjing · Chongqing" },
+      "note": {
+        "zh-HK": "1937 年 7 月盧溝橋交火後戰火擴至上海、南京，日軍犯下南京大屠殺；國民政府與工廠學校西遷內地。",
+        "zh-CN": "1937 年 7 月卢沟桥交火后战火扩至上海、南京，日军犯下南京大屠杀；国民政府与工厂学校西迁内地。",
+        "en": "After Lugouqiao, fighting hit Shanghai and Nanjing (Massacre); government, factories and schools moved inland."
+      }
+    },
+    {
+      "id": "frontline",
+      "kind": "card",
+      "tone": "jade",
+      "x": 36, "y": 158, "w": 276, "h": 92,
+      "label": { "zh-HK": "正面戰場阻擊", "zh-CN": "正面战场阻击", "en": "Frontline Armies" },
+      "sublabel": { "zh-HK": "以空間換取時間", "zh-CN": "以空间换取时间", "en": "space traded for time" },
+      "note": {
+        "zh-HK": "國民政府軍隊在正面戰場大規模抵抗，拖延日軍推進，為後方重組與國際局勢變化爭取時間。",
+        "zh-CN": "国民政府军队在正面战场大规模抵抗，拖延日军推进，为后方重组与国际局势变化争取时间。",
+        "en": "Regular armies fought large battles to slow Japanese advances and preserve the interior rear."
+      }
+    },
+    {
+      "id": "guerrilla",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 342, "y": 158, "w": 276, "h": 92,
+      "label": { "zh-HK": "敵後游擊破壞", "zh-CN": "敌后游击破坏", "en": "Guerrilla Forces" },
+      "sublabel": { "zh-HK": "襲擊交通補給線", "zh-CN": "袭击交通补给线", "en": "disrupt railways & supply" },
+      "note": {
+        "zh-HK": "中共領導的部隊等在敵後進行游擊戰，突襲鐵路與補給後迅速撤離，消耗日軍兵力。",
+        "zh-CN": "中共领导的部队等在敌后进行游击战，突袭铁路与补给后迅速撤离，消耗日军兵力。",
+        "en": "Behind enemy lines, guerrillas struck railways and supply columns, tying down Japanese troops."
+      }
+    },
+    {
+      "id": "inland-move",
+      "kind": "card",
+      "tone": "paper",
+      "x": 648, "y": 158, "w": 276, "h": 92,
+      "label": { "zh-HK": "工廠學校內遷", "zh-CN": "工厂学校内迁", "en": "Inland Relocation" },
+      "sublabel": { "zh-HK": "重慶陪都 · 延續生產", "zh-CN": "重庆陪都 · 延续生产", "en": "keep output & learning alive" },
+      "note": {
+        "zh-HK": "沿海工廠與大學遷往重慶等大後方，維持戰時物資生產、教育與醫療運作。",
+        "zh-CN": "沿海工厂与大学迁往重庆等大后方，维持战时物资生产、教育与医疗运作。",
+        "en": "Moving factories and universities inland kept production, training and schooling running."
+      }
+    },
+    {
+      "id": "hk-ration",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 86, "y": 312, "w": 368, "h": 88,
+      "label": { "zh-HK": "香港淪陷與物資配給", "zh-CN": "香港沦陷与物资配给", "en": "HK Fall & Rationing" },
+      "sublabel": { "zh-HK": "1941.12.25 淪陷 · 三年零八個月", "zh-CN": "1941.12.25 沦陷 · 三年零八个月", "en": "Dec 1941 · 3 yrs 8 mos" },
+      "note": {
+        "zh-HK": "1941 年 12 月 8 日日軍攻港，25 日淪陷。日軍統制糧食，居民須憑證按配額領米，生活艱難。",
+        "zh-CN": "1941 年 12 月 8 日日军攻港，25 日沦陷。日军统制粮食，居民须凭证按配额领米，生活艰难。",
+        "en": "Hong Kong fell on 25 Dec 1941. Strict Japanese controls forced residents to queue for rice quotas."
+      }
+    },
+    {
+      "id": "hk-brigade",
+      "kind": "card",
+      "tone": "jade",
+      "x": 506, "y": 312, "w": 368, "h": 88,
+      "label": { "zh-HK": "港九大隊／東江縱隊", "zh-CN": "港九大队／东江纵队", "en": "HK–Kowloon Brigade" },
+      "sublabel": { "zh-HK": "傳情報 · 護送文化人與盟軍", "zh-CN": "传情报 · 护送文化人与盟军", "en": "East River Column rescues" },
+      "note": {
+        "zh-HK": "抗日游擊隊利用山路村落聯絡網傳遞情報，並護送文化人士與盟軍飛行員脫險；後編入東江縱隊。",
+        "zh-CN": "抗日游击队利用山路村落联络网传递情报，并护送文化人士与盟军飞行员脱险；后编入东江纵队。",
+        "en": "Using mountain paths and village ties, local fighters passed intelligence and rescued writers and Allied airmen."
+      }
+    },
+    {
+      "id": "victory-un",
+      "kind": "band",
+      "tone": "ink",
+      "x": 96, "y": 446, "w": 768, "h": 78,
+      "label": { "zh-HK": "1945 勝利：香港重光 · 台灣接管 · 聯合國安理會常任理事國", "zh-CN": "1945 胜利：香港重光 · 台湾接管 · 联合国安理会常任理事国", "en": "1945 Victory · HK liberated · Taiwan restored · UN seat" },
+      "sublabel": { "zh-HK": "太平洋戰爭盟國合作加速戰局終結", "zh-CN": "太平洋战争盟国合作加速战局终结", "en": "Allied cooperation lifted China’s post-war standing" },
+      "note": {
+        "zh-HK": "1945 年 8 月日本投降，香港重光、台灣由中華民國政府接管，中國成為聯合國創始會員國。",
+        "zh-CN": "1945 年 8 月日本投降，香港重光、台湾由中华民国政府接管，中国成为联合国创始会员国。",
+        "en": "Surrender in August 1945 ended occupation, restored Taiwan, and made China a permanent UN Security Council member."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-31-37", "from": "sept-18", "to": "july-7", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-37-fr", "from": "july-7", "to": "frontline", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 128 },
+    { "id": "e-37-gu", "from": "july-7", "to": "guerrilla", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 128 },
+    { "id": "e-37-in", "from": "july-7", "to": "inland-move", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 128 },
+    { "id": "e-fr-gu", "from": "frontline", "to": "guerrilla", "route": "straight", "style": "dashed", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-hk-br", "from": "hk-ration", "to": "hk-brigade", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-br-vn", "from": "hk-brigade", "to": "victory-un", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 424 }
+  ],
+  "modes": [
+    {
+      "id": "war-strategy",
+      "label": { "zh-HK": "持久戰兩大戰場", "zh-CN": "持久战两大战场", "en": "Protracted war" },
+      "steps": [
+        {
+          "id": "step-escalate",
+          "label": { "zh-HK": "1. 由東北到全國", "zh-CN": "1. 由东北到全国", "en": "1. 1931 to 1937" },
+          "summary": {
+            "zh-HK": "比較 1931 年九一八局部侵略與 1937 年七七事變全面戰火，戰區由東北擴至華東與全國。",
+            "zh-CN": "比较 1931 年九一八局部侵略与 1937 年七七事变全面战火，战区由东北扩至华东与全国。",
+            "en": "Contrast 1931’s regional seizure of Manchuria with the full-scale nationwide war of 1937."
+          },
+          "takeaway": {
+            "zh-HK": "兩次事變相隔六年，侵華範圍與傷亡規模截然不同。",
+            "zh-CN": "两次事变相隔六年，侵华范围与伤亡规模截然不同。",
+            "en": "Six years turned regional seizure into total war."
+          },
+          "visibleNodes": ["sept-18", "july-7", "frontline", "guerrilla", "inland-move", "victory-un"],
+          "highlightNodes": ["sept-18", "july-7"],
+          "visibleEdges": ["e-31-37", "e-37-fr", "e-37-gu", "e-37-in", "e-fr-gu"],
+          "highlightEdges": ["e-31-37"]
+        },
+        {
+          "id": "step-fronts",
+          "label": { "zh-HK": "2. 正面、敵後與內遷", "zh-CN": "2. 正面、敌后与内迁", "en": "2. Fronts & rear" },
+          "summary": {
+            "zh-HK": "正面阻擊、敵後游擊破壞補給線與工廠學校內遷互相配合，成功拖長戰局。",
+            "zh-CN": "正面阻击、敌后游击破坏补给线与工厂学校内迁互相配合，成功拖长战局。",
+            "en": "Frontline defence, guerrilla raids and inland relocation worked together to sustain endurance."
+          },
+          "takeaway": {
+            "zh-HK": "持久戰靠空間、補給線干擾與後方生產三方支撐。",
+            "zh-CN": "持久战靠空间、补给线干扰与后方生产三方支撑。",
+            "en": "Endurance relied on fronts, logistics disruption and rear output."
+          },
+          "visibleNodes": ["sept-18", "july-7", "frontline", "guerrilla", "inland-move", "victory-un"],
+          "highlightNodes": ["frontline", "guerrilla", "inland-move"],
+          "visibleEdges": ["e-31-37", "e-37-fr", "e-37-gu", "e-37-in", "e-fr-gu"],
+          "highlightEdges": ["e-37-fr", "e-37-gu", "e-37-in", "e-fr-gu"]
+        }
+      ]
+    },
+    {
+      "id": "wartime-hk",
+      "label": { "zh-HK": "香港淪陷與勝利", "zh-CN": "香港沦陷与胜利", "en": "Hong Kong & 1945" },
+      "steps": [
+        {
+          "id": "step-hk",
+          "label": { "zh-HK": "1. 配給與游擊營救", "zh-CN": "1. 配给与游击营救", "en": "1. Occupation & rescue" },
+          "summary": {
+            "zh-HK": "1941 年聖誕香港淪陷後糧食配給嚴格；港九大隊／東江縱隊利用山路村落傳情報並營救人員。",
+            "zh-CN": "1941 年圣诞香港沦陷后粮食配给严格；港九大队／东江纵队利用山路村落传情报并营救人员。",
+            "en": "Under rationing, local fighters used mountain routes to pass intelligence and rescue people."
+          },
+          "takeaway": {
+            "zh-HK": "民間日常生存困境與秘密抗日行動同時發生。",
+            "zh-CN": "民间日常生存困境与秘密抗日行动同时发生。",
+            "en": "Rationing hardships ran alongside quiet local resistance."
+          },
+          "visibleNodes": ["hk-ration", "hk-brigade", "victory-un"],
+          "highlightNodes": ["hk-ration", "hk-brigade"],
+          "visibleEdges": ["e-hk-br", "e-br-vn"],
+          "highlightEdges": ["e-hk-br"]
+        },
+        {
+          "id": "step-1945",
+          "label": { "zh-HK": "2. 1945 勝利與地位", "zh-CN": "2. 1945 胜利与地位", "en": "2. 1945 & UN role" },
+          "summary": {
+            "zh-HK": "1945 年 8 月日本投降，香港重光，台灣由中華民國政府接管，中國成為聯合國創始會員國。",
+            "zh-CN": "1945 年 8 月日本投降，香港重光，台湾由中华民国政府接管，中国成为联合国创始会员国。",
+            "en": "Victory in 1945 liberated Hong Kong, restored Taiwan and lifted China’s international standing."
+          },
+          "takeaway": {
+            "zh-HK": "國際合作與長期抗戰共同改寫了戰後東亞格局。",
+            "zh-CN": "国际合作与长期抗战共同改写了战后东亚格局。",
+            "en": "Victory reshaped post-war East Asia and global institutions."
+          },
+          "visibleNodes": ["hk-ration", "hk-brigade", "victory-un"],
+          "highlightNodes": ["victory-un"],
+          "visibleEdges": ["e-hk-br", "e-br-vn"],
+          "highlightEdges": ["e-br-vn"]
+        }
+      ]
+    }
+  ]
+}

@@ -38,6 +38,12 @@ const simIds = [
   'qing-multiethnic-consolidation',
   'opium-wars-hong-kong-treaties',
   'late-qing-reforms-network',
+  'xinhai-may-fourth',
+  'kmt-cpc-long-march',
+  'anti-japanese-war-front',
+  'civil-war-cross-strait',
+  'prc-founding-diplomacy-hk',
+  'reform-opening-prd-hk',
 ];
 
 const locales = [
@@ -80,6 +86,12 @@ const keyShots = {
   'qing-multiethnic-consolidation': [0, 2, 4],
   'opium-wars-hong-kong-treaties': [0, 2, 4],
   'late-qing-reforms-network': [0, 2, 4],
+  'xinhai-may-fourth': [0, 2, 4],
+  'kmt-cpc-long-march': [0, 2, 4],
+  'anti-japanese-war-front': [0, 2, 4],
+  'civil-war-cross-strait': [0, 2, 4],
+  'prc-founding-diplomacy-hk': [0, 2, 4],
+  'reform-opening-prd-hk': [0, 2, 4],
 };
 
 // Pure-Node polygon geometry helpers for territory self-intersection and overlap checks.

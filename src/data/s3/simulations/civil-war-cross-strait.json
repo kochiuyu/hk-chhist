@@ -1,0 +1,871 @@
+{
+  "id": "civil-war-cross-strait",
+  "grade": "s3",
+  "topicId": "civil-war",
+  "periodId": "republic-of-china",
+  "baseMapId": "eurasia-silk-road",
+  "showPasses": false,
+  "homeFactionId": "cpc",
+  "balanceMode": "conflict",
+  "balanceTitle": {
+    "zh-HK": "形勢逆轉",
+    "zh-CN": "形势逆转",
+    "en": "Civil war balance"
+  },
+  "title": {
+    "zh-HK": "國共內戰、三大戰役與兩岸分治",
+    "zh-CN": "国共内战、三大战役与两岸分治",
+    "en": "The Chinese Civil War and Cross-Strait Division"
+  },
+  "subtitle": {
+    "zh-HK": "公元 1945–1949 年｜從重慶談判、三大戰役到中華人民共和國成立與遷台",
+    "zh-CN": "公元 1945–1949 年｜从重庆谈判、三大战役到中华人民共和国成立与迁台",
+    "en": "1945–1949 · From Chongqing talks to the Three Campaigns and 1949"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，政區方塊與路線只標示相對位置與走向，並非精確古界或軍線。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，政区方块与路线只标示相对位置与走向，并非精确古界或军线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Region zones and routes show relative locations and directions, not exact frontlines or borders."
+  },
+  "openingLabel": {
+    "zh-HK": "1945 年",
+    "zh-CN": "1945 年",
+    "en": "1945"
+  },
+  "unifiedNote": {
+    "zh-HK": "1949 年 10 月中華人民共和國成立，12 月中華民國政府遷台北，大批居民南遷香港。",
+    "zh-CN": "1949 年 10 月中华人民共和国成立，12 月中华民国政府迁台北，大批居民南迁香港。",
+    "en": "The PRC was founded in October 1949; the ROC government moved to Taipei in December as many moved to Hong Kong."
+  },
+  "factions": [
+    {
+      "id": "kmt",
+      "name": {
+        "zh-HK": "國民黨政府",
+        "zh-CN": "国民党政府",
+        "en": "KMT Govt"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "cpc",
+      "name": {
+        "zh-HK": "中共／解放軍",
+        "zh-CN": "中共／解放军",
+        "en": "CPC / PLA"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "hk-refuge",
+      "name": {
+        "zh-HK": "南來香港",
+        "zh-CN": "南来香港",
+        "en": "HK inflow"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "northeast",
+      "faction": "kmt",
+      "annexedYear": 1948,
+      "d": "M680.5 86.9L756.5 68.4L778.2 145L696.5 164.9Z",
+      "label": {
+        "x": 713.6,
+        "y": 109.2
+      },
+      "note": {
+        "zh-HK": "1948 年秋遼瀋戰役使東北易手，扭轉全國軍力對比。",
+        "zh-CN": "1948 年秋辽沈战役使东北易手，扭转全国军力对比。",
+        "en": "The autumn 1948 Liaoshen Campaign swung the northeast to the PLA."
+      },
+      "name": {
+        "zh-HK": "東北戰區",
+        "zh-CN": "东北战区",
+        "en": "NE China"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "north-plain",
+      "faction": "kmt",
+      "annexedYear": 1949,
+      "d": "M498.5 172.7L693.4 149.8L711.6 238.2L501.4 263Z",
+      "label": {
+        "x": 525.9,
+        "y": 247.4
+      },
+      "note": {
+        "zh-HK": "1948–1949 年初淮海（徐州周邊）與平津戰役先後決定華北與中原局勢。",
+        "zh-CN": "1948–1949 年初淮海（徐州周边）与平津战役先后决定华北与中原局势。",
+        "en": "Huaihai (near Xuzhou) and Pingjin decided north and central China."
+      },
+      "name": {
+        "zh-HK": "華北平津",
+        "zh-CN": "华北平津",
+        "en": "N. China"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "lower-yangzi",
+      "faction": "kmt",
+      "annexedYear": 1949,
+      "d": "M639.2 253.4L717.8 239.4L738 335.1L653.2 350.2Z",
+      "label": {
+        "x": 771,
+        "y": 324
+      },
+      "note": {
+        "zh-HK": "1949 年 4 月解放軍渡江攻佔南京，控制長江下游。",
+        "zh-CN": "1949 年 4 月解放军渡江攻占南京，控制长江下游。",
+        "en": "In April 1949 PLA forces crossed the Yangzi and entered Nanjing."
+      },
+      "name": {
+        "zh-HK": "華東南京",
+        "zh-CN": "华东南京",
+        "en": "E. China"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "south-west",
+      "faction": "kmt",
+      "annexedYear": 1949,
+      "d": "M501.5 265.4L639.2 253.4L653.2 350.2L697.8 343L708.1 400.6L506.4 421.7Z",
+      "label": {
+        "x": 542.9,
+        "y": 388.3
+      },
+      "note": {
+        "zh-HK": "戰後大批居民南來香港，帶來勞動力、技術與資金。",
+        "zh-CN": "战后大批居民南来香港，带来劳动力、技术与资金。",
+        "en": "Many mainland residents moved south into Hong Kong, bringing skills and capital."
+      },
+      "name": {
+        "zh-HK": "華南西南",
+        "zh-CN": "华南西南",
+        "en": "SW & South"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "taiwan-strait",
+      "faction": "kmt",
+      "annexedYear": null,
+      "d": "M709.4 342.1L748.5 334.1L759.2 383L718.6 391.2Z",
+      "label": {
+        "x": 742,
+        "y": 396.5
+      },
+      "note": {
+        "zh-HK": "1949 年 12 月中華民國政府遷往台北，兩岸分治局面形成。",
+        "zh-CN": "1949 年 12 月中华民国政府迁往台北，两岸分治局面形成。",
+        "en": "In December 1949 the ROC government moved to Taipei, establishing cross-strait division."
+      },
+      "name": {
+        "zh-HK": "台灣",
+        "zh-CN": "台湾",
+        "en": "Taiwan"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "chongqing",
+      "faction": "kmt",
+      "name": {
+        "zh-HK": "重慶",
+        "zh-CN": "重庆",
+        "en": "Chongqing"
+      },
+      "lon": 106.55,
+      "lat": 29.56,
+      "x": 569.5,
+      "y": 313.4,
+      "label": {
+        "dx": -16,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "1945 年重慶談判並簽《雙十協定》。",
+        "zh-CN": "1945 年重庆谈判并签《双十协定》。",
+        "en": "Site of the 1945 talks and Double Tenth Agreement."
+      },
+      "territoryId": "south-west",
+      "phases": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "shenyang",
+      "faction": "cpc",
+      "name": {
+        "zh-HK": "瀋陽",
+        "zh-CN": "沈阳",
+        "en": "Shenyang"
+      },
+      "lon": 123.43,
+      "lat": 41.8,
+      "x": 707,
+      "y": 143.3,
+      "label": {
+        "dx": 18,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "1948 年秋遼瀋戰役關鍵城市。",
+        "zh-CN": "1948 年秋辽沈战役关键城市。",
+        "en": "Key city in the 1948 Liaoshen Campaign."
+      },
+      "territoryId": "northeast",
+      "phases": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "beijing",
+      "faction": "cpc",
+      "name": {
+        "zh-HK": "北平／北京",
+        "zh-CN": "北平／北京",
+        "en": "Beijing"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 648.6,
+      "y": 177.4,
+      "label": {
+        "dx": 18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "1949 年平津戰役和平解放；10 月 1 日中華人民共和國成立。",
+        "zh-CN": "1949 年平津战役和平解放；10 月 1 日中华人民共和国成立。",
+        "en": "Entered in 1949 Pingjin Campaign; PRC proclaimed 1 Oct 1949."
+      },
+      "territoryId": "north-plain",
+      "phases": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "xuzhou",
+      "faction": "cpc",
+      "name": {
+        "zh-HK": "徐州周邊",
+        "zh-CN": "徐州周边",
+        "en": "Xuzhou"
+      },
+      "lon": 117.8,
+      "lat": 34.7,
+      "x": 672,
+      "y": 237.1,
+      "label": {
+        "dx": 18,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "1948–49 年淮海戰役主戰場一帶。",
+        "zh-CN": "1948–49 年淮海战役主战场一带。",
+        "en": "Centre of the 1948–49 Huaihai Campaign."
+      },
+      "territoryId": "north-plain",
+      "phases": [
+        2
+      ]
+    },
+    {
+      "id": "nanjing",
+      "faction": "kmt",
+      "name": {
+        "zh-HK": "南京",
+        "zh-CN": "南京",
+        "en": "Nanjing"
+      },
+      "lon": 118.79,
+      "lat": 32.06,
+      "x": 687.1,
+      "y": 267.1,
+      "label": {
+        "dx": 18,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "1949 年 4 月解放軍渡江攻佔南京。",
+        "zh-CN": "1949 年 4 月解放军渡江攻占南京。",
+        "en": "PLA crossed the Yangzi and took Nanjing in April 1949."
+      },
+      "territoryId": "lower-yangzi",
+      "phases": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "hongkong",
+      "faction": "hk-refuge",
+      "name": {
+        "zh-HK": "香港",
+        "zh-CN": "香港",
+        "en": "Hong Kong"
+      },
+      "lon": 114.17,
+      "lat": 22.28,
+      "x": 659,
+      "y": 392.7,
+      "label": {
+        "dx": -10,
+        "dy": 28
+      },
+      "labelEn": {
+        "dx": -10,
+        "dy": 28
+      },
+      "note": {
+        "zh-HK": "大批內地居民南遷香港，促成人口與工業變遷。",
+        "zh-CN": "大批内地居民南迁香港，促成人口与工业变迁。",
+        "en": "Destination for major postwar migration inflows."
+      },
+      "territoryId": "south-west",
+      "phases": [
+        4
+      ]
+    },
+    {
+      "id": "taipei",
+      "faction": "kmt",
+      "name": {
+        "zh-HK": "台北",
+        "zh-CN": "台北",
+        "en": "Taipei"
+      },
+      "lon": 121.56,
+      "lat": 25.03,
+      "x": 731.2,
+      "y": 346.1,
+      "label": {
+        "dx": 18,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "1949 年 12 月中華民國政府遷至台北。",
+        "zh-CN": "1949 年 12 月中华民国政府迁至台北。",
+        "en": "Seat of the ROC government from December 1949."
+      },
+      "territoryId": "taiwan-strait",
+      "phases": [
+        3,
+        4
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "chongqing-talks-1945",
+      "year": 1945,
+      "yearLabel": {
+        "zh-HK": "1945–1946 年",
+        "zh-CN": "1945–1946 年",
+        "en": "1945–1946"
+      },
+      "stepLabel": {
+        "zh-HK": "重慶談判",
+        "zh-CN": "重庆谈判",
+        "en": "1945–1946"
+      },
+      "balanceNote": {
+        "zh-HK": "簽訂《雙十協定》同意和平建國，但整軍與地方政權問題談不攏。",
+        "zh-CN": "签订《双十协定》同意和平建国，但整军与地方政权问题谈不拢。",
+        "en": "Double Tenth peace deal fails to settle army integration and local power."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1945 年重慶談判與整軍僵局",
+        "zh-CN": "1945 年重庆谈判与整军僵局",
+        "en": "Chongqing Talks (1945) and deadlock"
+      },
+      "summary": {
+        "zh-HK": "1945 年 8 月毛澤東赴重慶與蔣介石會談，簽署《雙十協定》同意和平建國。惟 1946 年初政協會議仍無法落實軍隊整編與地方政權分配安排，衝突難以避免。",
+        "zh-CN": "1945 年 8 月毛泽东赴重庆与蒋介石会谈，签署《双十协定》同意和平建国。惟 1946 年初政协会议仍无法落实军队整编与地方政权分配安排，冲突难以避免。",
+        "en": "Mao Zedong met Chiang Kai-shek in Chongqing in August 1945 and signed the Double Tenth Agreement, yet talks broke down over who would command armies and administer liberated areas."
+      },
+      "keyTakeaway": {
+        "zh-HK": "和談原則雖獲共識，但軍權與政權歸屬未決令和平脆弱。",
+        "zh-CN": "和谈原则虽获共识，但军权与政权归属未决令和平脆弱。",
+        "en": "Unresolved control of armies and territories undermined peace talks."
+      },
+      "ownership": {
+        "northeast": "kmt",
+        "north-plain": "kmt",
+        "lower-yangzi": "kmt",
+        "south-west": "kmt",
+        "taiwan-strait": "kmt"
+      },
+      "arrows": [
+        {
+          "id": "cq-to-nj",
+          "from": [
+            569.5,
+            313.4
+          ],
+          "to": [
+            687.1,
+            267.1
+          ],
+          "controlPoint": [
+            621,
+            271.6
+          ],
+          "label": {
+            "zh-HK": "和談難落實",
+            "zh-CN": "和谈难落实",
+            "en": "Deadlock"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 626,
+            "y": 310
+          },
+          "labelPosEn": {
+            "x": 626,
+            "y": 310
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "chongqing"
+      ],
+      "relatedFigures": [
+        "chiang-kai-shek",
+        "mao-zedong"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "outbreak-inflation-1946",
+      "year": 1946,
+      "yearLabel": {
+        "zh-HK": "1946–1948 年",
+        "zh-CN": "1946–1948 年",
+        "en": "1946–1948"
+      },
+      "stepLabel": {
+        "zh-HK": "全面內戰",
+        "zh-CN": "全面内战",
+        "en": "1946–1948"
+      },
+      "balanceNote": {
+        "zh-HK": "國軍初佔兵員裝備優勢但戰線過長；物價急升削弱城市民眾信心。",
+        "zh-CN": "国军初占兵员装备优势但战线过长；物价急升削弱城市民众信心。",
+        "en": "Overstretched lines and rapid inflation erode KMT support."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1946 年全面內戰爆發與通脹危機",
+        "zh-CN": "1946 年全面内战爆发与通胀危机",
+        "en": "Full-scale civil war (1946) and hyperinflation"
+      },
+      "summary": {
+        "zh-HK": "1946 年夏內戰全面爆發。國民黨軍起初人數裝備佔優，但須分守城市與漫長交通線；加上物價急升令積蓄貶值，削弱城市居民對政府的信心。",
+        "zh-CN": "1946 年夏内战全面爆发。国民党军起初人数装备占优，但须分守城市与漫长交通线；加上物价急升令积蓄贬值，削弱城市居民对政府的信心。",
+        "en": "By summer 1946 full civil war erupted. Though initially better equipped, KMT armies were stretched thin guarding cities and railways while surging inflation wiped out household savings."
+      },
+      "keyTakeaway": {
+        "zh-HK": "兵力裝備以外，經濟穩定與民心同樣左右戰局勝負。",
+        "zh-CN": "兵力装备以外，经济稳定与民心同样左右战局胜负。",
+        "en": "Inflation and overstretched logistics weighed as heavily as weapons."
+      },
+      "ownership": {
+        "northeast": "cpc",
+        "north-plain": "kmt",
+        "lower-yangzi": "kmt",
+        "south-west": "kmt",
+        "taiwan-strait": "kmt"
+      },
+      "arrows": [
+        {
+          "id": "nj-sy-1946",
+          "from": [
+            687.1,
+            267.1
+          ],
+          "to": [
+            707,
+            143.3
+          ],
+          "controlPoint": [
+            718.8,
+            208.7
+          ],
+          "label": {
+            "zh-HK": "戰線拉長",
+            "zh-CN": "战线拉长",
+            "en": "Long supply line"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 754,
+            "y": 204
+          },
+          "labelPosEn": {
+            "x": 758,
+            "y": 204
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "shenyang",
+        "nanjing"
+      ],
+      "relatedFigures": [
+        "chiang-kai-shek",
+        "liu-bocheng"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "three-campaigns-1948",
+      "year": 1948,
+      "yearLabel": {
+        "zh-HK": "1948–1949 初",
+        "zh-CN": "1948–1949 初",
+        "en": "1948–1949"
+      },
+      "stepLabel": {
+        "zh-HK": "三大戰役",
+        "zh-CN": "三大战役",
+        "en": "3 Campaigns"
+      },
+      "balanceNote": {
+        "zh-HK": "遼瀋、淮海、平津三大戰役取勝，國民黨軍失去大批主力。",
+        "zh-CN": "辽沈、淮海、平津三大战役取胜，国民党军失去大批主力。",
+        "en": "Liaoshen, Huaihai and Pingjin decisively shift the military balance."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "遼瀋、淮海、平津三大戰役",
+        "zh-CN": "辽沈、淮海、平津三大战役",
+        "en": "Liaoshen, Huaihai and Pingjin Campaigns"
+      },
+      "summary": {
+        "zh-HK": "1948 年秋至 1949 年初，人民解放軍在遼瀋（東北）、淮海（徐州周邊）與平津（北平天津）三大戰役取勝，國民黨軍損失大批主力，局勢全面逆轉。",
+        "zh-CN": "1948 年秋至 1949 年初，人民解放军在辽沈（东北）、淮海（徐州周边）与平津（北平天津）三大战役取胜，国民党军损失大批主力，局势全面逆转。",
+        "en": "Between autumn 1948 and early 1949, PLA victories in Liaoshen, Huaihai and Pingjin destroyed the bulk of KMT main-force armies and reversed the war."
+      },
+      "keyTakeaway": {
+        "zh-HK": "三大戰役集中打擊主力，決定了長江以北的軍事格局。",
+        "zh-CN": "三大战役集中打击主力，决定了长江以北的军事格局。",
+        "en": "The three campaigns settled control north of the Yangzi River."
+      },
+      "ownership": {
+        "northeast": "cpc",
+        "north-plain": "cpc",
+        "lower-yangzi": "kmt",
+        "south-west": "kmt",
+        "taiwan-strait": "kmt"
+      },
+      "arrows": [
+        {
+          "id": "sy-bj-1948",
+          "from": [
+            707,
+            143.3
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            687.9,
+            177.6
+          ],
+          "label": {
+            "zh-HK": "遼瀋平津",
+            "zh-CN": "辽沈平津",
+            "en": "Pingjin"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 618,
+            "y": 126
+          },
+          "labelPosEn": {
+            "x": 618,
+            "y": 126
+          }
+        },
+        {
+          "id": "bj-xz-1948",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            672,
+            237.1
+          ],
+          "controlPoint": [
+            639.8,
+            215.3
+          ],
+          "label": {
+            "zh-HK": "淮海會戰",
+            "zh-CN": "淮海会战",
+            "en": "Huaihai"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 750,
+            "y": 212
+          },
+          "labelPosEn": {
+            "x": 752,
+            "y": 212
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "shenyang",
+        "beijing",
+        "xuzhou"
+      ],
+      "relatedFigures": [
+        "lin-biao",
+        "liu-bocheng",
+        "fu-zuoyi"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "prc-founding-1949",
+      "year": 1949,
+      "yearLabel": {
+        "zh-HK": "1949 年 4–10 月",
+        "zh-CN": "1949 年 4–10 月",
+        "en": "Apr–Oct 1949"
+      },
+      "stepLabel": {
+        "zh-HK": "渡江建國",
+        "zh-CN": "渡江建国",
+        "en": "Oct 1949"
+      },
+      "balanceNote": {
+        "zh-HK": "4 月渡江佔南京；10 月 1 日中華人民共和國在北京宣告成立。",
+        "zh-CN": "4 月渡江占南京；10 月 1 日中华人民共和国在北京宣告成立。",
+        "en": "Yangzi crossing (Apr 1949); PRC founded in Beijing (1 Oct 1949)."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1949 年渡江攻佔南京與中華人民共和國成立",
+        "zh-CN": "1949 年渡江攻占南京与中华人民共和国成立",
+        "en": "Yangzi crossing (Apr) and PRC founding (Oct 1949)"
+      },
+      "summary": {
+        "zh-HK": "1949 年 4 月人民解放軍渡過長江攻佔南京。10 月 1 日中華人民共和國在北京宣告成立，揭開中國現代史新階段。",
+        "zh-CN": "1949 年 4 月人民解放军渡过长江攻占南京。10 月 1 日中华人民共和国在北京宣告成立，揭开中国现代史新阶段。",
+        "en": "PLA troops crossed the Yangzi and took Nanjing in April 1949. On 1 October 1949, the People’s Republic of China was proclaimed in Beijing."
+      },
+      "keyTakeaway": {
+        "zh-HK": "1949 年 10 月標誌新政權建立，戰後社會隨即面對恢復與重組。",
+        "zh-CN": "1949 年 10 月标志新政权建立，战后社会随即面对恢复与重组。",
+        "en": "October 1949 opened a new state and immediate post-war rebuilding."
+      },
+      "ownership": {
+        "northeast": "cpc",
+        "north-plain": "cpc",
+        "lower-yangzi": "cpc",
+        "south-west": "cpc",
+        "taiwan-strait": "kmt"
+      },
+      "arrows": [
+        {
+          "id": "bj-nj-1949",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            687.1,
+            267.1
+          ],
+          "controlPoint": [
+            647.6,
+            230.9
+          ],
+          "label": {
+            "zh-HK": "渡江作戰",
+            "zh-CN": "渡江作战",
+            "en": "Cross Yangzi"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 750,
+            "y": 222
+          },
+          "labelPosEn": {
+            "x": 754,
+            "y": 222
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "nanjing",
+        "taipei"
+      ],
+      "relatedFigures": [
+        "mao-zedong",
+        "liu-bocheng"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "division-hk-1949",
+      "year": 1949,
+      "yearLabel": {
+        "zh-HK": "1949 年 12 月",
+        "zh-CN": "1949 年 12 月",
+        "en": "Dec 1949"
+      },
+      "stepLabel": {
+        "zh-HK": "兩岸分治",
+        "zh-CN": "两岸分治",
+        "en": "Dec 1949"
+      },
+      "balanceNote": {
+        "zh-HK": "中華民國政府遷往台北形成兩岸分治；香港亦接收大批南來居民。",
+        "zh-CN": "中华民国政府迁往台北形成两岸分治；香港亦接收大批南来居民。",
+        "en": "ROC moves to Taipei; many residents relocate south to Hong Kong."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1949 年 12 月遷台、兩岸分治與人口南來香港",
+        "zh-CN": "1949 年 12 月迁台、两岸分治与人口南来香港",
+        "en": "Taipei move (Dec 1949), cross-strait split and HK inflow"
+      },
+      "summary": {
+        "zh-HK": "中華民國政府先後遷廣州、重慶等地，1949 年 12 月遷往台北，形成兩岸分治。同期大批內地居民南來英國管治的香港，為當地工廠帶來人手、技術與資金。",
+        "zh-CN": "中华民国政府先后迁广州、重庆等地，1949 年 12 月迁往台北，形成两岸分治。同期大批内地居民南来英国管治的香港，为当地工厂带来人手、技术与资金。",
+        "en": "After retreating through Guangzhou and Chongqing, the ROC government moved to Taipei in December 1949. Large numbers also moved south to Hong Kong, bringing labour, skills and capital."
+      },
+      "keyTakeaway": {
+        "zh-HK": "1949 年的政局劇變同時重塑海峽兩岸與戰後香港的人口結構。",
+        "zh-CN": "1949 年的政局剧变同时重塑海峡两岸与战后香港的人口结构。",
+        "en": "1949 reshaped both sides of the Strait and post-war Hong Kong alike."
+      },
+      "ownership": {
+        "northeast": "cpc",
+        "north-plain": "cpc",
+        "lower-yangzi": "cpc",
+        "south-west": "cpc",
+        "taiwan-strait": "kmt"
+      },
+      "arrows": [
+        {
+          "id": "cq-tp-1949",
+          "from": [
+            569.5,
+            313.4
+          ],
+          "to": [
+            731.2,
+            346.1
+          ],
+          "controlPoint": [
+            653.9,
+            312.1
+          ],
+          "label": {
+            "zh-HK": "遷往台北",
+            "zh-CN": "迁往台北",
+            "en": "To Taipei"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 608,
+            "y": 300
+          },
+          "labelPosEn": {
+            "x": 608,
+            "y": 300
+          }
+        },
+        {
+          "id": "cq-hk-1949",
+          "from": [
+            569.5,
+            313.4
+          ],
+          "to": [
+            659,
+            392.7
+          ],
+          "controlPoint": [
+            601,
+            368
+          ],
+          "label": {
+            "zh-HK": "南來香港",
+            "zh-CN": "南来香港",
+            "en": "To HK"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 652,
+            "y": 364
+          },
+          "labelPosEn": {
+            "x": 652,
+            "y": 364
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "chongqing",
+        "taipei",
+        "hongkong",
+        "beijing"
+      ],
+      "relatedFigures": [
+        "chiang-kai-shek",
+        "mao-zedong"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

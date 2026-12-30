@@ -57,6 +57,12 @@ The interactive SVG diagrams on this site and the later `video-factory` renderer
 | `src/data/s2/diagrams/qing-multiethnic-governance.json` | S2 Qing: tailored governance across China proper, Mongolia, Tibet, Xinjiang, southwest and HK coastal evacuation, plus 1796 decline. Topic: `qing-multiethnic`. |
 | `src/data/s2/diagrams/late-qing-treaty-impact.json` | S2 Qing: Hong Kong’s three treaties (1842/1860 cessions vs. 1898 99-year lease), Taiping governors, 1895 Shimonoseki and 1901 Boxer Protocol. Topic: `qing-external-internal`. |
 | `src/data/s2/diagrams/late-qing-three-reforms.json` | S2 Qing: Self-Strengthening, 1898 Hundred Days’ Reform, 1901–11 New Policies and the 1911 turning point. Topic: `late-qing-reforms`. |
+| `src/data/s3/diagrams/xinhai-warlords-may4.json` | S3 ROC: Revive China (HK), Tongmenghui, 1911 Wuchang, warlord cliques, 1919 May Fourth and vernacular print. Topic: `xinhai-early-republic`. |
+| `src/data/s3/diagrams/kmt-cpc-two-fronts.json` | S3 ROC: First and Second United Fronts, 1927 split, Long March, Xi’an Incident and 1922/1925 HK–Guangzhou strikes. Topic: `kmt-cpc-relations`. |
+| `src/data/s3/diagrams/anti-japanese-protracted-war.json` | S3 ROC: 1931 vs. 1937 escalation, regular/guerrilla fronts, inland relocation and occupied HK rationing/rescues. Topic: `anti-japanese-war`. |
+| `src/data/s3/diagrams/civil-war-turning-point.json` | S3 ROC: 1945 Chongqing talks deadlock, hyperinflation, Three Campaigns, 1949 PRC/Taipei division and HK inflow. Topic: `civil-war`. |
+| `src/data/s3/diagrams/prc-economy-diplomacy-1949-78.json` | S3 PRC: Land reform vs. collectivisation, Great Leap, CR, Soviet alliance to 1971–72 diplomacy, Dongjiang water and 1967. Topic: `prc-to-1978`. |
+| `src/data/s3/diagrams/reform-opening-hk-handover.json` | S3 PRC: Reform vs. opening, SEZs/WTO, “Front Shop, Back Factory”, 1984/1990/1997 HK milestones and ration coupons phasing out. Topic: `reform-opening`. |
 | `src/lib/diagrams.ts` | Loads the registered diagram files, indexes them by topic, and computes edge paths from node boxes. |
 | `src/components/InstitutionalDiagram.astro` | Publication-grade SVG renderer with mode tabs, Prev / Next / Play, and clickable node notes. |
 

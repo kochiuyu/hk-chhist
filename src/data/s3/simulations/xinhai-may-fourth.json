@@ -1,0 +1,912 @@
+{
+  "id": "xinhai-may-fourth",
+  "grade": "s3",
+  "topicId": "xinhai-early-republic",
+  "periodId": "republic-of-china",
+  "baseMapId": "eurasia-silk-road",
+  "showPasses": false,
+  "homeFactionId": "republic",
+  "balanceMode": "conflict",
+  "balanceTitle": {
+    "zh-HK": "政局演變",
+    "zh-CN": "政局演变",
+    "en": "Political forces"
+  },
+  "title": {
+    "zh-HK": "辛亥革命、軍閥政治與五四運動",
+    "zh-CN": "辛亥革命、军阀政治与五四运动",
+    "en": "The 1911 Revolution, Warlords and May Fourth"
+  },
+  "subtitle": {
+    "zh-HK": "公元 1894–1920s 年｜從香港興中會與東京同盟會到武昌起義、北洋割據及五四運動",
+    "zh-CN": "公元 1894–1920s 年｜从香港兴中会与东京同盟会到武昌起义、北洋割据及五四运动",
+    "en": "1894–1920s · From Hong Kong and Tokyo networks to 1911, warlords and May Fourth"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，政區方塊與路線只標示相對位置與走向，並非精確古界或軍線。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，政区方块与路线只标示相对位置与走向，并非精确古界或军线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Region zones and routes show relative locations and directions, not exact frontlines or borders."
+  },
+  "openingLabel": {
+    "zh-HK": "1894–1911 年",
+    "zh-CN": "1894–1911 年",
+    "en": "1894–1911"
+  },
+  "unifiedNote": {
+    "zh-HK": "1912 年共和制建立後，北洋派系與軍閥仍爭奪北京政府；1919 年五四運動促使更多青年投入公共事務。",
+    "zh-CN": "1912 年共和制建立后，北洋派系与军阀仍争夺北京政府；1919 年五四运动促使更多青年投入公共事务。",
+    "en": "Even after the Republic began in 1912, warlord cliques contested Beijing; May Fourth (1919) mobilised wider public debate."
+  },
+  "factions": [
+    {
+      "id": "qing",
+      "name": {
+        "zh-HK": "清廷",
+        "zh-CN": "清廷",
+        "en": "Qing"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "republic",
+      "name": {
+        "zh-HK": "革命／民國",
+        "zh-CN": "革命／民国",
+        "en": "Republic"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "warlords",
+      "name": {
+        "zh-HK": "北洋軍閥",
+        "zh-CN": "北洋军阀",
+        "en": "Warlords"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "civic",
+      "name": {
+        "zh-HK": "五四／新文化",
+        "zh-CN": "五四／新文化",
+        "en": "May 4th"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "beiyang-north",
+      "faction": "qing",
+      "annexedYear": 1912,
+      "d": "M480.5 173.2L695.2 149.4L713.5 237.8L481.9 263.5Z",
+      "label": {
+        "x": 525.9,
+        "y": 247.4
+      },
+      "note": {
+        "zh-HK": "北京為清末與北洋政府中樞；1916 年袁世凱病逝後，直系、皖系等輪流爭奪北京控制權。",
+        "zh-CN": "北京为清末与北洋政府中枢；1916 年袁世凯病逝后，直系、皖系等轮流争夺北京控制权。",
+        "en": "Beijing served as Qing and Beiyang seat. After Yuan Shikai’s death (1916), rival cliques fought over it."
+      },
+      "name": {
+        "zh-HK": "華北北京",
+        "zh-CN": "华北北京",
+        "en": "N. China"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "northeast-fengtian",
+      "faction": "qing",
+      "annexedYear": 1916,
+      "d": "M682.1 86.6L756.5 68.4L777.2 141.6L697.6 161.1Z",
+      "label": {
+        "x": 713.6,
+        "y": 109.2
+      },
+      "note": {
+        "zh-HK": "東北地區在民國初年成為奉系軍閥據點，參與北京政權競逐。",
+        "zh-CN": "东北地区在民国初年成为奉系军阀据点，参与北京政权竞逐。",
+        "en": "Northeast China became the base of the Fengtian clique competing for influence in Beijing."
+      },
+      "name": {
+        "zh-HK": "東北奉系",
+        "zh-CN": "东北奉系",
+        "en": "NE China"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "central-wuchang",
+      "faction": "qing",
+      "annexedYear": 1911,
+      "d": "M540.4 263.6L652.7 251.4L666.4 339.5L546 352.6Z",
+      "label": {
+        "x": 513,
+        "y": 310.2
+      },
+      "note": {
+        "zh-HK": "1911 年 10 月 10 日武昌新軍起義，引發多省脫離清廷，開啟辛亥革命。",
+        "zh-CN": "1911 年 10 月 10 日武昌新军起义，引发多省脱离清廷，开启辛亥革命。",
+        "en": "On 10 October 1911, the Wuchang Uprising sparked provinces to break away from Qing rule."
+      },
+      "name": {
+        "zh-HK": "華中武昌",
+        "zh-CN": "华中武昌",
+        "en": "Mid-Yangzi"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "southeast-nanjing",
+      "faction": "qing",
+      "annexedYear": 1912,
+      "d": "M652.7 251.4L721.7 238.6L754.4 391.5L632.1 412L624 345.4L666.4 339.5Z",
+      "label": {
+        "x": 660.7,
+        "y": 372.5
+      },
+      "note": {
+        "zh-HK": "香港靠近廣州且海路通達海外，便利革命黨籌款印報；南京則成為 1912 年民國臨時政府所在地。",
+        "zh-CN": "香港靠近广州且海路通达海外，便利革命党筹款印报；南京则成为 1912 年民国临时政府所在地。",
+        "en": "Hong Kong linked overseas fundraising and print networks, while Nanjing hosted the provisional Republic in 1912."
+      },
+      "name": {
+        "zh-HK": "東南滬港",
+        "zh-CN": "东南沪港",
+        "en": "SE Coast"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "japan-overseas",
+      "faction": "republic",
+      "annexedYear": null,
+      "d": "M809.6 123.2L871 101.8L905.3 192L838.7 215.2Z",
+      "label": {
+        "x": 853.5,
+        "y": 133.6
+      },
+      "note": {
+        "zh-HK": "1905 年革命團體在東京組成同盟會；一戰期間日本又奪取德國在山東的據點。",
+        "zh-CN": "1905 年革命团体在东京组成同盟会；一战期间日本又夺取德国在山东的据点。",
+        "en": "Revolutionary groups formed the Tongmenghui in Tokyo (1905). During WWI Japan seized German holdings in Shandong."
+      },
+      "name": {
+        "zh-HK": "日本東京",
+        "zh-CN": "日本东京",
+        "en": "Tokyo"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "hongkong",
+      "faction": "republic",
+      "name": {
+        "zh-HK": "香港",
+        "zh-CN": "香港",
+        "en": "Hong Kong"
+      },
+      "lon": 114.17,
+      "lat": 22.28,
+      "x": 659,
+      "y": 392.7,
+      "label": {
+        "dx": 18,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "1895 年興中會總會設於香港，為籌款、報刊宣傳與聯絡要地。",
+        "zh-CN": "1895 年兴中会总会设于香港，为筹款、报刊宣传与联络要地。",
+        "en": "Revive China Society HQ (1895), used for funds, press and contact."
+      },
+      "territoryId": "southeast-nanjing",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "tokyo",
+      "faction": "republic",
+      "name": {
+        "zh-HK": "東京",
+        "zh-CN": "东京",
+        "en": "Tokyo"
+      },
+      "lon": 139.69,
+      "lat": 35.68,
+      "x": 872.1,
+      "y": 172.1,
+      "label": {
+        "dx": -16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "1905 年同盟會在東京成立，提出三民主義。",
+        "zh-CN": "1905 年同盟会在东京成立，提出三民主义。",
+        "en": "Tongmenghui founded here in 1905 under the Three Principles."
+      },
+      "territoryId": "japan-overseas",
+      "phases": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "wuchang",
+      "faction": "republic",
+      "name": {
+        "zh-HK": "武昌",
+        "zh-CN": "武昌",
+        "en": "Wuchang"
+      },
+      "lon": 114.3,
+      "lat": 30.59,
+      "x": 645.8,
+      "y": 292,
+      "label": {
+        "dx": -18,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "1911 年 10 月 10 日武昌起義爆發。",
+        "zh-CN": "1911 年 10 月 10 日武昌起义爆发。",
+        "en": "Site of the 10 October 1911 uprising."
+      },
+      "territoryId": "central-wuchang",
+      "phases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "nanjing",
+      "faction": "republic",
+      "name": {
+        "zh-HK": "南京",
+        "zh-CN": "南京",
+        "en": "Nanjing"
+      },
+      "lon": 118.79,
+      "lat": 32.06,
+      "x": 687.1,
+      "y": 267.1,
+      "label": {
+        "dx": 18,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "1912 年 1 月 1 日孫中山在南京就任臨時大總統。",
+        "zh-CN": "1912 年 1 月 1 日孙中山在南京就任临时大总统。",
+        "en": "Sun Yat-sen took office as provisional president here on 1 Jan 1912."
+      },
+      "territoryId": "southeast-nanjing",
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "beijing",
+      "faction": "warlords",
+      "name": {
+        "zh-HK": "北京",
+        "zh-CN": "北京",
+        "en": "Beijing"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 648.6,
+      "y": 177.4,
+      "label": {
+        "dx": 18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "北洋政府與 1919 年五四學生抗議中心。",
+        "zh-CN": "北洋政府与 1919 年五四学生抗议中心。",
+        "en": "Seat of Beiyang government and centre of the 1919 May Fourth protests."
+      },
+      "territoryId": "beiyang-north",
+      "phases": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "qingdao",
+      "faction": "warlords",
+      "name": {
+        "zh-HK": "山東青島",
+        "zh-CN": "山东青岛",
+        "en": "Shandong"
+      },
+      "lon": 120.38,
+      "lat": 36.07,
+      "x": 693.3,
+      "y": 216.3,
+      "label": {
+        "dx": -16,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "一戰時日本奪取德國在山東的據點，引發二十一條與五四抗爭。",
+        "zh-CN": "一战时日本夺取德国在山东的据点，引发二十一条与五四抗争。",
+        "en": "German rights here were seized by Japan, sparking May Fourth."
+      },
+      "territoryId": "beiyang-north",
+      "phases": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "shanghai",
+      "faction": "civic",
+      "name": {
+        "zh-HK": "上海",
+        "zh-CN": "上海",
+        "en": "Shanghai"
+      },
+      "lon": 121.47,
+      "lat": 31.23,
+      "x": 715.2,
+      "y": 272,
+      "label": {
+        "dx": -16,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "五四期間工人罷工、商人罷市，也是白話報刊與新文化重要陣地。",
+        "zh-CN": "五四期间工人罢工、商人罢市，也是白话报刊与新文化重要阵地。",
+        "en": "Hub of May Fourth strikes, merchants’ boycotts and vernacular publishing."
+      },
+      "territoryId": "southeast-nanjing",
+      "phases": [
+        3,
+        4
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "hk-tokyo-1895",
+      "year": 1905,
+      "yearLabel": {
+        "zh-HK": "1894–1911 年",
+        "zh-CN": "1894–1911 年",
+        "en": "1894–1911"
+      },
+      "stepLabel": {
+        "zh-HK": "海外與香港",
+        "zh-CN": "海外与香港",
+        "en": "1894–1911"
+      },
+      "balanceNote": {
+        "zh-HK": "香港興中會總會與東京同盟會串連海外籌款、報刊與武昌聯絡。",
+        "zh-CN": "香港兴中会总会与东京同盟会串联海外筹款、报刊与武昌联络。",
+        "en": "Hong Kong and Tokyo link fundraising, print and revolutionary planning."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "香港興中會、東京同盟會與三民主義",
+        "zh-CN": "香港兴中会、东京同盟会与三民主义",
+        "en": "Hong Kong & Tokyo revolutionary networks"
+      },
+      "summary": {
+        "zh-HK": "1894 年孫中山在檀香山成立興中會，翌年在香港設總會，藉香港鄰近廣州且海路通達海外之便籌款、印報和聯絡。1905 年多個團體在東京合組同盟會，提出民族、民權、民生三民主義。",
+        "zh-CN": "1894 年孙中山在檀香山成立兴中会，翌年在香港设总会，藉香港邻近广州且海路通达海外之便筹款、印报和联络。1905 年多个团体在东京合组同盟会，提出民族、民权、民生三民主义。",
+        "en": "After founding the Revive China Society (1894), Sun Yat-sen set up its Hong Kong HQ (1895) for fundraising, printing and coordination. In 1905 groups merged into the Tongmenghui in Tokyo."
+      },
+      "keyTakeaway": {
+        "zh-HK": "香港的地理位置與報刊網絡，使革命活動得以跨海串連內地。",
+        "zh-CN": "香港的地理位置与报刊网络，使革命活动得以跨海串联内地。",
+        "en": "Hong Kong’s harbour and press connected overseas support to mainland uprisings."
+      },
+      "ownership": {
+        "beiyang-north": "qing",
+        "northeast-fengtian": "qing",
+        "central-wuchang": "qing",
+        "southeast-nanjing": "qing",
+        "japan-overseas": "republic"
+      },
+      "arrows": [
+        {
+          "id": "hk-wuchang",
+          "from": [
+            659,
+            392.7
+          ],
+          "to": [
+            645.8,
+            292
+          ],
+          "controlPoint": [
+            674.2,
+            339.5
+          ],
+          "label": {
+            "zh-HK": "籌款聯絡",
+            "zh-CN": "筹款联络",
+            "en": "Funds & links"
+          },
+          "kind": "sea",
+          "labelPos": {
+            "x": 548,
+            "y": 378
+          },
+          "labelPosEn": {
+            "x": 548,
+            "y": 378
+          }
+        },
+        {
+          "id": "tokyo-hk",
+          "from": [
+            872.1,
+            172.1
+          ],
+          "to": [
+            659,
+            392.7
+          ],
+          "controlPoint": [
+            746.9,
+            264.3
+          ],
+          "label": {
+            "zh-HK": "同盟會串連",
+            "zh-CN": "同盟会串联",
+            "en": "Tongmenghui"
+          },
+          "kind": "sea",
+          "labelPos": {
+            "x": 786,
+            "y": 348
+          },
+          "labelPosEn": {
+            "x": 790,
+            "y": 348
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "hongkong",
+        "tokyo",
+        "wuchang"
+      ],
+      "relatedFigures": [
+        "sun-yat-sen"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "xinhai-1911",
+      "year": 1911,
+      "yearLabel": {
+        "zh-HK": "1911–1912 年",
+        "zh-CN": "1911–1912 年",
+        "en": "1911–1912"
+      },
+      "stepLabel": {
+        "zh-HK": "辛亥建國",
+        "zh-CN": "辛亥建国",
+        "en": "1911–1912"
+      },
+      "balanceNote": {
+        "zh-HK": "武昌起義引發多省脫清；1912 年南京建民國，清帝退位，袁世凱接任。",
+        "zh-CN": "武昌起义引发多省脱清；1912 年南京建民国，清帝退位，袁世凯接任。",
+        "en": "Wuchang sparks breakaway provinces; Republic founded in Nanjing (1912)."
+      },
+      "fallen": "qing",
+      "label": {
+        "zh-HK": "1911 年武昌起義與 1912 年民國成立",
+        "zh-CN": "1911 年武昌起义与 1912 年民国成立",
+        "en": "Wuchang Uprising (1911) and founding of the Republic"
+      },
+      "summary": {
+        "zh-HK": "1911 年 10 月 10 日武昌新軍起義，多省宣布脫離清廷。1912 年 1 月 1 日孫中山在南京就任臨時大總統，建立中華民國；2 月清帝退位，袁世凱隨後接任臨時大總統。",
+        "zh-CN": "1911 年 10 月 10 日武昌新军起义，多省宣布脱离清廷。1912 年 1 月 1 日孙中山在南京就任临时大总统，建立中华民国；2 月清帝退位，袁世凯随后接任临时大总统。",
+        "en": "The 10 October 1911 Wuchang Uprising spread nationwide. Sun Yat-sen inaugurated the Republic in Nanjing on 1 January 1912; the Qing emperor abdicated in February and Yuan Shikai assumed the presidency."
+      },
+      "keyTakeaway": {
+        "zh-HK": "國家元首由世襲皇帝變為總統，但人民能多大程度參政仍看制度運作。",
+        "zh-CN": "国家元首由世袭皇帝变为总统，但人民能多大程度参政仍看制度运作。",
+        "en": "Ending hereditary monarchy opened a republic—yet participation still depended on institutions."
+      },
+      "ownership": {
+        "beiyang-north": "warlords",
+        "northeast-fengtian": "warlords",
+        "central-wuchang": "republic",
+        "southeast-nanjing": "republic",
+        "japan-overseas": "republic"
+      },
+      "arrows": [
+        {
+          "id": "wc-nj-1911",
+          "from": [
+            645.8,
+            292
+          ],
+          "to": [
+            687.1,
+            267.1
+          ],
+          "controlPoint": [
+            656.1,
+            262.4
+          ],
+          "label": {
+            "zh-HK": "各省響應",
+            "zh-CN": "各省响应",
+            "en": "To Nanjing"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 668,
+            "y": 230
+          },
+          "labelPosEn": {
+            "x": 668,
+            "y": 230
+          }
+        },
+        {
+          "id": "nj-bj-1912",
+          "from": [
+            687.1,
+            267.1
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            686.2,
+            214.4
+          ],
+          "label": {
+            "zh-HK": "南北議和",
+            "zh-CN": "南北议和",
+            "en": "North–south talks"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 750,
+            "y": 230
+          },
+          "labelPosEn": {
+            "x": 754,
+            "y": 230
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "wuchang",
+        "nanjing",
+        "beijing"
+      ],
+      "relatedFigures": [
+        "sun-yat-sen",
+        "yuan-shikai",
+        "song-jiaoren"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "warlords-1916",
+      "year": 1916,
+      "yearLabel": {
+        "zh-HK": "1915–1918 年",
+        "zh-CN": "1915–1918 年",
+        "en": "1915–1918"
+      },
+      "stepLabel": {
+        "zh-HK": "軍閥割據",
+        "zh-CN": "军阀割据",
+        "en": "1915–1918"
+      },
+      "balanceNote": {
+        "zh-HK": "二十一條與稱帝失敗後，直、皖、奉等派系爭奪北京政府與稅收。",
+        "zh-CN": "二十一条与称帝失败后，直、皖、奉等派系争夺北京政府与税收。",
+        "en": "After 1915 pressures and Yuan’s death, rival cliques fight over Beijing."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "二十一條、袁世凱逝世與軍閥政治",
+        "zh-CN": "二十一条、袁世凯逝世与军阀政治",
+        "en": "Twenty-One Demands and Warlord Politics"
+      },
+      "summary": {
+        "zh-HK": "1915 年日本向袁世凱政府提出二十一條，要求承認其在山東等地的權益。袁企圖稱帝失敗並於 1916 年病逝後，直系、皖系與東北奉系擁兵割據、爭奪北京中央名義以借款與任官。",
+        "zh-CN": "1915 年日本向袁世凯政府提出二十一条，要求承认其在山东等地的权益。袁企图称帝失败并于 1916 年病逝后，直系、皖系与东北奉系拥兵割据、争夺北京中央名义以借款与任官。",
+        "en": "Japan pressed the Twenty-One Demands in 1915. After Yuan’s monarchy attempt failed and he died (1916), Zhili, Anhui and Fengtian warlords fought over Beijing, taxes and foreign loans."
+      },
+      "keyTakeaway": {
+        "zh-HK": "名義上有總統，實權卻落入擁兵自重的派系將領手中。",
+        "zh-CN": "名义上有总统，实权却落入拥兵自重的派系将领手中。",
+        "en": "A republican title did not stop armed factions from taxing households and contesting rule."
+      },
+      "ownership": {
+        "beiyang-north": "warlords",
+        "northeast-fengtian": "warlords",
+        "central-wuchang": "warlords",
+        "southeast-nanjing": "warlords",
+        "japan-overseas": "republic"
+      },
+      "arrows": [
+        {
+          "id": "qd-bj-1915",
+          "from": [
+            693.3,
+            216.3
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            657.8,
+            211.9
+          ],
+          "label": {
+            "zh-HK": "外交施壓",
+            "zh-CN": "外交施压",
+            "en": "21 Demands"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 750,
+            "y": 212
+          },
+          "labelPosEn": {
+            "x": 752,
+            "y": 212
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "qingdao"
+      ],
+      "relatedFigures": [
+        "yuan-shikai",
+        "cai-e"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "may-fourth-1919",
+      "year": 1919,
+      "yearLabel": {
+        "zh-HK": "1919 年",
+        "zh-CN": "1919 年",
+        "en": "1919"
+      },
+      "stepLabel": {
+        "zh-HK": "五四運動",
+        "zh-CN": "五四运动",
+        "en": "1919 May 4"
+      },
+      "balanceNote": {
+        "zh-HK": "巴黎和會轉讓山東權益予日本；5 月 4 日北京學生上街，上海罷工罷市。",
+        "zh-CN": "巴黎和会转让山东权益予日本；5 月 4 日北京学生上街，上海罢工罢市。",
+        "en": "Paris Shandong decision sparks Beijing protests and Shanghai strikes."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1919 年巴黎和會與五四運動",
+        "zh-CN": "1919 年巴黎和会与五四运动",
+        "en": "Paris Peace Conference and May Fourth (1919)"
+      },
+      "summary": {
+        "zh-HK": "中國以戰勝國出席 1919 年巴黎和會，卻未能收回山東權益。5 月 4 日北京學生上街抗議，上海等地工人罷工、商人罷市施壓，促使中國代表拒絕在《凡爾賽條約》上簽字。",
+        "zh-CN": "中国以战胜国出席 1919 年巴黎和会，却未能收回山东权益。5 月 4 日北京学生上街抗议，上海等地工人罢工、商人罢市施压，促使中国代表拒绝在《凡尔赛条约》上签字。",
+        "en": "When the 1919 Paris conference transferred Shandong rights to Japan, Beijing students marched on 4 May. Strikes and boycotts in Shanghai and beyond pushed delegates to refuse signing Versailles."
+      },
+      "keyTakeaway": {
+        "zh-HK": "五四把學生、工人與商人串連起來，展現跨階層的公共行動。",
+        "zh-CN": "五四把学生、工人与商人串联起来，展现跨阶层的公共行动。",
+        "en": "May Fourth linked students, workers and merchants in nationwide civic action."
+      },
+      "ownership": {
+        "beiyang-north": "civic",
+        "northeast-fengtian": "warlords",
+        "central-wuchang": "warlords",
+        "southeast-nanjing": "civic",
+        "japan-overseas": "republic"
+      },
+      "arrows": [
+        {
+          "id": "tk-qd-1919",
+          "from": [
+            872.1,
+            172.1
+          ],
+          "to": [
+            693.3,
+            216.3
+          ],
+          "controlPoint": [
+            788,
+            215.6
+          ],
+          "label": {
+            "zh-HK": "山東權益",
+            "zh-CN": "山东权益",
+            "en": "Shandong rights"
+          },
+          "kind": "sea",
+          "labelPos": {
+            "x": 794,
+            "y": 204
+          },
+          "labelPosEn": {
+            "x": 794,
+            "y": 204
+          }
+        },
+        {
+          "id": "bj-sh-1919",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            715.2,
+            272
+          ],
+          "controlPoint": [
+            663.9,
+            237.4
+          ],
+          "label": {
+            "zh-HK": "全國響應",
+            "zh-CN": "全国响应",
+            "en": "Strikes spread"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 758,
+            "y": 254
+          },
+          "labelPosEn": {
+            "x": 762,
+            "y": 254
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "qingdao",
+        "shanghai",
+        "tokyo"
+      ],
+      "relatedFigures": [
+        "cai-yuanpei",
+        "chen-duxiu"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "new-culture-1920s",
+      "year": 1920,
+      "yearLabel": {
+        "zh-HK": "1915–1920s 年",
+        "zh-CN": "1915–1920s 年",
+        "en": "1915–1920s"
+      },
+      "stepLabel": {
+        "zh-HK": "新文化與白話",
+        "zh-CN": "新文化与白话",
+        "en": "New Culture"
+      },
+      "balanceNote": {
+        "zh-HK": "陳獨秀、胡適等提倡科學、民主與白話文，報刊擴大公眾討論與女性參與。",
+        "zh-CN": "陈独秀、胡适等提倡科学、民主与白话文，报刊扩大公众讨论与女性参与。",
+        "en": "Vernacular press expands public debate and women’s urban roles."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "新文化運動、白話報刊與民初社會轉變",
+        "zh-CN": "新文化运动、白话报刊与民初社会转变",
+        "en": "New Culture, vernacular press and social change"
+      },
+      "summary": {
+        "zh-HK": "陳獨秀、胡適等人提倡以科學與民主檢討傳統，並推廣接近日常說話的白話文，令更多讀者能閱讀報刊與評論。城市女校與新職業增加，但城鄉與貧富機會仍有很大差距。",
+        "zh-CN": "陈独秀、胡适等人提倡以科学与民主检讨传统，并推广接近日常说话的白话文，令更多读者能阅读报刊与评论。城市女校与新职业增加，但城乡与贫富机会仍有很大差距。",
+        "en": "Chen Duxiu and Hu Shi promoted science, democracy and vernacular writing so wider audiences could read newspapers and essays. Urban women entered new schools and jobs, though rural gaps persisted."
+      },
+      "keyTakeaway": {
+        "zh-HK": "語言工具改變會擴大參與公共討論的讀者範圍，但城鄉經驗不同。",
+        "zh-CN": "语言工具改变会扩大参与公共讨论的读者范围，但城乡经验不同。",
+        "en": "Vernacular print broadened public debate, though city opportunities differed from rural life."
+      },
+      "ownership": {
+        "beiyang-north": "civic",
+        "northeast-fengtian": "warlords",
+        "central-wuchang": "warlords",
+        "southeast-nanjing": "civic",
+        "japan-overseas": "republic"
+      },
+      "arrows": [
+        {
+          "id": "bj-sh-press",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            715.2,
+            272
+          ],
+          "controlPoint": [
+            663.9,
+            237.4
+          ],
+          "label": {
+            "zh-HK": "白話報刊流通",
+            "zh-CN": "白话报刊流通",
+            "en": "Vernacular press"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 760,
+            "y": 254
+          },
+          "labelPosEn": {
+            "x": 762,
+            "y": 254
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "shanghai"
+      ],
+      "relatedFigures": [
+        "chen-duxiu",
+        "hu-shi",
+        "cai-yuanpei"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

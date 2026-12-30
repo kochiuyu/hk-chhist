@@ -1,0 +1,241 @@
+{
+  "id": "kmt-cpc-two-fronts",
+  "grade": "s3",
+  "topicId": "kmt-cpc-relations",
+  "periodId": "republic-of-china",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "國共關係示意",
+    "zh-CN": "国共关系示意",
+    "en": "KMT–CPC cycle"
+  },
+  "title": {
+    "zh-HK": "國共兩度合作與省港大罷工連動圖",
+    "zh-CN": "国共两度合作与省港大罢工联动图",
+    "en": "Two United Fronts and the Canton–Hong Kong Strike"
+  },
+  "subtitle": {
+    "zh-HK": "沿「共同對手是誰」這條線索，對照 1924 合作北伐、1927 分裂長征、1936 西安事變，以及 1920 年代省港支援。",
+    "zh-CN": "沿“共同对手是谁”这条线索，对照 1924 合作北伐、1927 分裂长征、1936 西安事变，以及 1920 年代省港支援。",
+    "en": "Compare how shared enemies aligned the KMT and CPC in 1924 and 1936–37, plus Guangzhou’s role in the 1920s Hong Kong strikes."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按中三課文整理國共兩度合作、長征與省港工潮脈絡，屬教學示意。",
+    "zh-CN": "此图按中三课文整理国共两度合作、长征与省港工潮脉络，属教学示意。",
+    "en": "This teaching schematic follows the S3 lesson on KMT–CPC alignment and 1920s Hong Kong–Guangzhou strikes."
+  },
+  "nodes": [
+    {
+      "id": "first-front",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 36, "y": 24, "w": 280, "h": 90,
+      "label": { "zh-HK": "第一次合作（1924–27）", "zh-CN": "第一次合作（1924–27）", "en": "1st United Front (1924)" },
+      "sublabel": { "zh-HK": "聯俄容共 · 黃埔軍校 · 北伐", "zh-CN": "联俄容共 · 黄埔军校 · 北伐", "en": "common rival: warlords" },
+      "note": {
+        "zh-HK": "1924 年孫中山改組國民黨，推行聯俄容共與扶助農工，開辦黃埔軍校並於 1926 年北伐打倒軍閥。",
+        "zh-CN": "1924 年孙中山改组国民党，推行联俄容共与扶助农工，开办黄埔军校并于 1926 年北伐打倒军阀。",
+        "en": "In 1924 Sun reorganised the KMT, opened Whampoa Academy, and launched the 1926 Northern Expedition against warlords."
+      }
+    },
+    {
+      "id": "purge-1927",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 340, "y": 24, "w": 280, "h": 90,
+      "label": { "zh-HK": "1927 清黨與圍剿", "zh-CN": "1927 清党与围剿", "en": "1927 Split & Purge" },
+      "sublabel": { "zh-HK": "上海清黨 · 農村根據地", "zh-CN": "上海清党 · 农村根据地", "en": "rivalries break alliance" },
+      "note": {
+        "zh-HK": "兩黨在工農運動與權力分配分歧加深。1927 年蔣介石在上海清黨後，中共轉往農村建立根據地並遭圍剿。",
+        "zh-CN": "两党在工农运动与权力分配分歧加深。1927 年蒋介石在上海清党后，中共转往农村建立根据地并遭围剿。",
+        "en": "Disputes over power and labour broke the alliance in Shanghai (1927); rural bases in Jiangxi faced repeated encirclements."
+      }
+    },
+    {
+      "id": "long-march",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 644, "y": 24, "w": 280, "h": 90,
+      "label": { "zh-HK": "長征（1934–36）", "zh-CN": "长征（1934–36）", "en": "Long March (1934–36)" },
+      "sublabel": { "zh-HK": "1935 遵義會議 · 西北會師", "zh-CN": "1935 遵义会议 · 西北会师", "en": "Zunyi 1935 · NW base" },
+      "note": {
+        "zh-HK": "中央紅軍撤離江西突圍，1935 年遵義會議提升毛澤東領導地位，1936 年三大主力會師西北。",
+        "zh-CN": "中央红军撤离江西突围，1935 年遵义会议提升毛泽东领导地位，1936 年三大主力会师西北。",
+        "en": "Leaving Jiangxi in 1934, the Red Army turned at Zunyi (1935) and united in northwest China (1936)."
+      }
+    },
+    {
+      "id": "xian-1936",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 96, "y": 176, "w": 360, "h": 88,
+      "label": { "zh-HK": "1936 西安事變（停止內戰）", "zh-CN": "1936 西安事变（停止内战）", "en": "Xi’an Incident (Dec 1936)" },
+      "sublabel": { "zh-HK": "張學良、楊虎城和平解決", "zh-CN": "张学良、杨虎城和平解决", "en": "Japan pressure rises" },
+      "note": {
+        "zh-HK": "日軍進逼華北，1936 年 12 月張學良、楊虎城在西安扣留蔣介石要求停戰抗日，事件最終和平解決。",
+        "zh-CN": "日军进逼华北，1936 年 12 月张学良、杨虎城在西安扣留蒋介石要求停战抗日，事件最终和平解决。",
+        "en": "With Japan pressing north China, Zhang Xueliang and Yang Hucheng detained Chiang to end civil war; talks ended peacefully."
+      }
+    },
+    {
+      "id": "second-front",
+      "kind": "card",
+      "tone": "jade",
+      "x": 504, "y": 176, "w": 360, "h": 88,
+      "label": { "zh-HK": "第二次合作（1937 全面抗戰）", "zh-CN": "第二次合作（1937 全面抗战）", "en": "2nd United Front (1937)" },
+      "sublabel": { "zh-HK": "共同對抗日本侵略", "zh-CN": "共同对抗日本侵略", "en": "common rival: Japan" },
+      "note": {
+        "zh-HK": "1937 年七七事變全面抗戰爆發後，國共再度合作，分別在正面戰場與敵後牽制日軍。",
+        "zh-CN": "1937 年七七事变全面抗战爆发后，国共再度合作，分别在正面战场与敌后牵制日军。",
+        "en": "Full-scale war in 1937 formed the Second United Front across regular and guerrilla fronts."
+      }
+    },
+    {
+      "id": "hk-seamen-1922",
+      "kind": "card",
+      "tone": "paper",
+      "x": 36, "y": 318, "w": 280, "h": 88,
+      "label": { "zh-HK": "1922 香港海員罷工", "zh-CN": "1922 香港海员罢工", "en": "1922 Seamen’s Strike" },
+      "sublabel": { "zh-HK": "爭取加薪 · 廣州供食宿", "zh-CN": "争取加薪 · 广州供食宿", "en": "supported from Guangzhou" },
+      "note": {
+        "zh-HK": "海員罷工爭取加薪，廣州提供食宿後援，令船隻缺乏人手、貨運受阻。",
+        "zh-CN": "海员罢工争取加薪，广州提供食宿后援，令船只缺乏人手、货运受阻。",
+        "en": "Guangzhou’s shelter and food helped striking seamen sustain their wage demands."
+      }
+    },
+    {
+      "id": "canton-hk-1925",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 340, "y": 318, "w": 280, "h": 88,
+      "label": { "zh-HK": "1925 省港大罷工", "zh-CN": "1925 省港大罢工", "en": "1925 Canton–HK Strike" },
+      "sublabel": { "zh-HK": "五卅慘案後抵制英貨", "zh-CN": "五卅惨案后抵制英货", "en": "after May 30th Incident" },
+      "note": {
+        "zh-HK": "上海五卅慘案蔓延至香港，大批工人回廣州停工並抵制英貨，打擊香港碼頭裝卸與航運。",
+        "zh-CN": "上海五卅惨案蔓延至香港，大批工人回广州停工并抵制英货，打击香港码头装卸与航运。",
+        "en": "After Shanghai’s May Thirtieth shootings, workers left Hong Kong for Guangzhou and boycotted British goods."
+      }
+    },
+    {
+      "id": "hk-port-impact",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 644, "y": 318, "w": 280, "h": 88,
+      "label": { "zh-HK": "香港港口貿易受阻", "zh-CN": "香港港口贸易受阻", "en": "Port Trade Disrupted" },
+      "sublabel": { "zh-HK": "碼頭缺工 · 航運商業受創", "zh-CN": "码头缺工 · 航运商业受创", "en": "dock shortage & boycott" },
+      "note": {
+        "zh-HK": "跨省後援使工人能堅持停工，香港作為轉口港高度依賴碼頭工人與穩定航運，因此影響顯著。",
+        "zh-CN": "跨省后援使工人能坚持停工，香港作为转口港高度依赖码头工人与稳定航运，因此影响显著。",
+        "en": "Because Hong Kong’s economy relied on shipping, prolonged worker absence sharply slowed port trade."
+      }
+    },
+    {
+      "id": "pattern-note",
+      "kind": "band",
+      "tone": "ink",
+      "x": 96, "y": 450, "w": 768, "h": 74,
+      "label": { "zh-HK": "讀史線索：共同敵人促成合作，權力與路線分歧帶來分裂", "zh-CN": "读史线索：共同敌人促成合作，权力与路线分歧带来分裂", "en": "Key clue: shared enemies unite; power rivalries split" },
+      "sublabel": { "zh-HK": "1924（軍閥）→ 1927（分裂）→ 1937（日本）", "zh-CN": "1924（军阀）→ 1927（分裂）→ 1937（日本）", "en": "1924 warlords → 1927 split → 1937 Japan" },
+      "note": {
+        "zh-HK": "同時觀察兩條線索：全國層面的國共合分，以及 1920 年代廣州與香港的雙向連動。",
+        "zh-CN": "同时观察两条线索：全国层面的国共合分，以及 1920 年代广州与香港的双向联动。",
+        "en": "Tracking both national party shifts and HK–Guangzhou ties reveals how politics affected everyday ports."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-1f-pg", "from": "first-front", "to": "purge-1927", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-pg-lm", "from": "purge-1927", "to": "long-march", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-lm-xa", "from": "long-march", "to": "xian-1936", "route": "orthogonal", "style": "dashed", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 146, "label": { "zh-HK": "外患升溫", "zh-CN": "外患升温", "en": "Japan threat" }, "labelOffset": { "x": 266, "y": -10 }, "labelOffsetEn": { "x": 266, "y": -10 } },
+    { "id": "e-xa-2f", "from": "xian-1936", "to": "second-front", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-sm-ch", "from": "hk-seamen-1922", "to": "canton-hk-1925", "route": "straight", "style": "dashed", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-ch-pt", "from": "canton-hk-1925", "to": "hk-port-impact", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-pt-nt", "from": "hk-port-impact", "to": "pattern-note", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 428 }
+  ],
+  "modes": [
+    {
+      "id": "cooperation-cycle",
+      "label": { "zh-HK": "國共合分循環", "zh-CN": "国共合分循环", "en": "Cooperation cycle" },
+      "steps": [
+        {
+          "id": "step-split",
+          "label": { "zh-HK": "1. 合作北伐到長征", "zh-CN": "1. 合作北伐到长征", "en": "1. 1924 to Long March" },
+          "summary": {
+            "zh-HK": "1924 年聯俄容共北伐打倒軍閥，1927 年清黨破裂，紅軍 1934–36 年長征並經遵義會議轉往西北。",
+            "zh-CN": "1924 年联俄容共北伐打倒军阀，1927 年清党破裂，红军 1934–36 年长征并经遵义会议转往西北。",
+            "en": "Warlords united both sides in 1924; power disputes caused the 1927 purge and 1934–36 Long March."
+          },
+          "takeaway": {
+            "zh-HK": "當共同目標消失，分歧便容易引發衝突。",
+            "zh-CN": "当共同目标消失，分歧便容易引发冲突。",
+            "en": "Without a shared opponent, policy and power splits took over."
+          },
+          "visibleNodes": ["first-front", "purge-1927", "long-march", "xian-1936", "second-front", "pattern-note"],
+          "highlightNodes": ["first-front", "purge-1927", "long-march"],
+          "visibleEdges": ["e-1f-pg", "e-pg-lm", "e-lm-xa", "e-xa-2f"],
+          "highlightEdges": ["e-1f-pg", "e-pg-lm"]
+        },
+        {
+          "id": "step-xian",
+          "label": { "zh-HK": "2. 西安事變再合作", "zh-CN": "2. 西安事变再合作", "en": "2. Xi’an & 1937" },
+          "summary": {
+            "zh-HK": "日軍進逼華北促成 1936 年 12 月西安事變和平解決，1937 年展開第二次合作共同抗日。",
+            "zh-CN": "日军进逼华北促成 1936 年 12 月西安事变和平解决，1937 年展开第二次合作共同抗日。",
+            "en": "Peaceful resolution at Xi’an in December 1936 paved the way for the 1937 anti-Japanese front."
+          },
+          "takeaway": {
+            "zh-HK": "外部威脅升高再次把兩黨推向合作。",
+            "zh-CN": "外部威胁升高再次把两党推向合作。",
+            "en": "Japan’s advance created the second shared enemy."
+          },
+          "visibleNodes": ["first-front", "purge-1927", "long-march", "xian-1936", "second-front", "pattern-note"],
+          "highlightNodes": ["xian-1936", "second-front", "pattern-note"],
+          "visibleEdges": ["e-1f-pg", "e-pg-lm", "e-lm-xa", "e-xa-2f"],
+          "highlightEdges": ["e-lm-xa", "e-xa-2f"]
+        }
+      ]
+    },
+    {
+      "id": "hk-canton-link",
+      "label": { "zh-HK": "省港工潮連動", "zh-CN": "省港工潮联动", "en": "HK–Guangzhou strikes" },
+      "steps": [
+        {
+          "id": "step-strikes",
+          "label": { "zh-HK": "1. 廣州支援罷工", "zh-CN": "1. 广州支援罢工", "en": "1. Guangzhou support" },
+          "summary": {
+            "zh-HK": "1922 年海員罷工與 1925 年省港大罷工中，廣州提供食宿與組織後援，令香港工人能持續停工。",
+            "zh-CN": "1922 年海员罢工与 1925 年省港大罢工中，广州提供食宿与组织后援，令香港工人能持续停工。",
+            "en": "In 1922 and 1925 Guangzhou’s shelter and support let Hong Kong workers hold out."
+          },
+          "takeaway": {
+            "zh-HK": "兩地工運並非各自孤立，而是彼此依賴。",
+            "zh-CN": "两地工运并非各自孤立，而是彼此依赖。",
+            "en": "Cross-border backing transformed local disputes into prolonged strikes."
+          },
+          "visibleNodes": ["hk-seamen-1922", "canton-hk-1925", "hk-port-impact", "pattern-note"],
+          "highlightNodes": ["hk-seamen-1922", "canton-hk-1925"],
+          "visibleEdges": ["e-sm-ch", "e-ch-pt", "e-pt-nt"],
+          "highlightEdges": ["e-sm-ch"]
+        },
+        {
+          "id": "step-port",
+          "label": { "zh-HK": "2. 港口貿易衝擊", "zh-CN": "2. 港口贸易冲击", "en": "2. Port impact" },
+          "summary": {
+            "zh-HK": "大批工人離開香港並抵制英貨，碼頭缺乏人手裝卸，直接影響航運與轉口商業。",
+            "zh-CN": "大批工人离开香港并抵制英货，码头缺乏人手装卸，直接影响航运与转口商业。",
+            "en": "Missing dockhands and British-goods boycotts slowed Hong Kong’s port trade sharply."
+          },
+          "takeaway": {
+            "zh-HK": "轉口港運作極度依賴穩定勞動力與貨物往來。",
+            "zh-CN": "转口港运作极度依赖稳定劳动力与货物往来。",
+            "en": "A trading port stops when docks lack crews and cargo."
+          },
+          "visibleNodes": ["hk-seamen-1922", "canton-hk-1925", "hk-port-impact", "pattern-note"],
+          "highlightNodes": ["hk-port-impact"],
+          "visibleEdges": ["e-sm-ch", "e-ch-pt", "e-pt-nt"],
+          "highlightEdges": ["e-ch-pt", "e-pt-nt"]
+        }
+      ]
+    }
+  ]
+}

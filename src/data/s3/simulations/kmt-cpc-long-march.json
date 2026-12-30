@@ -1,0 +1,835 @@
+{
+  "id": "kmt-cpc-long-march",
+  "grade": "s3",
+  "topicId": "kmt-cpc-relations",
+  "periodId": "republic-of-china",
+  "baseMapId": "eurasia-silk-road",
+  "showPasses": false,
+  "homeFactionId": "kmt",
+  "balanceMode": "conflict",
+  "balanceTitle": {
+    "zh-HK": "國共關係",
+    "zh-CN": "国共关系",
+    "en": "Party alignment"
+  },
+  "title": {
+    "zh-HK": "國共關係、省港大罷工與紅軍長征",
+    "zh-CN": "国共关系、省港大罢工与红军长征",
+    "en": "KMT–CPC Relations, HK Strike and the Long March"
+  },
+  "subtitle": {
+    "zh-HK": "公元 1922–1937 年｜從北伐、省港大罷工與清黨分裂到長征、西安事變再合作",
+    "zh-CN": "公元 1922–1937 年｜从北伐、省港大罢工与清党分裂到长征、西安事变再合作",
+    "en": "1922–1937 · From United Front and strikes to split, Long March and Xi’an"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，政區方塊與路線只標示相對位置與走向，並非精確古界或軍線。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，政区方块与路线只标示相对位置与走向，并非精确古界或军线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Region zones and routes show relative locations and directions, not exact frontlines or borders."
+  },
+  "openingLabel": {
+    "zh-HK": "1924–1926 年",
+    "zh-CN": "1924–1926 年",
+    "en": "1924–1926"
+  },
+  "unifiedNote": {
+    "zh-HK": "面對共同對手時兩黨合作（軍閥→日軍）；分歧加劇時則破裂交戰。",
+    "zh-CN": "面对共同对手时两党合作（军阀→日军）；分歧加剧时则破裂交战。",
+    "en": "A shared rival pulled the two parties together—warlords in 1924, Japan in 1936–37."
+  },
+  "factions": [
+    {
+      "id": "kmt",
+      "name": {
+        "zh-HK": "國民黨",
+        "zh-CN": "国民党",
+        "en": "KMT"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "cpc",
+      "name": {
+        "zh-HK": "共產黨",
+        "zh-CN": "共产党",
+        "en": "CPC"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "warlords",
+      "name": {
+        "zh-HK": "北洋軍閥",
+        "zh-CN": "北洋军阀",
+        "en": "Warlords"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "japan",
+      "name": {
+        "zh-HK": "日軍勢力",
+        "zh-CN": "日军势力",
+        "en": "Japan"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "beiyang-north",
+      "faction": "warlords",
+      "annexedYear": null,
+      "d": "M539 170.7L695.2 149.4L713.5 237.8L641.7 250.5L589.3 263.2L545.5 266.9Z",
+      "label": {
+        "x": 555.6,
+        "y": 185
+      },
+      "note": {
+        "zh-HK": "1926 年北伐以打倒華北軍閥為目標；1930 年代日軍從東北向華北進逼。",
+        "zh-CN": "1926 年北伐以打倒华北军阀为目标；1930 年代日军从东北向华北进逼。",
+        "en": "Target of the 1926 Northern Expedition, and later pressed by Japanese forces from the northeast."
+      },
+      "name": {
+        "zh-HK": "華北地區",
+        "zh-CN": "华北地区",
+        "en": "N. China"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "manchuria-ne",
+      "faction": "warlords",
+      "annexedYear": 1931,
+      "d": "M682.1 86.6L756.5 68.4L777.2 141.6L697.6 161.1Z",
+      "label": {
+        "x": 713.6,
+        "y": 109.2
+      },
+      "note": {
+        "zh-HK": "東北地區在 1931 年九一八事變後遭日軍佔領，加深國內抗日呼聲。",
+        "zh-CN": "东北地区在 1931 年九一八事变后遭日军占领，加深国内抗日呼声。",
+        "en": "Occupied by Japan after Sept 1931, intensifying calls to halt civil conflict."
+      },
+      "name": {
+        "zh-HK": "東北地區",
+        "zh-CN": "东北地区",
+        "en": "NE China"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "east-jiangnan",
+      "faction": "kmt",
+      "annexedYear": null,
+      "d": "M642.1 253L721.7 238.6L745.4 349.8L658.6 365.4Z",
+      "label": {
+        "x": 743.4,
+        "y": 350.2
+      },
+      "note": {
+        "zh-HK": "1927 年蔣介石在上海清黨，國共破裂；江西瑞金一帶則成為中共農村根據地。",
+        "zh-CN": "1927 年蒋介石在上海清党，国共破裂；江西瑞金一带则成为中共农村根据地。",
+        "en": "Site of the 1927 Shanghai purge and the Jiangxi rural bases around Ruijin."
+      },
+      "name": {
+        "zh-HK": "江南江西",
+        "zh-CN": "江南江西",
+        "en": "Jiangnan"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "south-guangdong",
+      "faction": "kmt",
+      "annexedYear": null,
+      "d": "M554.3 321.4L650.6 311L664.8 407.6L561.2 418.9Z",
+      "label": {
+        "x": 550.2,
+        "y": 385.4
+      },
+      "note": {
+        "zh-HK": "廣州為黃埔軍校與北伐出發地，也是 1922、1925 年香港罷工的後援城市。",
+        "zh-CN": "广州为黄埔军校与北伐出发地，也是 1922、1925 年香港罢工的后援城市。",
+        "en": "Guangzhou launched the Northern Expedition and sheltered striking Hong Kong workers."
+      },
+      "name": {
+        "zh-HK": "兩廣貴州",
+        "zh-CN": "两广贵州",
+        "en": "S. China"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "northwest-shaanxi",
+      "faction": "warlords",
+      "annexedYear": 1936,
+      "d": "M480.5 173.2L539 170.7L545.5 266.9L482 269.5Z",
+      "label": {
+        "x": 512.3,
+        "y": 245.6
+      },
+      "note": {
+        "zh-HK": "紅軍長征於 1936 年在西北會師；同年 12 月西安事變促成兩黨停止內戰。",
+        "zh-CN": "红军长征于 1936 年在西北会师；同年 12 月西安事变促成两党停止内战。",
+        "en": "Destination of the Long March (1936) and site of the December 1936 Xi’an turning point."
+      },
+      "name": {
+        "zh-HK": "西北會師",
+        "zh-CN": "西北会师",
+        "en": "NW Base"
+      },
+      "showLabel": false
+    }
+  ],
+  "capitals": [
+    {
+      "id": "guangzhou",
+      "faction": "kmt",
+      "name": {
+        "zh-HK": "廣州",
+        "zh-CN": "广州",
+        "en": "Guangzhou"
+      },
+      "lon": 113.26,
+      "lat": 23.13,
+      "x": 647.8,
+      "y": 383.8,
+      "label": {
+        "dx": 18,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "黃埔軍校與 1926 年北伐起點。",
+        "zh-CN": "黄埔军校与 1926 年北伐起点。",
+        "en": "Whampoa Academy and launch point of the Northern Expedition."
+      },
+      "territoryId": "south-guangdong",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "hongkong",
+      "faction": "kmt",
+      "name": {
+        "zh-HK": "香港",
+        "zh-CN": "香港",
+        "en": "Hong Kong"
+      },
+      "lon": 114.17,
+      "lat": 22.28,
+      "x": 659,
+      "y": 392.7,
+      "label": {
+        "dx": 18,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "1922 年海員罷工與 1925 年省港大罷工爆發地。",
+        "zh-CN": "1922 年海员罢工与 1925 年省港大罢工爆发地。",
+        "en": "Site of the 1922 Seamen’s and 1925 Canton–HK strikes."
+      },
+      "territoryId": "south-guangdong",
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "shanghai",
+      "faction": "kmt",
+      "name": {
+        "zh-HK": "上海",
+        "zh-CN": "上海",
+        "en": "Shanghai"
+      },
+      "lon": 121.47,
+      "lat": 31.23,
+      "x": 715.2,
+      "y": 272,
+      "label": {
+        "dx": -18,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "1925 年五卅慘案及 1927 年清黨發生處。",
+        "zh-CN": "1925 年五卅惨案及 1927 年清党发生处。",
+        "en": "Site of the 1925 May Thirtieth Incident and 1927 purge."
+      },
+      "territoryId": "east-jiangnan",
+      "phases": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "ruijin",
+      "faction": "cpc",
+      "name": {
+        "zh-HK": "瑞金",
+        "zh-CN": "瑞金",
+        "en": "Ruijin"
+      },
+      "lon": 116.03,
+      "lat": 25.89,
+      "x": 672,
+      "y": 346.2,
+      "label": {
+        "dx": -16,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "1934 年中央紅軍長征出發地一帶。",
+        "zh-CN": "1934 年中央红军长征出发地一带。",
+        "en": "Jiangxi base from which the Central Red Army set out in 1934."
+      },
+      "territoryId": "east-jiangnan",
+      "phases": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "yanan",
+      "faction": "cpc",
+      "name": {
+        "zh-HK": "延安／陝北",
+        "zh-CN": "延安／陕北",
+        "en": "Yan’an"
+      },
+      "lon": 109.49,
+      "lat": 36.6,
+      "x": 590.1,
+      "y": 225.3,
+      "label": {
+        "dx": 18,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "1936 年紅軍三大主力在西北會師。",
+        "zh-CN": "1936 年红军三大主力在西北会师。",
+        "en": "Northwest base area reached after the 1934–36 Long March."
+      },
+      "territoryId": "beiyang-north",
+      "phases": [
+        3
+      ]
+    },
+    {
+      "id": "xian",
+      "faction": "warlords",
+      "name": {
+        "zh-HK": "西安",
+        "zh-CN": "西安",
+        "en": "Xi’an"
+      },
+      "lon": 108.94,
+      "lat": 34.26,
+      "x": 587.8,
+      "y": 254.1,
+      "label": {
+        "dx": -16,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "1936 年 12 月張學良、楊虎城發動西安事變，和平解決。",
+        "zh-CN": "1936 年 12 月张学良、杨虎城发动西安事变，和平解决。",
+        "en": "Site of the December 1936 Xi’an Incident."
+      },
+      "territoryId": "beiyang-north",
+      "phases": [
+        4
+      ]
+    },
+    {
+      "id": "beijing",
+      "faction": "warlords",
+      "name": {
+        "zh-HK": "北京",
+        "zh-CN": "北京",
+        "en": "Beijing"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 648.6,
+      "y": 177.4,
+      "label": {
+        "dx": 18,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "1926 年北伐目標；1937 年後面臨日軍進逼。",
+        "zh-CN": "1926 年北伐目标；1937 年后面临日军进逼。",
+        "en": "Target of Northern Expedition; threatened by Japan by 1937."
+      },
+      "territoryId": "beiyang-north",
+      "phases": [
+        0,
+        4
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "first-front-1924",
+      "year": 1924,
+      "yearLabel": {
+        "zh-HK": "1924–1926 年",
+        "zh-CN": "1924–1926 年",
+        "en": "1924–1926"
+      },
+      "stepLabel": {
+        "zh-HK": "首次合作北伐",
+        "zh-CN": "首次合作北伐",
+        "en": "1924–1926"
+      },
+      "balanceNote": {
+        "zh-HK": "聯俄容共、黃埔建校；1926 年國民革命軍自廣州北伐打倒軍閥。",
+        "zh-CN": "联俄容共、黄埔建校；1926 年国民革命军自广州北伐打倒军阀。",
+        "en": "First United Front builds Whampoa and launches the Northern Expedition."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "第一次國共合作、黃埔軍校與北伐",
+        "zh-CN": "第一次国共合作、黄埔军校与北伐",
+        "en": "First United Front and Northern Expedition"
+      },
+      "summary": {
+        "zh-HK": "1924 年孫中山改組國民黨，推行聯俄容共與扶助農工，開辦黃埔軍校培養軍官。1926 年國民革命軍自廣州出發北伐，以打倒軍閥為共同目標。",
+        "zh-CN": "1924 年孙中山改组国民党，推行联俄容共与扶助农工，开办黄埔军校培养军官。1926 年国民革命军自广州出发北伐，以打倒军阀为共同目标。",
+        "en": "In 1924 Sun Yat-sen reorganised the KMT, admitted CPC members individually and opened Whampoa Academy. The 1926 Northern Expedition marched north against warlords."
+      },
+      "keyTakeaway": {
+        "zh-HK": "打倒軍閥這個共同目標，促成兩黨首次合作。",
+        "zh-CN": "打倒军阀这个共同目标，促成两党首次合作。",
+        "en": "Defeating warlords gave both parties a shared reason to cooperate."
+      },
+      "ownership": {
+        "beiyang-north": "warlords",
+        "manchuria-ne": "warlords",
+        "east-jiangnan": "warlords",
+        "south-guangdong": "kmt",
+        "northwest-shaanxi": "warlords"
+      },
+      "arrows": [
+        {
+          "id": "gz-bj-1926",
+          "from": [
+            647.8,
+            383.8
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            624.2,
+            280.5
+          ],
+          "label": {
+            "zh-HK": "北伐軍進軍",
+            "zh-CN": "北伐军进军",
+            "en": "Northern Exp."
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 604,
+            "y": 298
+          },
+          "labelPosEn": {
+            "x": 602,
+            "y": 298
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "guangzhou",
+        "beijing"
+      ],
+      "relatedFigures": [
+        "sun-yat-sen",
+        "chiang-kai-shek",
+        "liao-zhongkai"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "hk-strikes-1925",
+      "year": 1925,
+      "yearLabel": {
+        "zh-HK": "1922–1926 年",
+        "zh-CN": "1922–1926 年",
+        "en": "1922–1926"
+      },
+      "stepLabel": {
+        "zh-HK": "省港大罷工",
+        "zh-CN": "省港大罢工",
+        "en": "1922–1926"
+      },
+      "balanceNote": {
+        "zh-HK": "廣州支援香港工人食宿，1925 年五卅慘案後爆發省港大罷工，衝擊港口貿易。",
+        "zh-CN": "广州支援香港工人食宿，1925 年五卅惨案后爆发省港大罢工，冲击港口贸易。",
+        "en": "Guangzhou backs striking HK workers; 1925 boycott disrupts the port."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1922 年海員罷工與 1925 年省港大罷工",
+        "zh-CN": "1922 年海员罢工与 1925 年省港大罢工",
+        "en": "Seamen’s Strike (1922) and Canton–HK Strike (1925)"
+      },
+      "summary": {
+        "zh-HK": "1922 年香港海員罷工獲廣州方面提供食宿支援。1925 年上海五卅慘案後，抗議蔓延至香港爆發省港大罷工：大批工人離港往廣州並抵制英貨，碼頭缺人裝卸，航運商業大受打擊。",
+        "zh-CN": "1922 年香港海员罢工获广州方面提供食宿支援。1925 年上海五卅惨案后，抗议蔓延至香港爆发省港大罢工：大批工人离港往广州并抵制英货，码头缺人装卸，航运商业大受打击。",
+        "en": "During the 1922 Seamen’s Strike and the 1925 Canton–Hong Kong Strike after Shanghai’s May Thirtieth Incident, workers left for Guangzhou and boycotted British goods, hitting port trade hard."
+      },
+      "keyTakeaway": {
+        "zh-HK": "廣州提供後勤支援，直接延長香港罷工並令港口貨運受阻。",
+        "zh-CN": "广州提供后勤支援，直接延长香港罢工并令港口货运受阻。",
+        "en": "Support from Guangzhou sustained workers away from Hong Kong’s docks."
+      },
+      "ownership": {
+        "beiyang-north": "warlords",
+        "manchuria-ne": "warlords",
+        "east-jiangnan": "kmt",
+        "south-guangdong": "kmt",
+        "northwest-shaanxi": "warlords"
+      },
+      "arrows": [
+        {
+          "id": "sh-hk-1925",
+          "from": [
+            715.2,
+            272
+          ],
+          "to": [
+            659,
+            392.7
+          ],
+          "controlPoint": [
+            667.2,
+            323.1
+          ],
+          "label": {
+            "zh-HK": "五卅聲援",
+            "zh-CN": "五卅声援",
+            "en": "May 30 link"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 786,
+            "y": 382
+          },
+          "labelPosEn": {
+            "x": 786,
+            "y": 382
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "shanghai",
+        "hongkong"
+      ],
+      "relatedFigures": [
+        "deng-zhongxia",
+        "liao-zhongkai"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "split-1927",
+      "year": 1927,
+      "yearLabel": {
+        "zh-HK": "1927–1934 年",
+        "zh-CN": "1927–1934 年",
+        "en": "1927–1934"
+      },
+      "stepLabel": {
+        "zh-HK": "清黨與圍剿",
+        "zh-CN": "清党与围剿",
+        "en": "1927–1934"
+      },
+      "balanceNote": {
+        "zh-HK": "1927 年上海清黨導致合作破裂；中共建立農村根據地並遭多次圍剿。",
+        "zh-CN": "1927 年上海清党导致合作破裂；中共建立农村根据地并遭多次围剿。",
+        "en": "1927 Shanghai purge splits the alliance; encirclements hit rural bases."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1927 年清黨分裂與江西圍剿",
+        "zh-CN": "1927 年清党分裂与江西围剿",
+        "en": "1927 Split and Jiangxi encirclement campaigns"
+      },
+      "summary": {
+        "zh-HK": "兩黨在工農運動與權力分配分歧加深。1927 年蔣介石在上海清黨，第一次合作破裂。中共轉入江西瑞金等農村建立根據地，國民政府發動多次「圍剿」。",
+        "zh-CN": "两党在工农运动与权力分配分歧加深。1927 年蒋介石在上海清党，第一次合作破裂。中共转入江西瑞金等农村建立根据地，国民政府发动多次“围剿”。",
+        "en": "Disagreements over labour, peasants and power broke the alliance in the 1927 Shanghai purge. The CPC built rural bases around Ruijin, which faced repeated KMT encirclements."
+      },
+      "keyTakeaway": {
+        "zh-HK": "失去共同目標後，權力與路線分歧迅速把盟友變成敵對雙方。",
+        "zh-CN": "失去共同目标后，权力与路线分歧迅速把盟友变成敌对双方。",
+        "en": "Disputes over power and social revolution turned allies into rivals."
+      },
+      "ownership": {
+        "beiyang-north": "warlords",
+        "manchuria-ne": "japan",
+        "east-jiangnan": "kmt",
+        "south-guangdong": "kmt",
+        "northwest-shaanxi": "warlords"
+      },
+      "arrows": [
+        {
+          "id": "sh-rj-1930",
+          "from": [
+            715.2,
+            272
+          ],
+          "to": [
+            672,
+            346.2
+          ],
+          "controlPoint": [
+            678,
+            300
+          ],
+          "label": {
+            "zh-HK": "圍剿江西",
+            "zh-CN": "围剿江西",
+            "en": "Encirclement"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 778,
+            "y": 382
+          },
+          "labelPosEn": {
+            "x": 778,
+            "y": 382
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "shanghai",
+        "ruijin"
+      ],
+      "relatedFigures": [
+        "chiang-kai-shek",
+        "mao-zedong"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "long-march-1934",
+      "year": 1935,
+      "yearLabel": {
+        "zh-HK": "1934–1936 年",
+        "zh-CN": "1934–1936 年",
+        "en": "1934–1936"
+      },
+      "stepLabel": {
+        "zh-HK": "紅軍長征",
+        "zh-CN": "红军长征",
+        "en": "1934–1936"
+      },
+      "balanceNote": {
+        "zh-HK": "1934 年撤離江西，1935 年遵義會議轉折，1936 年三大主力會師西北。",
+        "zh-CN": "1934 年撤离江西，1935 年遵义会议转折，1936 年三大主力会师西北。",
+        "en": "Long March: Jiangxi (1934), Zunyi (1935), northwest union (1936)."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1934–1936 年長征與遵義會議",
+        "zh-CN": "1934–1936 年长征与遵义会议",
+        "en": "The Long March (1934–1936) and Zunyi Conference"
+      },
+      "summary": {
+        "zh-HK": "1934 年中央紅軍為突破圍剿撤離江西，展開長征。1935 年遵義會議後，毛澤東在中共的領導地位上升；1936 年紅軍三大主力在西北會師。",
+        "zh-CN": "1934 年中央红军为突破围剿撤离江西，展开长征。1935 年遵义会议后，毛泽东在中共的领导地位上升；1936 年红军三大主力在西北会师。",
+        "en": "To escape encirclement, the Central Red Army left Jiangxi in 1934. After the 1935 Zunyi Conference elevated Mao Zedong, three main armies met in the northwest in 1936."
+      },
+      "keyTakeaway": {
+        "zh-HK": "長征雖歷盡損失，但保存主力並把活動重心轉往西北。",
+        "zh-CN": "长征虽历尽损失，但保存主力并把活动重心转往西北。",
+        "en": "Despite heavy losses, the Long March shifted CPC strength to the northwest."
+      },
+      "ownership": {
+        "beiyang-north": "warlords",
+        "manchuria-ne": "japan",
+        "east-jiangnan": "kmt",
+        "south-guangdong": "kmt",
+        "northwest-shaanxi": "cpc"
+      },
+      "arrows": [
+        {
+          "id": "long-march-arc",
+          "from": [
+            672,
+            346.2
+          ],
+          "to": [
+            590.1,
+            225.3
+          ],
+          "controlPoint": [
+            543.9,
+            287.8
+          ],
+          "waypoints": [
+            [
+              672,
+              346.2
+            ],
+            [
+              575.2,
+              335.4
+            ],
+            [
+              543.9,
+              287.8
+            ],
+            [
+              590.1,
+              225.3
+            ]
+          ],
+          "label": {
+            "zh-HK": "長征（經遵義）",
+            "zh-CN": "长征（经遵义）",
+            "en": "Long March (Zunyi)"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 506,
+            "y": 296
+          },
+          "labelPosEn": {
+            "x": 498,
+            "y": 296
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "ruijin",
+        "yanan"
+      ],
+      "relatedFigures": [
+        "mao-zedong"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "xian-1936",
+      "year": 1936,
+      "yearLabel": {
+        "zh-HK": "1936–1937 年",
+        "zh-CN": "1936–1937 年",
+        "en": "1936–1937"
+      },
+      "stepLabel": {
+        "zh-HK": "西安事變再合作",
+        "zh-CN": "西安事变再合作",
+        "en": "1936–1937"
+      },
+      "balanceNote": {
+        "zh-HK": "日軍進逼華北；1936 年 12 月西安事變和平解決，促成 1937 年第二次合作。",
+        "zh-CN": "日军进逼华北；1936 年 12 月西安事变和平解决，促成 1937 年第二次合作。",
+        "en": "December 1936 Xi’an Incident opens the path to the Second United Front."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1936 年西安事變與第二次國共合作",
+        "zh-CN": "1936 年西安事变与第二次国共合作",
+        "en": "Xi’an Incident (1936) and Second United Front"
+      },
+      "summary": {
+        "zh-HK": "日軍從東北進逼華北，國內要求停戰抗日呼聲高漲。1936 年 12 月張學良、楊虎城在西安扣留蔣介石並要求停戰，事件和平解決。1937 年全面抗戰爆發後，國共形成第二次合作。",
+        "zh-CN": "日军从东北进逼华北，国内要求停战抗日呼声高涨。1936 年 12 月张学良、杨虎城在西安扣留蒋介石并要求停战，事件和平解决。1937 年全面抗战爆发后，国共形成第二次合作。",
+        "en": "With Japan pressing north China, Zhang Xueliang and Yang Hucheng detained Chiang Kai-shek in Xi’an in December 1936 to demand an end to civil war. Peaceful resolution paved the way for the 1937 Second United Front."
+      },
+      "keyTakeaway": {
+        "zh-HK": "外部侵略威脅取代內戰，促使兩黨再度走向合作抗日。",
+        "zh-CN": "外部侵略威胁取代内战，促使两党再度走向合作抗日。",
+        "en": "Escalating Japanese aggression pushed both sides back into cooperation."
+      },
+      "ownership": {
+        "beiyang-north": "kmt",
+        "manchuria-ne": "japan",
+        "east-jiangnan": "kmt",
+        "south-guangdong": "kmt",
+        "northwest-shaanxi": "cpc"
+      },
+      "arrows": [
+        {
+          "id": "bj-xa-press",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            587.8,
+            254.1
+          ],
+          "controlPoint": [
+            632.3,
+            226.9
+          ],
+          "label": {
+            "zh-HK": "停戰抗日呼聲",
+            "zh-CN": "停战抗日呼声",
+            "en": "Resist Japan"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 642,
+            "y": 230
+          },
+          "labelPosEn": {
+            "x": 642,
+            "y": 230
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "xian",
+        "beijing"
+      ],
+      "relatedFigures": [
+        "zhang-xueliang",
+        "chiang-kai-shek",
+        "mao-zedong"
+      ],
+      "relatedComics": []
+    }
+  ]
+}
