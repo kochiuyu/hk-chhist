@@ -1,0 +1,202 @@
+{
+  "id": "s5-prc-production-opening-diplomacy",
+  "grade": "s5",
+  "topicId": "b9",
+  "alsoTopicIds": ["b10", "b11", "b12", "b13"],
+  "periodId": "s5-3",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "中五單元三比較示意",
+    "zh-CN": "中五单元三比较示意",
+    "en": "S5 Unit 3 comparison"
+  },
+  "title": {
+    "zh-HK": "計劃經濟、改革開放、港澳回歸與外交示意圖",
+    "zh-CN": "计划经济、改革开放、港澳回归与外交示意图",
+    "en": "PRC Economy, Reform, HK/Macao and Diplomacy"
+  },
+  "subtitle": {
+    "zh-HK": "對照所有權與經營權變化、雙軌價與群體差異，以及聯合國代表權與雙邊建交程序。",
+    "zh-CN": "对照所有权与经营权变化、双轨价与群体差异，以及联合国代表权与双边建交程序。",
+    "en": "Compare land rights, dual-track pricing, One Country Two Systems and UN vs. bilateral diplomacy."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按高中中五課程（b9–b13）整理核心機制與論述架構，屬教學示意。",
+    "zh-CN": "此图按高中中五课程（b9–b13）整理核心机制与论述架构，属教学示意。",
+    "en": "This teaching schematic summarises the core mechanisms and essay comparisons in S5 lessons b9–b13."
+  },
+  "nodes": [
+    {
+      "id": "fyp-glf",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 36, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "1950–62 土改至大躍進", "zh-CN": "1950–62 土改至大跃进", "en": "1950–62 planning & GLF" },
+      "sublabel": { "zh-HK": "一五重工 · 浮報放大徵購", "zh-CN": "一五重工 · 浮报放大征购", "en": "1st FYP · quota amplification" },
+      "note": {
+        "zh-HK": "1950 年土改分配產權，1953–57 一五計劃在蘇援下發展重工與統購統銷；1958 年浮報估產令按報數徵購嚴重壓縮口糧，引發饑荒並促成 1961 年調整。",
+        "zh-CN": "1950 年土改分配产权，1953–57 一五计划在苏援下发展重工与统购统销；1958 年浮报估产令按报数征购严重压缩口粮，引发饥荒并促成 1961 年调整。",
+        "en": "After 1950 land reform and the 1st FYP, inflated 1958 harvest reports multiplied grain requisitions and caused famine before 1961 readjustments."
+      }
+    },
+    {
+      "id": "cr-1966",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 342, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "1966–76 文化大革命", "zh-CN": "1966–76 文化大革命", "en": "1966–76 Cultural Rev." },
+      "sublabel": { "zh-HK": "紅衞兵 · 革委會 · 上山下鄉", "zh-CN": "红卫兵 · 革委会 · 上山下乡", "en": "Red Guards · committees" },
+      "note": {
+        "zh-HK": "工作組撤出後學生組織分化，1967 年上海奪權後各地組成「三結合」革委會。1968 年起知青上山下鄉，至 1976 年四人幫被捕，1981 年定性為嚴重內亂。",
+        "zh-CN": "工作组撤出后学生组织分化，1967 年上海夺权后各地组成“三结合”革委会。1968 年起知青上山下乡，至 1976 年四人帮被捕，1981 年定性为严重内乱。",
+        "en": "Top-down calls merged with factional seizures; three-in-one committees replaced organs and schooling stalled for a generation."
+      }
+    },
+    {
+      "id": "reform-1978",
+      "kind": "card",
+      "tone": "jade",
+      "x": 648, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "1978–92 承包與特區", "zh-CN": "1978–92 承包与特区", "en": "1978–92 reform & SEZs" },
+      "sublabel": { "zh-HK": "集體所有不變 · 價格雙軌", "zh-CN": "集体所有不变 · 价格双轨", "en": "collective land · dual-track" },
+      "note": {
+        "zh-HK": "安徽包產到戶保留集體所有權卻下放經營與剩餘收益；1980 特區與雙軌價刺激增產亦引發價差牟利，九十年代國企改組出現下崗與戶籍差異。",
+        "zh-CN": "安徽包产到户保留集体所有权却下放经营与剩余收益；1980 特区与双轨价刺激增产亦引发价差牟利，九十年代国企改组出现下岗与户籍差异。",
+        "en": "Household contracting kept collective ownership; SEZs and dual-track prices boosted output alongside rent-seeking, 1989 crisis and SOE layoffs."
+      }
+    },
+    {
+      "id": "hk-tw",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 86, "y": 212, "w": 368, "h": 116,
+      "label": { "zh-HK": "港澳「一國兩制」與兩岸交流", "zh-CN": "港澳“一国两制”与两岸交流", "en": "HK/Macao & cross-strait" },
+      "sublabel": { "zh-HK": "1984 附件三地契 · 1997/99 · 1993 辜汪", "zh-CN": "1984 附件三地契 · 1997/99 · 1993 辜汪", "en": "leases 1984 · 1997/99 · Wang–Koo" },
+      "note": {
+        "zh-HK": "中英《聯合聲明》（1984）附件三預先確保土地契約延續，1997 港與 1999 澳依基本法回歸。兩岸則以探親與 1993 辜汪會談處理實務，但 1995–96 仍現危機。",
+        "zh-CN": "中英《联合声明》（1984）附件三预先确保土地契约延续，1997 港与 1999 澳依基本法回归。两岸则以探亲与 1993 辜汪会谈处理实务，但 1995–96 仍现危机。",
+        "en": "Joint Declaration Annex III secured land-lease certainty ahead of 1997; Macao followed in 1999, while cross-strait talks mixed trade with 1995–96 tensions."
+      }
+    },
+    {
+      "id": "diplomacy",
+      "kind": "card",
+      "tone": "jade",
+      "x": 506, "y": 212, "w": 368, "h": 116,
+      "label": { "zh-HK": "新中國外交：代表權與建交", "zh-CN": "新中国外交：代表权与建交", "en": "PRC diplomacy: UN vs. bilateral" },
+      "sublabel": { "zh-HK": "1955 萬隆 · 1971 聯大 · 1972 日 · 1979 美", "zh-CN": "1955 万隆 · 1971 联大 · 1972 日 · 1979 美", "en": "1955 Bandung · 1971 UN · 72/79" },
+      "note": {
+        "zh-HK": "1955 萬隆會議倡求同存異，1960 年代中蘇交惡。1971 聯大第 2758 號決議解決的是聯合國代表權，不等同各國同時建交（日本 1972、美國 1979）。",
+        "zh-CN": "1955 万隆会议倡求同存异，1960 年代中苏交恶。1971 联大第 2758 号决议解决的是联合国代表权，不等同各国同时建交（日本 1972、美国 1979）。",
+        "en": "UN Resolution 2758 (1971) resolved multilateral seating—distinct from bilateral recognition by Japan (1972) and the US (1979)."
+      }
+    },
+    {
+      "id": "outcome",
+      "kind": "band",
+      "tone": "ink",
+      "x": 96, "y": 416, "w": 768, "h": 92,
+      "label": { "zh-HK": "分析轉型須區分「產權／經營／收益」與「多邊席位／雙邊建交」", "zh-CN": "分析转型须区分“产权／经营／收益”与“多边席位／双边建交”", "en": "Separate ownership/operation/income and UN seating/bilateral ties" },
+      "sublabel": { "zh-HK": "改革開放不等於回到 1950 年；七十年代突破也不只出於中蘇交惡單一因素", "zh-CN": "改革开放不等于回到 1950 年；七十年代突破也不只出于中苏交恶单一因素", "en": "Reform was not a return to 1950; 1970s diplomacy involved global, domestic and Soviet shifts" },
+      "note": {
+        "zh-HK": "比較 1950 土改與 1978 承包時，指出土地仍屬集體且沿海引進外資與雙軌市場；比較外交時把 1971、1972 與 1979 年分開。",
+        "zh-CN": "比较 1950 土改与 1978 承包时，指出土地仍属集体且沿海引进外资与双轨市场；比较外交时把 1971、1972 与 1979 年分开。",
+        "en": "Use precise institutional distinctions—property rights in agriculture and procedural stages in diplomacy—to anchor essay arguments."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-f-c", "from": "fyp-glf", "to": "cr-1966", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-c-r", "from": "cr-1966", "to": "reform-1978", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-r-h", "from": "reform-1978", "to": "hk-tw", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 166 },
+    { "id": "e-r-d", "from": "reform-1978", "to": "diplomacy", "route": "orthogonal", "style": "dashed", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 166 },
+    { "id": "e-h-o", "from": "hk-tw", "to": "outcome", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 },
+    { "id": "e-d-o", "from": "diplomacy", "to": "outcome", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 }
+  ],
+  "modes": [
+    {
+      "id": "planning-cr",
+      "label": { "zh-HK": "計劃經濟與文革", "zh-CN": "计划经济与文革", "en": "Planning & CR" },
+      "steps": [
+        {
+          "id": "s-glf",
+          "label": { "zh-HK": "1. 估產與徵購放大", "zh-CN": "1. 估产与征购放大", "en": "1. Quota feedback" },
+          "summary": {
+            "zh-HK": "實收一百擔若上報一百五十擔並按四成徵購，村內留糧由六十擔跌至四十擔（機制算例），浮報直接放大饑荒。",
+            "zh-CN": "实收一百担若上报一百五十担并按四成征购，村内留粮由六十担跌至四十担（机制算例），浮报直接放大饥荒。",
+            "en": "Illustratively, reporting 150 instead of 100 dan at a 40% quota drops retained grain from 60 to 40 dan."
+          },
+          "takeaway": {
+            "zh-HK": "比較一五計劃與大躍進，須看核算機制與資訊失真代價。",
+            "zh-CN": "比较一五计划与大跃进，须看核算机制与信息失真代价。",
+            "en": "Accounting realism—not industrial ambition alone—separated 1953–57 from 1958."
+          },
+          "visibleNodes": ["fyp-glf", "cr-1966", "reform-1978", "hk-tw", "diplomacy", "outcome"],
+          "highlightNodes": ["fyp-glf"],
+          "visibleEdges": ["e-f-c", "e-c-r", "e-r-h", "e-r-d", "e-h-o", "e-d-o"],
+          "highlightEdges": ["e-f-c"]
+        },
+        {
+          "id": "s-cr",
+          "label": { "zh-HK": "2. 上下互動的文革", "zh-CN": "2. 上下互动的文革", "en": "2. CR mobilization" },
+          "summary": {
+            "zh-HK": "中央發動五一六通知，地方學生與群眾組織則奪權爭領導，最後以「三結合」革委會重組機關。",
+            "zh-CN": "中央发动五一六通知，地方学生与群众组织则夺权争领导，最后以“三结合”革委会重组机关。",
+            "en": "Central directives sparked rival local seizures reorganized under three-in-one committees."
+          },
+          "takeaway": {
+            "zh-HK": "評估文革發展須兼看高層指示與基層派系運作。",
+            "zh-CN": "评估文革发展须兼看高层指示与基层派系运作。",
+            "en": "Avoid treating the CR as purely top-down or purely spontaneous."
+          },
+          "visibleNodes": ["fyp-glf", "cr-1966", "reform-1978", "hk-tw", "diplomacy", "outcome"],
+          "highlightNodes": ["cr-1966"],
+          "visibleEdges": ["e-f-c", "e-c-r", "e-r-h", "e-r-d", "e-h-o", "e-d-o"],
+          "highlightEdges": ["e-f-c", "e-c-r"]
+        }
+      ]
+    },
+    {
+      "id": "opening-diplomacy",
+      "label": { "zh-HK": "開放、港澳與外交", "zh-CN": "开放、港澳与外交", "en": "Opening & diplomacy" },
+      "steps": [
+        {
+          "id": "s-reform-hk",
+          "label": { "zh-HK": "1. 雙軌價與港澳安排", "zh-CN": "1. 双轨价与港澳安排", "en": "1. Reform & HK/Macao" },
+          "summary": {
+            "zh-HK": "雙軌價既鼓勵增產又留下價差牟利；1984 聯合聲明附件三則提前穩住香港 1997 後土地契約預期。",
+            "zh-CN": "双轨价既鼓励增产又留下价差牟利；1984 联合声明附件三则提前稳住香港 1997 后土地契约预期。",
+            "en": "Dual-track prices traded equity for transition gains; Annex III anchored Hong Kong leases before 1997."
+          },
+          "takeaway": {
+            "zh-HK": "經濟改革令各群體受惠不一；港澳條約銜接不同於兩岸實務交流。",
+            "zh-CN": "经济改革令各群体受惠不一；港澳条约衔接不同于两岸实务交流。",
+            "en": "Contrast uneven reform impacts, binding HK/Macao treaties and cross-strait exchanges."
+          },
+          "visibleNodes": ["reform-1978", "hk-tw", "diplomacy", "outcome"],
+          "highlightNodes": ["reform-1978", "hk-tw"],
+          "visibleEdges": ["e-r-h", "e-r-d", "e-h-o", "e-d-o"],
+          "highlightEdges": ["e-r-h", "e-h-o"]
+        },
+        {
+          "id": "s-un",
+          "label": { "zh-HK": "2. 1971/72/79 三節點", "zh-CN": "2. 1971/72/79 三节点", "en": "2. UN vs. embassies" },
+          "summary": {
+            "zh-HK": "聯大 2758 號決議（1971）處理多邊代表權，中日（1972）與中美（1979）建交屬各國雙邊決定。",
+            "zh-CN": "联大 2758 号决议（1971）处理多边代表权，中日（1972）与中美（1979）建交属各国双边决定。",
+            "en": "UN seating (1971), Japan ties (1972) and US recognition (1979) were distinct legal steps."
+          },
+          "takeaway": {
+            "zh-HK": "不能把聯合國席位恢復與中美正式建交混為同一年同一程序。",
+            "zh-CN": "不能把联合国席位恢复与中美正式建交混为同一年同一程序。",
+            "en": "Separate multilateral votes from bilateral diplomatic normalization."
+          },
+          "visibleNodes": ["reform-1978", "hk-tw", "diplomacy", "outcome"],
+          "highlightNodes": ["diplomacy", "outcome"],
+          "visibleEdges": ["e-r-h", "e-r-d", "e-h-o", "e-d-o"],
+          "highlightEdges": ["e-r-d", "e-d-o"]
+        }
+      ]
+    }
+  ]
+}

@@ -59,6 +59,9 @@ import s4ZhouQinHanGovernance from '../data/s4/diagrams/s4-zhou-qin-han-governan
 import s4HanCourtWeijinElites from '../data/s4/diagrams/s4-han-court-weijin-elites.json';
 import s4SuiTangGoldenAgesSurvival from '../data/s4/diagrams/s4-sui-tang-golden-ages-survival.json';
 import s4SongToQingAutocracyEmpire from '../data/s4/diagrams/s4-song-to-qing-autocracy-empire.json';
+import s5LateQingSovereigntyReform from '../data/s5/diagrams/s5-late-qing-sovereignty-reform.json';
+import s5RepublicCoalitionsLegitimacy from '../data/s5/diagrams/s5-republic-coalitions-legitimacy.json';
+import s5PrcProductionOpeningDiplomacy from '../data/s5/diagrams/s5-prc-production-opening-diplomacy.json';
 import type {
   DiagramAnchor,
   DiagramEdge,
@@ -129,6 +132,9 @@ export const institutionalDiagrams: InstitutionalDiagramData[] = [
   s4HanCourtWeijinElites as unknown as InstitutionalDiagramData,
   s4SuiTangGoldenAgesSurvival as unknown as InstitutionalDiagramData,
   s4SongToQingAutocracyEmpire as unknown as InstitutionalDiagramData,
+  s5LateQingSovereigntyReform as unknown as InstitutionalDiagramData,
+  s5RepublicCoalitionsLegitimacy as unknown as InstitutionalDiagramData,
+  s5PrcProductionOpeningDiplomacy as unknown as InstitutionalDiagramData,
 ];
 
 export const diagramsById = new Map(institutionalDiagrams.map((item) => [item.id, item]));

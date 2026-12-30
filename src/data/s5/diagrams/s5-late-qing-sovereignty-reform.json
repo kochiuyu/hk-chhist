@@ -1,0 +1,202 @@
+{
+  "id": "s5-late-qing-sovereignty-reform",
+  "grade": "s5",
+  "topicId": "b2",
+  "alsoTopicIds": ["b1", "b3"],
+  "periodId": "s5-1",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "中五單元一比較示意",
+    "zh-CN": "中五单元一比较示意",
+    "en": "S5 Unit 1 comparison"
+  },
+  "title": {
+    "zh-HK": "晚清主權受制、改革升級與辛亥危機圖",
+    "zh-CN": "晚清主权受制、改革升级与辛亥危机图",
+    "en": "Late Qing Sovereignty Erosion, Reforms and 1911"
+  },
+  "subtitle": {
+    "zh-HK": "對照條約先例與賠款擔保，以及器物、制度改革如何接上保路運動與武昌起義。",
+    "zh-CN": "对照条约先例与赔款担保，以及器物、制度改革如何接上保路运动与武昌起义。",
+    "en": "Compare treaty precedents and customs pledges alongside reform escalation through 1911."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按高中中五課程（b1–b3）整理核心機制與論述架構，屬教學示意。",
+    "zh-CN": "此图按高中中五课程（b1–b3）整理核心机制与论述架构，属教学示意。",
+    "en": "This teaching schematic summarises the core mechanisms and essay comparisons in S5 lessons b1–b3."
+  },
+  "nodes": [
+    {
+      "id": "treaty-1842",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 36, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "1842–60 條約先例", "zh-CN": "1842–60 条约先例", "en": "1842–60 precedents" },
+      "sublabel": { "zh-HK": "協定關稅 · 領事裁判 · 駐京", "zh-CN": "协定关税 · 领事裁判 · 驻京", "en": "tariffs · courts · envoys" },
+      "note": {
+        "zh-HK": "《南京條約》開五口並協定關稅，《虎門條約》涉及領事裁判與片面最惠國待遇；1860 年後外使駐京並割九龍界限街以南，主權規則先例從此改變。",
+        "zh-CN": "《南京条约》开五口并协定关税，《虎门条约》涉及领事裁判与片面最惠国待遇；1860 年后外使驻京并割九龙界限街以南，主权规则先例从此改变。",
+        "en": "The 1842–60 treaties fixed negotiated tariffs, consular courts, unilateral MFN privileges and resident diplomats—altering legal precedents permanently."
+      }
+    },
+    {
+      "id": "indemnity-1901",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 342, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "1895–1901 財政駐軍", "zh-CN": "1895–1901 财政驻军", "en": "1895–1901 fiscal squeeze" },
+      "sublabel": { "zh-HK": "二億至四億五千萬兩 · 關稅作保", "zh-CN": "二亿至四亿五千万两 · 关税作保", "en": "customs pledged · garrisons" },
+      "note": {
+        "zh-HK": "甲午賠款二億兩迫使清廷舉借外債；1901 年《辛丑條約》賠款四億五千萬兩並以關稅、鹽稅擔保，拆大沽炮台及准外軍駐京津沿線，財政與首都防務同受制約。",
+        "zh-CN": "甲午赔款二亿两迫使清廷举借外债；1901 年《辛丑条约》赔款四亿五千万两并以关税、盐税担保，拆大沽炮台及准外军驻京津沿线，财政与首都防务同受制约。",
+        "en": "Indemnities jumped from 200M (1895) to 450M taels (1901) secured on customs and salt revenue, adding foreign garrisons between Beijing and the sea."
+      }
+    },
+    {
+      "id": "self-strength",
+      "kind": "card",
+      "tone": "jade",
+      "x": 648, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "洋務軍工與學堂", "zh-CN": "洋务军工与学堂", "en": "Self-strengthening" },
+      "sublabel": { "zh-HK": "官督商辦 · 船政學堂 · 分散指揮", "zh-CN": "官督商办 · 船政学堂 · 分散指挥", "en": "arsenals · schools · split command" },
+      "note": {
+        "zh-HK": "江南製造局、福州船政（1866）及開平煤礦累積製造與人才，但官商目標衝突、水師指揮分散，購艦不等於建成現代化聯合作戰海軍。",
+        "zh-CN": "江南制造局、福州船政（1866）及开平煤矿累积制造与人才，但官商目标冲突、水师指挥分散，购舰不等于建成现代化联合作战海军。",
+        "en": "Arsenals and Fuzhou Shipyard (1866) built skills, yet merchant-official tension and divided fleets prevented buying ships from becoming unified naval power."
+      }
+    },
+    {
+      "id": "reform-1898-1905",
+      "kind": "card",
+      "tone": "jade",
+      "x": 86, "y": 212, "w": 368, "h": 116,
+      "label": { "zh-HK": "維新與新政：觸及制度與誘因", "zh-CN": "维新与新政：触及制度与诱因", "en": "1898 & New Policies: institutions" },
+      "sublabel": { "zh-HK": "1898 政變受阻 · 1905 停科舉 · 1909 諮議局", "zh-CN": "1898 政变受阻 · 1905 停科举 · 1909 咨议局", "en": "exams end 1905 · assemblies 1909" },
+      "note": {
+        "zh-HK": "百日維新裁撤官署觸動既得利益且缺軍力支持。1901 年後新政改學制、停科舉改變士人仕進誘因，諮議局亦提供士紳公開議論預算與批評朝廷的場所。",
+        "zh-CN": "百日维新裁撤官署触动既得利益且缺军力支持。1901 年后新政改学制、停科举改变士人仕进诱因，咨议局亦提供士绅公开议论预算与批评朝廷的场所。",
+        "en": "Ending exams (1905) reshaped scholarly incentives, while provincial assemblies (1909) raised expectations and created organized spaces to criticize the court."
+      }
+    },
+    {
+      "id": "crisis-1911",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 506, "y": 212, "w": 368, "h": 116,
+      "label": { "zh-HK": "皇族內閣、保路與武昌起義", "zh-CN": "皇族内阁、保路与武昌起义", "en": "1911: cabinet, railway & Wuchang" },
+      "sublabel": { "zh-HK": "四川租股股東抗爭 · 調湖北新軍入川", "zh-CN": "四川租股股东抗争 · 调湖北新军入川", "en": "Sichuan shares · Hubei gap · Oct 10" },
+      "note": {
+        "zh-HK": "1911 年皇族內閣令立憲派失望；川漢鐵路國有化損害隨田賦徵收的租股股東權益，清廷調湖北新軍入川，令革命黨趁武漢空虛發動武昌起義。",
+        "zh-CN": "1911 年皇族内阁令立宪派失望；川汉铁路国有化损害随田赋征收的租股股东权益，清廷调湖北新军入川，令革命党趁武汉空虚发动武昌起义。",
+        "en": "The royal cabinet alienated constitutionalists; nationalizing Sichuan’s rent-backed railway led troops to leave Hubei, opening Wuchang on 10 Oct 1911."
+      }
+    },
+    {
+      "id": "outcome",
+      "kind": "band",
+      "tone": "ink",
+      "x": 96, "y": 416, "w": 768, "h": 92,
+      "label": { "zh-HK": "政體改變與軍權轉移是兩件事：退位後北洋軍仍主導政局", "zh-CN": "政体改变与军权转移是两件事：退位后北洋军仍主导政局", "en": "Constitutional form changed faster than control of armed force" },
+      "sublabel": { "zh-HK": "比較主權須分「訂稅率」與「用稅款」；評洋務須分「戰果」與「人才企業」", "zh-CN": "比较主权须分“订税率”与“用税款”；评洋务须分“战果”与“人才企业”", "en": "Separate tariff setting from allocation, and naval defeat from technical learning" },
+      "note": {
+        "zh-HK": "1912 年 2 月清帝退位完成共和名義更替，但實際武力與談判籌碼仍握於袁世凱北洋軍，伏下民初憲政失序。",
+        "zh-CN": "1912 年 2 月清帝退位完成共和名义更替，但实际武力与谈判筹码仍握于袁世凯北洋军，伏下民初宪政失序。",
+        "en": "Abdication in Feb 1912 ended the dynasty in name, yet Yuan Shikai retained the Beiyang Army—setting up early Republic instability."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-t-i", "from": "treaty-1842", "to": "indemnity-1901", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-i-ss", "from": "indemnity-1901", "to": "self-strength", "route": "straight", "style": "dashed", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-ss-ref", "from": "self-strength", "to": "reform-1898-1905", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 166 },
+    { "id": "e-ref-1911", "from": "reform-1898-1905", "to": "crisis-1911", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-ref-out", "from": "reform-1898-1905", "to": "outcome", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 },
+    { "id": "e-1911-out", "from": "crisis-1911", "to": "outcome", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 }
+  ],
+  "modes": [
+    {
+      "id": "sovereignty-squeeze",
+      "label": { "zh-HK": "主權流失與賠款", "zh-CN": "主权流失与赔款", "en": "Sovereignty & debt" },
+      "steps": [
+        {
+          "id": "s-precedent",
+          "label": { "zh-HK": "1. 條約規則先例", "zh-CN": "1. 条约规则先例", "en": "1. Early precedents" },
+          "summary": {
+            "zh-HK": "1842–60 年條約把協定關稅、領事裁判、片面最惠國與外使駐京變成難以單方撤回的規則。",
+            "zh-CN": "1842–60 年条约把协定关税、领事裁判、片面最惠国与外使驻京变成难以单方撤回的规则。",
+            "en": "Treaties from 1842–60 locked in negotiated tariffs, consular courts and resident diplomats."
+          },
+          "takeaway": {
+            "zh-HK": "就改變對外規則的先後而言，第一次鴉片戰爭影響最深遠。",
+            "zh-CN": "就改变对外规则的先后而言，第一次鸦片战争影响最深远。",
+            "en": "In setting durable precedents, 1842 was the decisive starting point."
+          },
+          "visibleNodes": ["treaty-1842", "indemnity-1901", "self-strength", "reform-1898-1905", "crisis-1911", "outcome"],
+          "highlightNodes": ["treaty-1842"],
+          "visibleEdges": ["e-t-i", "e-i-ss", "e-ss-ref", "e-ref-1911", "e-ref-out", "e-1911-out"],
+          "highlightEdges": ["e-t-i"]
+        },
+        {
+          "id": "s-1901",
+          "label": { "zh-HK": "2. 1901 財政駐軍疊加", "zh-CN": "2. 1901 财政驻军叠加", "en": "2. 1901 double bind" },
+          "summary": {
+            "zh-HK": "甲午借債與辛丑四億五千萬兩賠款令關稅先用於還債，加上京津駐軍，直接壓縮當下預算與國防選擇。",
+            "zh-CN": "甲午借债与辛丑四亿五千万两赔款令关税先用于还债，加上京津驻军，直接压缩当下预算与国防选择。",
+            "en": "With 450M taels secured on customs and foreign troops near Beijing, 1901 struck fiscal and military autonomy together."
+          },
+          "takeaway": {
+            "zh-HK": "分清「能否訂稅率」與「收款後能否自由支配」。",
+            "zh-CN": "分清“能否订税率”与“收款后能否自由支配”。",
+            "en": "Collecting revenue differs from being free to spend it."
+          },
+          "visibleNodes": ["treaty-1842", "indemnity-1901", "self-strength", "reform-1898-1905", "crisis-1911", "outcome"],
+          "highlightNodes": ["indemnity-1901"],
+          "visibleEdges": ["e-t-i", "e-i-ss", "e-ss-ref", "e-ref-1911", "e-ref-out", "e-1911-out"],
+          "highlightEdges": ["e-t-i", "e-i-ss"]
+        }
+      ]
+    },
+    {
+      "id": "reform-1911",
+      "label": { "zh-HK": "改革升級與辛亥", "zh-CN": "改革升级与辛亥", "en": "Reforms & 1911" },
+      "steps": [
+        {
+          "id": "s-reforms",
+          "label": { "zh-HK": "1. 由器物擴至制度", "zh-CN": "1. 由器物扩至制度", "en": "1. Tech to institutions" },
+          "summary": {
+            "zh-HK": "洋務已包含船政學堂與官督商辦；1898 觸動官制，1905 停科舉與 1909 諮議局則改變仕進誘因與議政空間。",
+            "zh-CN": "洋务已包含船政学堂与官督商办；1898 触动官制，1905 停科举与 1909 咨议局则改变仕进诱因与议政空间。",
+            "en": "Reforms moved from training and firms toward exams and assemblies while retaining defense goals."
+          },
+          "takeaway": {
+            "zh-HK": "改革範圍擴大而非「完全捨棄技術轉向制度」。",
+            "zh-CN": "改革范围扩大而非“完全舍弃技术转向制度”。",
+            "en": "Institutional reform layered onto—rather than replaced—technical aims."
+          },
+          "visibleNodes": ["self-strength", "reform-1898-1905", "crisis-1911", "outcome"],
+          "highlightNodes": ["self-strength", "reform-1898-1905"],
+          "visibleEdges": ["e-ss-ref", "e-ref-1911", "e-ref-out", "e-1911-out"],
+          "highlightEdges": ["e-ss-ref"]
+        },
+        {
+          "id": "s-1911",
+          "label": { "zh-HK": "2. 保路引爆武昌", "zh-CN": "2. 保路引爆武昌", "en": "2. Railway sparks 1911" },
+          "summary": {
+            "zh-HK": "鐵路國有化激怒四川租股股東，清廷調湖北新軍入川留出武昌空隙；革命黨組織工作與憲政危機合流。",
+            "zh-CN": "铁路国有化激怒四川租股股东，清廷调湖北新军入川留出武昌空隙；革命党组织工作与宪政危机合流。",
+            "en": "Railway anger met Hubei troop withdrawals, enabling Wuchang—though military power stayed with Yuan."
+          },
+          "takeaway": {
+            "zh-HK": "辛亥革命並非單靠革命黨，而是多股危機匯合；退位後軍權仍未解決。",
+            "zh-CN": "辛亥革命并非单靠革命党，而是多股危机汇合；退位后军权仍未解决。",
+            "en": "Convergence—not revolutionists alone—ended Qing rule; armies still shaped the Republic."
+          },
+          "visibleNodes": ["self-strength", "reform-1898-1905", "crisis-1911", "outcome"],
+          "highlightNodes": ["crisis-1911", "outcome"],
+          "visibleEdges": ["e-ss-ref", "e-ref-1911", "e-ref-out", "e-1911-out"],
+          "highlightEdges": ["e-ref-1911", "e-1911-out"]
+        }
+      ]
+    }
+  ]
+}

@@ -40,6 +40,9 @@ import s4EnfeoffmentToCommanderies from '../data/s4/simulations/s4-enfeoffment-t
 import s4WeiJinNorthSouthShift from '../data/s4/simulations/s4-wei-jin-north-south-shift.json';
 import s4SuiTangProsperityRebellion from '../data/s4/simulations/s4-sui-tang-prosperity-rebellion.json';
 import s4SongYuanMingQingCentralization from '../data/s4/simulations/s4-song-yuan-ming-qing-centralization.json';
+import s5TreatyPortsReforms1911 from '../data/s5/simulations/s5-treaty-ports-reforms-1911.json';
+import s5RepublicFrontiersWarTransition from '../data/s5/simulations/s5-republic-frontiers-war-transition.json';
+import s5PrcEconomyHkDiplomacy from '../data/s5/simulations/s5-prc-economy-hk-diplomacy.json';
 import type { SimulationBaseMap, WarSimulationData } from './types';
 
 export const DEFAULT_SIMULATION_MAP_ID = 'china-warring-states';
@@ -90,6 +93,9 @@ export const warSimulations: WarSimulationData[] = [
   s4WeiJinNorthSouthShift as unknown as WarSimulationData,
   s4SuiTangProsperityRebellion as unknown as WarSimulationData,
   s4SongYuanMingQingCentralization as unknown as WarSimulationData,
+  s5TreatyPortsReforms1911 as unknown as WarSimulationData,
+  s5RepublicFrontiersWarTransition as unknown as WarSimulationData,
+  s5PrcEconomyHkDiplomacy as unknown as WarSimulationData,
 ];
 
 export const simulationsById = new Map(warSimulations.map((item) => [item.id, item]));

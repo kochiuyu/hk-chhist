@@ -1,0 +1,1135 @@
+{
+  "id": "s5-republic-frontiers-war-transition",
+  "grade": "s5",
+  "topicId": "b5",
+  "alsoTopicIds": [
+    "b4",
+    "b6",
+    "b7",
+    "b8"
+  ],
+  "periodId": "s5-2",
+  "baseMapId": "eurasia-silk-road",
+  "showPasses": false,
+  "homeFactionId": "republic",
+  "balanceMode": "conflict",
+  "balanceTitle": {
+    "zh-HK": "結盟與控制",
+    "zh-CN": "结盟与控制",
+    "en": "Coalitions & control"
+  },
+  "title": {
+    "zh-HK": "民初政局、蒙藏邊疆、兩次合作與戰後更替",
+    "zh-CN": "民初政局、蒙藏边疆、两次合作与战后更替",
+    "en": "Early Republic, Frontiers, United Fronts and 1945–49"
+  },
+  "subtitle": {
+    "zh-HK": "1912–1949 年｜府院五四、庫倫西姆拉、長征西安、西南聯大與三大戰役",
+    "zh-CN": "1912–1949 年｜府院五四、库伦西姆拉、长征西安、西南联大与三大战役",
+    "en": "1912–1949 · Dual centres, Mongolia & Tibet, United Fronts, wartime depth and civil war"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，政區方塊與路線只標示相對位置與走向，並非精確界線或實際控制線。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，政区方块与路线只标示相对位置与走向，并非精确界线或实际控制线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Region zones and routes show relative positions and directions, not exact borders or control lines."
+  },
+  "openingLabel": {
+    "zh-HK": "1912–1919 年",
+    "zh-CN": "1912–1919 年",
+    "en": "1912–1919"
+  },
+  "unifiedNote": {
+    "zh-HK": "民國三十餘年反覆面對同一難題：法律名義、政治協議與實質軍政控制（以及邊疆外交與民生通脹）如何對齊。",
+    "zh-CN": "民国三十余年反复面对同一难题：法律名义、政治协议与实质军政控制（以及边疆外交与民生通胀）如何对齐。",
+    "en": "Across 1912–49, legal titles and treaties repeatedly clashed with army control, frontier diplomacy and wartime inflation."
+  },
+  "factions": [
+    {
+      "id": "republic",
+      "name": {
+        "zh-HK": "北京／國民政府",
+        "zh-CN": "北京／国民政府",
+        "en": "Republican govt"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "cpc",
+      "name": {
+        "zh-HK": "中共／根據地",
+        "zh-CN": "中共／根据地",
+        "en": "CCP / bases"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "frontier",
+      "name": {
+        "zh-HK": "蒙藏邊疆爭議",
+        "zh-CN": "蒙藏边疆争议",
+        "en": "Frontier status"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "japan",
+      "name": {
+        "zh-HK": "日本侵華勢力",
+        "zh-CN": "日本侵华势力",
+        "en": "Japanese advance"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "outer-mongolia",
+      "faction": "frontier",
+      "annexedYear": null,
+      "d": "M466.6 68.6L641.7 53L658.4 148L467 165Z",
+      "label": {
+        "x": 520.5,
+        "y": 144.7
+      },
+      "note": {
+        "zh-HK": "1911 年庫倫宣布獨立；1915 年《恰克圖協約》定中國宗主權下自治；1921/24 年轉向蘇俄支持，至 1946 年中華民國政府才正式承認獨立。",
+        "zh-CN": "1911 年库伦宣布独立；1915 年《恰克图协约》定中国宗主权下自治；1921/24 年转向苏俄支持，至 1946 年中华民国政府才正式承认独立。",
+        "en": "Outer Mongolia declared independence (1911), accepted autonomy under Chinese suzerainty at Kyakhta (1915), turned to Soviet backing (1921/24) and gained ROC recognition only in 1946."
+      },
+      "name": {
+        "zh-HK": "外蒙古",
+        "zh-CN": "外蒙古",
+        "en": "Mongolia"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "manchuria",
+      "faction": "republic",
+      "annexedYear": null,
+      "d": "M659.6 81.7L758.1 58.4L782.6 143.8L675.9 169Z",
+      "label": {
+        "x": 722.1,
+        "y": 107.2
+      },
+      "note": {
+        "zh-HK": "1931 年九一八事變後關東軍佔領東北並扶植滿洲國；1948 年遼瀋戰役攻佔錦州截斷國軍退路。",
+        "zh-CN": "1931 年九一八事变后关东军占领东北并扶植满洲国；1948 年辽沈战役攻占锦州截断国军退路。",
+        "en": "Manchuria fell to Japan in 1931 and later saw the decisive 1948 Liaoshen Campaign."
+      },
+      "name": {
+        "zh-HK": "東北",
+        "zh-CN": "东北",
+        "en": "Manchuria"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "tibet",
+      "faction": "frontier",
+      "annexedYear": null,
+      "d": "M290.6 233.2L467.3 245.4L467.7 349.1L276 335.9Z",
+      "label": {
+        "x": 365.7,
+        "y": 321.1
+      },
+      "note": {
+        "zh-HK": "1913–14 年西姆拉會議因界線與地位爭議遭北洋政府拒簽；民國政府繼續主張主權，拉薩在當地實行管治。",
+        "zh-CN": "1913–14 年西姆拉会议因界线与地位争议遭北洋政府拒签；民国政府继续主张主权，拉萨在当地实行管治。",
+        "en": "At Simla (1913–14) Beijing rejected the draft text; China maintained sovereignty claims while Lhasa exercised local rule."
+      },
+      "name": {
+        "zh-HK": "西藏",
+        "zh-CN": "西藏",
+        "en": "Tibet"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "north-china",
+      "faction": "republic",
+      "annexedYear": null,
+      "d": "M507.4 168.9L670.7 150.6L689.5 252.5L511.5 272.4Z",
+      "label": {
+        "x": 537.2,
+        "y": 184
+      },
+      "note": {
+        "zh-HK": "北京見證府院之爭與 1919 年五四運動；陝北延安成為長征後中共根據地；1948–49 年平津戰役和平移交北平。",
+        "zh-CN": "北京见证府院之争与 1919 年五四运动；陕北延安成为长征后中共根据地；1948–49 年平津战役和平移交北平。",
+        "en": "North China linked Beijing’s 1917–19 crises, Yan’an after the Long March and the 1948–49 Pingjin Campaign."
+      },
+      "name": {
+        "zh-HK": "華北",
+        "zh-CN": "华北",
+        "en": "North China"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "east-china",
+      "faction": "republic",
+      "annexedYear": null,
+      "d": "M599.7 268.2L719.8 249L740 344.7L610.4 365.5Z",
+      "label": {
+        "x": 781.4,
+        "y": 362.9
+      },
+      "note": {
+        "zh-HK": "1927 年南京國民政府成立，1937 年抗戰爆發後失守；1948 年淮海戰役與 1949 年渡江戰役決定政權更替。",
+        "zh-CN": "1927 年南京国民政府成立，1937 年抗战爆发后失守；1948 年淮海战役与 1949 年渡江战役决定政权更替。",
+        "en": "Eastern China anchored Nanjing’s Nationalist government, the 1937 defence and the 1948–49 Huaihai turning point."
+      },
+      "name": {
+        "zh-HK": "華東",
+        "zh-CN": "华东",
+        "en": "East China"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "southwest-rear",
+      "faction": "republic",
+      "annexedYear": null,
+      "d": "M477.3 280.6L598.3 273.3L613 408.1L478.9 416.2Z",
+      "label": {
+        "x": 528,
+        "y": 414.7
+      },
+      "note": {
+        "zh-HK": "全面抗戰期間國民政府西遷重慶，北大清華南開合組西南聯大遷至昆明，保存戰略縱深與高教人才培訓能力。",
+        "zh-CN": "全面抗战期间国民政府西迁重庆，北大清华南开合组西南联大迁至昆明，保存战略纵深与高教人才培养能力。",
+        "en": "Wartime Chongqing and Kunming’s Southwest Associated University preserved strategic depth and trained specialists."
+      },
+      "name": {
+        "zh-HK": "西南後方",
+        "zh-CN": "西南后方",
+        "en": "Southwest"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "south-guangdong",
+      "faction": "republic",
+      "annexedYear": null,
+      "d": "M610.6 367.3L694.6 355.3L703.5 406.3L616.3 418.7Z",
+      "label": {
+        "x": 679.3,
+        "y": 422.6
+      },
+      "note": {
+        "zh-HK": "1917 年孫中山南下護法，1924 年在廣州重組國民黨並辦黃埔軍校；1925–26 年省港大罷工支援北伐。",
+        "zh-CN": "1917 年孙中山南下护法，1924 年在广州重组国民党并办黄埔军校；1925–26 年省港大罢工支援北伐。",
+        "en": "Guangzhou hosted the 1917 rival government, 1924 First United Front, Whampoa Academy and 1925–26 Canton–HK strike."
+      },
+      "name": {
+        "zh-HK": "華南廣州",
+        "zh-CN": "华南广州",
+        "en": "South China"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "beijing",
+      "faction": "republic",
+      "name": {
+        "zh-HK": "北京",
+        "zh-CN": "北京",
+        "en": "Beijing"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 648.6,
+      "y": 177.4,
+      "label": {
+        "dx": 14,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "民初國會、府院之爭、五四運動與 1949 年北平和平移交處。",
+        "zh-CN": "民初国会、府院之争、五四运动与 1949 年北平和平移交处。",
+        "en": "Early Republic capital, May Fourth (1919) and peaceful handover (1949)."
+      },
+      "territoryId": "north-china",
+      "phases": [
+        0,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "guangzhou",
+      "faction": "republic",
+      "name": {
+        "zh-HK": "廣州／黃埔",
+        "zh-CN": "广州／黄埔",
+        "en": "Guangzhou"
+      },
+      "lon": 113.26,
+      "lat": 23.13,
+      "x": 647.8,
+      "y": 383.8,
+      "label": {
+        "dx": 18,
+        "dy": -10
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -10
+      },
+      "note": {
+        "zh-HK": "1917 年護法中心、1924 年國共合作與北伐起點。",
+        "zh-CN": "1917 年护法中心、1924 年国共合作与北伐起点。",
+        "en": "Base of the 1917 Constitutional Protection move and 1924 First United Front."
+      },
+      "territoryId": "south-guangdong",
+      "phases": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "urga",
+      "faction": "frontier",
+      "name": {
+        "zh-HK": "庫倫",
+        "zh-CN": "库伦",
+        "en": "Urga"
+      },
+      "lon": 106.91,
+      "lat": 47.92,
+      "x": 554.3,
+      "y": 94.7,
+      "label": {
+        "dx": 16,
+        "dy": -8
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -8
+      },
+      "note": {
+        "zh-HK": "1911 年宣布獨立，1921/24 年蒙古人民共和國建政地。",
+        "zh-CN": "1911 年宣布独立，1921/24 年蒙古人民共和国建政地。",
+        "en": "Site of the 1911 claim and 1921/24 Mongolian People’s Republic."
+      },
+      "territoryId": "outer-mongolia",
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "kyakhta",
+      "faction": "frontier",
+      "name": {
+        "zh-HK": "恰克圖",
+        "zh-CN": "恰克图",
+        "en": "Kyakhta"
+      },
+      "lon": 106.45,
+      "lat": 50.35,
+      "x": 548.2,
+      "y": 67.8,
+      "label": {
+        "dx": 16,
+        "dy": -10
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -10
+      },
+      "note": {
+        "zh-HK": "1915 年中俄蒙簽訂協約，承認中國宗主權下外蒙自治。",
+        "zh-CN": "1915 年中俄蒙签订协约，承认中国宗主权下外蒙自治。",
+        "en": "1915 tripartite agreement recognizing autonomy under Chinese suzerainty."
+      },
+      "territoryId": "outer-mongolia",
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "lhasa",
+      "faction": "frontier",
+      "name": {
+        "zh-HK": "拉薩",
+        "zh-CN": "拉萨",
+        "en": "Lhasa"
+      },
+      "lon": 91.17,
+      "lat": 29.65,
+      "x": 413.5,
+      "y": 315.8,
+      "label": {
+        "dx": 16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "清軍撤離後十三世達賴喇嘛返回實行地方管治。",
+        "zh-CN": "清军撤离后十三世达赖喇嘛返回实行地方管治。",
+        "en": "Seat of local Tibetan administration after 1911."
+      },
+      "territoryId": "tibet",
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "simla",
+      "faction": "frontier",
+      "name": {
+        "zh-HK": "西姆拉",
+        "zh-CN": "西姆拉",
+        "en": "Simla"
+      },
+      "lon": 77.17,
+      "lat": 31.1,
+      "x": 274.9,
+      "y": 285.1,
+      "label": {
+        "dx": -14,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": -14,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "1913–14 年會議因界線與地位爭議遭北洋政府拒簽。",
+        "zh-CN": "1913–14 年会议因界线与地位争议遭北洋政府拒签。",
+        "en": "1913–14 conference draft rejected by Beijing."
+      },
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "yanan",
+      "faction": "cpc",
+      "name": {
+        "zh-HK": "延安",
+        "zh-CN": "延安",
+        "en": "Yan’an"
+      },
+      "lon": 109.49,
+      "lat": 36.59,
+      "x": 590.1,
+      "y": 225.4,
+      "label": {
+        "dx": -16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "長征後中共根據地，抗戰期間在敵後展開游擊戰。",
+        "zh-CN": "长征后中共根据地，抗战期间在敌后开展游击战。",
+        "en": "Post-Long March CCP base and wartime headquarters."
+      },
+      "territoryId": "north-china",
+      "phases": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "nanjing",
+      "faction": "republic",
+      "name": {
+        "zh-HK": "南京",
+        "zh-CN": "南京",
+        "en": "Nanjing"
+      },
+      "lon": 118.79,
+      "lat": 32.06,
+      "x": 687.1,
+      "y": 267.1,
+      "label": {
+        "dx": 16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "1927 年建都；1937 年失陷遭屠殺；1949 年解放軍渡江佔領。",
+        "zh-CN": "1927 年建都；1937 年失陷遭屠杀；1949 年解放军渡江占领。",
+        "en": "Nationalist capital (1927), 1937 Massacre site and April 1949 fall."
+      },
+      "territoryId": "east-china",
+      "phases": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "shenyang",
+      "faction": "japan",
+      "name": {
+        "zh-HK": "瀋陽",
+        "zh-CN": "沈阳",
+        "en": "Shenyang"
+      },
+      "lon": 123.43,
+      "lat": 41.8,
+      "x": 707,
+      "y": 143.3,
+      "label": {
+        "dx": 16,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "1931 年九一八事變爆發點；1948 年遼瀋戰役易手。",
+        "zh-CN": "1931 年九一八事变爆发点；1948 年辽沈战役易手。",
+        "en": "1931 Mukden Incident and 1948 Liaoshen Campaign."
+      },
+      "territoryId": "manchuria",
+      "phases": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "chongqing",
+      "faction": "republic",
+      "name": {
+        "zh-HK": "重慶",
+        "zh-CN": "重庆",
+        "en": "Chongqing"
+      },
+      "lon": 106.55,
+      "lat": 29.56,
+      "x": 569.5,
+      "y": 313.4,
+      "label": {
+        "dx": -16,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "抗戰戰時陪都；1945 年重慶談判與雙十協定簽署地。",
+        "zh-CN": "抗战战时陪都；1945 年重庆谈判与双十协定签署地。",
+        "en": "Wartime capital and site of the 1945 Chongqing talks."
+      },
+      "territoryId": "southwest-rear",
+      "phases": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "kunming",
+      "faction": "republic",
+      "name": {
+        "zh-HK": "昆明／聯大",
+        "zh-CN": "昆明／联大",
+        "en": "Kunming"
+      },
+      "lon": 102.71,
+      "lat": 25.04,
+      "x": 533.5,
+      "y": 371.2,
+      "label": {
+        "dx": -16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "1938 年西南聯合大學遷此，在空襲物價壓力下保存教學與人才。",
+        "zh-CN": "1938 年西南联合大学迁此，在空袭物价压力下保存教学与人才。",
+        "en": "Wartime home of Southwest Associated University (1938)."
+      },
+      "territoryId": "southwest-rear",
+      "phases": [
+        3
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "early-republic-may4",
+      "year": 1919,
+      "yearLabel": {
+        "zh-HK": "1912–1919 年",
+        "zh-CN": "1912–1919 年",
+        "en": "1912–1919"
+      },
+      "stepLabel": {
+        "zh-HK": "府院與五四",
+        "zh-CN": "府院与五四",
+        "en": "1912–1919"
+      },
+      "balanceNote": {
+        "zh-HK": "袁世凱掌北洋軍制衡國會；1917 年南北各有法律名義卻同受軍人牽制。",
+        "zh-CN": "袁世凯掌北洋军制衡国会；1917 年南北各有法律名义却同受军人牵制。",
+        "en": "Beijing and Guangzhou both faced gaps between constitutional text and armed force."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "民初兩個政治中心與 1919 年五四運動",
+        "zh-CN": "民初两个政治中心与 1919 年五四运动",
+        "en": "Dual centres in 1917 and the May Fourth Movement"
+      },
+      "summary": {
+        "zh-HK": "1912 年《臨時約法》難制衡握兵的袁世凱。袁死後黎元洪、段祺瑞發生府院之爭，1917 年孫中山南下護法形成南北對峙。1919 年山東權益爭議觸發五四學生示威與上海三罷，中國拒簽和約。",
+        "zh-CN": "1912 年《临时约法》难制衡握兵的袁世凯。袁死后黎元洪、段祺瑞发生府院之争，1917 年孙中山南下护法形成南北对峙。1919 年山东权益争议触发五四学生示威与上海三罢，中国拒签和约。",
+        "en": "Parliament struggled to check Yuan Shikai’s army. After 1917 rival Beijing and Guangzhou regimes emerged, and the 1919 Shandong decision sparked the May Fourth protests."
+      },
+      "keyTakeaway": {
+        "zh-HK": "法律名義若缺乏軍政執行能力，憲政協議仍難以約束掌兵者。",
+        "zh-CN": "法律名义若缺乏军政执行能力，宪政协议仍难以约束掌兵者。",
+        "en": "Legal authority could not bind commanders without enforcement capacity."
+      },
+      "ownership": {
+        "outer-mongolia": "frontier",
+        "manchuria": "republic",
+        "tibet": "frontier",
+        "north-china": "republic",
+        "east-china": "republic",
+        "southwest-rear": "republic",
+        "south-guangdong": "republic"
+      },
+      "arrows": [
+        {
+          "id": "gz-bj-1917",
+          "from": [
+            647.8,
+            383.8
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            668.2,
+            280.7
+          ],
+          "label": {
+            "zh-HK": "南北對峙",
+            "zh-CN": "南北对峙",
+            "en": "Dual centres"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 678,
+            "y": 278
+          },
+          "labelPosEn": {
+            "x": 678,
+            "y": 278
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "guangzhou"
+      ],
+      "relatedFigures": [
+        "yuan-shikai",
+        "song-jiaoren",
+        "cai-e",
+        "cai-yuanpei",
+        "chen-duxiu"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "mongolia-tibet-divergence",
+      "year": 1915,
+      "yearLabel": {
+        "zh-HK": "1911–1946 年",
+        "zh-CN": "1911–1946 年",
+        "en": "1911–1946"
+      },
+      "stepLabel": {
+        "zh-HK": "蒙藏分流",
+        "zh-CN": "蒙藏分流",
+        "en": "Mongolia & Tibet"
+      },
+      "balanceNote": {
+        "zh-HK": "分開「宣告、協約、承認」三個年份，避免把外蒙與西藏歷程混為一談。",
+        "zh-CN": "分开“宣告、协约、承认”三个年份，避免把外蒙与西藏历程混为一谈。",
+        "en": "Separate claims, negotiated texts and formal recognition when comparing Mongolia and Tibet."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "外蒙古與西藏：截然不同的邊疆演變",
+        "zh-CN": "外蒙古与西藏：截然不同的边疆演变",
+        "en": "Outer Mongolia vs. Tibet: diverging trajectories"
+      },
+      "summary": {
+        "zh-HK": "外蒙古 1911 年庫倫宣告獨立，1915 年恰克圖協約定中國宗主權下自治，1921/24 年轉向蘇俄支持，1946 年中華民國政府正式承認獨立。西藏 1913–14 年西姆拉草案則遭北洋拒簽，民國維持主權主張而拉薩實行管治。",
+        "zh-CN": "外蒙古 1911 年库伦宣告独立，1915 年恰克图协约定中国宗主权下自治，1921/24 年转向苏俄支持，1946 年中华民国政府正式承认独立。西藏 1913–14 年西姆拉草案则遭北洋拒签，民国维持主权主张而拉萨实行管治。",
+        "en": "Outer Mongolia moved from 1911 claim to 1915 Kyakhta autonomy and 1946 ROC recognition under Soviet backing. Tibet’s 1913–14 Simla draft was rejected by Beijing, leaving sovereignty claimed while Lhasa governed locally."
+      },
+      "keyTakeaway": {
+        "zh-HK": "區分 1911（宣告）、1915（協約）與 1946（承認），才看得清法律地位變化。",
+        "zh-CN": "区分 1911（宣告）、1915（协约）与 1946（承认），才看得清法律地位变化。",
+        "en": "Never conflate an independence claim, an autonomy treaty and formal recognition."
+      },
+      "ownership": {
+        "outer-mongolia": "frontier",
+        "manchuria": "republic",
+        "tibet": "frontier",
+        "north-china": "republic",
+        "east-china": "republic",
+        "southwest-rear": "republic",
+        "south-guangdong": "republic"
+      },
+      "arrows": [
+        {
+          "id": "ur-ky-1915",
+          "from": [
+            554.3,
+            94.7
+          ],
+          "to": [
+            548.2,
+            67.8
+          ],
+          "controlPoint": [
+            529.8,
+            86.1
+          ],
+          "label": {
+            "zh-HK": "恰克圖協約",
+            "zh-CN": "恰克图协约",
+            "en": "1915 Kyakhta"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 478,
+            "y": 92
+          },
+          "labelPosEn": {
+            "x": 478,
+            "y": 92
+          }
+        },
+        {
+          "id": "lh-sm-1914",
+          "from": [
+            413.5,
+            315.8
+          ],
+          "to": [
+            274.9,
+            285.1
+          ],
+          "controlPoint": [
+            340.3,
+            318
+          ],
+          "label": {
+            "zh-HK": "西姆拉爭議",
+            "zh-CN": "西姆拉争议",
+            "en": "1914 Simla"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 342,
+            "y": 256
+          },
+          "labelPosEn": {
+            "x": 342,
+            "y": 256
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "urga",
+        "kyakhta",
+        "lhasa",
+        "simla"
+      ],
+      "relatedFigures": [
+        "yuan-shikai",
+        "kangxi",
+        "qianlong"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "two-united-fronts",
+      "year": 1936,
+      "yearLabel": {
+        "zh-HK": "1924–1936 年",
+        "zh-CN": "1924–1936 年",
+        "en": "1924–1936"
+      },
+      "stepLabel": {
+        "zh-HK": "兩次合作決裂",
+        "zh-CN": "两次合作决裂",
+        "en": "United Fronts"
+      },
+      "balanceNote": {
+        "zh-HK": "共同敵人能促成短期合作，卻難消除兩黨在軍權與群眾組織上的分歧。",
+        "zh-CN": "共同敌人能促成短期合作，却难消除两党在军权与群众组织上的分歧。",
+        "en": "A common enemy enables alignment without resolving control over troops."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "北伐合作、1927 分裂、長征與西安事變",
+        "zh-CN": "北伐合作、1927 分裂、长征与西安事变",
+        "en": "First United Front, 1927 split, Long March and Xi’an"
+      },
+      "summary": {
+        "zh-HK": "1924 年國共合作辦黃埔軍校並推動北伐，1927 年因軍權與工農運動分歧在上海、武漢決裂。紅軍 1934–35 年長征至陝北延安；1936 年西安事變和平解決，促成抗戰期間保留各自組織的第二次合作。",
+        "zh-CN": "1924 年国共合作办黄埔军校并推动北伐，1927 年因军权与工农运动分歧在上海、武汉决裂。红军 1934–35 年长征至陕北延安；1936 年西安事变和平解决，促成抗战期间保留各自组织的第二次合作。",
+        "en": "Joint Whampoa training powered the Northern Expedition until the 1927 split. After the Long March to Yan’an, the 1936 Xi’an Incident paved the way for a second, looser wartime front."
+      },
+      "keyTakeaway": {
+        "zh-HK": "1924 年個人入黨與共同訓練，不同於抗戰時雙方各自保軍與地盤。",
+        "zh-CN": "1924 年个人入党与共同训练，不同于抗战时双方各自保军与地盘。",
+        "en": "Compare organizational terms—joint training vs. separate armed commands."
+      },
+      "ownership": {
+        "outer-mongolia": "frontier",
+        "manchuria": "japan",
+        "tibet": "frontier",
+        "north-china": "cpc",
+        "east-china": "republic",
+        "southwest-rear": "republic",
+        "south-guangdong": "republic"
+      },
+      "arrows": [
+        {
+          "id": "gz-nj-1926",
+          "from": [
+            647.8,
+            383.8
+          ],
+          "to": [
+            687.1,
+            267.1
+          ],
+          "controlPoint": [
+            688.3,
+            332.5
+          ],
+          "label": {
+            "zh-HK": "北伐合作",
+            "zh-CN": "北伐合作",
+            "en": "N. Expedition"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 716,
+            "y": 336
+          },
+          "labelPosEn": {
+            "x": 716,
+            "y": 336
+          }
+        },
+        {
+          "id": "cq-ya-1935",
+          "from": [
+            569.5,
+            313.4
+          ],
+          "to": [
+            590.1,
+            225.4
+          ],
+          "controlPoint": [
+            558.4,
+            264.4
+          ],
+          "label": {
+            "zh-HK": "長征赴陝北",
+            "zh-CN": "长征赴陕北",
+            "en": "Long March"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 526,
+            "y": 274
+          },
+          "labelPosEn": {
+            "x": 526,
+            "y": 274
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "guangzhou",
+        "nanjing",
+        "yanan"
+      ],
+      "relatedFigures": [
+        "sun-yat-sen",
+        "chiang-kai-shek",
+        "mao-zedong",
+        "liao-zhongkai",
+        "zhang-xueliang"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "wartime-strategic-depth",
+      "year": 1941,
+      "yearLabel": {
+        "zh-HK": "1931–1945 年",
+        "zh-CN": "1931–1945 年",
+        "en": "1931–1945"
+      },
+      "stepLabel": {
+        "zh-HK": "抗戰與內遷",
+        "zh-CN": "抗战与内迁",
+        "en": "Wartime depth"
+      },
+      "balanceNote": {
+        "zh-HK": "戰時西遷保存的不只是陪都，更是包括西南聯大在內的整套人才培訓能力。",
+        "zh-CN": "战时西迁保存的不只是陪都，更是包括西南联大在内的整套人才培养能力。",
+        "en": "Inland relocation preserved strategic space alongside universities and engineers."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "東北危機、正面與敵後戰場及西南內遷",
+        "zh-CN": "东北危机、正面与敌后战场及西南内迁",
+        "en": "Manchuria to Chongqing, Kunming and the Allied front"
+      },
+      "summary": {
+        "zh-HK": "1931 年九一八後東北淪陷；1937 年七七事變與南京失陷後，國軍西遷重慶打正面戰場，中共在敵後游擊，西南聯大於 1938 年遷昆明。1941 年太平洋戰爭後與英美結盟，1945 年日本投降並任聯合國安理會常任理事國。",
+        "zh-CN": "1931 年九一八后东北沦陷；1937 年七七事变与南京失陷后，国军西迁重庆打正面战场，中共在敌后游击，西南联大于 1938 年迁昆明。1941 年太平洋战争后与英美结盟，1945 年日本投降并任联合国安理会常任理事国。",
+        "en": "From Mukden (1931) to Nanjing’s fall (1937), China traded space for time—moving government to Chongqing and Southwest Associated University to Kunming—before winning as an Allied power in 1945."
+      },
+      "keyTakeaway": {
+        "zh-HK": "評估抗戰勝利須並看戰略縱深、內遷保存能力與國際盟國援助。",
+        "zh-CN": "评估抗战胜利须并看战略纵深、内迁保存能力与国际盟国援助。",
+        "en": "Weigh strategic depth, relocated human capital and Allied support together."
+      },
+      "ownership": {
+        "outer-mongolia": "frontier",
+        "manchuria": "japan",
+        "tibet": "frontier",
+        "north-china": "cpc",
+        "east-china": "japan",
+        "southwest-rear": "republic",
+        "south-guangdong": "japan"
+      },
+      "arrows": [
+        {
+          "id": "nj-cq-1938",
+          "from": [
+            687.1,
+            267.1
+          ],
+          "to": [
+            569.5,
+            313.4
+          ],
+          "controlPoint": [
+            634.9,
+            307
+          ],
+          "label": {
+            "zh-HK": "政府內遷",
+            "zh-CN": "政府内迁",
+            "en": "Move inland"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 626,
+            "y": 314
+          },
+          "labelPosEn": {
+            "x": 626,
+            "y": 314
+          }
+        },
+        {
+          "id": "sy-nj-1937",
+          "from": [
+            707,
+            143.3
+          ],
+          "to": [
+            687.1,
+            267.1
+          ],
+          "controlPoint": [
+            675.3,
+            201.7
+          ],
+          "label": {
+            "zh-HK": "日軍南進",
+            "zh-CN": "日军南进",
+            "en": "Japan push"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 750,
+            "y": 222
+          },
+          "labelPosEn": {
+            "x": 750,
+            "y": 222
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "shenyang",
+        "nanjing",
+        "chongqing",
+        "kunming",
+        "yanan"
+      ],
+      "relatedFigures": [
+        "zhang-xueliang",
+        "chiang-kai-shek",
+        "li-zongren",
+        "zhang-zizhong"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "civil-war-1949",
+      "year": 1949,
+      "yearLabel": {
+        "zh-HK": "1945–1949 年",
+        "zh-CN": "1945–1949 年",
+        "en": "1945–1949"
+      },
+      "stepLabel": {
+        "zh-HK": "談判與三大戰役",
+        "zh-CN": "谈判与三大战役",
+        "en": "1945–1949"
+      },
+      "balanceNote": {
+        "zh-HK": "軍調執行與履約難題使重慶協議破局；通脹金圓券與土改同時改變人心向背。",
+        "zh-CN": "军调执行与履约难题使重庆协议破局；通胀金圆券与土改同时改变人心向背。",
+        "en": "Failed ceasefire verification, three campaigns and inflation/land reform decided 1949."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "重慶談判、三大戰役與通脹土改",
+        "zh-CN": "重庆谈判、三大战役与通胀土改",
+        "en": "Chongqing talks, three campaigns and regime change"
+      },
+      "summary": {
+        "zh-HK": "1945 年重慶談判未能解決軍隊整編與核查，1946 年內戰全面爆發。1948 年秋遼瀋、淮海、平津三大戰役扭轉戰局，加上戰費通脹與金圓券失敗重創城市民生，中共以土改爭取農村，1949 年渡江佔南京建政。",
+        "zh-CN": "1945 年重庆谈判未能解决军队整编与核查，1946 年内战全面爆发。1948 年秋辽沈、淮海、平津三大战役扭转战局，加上战费通胀与金圆券失败重创城市民生，中共以土改争取农村，1949 年渡江占南京建政。",
+        "en": "Without agreed verification of disarmament, talks collapsed. In 1948–49 Liaoshen, Huaihai and Pingjin combined with Gold Yuan hyperinflation and rural land reform to produce PRC founding."
+      },
+      "keyTakeaway": {
+        "zh-HK": "解釋 1949 年易手須把軍事部署失誤與經濟通脹、土地動員結合分析。",
+        "zh-CN": "解释 1949 年易手须把军事部署失误与经济通胀、土地动员结合分析。",
+        "en": "Combine military campaigns with urban inflation and rural land mobilization."
+      },
+      "ownership": {
+        "outer-mongolia": "frontier",
+        "manchuria": "cpc",
+        "tibet": "frontier",
+        "north-china": "cpc",
+        "east-china": "cpc",
+        "southwest-rear": "cpc",
+        "south-guangdong": "cpc"
+      },
+      "arrows": [
+        {
+          "id": "sy-bj-1948",
+          "from": [
+            707,
+            143.3
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            666.7,
+            141.4
+          ],
+          "label": {
+            "zh-HK": "遼瀋平津",
+            "zh-CN": "辽沈平津",
+            "en": "Liaoshen / Pingjin"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 762,
+            "y": 184
+          },
+          "labelPosEn": {
+            "x": 762,
+            "y": 184
+          }
+        },
+        {
+          "id": "ya-nj-1949",
+          "from": [
+            590.1,
+            225.4
+          ],
+          "to": [
+            687.1,
+            267.1
+          ],
+          "controlPoint": [
+            645.7,
+            229.7
+          ],
+          "label": {
+            "zh-HK": "淮海渡江",
+            "zh-CN": "淮海渡江",
+            "en": "Huaihai / Yangzi"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 646,
+            "y": 238
+          },
+          "labelPosEn": {
+            "x": 646,
+            "y": 238
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "chongqing",
+        "shenyang",
+        "beijing",
+        "nanjing"
+      ],
+      "relatedFigures": [
+        "chiang-kai-shek",
+        "mao-zedong",
+        "liu-bocheng",
+        "lin-biao",
+        "fu-zuoyi"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

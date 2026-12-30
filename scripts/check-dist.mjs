@@ -108,6 +108,9 @@ const simulations = [
   JSON.parse(readFileSync('src/data/s4/simulations/s4-wei-jin-north-south-shift.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s4/simulations/s4-sui-tang-prosperity-rebellion.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s4/simulations/s4-song-yuan-ming-qing-centralization.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s5/simulations/s5-treaty-ports-reforms-1911.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s5/simulations/s5-republic-frontiers-war-transition.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s5/simulations/s5-prc-economy-hk-diplomacy.json', 'utf8')),
 ];
 for (const prefix of localePrefixes) {
   const locale = prefix === 'en/' ? 'en' : prefix === 'zh-cn/' ? 'zh-CN' : 'zh-HK';
@@ -203,6 +206,9 @@ for (const prefix of localePrefixes) {
     JSON.parse(readFileSync('src/data/s4/diagrams/s4-han-court-weijin-elites.json', 'utf8')),
     JSON.parse(readFileSync('src/data/s4/diagrams/s4-sui-tang-golden-ages-survival.json', 'utf8')),
     JSON.parse(readFileSync('src/data/s4/diagrams/s4-song-to-qing-autocracy-empire.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s5/diagrams/s5-late-qing-sovereignty-reform.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s5/diagrams/s5-republic-coalitions-legitimacy.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s5/diagrams/s5-prc-production-opening-diplomacy.json', 'utf8')),
   ];
   const diagramHub = join(DIST, `${prefix}diagrams/index.html`);
   if (existsSync(diagramHub)) {

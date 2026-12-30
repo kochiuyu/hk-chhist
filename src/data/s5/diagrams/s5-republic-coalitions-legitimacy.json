@@ -1,0 +1,202 @@
+{
+  "id": "s5-republic-coalitions-legitimacy",
+  "grade": "s5",
+  "topicId": "b6",
+  "alsoTopicIds": ["b4", "b5", "b7", "b8"],
+  "periodId": "s5-2",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "中五單元二比較示意",
+    "zh-CN": "中五单元二比较示意",
+    "en": "S5 Unit 2 comparison"
+  },
+  "title": {
+    "zh-HK": "民初憲政、蒙藏地位、國共合作與內戰示意圖",
+    "zh-CN": "民初宪政、蒙藏地位、国共合作与内战示意图",
+    "en": "Republic Fragility, Frontiers, United Fronts and 1945–49"
+  },
+  "subtitle": {
+    "zh-HK": "對照法律名義與軍權落差、蒙藏三個年份區分，以及兩次國共合作和 1945–49 易手因素。",
+    "zh-CN": "对照法律名义与军权落差、蒙藏三个年份区分，以及两次国共合作和 1945–49 易手因素。",
+    "en": "Contrast formal law with army power, Mongolia vs. Tibet statuses, and 1924 vs. 1945 coalition conditions."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按高中中五課程（b4–b8）整理核心機制與論述架構，屬教學示意。",
+    "zh-CN": "此图按高中中五课程（b4–b8）整理核心机制与论述架构，属教学示意。",
+    "en": "This teaching schematic summarises the core mechanisms and essay comparisons in S5 lessons b4–b8."
+  },
+  "nodes": [
+    {
+      "id": "early-rep",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 36, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "民初約法與軍權", "zh-CN": "民初约法与军权", "en": "1912–19 fragility" },
+      "sublabel": { "zh-HK": "1917 雙中心 · 1919 五四", "zh-CN": "1917 双中心 · 1919 五四", "en": "dual centres · May 4th" },
+      "note": {
+        "zh-HK": "1912《臨時約法》難約束握兵的袁世凱；1917 年北京段政府與廣州護法各自援引法統卻同須倚賴軍人，1919 年山東爭議觸發五四與三罷。",
+        "zh-CN": "1912《临时约法》难约束握兵的袁世凯；1917 年北京段政府与广州护法各自援引法统却同须依赖军人，1919 年山东争议触发五四与三罢。",
+        "en": "Legal texts could not restrain generals in either Beijing or Guangzhou (1917). Shandong provoked the 1919 May Fourth movement."
+      }
+    },
+    {
+      "id": "frontiers",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 342, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "外蒙與西藏分流", "zh-CN": "外蒙与西藏分流", "en": "Mongolia vs. Tibet" },
+      "sublabel": { "zh-HK": "1911 宣告 · 1915 協約 · 1946 承認", "zh-CN": "1911 宣告 · 1915 协约 · 1946 承认", "en": "claim · treaty · recognition" },
+      "note": {
+        "zh-HK": "外蒙古由 1911 宣告、1915 恰克圖宗主權下自治，演變至 1921/24 蘇俄支持與 1946 中華民國承認；西藏 1913–14 西姆拉文本遭北洋拒簽，拉薩實行地方管治。",
+        "zh-CN": "外蒙古由 1911 宣告、1915 恰克图宗主权下自治，演变至 1921/24 苏俄支持与 1946 中华民国承认；西藏 1913–14 西姆拉文本遭北洋拒签，拉萨实行地方管治。",
+        "en": "Distinguish 1911 declaration, 1915 Kyakhta autonomy and 1946 ROC recognition for Mongolia versus Beijing’s refusal of the 1913–14 Simla draft for Tibet."
+      }
+    },
+    {
+      "id": "uf-1924",
+      "kind": "card",
+      "tone": "jade",
+      "x": 648, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "第一次合作與決裂", "zh-CN": "第一次合作与决裂", "en": "1924 United Front" },
+      "sublabel": { "zh-HK": "個人入黨 · 黃埔 · 1927 清黨", "zh-CN": "个人入党 · 黄埔 · 1927 清党", "en": "Whampoa · 1927 split" },
+      "note": {
+        "zh-HK": "1924 年中共黨員以個人身分加入國民黨並合辦黃埔軍校；但北伐與省港罷工暴露軍權與群眾糾察分歧，1927 年上海清黨與武漢分共。",
+        "zh-CN": "1924 年中共党员以个人身份加入国民党并合办黄埔军校；但北伐与省港罢工暴露军权与群众纠察分歧，1927 年上海清党与武汉分共。",
+        "en": "Individual admission and Whampoa training drove the Northern Expedition until tensions over strikes and command broke the front in 1927."
+      }
+    },
+    {
+      "id": "war-1937",
+      "kind": "card",
+      "tone": "jade",
+      "x": 86, "y": 212, "w": 368, "h": 116,
+      "label": { "zh-HK": "抗戰合作、縱深與人才內遷", "zh-CN": "抗战合作、纵深与人才内迁", "en": "1937–45: depth & Allied front" },
+      "sublabel": { "zh-HK": "保留各自軍隊 · 西南聯大 · 1941 結盟", "zh-CN": "保留各自军队 · 西南联大 · 1941 结盟", "en": "separate armies · Kunming · 1941" },
+      "note": {
+        "zh-HK": "1936 年西安事變促成第二次合作，但兩黨各自保留軍事組織。抗戰憑戰略縱深、內遷保存培訓體系（如昆明西南聯大）及 1941 年後盟國結盟支撐至勝利。",
+        "zh-CN": "1936 年西安事变促成第二次合作，但两党各自保留军事组织。抗战凭战略纵深、内迁保存培训体系（如昆明西南联大）及 1941 年后盟国结盟支撑至胜利。",
+        "en": "After Xi’an (1936) both parties kept separate forces. Strategic depth, relocated universities and Allied ties carried China to 1945."
+      }
+    },
+    {
+      "id": "civil-1945",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 506, "y": 212, "w": 368, "h": 116,
+      "label": { "zh-HK": "1945–49 履約難題與雙重崩解", "zh-CN": "1945–49 履约难题与双重崩解", "en": "1945–49: trust, war & inflation" },
+      "sublabel": { "zh-HK": "軍調受阻 · 三大戰役 · 金圓券與土改", "zh-CN": "军调受阻 · 三大战役 · 金圆券与土改", "en": "disarmament · campaigns · Gold Yuan" },
+      "note": {
+        "zh-HK": "重慶談判與三方軍調執行部難解「誰先裁軍、誰來核查」。1948 年三大戰役擊潰主力，同時通脹金圓券重創城市民生，土改則動員農村支持。",
+        "zh-CN": "重庆谈判与三方军调执行部难解“谁先裁军、谁来核查”。1948 年三大战役击溃主力，同时通胀金圆券重创城市民生，土改则动员农村支持。",
+        "en": "Without verifiable disarmament, war resumed. Liaoshen, Huaihai and Pingjin converged with hyperinflation and rural land reform."
+      }
+    },
+    {
+      "id": "outcome",
+      "kind": "band",
+      "tone": "ink",
+      "x": 96, "y": 416, "w": 768, "h": 92,
+      "label": { "zh-HK": "共同敵人可促成短期結盟，但無法自動解決軍隊控制與核查互信", "zh-CN": "共同敌人可促成短期结盟，但无法自动解决军队控制与核查互信", "en": "Common enemies forge coalitions; they do not settle who commands arms" },
+      "sublabel": { "zh-HK": "1949 年政權更替須兼論軍事失誤、財政通脹與社會動員，而非單一因素", "zh-CN": "1949 年政权更替须兼论军事失误、财政通胀与社会动员，而非单一因素", "en": "Explain 1949 through strategy, urban hyperinflation and rural mobilization together" },
+      "note": {
+        "zh-HK": "比較 1924 與 1945 年時，先看兩黨是否擁有獨立地盤與軍隊，再判斷先行讓步的履約風險。",
+        "zh-CN": "比较 1924 与 1945 年时，先看两党是否拥有独立地盘与军队，再判断先行让步的履约风险。",
+        "en": "Comparing 1924 and 1945 turns on separate territorial armies and the cost of disarming first."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-er-fr", "from": "early-rep", "to": "frontiers", "route": "straight", "style": "dashed", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-er-uf", "from": "early-rep", "to": "uf-1924", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-uf-war", "from": "uf-1924", "to": "war-1937", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 166 },
+    { "id": "e-war-civ", "from": "war-1937", "to": "civil-1945", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-war-out", "from": "war-1937", "to": "outcome", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 },
+    { "id": "e-civ-out", "from": "civil-1945", "to": "outcome", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 }
+  ],
+  "modes": [
+    {
+      "id": "republic-frontiers",
+      "label": { "zh-HK": "憲政與蒙藏邊疆", "zh-CN": "宪政与蒙藏边疆", "en": "Law & frontiers" },
+      "steps": [
+        {
+          "id": "s-early",
+          "label": { "zh-HK": "1. 名義法統 vs 軍權", "zh-CN": "1. 名义法统 vs 军权", "en": "1. Law vs. armies" },
+          "summary": {
+            "zh-HK": "民初國會與《臨時約法》缺獨立執法武力，北京與廣州皆出現政治名義與掌兵者分離。",
+            "zh-CN": "民初国会与《临时约法》缺独立执法武力，北京与广州皆出现政治名义与掌兵者分离。",
+            "en": "Without enforcement, both 1917 rival regimes leaned on regional generals."
+          },
+          "takeaway": {
+            "zh-HK": "評民初失序須同時衡量個人野心與制度執法弱點。",
+            "zh-CN": "评民初失序须同时衡量个人野心与制度执法弱点。",
+            "en": "Weigh personal ambition alongside weak institutional enforcement."
+          },
+          "visibleNodes": ["early-rep", "frontiers", "uf-1924", "war-1937", "civil-1945", "outcome"],
+          "highlightNodes": ["early-rep"],
+          "visibleEdges": ["e-er-fr", "e-er-uf", "e-uf-war", "e-war-civ", "e-war-out", "e-civ-out"],
+          "highlightEdges": ["e-er-fr"]
+        },
+        {
+          "id": "s-frontier",
+          "label": { "zh-HK": "2. 區分蒙藏三年份", "zh-CN": "2. 区分蒙藏三年份", "en": "2. Mongolia vs. Tibet" },
+          "summary": {
+            "zh-HK": "外蒙 1911 宣告、1915 協約自治、1946 獲承認；西藏 1913–14 西姆拉文本遭拒簽而由拉薩實控。",
+            "zh-CN": "外蒙 1911 宣告、1915 协约自治、1946 获承认；西藏 1913–14 西姆拉文本遭拒签而由拉萨实控。",
+            "en": "Claims, negotiated autonomy and diplomatic recognition changed at different dates."
+          },
+          "takeaway": {
+            "zh-HK": "外蒙受蘇俄介入走向獨立承認，不可與西藏混為一談。",
+            "zh-CN": "外蒙受苏俄介入走向独立承认，不可与西藏混为一谈。",
+            "en": "Keep Mongolian Soviet-backed recognition distinct from Simla’s unratified draft."
+          },
+          "visibleNodes": ["early-rep", "frontiers", "uf-1924", "war-1937", "civil-1945", "outcome"],
+          "highlightNodes": ["frontiers"],
+          "visibleEdges": ["e-er-fr", "e-er-uf", "e-uf-war", "e-war-civ", "e-war-out", "e-civ-out"],
+          "highlightEdges": ["e-er-fr"]
+        }
+      ]
+    },
+    {
+      "id": "fronts-1949",
+      "label": { "zh-HK": "兩次合作與內戰", "zh-CN": "两次合作与内战", "en": "Fronts & 1945–49" },
+      "steps": [
+        {
+          "id": "s-fronts",
+          "label": { "zh-HK": "1. 比較兩次合作", "zh-CN": "1. 比较两次合作", "en": "1. 1924 vs. 1937" },
+          "summary": {
+            "zh-HK": "1924 年合辦黃埔但仍爆清黨；抗戰各自保留軍隊，憑縱深、西南聯大與盟國援華堅持至 1945。",
+            "zh-CN": "1924 年合办黄埔但仍爆清党；抗战各自保留军队，凭纵深、西南联大与盟国援华坚持至 1945。",
+            "en": "Joint training in 1924 differed sharply from separate wartime commands in 1937."
+          },
+          "takeaway": {
+            "zh-HK": "共同抗敵只能暫緩摩擦，無法消滅組織與軍權矛盾。",
+            "zh-CN": "共同抗敌只能暂缓摩擦，无法消灭组织与军权矛盾。",
+            "en": "A shared threat pauses friction without unifying command."
+          },
+          "visibleNodes": ["uf-1924", "war-1937", "civil-1945", "outcome"],
+          "highlightNodes": ["uf-1924", "war-1937"],
+          "visibleEdges": ["e-uf-war", "e-war-civ", "e-war-out", "e-civ-out"],
+          "highlightEdges": ["e-uf-war"]
+        },
+        {
+          "id": "s-1949",
+          "label": { "zh-HK": "2. 軍事與民生合力", "zh-CN": "2. 军事与民生合力", "en": "2. 1949 regime change" },
+          "summary": {
+            "zh-HK": "1945–46 停戰欠缺互信核查；1948 年三大戰役與金圓券通脹、土改動員共同決定政權更替。",
+            "zh-CN": "1945–46 停战欠缺互信核查；1948 年三大战役与金圆券通胀、土改动员共同决定政权更替。",
+            "en": "Disarmament mistrust led to campaigns reinforced by hyperinflation and land reform."
+          },
+          "takeaway": {
+            "zh-HK": "不能把國府失敗簡化為純軍事失誤，城市通脹與農村支持同樣關鍵。",
+            "zh-CN": "不能把国府失败简化为纯军事失误，城市通胀与农村支持同样关键。",
+            "en": "Military errors interacted with collapsed urban confidence and rural support."
+          },
+          "visibleNodes": ["uf-1924", "war-1937", "civil-1945", "outcome"],
+          "highlightNodes": ["civil-1945", "outcome"],
+          "visibleEdges": ["e-uf-war", "e-war-civ", "e-war-out", "e-civ-out"],
+          "highlightEdges": ["e-war-civ", "e-civ-out"]
+        }
+      ]
+    }
+  ]
+}

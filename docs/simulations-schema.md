@@ -61,6 +61,10 @@ The interactive maps on this site and the later `video-factory` SVG/Manim render
 | `src/data/s4/simulations/s4-sui-tang-prosperity-rebellion.json` | S4 Unit 3 (`a7`–`a8`): Kaihuang, Zhenguan, Kaiyuan, 757 Suiyang and Jiang-Huai survival. |
 | `src/data/s4/simulations/s4-song-yuan-ming-qing-centralization.json` | S4 Unit 4 (`a9`–`a11`): Song–Yuan central power, Ming–Qing decrees and Qing multiethnic governance. |
 | `scripts/project-s4-simulations.mjs` | Projects all 4 S4 HKDSE simulations onto `china-warring-states` or `eurasia-silk-road`. |
+| `src/data/s5/simulations/s5-treaty-ports-reforms-1911.json` | S5 Unit 1 (`b1`–`b3`): 1842–1901 treaties, self-strengthening/New Policies and 1911 Sichuan–Wuchang crisis. |
+| `src/data/s5/simulations/s5-republic-frontiers-war-transition.json` | S5 Unit 2 (`b4`–`b8`): Dual centres, Mongolia/Tibet divergence, United Fronts, wartime depth and civil war. |
+| `src/data/s5/simulations/s5-prc-economy-hk-diplomacy.json` | S5 Unit 3 (`b9`–`b13`): 1st FYP/GLF, CR, contracting/SEZs, HK/Macao handovers and 1971–79 diplomacy. |
+| `scripts/project-s5-simulations.mjs` | Projects all 3 S5 HKDSE simulations onto `china-warring-states` or `eurasia-silk-road`. |
 
 Later S1/S2/S3 simulations should add another file under `src/data/s1/simulations/` (or the matching grade folder) and register it in `src/lib/simulations.ts`.
 
@@ -230,6 +234,12 @@ Reform & Opening, the PRD and Hong Kong’s Handover (`reform-opening`, `pearl-r
 - `s4-wei-jin-north-south-shift` (`a5`, also `a4`, `a6`; `china-warring-states`): 長安 34.26°N, 108.94°E; 洛陽 34.62°N, 112.45°E; 平城 40.08°N, 113.30°E; 晉陽方向 37.87°N, 112.55°E; 建康 32.06°N, 118.79°E; 荊州軍鎮 30.33°N, 112.24°E; 成都 30.67°N, 104.07°E.
 - `s4-sui-tang-prosperity-rebellion` (`a7`, also `a8`; `china-warring-states`): 長安 34.26°N, 108.94°E; 洛陽 34.62°N, 112.45°E; 范陽 39.90°N, 116.40°E; 太原 37.87°N, 112.55°E; 睢陽 34.41°N, 115.65°E; 揚州／江淮 32.39°N, 119.41°E; 成都 30.67°N, 104.07°E.
 - `s4-song-yuan-ming-qing-centralization` (`a9`, also `a10`, `a11`; `eurasia-silk-road`): 大都／北京 39.90°N, 116.40°E; 盛京 41.80°N, 123.43°E; 南京 32.06°N, 118.79°E; 臨安／劉家港方向 30.27°N, 120.15°E; 雲貴改流 25.04°N, 102.71°E; 拉薩 29.65°N, 91.17°E; 伊犁 43.92°N, 81.33°E; 台灣 23.00°N, 120.20°E.
+
+## S5 HKDSE simulations (`AllGradeId` + `alsoTopicIds`)
+
+- `s5-treaty-ports-reforms-1911` (`b1`, also `b2`, `b3`; `china-warring-states`): 北京 39.90°N, 116.40°E; 天津／開平 39.13°N, 117.20°E; 威海／北洋 37.51°N, 122.12°E; 上海／江南局 31.23°N, 121.47°E; 寧波 29.87°N, 121.55°E; 南京 32.06°N, 118.79°E; 武昌 30.55°N, 114.30°E; 成都 30.67°N, 104.07°E.
+- `s5-republic-frontiers-war-transition` (`b5`, also `b4`, `b6`, `b7`, `b8`; `eurasia-silk-road`): 北京／北平 39.90°N, 116.40°E; 廣州／黃埔 23.13°N, 113.26°E; 庫倫 47.92°N, 106.91°E; 恰克圖 50.35°N, 106.45°E; 拉薩 29.65°N, 91.17°E; 西姆拉方向 31.10°N, 77.17°E; 延安 36.59°N, 109.49°E; 南京 32.06°N, 118.79°E; 瀋陽 41.80°N, 123.43°E; 重慶 29.56°N, 106.55°E; 昆明／聯大 25.04°N, 102.71°E.
+- `s5-prc-economy-hk-diplomacy` (`b11`, also `b9`, `b10`, `b12`, `b13`; `eurasia-silk-road`): 北京 39.90°N, 116.40°E; 瀋陽／鞍山方向 41.80°N, 123.43°E; 大慶 46.59°N, 125.10°E; 上海 31.23°N, 121.47°E; 安徽包產 31.86°N, 117.28°E; 深圳／港澳 22.32°N, 114.17°E; 台北 25.03°N, 121.56°E; 中蘇邊境 43.24°N, 76.89°E.
 
 Verified projected places:
 
