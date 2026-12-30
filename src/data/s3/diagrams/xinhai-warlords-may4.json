@@ -1,0 +1,228 @@
+{
+  "id": "xinhai-warlords-may4",
+  "grade": "s3",
+  "topicId": "xinhai-early-republic",
+  "periodId": "republic-of-china",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "民初政局示意",
+    "zh-CN": "民初政局示意",
+    "en": "Early Republic"
+  },
+  "title": {
+    "zh-HK": "辛亥革命、軍閥割據與五四新文化連動圖",
+    "zh-CN": "辛亥革命、军阀割据与五四新文化联动图",
+    "en": "1911 Revolution, Warlord Politics and May Fourth"
+  },
+  "subtitle": {
+    "zh-HK": "看國家元首由皇帝變成總統後，為何仍出現軍閥爭權，以及巴黎和會怎樣觸發五四與白話報刊討論。",
+    "zh-CN": "看国家元首由皇帝变成总统后，为何仍出现军阀争权，以及巴黎和会怎样触发五四与白话报刊讨论。",
+    "en": "Trace the shift from empire to republic, why warlords persisted, and how Paris 1919 sparked May Fourth and vernacular print."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按中三課文整理辛亥革命、北洋軍閥與五四新文化脈絡，屬教學示意。",
+    "zh-CN": "此图按中三课文整理辛亥革命、北洋军阀与五四新文化脉络，属教学示意。",
+    "en": "This teaching schematic summarises the S3 lesson on 1911, warlords, May Fourth and the New Culture Movement."
+  },
+  "nodes": [
+    {
+      "id": "hk-tongmenghui",
+      "kind": "seal",
+      "tone": "cinnabar",
+      "x": 36, "y": 24, "w": 424, "h": 76,
+      "label": { "zh-HK": "興中會（香港）與同盟會（東京）", "zh-CN": "兴中会（香港）与同盟会（东京）", "en": "Revive China (HK) & Tongmenghui" },
+      "sublabel": { "zh-HK": "1895 設香港總會 · 1905 三民主義", "zh-CN": "1895 设香港总会 · 1905 三民主义", "en": "1895 HQ · fundraising & print · 1905" },
+      "note": {
+        "zh-HK": "香港鄰近廣州且海路通海外，革命黨人在此籌款、印報和聯絡；1905 年東京組成同盟會，提出民族、民權、民生三民主義。",
+        "zh-CN": "香港邻近广州且海路通海外，革命党人在此筹款、印报和联络；1905 年东京组成同盟会，提出民族、民权、民生三民主义。",
+        "en": "Hong Kong’s links to Guangzhou and overseas ports aided fundraising and printing. Tokyo’s 1905 Tongmenghui united groups under the Three Principles."
+      }
+    },
+    {
+      "id": "xinhai-1912",
+      "kind": "card",
+      "tone": "jade",
+      "x": 500, "y": 24, "w": 424, "h": 76,
+      "label": { "zh-HK": "1911 武昌起義 → 1912 民國成立", "zh-CN": "1911 武昌起义 → 1912 民国成立", "en": "1911 Wuchang → 1912 Republic" },
+      "sublabel": { "zh-HK": "清帝退位 · 改行共和制", "zh-CN": "清帝退位 · 改行共和制", "en": "emperor replaced by president" },
+      "note": {
+        "zh-HK": "1911 年 10 月 10 日武昌起義後多省脫離清廷；1912 年 1 月中華民國在南京成立，2 月清帝退位，袁世凱接任臨時大總統。",
+        "zh-CN": "1911 年 10 月 10 日武昌起义后多省脱离清廷；1912 年 1 月中华民国在南京成立，2 月清帝退位，袁世凯接任临时大总统。",
+        "en": "Wuchang sparked breakaway provinces; the Republic opened in Nanjing (Jan 1912), the Qing emperor abdicated (Feb), and Yuan Shikai became provisional president."
+      }
+    },
+    {
+      "id": "yuan-warlords",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 36, "y": 162, "w": 276, "h": 92,
+      "label": { "zh-HK": "袁世凱與北洋軍閥", "zh-CN": "袁世凯与北洋军阀", "en": "Yuan & Warlord Cliques" },
+      "sublabel": { "zh-HK": "直系、皖系、奉系爭北京", "zh-CN": "直系、皖系、奉系争北京", "en": "Zhili, Anhui & Fengtian" },
+      "note": {
+        "zh-HK": "1916 年袁世凱稱帝失敗病逝後，北洋派系與東北奉系各擁兵權爭奪北京政府，藉中央名義任官、借款並加重稅賦。",
+        "zh-CN": "1916 年袁世凯称帝失败病逝后，北洋派系与东北奉系各拥兵权争夺北京政府，借中央名义任官、借款并加重税赋。",
+        "en": "After Yuan’s failed monarchy bid and death (1916), armed cliques fought over Beijing to appoint officials, raise foreign loans and levy taxes."
+      }
+    },
+    {
+      "id": "twenty-one-paris",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 342, "y": 162, "w": 276, "h": 92,
+      "label": { "zh-HK": "二十一條與巴黎和會", "zh-CN": "二十一条与巴黎和会", "en": "21 Demands & Paris 1919" },
+      "sublabel": { "zh-HK": "山東權益轉交日本", "zh-CN": "山东权益转交日本", "en": "Shandong handed to Japan" },
+      "note": {
+        "zh-HK": "一戰期間日本提出二十一條；1919 年巴黎和會又把原德國山東權益轉交日本，引發全國強烈抗議。",
+        "zh-CN": "一战期间日本提出二十一条；1919 年巴黎和会又把原德国山东权益转交日本，引发全国强烈抗议。",
+        "en": "After pressing the Twenty-One Demands (1915), Paris 1919 transferred German Shandong rights to Japan—triggering nationwide outrage."
+      }
+    },
+    {
+      "id": "may4-action",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 648, "y": 162, "w": 276, "h": 92,
+      "label": { "zh-HK": "1919 五四運動", "zh-CN": "1919 五四运动", "en": "May Fourth Movement" },
+      "sublabel": { "zh-HK": "學生上街 · 罷工罷市", "zh-CN": "学生上街 · 罢工罢市", "en": "students, workers, merchants" },
+      "note": {
+        "zh-HK": "5 月 4 日北京學生示威，上海等地工人罷工、商人罷市，促使中國代表拒絕在《凡爾賽條約》上簽字。",
+        "zh-CN": "5 月 4 日北京学生示威，上海等地工人罢工、商人罢市，促使中国代表拒绝在《凡尔赛条约》上签字。",
+        "en": "Beijing student marches (4 May) joined Shanghai strikes and boycotts, forcing delegates to refuse signing the Treaty of Versailles."
+      }
+    },
+    {
+      "id": "new-culture",
+      "kind": "card",
+      "tone": "jade",
+      "x": 86, "y": 316, "w": 368, "h": 88,
+      "label": { "zh-HK": "新文化運動與白話文", "zh-CN": "新文化运动与白话文", "en": "New Culture & Vernacular" },
+      "sublabel": { "zh-HK": "陳獨秀、胡適倡科學民主", "zh-CN": "陈独秀、胡适倡科学民主", "en": "science, democracy & plain prose" },
+      "note": {
+        "zh-HK": "提倡以科學與民主檢討習俗，用接近日常口語的白話文寫文章，讓更多沒有長期文言訓練的讀者參與討論。",
+        "zh-CN": "提倡以科学与民主检讨习俗，用接近日常口语的白话文写文章，让更多没有长期文言训练的读者参与讨论。",
+        "en": "Advocating science, democracy and everyday vernacular prose opened newspapers and essays to far more readers."
+      }
+    },
+    {
+      "id": "urban-society",
+      "kind": "card",
+      "tone": "paper",
+      "x": 506, "y": 316, "w": 368, "h": 88,
+      "label": { "zh-HK": "報刊、女校與城鄉差異", "zh-CN": "报刊、女校与城乡差异", "en": "Press, Women & Urban Gap" },
+      "sublabel": { "zh-HK": "女界參政 · 新式都市生活", "zh-CN": "女界参政 · 新式都市生活", "en": "new roles vs. rural limits" },
+      "note": {
+        "zh-HK": "都市出現電影、體育與更多女校，女性爭取教育、就業與婚姻自主；惟機會仍受收入、城鄉與性別影響。",
+        "zh-CN": "都市出现电影、体育与更多女校，女性争取教育、就业与婚姻自主；惟机会仍受收入、城乡与性别影响。",
+        "en": "Cities saw cinemas, sports and girls’ schools expand women’s roles—yet access still varied sharply by income and region."
+      }
+    },
+    {
+      "id": "republic-takeaway",
+      "kind": "band",
+      "tone": "ink",
+      "x": 96, "y": 448, "w": 768, "h": 76,
+      "label": { "zh-HK": "共和制告別帝制，但憲政運作與公眾參與仍在摸索", "zh-CN": "共和制告别帝制，但宪政运作与公众参与仍在摸索", "en": "Monarchy ended, while institutions and civic life kept evolving" },
+      "sublabel": { "zh-HK": "改換國號不等於實權自動受制度約束", "zh-CN": "改换国号不等于实权自动受制度约束", "en": "civic action and print widened debate beyond elites" },
+      "note": {
+        "zh-HK": "辛亥推翻帝制，北洋割據顯示制度尚未穩固；五四與白話報刊則把更多青年與市民帶入公共領域。",
+        "zh-CN": "辛亥推翻帝制，北洋割据显示制度尚未稳固；五四与白话报刊则把更多青年与市民带入公共领域。",
+        "en": "1911 ended dynastic rule, warlords showed weak checks on force, and May Fourth plus vernacular print brought wider groups into public life."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-hk-xh", "from": "hk-tongmenghui", "to": "xinhai-1912", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-xh-wl", "from": "xinhai-1912", "to": "yuan-warlords", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 130 },
+    { "id": "e-wl-pr", "from": "yuan-warlords", "to": "twenty-one-paris", "route": "straight", "style": "dashed", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-pr-m4", "from": "twenty-one-paris", "to": "may4-action", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-m4-nc", "from": "may4-action", "to": "new-culture", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 284, "label": { "zh-HK": "青年覺醒", "zh-CN": "青年觉醒", "en": "youth debate" }, "labelOffset": { "x": 258, "y": -10 }, "labelOffsetEn": { "x": 258, "y": -10 } },
+    { "id": "e-nc-us", "from": "new-culture", "to": "urban-society", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-us-tk", "from": "urban-society", "to": "republic-takeaway", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 426 }
+  ],
+  "modes": [
+    {
+      "id": "republic-shift",
+      "label": { "zh-HK": "從帝制到軍閥", "zh-CN": "从帝制到军阀", "en": "Empire to warlords" },
+      "steps": [
+        {
+          "id": "step-1911",
+          "label": { "zh-HK": "1. 香港支援與辛亥", "zh-CN": "1. 香港支援与辛亥", "en": "1. HK links & 1911" },
+          "summary": {
+            "zh-HK": "革命黨透過香港總會籌款印報並於東京組同盟會，1911 年武昌起義促成翌年民國成立。",
+            "zh-CN": "革命党通过香港总会筹款印报并于东京组同盟会，1911 年武昌起义促成翌年民国成立。",
+            "en": "Hong Kong and Tokyo networks backed the 1911 Wuchang Uprising and 1912 Republic."
+          },
+          "takeaway": {
+            "zh-HK": "跨地域籌款與報刊聯絡是革命成功的重要條件。",
+            "zh-CN": "跨地域筹款与报刊联络是革命成功的重要条件。",
+            "en": "Cross-border fundraising and print sustained the uprising."
+          },
+          "visibleNodes": ["hk-tongmenghui", "xinhai-1912", "yuan-warlords", "twenty-one-paris", "may4-action", "new-culture", "urban-society", "republic-takeaway"],
+          "highlightNodes": ["hk-tongmenghui", "xinhai-1912"],
+          "visibleEdges": ["e-hk-xh", "e-xh-wl", "e-wl-pr", "e-pr-m4", "e-m4-nc", "e-nc-us", "e-us-tk"],
+          "highlightEdges": ["e-hk-xh"]
+        },
+        {
+          "id": "step-warlords",
+          "label": { "zh-HK": "2. 北洋派系割據", "zh-CN": "2. 北洋派系割据", "en": "2. Warlord rivalry" },
+          "summary": {
+            "zh-HK": "袁世凱死後，直、皖、奉系擁兵爭奪北京中央名義，屢次戰事令地方賦稅加重。",
+            "zh-CN": "袁世凯死后，直、皖、奉系拥兵争夺北京中央名义，屡次战事令地方赋税加重。",
+            "en": "After Yuan died (1916), rival armies fought over Beijing and taxed households repeatedly."
+          },
+          "takeaway": {
+            "zh-HK": "光改名「共和」無法自動解決武力割據與借款問題。",
+            "zh-CN": "光改名“共和”无法自动解决武力割据与借款问题。",
+            "en": "A republic needed working rules to restrain armed factions."
+          },
+          "visibleNodes": ["hk-tongmenghui", "xinhai-1912", "yuan-warlords", "twenty-one-paris", "may4-action", "new-culture", "urban-society", "republic-takeaway"],
+          "highlightNodes": ["yuan-warlords", "republic-takeaway"],
+          "visibleEdges": ["e-hk-xh", "e-xh-wl", "e-wl-pr", "e-pr-m4", "e-m4-nc", "e-nc-us", "e-us-tk"],
+          "highlightEdges": ["e-xh-wl", "e-wl-pr"]
+        }
+      ]
+    },
+    {
+      "id": "may4-culture",
+      "label": { "zh-HK": "五四與白話報刊", "zh-CN": "五四与白话报刊", "en": "May 4th & print" },
+      "steps": [
+        {
+          "id": "step-may4",
+          "label": { "zh-HK": "1. 山東權益與五四", "zh-CN": "1. 山东权益与五四", "en": "1. Shandong & May 4th" },
+          "summary": {
+            "zh-HK": "巴黎和會將山東權益交予日本，引發北京學生示威與上海罷工罷市，拒簽和約。",
+            "zh-CN": "巴黎和会将山东权益交予日本，引发北京学生示威与上海罢工罢市，拒签和约。",
+            "en": "Paris 1919 sparked marches, strikes and boycotts that stopped delegates signing Versailles."
+          },
+          "takeaway": {
+            "zh-HK": "外交受挫把學生、工人與商人凝聚成全國行動。",
+            "zh-CN": "外交受挫把学生、工人与商人凝聚成全国行动。",
+            "en": "Diplomatic setback united students, workers and merchants."
+          },
+          "visibleNodes": ["yuan-warlords", "twenty-one-paris", "may4-action", "new-culture", "urban-society", "republic-takeaway"],
+          "highlightNodes": ["twenty-one-paris", "may4-action"],
+          "visibleEdges": ["e-wl-pr", "e-pr-m4", "e-m4-nc", "e-nc-us", "e-us-tk"],
+          "highlightEdges": ["e-pr-m4", "e-m4-nc"]
+        },
+        {
+          "id": "step-vernacular",
+          "label": { "zh-HK": "2. 白話文與社會", "zh-CN": "2. 白话文与社会", "en": "2. Vernacular & society" },
+          "summary": {
+            "zh-HK": "陳獨秀、胡適倡導白話報刊、科學與民主，女性與更多城市讀者開始參與公共討論。",
+            "zh-CN": "陈独秀、胡适倡导白话报刊、科学与民主，女性与更多城市读者开始参与公共讨论。",
+            "en": "Plain-language essays and girls’ schools broadened debate—while rural gaps remained."
+          },
+          "takeaway": {
+            "zh-HK": "讀懂報刊的門檻下降，公共意見的規模便隨之擴大。",
+            "zh-CN": "读懂报刊的门槛下降，公共意见的规模便随之扩大。",
+            "en": "Lowering literacy barriers widened who could join public debate."
+          },
+          "visibleNodes": ["yuan-warlords", "twenty-one-paris", "may4-action", "new-culture", "urban-society", "republic-takeaway"],
+          "highlightNodes": ["new-culture", "urban-society"],
+          "visibleEdges": ["e-wl-pr", "e-pr-m4", "e-m4-nc", "e-nc-us", "e-us-tk"],
+          "highlightEdges": ["e-nc-us", "e-us-tk"]
+        }
+      ]
+    }
+  ]
+}

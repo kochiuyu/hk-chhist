@@ -49,6 +49,13 @@ The interactive maps on this site and the later `video-factory` SVG/Manim render
 | `src/data/s2/simulations/opium-wars-hong-kong-treaties.json` | S2 Qing: Humen opium destruction and Hong Kong’s three treaties (1842/1860 cessions vs. 1898 99-year lease) on the Pearl River estuary map. |
 | `src/data/s2/simulations/late-qing-reforms-network.json` | S2 Qing: Self-Strengthening, 1898 Hundred Days’ Reform, 1901–11 New Policies and the 1911 Wuchang Uprising (1861–1912). |
 | `scripts/project-s2-batch2-simulations.mjs` | Projects the S2 Units 2 & 3 (Ming & Qing) simulations onto the China, Eurasia Silk Road, or Pearl River estuary maps. |
+| `src/data/s3/simulations/xinhai-may-fourth.json` | S3 ROC: Hong Kong/Tokyo revolutionary networks, 1911 Wuchang, warlord cliques, May Fourth and New Culture (1894–1920s). |
+| `src/data/s3/simulations/kmt-cpc-long-march.json` | S3 ROC: First United Front, 1922/1925 HK strikes, 1927 split, Long March and Xi’an Incident (1922–1937). |
+| `src/data/s3/simulations/anti-japanese-war-front.json` | S3 ROC: Sept 18, July 7, protracted war, occupied Hong Kong and 1945 liberation (1931–1945). |
+| `src/data/s3/simulations/civil-war-cross-strait.json` | S3 ROC: Chongqing talks, Three Campaigns, 1949 PRC founding, Taipei move and HK inflow (1945–1949). |
+| `src/data/s3/simulations/prc-founding-diplomacy-hk.json` | S3 PRC: Land reform, First Five-Year Plan, Dongjiang water, Sino-Soviet split, UN 2758 and 1972 openings (1949–1978). |
+| `src/data/s3/simulations/reform-opening-prd-hk.json` | S3 PRC: 1978 reform, SEZs, “Front Shop, Back Factory”, 1984/1990/1997 HK milestones, WTO and 2018 HZMB on the Pearl River estuary map. |
+| `scripts/project-s3-simulations.mjs` | Projects all 6 S3 Modern History simulations onto the Eurasia Silk Road or Pearl River estuary maps. |
 
 Later S1/S2/S3 simulations should add another file under `src/data/s1/simulations/` (or the matching grade folder) and register it in `src/lib/simulations.ts`.
 
@@ -197,6 +204,20 @@ Early Qing unification, coastal evacuation and multi-ethnic frontiers (`qing-mul
 Humen opium destruction and Hong Kong’s three treaties (`qing-external-internal`, `pearl-river-estuary`): 廣州 23.13°N, 113.26°E; 虎門 22.74°N, 113.66°E; 深圳河／新界 22.52°N, 114.12°E; 九龍南部 22.33°N, 114.17°E; 香港島 22.28°N, 114.17°E.
 
 Late Qing Self-Strengthening, reforms and the 1911 turning point (`late-qing-reforms`): 北京 39.90°N, 116.40°E; 天津／開平 38.98°N, 117.71°E; 威海衛 37.51°N, 122.12°E; 南京 32.06°N, 118.79°E; 上海 31.23°N, 121.47°E; 武昌 30.59°N, 114.30°E. Foochow Arsenal (福州船政局) falls south of the `china-base-map.json` crop.
+
+## S3 simulations
+
+The 1911 Revolution, Warlords and May Fourth (`xinhai-early-republic`, `eurasia-silk-road`): 香港 22.28°N, 114.17°E; 東京 35.68°N, 139.69°E; 武昌 30.59°N, 114.30°E; 南京 32.06°N, 118.79°E; 北京 39.90°N, 116.40°E; 山東青島 36.07°N, 120.38°E; 上海 31.23°N, 121.47°E.
+
+KMT–CPC Relations, HK Strike and the Long March (`kmt-cpc-relations`, `eurasia-silk-road`): 廣州 23.13°N, 113.26°E; 香港 22.28°N, 114.17°E; 上海 31.23°N, 121.47°E; 瑞金 25.89°N, 116.03°E; 延安／陝北 36.60°N, 109.49°E; 西安 34.26°N, 108.94°E; 北京 39.90°N, 116.40°E (長征路徑經遵義 27.73°N, 106.93°E).
+
+The Anti-Japanese War and Wartime Hong Kong (`anti-japanese-war`, `eurasia-silk-road`): 瀋陽 41.80°N, 123.43°E; 北平／盧溝橋 39.90°N, 116.40°E; 南京 32.06°N, 118.79°E; 重慶 29.56°N, 106.55°E; 延安 36.60°N, 109.49°E; 香港 22.28°N, 114.17°E; 台灣 25.03°N, 121.56°E; 東京 35.68°N, 139.69°E.
+
+The Chinese Civil War and Cross-Strait Division (`civil-war`, `eurasia-silk-road`): 重慶 29.56°N, 106.55°E; 瀋陽 41.80°N, 123.43°E; 北平／北京 39.90°N, 116.40°E; 徐州周邊 34.70°N, 117.80°E; 南京 32.06°N, 118.79°E; 香港 22.28°N, 114.17°E; 台北 25.03°N, 121.56°E.
+
+PRC Founding, Diplomacy and Hong Kong Links (`prc-to-1978`, `eurasia-silk-road`): 北京 39.90°N, 116.40°E; 大慶方向 46.59°N, 125.10°E; 朝鮮半島 39.04°N, 125.76°E; 邊境衝突區 46.49°N, 133.85°E; 東京 35.68°N, 139.69°E; 香港 22.28°N, 114.17°E; 亞非外交方向 28.61°N, 77.21°E.
+
+Reform & Opening, the PRD and Hong Kong’s Handover (`reform-opening`, `pearl-river-estuary`): 廣州 23.13°N, 113.26°E; 東莞 23.02°N, 113.75°E; 深圳 22.54°N, 114.06°E; 珠海 22.27°N, 113.57°E; 香港 22.28°N, 114.17°E. Shantou and Xiamen SEZs lie east of the `pearl-river-estuary` crop.
 
 Verified projected places:
 

@@ -1,0 +1,229 @@
+{
+  "id": "reform-opening-hk-handover",
+  "grade": "s3",
+  "topicId": "reform-opening",
+  "periodId": "prc",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "改革開放示意",
+    "zh-CN": "改革开放示意",
+    "en": "Reform & Handover"
+  },
+  "title": {
+    "zh-HK": "改革開放、「前店後廠」與香港回歸架構圖",
+    "zh-CN": "改革开放、“前店后厂”与香港回归架构图",
+    "en": "Reform & Opening, PRD Links and 1997 Handover"
+  },
+  "subtitle": {
+    "zh-HK": "分清「改革」與「開放」，追蹤一張玩具訂單怎樣串連香港與珠三角，再比較 1984、1990 與 1997 三個里程碑。",
+    "zh-CN": "分清“改革”与“开放”，追踪一张玩具订单怎样串联香港与珠三角，再比较 1984、1990 与 1997 三个里程碑。",
+    "en": "Distinguish reform from opening, trace a PRD order, and compare the 1984, 1990 and 1997 Hong Kong milestones."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按中三課文整理改革開放、入世、香港作用及回歸安排（含票證退場延伸），屬教學示意。",
+    "zh-CN": "此图按中三课文整理改革开放、入世、香港作用及回归安排（含票证退场延伸），属教学示意。",
+    "en": "This teaching schematic follows the S3 lesson on reform, WTO, Hong Kong’s role, 1997 and daily-life change."
+  },
+  "nodes": [
+    {
+      "id": "plenum-1978",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 200, "y": 22, "w": 560, "h": 74,
+      "label": { "zh-HK": "1978 十一屆三中全會：轉向經濟建設", "zh-CN": "1978 十一届三中全会：转向经济建设", "en": "1978 Third Plenum: Economic Focus" },
+      "sublabel": { "zh-HK": "「改革」改管理機制 · 「開放」引外資與貿易", "zh-CN": "“改革”改管理机制 · “开放”引外资与贸易", "en": "reform domestic rules · open to trade & capital" },
+      "note": {
+        "zh-HK": "1978 年鄧小平等推動改革開放，讓農戶和工廠獲得更多生產選擇，並逐步引入外來資金、技術與市場。",
+        "zh-CN": "1978 年邓小平等推动改革开放，让农户和工厂获得更多生产选择，并逐步引入外来资金、技术与市场。",
+        "en": "Led by Deng Xiaoping, China shifted toward household incentives, enterprise autonomy and foreign investment."
+      }
+    },
+    {
+      "id": "domestic-reform",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 36, "y": 152, "w": 276, "h": 92,
+      "label": { "zh-HK": "對內改革：承包與自主", "zh-CN": "对内改革：承包与自主", "en": "Domestic Reform" },
+      "sublabel": { "zh-HK": "家庭聯產承包 · 鄉鎮民企", "zh-CN": "家庭联产承包 · 乡镇民企", "en": "household contracts · SOE shift" },
+      "note": {
+        "zh-HK": "農村推行家庭聯產承包責任制（完成任務後餘糧自留出售），國企增加自主權，鄉鎮與私營企業興起。",
+        "zh-CN": "农村推行家庭联产承包责任制（完成任务后余粮自留出售），国企增加自主权，乡镇与私营企业兴起。",
+        "en": "Families kept surplus grain after meeting contracts; factories gained autonomy alongside private enterprises."
+      }
+    },
+    {
+      "id": "sez-wto",
+      "kind": "card",
+      "tone": "jade",
+      "x": 342, "y": 152, "w": 276, "h": 92,
+      "label": { "zh-HK": "對外開放：特區與入世", "zh-CN": "对外开放：特区与入世", "en": "SEZs (1980) & WTO (2001)" },
+      "sublabel": { "zh-HK": "深圳珠海汕頭廈門 · 2001 世貿", "zh-CN": "深圳珠海汕头厦门 · 2001 世贸", "en": "predictable tariffs & rules" },
+      "note": {
+        "zh-HK": "1980 年設四個經濟特區試行外資政策；2001 年加入世界貿易組織，按共同規則降稅並擴大出口與競爭。",
+        "zh-CN": "1980 年设四个经济特区试行外资政策；2001 年加入世界贸易组织，按共同规则降税并扩大出口与竞争。",
+        "en": "Four SEZs launched in 1980; 2001 WTO entry lowered tariffs and made global orders more predictable."
+      }
+    },
+    {
+      "id": "front-back",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 648, "y": 152, "w": 276, "h": 92,
+      "label": { "zh-HK": "港粵「前店後廠」分工", "zh-CN": "港粤“前店后厂”分工", "en": "Front Shop, Back Factory" },
+      "sublabel": { "zh-HK": "港接單融資 · 珠三角生產", "zh-CN": "港接单融资 · 珠三角生产", "en": "HK orders · PRD plants" },
+      "note": {
+        "zh-HK": "香港負責設計、接單、融資與付運，珠三角提供廠房與勞動力，互惠同時也令香港部分工人須轉職。",
+        "zh-CN": "香港负责设计、接单、融资与付运，珠三角提供厂房与劳动力，互惠同时也令香港部分工人须转职。",
+        "en": "Hong Kong handled design, finance and shipping while PRD factories produced goods—shifting HK jobs into services."
+      }
+    },
+    {
+      "id": "joint-decl-1984",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 36, "y": 308, "w": 276, "h": 88,
+      "label": { "zh-HK": "1984《中英聯合聲明》", "zh-CN": "1984《中英联合声明》", "en": "1984 Joint Declaration" },
+      "sublabel": { "zh-HK": "確認 1997 恢復行使主權", "zh-CN": "确认 1997 恢复行使主权", "en": "sovereignty confirmed" },
+      "note": {
+        "zh-HK": "因應 1898 年新界租約將於 1997 年屆滿，1982 年展開談判，1984 年簽署聯合聲明。",
+        "zh-CN": "因应 1898 年新界租约将于 1997 年届满，1982 年展开谈判，1984 年签署联合声明。",
+        "en": "Because the 1898 New Territories lease expired in 1997, Sino-British talks produced the 1984 declaration."
+      }
+    },
+    {
+      "id": "basic-law-1990",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 342, "y": 308, "w": 276, "h": 88,
+      "label": { "zh-HK": "1990《基本法》通過", "zh-CN": "1990《基本法》通过", "en": "1990 Basic Law" },
+      "sublabel": { "zh-HK": "「一國兩制」憲制法律", "zh-CN": "“一国两制”宪制法律", "en": "One Country, Two Systems" },
+      "note": {
+        "zh-HK": "全國人大 1990 年通過《基本法》，訂明香港特區的制度安排與居民權利，保障原有資本主義制度。",
+        "zh-CN": "全国人大 1990 年通过《基本法》，订明香港特区的制度安排与居民权利，保障原有资本主义制度。",
+        "en": "Passed by the NPC in 1990, the Basic Law sets out HKSAR institutions, rights and system continuity."
+      }
+    },
+    {
+      "id": "hksar-1997",
+      "kind": "card",
+      "tone": "jade",
+      "x": 648, "y": 308, "w": 276, "h": 88,
+      "label": { "zh-HK": "1997.7.1 香港特區成立", "zh-CN": "1997.7.1 香港特区成立", "en": "1997 HKSAR Founded" },
+      "sublabel": { "zh-HK": "《基本法》生效 · 2018 大橋", "zh-CN": "《基本法》生效 · 2018 大桥", "en": "financial hub · 2018 HZMB" },
+      "note": {
+        "zh-HK": "經歷亞洲金融風暴與 2003 沙士後維持金融航運角色；2018 年港珠澳大橋直接連通珠江口兩岸。",
+        "zh-CN": "经历亚洲金融风暴与 2003 沙士后维持金融航运角色；2018 年港珠澳大桥直接连通珠江口两岸。",
+        "en": "Resilient through 1997 crisis and 2003 SARS; the 2018 HZMB directly links both sides of the estuary."
+      }
+    },
+    {
+      "id": "daily-life-change",
+      "kind": "band",
+      "tone": "ink",
+      "x": 96, "y": 446, "w": 768, "h": 76,
+      "label": { "zh-HK": "民生轉變：票證退出、商品房與高鐵普及（惟城鄉差距仍在）", "zh-CN": "民生转变：票证退出、商品房与高铁普及（惟城乡差距仍在）", "en": "Daily life: ration coupons ended, housing & HSR expanded" },
+      "sublabel": { "zh-HK": "對比成效與困難：通脹、貧富差距、污染與國企下崗", "zh-CN": "对比成效与困难：通胀、贫富差距、污染与国企下岗", "en": "weigh gains against inequality, pollution & layoffs" },
+      "note": {
+        "zh-HK": "供應增加後布票糧票退出市場；改革同時帶來物價波動、環境與貧富差距等新挑戰。",
+        "zh-CN": "供应增加后布票粮票退出市场；改革同时带来物价波动、环境与贫富差距等新挑战。",
+        "en": "Greater supply ended rationing coupons, while rapid growth brought inequality, pollution and SOE restructuring."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-78-dr", "from": "plenum-1978", "to": "domestic-reform", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 124 },
+    { "id": "e-78-sz", "from": "plenum-1978", "to": "sez-wto", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 124 },
+    { "id": "e-78-fb", "from": "plenum-1978", "to": "front-back", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 124 },
+    { "id": "e-dr-sz", "from": "domestic-reform", "to": "sez-wto", "route": "straight", "style": "dashed", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-sz-fb", "from": "sez-wto", "to": "front-back", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-84-90", "from": "joint-decl-1984", "to": "basic-law-1990", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-90-97", "from": "basic-law-1990", "to": "hksar-1997", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-97-dl", "from": "hksar-1997", "to": "daily-life-change", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 424 }
+  ],
+  "modes": [
+    {
+      "id": "reform-engine",
+      "label": { "zh-HK": "改革開放與分工", "zh-CN": "改革开放与分工", "en": "Reform & PRD engine" },
+      "steps": [
+        {
+          "id": "step-reform-open",
+          "label": { "zh-HK": "1. 對內改革與特區", "zh-CN": "1. 对内改革与特区", "en": "1. Reform vs. opening" },
+          "summary": {
+            "zh-HK": "「改革」指家庭承包與企業自主，「開放」指 1980 年經濟特區與 2001 年加入世貿。",
+            "zh-CN": "“改革”指家庭承包与企业自主，“开放”指 1980 年经济特区与 2001 年加入世贸。",
+            "en": "Reform shifted domestic incentives; opening brought SEZs (1980) and WTO rules (2001)."
+          },
+          "takeaway": {
+            "zh-HK": "兩者互相帶動，擴大產量同時亦帶來競爭與差距。",
+            "zh-CN": "两者互相带动，扩大产量同时亦带来竞争与差距。",
+            "en": "Domestic choice and global rules reinforced growth and competition."
+          },
+          "visibleNodes": ["plenum-1978", "domestic-reform", "sez-wto", "front-back", "daily-life-change"],
+          "highlightNodes": ["plenum-1978", "domestic-reform", "sez-wto"],
+          "visibleEdges": ["e-78-dr", "e-78-sz", "e-78-fb", "e-dr-sz", "e-sz-fb"],
+          "highlightEdges": ["e-78-dr", "e-78-sz", "e-dr-sz"]
+        },
+        {
+          "id": "step-order",
+          "label": { "zh-HK": "2. 一張訂單的港粵分工", "zh-CN": "2. 一张订单的港粤分工", "en": "2. Front shop, back factory" },
+          "summary": {
+            "zh-HK": "香港負責設計接單融資付運，珠三角設廠生產；同時票證退出、生活與出行選擇大增。",
+            "zh-CN": "香港负责设计接单融资付运，珠三角设厂生产；同时票证退出、生活与出行选择大增。",
+            "en": "Hong Kong offices paired with PRD plants while daily life moved beyond rationing coupons."
+          },
+          "takeaway": {
+            "zh-HK": "從一張海外訂單就能看清兩地互補與就業轉型。",
+            "zh-CN": "从一张海外订单就能看清两地互补与就业转型。",
+            "en": "One toy order captures regional synergy and HK’s job shift."
+          },
+          "visibleNodes": ["plenum-1978", "domestic-reform", "sez-wto", "front-back", "daily-life-change"],
+          "highlightNodes": ["front-back", "daily-life-change"],
+          "visibleEdges": ["e-78-dr", "e-78-sz", "e-78-fb", "e-dr-sz", "e-sz-fb"],
+          "highlightEdges": ["e-78-fb", "e-sz-fb"]
+        }
+      ]
+    },
+    {
+      "id": "hk-basic-law",
+      "label": { "zh-HK": "回歸三個里程碑", "zh-CN": "回归三个里程碑", "en": "1984–1997 milestones" },
+      "steps": [
+        {
+          "id": "step-84-90",
+          "label": { "zh-HK": "1. 1984 與 1990", "zh-CN": "1. 1984 与 1990", "en": "1. 1984 & 1990" },
+          "summary": {
+            "zh-HK": "1984 年簽署《中英聯合聲明》確認回歸時間；1990 年全國人大通過《基本法》落實一國兩制。",
+            "zh-CN": "1984 年签署《中英联合声明》确认回归时间；1990 年全国人大通过《基本法》落实一国两制。",
+            "en": "1984 confirmed sovereignty return; 1990 enacted the Basic Law for “One Country, Two Systems”."
+          },
+          "takeaway": {
+            "zh-HK": "一個是雙邊協議，一個是憲制法律，切勿混淆。",
+            "zh-CN": "一个是双边协议，一个是宪制法律，切勿混淆。",
+            "en": "Keep the bilateral declaration (1984) distinct from the constitutional law (1990)."
+          },
+          "visibleNodes": ["joint-decl-1984", "basic-law-1990", "hksar-1997", "daily-life-change"],
+          "highlightNodes": ["joint-decl-1984", "basic-law-1990"],
+          "visibleEdges": ["e-84-90", "e-90-97", "e-97-dl"],
+          "highlightEdges": ["e-84-90"]
+        },
+        {
+          "id": "step-97-18",
+          "label": { "zh-HK": "2. 1997 回歸與 2018 大橋", "zh-CN": "2. 1997 回归与 2018 大桥", "en": "2. 1997 & 2018 HZMB" },
+          "summary": {
+            "zh-HK": "1997 年 7 月 1 日成立香港特區並生效《基本法》，其後透過金融航運與 2018 大橋深化區域連通。",
+            "zh-CN": "1997 年 7 月 1 日成立香港特区并生效《基本法》，其后通过金融航运与 2018 大桥深化区域连通。",
+            "en": "The HKSAR began on 1 July 1997; later infrastructure like the 2018 HZMB linked both shores."
+          },
+          "takeaway": {
+            "zh-HK": "制度安排與基建交通共同支持香港長期發展。",
+            "zh-CN": "制度安排与基建交通共同支持香港长期发展。",
+            "en": "Legal frameworks and transport links shaped post-1997 Hong Kong."
+          },
+          "visibleNodes": ["joint-decl-1984", "basic-law-1990", "hksar-1997", "daily-life-change"],
+          "highlightNodes": ["hksar-1997"],
+          "visibleEdges": ["e-84-90", "e-90-97", "e-97-dl"],
+          "highlightEdges": ["e-90-97", "e-97-dl"]
+        }
+      ]
+    }
+  ]
+}

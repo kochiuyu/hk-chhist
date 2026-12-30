@@ -30,6 +30,12 @@ import zhengHeMingFrontiers from '../data/s2/simulations/zheng-he-ming-frontiers
 import qingMultiethnicConsolidation from '../data/s2/simulations/qing-multiethnic-consolidation.json';
 import opiumWarsHongKongTreaties from '../data/s2/simulations/opium-wars-hong-kong-treaties.json';
 import lateQingReformsNetwork from '../data/s2/simulations/late-qing-reforms-network.json';
+import xinhaiMayFourth from '../data/s3/simulations/xinhai-may-fourth.json';
+import kmtCpcLongMarch from '../data/s3/simulations/kmt-cpc-long-march.json';
+import antiJapaneseWarFront from '../data/s3/simulations/anti-japanese-war-front.json';
+import civilWarCrossStrait from '../data/s3/simulations/civil-war-cross-strait.json';
+import prcFoundingDiplomacyHk from '../data/s3/simulations/prc-founding-diplomacy-hk.json';
+import reformOpeningPrdHk from '../data/s3/simulations/reform-opening-prd-hk.json';
 import type { SimulationBaseMap, WarSimulationData } from './types';
 
 export const DEFAULT_SIMULATION_MAP_ID = 'china-warring-states';
@@ -70,6 +76,12 @@ export const warSimulations: WarSimulationData[] = [
   qingMultiethnicConsolidation as unknown as WarSimulationData,
   opiumWarsHongKongTreaties as unknown as WarSimulationData,
   lateQingReformsNetwork as unknown as WarSimulationData,
+  xinhaiMayFourth as unknown as WarSimulationData,
+  kmtCpcLongMarch as unknown as WarSimulationData,
+  antiJapaneseWarFront as unknown as WarSimulationData,
+  civilWarCrossStrait as unknown as WarSimulationData,
+  prcFoundingDiplomacyHk as unknown as WarSimulationData,
+  reformOpeningPrdHk as unknown as WarSimulationData,
 ];
 
 export const simulationsById = new Map(warSimulations.map((item) => [item.id, item]));

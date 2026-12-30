@@ -1,0 +1,228 @@
+{
+  "id": "civil-war-turning-point",
+  "grade": "s3",
+  "topicId": "civil-war",
+  "periodId": "republic-of-china",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "國共內戰示意",
+    "zh-CN": "国共内战示意",
+    "en": "Civil War 1945–49"
+  },
+  "title": {
+    "zh-HK": "重慶談判、三大戰役與 1949 兩岸分治圖",
+    "zh-CN": "重庆谈判、三大战役与 1949 两岸分治图",
+    "en": "Chongqing Talks, Three Campaigns and 1949 Division"
+  },
+  "subtitle": {
+    "zh-HK": "追問「和談同意和平建國，為何次年仍開戰？」再看通脹、三大戰役與 1949 年政局巨變。",
+    "zh-CN": "追问“和谈同意和平建国，为何次年仍开战？”再看通胀、三大战役与 1949 年政局巨变。",
+    "en": "See why peace talks broke down over armies and administration, and how 1948–49 campaigns reshaped mainland, Taiwan and HK."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按中三課文整理戰後談判、三大戰役與 1949 年分治經過，屬教學示意。",
+    "zh-CN": "此图按中三课文整理战后谈判、三大战役与 1949 年分治经过，属教学示意。",
+    "en": "This teaching schematic follows the S3 lesson on the post-war civil war and 1949 division."
+  },
+  "nodes": [
+    {
+      "id": "chongqing-talks",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 36, "y": 24, "w": 424, "h": 78,
+      "label": { "zh-HK": "1945 重慶談判《雙十協定》", "zh-CN": "1945 重庆谈判《双十协定》", "en": "1945 Chongqing Talks" },
+      "sublabel": { "zh-HK": "毛澤東、蔣介石同意和平建國", "zh-CN": "毛泽东、蒋介石同意和平建国", "en": "Double Tenth peace pledge" },
+      "note": {
+        "zh-HK": "1945 年 8 月毛澤東到重慶會談並簽《雙十協定》，同意以和平方式建國。",
+        "zh-CN": "1945 年 8 月毛泽东到重庆会谈并签《双十协定》，同意以和平方式建国。",
+        "en": "In August 1945 Mao and Chiang signed the Double Tenth Agreement committing in principle to peaceful rebuilding."
+      }
+    },
+    {
+      "id": "core-deadlock",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 500, "y": 24, "w": 424, "h": 78,
+      "label": { "zh-HK": "核心僵局：整軍與地方政權", "zh-CN": "核心僵局：整军与地方政权", "en": "Core Deadlock" },
+      "sublabel": { "zh-HK": "誰管軍隊 · 誰接管收復區", "zh-CN": "谁管军队 · 谁接管收复区", "en": "army control & local rule" },
+      "note": {
+        "zh-HK": "1946 年初政協會議討論政府組成，但軍隊整編與地方政權分配始終未能落實。",
+        "zh-CN": "1946 年初政协会议讨论政府组成，但军队整编与地方政权分配始终未能落实。",
+        "en": "Neither side could agree on how armies would be integrated or who would govern areas vacated by Japan."
+      }
+    },
+    {
+      "id": "overstretch-inflation",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 86, "y": 166, "w": 368, "h": 88,
+      "label": { "zh-HK": "1946 全面內戰與惡性通脹", "zh-CN": "1946 全面内战与恶性通胀", "en": "1946 War & Inflation" },
+      "sublabel": { "zh-HK": "戰線拉長 · 儲蓄貶值失民心", "zh-CN": "战线拉长 · 储蓄贬值失民心", "en": "long lines & eroded trust" },
+      "note": {
+        "zh-HK": "國軍起初裝備佔優但須分守城市與交通線；物價急升令市民積蓄蒸發，削弱對政府信心。",
+        "zh-CN": "国军初装备占优但须分守城市与交通线；物价急升令市民积蓄蒸发，削弱对政府信心。",
+        "en": "KMT forces were stretched guarding cities and railways while soaring prices wiped out urban savings."
+      }
+    },
+    {
+      "id": "three-campaigns",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 506, "y": 166, "w": 368, "h": 88,
+      "label": { "zh-HK": "遼瀋、淮海、平津三大戰役", "zh-CN": "辽沈、淮海、平津三大战役", "en": "Three Campaigns (1948–49)" },
+      "sublabel": { "zh-HK": "1948 秋—1949 初主力易勢", "zh-CN": "1948 秋—1949 初主力易势", "en": "Liaoshen · Huaihai · Pingjin" },
+      "note": {
+        "zh-HK": "人民解放軍在遼瀋、淮海、平津連勝，國民黨軍失去大批主力，局勢徹底扭轉。",
+        "zh-CN": "人民解放军在辽沈、淮海、平津连胜，国民党军失去大批主力，局势彻底扭转。",
+        "en": "PLA victories across Liaoshen, Huaihai and Pingjin destroyed core KMT main-force units."
+      }
+    },
+    {
+      "id": "yangzi-oct1949",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 36, "y": 312, "w": 280, "h": 88,
+      "label": { "zh-HK": "1949.4 渡江 → 10.1 建國", "zh-CN": "1949.4 渡江 → 10.1 建国", "en": "Apr Nanjing → Oct 1 PRC" },
+      "sublabel": { "zh-HK": "中華人民共和國在北京成立", "zh-CN": "中华人民共和国在北京成立", "en": "proclaimed in Beijing" },
+      "note": {
+        "zh-HK": "1949 年 4 月解放軍渡過長江攻佔南京；10 月 1 日中華人民共和國成立。",
+        "zh-CN": "1949 年 4 月解放军渡过长江攻占南京；10 月 1 日中华人民共和国成立。",
+        "en": "After crossing the Yangzi in April, Beijing proclaimed the People’s Republic on 1 October 1949."
+      }
+    },
+    {
+      "id": "taipei-dec1949",
+      "kind": "card",
+      "tone": "jade",
+      "x": 340, "y": 312, "w": 280, "h": 88,
+      "label": { "zh-HK": "1949.12 遷往台北", "zh-CN": "1949.12 迁往台北", "en": "Dec 1949 Move to Taipei" },
+      "sublabel": { "zh-HK": "經廣州重慶後兩岸分治", "zh-CN": "经广州重庆后两岸分治", "en": "cross-strait division" },
+      "note": {
+        "zh-HK": "中華民國政府先後遷往廣州、重慶等地，1949 年 12 月遷台北，形成兩岸分治。",
+        "zh-CN": "中华民国政府先后迁往广州、重庆等地，1949 年 12 月迁台北，形成两岸分治。",
+        "en": "Following Guangzhou and Chongqing, the ROC government moved to Taipei in December 1949."
+      }
+    },
+    {
+      "id": "hk-inflow",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 644, "y": 312, "w": 280, "h": 88,
+      "label": { "zh-HK": "大批居民南來香港", "zh-CN": "大批居民南来香港", "en": "Migration to Hong Kong" },
+      "sublabel": { "zh-HK": "帶來人手、技術與資金", "zh-CN": "带来人手、技术与资金", "en": "skills, labour & capital" },
+      "note": {
+        "zh-HK": "戰後內地動盪令許多居民遷居英國管治的香港，影響戰後工業起飛與住屋學位需求。",
+        "zh-CN": "战后内地动荡令许多居民迁居英国管治的香港，影响战后工业起飞与住屋学位需求。",
+        "en": "Post-war migrants supplied HK factories with labour and skills while straining housing and schools."
+      }
+    },
+    {
+      "id": "summary-1949",
+      "kind": "band",
+      "tone": "ink",
+      "x": 96, "y": 448, "w": 768, "h": 76,
+      "label": { "zh-HK": "勝負不只靠軍械：組織、後勤、物價與民心同樣關鍵", "zh-CN": "胜负不只靠军械：组织、后勤、物价与民心同样关键", "en": "Logistics, inflation and trust mattered alongside weapons" },
+      "sublabel": { "zh-HK": "1945 談判 → 1948–49 三大戰役 → 1949 新格局", "zh-CN": "1945 谈判 → 1948–49 三大战役 → 1949 新格局", "en": "1945 talks → 1948–49 campaigns → 1949 outcome" },
+      "note": {
+        "zh-HK": "比較 1945 年與 1949 年形勢逆轉時，應同時分析軍事戰役、經濟通脹與社會支持。",
+        "zh-CN": "比较 1945 年与 1949 年形势逆转时，应同时分析军事战役、经济通胀与社会支持。",
+        "en": "Explaining 1945–49 requires weighing battles alongside inflation, logistics and public confidence."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-cq-dl", "from": "chongqing-talks", "to": "core-deadlock", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-dl-wr", "from": "core-deadlock", "to": "overstretch-inflation", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 134, "label": { "zh-HK": "協議落空", "zh-CN": "协议落空", "en": "talks fail" }, "labelOffset": { "x": 222, "y": -10 }, "labelOffsetEn": { "x": 222, "y": -10 } },
+    { "id": "e-wr-3c", "from": "overstretch-inflation", "to": "three-campaigns", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-3c-yz", "from": "three-campaigns", "to": "yangzi-oct1949", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 282 },
+    { "id": "e-3c-tp", "from": "three-campaigns", "to": "taipei-dec1949", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 282 },
+    { "id": "e-3c-hk", "from": "three-campaigns", "to": "hk-inflow", "route": "orthogonal", "style": "dashed", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 282 },
+    { "id": "e-tp-sm", "from": "taipei-dec1949", "to": "summary-1949", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" }
+  ],
+  "modes": [
+    {
+      "id": "why-war",
+      "label": { "zh-HK": "為何談後開戰", "zh-CN": "为何谈后开战", "en": "Why war broke out" },
+      "steps": [
+        {
+          "id": "step-talks",
+          "label": { "zh-HK": "1. 和談與僵局", "zh-CN": "1. 和谈与僵局", "en": "1. Talks & deadlock" },
+          "summary": {
+            "zh-HK": "《雙十協定》雖同意和平建國，但誰掌軍隊、誰管地方政權始終未能達成可執行共識。",
+            "zh-CN": "《双十协定》虽同意和平建国，但谁掌军队、谁管地方政权始终未能达成可执行共识。",
+            "en": "Peace principles failed once army command and local administration went unresolved."
+          },
+          "takeaway": {
+            "zh-HK": "沒有信任與分權機制，紙面協議難以約束武裝。",
+            "zh-CN": "没有信任与分权机制，纸面协议难以约束武装。",
+            "en": "Agreements stall when neither side trusts who holds arms."
+          },
+          "visibleNodes": ["chongqing-talks", "core-deadlock", "overstretch-inflation", "three-campaigns", "summary-1949"],
+          "highlightNodes": ["chongqing-talks", "core-deadlock"],
+          "visibleEdges": ["e-cq-dl", "e-dl-wr", "e-wr-3c"],
+          "highlightEdges": ["e-cq-dl"]
+        },
+        {
+          "id": "step-inflation",
+          "label": { "zh-HK": "2. 戰線拉長與通脹", "zh-CN": "2. 战线拉长与通胀", "en": "2. Inflation & strain" },
+          "summary": {
+            "zh-HK": "1946 年開戰後國軍戰線過長，加上惡性通脹吞噬城市儲蓄，局勢逐步傾向解放軍。",
+            "zh-CN": "1946 年开战后国军战线过长，加上恶性通胀吞噬城市储蓄，局势逐步倾向解放军。",
+            "en": "Overextended garrisons and soaring prices eroded urban backing ahead of 1948."
+          },
+          "takeaway": {
+            "zh-HK": "經濟失控會直接動搖前線與社會支持。",
+            "zh-CN": "经济失控会直接动摇前线与社会支持。",
+            "en": "Economic instability directly undermined military strength."
+          },
+          "visibleNodes": ["chongqing-talks", "core-deadlock", "overstretch-inflation", "three-campaigns", "summary-1949"],
+          "highlightNodes": ["overstretch-inflation", "three-campaigns"],
+          "visibleEdges": ["e-cq-dl", "e-dl-wr", "e-wr-3c"],
+          "highlightEdges": ["e-dl-wr", "e-wr-3c"]
+        }
+      ]
+    },
+    {
+      "id": "campaigns-1949",
+      "label": { "zh-HK": "三大戰役與 1949", "zh-CN": "三大战役与 1949", "en": "Campaigns & 1949" },
+      "steps": [
+        {
+          "id": "step-3c",
+          "label": { "zh-HK": "1. 三大戰役逆轉", "zh-CN": "1. 三大战役逆转", "en": "1. Three Campaigns" },
+          "summary": {
+            "zh-HK": "遼瀋、淮海、平津三大戰役殲滅國民黨軍大批主力，為 1949 年 4 月渡江鋪路。",
+            "zh-CN": "辽沈、淮海、平津三大战役歼灭国民党军大批主力，为 1949 年 4 月渡江铺路。",
+            "en": "Liaoshen, Huaihai and Pingjin settled north China and opened the April 1949 Yangzi crossing."
+          },
+          "takeaway": {
+            "zh-HK": "半年內三大決戰改寫全國兵力對比。",
+            "zh-CN": "半年内三大决战改写全国兵力对比。",
+            "en": "Six months of decisive battles inverted the balance of power."
+          },
+          "visibleNodes": ["three-campaigns", "yangzi-oct1949", "taipei-dec1949", "hk-inflow", "summary-1949"],
+          "highlightNodes": ["three-campaigns", "yangzi-oct1949"],
+          "visibleEdges": ["e-3c-yz", "e-3c-tp", "e-3c-hk", "e-tp-sm"],
+          "highlightEdges": ["e-3c-yz"]
+        },
+        {
+          "id": "step-1949",
+          "label": { "zh-HK": "2. 兩岸分治與香港", "zh-CN": "2. 两岸分治与香港", "en": "2. Split & Hong Kong" },
+          "summary": {
+            "zh-HK": "10 月北京建國、12 月遷往台北形成兩岸分治，同時大批居民南來香港改變戰後人口與工業。",
+            "zh-CN": "10 月北京建国、12 月迁往台北形成两岸分治，同时大批居民南来香港改变战后人口与工业。",
+            "en": "October PRC founding, December move to Taipei, and migration to HK shaped the post-war region."
+          },
+          "takeaway": {
+            "zh-HK": "1949 年的劇變同時開啟中國大陸、台灣與香港的新階段。",
+            "zh-CN": "1949 年的剧变同时开启中国大陆、台湾与香港的新阶段。",
+            "en": "1949 marked a turning point for mainland, Taiwan and Hong Kong alike."
+          },
+          "visibleNodes": ["three-campaigns", "yangzi-oct1949", "taipei-dec1949", "hk-inflow", "summary-1949"],
+          "highlightNodes": ["taipei-dec1949", "hk-inflow", "summary-1949"],
+          "visibleEdges": ["e-3c-yz", "e-3c-tp", "e-3c-hk", "e-tp-sm"],
+          "highlightEdges": ["e-3c-tp", "e-3c-hk", "e-tp-sm"]
+        }
+      ]
+    }
+  ]
+}

@@ -49,6 +49,12 @@ import mingFiscalCrisisLoop from '../data/s2/diagrams/ming-fiscal-crisis-loop.js
 import qingMultiethnicGovernance from '../data/s2/diagrams/qing-multiethnic-governance.json';
 import lateQingTreatyImpact from '../data/s2/diagrams/late-qing-treaty-impact.json';
 import lateQingThreeReforms from '../data/s2/diagrams/late-qing-three-reforms.json';
+import xinhaiWarlordsMay4 from '../data/s3/diagrams/xinhai-warlords-may4.json';
+import kmtCpcTwoFronts from '../data/s3/diagrams/kmt-cpc-two-fronts.json';
+import antiJapaneseProtractedWar from '../data/s3/diagrams/anti-japanese-protracted-war.json';
+import civilWarTurningPoint from '../data/s3/diagrams/civil-war-turning-point.json';
+import prcEconomyDiplomacy194978 from '../data/s3/diagrams/prc-economy-diplomacy-1949-78.json';
+import reformOpeningHkHandover from '../data/s3/diagrams/reform-opening-hk-handover.json';
 import type {
   DiagramAnchor,
   DiagramEdge,
@@ -109,6 +115,12 @@ export const institutionalDiagrams: InstitutionalDiagramData[] = [
   qingMultiethnicGovernance as unknown as InstitutionalDiagramData,
   lateQingTreatyImpact as unknown as InstitutionalDiagramData,
   lateQingThreeReforms as unknown as InstitutionalDiagramData,
+  xinhaiWarlordsMay4 as unknown as InstitutionalDiagramData,
+  kmtCpcTwoFronts as unknown as InstitutionalDiagramData,
+  antiJapaneseProtractedWar as unknown as InstitutionalDiagramData,
+  civilWarTurningPoint as unknown as InstitutionalDiagramData,
+  prcEconomyDiplomacy194978 as unknown as InstitutionalDiagramData,
+  reformOpeningHkHandover as unknown as InstitutionalDiagramData,
 ];
 
 export const diagramsById = new Map(institutionalDiagrams.map((item) => [item.id, item]));

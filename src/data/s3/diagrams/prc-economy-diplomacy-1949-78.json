@@ -1,0 +1,241 @@
+{
+  "id": "prc-economy-diplomacy-1949-78",
+  "grade": "s3",
+  "topicId": "prc-to-1978",
+  "periodId": "prc",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "建國初期示意",
+    "zh-CN": "建国初期示意",
+    "en": "PRC 1949–1978"
+  },
+  "title": {
+    "zh-HK": "建國初期經濟曲折、冷戰外交與粵港聯繫圖",
+    "zh-CN": "建国初期经济曲折、冷战外交与粤港联系图",
+    "en": "PRC Economy, Cold War Diplomacy and HK Links (1949–1978)"
+  },
+  "subtitle": {
+    "zh-HK": "分清土地改革與農業合作化的差別，再串連大躍進、文革、從「一邊倒」到中美破冰及東江供水。",
+    "zh-CN": "分清土地改革与农业合作化的差别，再串连大跃进、文革、从“一边倒”到中美破冰及东江供水。",
+    "en": "Distinguish land reform from collectivisation, and trace diplomacy from the 1950 Soviet alliance to 1972 and Dongjiang water."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按中三課文整理 1949–1978 年經濟、外交與香港關係重點，屬教學示意。",
+    "zh-CN": "此图按中三课文整理 1949–1978 年经济、外交与香港关系重点，属教学示意。",
+    "en": "This teaching schematic follows the S3 lesson on PRC development, diplomacy and Hong Kong links (1949–1978)."
+  },
+  "nodes": [
+    {
+      "id": "land-reform",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 36, "y": 24, "w": 280, "h": 90,
+      "label": { "zh-HK": "土改與初期運動", "zh-CN": "土改与初期运动", "en": "Land Reform (1950–53)" },
+      "sublabel": { "zh-HK": "1950–53 · 分田給農戶、三反五反", "zh-CN": "1950–53 · 分田给农户、三反五反", "en": "redistribution & Korean War" },
+      "note": {
+        "zh-HK": "土地改革改變土地擁有權（分給農民），同期推行鎮壓反革命、三反五反與抗美援朝。",
+        "zh-CN": "土地改革改变土地拥有权（分给农民），同期推行镇压反革命、三反五反与抗美援朝。",
+        "en": "Land reform gave land to peasants; parallel campaigns consolidated rule during the Korean War."
+      }
+    },
+    {
+      "id": "fyp-collectivise",
+      "kind": "card",
+      "tone": "jade",
+      "x": 340, "y": 24, "w": 280, "h": 90,
+      "label": { "zh-HK": "一五計劃與改造", "zh-CN": "一五计划与改造", "en": "1st Plan & Collectivisation" },
+      "sublabel": { "zh-HK": "1953–57 · 重工業優先、合作社", "zh-CN": "1953–57 · 重工业优先、合作社", "en": "heavy industry · cooperatives" },
+      "note": {
+        "zh-HK": "優先發展鋼鐵機械等重工業，並推動農業合作社與公私合營，改變生產組織方式。",
+        "zh-CN": "优先发展钢铁机械等重工业，并推动农业合作社与公私合营，改变生产组织方式。",
+        "en": "Focused on steel and machinery while reorganising farms into cooperatives and firms into joint enterprises."
+      }
+    },
+    {
+      "id": "glf-cr",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 644, "y": 24, "w": 280, "h": 90,
+      "label": { "zh-HK": "大躍進與文革", "zh-CN": "大跃进与文革", "en": "Great Leap & Cultural Rev." },
+      "sublabel": { "zh-HK": "1958–76 · 高指標饑荒、停課衝擊", "zh-CN": "1958–76 · 高指标饥荒、停课冲击", "en": "famine & 1966–76 disruption" },
+      "note": {
+        "zh-HK": "1958 年大躍進虛報高徵與天災致嚴重饑荒；1966–76 年文革衝擊教育、法制與經濟，四人幫被捕後結束。",
+        "zh-CN": "1958 年大跃进虚报高征与天灾致严重饥荒；1966–76 年文革冲击教育、法制与经济，四人帮被捕后结束。",
+        "en": "Excessive targets and exaggerated harvests led to severe famine; the 1966–76 Cultural Revolution disrupted schools and law."
+      }
+    },
+    {
+      "id": "lean-soviet",
+      "kind": "card",
+      "tone": "paper",
+      "x": 36, "y": 176, "w": 280, "h": 88,
+      "label": { "zh-HK": "1950s 「一邊倒」聯蘇", "zh-CN": "1950s “一边倒”联苏", "en": "1950s Soviet Alliance" },
+      "sublabel": { "zh-HK": "五項原則 · 1955 萬隆會議", "zh-CN": "五项原则 · 1955 万隆会议", "en": "Five Principles · Bandung" },
+      "note": {
+        "zh-HK": "冷戰下選擇靠向蘇聯（1950 友好條約），同時提出和平共處五項原則並參與萬隆會議。",
+        "zh-CN": "冷战下选择靠向苏联（1950 友好条约），同时提出和平共处五项原则并参与万隆会议。",
+        "en": "Aligned with Moscow in 1950 while advancing the Five Principles and Afro-Asian ties at Bandung."
+      }
+    },
+    {
+      "id": "sino-soviet-split",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 340, "y": 176, "w": 280, "h": 88,
+      "label": { "zh-HK": "1960s 中蘇分歧與衝突", "zh-CN": "1960s 中苏分歧与冲突", "en": "1960s Sino-Soviet Split" },
+      "sublabel": { "zh-HK": "1969 邊境武裝衝突", "zh-CN": "1969 边境武装冲突", "en": "1969 border clash" },
+      "note": {
+        "zh-HK": "意識形態與國家利益分歧加深，1969 年邊境武裝衝突促使中美雙方各自尋求改善關係。",
+        "zh-CN": "意识形态与国家利益分歧加深，1969 年边境武装冲突促使中美双方各自寻求改善关系。",
+        "en": "Ideological and border tensions turned into clashes in 1969, reshaping Cold War diplomacy."
+      }
+    },
+    {
+      "id": "un-1972",
+      "kind": "card",
+      "tone": "jade",
+      "x": 644, "y": 176, "w": 280, "h": 88,
+      "label": { "zh-HK": "1971 聯大 2758 → 1972 破冰", "zh-CN": "1971 联大 2758 → 1972 破冰", "en": "1971 UN → 1972 Opening" },
+      "sublabel": { "zh-HK": "尼克遜訪華 · 中日建交", "zh-CN": "尼克松访华 · 中日建交", "en": "Nixon visit · Japan ties" },
+      "note": {
+        "zh-HK": "1971 年恢復聯合國合法代表權；1972 年尼克遜訪華與中日建交，1979 年中美正式建交。",
+        "zh-CN": "1971 年恢复联合国合法代表权；1972 年尼克松访华与中日建交，1979 年中美正式建交。",
+        "en": "UN Res. 2758 (1971), Nixon’s visit and Japan ties (1972) preceded formal US–China ties in 1979."
+      }
+    },
+    {
+      "id": "hk-trade-water",
+      "kind": "card",
+      "tone": "jade",
+      "x": 86, "y": 318, "w": 368, "h": 86,
+      "label": { "zh-HK": "香港轉口貿易與 1965 東江水", "zh-CN": "香港转口贸易与 1965 东江水", "en": "Entrepôt & Dongjiang Water" },
+      "sublabel": { "zh-HK": "蔬肉供應 · 紓緩四日供水四小時", "zh-CN": "蔬肉供应 · 纾缓四日供水四小时", "en": "1963 drought → 1965 supply" },
+      "note": {
+        "zh-HK": "轉口貿易替內地賺取外匯；1963 年旱災後，1965 年東深供水工程輸入東江水穩定民生。",
+        "zh-CN": "转口贸易替内地赚取外汇；1963 年旱灾后，1965 年东深供水工程输入东江水稳定民生。",
+        "en": "Hong Kong earned foreign exchange via entrepôt trade; Dongjiang water began arriving in 1965 after severe rationing."
+      }
+    },
+    {
+      "id": "hk-1967",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 506, "y": 318, "w": 368, "h": 86,
+      "label": { "zh-HK": "1967 香港反英抗爭與暴動", "zh-CN": "1967 香港反英抗争与暴动", "en": "1967 Hong Kong Riots" },
+      "sublabel": { "zh-HK": "文革外溢影響兩地社會", "zh-CN": "文革外溢影响两地社会", "en": "labour dispute escalated" },
+      "note": {
+        "zh-HK": "1967 年香港勞資糾紛受內地文革影響升級為暴動與炸彈襲擊，造成多人死傷。",
+        "zh-CN": "1967 年香港劳资纠纷受内地文革影响升级为暴动与炸弹袭击，造成多人死伤。",
+        "en": "Industrial disputes in 1967 escalated under Cultural Revolution influence into riots causing casualties."
+      }
+    },
+    {
+      "id": "bridge-1978",
+      "kind": "band",
+      "tone": "ink",
+      "x": 96, "y": 448, "w": 768, "h": 76,
+      "label": { "zh-HK": "1976 年文革結束、外交破冰，為 1978 年改革開放創造條件", "zh-CN": "1976 年文革结束、外交破冰，为 1978 年改革开放创造条件", "en": "End of CR (1976) & diplomacy opened the way to 1978" },
+      "sublabel": { "zh-HK": "誰決定生產、誰分配收成成為下一步改革核心", "zh-CN": "谁决定生产、谁分配收成成为下一步改革核心", "en": "economic focus returned in December 1978" },
+      "note": {
+        "zh-HK": "總結 1949–78 年經驗，生產激勵與外交環境共同推動 1978 年轉向經濟建設。",
+        "zh-CN": "总结 1949–78 年经验，生产激励与外交环境共同推动 1978 年转向经济建设。",
+        "en": "Domestic lessons and improved foreign ties converged ahead of the December 1978 shift."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-lr-fy", "from": "land-reform", "to": "fyp-collectivise", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-fy-gl", "from": "fyp-collectivise", "to": "glf-cr", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-ls-sp", "from": "lean-soviet", "to": "sino-soviet-split", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-sp-un", "from": "sino-soviet-split", "to": "un-1972", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-cr-67", "from": "glf-cr", "to": "hk-1967", "route": "orthogonal", "style": "dashed", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 292 },
+    { "id": "e-wt-67", "from": "hk-trade-water", "to": "hk-1967", "route": "straight", "style": "dashed", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-67-br", "from": "hk-1967", "to": "bridge-1978", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 426 }
+  ],
+  "modes": [
+    {
+      "id": "domestic-path",
+      "label": { "zh-HK": "經濟與政治曲折", "zh-CN": "经济与政治曲折", "en": "Domestic path" },
+      "steps": [
+        {
+          "id": "step-land-fyp",
+          "label": { "zh-HK": "1. 分田與合作化", "zh-CN": "1. 分田与合作化", "en": "1. Land & 1st Plan" },
+          "summary": {
+            "zh-HK": "先區分「土地改革」（把地主土地分給農戶）與「合作化」（組織集體生產），並推行一五重工業。",
+            "zh-CN": "先区分“土地改革”（把地主土地分给农户）与“合作化”（组织集体生产），并推行一五重工业。",
+            "en": "Land reform redistributed ownership; collectivisation reorganised farming alongside heavy industry."
+          },
+          "takeaway": {
+            "zh-HK": "「土地歸誰」與「怎樣生產」是兩個不同的步驟。",
+            "zh-CN": "“土地归谁”与“怎样生产”是两个不同的步骤。",
+            "en": "Ownership transfer and collective production were distinct steps."
+          },
+          "visibleNodes": ["land-reform", "fyp-collectivise", "glf-cr", "bridge-1978"],
+          "highlightNodes": ["land-reform", "fyp-collectivise"],
+          "visibleEdges": ["e-lr-fy", "e-fy-gl"],
+          "highlightEdges": ["e-lr-fy"]
+        },
+        {
+          "id": "step-glf-cr",
+          "label": { "zh-HK": "2. 大躍進與文革", "zh-CN": "2. 大跃进与文革", "en": "2. Leap & CR" },
+          "summary": {
+            "zh-HK": "1958 年高指標、虛報與徵糧致饑荒；1966–76 年文革中斷升學與法制，直至四人幫被捕。",
+            "zh-CN": "1958 年高指标、虚报与征粮致饥荒；1966–76 年文革中断升学与法制，直至四人帮被捕。",
+            "en": "Overstated targets brought famine; the Cultural Revolution disrupted schooling and law until 1976."
+          },
+          "takeaway": {
+            "zh-HK": "過度集中指標與政治運動令民生付出沉重代價。",
+            "zh-CN": "过度集中指标与政治运动令民生付出沉重代价。",
+            "en": "Distorted incentives and campaigns carried heavy human costs."
+          },
+          "visibleNodes": ["land-reform", "fyp-collectivise", "glf-cr", "bridge-1978"],
+          "highlightNodes": ["glf-cr", "bridge-1978"],
+          "visibleEdges": ["e-lr-fy", "e-fy-gl"],
+          "highlightEdges": ["e-fy-gl"]
+        }
+      ]
+    },
+    {
+      "id": "diplomacy-hk",
+      "label": { "zh-HK": "外交轉向與香港", "zh-CN": "外交转向与香港", "en": "Diplomacy & HK" },
+      "steps": [
+        {
+          "id": "step-diplomacy",
+          "label": { "zh-HK": "1. 由聯蘇到破冰", "zh-CN": "1. 由联苏到破冰", "en": "1. Soviet to UN/US" },
+          "summary": {
+            "zh-HK": "由五十年代「一邊倒」聯蘇與萬隆會議，歷經 1969 中蘇衝突，到 1971 聯大 2758 與 1972 破冰。",
+            "zh-CN": "由五十年代“一边倒”联苏与万隆会议，历经 1969 中苏冲突，到 1971 联大 2758 与 1972 破冰。",
+            "en": "From 1950 Soviet alliance through the 1969 split to UN Res. 2758 and 1972 openings."
+          },
+          "takeaway": {
+            "zh-HK": "國際角力改變時，外交夥伴也隨戰略利益重組。",
+            "zh-CN": "国际角力改变时，外交伙伴也随战略利益重组。",
+            "en": "Shifting Cold War pressures reshaped China’s diplomatic alignments."
+          },
+          "visibleNodes": ["lean-soviet", "sino-soviet-split", "un-1972", "hk-trade-water", "hk-1967", "bridge-1978"],
+          "highlightNodes": ["lean-soviet", "sino-soviet-split", "un-1972"],
+          "visibleEdges": ["e-ls-sp", "e-sp-un", "e-wt-67", "e-67-br"],
+          "highlightEdges": ["e-ls-sp", "e-sp-un"]
+        },
+        {
+          "id": "step-hk",
+          "label": { "zh-HK": "2. 東江水與 1967", "zh-CN": "2. 东江水与 1967", "en": "2. Water & 1967" },
+          "summary": {
+            "zh-HK": "轉口貿易、蔬肉與 1965 年東江水緊密連結兩地生活；1967 年文革影響香港引發暴動。",
+            "zh-CN": "转口贸易、蔬肉与 1965 年东江水紧密连结两地生活；1967 年文革影响香港引发暴动。",
+            "en": "Trade and Dongjiang water tied daily life together, while 1967 riots reflected cross-border turmoil."
+          },
+          "takeaway": {
+            "zh-HK": "經濟民生合作與政治衝擊往往在邊境兩側同時運作。",
+            "zh-CN": "经济民生合作与政治冲击往往在边境两侧同时运作。",
+            "en": "Economic interdependence and political spillover operated side by side."
+          },
+          "visibleNodes": ["lean-soviet", "sino-soviet-split", "un-1972", "hk-trade-water", "hk-1967", "bridge-1978"],
+          "highlightNodes": ["hk-trade-water", "hk-1967"],
+          "visibleEdges": ["e-ls-sp", "e-sp-un", "e-wt-67", "e-67-br"],
+          "highlightEdges": ["e-wt-67", "e-67-br"]
+        }
+      ]
+    }
+  ]
+}
