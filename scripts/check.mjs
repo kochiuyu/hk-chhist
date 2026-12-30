@@ -2937,6 +2937,31 @@ for (const grade of ['s1', 's2', 's3']) {
           }
         }
       }
+      if (panel.faceZones !== undefined) {
+        if (!Array.isArray(panel.faceZones)) {
+          fail(`comic ${path} faceZones must be an array`);
+        } else {
+          for (const [i, zone] of panel.faceZones.entries()) {
+            const validNum = (n) => typeof n === 'number' && Number.isFinite(n);
+            if (
+              !zone
+              || !validNum(zone.x) || !validNum(zone.y) || !validNum(zone.w) || !validNum(zone.h)
+              || zone.x < 0 || zone.x >= 100
+              || zone.y < 0 || zone.y >= 100
+              || zone.w <= 0 || zone.x + zone.w > 100
+              || zone.h <= 0 || zone.y + zone.h > 100
+            ) {
+              fail(`comic ${path} faceZones[${i}] has invalid bounds`);
+            }
+            if (zone.label !== undefined && (typeof zone.label !== 'string' || zone.label.trim() === '')) {
+              fail(`comic ${path} faceZones[${i}] label must be a non-empty string`);
+            }
+          }
+        }
+      }
+      if ((panel.bubbles?.length ?? 0) > 0 && (!Array.isArray(panel.faceZones) || panel.faceZones.length === 0)) {
+        fail(`comic ${path} has speech bubbles and must declare faceZones`);
+      }
     }
   }
 }

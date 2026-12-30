@@ -13,6 +13,7 @@
     "check:dist": "node scripts/check-dist.mjs",
     "check:browser": "node scripts/check-browser.mjs",
     "check:nameplates": "node scripts/check-nameplates.mjs",
+    "check:bubbles": "node scripts/check-bubbles.mjs",
     "check:diagrams": "node scripts/check-diagrams.mjs",
     "check:simulations": "node scripts/check-simulations.mjs"
   },

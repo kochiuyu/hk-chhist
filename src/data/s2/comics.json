@@ -113,6 +113,29 @@
               "en": "Drill the elite—only a disciplined palace army can unite the realm!"
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 26,
+            "y": 25,
+            "w": 6,
+            "h": 11,
+            "label": "zhou-shizong"
+          },
+          {
+            "x": 4,
+            "y": 34,
+            "w": 4,
+            "h": 8,
+            "label": "soldier-1"
+          },
+          {
+            "x": 13,
+            "y": 36,
+            "w": 4,
+            "h": 7,
+            "label": "soldier-2"
+          }
         ]
       },
       {
@@ -172,8 +195,8 @@
             ],
             "bubbles": [
               {
-                "x": 64,
-                "y": 24,
+                "x": 60,
+                "y": 28,
                 "w": 16,
                 "tail": "left",
                 "breakAt": 5
@@ -210,6 +233,43 @@
               "zh-CN": "既承众望，誓止五代乱局！",
               "en": "If the army wills it, we end the chaos of the Five Dynasties!"
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 46,
+            "y": 32,
+            "w": 9,
+            "h": 16,
+            "label": "zhao-kuangyin"
+          },
+          {
+            "x": 17,
+            "y": 60,
+            "w": 5,
+            "h": 9,
+            "label": "soldier-1"
+          },
+          {
+            "x": 87,
+            "y": 61,
+            "w": 5,
+            "h": 8,
+            "label": "soldier-2"
+          },
+          {
+            "x": 27,
+            "y": 59,
+            "w": 4,
+            "h": 7,
+            "label": "soldier-3"
+          },
+          {
+            "x": 73,
+            "y": 59,
+            "w": 4,
+            "h": 7,
+            "label": "soldier-4"
           }
         ]
       },
@@ -292,8 +352,8 @@
             ],
             "bubbles": [
               {
-                "x": 36,
-                "y": 28,
+                "x": 34,
+                "y": 54,
                 "w": 33,
                 "tail": "left"
               }
@@ -308,6 +368,36 @@
               "zh-CN": "功成身退，共保富贵安稳。",
               "en": "Retire with honours and estates—let our families live in peace."
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 22,
+            "y": 34,
+            "w": 5,
+            "h": 12,
+            "label": "zhao-kuangyin"
+          },
+          {
+            "x": 80,
+            "y": 36,
+            "w": 8,
+            "h": 16,
+            "label": "general-1"
+          },
+          {
+            "x": 53,
+            "y": 38,
+            "w": 6,
+            "h": 12,
+            "label": "general-2"
+          },
+          {
+            "x": 71,
+            "y": 37,
+            "w": 5,
+            "h": 11,
+            "label": "general-3"
           }
         ]
       },
@@ -407,6 +497,22 @@
               "en": "Civil officials govern; troops report here!"
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 22,
+            "y": 32,
+            "w": 6,
+            "h": 14,
+            "label": "zhao-kuangyin"
+          },
+          {
+            "x": 88,
+            "y": 44,
+            "w": 6,
+            "h": 10,
+            "label": "official-1"
+          }
         ]
       },
       {
@@ -504,6 +610,15 @@
               "zh-CN": "内政既稳，北疆仍待筹谋……",
               "en": "Kaifeng is steady, yet the northern frontier still awaits..."
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 28,
+            "y": 30,
+            "w": 7,
+            "h": 11,
+            "label": "zhao-kuangyin"
           }
         ]
       }
@@ -622,6 +737,15 @@
               "zh-CN": "江北已失，江南岂能久安……",
               "en": "With lands north of the river gone, how long can Jinling endure?"
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 29,
+            "y": 27,
+            "w": 9,
+            "h": 15,
+            "label": "li-yu"
           }
         ]
       },
@@ -763,6 +887,22 @@
               "en": "Wuyue sends ships to help!"
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 18,
+            "y": 30,
+            "w": 5,
+            "h": 6,
+            "label": "zhao-kuangyin"
+          },
+          {
+            "x": 82,
+            "y": 33,
+            "w": 5,
+            "h": 7,
+            "label": "qian-chu"
+          }
         ]
       },
       {
@@ -860,6 +1000,15 @@
               "zh-CN": "故国回首，只余烟波茫茫……",
               "en": "Looking back on Jinling, only river mist remains..."
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 26,
+            "y": 31,
+            "w": 14,
+            "h": 22,
+            "label": "li-yu"
           }
         ]
       },
@@ -959,6 +1108,29 @@
               "en": "Defiance would only bring war upon Hangzhou’s people."
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 26,
+            "y": 30,
+            "w": 10,
+            "h": 18,
+            "label": "qian-chu"
+          },
+          {
+            "x": 4,
+            "y": 48,
+            "w": 3,
+            "h": 6,
+            "label": "attendant-1"
+          },
+          {
+            "x": 12,
+            "y": 47,
+            "w": 3,
+            "h": 6,
+            "label": "attendant-2"
+          }
         ]
       },
       {
@@ -1040,8 +1212,8 @@
             ],
             "bubbles": [
               {
-                "x": 40,
-                "y": 28,
+                "x": 24,
+                "y": 50,
                 "w": 27,
                 "tail": "left"
               }
@@ -1056,6 +1228,22 @@
               "zh-CN": "谨献十三州，但求江南免战。",
               "en": "Take these prefectures in peace, and spare our people war."
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 24,
+            "y": 28,
+            "w": 10,
+            "h": 18,
+            "label": "qian-chu"
+          },
+          {
+            "x": 64,
+            "y": 34,
+            "w": 9,
+            "h": 14,
+            "label": "official-1"
           }
         ]
       }
@@ -1175,6 +1363,15 @@
               "en": "Reform officialdom and build schools!"
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 26,
+            "y": 26,
+            "w": 7,
+            "h": 16,
+            "label": "fan-zhongyan"
+          }
         ]
       },
       {
@@ -1272,6 +1469,15 @@
               "zh-CN": "官贷青苗，救农亦足国用！",
               "en": "Seed loans shield farmers and fund the state!"
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 24,
+            "y": 25,
+            "w": 7,
+            "h": 17,
+            "label": "wang-anshi"
           }
         ]
       },
@@ -1413,6 +1619,22 @@
               "en": "Forced quotas hurt farmers!"
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 24,
+            "y": 29,
+            "w": 7,
+            "h": 17,
+            "label": "wang-anshi"
+          },
+          {
+            "x": 74,
+            "y": 35,
+            "w": 10,
+            "h": 18,
+            "label": "sima-guang"
+          }
         ]
       },
       {
@@ -1494,8 +1716,8 @@
             ],
             "bubbles": [
               {
-                "x": 50,
-                "y": 28,
+                "x": 28,
+                "y": 62,
                 "w": 36,
                 "tail": "left"
               }
@@ -1510,6 +1732,29 @@
               "zh-CN": "鉴前世兴衰，以为后王之镜。",
               "en": "Let the rise and fall of past dynasties serve as a mirror for rulers."
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 28,
+            "y": 38,
+            "w": 12,
+            "h": 19,
+            "label": "sima-guang"
+          },
+          {
+            "x": 68,
+            "y": 44,
+            "w": 5,
+            "h": 9,
+            "label": "scribe-1"
+          },
+          {
+            "x": 82,
+            "y": 45,
+            "w": 5,
+            "h": 8,
+            "label": "scribe-2"
           }
         ]
       },
@@ -1651,6 +1896,22 @@
               "en": "Reversals undo our work..."
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 23,
+            "y": 32,
+            "w": 6,
+            "h": 13,
+            "label": "sima-guang"
+          },
+          {
+            "x": 73,
+            "y": 32,
+            "w": 4,
+            "h": 11,
+            "label": "wang-anshi"
+          }
         ]
       }
     ]
@@ -1769,6 +2030,15 @@
               "en": "Keep strict discipline—we defend the Yangtze and the people!"
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 31,
+            "y": 24,
+            "w": 5,
+            "h": 8,
+            "label": "yue-fei"
+          }
         ]
       },
       {
@@ -1867,6 +2137,22 @@
               "en": "Hold the line—meet the Jin cavalry head-on!"
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 26,
+            "y": 27,
+            "w": 8,
+            "h": 13,
+            "label": "yue-fei"
+          },
+          {
+            "x": 6,
+            "y": 44,
+            "w": 4,
+            "h": 8,
+            "label": "soldier-1"
+          }
         ]
       },
       {
@@ -1948,10 +2234,10 @@
             ],
             "bubbles": [
               {
-                "x": 46,
-                "y": 28,
+                "x": 2,
+                "y": 40,
                 "w": 36,
-                "tail": "left"
+                "tail": "right"
               }
             ]
           }
@@ -1964,6 +2250,22 @@
               "zh-CN": "十年之功，难道竟废于一旦……",
               "en": "Ten years of struggle—recalled at a single stroke..."
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 27,
+            "y": 22,
+            "w": 9,
+            "h": 13,
+            "label": "yue-fei"
+          },
+          {
+            "x": 79,
+            "y": 42,
+            "w": 4,
+            "h": 7,
+            "label": "attendant-1"
           }
         ]
       },
@@ -2063,6 +2365,15 @@
               "en": "Though the court retreats south, we must still rally resistance!"
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 33,
+            "y": 29,
+            "w": 9,
+            "h": 20,
+            "label": "wen-tianxiang"
+          }
         ]
       },
       {
@@ -2161,6 +2472,15 @@
               "en": "Captive on these waters, I will never urge surrender!"
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 27,
+            "y": 31,
+            "w": 7,
+            "h": 14,
+            "label": "wen-tianxiang"
+          }
         ]
       }
     ]
@@ -2240,10 +2560,10 @@
             ],
             "bubbles": [
               {
-                "x": 50,
-                "y": 24,
+                "x": 24,
+                "y": 8,
                 "w": 16,
-                "tail": "left",
+                "tail": "right",
                 "breakAt": 7
               }
             ]
@@ -2262,10 +2582,10 @@
             ],
             "bubbles": [
               {
-                "x": 48,
-                "y": 28,
+                "x": 2,
+                "y": 24,
                 "w": 36,
-                "tail": "left"
+                "tail": "right"
               }
             ]
           }
@@ -2278,6 +2598,15 @@
               "zh-CN": "草原诸部归一，共循号令！",
               "en": "The steppe tribes stand as one under a single command!"
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 43,
+            "y": 25,
+            "w": 8,
+            "h": 17,
+            "label": "temujin"
           }
         ]
       },
@@ -2377,6 +2706,15 @@
               "en": "Ride south across the passes—take the Jin capital Zhongdu!"
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 28,
+            "y": 28,
+            "w": 5,
+            "h": 8,
+            "label": "temujin"
+          }
         ]
       },
       {
@@ -2458,8 +2796,8 @@
             ],
             "bubbles": [
               {
-                "x": 43,
-                "y": 28,
+                "x": 38,
+                "y": 44,
                 "w": 30,
                 "tail": "left"
               }
@@ -2474,6 +2812,22 @@
               "zh-CN": "保留农田城镇，税收方能长久。",
               "en": "Preserve farms and towns—regular governance yields lasting wealth."
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 27,
+            "y": 21,
+            "w": 8,
+            "h": 20,
+            "label": "yelu-chucai"
+          },
+          {
+            "x": 73,
+            "y": 34,
+            "w": 6,
+            "h": 10,
+            "label": "ruler-1"
           }
         ]
       },
@@ -2534,10 +2888,10 @@
             ],
             "bubbles": [
               {
-                "x": 40,
-                "y": 24,
+                "x": 2,
+                "y": 10,
                 "w": 16,
-                "tail": "left",
+                "tail": "right",
                 "breakAt": 5
               }
             ]
@@ -2556,10 +2910,10 @@
             ],
             "bubbles": [
               {
-                "x": 38,
-                "y": 28,
+                "x": 2,
+                "y": 50,
                 "w": 38,
-                "tail": "left"
+                "tail": "right"
               }
             ]
           }
@@ -2572,6 +2926,43 @@
               "zh-CN": "定额征税，农商各安其业。",
               "en": "Fair, predictable taxes let farmers and merchants work in peace."
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 22,
+            "y": 26,
+            "w": 7,
+            "h": 20,
+            "label": "yelu-chucai"
+          },
+          {
+            "x": 46,
+            "y": 44,
+            "w": 5,
+            "h": 8,
+            "label": "clerk-1"
+          },
+          {
+            "x": 56,
+            "y": 37,
+            "w": 4,
+            "h": 7,
+            "label": "official-1"
+          },
+          {
+            "x": 65,
+            "y": 39,
+            "w": 5,
+            "h": 8,
+            "label": "peasant-1"
+          },
+          {
+            "x": 85,
+            "y": 40,
+            "w": 4,
+            "h": 7,
+            "label": "peasant-2"
           }
         ]
       },
@@ -2670,6 +3061,15 @@
               "zh-CN": "马上得天下，岂能马上治之？",
               "en": "Conquest is won on horseback, yet lasting rule needs civil order."
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 26,
+            "y": 21,
+            "w": 8,
+            "h": 24,
+            "label": "yelu-chucai"
           }
         ]
       }
@@ -2789,6 +3189,15 @@
               "en": "Proclaim the Great Yuan and build Dadu as our capital!"
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 30,
+            "y": 26,
+            "w": 6,
+            "h": 11,
+            "label": "kublai"
+          }
         ]
       },
       {
@@ -2887,6 +3296,29 @@
               "en": "Provinces and relays link the realm!"
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 30,
+            "y": 30,
+            "w": 7,
+            "h": 13,
+            "label": "kublai"
+          },
+          {
+            "x": 6,
+            "y": 36,
+            "w": 5,
+            "h": 9,
+            "label": "official-1"
+          },
+          {
+            "x": 14,
+            "y": 38,
+            "w": 5,
+            "h": 9,
+            "label": "official-2"
+          }
         ]
       },
       {
@@ -2946,10 +3378,10 @@
             ],
             "bubbles": [
               {
-                "x": 46,
-                "y": 23,
+                "x": 4,
+                "y": 12,
                 "w": 16,
-                "tail": "left",
+                "tail": "right",
                 "breakAt": 7
               }
             ]
@@ -2968,10 +3400,10 @@
             ],
             "bubbles": [
               {
-                "x": 44,
-                "y": 28,
+                "x": 2,
+                "y": 54,
                 "w": 38,
-                "tail": "left"
+                "tail": "right"
               }
             ]
           }
@@ -2984,6 +3416,29 @@
               "zh-CN": "必于多地实测，新历方能精准！",
               "en": "Only observations across many sites will give us an exact calendar!"
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 24,
+            "y": 29,
+            "w": 8,
+            "h": 20,
+            "label": "guo-shoujing"
+          },
+          {
+            "x": 57,
+            "y": 48,
+            "w": 4,
+            "h": 8,
+            "label": "assistant-1"
+          },
+          {
+            "x": 86,
+            "y": 49,
+            "w": 4,
+            "h": 7,
+            "label": "assistant-2"
           }
         ]
       },
@@ -3093,15 +3548,15 @@
             ],
             "bubbles": [
               {
-                "x": 36,
+                "x": 38,
                 "y": 24,
                 "w": 26,
                 "tail": "left"
               },
               {
-                "x": 40,
-                "y": 49,
-                "w": 24,
+                "x": 38,
+                "y": 46,
+                "w": 26,
                 "tail": "right"
               }
             ]
@@ -3123,6 +3578,22 @@
               "zh-CN": "即刻颁行全国！",
               "en": "Issue it across the realm!"
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 26,
+            "y": 29,
+            "w": 8,
+            "h": 18,
+            "label": "guo-shoujing"
+          },
+          {
+            "x": 69,
+            "y": 29,
+            "w": 8,
+            "h": 14,
+            "label": "kublai"
           }
         ]
       },
@@ -3221,6 +3692,15 @@
               "zh-CN": "水闸既通，江南粮船直抵大都！",
               "en": "With the locks open, southern grain barges can sail straight to Dadu!"
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 25,
+            "y": 25,
+            "w": 6,
+            "h": 11,
+            "label": "guo-shoujing"
           }
         ]
       }
@@ -3351,14 +3831,14 @@
             ],
             "bubbles": [
               {
-                "x": 29,
-                "y": 28,
+                "x": 33,
+                "y": 24,
                 "w": 34,
                 "tail": "left"
               },
               {
-                "x": 37,
-                "y": 54,
+                "x": 34,
+                "y": 46,
                 "w": 34,
                 "tail": "right"
               }
@@ -3381,6 +3861,22 @@
               "zh-CN": "太湖粮富足，何须急北伐？",
               "en": "Taihu is rich—why rush north?"
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 20,
+            "y": 25,
+            "w": 9,
+            "h": 17,
+            "label": "zhu-yuanzhang"
+          },
+          {
+            "x": 73,
+            "y": 25,
+            "w": 8,
+            "h": 17,
+            "label": "zhang-shicheng"
           }
         ]
       },
@@ -3522,6 +4018,22 @@
               "en": "With Pingjiang lost, all is undone."
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 29,
+            "y": 35,
+            "w": 5,
+            "h": 8,
+            "label": "xu-da"
+          },
+          {
+            "x": 72,
+            "y": 40,
+            "w": 4,
+            "h": 7,
+            "label": "zhang-shicheng"
+          }
         ]
       },
       {
@@ -3598,17 +4110,17 @@
             ],
             "bubbles": [
               {
-                "x": 37,
+                "x": 42,
                 "y": 24,
                 "w": 16,
                 "tail": "left",
                 "breakAt": 6
               },
               {
-                "x": 54,
-                "y": 39,
+                "x": 82,
+                "y": 16,
                 "w": 16,
-                "tail": "right",
+                "tail": "left",
                 "breakAt": 6
               }
             ]
@@ -3631,16 +4143,16 @@
             ],
             "bubbles": [
               {
-                "x": 36,
-                "y": 28,
+                "x": 42,
+                "y": 50,
                 "w": 26,
                 "tail": "left"
               },
               {
-                "x": 39,
-                "y": 50,
-                "w": 25,
-                "tail": "right"
+                "x": 70,
+                "y": 54,
+                "w": 26,
+                "tail": "left"
               }
             ]
           }
@@ -3661,6 +4173,22 @@
               "zh-CN": "大军直指北，进驻元大都！",
               "en": "March north and enter Dadu!"
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 23,
+            "y": 31,
+            "w": 14,
+            "h": 27,
+            "label": "zhu-yuanzhang"
+          },
+          {
+            "x": 67,
+            "y": 28,
+            "w": 10,
+            "h": 20,
+            "label": "xu-da"
           }
         ]
       },
@@ -3743,8 +4271,8 @@
             ],
             "bubbles": [
               {
-                "x": 41,
-                "y": 28,
+                "x": 34,
+                "y": 56,
                 "w": 34,
                 "tail": "left"
               }
@@ -3759,6 +4287,43 @@
               "zh-CN": "自此不设丞相，六部直奏朕前！",
               "en": "No more chancellor—all six ministries report directly to me!"
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 26,
+            "y": 28,
+            "w": 11,
+            "h": 20,
+            "label": "zhu-yuanzhang"
+          },
+          {
+            "x": 64,
+            "y": 45,
+            "w": 3,
+            "h": 6,
+            "label": "official-1"
+          },
+          {
+            "x": 71,
+            "y": 44,
+            "w": 3,
+            "h": 7,
+            "label": "official-2"
+          },
+          {
+            "x": 78,
+            "y": 44,
+            "w": 3,
+            "h": 7,
+            "label": "official-3"
+          },
+          {
+            "x": 85,
+            "y": 44,
+            "w": 4,
+            "h": 7,
+            "label": "official-4"
           }
         ]
       },
@@ -3841,10 +4406,10 @@
             ],
             "bubbles": [
               {
-                "x": 42,
-                "y": 28,
+                "x": 2,
+                "y": 48,
                 "w": 34,
-                "tail": "left"
+                "tail": "right"
               }
             ]
           }
@@ -3857,6 +4422,29 @@
               "zh-CN": "诸王镇守边疆，锦衣察看朝野！",
               "en": "Princes guard the frontier; the Guard watches court and realm!"
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 26,
+            "y": 28,
+            "w": 8,
+            "h": 15,
+            "label": "zhu-yuanzhang"
+          },
+          {
+            "x": 56,
+            "y": 47,
+            "w": 3,
+            "h": 6,
+            "label": "guard-1"
+          },
+          {
+            "x": 82,
+            "y": 44,
+            "w": 4,
+            "h": 7,
+            "label": "guard-2"
           }
         ]
       }
@@ -3959,10 +4547,10 @@
             ],
             "bubbles": [
               {
-                "x": 34,
-                "y": 28,
+                "x": 2,
+                "y": 48,
                 "w": 28,
-                "tail": "left"
+                "tail": "right"
               }
             ]
           }
@@ -3975,6 +4563,29 @@
               "zh-CN": "藩王拥兵重，不得不早筹！",
               "en": "The princes hold too much force—we must act early."
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 21,
+            "y": 29,
+            "w": 8,
+            "h": 14,
+            "label": "jianwen"
+          },
+          {
+            "x": 52,
+            "y": 30,
+            "w": 7,
+            "h": 18,
+            "label": "elder-1"
+          },
+          {
+            "x": 72,
+            "y": 30,
+            "w": 9,
+            "h": 19,
+            "label": "elder-2"
           }
         ]
       },
@@ -4073,6 +4684,15 @@
               "zh-CN": "起兵向南去，以清君侧忧！",
               "en": "Ride south from Beiping to clear the throne’s advisers!"
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 25,
+            "y": 26,
+            "w": 9,
+            "h": 17,
+            "label": "yongle"
           }
         ]
       },
@@ -4183,14 +4803,14 @@
             ],
             "bubbles": [
               {
-                "x": 36,
-                "y": 28,
+                "x": 2,
+                "y": 52,
                 "w": 34,
-                "tail": "left"
+                "tail": "right"
               },
               {
-                "x": 60,
-                "y": 54,
+                "x": 38,
+                "y": 56,
                 "w": 34,
                 "tail": "right"
               }
@@ -4213,6 +4833,22 @@
               "zh-CN": "烟起宫墙深，此后难留痕……",
               "en": "Mist hides the court’s fate…"
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 28,
+            "y": 40,
+            "w": 4,
+            "h": 7,
+            "label": "yongle"
+          },
+          {
+            "x": 83,
+            "y": 56,
+            "w": 3,
+            "h": 6,
+            "label": "jianwen"
           }
         ]
       },
@@ -4312,6 +4948,29 @@
               "en": "Appoint secretaries for state papers, and send grain north!"
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 30,
+            "y": 30,
+            "w": 8,
+            "h": 18,
+            "label": "yongle"
+          },
+          {
+            "x": 7,
+            "y": 31,
+            "w": 7,
+            "h": 14,
+            "label": "official-1"
+          },
+          {
+            "x": 16,
+            "y": 36,
+            "w": 7,
+            "h": 11,
+            "label": "official-2"
+          }
         ]
       },
       {
@@ -4409,6 +5068,15 @@
               "zh-CN": "天子守卫国门，北疆自此安稳！",
               "en": "From Beijing, the throne stands closer to the northern frontier."
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 26,
+            "y": 28,
+            "w": 9,
+            "h": 15,
+            "label": "yongle"
           }
         ]
       }
@@ -4539,16 +5207,16 @@
             ],
             "bubbles": [
               {
-                "x": 42,
-                "y": 28,
+                "x": 2,
+                "y": 24,
                 "w": 23,
-                "tail": "left"
+                "tail": "right"
               },
               {
-                "x": 73,
-                "y": 48,
-                "w": 24,
-                "tail": "left"
+                "x": 30,
+                "y": 40,
+                "w": 23,
+                "tail": "right"
               }
             ]
           }
@@ -4569,6 +5237,22 @@
               "zh-CN": "臣定竭尽力，扬威通四海！",
               "en": "I shall carry the Ming name across the seas."
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 30,
+            "y": 22,
+            "w": 7,
+            "h": 14,
+            "label": "yongle"
+          },
+          {
+            "x": 66,
+            "y": 29,
+            "w": 7,
+            "h": 12,
+            "label": "zheng-he"
           }
         ]
       },
@@ -4668,6 +5352,15 @@
               "en": "Catch the monsoon—sail for the southern seas!"
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 27,
+            "y": 30,
+            "w": 7,
+            "h": 11,
+            "label": "zheng-he"
+          }
         ]
       },
       {
@@ -4749,8 +5442,8 @@
             ],
             "bubbles": [
               {
-                "x": 41,
-                "y": 28,
+                "x": 20,
+                "y": 42,
                 "w": 32,
                 "tail": "left"
               }
@@ -4765,6 +5458,43 @@
               "zh-CN": "以礼会各方，丝瓷换取远邦货！",
               "en": "Greet every envoy fairly—silk and porcelain open lasting trade."
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 32,
+            "y": 29,
+            "w": 5,
+            "h": 9,
+            "label": "zheng-he"
+          },
+          {
+            "x": 10,
+            "y": 44,
+            "w": 3,
+            "h": 6,
+            "label": "attendant-1"
+          },
+          {
+            "x": 66,
+            "y": 37,
+            "w": 4,
+            "h": 8,
+            "label": "merchant-1"
+          },
+          {
+            "x": 73,
+            "y": 39,
+            "w": 4,
+            "h": 7,
+            "label": "merchant-2"
+          },
+          {
+            "x": 84,
+            "y": 38,
+            "w": 6,
+            "h": 8,
+            "label": "merchant-3"
           }
         ]
       },
@@ -4864,6 +5594,15 @@
               "en": "Follow the compass and stars—the western shore lies ahead!"
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 23,
+            "y": 29,
+            "w": 10,
+            "h": 17,
+            "label": "zheng-he"
+          }
         ]
       },
       {
@@ -4962,6 +5701,15 @@
               "en": "Seven times we crossed the ocean… now the sails fold home."
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 26,
+            "y": 30,
+            "w": 6,
+            "h": 12,
+            "label": "zheng-he"
+          }
         ]
       }
     ]
@@ -5041,10 +5789,10 @@
             ],
             "bubbles": [
               {
-                "x": 38,
-                "y": 23,
+                "x": 4,
+                "y": 14,
                 "w": 16,
-                "tail": "left",
+                "tail": "right",
                 "breakAt": 7
               }
             ]
@@ -5063,8 +5811,8 @@
             ],
             "bubbles": [
               {
-                "x": 37,
-                "y": 28,
+                "x": 24,
+                "y": 62,
                 "w": 34,
                 "tail": "left"
               }
@@ -5079,6 +5827,50 @@
               "zh-CN": "京师岂可轻弃，必当死守此城！",
               "en": "We must not abandon Beijing—stand firm and hold the capital!"
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 23,
+            "y": 30,
+            "w": 8,
+            "h": 18,
+            "label": "yu-qian"
+          },
+          {
+            "x": 46,
+            "y": 48,
+            "w": 4,
+            "h": 8,
+            "label": "official-1"
+          },
+          {
+            "x": 54,
+            "y": 49,
+            "w": 5,
+            "h": 8,
+            "label": "official-2"
+          },
+          {
+            "x": 66,
+            "y": 48,
+            "w": 4,
+            "h": 7,
+            "label": "official-3"
+          },
+          {
+            "x": 77,
+            "y": 48,
+            "w": 5,
+            "h": 8,
+            "label": "official-4"
+          },
+          {
+            "x": 85,
+            "y": 48,
+            "w": 5,
+            "h": 9,
+            "label": "official-5"
           }
         ]
       },
@@ -5178,6 +5970,15 @@
               "en": "Bring up the grain carts—form steady ranks before the gates!"
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 27,
+            "y": 26,
+            "w": 6,
+            "h": 11,
+            "label": "yu-qian"
+          }
         ]
       },
       {
@@ -5259,10 +6060,10 @@
             ],
             "bubbles": [
               {
-                "x": 37,
-                "y": 28,
+                "x": 2,
+                "y": 40,
                 "w": 34,
-                "tail": "left"
+                "tail": "right"
               }
             ]
           }
@@ -5275,6 +6076,36 @@
               "zh-CN": "小队进退相护，海寇难越雷池！",
               "en": "Move as one squad—shield and spear cover each other!"
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 26,
+            "y": 25,
+            "w": 5,
+            "h": 11,
+            "label": "qi-jiguang"
+          },
+          {
+            "x": 52,
+            "y": 41,
+            "w": 4,
+            "h": 6,
+            "label": "soldier-1"
+          },
+          {
+            "x": 66,
+            "y": 45,
+            "w": 4,
+            "h": 7,
+            "label": "soldier-2"
+          },
+          {
+            "x": 81,
+            "y": 41,
+            "w": 4,
+            "h": 6,
+            "label": "soldier-3"
           }
         ]
       },
@@ -5373,6 +6204,15 @@
               "zh-CN": "筑牢空心敌台，沿墙守望相援！",
               "en": "Reinforce each watchtower so every garrison guards the next!"
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 27,
+            "y": 26,
+            "w": 7,
+            "h": 17,
+            "label": "qi-jiguang"
           }
         ]
       },
@@ -5483,15 +6323,15 @@
             ],
             "bubbles": [
               {
-                "x": 28,
-                "y": 28,
-                "w": 34,
+                "x": 36,
+                "y": 24,
+                "w": 28,
                 "tail": "left"
               },
               {
-                "x": 38,
-                "y": 54,
-                "w": 34,
+                "x": 37,
+                "y": 63,
+                "w": 28,
                 "tail": "right"
               }
             ]
@@ -5513,6 +6353,22 @@
               "zh-CN": "海防并北边墙，处处费军资……",
               "en": "Coast and wall alike drain the purse…"
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 18,
+            "y": 31,
+            "w": 14,
+            "h": 29,
+            "label": "yu-qian"
+          },
+          {
+            "x": 68,
+            "y": 31,
+            "w": 13,
+            "h": 29,
+            "label": "qi-jiguang"
           }
         ]
       }
@@ -5632,6 +6488,15 @@
               "en": "Hold officials to deadlines and measure every taxable field!"
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 23,
+            "y": 30,
+            "w": 9,
+            "h": 18,
+            "label": "zhang-juzheng"
+          }
         ]
       },
       {
@@ -5713,10 +6578,10 @@
             ],
             "bubbles": [
               {
-                "x": 41,
-                "y": 28,
+                "x": 2,
+                "y": 54,
                 "w": 34,
-                "tail": "left"
+                "tail": "right"
               }
             ]
           }
@@ -5729,6 +6594,36 @@
               "zh-CN": "赋役合并折银，国库方免亏缺！",
               "en": "Merge dues into silver so the treasury stops running short!"
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 23,
+            "y": 30,
+            "w": 10,
+            "h": 19,
+            "label": "zhang-juzheng"
+          },
+          {
+            "x": 73,
+            "y": 38,
+            "w": 7,
+            "h": 12,
+            "label": "clerk-1"
+          },
+          {
+            "x": 85,
+            "y": 41,
+            "w": 4,
+            "h": 7,
+            "label": "official-1"
+          },
+          {
+            "x": 90,
+            "y": 40,
+            "w": 4,
+            "h": 8,
+            "label": "merchant-1"
           }
         ]
       },
@@ -5828,6 +6723,15 @@
               "en": "To speak with Ming scholars, first study their classics!"
             }
           }
+        ],
+        "faceZones": [
+          {
+            "x": 26,
+            "y": 26,
+            "w": 8,
+            "h": 18,
+            "label": "matteo-ricci"
+          }
         ]
       },
       {
@@ -5909,8 +6813,8 @@
             ],
             "bubbles": [
               {
-                "x": 41,
-                "y": 28,
+                "x": 30,
+                "y": 54,
                 "w": 32,
                 "tail": "left"
               }
@@ -5925,6 +6829,22 @@
               "zh-CN": "点线推演有据，合译西算利民！",
               "en": "From simple lines and circles, clear proof follows."
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 26,
+            "y": 30,
+            "w": 9,
+            "h": 19,
+            "label": "matteo-ricci"
+          },
+          {
+            "x": 66,
+            "y": 29,
+            "w": 8,
+            "h": 16,
+            "label": "scholar-1"
           }
         ]
       },
@@ -6035,15 +6955,15 @@
             ],
             "bubbles": [
               {
-                "x": 29,
-                "y": 28,
-                "w": 34,
+                "x": 38,
+                "y": 24,
+                "w": 24,
                 "tail": "left"
               },
               {
-                "x": 37,
-                "y": 54,
-                "w": 34,
+                "x": 39,
+                "y": 56,
+                "w": 24,
                 "tail": "right"
               }
             ]
@@ -6065,6 +6985,22 @@
               "zh-CN": "中西互译书，学问自有长流！",
               "en": "Shared learning endures across eras!"
             }
+          }
+        ],
+        "faceZones": [
+          {
+            "x": 22,
+            "y": 31,
+            "w": 12,
+            "h": 25,
+            "label": "zhang-juzheng"
+          },
+          {
+            "x": 68,
+            "y": 33,
+            "w": 12,
+            "h": 26,
+            "label": "matteo-ricci"
           }
         ]
       }

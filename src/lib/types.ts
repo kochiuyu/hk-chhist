@@ -254,6 +254,15 @@ export interface ComicPlace {
   w?: number;
 }
 
+/** Percentage box on the uncropped 4:3 panel artwork around a foreground character's face. */
+export interface ComicFaceZone {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+  label?: string;
+}
+
 export type ComicTail = 'left' | 'right' | 'top' | 'bottom';
 
 export interface ComicLayout {
@@ -282,6 +291,7 @@ export interface ComicPanel {
   narration: Localized;
   nameplates?: ComicNameplate[];
   bubbles?: ComicBubble[];
+  faceZones?: ComicFaceZone[];
   caption: {
     title: Localized;
     text: Localized;
