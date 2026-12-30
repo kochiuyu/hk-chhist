@@ -63,6 +63,10 @@ The interactive SVG diagrams on this site and the later `video-factory` renderer
 | `src/data/s3/diagrams/civil-war-turning-point.json` | S3 ROC: 1945 Chongqing talks deadlock, hyperinflation, Three Campaigns, 1949 PRC/Taipei division and HK inflow. Topic: `civil-war`. |
 | `src/data/s3/diagrams/prc-economy-diplomacy-1949-78.json` | S3 PRC: Land reform vs. collectivisation, Great Leap, CR, Soviet alliance to 1971–72 diplomacy, Dongjiang water and 1967. Topic: `prc-to-1978`. |
 | `src/data/s3/diagrams/reform-opening-hk-handover.json` | S3 PRC: Reform vs. opening, SEZs/WTO, “Front Shop, Back Factory”, 1984/1990/1997 HK milestones and ration coupons phasing out. Topic: `reform-opening`. |
+| `src/data/s4/diagrams/s4-zhou-qin-han-governance.json` | S4 Unit 1: Two Zhou enfeoffments, Shang Yang measures, Qin granary logs and Han Wu Confucian-Legalist finance. Topics: `a1`, `a2`, `a3`. |
+| `src/data/s4/diagrams/s4-han-court-weijin-elites.json` | S4 Unit 2: Han consorts/eunuchs/189 CE, Northern Wei Luoyang ranking and Southern lesser lineages. Topics: `a4`, `a5`, `a6`. |
+| `src/data/s4/diagrams/s4-sui-tang-golden-ages-survival.json` | S4 Unit 3: Kaihuang/Zhenguan/Kaiyuan comparison, 757 Suiyang siege and Jiang-Huai survival. Topics: `a7`, `a8`. |
+| `src/data/s4/diagrams/s4-song-to-qing-autocracy-empire.json` | S4 Unit 4: Song division vs. Yuan provinces, Ming–Qing decree loops and early Qing adaptive frontiers. Topics: `a9`, `a10`, `a11`. |
 | `src/lib/diagrams.ts` | Loads the registered diagram files, indexes them by topic, and computes edge paths from node boxes. |
 | `src/components/InstitutionalDiagram.astro` | Publication-grade SVG renderer with mode tabs, Prev / Next / Play, and clickable node notes. |
 
@@ -70,7 +74,7 @@ Register a later diagram by adding another JSON file and importing it in `src/li
 
 ## Top-level fields
 
-- `id`, `grade`, `topicId`, `periodId`
+- `id`, `grade` (`s1`–`s6` via `AllGradeId`), `topicId`, `periodId` (senior lessons use `s4-1`..`s6-6` unit IDs and `a1`..`c21` codes)
 - optional `alsoTopicIds[]` for a second lesson that should embed the same diagram
 - `viewBox`: always `"0 0 960 560"`
 - optional trilingual `kicker` for the small heading above the title; older files fall back to the institutional kicker

@@ -65,6 +65,10 @@ const diagrams = [
   'civil-war-turning-point',
   'prc-economy-diplomacy-1949-78',
   'reform-opening-hk-handover',
+  's4-zhou-qin-han-governance',
+  's4-han-court-weijin-elites',
+  's4-sui-tang-golden-ages-survival',
+  's4-song-to-qing-autocracy-empire',
 ];
 const locales = [
   ['zh-HK', ''],

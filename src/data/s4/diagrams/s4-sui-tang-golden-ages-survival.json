@@ -1,0 +1,215 @@
+{
+  "id": "s4-sui-tang-golden-ages-survival",
+  "grade": "s4",
+  "topicId": "a7",
+  "alsoTopicIds": ["a8"],
+  "periodId": "s4-3",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "中四單元三比較示意",
+    "zh-CN": "中四单元三比较示意",
+    "en": "S4 Unit 3 comparison"
+  },
+  "title": {
+    "zh-HK": "開皇、貞觀、開元比較與安史後延續圖",
+    "zh-CN": "开皇、贞观、开元比较与安史后延续图",
+    "en": "Kaihuang, Zhenguan, Kaiyuan and Tang Survival After An Lushan"
+  },
+  "subtitle": {
+    "zh-HK": "比較君主用人與財政制度哪項較關鍵，並分析睢陽守城與江淮財賦如何令唐廷再續百餘年。",
+    "zh-CN": "比较君主用人与财政制度哪项较关键，并分析睢阳守城与江淮财赋如何令唐廷再续百余年。",
+    "en": "Compare people versus fiscal institutions across three golden ages, then explain Tang’s 140-year survival after 755."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按高中中四課程（a7–a8）整理制度比較與延續條件，屬教學示意。",
+    "zh-CN": "此图按高中中四课程（a7–a8）整理制度比较与延续条件，属教学示意。",
+    "en": "This teaching schematic summarises the analytical structure of S4 lessons a7–a8."
+  },
+  "nodes": [
+    {
+      "id": "kaihuang",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 36, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "開皇：戶籍與糧倉", "zh-CN": "开皇：户籍与粮仓", "en": "Kaihuang: census & granaries" },
+      "sublabel": { "zh-HK": "大索貌閱 · 義倉儲糧", "zh-CN": "大索貌阅 · 义仓储粮", "en": "register households · buffers" },
+      "note": {
+        "zh-HK": "隋文帝與高熲清查隱戶、輕徭薄賦並廣建糧倉防荒，證明財政與戶籍制度是盛世最底層支撐。",
+        "zh-CN": "隋文帝与高颎清查隐户、轻徭薄赋并广建粮仓防荒，证明财政与户籍制度是盛世最底层支撑。",
+        "en": "Emperor Wen and Gao Jiong registered hidden households and stocked granaries—creating the fiscal base inherited by Tang."
+      }
+    },
+    {
+      "id": "zhenguan",
+      "kind": "card",
+      "tone": "jade",
+      "x": 342, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "貞觀：封駁與納諫", "zh-CN": "贞观：封驳与纳谏", "en": "Zhenguan: review & advice" },
+      "sublabel": { "zh-HK": "三省分職 · 魏徵諫止徵丁", "zh-CN": "三省分职 · 魏征谏止征丁", "en": "returning flawed decrees" },
+      "note": {
+        "zh-HK": "門下省封駁讓官僚有機會指出錯誤詔書；貞觀初魏徵勸阻太宗徵未及成丁者入伍，須靠君主願意改錯才奏效。",
+        "zh-CN": "门下省封驳让官僚有机会指出错误诏书；贞观初魏征劝阻太宗征未及成丁者入伍，须靠君主愿意改错才奏效。",
+        "en": "Gatekeepers in the Chancellery could return bad edicts—working only because Taizong accepted Wei Zheng’s criticism."
+      }
+    },
+    {
+      "id": "kaiyuan",
+      "kind": "card",
+      "tone": "paper",
+      "x": 648, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "開元：漕糧與邊防", "zh-CN": "开元：漕粮与边防", "en": "Kaiyuan: grain & frontiers" },
+      "sublabel": { "zh-HK": "轉運關中 · 節度使常駐", "zh-CN": "转运关中 · 节度使常驻", "en": "canal supply · heavy borders" },
+      "note": {
+        "zh-HK": "開元靠漕運改革把江淮糧食源源輸往關中，同時設立邊防節度使；效率達頂峰之餘亦埋下外重內輕危機。",
+        "zh-CN": "开元靠漕运改革把江淮粮食源源输往关中，同时设立边防节度使；效率达顶峰之余亦埋下外重内轻危机。",
+        "en": "Canal grain powered Tang’s peak prosperity while standing border commands tilted military power outward."
+      }
+    },
+    {
+      "id": "fanyang",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 36, "y": 212, "w": 276, "h": 116,
+      "label": { "zh-HK": "安史爆發與兩京陷落", "zh-CN": "安史爆发与两京陷落", "en": "755 Revolt & two capitals" },
+      "sublabel": { "zh-HK": "范陽兼領三鎮 · 玄宗奔蜀", "zh-CN": "范阳兼领三镇 · 玄宗奔蜀", "en": "3 frontier commands revolt" },
+      "note": {
+        "zh-HK": "安祿山掌握精兵於 755 年起兵，迅速連陷洛陽與長安，迫使玄宗西幸四川，中央直轄威力重創。",
+        "zh-CN": "安禄山掌握精兵于 755 年起兵，迅速连陷洛阳与长安，迫使玄宗西幸四川，中央直辖威力重创。",
+        "en": "An Lushan captured both capitals rapidly, forcing Xuanzong to Sichuan and shattering central dominance."
+      }
+    },
+    {
+      "id": "suiyang",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 342, "y": 212, "w": 276, "h": 116,
+      "label": { "zh-HK": "757 年睢陽守城", "zh-CN": "757 年睢阳守城", "en": "757 Siege of Suiyang" },
+      "sublabel": { "zh-HK": "張巡許遠牽制 · 保住時間", "zh-CN": "张巡许远牵制 · 保住时间", "en": "fallen yet held corridor" },
+      "note": {
+        "zh-HK": "睢陽扼守通往江淮的門戶。雖最終城破且軍民犧牲慘重，卻成功牽制叛軍兵力並爭取時間，阻止東南失守。",
+        "zh-CN": "睢阳扼守通往江淮的门户。虽最终城破且军民牺牲惨重，却成功牵制叛军兵力并争取时间，阻止东南失守。",
+        "en": "Suiyang fell after devastating famine, yet pinned down rebel forces long enough to keep them out of the southeast."
+      }
+    },
+    {
+      "id": "jianghuai",
+      "kind": "card",
+      "tone": "jade",
+      "x": 648, "y": 212, "w": 276, "h": 116,
+      "label": { "zh-HK": "江淮財賦與妥協續命", "zh-CN": "江淮财赋与妥协续命", "en": "Jiang-Huai & compromise" },
+      "sublabel": { "zh-HK": "鹽稅漕糧未失 · 默認藩鎮", "zh-CN": "盐税漕粮未失 · 默认藩镇", "en": "southeast tax funds 140+ yrs" },
+      "note": {
+        "zh-HK": "唐廷以默認河北藩鎮換取暫時穩定，依靠未失守的江淮漕糧鹽稅與忠將反擊，令國祚得以再延續一百四十多年至 907 年。",
+        "zh-CN": "唐廷以默认河北藩镇换取暂时稳定，依靠未失守的江淮漕粮盐税与忠将反击，令国祚得以再延续一百四十多年至 907 年。",
+        "en": "Accepting limited Hebei autonomy while keeping Jiang-Huai grain and salt revenue allowed Tang to survive until 907 CE."
+      }
+    },
+    {
+      "id": "verdict",
+      "kind": "band",
+      "tone": "ink",
+      "x": 96, "y": 416, "w": 768, "h": 92,
+      "label": { "zh-HK": "制度為底、用人為鑰；財源未失與妥協延長國祚", "zh-CN": "制度为底、用人为钥；财源未失与妥协延长国祚", "en": "Institutions anchor order; intact revenues and compromise buy survival" },
+      "sublabel": { "zh-HK": "評定戰役不可只看城池存亡，須兼看戰略牽制與財政命脈", "zh-CN": "评定战役不可只看城池存亡，须兼看战略牵制与财政命脉", "en": "Judge sieges by strategic time gained, and decline by whether fiscal lifelines endure" },
+      "note": {
+        "zh-HK": "論文可對照「無財政則難持久，無納諫則制度失靈」，並以睢陽與江淮解釋為何安史後唐未即亡。",
+        "zh-CN": "论文可对照“无财政则难持久，无纳谏则制度失灵”，并以睢阳与江淮解释为何安史后唐未即亡。",
+        "en": "Pair fiscal capacity with listening leaders for a7, and use Suiyang plus Jiang-Huai to explain survival in a8."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-kh-zg", "from": "kaihuang", "to": "zhenguan", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-zg-ky", "from": "zhenguan", "to": "kaiyuan", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-ky-fy", "from": "kaiyuan", "to": "fanyang", "route": "orthogonal", "style": "dashed", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 166 },
+    { "id": "e-fy-sy", "from": "fanyang", "to": "suiyang", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-sy-jh", "from": "suiyang", "to": "jianghuai", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-jh-ver", "from": "jianghuai", "to": "verdict", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 }
+  ],
+  "modes": [
+    {
+      "id": "three-eras",
+      "label": { "zh-HK": "三治世比較", "zh-CN": "三治世比较", "en": "3 golden ages" },
+      "steps": [
+        {
+          "id": "s-kh-zg",
+          "label": { "zh-HK": "1. 戶籍糧倉與封駁", "zh-CN": "1. 户籍粮仓与封驳", "en": "1. Census & remonstrance" },
+          "summary": {
+            "zh-HK": "開皇靠大索貌閱與糧倉穩住財政，貞觀靠三省封駁與太宗納諫修正錯誤命令。",
+            "zh-CN": "开皇靠大索貌阅与粮仓稳住财政，贞观靠三省封驳与太宗纳谏修正错误命令。",
+            "en": "Kaihuang secured taxes and grain; Zhenguan added procedural review backed by a ruler willing to reverse himself."
+          },
+          "takeaway": {
+            "zh-HK": "好制度提供糾錯機會，肯聽意見才使制度生效。",
+            "zh-CN": "好制度提供纠错机会，肯听意见才使制度生效。",
+            "en": "Rules create checkpoints; royal willingness activates them."
+          },
+          "visibleNodes": ["kaihuang", "zhenguan", "kaiyuan", "fanyang", "suiyang", "jianghuai", "verdict"],
+          "highlightNodes": ["kaihuang", "zhenguan"],
+          "visibleEdges": ["e-kh-zg", "e-zg-ky", "e-ky-fy", "e-fy-sy", "e-sy-jh", "e-jh-ver"],
+          "highlightEdges": ["e-kh-zg"]
+        },
+        {
+          "id": "s-ky-risk",
+          "label": { "zh-HK": "2. 開元漕糧與隱憂", "zh-CN": "2. 开元漕粮与隐忧", "en": "2. Kaiyuan’s paradox" },
+          "summary": {
+            "zh-HK": "開元漕運效率最高，卻因邊防常駐節度使令重兵外移，伏下安史之亂危機。",
+            "zh-CN": "开元漕运效率最高，却因边防常驻节度使令重兵外移，伏下安史之乱危机。",
+            "en": "Peak canal logistics coexisted with heavy standing frontier commands that bred rebellion."
+          },
+          "takeaway": {
+            "zh-HK": "比較三個治世須兼顧財政效率與軍權失衡風險。",
+            "zh-CN": "比较三个治世须兼顾财政效率与军权失衡风险。",
+            "en": "Assess golden ages alongside the structural risks they carried."
+          },
+          "visibleNodes": ["kaihuang", "zhenguan", "kaiyuan", "fanyang", "suiyang", "jianghuai", "verdict"],
+          "highlightNodes": ["kaiyuan", "fanyang"],
+          "visibleEdges": ["e-kh-zg", "e-zg-ky", "e-ky-fy", "e-fy-sy", "e-sy-jh", "e-jh-ver"],
+          "highlightEdges": ["e-zg-ky", "e-ky-fy"]
+        }
+      ]
+    },
+    {
+      "id": "tang-survival",
+      "label": { "zh-HK": "安史後延續機制", "zh-CN": "安史后延续机制", "en": "Tang survival" },
+      "steps": [
+        {
+          "id": "s-suiyang",
+          "label": { "zh-HK": "1. 睢陽城破卻護江淮", "zh-CN": "1. 睢阳城破却护江淮", "en": "1. Suiyang buys time" },
+          "summary": {
+            "zh-HK": "757 年張巡、許遠守睢陽，雖終陷落，卻成功拖住叛軍，保住通往江淮的防線。",
+            "zh-CN": "757 年张巡、许远守睢阳，虽终陷落，却成功拖住叛军，保住通往江淮的防线。",
+            "en": "Suiyang’s fall still achieved its strategic goal: shielding Jiang-Huai’s revenue belt."
+          },
+          "takeaway": {
+            "zh-HK": "不能單靠有沒有守住城池來判斷一場戰役的成敗。",
+            "zh-CN": "不能单靠有没有守住城池来判断一场战役的成败。",
+            "en": "Evaluate a siege by the strategic corridor it protects."
+          },
+          "visibleNodes": ["fanyang", "suiyang", "jianghuai", "verdict"],
+          "highlightNodes": ["suiyang"],
+          "visibleEdges": ["e-fy-sy", "e-sy-jh", "e-jh-ver"],
+          "highlightEdges": ["e-fy-sy"]
+        },
+        {
+          "id": "s-survive",
+          "label": { "zh-HK": "2. 財賦與妥協續百餘年", "zh-CN": "2. 财赋与妥协续百余年", "en": "2. Taxes & compromise" },
+          "summary": {
+            "zh-HK": "憑江淮漕糧鹽稅未失，加上暫時妥協河北藩鎮與忠將整頓，唐廷得以延續至 907 年。",
+            "zh-CN": "凭江淮漕粮盐税未失，加上暂时妥协河北藩镇与忠将整顿，唐廷得以延续至 907 年。",
+            "en": "Preserved southeast revenues and pragmatic compromises sustained Tang for 140+ years."
+          },
+          "takeaway": {
+            "zh-HK": "安史決定唐轉衰，卻未立即終結唐廷的財政與正統生命。",
+            "zh-CN": "安史决定唐转衰，却未立即终结唐廷的财政与正统生命。",
+            "en": "Turning points toward decline are distinct from immediate collapse."
+          },
+          "visibleNodes": ["fanyang", "suiyang", "jianghuai", "verdict"],
+          "highlightNodes": ["jianghuai", "verdict"],
+          "visibleEdges": ["e-fy-sy", "e-sy-jh", "e-jh-ver"],
+          "highlightEdges": ["e-sy-jh", "e-jh-ver"]
+        }
+      ]
+    }
+  ]
+}

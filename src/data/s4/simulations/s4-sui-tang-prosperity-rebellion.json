@@ -1,0 +1,919 @@
+{
+  "id": "s4-sui-tang-prosperity-rebellion",
+  "grade": "s4",
+  "topicId": "a7",
+  "alsoTopicIds": [
+    "a8"
+  ],
+  "periodId": "s4-3",
+  "baseMapId": "china-warring-states",
+  "showPasses": false,
+  "homeFactionId": "tang-court",
+  "balanceMode": "conflict",
+  "balanceTitle": {
+    "zh-HK": "治世與危機",
+    "zh-CN": "治世与危机",
+    "en": "Order & crisis"
+  },
+  "title": {
+    "zh-HK": "開皇貞觀開元比較與安史後唐朝延續",
+    "zh-CN": "开皇贞观开元比较与安史后唐朝延续",
+    "en": "Sui–Tang Golden Ages and Tang Survival After An Lushan"
+  },
+  "subtitle": {
+    "zh-HK": "公元 581–907 年｜戶籍糧倉、三省封駁、漕糧邊鎮與 757 年睢陽守城",
+    "zh-CN": "公元 581–907 年｜户籍粮仓、三省封驳、漕粮边镇与 757 年睢阳守城",
+    "en": "581–907 CE · Census, remonstrance, canal grain, Suiyang and survival"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，政區方塊與路線只標示相對位置與走向，並非精確古界或軍線。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，政区方块与路线只标示相对位置与走向，并非精确古界或军线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Region zones and routes show relative positions and directions, not exact ancient borders."
+  },
+  "openingLabel": {
+    "zh-HK": "581–604 年",
+    "zh-CN": "581–604 年",
+    "en": "581–604 CE"
+  },
+  "unifiedNote": {
+    "zh-HK": "安史之亂削弱中央，但憑藉妥協河北藩鎮與保住江淮財賦，唐廷得以延續一百四十多年。",
+    "zh-CN": "安史之乱削弱中央，但凭借妥协河北藩镇与保住江淮财赋，唐廷得以延续一百四十多年。",
+    "en": "Though weakened, Tang survived 140+ years after An Lushan through compromises and Jiang-Huai tax revenues."
+  },
+  "factions": [
+    {
+      "id": "sui",
+      "name": {
+        "zh-HK": "隋廷制度",
+        "zh-CN": "隋廷制度",
+        "en": "Sui court"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "tang-court",
+      "name": {
+        "zh-HK": "唐朝廷",
+        "zh-CN": "唐朝廷",
+        "en": "Tang court"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "rebels",
+      "name": {
+        "zh-HK": "安史／藩鎮",
+        "zh-CN": "安史／藩镇",
+        "en": "Rebels / garrisons"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "jianghuai",
+      "name": {
+        "zh-HK": "江淮財源",
+        "zh-CN": "江淮财源",
+        "en": "Jiang-Huai tax"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "hebei-fanyang",
+      "faction": "sui",
+      "annexedYear": null,
+      "d": "M481.6 -13.4L701.4 -23.2L718 201.7L640.4 206.7L485.1 212.1Z",
+      "label": {
+        "x": 605.7,
+        "y": 129.7
+      },
+      "note": {
+        "zh-HK": "范陽為邊防重鎮，安祿山兼領三鎮後由此起兵；亂後河北藩鎮長期半獨立。",
+        "zh-CN": "范阳为边防重镇，安禄山兼领三镇后由此起兵；乱后河北藩镇长期半独立。",
+        "en": "Fanyang launched An Lushan’s 755 revolt; postwar Hebei garrisons retained wide autonomy."
+      },
+      "name": {
+        "zh-HK": "河北范陽",
+        "zh-CN": "河北范阳",
+        "en": "Hebei / Fanyang"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "hedong-shanxi",
+      "faction": "sui",
+      "annexedYear": null,
+      "d": "M320.2 -14.3L481.6 -13.4L485.1 212.1L352.9 212L314.1 211.1Z",
+      "label": {
+        "x": 385.4,
+        "y": 65.2
+      },
+      "note": {
+        "zh-HK": "太原扼守河東要道，是唐初起家與平亂關鍵後方。",
+        "zh-CN": "太原扼守河东要道，是唐初起家与平乱关键后方。",
+        "en": "Taiyuan anchored Hedong’s northern flank during both founding and recovery."
+      },
+      "name": {
+        "zh-HK": "河東太原",
+        "zh-CN": "河东太原",
+        "en": "Hedong"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "guanzhong",
+      "faction": "sui",
+      "annexedYear": null,
+      "d": "M19.3 192.3L352.9 212L349.2 423.6L-2 402.8Z",
+      "label": {
+        "x": 123.4,
+        "y": 260.6
+      },
+      "note": {
+        "zh-HK": "長安為隋唐都城，推行大索貌閱、三省封駁並高度仰賴關東與江淮漕糧補給。",
+        "zh-CN": "长安为隋唐都城，推行大索貌阅、三省封驳并高度仰赖关东与江淮漕粮补给。",
+        "en": "Chang’an hosted Sui–Tang central rule and depended heavily on eastern canal grain shipments."
+      },
+      "name": {
+        "zh-HK": "關中長安",
+        "zh-CN": "关中长安",
+        "en": "Guanzhong"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "zhongyuan",
+      "faction": "sui",
+      "annexedYear": null,
+      "d": "M352.9 212L485.1 212.1L640.4 206.7L651.9 418L349.2 423.6Z",
+      "label": {
+        "x": 541.5,
+        "y": 279.8
+      },
+      "note": {
+        "zh-HK": "洛陽與睢陽扼守通往江淮的交通要道；757 年張巡、許遠死守睢陽牽制叛軍南下。",
+        "zh-CN": "洛阳与睢阳扼守通往江淮的交通要道；757 年张巡、许远死守睢阳牵制叛军南下。",
+        "en": "Luoyang and Suiyang guarded the corridor to the southeast; Suiyang’s 757 siege held rebels back."
+      },
+      "name": {
+        "zh-HK": "中原洛陽",
+        "zh-CN": "中原洛阳",
+        "en": "Central Plains"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "shu-rear",
+      "faction": "sui",
+      "annexedYear": null,
+      "d": "M-2 402.8L349.2 423.6L345.2 654.3L-25.2 632.4Z",
+      "label": {
+        "x": 161.4,
+        "y": 549.1
+      },
+      "note": {
+        "zh-HK": "756 年唐玄宗棄長安西奔蜀中成都，保存唐廷名分與退路。",
+        "zh-CN": "756 年唐玄宗弃长安西奔蜀中成都，保存唐廷名分与退路。",
+        "en": "Emperor Xuanzong fled to Chengdu in 756, preserving the dynasty’s western retreat."
+      },
+      "name": {
+        "zh-HK": "蜀中退路",
+        "zh-CN": "蜀中退路",
+        "en": "Sichuan Rear"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "jianghuai",
+      "faction": "sui",
+      "annexedYear": null,
+      "d": "M349.2 423.6L651.9 418L807 406.7L828 636.5L345.2 654.3Z",
+      "label": {
+        "x": 685.9,
+        "y": 573.6
+      },
+      "note": {
+        "zh-HK": "江淮與揚州為中晚唐最關鍵的漕糧與鹽稅來源，支撐朝廷延續一百四十多年。",
+        "zh-CN": "江淮与扬州为中晚唐最关键的漕粮与盐税来源，支撑朝廷延续一百四十多年。",
+        "en": "Jiang-Huai grain and salt revenue became the fiscal lifeline sustaining late Tang."
+      },
+      "name": {
+        "zh-HK": "江淮財賦",
+        "zh-CN": "江淮财赋",
+        "en": "Jiang-Huai"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "changan",
+      "faction": "tang-court",
+      "name": {
+        "zh-HK": "長安",
+        "zh-CN": "长安",
+        "en": "Chang’an"
+      },
+      "lon": 108.94,
+      "lat": 34.26,
+      "x": 276.2,
+      "y": 335,
+      "label": {
+        "dx": -16,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "隋唐都城，三省制與漕糧終點。",
+        "zh-CN": "隋唐都城，三省制与漕粮终点。",
+        "en": "Capital of Sui and Tang."
+      },
+      "territoryId": "guanzhong",
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "luoyang",
+      "faction": "tang-court",
+      "name": {
+        "zh-HK": "洛陽",
+        "zh-CN": "洛阳",
+        "en": "Luoyang"
+      },
+      "lon": 112.45,
+      "lat": 34.62,
+      "x": 416.9,
+      "y": 319.9,
+      "label": {
+        "dx": -16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "大運河樞紐；755 年遭安祿山攻陷。",
+        "zh-CN": "大运河枢纽；755 年遭安禄山攻陷。",
+        "en": "Canal hub captured in 755."
+      },
+      "territoryId": "zhongyuan",
+      "phases": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "fanyang",
+      "faction": "rebels",
+      "name": {
+        "zh-HK": "范陽",
+        "zh-CN": "范阳",
+        "en": "Fanyang"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 565,
+      "y": 57.8,
+      "label": {
+        "dx": -16,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "安祿山起兵基地，戰後屬河朔藩鎮。",
+        "zh-CN": "安禄山起兵基地，战后属河朔藩镇。",
+        "en": "Launch point of the 755 rebellion."
+      },
+      "territoryId": "hebei-fanyang",
+      "phases": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "taiyuan",
+      "faction": "tang-court",
+      "name": {
+        "zh-HK": "太原",
+        "zh-CN": "太原",
+        "en": "Taiyuan"
+      },
+      "lon": 112.55,
+      "lat": 37.87,
+      "x": 421,
+      "y": 160,
+      "label": {
+        "dx": -18,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "扼守河東，平亂期間牽制叛軍。",
+        "zh-CN": "扼守河东，平乱期间牵制叛军。",
+        "en": "Key northern stronghold in Hedong."
+      },
+      "territoryId": "hedong-shanxi",
+      "phases": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "suiyang",
+      "faction": "tang-court",
+      "name": {
+        "zh-HK": "睢陽",
+        "zh-CN": "睢阳",
+        "en": "Suiyang"
+      },
+      "lon": 115.65,
+      "lat": 34.41,
+      "x": 544.9,
+      "y": 328.4,
+      "label": {
+        "dx": 18,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "757 年張巡、許遠死守睢陽，保衛江淮糧道。",
+        "zh-CN": "757 年张巡、许远死守睢阳，保卫江淮粮道。",
+        "en": "757 siege blocking rebels from Jiang-Huai."
+      },
+      "territoryId": "zhongyuan",
+      "phases": [
+        3
+      ]
+    },
+    {
+      "id": "yangzhou",
+      "faction": "jianghuai",
+      "name": {
+        "zh-HK": "揚州／江淮",
+        "zh-CN": "扬州／江淮",
+        "en": "Yangzhou"
+      },
+      "lon": 119.41,
+      "lat": 32.39,
+      "x": 701.7,
+      "y": 420.5,
+      "label": {
+        "dx": -16,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "漕糧轉運與中晚唐財賦命脈。",
+        "zh-CN": "漕粮转运与中晚唐财赋命脉。",
+        "en": "Granary and salt-tax hub."
+      },
+      "territoryId": "jianghuai",
+      "phases": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "chengdu",
+      "faction": "tang-court",
+      "name": {
+        "zh-HK": "成都",
+        "zh-CN": "成都",
+        "en": "Chengdu"
+      },
+      "lon": 104.07,
+      "lat": 30.67,
+      "x": 66.8,
+      "y": 499.5,
+      "label": {
+        "dx": 18,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "756 年唐玄宗西幸避難之地。",
+        "zh-CN": "756 年唐玄宗西幸避难之地。",
+        "en": "Xuanzong’s 756 refuge."
+      },
+      "territoryId": "shu-rear",
+      "phases": [
+        3
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "sui-kaihuang",
+      "year": 589,
+      "yearLabel": {
+        "zh-HK": "581–604 年",
+        "zh-CN": "581–604 年",
+        "en": "581–604 CE"
+      },
+      "stepLabel": {
+        "zh-HK": "開皇戶籍糧倉",
+        "zh-CN": "开皇户籍粮仓",
+        "en": "Kaihuang"
+      },
+      "balanceNote": {
+        "zh-HK": "隋文帝靠大索貌閱清查隱戶並興建糧倉，財政穩固才支撐統一。",
+        "zh-CN": "隋文帝靠大索貌阅清查隐户并兴建粮仓，财政稳固才支撑统一。",
+        "en": "Census registration and state granaries power Sui’s recovery."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "開皇之治：戶籍清查與糧倉網絡",
+        "zh-CN": "开皇之治：户籍清查与粮仓网络",
+        "en": "Kaihuang: census registers and granaries"
+      },
+      "summary": {
+        "zh-HK": "隋文帝與高熲推行大索貌閱清查隱戶、輕徭薄賦並廣設糧倉以防荒旱。穩固的戶籍與稅糧制度，為後來貞觀與開元奠定了財政基礎。",
+        "zh-CN": "隋文帝与高颎推行大索貌阅清查隐户、轻徭薄赋并广设粮仓以防荒旱。稳固的户籍与税粮制度，为后来贞观与开元奠定了财政基础。",
+        "en": "Emperor Wen and Gao Jiong registered hidden households, trimmed taxes and built granaries—laying the fiscal bedrock later inherited by Tang."
+      },
+      "keyTakeaway": {
+        "zh-HK": "財政制度穩定是治世基礎，並非全靠君主個人賢明。",
+        "zh-CN": "财政制度稳定是治世基础，并非全靠君主个人贤明。",
+        "en": "Reliable census and granary systems underpinned golden-age stability."
+      },
+      "ownership": {
+        "hebei-fanyang": "sui",
+        "hedong-shanxi": "sui",
+        "guanzhong": "sui",
+        "zhongyuan": "sui",
+        "shu-rear": "sui",
+        "jianghuai": "sui"
+      },
+      "arrows": [
+        {
+          "id": "ly-ca-589",
+          "from": [
+            416.9,
+            319.9
+          ],
+          "to": [
+            276.2,
+            335
+          ],
+          "controlPoint": [
+            348.5,
+            345.3
+          ],
+          "label": {
+            "zh-HK": "糧倉轉輸",
+            "zh-CN": "粮仓转输",
+            "en": "Grain reserve"
+          },
+          "kind": "canal",
+          "labelPos": {
+            "x": 350,
+            "y": 292
+          },
+          "labelPosEn": {
+            "x": 350,
+            "y": 292
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "changan",
+        "luoyang"
+      ],
+      "relatedFigures": [
+        "emperor-wen-sui",
+        "gao-jiong"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "tang-zhenguan",
+      "year": 630,
+      "yearLabel": {
+        "zh-HK": "627–649 年",
+        "zh-CN": "627–649 年",
+        "en": "627–649 CE"
+      },
+      "stepLabel": {
+        "zh-HK": "貞觀納諫",
+        "zh-CN": "贞观纳谏",
+        "en": "Zhenguan"
+      },
+      "balanceNote": {
+        "zh-HK": "三省制設「封駁」糾錯機制，但仍須君主肯聽魏徵等諫言才奏效。",
+        "zh-CN": "三省制设“封驳”纠错机制，但仍须君主肯听魏征等谏言才奏效。",
+        "en": "Gatekeepers can return flawed edicts—only effective when emperors listen."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "貞觀之治：三省封駁與君主納諫",
+        "zh-CN": "贞观之治：三省封驳与君主纳谏",
+        "en": "Zhenguan: Three Departments and remonstrance"
+      },
+      "summary": {
+        "zh-HK": "唐初中書草詔、門下審議、尚書執行；門下省可封還不當詔書。貞觀初太宗曾擬點選未滿成丁年齡的壯年入伍，魏徵以失信於民反對，太宗終收回成命。",
+        "zh-CN": "唐初中书草诏、门下审议、尚书执行；门下省可封还不当诏书。贞观初太宗曾拟点选未满成丁年龄的壮年入伍，魏征以失信于民反对，太宗终收回成命。",
+        "en": "Tang split drafting, review and execution across Three Departments. When Taizong considered drafting underage youths, Wei Zheng warned against breaking trust—and Taizong reversed the order."
+      },
+      "keyTakeaway": {
+        "zh-HK": "制度提供指出問題的機會，君主願意改錯才能真正發揮效用。",
+        "zh-CN": "制度提供指出问题的机会，君主愿意改错才能真正发挥效用。",
+        "en": "Procedures create space to object; royal restraint turns rules into good governance."
+      },
+      "ownership": {
+        "hebei-fanyang": "tang-court",
+        "hedong-shanxi": "tang-court",
+        "guanzhong": "tang-court",
+        "zhongyuan": "tang-court",
+        "shu-rear": "tang-court",
+        "jianghuai": "tang-court"
+      },
+      "arrows": [
+        {
+          "id": "ty-ca-630",
+          "from": [
+            421,
+            160
+          ],
+          "to": [
+            276.2,
+            335
+          ],
+          "controlPoint": [
+            362.5,
+            259
+          ],
+          "label": {
+            "zh-HK": "鞏固關中",
+            "zh-CN": "巩固关中",
+            "en": "Secures court"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 320,
+            "y": 220
+          },
+          "labelPosEn": {
+            "x": 320,
+            "y": 220
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "changan",
+        "taiyuan"
+      ],
+      "relatedFigures": [
+        "tang-taizong",
+        "wei-zheng"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "tang-kaiyuan",
+      "year": 734,
+      "yearLabel": {
+        "zh-HK": "713–741 年",
+        "zh-CN": "713–741 年",
+        "en": "713–741 CE"
+      },
+      "stepLabel": {
+        "zh-HK": "開元漕糧邊防",
+        "zh-CN": "开元漕粮边防",
+        "en": "Kaiyuan"
+      },
+      "balanceNote": {
+        "zh-HK": "江淮漕糧養活關中人口，但重兵聚於邊鎮亦埋下外重內輕危機。",
+        "zh-CN": "江淮漕粮养活关中人口，但重兵聚于边镇亦埋下外重内轻危机。",
+        "en": "Canal grain feeds Chang’an while border commands grow dominant."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "開元盛世：漕運效率與邊鎮坐大",
+        "zh-CN": "开元盛世：漕运效率与边镇坐大",
+        "en": "Kaiyuan prosperity: canal grain and frontier commands"
+      },
+      "summary": {
+        "zh-HK": "開元年間改革漕運把江淮穀糧穩定運入長安，經濟繁榮達至頂峰。然而為維持漫長邊防而常設節度使，兵力漸集中於范陽等邊鎮，埋下內輕外重隱患。",
+        "zh-CN": "开元年间改革漕运把江淮谷粮稳定运入长安，经济繁荣达至顶峰。然而为维持漫长边防而常设节度使，兵力渐集中于范阳等边镇，埋下内轻外重隐患。",
+        "en": "Reformed canal logistics fed Chang’an at Tang’s height, yet standing border commanders (jiedushi) concentrated armies along the frontier."
+      },
+      "keyTakeaway": {
+        "zh-HK": "盛世本身的高效補給與常備邊防，同時蘊藏結構性失衡。",
+        "zh-CN": "盛世本身的高效补给与常备边防，同时蕴藏结构性失衡。",
+        "en": "The very institutions enabling peak prosperity also shifted military weight outward."
+      },
+      "ownership": {
+        "hebei-fanyang": "tang-court",
+        "hedong-shanxi": "tang-court",
+        "guanzhong": "tang-court",
+        "zhongyuan": "tang-court",
+        "shu-rear": "tang-court",
+        "jianghuai": "jianghuai"
+      },
+      "arrows": [
+        {
+          "id": "yz-ly-734",
+          "from": [
+            701.7,
+            420.5
+          ],
+          "to": [
+            416.9,
+            319.9
+          ],
+          "controlPoint": [
+            553.3,
+            387.2
+          ],
+          "label": {
+            "zh-HK": "漕糧北運",
+            "zh-CN": "漕粮北运",
+            "en": "Canal grain"
+          },
+          "kind": "canal",
+          "labelPos": {
+            "x": 642,
+            "y": 392
+          },
+          "labelPosEn": {
+            "x": 642,
+            "y": 392
+          }
+        },
+        {
+          "id": "ly-ca-734",
+          "from": [
+            416.9,
+            319.9
+          ],
+          "to": [
+            276.2,
+            335
+          ],
+          "controlPoint": [
+            348.5,
+            345.3
+          ],
+          "label": {
+            "zh-HK": "入關補給",
+            "zh-CN": "入关补给",
+            "en": "Feeds Chang’an"
+          },
+          "kind": "canal",
+          "labelPos": {
+            "x": 350,
+            "y": 292
+          },
+          "labelPosEn": {
+            "x": 350,
+            "y": 292
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "yangzhou",
+        "luoyang",
+        "changan",
+        "fanyang"
+      ],
+      "relatedFigures": [
+        "tang-xuanzong"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "an-lushan-suiyang-757",
+      "year": 757,
+      "yearLabel": {
+        "zh-HK": "755–757 年",
+        "zh-CN": "755–757 年",
+        "en": "755–757 CE"
+      },
+      "stepLabel": {
+        "zh-HK": "安史與睢陽",
+        "zh-CN": "安史与睢阳",
+        "en": "757 Suiyang"
+      },
+      "balanceNote": {
+        "zh-HK": "安史連陷兩京，但 757 年睢陽死守拖住叛軍，保住江淮財源。",
+        "zh-CN": "安史连陷两京，但 757 年睢阳死守拖住叛军，保住江淮财源。",
+        "en": "Both capitals fell, yet Suiyang stalled rebels from taking Jiang-Huai."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "安史之亂與 757 年睢陽守城",
+        "zh-CN": "安史之乱与 757 年睢阳守城",
+        "en": "An Lushan revolt and the 757 defense of Suiyang"
+      },
+      "summary": {
+        "zh-HK": "755 年安祿山從范陽起兵，迅速攻陷洛陽與長安，玄宗奔蜀。757 年張巡、許遠死守通往江淮必經的睢陽，雖最終城破，卻成功牽制叛軍兵力、爭取時間保住東南財源。",
+        "zh-CN": "755 年安禄山从范阳起兵，迅速攻陷洛阳与长安，玄宗奔蜀。757 年张巡、许远死守通往江淮必经的睢阳，虽最终城破，却成功牵制叛军兵力、争取时间保住东南财源。",
+        "en": "An Lushan captured Luoyang and Chang’an while Xuanzong fled to Chengdu. In 757 Zhang Xun and Xu Yuan held Suiyang to the death—stalling rebel entry into Jiang-Huai."
+      },
+      "keyTakeaway": {
+        "zh-HK": "評估一場守城戰不能只看城池守不守得住，還要看它爭取了什麼戰略時間。",
+        "zh-CN": "评估一场守城战不能只看城池守不守得住，还要看它争取了什么战略时间。",
+        "en": "Suiyang fell tactically yet shielded Tang’s vital southeast tax base."
+      },
+      "ownership": {
+        "hebei-fanyang": "rebels",
+        "hedong-shanxi": "tang-court",
+        "guanzhong": "rebels",
+        "zhongyuan": "rebels",
+        "shu-rear": "tang-court",
+        "jianghuai": "jianghuai"
+      },
+      "arrows": [
+        {
+          "id": "fy-ly-755",
+          "from": [
+            565,
+            57.8
+          ],
+          "to": [
+            416.9,
+            319.9
+          ],
+          "controlPoint": [
+            475.3,
+            180
+          ],
+          "label": {
+            "zh-HK": "叛軍南下",
+            "zh-CN": "叛军南下",
+            "en": "Rebel push"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 586,
+            "y": 186
+          },
+          "labelPosEn": {
+            "x": 586,
+            "y": 186
+          }
+        },
+        {
+          "id": "ca-cd-756",
+          "from": [
+            276.2,
+            335
+          ],
+          "to": [
+            66.8,
+            499.5
+          ],
+          "controlPoint": [
+            182.6,
+            431.4
+          ],
+          "label": {
+            "zh-HK": "玄宗入蜀",
+            "zh-CN": "玄宗入蜀",
+            "en": "Flee west"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 162,
+            "y": 446
+          },
+          "labelPosEn": {
+            "x": 162,
+            "y": 446
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "fanyang",
+        "luoyang",
+        "changan",
+        "suiyang",
+        "chengdu",
+        "yangzhou"
+      ],
+      "relatedFigures": [
+        "an-lushan",
+        "tang-xuanzong",
+        "zhang-xun"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "tang-survival-763",
+      "year": 763,
+      "yearLabel": {
+        "zh-HK": "763–907 年",
+        "zh-CN": "763–907 年",
+        "en": "763–907 CE"
+      },
+      "stepLabel": {
+        "zh-HK": "妥協延續百餘年",
+        "zh-CN": "妥协延续百余年",
+        "en": "763–907"
+      },
+      "balanceNote": {
+        "zh-HK": "以默認河北藩鎮換取時間，靠江淮財賦與郭子儀等忠將再延續百四十年。",
+        "zh-CN": "以默认河北藩镇换取时间，靠江淮财赋与郭子仪等忠将再延续百四十年。",
+        "en": "Compromise in Hebei plus Jiang-Huai taxes kept Tang alive 140+ years."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "為何安史後唐朝仍延續一百四十多年？",
+        "zh-CN": "为何安史后唐朝仍延续一百四十多年？",
+        "en": "How Tang survived 140+ years after An Lushan"
+      },
+      "summary": {
+        "zh-HK": "安史之亂後，唐廷一方面暫時安撫歸降叛將、默認河北割據，一方面靠郭子儀、李愬等戰將整肅局勢，更重要的是緊握江淮鹽稅與漕糧，因此仍延續至 907 年。",
+        "zh-CN": "安史之乱后，唐廷一方面暂时安抚归降叛将、默认河北割据，一方面靠郭子仪、李诉等战将整肃局势，更重要的是紧握江淮盐税与漕粮，因此仍延续至 907 年。",
+        "en": "Tang bought time by accepting autonomy for some Hebei commanders while loyal generals and intact Jiang-Huai salt/grain revenues carried the court to 907 CE."
+      },
+      "keyTakeaway": {
+        "zh-HK": "國家由盛轉衰不等於立即覆亡：財源未失與靈活妥協往往延長國祚。",
+        "zh-CN": "国家由盛转衰不等于立即覆亡：财源未失与灵活妥协往往延长国祚。",
+        "en": "Intact southeastern revenues and tactical compromise explain Tang’s long survival."
+      },
+      "ownership": {
+        "hebei-fanyang": "rebels",
+        "hedong-shanxi": "tang-court",
+        "guanzhong": "tang-court",
+        "zhongyuan": "tang-court",
+        "shu-rear": "tang-court",
+        "jianghuai": "jianghuai"
+      },
+      "arrows": [
+        {
+          "id": "yz-ca-763",
+          "from": [
+            701.7,
+            420.5
+          ],
+          "to": [
+            276.2,
+            335
+          ],
+          "controlPoint": [
+            485.4,
+            395.4
+          ],
+          "label": {
+            "zh-HK": "東南財賦續命",
+            "zh-CN": "东南财赋续命",
+            "en": "Tax lifeline"
+          },
+          "kind": "canal",
+          "labelPos": {
+            "x": 452,
+            "y": 382
+          },
+          "labelPosEn": {
+            "x": 452,
+            "y": 382
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "yangzhou",
+        "changan",
+        "taiyuan",
+        "fanyang"
+      ],
+      "relatedFigures": [
+        "guo-ziyi",
+        "li-su"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

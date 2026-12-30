@@ -64,6 +64,13 @@ const grades = {
   s2: loadGrade('s2'),
   s3: loadGrade('s3'),
 };
+const dseLessons = {
+  s4: readJson('src/data/dse/s4.json'),
+  s5: readJson('src/data/dse/s5.json'),
+  s6: readJson('src/data/dse/s6.json'),
+};
+const allJuniorFigures = new Set(['s1', 's2', 's3'].flatMap((g) => grades[g].figures.map((f) => f.id)));
+const allJuniorComics = new Set(['s1', 's2', 's3'].flatMap((g) => grades[g].comics.map((c) => c.id)));
 
 walkLocalized(curriculum, 'curriculum');
 walkLocalized(ui, 'ui');
@@ -700,6 +707,88 @@ if (
         hongkong: [114.17, 22.28],
       },
     },
+    {
+      grade: 's4',
+      file: 's4-enfeoffment-to-commanderies.json',
+      id: 's4-enfeoffment-to-commanderies',
+      topicId: 'a1',
+      alsoTopicIds: ['a2', 'a3'],
+      periodId: 's4-1',
+      baseMapId: 'china-warring-states',
+      phases: 5,
+      factions: 'zhou,hegemon,qin-han,frontier',
+      places: {
+        hao: [108.94, 34.26],
+        xianyang: [108.71, 34.33],
+        luoyang: [112.45, 34.62],
+        qufu: [116.99, 35.60],
+        linzi: [118.30, 36.82],
+        ji: [116.40, 39.90],
+        handan: [114.49, 36.61],
+        hexi: [103.83, 36.06],
+      },
+    },
+    {
+      grade: 's4',
+      file: 's4-wei-jin-north-south-shift.json',
+      id: 's4-wei-jin-north-south-shift',
+      topicId: 'a5',
+      alsoTopicIds: ['a4', 'a6'],
+      periodId: 's4-2',
+      baseMapId: 'china-warring-states',
+      phases: 5,
+      factions: 'han-court,northern-wei,eastern-jin,garrison',
+      places: {
+        changan: [108.94, 34.26],
+        luoyang: [112.45, 34.62],
+        pingcheng: [113.30, 40.08],
+        taiyuan: [112.55, 37.87],
+        jiankang: [118.79, 32.06],
+        jingzhou: [112.24, 30.33],
+        chengdu: [104.07, 30.67],
+      },
+    },
+    {
+      grade: 's4',
+      file: 's4-sui-tang-prosperity-rebellion.json',
+      id: 's4-sui-tang-prosperity-rebellion',
+      topicId: 'a7',
+      alsoTopicIds: ['a8'],
+      periodId: 's4-3',
+      baseMapId: 'china-warring-states',
+      phases: 5,
+      factions: 'sui,tang-court,rebels,jianghuai',
+      places: {
+        changan: [108.94, 34.26],
+        luoyang: [112.45, 34.62],
+        fanyang: [116.40, 39.90],
+        taiyuan: [112.55, 37.87],
+        suiyang: [115.65, 34.41],
+        yangzhou: [119.41, 32.39],
+        chengdu: [104.07, 30.67],
+      },
+    },
+    {
+      grade: 's4',
+      file: 's4-song-yuan-ming-qing-centralization.json',
+      id: 's4-song-yuan-ming-qing-centralization',
+      topicId: 'a9',
+      alsoTopicIds: ['a10', 'a11'],
+      periodId: 's4-4',
+      baseMapId: 'eurasia-silk-road',
+      phases: 5,
+      factions: 'central,province,frontier,rival',
+      places: {
+        beijing: [116.40, 39.90],
+        shenyang: [123.43, 41.80],
+        nanjing: [118.79, 32.06],
+        hangzhou: [120.15, 30.27],
+        kunming: [102.71, 25.04],
+        lhasa: [91.17, 29.65],
+        ili: [81.33, 43.92],
+        taiwan: [120.20, 23.00],
+      },
+    },
   ];
 
   function rad(deg) { return (deg * Math.PI) / 180; }
@@ -723,9 +812,10 @@ if (
 
   for (const spec of expected) {
     const grade = spec.grade ?? 's1';
-    const gTopics = new Set(grades[grade].topics.map((topic) => topic.id));
-    const gFigures = new Set(grades[grade].figures.map((figure) => figure.id));
-    const gComics = new Set(grades[grade].comics.map((comic) => comic.id));
+    const isSenior = grade === 's4' || grade === 's5' || grade === 's6';
+    const gTopics = new Set(isSenior ? dseLessons[grade].map((l) => l.code) : grades[grade].topics.map((topic) => topic.id));
+    const gFigures = isSenior ? allJuniorFigures : new Set(grades[grade].figures.map((figure) => figure.id));
+    const gComics = isSenior ? allJuniorComics : new Set(grades[grade].comics.map((comic) => comic.id));
     const sim = readJson(`src/data/${grade}/simulations/${spec.file}`);
     walkLocalized(sim, `${grade}.simulations.${spec.id}`);
     const factionIds = sim.factions.map((faction) => faction.id);
@@ -735,6 +825,16 @@ if (
     if (sim.topicId !== spec.topicId) fail(`${spec.id} topic mismatch`);
     if (sim.periodId !== spec.periodId) fail(`${spec.id} period mismatch`);
     if (!gTopics.has(sim.topicId)) fail(`${spec.id} unknown topic ${sim.topicId}`);
+    if (isSenior) {
+      const lesson = dseLessons[grade].find((l) => l.code === sim.topicId);
+      if (lesson && lesson.unit !== sim.periodId) fail(`${spec.id} senior unit mismatch ${lesson.unit} != ${sim.periodId}`);
+    }
+    for (const topicId of sim.alsoTopicIds ?? []) {
+      if (!gTopics.has(topicId)) fail(`${spec.id} unknown alsoTopicId ${topicId}`);
+    }
+    if ((sim.alsoTopicIds ?? []).join() !== (spec.alsoTopicIds ?? []).join()) {
+      fail(`${spec.id} alsoTopicIds mismatch`);
+    }
     const expectedMapId = spec.baseMapId ?? 'china-warring-states';
     if ((sim.baseMapId ?? 'china-warring-states') !== expectedMapId) fail(`${spec.id} base map mismatch`);
     const baseMap = simulationMaps[expectedMapId];
@@ -1541,6 +1641,66 @@ if (
         en: ['Third Plenum', 'WTO', 'Front Shop', 'Joint Declaration', 'Basic Law', 'One Country, Two Systems'],
       },
     },
+    {
+      file: 's4-zhou-qin-han-governance.json',
+      id: 's4-zhou-qin-han-governance',
+      grade: 's4',
+      topicId: 'a1',
+      alsoTopicIds: ['a2', 'a3'],
+      periodId: 's4-1',
+      modes: ['zhou-warring', 'qin-han-compare'],
+      requiredNodes: ['zhou-1', 'zhou-2', 'shang-yang', 'qin-rule', 'han-wu', 'outcome'],
+      phrases: {
+        'zh-HK': ['冊命', '什伍編戶', '郡縣', '外儒內法', '鹽鐵專賣'],
+        'zh-CN': ['册命', '什伍编户', '郡县', '外儒内法', '盐铁专卖'],
+        en: ['First enfeoffment', 'Second enfeoffment', 'Shang Yang', 'granary', 'monopolies'],
+      },
+    },
+    {
+      file: 's4-han-court-weijin-elites.json',
+      id: 's4-han-court-weijin-elites',
+      grade: 's4',
+      topicId: 'a4',
+      alsoTopicIds: ['a5', 'a6'],
+      periodId: 's4-2',
+      modes: ['han-power', 'weijin-elites'],
+      requiredNodes: ['regent', 'eunuch', 'warlord', 'xiaowen', 'shizu', 'hanmen'],
+      phrases: {
+        'zh-HK': ['太后臨朝', '外戚', '宦官', '189', '定姓族', '中書舍人'],
+        'zh-CN': ['太后临朝', '外戚', '宦官', '189', '定姓族', '中书舍人'],
+        en: ['Empress Dowager', 'eunuchs', '189 CE', 'Luoyang', 'lesser lineages'],
+      },
+    },
+    {
+      file: 's4-sui-tang-golden-ages-survival.json',
+      id: 's4-sui-tang-golden-ages-survival',
+      grade: 's4',
+      topicId: 'a7',
+      alsoTopicIds: ['a8'],
+      periodId: 's4-3',
+      modes: ['three-eras', 'tang-survival'],
+      requiredNodes: ['kaihuang', 'zhenguan', 'kaiyuan', 'fanyang', 'suiyang', 'jianghuai'],
+      phrases: {
+        'zh-HK': ['大索貌閱', '封駁', '節度使', '睢陽', '江淮'],
+        'zh-CN': ['大索貌阅', '封驳', '节度使', '睢阳', '江淮'],
+        en: ['Kaihuang', 'Zhenguan', 'Kaiyuan', 'Suiyang', 'Jiang-Huai'],
+      },
+    },
+    {
+      file: 's4-song-to-qing-autocracy-empire.json',
+      id: 's4-song-to-qing-autocracy-empire',
+      grade: 's4',
+      topicId: 'a9',
+      alsoTopicIds: ['a10', 'a11'],
+      periodId: 's4-4',
+      modes: ['song-yuan-central', 'ming-qing-frontier'],
+      requiredNodes: ['song-split', 'yuan-province', 'ming-cabinet', 'qing-council', 'frontier-adapt', 'central-verdict'],
+      phrases: {
+        'zh-HK': ['強幹弱枝', '行省', '票擬', '批紅', '軍機處', '改土歸流'],
+        'zh-CN': ['强干弱枝', '行省', '票拟', '批红', '军机处', '改土归流'],
+        en: ['Song', 'Yuan', 'piaoni', 'Grand Council', 'gaitu guiliu'],
+      },
+    },
   ];
 
   const activeGrades = [...new Set(expected.map((item) => item.grade ?? 's1'))];
@@ -1556,7 +1716,8 @@ if (
 
   for (const spec of expected) {
     const grade = spec.grade ?? 's1';
-    const gTopics = new Set(grades[grade].topics.map((topic) => topic.id));
+    const isSenior = grade === 's4' || grade === 's5' || grade === 's6';
+    const gTopics = new Set(isSenior ? dseLessons[grade].map((l) => l.code) : grades[grade].topics.map((topic) => topic.id));
     const diagram = readJson(`src/data/${grade}/diagrams/${spec.file}`);
     walkLocalized(diagram, `${grade}.diagrams.${spec.id}`);
     if (diagram.id !== spec.id) fail(`${spec.id} id mismatch`);

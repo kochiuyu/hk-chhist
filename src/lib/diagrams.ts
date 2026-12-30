@@ -55,6 +55,10 @@ import antiJapaneseProtractedWar from '../data/s3/diagrams/anti-japanese-protrac
 import civilWarTurningPoint from '../data/s3/diagrams/civil-war-turning-point.json';
 import prcEconomyDiplomacy194978 from '../data/s3/diagrams/prc-economy-diplomacy-1949-78.json';
 import reformOpeningHkHandover from '../data/s3/diagrams/reform-opening-hk-handover.json';
+import s4ZhouQinHanGovernance from '../data/s4/diagrams/s4-zhou-qin-han-governance.json';
+import s4HanCourtWeijinElites from '../data/s4/diagrams/s4-han-court-weijin-elites.json';
+import s4SuiTangGoldenAgesSurvival from '../data/s4/diagrams/s4-sui-tang-golden-ages-survival.json';
+import s4SongToQingAutocracyEmpire from '../data/s4/diagrams/s4-song-to-qing-autocracy-empire.json';
 import type {
   DiagramAnchor,
   DiagramEdge,
@@ -121,6 +125,10 @@ export const institutionalDiagrams: InstitutionalDiagramData[] = [
   civilWarTurningPoint as unknown as InstitutionalDiagramData,
   prcEconomyDiplomacy194978 as unknown as InstitutionalDiagramData,
   reformOpeningHkHandover as unknown as InstitutionalDiagramData,
+  s4ZhouQinHanGovernance as unknown as InstitutionalDiagramData,
+  s4HanCourtWeijinElites as unknown as InstitutionalDiagramData,
+  s4SuiTangGoldenAgesSurvival as unknown as InstitutionalDiagramData,
+  s4SongToQingAutocracyEmpire as unknown as InstitutionalDiagramData,
 ];
 
 export const diagramsById = new Map(institutionalDiagrams.map((item) => [item.id, item]));

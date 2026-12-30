@@ -36,6 +36,10 @@ import antiJapaneseWarFront from '../data/s3/simulations/anti-japanese-war-front
 import civilWarCrossStrait from '../data/s3/simulations/civil-war-cross-strait.json';
 import prcFoundingDiplomacyHk from '../data/s3/simulations/prc-founding-diplomacy-hk.json';
 import reformOpeningPrdHk from '../data/s3/simulations/reform-opening-prd-hk.json';
+import s4EnfeoffmentToCommanderies from '../data/s4/simulations/s4-enfeoffment-to-commanderies.json';
+import s4WeiJinNorthSouthShift from '../data/s4/simulations/s4-wei-jin-north-south-shift.json';
+import s4SuiTangProsperityRebellion from '../data/s4/simulations/s4-sui-tang-prosperity-rebellion.json';
+import s4SongYuanMingQingCentralization from '../data/s4/simulations/s4-song-yuan-ming-qing-centralization.json';
 import type { SimulationBaseMap, WarSimulationData } from './types';
 
 export const DEFAULT_SIMULATION_MAP_ID = 'china-warring-states';
@@ -82,15 +86,21 @@ export const warSimulations: WarSimulationData[] = [
   civilWarCrossStrait as unknown as WarSimulationData,
   prcFoundingDiplomacyHk as unknown as WarSimulationData,
   reformOpeningPrdHk as unknown as WarSimulationData,
+  s4EnfeoffmentToCommanderies as unknown as WarSimulationData,
+  s4WeiJinNorthSouthShift as unknown as WarSimulationData,
+  s4SuiTangProsperityRebellion as unknown as WarSimulationData,
+  s4SongYuanMingQingCentralization as unknown as WarSimulationData,
 ];
 
 export const simulationsById = new Map(warSimulations.map((item) => [item.id, item]));
 export const simulationsByTopic = new Map<string, WarSimulationData[]>();
 export const simulationsByPeriod = new Map<string, WarSimulationData[]>();
 for (const simulation of warSimulations) {
-  const list = simulationsByTopic.get(simulation.topicId) ?? [];
-  list.push(simulation);
-  simulationsByTopic.set(simulation.topicId, list);
+  for (const topicId of [simulation.topicId, ...(simulation.alsoTopicIds ?? [])]) {
+    const list = simulationsByTopic.get(topicId) ?? [];
+    list.push(simulation);
+    simulationsByTopic.set(topicId, list);
+  }
   const periodList = simulationsByPeriod.get(simulation.periodId) ?? [];
   periodList.push(simulation);
   simulationsByPeriod.set(simulation.periodId, periodList);

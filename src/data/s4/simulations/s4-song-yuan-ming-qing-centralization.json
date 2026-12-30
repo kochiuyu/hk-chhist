@@ -1,0 +1,1025 @@
+{
+  "id": "s4-song-yuan-ming-qing-centralization",
+  "grade": "s4",
+  "topicId": "a9",
+  "alsoTopicIds": [
+    "a10",
+    "a11"
+  ],
+  "periodId": "s4-4",
+  "baseMapId": "eurasia-silk-road",
+  "showPasses": false,
+  "homeFactionId": "central",
+  "balanceMode": "network",
+  "balanceTitle": {
+    "zh-HK": "集權與管治",
+    "zh-CN": "集权与管治",
+    "en": "Power & empire"
+  },
+  "title": {
+    "zh-HK": "宋元集權、明清決策與清初多族群管治",
+    "zh-CN": "宋元集权、明清决策与清初多族群管治",
+    "en": "Song–Qing Centralization and Multiethnic Governance"
+  },
+  "subtitle": {
+    "zh-HK": "公元 960–1759 年｜強幹弱枝、元行省漕運、票擬批紅、軍機處與因地制宜",
+    "zh-CN": "公元 960–1759 年｜强干弱枝、元行省漕运、票拟批红、军机处与因地制宜",
+    "en": "960–1759 · Song division, Yuan provinces, Cabinet, Grand Council and Qing frontiers"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，政區方塊與路線只標示相對位置與走向，並非精確古界或管轄界線。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，政区方块与路线只标示相对位置与走向，并非精确古界或管辖界线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Region zones and routes show relative extent and direction, not exact borders."
+  },
+  "openingLabel": {
+    "zh-HK": "960–1127 年",
+    "zh-CN": "960–1127 年",
+    "en": "960–1127"
+  },
+  "unifiedNote": {
+    "zh-HK": "從宋「分權防變」到元「合權統籌」、明清君主密裁及清初因地制宜，核心都是中央如何控權。",
+    "zh-CN": "从宋“分权防变”到元“合权统筹”、明清君主密裁及清初因地制宜，核心都是中央如何控权。",
+    "en": "Across Song, Yuan, Ming and Qing, central courts tried different mixes of division, consolidation and local adaptation."
+  },
+  "factions": [
+    {
+      "id": "central",
+      "name": {
+        "zh-HK": "中央政權",
+        "zh-CN": "中央政权",
+        "en": "Central court"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "province",
+      "name": {
+        "zh-HK": "行省／財源",
+        "zh-CN": "行省／财源",
+        "en": "Provinces / grain"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "frontier",
+      "name": {
+        "zh-HK": "邊疆因地制宜",
+        "zh-CN": "边疆因地制宜",
+        "en": "Frontier rule"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "rival",
+      "name": {
+        "zh-HK": "北方壓力",
+        "zh-CN": "北方压力",
+        "en": "North pressure"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "north-capital",
+      "faction": "central",
+      "annexedYear": null,
+      "d": "M498.5 171.6L693.2 148.6L714.1 250.2L501.8 275.2Z",
+      "label": {
+        "x": 568.9,
+        "y": 232.2
+      },
+      "note": {
+        "zh-HK": "元大都、明成祖後北京與清廷均以華北為中樞；雍正設軍機處處理密摺與軍國機要。",
+        "zh-CN": "元大都、明成祖后北京与清廷均以华北为中枢；雍正设军机处处理密摺与军国机要。",
+        "en": "Yuan Dadu and Ming–Qing Beijing centralized supreme decisions, culminating in Yongzheng’s Grand Council."
+      },
+      "name": {
+        "zh-HK": "中樞華北",
+        "zh-CN": "中枢华北",
+        "en": "Capital North"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "northeast-manchu",
+      "faction": "rival",
+      "annexedYear": 1644,
+      "d": "M680 84.7L760 65L782.6 143.8L696.5 164.9Z",
+      "label": {
+        "x": 715.3,
+        "y": 124.5
+      },
+      "note": {
+        "zh-HK": "滿洲八旗與盛京為清初龍興之地；入關後仍維持八旗與州縣並行的管理方式。",
+        "zh-CN": "满洲八旗与盛京为清初龙兴之地；入关后仍维持八旗与州县并行的管理方式。",
+        "en": "Manchu Eight Banners heartland around Shengjing."
+      },
+      "name": {
+        "zh-HK": "盛京東北",
+        "zh-CN": "盛京东北",
+        "en": "Northeast"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "jiangnan-coast",
+      "faction": "province",
+      "annexedYear": null,
+      "d": "M599.7 268.2L720.8 248.8L741.1 344.5L610.4 365.5Z",
+      "label": {
+        "x": 767.3,
+        "y": 331.1
+      },
+      "note": {
+        "zh-HK": "元朝由江南海運漕糧北上直沽轉送大都；明太祖亦曾在南京廢除丞相並重塑中央決策。",
+        "zh-CN": "元朝由江南海运漕粮北上直沽转送大都；明太祖亦曾在南京废除丞相并重塑中央决策。",
+        "en": "Jiangnan powered Yuan sea-grain shipping and early Ming rule in Nanjing."
+      },
+      "name": {
+        "zh-HK": "江南",
+        "zh-CN": "江南",
+        "en": "Jiangnan"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "taiwan-island",
+      "faction": "frontier",
+      "annexedYear": 1683,
+      "d": "M710.4 353.1L748.8 345.3L757.4 384.6L717.8 392.6Z",
+      "label": {
+        "x": 744.9,
+        "y": 410.8
+      },
+      "note": {
+        "zh-HK": "1683 年施琅攻取澎湖後鄭氏投降，清廷設府縣將台灣納入版圖。",
+        "zh-CN": "1683 年施琅攻取澎湖后郑氏投降，清廷设府县将台湾纳入版图。",
+        "en": "Integrated into Qing prefecture-county administration in 1683–84."
+      },
+      "name": {
+        "zh-HK": "台灣",
+        "zh-CN": "台湾",
+        "en": "Taiwan"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "southwest-yungui",
+      "faction": "province",
+      "annexedYear": 1726,
+      "d": "M477.5 300.1L602.4 292.5L615.1 407.9L478.9 416.2Z",
+      "label": {
+        "x": 547.7,
+        "y": 413.7
+      },
+      "note": {
+        "zh-HK": "雍正年間鄂爾泰在雲貴推行「改土歸流」，以可調任流官代替世襲土司，加深徵稅與司法介入。",
+        "zh-CN": "雍正年间鄂尔泰在云贵推行“改土归流”，以可调任流官代替世袭土司，加深征税与司法介入。",
+        "en": "Yongzheng expanded gaitu guiliu in Yunnan–Guizhou, replacing hereditary chiefs with rotated officials."
+      },
+      "name": {
+        "zh-HK": "雲貴土司",
+        "zh-CN": "云贵土司",
+        "en": "Yunnan–Guizhou"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "tibet-plateau",
+      "faction": "frontier",
+      "annexedYear": 1727,
+      "d": "M300.1 234.5L467.3 245.4L467.7 349.1L286.3 337.4Z",
+      "label": {
+        "x": 362.7,
+        "y": 293.8
+      },
+      "note": {
+        "zh-HK": "清廷尊崇藏傳佛教並設駐藏大臣監督政務，後實施金瓶掣籤。",
+        "zh-CN": "清廷尊崇藏传佛教并设驻藏大臣监督政务，后实施金瓶掣签。",
+        "en": "Qing oversaw Tibet through stationed ambans and later the Golden Urn."
+      },
+      "name": {
+        "zh-HK": "西藏",
+        "zh-CN": "西藏",
+        "en": "Tibet"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "xinjiang-ili",
+      "faction": "frontier",
+      "annexedYear": 1759,
+      "d": "M273.9 106.6L458.2 122.9L457.8 227.2L255.9 209.3Z",
+      "label": {
+        "x": 349.4,
+        "y": 173.7
+      },
+      "note": {
+        "zh-HK": "乾隆平定天山南北後設伊犁將軍統轄新疆軍政。",
+        "zh-CN": "乾隆平定天山南北后设伊犁将军统辖新疆军政。",
+        "en": "General of Ili oversaw military and civil affairs across Xinjiang."
+      },
+      "name": {
+        "zh-HK": "新疆伊犁",
+        "zh-CN": "新疆伊犁",
+        "en": "Xinjiang"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "mongol-steppe",
+      "faction": "rival",
+      "annexedYear": 1697,
+      "d": "M466.6 80.8L664.2 61.3L681.3 148.6L467 169.7Z",
+      "label": {
+        "x": 549.1,
+        "y": 126.5
+      },
+      "note": {
+        "zh-HK": "清初透過盟旗制與聯姻籠絡蒙古王公；爵位雖可承襲，仍須朝廷審定確認。",
+        "zh-CN": "清初通过盟旗制与联姻笼络蒙古王公；爵位虽可承袭，仍须朝廷审定确认。",
+        "en": "Mongol nobles retained hereditary titles—yet succession still required Qing confirmation."
+      },
+      "name": {
+        "zh-HK": "蒙古盟旗",
+        "zh-CN": "蒙古盟旗",
+        "en": "Mongol Leagues"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "beijing",
+      "faction": "central",
+      "name": {
+        "zh-HK": "大都／北京",
+        "zh-CN": "大都／北京",
+        "en": "Dadu / Beijing"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 648.6,
+      "y": 177.4,
+      "label": {
+        "dx": -16,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "元大都、明成祖後北京及清朝軍機處中樞。",
+        "zh-CN": "元大都、明成祖后北京及清朝军机处中枢。",
+        "en": "Supreme seat of Yuan, late Ming and Qing."
+      },
+      "territoryId": "north-capital",
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "shenyang",
+      "faction": "rival",
+      "name": {
+        "zh-HK": "盛京",
+        "zh-CN": "盛京",
+        "en": "Shengjing"
+      },
+      "lon": 123.43,
+      "lat": 41.8,
+      "x": 707,
+      "y": 143.3,
+      "label": {
+        "dx": 18,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "清軍入關前都城盛京（今瀋陽）。",
+        "zh-CN": "清军入关前都城盛京（今沈阳）。",
+        "en": "Pre-1644 Qing capital."
+      },
+      "territoryId": "northeast-manchu",
+      "phases": [
+        3
+      ]
+    },
+    {
+      "id": "nanjing",
+      "faction": "central",
+      "name": {
+        "zh-HK": "南京",
+        "zh-CN": "南京",
+        "en": "Nanjing"
+      },
+      "lon": 118.79,
+      "lat": 32.06,
+      "x": 687.1,
+      "y": 267.1,
+      "label": {
+        "dx": 18,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "明太祖定都南京並於 1380 年廢除丞相。",
+        "zh-CN": "明太祖定都南京并于 1380 年废除丞相。",
+        "en": "Early Ming capital where the chancellor was abolished."
+      },
+      "territoryId": "jiangnan-coast",
+      "phases": [
+        2
+      ]
+    },
+    {
+      "id": "hangzhou",
+      "faction": "province",
+      "name": {
+        "zh-HK": "臨安／劉家港",
+        "zh-CN": "临安／刘家港",
+        "en": "Jiangnan coast"
+      },
+      "lon": 120.15,
+      "lat": 30.27,
+      "x": 704.5,
+      "y": 286.1,
+      "label": {
+        "dx": 16,
+        "dy": -18
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "南宋臨安與元朝海運漕糧出發地一帶。",
+        "zh-CN": "南宋临安与元朝海运漕粮出发地一带。",
+        "en": "Southern Song capital & Yuan sea-grain zone."
+      },
+      "territoryId": "jiangnan-coast",
+      "phases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "kunming",
+      "faction": "frontier",
+      "name": {
+        "zh-HK": "雲貴改流",
+        "zh-CN": "云贵改流",
+        "en": "Yunnan"
+      },
+      "lon": 102.71,
+      "lat": 25.04,
+      "x": 533.5,
+      "y": 371.2,
+      "label": {
+        "dx": -16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "雍正推行改土歸流重點區域。",
+        "zh-CN": "雍正推行改土归流重点区域。",
+        "en": "Core gaitu guiliu region."
+      },
+      "territoryId": "southwest-yungui",
+      "phases": [
+        4
+      ]
+    },
+    {
+      "id": "lhasa",
+      "faction": "frontier",
+      "name": {
+        "zh-HK": "拉薩",
+        "zh-CN": "拉萨",
+        "en": "Lhasa"
+      },
+      "lon": 91.17,
+      "lat": 29.65,
+      "x": 413.5,
+      "y": 315.8,
+      "label": {
+        "dx": 16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "清設駐藏大臣並推行金瓶掣籤。",
+        "zh-CN": "清设驻藏大臣并推行金瓶掣签。",
+        "en": "Seat of the Qing amban."
+      },
+      "territoryId": "tibet-plateau",
+      "phases": [
+        4
+      ]
+    },
+    {
+      "id": "ili",
+      "faction": "frontier",
+      "name": {
+        "zh-HK": "伊犁",
+        "zh-CN": "伊犁",
+        "en": "Ili"
+      },
+      "lon": 81.33,
+      "lat": 43.92,
+      "x": 333.9,
+      "y": 137.4,
+      "label": {
+        "dx": -16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "乾隆設伊犁將軍管轄新疆軍政。",
+        "zh-CN": "乾隆设伊犁将军管辖新疆军政。",
+        "en": "Seat of the General of Ili."
+      },
+      "territoryId": "xinjiang-ili",
+      "phases": [
+        4
+      ]
+    },
+    {
+      "id": "taiwan",
+      "faction": "frontier",
+      "name": {
+        "zh-HK": "台灣",
+        "zh-CN": "台湾",
+        "en": "Taiwan"
+      },
+      "lon": 120.2,
+      "lat": 23,
+      "x": 721.8,
+      "y": 373.3,
+      "label": {
+        "dx": 16,
+        "dy": -8
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -8
+      },
+      "note": {
+        "zh-HK": "1683 年施琅平定後設府縣管治。",
+        "zh-CN": "1683 年施琅平定后设府县管治。",
+        "en": "Incorporated into Qing prefectures in 1683–84."
+      },
+      "territoryId": "taiwan-island",
+      "phases": [
+        4
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "song-division-power",
+      "year": 960,
+      "yearLabel": {
+        "zh-HK": "960–1127 年",
+        "zh-CN": "960–1127 年",
+        "en": "960–1127"
+      },
+      "stepLabel": {
+        "zh-HK": "宋分權防變",
+        "zh-CN": "宋分权防变",
+        "en": "Song splits"
+      },
+      "balanceNote": {
+        "zh-HK": "宋代分拆兵權、財權與地方政權防範兵變，但同時削弱前線應變效率。",
+        "zh-CN": "宋代分拆兵权、财权与地方政权防范兵变，但同时削弱前线应变效率。",
+        "en": "Song divides power to stop coups, trading away frontier speed."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "宋代「強幹弱枝」：分權與北防兩難",
+        "zh-CN": "宋代“强干弱枝”：分权与北防两难",
+        "en": "Song centralization: split offices vs. frontier defense"
+      },
+      "summary": {
+        "zh-HK": "趙匡胤記取五代武人專權教訓，收編禁軍並把中央行政、軍令與財政分由二府三司負責；地方則以通判牽制知州。內部兵變減少，但應對北方勢力時調度趨於繁複。",
+        "zh-CN": "赵匡胤记取五代武人专权教训，收编禁军并把中央行政、军令与财政分由二府三司负责；地方则以通判牵制知州。内部兵变减少，但应对北方势力时调度趋于繁复。",
+        "en": "To prevent Five Dynasties-style coups, Song split civil, military and fiscal offices at court and paired local prefects with controllers—stopping rebellions at the cost of slower frontier response."
+      },
+      "keyTakeaway": {
+        "zh-HK": "防範內部奪權與提升外部應變，往往難以同時做到極致。",
+        "zh-CN": "防范内部夺权与提升外部应变，往往难以同时做到极致。",
+        "en": "Splitting authority prevents coups while slowing rapid military action."
+      },
+      "ownership": {
+        "north-capital": "central",
+        "northeast-manchu": "rival",
+        "jiangnan-coast": "province",
+        "taiwan-island": "frontier",
+        "southwest-yungui": "province",
+        "tibet-plateau": "frontier",
+        "xinjiang-ili": "frontier",
+        "mongol-steppe": "rival"
+      },
+      "arrows": [
+        {
+          "id": "hz-bj-song",
+          "from": [
+            704.5,
+            286.1
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            697.9,
+            220.8
+          ],
+          "label": {
+            "zh-HK": "北防壓力",
+            "zh-CN": "北防压力",
+            "en": "North tension"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 744,
+            "y": 230
+          },
+          "labelPosEn": {
+            "x": 744,
+            "y": 230
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "hangzhou"
+      ],
+      "relatedFigures": [
+        "zhao-kuangyin",
+        "zhou-shizong"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "yuan-province-grain",
+      "year": 1282,
+      "yearLabel": {
+        "zh-HK": "1271–1368 年",
+        "zh-CN": "1271–1368 年",
+        "en": "1271–1368"
+      },
+      "stepLabel": {
+        "zh-HK": "元行省與海運",
+        "zh-CN": "元行省与海运",
+        "en": "Yuan provinces"
+      },
+      "balanceNote": {
+        "zh-HK": "元行省集中徵收錢糧軍務，但跨區漕糧由江南海運抵直沽仍須中央統籌。",
+        "zh-CN": "元行省集中征收钱粮军务，但跨区漕粮由江南海运抵直沽仍须中央统筹。",
+        "en": "Yuan consolidates provincial power yet keeps central control of grain allocation."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "元代行省統籌與江南海運漕糧",
+        "zh-CN": "元代行省统筹与江南海运漕粮",
+        "en": "Yuan Branch Secretariats and sea-borne grain"
+      },
+      "summary": {
+        "zh-HK": "與宋分權相反，元廷在地方設行中書省統管軍政與賦稅。惟行省負責境內徵集，把江南糧食經海運（如劉家港北抵直沽）送往大都並決定用途，仍由中央統一調度。",
+        "zh-CN": "与宋分权相反，元廷在地方设行中书省统管军政与赋税。惟行省负责境内征集，把江南粮食经海运（如刘家港北抵直沽）送往大都并决定用途，仍由中央统一调度。",
+        "en": "Unlike Song, Yuan grouped military and tax authority in Branch Secretariats—yet central authorities still controlled where Jiangnan’s sea-shipped grain went."
+      },
+      "keyTakeaway": {
+        "zh-HK": "比較誰負責「收取」與誰決定「用途」，比只說行省「權大」更準確。",
+        "zh-CN": "比较谁负责“收取”与谁决定“用途”，比只说行省“权大”更准确。",
+        "en": "Track who collects revenue versus who allocates it across provinces."
+      },
+      "ownership": {
+        "north-capital": "central",
+        "northeast-manchu": "central",
+        "jiangnan-coast": "province",
+        "taiwan-island": "frontier",
+        "southwest-yungui": "province",
+        "tibet-plateau": "frontier",
+        "xinjiang-ili": "frontier",
+        "mongol-steppe": "central"
+      },
+      "arrows": [
+        {
+          "id": "hz-bj-yuan",
+          "from": [
+            704.5,
+            286.1
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            706.8,
+            216.2
+          ],
+          "label": {
+            "zh-HK": "江南海運漕糧",
+            "zh-CN": "江南海运漕粮",
+            "en": "Sea grain"
+          },
+          "kind": "sea",
+          "labelPos": {
+            "x": 758,
+            "y": 224
+          },
+          "labelPosEn": {
+            "x": 758,
+            "y": 224
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "hangzhou",
+        "beijing"
+      ],
+      "relatedFigures": [
+        "kublai",
+        "yelu-chucai"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "ming-cabinet-eunuchs",
+      "year": 1421,
+      "yearLabel": {
+        "zh-HK": "1380–1644 年",
+        "zh-CN": "1380–1644 年",
+        "en": "1380–1644"
+      },
+      "stepLabel": {
+        "zh-HK": "明廢相與票擬",
+        "zh-CN": "明废相与票拟",
+        "en": "Ming Cabinet"
+      },
+      "balanceNote": {
+        "zh-HK": "廢相後奏章直達皇帝，內閣「票擬」與司禮監「批紅」皆出於皇權委託。",
+        "zh-CN": "废相后奏章直达皇帝，内阁“票拟”与司礼监“批红”皆出于皇权委托。",
+        "en": "Abolishing the chancellor leaves draft replies and red-ink approval under the throne."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "明代廢相：內閣票擬、批紅與留中",
+        "zh-CN": "明代废相：内阁票拟、批红与留中",
+        "en": "Ming abolition of chancellor: draft slips and red ink"
+      },
+      "summary": {
+        "zh-HK": "明太祖在南京廢除丞相，政務直呈皇帝。永樂遷都北京後內閣負責「票擬」（草擬答覆），但裁決須憑皇帝「批紅」；後期司禮監太監獲委託代筆，亦出現皇帝「留中不發」導致政務停頓。",
+        "zh-CN": "明太祖在南京废除丞相，政务直呈皇帝。永乐迁都北京后内阁负责“票拟”（草拟答覆），但裁决须凭皇帝“批红”；后期司礼监太监获委托代笔，亦出现皇帝“留中不发”导致政务停顿。",
+        "en": "After Hongwu abolished the chancellor (1380), Beijing’s Grand Secretariat drafted replies (piaoni) while emperors—or delegated eunuchs—issued red-ink approvals (pihong)."
+      },
+      "keyTakeaway": {
+        "zh-HK": "權力高度集中於君主時，皇帝不作決定本身亦足以令任命停擺。",
+        "zh-CN": "权力高度集中于君主时，皇帝不作决定本身亦足以令任命停摆。",
+        "en": "Concentrated power meant even imperial inaction could paralyze government."
+      },
+      "ownership": {
+        "north-capital": "central",
+        "northeast-manchu": "rival",
+        "jiangnan-coast": "central",
+        "taiwan-island": "frontier",
+        "southwest-yungui": "province",
+        "tibet-plateau": "frontier",
+        "xinjiang-ili": "frontier",
+        "mongol-steppe": "rival"
+      },
+      "arrows": [
+        {
+          "id": "nj-bj-ming",
+          "from": [
+            687.1,
+            267.1
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            686.2,
+            214.4
+          ],
+          "label": {
+            "zh-HK": "永樂北遷",
+            "zh-CN": "永乐北迁",
+            "en": "Move north"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 744,
+            "y": 224
+          },
+          "labelPosEn": {
+            "x": 744,
+            "y": 224
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "nanjing",
+        "beijing"
+      ],
+      "relatedFigures": [
+        "zhu-yuanzhang",
+        "jianwen",
+        "yongle",
+        "zhang-juzheng"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "qing-grand-council",
+      "year": 1729,
+      "yearLabel": {
+        "zh-HK": "1644–1735 年",
+        "zh-CN": "1644–1735 年",
+        "en": "1644–1735"
+      },
+      "stepLabel": {
+        "zh-HK": "清密摺軍機處",
+        "zh-CN": "清密摺军机处",
+        "en": "Grand Council"
+      },
+      "balanceNote": {
+        "zh-HK": "雍正以密摺制度直通地方，並設軍機處承旨擬辦，機密與效率大增。",
+        "zh-CN": "雍正以密摺制度直通地方，并设军机处承旨拟办，机密与效率大增。",
+        "en": "Secret memorials and the Grand Council tighten imperial speed and secrecy."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "清入關與雍正密摺、軍機處",
+        "zh-CN": "清入关与雍正密摺、军机处",
+        "en": "Qing entry, secret memorials and the Grand Council"
+      },
+      "summary": {
+        "zh-HK": "清廷由盛京入關定都北京後保留八旗與內閣，並透過密摺讓地方官直接向皇帝奏報。雍正年間因西北軍務設立軍機處，縮短文書流轉，但決策圈亦變得更窄更密。",
+        "zh-CN": "清廷由盛京入关定都北京后保留八旗与内阁，并透过密摺让地方官直接向皇帝奏报。雍正年间因西北军务设立军机处，缩短文书流转，但决策圈亦变得更窄更密。",
+        "en": "From Beijing, Qing paired secret palace memorials with Yongzheng’s Grand Council—speeding urgent decisions inside a tighter, confidential circle."
+      },
+      "keyTakeaway": {
+        "zh-HK": "決策更迅速保密，不等於朝廷擁有更公開或更能糾錯的監督機制。",
+        "zh-CN": "决策更迅速保密，不等于朝廷拥有更公开或更能纠错的监督机制。",
+        "en": "Faster, secret decision-making also narrowed oversight and debate."
+      },
+      "ownership": {
+        "north-capital": "central",
+        "northeast-manchu": "central",
+        "jiangnan-coast": "central",
+        "taiwan-island": "frontier",
+        "southwest-yungui": "province",
+        "tibet-plateau": "frontier",
+        "xinjiang-ili": "frontier",
+        "mongol-steppe": "frontier"
+      },
+      "arrows": [
+        {
+          "id": "sy-bj-qing",
+          "from": [
+            707,
+            143.3
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            686.9,
+            175.9
+          ],
+          "label": {
+            "zh-HK": "入關定都",
+            "zh-CN": "入关定都",
+            "en": "Enter 1644"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 696,
+            "y": 184
+          },
+          "labelPosEn": {
+            "x": 696,
+            "y": 184
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "shenyang",
+        "beijing"
+      ],
+      "relatedFigures": [
+        "kangxi",
+        "yongzheng",
+        "wu-sangui"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "qing-multiethnic-1759",
+      "year": 1759,
+      "yearLabel": {
+        "zh-HK": "1681–1759 年",
+        "zh-CN": "1681–1759 年",
+        "en": "1681–1759"
+      },
+      "stepLabel": {
+        "zh-HK": "因地制宜管治",
+        "zh-CN": "因地制宜管治",
+        "en": "Frontier rule"
+      },
+      "balanceNote": {
+        "zh-HK": "蒙古盟旗、西藏駐藏大臣、新疆伊犁將軍、台灣府縣與西南改土歸流並存。",
+        "zh-CN": "蒙古盟旗、西藏驻藏大臣、新疆伊犁将军、台湾府县与西南改土归流并存。",
+        "en": "Varied local forms all served central confirmation of authority."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "清初多族群帝國：因地制宜與改土歸流",
+        "zh-CN": "清初多族群帝国：因地制宜与改土归流",
+        "en": "Early Qing multiethnic empire: adaptive frontier control"
+      },
+      "summary": {
+        "zh-HK": "清廷在蒙古維持盟旗與王公爵位（承襲仍須朝廷確認），在西藏設駐藏大臣並實施金瓶掣籤，在新疆設伊犁將軍，在台灣設府縣，並在雲貴推行「改土歸流」改派流官。",
+        "zh-CN": "清廷在蒙古维持盟旗与王公爵位（承袭仍须朝廷确认），在西藏设驻藏大臣并实施金瓶掣签，在新疆设伊犁将军，在台湾设府县，并在云贵推行“改土归流”改派流官。",
+        "en": "Qing governed through varied institutions—Mongol leagues, ambans in Tibet, the General of Ili, Taiwan prefectures, and appointed officials replacing hereditary chiefs in Yunnan–Guizhou."
+      },
+      "keyTakeaway": {
+        "zh-HK": "邊疆措施形式不同，但朝廷審定地方權力來源的目標卻十分相近。",
+        "zh-CN": "边疆措施形式不同，但朝廷审定地方权力来源的目标却十分相近。",
+        "en": "Different tools shared one goal: ensuring local authority answered to Beijing."
+      },
+      "ownership": {
+        "north-capital": "central",
+        "northeast-manchu": "central",
+        "jiangnan-coast": "central",
+        "taiwan-island": "frontier",
+        "southwest-yungui": "province",
+        "tibet-plateau": "frontier",
+        "xinjiang-ili": "frontier",
+        "mongol-steppe": "frontier"
+      },
+      "arrows": [
+        {
+          "id": "bj-ili",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            333.9,
+            137.4
+          ],
+          "controlPoint": [
+            488.7,
+            177.2
+          ],
+          "label": {
+            "zh-HK": "伊犁將軍",
+            "zh-CN": "伊犁将军",
+            "en": "General of Ili"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 472,
+            "y": 150
+          },
+          "labelPosEn": {
+            "x": 472,
+            "y": 150
+          }
+        },
+        {
+          "id": "bj-lhasa",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            413.5,
+            315.8
+          ],
+          "controlPoint": [
+            540.2,
+            262.1
+          ],
+          "label": {
+            "zh-HK": "駐藏大臣",
+            "zh-CN": "驻藏大臣",
+            "en": "Tibet Amban"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 506,
+            "y": 274
+          },
+          "labelPosEn": {
+            "x": 506,
+            "y": 274
+          }
+        },
+        {
+          "id": "bj-km",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            533.5,
+            371.2
+          ],
+          "controlPoint": [
+            575.6,
+            265.1
+          ],
+          "label": {
+            "zh-HK": "改土歸流",
+            "zh-CN": "改土归流",
+            "en": "Gaitu guiliu"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 590,
+            "y": 318
+          },
+          "labelPosEn": {
+            "x": 590,
+            "y": 318
+          }
+        },
+        {
+          "id": "bj-tw",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            721.8,
+            373.3
+          ],
+          "controlPoint": [
+            662.7,
+            283.8
+          ],
+          "label": {
+            "zh-HK": "台灣府縣",
+            "zh-CN": "台湾府县",
+            "en": "Taiwan pref."
+          },
+          "kind": "sea",
+          "labelPos": {
+            "x": 760,
+            "y": 254
+          },
+          "labelPosEn": {
+            "x": 760,
+            "y": 254
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "ili",
+        "lhasa",
+        "kunming",
+        "taiwan"
+      ],
+      "relatedFigures": [
+        "kangxi",
+        "yongzheng",
+        "qianlong",
+        "shi-lang"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

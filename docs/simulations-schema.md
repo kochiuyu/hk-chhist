@@ -56,6 +56,11 @@ The interactive maps on this site and the later `video-factory` SVG/Manim render
 | `src/data/s3/simulations/prc-founding-diplomacy-hk.json` | S3 PRC: Land reform, First Five-Year Plan, Dongjiang water, Sino-Soviet split, UN 2758 and 1972 openings (1949–1978). |
 | `src/data/s3/simulations/reform-opening-prd-hk.json` | S3 PRC: 1978 reform, SEZs, “Front Shop, Back Factory”, 1984/1990/1997 HK milestones, WTO and 2018 HZMB on the Pearl River estuary map. |
 | `scripts/project-s3-simulations.mjs` | Projects all 6 S3 Modern History simulations onto the Eurasia Silk Road or Pearl River estuary maps. |
+| `src/data/s4/simulations/s4-enfeoffment-to-commanderies.json` | S4 Unit 1 (`a1`–`a3`): Zhou enfeoffments, Shang Yang reforms, Qin commanderies and Han Wu fiscal costs. |
+| `src/data/s4/simulations/s4-wei-jin-north-south-shift.json` | S4 Unit 2 (`a4`–`a6`): Han courts, 189 CE crisis, Northern Wei relocation and Southern elites. |
+| `src/data/s4/simulations/s4-sui-tang-prosperity-rebellion.json` | S4 Unit 3 (`a7`–`a8`): Kaihuang, Zhenguan, Kaiyuan, 757 Suiyang and Jiang-Huai survival. |
+| `src/data/s4/simulations/s4-song-yuan-ming-qing-centralization.json` | S4 Unit 4 (`a9`–`a11`): Song–Yuan central power, Ming–Qing decrees and Qing multiethnic governance. |
+| `scripts/project-s4-simulations.mjs` | Projects all 4 S4 HKDSE simulations onto `china-warring-states` or `eurasia-silk-road`. |
 
 Later S1/S2/S3 simulations should add another file under `src/data/s1/simulations/` (or the matching grade folder) and register it in `src/lib/simulations.ts`.
 
@@ -218,6 +223,13 @@ The Chinese Civil War and Cross-Strait Division (`civil-war`, `eurasia-silk-road
 PRC Founding, Diplomacy and Hong Kong Links (`prc-to-1978`, `eurasia-silk-road`): 北京 39.90°N, 116.40°E; 大慶方向 46.59°N, 125.10°E; 朝鮮半島 39.04°N, 125.76°E; 邊境衝突區 46.49°N, 133.85°E; 東京 35.68°N, 139.69°E; 香港 22.28°N, 114.17°E; 亞非外交方向 28.61°N, 77.21°E.
 
 Reform & Opening, the PRD and Hong Kong’s Handover (`reform-opening`, `pearl-river-estuary`): 廣州 23.13°N, 113.26°E; 東莞 23.02°N, 113.75°E; 深圳 22.54°N, 114.06°E; 珠海 22.27°N, 113.57°E; 香港 22.28°N, 114.17°E. Shantou and Xiamen SEZs lie east of the `pearl-river-estuary` crop.
+
+## S4 HKDSE simulations (`AllGradeId` + `alsoTopicIds`)
+
+- `s4-enfeoffment-to-commanderies` (`a1`, also `a2`, `a3`; `china-warring-states`): 鎬京／長安 34.26°N, 108.94°E; 咸陽 34.33°N, 108.71°E; 洛邑 34.62°N, 112.45°E; 魯曲阜 35.60°N, 116.99°E; 齊臨淄 36.82°N, 118.30°E; 燕薊城 39.90°N, 116.40°E; 趙邯鄲 36.61°N, 114.49°E; 蘭州／河西方向 36.06°N, 103.83°E.
+- `s4-wei-jin-north-south-shift` (`a5`, also `a4`, `a6`; `china-warring-states`): 長安 34.26°N, 108.94°E; 洛陽 34.62°N, 112.45°E; 平城 40.08°N, 113.30°E; 晉陽方向 37.87°N, 112.55°E; 建康 32.06°N, 118.79°E; 荊州軍鎮 30.33°N, 112.24°E; 成都 30.67°N, 104.07°E.
+- `s4-sui-tang-prosperity-rebellion` (`a7`, also `a8`; `china-warring-states`): 長安 34.26°N, 108.94°E; 洛陽 34.62°N, 112.45°E; 范陽 39.90°N, 116.40°E; 太原 37.87°N, 112.55°E; 睢陽 34.41°N, 115.65°E; 揚州／江淮 32.39°N, 119.41°E; 成都 30.67°N, 104.07°E.
+- `s4-song-yuan-ming-qing-centralization` (`a9`, also `a10`, `a11`; `eurasia-silk-road`): 大都／北京 39.90°N, 116.40°E; 盛京 41.80°N, 123.43°E; 南京 32.06°N, 118.79°E; 臨安／劉家港方向 30.27°N, 120.15°E; 雲貴改流 25.04°N, 102.71°E; 拉薩 29.65°N, 91.17°E; 伊犁 43.92°N, 81.33°E; 台灣 23.00°N, 120.20°E.
 
 Verified projected places:
 

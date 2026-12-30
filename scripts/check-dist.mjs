@@ -103,6 +103,10 @@ const simulations = [
   JSON.parse(readFileSync('src/data/s3/simulations/civil-war-cross-strait.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s3/simulations/prc-founding-diplomacy-hk.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s3/simulations/reform-opening-prd-hk.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s4/simulations/s4-enfeoffment-to-commanderies.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s4/simulations/s4-wei-jin-north-south-shift.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s4/simulations/s4-sui-tang-prosperity-rebellion.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s4/simulations/s4-song-yuan-ming-qing-centralization.json', 'utf8')),
 ];
 for (const prefix of localePrefixes) {
   const locale = prefix === 'en/' ? 'en' : prefix === 'zh-cn/' ? 'zh-CN' : 'zh-HK';
@@ -119,16 +123,22 @@ for (const prefix of localePrefixes) {
     }
   }
   for (const simulation of simulations) {
-    const route = `${prefix}${simulation.grade}/${simulation.periodId}/${simulation.topicId}/`;
-    const file = join(DIST, route, 'index.html');
-    if (!existsSync(file)) {
-      fail(`missing simulation lesson route ${BASE}/${route}`);
-      continue;
+    const topics = [simulation.topicId, ...(simulation.alsoTopicIds ?? [])];
+    const isSenior = simulation.grade === 's4' || simulation.grade === 's5' || simulation.grade === 's6';
+    for (const topicId of topics) {
+      const route = isSenior
+        ? `${prefix}studies/${simulation.grade}/${topicId}/`
+        : `${prefix}${simulation.grade}/${simulation.periodId}/${topicId}/`;
+      const file = join(DIST, route, 'index.html');
+      if (!existsSync(file)) {
+        fail(`missing simulation lesson route ${BASE}/${route}`);
+        continue;
+      }
+      const html = readFileSync(file, 'utf8');
+      if (!html.includes(`data-war-sim="${simulation.id}"`)) fail(`${file} does not embed simulation ${simulation.id}`);
+      if (!html.includes(`id="sim-${simulation.id}"`)) fail(`${file} missing simulation anchor sim-${simulation.id}`);
+      if (!html.includes('id="war-simulation"')) fail(`${file} missing war-simulation anchor`);
     }
-    const html = readFileSync(file, 'utf8');
-    if (!html.includes(`data-war-sim="${simulation.id}"`)) fail(`${file} does not embed simulation ${simulation.id}`);
-    if (!html.includes(`id="sim-${simulation.id}"`)) fail(`${file} missing simulation anchor sim-${simulation.id}`);
-    if (!html.includes('id="war-simulation"')) fail(`${file} missing war-simulation anchor`);
   }
   const diagrams = [
     JSON.parse(readFileSync('src/data/s1/diagrams/western-zhou-feudalism.json', 'utf8')),
@@ -188,6 +198,10 @@ for (const prefix of localePrefixes) {
     JSON.parse(readFileSync('src/data/s3/diagrams/civil-war-turning-point.json', 'utf8')),
     JSON.parse(readFileSync('src/data/s3/diagrams/prc-economy-diplomacy-1949-78.json', 'utf8')),
     JSON.parse(readFileSync('src/data/s3/diagrams/reform-opening-hk-handover.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s4/diagrams/s4-zhou-qin-han-governance.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s4/diagrams/s4-han-court-weijin-elites.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s4/diagrams/s4-sui-tang-golden-ages-survival.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s4/diagrams/s4-song-to-qing-autocracy-empire.json', 'utf8')),
   ];
   const diagramHub = join(DIST, `${prefix}diagrams/index.html`);
   if (existsSync(diagramHub)) {
@@ -199,9 +213,12 @@ for (const prefix of localePrefixes) {
   }
   for (const diagram of diagrams) {
     const topics = [diagram.topicId, ...(diagram.alsoTopicIds ?? [])];
+    const isSenior = diagram.grade === 's4' || diagram.grade === 's5' || diagram.grade === 's6';
     for (const topicId of topics) {
       const periodId = topicId === 'wei-jin-culture' ? 'three-kingdoms-jin-nb' : diagram.periodId;
-      const route = `${prefix}${diagram.grade}/${periodId}/${topicId}/`;
+      const route = isSenior
+        ? `${prefix}studies/${diagram.grade}/${topicId}/`
+        : `${prefix}${diagram.grade}/${periodId}/${topicId}/`;
       const file = join(DIST, route, 'index.html');
       if (!existsSync(file)) {
         fail(`missing diagram lesson route ${BASE}/${route}`);

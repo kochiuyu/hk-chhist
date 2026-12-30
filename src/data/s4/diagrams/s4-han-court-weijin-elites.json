@@ -1,0 +1,216 @@
+{
+  "id": "s4-han-court-weijin-elites",
+  "grade": "s4",
+  "topicId": "a4",
+  "alsoTopicIds": ["a5", "a6"],
+  "periodId": "s4-2",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "中四單元二比較示意",
+    "zh-CN": "中四单元二比较示意",
+    "en": "S4 Unit 2 comparison"
+  },
+  "title": {
+    "zh-HK": "兩漢戚宦失控、北魏改革與南朝士族寒門圖",
+    "zh-CN": "两汉戚宦失控、北魏改革与南朝士族寒门图",
+    "en": "Han Court Factions, Northern Wei Reform and Southern Elites"
+  },
+  "subtitle": {
+    "zh-HK": "看名義授權、宮廷同意與實控軍權如何分離，並比較北魏定姓族與南朝中書舍人的雙重影響。",
+    "zh-CN": "看名义授权、宫廷同意与实控军权如何分离，并比较北魏定姓族与南朝中书舍人的双重影响。",
+    "en": "Trace how formal orders, consent and troops diverged in 189 CE, then compare Northern Wei ranking and Southern clerks."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按高中中四課程（a4–a6）整理權力三角與門第變遷，屬教學示意。",
+    "zh-CN": "此图按高中中四课程（a4–a6）整理权力三角与门第变迁，属教学示意。",
+    "en": "This teaching schematic summarises the core arguments in S4 lessons a4–a6."
+  },
+  "nodes": [
+    {
+      "id": "regent",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 36, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "太后臨朝與外戚", "zh-CN": "太后临朝与外戚", "en": "Empress Dowager & consorts" },
+      "sublabel": { "zh-HK": "霍光輔政 · 王莽代漢", "zh-CN": "霍光辅政 · 王莽代汉", "en": "Huo Guang · Wang Mang" },
+      "note": {
+        "zh-HK": "幼主即位讓太后與外戚掌握輔政空間。西漢外戚在缺乏內廷反制下逐步集權，最終出現王莽代漢。",
+        "zh-CN": "幼主即位让太后与外戚掌握辅政空间。西汉外戚在缺乏内廷反制下逐步集权，最终出现王莽代汉。",
+        "en": "Child emperors gave dowagers and maternal kin regency power; in Western Han, unchecked power enabled Wang Mang’s takeover."
+      }
+    },
+    {
+      "id": "eunuch",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 342, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "東漢宦官近侍", "zh-CN": "东汉宦官近侍", "en": "Eastern Han eunuchs" },
+      "sublabel": { "zh-HK": "皇帝反制外戚 · 壟斷傳令", "zh-CN": "皇帝反制外戚 · 垄断传令", "en": "counter regents · control decrees" },
+      "note": {
+        "zh-HK": "東漢皇帝長成後依靠貼身宦官奪回權力，形成外戚與宦官交替專權，削弱外朝公信力。",
+        "zh-CN": "东汉皇帝长成后依靠贴身宦官夺回权力，形成外戚与宦官交替专权，削弱外朝公信力。",
+        "en": "Coming of age, Eastern Han emperors leaned on eunuchs against consorts—creating alternating court monopolies."
+      }
+    },
+    {
+      "id": "warlord",
+      "kind": "card",
+      "tone": "ink",
+      "x": 648, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "189 年外軍奪權", "zh-CN": "189 年外军夺权", "en": "189 CE outside armies" },
+      "sublabel": { "zh-HK": "何進召兵 · 董卓廢立", "zh-CN": "何进召兵 · 董卓废立", "en": "He Jin calls troops · Dong Zhuo" },
+      "note": {
+        "zh-HK": "189 年大將軍何進欲誅宦官卻受制何太后，納袁紹建議召外軍施壓，反遭先殺並令董卓接管軍隊廢立皇帝。",
+        "zh-CN": "189 年大将军何进欲诛宦官却受制何太后，纳袁绍建议召外军施压，反遭先杀并令董卓接管军队废立皇帝。",
+        "en": "When He Jin called outside troops on Yuan Shao’s advice, eunuchs killed him—letting Dong Zhuo seize the army and enthrone Xian."
+      }
+    },
+    {
+      "id": "xiaowen",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 36, "y": 212, "w": 276, "h": 116,
+      "label": { "zh-HK": "北魏：遷都洛陽定姓族", "zh-CN": "北魏：迁都洛阳定姓族", "en": "Northern Wei: Luoyang move" },
+      "sublabel": { "zh-HK": "三長均田 · 改姓通婚 · 北鎮受抑", "zh-CN": "三长均田 · 改姓通婚 · 北镇受抑", "en": "ranks merge elites · troops sidelined" },
+      "note": {
+        "zh-HK": "馮太后先建三長均田穩財稅；孝文帝 494 年遷都洛陽改姓定姓族，讓鮮卑勳貴與中原大姓通婚，但低階北鎮軍戶更難擠入高門。",
+        "zh-CN": "冯太后先建三长均田稳财税；孝文帝 494 年迁都洛阳改姓定姓族，让鲜卑勋贵与中原大姓通婚，但低阶北镇军户更难挤入高门。",
+        "en": "After fiscal reforms, Xiaowen moved to Luoyang (494) and ranked Xianbei nobles with top Han clans—fusing elites while alienating northern soldiers."
+      }
+    },
+    {
+      "id": "shizu",
+      "kind": "card",
+      "tone": "jade",
+      "x": 342, "y": 212, "w": 276, "h": 116,
+      "label": { "zh-HK": "東晉門閥士族", "zh-CN": "东晋门阀士族", "en": "Eastern Jin great families" },
+      "sublabel": { "zh-HK": "九品中正 · 婚宦網絡 · 荊州制衡", "zh-CN": "九品中正 · 婚宦网络 · 荆州制衡", "en": "pedigree · offices · Jingzhou check" },
+      "note": {
+        "zh-HK": "東晉建康依賴王導等士族協調南北大姓，九品中正與聯姻令高門世代居要職，上游荊州軍鎮亦牽制朝廷。",
+        "zh-CN": "东晋建康依赖王导等士族协调南北大姓，九品中正与联姻令高门世代居要职，上游荆州军镇亦牵制朝廷。",
+        "en": "Nine-rank assessments and marriage ties sustained aristocratic dominance alongside upriver Jingzhou military commands."
+      }
+    },
+    {
+      "id": "hanmen",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 648, "y": 212, "w": 276, "h": 116,
+      "label": { "zh-HK": "南朝寒門中書舍人", "zh-CN": "南朝寒门中书舍人", "en": "Southern lesser lineages" },
+      "sublabel": { "zh-HK": "劉裕軍功代晉 · 繞過高門擬詔", "zh-CN": "刘裕军功代晋 · 绕过高门拟诏", "en": "draft decrees · prestige lingers" },
+      "note": {
+        "zh-HK": "劉裕以軍功取代東晉後，南朝君主起用寒門中書舍人經手機要詔令以防大族專權；惟高門社會聲望猶存，也衍生近臣壟斷消息之弊。",
+        "zh-CN": "刘裕以军功取代东晋后，南朝君主起用寒门中书舍人经手机要诏令以防大族专权；惟高门社会声望犹存，也衍生近臣垄断消息之弊。",
+        "en": "Emperors used lesser-lineage secretaries to bypass great families on confidential decrees—though noble prestige endured and clerks gained new leverage."
+      }
+    },
+    {
+      "id": "verdict",
+      "kind": "band",
+      "tone": "ink",
+      "x": 96, "y": 416, "w": 768, "h": 92,
+      "label": { "zh-HK": "權力名義與實控力脫節，族群融合不等於階層流動", "zh-CN": "权力名义与实控力脱节，族群融合不等于阶层流动", "en": "Formal authority diverged from real command; ethnic fusion kept class walls" },
+      "sublabel": { "zh-HK": "傳令、同意、帶兵是三種力量；寒門掌機要亦不等於士族徹底沒落", "zh-CN": "传令、同意、带兵是三种力量；寒门掌机要亦不等于士族彻底没落", "en": "Orders, consent and troops act separately; empowered clerks did not instantly erase elite prestige" },
+      "note": {
+        "zh-HK": "中四論述宜區分「政治實權」與「社會門第」，並分析改革怎樣同時製造融合與新的排斥。",
+        "zh-CN": "中四论述宜区分“政治实权”与“社会门第”，并分析改革怎样同时制造融合与新的排斥。",
+        "en": "Strong S4 essays separate political clout from social prestige and weigh who each reform elevated versus sidelined."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-reg-eun", "from": "regent", "to": "eunuch", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-eun-war", "from": "eunuch", "to": "warlord", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-reg-ver", "from": "warlord", "to": "verdict", "route": "orthogonal", "style": "dashed", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 },
+    { "id": "e-shi-han", "from": "shizu", "to": "hanmen", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-xw-ver", "from": "xiaowen", "to": "verdict", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 },
+    { "id": "e-shi-ver", "from": "shizu", "to": "verdict", "route": "straight", "style": "dashed", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "e-han-ver", "from": "hanmen", "to": "verdict", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 }
+  ],
+  "modes": [
+    {
+      "id": "han-power",
+      "label": { "zh-HK": "兩漢戚宦與外軍", "zh-CN": "两汉戚宦与外军", "en": "Han court factions" },
+      "steps": [
+        {
+          "id": "s-alt",
+          "label": { "zh-HK": "1. 外戚與宦官交替", "zh-CN": "1. 外戚与宦官交替", "en": "1. Alternating cliques" },
+          "summary": {
+            "zh-HK": "幼主即位提供外戚臨朝機會；東漢皇帝借宦官反制，兩派輪流壟斷宮廷通道。",
+            "zh-CN": "幼主即位提供外戚临朝机会；东汉皇帝借宦官反制，两派轮流垄断宫廷通道。",
+            "en": "Minor emperors opened space for consort regents; Eastern Han countered with eunuchs, producing alternating cliques."
+          },
+          "takeaway": {
+            "zh-HK": "幼主是導火線，卻不能解釋為何西漢走向代漢而東漢招致外軍。",
+            "zh-CN": "幼主是导火线，却不能解释为何西汉走向代汉而东汉招致外军。",
+            "en": "Minor successions began both crises—yet institutional checks shaped their different ends."
+          },
+          "visibleNodes": ["regent", "eunuch", "warlord", "verdict"],
+          "highlightNodes": ["regent", "eunuch"],
+          "visibleEdges": ["e-reg-eun", "e-eun-war", "e-reg-ver"],
+          "highlightEdges": ["e-reg-eun"]
+        },
+        {
+          "id": "s-189",
+          "label": { "zh-HK": "2. 189 年召外軍失控", "zh-CN": "2. 189 年召外军失控", "en": "2. 189 CE army takeover" },
+          "summary": {
+            "zh-HK": "何進掌大將軍銜仍須取得太后同意，召外軍施壓反讓董卓憑實控軍隊廢立皇帝。",
+            "zh-CN": "何进掌大将军衔仍须取得太后同意，召外军施压反让董卓凭实控军队废立皇帝。",
+            "en": "Calling outside troops broke the court barrier and let Dong Zhuo replace emperors by armed force."
+          },
+          "takeaway": {
+            "zh-HK": "區分傳令、太后同意與帶兵忠誠，才看懂 189 年命令為何失效。",
+            "zh-CN": "区分传令、太后同意与带兵忠诚，才看懂 189 年命令为何失效。",
+            "en": "Three powers—orders, consent and troops—explain why formal rank failed in 189 CE."
+          },
+          "visibleNodes": ["regent", "eunuch", "warlord", "verdict"],
+          "highlightNodes": ["warlord", "verdict"],
+          "visibleEdges": ["e-reg-eun", "e-eun-war", "e-reg-ver"],
+          "highlightEdges": ["e-eun-war", "e-reg-ver"]
+        }
+      ]
+    },
+    {
+      "id": "weijin-elites",
+      "label": { "zh-HK": "北魏改革與南朝寒門", "zh-CN": "北魏改革与南朝寒门", "en": "Wei & Southern elites" },
+      "steps": [
+        {
+          "id": "s-wei",
+          "label": { "zh-HK": "1. 孝文帝定姓族兩面", "zh-CN": "1. 孝文帝定姓族两面", "en": "1. Wei surname hierarchy" },
+          "summary": {
+            "zh-HK": "遷都洛陽後鮮卑勳貴與中原大姓通婚，但改姓依舊按門第配婚，低階軍戶被邊緣化。",
+            "zh-CN": "迁都洛阳后鲜卑勋贵与中原大姓通婚，但改姓依旧按门第配婚，低阶军户被边缘化。",
+            "en": "Merging noble lineages deepened elite integration while keeping rank barriers rigid for garrison soldiers."
+          },
+          "takeaway": {
+            "zh-HK": "族群界線變淡，不等於社會階層界線也同時消失。",
+            "zh-CN": "族群界线变淡，不等于社会阶层界线也同时消失。",
+            "en": "Fading ethnic lines did not dismantle class hierarchies."
+          },
+          "visibleNodes": ["xiaowen", "shizu", "hanmen", "verdict"],
+          "highlightNodes": ["xiaowen"],
+          "visibleEdges": ["e-shi-han", "e-xw-ver", "e-shi-ver", "e-han-ver"],
+          "highlightEdges": ["e-xw-ver"]
+        },
+        {
+          "id": "s-south",
+          "label": { "zh-HK": "2. 士族與中書舍人", "zh-CN": "2. 士族与中书舍人", "en": "2. Shizu vs. Hanmen" },
+          "summary": {
+            "zh-HK": "南朝君主重用寒門中書舍人經手詔令以繞過高門，但士族社會聲望猶在，且新近臣也易壟斷消息。",
+            "zh-CN": "南朝君主重用寒门中书舍人经手诏令以绕过高门，但士族社会声望犹在，且新近臣也易垄断消息。",
+            "en": "Empowered secretaries shifted decree drafting away from great families without erasing elite social status."
+          },
+          "takeaway": {
+            "zh-HK": "寒門掌機要反映皇權制衡需要，不可簡單等同士族完全沒落。",
+            "zh-CN": "寒门掌机要反映皇权制衡需要，不可简单等同士族完全没落。",
+            "en": "Distinguish royal use of clerks from total aristocratic collapse."
+          },
+          "visibleNodes": ["xiaowen", "shizu", "hanmen", "verdict"],
+          "highlightNodes": ["shizu", "hanmen"],
+          "visibleEdges": ["e-shi-han", "e-xw-ver", "e-shi-ver", "e-han-ver"],
+          "highlightEdges": ["e-shi-han", "e-han-ver"]
+        }
+      ]
+    }
+  ]
+}

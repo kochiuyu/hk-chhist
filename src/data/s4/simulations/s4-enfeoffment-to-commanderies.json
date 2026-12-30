@@ -1,0 +1,914 @@
+{
+  "id": "s4-enfeoffment-to-commanderies",
+  "grade": "s4",
+  "topicId": "a1",
+  "alsoTopicIds": [
+    "a2",
+    "a3"
+  ],
+  "periodId": "s4-1",
+  "baseMapId": "china-warring-states",
+  "showPasses": false,
+  "homeFactionId": "zhou",
+  "balanceMode": "conflict",
+  "balanceTitle": {
+    "zh-HK": "統治模式演變",
+    "zh-CN": "统治模式演变",
+    "en": "Governing mode"
+  },
+  "title": {
+    "zh-HK": "從兩次分封到秦漢郡縣集權",
+    "zh-CN": "从两次分封到秦汉郡县集权",
+    "en": "From Zhou Enfeoffment to Qin–Han Commanderies"
+  },
+  "subtitle": {
+    "zh-HK": "公元前 1046–前 87 年｜西周冊命、春秋戰國變法、秦動員體制與漢武帝經費",
+    "zh-CN": "公元前 1046–前 87 年｜西周册命、春秋战国变法、秦动员体制与汉武帝经费",
+    "en": "1046–87 BCE · Enfeoffment, Shang Yang reforms, Qin mobilisation and Han Wu"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，政區方塊與路線只標示相對位置與走向，並非精確古界或軍線。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，政区方块与路线只标示相对位置与走向，并非精确古界或军线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Region zones and routes show relative positions and directions, not exact ancient borders."
+  },
+  "openingLabel": {
+    "zh-HK": "前 1046–前 1040 年",
+    "zh-CN": "前 1046–前 1040 年",
+    "en": "1046–1040 BCE"
+  },
+  "unifiedNote": {
+    "zh-HK": "從靠血緣與冊命維持的分封，演變為靠編戶、量器、文書與郡縣官員運作的中央集權。",
+    "zh-CN": "从靠血缘与册命维持的分封，演变为靠编户、量器、文书与郡县官员运作的中央集权。",
+    "en": "Rule shifted from kinship-based enfeoffment to centralized commanderies built on registration, standards and documents."
+  },
+  "factions": [
+    {
+      "id": "zhou",
+      "name": {
+        "zh-HK": "西周王室",
+        "zh-CN": "西周王室",
+        "en": "Zhou court"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "hegemon",
+      "name": {
+        "zh-HK": "諸侯／霸主",
+        "zh-CN": "诸侯／霸主",
+        "en": "Lords / hegemons"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "qin-han",
+      "name": {
+        "zh-HK": "秦／漢中央",
+        "zh-CN": "秦／汉中央",
+        "en": "Qin / Han state"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "frontier",
+      "name": {
+        "zh-HK": "邊防／經費",
+        "zh-CN": "边防／经费",
+        "en": "Frontier / cost"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "west-qin",
+      "faction": "zhou",
+      "annexedYear": null,
+      "d": "M28.2 104.3L346.9 123.4L340.6 448L-4.5 427.3Z",
+      "label": {
+        "x": 169.6,
+        "y": 411.7
+      },
+      "note": {
+        "zh-HK": "關中為西周王畿與秦漢起家核心。商鞅變法在此推行什伍編戶、分戶與統一度量衡，形成高效率動員體制。",
+        "zh-CN": "关中为西周王畿与秦汉起家核心。商鞅变法在此推行什伍编户、分户与统一度量衡，形成高效率动员体制。",
+        "en": "Guanzhong anchored Zhou royal lands and later Qin’s Shang Yang reforms—household registers, small-family incentives and uniform measures."
+      },
+      "name": {
+        "zh-HK": "關中王畿／秦",
+        "zh-CN": "关中王畿／秦",
+        "en": "Guanzhong"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "central-zhou",
+      "faction": "zhou",
+      "annexedYear": null,
+      "d": "M346.9 123.4L536.9 122.5L546.3 447L340.6 448Z",
+      "label": {
+        "x": 442.2,
+        "y": 188
+      },
+      "note": {
+        "zh-HK": "第二次分封營建洛邑作東方據點，用以監控殷遺民與東方諸侯；東遷後王權衰落，中原成為爭霸主戰場。",
+        "zh-CN": "第二次分封营建洛邑作东方据点，用以监控殷遗民与东方诸侯；东迁后王权衰落，中原成为争霸主战场。",
+        "en": "Luoyi served as Zhou’s eastern pivot to supervise Shang remnants; after 770 BCE the Central Plains turned into a contested arena."
+      },
+      "name": {
+        "zh-HK": "中原洛邑",
+        "zh-CN": "中原洛邑",
+        "en": "Central Plains"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "north-yan",
+      "faction": "zhou",
+      "annexedYear": null,
+      "d": "M349.5 -13.6L745.3 -26.7L756.4 102.6L536.7 115.2L347 116.1Z",
+      "label": {
+        "x": 662.7,
+        "y": 62.8
+      },
+      "note": {
+        "zh-HK": "召公封燕於北方薊城，形成跨族群邊防與交往據點。",
+        "zh-CN": "召公封燕于北方蓟城，形成跨族群边防与交往据点。",
+        "en": "Yan at Ji anchored Zhou’s northern frontier and cross-community contact."
+      },
+      "name": {
+        "zh-HK": "燕薊北防",
+        "zh-CN": "燕蓟北防",
+        "en": "Yan / North"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "east-qilu",
+      "faction": "zhou",
+      "annexedYear": null,
+      "d": "M536.9 122.5L779.7 107.9L809.2 431.2L546.3 447Z",
+      "label": {
+        "x": 709.9,
+        "y": 251.7
+      },
+      "note": {
+        "zh-HK": "齊（臨淄）與魯（曲阜）是第二次分封的重要東方封國，分別結合當地禮俗與工商業發展。",
+        "zh-CN": "齐（临淄）与鲁（曲阜）是第二次分封的重要东方封国，分别结合当地礼俗与工商业发展。",
+        "en": "Qi (Linzi) and Lu (Qufu) anchored Zhou authority in the east through local adaptation and ritual."
+      },
+      "name": {
+        "zh-HK": "東方齊魯",
+        "zh-CN": "东方齐鲁",
+        "en": "Qi & Lu"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "south-chu",
+      "faction": "hegemon",
+      "annexedYear": null,
+      "d": "M-5.2 434.6L340.4 455.4L546.6 454.4L809.9 438.6L828.9 646.3L-26.2 642.1Z",
+      "label": {
+        "x": 473.5,
+        "y": 556.7
+      },
+      "note": {
+        "zh-HK": "南方楚國在春秋戰國崛起，促使中原諸侯加強動員與養士競爭。",
+        "zh-CN": "南方楚国在春秋战国崛起，促使中原诸侯加强动员与养士竞争。",
+        "en": "Chu’s rise south of the Huai intensified interstate competition, reforms and patronage of thinkers."
+      },
+      "name": {
+        "zh-HK": "南方楚系",
+        "zh-CN": "南方楚系",
+        "en": "South / Chu"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "hao",
+      "faction": "zhou",
+      "name": {
+        "zh-HK": "鎬京／長安",
+        "zh-CN": "镐京／长安",
+        "en": "Hao / Chang’an"
+      },
+      "lon": 108.94,
+      "lat": 34.26,
+      "x": 276.2,
+      "y": 335,
+      "label": {
+        "dx": -16,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "西周王都鎬京及漢代都城長安所在。",
+        "zh-CN": "西周王都镐京及汉代都城长安所在。",
+        "en": "Western Zhou capital Hao and later Han capital Chang’an."
+      },
+      "territoryId": "west-qin",
+      "phases": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "xianyang",
+      "faction": "qin-han",
+      "name": {
+        "zh-HK": "咸陽",
+        "zh-CN": "咸阳",
+        "en": "Xianyang"
+      },
+      "lon": 108.71,
+      "lat": 34.33,
+      "x": 267.1,
+      "y": 331.2,
+      "label": {
+        "dx": -16,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "商鞅變法與秦帝國中央政務中樞。",
+        "zh-CN": "商鞅变法与秦帝国中央政务中枢。",
+        "en": "Administrative centre of Shang Yang’s Qin and the Qin Empire."
+      },
+      "territoryId": "west-qin",
+      "phases": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "luoyang",
+      "faction": "zhou",
+      "name": {
+        "zh-HK": "洛邑",
+        "zh-CN": "洛邑",
+        "en": "Luoyi"
+      },
+      "lon": 112.45,
+      "lat": 34.62,
+      "x": 416.9,
+      "y": 319.9,
+      "label": {
+        "dx": 18,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "周公營建東方據點；東遷後王權式微。",
+        "zh-CN": "周公营建东方据点；东迁后王权式微。",
+        "en": "Eastern base built by the Duke of Zhou."
+      },
+      "territoryId": "central-zhou",
+      "phases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "qufu",
+      "faction": "hegemon",
+      "name": {
+        "zh-HK": "魯曲阜",
+        "zh-CN": "鲁曲阜",
+        "en": "Qufu"
+      },
+      "lon": 116.99,
+      "lat": 35.6,
+      "x": 596,
+      "y": 268,
+      "label": {
+        "dx": 16,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "周公長子伯禽就封於魯。",
+        "zh-CN": "周公长子伯禽就封于鲁。",
+        "en": "Seat of the state of Lu."
+      },
+      "territoryId": "east-qilu",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "linzi",
+      "faction": "hegemon",
+      "name": {
+        "zh-HK": "齊臨淄",
+        "zh-CN": "齐临淄",
+        "en": "Linzi"
+      },
+      "lon": 118.3,
+      "lat": 36.82,
+      "x": 644.3,
+      "y": 205.5,
+      "label": {
+        "dx": 16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "齊國都城；齊桓公「尊王攘夷」稱霸。",
+        "zh-CN": "齐国都城；齐桓公“尊王攘夷”称霸。",
+        "en": "Capital of Qi, pivot of Duke Huan’s hegemony."
+      },
+      "territoryId": "east-qilu",
+      "phases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "ji",
+      "faction": "zhou",
+      "name": {
+        "zh-HK": "燕薊城",
+        "zh-CN": "燕蓟城",
+        "en": "Ji (Yan)"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 565,
+      "y": 57.8,
+      "label": {
+        "dx": -16,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "召公封燕，鎮守北疆並與周邊族群交往。",
+        "zh-CN": "召公封燕，镇守北疆并与周边族群交往。",
+        "en": "Northern Zhou outpost of Yan."
+      },
+      "territoryId": "north-yan",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "handan",
+      "faction": "hegemon",
+      "name": {
+        "zh-HK": "趙邯鄲",
+        "zh-CN": "赵邯郸",
+        "en": "Handan"
+      },
+      "lon": 114.49,
+      "lat": 36.61,
+      "x": 496.5,
+      "y": 221.3,
+      "label": {
+        "dx": 16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "戰國趙都，見證總體戰與士人流動。",
+        "zh-CN": "战国赵都，见证总体战与士人流动。",
+        "en": "Zhao capital in the Warring States rivalry."
+      },
+      "territoryId": "central-zhou",
+      "phases": [
+        2
+      ]
+    },
+    {
+      "id": "hexi",
+      "faction": "frontier",
+      "name": {
+        "zh-HK": "蘭州／河西方向",
+        "zh-CN": "兰州／河西方向",
+        "en": "Hexi frontier"
+      },
+      "lon": 103.83,
+      "lat": 36.06,
+      "x": 79.3,
+      "y": 234.4,
+      "label": {
+        "dx": 18,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "漢武帝北伐匈奴與經略河西，軍費高昂促使鹽鐵與均輸財政改革。",
+        "zh-CN": "汉武帝北伐匈奴与经略河西，军费高昂促使盐铁与均输财政改革。",
+        "en": "Costly campaigns westward drove Emperor Wu’s salt-iron monopolies and equalization policy."
+      },
+      "territoryId": "west-qin",
+      "phases": [
+        4
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "two-enfeoffments",
+      "year": -1042,
+      "yearLabel": {
+        "zh-HK": "前 1046–前 1040 年",
+        "zh-CN": "前 1046–前 1040 年",
+        "en": "1046–1040 BCE"
+      },
+      "stepLabel": {
+        "zh-HK": "西周兩次分封",
+        "zh-CN": "西周两次分封",
+        "en": "2 Enfeoffments"
+      },
+      "balanceNote": {
+        "zh-HK": "第一次封功臣與商後穩定局勢；第二次營建洛邑並東封齊魯燕監控東方。",
+        "zh-CN": "第一次封功臣与商后稳定局势；第二次营建洛邑并东封齐鲁燕监控东方。",
+        "en": "Round 1 stabilized conquest; Round 2 planted Luoyi, Qi, Lu and Yan."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "西周兩次分封與冊命青銅器",
+        "zh-CN": "西周两次分封与册命青铜器",
+        "en": "Two rounds of Zhou enfeoffment & bronze mandates"
+      },
+      "summary": {
+        "zh-HK": "武王克商後行第一次分封安撫功臣與殷後；周公東征後行第二次分封，營建洛邑並把親族與功臣封往齊、魯、燕。金文「冊命」保存王室任命與家族記憶，但賞賜禮器不等同分封土地。",
+        "zh-CN": "武王克商后行第一次分封安抚功臣与殷后；周公东征后行第二次分封，营建洛邑并把亲族与功臣封往齐、鲁、燕。金文“册命”保存王室任命与家族记忆，但赏赐礼器不等同分封土地。",
+        "en": "After Wu’s initial settlements, the Duke of Zhou led a second round planting Luoyi, Qi, Lu and Yan to supervise eastern communities. Bronze appointment inscriptions record mandates, though gifting vessels did not always equal granting land."
+      },
+      "keyTakeaway": {
+        "zh-HK": "比較兩次分封須分清「安撫穩局」與「東向駐防」的目的差異。",
+        "zh-CN": "比较两次分封须分清“安抚稳局”与“东向驻防”的目的差异。",
+        "en": "Distinguish initial pacification from the second round’s eastern garrisoning."
+      },
+      "ownership": {
+        "west-qin": "zhou",
+        "central-zhou": "zhou",
+        "north-yan": "zhou",
+        "east-qilu": "zhou",
+        "south-chu": "hegemon"
+      },
+      "arrows": [
+        {
+          "id": "hao-luo",
+          "from": [
+            276.2,
+            335
+          ],
+          "to": [
+            416.9,
+            319.9
+          ],
+          "controlPoint": [
+            344.6,
+            309.6
+          ],
+          "label": {
+            "zh-HK": "營建洛邑",
+            "zh-CN": "营建洛邑",
+            "en": "To Luoyi"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 350,
+            "y": 292
+          },
+          "labelPosEn": {
+            "x": 350,
+            "y": 292
+          }
+        },
+        {
+          "id": "luo-linzi",
+          "from": [
+            416.9,
+            319.9
+          ],
+          "to": [
+            644.3,
+            205.5
+          ],
+          "controlPoint": [
+            521.6,
+            244.8
+          ],
+          "label": {
+            "zh-HK": "東封齊魯",
+            "zh-CN": "东封齐鲁",
+            "en": "Qi & Lu"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 520,
+            "y": 256
+          },
+          "labelPosEn": {
+            "x": 520,
+            "y": 256
+          }
+        },
+        {
+          "id": "luo-ji",
+          "from": [
+            416.9,
+            319.9
+          ],
+          "to": [
+            565,
+            57.8
+          ],
+          "controlPoint": [
+            471.8,
+            178
+          ],
+          "label": {
+            "zh-HK": "北封燕國",
+            "zh-CN": "北封燕国",
+            "en": "Yan north"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 500,
+            "y": 120
+          },
+          "labelPosEn": {
+            "x": 500,
+            "y": 120
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "hao",
+        "luoyang",
+        "qufu",
+        "linzi",
+        "ji"
+      ],
+      "relatedFigures": [
+        "king-wu-zhou",
+        "duke-of-zhou",
+        "king-cheng-zhou"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "spring-autumn-hegemony",
+      "year": -651,
+      "yearLabel": {
+        "zh-HK": "前 685–前 476 年",
+        "zh-CN": "前 685–前 476 年",
+        "en": "685–476 BCE"
+      },
+      "stepLabel": {
+        "zh-HK": "春秋霸政",
+        "zh-CN": "春秋霸政",
+        "en": "Hegemony"
+      },
+      "balanceNote": {
+        "zh-HK": "周王室東遷後號召力下降，齊桓公等霸主以會盟代王室維持秩序。",
+        "zh-CN": "周王室东迁后号召力下降，齐桓公等霸主以会盟代王室维持秩序。",
+        "en": "Hegemons convene leagues in place of weakened Zhou kings."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "王權與霸權：春秋會盟的局限",
+        "zh-CN": "王权与霸权：春秋会盟的局限",
+        "en": "Royal prestige vs. Spring and Autumn hegemony"
+      },
+      "summary": {
+        "zh-HK": "諸侯世襲數代後與周廷血緣漸疏，平王東遷更削弱王室直轄資源。齊桓公藉「尊王攘夷」召集葵丘會盟，既借王室名義維持秩序，也反映周王已無力獨立裁決列國紛爭。",
+        "zh-CN": "诸侯世袭数代后与周廷血缘渐疏，平王东迁更削弱王室直辖资源。齐桓公借“尊王攘夷”召集葵丘会盟，既借王室名义维持秩序，也反映周王已无力独立裁决列国纷争。",
+        "en": "As kinship ties weakened and royal lands shrank after moving east, hegemons like Duke Huan of Qi used leagues to broker order under the banner of honoring the king."
+      },
+      "keyTakeaway": {
+        "zh-HK": "霸政是宗法禮制鬆動下的過渡秩序，而非穩固的中央制度。",
+        "zh-CN": "霸政是宗法礼制松动下的过渡秩序，而非稳固的中央制度。",
+        "en": "Hegemony filled a power vacuum without creating permanent central institutions."
+      },
+      "ownership": {
+        "west-qin": "hegemon",
+        "central-zhou": "zhou",
+        "north-yan": "hegemon",
+        "east-qilu": "hegemon",
+        "south-chu": "hegemon"
+      },
+      "arrows": [
+        {
+          "id": "linzi-luo",
+          "from": [
+            644.3,
+            205.5
+          ],
+          "to": [
+            416.9,
+            319.9
+          ],
+          "controlPoint": [
+            538.7,
+            278.8
+          ],
+          "label": {
+            "zh-HK": "尊王會盟",
+            "zh-CN": "尊王会盟",
+            "en": "League"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 540,
+            "y": 248
+          },
+          "labelPosEn": {
+            "x": 540,
+            "y": 248
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "linzi",
+        "luoyang",
+        "hao"
+      ],
+      "relatedFigures": [
+        "duke-huan-qi"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "warring-states-reform",
+      "year": -356,
+      "yearLabel": {
+        "zh-HK": "前 356–前 221 年",
+        "zh-CN": "前 356–前 221 年",
+        "en": "356–221 BCE"
+      },
+      "stepLabel": {
+        "zh-HK": "變法與養士",
+        "zh-CN": "变法与养士",
+        "en": "Reforms & war"
+      },
+      "balanceNote": {
+        "zh-HK": "兼併戰爭深入農村，迫使各國編戶、統一量器、按軍功晉升並廣招士人。",
+        "zh-CN": "兼并战争深入农村，迫使各国编户、统一量器、按军功晋升并广招士人。",
+        "en": "Total war drives household registers, standard measures and social mobility."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "商鞅變法、量器統一與百家爭鳴",
+        "zh-CN": "商鞅变法、量器统一与百家争鸣",
+        "en": "Shang Yang’s reforms, measures and rival thinkers"
+      },
+      "summary": {
+        "zh-HK": "戰國戰爭規模擴大至數十萬人。商鞅把百姓編入什伍、鼓勵分戶並統一「升」等量器，使徵糧、徵兵與核實倉庫緊密連動。同時列國競相養士，帶動士階層流動與百家爭鳴。",
+        "zh-CN": "战国战争规模扩大至数十万人。商鞅把百姓编入什伍、鼓励分户并统一“升”等量器，使征粮、征兵与核实仓库紧密联动。同时列国竞相养士，带动士阶层流动与百家争鸣。",
+        "en": "Mass warfare forced states to measure every household’s grain. Shang Yang paired mutual-responsibility groups with uniform “sheng” measures, while states competed to hire itinerant thinkers."
+      },
+      "keyTakeaway": {
+        "zh-HK": "統一量器不只是方便買賣，更是把編戶、徵糧與出兵相連的行政條件。",
+        "zh-CN": "统一量器不只是方便买卖，更是把编户、征粮与出兵相连的行政条件。",
+        "en": "Standardized measures tied taxation and grain accounting directly to military mobilization."
+      },
+      "ownership": {
+        "west-qin": "qin-han",
+        "central-zhou": "hegemon",
+        "north-yan": "hegemon",
+        "east-qilu": "hegemon",
+        "south-chu": "hegemon"
+      },
+      "arrows": [
+        {
+          "id": "xy-hd",
+          "from": [
+            267.1,
+            331.2
+          ],
+          "to": [
+            496.5,
+            221.3
+          ],
+          "controlPoint": [
+            374,
+            260
+          ],
+          "label": {
+            "zh-HK": "動員東進",
+            "zh-CN": "动员东进",
+            "en": "Mobilize east"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 355,
+            "y": 238
+          },
+          "labelPosEn": {
+            "x": 355,
+            "y": 238
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "xianyang",
+        "handan"
+      ],
+      "relatedFigures": [
+        "shang-yang",
+        "su-qin",
+        "mencius"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "qin-commandery-system",
+      "year": -221,
+      "yearLabel": {
+        "zh-HK": "前 221–前 210 年",
+        "zh-CN": "前 221–前 210 年",
+        "en": "221–210 BCE"
+      },
+      "stepLabel": {
+        "zh-HK": "秦郡縣倉簿",
+        "zh-CN": "秦郡县仓簿",
+        "en": "Qin archives"
+      },
+      "balanceNote": {
+        "zh-HK": "秦始皇廢分封設郡縣，以統一文字、度量衡與倉儲文書追責地方官員。",
+        "zh-CN": "秦始皇废分封设郡县，以统一文字、度量衡与仓储文书追责地方官员。",
+        "en": "Qin replaces fiefs with commanderies, scripts and auditable granary logs."
+      },
+      "fallen": "hegemon",
+      "label": {
+        "zh-HK": "秦的郡縣動員與倉簿追責",
+        "zh-CN": "秦的郡县动员与仓簿追责",
+        "en": "Qin commanderies and auditable granary records"
+      },
+      "summary": {
+        "zh-HK": "秦統一後在全國設郡縣，官員由中央任免不得世襲。秦簡顯示各地倉庫須記錄穀物收支與封存，若帳實不符便可循文書追責，反映集權高度依賴書面標準與嚴刑法度。",
+        "zh-CN": "秦统一后在全国设郡县，官员由中央任免不得世袭。秦简显示各地仓库须记录谷物收支与封存，若账实不符便可循文书追责，反映集权高度依赖书面标准与严刑法度。",
+        "en": "Qin replaced hereditary fiefs with appointed officials. Surviving Qin bamboo slips track grain receipts and seals so mismatches could be traced up the chain—showing administrative reach and harsh pressure alike."
+      },
+      "keyTakeaway": {
+        "zh-HK": "統一文書與倉簿便利中央稽核，但法網過密也加劇社會張力。",
+        "zh-CN": "统一文书与仓簿便利中央稽核，但法网过密也加剧社会张力。",
+        "en": "Written standards aided central control, though relentless quotas bred strain."
+      },
+      "ownership": {
+        "west-qin": "qin-han",
+        "central-zhou": "qin-han",
+        "north-yan": "qin-han",
+        "east-qilu": "qin-han",
+        "south-chu": "qin-han"
+      },
+      "arrows": [
+        {
+          "id": "xy-linzi",
+          "from": [
+            267.1,
+            331.2
+          ],
+          "to": [
+            644.3,
+            205.5
+          ],
+          "controlPoint": [
+            450,
+            251.3
+          ],
+          "label": {
+            "zh-HK": "郡縣政令",
+            "zh-CN": "郡县政令",
+            "en": "Edits & logs"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 486,
+            "y": 230
+          },
+          "labelPosEn": {
+            "x": 486,
+            "y": 230
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "xianyang"
+      ],
+      "relatedFigures": [
+        "qin-shi-huang",
+        "li-si",
+        "meng-tian"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "han-wu-synthesis",
+      "year": -110,
+      "yearLabel": {
+        "zh-HK": "前 141–前 87 年",
+        "zh-CN": "前 141–前 87 年",
+        "en": "141–87 BCE"
+      },
+      "stepLabel": {
+        "zh-HK": "漢武帝經費",
+        "zh-CN": "汉武帝经费",
+        "en": "Han Wu costs"
+      },
+      "balanceNote": {
+        "zh-HK": "獨尊儒術吸納官僚，同時靠鹽鐵專賣、均輸與郡國並行應付北伐軍費。",
+        "zh-CN": "独尊儒术吸纳官僚，同时靠盐铁专卖、均输与郡国并行应付北伐军费。",
+        "en": "Confucian office recruitment paired with monopolies to fund frontier wars."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "漢武帝：儒表法裏與戰爭的帳單",
+        "zh-CN": "汉武帝：儒表法里与战争的账单",
+        "en": "Emperor Wu: Confucian office and the fiscal bill"
+      },
+      "summary": {
+        "zh-HK": "漢武帝設太學與察舉以經學選官，卻仍保留嚴密律令與財政控制。連年征伐匈奴與經略河西耗費巨大，朝廷不得不推行鹽鐵專賣、均輸平準，反映「用儒」與「集權徵稅」並行不悖。",
+        "zh-CN": "汉武帝设太学与察举以经学选官，却仍保留严密律令与财政控制。连年征伐匈奴与经略河西耗费巨大，朝廷不得不推行盐铁专卖、均输平准，反映“用儒”与“集权征税”并行不悖。",
+        "en": "Emperor Wu trained officials in Confucian classics while relying on Legalist controls, salt-and-iron monopolies and price equalization to pay for Hexi and Xiongnu campaigns."
+      },
+      "keyTakeaway": {
+        "zh-HK": "秦靠法、漢靠儒只是粗略印象；實際上漢武帝同時運用儒學正當性與法家財政手段。",
+        "zh-CN": "秦靠法、汉靠儒只是粗略印象；实际上汉武帝同时运用儒学正当性与法家财政手段。",
+        "en": "“Qin used Legalism, Han used Confucianism” oversimplifies—Han Wu fused classics with state monopolies."
+      },
+      "ownership": {
+        "west-qin": "qin-han",
+        "central-zhou": "qin-han",
+        "north-yan": "frontier",
+        "east-qilu": "qin-han",
+        "south-chu": "qin-han"
+      },
+      "arrows": [
+        {
+          "id": "hao-hexi",
+          "from": [
+            276.2,
+            335
+          ],
+          "to": [
+            79.3,
+            234.4
+          ],
+          "controlPoint": [
+            168.7,
+            302.5
+          ],
+          "label": {
+            "zh-HK": "北伐與均輸",
+            "zh-CN": "北伐与均输",
+            "en": "Hexi & tax"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 162,
+            "y": 268
+          },
+          "labelPosEn": {
+            "x": 162,
+            "y": 268
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "hao",
+        "hexi"
+      ],
+      "relatedFigures": [
+        "emperor-wu"
+      ],
+      "relatedComics": []
+    }
+  ]
+}
