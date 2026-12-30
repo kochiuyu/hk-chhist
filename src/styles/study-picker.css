@@ -1,0 +1,58 @@
+/* Both libraries keep the topic chooser and directory shortcut on one line. */
+.study-picker {
+  display: flex;
+  align-items: center;
+  gap: clamp(.5rem, 1.25vw, 1rem);
+  padding-block: 4px;
+  white-space: nowrap;
+}
+.study-picker .picker-home { color: var(--muted); font-size: .9rem; }
+.study-picker .picker-home::after { content: "/"; display: inline-block; margin-left: .8rem; opacity: .55; }
+.study-picker h1 { font-size: 1.2rem; margin: 0; }
+.study-picker select {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  padding-block: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--teal);
+  text-overflow: ellipsis;
+}
+.study-picker .library-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  gap: .4rem;
+  padding-inline: .5rem;
+  font-size: .92rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+}
+.study-picker .library-link:hover { background: var(--teal-soft); }
+.study-library-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .65rem 1rem;
+  margin-block: 2rem 1rem;
+}
+.study-library-head h2 { margin: 0 auto 0 0; }
+.study-library-head a { font-weight: 600; font-size: .95rem; }
+
+/* A shared step link targets the player. Leave its topic chooser in view. */
+[data-study-hub] :is([data-war-sim], [data-inst-diagram]) { scroll-margin-top: var(--study-offset, 22rem); }
+@media screen and (max-width: 64rem) {
+  .study-picker .picker-home { display: none; }
+}
+@media screen and (max-width: 54rem) {
+  .study-picker h1 {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);
+  }
+}
+@media screen and (max-width: 36rem) {
+  .study-picker .library-link span {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);
+  }
+}

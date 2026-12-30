@@ -1,4 +1,5 @@
 import type { DiagramPayload } from '../components/InstitutionalDiagram.astro';
+import { studyReader } from './study-reader';
 import { diagramViewport } from './diagram-viewport';
 
 function boot(root: HTMLElement) {
@@ -6,12 +7,13 @@ function boot(root: HTMLElement) {
   const { nodes, edges, modes, ui } = JSON.parse(get('[data-diagram-payload]').textContent!) as DiagramPayload;
   const byId = new Map(nodes.map(n => [n.id, n]));
   const steps = modes.flatMap(mode => mode.steps.map((step, index) => ({ mode, step, index })));
+  const reader = studyReader(root, stop);
   const viewport = diagramViewport(root);
   const prev = get<HTMLButtonElement>('[data-diagram-prev]');
   const next = get<HTMLButtonElement>('[data-diagram-next]');
   const play = get('[data-diagram-play]');
   const speed = get<HTMLSelectElement>('[data-diagram-speed]');
-  const tabs = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-diagram-mode]'));
+  const chooser = get<HTMLSelectElement>('[data-study-jump]');
   const list = get('[data-step-scrubber]');
   const card = get('[data-inspect-card]');
   const highlights = get('[data-highlight-list]');
@@ -74,10 +76,7 @@ function boot(root: HTMLElement) {
       connections.append(link(other, text));
     }
     get('[data-connections]').hidden = !connections.childElementCount;
-    const cardTitle = get('[data-inspect-title]');
-    const info = get('[data-inspect-body]');
-    (info.getBoundingClientRect().bottom - cardTitle.getBoundingClientRect().top < innerHeight / 2
-      ? info : cardTitle).scrollIntoView({ block: 'nearest' });
+    reader.start();
   }
   for (const box of boxes) {
     box.addEventListener('click', () => inspect(box.dataset.node!));
@@ -91,6 +90,7 @@ function boot(root: HTMLElement) {
   get('[data-inspect-close]').addEventListener('click', () => {
     const selected = boxes.find(b => b.getAttribute('aria-pressed') === 'true');
     select();
+    reader.start();
     selected?.focus({ preventScroll: true });
   });
 
@@ -121,19 +121,8 @@ function boot(root: HTMLElement) {
     get('[data-step-cue]').textContent = step.cue;
     get('[data-step-summary]').textContent = step.summary;
     get('[data-step-takeaway]').textContent = step.takeaway;
-    for (const tab of tabs) {
-      const current = tab.dataset.diagramMode === mode.id;
-      tab.setAttribute('aria-selected', String(current));
-      tab.tabIndex = current ? 0 : -1;
-      if (current) {
-        get('[role="tabpanel"]').setAttribute('aria-labelledby', tab.id);
-        const row = tab.parentElement!;
-        if (row.scrollWidth > row.clientWidth) {
-          row.scrollLeft += tab.getBoundingClientRect().left - row.getBoundingClientRect().left
-            - (row.clientWidth - tab.offsetWidth) / 2;
-        }
-      }
-    }
+    chooser.selectedIndex = position;
+    chooser.disabled = !task.hidden;
     for (const box of boxes) {
       const id = box.dataset.node!;
       const visible = step.visibleNodes.includes(id);
@@ -148,8 +137,6 @@ function boot(root: HTMLElement) {
       arrow.classList.toggle('is-hot', step.highlightEdges.includes(id));
     }
     buttons.forEach((btn, j) => {
-      if (steps[j].mode === mode) btn.dataset.diagramStep = String(steps[j].index);
-      else delete btn.dataset.diagramStep;
       if (j === position) btn.setAttribute('aria-current', 'step');
       else btn.removeAttribute('aria-current');
     });
@@ -161,6 +148,7 @@ function boot(root: HTMLElement) {
     highlights.replaceChildren(...step.highlightNodes.map(id => link(id, byId.get(id)!.label)));
     select();
     transport();
+    reader.start();
     viewport.follow();
   }
 
@@ -168,23 +156,14 @@ function boot(root: HTMLElement) {
     stop();
     render(i);
   }
-  for (const [i, tab] of tabs.entries()) {
-    tab.addEventListener('click', () => jump(steps.findIndex(s => s.mode.id === tab.dataset.diagramMode)));
-    tab.addEventListener('keydown', e => {
-      const target = { ArrowLeft: i - 1, ArrowRight: i + 1, Home: 0, End: tabs.length - 1 }[e.key];
-      if (target === undefined) return;
-      e.preventDefault();
-      const nextTab = tabs[(target + tabs.length) % tabs.length];
-      nextTab.click();
-      nextTab.focus();
-    });
-  }
+  chooser.addEventListener('change', () => jump(chooser.selectedIndex));
   prev.addEventListener('click', () => jump(position - 1));
   next.addEventListener('click', () => jump(position + 1));
   get('[data-diagram-reset]').addEventListener('click', () => { jump(0); viewport.reset(); });
   function start() {
     if (position === last) render(0);
     select();
+    reader.start();
     timer = window.setInterval(() => {
       render(position + 1);
       if (position === last) stop();
@@ -199,6 +178,7 @@ function boot(root: HTMLElement) {
 
   function setPractice(open: boolean) {
     if (open) savedPosition = position;
+    viewport.practice(open);
     root.classList.toggle('practising', open);
     practice.textContent = open ? ui.back : ui.practice;
     practice.setAttribute('aria-expanded', String(open));
@@ -207,7 +187,6 @@ function boot(root: HTMLElement) {
   }
   practice.addEventListener('click', () => {
     setPractice(task.hidden);
-    if (!task.hidden) task.querySelector('legend')!.scrollIntoView({ block: 'nearest' });
   });
 
   // Share only a diagram and stage. Never include the student's choices or writing.
@@ -224,6 +203,7 @@ function boot(root: HTMLElement) {
       status.textContent = ui.manual;
       manual.hidden = false;
       manual.value = url.href;
+      reader.reveal(manual);
       manual.select();
     }
   });

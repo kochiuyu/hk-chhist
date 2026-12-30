@@ -78,7 +78,6 @@ const uid = 'practice-' + diagram.id;
       check.hidden = true;
       retry.hidden = feedback.hidden = false;
       retry.focus({ preventScroll: true });
-      feedback.scrollIntoView({ block: 'nearest' });
     });
     retry.addEventListener('click', () => {
       for (const c of choices) {
@@ -87,7 +86,7 @@ const uid = 'practice-' + diagram.id;
       }
       retry.hidden = feedback.hidden = check.disabled = true;
       check.hidden = false;
-      choices[0].focus();
+      choices[0].focus({ preventScroll: true });
     });
     task.querySelector('.short')!.addEventListener('change', () => {
       task.querySelector('output')!.value = task.querySelectorAll('[data-credit]:checked').length + ' / 2';

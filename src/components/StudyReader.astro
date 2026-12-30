@@ -1,0 +1,22 @@
+---
+import { uiText } from '../lib/data';
+import type { Locale } from '../lib/types';
+import '../styles/study-viewer.css';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = (key: string) => uiText(key, locale);
+---
+<div class="study-reader">
+  <div class="study-pages" data-pages>
+    <div class="study-content"><slot /></div>
+    <div class="study-about"><slot name="notes" /></div>
+  </div>
+  <nav class="study-pagination no-print" aria-label={t('studyPages')} hidden>
+    <button type="button" class="secondary" data-notes aria-pressed="false" data-back={t('studyReturn')}>{t('studyAbout')}</button>
+    <button type="button" class="secondary" data-read aria-pressed="false" data-back={t('readerRestore')}>{t('readerExpand')}</button>
+    <button type="button" class="secondary" data-page-prev aria-label={t('studyPrev')}>‹ <span>{t('studyPrev')}</span></button>
+    <span data-page-count role="status"></span>
+    <button type="button" class="secondary" data-page-next aria-label={t('studyNext')}><span>{t('studyNext')}</span> ›</button>
+  </nav>
+</div>

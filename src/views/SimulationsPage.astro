@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import Crumbs from '../components/Crumbs.astro';
+import '../styles/study-picker.css';
 import WarSimulation from '../components/WarSimulation.astro';
 import { localeHref } from '../lib/i18n';
 import { getPeriod, getTopic, periodLabel, uiText } from '../lib/data';
@@ -43,32 +43,37 @@ const next = directory[index + 1];
 
 <Base locale={locale} current="simulations"
   title={active.title + ' · ' + t('simHubTitle')} description={t('simHubLede')}>
-  <Crumbs locale={locale} items={[{ label: t('simHubTitle') }]} />
-  <header class="sim-heading">
-    <h1>{t('simHubTitle')}</h1>
-    <a class="no-print" href={localeHref(locale, 'diagrams', base)}>
-      {t('diagramHubTitle')} ({institutionalDiagrams.length}) →
-    </a>
-  </header>
-  <nav class="picker no-print" aria-label={t('simBrowse')}>
-    <select aria-label={t('simBrowse')} data-sim-picker hidden>
-      {grades.map(grade => <optgroup label={gradeName(grade)}>
-        {directory.filter(item => item.grade === grade).map(item =>
-          <option value={item.href} selected={item.id === id}>{item.title}</option>)}
-      </optgroup>)}
-    </select>
-    <a class="library-link" href="#sim-library">{t('simLibrary')} ({directory.length}) ↓</a>
-    <div class="neighbours">
-      {previous && <a class="button secondary" href={previous.href} aria-label={t('simPreviousMap')} title={previous.title}>←</a>}
-      <span>{index + 1} / {directory.length}</span>
-      {next && <a class="button secondary" href={next.href} aria-label={t('simNextMap')} title={next.title}>→</a>}
-    </div>
-  </nav>
-
-  <WarSimulation {locale} simulation={warSimulations[index]} groupLabel={active.group} lessonLinks={active.links} />
+  <div data-study-hub>
+    <header class="study-picker">
+      <a class="picker-home no-print" href={localeHref(locale, '', base)}>{t('breadcrumbHome')}</a>
+      <h1>{t('simHubTitle')}</h1>
+      <select class="no-print" aria-label={t('simBrowse')} data-sim-picker hidden>
+        {grades.map(grade => <optgroup label={gradeName(grade)}>
+          {directory.filter(item => item.grade === grade).map(item =>
+            <option value={item.href} selected={item.id === id}>{item.title}</option>)}
+        </optgroup>)}
+      </select>
+      <a class="library-link no-print" href="#sim-library" title={t('simLibrary')}>
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+          <circle cx="8" cy="8" r="5.5" /><path d="m12 12 5.5 5.5" />
+        </svg>
+        <span>{t('simLibrary')}</span> {directory.length}
+      </a>
+      <nav class="neighbours no-print" aria-label={t('simBrowse')}>
+        {previous && <a class="button secondary" href={previous.href} aria-label={t('simPreviousMap')} title={previous.title}>←</a>}
+        <span>{index + 1} / {directory.length}</span>
+        {next && <a class="button secondary" href={next.href} aria-label={t('simNextMap')} title={next.title}>→</a>}
+      </nav>
+    </header>
+    <WarSimulation {locale} simulation={warSimulations[index]} groupLabel={active.group} lessonLinks={active.links} />
+  </div>
 
   <section id="sim-library" class="no-print" aria-labelledby="sim-library-title">
-    <h2 id="sim-library-title">{t('simAllHeading')}</h2>
+    <div class="study-library-head">
+      <h2 id="sim-library-title">{t('simAllHeading')}</h2>
+      <a href={localeHref(locale, 'diagrams', base)}>{t('diagramHubTitle')} ({institutionalDiagrams.length}) →</a>
+      <a href={'#sim-' + id}>↑ {t('simKeepExploring')}</a>
+    </div>
     <p>{t('simHubLede')}</p>
     <div class="library-tools" hidden>
       <label>{t('filterGrade')}
@@ -150,14 +155,10 @@ const next = directory[index + 1];
 </script>
 
 <style>
-  .sim-heading, .picker, .neighbours, .library-tools { display: flex; gap: .65rem 1.1rem; align-items: center; flex-wrap: wrap; }
-  .sim-heading { justify-content: space-between; margin-bottom: 1rem; }
-  h1 { margin: 0; font-size: clamp(1.6rem, 3.5vw, 2.5rem); }
-  .sim-heading a, .library-link, .lesson { font-weight: 600; font-size: .95rem; }
-  .picker select { flex: 1 1 18rem; min-width: 0; max-width: 40rem; font-weight: 600; color: var(--teal); }
-  .neighbours { margin-left: auto; gap: .65rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .lesson { font-weight: 600; font-size: .95rem; }
+  .neighbours { display: flex; align-items: center; gap: .55rem; font-weight: 600; font-variant-numeric: tabular-nums; }
   .neighbours a { width: 44px; font-size: 1.18rem; padding: 0; }
-  .library-tools { align-items: end; padding: 1rem; background: white; border-radius: var(--radius-lg); }
+  .library-tools { display: flex; flex-wrap: wrap; gap: .65rem 1.1rem; align-items: end; padding: 1rem; background: white; border-radius: var(--radius-lg); }
   .library-tools label { flex: 1 1 9rem; font-size: .9rem; font-weight: 600; }
   .library-tools label + label { flex-grow: 3; }
   .library-tools p { margin: 0 0 .6rem; }
@@ -170,9 +171,7 @@ const next = directory[index + 1];
   .lesson summary { cursor: pointer; color: var(--teal); }
   .lesson a { display: block; padding-block: .45rem; }
   @media (max-width: 42rem) {
-    .picker { gap: .4rem; }
-    .picker select { flex-basis: 100%; }
-    .neighbours { gap: .35rem; font-size: .88rem; }
+    .neighbours { display: none; }
     .library-tools label + label { flex-basis: 100%; }
     .library-tools { gap: .6rem; }
     .library-tools p { margin-right: auto; }

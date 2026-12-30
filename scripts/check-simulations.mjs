@@ -67,8 +67,8 @@ const locales = [
 ];
 
 const viewports = [
-  ['desktop', { width: 1280, height: 900 }],
   ['mobile', { width: 390, height: 844 }],
+  ['desktop', { width: 1280, height: 900 }],
 ];
 
 // Representative phases to screenshot when SIM_SHOTS_DIR is set (desktop zh-HK).
@@ -622,6 +622,75 @@ async function auditInteractions(page, simId, locale, annexedYears) {
   }, { id: simId, loc: locale, annexedMap: annexedYears });
 }
 
+// Playwright can automatically scroll an off-screen control into view. Check
+// the fixed controls and the map itself before relying on any of those clicks.
+async function checkStage(root) {
+  const issues = await root.evaluate(player => {
+    const problems = [];
+    if (Math.abs(scrollY) > 1 || document.documentElement.scrollWidth > innerWidth) {
+      problems.push(`document scrolled or overflowed (scrollY=${scrollY})`);
+    }
+    const controls = [
+      '[data-sim-compare]', '[data-sim-expand]', '.war-sim-svg-wrap',
+      '[data-map-in]', '[data-locate]', '.layers summary', '[data-pages]',
+      '[data-notes]', '[data-read]', '[data-page-prev]', '[data-page-next]',
+      ...(player.classList.contains('comparing')
+        ? ['.pair button:first-child', '.pair button:last-child']
+        : ['[data-study-jump]', '[data-sim-prev]', '[data-sim-next]', '[data-sim-play]', '[data-sim-reset]', '[data-speed]']),
+    ];
+    for (const selector of controls) {
+      const rect = player.querySelector(selector)?.getBoundingClientRect();
+      if (!rect?.width || !rect.height || rect.left < -1 || rect.top < -1
+          || rect.right > innerWidth + 1 || rect.bottom > innerHeight + 1) {
+        problems.push(`${selector} outside viewport`);
+      }
+    }
+    const pages = player.querySelector('[data-pages]');
+    if (pages.scrollHeight > pages.clientHeight + 1 || pages.scrollTop) problems.push('reader overflowed vertically');
+    return problems.map(p => `${player.dataset.warSim} p${player.dataset.phase} ${innerWidth}×${innerHeight}: ${p}`);
+  });
+  assert.deepEqual(issues, []);
+}
+
+async function choosePhase(root, step) {
+  const button = root.locator(`[data-phase-step="${step}"]`);
+  const picker = root.locator('[data-study-jump]');
+  if (await button.isVisible()) await button.click();
+  else await picker.selectOption({ index: step });
+  assert.equal(await root.getAttribute('data-phase'), String(step));
+  assert.equal(await picker.inputValue(), String(step));
+  await checkStage(root);
+}
+
+// CSS columns share one DOM tree. A selector may be "visible" to Playwright
+// while its actual content is still several reader pages away.
+async function reach(root, target) {
+  const seen = new Set();
+  for (;;) {
+    await checkStage(root);
+    const direction = await target.evaluate(node => {
+      const pages = node.closest('[data-pages]').getBoundingClientRect();
+      const boxes = [...node.getClientRects()];
+      if (boxes.some(b => b.width && b.height && b.left >= pages.left - 2 && b.right <= pages.right + 2
+          && b.top >= pages.top - 2 && b.bottom <= pages.bottom + 2)) return '';
+      if (boxes.every(b => b.left >= pages.right - 2)) return 'next';
+      if (boxes.every(b => b.right <= pages.left + 2)) return 'prev';
+      throw new Error(`Clipped reader control: ${node.outerHTML.slice(0, 90)}`);
+    });
+    if (!direction) return target;
+    const count = await root.locator('[data-page-count]').textContent();
+    assert(!seen.has(count), `Reader stuck on ${count} looking for ${target}`);
+    seen.add(count);
+    const button = root.locator(`[data-page-${direction}]`);
+    assert(await button.isEnabled(), `Cannot reach ${target} from ${count}`);
+    // Use the current on-screen position. Locator.click() can scroll the
+    // document to centre a moving or recently re-enabled button.
+    const box = await button.boundingBox();
+    assert(box && box.width > 0 && box.height > 0);
+    await root.page().mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+  }
+}
+
 // Check the shared library and player once per locale and viewport. Use a
 // non-default map so serving the opening map for every URL cannot pass.
 async function checkPlayer(page, hub, locale) {
@@ -647,6 +716,8 @@ async function checkPlayer(page, hub, locale) {
   await page.waitForURL(url + hash);
   const root = page.locator(`[data-war-sim="${id}"][data-ready="true"]`);
   await root.waitFor();
+  await page.evaluate(() => document.fonts.ready);
+  await checkStage(root);
   const map = root.locator('.war-sim-svg-wrap > svg');
   const frame = () => map.getAttribute('viewBox');
   const original = await frame();
@@ -675,11 +746,12 @@ async function checkPlayer(page, hub, locale) {
   await page.waitForFunction(node => Number(getComputedStyle(node).fillOpacity) > 0, territory);
   await root.locator('.layers summary').click();
 
-  await root.locator('[data-phase-step="3"]').click();
+  await choosePhase(root, 3);
   const priorTitle = await root.locator('[data-phase-label]').textContent();
   await root.locator('[data-locate]').selectOption('xianyang');
   const name = await root.locator('[data-locate] option:checked').textContent();
   assert(await root.locator('[data-info-card]').isVisible());
+  await reach(root, root.locator('[data-info-close]'));
   assert((await root.locator('[data-info-title]').innerText()).includes(name));
   const located = await frame();
   assert.notEqual(located, original);
@@ -687,30 +759,39 @@ async function checkPlayer(page, hub, locale) {
   const task = root.locator('[data-comparison]');
   await compare.click();
   assert(await task.isVisible());
-  assert.equal(await task.locator('[data-compare-step]').count(), 2);
-  for (const button of await task.locator('[data-compare-step]').all()) {
+  const dates = root.locator('.study-visual [data-compare-step]');
+  assert.equal(await dates.count(), 2);
+  for (const button of await dates.all()) {
+    await checkStage(root);
     await button.click();
     assert.equal(await button.getAttribute('aria-pressed'), 'true');
     assert.equal(await root.getAttribute('data-phase'), await button.getAttribute('data-compare-step'));
     assert.equal(await frame(), located, 'Comparison moved the map');
   }
-  await task.locator('summary').click();
-  await task.locator('[data-mark]').first().selectOption('2');
-  await task.locator('[data-mark]').last().selectOption('1');
-  assert.equal(await task.locator('output').innerText(), '3 / 4');
+  const response = task.locator('textarea');
+  await (await reach(root, response)).fill('Map A / Map B');
+  await (await reach(root, task.locator('summary'))).click();
+  await (await reach(root, task.locator('[data-mark]').first())).selectOption('2');
+  await (await reach(root, task.locator('[data-mark]').last())).selectOption('1');
+  const score = await reach(root, task.locator('output'));
+  assert.equal(await score.innerText(), '3 / 4');
+  await reach(root, response);
+  assert.equal(await response.inputValue(), 'Map A / Map B');
   await compare.click();
   assert(await task.isHidden());
   assert.equal(await root.getAttribute('data-phase'), '3');
   // Test a real shared link without writing to the system clipboard.
   await page.evaluate(() => { Object.defineProperty(navigator, 'clipboard', { value: undefined }); });
-  await root.locator('[data-step-link]').click();
-  const shared = await root.locator('[data-link-copy]:visible').inputValue();
+  await (await reach(root, root.locator('[data-step-link]'))).click();
+  const copy = await reach(root, root.locator('[data-link-copy]:visible'));
+  const shared = await copy.inputValue();
   assert.equal(shared, url + '?step=4' + hash);
   await root.locator('[data-sim-reset]').click();
   assert.equal(await root.getAttribute('data-phase'), '0');
   assert.equal(await frame(), original);
   await page.goto(shared);
   await root.waitFor();
+  await checkStage(root);
   assert.equal(await root.getAttribute('data-phase'), '3');
   assert.equal(await root.locator('[data-phase-label]').textContent(), priorTitle);
 }
@@ -739,7 +820,7 @@ const badResponses = [];
 if (shotsDir) mkdirSync(shotsDir, { recursive: true });
 
 try {
-  for (const [locale, prefix] of locales) {
+  await Promise.all(locales.map(async ([locale, prefix]) => {
     for (const [viewportName, viewport] of viewports) {
       const page = await browser.newPage({ viewport });
       page.on('pageerror', (err) => pageErrors.push(`${locale} ${viewportName}: ${err.message}`));
@@ -755,10 +836,11 @@ try {
         const root = page.locator(`[data-war-sim="${simId}"][data-ready="true"]`);
         await root.waitFor({ state: 'visible' });
         await page.evaluate(() => document.fonts.ready);
-        await root.scrollIntoViewIfNeeded();
+        await checkStage(root);
         const steps = await root.locator('[data-phase-step]').count();
+        assert.equal(await root.locator('[data-study-jump] option').count(), steps);
         for (let step = 0; step < steps; step++) {
-          await root.locator(`[data-phase-step="${step}"]`).click();
+          await choosePhase(root, step);
           await page.waitForTimeout(30);
           const result = await auditState(page, simId, step);
           if (result.issues.length) {
@@ -810,8 +892,9 @@ try {
         }
       }
       await page.close();
+      console.log(`Checked ${locale} ${viewportName} map stages, controls and comparison exercise.`);
     }
-  }
+  }));
 } finally {
   await browser.close();
   await server.stop();

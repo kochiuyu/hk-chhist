@@ -1,4 +1,5 @@
 ---
+import StudyReader from './StudyReader.astro';
 import SimulationChallenge from './SimulationChallenge.astro';
 import { allComics, allFigures, uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
@@ -194,41 +195,32 @@ const initialNorthY = Math.max(32, map.north.y);
   style={`--faction-count:${simulation.factions.length};--phase-count:${simulation.phases.length}`}
   aria-labelledby={`${uid}-title`}
 >
-  <header class="war-sim-head">
-    <div class="war-sim-head-row">
-      <div class="war-sim-head-main">
-        <div class="kicker">{groupLabel ?? t('simKicker')}
-          {lessonLinks && (lessonLinks.length === 1
-            ? <a class="lesson-link" href={lessonLinks[0].href}>{t('simLesson')} →</a>
-            : <details class="lesson-link">
-                <summary>{t('simLessons')} ({lessonLinks.length})</summary>
-                {lessonLinks.map(link => <a href={link.href}>{link.title} →</a>)}
-              </details>)}
-        </div>
-        <Heading id={`${uid}-title`}>{simulation.title[locale]}</Heading>
-        <p class="lede">{simulation.subtitle[locale]}</p>
-      </div>
-      <div class="war-sim-head-actions no-print">
-        <button type="button" class="compare-button" data-sim-compare aria-controls={'compare-' + simulation.id} aria-expanded="false">
-          {t('simCompare')}
-        </button>
-        <button
-          type="button"
-          class="secondary sim-expand-btn"
-          data-sim-expand
-          aria-expanded="false"
-          data-expand-label={uiText('simExpand', locale)}
-          data-collapse-label={uiText('simCollapse', locale)}
-        >
-          {uiText('simExpand', locale)}
-        </button>
-      </div>
+  <Heading class="study-title" id={`${uid}-title`}>{simulation.title[locale]}</Heading>
+  <header class="study-bar no-print">
+    <select data-study-jump aria-label={t('simTimeline')}>
+      {simulation.phases.map((phase, i) => (
+        <option value={i}>{i+1}/{simulation.phases.length} · {phase.yearLabel[locale]} · {phase.label[locale]}</option>
+      ))}
+    </select>
+    <div class="war-sim-head-actions">
+      <button type="button" class="compare-button" data-sim-compare aria-controls={'compare-' + simulation.id} aria-expanded="false">
+        {t('simCompare')}
+      </button>
+      <button
+        type="button"
+        class="secondary sim-expand-btn"
+        data-sim-expand
+        aria-expanded="false"
+        data-expand-label={uiText('simExpand', locale)}
+        data-collapse-label={uiText('simCollapse', locale)}
+      >
+        {uiText('simExpand', locale)}
+      </button>
     </div>
-
   </header>
 
-  <div class="war-sim-layout">
-    <div class="map-column">
+  <div class="war-sim-layout study-layout">
+    <div class="map-column study-visual">
     <figure class="war-sim-map">
       <div class="map-tools no-print">
         <div class="zoom-tools">
@@ -583,14 +575,14 @@ const initialNorthY = Math.max(32, map.north.y);
     </figure>
 
     <div class="war-sim-controls no-print">
-      <div class="toolbar">
+      <div class="toolbar study-transport">
         <span class="phase-counter" data-phase-counter>{`1 / ${simulation.phases.length}`}</span>
         <button type="button" data-sim-play aria-pressed="false">{uiText('simPlay', locale)}</button>
         <button type="button" class="secondary" data-sim-prev disabled>{uiText('simPrev', locale)}</button>
         <button type="button" class="secondary" data-sim-next disabled={simulation.phases.length <= 1}>{uiText('simNext', locale)}</button>
         <button type="button" class="secondary" data-sim-reset>{uiText('simReset', locale)}</button>
-        <label class="speed">{t('simSpeed')}
-          <select data-speed>
+        <label class="speed"><span>{t('simSpeed')}</span>
+          <select data-speed aria-label={t('simSpeed')}>
             {[3, 6, 10, 15].map(seconds => <option value={seconds} selected={seconds === 6}>{seconds} {t('simSeconds')}</option>)}
           </select>
         </label>
@@ -611,36 +603,43 @@ const initialNorthY = Math.max(32, map.north.y);
         ))}
       </ol>
     </div>
-
-    <div class="map-key">
-      <details class="map-notes">
-      <summary>{t('simSourceNotes')}</summary>
-      <div class="war-sim-meta">
-        {legendItems.length > 0 && (
-          <ul class="sim-legend">
-            {legendItems.map((item) => (
-              <li class={`legend-${item.kind}`}>
-                <span class="legend-swatch"></span>
-                <span>{item.label}</span>
-              </li>
-            ))}
-          </ul>
-        )}
+    </div>
+    <StudyReader {locale}>
+      <div slot="notes" class="map-notes">
+        <div class="kicker">{groupLabel ?? t('simKicker')}
+          {lessonLinks && (lessonLinks.length === 1
+            ? <a class="lesson-link" href={lessonLinks[0].href}>{t('simLesson')} →</a>
+            : <details class="lesson-link">
+                <summary>{t('simLessons')} ({lessonLinks.length})</summary>
+                {lessonLinks.map(link => <a href={link.href}>{link.title} →</a>)}
+              </details>)}
+        </div>
+        <h3>{simulation.title[locale]}</h3>
+        <p>{simulation.subtitle[locale]}</p>
+        <p>{t('simClickHint')}</p>
+        <h4>{t('simSourceNotes')}</h4>
+        <div class="war-sim-meta">
+          {legendItems.length > 0 && (
+            <ul class="sim-legend">
+              {legendItems.map((item) => (
+                <li class={`legend-${item.kind}`}>
+                  <span class="legend-swatch"></span>
+                  <span>{item.label}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+        <p>{map.disclaimer[locale]}</p>
+        <p>{simulation.schematicDisclaimer[locale]}</p>
       </div>
-      <p>{map.disclaimer[locale]}</p>
-      <p>{simulation.schematicDisclaimer[locale]}</p>
-      </details>
-      <p class="sim-click-hint no-print">{t('simClickHint')}</p>
-    </div>
-    </div>
-    <div class="war-sim-side">
-        <aside class="info-card" data-info-card aria-live="polite" hidden>
-          <div class="info-card-head">
-            <h3 data-info-title></h3>
-            <button type="button" class="secondary" data-info-close>{uiText('simCloseCard', locale)}</button>
-          </div>
-          <p data-info-body></p>
-        </aside>
+      <aside class="info-card" data-info-card aria-live="polite" hidden>
+        <div class="info-card-head">
+          <h3 data-info-title></h3>
+          <button type="button" class="secondary" data-info-close>{uiText('simCloseCard', locale)}</button>
+        </div>
+        <p data-info-body></p>
+      </aside>
 
       <SimulationChallenge {locale} {simulation} />
       <div class="phase-copy" aria-live="polite">
@@ -684,13 +683,14 @@ const initialNorthY = Math.max(32, map.north.y);
           <ul data-related-comics></ul>
         </div>
       </div>
-    </div>
+    </StudyReader>
   </div>
 
   <script type="application/json" data-sim-payload set:html={JSON.stringify(payload).replaceAll('<', '\\u003c')}></script>
 </section>
 
 <script>
+  import { studyReader } from '../lib/study-reader';
   import { mapViewport } from '../lib/simulation-viewport';
   import { arrowLabelPos, computeArrowGeometry, formatHistoricalYear } from '../lib/sim-geometry';
   import type {
@@ -809,9 +809,15 @@ const initialNorthY = Math.max(32, map.north.y);
     const territoriesGroup = root.querySelector<SVGGElement>('.territories');
     const svg = root.querySelector('svg')!;
     const viewport = mapViewport(root, svg);
+    const reader = studyReader(root, stopPlay);
+    const chooser = root.querySelector<HTMLSelectElement>('[data-study-jump]')!;
     const compare = root.querySelector<HTMLButtonElement>('[data-sim-compare]')!;
     const task = root.querySelector<HTMLElement>('[data-comparison]')!;
-    const pair = Array.from(task.querySelectorAll<HTMLButtonElement>('[data-compare-step]'));
+    // Keep both dates directly under the map while reading or marking the answer.
+    const dates = task.querySelector<HTMLElement>('.pair')!;
+    root.querySelector('.map-column')!.append(dates);
+    dates.hidden = true;
+    const pair = Array.from(dates.querySelectorAll<HTMLButtonElement>('[data-compare-step]'));
     const locate = root.querySelector<HTMLSelectElement>('[data-locate]')!;
     const speed = root.querySelector<HTMLSelectElement>('[data-speed]')!;
     const status = root.querySelector<HTMLElement>('[data-copy-status]')!;
@@ -1218,9 +1224,7 @@ const initialNorthY = Math.max(32, map.north.y);
       info.hidden = false;
       info.querySelector('[data-info-title]')!.textContent = title;
       info.querySelector('[data-info-body]')!.textContent = body;
-      requestAnimationFrame(() => {
-        if (!info.hidden) info.scrollIntoView({ block: 'nearest' });
-      });
+      reader.start();
     }
 
     function applyPhase(next: number) {
@@ -1326,12 +1330,15 @@ const initialNorthY = Math.max(32, map.north.y);
         } else button.removeAttribute('aria-current');
       });
 
+      chooser.selectedIndex = index;
       fillRelated(phase);
+      if (task.hidden) reader.start();
     }
 
     function play() {
       if (index >= simulation.phases.length - 1) applyPhase(0);
       info.hidden = true;
+      reader.start();
       traceRoutes();
       playBtn.textContent = ui.pause;
       playBtn.setAttribute('aria-pressed', 'true');
@@ -1360,12 +1367,13 @@ const initialNorthY = Math.max(32, map.north.y);
     function comparison(open: boolean) {
       stopPlay();
       if (open) savedIndex = index;
-      task.hidden = !open;
+      dates.hidden = task.hidden = !open;
+      chooser.disabled = open;
       root.classList.toggle('comparing', open);
       compare.setAttribute('aria-expanded', String(open));
       compare.textContent = open ? ui.resume : ui.compare;
       applyPhase(open ? Number(pair[0].dataset.compareStep) : savedIndex);
-      if (open) pair[0].scrollIntoView({ block: 'nearest' });
+      reader.start();
     }
     compare.addEventListener('click', () => comparison(task.hidden));
     pair.forEach(button => button.addEventListener('click', () => applyPhase(Number(button.dataset.compareStep))));
@@ -1388,6 +1396,7 @@ const initialNorthY = Math.max(32, map.north.y);
         status.textContent = ui.manual;
         linkCopy.hidden = false;
         linkCopy.value = url.href;
+        reader.reveal(linkCopy);
         linkCopy.select();
       }
     });
@@ -1451,6 +1460,7 @@ const initialNorthY = Math.max(32, map.north.y);
         applyPhase(index + 1);
       }
     });
+    chooser.addEventListener('change', () => { stopPlay(); applyPhase(chooser.selectedIndex); });
     prevBtn.addEventListener('click', () => { stopPlay(); applyPhase(index - 1); });
     nextBtn.addEventListener('click', () => { stopPlay(); applyPhase(index + 1); });
     root.querySelector('[data-sim-reset]')!.addEventListener('click', () => { stopPlay(); viewport.reset(); applyPhase(0); });
@@ -1459,6 +1469,7 @@ const initialNorthY = Math.max(32, map.north.y);
     });
     root.querySelector('[data-info-close]')!.addEventListener('click', () => {
       info.hidden = true;
+      reader.start();
       svg.focus({ preventScroll: true });
     });
 
@@ -1540,8 +1551,6 @@ const initialNorthY = Math.max(32, map.north.y);
 
 <style>
   .war-sim {
-    margin: 1.5rem 0 2.1rem;
-    padding: 1.25rem 1.35rem 1.4rem;
     background: var(--sheet);
     border: 1px solid var(--line);
     border-radius: var(--radius-lg);
@@ -1556,37 +1565,9 @@ const initialNorthY = Math.max(32, map.north.y);
     border-radius: 0;
     overflow-y: auto;
     background: var(--sheet);
-    padding: 1rem clamp(0.85rem, 2.5vw, 2rem) 1.5rem;
     box-shadow: none;
   }
-  .war-sim.is-expanded .war-sim-head { margin-bottom: 0.45rem; }
-  @media (min-width: 60rem) and (min-height: 44rem) {
-    .war-sim-map svg {
-      max-width: min(100%, 70rem, calc((100vh - 15.5rem) * 1.5));
-      margin-inline: auto;
-    }
-    .war-sim.is-expanded .war-sim-map svg {
-      max-width: min(100%, 84rem, calc((100vh - 11.5rem) * 1.5));
-      margin-inline: auto;
-    }
-  }
-  .war-sim-head { margin-bottom: 0.85rem; }
-  .war-sim-head-row {
-    display: flex;
-    justify-content: space-between;
-    align-items: start;
-    gap: 0.75rem 1rem;
-    flex-wrap: wrap;
-  }
-  .war-sim-head-main { flex: 1 1 18rem; min-width: 0; }
-  .war-sim-head-actions {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    flex-wrap: wrap;
-  }
   .phase-counter {
-    display: inline-flex;
     align-items: center;
     min-height: 2.25rem;
     padding: 0.2rem 0.72rem;
@@ -1598,91 +1579,55 @@ const initialNorthY = Math.max(32, map.north.y);
     font-weight: 700;
     font-variant-numeric: tabular-nums;
   }
-  .sim-expand-btn {
-    min-height: 44px;
-    padding: 0.35rem 0.9rem;
-    font-size: 0.9rem;
-    font-weight: 600;
-    border-width: 1px;
-  }
-  .war-sim-head h2, .war-sim-head h3 { margin: 0 0 0.25rem; }
-  .war-sim-head .lede { margin: 0.2rem 0; }
-  .war-sim-head .note { margin: 0.25rem 0 0; font-size: 0.88rem; max-width: none; }
   .lesson-link { display: inline-block; margin-left: .8rem; text-transform: none; letter-spacing: normal; }
   .lesson-link summary { cursor: pointer; color: var(--teal); }
   .lesson-link[open] { display: block; margin: .5rem 0; }
   .lesson-link a { display: block; font-size: .95rem; padding-block: .4rem; }
-  .war-sim-layout { display: grid; grid-template-columns: minmax(0, 2.35fr) minmax(18rem, 1fr); gap: 1.25rem; }
-  .map-column { min-width: 0; display: flex; flex-direction: column; gap: .7rem; }
-  .map-tools, .zoom-tools, .speed { display: flex; gap: .45rem; align-items: center; }
-  .map-tools { margin-bottom: .6rem; flex-wrap: wrap; }
+  .zoom-tools, .speed { display: flex; gap: .45rem; align-items: center; }
+
   .zoom-tools { gap: .2rem; }
-  .zoom-tools button { min-width: 44px; padding: .3rem .55rem; font-size: 1.15rem; }
+  .zoom-tools button { min-width: 36px; padding: .3rem .55rem; font-size: 1.15rem; }
   .zoom-tools [data-map-fit] { font-size: .9rem; font-variant-numeric: tabular-nums; }
   .layers { position: relative; }
-  .layers summary { list-style-position: inside; font-weight: 600; min-height: 44px; padding: .45rem .55rem; border: 1px solid var(--line-strong); border-radius: var(--radius-md); cursor: pointer; }
-  .layers div { position: absolute; top: calc(100% + .25rem); right: 0; z-index: 3; background: var(--sheet); box-shadow: var(--shadow-md); border: 1px solid var(--line-strong); border-radius: var(--radius-md); padding: .6rem 1rem; min-width: 12rem; }
-  .layers label { display: flex; gap: .55rem; align-items: center; min-height: 44px; cursor: pointer; }
+  .layers summary { list-style-position: inside; font-weight: 600; padding: .3rem .45rem; border: 1px solid var(--line-strong); border-radius: var(--radius-md); cursor: pointer; }
+  .layers div { position: absolute; top: calc(100% + .25rem); z-index: 3; background: var(--sheet); box-shadow: var(--shadow-md); border: 1px solid var(--line-strong); border-radius: var(--radius-md); padding: .6rem 1rem; min-width: 12rem; }
+  .layers label { display: flex; gap: .55rem; align-items: center; min-height: var(--control); cursor: pointer; }
   .layers input { margin: 0; }
-  .map-tools select { width: auto; max-width: min(100%, 16rem); flex: 1 1 8rem; margin-left: auto; }
+
   .war-sim-svg-wrap svg { touch-action: pan-y; user-select: none; }
   .war-sim-svg-wrap svg.zoomed { cursor: grab; touch-action: none; }
   .war-sim-svg-wrap svg.zoomed:active { cursor: grabbing; }
   .hide-names .badge-mark, .hide-names :global(text), .hide-routes :global(.campaign-arrow), .hide-relief :global(:is(.terrain,.rivers,.river-labels,.lake,.lake-labels,.waters)) { display: none; }
   .hide-areas .territory { fill-opacity: 0; }
-  .map-key { display: flex; gap: .25rem .9rem; flex-wrap: wrap; align-items: baseline; }
-  .map-notes[open] { flex-basis: 100%; }
-  .comparing .sim-click-hint { display: none; }
   .route-trace { pointer-events: none; fill: #ffe19a; stroke: #27393b; stroke-width: 2; }
   .map-notes summary { cursor: pointer; color: var(--teal); font-weight: 600; font-size: .88rem; }
   .map-notes p { font-size: .86rem; margin: .5rem 0; }
   .comparing .war-sim-controls, .comparing .phase-copy, .comparing .balance, .comparing .related { display: none; }
-  .toolbar button, .speed, .share, .compare-button { padding: .35rem .7rem; font-size: .9rem; }
+  .speed, .share, .compare-button { padding: .35rem .7rem; font-size: .9rem; }
   .speed { margin-left: auto; padding: 0; color: var(--muted); }
   .speed select { width: auto; }
-  .toolbar { gap: .45rem; }
+
   .share { margin-block: .5rem; }
-  .war-sim-side { display: flex; flex-direction: column; gap: .9rem; min-width: 0; }
   .phase-copy, .war-sim-details { width: 100%; overflow-wrap: anywhere; }
-  .war-sim.is-expanded .war-sim-layout { grid-template-columns: minmax(0, 3fr) minmax(17rem, 1fr); }
-  .war-sim.is-expanded .war-sim-head { position: sticky; top: -1rem; padding-block: .5rem; z-index: 5; background: var(--sheet); }
-  .war-sim.is-expanded .lede, .war-sim.is-expanded .war-sim-head .kicker { display: none; }
   .war-sim-map { margin: 0; min-width: 0; }
   .war-sim-svg-wrap { width: 100%; }
   .war-sim-map svg {
     display: block;
     width: 100%;
-    height: auto;
+    height: 100%;
     background: #dde7ec;
     border: 1px solid var(--line-strong);
     border-radius: 12px;
     box-shadow: var(--shadow-xs);
   }
-  .war-sim-meta {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 0.35rem 1.2rem;
-    margin-top: 0.5rem;
-  }
-  .sim-click-hint {
-    margin: 0;
-    margin-inline-start: auto;
-    color: var(--muted);
-    font-size: 0.84rem;
-  }
   .sim-legend {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.35rem 1rem;
     margin: 0;
     padding: 0;
     list-style: none;
     font-size: 0.84rem;
     color: var(--muted);
   }
-  .sim-legend li { display: inline-flex; align-items: center; gap: 0.4rem; }
+  .sim-legend li { margin-right: .7rem; display: inline-flex; align-items: center; gap: 0.4rem; }
   .legend-swatch { display: inline-block; width: 1.5rem; height: 0; border-top: 3px solid #8a241c; }
   .legend-canal .legend-swatch { border-top-color: #1f6f86; }
   .legend-sea .legend-swatch { border-top: 2.5px dashed #1b5e8a; }
@@ -1941,7 +1886,6 @@ const initialNorthY = Math.max(32, map.north.y);
   }
   .war-sim-controls { margin-top: 0; }
   .phase-scrubber {
-    display: flex;
     overflow-x: auto;
     padding-block: .3rem;
     position: relative;
@@ -1973,34 +1917,7 @@ const initialNorthY = Math.max(32, map.north.y);
     box-shadow: 0 3px 10px -2px rgba(15, 76, 92, 0.28);
   }
   .phase-step-year { font-weight: 700; }
-  @media (max-width: 58rem) {
-    .war-sim { padding: 0.8rem 0.75rem 1rem; }
-  }
-  @media (max-width: 61rem) {
-    .war-sim-layout, .war-sim.is-expanded .war-sim-layout { grid-template-columns: minmax(0,1fr); }
-    .war-sim-side { padding-top: .85rem; border-top: 1px solid var(--line); }
-    .comparing .war-sim-side { padding-top: 0; border: 0; }
-    .comparing .map-column { display: contents; }
-    .comparing .map-key { order: 1; }
-    .war-sim.is-expanded .war-sim-head-main { display: none; }
-    .war-sim.is-expanded .war-sim-head-actions { margin-inline-start: auto; }
-    .sim-click-hint { margin-inline-start: 0; }
-  }
-  @media (max-width: 32rem) {
-    .toolbar { gap: .35rem; }
-    .toolbar button { flex: 1 1 auto; padding-inline: .38rem; }
-    .phase-counter { order: 1; }
-    .speed { order: 2; }
-    .map-tools select { max-width: none; }
-    .layers { margin-left: auto; }
-    .war-sim-head-row { gap: .45rem; }
-    .war-sim-head-actions { width: 100%; justify-content: space-between; }
-    .map-tools { gap: .4rem; }
-    .war-sim-layout { gap: .75rem; }
-  }
   @media (max-width: 28rem) {
-    .war-sim { padding: 0.65rem 0.5rem 0.85rem; }
-    .war-sim-head .lede, .war-sim-head .note { font-size: 0.9rem; }
     .state-label { font-size: 26px; stroke-width: 3.2px; }
     .capital text, .passes text { font-size: 12px; stroke-width: 2.6px; }
     .campaign-arrow text, :global(.campaign-arrow text) { font-size: 12.5px; stroke-width: 2.6px; }

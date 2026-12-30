@@ -9,24 +9,30 @@ export function diagramViewport(root: HTMLElement) {
   const percent = root.querySelector<HTMLElement>('[data-diagram-percent]')!;
   const fit = root.querySelector<HTMLButtonElement>('[data-diagram-fit]')!;
   const focus = root.querySelector<HTMLButtonElement>('[data-diagram-focus]')!;
-  let mode: 'read' | 'fit' | 'focus' | 'manual' = 'read';
+  type Mode = 'read' | 'fit' | 'focus' | 'manual';
+  let mode: Mode = 'read';
   let scale = 1;
-  let previousWidth = 0;
   const origin = () => ({ x: frame.clientWidth / 2, y: frame.clientHeight / 2 });
-  const size = () => svg.getBoundingClientRect();
+  // At 100% the whole sheet fits, even when height is the limiting axis.
+  const fitWidth = () => Math.min(frame.clientWidth, frame.clientHeight * box.width / box.height);
   type Point = { x: number; y: number };
   function pointAt(p: Point) {
-    const rect = size();
-    return { x: (frame.scrollLeft + p.x) / rect.width, y: (frame.scrollTop + p.y) / rect.height };
+    // Account for the margins centring a smaller sheet inside the frame.
+    const rect = svg.getBoundingClientRect();
+    const outer = frame.getBoundingClientRect();
+    return {
+      x: (outer.left + frame.clientLeft + p.x - rect.left) / rect.width,
+      y: (outer.top + frame.clientTop + p.y - rect.top) / rect.height,
+    };
   }
   function center(point: Point, at = origin()) {
-    const rect = size();
+    const rect = svg.getBoundingClientRect();
     frame.scrollTo(point.x * rect.width - at.x, point.y * rect.height - at.y);
   }
 
   function draw(factor: number) {
     scale = Math.max(1, Math.min(5, factor));
-    svg.style.width = (scale * 100) + '%';
+    svg.style.width = (fitWidth() * scale) + 'px';
     percent.textContent = Math.round(scale * 100) + '%';
     plus.disabled = scale >= 5;
     minus.disabled = scale <= 1;
@@ -45,16 +51,15 @@ export function diagramViewport(root: HTMLElement) {
   }
 
   function follow() {
-    if (!frame.clientWidth) return;
+    const width = fitWidth();
+    if (!width) return;
     const area = target();
-    if (mode === 'read') draw(Math.max(1, 768 / frame.clientWidth));
-    if (mode === 'fit') draw(1);
-    if (mode === 'focus') {
-      frame.classList.remove('fitted');
-      const maxHeight = parseFloat(getComputedStyle(frame).maxHeight);
-      draw(Math.min(box.width / (area.width + 64),
-        maxHeight * box.width / (frame.clientWidth * (area.height + 64)), 1850 / frame.clientWidth));
-    }
+    if (mode === 'read') draw(768 / width);
+    else if (mode === 'fit') draw(1);
+    else if (mode === 'focus') {
+      const ratio = Math.min(frame.clientWidth / (area.width + 64), frame.clientHeight / (area.height + 64));
+      draw(Math.min(ratio * box.width, 1850) / width);
+    } else draw(scale);
     center(area);
   }
   function zoom(factor: number) {
@@ -68,12 +73,7 @@ export function diagramViewport(root: HTMLElement) {
   minus.addEventListener('click', () => zoom(scale / 1.4));
   fit.addEventListener('click', () => { mode = 'fit'; follow(); });
   focus.addEventListener('click', () => { mode = mode === 'focus' ? 'read' : 'focus'; follow(); });
-  new ResizeObserver(() => {
-    if (frame.clientWidth !== previousWidth) {
-      previousWidth = frame.clientWidth;
-      follow();
-    }
-  }).observe(frame);
+  new ResizeObserver(follow).observe(frame);
 
   function reveal(el: SVGGElement) {
     const b = el.getBBox();
@@ -102,7 +102,10 @@ export function diagramViewport(root: HTMLElement) {
   function pinchGeometry(touches: TouchList) {
     const [a, b] = touches;
     const rect = frame.getBoundingClientRect();
-    const mid = { x: (a.clientX + b.clientX) / 2 - rect.left, y: (a.clientY + b.clientY) / 2 - rect.top };
+    const mid = {
+      x: (a.clientX + b.clientX) / 2 - rect.left - frame.clientLeft,
+      y: (a.clientY + b.clientY) / 2 - rect.top - frame.clientTop,
+    };
     return { mid, distance: Math.max(1, Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY)) };
   }
   let pinch: { point: Point; ratio: number } | undefined;
@@ -146,5 +149,17 @@ export function diagramViewport(root: HTMLElement) {
     if (dragged && e.detail) e.stopPropagation();
   }, true);
 
-  return { follow, reset, reveal };
+  // Start a question with all the evidence in view, then restore the
+  // student's chosen zoom when they return to the guide.
+  let saved: { mode: Mode; scale: number };
+  function practice(open: boolean) {
+    if (open) {
+      saved = { mode, scale };
+      mode = 'focus';
+    } else {
+      mode = saved.mode;
+      scale = saved.scale;
+    }
+  }
+  return { follow, reset, reveal, practice };
 }

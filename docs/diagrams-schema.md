@@ -123,7 +123,7 @@ Each edge is an arrow between two node ids:
 
 ## Modes and steps
 
-`modes[]` are the tab labels, such as 等級結構 or 對比模式. Each mode has one or more `steps[]`.
+`modes[]` supply the group labels in the step menu, such as 等級結構 or 對比模式. Each mode has one or more `steps[]`.
 
 Each step contains:
 
@@ -145,10 +145,10 @@ Prompts, choices, explanations and models use `zh-HK`, `zh-CN` and `en`. Run `np
 
 ## Classroom use
 
-1. Use the section tabs to jump to a topic, or step through the full sequence with Previous, Next or Play. Collapse **Step explanation** to let students answer the reading prompt first.
+1. Pick a step from the grouped menu or follow the sequence with **Previous**, **Next** or **Play**. The page arrows turn the reading pages for the current step. **Read** expands the text and **Show visual** returns to the diagram. Collapse **Step explanation** to let students answer the reading prompt first.
 2. Choose **Fit all** for the whole diagram or **Focus step** to follow the highlighted boxes. Drag to pan and pinch to zoom. With the diagram focused, use the arrow keys to pan, + and − to zoom and 0 to fit.
 3. Select a box with a pointer, Enter or Space to read its note. Follow the links to explore incoming and outgoing arrows.
-4. **Practice** opens the relevant evidence. Returning restores the previous walkthrough step. Written responses are temporary. Shared links contain only the stage and diagram ID.
+4. **Practice** opens the relevant evidence. Returning restores the previous walkthrough step and zoom. Written responses are temporary. Shared links contain only the stage and diagram ID.
 5. For a direct link, append `?stage=2#diagram-dujiangyan-irrigation` to the diagram library or a lesson containing that diagram. Use `?stage=practice` with the same fragment to open the questions.
 
 The separate `video-factory` renderer can use `modes[].steps[]` as a shot list.

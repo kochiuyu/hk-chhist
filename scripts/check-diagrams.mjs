@@ -170,13 +170,22 @@ async function exercisePlayer(root) {
     const svg = find('[data-diagram-svg]');
     const frame = svg.parentElement;
     const task = find('[data-diagram-practice]');
+    function inView() {
+      const rect = player.getBoundingClientRect();
+      check(scrollY === 0 && rect.top >= 0 && rect.bottom <= innerHeight + 1, 'viewer needs vertical scrolling');
+      const pages = find('[data-pages]');
+      check(pages.clientHeight > 0 && pages.scrollHeight <= pages.clientHeight + 1, 'reading pages overflow vertically');
+      const footer = find('.study-pagination');
+      check(footer.scrollWidth <= footer.clientWidth + 1, 'reading buttons overflow');
+    }
+    inView();
     click('[data-diagram-reset]');
     click('[data-diagram-fit]');
     check(frame.scrollWidth <= frame.clientWidth + 1 && frame.scrollHeight <= frame.clientHeight + 1, 'fit crops diagram');
     click('[data-diagram-in]');
-    check(frame.scrollWidth > frame.clientWidth, 'zoom in failed');
+    check(frame.scrollWidth > frame.clientWidth || frame.scrollHeight > frame.clientHeight, 'zoom in failed');
     click('[data-diagram-out]');
-    check(frame.scrollWidth <= frame.clientWidth + 1, 'zoom out failed');
+    check(frame.scrollWidth <= frame.clientWidth + 1 && frame.scrollHeight <= frame.clientHeight + 1, 'zoom out failed');
     click('[data-diagram-focus]');
     for (const [i, { mode, step }] of steps.entries()) {
       if (i) click('[data-diagram-next]');
@@ -203,6 +212,19 @@ async function exercisePlayer(root) {
     const current = steps[Number(player.dataset.stage) - 1];
     check(!task.hidden && current.mode.id === task.dataset.taskMode && current.step.id === task.dataset.taskStep,
       'practice is not showing its evidence');
+    inView();
+    const pages = find('[data-pages]');
+    const pageNext = find('[data-page-next]');
+    if (!pageNext.disabled) {
+      pageNext.click();
+      check(pages.scrollLeft > 0, 'reading did not advance');
+      click('[data-page-prev]');
+      check(pages.scrollLeft === 0, 'reading did not return to page one');
+    }
+    click('[data-read]');
+    check(!frame.clientHeight, 'reading mode did not expand');
+    click('[data-read]');
+    check(frame.clientHeight, 'diagram did not return after reading');
     const correct = Number(find('[data-mc]').dataset.answer);
     const choices = task.querySelectorAll('input[type=radio]');
     check(find('[data-check]').disabled, 'can submit an empty answer');
@@ -215,6 +237,7 @@ async function exercisePlayer(root) {
     check(!find('[data-right]').hidden && find('[data-wrong]').hidden, 'retry failed');
     click('[data-diagram-practice] summary');
     task.querySelectorAll('[data-credit]').forEach(c => c.click());
+    inView();
     check(task.querySelector('output').value === '2 / 2', 'incorrect self-assessment');
     check(document.documentElement.scrollWidth <= innerWidth, 'practice viewport overflow');
     click('[data-practice-toggle]');
@@ -245,14 +268,17 @@ try {
       for (const diagramId of diagrams) {
         await page.locator(`[data-diagram-tab="${diagramId}"]`).click();
         const root = page.locator(`[data-inst-diagram="${diagramId}"]`);
-        await root.locator('[data-diagram-step]').first().waitFor();
-        await root.scrollIntoViewIfNeeded();
-        const modes = await root.locator('[data-diagram-mode]').evaluateAll((buttons) => buttons.map((button) => button.dataset.diagramMode));
-        for (const mode of modes) {
-          await root.locator(`[data-diagram-mode="${mode}"]`).click();
-          const steps = await root.locator('[data-diagram-step]').count();
+        const chooser = root.locator('[data-study-jump]');
+        await chooser.waitFor();
+        const modes = await root.locator('[data-diagram-mode]').evaluateAll(groups =>
+          groups.map(group => ({ mode: group.dataset.diagramMode, steps: group.children.length })));
+        let stage = 0;
+        for (const { mode, steps } of modes) {
           for (let step = 0; step < steps; step++) {
-            await root.locator(`[data-diagram-step="${step}"]`).click();
+            await chooser.selectOption({ index: stage++ });
+            if (await root.getAttribute('data-mode') !== mode || Number(await root.getAttribute('data-step')) !== step) {
+              failures.push(`${locale} ${viewportName} ${diagramId} wrong jump to ${mode} step ${step}`);
+            }
             const result = await report(page, diagramId, viewportName);
             if (result.issues.length) {
               failures.push(`${locale} ${viewportName} ${diagramId} ${mode} step ${step}: ${result.issues.join('; ')}`);
@@ -268,13 +294,12 @@ try {
         const issues = await exercisePlayer(root);
         if (issues.length) failures.push(`${locale} ${viewportName} ${diagramId}: ${issues.join('; ')}`);
         if (shotsDir && (locale === 'zh-HK' || locale === 'en') && viewportName === 'desktop') {
-          await root.locator('[data-diagram-mode]').first().click();
-          await root.locator('[data-diagram-step="0"]').click();
+          await chooser.selectOption({ index: 0 });
           await page.waitForTimeout(40);
           await root.screenshot({ path: `${shotsDir}/${diagramId}-${locale}-desktop.png` });
         }
         if (shotsDir && locale === 'zh-HK' && viewportName === 'mobile' && diagramId === 'tang-three-departments') {
-          await root.locator('[data-diagram-step="3"]').click();
+          await chooser.selectOption({ index: 3 });
           await page.waitForTimeout(40);
           await root.screenshot({ path: `${shotsDir}/${diagramId}-zh-HK-mobile.png` });
         }
