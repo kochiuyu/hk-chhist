@@ -37,10 +37,10 @@ The five existing S1 comics keep their current panel filenames rather than the `
 | Portrait prompt log | [`portraits/s1-wave3-prompts-log.md`](./portraits/s1-wave3-prompts-log.md) | Prompts for the 21 Wave 3 S1 portraits | `art/s1-wave3-portraits` | `docs/art-prompts/portraits/s1-wave3-prompts-log.md` | Merged |
 | Portrait spec | [`portraits/s1-wave4-portraits-spec.md`](./portraits/s1-wave4-portraits-spec.md) | 22 Wave 4 S1 portraits for the new S1 figures | `art/s1-wave4-portraits` | `public/images/figures/<id>.jpg` | Merged |
 | Portrait prompt log | [`portraits/s1-wave4-prompts-log.md`](./portraits/s1-wave4-prompts-log.md) | Prompts for the 22 Wave 4 S1 portraits | `art/s1-wave4-portraits` | `docs/art-prompts/portraits/s1-wave4-prompts-log.md` | Merged |
-| Portrait spec | [`portraits/s2-portraits-spec.md`](./portraits/s2-portraits-spec.md) | 38 S2 portraits across Song, Yuan, Ming, and Qing | `art/s2-portraits` | `public/images/figures/<id>.jpg` | Spec ready |
-| Portrait prompt log | `portraits/s2-prompts-log.md` | To be written by Antigravity on `art/s2-portraits` | `art/s2-portraits` | `docs/art-prompts/portraits/s2-prompts-log.md` | Pending Antigravity |
-| Portrait spec | [`portraits/s3-portraits-spec.md`](./portraits/s3-portraits-spec.md) | 28 S3 portraits across Republican China, PRC, and Hong Kong handover | `art/s3-portraits` | `public/images/figures/<id>.jpg` | Spec ready |
-| Portrait prompt log | `portraits/s3-prompts-log.md` | To be written by Antigravity on `art/s3-portraits` | `art/s3-portraits` | `docs/art-prompts/portraits/s3-prompts-log.md` | Pending Antigravity |
+| Portrait spec | [`portraits/s2-portraits-spec.md`](./portraits/s2-portraits-spec.md) | 38 S2 portraits across Song, Yuan, Ming, and Qing | `art/s2-portraits` | `public/images/figures/<id>.jpg` | Merged |
+| Portrait prompt log | [`portraits/s2-prompts-log.md`](./portraits/s2-prompts-log.md) | Prompts for the 38 S2 portraits | `art/s2-portraits` | `docs/art-prompts/portraits/s2-prompts-log.md` | Merged |
+| Portrait spec | [`portraits/s3-portraits-spec.md`](./portraits/s3-portraits-spec.md) | 28 S3 portraits across Republican China, PRC, and Hong Kong handover | `art/s3-portraits` | `public/images/figures/<id>.jpg` | Merged |
+| Portrait prompt log | [`portraits/s3-prompts-log.md`](./portraits/s3-prompts-log.md) | Prompts for the 28 S3 portraits | `art/s3-portraits` | `docs/art-prompts/portraits/s3-prompts-log.md` | Merged |
 | Comic prompt logs | `comics/<comic-id>-prompts-log.md`, `comics/s1-wave1-prompts-log.md` … `s1-wave4-prompts-log.md` | Prompts for all 58 S1 comic strips (290 panels) | `art/s1-refresh-5-comics`, `art/s1-wave1-comics` … `art/s1-wave4-comics` | `docs/art-prompts/comics/` | Merged |
 
 ### Existing S1 comic regeneration specs (5 — merged on `main`)
