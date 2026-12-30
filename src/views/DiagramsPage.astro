@@ -3,37 +3,17 @@ import Base from '../layouts/Base.astro';
 import '../styles/study-picker.css';
 import InstitutionalDiagram from '../components/InstitutionalDiagram.astro';
 import { localeHref } from '../lib/i18n';
-import { getPeriod, periodLabel, periodsByGrade, uiText } from '../lib/data';
+import StudyDirectory from '../components/StudyDirectory.astro';
+import { uiText } from '../lib/data';
 import { institutionalDiagrams } from '../lib/diagrams';
-import { senior, studyHref, studyText } from '../lib/studies';
-import { unitName } from '../lib/dse';
-import type { AllGradeId, Locale } from '../lib/types';
+import { directoryItem } from '../lib/study-directory';
+import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const isSenior = (grade: AllGradeId): grade is 's4' | 's5' | 's6' =>
-  grade === 's4' || grade === 's5' || grade === 's6';
-const allGroups = [
-  ...(['s1', 's2', 's3'] as const).flatMap((grade) =>
-    periodsByGrade(grade).map((period) => ({
-      id: period.id,
-      label: `${uiText(grade, locale)} · ${periodLabel(period, locale)}`,
-    })),
-  ),
-  ...senior.map((unit) => ({
-    id: unit.id,
-    label: `${studyText(locale)(unit.grade as 's4' | 's5' | 's6')} · ${unitName(unit.id, locale)}`,
-  })),
-];
-const itemGroupLabel = (grade: AllGradeId, periodId: string) =>
-  isSenior(grade)
-    ? `${studyText(locale)(grade)} · ${unitName(periodId, locale)}`
-    : `${uiText(grade, locale)} · ${periodLabel(getPeriod(periodId), locale)}`;
-const itemLessonHref = (grade: AllGradeId, periodId: string, topicId: string) =>
-  isSenior(grade)
-    ? studyHref(locale, `${grade}/${topicId}`)
-    : localeHref(locale, `${grade}/${periodId}/${topicId}`, base);
+const directory = institutionalDiagrams.map(item => directoryItem(item, locale));
+const groups = [...new Set(directory.map(item => item.group))];
 ---
 
 <Base
@@ -47,20 +27,17 @@ const itemLessonHref = (grade: AllGradeId, periodId: string, topicId: string) =>
       <a class="picker-home no-print" href={localeHref(locale, '', base)}>{uiText('breadcrumbHome', locale)}</a>
       <h1>{uiText('diagramHubTitle', locale)}</h1>
       <select class="no-print" data-diagram-picker aria-label={uiText('diagramChoose', locale)} hidden>
-        {allGroups.map(group => {
-          const items = institutionalDiagrams.filter(diagram => diagram.periodId === group.id);
-          return items.length > 0 && (
-            <optgroup label={group.label}>
-              {items.map(diagram => <option value={diagram.id}>{diagram.title[locale]}</option>)}
-            </optgroup>
-          );
-        })}
+        {groups.map(group => (
+          <optgroup label={group}>
+            {directory.filter(item => item.group === group).map(item => <option value={item.id}>{item.title}</option>)}
+          </optgroup>
+        ))}
       </select>
       <a class="library-link no-print" href="#diagram-library" title={uiText('diagramAllHeading', locale)}>
         <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
           <path d="M2 4h1m4 0h11M2 10h1m4 0h11M2 16h1m4 0h11" />
         </svg>
-        <span>{uiText('diagramAllHeading', locale)}</span> {institutionalDiagrams.length}
+        <span>{uiText('directoryBrowse', locale)}</span> {institutionalDiagrams.length}
       </a>
     </header>
 
@@ -69,41 +46,16 @@ const itemLessonHref = (grade: AllGradeId, periodId: string, topicId: string) =>
         <InstitutionalDiagram locale={locale} diagram={diagram} />
       </div>
     ))}
-
-    <div class="study-library-head" id="diagram-library">
-      <h2>{uiText('diagramAllHeading', locale)}</h2>
-      <a class="no-print" href={localeHref(locale, 'simulations', base)}>{uiText('navSimulations', locale)} →</a>
-      <a class="no-print" href="#content" data-diagram-return>↑ {uiText('diagramBack', locale)}</a>
-    </div>
-    <p class="lede">{uiText('diagramHubLede', locale)}</p>
-    <p class="note">{uiText('diagramHubNote', locale)}</p>
-    <ul class="grid">
-      {institutionalDiagrams.map((diagram) => (
-        <li class="card">
-          <p class="kicker">{itemGroupLabel(diagram.grade, diagram.periodId)}</p>
-          <h3>{diagram.title[locale]}</h3>
-          <p>{diagram.subtitle[locale]}</p>
-          <p class="card-links">
-            <a data-diagram-tab={diagram.id} href={`#diagram-${diagram.id}`}>{uiText('diagramShow', locale)}</a>
-            {' · '}
-            <a href={itemLessonHref(diagram.grade, diagram.periodId, diagram.topicId)}>
-              {uiText('diagramOpenLesson', locale)} →
-            </a>
-          </p>
-        </li>
-      ))}
-    </ul>
   </div>
+  <StudyDirectory kind="diagram" {locale} items={directory} activeId={directory[0].id} />
 </Base>
 
 <script>
   const picker = document.querySelector<HTMLSelectElement>('[data-diagram-picker]')!;
-  const back = document.querySelector<HTMLAnchorElement>('[data-diagram-return]')!;
   const tabs = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-diagram-tab]'));
   const panels = Array.from(document.querySelectorAll<HTMLElement>('[data-diagram-panel]'));
   function show(id: string) {
     picker.value = id;
-    back.hash = 'diagram-' + id;
     for (const tab of tabs) {
       if (tab.dataset.diagramTab === id) tab.setAttribute('aria-current', 'true');
       else tab.removeAttribute('aria-current');
@@ -112,40 +64,22 @@ const itemLessonHref = (grade: AllGradeId, periodId: string, topicId: string) =>
       const hide = panel.dataset.diagramPanel !== id;
       if (panel.hidden !== hide) panel.hidden = hide;
     }
-    if (location.hash === back.hash) window.scrollTo(0, 0);
+    if (location.hash === '#diagram-' + id) window.scrollTo(0, 0);
   }
   function fromHash() {
-    const id = location.hash.replace(/^#diagram-/, '');
+    const id = location.hash ? location.hash.replace(/^#diagram-/, '') : tabs[0].dataset.diagramTab!;
     const match = tabs.some(tab => tab.dataset.diagramTab === id);
     if (match) show(id);
   }
-  show(tabs[0].dataset.diagramTab!);
-  function selectDiagram(id: string) {
-    const url = new URL(location.href);
-    url.searchParams.delete('stage');
-    url.hash = 'diagram-' + id;
-    history.replaceState(null, '', url);
-    show(id);
-  }
   picker.hidden = false;
   picker.addEventListener('change', () => {
-    selectDiagram(picker.value);
+    const url = new URL(location.href);
+    url.searchParams.delete('stage');
+    url.hash = 'diagram-' + picker.value;
+    history.replaceState(null, '', url);
+    show(picker.value);
   });
-  for (const tab of tabs) {
-    tab.addEventListener('click', event => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
-      selectDiagram(tab.dataset.diagramTab!);
-      picker.focus({ preventScroll: true });
-    });
-  }
+  window.addEventListener('popstate', fromHash);
   window.addEventListener('hashchange', fromHash);
   fromHash();
 </script>
-
-<style>
-  .diagram-hub .lede, .diagram-hub .note { margin: 0.28rem 0 0.45rem; }
-  .card:has([aria-current]) { border-color: var(--teal); }
-  .diagram-panel[hidden] { display: none; }
-  .card-links { margin-top: auto; padding-top: 0.45rem; font-size: 0.92rem; font-weight: 600; }
-</style>

@@ -25,8 +25,12 @@
 
   document.querySelectorAll('.lang-switch a[data-locale]').forEach(function (link) {
     link.addEventListener('click', function () {
+      saveLocale(link.getAttribute('data-locale') || 'zh-HK');
       link.hash = location.hash;
-      if (document.querySelector('[data-filter-root]')) link.search = location.search;
+      if (document.querySelector('[data-filter-root], [data-directory]:not([hidden])')) {
+        link.search = location.search;
+        return;
+      }
       const map = document.querySelector('[data-war-sim]:target') ||
         (!location.hash && document.querySelector('[data-sim-picker]') && document.querySelector('[data-war-sim]'));
       if (map && map.dataset.ready) {
@@ -39,7 +43,6 @@
         link.hash = diagram.id;
         link.search = '?stage=' + (diagram.classList.contains('practising') ? 'practice' : diagram.dataset.stage);
       }
-      saveLocale(link.getAttribute('data-locale') || 'zh-HK');
     });
   });
 

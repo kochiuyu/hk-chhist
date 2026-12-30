@@ -1,0 +1,101 @@
+---
+import { curriculum, periodLabel, uiText } from '../lib/data';
+import { localeHref } from '../lib/i18n';
+import { grades, gradeName, type DirectoryItem } from '../lib/study-directory';
+import type { Locale } from '../lib/types';
+import '../styles/study-directory.css';
+
+interface Props {
+  locale: Locale;
+  kind: 'sim' | 'diagram';
+  activeId: string;
+  items: DirectoryItem[];
+}
+
+const { locale, kind, activeId, items } = Astro.props;
+const t = (key: string) => uiText(key, locale);
+const sim = kind === 'sim';
+const tabs = [
+  { key: 'sim', href: 'simulations', label: t('navSimulations') },
+  { key: 'diagram', href: 'diagrams', label: t('navDiagrams') },
+];
+---
+<section class="study-directory no-print" id={kind + '-library'} data-directory aria-labelledby="directory-title">
+  <header class="directory-head">
+    <h2 id="directory-title" tabindex="-1">{t('directoryBrowse')}</h2>
+    <nav aria-label={t('directoryBrowse')}>
+      {tabs.map(tab => tab.key === kind
+        ? <span aria-current="page">{tab.label}</span>
+        : <a data-directory-switch href={localeHref(locale, tab.href, import.meta.env.BASE_URL) + '#' + tab.key + '-library'}>{tab.label}</a>)}
+    </nav>
+    <button class="secondary" type="button" data-directory-close aria-label={t('studyReturn')} hidden>
+      <span>{t('studyReturn')}</span>
+      <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m4 4 12 12m0-12L4 16"/></svg>
+    </button>
+  </header>
+  <div class="directory-filters" hidden>
+    <label><span>{t('directoryForm')}</span>
+      <select data-filter-grade>
+        <option value="">{t('directoryForms')}</option>
+        {grades.map(grade => <option value={grade}>{gradeName(grade, locale)}</option>)}
+      </select>
+    </label>
+    <label><span>{t('filterPeriod')}</span>
+      <select data-filter-period>
+        <option value="">{t('directoryPeriods')}</option>
+        {curriculum.periods.map(p => <option value={p.id}>{periodLabel(p, locale)}</option>)}
+      </select>
+    </label>
+    <label><span>{t('directorySearch')}</span>
+      <input type="search" data-filter-map placeholder={t('directoryHint')} title={t('filterHelp')} />
+    </label>
+    <button type="button" class="secondary" data-clear-search aria-label={t('filterClear')}>{t('directoryReset')}</button>
+  </div>
+  <p class="directory-empty" data-no-maps hidden>{t('noResults')}</p>
+  <ol class="directory-grid" data-directory-grid>
+    {items.map(item => (
+      <li data-grade={item.grade} data-periods={item.periods.join(' ')} data-keywords={item.keywords}>
+        <a class="directory-item" data-sim-tab={sim ? item.id : undefined} data-diagram-tab={sim ? undefined : item.id}
+          href={item.href} title={item.title} aria-current={item.id === activeId ? 'true' : undefined}>
+          <span class="directory-meta"><b>{gradeName(item.grade, locale)}</b><span>{item.unit}</span></span>
+          <strong>{item.title}</strong>
+        </a>
+        <button type="button" data-details aria-label={t('directoryDetails') + ' · ' + item.title}
+          title={t('directoryDetails')} aria-haspopup="dialog" hidden>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/>
+          </svg>
+        </button>
+        <dialog aria-labelledby={'about-' + item.id}>
+          <form method="dialog">
+            <button type="submit" class="secondary" aria-label={t('timelineClose')}>×</button>
+          </form>
+          <div>
+            <p class="kicker">{item.group}</p>
+            <h3 id={'about-' + item.id}>{item.title}</h3>
+            <p>{item.subtitle}</p>
+            <button type="button" data-open-item>{t(sim ? 'simShowMap' : 'diagramShow')} →</button>
+          </div>
+          <div class="directory-lessons">
+            <strong>{t('simLessons')}</strong>
+            {item.links.map(link => <a href={link.href}>{link.title} →</a>)}
+          </div>
+        </dialog>
+      </li>
+    ))}
+  </ol>
+  <div class="directory-pages" hidden>
+    <div role="status" aria-live="polite" aria-atomic="true">
+      {t('directoryResults')} <strong data-sim-count>{items.length}</strong>
+      <span class="sr-only" data-directory-status></span>
+    </div>
+    <button type="button" class="secondary" data-directory-prev aria-label={t('studyPrev')}>←</button>
+    <select data-directory-page aria-label={t('directoryPage')}></select>
+    <button type="button" data-directory-next aria-label={t('studyNext')}>→</button>
+  </div>
+</section>
+
+<script>
+  import { mountDirectory } from '../lib/directory-browser';
+  mountDirectory();
+</script>

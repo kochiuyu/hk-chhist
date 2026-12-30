@@ -265,8 +265,9 @@ try {
       page.on('pageerror', error => failures.push(`${locale} ${viewportName}: ${error.message}`));
       await page.goto(`${base}${prefix}diagrams/`, { waitUntil: 'networkidle' });
       await page.evaluate(() => document.fonts.ready);
+      const picker = page.locator('[data-diagram-picker]');
       for (const diagramId of diagrams) {
-        await page.locator(`[data-diagram-tab="${diagramId}"]`).click();
+        await picker.selectOption(diagramId);
         const root = page.locator(`[data-inst-diagram="${diagramId}"]`);
         const chooser = root.locator('[data-study-jump]');
         await chooser.waitFor();

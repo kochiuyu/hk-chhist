@@ -15,6 +15,7 @@
     "check:nameplates": "node scripts/check-nameplates.mjs",
     "check:bubbles": "node scripts/check-bubbles.mjs",
     "check:diagrams": "node scripts/check-diagrams.mjs",
+    "check:directories": "node scripts/check-directories.mjs",
     "check:simulations": "node scripts/check-simulations.mjs"
   },
   "engines": {

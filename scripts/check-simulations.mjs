@@ -695,20 +695,31 @@ async function reach(root, target) {
 // non-default map so serving the opening map for every URL cannot pass.
 async function checkPlayer(page, hub, locale) {
   const id = 'qin-unification-war';
+  await page.locator('.library-link').click();
   const grade = page.locator('[data-filter-grade]');
+  const period = page.locator('[data-filter-period]');
   const query = page.locator('[data-filter-map]');
-  const results = page.locator('[data-sim-tab]:visible');
+  const total = async () => Number(await page.locator('[data-sim-count]').innerText());
+  assert.equal(await total(), simIds.length);
   await query.fill(locale === 'en' ? '臨淄' : 'Linzi');
-  assert(await page.locator(`[data-sim-tab="${id}"]`).isVisible());
-  assert(await results.count() < simIds.length);
+  const matches = await total();
+  assert(matches > 0 && matches < simIds.length);
   await grade.selectOption('s6');
+  assert.equal(await total(), 0);
   assert(await page.locator(`[data-sim-tab="${id}"]`).isHidden());
   await grade.selectOption('s1');
+  // Linzi appears in several maps. Narrow the results before checking the
+  // visible link so the test also works when only one result fits per page.
+  await period.selectOption('qin-han');
   assert(await page.locator(`[data-sim-tab="${id}"]`).isVisible());
   await query.fill('no-map-with-this-name');
+  assert.equal(await total(), 0);
   assert(await page.locator('[data-no-maps]').isVisible());
   await page.locator('[data-clear-search]').click();
-  assert.equal(await results.count(), simIds.length);
+  assert.equal(await total(), simIds.length);
+  assert.equal(await grade.inputValue(), '');
+  assert.equal(await period.inputValue(), '');
+  assert.equal(await query.inputValue(), '');
 
   const hash = '#sim-' + id;
   const url = hub + id + '/';
@@ -831,8 +842,11 @@ try {
       await page.goto(`${base}${prefix}simulations/`, { waitUntil: 'networkidle' });
       await checkPlayer(page, `${base}${prefix}simulations/`, locale);
 
+      const picker = page.locator('[data-sim-picker]');
       for (const simId of simIds) {
-        await page.locator(`[data-sim-tab="${simId}"]`).click();
+        const href = await picker.locator(`option[value$="#sim-${simId}"]`).getAttribute('value');
+        await picker.selectOption(href);
+        await page.waitForURL(new URL(href, base).href);
         const root = page.locator(`[data-war-sim="${simId}"][data-ready="true"]`);
         await root.waitFor({ state: 'visible' });
         await page.evaluate(() => document.fonts.ready);

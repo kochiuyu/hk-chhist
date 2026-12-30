@@ -3,6 +3,7 @@
 const header = document.querySelector<HTMLElement>('.masthead')!;
 const picker = document.querySelector<HTMLElement>('[data-study-hub] .study-picker');
 const measure = () => {
+  if (picker) document.documentElement.style.setProperty('--study-header', header.offsetHeight + 'px');
   const space = (picker || getComputedStyle(header).position === 'sticky' ? header.offsetHeight : 0)
     + (picker?.offsetHeight ?? 0);
   document.documentElement.style.setProperty('--study-offset', space + 'px');
