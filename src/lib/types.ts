@@ -198,6 +198,7 @@ export interface PhotoNote {
 }
 
 export interface QuizQuestion {
+  seniorGrade?: 's4' | 's5' | 's6';
   /** Sequence questions number the events in the order given here. */
   timeline?: { skill: 'sequence' | 'connection'; eventIds: string[] };
   /** Reuse a credited image from a companion question in the same lesson. */
@@ -234,9 +235,17 @@ export interface QuizQuestion {
   explanation: Localized;
 }
 
+export type BlankQuestion = Omit<QuizQuestion, 'options' | 'answer' | 'explanation'> & {
+  /** First entry in each language is the displayed answer. */
+  accepted: Record<Locale, string[]>;
+};
+
+export type QuizItem = QuizQuestion | BlankQuestion;
+
 export interface QuizSet {
+  seniorGrade?: QuizQuestion['seniorGrade'];
   id: string;
-  kind: 'topic' | 'period' | 's1' | 's2' | 's3';
+  kind: 'topic' | 'senior' | 'period' | 's1' | 's2' | 's3';
   periodId?: string;
   topicId?: string;
   title: Localized;

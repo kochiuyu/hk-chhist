@@ -3732,6 +3732,61 @@ for (const key of ['navPlaces', 'placesTitle', 'placesIntro', 'placesSearch', 'p
   if (!isLocalized(ui[key])) fail(`UI key ${key} incomplete`);
 }
 
+// Each self-check links to the curriculum reading that teaches the answer.
+// The same ID is used for a question across all locales and revision views.
+const practiceIds = new Set(questions.keys());
+for (const grade of [...Object.keys(grades), ...Object.keys(dseLessons)]) {
+  const bank = readJson(`src/data/practice/${grade}.json`);
+  const lessons = grades[grade]?.topics ?? dseLessons[grade];
+  if (Object.keys(bank).length !== lessons.length) fail(`${grade}: unexpected chapter quiz count`);
+  for (const lesson of lessons) {
+    const key = lesson.code ?? lesson.id;
+    const items = bank[key] ?? [];
+    const readings = new Map();
+    if (lesson.sections) {
+      for (const section of lesson.sections) {
+        let paragraphs;
+        for (const paragraph of section.body) {
+          if (paragraph.point) {
+            paragraphs = [];
+            readings.set('study-' + paragraph.point.id, paragraphs);
+          }
+          paragraphs?.push(paragraph);
+        }
+      }
+    } else {
+      guides[key].rows.forEach((row, i) => row.parts.forEach((part, j) =>
+        readings.set(`study-${key}-${i + 1}-${j + 1}`, [part.body])));
+    }
+    const choices = items.filter(q => !q.accepted);
+    if (choices.length < 5 || items.length - choices.length < 5 ||
+        new Set(choices.map(q => q.answer)).size !== 4) fail(`${key}: unbalanced chapter practice`);
+    for (const locale of LOCALES) {
+      if (new Set(items.map(q => q.stem[locale])).size !== items.length) fail(`${key}: repeated ${locale} prompt`);
+    }
+    for (const q of items) {
+      if (!q.id?.startsWith(`q-${q.accepted ? 'blank' : 'study'}-${key}-`) || practiceIds.has(q.id) ||
+          !readings.has(q.noteAnchor) || !isLocalized(q.stem)) fail(`${key}: invalid practice item ${q.id}`);
+      practiceIds.add(q.id);
+      if (q.accepted) {
+        for (const locale of LOCALES) {
+          const forms = q.accepted[locale];
+          if (q.stem[locale].split('_').length !== 2 || !Array.isArray(forms) || !forms.length ||
+              forms.some(text => typeof text !== 'string' || !text.trim()) || new Set(forms).size !== forms.length) {
+            fail(`${q.id}: invalid ${locale} blank or answer variants`);
+          } else if (!readings.get(q.noteAnchor)?.some(p =>
+            forms.some(answer => p[locale].toLowerCase().includes(answer.toLowerCase())))) {
+            fail(`${q.id}: no accepted ${locale} answer in the linked reading`);
+          }
+        }
+      } else if (q.options?.length !== 4 || !q.options.every(isLocalized) || !isLocalized(q.explanation) ||
+          ![0,1,2,3].includes(q.answer) || LOCALES.some(lang => new Set(q.options.map(o => o[lang])).size !== 4)) {
+        fail(`${q.id}: invalid choice or explanation`);
+      }
+    }
+  }
+}
+
 if (errors.length) {
   console.error(`check failed with ${errors.length} error(s):`);
   for (const error of errors) console.error(`- ${error}`);

@@ -12,7 +12,7 @@ const { locale, ids, review = false } = Astro.props;
 ---
 <div class="no-print" data-progress data-ids={ids.join(' ')} hidden>
   <div class="stats" role="status" aria-atomic="true">
-    {!review && <span>{uiText('answered', locale)} <b data-progress-checked>0</b> / {ids.length}</span>}
+    {!review && <span>{uiText('answered', locale)} <b data-progress-checked>0</b> / <b data-total>{ids.length}</b></span>}
     <span>
       {uiText('correctCount', locale)} <b data-progress-right>0</b>
       {review && <> / <b data-review-count>0</b></>}

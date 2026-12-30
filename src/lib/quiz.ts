@@ -42,7 +42,7 @@ function element<T extends HTMLElement = HTMLElement>(root: ParentNode, selector
 }
 
 const progress = element(document, '[data-progress]');
-const allIds = progress.dataset.ids!.split(' ');
+const allIds = progress?.dataset.ids?.split(' ') ?? [];
 function renderStats(ids: string[]) {
   const { right, missed, checked } = counts(ids);
   progress.hidden = false;
@@ -54,7 +54,10 @@ function renderStats(ids: string[]) {
   bar.value = right;
   const total = progress.querySelector('[data-review-count]');
   if (total) total.textContent = String(ids.length);
-  else element(progress, '[data-progress-checked]').textContent = String(checked);
+  else {
+    element(progress, '[data-total]').textContent = String(ids.length);
+    element(progress, '[data-progress-checked]').textContent = String(checked);
+  }
   return { right, missed, checked };
 }
 
@@ -110,8 +113,19 @@ function clearFeedback(question: HTMLElement) {
 }
 
 function resetQuestion(question: HTMLElement) {
-  question.querySelectorAll('input').forEach((option) => { option.checked = false; });
+  question.querySelectorAll('input').forEach((input) => {
+    if (input.type === 'radio') input.checked = false;
+    else input.value = '';
+  });
   clearFeedback(question);
+}
+
+// Accept width, spacing, romanisation and punctuation variants, but require a
+// complete match against a teacher-supplied answer in one of the three languages.
+function normalise(value: string) {
+  return value.normalize('NFKC').toLowerCase().normalize('NFD')
+    .replace(/[\u0300-\u030c]/g, '').replace(/[\s’'‐‑–]/g, '').replace(/(\p{L})-(?=\p{L})/gu, '$1')
+    .replace(/[.。]+$/, '').replace(/衞/g, '衛').replace(/爲/g, '為');
 }
 
 function quiz(root: HTMLElement) {
@@ -142,10 +156,21 @@ function quiz(root: HTMLElement) {
   }
   let filtering = review;
   let visible = allIds;
+  let mode = 'all';
+  const modes = root.querySelector<HTMLElement>('[data-modes]');
+  if (modes) {
+    modes.hidden = false;
+    modes.querySelectorAll<HTMLButtonElement>('[data-mode]').forEach((button) => {
+      button.addEventListener('click', () => {
+        mode = button.dataset.mode!;
+        show(false);
+      });
+    });
+  }
 
   function render() {
     const { missed } = renderStats(visible);
-    if (printing) element(printing, '[data-print-scope]').hidden = !filtering;
+    if (printing) element(printing, '[data-print-scope]').hidden = !filtering && mode === 'all';
     if (review && redo) {
       element(document, '[data-review-intro]').hidden = !visible.length;
       element(root, '[data-review-empty]').hidden = visible.length > 0 || unavailable;
@@ -169,10 +194,17 @@ function quiz(root: HTMLElement) {
   // when they request a fresh attempt or arrive on the review page.
   function show(missedOnly: boolean) {
     filtering = missedOnly;
-    visible = missedOnly ? allIds.filter((id) => results[id] === 'missed') : allIds;
+    modes?.querySelectorAll<HTMLButtonElement>('[data-mode]').forEach((button) => {
+      button.setAttribute('aria-pressed', String(button.dataset.mode === mode));
+    });
+    visible = [];
+    for (const question of questions) {
+      question.hidden = (mode !== 'all' && question.dataset.kind !== mode)
+        || (missedOnly && results[question.id] !== 'missed');
+      if (!question.hidden) visible.push(question.id);
+    }
     let number = 0;
     for (const question of questions) {
-      question.hidden = !visible.includes(question.id);
       if (question.hidden) continue;
       if (missedOnly) resetQuestion(question);
       element(question, '[data-number]').textContent = String(++number);
@@ -186,16 +218,27 @@ function quiz(root: HTMLElement) {
 
   for (const question of questions) {
     element(question, '[data-controls]').hidden = false;
-    question.addEventListener('change', () => clearFeedback(question));
+    const fill = question.querySelector<HTMLInputElement>('[data-fill]');
+    question.addEventListener('input', () => clearFeedback(question));
+    fill?.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' && !event.isComposing) {
+        event.preventDefault();
+        element(question, '[data-check]').click();
+      }
+    });
     element(question, '[data-reset]').addEventListener('click', () => resetQuestion(question));
     element(question, '[data-check]').addEventListener('click', () => {
       const selected = question.querySelector<HTMLInputElement>('input:checked');
       const feedback = element(question, '[data-feedback]');
-      if (!selected) {
+      const response = fill ? normalise(fill.value) : selected?.value;
+      if (!response) {
+        fill?.focus();
         feedback.textContent = question.dataset.choose!;
         return;
       }
-      const ok = selected.value === question.dataset.answer;
+      const ok = fill
+        ? (JSON.parse(fill.dataset.accepted!) as string[]).some((answer) => normalise(answer) === response)
+        : response === question.dataset.answer;
       question.classList.toggle('is-correct', ok);
       question.classList.toggle('is-incorrect', !ok);
       feedback.textContent = ok ? question.dataset.correctText! : question.dataset.incorrectText!;
@@ -212,7 +255,8 @@ function quiz(root: HTMLElement) {
   });
   window.addEventListener('hashchange', () => {
     const id = location.hash.slice(1);
-    if (!review && filtering && allIds.includes(id) && !visible.includes(id)) {
+    if (!review && allIds.includes(id) && !visible.includes(id)) {
+      mode = 'all';
       show(false);
       document.getElementById(id)?.scrollIntoView();
     }
@@ -232,11 +276,12 @@ function quiz(root: HTMLElement) {
 }
 
 const overview = document.querySelector<HTMLElement>('[data-dashboard]');
-const refresh = overview ? dashboard(overview) : quiz(element(document, '[data-quiz]'));
+const block = document.querySelector<HTMLElement>('[data-quiz]');
+const refresh = overview ? dashboard(overview) : block && quiz(block);
 function sync() {
   if (unavailable) return;
   results = readResults();
-  refresh();
+  refresh?.();
 }
 window.addEventListener('pageshow', (event) => { if (event.persisted) sync(); });
 window.addEventListener('storage', (event) => { if (event.key === key || event.key === null) sync(); });

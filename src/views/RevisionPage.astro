@@ -1,5 +1,5 @@
 ---
-import { courseText } from '../lib/dse';
+import { courseText, unitName } from '../lib/dse';
 import { studyText, studyHref } from '../lib/studies';
 import StudyFilters from '../components/StudyFilters.astro';
 import DraftControls from '../components/DraftControls.astro';
@@ -18,6 +18,7 @@ const groups = [
   { kind: 'mixed', title: 'quizGroups' },
   { kind: 'period', title: 'quizPeriods' },
   { kind: 'topic', title: 'quizTopics' },
+  { kind: 'senior', title: 'seniorChecks' },
 ];
 ---
 
@@ -64,10 +65,11 @@ const groups = [
       <h2>{uiText(title, locale)}</h2>
       <ul class:list={['grid', kind]}>
         {allQuizSets.filter((set) => (kind === 'mixed' ? !set.periodId : set.kind === kind)).map((set) => (
-          <li data-item data-grade={set.periodId ? getPeriod(set.periodId).grade : set.kind} data-period={set.periodId}>
+          <li data-item data-grade={set.seniorGrade ?? (set.periodId ? getPeriod(set.periodId).grade : set.kind)} data-period={set.periodId}>
             <a class="card" href={localeHref(locale, `revision/${set.id}`, base)} data-set={set.questionIds.join(' ')}>
               {kind === 'period' && set.periodId && getPeriod(set.periodId).grade === 's1' && <PeriodSymbol period={set.periodId} />}
               {kind === 'topic' && set.periodId && <p class="kicker">{periodLabel(getPeriod(set.periodId), locale)}</p>}
+              {set.seniorGrade && set.periodId && <p class="kicker">{studyText(locale)(set.seniorGrade)} · {unitName(set.periodId,locale)} · {set.topicId?.toUpperCase()}</p>}
               <h3>{set.title[locale]}</h3>
               <div class="total">
                 <span>{set.questionIds.length} {uiText('questions', locale)}</span>

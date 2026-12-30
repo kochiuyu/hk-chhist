@@ -21,7 +21,9 @@ import CourseTask from '../components/CourseTask.astro';
 import { lessonMedia } from '../lib/lesson-media';
 import { assessments, chapterFor, choices, lessons, mapFor, sourceFor, courseLink, courseText, unitName, workshopFor } from '../lib/dse';
 import { studyText, studyHref, stages, frameworks } from '../lib/studies';
-import { uiText } from '../lib/data';
+import QuizBlock from '../components/QuizBlock.astro';
+import { localeHref } from '../lib/i18n';
+import { getQuizSet, questionsForSet, topicQuizId, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 interface Props { locale: Locale; code: string }
 const { locale, code } = Astro.props;
@@ -30,6 +32,7 @@ const s = studyText(locale);
 const index = lessons.findIndex((item) => item.code === code);
 if (index < 0 && code !== 'exams') throw new Error('Unknown lesson ' + code);
 const lesson = lessons[index];
+const quiz = lesson && getQuizSet(topicQuizId(code));
 const media = lesson && lessonMedia(lesson.code);
 const lab = lesson && workshopFor(lesson);
 const chapter = lesson && chapterFor(lesson);
@@ -80,7 +83,8 @@ const assessment = elective ? t('paper2') : t('paper1');
           {seminar.documents.length > 0 && <a href="#seminar">{t(seminar.task ? 'extension' : 'closeReading')}</a>}
           <a href="#source-test">{t('shortSource')}</a>
           <a href="#dbq">{t('dbq')}</a>
-          <a href="#essay">{t('essay')} ↓</a>
+          <a href="#essay">{t('essay')}</a>
+          <a href="#self-check">{uiText('topicQuiz', locale)} ({quiz.questionIds.length}) ↓</a>
         </> : <>
           <a href="#mock-planner">{t('mock')}</a>
           <a href="#papers">{s('paperLink')}</a>
@@ -185,6 +189,11 @@ const assessment = elective ? t('paper2') : t('paper1');
         <a href={studyHref(locale, 'mock/' + (elective ? lesson.unit : 'paper1'))}>{t('mock')} →</a>
         <a href={exam}>{t('paper')} →</a>
       </div>
+      <section class="no-print" id="self-check">
+        <h2>{uiText('topicQuiz', locale)}</h2>
+        <p>{uiText('seniorQuizHint', locale)} <a href={localeHref(locale, 'revision/' + quiz.id, import.meta.env.BASE_URL)}>{uiText('quizOnly', locale)} ↗</a></p>
+        <QuizBlock {locale} questions={questionsForSet(quiz)} />
+      </section>
       <nav class="neighbours no-print" aria-label={t('lessons')}>
         {prev && <a href={courseLink(prev, locale)}>← {t('prev')} · {prev.title[locale]}</a>}
         <a href={back}>{t('back')} · {unit}</a>
@@ -251,7 +260,7 @@ const assessment = elective ? t('paper2') : t('paper1');
 </Base>
 <style>
   /* The sticky navigation wraps in English and at tablet widths. */
-  .course :global(:is(.study-point, .curriculum-readings h3, #context, #source-test, #notes, #context-entry)) {
+  .course :global(:is(.study-point, .curriculum-readings h3, #context, #source-test, #notes, #context-entry, #self-check)) {
     scroll-margin-top: calc(var(--study-offset, 10rem) + 1rem);
   }
   .course :global(#requirements) { scroll-margin-top: calc(var(--study-offset, 10rem) + 3.8rem); }
