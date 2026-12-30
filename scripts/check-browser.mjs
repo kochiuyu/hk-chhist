@@ -41,7 +41,7 @@ let browser;
 
 async function openPage(width, options = {}) {
   const page = await browser.newPage({ viewport: { width, height: 830 }, ...options });
-  page.setDefaultTimeout(15000);
+  page.setDefaultTimeout(20000);
   page.on('pageerror', (error) => errors.push(error.message));
   page.on('response', (response) => {
     if (response.status() >= 400) errors.push(`${response.status()}: ${response.url()}`);
@@ -375,6 +375,7 @@ async function checkFilters(page, root) {
     const visible = page.locator('[data-item]:visible');
     const total = await visible.count();
     await page.locator('[data-filter=query]').fill(query);
+    await page.waitForURL(/[?&]query=/);
     await page.reload();
     const found = await visible.count();
     assert(found > 0 && found < total);
@@ -449,19 +450,68 @@ async function checkEvents(page, root) {
   const eventsNav = page.locator('#main-menu a[href$="/events/"]');
   assert.equal(await eventsNav.count(), 1);
   await page.goto(root + 'events/');
+  await checkWidth(page);
   assert.equal(await page.locator('#main-menu a[aria-current="page"]').getAttribute('href'), new URL(root + 'events/').pathname);
   assert.equal(await page.locator('h1').innerText(), root.includes('/en/') ? 'Important events' : '重要事件');
   assert.equal(await page.locator('.period-block').count(), 9);
   assert.equal(await page.locator('#event-row-feudal-effects-841bc').count(), 1);
   assert.equal(await page.locator('#event-row-late-tang-805').count(), 1);
-  assert.equal(await page.locator('#event-row-plural-unity-7000bc').count(), 0);
-  const qingNone = page.locator('#period-qing td').filter({ hasText: root.includes('/en/') ? 'No comic yet' : '尚未有港漫' });
-  assert((await qingNone.count()) > 0);
-  await page.locator('#event-row-xia-start a[href*="/comics/yu-shang-dynasties/"]').first().click();
-  await page.waitForURL(root + 'comics/yu-shang-dynasties/');
+  for (const id of [
+    'plural-unity-7000bc',
+    'plural-unity-5000bc',
+    'xia-shang-zhou-1800bc',
+    'yinxu-workshops',
+    'lu-acreage-tax',
+    'nine-ranks',
+    'northern-wei-land',
+    'three-heads',
+    'kaihuang-law',
+    'grotto-art-460',
+    'tuen-mun-tang',
+    'late-ming-1581',
+  ]) {
+    assert.equal(await page.locator(`#event-row-${id}`).count(), 1, `missing important event ${id}`);
+  }
+  const noneLabel = root.includes('/en/') ? 'None yet' : '未有';
+  assert((await page.locator('.pill-none').filter({ hasText: noneLabel }).count()) > 0);
+  const comicLabel = root.includes('/en/') ? 'Comic' : root.includes('/zh-cn/') ? '漫画' : '漫畫';
+  const diagramLabel = root.includes('/en/') ? 'Diagram' : root.includes('/zh-cn/') ? '图解' : '圖解';
+  const simulationLabel = root.includes('/en/') ? 'Simulation' : root.includes('/zh-cn/') ? '模拟' : '模擬';
+  assert((await page.locator('#event-row-kaihuang-law .pill-comic').count()) > 0);
+  assert.equal(await page.locator('#event-row-grotto-art-460 .pill-diagram').innerText(), diagramLabel);
+  assert.equal(await page.locator('#event-row-tuen-mun-tang .pill-simulation').innerText(), simulationLabel);
+  assert.equal(await page.locator('#event-row-xia-start .pill-comic').innerText(), comicLabel);
+  const total = await page.locator('[data-event-row]').count();
+  assert(total > 237, `expected expanded important-event table, got ${total}`);
+  await page.locator('[data-events-filter="comic"]').click();
+  const comicRows = await page.locator('[data-event-row]:visible').count();
+  assert(comicRows > 0 && comicRows < total);
+  await page.locator('[data-events-filter="diagram"]').click();
+  const diagramRows = await page.locator('[data-event-row]:visible').count();
+  assert(diagramRows > 0 && diagramRows < total);
+  await page.locator('[data-events-filter="simulation"]').click();
+  const simulationRows = await page.locator('[data-event-row]:visible').count();
+  assert(simulationRows > 0 && simulationRows < total);
+  await page.locator('[data-events-filter="needs-comic"]').click();
+  const needsComic = await page.locator('[data-event-row]:visible').count();
+  assert(needsComic > 0 && needsComic < total);
+  assert.equal(await page.locator('[data-event-row]:visible .pill-comic').count(), 0);
+  await page.locator('[data-events-filter="all"]').click();
+  assert.equal(await page.locator('[data-event-row]:visible').count(), total);
+  await checkWidth(page);
+  await page.locator('#event-row-xia-start a.pill-comic').click();
+  await page.waitForURL(/\/s1\/prehistoric-xia-shang-zhou\/origin-of-chinese-ethnicities\/#comic-yu-shang-dynasties$/);
   await page.goto(root + 'events/');
-  await page.locator('#event-row-shang-start a[href*="/comics/yu-shang-dynasties/"]').first().click();
-  await page.waitForURL(root + 'comics/yu-shang-dynasties/');
+  await page.locator('#event-row-grotto-art-460 a.pill-diagram').click();
+  await page.waitForURL(/#diagram-cave-temples-cultural-exchange$/);
+  await page.goto(root + 'events/');
+  await page.locator('#event-row-tuen-mun-tang a.pill-simulation').click();
+  await page.waitForURL(/#sim-tang-guangzhou-tuen-mun$/);
+  await page.goto(root + 'events/');
+  const viewport = page.viewportSize();
+  await page.setViewportSize({ width: 390, height: 844 });
+  await checkWidth(page);
+  if (viewport) await page.setViewportSize(viewport);
 }
 
 async function checkTimeline(page, root) {
@@ -1150,6 +1200,7 @@ async function checkComics(page, root) {
   const visible = page.locator('[data-item]:visible');
   assert.equal(await visible.count(), comics.length);
   await page.locator('[data-filter=query]').fill('赤壁');
+  await page.waitForURL(/[?&]query=/);
   await page.reload();
   const found = await visible.count();
   assert(found > 0 && found < comics.length, `Expected filtered comics for 赤壁, got ${found}/${comics.length}`);

@@ -287,6 +287,8 @@ const localeMeta = [
 const importantEvents = JSON.parse(readFileSync('src/data/important-events.json', 'utf8'));
 const extraEventIds = new Set(importantEvents.extraEventIds);
 const relatedComics = importantEvents.relatedComics;
+const relatedDiagrams = importantEvents.relatedDiagrams ?? {};
+const relatedSimulations = importantEvents.relatedSimulations ?? {};
 const timelines = {
   s1: JSON.parse(readFileSync('src/data/s1/timeline.json', 'utf8')),
   s2: JSON.parse(readFileSync('src/data/s2/timeline.json', 'utf8')),
@@ -294,6 +296,16 @@ const timelines = {
 };
 const comicsByEvent = new Map(comics.filter((comic) => comic.timelineEventId).map((comic) => [comic.timelineEventId, comic]));
 const comicById = new Map(comics.map((comic) => [comic.id, comic]));
+const eventDiagrams = ['s1', 's2', 's3'].flatMap((grade) =>
+  readdirSync(`src/data/${grade}/diagrams`).filter((name) => name.endsWith('.json'))
+    .map((name) => JSON.parse(readFileSync(`src/data/${grade}/diagrams/${name}`, 'utf8'))),
+);
+const eventSimulations = ['s1', 's2', 's3'].flatMap((grade) =>
+  readdirSync(`src/data/${grade}/simulations`).filter((name) => name.endsWith('.json'))
+    .map((name) => JSON.parse(readFileSync(`src/data/${grade}/simulations/${name}`, 'utf8'))),
+);
+const diagramById = new Map(eventDiagrams.map((diagram) => [diagram.id, diagram]));
+const simulationById = new Map(eventSimulations.map((simulation) => [simulation.id, simulation]));
 const importantByPeriod = new Map();
 for (const grade of ['s1', 's2', 's3']) {
   for (const event of timelines[grade]) {
@@ -331,6 +343,14 @@ for (const [prefix, locale] of localeMeta) {
   const html = readFileSync(file, 'utf8');
   const text = html.replaceAll('&#39;', "'").replaceAll('&apos;', "'").replaceAll('&quot;', '"').replaceAll('&amp;', '&');
   if (!html.includes(`href="${BASE}/${prefix}events/"`)) fail(`${file} missing events navigation`);
+  if (!html.includes('data-events-filters')) fail(`${file} missing visual filter bar`);
+  const none = locale === 'en' ? 'None yet' : '未有';
+  const comicBadge = locale === 'en' ? 'Comic' : locale === 'zh-CN' ? '漫画' : '漫畫';
+  const diagramBadge = locale === 'en' ? 'Diagram' : locale === 'zh-CN' ? '图解' : '圖解';
+  const simulationBadge = locale === 'en' ? 'Simulation' : locale === 'zh-CN' ? '模拟' : '模擬';
+  if (!text.includes(comicBadge) || !text.includes(diagramBadge) || !text.includes(simulationBadge)) {
+    fail(`${file} missing visual badge labels`);
+  }
   for (const period of curriculum.periods) {
     if (!html.includes(`id="period-${period.id}"`)) fail(`${file} missing period ${period.id}`);
     const events = importantByPeriod.get(period.id) ?? [];
@@ -346,13 +366,33 @@ for (const [prefix, locale] of localeMeta) {
       const own = comicsByEvent.get(event.id);
       const relatedId = relatedComics[event.id];
       const comic = own ?? (relatedId ? comicById.get(relatedId) : undefined);
+      const diagramIds = relatedDiagrams[event.id] ?? [];
+      const simulationIds = relatedSimulations[event.id] ?? [];
       if (comic) {
-        if (!html.includes(`href="${BASE}/${prefix}comics/${comic.id}/"`)) {
-          fail(`${file} missing comic link for ${event.id}`);
+        const comicHref = `${BASE}/${prefix}${comic.grade}/${comic.periodId}/${comic.topicId}/#comic-${comic.id}`;
+        if (!html.includes(`href="${comicHref}"`)) fail(`${file} missing comic lesson link for ${event.id}`);
+      }
+      for (const diagramId of diagramIds) {
+        const diagram = diagramById.get(diagramId);
+        if (!diagram) {
+          fail(`${file} maps ${event.id} to unknown diagram ${diagramId}`);
+          continue;
         }
-      } else if (event.periodId && (period.grade === 's2' || period.grade === 's3')) {
-        const none = locale === 'en' ? 'No comic yet' : '尚未有港漫';
-        if (!text.includes(none)) fail(`${file} missing no-comic label`);
+        const diagramHref = `${BASE}/${prefix}${diagram.grade}/${diagram.periodId}/${diagram.topicId}/#diagram-${diagram.id}`;
+        if (!html.includes(`href="${diagramHref}"`)) fail(`${file} missing diagram lesson link for ${event.id} ${diagramId}`);
+      }
+      for (const simulationId of simulationIds) {
+        const simulation = simulationById.get(simulationId);
+        if (!simulation) {
+          fail(`${file} maps ${event.id} to unknown simulation ${simulationId}`);
+          continue;
+        }
+        const simulationHref = `${BASE}/${prefix}${simulation.grade}/${simulation.periodId}/${simulation.topicId}/#sim-${simulation.id}`;
+        if (!html.includes(`href="${simulationHref}"`)) fail(`${file} missing simulation lesson link for ${event.id} ${simulationId}`);
+      }
+      if (!comic && !diagramIds.length && !simulationIds.length) {
+        const row = html.split(`id="event-row-${event.id}"`)[1]?.split('</tr>')[0] ?? '';
+        if (!row.includes(none)) fail(`${file} missing none-yet label for ${event.id}`);
       }
     }
   }

@@ -3295,9 +3295,30 @@ const extraExpected = [
   'tang-founding-612',
   'jiangdu-mutiny',
   'late-tang-805',
+  'plural-unity-7000bc',
+  'plural-unity-5000bc',
+  'xia-shang-zhou-1800bc',
+  'yinxu-workshops',
+  'lu-acreage-tax',
+  'libing-irrigation',
+  'qin-measures-214bc',
+  'nine-ranks',
+  'grotto-art-460',
+  'northern-wei-land',
+  'three-heads',
+  'longmen-guyang',
+  'kaihuang-law',
+  'xuanzang-629',
+  'tang-women-720',
+  'tuen-mun-tang',
+  'literati-reform-1043',
+  'autocratic-measures-1420',
+  'land-survey',
+  'late-ming-1581',
+  'taiwan-prefecture',
 ];
 if (!Array.isArray(importantEvents.extraEventIds) || importantEvents.extraEventIds.join() !== extraExpected.join()) {
-  fail('important-events.json extraEventIds must list the agreed S1 supplementary events in order');
+  fail('important-events.json extraEventIds must list the agreed supplementary events in order');
 }
 const timelineById = new Map(
   ['s1', 's2', 's3'].flatMap((grade) => grades[grade].timeline.map((event) => [event.id, { ...event, grade }])),
@@ -3311,9 +3332,42 @@ const dedicatedComicEvents = new Set(
 for (const id of importantEvents.extraEventIds ?? []) {
   const event = timelineById.get(id);
   if (!event) fail(`important extra event ${id} is missing from the timeline`);
-  else if (event.grade !== 's1') fail(`important extra event ${id} must come from the S1 timeline`);
   else if (event.level !== 'supplement') fail(`important extra event ${id} must remain a supplementary timeline event`);
 }
+const juniorDiagramIds = new Set(
+  ['s1', 's2', 's3'].flatMap((grade) =>
+    readdirSync(`src/data/${grade}/diagrams`).filter((name) => name.endsWith('.json')).map((name) => name.replace(/\.json$/, '')),
+  ),
+);
+const juniorSimulationIds = new Set(
+  ['s1', 's2', 's3'].flatMap((grade) =>
+    readdirSync(`src/data/${grade}/simulations`).filter((name) => name.endsWith('.json')).map((name) => name.replace(/\.json$/, '')),
+  ),
+);
+const importantEventIds = new Set(
+  [...timelineById.values()]
+    .filter((event) => event.level === 'core' || extraExpected.includes(event.id))
+    .map((event) => event.id),
+);
+function checkVisualMap(map, ids, label) {
+  if (!map || typeof map !== 'object' || Array.isArray(map)) {
+    fail(`important-events.json ${label} must be an object`);
+    return;
+  }
+  for (const [eventId, visualIds] of Object.entries(map)) {
+    if (!importantEventIds.has(eventId)) fail(`${label} mapping uses unknown or non-important event ${eventId}`);
+    if (!Array.isArray(visualIds) || visualIds.length === 0) {
+      fail(`${label} mapping ${eventId} must be a non-empty array`);
+      continue;
+    }
+    if (new Set(visualIds).size !== visualIds.length) fail(`${label} mapping ${eventId} repeats an id`);
+    for (const visualId of visualIds) {
+      if (!ids.has(visualId)) fail(`${label} mapping ${eventId} uses unknown id ${visualId}`);
+    }
+  }
+}
+checkVisualMap(importantEvents.relatedDiagrams, juniorDiagramIds, 'relatedDiagrams');
+checkVisualMap(importantEvents.relatedSimulations, juniorSimulationIds, 'relatedSimulations');
 if (!importantEvents.relatedComics || typeof importantEvents.relatedComics !== 'object' || Array.isArray(importantEvents.relatedComics)) {
   fail('important-events.json relatedComics must be an object');
 } else {
