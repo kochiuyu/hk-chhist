@@ -1126,9 +1126,50 @@ async function checkComics(page, root) {
   assert((await reader.locator('[data-comic-entry]').count()) >= 2);
   await checkWidth(page);
 
-  // Restore focus mode for clean test state
+  // Per-layer student toggles on first comic
   await reader.locator('[data-mode-btn="focus"]').click();
   assert.equal(await reader.getAttribute('data-mode'), 'focus');
+  const activeStrip = reader.locator('[data-comic-entry][data-active-entry="true"] [data-comic]');
+  if ((await activeStrip.getAttribute('data-overlays')) !== 'on') {
+    await activeStrip.locator('[data-comic-toggle]').click();
+  }
+  const plateChip = activeStrip.locator('[data-layer-toggle="nameplates"]');
+  if ((await plateChip.count()) > 0) {
+    await plateChip.click();
+    assert.equal(await activeStrip.getAttribute('data-layer-nameplates'), 'off');
+    assert.equal(await activeStrip.locator('.nameplate:visible').count(), 0);
+    await plateChip.click();
+    assert.equal(await activeStrip.getAttribute('data-layer-nameplates'), 'on');
+  }
+  const captionChip = activeStrip.locator('[data-layer-toggle="caption"]');
+  await captionChip.click();
+  assert.equal(await activeStrip.getAttribute('data-layer-caption'), 'off');
+  assert.equal(await activeStrip.locator('.caption-bar:visible').count(), 0);
+  await captionChip.click();
+  assert.equal(await activeStrip.getAttribute('data-layer-caption'), 'on');
+
+  // Verify all 4 text layers are clickable links and bubble toggle works on S2 pilot strip
+  await page.goto(root + 'comics/chenqiao-song-founding/');
+  const s2Strip = page.locator('[data-comic="chenqiao-song-founding"]');
+  if ((await s2Strip.getAttribute('data-overlays')) !== 'on') {
+    await s2Strip.locator('[data-comic-toggle]').click();
+  }
+  await checkWidth(page);
+  const firstPanel = s2Strip.locator('.comic-panel').first();
+  assert.match(await firstPanel.locator('a.nameplate').first().getAttribute('href'), /\/figures\/#person-zhou-shizong$/);
+  assert.match(await firstPanel.locator('a.narration').getAttribute('href'), /\/timeline\/#event-song-960$/);
+  assert.match(await firstPanel.locator('a.bubble').first().getAttribute('href'), /\/figures\/zhou-shizong\/$/);
+  assert.match(await firstPanel.locator('a.caption-link').getAttribute('href'), /\/s2\/song-yuan\/five-dynasties-song-unification\/#song-founding-policies$/);
+  const bubbleChip = s2Strip.locator('[data-layer-toggle="bubbles"]');
+  await bubbleChip.click();
+  assert.equal(await s2Strip.getAttribute('data-layer-bubbles'), 'off');
+  assert.equal(await firstPanel.locator('.bubble:visible').count(), 0);
+  assert(await firstPanel.locator('.narration').isVisible());
+  await bubbleChip.click();
+  assert.equal(await s2Strip.getAttribute('data-layer-bubbles'), 'on');
+
+  // Reset persisted comic layer preference for subsequent tests
+  await page.evaluate(() => localStorage.removeItem('hkchhist-comic-layers'));
 }
 
 try {

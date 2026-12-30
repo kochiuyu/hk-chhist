@@ -12,9 +12,9 @@
       "en": "Later Zhou Reforms and Song Taizu’s Founding (954–963)"
     },
     "lead": {
-      "zh-HK": "五格港漫，重溫後周世宗高平整軍、趙匡胤陳橋建宋、釋去宿將兵權、強幹弱枝與文官治地方，以及汴京立基後的北疆格局。圖中沒有虛構對白。",
-      "zh-CN": "五格港漫，重温后周世宗高平整军、赵匡胤陈桥建宋、释去宿将兵权、强干弱枝与文官治地方，以及汴京立基后的北疆格局。图中没有虚构对白。",
-      "en": "Five comic panels trace Emperor Shizong’s army reforms, Zhao Kuangyin founding Song at Chenqiao, releasing veteran generals’ commands, civil local administration, and the northern frontier. There is no invented dialogue."
+      "zh-HK": "五格港漫，重溫後周世宗高平整軍、趙匡胤陳橋建宋、釋去宿將兵權、強幹弱枝與文官治地方，以及汴京立基後的北疆格局。圖中對白為據史事推演的情境演繹，可按上方按鈕開關。",
+      "zh-CN": "五格港漫，重温后周世宗高平整军、赵匡胤陈桥建宋、释去宿将兵权、强干弱枝与文官治地方，以及汴京立基后的北疆格局。图中对白为据史事推演的情境演绎，可按上方按钮开关。",
+      "en": "Five comic panels trace Emperor Shizong’s army reforms, Zhao Kuangyin founding Song at Chenqiao, releasing veteran generals’ commands, civil local administration, and the northern frontier. Speech bubbles are dramatised dialogue inferred from historical events and can be toggled off."
     },
     "panels": [
       {
@@ -62,31 +62,58 @@
         "layout": {
           "chinese": {
             "narration": {
-              "x": 40,
+              "x": 24,
               "y": 1.6,
-              "w": 58
+              "w": 74
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 58
               }
+            ],
+            "bubbles": [
+              {
+                "x": 42,
+                "y": 27,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 5
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 38,
+              "x": 2,
               "y": 1.8,
-              "w": 60
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 42,
+                "y": 28,
+                "w": 34,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "zhou-shizong",
+            "text": {
+              "zh-HK": "嚴選精銳，禁軍方能一統！",
+              "zh-CN": "严选精锐，禁军方能一统！",
+              "en": "Drill the elite—only a disciplined palace army can unite the realm!"
+            }
+          }
+        ]
       },
       {
         "id": "proclaimed-at-chenqiao",
@@ -142,22 +169,49 @@
                 "x": 2,
                 "y": 40
               }
+            ],
+            "bubbles": [
+              {
+                "x": 64,
+                "y": 24,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 5
+              }
             ]
           },
           "english": {
             "narration": {
               "x": 2,
               "y": 1.8,
-              "w": 66
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 61,
+                "y": 28,
+                "w": 34,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "zhao-kuangyin",
+            "text": {
+              "zh-HK": "既承眾望，誓止五代亂局！",
+              "zh-CN": "既承众望，誓止五代乱局！",
+              "en": "If the army wills it, we end the chaos of the Five Dynasties!"
+            }
+          }
+        ]
       },
       {
         "id": "releasing-veteran-commands",
@@ -213,22 +267,49 @@
                 "x": 2,
                 "y": 40
               }
+            ],
+            "bubbles": [
+              {
+                "x": 38,
+                "y": 25,
+                "w": 15,
+                "tail": "left",
+                "breakAt": 5
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 24,
+              "x": 2,
               "y": 1.8,
-              "w": 72
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 36,
+                "y": 28,
+                "w": 33,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "zhao-kuangyin",
+            "text": {
+              "zh-HK": "功成身退，共保富貴安穩。",
+              "zh-CN": "功成身退，共保富贵安稳。",
+              "en": "Retire with honours and estates—let our families live in peace."
+            }
+          }
+        ]
       },
       {
         "id": "strong-centre-civil-rule",
@@ -275,31 +356,58 @@
         "layout": {
           "chinese": {
             "narration": {
-              "x": 34,
+              "x": 20,
               "y": 1.6,
-              "w": 64
+              "w": 78
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 40
               }
+            ],
+            "bubbles": [
+              {
+                "x": 38,
+                "y": 29,
+                "w": 15,
+                "tail": "left",
+                "breakAt": 5
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 32,
+              "x": 2,
               "y": 1.8,
-              "w": 66
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 37,
+                "y": 28,
+                "w": 35,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "zhao-kuangyin",
+            "text": {
+              "zh-HK": "文官知州，兵財俱歸中央！",
+              "zh-CN": "文官知州，兵财俱归中央！",
+              "en": "Civil officials govern; troops report here!"
+            }
+          }
+        ]
       },
       {
         "id": "kaifeng-stabilised-north-divided",
@@ -355,22 +463,49 @@
                 "x": 2,
                 "y": 40
               }
+            ],
+            "bubbles": [
+              {
+                "x": 46,
+                "y": 24,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 5
+              }
             ]
           },
           "english": {
             "narration": {
               "x": 2,
               "y": 1.8,
-              "w": 70
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 45,
+                "y": 28,
+                "w": 36,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "zhao-kuangyin",
+            "text": {
+              "zh-HK": "內政既穩，北疆仍待籌謀……",
+              "zh-CN": "内政既稳，北疆仍待筹谋……",
+              "en": "Kaifeng is steady, yet the northern frontier still awaits..."
+            }
+          }
+        ]
       }
     ]
   },
@@ -387,9 +522,9 @@
       "en": "Song Unifies Jiangnan: Li Yu and Qian Chu (974–978)"
     },
     "lead": {
-      "zh-HK": "五格港漫，重溫李煜偏居金陵、宋與吳越夾擊渡江、金陵城破、錢俶西湖權衡與納土歸宋。圖中沒有虛構對白。",
-      "zh-CN": "五格港漫，重温李煜偏居金陵、宋与吴越夹击渡江、金陵城破、钱俶西湖权衡与纳土归宋。图中没有虚构对白。",
-      "en": "Five comic panels trace Li Yu in Jinling, the Yangtze pontoon crossing, the fall of Jinling, Qian Chu’s choice by West Lake, and Wuyue’s peaceful submission. There is no invented dialogue."
+      "zh-HK": "五格港漫，重溫李煜偏居金陵、宋與吳越夾擊渡江、金陵城破、錢俶西湖權衡與納土歸宋。圖中對白為據史事推演的情境演繹，可按上方按鈕開關。",
+      "zh-CN": "五格港漫，重温李煜偏居金陵、宋与吴越夹击渡江、金陵城破、钱俶西湖权衡与纳土归宋。图中对白为据史事推演的情境演绎，可按上方按钮开关。",
+      "en": "Five comic panels trace Li Yu in Jinling, the Yangtze pontoon crossing, the fall of Jinling, Qian Chu’s choice by West Lake, and Wuyue’s peaceful submission. Speech bubbles are dramatised dialogue inferred from historical events and can be toggled off."
     },
     "panels": [
       {
@@ -446,22 +581,49 @@
                 "x": 2,
                 "y": 66
               }
+            ],
+            "bubbles": [
+              {
+                "x": 50,
+                "y": 25,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 5
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 36,
+              "x": 2,
               "y": 1.8,
-              "w": 62
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 48,
+                "y": 28,
+                "w": 38,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "li-yu",
+            "text": {
+              "zh-HK": "江北已失，江南豈能久安……",
+              "zh-CN": "江北已失，江南岂能久安……",
+              "en": "With lands north of the river gone, how long can Jinling endure?"
+            }
+          }
+        ]
       },
       {
         "id": "pontoon-bridge-yangtze",
@@ -534,13 +696,29 @@
                 "x": 88,
                 "y": 66
               }
+            ],
+            "bubbles": [
+              {
+                "x": 32,
+                "y": 24,
+                "w": 15,
+                "tail": "left",
+                "breakAt": 5
+              },
+              {
+                "x": 54,
+                "y": 24,
+                "w": 15,
+                "tail": "right",
+                "breakAt": 5
+              }
             ]
           },
           "english": {
             "narration": {
               "x": 2,
               "y": 1.8,
-              "w": 72
+              "w": 96
             },
             "nameplates": [
               {
@@ -551,9 +729,41 @@
                 "x": 74,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 28,
+                "y": 26,
+                "w": 30,
+                "tail": "left"
+              },
+              {
+                "x": 44,
+                "y": 48,
+                "w": 28,
+                "tail": "right"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "zhao-kuangyin",
+            "text": {
+              "zh-HK": "浮橋既成，大軍渡江平南！",
+              "zh-CN": "浮桥既成，大军渡江平南！",
+              "en": "The pontoon holds—cross the river!"
+            }
+          },
+          {
+            "speaker": "qian-chu",
+            "text": {
+              "zh-HK": "吳越發兵，助宋早定江南。",
+              "zh-CN": "吴越发兵，助宋早定江南。",
+              "en": "Wuyue sends ships to help!"
+            }
+          }
+        ]
       },
       {
         "id": "fall-of-jinling",
@@ -609,22 +819,49 @@
                 "x": 2,
                 "y": 66
               }
+            ],
+            "bubbles": [
+              {
+                "x": 54,
+                "y": 25,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 5
+              }
             ]
           },
           "english": {
             "narration": {
               "x": 2,
               "y": 1.8,
-              "w": 64
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 51,
+                "y": 28,
+                "w": 36,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "li-yu",
+            "text": {
+              "zh-HK": "故國回首，只餘煙波茫茫……",
+              "zh-CN": "故国回首，只余烟波茫茫……",
+              "en": "Looking back on Jinling, only river mist remains..."
+            }
+          }
+        ]
       },
       {
         "id": "choice-at-hangzhou",
@@ -680,22 +917,49 @@
                 "x": 2,
                 "y": 66
               }
+            ],
+            "bubbles": [
+              {
+                "x": 50,
+                "y": 26,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 6
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 36,
+              "x": 2,
               "y": 1.8,
-              "w": 62
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 49,
+                "y": 28,
+                "w": 36,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "qian-chu",
+            "text": {
+              "zh-HK": "若執意抗拒，百姓必遭兵禍。",
+              "zh-CN": "若执意抗拒，百姓必遭兵祸。",
+              "en": "Defiance would only bring war upon Hangzhou’s people."
+            }
+          }
+        ]
       },
       {
         "id": "submitting-wuyue-prefectures",
@@ -751,22 +1015,49 @@
                 "x": 2,
                 "y": 66
               }
+            ],
+            "bubbles": [
+              {
+                "x": 43,
+                "y": 24,
+                "w": 15,
+                "tail": "left",
+                "breakAt": 6
+              }
             ]
           },
           "english": {
             "narration": {
               "x": 2,
               "y": 1.8,
-              "w": 68
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 40,
+                "y": 28,
+                "w": 27,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "qian-chu",
+            "text": {
+              "zh-HK": "謹獻十三州，但求江南免戰。",
+              "zh-CN": "谨献十三州，但求江南免战。",
+              "en": "Take these prefectures in peace, and spare our people war."
+            }
+          }
+        ]
       }
     ]
   },
@@ -783,9 +1074,9 @@
       "en": "Northern Song Reforms and Debate (1040–1085)"
     },
     "lead": {
-      "zh-HK": "五格港漫，重溫范仲淹守邊與慶曆新政、王安石熙寧變法、司馬光致信辯論、洛陽編撰《資治通鑑》，以及新舊黨爭反覆撤改。圖中沒有虛構對白。",
-      "zh-CN": "五格港漫，重温范仲淹守边与庆历新政、王安石熙宁变法、司马光致信辩论、洛阳编撰《资治通鉴》，以及新旧党争反复撤改。图中没有虚构对白。",
-      "en": "Five comic panels trace Fan Zhongyan’s Qingli reforms, Wang Anshi’s New Policies, Sima Guang’s letter debate, the Comprehensive Mirror in Luoyang, and factional reversal. There is no invented dialogue."
+      "zh-HK": "五格港漫，重溫范仲淹守邊與慶曆新政、王安石熙寧變法、司馬光致信辯論、洛陽編撰《資治通鑑》，以及新舊黨爭反覆撤改。圖中對白為據史事推演的情境演繹，可按上方按鈕開關。",
+      "zh-CN": "五格港漫，重温范仲淹守边与庆历新政、王安石熙宁变法、司马光致信辩论、洛阳编撰《资治通鉴》，以及新旧党争反复撤改。图中对白为据史事推演的情境演绎，可按上方按钮开关。",
+      "en": "Five comic panels trace Fan Zhongyan’s Qingli reforms, Wang Anshi’s New Policies, Sima Guang’s letter debate, the Comprehensive Mirror in Luoyang, and factional reversal. Speech bubbles are dramatised dialogue inferred from historical events and can be toggled off."
     },
     "panels": [
       {
@@ -833,31 +1124,58 @@
         "layout": {
           "chinese": {
             "narration": {
-              "x": 38,
+              "x": 20,
               "y": 1.6,
-              "w": 60
+              "w": 78
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 66
               }
+            ],
+            "bubbles": [
+              {
+                "x": 45,
+                "y": 29,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 5
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 36,
+              "x": 2,
               "y": 1.8,
-              "w": 62
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 43,
+                "y": 28,
+                "w": 38,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "fan-zhongyan",
+            "text": {
+              "zh-HK": "欲安邊境，必先整頓吏治！",
+              "zh-CN": "欲安边境，必先整顿吏治！",
+              "en": "Reform officialdom and build schools!"
+            }
+          }
+        ]
       },
       {
         "id": "launch-new-policies",
@@ -904,31 +1222,58 @@
         "layout": {
           "chinese": {
             "narration": {
-              "x": 38,
+              "x": 22,
               "y": 1.6,
-              "w": 60
+              "w": 76
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 66
               }
+            ],
+            "bubbles": [
+              {
+                "x": 44,
+                "y": 27,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 5
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 36,
+              "x": 2,
               "y": 1.8,
-              "w": 62
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 42,
+                "y": 28,
+                "w": 38,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "wang-anshi",
+            "text": {
+              "zh-HK": "官貸青苗，救農亦足國用！",
+              "zh-CN": "官贷青苗，救农亦足国用！",
+              "en": "Seed loans shield farmers and fund the state!"
+            }
+          }
+        ]
       },
       {
         "id": "debate-by-letter",
@@ -1001,13 +1346,29 @@
                 "x": 88,
                 "y": 66
               }
+            ],
+            "bubbles": [
+              {
+                "x": 37,
+                "y": 24,
+                "w": 15,
+                "tail": "left",
+                "breakAt": 5
+              },
+              {
+                "x": 54,
+                "y": 24,
+                "w": 15,
+                "tail": "right",
+                "breakAt": 5
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 22,
+              "x": 2,
               "y": 1.8,
-              "w": 68
+              "w": 96
             },
             "nameplates": [
               {
@@ -1018,9 +1379,41 @@
                 "x": 74,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 35,
+                "y": 26,
+                "w": 29,
+                "tail": "left"
+              },
+              {
+                "x": 40,
+                "y": 49,
+                "w": 28,
+                "tail": "right"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "wang-anshi",
+            "text": {
+              "zh-HK": "積弊日深，非變法無以救時！",
+              "zh-CN": "积弊日深，非变法无以救时！",
+              "en": "Only bold reform can save us!"
+            }
+          },
+          {
+            "speaker": "sima-guang",
+            "text": {
+              "zh-HK": "地方苛派，新法反成民累！",
+              "zh-CN": "地方苛派，新法反成民累！",
+              "en": "Forced quotas hurt farmers!"
+            }
+          }
+        ]
       },
       {
         "id": "compiling-comprehensive-mirror",
@@ -1076,22 +1469,49 @@
                 "x": 2,
                 "y": 66
               }
+            ],
+            "bubbles": [
+              {
+                "x": 52,
+                "y": 24,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 6
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 32,
+              "x": 2,
               "y": 1.8,
-              "w": 66
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 50,
+                "y": 28,
+                "w": 36,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "sima-guang",
+            "text": {
+              "zh-HK": "鑑前世興衰，以為後王之鏡。",
+              "zh-CN": "鉴前世兴衰，以为后王之镜。",
+              "en": "Let the rise and fall of past dynasties serve as a mirror for rulers."
+            }
+          }
+        ]
       },
       {
         "id": "factional-rivalry-reversal",
@@ -1164,13 +1584,29 @@
                 "x": 88,
                 "y": 66
               }
+            ],
+            "bubbles": [
+              {
+                "x": 39,
+                "y": 25,
+                "w": 15,
+                "tail": "left",
+                "breakAt": 7
+              },
+              {
+                "x": 57,
+                "y": 25,
+                "w": 15,
+                "tail": "right",
+                "breakAt": 5
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 22,
+              "x": 2,
               "y": 1.8,
-              "w": 70
+              "w": 96
             },
             "nameplates": [
               {
@@ -1181,9 +1617,41 @@
                 "x": 74,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 36,
+                "y": 30,
+                "w": 29,
+                "tail": "left"
+              },
+              {
+                "x": 42,
+                "y": 52,
+                "w": 29,
+                "tail": "right"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "sima-guang",
+            "text": {
+              "zh-HK": "罷去擾民新法，與民休息。",
+              "zh-CN": "罢去扰民新法，与民休息。",
+              "en": "Repeal the harsh rules."
+            }
+          },
+          {
+            "speaker": "wang-anshi",
+            "text": {
+              "zh-HK": "政令反覆，變法功虧一簣……",
+              "zh-CN": "政令反复，变法功亏一篑……",
+              "en": "Reversals undo our work..."
+            }
+          }
+        ]
       }
     ]
   },
@@ -1200,9 +1668,9 @@
       "en": "Southern Song Resistance: Yue Fei and Wen Tianxiang (1127–1279)"
     },
     "lead": {
-      "zh-HK": "五格港漫，重溫靖康南渡與岳家軍、郾城迎擊金軍、紹興和議召回岳飛、南宋廷退經香港沿海，以及文天祥過零丁洋。圖中沒有虛構對白。",
-      "zh-CN": "五格港漫，重温靖康南渡与岳家军、郾城迎击金军、绍兴和议召回岳飞、南宋廷退经香港沿海，以及文天祥过零丁洋。图中没有虚构对白。",
-      "en": "Five comic panels trace Yue Fei’s army, the Battle of Yancheng, the Shaoxing recall, the Song retreat past coastal Hong Kong, and Wen Tianxiang crossing Lingdingyang. There is no invented dialogue."
+      "zh-HK": "五格港漫，重溫靖康南渡與岳家軍、郾城迎擊金軍、紹興和議召回岳飛、南宋廷退經香港沿海，以及文天祥過零丁洋。圖中對白為據史事推演的情境演繹，可按上方按鈕開關。",
+      "zh-CN": "五格港漫，重温靖康南渡与岳家军、郾城迎击金军、绍兴和议召回岳飞、南宋廷退经香港沿海，以及文天祥过零丁洋。图中对白为据史事推演的情境演绎，可按上方按钮开关。",
+      "en": "Five comic panels trace Yue Fei’s army, the Battle of Yancheng, the Shaoxing recall, the Song retreat past coastal Hong Kong, and Wen Tianxiang crossing Lingdingyang. Speech bubbles are dramatised dialogue inferred from historical events and can be toggled off."
     },
     "panels": [
       {
@@ -1259,22 +1727,49 @@
                 "x": 2,
                 "y": 66
               }
+            ],
+            "bubbles": [
+              {
+                "x": 44,
+                "y": 24,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 5
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 36,
+              "x": 2,
               "y": 1.8,
-              "w": 62
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 42,
+                "y": 28,
+                "w": 38,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "yue-fei",
+            "text": {
+              "zh-HK": "軍紀嚴明，誓護長江與百姓！",
+              "zh-CN": "军纪严明，誓护长江与百姓！",
+              "en": "Keep strict discipline—we defend the Yangtze and the people!"
+            }
+          }
+        ]
       },
       {
         "id": "battle-of-yancheng",
@@ -1330,22 +1825,49 @@
                 "x": 2,
                 "y": 66
               }
+            ],
+            "bubbles": [
+              {
+                "x": 45,
+                "y": 24,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 5
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 32,
+              "x": 2,
               "y": 1.8,
-              "w": 66
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 44,
+                "y": 28,
+                "w": 36,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "yue-fei",
+            "text": {
+              "zh-HK": "穩守陣勢，迎擊敵軍鐵騎！",
+              "zh-CN": "稳守阵势，迎击敌军铁骑！",
+              "en": "Hold the line—meet the Jin cavalry head-on!"
+            }
+          }
+        ]
       },
       {
         "id": "shaoxing-peace-recall",
@@ -1401,22 +1923,49 @@
                 "x": 2,
                 "y": 66
               }
+            ],
+            "bubbles": [
+              {
+                "x": 48,
+                "y": 24,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 5
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 34,
+              "x": 2,
               "y": 1.8,
-              "w": 64
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 46,
+                "y": 28,
+                "w": 36,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "yue-fei",
+            "text": {
+              "zh-HK": "十年之功，難道竟廢於一旦……",
+              "zh-CN": "十年之功，难道竟废于一旦……",
+              "en": "Ten years of struggle—recalled at a single stroke..."
+            }
+          }
+        ]
       },
       {
         "id": "retreat-past-coastal-hk",
@@ -1472,22 +2021,49 @@
                 "x": 2,
                 "y": 66
               }
+            ],
+            "bubbles": [
+              {
+                "x": 50,
+                "y": 24,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 5
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 36,
+              "x": 2,
               "y": 1.8,
-              "w": 62
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 48,
+                "y": 28,
+                "w": 36,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "wen-tianxiang",
+            "text": {
+              "zh-HK": "國勢雖危，仍當竭力聚眾抗元！",
+              "zh-CN": "国势虽危，仍当竭力聚众抗元！",
+              "en": "Though the court retreats south, we must still rally resistance!"
+            }
+          }
+        ]
       },
       {
         "id": "crossing-lingdingyang",
@@ -1543,22 +2119,49 @@
                 "x": 2,
                 "y": 66
               }
+            ],
+            "bubbles": [
+              {
+                "x": 48,
+                "y": 24,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 5
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 34,
+              "x": 2,
               "y": 1.8,
-              "w": 64
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 46,
+                "y": 28,
+                "w": 36,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "wen-tianxiang",
+            "text": {
+              "zh-HK": "身雖被執，氣節終不可屈！",
+              "zh-CN": "身虽被执，气节终不可屈！",
+              "en": "Captive on these waters, I will never urge surrender!"
+            }
+          }
+        ]
       }
     ]
   },
@@ -1575,9 +2178,9 @@
       "en": "Temujin Unites the Mongols and Yelü Chucai (1206–1234)"
     },
     "lead": {
-      "zh-HK": "五格港漫，重溫鐵木真統一草原、揮師攻金中都、耶律楚材帳中進言、華北設官徵稅，以及蒙宋滅金後的農牧治理課題。圖中沒有虛構對白。",
-      "zh-CN": "五格港漫，重温铁木真统一草原、挥师攻金中都、耶律楚材帐中进言、华北设官征税，以及蒙宋灭金后的农牧治理课题。图中没有虚构对白。",
-      "en": "Five comic panels trace Temujin uniting the steppe, the campaign against Zhongdu, Yelü Chucai’s counsel, regular taxation in North China, and governing settled farmers after Jin’s fall. There is no invented dialogue."
+      "zh-HK": "五格港漫，重溫鐵木真統一草原、揮師攻金中都、耶律楚材帳中進言、華北設官徵稅，以及蒙宋滅金後的農牧治理課題。圖中對白為據史事推演的情境演繹，可按上方按鈕開關。",
+      "zh-CN": "五格港漫，重温铁木真统一草原、挥师攻金中都、耶律楚材帐中进言、华北设官征税，以及蒙宋灭金后的农牧治理课题。图中对白为据史事推演的情境演绎，可按上方按钮开关。",
+      "en": "Five comic panels trace Temujin uniting the steppe, the campaign against Zhongdu, Yelü Chucai’s counsel, regular taxation in North China, and governing settled farmers after Jin’s fall. Speech bubbles are dramatised dialogue inferred from historical events and can be toggled off."
     },
     "panels": [
       {
@@ -1634,22 +2237,49 @@
                 "x": 2,
                 "y": 66
               }
+            ],
+            "bubbles": [
+              {
+                "x": 50,
+                "y": 24,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 7
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 34,
+              "x": 2,
               "y": 1.8,
-              "w": 64
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 48,
+                "y": 28,
+                "w": 36,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "temujin",
+            "text": {
+              "zh-HK": "草原諸部歸一，共循號令！",
+              "zh-CN": "草原诸部归一，共循号令！",
+              "en": "The steppe tribes stand as one under a single command!"
+            }
+          }
+        ]
       },
       {
         "id": "campaign-toward-zhongdu",
@@ -1705,22 +2335,49 @@
                 "x": 2,
                 "y": 66
               }
+            ],
+            "bubbles": [
+              {
+                "x": 48,
+                "y": 24,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 5
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 36,
+              "x": 2,
               "y": 1.8,
-              "w": 62
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 46,
+                "y": 28,
+                "w": 36,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "temujin",
+            "text": {
+              "zh-HK": "大軍南下，直取金朝中都！",
+              "zh-CN": "大军南下，直取金朝中都！",
+              "en": "Ride south across the passes—take the Jin capital Zhongdu!"
+            }
+          }
+        ]
       },
       {
         "id": "khitan-advisers-counsel",
@@ -1776,22 +2433,49 @@
                 "x": 2,
                 "y": 58
               }
+            ],
+            "bubbles": [
+              {
+                "x": 46,
+                "y": 24,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 7
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 34,
+              "x": 2,
               "y": 1.8,
-              "w": 64
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 43,
+                "y": 28,
+                "w": 30,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "yelu-chucai",
+            "text": {
+              "zh-HK": "保留農田城鎮，稅收方能長久。",
+              "zh-CN": "保留农田城镇，税收方能长久。",
+              "en": "Preserve farms and towns—regular governance yields lasting wealth."
+            }
+          }
+        ]
       },
       {
         "id": "regular-taxation-north",
@@ -1847,22 +2531,49 @@
                 "x": 2,
                 "y": 58
               }
+            ],
+            "bubbles": [
+              {
+                "x": 40,
+                "y": 24,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 5
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 34,
+              "x": 2,
               "y": 1.8,
-              "w": 64
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 38,
+                "y": 28,
+                "w": 38,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "yelu-chucai",
+            "text": {
+              "zh-HK": "定額徵稅，農商各安其業。",
+              "zh-CN": "定额征税，农商各安其业。",
+              "en": "Fair, predictable taxes let farmers and merchants work in peace."
+            }
+          }
+        ]
       },
       {
         "id": "fall-of-jin-new-order",
@@ -1918,22 +2629,49 @@
                 "x": 2,
                 "y": 58
               }
+            ],
+            "bubbles": [
+              {
+                "x": 44,
+                "y": 24,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 6
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 34,
+              "x": 2,
               "y": 1.8,
-              "w": 64
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 42,
+                "y": 28,
+                "w": 38,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "yelu-chucai",
+            "text": {
+              "zh-HK": "馬上得天下，豈能馬上治之？",
+              "zh-CN": "马上得天下，岂能马上治之？",
+              "en": "Conquest is won on horseback, yet lasting rule needs civil order."
+            }
+          }
+        ]
       }
     ]
   },
@@ -1950,9 +2688,9 @@
       "en": "Kublai Khan Founds Yuan and Guo Shoujing (1271–1293)"
     },
     "lead": {
-      "zh-HK": "五格港漫，重溫忽必烈定國號為元、行省與驛站管治、郭守敬多地觀測天象、頒行《授時曆》及通惠河通航運糧。圖中沒有虛構對白。",
-      "zh-CN": "五格港漫，重温忽必烈定国号为元、行省与驿站管治、郭守敬多地观测天象、颁行《授时历》及通惠河通航运粮。图中没有虚构对白。",
-      "en": "Five comic panels trace Kublai proclaiming Yuan, branch secretariats and relay posts, Guo Shoujing’s observatory work, the Shoushi calendar, and the Tonghui Canal. There is no invented dialogue."
+      "zh-HK": "五格港漫，重溫忽必烈定國號為元、行省與驛站管治、郭守敬多地觀測天象、頒行《授時曆》及通惠河通航運糧。圖中對白為據史事推演的情境演繹，可按上方按鈕開關。",
+      "zh-CN": "五格港漫，重温忽必烈定国号为元、行省与驿站管治、郭守敬多地观测天象、颁行《授时历》及通惠河通航运粮。图中对白为据史事推演的情境演绎，可按上方按钮开关。",
+      "en": "Five comic panels trace Kublai proclaiming Yuan, branch secretariats and relay posts, Guo Shoujing’s observatory work, the Shoushi calendar, and the Tonghui Canal. Speech bubbles are dramatised dialogue inferred from historical events and can be toggled off."
     },
     "panels": [
       {
@@ -2009,22 +2747,49 @@
                 "x": 2,
                 "y": 40
               }
+            ],
+            "bubbles": [
+              {
+                "x": 46,
+                "y": 23,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 6
+              }
             ]
           },
           "english": {
             "narration": {
               "x": 2,
               "y": 1.8,
-              "w": 70
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 44,
+                "y": 28,
+                "w": 36,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "kublai",
+            "text": {
+              "zh-HK": "定國號為元，建大都以統四方！",
+              "zh-CN": "定国号为元，建大都以统四方！",
+              "en": "Proclaim the Great Yuan and build Dadu as our capital!"
+            }
+          }
+        ]
       },
       {
         "id": "branch-secretariats-relay-posts",
@@ -2080,22 +2845,49 @@
                 "x": 2,
                 "y": 40
               }
+            ],
+            "bubbles": [
+              {
+                "x": 50,
+                "y": 24,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 8
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 36,
+              "x": 2,
               "y": 1.8,
-              "w": 62
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 48,
+                "y": 28,
+                "w": 38,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "kublai",
+            "text": {
+              "zh-HK": "設行省、通驛站，政令直達邊疆！",
+              "zh-CN": "设行省、通驿站，政令直达边疆！",
+              "en": "Provinces and relays link the realm!"
+            }
+          }
+        ]
       },
       {
         "id": "multi-site-sky-observation",
@@ -2151,22 +2943,49 @@
                 "x": 2,
                 "y": 66
               }
+            ],
+            "bubbles": [
+              {
+                "x": 46,
+                "y": 23,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 7
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 36,
+              "x": 2,
               "y": 1.8,
-              "w": 62
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 44,
+                "y": 28,
+                "w": 38,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "guo-shoujing",
+            "text": {
+              "zh-HK": "必於多地實測，新曆方能精準！",
+              "zh-CN": "必于多地实测，新历方能精准！",
+              "en": "Only observations across many sites will give us an exact calendar!"
+            }
+          }
+        ]
       },
       {
         "id": "promulgating-shoushi-calendar",
@@ -2239,13 +3058,28 @@
                 "x": 88,
                 "y": 40
               }
+            ],
+            "bubbles": [
+              {
+                "x": 41,
+                "y": 23,
+                "w": 14,
+                "tail": "left",
+                "breakAt": 7
+              },
+              {
+                "x": 55,
+                "y": 24,
+                "w": 10,
+                "tail": "right"
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 22,
+              "x": 2,
               "y": 1.8,
-              "w": 70
+              "w": 96
             },
             "nameplates": [
               {
@@ -2256,9 +3090,41 @@
                 "x": 74,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 36,
+                "y": 24,
+                "w": 26,
+                "tail": "left"
+              },
+              {
+                "x": 40,
+                "y": 49,
+                "w": 24,
+                "tail": "right"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "guo-shoujing",
+            "text": {
+              "zh-HK": "謹呈授時新曆，以定天下農時。",
+              "zh-CN": "谨呈授时新历，以定天下农时。",
+              "en": "The Shoushi calendar is ready!"
+            }
+          },
+          {
+            "speaker": "kublai",
+            "text": {
+              "zh-HK": "即刻頒行全國！",
+              "zh-CN": "即刻颁行全国！",
+              "en": "Issue it across the realm!"
+            }
+          }
+        ]
       },
       {
         "id": "opening-tonghui-canal",
@@ -2314,22 +3180,49 @@
                 "x": 2,
                 "y": 66
               }
+            ],
+            "bubbles": [
+              {
+                "x": 44,
+                "y": 24,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 5
+              }
             ]
           },
           "english": {
             "narration": {
-              "x": 36,
+              "x": 2,
               "y": 1.8,
-              "w": 62
+              "w": 96
             },
             "nameplates": [
               {
                 "x": 2,
                 "y": 80
               }
+            ],
+            "bubbles": [
+              {
+                "x": 42,
+                "y": 28,
+                "w": 38,
+                "tail": "left"
+              }
             ]
           }
-        }
+        },
+        "bubbles": [
+          {
+            "speaker": "guo-shoujing",
+            "text": {
+              "zh-HK": "水閘既通，江南糧船直抵大都！",
+              "zh-CN": "水闸既通，江南粮船直抵大都！",
+              "en": "With the locks open, southern grain barges can sail straight to Dadu!"
+            }
+          }
+        ]
       }
     ]
   }

@@ -1,3 +1,5 @@
+import { initComicStripLayers } from './comic-layers';
+
 type ReaderMode = 'focus' | 'stream';
 
 type ComicMeta = {
@@ -179,7 +181,6 @@ export function initComicReader() {
   let activePanelIndex = 0;
   let mode: ReaderMode = root.dataset.mode === 'stream' ? 'stream' : 'focus';
   let fullscreen = root.dataset.fullscreen === 'true';
-  let userOverlayPref: 'on' | 'off' | null = null;
   let loadingFocus = false;
   let loadingStream = false;
   let lastWheelAt = 0;
@@ -189,21 +190,10 @@ export function initComicReader() {
   const docTitleCache = new Map<string, string>();
   docTitleCache.set(comics[activeComicIndex]?.id ?? '', document.title);
 
-  const narrowMedia = matchMedia('(max-width: 40rem)');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
   const initialStrip = initialEntry.querySelector<HTMLElement>('[data-comic]');
-  if (initialStrip) {
-    const observer = new MutationObserver(() => {
-      if (initialStrip.dataset.userOverlays === '1') {
-        userOverlayPref = initialStrip.dataset.overlays === 'off' ? 'off' : 'on';
-      }
-    });
-    observer.observe(initialStrip, {
-      attributes: true,
-      attributeFilter: ['data-overlays', 'data-user-overlays'],
-    });
-  }
+  if (initialStrip) initComicStripLayers(initialStrip);
 
   ensureStageChevrons(initialEntry);
   root.dataset.readerReady = '1';
@@ -227,32 +217,10 @@ export function initComicReader() {
     return entry;
   }
 
-  function applyOverlayState(strip: HTMLElement, on: boolean) {
-    const button = strip.querySelector<HTMLButtonElement>('[data-comic-toggle]');
-    strip.dataset.overlays = on ? 'on' : 'off';
-    if (button) {
-      const hide = button.dataset.hide ?? '';
-      const show = button.dataset.show ?? hide;
-      button.setAttribute('aria-pressed', String(on));
-      button.textContent = on ? hide : show;
-    }
-  }
-
   function prepareFetchedEntry(entry: HTMLElement) {
     ensureStageChevrons(entry);
     const strip = entry.querySelector<HTMLElement>('[data-comic]');
-    if (strip) {
-      const button = strip.querySelector<HTMLButtonElement>('[data-comic-toggle]');
-      const shouldShow = userOverlayPref ? userOverlayPref === 'on' : !narrowMedia.matches;
-      if (userOverlayPref) strip.dataset.userOverlays = '1';
-      applyOverlayState(strip, shouldShow);
-      button?.addEventListener('click', () => {
-        const nextOn = strip.dataset.overlays !== 'on';
-        strip.dataset.userOverlays = '1';
-        userOverlayPref = nextOn ? 'on' : 'off';
-        applyOverlayState(strip, nextOn);
-      });
-    }
+    if (strip) initComicStripLayers(strip);
     const printBtn = entry.querySelector<HTMLButtonElement>('[data-print]');
     printBtn?.addEventListener('click', () => window.print());
     if (document.fonts?.ready) {
