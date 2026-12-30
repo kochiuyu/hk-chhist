@@ -1,0 +1,922 @@
+{
+  "id": "s5-treaty-ports-reforms-1911",
+  "grade": "s5",
+  "topicId": "b1",
+  "alsoTopicIds": [
+    "b2",
+    "b3"
+  ],
+  "periodId": "s5-1",
+  "baseMapId": "china-warring-states",
+  "showPasses": false,
+  "homeFactionId": "qing-court",
+  "balanceMode": "conflict",
+  "balanceTitle": {
+    "zh-HK": "主權與改革演進",
+    "zh-CN": "主权与改革演进",
+    "en": "Sovereignty & reform"
+  },
+  "title": {
+    "zh-HK": "通商口岸、晚清改革與辛亥革命",
+    "zh-CN": "通商口岸、晚清改革与辛亥革命",
+    "en": "Treaty Ports, Late Qing Reforms and 1911"
+  },
+  "subtitle": {
+    "zh-HK": "1842–1912 年｜條約稅權、洋務維新新政、川漢保路與武昌起義",
+    "zh-CN": "1842–1912 年｜条约税权、洋务维新新政、川汉保路与武昌起义",
+    "en": "1842–1912 · Treaty terms, industrial/institutional reform, railway crisis and 1911"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，政區方塊與路線只標示相對位置與走向，並非精確古界或軍線。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，政区方块与路线只标示相对位置与走向，并非精确古界或军线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Region zones and routes show relative positions and directions, not exact historical borders."
+  },
+  "openingLabel": {
+    "zh-HK": "1842–1860 年",
+    "zh-CN": "1842–1860 年",
+    "en": "1842–1860"
+  },
+  "unifiedNote": {
+    "zh-HK": "晚清改革由器物擴展至學制、科舉與立憲，同時伴隨稅權受制與地方權益衝突；保路運動把地方危機接上武昌軍事空隙。",
+    "zh-CN": "晚清改革由器物扩展至学制、科举与立宪，同时伴随税权受制与地方权益冲突；保路运动把地方危机接上武昌军事空隙。",
+    "en": "Late Qing reforms widened from equipment to schooling and representation, while treaty burdens and Sichuan railway protests turned local grievances into the 1911 collapse."
+  },
+  "factions": [
+    {
+      "id": "qing-court",
+      "name": {
+        "zh-HK": "清廷中樞",
+        "zh-CN": "清廷中枢",
+        "en": "Qing court"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "reform",
+      "name": {
+        "zh-HK": "洋務／新政",
+        "zh-CN": "洋务／新政",
+        "en": "Reform / industry"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "pressure",
+      "name": {
+        "zh-HK": "條約／外壓",
+        "zh-CN": "条约／外压",
+        "en": "Treaty pressure"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "republic",
+      "name": {
+        "zh-HK": "保路／革命",
+        "zh-CN": "保路／革命",
+        "en": "Railway / 1911"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "zhili-north",
+      "faction": "qing-court",
+      "annexedYear": null,
+      "d": "M320.2 -14.3L723.4 -24.9L737.4 151L538 161.8L315.4 162Z",
+      "label": {
+        "x": 381.7,
+        "y": 65.1
+      },
+      "note": {
+        "zh-HK": "京師與天津為外交駐使、開平煤礦、戊戌變法與辛丑條約駐兵的核心地帶；1901 年後財政與首都防務同受制約。",
+        "zh-CN": "京师与天津为外交驻使、开平煤矿、戊戌变法与辛丑条约驻兵的核心地带；1901 年后财政与首都防务同受制约。",
+        "en": "Beijing and Tianjin anchored resident diplomacy, Kaiping mines, the 1898 edicts and 1901 Boxer Protocol garrisons."
+      },
+      "name": {
+        "zh-HK": "京津畿輔",
+        "zh-CN": "京津畿辅",
+        "en": "Beijing–Tianjin"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "shandong-coast",
+      "faction": "qing-court",
+      "annexedYear": null,
+      "d": "M538.3 169.2L738 158.3L814.6 151.5L838.9 396.3L545.4 415.1Z",
+      "label": {
+        "x": 694.2,
+        "y": 252.7
+      },
+      "note": {
+        "zh-HK": "威海與山東沿海見證甲午海戰與北洋海軍覆沒，戰後列強爭奪租借港灣並觸發山東路礦權益問題。",
+        "zh-CN": "威海与山东沿海见证甲午海战与北洋海军覆没，战后列强争夺租借港湾并触发山东路矿权益问题。",
+        "en": "Shandong and Weihai saw the Beiyang fleet’s defeat in 1894–95 and the subsequent scramble for coastal leases."
+      },
+      "name": {
+        "zh-HK": "山東沿海",
+        "zh-CN": "山东沿海",
+        "en": "Shandong Coast"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "inland-central",
+      "faction": "qing-court",
+      "annexedYear": null,
+      "d": "M23.5 150.7L315.2 169.4L532.5 169.3L539.3 415.3L296.3 415L-1.2 395.5Z",
+      "label": {
+        "x": 494.6,
+        "y": 310.4
+      },
+      "note": {
+        "zh-HK": "華北與中原內地受關稅協定、科舉停廢（1905）及新學制衝擊，舊有仕進誘因徹底改變。",
+        "zh-CN": "华北与中原内地受关税协定、科举停废（1905）及新学制冲击，旧有仕进诱因彻底改变。",
+        "en": "Inland northern provinces felt the shift in career incentives once imperial examinations ended in 1905."
+      },
+      "name": {
+        "zh-HK": "華北腹地",
+        "zh-CN": "华北腹地",
+        "en": "North Inland"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "sichuan-west",
+      "faction": "qing-court",
+      "annexedYear": null,
+      "d": "M-2 402.8L296 422.3L289.1 653L-25.2 632.4Z",
+      "label": {
+        "x": 145.1,
+        "y": 538.3
+      },
+      "note": {
+        "zh-HK": "1911 年清廷將川漢鐵路收歸國有並借外債築路，觸動隨田賦徵收「租股」的四川股東與紳商，引發保路風潮。",
+        "zh-CN": "1911 年清廷将川汉铁路收归国有并借外债筑路，触动随田赋征收“租股”的四川股东与绅商，引发保路风潮。",
+        "en": "Nationalizing the Sichuan–Hankou railway in 1911 hit landholders who held rent-backed shares, igniting the Railway Protection Movement."
+      },
+      "name": {
+        "zh-HK": "川漢保路",
+        "zh-CN": "川汉保路",
+        "en": "Sichuan"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "lower-yangzi",
+      "faction": "pressure",
+      "annexedYear": null,
+      "d": "M302.2 422.5L539.5 422.6L831.4 404.4L853.8 634.1L295.6 653.2Z",
+      "label": {
+        "x": 694.7,
+        "y": 578
+      },
+      "note": {
+        "zh-HK": "上海、寧波、南京與武漢貫串長江商貿與軍工：江南製造總局、輪船招商局、諮議局及 1911 年武昌起義均在此發生。",
+        "zh-CN": "上海、宁波、南京与武汉贯串长江商贸与军工：江南制造总局、轮船招商局、咨议局及 1911 年武昌起义均在此发生。",
+        "en": "Shanghai, Ningbo, Nanjing and Wuchang linked treaty trade, Jiangnan Arsenal, provincial assemblies and the October 1911 uprising."
+      },
+      "name": {
+        "zh-HK": "長江口岸",
+        "zh-CN": "长江口岸",
+        "en": "Yangzi Ports"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "beijing",
+      "faction": "qing-court",
+      "name": {
+        "zh-HK": "北京",
+        "zh-CN": "北京",
+        "en": "Beijing"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 565,
+      "y": 57.8,
+      "label": {
+        "dx": -18,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "1860 年後外使駐京，1898 年百日維新，1901 年辛丑條約允許列強沿線駐軍。",
+        "zh-CN": "1860 年后外使驻京，1898 年百日维新，1901 年辛丑条约允许列强沿线驻军。",
+        "en": "Capital facing resident envoys (1860), 1898 coup and 1901 garrisons."
+      },
+      "territoryId": "zhili-north",
+      "phases": [
+        0,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "tianjin",
+      "faction": "reform",
+      "name": {
+        "zh-HK": "天津／開平",
+        "zh-CN": "天津／开平",
+        "en": "Tianjin / Kaiping"
+      },
+      "lon": 117.2,
+      "lat": 39.13,
+      "x": 596.5,
+      "y": 94.3,
+      "label": {
+        "dx": -18,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "李鴻章辦洋務及開平煤礦、大沽炮台（1901 年拆除）所在。",
+        "zh-CN": "李鸿章办洋务及开平煤矿、大沽炮台（1901 年拆除）所在。",
+        "en": "Self-strengthening base near Kaiping mines and dismantled Dagu forts."
+      },
+      "territoryId": "zhili-north",
+      "phases": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "weihai",
+      "faction": "pressure",
+      "name": {
+        "zh-HK": "威海／北洋",
+        "zh-CN": "威海／北洋",
+        "en": "Weihai"
+      },
+      "lon": 122.12,
+      "lat": 37.51,
+      "x": 789.2,
+      "y": 160.8,
+      "label": {
+        "dx": -16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "甲午海戰北洋海軍覆沒處，凸顯購艦不等於建成現代化聯合作戰海軍。",
+        "zh-CN": "甲午海战北洋海军覆没处，凸显购舰不等于建成现代化联合作战海军。",
+        "en": "Site of the Beiyang fleet’s defeat in 1895."
+      },
+      "territoryId": "shandong-coast",
+      "phases": [
+        2
+      ]
+    },
+    {
+      "id": "shanghai",
+      "faction": "reform",
+      "name": {
+        "zh-HK": "上海／江南局",
+        "zh-CN": "上海／江南局",
+        "en": "Shanghai"
+      },
+      "lon": 121.47,
+      "lat": 31.23,
+      "x": 790.8,
+      "y": 470.9,
+      "label": {
+        "dx": -18,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "1842 年《南京條約》五口之一，亦為江南製造總局與輪船招商局基地。",
+        "zh-CN": "1842 年《南京条约》五口之一，亦为江南制造总局与轮船招商局基地。",
+        "en": "Treaty port hosting Jiangnan Arsenal and China Merchants Steam Navigation."
+      },
+      "territoryId": "lower-yangzi",
+      "phases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "ningbo",
+      "faction": "pressure",
+      "name": {
+        "zh-HK": "寧波",
+        "zh-CN": "宁波",
+        "en": "Ningbo"
+      },
+      "lon": 121.55,
+      "lat": 29.87,
+      "x": 799.9,
+      "y": 537.2,
+      "label": {
+        "dx": 16,
+        "dy": -10
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -10
+      },
+      "note": {
+        "zh-HK": "《南京條約》首批開放口岸之一（五口涵蓋廣州、福州、廈門、寧波、上海）。",
+        "zh-CN": "《南京条约》首批开放口岸之一（五口涵盖广州、福州、厦门、宁波、上海）。",
+        "en": "One of the five ports opened in 1842 (with Guangzhou, Fuzhou, Xiamen and Shanghai)."
+      },
+      "territoryId": "lower-yangzi",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "nanjing",
+      "faction": "republic",
+      "name": {
+        "zh-HK": "南京",
+        "zh-CN": "南京",
+        "en": "Nanjing"
+      },
+      "lon": 118.79,
+      "lat": 32.06,
+      "x": 677.3,
+      "y": 438.3,
+      "label": {
+        "dx": -16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "1842 年簽約地；1912 年元旦孫中山在此就職臨時大總統。",
+        "zh-CN": "1842 年签约地；1912 年元旦孙中山在此就职临时大总统。",
+        "en": "Site of the 1842 treaty and the 1912 Provisional Government."
+      },
+      "territoryId": "lower-yangzi",
+      "phases": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "wuchang",
+      "faction": "republic",
+      "name": {
+        "zh-HK": "武昌",
+        "zh-CN": "武昌",
+        "en": "Wuchang"
+      },
+      "lon": 114.3,
+      "lat": 30.55,
+      "x": 494,
+      "y": 519.5,
+      "label": {
+        "dx": -16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "1911 年 10 月 10 日新軍起義處；湖北新軍抽調入川導致武漢防務空虛。",
+        "zh-CN": "1911 年 10 月 10 日新军起义处；湖北新军抽调入川导致武汉防务空虚。",
+        "en": "Site of the 10 Oct 1911 uprising after troops were sent west to Sichuan."
+      },
+      "territoryId": "lower-yangzi",
+      "phases": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "chengdu",
+      "faction": "republic",
+      "name": {
+        "zh-HK": "成都",
+        "zh-CN": "成都",
+        "en": "Chengdu"
+      },
+      "lon": 104.07,
+      "lat": 30.67,
+      "x": 66.8,
+      "y": 499.5,
+      "label": {
+        "dx": 18,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "1911 年四川保路運動爆發中心。",
+        "zh-CN": "1911 年四川保路运动爆发中心。",
+        "en": "Centre of the 1911 Sichuan Railway Protection protests."
+      },
+      "territoryId": "sichuan-west",
+      "phases": [
+        4
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "treaty-precedents",
+      "year": 1842,
+      "yearLabel": {
+        "zh-HK": "1842–1860 年",
+        "zh-CN": "1842–1860 年",
+        "en": "1842–1860"
+      },
+      "stepLabel": {
+        "zh-HK": "條約與駐京",
+        "zh-CN": "条约与驻京",
+        "en": "Treaty terms"
+      },
+      "balanceNote": {
+        "zh-HK": "關稅協定、領事裁判、片面最惠國與外使駐京，令主權逐步受限。",
+        "zh-CN": "关税协定、领事裁判、片面最惠国与外使驻京，令主权逐步受限。",
+        "en": "Tariff, judicial and diplomatic precedents eroded Qing autonomy step by step."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "從五口通商到外使駐京：規則先例",
+        "zh-CN": "从五口通商到外使驻京：规则先例",
+        "en": "From five ports to resident envoys: setting precedents"
+      },
+      "summary": {
+        "zh-HK": "1842 年《南京條約》割香港島、開五口並協定關稅；後續章程與《虎門條約》引入領事裁判與片面最惠國待遇。1856–60 年英法聯軍之役再增口岸、允外使駐京並割九龍半島界限街以南。",
+        "zh-CN": "1842 年《南京条约》割香港岛、开五口并协定关税；后续章程与《虎门条约》引入领事裁判与片面最惠国待遇。1856–60 年英法联军之役再增口岸、允外使驻京并割九龙半岛界限街以南。",
+        "en": "The 1842 Treaty of Nanking and Bogue terms constrained tariffs and jurisdiction; the 1856–60 war opened Yangzi ports, placed envoys in Beijing and ceded southern Kowloon."
+      },
+      "keyTakeaway": {
+        "zh-HK": "區分「訂稅率權」與「款項用途自主權」，才看得出主權如何逐步流失。",
+        "zh-CN": "区分“订税率权”与“款项用途自主权”，才看得出主权如何逐步流失。",
+        "en": "Trace tariff setting and judicial jurisdiction separately across each treaty."
+      },
+      "ownership": {
+        "zhili-north": "qing-court",
+        "shandong-coast": "qing-court",
+        "inland-central": "qing-court",
+        "sichuan-west": "qing-court",
+        "lower-yangzi": "pressure"
+      },
+      "arrows": [
+        {
+          "id": "sh-nj-1842",
+          "from": [
+            790.8,
+            470.9
+          ],
+          "to": [
+            677.3,
+            438.3
+          ],
+          "controlPoint": [
+            729.1,
+            471.9
+          ],
+          "label": {
+            "zh-HK": "南京條約",
+            "zh-CN": "南京条约",
+            "en": "1842 treaty"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 740,
+            "y": 416
+          },
+          "labelPosEn": {
+            "x": 740,
+            "y": 416
+          }
+        },
+        {
+          "id": "nj-bj-1860",
+          "from": [
+            677.3,
+            438.3
+          ],
+          "to": [
+            565,
+            57.8
+          ],
+          "controlPoint": [
+            642.3,
+            241.8
+          ],
+          "label": {
+            "zh-HK": "外使駐京",
+            "zh-CN": "外使驻京",
+            "en": "Envoys north"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 678,
+            "y": 204
+          },
+          "labelPosEn": {
+            "x": 678,
+            "y": 204
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "shanghai",
+        "ningbo",
+        "nanjing",
+        "beijing"
+      ],
+      "relatedFigures": [
+        "lin-zexu",
+        "chen-huacheng"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "self-strengthening-limits",
+      "year": 1872,
+      "yearLabel": {
+        "zh-HK": "1861–1894 年",
+        "zh-CN": "1861–1894 年",
+        "en": "1861–1894"
+      },
+      "stepLabel": {
+        "zh-HK": "洋務軍工企業",
+        "zh-CN": "洋务军工企业",
+        "en": "Self-strengthen"
+      },
+      "balanceNote": {
+        "zh-HK": "軍工與輪船煤礦展現技術學習，但官督商辦與指揮分散難以協同作戰。",
+        "zh-CN": "军工与轮船煤矿展现技术学习，但官督商办与指挥分散难以协同作战。",
+        "en": "Technical learning progressed, yet split commands and merchant friction limited fleet power."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "洋務運動：軍工、官督商辦與學堂",
+        "zh-CN": "洋务运动：军工、官督商办与学堂",
+        "en": "Self-strengthening: arsenals, firms and training"
+      },
+      "summary": {
+        "zh-HK": "曾國藩、李鴻章等地方大員先辦江南製造局與福州船政局（1866），後辦輪船招商局與開平煤礦以求富支強。技術學堂確培養輪機與航海人才，惟官商目標衝突且各水師經費指揮分散。",
+        "zh-CN": "曾国藩、李鸿章等地方大员先办江南制造局与福州船政局（1866），后办轮船招商局与开平煤矿以求富支强。技术学堂确培养轮机与航海人才，惟官商目标冲突且各水师经费指挥分散。",
+        "en": "Officials opened Jiangnan Arsenal, Fuzhou Shipyard (1866), China Merchants and Kaiping mines. Schools trained engineers, yet buying ships could not substitute for unified fleet command and upkeep."
+      },
+      "keyTakeaway": {
+        "zh-HK": "評估洋務成效須把「戰爭結果」與「技術人才／企業存續」分開衡量。",
+        "zh-CN": "评估洋务成效须把“战争结果”与“技术人才／企业存续”分开衡量。",
+        "en": "Evaluate naval outcomes separately from industrial and training gains."
+      },
+      "ownership": {
+        "zhili-north": "reform",
+        "shandong-coast": "qing-court",
+        "inland-central": "qing-court",
+        "sichuan-west": "qing-court",
+        "lower-yangzi": "reform"
+      },
+      "arrows": [
+        {
+          "id": "sh-tj-1872",
+          "from": [
+            790.8,
+            470.9
+          ],
+          "to": [
+            596.5,
+            94.3
+          ],
+          "controlPoint": [
+            711.4,
+            273.4
+          ],
+          "label": {
+            "zh-HK": "航運燃料補給",
+            "zh-CN": "航运燃料补给",
+            "en": "Shipping & coal"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 750,
+            "y": 298
+          },
+          "labelPosEn": {
+            "x": 750,
+            "y": 298
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "shanghai",
+        "tianjin"
+      ],
+      "relatedFigures": [
+        "zeng-guofan",
+        "li-hongzhang",
+        "zhang-zhidong",
+        "zhan-tianyou"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "shimonoseki-boxer-1901",
+      "year": 1901,
+      "yearLabel": {
+        "zh-HK": "1895–1901 年",
+        "zh-CN": "1895–1901 年",
+        "en": "1895–1901"
+      },
+      "stepLabel": {
+        "zh-HK": "甲午與辛丑",
+        "zh-CN": "甲午与辛丑",
+        "en": "1895–1901"
+      },
+      "balanceNote": {
+        "zh-HK": "賠款由二億兩增至四億五千萬兩並以關稅鹽稅擔保，京津防務亦遭限制。",
+        "zh-CN": "赔款由二亿两增至四亿五千万两并以关税盐税担保，京津防务亦遭限制。",
+        "en": "Fiscal pledges and capital garrisons compounded earlier treaty losses."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "甲午賠款、戊戌受挫與 1901 年《辛丑條約》",
+        "zh-CN": "甲午赔款、戊戌受挫与 1901 年《辛丑条约》",
+        "en": "Shimonoseki, 1898 coup and the 1901 Boxer Protocol"
+      },
+      "summary": {
+        "zh-HK": "1895 年《馬關條約》賠款二億兩並割台澎，清廷舉借外債；1898 年百日維新因缺乏軍力支持而遭慈禧政變中止。1901 年《辛丑條約》賠款四億五千萬兩，關稅鹽稅作擔保，拆大沽炮台並准外軍駐防京津。",
+        "zh-CN": "1895 年《马关条约》赔款二亿两并割台澎，清廷举借外债；1898 年百日维新因缺乏军力支持而遭慈禧政变中止。1901 年《辛丑条约》赔款四亿五千万两，关税盐税作担保，拆大沽炮台并准外军驻防京津。",
+        "en": "After 200M taels (1895) and Cixi’s 1898 coup, the 1901 Boxer Protocol fixed 450M taels on customs/salt revenue and stationed foreign forces from Beijing to the sea."
+      },
+      "keyTakeaway": {
+        "zh-HK": "1901 年把財政制約與首都軍事監督疊加，壓縮清廷日後自主空間。",
+        "zh-CN": "1901 年把财政制约与首都军事监督叠加，压缩清廷日后自主空间。",
+        "en": "1901 layered military oversight directly onto pledged fiscal revenues."
+      },
+      "ownership": {
+        "zhili-north": "pressure",
+        "shandong-coast": "pressure",
+        "inland-central": "qing-court",
+        "sichuan-west": "qing-court",
+        "lower-yangzi": "reform"
+      },
+      "arrows": [
+        {
+          "id": "wh-bj-1901",
+          "from": [
+            789.2,
+            160.8
+          ],
+          "to": [
+            565,
+            57.8
+          ],
+          "controlPoint": [
+            669.6,
+            125.7
+          ],
+          "label": {
+            "zh-HK": "京津防務受制",
+            "zh-CN": "京津防务受制",
+            "en": "Capital pressure"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 744,
+            "y": 120
+          },
+          "labelPosEn": {
+            "x": 744,
+            "y": 120
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "weihai",
+        "tianjin",
+        "beijing"
+      ],
+      "relatedFigures": [
+        "deng-shichang",
+        "li-hongzhang",
+        "kang-youwei",
+        "liang-qichao"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "new-policies-1905-1909",
+      "year": 1909,
+      "yearLabel": {
+        "zh-HK": "1901–1909 年",
+        "zh-CN": "1901–1909 年",
+        "en": "1901–1909"
+      },
+      "stepLabel": {
+        "zh-HK": "新政與諮議局",
+        "zh-CN": "新政与咨议局",
+        "en": "New Policies"
+      },
+      "balanceNote": {
+        "zh-HK": "停科舉改變士人仕進誘因，諮議局則為批評朝廷提供組織舞台。",
+        "zh-CN": "停科举改变士人仕进诱因，咨议局则为批评朝廷提供组织舞台。",
+        "en": "Ending exams redirected scholars; provincial assemblies organized political critics."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "清末新政：停科舉、新軍與各省諮議局",
+        "zh-CN": "清末新政：停科举、新军与各省咨议局",
+        "en": "New Policies: exam abolition, new armies and assemblies"
+      },
+      "summary": {
+        "zh-HK": "1901 年起清廷編練新軍、改學制，1905 年停科舉徹底改變讀書人的仕進途徑；1906 年宣布預備立憲，1909 年各省成立諮議局。改革既培養支持者，也賦予紳商公開議論預算與批評朝政的場所。",
+        "zh-CN": "1901 年起清廷编练新军、改学制，1905 年停科举彻底改变读书人的仕进途径；1906 年宣布预备立宪，1909 年各省成立咨议局。改革既培养支持者，也赋予绅商公开议论预算与批评朝政的场所。",
+        "en": "Abolishing civil exams (1905) and opening provincial assemblies (1909) raised constitutional expectations and created organized spaces to criticize the court."
+      },
+      "keyTakeaway": {
+        "zh-HK": "晚清改革並未完全放棄富強技術，而是進一步觸及政治權力分配。",
+        "zh-CN": "晚清改革并未完全放弃富强技术，而是进一步触及政治权力分配。",
+        "en": "Reform expanded to power sharing while defense and technical needs persisted."
+      },
+      "ownership": {
+        "zhili-north": "qing-court",
+        "shandong-coast": "reform",
+        "inland-central": "reform",
+        "sichuan-west": "reform",
+        "lower-yangzi": "reform"
+      },
+      "arrows": [
+        {
+          "id": "bj-wc-1909",
+          "from": [
+            565,
+            57.8
+          ],
+          "to": [
+            494,
+            519.5
+          ],
+          "controlPoint": [
+            547.3,
+            291.4
+          ],
+          "label": {
+            "zh-HK": "新軍與學堂",
+            "zh-CN": "新军与学堂",
+            "en": "New Army"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 540,
+            "y": 248
+          },
+          "labelPosEn": {
+            "x": 540,
+            "y": 248
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "wuchang"
+      ],
+      "relatedFigures": [
+        "yuan-shikai",
+        "liang-qichao"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "railway-wuchang-1911",
+      "year": 1911,
+      "yearLabel": {
+        "zh-HK": "1911–1912 年",
+        "zh-CN": "1911–1912 年",
+        "en": "1911–1912"
+      },
+      "stepLabel": {
+        "zh-HK": "保路與辛亥",
+        "zh-CN": "保路与辛亥",
+        "en": "1911 Revolution"
+      },
+      "balanceNote": {
+        "zh-HK": "清廷調湖北新軍入川壓制保路，令武昌防務空虛並加速清帝退位。",
+        "zh-CN": "清廷调湖北新军入川压制保路，令武昌防务空虚并加速清帝退位。",
+        "en": "Transferring Hubei troops west left Wuchang exposed—turning railway unrest into revolution."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "川漢保路、武昌起義與政體更替",
+        "zh-CN": "川汉保路、武昌起义与政体更替",
+        "en": "Sichuan railway crisis, Wuchang and abdication"
+      },
+      "summary": {
+        "zh-HK": "1911 年皇族內閣令立憲派失望，鐵路國有化又觸動四川租股股東。清廷急調湖北新軍入川，武昌於 10 月 10 日爆發起義；1912 年元旦南京成立臨時政府，2 月 12 日清帝退位，但北洋軍權仍由袁世凱掌握。",
+        "zh-CN": "1911 年皇族内阁令立宪派失望，铁路国有化又触动四川租股股东。清廷急调湖北新军入川，武昌于 10 月 10 日爆发起义；1912 年元旦南京成立临时政府，2 月 12 日清帝退位，但北洋军权仍由袁世凯掌握。",
+        "en": "When Hubei troops marched west to quell Sichuan railway protests, revolutionaries struck at Wuchang (Oct 10). Sun took office in Nanjing (Jan 1, 1912), yet Yuan retained Beiyang troops."
+      },
+      "keyTakeaway": {
+        "zh-HK": "政體改變（共和取代帝制）與實質軍權轉移是兩件事。",
+        "zh-CN": "政体改变（共和取代帝制）与实质军权转移是两件事。",
+        "en": "Constitutional change and control of armed force remained separate."
+      },
+      "ownership": {
+        "zhili-north": "qing-court",
+        "shandong-coast": "republic",
+        "inland-central": "republic",
+        "sichuan-west": "republic",
+        "lower-yangzi": "republic"
+      },
+      "arrows": [
+        {
+          "id": "wc-cd-1911",
+          "from": [
+            494,
+            519.5
+          ],
+          "to": [
+            66.8,
+            499.5
+          ],
+          "controlPoint": [
+            279.6,
+            527.5
+          ],
+          "label": {
+            "zh-HK": "調兵入川",
+            "zh-CN": "调兵入川",
+            "en": "Troops sent west"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 280,
+            "y": 470
+          },
+          "labelPosEn": {
+            "x": 280,
+            "y": 470
+          }
+        },
+        {
+          "id": "wc-nj-1912",
+          "from": [
+            494,
+            519.5
+          ],
+          "to": [
+            677.3,
+            438.3
+          ],
+          "controlPoint": [
+            578.4,
+            462.4
+          ],
+          "label": {
+            "zh-HK": "各省響應",
+            "zh-CN": "各省响应",
+            "en": "Provinces rally"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 584,
+            "y": 446
+          },
+          "labelPosEn": {
+            "x": 584,
+            "y": 446
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "chengdu",
+        "wuchang",
+        "nanjing",
+        "beijing"
+      ],
+      "relatedFigures": [
+        "sun-yat-sen",
+        "yuan-shikai",
+        "song-jiaoren"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

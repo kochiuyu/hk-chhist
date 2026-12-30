@@ -48,6 +48,9 @@ const simIds = [
   's4-wei-jin-north-south-shift',
   's4-sui-tang-prosperity-rebellion',
   's4-song-yuan-ming-qing-centralization',
+  's5-treaty-ports-reforms-1911',
+  's5-republic-frontiers-war-transition',
+  's5-prc-economy-hk-diplomacy',
 ];
 
 const locales = [
@@ -100,6 +103,9 @@ const keyShots = {
   's4-wei-jin-north-south-shift': [0, 2, 4],
   's4-sui-tang-prosperity-rebellion': [0, 2, 4],
   's4-song-yuan-ming-qing-centralization': [0, 2, 4],
+  's5-treaty-ports-reforms-1911': [0, 2, 4],
+  's5-republic-frontiers-war-transition': [0, 2, 4],
+  's5-prc-economy-hk-diplomacy': [0, 2, 4],
 };
 
 // Pure-Node polygon geometry helpers for territory self-intersection and overlap checks.

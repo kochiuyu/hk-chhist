@@ -1,0 +1,1038 @@
+{
+  "id": "s5-prc-economy-hk-diplomacy",
+  "grade": "s5",
+  "topicId": "b11",
+  "alsoTopicIds": [
+    "b9",
+    "b10",
+    "b12",
+    "b13"
+  ],
+  "periodId": "s5-3",
+  "baseMapId": "eurasia-silk-road",
+  "showPasses": false,
+  "homeFactionId": "prc-state",
+  "balanceMode": "network",
+  "balanceTitle": {
+    "zh-HK": "體制與對外關係",
+    "zh-CN": "体制与对外关系",
+    "en": "Economy & diplomacy"
+  },
+  "title": {
+    "zh-HK": "新中國經濟轉型、港澳回歸與外交突破",
+    "zh-CN": "新中国经济转型、港澳回归与外交突破",
+    "en": "PRC Production, Opening, HK/Macao and Diplomacy"
+  },
+  "subtitle": {
+    "zh-HK": "1949–2001 年｜一五與大躍進、文革、包產特區、一國兩制與 1971 聯大決議",
+    "zh-CN": "1949–2001 年｜一五与大跃进、文革、包产特区、一国两制与 1971 联大决议",
+    "en": "1949–2001 · Planning, Great Leap, CR, reform & opening, HK/Macao and UN/bilateral ties"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，政區方塊與路線只標示相對位置與走向，並非精確界線或實際控制線。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，政区方块与路线只标示相对位置与走向，并非精确界线或实际控制线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Region zones and routes show relative positions and directions, not exact borders or control lines."
+  },
+  "openingLabel": {
+    "zh-HK": "1949–1962 年",
+    "zh-CN": "1949–1962 年",
+    "en": "1949–1962"
+  },
+  "unifiedNote": {
+    "zh-HK": "從集體所有與統購統銷走向承包責任制、價格雙軌與沿海特區；外交上亦須分開聯合國代表權表決與各國雙邊建交。",
+    "zh-CN": "从集体所有与统购统销走向承包责任制、价格双轨与沿海特区；外交上亦须分开联合国代表权表决与各国双边建交。",
+    "en": "Economic policy moved from central planning to household contracting and coastal SEZs, while diplomacy distinguished UN representation from bilateral recognition."
+  },
+  "factions": [
+    {
+      "id": "prc-state",
+      "name": {
+        "zh-HK": "計劃／中樞",
+        "zh-CN": "计划／中枢",
+        "en": "Central planning"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "reform-zone",
+      "name": {
+        "zh-HK": "承包／特區開放",
+        "zh-CN": "承包／特区开放",
+        "en": "Reform & SEZs"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "hk-taiwan",
+      "name": {
+        "zh-HK": "港澳／兩岸",
+        "zh-CN": "港澳／两岸",
+        "en": "HK, Macao & TW"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "diplomacy",
+      "name": {
+        "zh-HK": "外交／外部",
+        "zh-CN": "外交／外部",
+        "en": "External ties"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "northeast-industry",
+      "faction": "prc-state",
+      "annexedYear": null,
+      "d": "M658.8 77.3L756.8 54.1L781.6 140.3L675.3 165.5Z",
+      "label": {
+        "x": 741.1,
+        "y": 118.2
+      },
+      "note": {
+        "zh-HK": "「一五」計劃（1953–57）在蘇聯協助下優先發展東北重工業，大慶油田亦體現國家動員。",
+        "zh-CN": "“一五”计划（1953–57）在苏联协助下优先发展东北重工业，大庆油田亦体现国家动员。",
+        "en": "The First Five-Year Plan (1953–57) prioritized Northeast heavy industry with Soviet aid."
+      },
+      "name": {
+        "zh-HK": "東北",
+        "zh-CN": "东北",
+        "en": "Northeast"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "northwest-frontier",
+      "faction": "diplomacy",
+      "annexedYear": null,
+      "d": "M273.9 106.6L458.2 122.9L457.8 233.3L254.9 215.3Z",
+      "label": {
+        "x": 373.3,
+        "y": 159.1
+      },
+      "note": {
+        "zh-HK": "1950 年中蘇締盟後於 1960 年撤走專家，1969 年珍寶島衝突加劇邊境安全壓力。",
+        "zh-CN": "1950 年中苏缔盟后于 1960 年撤走专家，1969 年珍宝岛冲突加剧边境安全压力。",
+        "en": "After the 1950 alliance, Soviet experts withdrew (1960) and border clashes erupted (1969)."
+      },
+      "name": {
+        "zh-HK": "中蘇邊境",
+        "zh-CN": "中苏边境",
+        "en": "Sino-Soviet"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "north-capital",
+      "faction": "prc-state",
+      "annexedYear": null,
+      "d": "M507.4 168.9L670.7 150.6L689.5 252.5L511.5 272.4Z",
+      "label": {
+        "x": 565.7,
+        "y": 196.2
+      },
+      "note": {
+        "zh-HK": "北京制定統購統銷、發動五一六通知與文化大革命，並於 1978 年十一屆三中全會轉向改革開放。",
+        "zh-CN": "北京制定统购统销、发动五一六通知与文化大革命，并于 1978 年十一届三中全会转向改革开放。",
+        "en": "Beijing led central planning, the 1966 Cultural Revolution and the 1978 Third Plenum pivot."
+      },
+      "name": {
+        "zh-HK": "北京中樞",
+        "zh-CN": "北京中枢",
+        "en": "Beijing"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "inland-rural",
+      "faction": "prc-state",
+      "annexedYear": null,
+      "d": "M487 275.6L662.9 259.6L678.2 353.7L488.9 370.9Z",
+      "label": {
+        "x": 541.9,
+        "y": 319.8
+      },
+      "note": {
+        "zh-HK": "1950 年土改分配產權，1958 年人民公社與浮報估產放大徵購災難；1961 年起調整核算單位。",
+        "zh-CN": "1950 年土改分配产权，1958 年人民公社与浮报估产放大征购灾难；1961 年起调整核算单位。",
+        "en": "Inland farms moved from 1950 land reform to 1958 communes—where inflated yields magnified grain requisitions—before 1961 readjustments."
+      },
+      "name": {
+        "zh-HK": "內陸農村",
+        "zh-CN": "内陆农村",
+        "en": "Inland Rural"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "east-opening",
+      "faction": "prc-state",
+      "annexedYear": null,
+      "d": "M664.8 259.3L723.7 248.2L739.6 322.3L677.1 334.1Z",
+      "label": {
+        "x": 774.6,
+        "y": 334.4
+      },
+      "note": {
+        "zh-HK": "1967 年上海「一月奪權」後革委會取代原機構；1978 年後安徽試行包產到戶，1984 年開放十四個沿海港口城市。",
+        "zh-CN": "1967 年上海“一月夺权”后革委会取代原机构；1978 年后安徽试验包产到户，1984 年开放十四个沿海港口城市。",
+        "en": "Shanghai saw the 1967 seizure; after 1978 Anhui piloted household contracting and 14 coastal cities opened (1984)."
+      },
+      "name": {
+        "zh-HK": "江滬",
+        "zh-CN": "江沪",
+        "en": "East Coast"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "prd-hk-macao",
+      "faction": "hk-taiwan",
+      "annexedYear": null,
+      "d": "M599.9 366.6L698.4 352.8L707.8 405.5L605.4 419.9Z",
+      "label": {
+        "x": 640,
+        "y": 430.6
+      },
+      "note": {
+        "zh-HK": "1980 年設深圳、珠海、汕頭、廈門特區；1997 年香港與 1999 年澳門先後依「一國兩制」回歸，處理 1997 土地契約延續問題。",
+        "zh-CN": "1980 年设深圳、珠海、汕头、厦门特区；1997 年香港与 1999 年澳门先后依“一国两制”回归，处理 1997 土地契约延续问题。",
+        "en": "1980 SEZs bordered Hong Kong (1997, with Annex III land-lease continuity) and Macao (1999)."
+      },
+      "name": {
+        "zh-HK": "特區與港澳",
+        "zh-CN": "特区与港澳",
+        "en": "SEZs & HK"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "taiwan-zone",
+      "faction": "hk-taiwan",
+      "annexedYear": null,
+      "d": "M707.7 338.7L748.8 330.3L759.8 380.3L717.1 389Z",
+      "label": {
+        "x": 751.2,
+        "y": 419.4
+      },
+      "note": {
+        "zh-HK": "1979 年《告台灣同胞書》倡三通，1987 年開放探親，1993 年辜汪會談處理實務，惟 1995–96 年亦出現台海危機。",
+        "zh-CN": "1979 年《告台湾同胞书》倡三通，1987 年开放探亲，1993 年辜汪会谈处理实务，惟 1995–96 年亦出现台海危机。",
+        "en": "Civilian visits (1987) and 1993 Wang–Koo talks coexisted with the 1995–96 strait crisis."
+      },
+      "name": {
+        "zh-HK": "台灣",
+        "zh-CN": "台湾",
+        "en": "Taiwan"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "beijing",
+      "faction": "prc-state",
+      "name": {
+        "zh-HK": "北京",
+        "zh-CN": "北京",
+        "en": "Beijing"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 648.6,
+      "y": 177.4,
+      "label": {
+        "dx": 14,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "國家決策、1976 年四五運動、1978 年十一屆三中全會與 1989 年示威鎮壓地。",
+        "zh-CN": "国家决策、1976 年四五运动、1978 年十一届三中全会与 1989 年示威镇压地。",
+        "en": "Central policy seat, 1978 Third Plenum and 1989 crackdown."
+      },
+      "territoryId": "north-capital",
+      "phases": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "shenyang",
+      "faction": "prc-state",
+      "name": {
+        "zh-HK": "瀋陽／鞍山",
+        "zh-CN": "沈阳／鞍山",
+        "en": "Shenyang"
+      },
+      "lon": 123.43,
+      "lat": 41.8,
+      "x": 707,
+      "y": 143.3,
+      "label": {
+        "dx": 16,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "一五計劃重工業基地。",
+        "zh-CN": "一五计划重工业基地。",
+        "en": "1st FYP heavy industrial heartland."
+      },
+      "territoryId": "northeast-industry",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "daqing",
+      "faction": "prc-state",
+      "name": {
+        "zh-HK": "大慶",
+        "zh-CN": "大庆",
+        "en": "Daqing"
+      },
+      "lon": 125.1,
+      "lat": 46.59,
+      "x": 709,
+      "y": 85.5,
+      "label": {
+        "dx": -16,
+        "dy": 4
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 4
+      },
+      "note": {
+        "zh-HK": "工業建設典型，象徵計劃時期動員。",
+        "zh-CN": "工业建设典型，象征计划时期动员。",
+        "en": "Model oilfield of the planning era."
+      },
+      "territoryId": "northeast-industry",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "shanghai",
+      "faction": "reform-zone",
+      "name": {
+        "zh-HK": "上海",
+        "zh-CN": "上海",
+        "en": "Shanghai"
+      },
+      "lon": 121.47,
+      "lat": 31.23,
+      "x": 715.2,
+      "y": 272,
+      "label": {
+        "dx": 16,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "1967 年一月奪權；1984 年沿海開放港口與金融樞紐。",
+        "zh-CN": "1967 年一月夺权；1984 年沿海开放港口与金融枢纽。",
+        "en": "1967 seizure site and 1984 coastal opening hub."
+      },
+      "territoryId": "east-opening",
+      "phases": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "hefei",
+      "faction": "reform-zone",
+      "name": {
+        "zh-HK": "安徽包產",
+        "zh-CN": "安徽包产",
+        "en": "Anhui"
+      },
+      "lon": 117.28,
+      "lat": 31.86,
+      "x": 672.8,
+      "y": 272.1,
+      "label": {
+        "dx": -16,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "試行家庭聯產承包責任制，保留集體土地所有權但下放經營與剩餘收益。",
+        "zh-CN": "试验家庭联产承包责任制，保留集体土地所有权但下放经营与剩余收益。",
+        "en": "Early pilot of household contracting keeping collective land ownership."
+      },
+      "territoryId": "east-opening",
+      "phases": [
+        2
+      ]
+    },
+    {
+      "id": "hk",
+      "faction": "hk-taiwan",
+      "name": {
+        "zh-HK": "深圳／港澳",
+        "zh-CN": "深圳／港澳",
+        "en": "HK / SEZ"
+      },
+      "lon": 114.17,
+      "lat": 22.32,
+      "x": 658.9,
+      "y": 392.2,
+      "label": {
+        "dx": -18,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": -18,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "1980 年設深圳珠海特區；1997 年香港與 1999 年澳門回歸，依一國兩制運行。",
+        "zh-CN": "1980 年设深圳珠海特区；1997 年香港与 1999 年澳门回归，依一国两制运行。",
+        "en": "Shenzhen SEZ (1980), HKSAR (1997) and Macao SAR (1999)."
+      },
+      "territoryId": "prd-hk-macao",
+      "phases": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "taipei",
+      "faction": "hk-taiwan",
+      "name": {
+        "zh-HK": "台北",
+        "zh-CN": "台北",
+        "en": "Taipei"
+      },
+      "lon": 121.56,
+      "lat": 25.03,
+      "x": 731.2,
+      "y": 346.1,
+      "label": {
+        "dx": 16,
+        "dy": 10
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": 10
+      },
+      "note": {
+        "zh-HK": "1987 年開放赴大陸探親，1993 年辜汪會談展開兩岸實務溝通。",
+        "zh-CN": "1987 年开放赴大陆探亲，1993 年辜汪会谈展开两岸实务沟通。",
+        "en": "1987 family visits and 1993 cross-strait Wang–Koo talks."
+      },
+      "territoryId": "taiwan-zone",
+      "phases": [
+        3
+      ]
+    },
+    {
+      "id": "almaty",
+      "faction": "diplomacy",
+      "name": {
+        "zh-HK": "阿拉木圖方向",
+        "zh-CN": "阿拉木图方向",
+        "en": "West border"
+      },
+      "lon": 76.89,
+      "lat": 43.24,
+      "x": 294,
+      "y": 140.1,
+      "label": {
+        "dx": 16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "1960 年蘇聯撤走專家、1969 年珍寶島衝突反映中蘇分裂。",
+        "zh-CN": "1960 年苏联撤走专家、1969 年珍宝岛冲突反映中苏分裂。",
+        "en": "Sino-Soviet split (1960 withdrawal, 1969 Zhenbao clash)."
+      },
+      "territoryId": "northwest-frontier",
+      "phases": [
+        4
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "fyp-great-leap-1950-62",
+      "year": 1958,
+      "yearLabel": {
+        "zh-HK": "1949–1962 年",
+        "zh-CN": "1949–1962 年",
+        "en": "1949–1962"
+      },
+      "stepLabel": {
+        "zh-HK": "土改一五與大躍進",
+        "zh-CN": "土改一五与大跃进",
+        "en": "1949–1962"
+      },
+      "balanceNote": {
+        "zh-HK": "一五計劃有蘇聯援助與核算；大躍進浮報產量在統購統銷下放大缺糧災難。",
+        "zh-CN": "一五计划有苏联援助与核算；大跃进浮报产量在统购统销下放大缺粮灾难。",
+        "en": "Over-reported yields multiplied grain extractions under state procurement."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "土地改革、一五重工與大躍進糧食危機",
+        "zh-CN": "土地改革、一五重工与大跃进粮食危机",
+        "en": "Land reform, 1st FYP and Great Leap grain crisis"
+      },
+      "summary": {
+        "zh-HK": "1950 年土改重新分配所有權；1953–57 年一五計劃優先發展重工業並實施統購統銷。1958 年大躍進與人民公社化浮報產量，令徵購脫離實收而引發饑荒，至 1961 年起調整規模並恢復部分自留地。",
+        "zh-CN": "1950 年土改重新分配所有权；1953–57 年一五计划优先发展重工业并实施统购统销。1958 年大跃进与人民公社化浮报产量，令征购脱离实收而引发饥荒，至 1961 年起调整规模并恢复部分自留地。",
+        "en": "Land reform gave way to the 1st FYP’s heavy-industry drive and state grain quotas. In 1958 Great Leap over-reporting left villages short of food, forcing 1961 readjustments."
+      },
+      "keyTakeaway": {
+        "zh-HK": "一五與大躍進同樣追求工業化，差異在於規劃核算與估產錯誤的放大機制。",
+        "zh-CN": "一五与大跃进同样追求工业化，差异在于规划核算与估产错误的放大机制。",
+        "en": "Both sought industrialization; procurement quotas turned inflated Leap numbers into famine."
+      },
+      "ownership": {
+        "northeast-industry": "prc-state",
+        "northwest-frontier": "diplomacy",
+        "north-capital": "prc-state",
+        "inland-rural": "prc-state",
+        "east-opening": "prc-state",
+        "prd-hk-macao": "hk-taiwan",
+        "taiwan-zone": "hk-taiwan"
+      },
+      "arrows": [
+        {
+          "id": "sy-bj-1955",
+          "from": [
+            707,
+            143.3
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            666.7,
+            141.4
+          ],
+          "label": {
+            "zh-HK": "重工建設",
+            "zh-CN": "重工建设",
+            "en": "Heavy ind."
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 762,
+            "y": 182
+          },
+          "labelPosEn": {
+            "x": 762,
+            "y": 182
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "shenyang",
+        "daqing"
+      ],
+      "relatedFigures": [
+        "mao-zedong-prc",
+        "zhou-enlai",
+        "liu-shaoqi",
+        "wang-jinxi"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "cultural-revolution-1966-76",
+      "year": 1967,
+      "yearLabel": {
+        "zh-HK": "1966–1976 年",
+        "zh-CN": "1966–1976 年",
+        "en": "1966–1976"
+      },
+      "stepLabel": {
+        "zh-HK": "文化大革命",
+        "zh-CN": "文化大革命",
+        "en": "1966–1976"
+      },
+      "balanceNote": {
+        "zh-HK": "從工作組撤出到「三結合」革委會，反映高層動員與基層奪權交互作用。",
+        "zh-CN": "从工作组撤出到“三结合”革委会，反映高层动员与基层夺权交互作用。",
+        "en": "Top-down signals interacted with faction struggles and revolutionary committees."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "文化大革命：政治動員、奪權與整頓",
+        "zh-CN": "文化大革命：政治动员、夺权与整顿",
+        "en": "Cultural Revolution: mobilization, seizures and costs"
+      },
+      "summary": {
+        "zh-HK": "1966 年五一六通知引發紅衞兵跨地串連與破四舊；1967 年上海「一月奪權」後革委會逐步取代原有機構，1968 年大量知青上山下鄉。1971 年林彪事件衝擊領導層，1976 年十月四人幫被捕，1981 年決議定性為嚴重內亂。",
+        "zh-CN": "1966 年五一六通知引发红卫兵跨地串连与破四旧；1967 年上海“一月夺权”后革委会逐步取代原有机构，1968 年大量知青上山下乡。1971 年林彪事件冲击领导层，1976 年十月四人帮被捕，1981 年决议定性为严重内乱。",
+        "en": "The May 16 Circular mobilized Red Guards. After the 1967 Shanghai seizure, revolutionary committees replaced organs and millions of youth were sent down until 1976."
+      },
+      "keyTakeaway": {
+        "zh-HK": "文革並非單純由上而下，亦包含群眾組織解讀號召與互相爭奪管理權。",
+        "zh-CN": "文革并非单纯由上而下，亦包含群众组织解读号召与互相争夺管理权。",
+        "en": "Track both central directives and shifting local faction control."
+      },
+      "ownership": {
+        "northeast-industry": "prc-state",
+        "northwest-frontier": "diplomacy",
+        "north-capital": "prc-state",
+        "inland-rural": "prc-state",
+        "east-opening": "prc-state",
+        "prd-hk-macao": "hk-taiwan",
+        "taiwan-zone": "hk-taiwan"
+      },
+      "arrows": [
+        {
+          "id": "bj-sh-1967",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            715.2,
+            272
+          ],
+          "controlPoint": [
+            665.5,
+            236.2
+          ],
+          "label": {
+            "zh-HK": "串連與奪權",
+            "zh-CN": "串连与夺权",
+            "en": "Mobilization"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 742,
+            "y": 214
+          },
+          "labelPosEn": {
+            "x": 742,
+            "y": 214
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "shanghai"
+      ],
+      "relatedFigures": [
+        "mao-zedong-prc",
+        "liu-shaoqi",
+        "zhou-enlai",
+        "hua-guofeng"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "reform-opening-1978-92",
+      "year": 1984,
+      "yearLabel": {
+        "zh-HK": "1978–1992 年",
+        "zh-CN": "1978–1992 年",
+        "en": "1978–1992"
+      },
+      "stepLabel": {
+        "zh-HK": "改革與特區",
+        "zh-CN": "改革与特区",
+        "en": "Reform & SEZs"
+      },
+      "balanceNote": {
+        "zh-HK": "承包保留集體所有權卻改變經營誘因；雙軌價利於過渡卻同時造成價差不公。",
+        "zh-CN": "承包保留集体所有权却改变经营诱因；双轨价利于过渡却同时造成价差不公。",
+        "en": "Contracting kept collective land; dual-track prices spurred output yet enabled rent-seeking."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "包產到戶、沿海特區與雙軌制社會轉型",
+        "zh-CN": "包产到户、沿海特区与双轨制社会转型",
+        "en": "Household contracting, SEZs and dual-track prices"
+      },
+      "summary": {
+        "zh-HK": "1978 年十一屆三中全會轉移重心，安徽試行包產到戶。1980 年設深圳等四特區，1984 年開放十四個港口城市並實施價格雙軌。1989 年北京示威遭鎮壓；1992 年南方談話後確立社會主義市場經濟，伴隨國企改組下崗與戶籍差異。",
+        "zh-CN": "1978 年十一届三中全会转移重心，安徽试验包产到户。1980 年设深圳等四特区，1984 年开放十四个港口城市并实施价格双轨。1989 年北京示威遭镇压；1992 年南方谈话后确立社会主义市场经济，伴随国企改组下岗与户籍差异。",
+        "en": "Anhui contracting, four SEZs (1980), 14 open cities (1984) and the 1992 Southern Tour drove growth—alongside dual-track distortions, 1989, SOE layoffs and hukou gaps."
+      },
+      "keyTakeaway": {
+        "zh-HK": "改革開放不等於「回到 1950 年」：所有權未變，且引進了沿海特區與外資。",
+        "zh-CN": "改革开放不等于“回到 1950 年”：所有权未变，且引进了沿海特区与外资。",
+        "en": "Incentives returned, yet collective ownership and coastal foreign investment were wholly new."
+      },
+      "ownership": {
+        "northeast-industry": "prc-state",
+        "northwest-frontier": "diplomacy",
+        "north-capital": "prc-state",
+        "inland-rural": "prc-state",
+        "east-opening": "reform-zone",
+        "prd-hk-macao": "reform-zone",
+        "taiwan-zone": "hk-taiwan"
+      },
+      "arrows": [
+        {
+          "id": "bj-hf-1979",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            672.8,
+            272.1
+          ],
+          "controlPoint": [
+            678.1,
+            220.3
+          ],
+          "label": {
+            "zh-HK": "包產試點",
+            "zh-CN": "包产试点",
+            "en": "Contracting"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 612,
+            "y": 222
+          },
+          "labelPosEn": {
+            "x": 612,
+            "y": 222
+          }
+        },
+        {
+          "id": "hk-sh-1984",
+          "from": [
+            658.9,
+            392.2
+          ],
+          "to": [
+            715.2,
+            272
+          ],
+          "controlPoint": [
+            707,
+            341.4
+          ],
+          "label": {
+            "zh-HK": "沿海開放",
+            "zh-CN": "沿海开放",
+            "en": "Coastal open"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 682,
+            "y": 360
+          },
+          "labelPosEn": {
+            "x": 682,
+            "y": 360
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "hefei",
+        "shanghai",
+        "hk"
+      ],
+      "relatedFigures": [
+        "deng-xiaoping",
+        "henry-fok"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "hk-macao-cross-strait",
+      "year": 1997,
+      "yearLabel": {
+        "zh-HK": "1984–1999 年",
+        "zh-CN": "1984–1999 年",
+        "en": "1984–1999"
+      },
+      "stepLabel": {
+        "zh-HK": "港澳回歸與兩岸",
+        "zh-CN": "港澳回归与两岸",
+        "en": "HK, Macao & TW"
+      },
+      "balanceNote": {
+        "zh-HK": "1984 年聯合聲明附件三先處理地契延續；兩岸則透過民間探親與辜汪會談互動。",
+        "zh-CN": "1984 年联合声明附件三先处理地契延续；两岸则透过民间探亲与辜汪会谈互动。",
+        "en": "Treaty certainty anchored 1997/1999 handovers; cross-strait ties stayed civilian and tense."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "「一國兩制」港澳回歸與兩岸交流",
+        "zh-CN": "“一国两制”港澳回归与两岸交流",
+        "en": "HK (1997), Macao (1999) and cross-strait exchanges"
+      },
+      "summary": {
+        "zh-HK": "中英 1984 年簽聯合聲明（附件三確保土地契約延續），1997 年香港回歸；中葡 1987 年簽署聲明，1999 年澳門回歸，均行「一國兩制」。兩岸則由 1979 年倡三通、1987 年開放探親與 1993 年辜汪會談推展交流，同時伴隨 1995–96 年危機。",
+        "zh-CN": "中英 1984 年签联合声明（附件三确保土地契约延续），1997 年香港回归；中葡 1987 年签署声明，1999 年澳门回归，均行“一国两制”。两岸则由 1979 年倡三通、1987 年开放探亲与 1993 年辜汪会谈推展交流，同时伴随 1995–96 年危机。",
+        "en": "Sino-British (1984) and Sino-Portuguese (1987) accords enabled the 1997 and 1999 handovers under One Country, Two Systems; across the strait, trade/visits grew alongside 1995–96 tensions."
+      },
+      "keyTakeaway": {
+        "zh-HK": "港澳屬條約安排並落實地契法律銜接；兩岸則仍停留在民間實務往來與軍事緊張並存。",
+        "zh-CN": "港澳属条约安排并落实地契法律衔接；两岸则仍停留在民间实务往来与军事紧张并存。",
+        "en": "Contrast binding handover treaties with open-ended cross-strait practical talks."
+      },
+      "ownership": {
+        "northeast-industry": "prc-state",
+        "northwest-frontier": "diplomacy",
+        "north-capital": "prc-state",
+        "inland-rural": "prc-state",
+        "east-opening": "reform-zone",
+        "prd-hk-macao": "hk-taiwan",
+        "taiwan-zone": "hk-taiwan"
+      },
+      "arrows": [
+        {
+          "id": "bj-hk-1997",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            658.9,
+            392.2
+          ],
+          "controlPoint": [
+            671.7,
+            283.9
+          ],
+          "label": {
+            "zh-HK": "1997/99 回歸",
+            "zh-CN": "1997/99 回归",
+            "en": "1997/99 return"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 540,
+            "y": 356
+          },
+          "labelPosEn": {
+            "x": 522,
+            "y": 378
+          }
+        },
+        {
+          "id": "hk-tw-1993",
+          "from": [
+            658.9,
+            392.2
+          ],
+          "to": [
+            731.2,
+            346.1
+          ],
+          "controlPoint": [
+            704.7,
+            384.3
+          ],
+          "label": {
+            "zh-HK": "兩岸探親經貿",
+            "zh-CN": "两岸探亲经贸",
+            "en": "Visits & trade"
+          },
+          "kind": "sea",
+          "labelPos": {
+            "x": 690,
+            "y": 382
+          },
+          "labelPosEn": {
+            "x": 690,
+            "y": 382
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "hk",
+        "taipei"
+      ],
+      "relatedFigures": [
+        "deng-xiaoping",
+        "margaret-thatcher",
+        "murray-maclehose",
+        "tung-chee-hwa"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "prc-diplomacy-1950-1991",
+      "year": 1971,
+      "yearLabel": {
+        "zh-HK": "1950–1991 年",
+        "zh-CN": "1950–1991 年",
+        "en": "1950–1991"
+      },
+      "stepLabel": {
+        "zh-HK": "外交轉折",
+        "zh-CN": "外交转折",
+        "en": "Diplomacy"
+      },
+      "balanceNote": {
+        "zh-HK": "1971 聯大 2758 號決議處理代表權，不等同各國同時建交（日 1972、美 1979）。",
+        "zh-CN": "1971 联大 2758 号决议处理代表权，不等同各国同时建交（日 1972、美 1979）。",
+        "en": "UN representation (1971) was separate from bilateral ties (Japan 1972, US 1979)."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "萬隆、中蘇分裂、聯大 2758 號與美日建交",
+        "zh-CN": "万隆、中苏分裂、联大 2758 号与美日建交",
+        "en": "Bandung, Sino-Soviet split, UN 1971 and recognition"
+      },
+      "summary": {
+        "zh-HK": "1950 年中蘇結盟，1955 年周恩來赴萬隆會議倡求同存異；1960 年代中蘇交惡、1964 年與法建交。1971 年聯大通過第 2758 號決議恢復席位，1972 年尼克遜訪華與中日建交，1979 年中美建交，1991 年加入亞太經合組織。",
+        "zh-CN": "1950 年中苏结盟，1955 年周恩来赴万隆会议倡求同存异；1960 年代中苏交恶、1964 年与法建交。1971 年联大通过第 2758 号决议恢复席位，1972 年尼克松访华与中日建交，1979 年中美建交，1991 年加入亚太经合组织。",
+        "en": "From the 1950 Soviet treaty and 1955 Bandung, PRC broke with Moscow in the 1960s, entered the UN via Resolution 2758 (1971), normalized with Japan (1972) and the US (1979), and joined APEC (1991)."
+      },
+      "keyTakeaway": {
+        "zh-HK": "把 1971（多邊席位）、1972（中日）與 1979（中美）並列，避免混淆外交程序。",
+        "zh-CN": "把 1971（多边席位）、1972（中日）与 1979（中美）并列，避免混淆外交程序。",
+        "en": "Distinguish multilateral UN seating (1971) from bilateral embassies (1972, 1979)."
+      },
+      "ownership": {
+        "northeast-industry": "prc-state",
+        "northwest-frontier": "diplomacy",
+        "north-capital": "prc-state",
+        "inland-rural": "prc-state",
+        "east-opening": "reform-zone",
+        "prd-hk-macao": "reform-zone",
+        "taiwan-zone": "hk-taiwan"
+      },
+      "arrows": [
+        {
+          "id": "bj-al-1969",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            294,
+            140.1
+          ],
+          "controlPoint": [
+            469.2,
+            178.6
+          ],
+          "label": {
+            "zh-HK": "中蘇結盟分裂",
+            "zh-CN": "中苏结盟分裂",
+            "en": "Sino-Soviet"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 468,
+            "y": 150
+          },
+          "labelPosEn": {
+            "x": 468,
+            "y": 150
+          }
+        },
+        {
+          "id": "sh-pac-1971",
+          "from": [
+            715.2,
+            272
+          ],
+          "to": [
+            852.6,
+            226.1
+          ],
+          "controlPoint": [
+            778.2,
+            232
+          ],
+          "label": {
+            "zh-HK": "聯大與美日",
+            "zh-CN": "联大与美日",
+            "en": "UN & US/Japan"
+          },
+          "kind": "sea",
+          "labelPos": {
+            "x": 806,
+            "y": 228
+          },
+          "labelPosEn": {
+            "x": 806,
+            "y": 228
+          }
+        },
+        {
+          "id": "hk-mal-1955",
+          "from": [
+            658.9,
+            392.2
+          ],
+          "to": [
+            534.5,
+            604.3
+          ],
+          "controlPoint": [
+            581.2,
+            489.1
+          ],
+          "label": {
+            "zh-HK": "萬隆方向",
+            "zh-CN": "万隆方向",
+            "en": "Bandung dir."
+          },
+          "kind": "sea",
+          "labelPos": {
+            "x": 632,
+            "y": 536
+          },
+          "labelPosEn": {
+            "x": 632,
+            "y": 536
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "shanghai",
+        "hk",
+        "almaty"
+      ],
+      "relatedFigures": [
+        "mao-zedong-prc",
+        "zhou-enlai",
+        "deng-xiaoping"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

@@ -69,6 +69,9 @@ const diagrams = [
   's4-han-court-weijin-elites',
   's4-sui-tang-golden-ages-survival',
   's4-song-to-qing-autocracy-empire',
+  's5-late-qing-sovereignty-reform',
+  's5-republic-coalitions-legitimacy',
+  's5-prc-production-opening-diplomacy',
 ];
 const locales = [
   ['zh-HK', ''],

@@ -67,6 +67,9 @@ The interactive SVG diagrams on this site and the later `video-factory` renderer
 | `src/data/s4/diagrams/s4-han-court-weijin-elites.json` | S4 Unit 2: Han consorts/eunuchs/189 CE, Northern Wei Luoyang ranking and Southern lesser lineages. Topics: `a4`, `a5`, `a6`. |
 | `src/data/s4/diagrams/s4-sui-tang-golden-ages-survival.json` | S4 Unit 3: Kaihuang/Zhenguan/Kaiyuan comparison, 757 Suiyang siege and Jiang-Huai survival. Topics: `a7`, `a8`. |
 | `src/data/s4/diagrams/s4-song-to-qing-autocracy-empire.json` | S4 Unit 4: Song division vs. Yuan provinces, Ming–Qing decree loops and early Qing adaptive frontiers. Topics: `a9`, `a10`, `a11`. |
+| `src/data/s5/diagrams/s5-late-qing-sovereignty-reform.json` | S5 Unit 1: 1842–1901 sovereignty/debt squeeze, self-strengthening to New Policies and 1911 railway crisis. Topics: `b1`, `b2`, `b3`. |
+| `src/data/s5/diagrams/s5-republic-coalitions-legitimacy.json` | S5 Unit 2: Early Republic law vs. armies, Mongolia/Tibet divergence, two United Fronts and 1945–49. Topics: `b4`, `b5`, `b6`, `b7`, `b8`. |
+| `src/data/s5/diagrams/s5-prc-production-opening-diplomacy.json` | S5 Unit 3: 1st FYP vs. Great Leap quotas, CR, reform/dual-track pricing, HK/Macao and UN vs. bilateral diplomacy. Topics: `b9`, `b10`, `b11`, `b12`, `b13`. |
 | `src/lib/diagrams.ts` | Loads the registered diagram files, indexes them by topic, and computes edge paths from node boxes. |
 | `src/components/InstitutionalDiagram.astro` | Publication-grade SVG renderer with mode tabs, Prev / Next / Play, and clickable node notes. |
 
