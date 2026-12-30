@@ -228,8 +228,8 @@ const sim = {
       ownership: { guanzhong: 'han', hexi: 'han', tarim: 'han', steppe: 'xiongnu', 'central-asia': 'central-asia', 'west-asia': 'west-asia' },
       arrows: [
         makeWaypointArrow(SILK, 'north-route', [[94.66, 40.14], [89.91, 40.52], [84.25, 41.76], [82.96, 41.72], [75.99, 39.47]], loc('北道', '北道', 'North route'), 'trade', {
-          labelPos: pt(85.2, 40.6),
-          labelPosEn: pt(85.0, 40.4),
+          labelPos: pt(89.6, 38.3),
+          labelPosEn: pt(90.0, 38.1),
         }),
         makeWaypointArrow(SILK, 'south-route', [[94.66, 40.14], [88.17, 39.03], [79.93, 37.11], [75.99, 39.47]], loc('南道', '南道', 'South route'), 'trade', {
           labelPos: pt(80.2, 33.6),
