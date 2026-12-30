@@ -1,4 +1,5 @@
 ---
+import SimulationChallenge from './SimulationChallenge.astro';
 import { allComics, allFigures, uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
 import { arrowLabelPos, computeArrowGeometry } from '../lib/sim-geometry';
@@ -17,9 +18,12 @@ interface Props {
   locale: Locale;
   simulation: WarSimulationData;
   headingLevel?: 'h2' | 'h3';
+  groupLabel?: string;
+  lessonLinks?: { href: string; title: string }[];
 }
 
-const { locale, simulation, headingLevel = 'h2' } = Astro.props;
+const { locale, simulation, headingLevel = 'h2', groupLabel, lessonLinks } = Astro.props;
+const t = (key: string) => uiText(key, locale);
 const map = getSimulationMap(simulation.baseMapId);
 const showPasses = simulation.showPasses ?? simulation.id === 'qin-unification-war';
 const base = import.meta.env.BASE_URL;
@@ -82,10 +86,15 @@ if (hasDividerOverlay) legendItems.push({ key: 'divider', kind: 'divider', label
 const payload = {
   locale,
   simulation,
-  map,
+  // Only simulations with a geographical inset need a second copy of base geometry.
+  map: simulation.overlays?.some(o => o.type === 'inset') ? map : { north: map.north },
   balanceMode,
   isQinConquest,
   ui: {
+    copied: t('simCopied'),
+    manual: t('simCopyManual'),
+    compare: t('simCompare'),
+    resume: t('simKeepExploring'),
     play: uiText('simPlay', locale),
     pause: uiText('simPause', locale),
     remaining: uiText('simRemaining', locale),
@@ -188,12 +197,21 @@ const initialNorthY = Math.max(32, map.north.y);
   <header class="war-sim-head">
     <div class="war-sim-head-row">
       <div class="war-sim-head-main">
-        <p class="kicker">{uiText('simKicker', locale)}</p>
+        <div class="kicker">{groupLabel ?? t('simKicker')}
+          {lessonLinks && (lessonLinks.length === 1
+            ? <a class="lesson-link" href={lessonLinks[0].href}>{t('simLesson')} →</a>
+            : <details class="lesson-link">
+                <summary>{t('simLessons')} ({lessonLinks.length})</summary>
+                {lessonLinks.map(link => <a href={link.href}>{link.title} →</a>)}
+              </details>)}
+        </div>
         <Heading id={`${uid}-title`}>{simulation.title[locale]}</Heading>
         <p class="lede">{simulation.subtitle[locale]}</p>
       </div>
       <div class="war-sim-head-actions no-print">
-        <span class="phase-counter" data-phase-counter>{`1 / ${simulation.phases.length}`}</span>
+        <button type="button" class="compare-button" data-sim-compare aria-controls={'compare-' + simulation.id} aria-expanded="false">
+          {t('simCompare')}
+        </button>
         <button
           type="button"
           class="secondary sim-expand-btn"
@@ -206,16 +224,36 @@ const initialNorthY = Math.max(32, map.north.y);
         </button>
       </div>
     </div>
-    <p class="note">{simulation.schematicDisclaimer[locale]}</p>
+
   </header>
 
   <div class="war-sim-layout">
+    <div class="map-column">
     <figure class="war-sim-map">
+      <div class="map-tools no-print">
+        <div class="zoom-tools">
+          <button type="button" class="secondary" data-map-out aria-label={t('simZoomOut')} title={t('simZoomOut')}>−</button>
+          <button type="button" class="secondary" data-map-fit aria-label={t('simFit')} title={t('simFit')}>100%</button>
+          <button type="button" class="secondary" data-map-in aria-label={t('simZoomIn')} title={t('simZoomIn')}>+</button>
+        </div>
+        <details class="layers">
+          <summary>{t('simLayers')}</summary>
+          <div>
+            {[['names','simNames'], ['routes','simRoutes'], ['areas','simAreas'], ['relief','simRelief']].map(([key, label]) => (
+              <label><input type="checkbox" checked data-map-layer={key} /> {t(label)}</label>
+            ))}
+          </div>
+        </details>
+        <select data-locate aria-label={t('simLocate')}>
+          <option value="">{t('simLocate')}</option>
+          {simulation.capitals.map(capital => <option value={capital.id}>{capital.name[locale]}</option>)}
+        </select>
+      </div>
       <div class="war-sim-svg-wrap">
       <svg
         viewBox={map.viewBox}
         data-mobile-viewbox={map.mobileViewBox ?? '48 8 860 600'}
-        role="img"
+        role="group" tabindex="0"
         aria-labelledby={`${uid}-map-title`}
         aria-describedby={`${uid}-map-desc`}
       >
@@ -542,28 +580,20 @@ const initialNorthY = Math.max(32, map.north.y);
         </g>
       </svg>
       </div>
-      <div class="war-sim-meta">
-        {legendItems.length > 0 && (
-          <ul class="sim-legend" aria-hidden="true">
-            {legendItems.map((item) => (
-              <li class={`legend-${item.kind}`}>
-                <span class="legend-swatch"></span>
-                <span>{item.label}</span>
-              </li>
-            ))}
-          </ul>
-        )}
-        <p class="sim-click-hint no-print">{uiText('simClickHint', locale)}</p>
-      </div>
-      <figcaption>{map.disclaimer[locale]}</figcaption>
     </figure>
 
     <div class="war-sim-controls no-print">
       <div class="toolbar">
-        <button type="button" data-sim-play>{uiText('simPlay', locale)}</button>
+        <span class="phase-counter" data-phase-counter>{`1 / ${simulation.phases.length}`}</span>
+        <button type="button" data-sim-play aria-pressed="false">{uiText('simPlay', locale)}</button>
         <button type="button" class="secondary" data-sim-prev disabled>{uiText('simPrev', locale)}</button>
         <button type="button" class="secondary" data-sim-next disabled={simulation.phases.length <= 1}>{uiText('simNext', locale)}</button>
         <button type="button" class="secondary" data-sim-reset>{uiText('simReset', locale)}</button>
+        <label class="speed">{t('simSpeed')}
+          <select data-speed>
+            {[3, 6, 10, 15].map(seconds => <option value={seconds} selected={seconds === 6}>{seconds} {t('simSeconds')}</option>)}
+          </select>
+        </label>
       </div>
       <ol class="phase-scrubber" aria-label={uiText('simTimeline', locale)}>
         {simulation.phases.map((phase, index) => (
@@ -582,16 +612,29 @@ const initialNorthY = Math.max(32, map.north.y);
       </ol>
     </div>
 
-    <div class="war-sim-side">
-      <div class="phase-copy" aria-live="polite">
-        <p class="phase-year" data-phase-year>{first.yearLabel[locale]}</p>
-        <h3 data-phase-label>{first.label[locale]}</h3>
-        <p data-phase-summary>{first.summary[locale]}</p>
-        <p class="takeaway" data-phase-takeaway>{first.keyTakeaway[locale]}</p>
+    <div class="map-key">
+      <details class="map-notes">
+      <summary>{t('simSourceNotes')}</summary>
+      <div class="war-sim-meta">
+        {legendItems.length > 0 && (
+          <ul class="sim-legend">
+            {legendItems.map((item) => (
+              <li class={`legend-${item.kind}`}>
+                <span class="legend-swatch"></span>
+                <span>{item.label}</span>
+              </li>
+            ))}
+          </ul>
+        )}
       </div>
-
-      <div class="war-sim-details">
-        <aside class="info-card" data-info-card hidden>
+      <p>{map.disclaimer[locale]}</p>
+      <p>{simulation.schematicDisclaimer[locale]}</p>
+      </details>
+      <p class="sim-click-hint no-print">{t('simClickHint')}</p>
+    </div>
+    </div>
+    <div class="war-sim-side">
+        <aside class="info-card" data-info-card aria-live="polite" hidden>
           <div class="info-card-head">
             <h3 data-info-title></h3>
             <button type="button" class="secondary" data-info-close>{uiText('simCloseCard', locale)}</button>
@@ -599,6 +642,18 @@ const initialNorthY = Math.max(32, map.north.y);
           <p data-info-body></p>
         </aside>
 
+      <SimulationChallenge {locale} {simulation} />
+      <div class="phase-copy" aria-live="polite">
+        <p class="phase-year" data-phase-year>{first.yearLabel[locale]}</p>
+        <h3 data-phase-label>{first.label[locale]}</h3>
+        <p data-phase-summary>{first.summary[locale]}</p>
+        <p class="takeaway" data-phase-takeaway>{first.keyTakeaway[locale]}</p>
+        <button type="button" class="no-print secondary share" data-step-link>{t('simShare')}</button>
+        <span class="note" role="status" data-copy-status></span>
+        <input class="no-print" type="text" readonly hidden aria-label={t('simCopyManual')} data-link-copy />
+      </div>
+
+      <div class="war-sim-details">
         <div class="balance" aria-label={balanceHeading}>
           <div class="balance-head">
             <strong>{balanceHeading}</strong>
@@ -636,6 +691,7 @@ const initialNorthY = Math.max(32, map.north.y);
 </section>
 
 <script>
+  import { mapViewport } from '../lib/simulation-viewport';
   import { arrowLabelPos, computeArrowGeometry, formatHistoricalYear } from '../lib/sim-geometry';
   import type {
     Locale,
@@ -697,6 +753,8 @@ const initialNorthY = Math.max(32, map.north.y);
         id: string;
         faction: string;
         territoryId?: string;
+        x: number;
+        y: number;
         phases?: number[];
         name: Record<string, string>;
         note: Record<string, string>;
@@ -750,6 +808,16 @@ const initialNorthY = Math.max(32, map.north.y);
     const insetsGroup = root.querySelector<SVGGElement>('[data-overlays-insets]');
     const territoriesGroup = root.querySelector<SVGGElement>('.territories');
     const svg = root.querySelector('svg')!;
+    const viewport = mapViewport(root, svg);
+    const compare = root.querySelector<HTMLButtonElement>('[data-sim-compare]')!;
+    const task = root.querySelector<HTMLElement>('[data-comparison]')!;
+    const pair = Array.from(task.querySelectorAll<HTMLButtonElement>('[data-compare-step]'));
+    const locate = root.querySelector<HTMLSelectElement>('[data-locate]')!;
+    const speed = root.querySelector<HTMLSelectElement>('[data-speed]')!;
+    const status = root.querySelector<HTMLElement>('[data-copy-status]')!;
+    const linkCopy = root.querySelector<HTMLInputElement>('[data-link-copy]')!;
+    const info = root.querySelector<HTMLElement>('[data-info-card]')!;
+    let savedIndex = 0;
     const scopeAttr = [...root.attributes, ...svg.attributes]
       .map((attr) => attr.name)
       .find((name) => name.startsWith('data-astro-cid-'));
@@ -773,8 +841,8 @@ const initialNorthY = Math.max(32, map.north.y);
       const expanded = root.classList.contains('is-expanded');
       const mobile = mobileQuery.matches && !expanded;
       const active = mobile ? mobileViewBox : fullViewBox;
-      svg.setAttribute('viewBox', active);
       const [vx, vy, vw, vh] = active.split(/\s+/).map(Number);
+      viewport.setFrame([vx, vy, vw, vh]);
       badge?.setAttribute('transform', mobile ? `translate(${vx + 14} ${vy + 14})` : 'translate(16 18)');
       if (neatline) {
         neatline.setAttribute('x', String(vx + 1.2));
@@ -791,6 +859,15 @@ const initialNorthY = Math.max(32, map.north.y);
 
     function setExpanded(open: boolean) {
       root.classList.toggle('is-expanded', open);
+      if (open) {
+        root.setAttribute('role', 'dialog');
+        root.setAttribute('aria-modal', 'true');
+        root.scrollTop = 0;
+      } else {
+        root.removeAttribute('role');
+        root.removeAttribute('aria-modal');
+      }
+      expandBtn?.focus({ preventScroll: true });
       document.documentElement.classList.toggle('has-expanded-sim', open);
       if (expandBtn) {
         expandBtn.setAttribute('aria-expanded', String(open));
@@ -806,14 +883,34 @@ const initialNorthY = Math.max(32, map.north.y);
 
     let index = 0;
     let timer: number | undefined;
-    const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const coast = map.land.coast ?? map.land.d;
+    const coast = map.land?.coast ?? map.land?.d;
 
     function remainingCount(phase: LocalizedPhase) {
       return new Set(Object.values(phase.ownership)).size;
     }
 
+    // Follow the illustrated direction once per step. The dots are reading
+    // aids, not estimates of relative speeds, distances or journey times.
+    function traceRoutes() {
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches || svg.classList.contains('hide-routes')) return;
+      for (const line of arrowsGroup.querySelectorAll<SVGPathElement>('.campaign-arrow:not(.is-muted) .arrow-halo')) {
+        const dot = svgEl('circle');
+        dot.setAttribute('class', 'route-trace');
+        dot.setAttribute('r', '5');
+        dot.setAttribute('aria-hidden', 'true');
+        const motion = svgEl('animateMotion');
+        motion.setAttribute('path', line.getAttribute('d')!);
+        motion.setAttribute('dur', '2s');
+        motion.setAttribute('begin', 'indefinite');
+        motion.addEventListener('endEvent', () => dot.remove(), { once: true });
+        dot.append(motion);
+        line.parentElement!.append(dot);
+        motion.beginElement();
+      }
+    }
+
     function stopPlay() {
+      arrowsGroup.querySelectorAll('.route-trace').forEach(dot => dot.remove());
       if (timer) window.clearInterval(timer);
       timer = undefined;
       playBtn.textContent = ui.play;
@@ -1117,10 +1214,13 @@ const initialNorthY = Math.max(32, map.north.y);
     }
 
     function showCard(title: string, body: string) {
-      const card = root.querySelector<HTMLElement>('[data-info-card]')!;
-      card.hidden = false;
-      card.querySelector('[data-info-title]')!.textContent = title;
-      card.querySelector('[data-info-body]')!.textContent = body;
+      stopPlay();
+      info.hidden = false;
+      info.querySelector('[data-info-title]')!.textContent = title;
+      info.querySelector('[data-info-body]')!.textContent = body;
+      requestAnimationFrame(() => {
+        if (!info.hidden) info.scrollIntoView({ block: 'nearest' });
+      });
     }
 
     function applyPhase(next: number) {
@@ -1128,6 +1228,14 @@ const initialNorthY = Math.max(32, map.north.y);
       const phase = simulation.phases[index];
       const remain = remainingCount(phase);
       root.dataset.phase = String(index);
+      info.hidden = linkCopy.hidden = true;
+      status.textContent = '';
+      locate.value = '';
+      for (const button of pair) button.setAttribute('aria-pressed', String(Number(button.dataset.compareStep) === index));
+      for (const option of locate.options) {
+        const phases = capitals.get(option.value)?.phases;
+        option.hidden = option.disabled = !!phases && !phases.includes(index);
+      }
       if (counterEl) counterEl.textContent = `${index + 1} / ${simulation.phases.length}`;
       root.querySelector('[data-phase-year]')!.textContent = phase.yearLabel[locale];
       root.querySelector('[data-phase-label]')!.textContent = phase.label[locale];
@@ -1208,28 +1316,80 @@ const initialNorthY = Math.max(32, map.north.y);
       root.querySelectorAll<HTMLButtonElement>('[data-phase-step]').forEach((button) => {
         const current = Number(button.dataset.phaseStep) === index;
         button.classList.toggle('is-current', current);
-        if (current) button.setAttribute('aria-current', 'step');
-        else button.removeAttribute('aria-current');
+        if (current) {
+          button.setAttribute('aria-current', 'step');
+          const track = button.closest<HTMLElement>('.phase-scrubber')!;
+          if (track.scrollWidth > track.clientWidth) {
+            track.scrollLeft += button.getBoundingClientRect().left - track.getBoundingClientRect().left
+              - (track.clientWidth - button.offsetWidth) / 2;
+          }
+        } else button.removeAttribute('aria-current');
       });
 
       fillRelated(phase);
     }
 
-    playBtn.addEventListener('click', () => {
-      if (timer) {
-        stopPlay();
-        return;
-      }
+    function play() {
       if (index >= simulation.phases.length - 1) applyPhase(0);
+      info.hidden = true;
+      traceRoutes();
       playBtn.textContent = ui.pause;
       playBtn.setAttribute('aria-pressed', 'true');
       timer = window.setInterval(() => {
-        if (index >= simulation.phases.length - 1) {
-          stopPlay();
-          return;
-        }
         applyPhase(index + 1);
-      }, reduceMotion ? 3200 : 2400);
+        if (index === simulation.phases.length - 1) stopPlay();
+        traceRoutes();
+      }, Number(speed.value) * 1000);
+    }
+    playBtn.addEventListener('click', () => timer ? stopPlay() : play());
+    speed.addEventListener('change', () => {
+      if (timer) { stopPlay(); play(); }
+    });
+    document.addEventListener('visibilitychange', () => { if (document.hidden) stopPlay(); });
+    window.addEventListener('pagehide', stopPlay);
+
+    locate.addEventListener('change', () => {
+      const point = capitals.get(locate.value);
+      if (!point) return;
+      viewport.locate(point.x, point.y);
+      capitalCard(point.id);
+    });
+
+    // Both maps use the same viewport. Swapping them keeps the student's
+    // point of reference fixed and returning restores the prior step.
+    function comparison(open: boolean) {
+      stopPlay();
+      if (open) savedIndex = index;
+      task.hidden = !open;
+      root.classList.toggle('comparing', open);
+      compare.setAttribute('aria-expanded', String(open));
+      compare.textContent = open ? ui.resume : ui.compare;
+      applyPhase(open ? Number(pair[0].dataset.compareStep) : savedIndex);
+      if (open) pair[0].scrollIntoView({ block: 'nearest' });
+    }
+    compare.addEventListener('click', () => comparison(task.hidden));
+    pair.forEach(button => button.addEventListener('click', () => applyPhase(Number(button.dataset.compareStep))));
+    const marks = Array.from(task.querySelectorAll<HTMLSelectElement>('[data-mark]'));
+    task.addEventListener('change', () => {
+      task.querySelector('output')!.value = (marks.some(mark => mark.value)
+        ? marks.reduce((total, mark) => total + Number(mark.value), 0)
+        : '—') + ' / 4';
+    });
+
+    root.querySelector('[data-step-link]')!.addEventListener('click', async () => {
+      const url = new URL(location.pathname, location.origin);
+      url.hash = root.id;
+      url.searchParams.set('step', String(index + 1));
+      try {
+        await navigator.clipboard.writeText(url.href);
+        status.textContent = ui.copied;
+        linkCopy.hidden = true;
+      } catch {
+        status.textContent = ui.manual;
+        linkCopy.hidden = false;
+        linkCopy.value = url.href;
+        linkCopy.select();
+      }
     });
     root.addEventListener('war-sim:pause', () => {
       stopPlay();
@@ -1238,8 +1398,33 @@ const initialNorthY = Math.max(32, map.north.y);
     expandBtn?.addEventListener('click', () => {
       setExpanded(!root.classList.contains('is-expanded'));
     });
-    document.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape' && root.classList.contains('is-expanded')) {
+    const layers = root.querySelector<HTMLDetailsElement>('.layers')!;
+    document.addEventListener('pointerdown', (event) => {
+      if (layers.open && !layers.contains(event.target as Node)) layers.open = false;
+    });
+    layers.addEventListener('focusout', (event) => {
+      if (event.relatedTarget && !layers.contains(event.relatedTarget as Node)) layers.open = false;
+    });
+    root.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && layers.open) {
+        layers.open = false;
+        layers.querySelector('summary')!.focus();
+        event.preventDefault();
+        return;
+      }
+      if (!root.classList.contains('is-expanded')) return;
+      if (event.key === 'Tab') {
+        const focusable = Array.from(root.querySelectorAll<HTMLElement>(
+          'a[href],button,input,textarea,select,summary,[tabindex="0"]'
+        )).filter(el => !el.matches(':disabled') && el.getClientRects().length);
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (document.activeElement === (event.shiftKey ? first : last)) {
+          event.preventDefault();
+          (event.shiftKey ? last : first).focus();
+        }
+      }
+      if (event.key === 'Escape') {
         event.preventDefault();
         setExpanded(false);
         expandBtn?.focus();
@@ -1248,6 +1433,14 @@ const initialNorthY = Math.max(32, map.north.y);
     root.addEventListener('keydown', (event) => {
       const target = event.target as HTMLElement | null;
       if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.tagName === 'SELECT')) return;
+      if (event.altKey || event.metaKey || event.ctrlKey) return;
+      if (!task.hidden) {
+        if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+          event.preventDefault();
+          pair[event.key === 'ArrowLeft' ? 0 : 1].click();
+        }
+        return;
+      }
       if (event.key === 'ArrowLeft' && index > 0) {
         event.preventDefault();
         stopPlay();
@@ -1260,12 +1453,13 @@ const initialNorthY = Math.max(32, map.north.y);
     });
     prevBtn.addEventListener('click', () => { stopPlay(); applyPhase(index - 1); });
     nextBtn.addEventListener('click', () => { stopPlay(); applyPhase(index + 1); });
-    root.querySelector('[data-sim-reset]')!.addEventListener('click', () => { stopPlay(); applyPhase(0); });
+    root.querySelector('[data-sim-reset]')!.addEventListener('click', () => { stopPlay(); viewport.reset(); applyPhase(0); });
     root.querySelectorAll<HTMLButtonElement>('[data-phase-step]').forEach((button) => {
       button.addEventListener('click', () => { stopPlay(); applyPhase(Number(button.dataset.phaseStep)); });
     });
     root.querySelector('[data-info-close]')!.addEventListener('click', () => {
-      root.querySelector<HTMLElement>('[data-info-card]')!.hidden = true;
+      info.hidden = true;
+      svg.focus({ preventScroll: true });
     });
 
     function territoryCard(id: string) {
@@ -1336,7 +1530,9 @@ const initialNorthY = Math.max(32, map.north.y);
       });
     });
 
-    applyPhase(0);
+    const initial = (location.hash === '#' + root.id || !location.hash && document.querySelector('[data-sim-picker]')) ? Number(new URLSearchParams(location.search).get('step')) : 0;
+    applyPhase(Number.isInteger(initial) && initial > 0 && initial <= simulation.phases.length ? initial - 1 : 0);
+    root.dataset.ready = 'true';
   }
 
   document.querySelectorAll<HTMLElement>('[data-war-sim]').forEach(boot);
@@ -1387,7 +1583,7 @@ const initialNorthY = Math.max(32, map.north.y);
     display: flex;
     align-items: center;
     gap: 0.5rem;
-    flex-shrink: 0;
+    flex-wrap: wrap;
   }
   .phase-counter {
     display: inline-flex;
@@ -1412,11 +1608,45 @@ const initialNorthY = Math.max(32, map.north.y);
   .war-sim-head h2, .war-sim-head h3 { margin: 0 0 0.25rem; }
   .war-sim-head .lede { margin: 0.2rem 0; }
   .war-sim-head .note { margin: 0.25rem 0 0; font-size: 0.88rem; max-width: none; }
-  .war-sim-layout {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-  }
+  .lesson-link { display: inline-block; margin-left: .8rem; text-transform: none; letter-spacing: normal; }
+  .lesson-link summary { cursor: pointer; color: var(--teal); }
+  .lesson-link[open] { display: block; margin: .5rem 0; }
+  .lesson-link a { display: block; font-size: .95rem; padding-block: .4rem; }
+  .war-sim-layout { display: grid; grid-template-columns: minmax(0, 2.35fr) minmax(18rem, 1fr); gap: 1.25rem; }
+  .map-column { min-width: 0; display: flex; flex-direction: column; gap: .7rem; }
+  .map-tools, .zoom-tools, .speed { display: flex; gap: .45rem; align-items: center; }
+  .map-tools { margin-bottom: .6rem; flex-wrap: wrap; }
+  .zoom-tools { gap: .2rem; }
+  .zoom-tools button { min-width: 44px; padding: .3rem .55rem; font-size: 1.15rem; }
+  .zoom-tools [data-map-fit] { font-size: .9rem; font-variant-numeric: tabular-nums; }
+  .layers { position: relative; }
+  .layers summary { list-style-position: inside; font-weight: 600; min-height: 44px; padding: .45rem .55rem; border: 1px solid var(--line-strong); border-radius: var(--radius-md); cursor: pointer; }
+  .layers div { position: absolute; top: calc(100% + .25rem); right: 0; z-index: 3; background: var(--sheet); box-shadow: var(--shadow-md); border: 1px solid var(--line-strong); border-radius: var(--radius-md); padding: .6rem 1rem; min-width: 12rem; }
+  .layers label { display: flex; gap: .55rem; align-items: center; min-height: 44px; cursor: pointer; }
+  .layers input { margin: 0; }
+  .map-tools select { width: auto; max-width: min(100%, 16rem); flex: 1 1 8rem; margin-left: auto; }
+  .war-sim-svg-wrap svg { touch-action: pan-y; user-select: none; }
+  .war-sim-svg-wrap svg.zoomed { cursor: grab; touch-action: none; }
+  .war-sim-svg-wrap svg.zoomed:active { cursor: grabbing; }
+  .hide-names .badge-mark, .hide-names :global(text), .hide-routes :global(.campaign-arrow), .hide-relief :global(:is(.terrain,.rivers,.river-labels,.lake,.lake-labels,.waters)) { display: none; }
+  .hide-areas .territory { fill-opacity: 0; }
+  .map-key { display: flex; gap: .25rem .9rem; flex-wrap: wrap; align-items: baseline; }
+  .map-notes[open] { flex-basis: 100%; }
+  .comparing .sim-click-hint { display: none; }
+  .route-trace { pointer-events: none; fill: #ffe19a; stroke: #27393b; stroke-width: 2; }
+  .map-notes summary { cursor: pointer; color: var(--teal); font-weight: 600; font-size: .88rem; }
+  .map-notes p { font-size: .86rem; margin: .5rem 0; }
+  .comparing .war-sim-controls, .comparing .phase-copy, .comparing .balance, .comparing .related { display: none; }
+  .toolbar button, .speed, .share, .compare-button { padding: .35rem .7rem; font-size: .9rem; }
+  .speed { margin-left: auto; padding: 0; color: var(--muted); }
+  .speed select { width: auto; }
+  .toolbar { gap: .45rem; }
+  .share { margin-block: .5rem; }
+  .war-sim-side { display: flex; flex-direction: column; gap: .9rem; min-width: 0; }
+  .phase-copy, .war-sim-details { width: 100%; overflow-wrap: anywhere; }
+  .war-sim.is-expanded .war-sim-layout { grid-template-columns: minmax(0, 3fr) minmax(17rem, 1fr); }
+  .war-sim.is-expanded .war-sim-head { position: sticky; top: -1rem; padding-block: .5rem; z-index: 5; background: var(--sheet); }
+  .war-sim.is-expanded .lede, .war-sim.is-expanded .war-sim-head .kicker { display: none; }
   .war-sim-map { margin: 0; min-width: 0; }
   .war-sim-svg-wrap { width: 100%; }
   .war-sim-map svg {
@@ -1442,7 +1672,6 @@ const initialNorthY = Math.max(32, map.north.y);
     color: var(--muted);
     font-size: 0.84rem;
   }
-  .war-sim-map figcaption { margin-top: 0.28rem; color: var(--muted); font-size: 0.86rem; }
   .sim-legend {
     display: flex;
     flex-wrap: wrap;
@@ -1623,15 +1852,6 @@ const initialNorthY = Math.max(32, map.north.y);
   .north path { fill: #0a303b; }
   .badge-mark rect { fill: #f3e2b8; stroke: #7a2e24; stroke-width: 1.1; }
   .badge-mark text { fill: #1a1814; stroke: none; }
-  .war-sim-side {
-    display: grid;
-    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
-    gap: 1rem 1.5rem;
-    align-items: start;
-    padding-top: 0.95rem;
-    border-top: 1px solid var(--line);
-  }
-  .war-sim-details { min-width: 0; }
   .phase-year { margin: 0; color: var(--brick); font-weight: 700; letter-spacing: 0.04em; font-size: 0.92rem; }
   .phase-copy h3 { margin: 0.15rem 0 0.4rem; color: var(--teal); font-size: 1.25rem; }
   .phase-copy p { margin: 0.35rem 0; }
@@ -1643,7 +1863,6 @@ const initialNorthY = Math.max(32, map.north.y);
     border-radius: 10px;
   }
   .balance { margin-top: 0; }
-  .info-card:not([hidden]) + .balance { margin-top: 0.85rem; }
   .balance-head { display: flex; justify-content: space-between; gap: 0.6rem; align-items: baseline; }
   .balance-bar {
     display: flex;
@@ -1722,13 +1941,16 @@ const initialNorthY = Math.max(32, map.north.y);
   }
   .war-sim-controls { margin-top: 0; }
   .phase-scrubber {
-    display: grid;
-    grid-template-columns: repeat(var(--phase-count, 7), minmax(0, 1fr));
+    display: flex;
+    overflow-x: auto;
+    padding-block: .3rem;
+    position: relative;
     gap: 0.4rem;
-    margin: 0.7rem 0 0;
-    padding: 0;
+    margin: .45rem 0 0;
+    padding-inline: 0;
     list-style: none;
   }
+  .phase-scrubber li { display: flex; flex: 1 0 6.5rem; }
   .phase-step {
     width: 100%;
     min-height: 3.3rem;
@@ -1754,27 +1976,31 @@ const initialNorthY = Math.max(32, map.north.y);
   @media (max-width: 58rem) {
     .war-sim { padding: 0.8rem 0.75rem 1rem; }
   }
-  @media (max-width: 52rem) {
-    .war-sim-side { grid-template-columns: 1fr; gap: 0.85rem; }
-  }
-  @media (max-width: 46rem) {
-    .phase-scrubber { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @media (max-width: 61rem) {
+    .war-sim-layout, .war-sim.is-expanded .war-sim-layout { grid-template-columns: minmax(0,1fr); }
+    .war-sim-side { padding-top: .85rem; border-top: 1px solid var(--line); }
+    .comparing .war-sim-side { padding-top: 0; border: 0; }
+    .comparing .map-column { display: contents; }
+    .comparing .map-key { order: 1; }
+    .war-sim.is-expanded .war-sim-head-main { display: none; }
+    .war-sim.is-expanded .war-sim-head-actions { margin-inline-start: auto; }
     .sim-click-hint { margin-inline-start: 0; }
   }
-  @media (max-width: 40rem) {
-    .war-sim.is-expanded .war-sim-svg-wrap {
-      overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
-    }
-    .war-sim.is-expanded .war-sim-map svg {
-      min-width: 44rem;
-      max-width: none;
-    }
+  @media (max-width: 32rem) {
+    .toolbar { gap: .35rem; }
+    .toolbar button { flex: 1 1 auto; padding-inline: .38rem; }
+    .phase-counter { order: 1; }
+    .speed { order: 2; }
+    .map-tools select { max-width: none; }
+    .layers { margin-left: auto; }
+    .war-sim-head-row { gap: .45rem; }
+    .war-sim-head-actions { width: 100%; justify-content: space-between; }
+    .map-tools { gap: .4rem; }
+    .war-sim-layout { gap: .75rem; }
   }
   @media (max-width: 28rem) {
     .war-sim { padding: 0.65rem 0.5rem 0.85rem; }
     .war-sim-head .lede, .war-sim-head .note { font-size: 0.9rem; }
-    .phase-scrubber { grid-template-columns: 1fr 1fr; }
     .state-label { font-size: 26px; stroke-width: 3.2px; }
     .capital text, .passes text { font-size: 12px; stroke-width: 2.6px; }
     .campaign-arrow text, :global(.campaign-arrow text) { font-size: 12.5px; stroke-width: 2.6px; }

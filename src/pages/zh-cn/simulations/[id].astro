@@ -1,0 +1,7 @@
+---
+import SimulationsPage from '../../../views/SimulationsPage.astro';
+import { simulationRoutes } from '../../../lib/simulations';
+
+export function getStaticPaths() { return simulationRoutes(); }
+---
+<SimulationsPage locale="zh-CN" id={Astro.props.id} />

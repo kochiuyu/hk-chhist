@@ -1,12 +1,12 @@
 # Simulation JSON schema
 
-The interactive maps on this site and the later `video-factory` SVG/Manim renderer share the same JSON files. Coordinates live in the projected `960 × 640` space produced by `scripts/build-china-base-map.mjs`. Ancient state borders remain schematic; the coastline, rivers, lakes and mountain ridges use a real Albers projection of Natural Earth data.
+The interactive maps on this site and the later `video-factory` SVG/Manim renderer share the same JSON files. Coordinates live in the projected `960 × 640` space produced by `scripts/build-china-base-map.mjs`. Ancient state borders are schematic. Coastlines, rivers, lakes and mountain ridges use an Albers projection of Natural Earth data.
 
 ## Files
 
 | File | Role |
 | --- | --- |
-| `src/data/simulations/china-base-map.json` | Reusable projected base map for the eight China-theatre simulations: land fill, coastline, lakes, rivers, terrain, passes, sea labels, north mark, disclaimer. |
+| `src/data/simulations/china-base-map.json` | Reusable projected base map for China-theatre simulations with land fill, coastline, lakes, rivers, terrain, passes, sea labels, north mark, disclaimer. |
 | `src/data/simulations/eurasia-silk-road-base-map.json` | Wider Eurasia and maritime Asia Albers map for the Han Silk Road and Tang land-and-sea simulations. |
 | `src/data/simulations/middle-yangtze-huai-base-map.json` | Zoomed Middle Yangtze–Huai Albers map for the Chibi / Feishui tactical comparison. |
 | `src/data/simulations/pearl-river-estuary-base-map.json` | Zoomed Pearl River estuary Albers map for Tang Guangzhou and the Tuen Mun garrison. |
@@ -73,7 +73,21 @@ The interactive maps on this site and the later `video-factory` SVG/Manim render
 | `src/data/s6/simulations/s6-womens-status-change.json` | S6 Unit 6 (`c19`–`c21`): Norms/genealogy bias, 1907 schools/1912 suffrage, 1950 Marriage Law & fertility/work. |
 | `scripts/project-s6-simulations.mjs` | Projects all 6 S6 HKDSE elective simulations onto `eurasia-silk-road` or `china-warring-states`. |
 
-Later S1/S2/S3 simulations should add another file under `src/data/s1/simulations/` (or the matching grade folder) and register it in `src/lib/simulations.ts`.
+## Routes and lesson embeds
+
+Add a file under `src/data/<grade>/simulations/` and register it in `warSimulations` in `src/lib/simulations.ts`. The array sets the browsing order. Each simulation page loads one map. The first uses `/simulations/` and the others use `/simulations/<id>/`. Build links with `localeHref(locale, simulationPath(id), base)` and append `#sim-<id>`. Old hub bookmarks with this fragment redirect to the selected map when JavaScript is enabled.
+
+`TopicPage.astro` (S1–S3) and `CoursePage.astro` (S4–S6) embed the same `WarSimulation` player. Set `topicId` for the primary lesson and `alsoTopicIds` for other lessons that should embed it. A step link uses a **one-based** `step` query and the matching map fragment, including on pages with several players. For example, [step 2 on the map page](https://kochiuyu.github.io/hk-chhist/en/simulations/an-lushan-rebellion/?step=2#sim-an-lushan-rebellion) opens the same stage as [step 2 in the lesson](https://kochiuyu.github.io/hk-chhist/en/s1/sui-tang/an-lushan-tang-decline/?step=2#sim-an-lushan-rebellion).
+
+## Map comparison challenges
+
+Add one entry per simulation ID in `src/data/<grade>/simulation-challenges.json`. See the [S1 examples](../src/data/s1/simulation-challenges.json).
+
+- `from` and `to` are **zero-based** indices into `phases`, with `0 <= from < to < phases.length`. Choose a revealing contrast. Check the pair again if steps change order.
+- `question`, `evidence` and `explanation` each require `zh-HK`, `zh-CN` and `en`. Ask a distinct question about both maps. Give two visible observations in `evidence` (2 marks), then explain the inference, historical context or limits in `explanation` (2 marks).
+- Use **Compare maps** to verify that each observation is visible at the same scale in the player. `SimulationChallenge.astro` supplies the question and self-marking controls. Distinguish schematic arrows from documented itineraries. For thematic comparisons, avoid assuming a chronological sequence.
+
+Run `npm run check` to validate the pair and translations. After `npm run build`, run `npm run check:dist` and `npm run check:simulations` to check routes and playback.
 
 ## Base map (`china-base-map.json`)
 

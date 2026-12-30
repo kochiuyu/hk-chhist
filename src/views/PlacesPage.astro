@@ -4,7 +4,7 @@ import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
 import { getPeriod, getTimelineEvent, getTopic, periodLabel, topicPath, uiText } from '../lib/data';
 import { historicalPlaces, placeAtlas } from '../lib/places';
-import { getSimulationMap, getWarSimulation } from '../lib/simulations';
+import { simulationPath, getSimulationMap, getWarSimulation } from '../lib/simulations';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
@@ -54,7 +54,7 @@ const clientPlaces = historicalPlaces.map((place) => ({
     label: getTopic(lesson.periodId, lesson.topicId).name[locale],
   })),
   simulations: place.simulations.map((id) => ({
-    href: `${localeHref(locale, 'simulations', base)}#sim-${id}`,
+    href: `${localeHref(locale, simulationPath(id), base)}#sim-${id}`,
     label: getWarSimulation(id).title[locale],
   })),
   events: place.events.map((id) => {

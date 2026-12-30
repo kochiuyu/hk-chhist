@@ -122,16 +122,23 @@ const simulations = [
 for (const prefix of localePrefixes) {
   const locale = prefix === 'en/' ? 'en' : prefix === 'zh-cn/' ? 'zh-CN' : 'zh-HK';
   const hub = join(DIST, `${prefix}simulations/index.html`);
-  if (existsSync(hub)) {
-    const html = readFileSync(hub, 'utf8');
-    for (const simulation of simulations) {
-      if (!html.includes(`data-war-sim="${simulation.id}"`)) fail(`${hub} missing simulation ${simulation.id}`);
-      if (!html.includes(simulation.title[locale])) fail(`${hub} missing ${locale} title for ${simulation.id}`);
+  if (!existsSync(hub)) fail('missing simulation hub ' + hub);
+  const html = readFileSync(hub, 'utf8').replaceAll('&amp;', '&');
+  const hubOrder = simulations.map(simulation => html.indexOf(`data-sim-tab="${simulation.id}"`));
+  if (hubOrder.some((index, i) => index < 0 || (i > 0 && index < hubOrder[i - 1]))) {
+    fail(`${hub} simulations are not listed in chronological order`);
+  }
+  for (const [i, simulation] of simulations.entries()) {
+    const route = prefix + 'simulations/' + (i === 0 ? '' : simulation.id + '/');
+    if (i !== 0) expected.push(route);
+    const page = join(DIST, route, 'index.html');
+    const mapHtml = readFileSync(page, 'utf8');
+    if (mapHtml.split('data-war-sim="').length !== 2 ||
+        !mapHtml.includes(`data-war-sim="${simulation.id}"`) ||
+        !mapHtml.includes(simulation.title[locale]) || !mapHtml.includes('data-comparison')) {
+      fail(`${page} must include only its own simulation and the comparison exercise`);
     }
-    const hubOrder = simulations.map((simulation) => html.indexOf(`data-war-sim="${simulation.id}"`));
-    if (hubOrder.some((index, i) => index < 0 || (i > 0 && index < hubOrder[i - 1]))) {
-      fail(`${hub} simulations are not listed in chronological order`);
-    }
+    if (!html.includes(simulation.title[locale])) fail(`${hub} missing ${locale} title for ${simulation.id}`);
   }
   for (const simulation of simulations) {
     const topics = [simulation.topicId, ...(simulation.alsoTopicIds ?? [])];

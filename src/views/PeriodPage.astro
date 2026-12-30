@@ -8,7 +8,7 @@ import MapFigure from '../components/MapFigure.astro';
 import TimelineList from '../components/TimelineList.astro';
 import QuizBlock from '../components/QuizBlock.astro';
 import { localeHref } from '../lib/i18n';
-import { simulationsByPeriod } from '../lib/simulations';
+import { simulationPath, simulationsByPeriod } from '../lib/simulations';
 import {
   comicsByPeriod,
   getPeriod,
@@ -119,7 +119,7 @@ const quiz = getQuizSet(periodQuizId(periodId));
             <h3>{sim.title[locale]}</h3>
             <p>{sim.subtitle[locale]}</p>
             <p class="no-print">
-              <a href={`${localeHref(locale, 'simulations', base)}#sim-${sim.id}`}>{uiText('simShowMap', locale)}</a>
+              <a href={`${localeHref(locale, simulationPath(sim.id), base)}#sim-${sim.id}`}>{uiText('simShowMap', locale)}</a>
               {' · '}
               <a href={`${localeHref(locale, `${period.grade}/${period.id}/${sim.topicId}`, base)}#sim-${sim.id}`}>{uiText('simOpenLesson', locale)} →</a>
             </p>

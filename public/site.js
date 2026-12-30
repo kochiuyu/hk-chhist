@@ -27,6 +27,12 @@
     link.addEventListener('click', function () {
       link.hash = location.hash;
       if (document.querySelector('[data-filter-root]')) link.search = location.search;
+      const map = document.querySelector('[data-war-sim]:target') ||
+        (!location.hash && document.querySelector('[data-sim-picker]') && document.querySelector('[data-war-sim]'));
+      if (map && map.dataset.ready) {
+        link.hash = map.id;
+        link.search = '?step=' + (Number(map.dataset.phase) + 1);
+      }
       saveLocale(link.getAttribute('data-locale') || 'zh-HK');
     });
   });

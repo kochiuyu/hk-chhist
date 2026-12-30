@@ -8,7 +8,7 @@ import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
 import { getFigure, getPeriod, getTopic, periodLabel, allFigures, allTimeline, figuresForEvent, comicsForFigure, uiText } from '../lib/data';
-import { simulationsForFigure } from '../lib/simulations';
+import { simulationPath, simulationsForFigure } from '../lib/simulations';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale; figureId: string }
@@ -96,7 +96,7 @@ const profile = (id: string) => localeHref(locale, `figures/${id}`, base);
         <ul>
           {simulations.map((simulation) => (
             <li>
-              <a href={`${localeHref(locale, 'simulations', base)}#sim-${simulation.id}`}>
+              <a href={`${localeHref(locale, simulationPath(simulation.id), base)}#sim-${simulation.id}`}>
                 {simulation.title[locale]} →
               </a>
             </li>

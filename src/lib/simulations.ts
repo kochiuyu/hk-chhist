@@ -141,3 +141,12 @@ export function getWarSimulation(id: string): WarSimulationData {
   if (!simulation) throw new Error(`Unknown simulation: ${id}`);
   return simulation;
 }
+
+// Keep the original hub as the canonical address for its opening simulation.
+export function simulationPath(id: string): string {
+  return id === warSimulations[0].id ? 'simulations' : 'simulations/' + id;
+}
+
+export const simulationRoutes = () => warSimulations.slice(1).map(({ id }) => ({
+  params: { id }, props: { id },
+}));

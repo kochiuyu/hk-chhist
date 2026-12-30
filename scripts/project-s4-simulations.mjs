@@ -208,7 +208,7 @@ const s4EnfeoffmentToCommanderies = {
       keyTakeaway: loc('統一文書與倉簿便利中央稽核，但法網過密也加劇社會張力。', '统一文书与仓簿便利中央稽核，但法网过密也加剧社会张力。', 'Written standards aided central control, though relentless quotas bred strain.'),
       ownership: { 'west-qin': 'qin-han', 'central-zhou': 'qin-han', 'north-yan': 'qin-han', 'east-qilu': 'qin-han', 'south-chu': 'qin-han' },
       arrows: [
-        makeArrow('xy-linzi', s41Places.xianyang, s41Places.linzi, loc('郡縣政令', '郡县政令', 'Edits & logs'), -18, null, null, 'trade', { labelPos: { x: 486, y: 230 }, labelPosEn: { x: 486, y: 230 } }),
+        makeArrow('xy-linzi', s41Places.xianyang, s41Places.linzi, loc('郡縣政令', '郡县政令', 'Edicts & logs'), -18, null, null, 'trade', { labelPos: { x: 486, y: 230 }, labelPosEn: { x: 486, y: 230 } }),
       ],
       highlightCapitals: ['xianyang'],
       relatedFigures: ['qin-shi-huang', 'li-si', 'meng-tian'],
@@ -651,7 +651,7 @@ const s4SongYuanMingQingCentralization = {
   balanceMode: 'network',
   balanceTitle: loc('集權與管治', '集权与管治', 'Power & empire'),
   title: loc('宋元集權、明清決策與清初多族群管治', '宋元集权、明清决策与清初多族群管治', 'Song–Qing Centralization and Multiethnic Governance'),
-  subtitle: loc('公元 960–1759 年｜強幹弱枝、元行省漕運、票擬批紅、軍機處與因地制宜', '公元 960–1759 年｜强干弱枝、元行省漕运、票拟批红、军机处与因地制宜', '960–1759 · Song division, Yuan provinces, Cabinet, Grand Council and Qing frontiers'),
+  subtitle: loc('公元 960–1793 年｜強幹弱枝、元行省漕運、票擬批紅、軍機處與因地制宜', '公元 960–1793 年｜强干弱枝、元行省漕运、票拟批红、军机处与因地制宜', '960–1793 · Song division, Yuan provinces, Cabinet, Grand Council and Qing frontiers'),
   schematicDisclaimer: EUR_DISC,
   openingLabel: loc('960–1127 年', '960–1127 年', '960–1127'),
   unifiedNote: loc('從宋「分權防變」到元「合權統籌」、明清君主密裁及清初因地制宜，核心都是中央如何控權。', '从宋“分权防变”到元“合权统筹”、明清君主密裁及清初因地制宜，核心都是中央如何控权。', 'Across Song, Yuan, Ming and Qing, central courts tried different mixes of division, consolidation and local adaptation.'),
@@ -829,12 +829,12 @@ const s4SongYuanMingQingCentralization = {
     {
       id: 'qing-multiethnic-1759',
       year: 1759,
-      yearLabel: loc('1681–1759 年', '1681–1759 年', '1681–1759'),
+      yearLabel: loc('1681–1793 年', '1681–1793 年', '1681–1793'),
       stepLabel: loc('因地制宜管治', '因地制宜管治', 'Frontier rule'),
       balanceNote: loc('蒙古盟旗、西藏駐藏大臣、新疆伊犁將軍、台灣府縣與西南改土歸流並存。', '蒙古盟旗、西藏驻藏大臣、新疆伊犁将军、台湾府县与西南改土归流并存。', 'Varied local forms all served central confirmation of authority.'),
       fallen: null,
       label: loc('清初多族群帝國：因地制宜與改土歸流', '清初多族群帝国：因地制宜与改土归流', 'Early Qing multiethnic empire: adaptive frontier control'),
-      summary: loc('清廷在蒙古維持盟旗與王公爵位（承襲仍須朝廷確認），在西藏設駐藏大臣並實施金瓶掣籤，在新疆設伊犁將軍，在台灣設府縣，並在雲貴推行「改土歸流」改派流官。', '清廷在蒙古维持盟旗与王公爵位（承袭仍须朝廷确认），在西藏设驻藏大臣并实施金瓶掣签，在新疆设伊犁将军，在台湾设府县，并在云贵推行“改土归流”改派流官。', 'Qing governed through varied institutions—Mongol leagues, ambans in Tibet, the General of Ili, Taiwan prefectures, and appointed officials replacing hereditary chiefs in Yunnan–Guizhou.'),
+      summary: loc('清廷在蒙古保留盟旗及王公爵位，承襲須經朝廷確認。台灣設府縣，雲貴部分地區改土歸流。清廷於 1727 年設駐藏大臣，1762 年設伊犁將軍。1793 年西藏善後章程規定部分活佛轉世須經金瓶掣籤。', '清廷在蒙古保留盟旗及王公爵位，承袭须经朝廷确认。台湾设府县，云贵部分地区改土归流。清廷于 1727 年设驻藏大臣，1762 年设伊犁将军。1793 年西藏善后章程规定部分活佛转世须经金瓶掣签。', 'The Qing confirmed succession to Mongol titles, set up prefectures and counties in Taiwan and replaced some hereditary chiefs in Yunnan and Guizhou with appointed officials. The court stationed ambans in Tibet in 1727 and established the post of General of Ili in 1762. The 1793 regulations for Tibet prescribed drawing lots from the Golden Urn to identify certain reincarnate lamas.'),
       keyTakeaway: loc('邊疆措施形式不同，但朝廷審定地方權力來源的目標卻十分相近。', '边疆措施形式不同，但朝廷审定地方权力来源的目标却十分相近。', 'Different tools shared one goal: ensuring local authority answered to Beijing.'),
       ownership: { 'north-capital': 'central', 'northeast-manchu': 'central', 'jiangnan-coast': 'central', 'taiwan-island': 'frontier', 'southwest-yungui': 'province', 'tibet-plateau': 'frontier', 'xinjiang-ili': 'frontier', 'mongol-steppe': 'frontier' },
       arrows: [

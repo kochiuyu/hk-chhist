@@ -1,0 +1,69 @@
+---
+import s1 from '../data/s1/simulation-challenges.json';
+import s2 from '../data/s2/simulation-challenges.json';
+import s3 from '../data/s3/simulation-challenges.json';
+import s4 from '../data/s4/simulation-challenges.json';
+import s5 from '../data/s5/simulation-challenges.json';
+import s6 from '../data/s6/simulation-challenges.json';
+import { uiText } from '../lib/data';
+import type { Locale, WarSimulationData } from '../lib/types';
+
+interface Props { simulation: WarSimulationData; locale: Locale }
+const { simulation, locale } = Astro.props;
+const tasks = { ...s1, ...s2, ...s3, ...s4, ...s5, ...s6 };
+const task = tasks[simulation.id as keyof typeof tasks];
+const samePeriod = simulation.phases[task.from].yearLabel[locale] === simulation.phases[task.to].yearLabel[locale];
+const t = (key: string) => uiText(key, locale);
+---
+<section id={'compare-' + simulation.id} data-comparison hidden>
+  <p class="kicker">{t('simCompare')} · 4 {t('simMarks')}</p>
+  <h3>{task.question[locale]}</h3>
+  <p class="note">{t('simCompareHint')}</p>
+  <div class="pair">
+    {[task.from, task.to].map((step, index) => (
+      <button type="button" class="secondary" data-compare-step={step} aria-pressed="false">
+        {t(index ? 'simMapB' : 'simMapA')} · {samePeriod
+          ? simulation.phases[step].stepLabel?.[locale] ?? simulation.phases[step].label[locale]
+          : simulation.phases[step].yearLabel[locale]}
+      </button>
+    ))}
+  </div>
+  <label>{t('simWrite')}
+    <textarea rows="3" autocomplete="off"></textarea>
+  </label>
+  <details>
+    <summary>{t('simModel')}</summary>
+    <p class="note">{t('simRubric')}</p>
+    {(['evidence','explanation'] as const).map(key => (
+      <div class="criterion">
+        <label>{t(key === 'evidence' ? 'simEvidence' : 'simExplain')} (2)
+          <select data-mark>
+            <option value="">—</option>
+            {[0,1,2].map(n => <option value={n}>{n}</option>)}
+          </select>
+        </label>
+        <p>{task[key][locale]}</p>
+      </div>
+    ))}
+    <b>{t('simScore')} <output aria-live="polite">— / 4</output></b>
+  </details>
+</section>
+<style>
+  section { min-width: 0; }
+  h3 { font-size: 1.08rem; line-height: 1.52; margin: .4rem 0; }
+  .note, label { font-size: .88rem; margin: .5rem 0; }
+  label { display: block; }
+  .pair { display: flex; flex-wrap: wrap; gap: .45rem; }
+  button { flex: 1 1 8rem; padding: .45rem; font-size: .94rem; }
+  button[aria-pressed=true] { color: white; background: var(--teal); border-color: var(--teal); }
+  textarea { display: block; width: 100%; font: inherit; font-size: 1rem; padding: .55rem; resize: vertical; margin-top: .35rem; border-radius: var(--radius-sm); border: 1px solid var(--line-strong); }
+  summary { cursor: pointer; color: var(--teal); font-weight: 700; padding: .5rem 0; }
+  .criterion { border-top: 1px solid var(--line); }
+  .criterion label { font-weight: bold; display: flex; align-items: center; justify-content: space-between; }
+  select { width: 4.4rem; }
+  .criterion p { font-size: .97rem; margin: .4rem 0 .8rem; }
+  @media (max-width: 61rem) {
+    section:not([hidden]) { display: flex; flex-direction: column; }
+    .pair { order: -1; margin-bottom: .8rem; }
+  }
+</style>

@@ -696,7 +696,7 @@ const s6LandMilitaryExamSystems = {
     {
       id: 'weisuo-qi-jiguang',
       year: 1561,
-      yearLabel: loc('明初–嘉靖', '明初–嘉靖', 'Ming–1560s'),
+      yearLabel: loc('明初–隆慶年間', '明初–隆庆年间', 'Early Ming to the Longqing reign (1567–1572)'),
       stepLabel: loc('衞所與募兵', '卫所与募兵', 'Weisuo & Qi'),
       balanceNote: loc('世襲屯田衞所名冊與實數脫節；戚繼光因戰場差異分別調整浙江與薊鎮練兵。', '世袭屯田卫所名册与实数脱节；戚继光因战场差异分别调整浙江与蓟镇练兵。', 'Hereditary garrisons decayed; Qi adapted training to pirates vs. cavalry.'),
       fallen: null,

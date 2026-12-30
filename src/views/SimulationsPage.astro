@@ -3,281 +3,179 @@ import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import WarSimulation from '../components/WarSimulation.astro';
 import { localeHref } from '../lib/i18n';
-import { getPeriod, periodLabel, periodsByGrade, uiText } from '../lib/data';
+import { getPeriod, getTopic, periodLabel, uiText } from '../lib/data';
 import { institutionalDiagrams } from '../lib/diagrams';
-import { warSimulations } from '../lib/simulations';
-import { senior, studyHref, studyText } from '../lib/studies';
-import { unitName } from '../lib/dse';
+import { simulationPath, warSimulations } from '../lib/simulations';
+import { studyText } from '../lib/studies';
+import { lessons, courseLink, unitName } from '../lib/dse';
 import type { AllGradeId, Locale } from '../lib/types';
 
-interface Props { locale: Locale }
-const { locale } = Astro.props;
+interface Props { locale: Locale; id?: string }
+const { locale, id = warSimulations[0].id } = Astro.props;
 const base = import.meta.env.BASE_URL;
+const t = (key: string) => uiText(key, locale);
+const grades = ['s1','s2','s3','s4','s5','s6'] as const;
 const isSenior = (grade: AllGradeId): grade is 's4' | 's5' | 's6' =>
   grade === 's4' || grade === 's5' || grade === 's6';
-const allGroups = [
-  ...(['s1', 's2', 's3'] as const).flatMap((grade) =>
-    periodsByGrade(grade).map((period) => ({
-      id: period.id,
-      label: `${uiText(grade, locale)} · ${periodLabel(period, locale)}`,
-    })),
-  ),
-  ...senior.map((unit) => ({
-    id: unit.id,
-    label: `${studyText(locale)(unit.grade as 's4' | 's5' | 's6')} · ${unitName(unit.id, locale)}`,
-  })),
-];
-const itemGroupLabel = (grade: AllGradeId, periodId: string) =>
-  isSenior(grade)
-    ? `${studyText(locale)(grade)} · ${unitName(periodId, locale)}`
-    : `${uiText(grade, locale)} · ${periodLabel(getPeriod(periodId), locale)}`;
-const itemLessonHref = (grade: AllGradeId, periodId: string, topicId: string) =>
-  isSenior(grade)
-    ? studyHref(locale, `${grade}/${topicId}`)
-    : localeHref(locale, `${grade}/${periodId}/${topicId}`, base);
+const gradeName = (grade: AllGradeId) => isSenior(grade) ? studyText(locale)(grade) : t(grade);
+const directory = warSimulations.map(({ id, title, subtitle, grade, periodId, topicId, alsoTopicIds, phases, capitals }) => {
+  const linked = [topicId, ...(alsoTopicIds ?? [])].map(code => {
+    if (isSenior(grade)) {
+      const lesson = lessons.find(lesson => lesson.code === code)!;
+      return { name: lesson.title, href: courseLink(lesson, locale) };
+    }
+    return { name: getTopic(periodId, code).name, href: localeHref(locale, grade + '/' + periodId + '/' + code, base) };
+  });
+  return {
+    id, grade, title: title[locale], subtitle: subtitle[locale],
+    group: gradeName(grade) + ' · ' + (isSenior(grade) ? unitName(periodId, locale) : periodLabel(getPeriod(periodId), locale)),
+    href: localeHref(locale, simulationPath(id), base) + '#sim-' + id,
+    links: linked.map(item => ({ title: item.name[locale], href: item.href })),
+    keywords: [title, subtitle, ...linked.map(item => item.name), ...phases.flatMap(p => [p.yearLabel, p.label]), ...capitals.map(c => c.name)]
+      .flatMap(label => Object.values(label)).join(' '),
+  };
+});
+const index = directory.findIndex(entry => entry.id === id);
+const active = directory[index];
+const previous = directory[index - 1];
+const next = directory[index + 1];
 ---
 
-<Base
-  locale={locale}
-  current="simulations"
-  title={`${uiText('simHubTitle', locale)} · ${uiText('siteTitle', locale)}`}
-  description={uiText('simHubLede', locale)}
->
-  <div class="sim-hub">
-  <Crumbs locale={locale} items={[{ label: uiText('simHubTitle', locale) }]} />
-  <p class="kicker">{uiText('simKicker', locale)}</p>
-  <h1>{uiText('simHubTitle', locale)}</h1>
-  <p class="lede">{uiText('simHubLede', locale)}</p>
-  <p class="note">{uiText('simHubNote', locale)}</p>
-
-  <div class="hub-switch no-print">
-    <span class="hub-switch-item is-current" aria-current="page">
-      {uiText('simHubTitle', locale)}
-      <span class="hub-count">{warSimulations.length}</span>
-    </span>
-    <a class="hub-switch-item" href={localeHref(locale, 'diagrams', base)}>
-      {uiText('diagramHubTitle', locale)}
-      <span class="hub-count">{institutionalDiagrams.length}</span>
-      <span aria-hidden="true">→</span>
+<Base locale={locale} current="simulations"
+  title={active.title + ' · ' + t('simHubTitle')} description={t('simHubLede')}>
+  <Crumbs locale={locale} items={[{ label: t('simHubTitle') }]} />
+  <header class="sim-heading">
+    <h1>{t('simHubTitle')}</h1>
+    <a class="no-print" href={localeHref(locale, 'diagrams', base)}>
+      {t('diagramHubTitle')} ({institutionalDiagrams.length}) →
     </a>
-  </div>
-
-  <nav class="sim-tabs no-print" aria-label={uiText('simHubTitle', locale)}>
-    {allGroups.map((group) => {
-      const items = warSimulations.filter((simulation) => simulation.periodId === group.id);
-      if (!items.length) return null;
-      return (
-        <div class="sim-group">
-          <span class="sim-group-label">{group.label}</span>
-          <div class="sim-group-links">
-            {items.map((simulation) => (
-              <a
-                href={`#sim-${simulation.id}`}
-                data-sim-tab={simulation.id}
-                aria-current={simulation.id === warSimulations[0].id ? 'true' : undefined}
-              >
-                {simulation.title[locale]}
-              </a>
-            ))}
-          </div>
-        </div>
-      );
-    })}
+  </header>
+  <nav class="picker no-print" aria-label={t('simBrowse')}>
+    <select aria-label={t('simBrowse')} data-sim-picker hidden>
+      {grades.map(grade => <optgroup label={gradeName(grade)}>
+        {directory.filter(item => item.grade === grade).map(item =>
+          <option value={item.href} selected={item.id === id}>{item.title}</option>)}
+      </optgroup>)}
+    </select>
+    <a class="library-link" href="#sim-library">{t('simLibrary')} ({directory.length}) ↓</a>
+    <div class="neighbours">
+      {previous && <a class="button secondary" href={previous.href} aria-label={t('simPreviousMap')} title={previous.title}>←</a>}
+      <span>{index + 1} / {directory.length}</span>
+      {next && <a class="button secondary" href={next.href} aria-label={t('simNextMap')} title={next.title}>→</a>}
+    </div>
   </nav>
 
-  {warSimulations.map((simulation, index) => (
-    <div class="sim-panel" data-sim-panel={simulation.id} hidden={index !== 0}>
-      <WarSimulation locale={locale} simulation={simulation} />
-    </div>
-  ))}
+  <WarSimulation {locale} simulation={warSimulations[index]} groupLabel={active.group} lessonLinks={active.links} />
 
-  <h2 class="hub-dir-heading">{uiText('simAllHeading', locale)}</h2>
-  <ul class="grid">
-    {warSimulations.map((simulation) => (
-      <li class="card">
-        <p class="kicker">{itemGroupLabel(simulation.grade, simulation.periodId)}</p>
-        <h3>{simulation.title[locale]}</h3>
-        <p>{simulation.subtitle[locale]}</p>
-        <p class="card-links">
-          <a href={`#sim-${simulation.id}`}>{uiText('simShowMap', locale)}</a>
-          {' · '}
-          <a href={itemLessonHref(simulation.grade, simulation.periodId, simulation.topicId)}>
-            {uiText('simOpenLesson', locale)} →
-          </a>
-        </p>
-      </li>
-    ))}
-    <li class="card">
-      <p class="kicker">{locale === 'en' ? 'S1–S6' : '中一至中六'}</p>
-      <h3>{uiText('simFutureTitle', locale)}</h3>
-      <p>{uiText('simFutureBody', locale)}</p>
-    </li>
-  </ul>
-  </div>
+  <section id="sim-library" class="no-print" aria-labelledby="sim-library-title">
+    <h2 id="sim-library-title">{t('simAllHeading')}</h2>
+    <p>{t('simHubLede')}</p>
+    <div class="library-tools" hidden>
+      <label>{t('filterGrade')}
+        <select data-filter-grade>
+          <option value="">{t('filterAll')}</option>
+          {grades.map(grade => <option value={grade}>{gradeName(grade)}</option>)}
+        </select>
+      </label>
+      <label>{t('simQuery')}
+        <input type="search" data-filter-map placeholder={t('filterHelp')} />
+      </label>
+      <p role="status">{t('resultCount')} <b data-sim-count>{directory.length}</b></p>
+      <button type="button" class="secondary" data-clear-search>{t('filterClear')}</button>
+    </div>
+    <p data-no-maps hidden>{t('noResults')}</p>
+    <ol class="directory">
+      {directory.map(item => (
+        <li data-grade={item.grade} data-keywords={item.keywords}>
+          <p class="kicker">{item.group}</p>
+          <h3><a data-sim-tab={item.id} href={item.href} aria-current={item.id === id ? 'page' : undefined}>{item.title}</a></h3>
+          <p>{item.subtitle}</p>
+          {item.links.length === 1
+            ? <a class="lesson" href={item.links[0].href}>{t('simOpenLesson')} →</a>
+            : <details class="lesson">
+                <summary>{t('simLessons')} ({item.links.length})</summary>
+                {item.links.map(link => <a href={link.href}>{link.title} →</a>)}
+              </details>}
+        </li>
+      ))}
+    </ol>
+  </section>
 </Base>
 
 <script>
-  const tabs = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-sim-tab]'));
-  const panels = Array.from(document.querySelectorAll<HTMLElement>('[data-sim-panel]'));
-  function show(id: string, scroll = false) {
-    for (const tab of tabs) {
-      if (tab.dataset.simTab === id) tab.setAttribute('aria-current', 'true');
-      else tab.removeAttribute('aria-current');
+  const picker = document.querySelector<HTMLSelectElement>('[data-sim-picker]')!;
+  const library = document.querySelector<HTMLElement>('#sim-library')!;
+  const grade = library.querySelector<HTMLSelectElement>('[data-filter-grade]')!;
+  const query = library.querySelector<HTMLInputElement>('[data-filter-map]')!;
+  const clear = library.querySelector<HTMLButtonElement>('[data-clear-search]')!;
+  const normal = (s: string) => s.normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f’'‘]/g, '');
+  const rows = Array.from(library.querySelectorAll<HTMLElement>('[data-keywords]'), row =>
+    ({ row, keywords: normal(row.dataset.keywords + ' ' + row.textContent) }));
+  function filter() {
+    const terms = normal(query.value).trim().split(/\s+/);
+    let total = 0;
+    for (const { row, keywords } of rows) {
+      row.hidden = (!!grade.value && row.dataset.grade !== grade.value) || !terms.every(word => keywords.includes(word));
+      if (!row.hidden) total++;
     }
-    for (const panel of panels) {
-      const hidden = panel.dataset.simPanel !== id;
-      panel.hidden = hidden;
-      if (hidden) {
-        panel.querySelector('[data-war-sim]')?.dispatchEvent(new CustomEvent('war-sim:pause'));
-      }
-    }
-    if (scroll) {
-      const target = document.getElementById(`sim-${id}`);
-      target?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
+    library.querySelector('[data-sim-count]')!.textContent = String(total);
+    library.querySelector<HTMLElement>('[data-no-maps]')!.hidden = total > 0;
+    clear.disabled = !grade.value && !query.value;
   }
+  picker.hidden = library.querySelector<HTMLElement>('.library-tools')!.hidden = false;
+  picker.addEventListener('change', () => location.assign(picker.value));
+  grade.addEventListener('change', filter);
+  query.addEventListener('input', filter);
+  clear.addEventListener('click', () => {
+    grade.value = query.value = '';
+    filter();
+    query.focus();
+  });
+  window.addEventListener('pageshow', () => {
+    picker.value = picker.querySelector<HTMLOptionElement>('option[selected]')!.value;
+    filter();
+  });
+  // Preserve old bookmarks to /simulations/#sim-ID as well as in-page jumps.
   function fromHash() {
-    const id = location.hash.replace(/^#sim-/, '');
-    if (tabs.some((tab) => tab.dataset.simTab === id)) show(id);
+    const tab = Array.from(library.querySelectorAll<HTMLAnchorElement>('[data-sim-tab]'))
+      .find(link => link.hash === location.hash);
+    if (tab && !tab.hasAttribute('aria-current')) {
+      const destination = new URL(tab.href);
+      destination.search = location.search;
+      location.replace(destination);
+    }
   }
-  tabs.forEach((tab) => {
-    tab.addEventListener('click', (event) => {
-      event.preventDefault();
-      const id = tab.dataset.simTab!;
-      history.replaceState(null, '', `#sim-${id}`);
-      show(id);
-    });
-  });
-  document.querySelectorAll<HTMLAnchorElement>('.sim-hub a[href^="#sim-"]:not([data-sim-tab])').forEach((link) => {
-    link.addEventListener('click', (event) => {
-      const id = (link.getAttribute('href') || '').replace(/^#sim-/, '');
-      if (!tabs.some((tab) => tab.dataset.simTab === id)) return;
-      event.preventDefault();
-      history.replaceState(null, '', `#sim-${id}`);
-      show(id, true);
-    });
-  });
   window.addEventListener('hashchange', fromHash);
   fromHash();
 </script>
 
 <style>
-  .sim-hub h1 { margin-bottom: 0.35rem; }
-  .sim-hub .lede, .sim-hub .note { margin: 0.28rem 0 0.45rem; }
-  .hub-switch {
-    display: inline-flex;
-    flex-wrap: wrap;
-    gap: 3px;
-    margin: 0.85rem 0 0.65rem;
-    padding: 4px;
-    background: var(--surface-subtle);
-    border: 1px solid var(--line);
-    border-radius: var(--radius-pill);
-  }
-  .hub-switch-item {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-    min-height: 40px;
-    padding: 0.28rem 1rem;
-    border-radius: var(--radius-pill);
-    text-decoration: none;
-    font-size: 0.92rem;
-    font-weight: 600;
-    color: var(--muted);
-    transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
-  }
-  a.hub-switch-item:hover, a.hub-switch-item:focus-visible {
-    background: rgba(255, 255, 255, 0.7);
-    color: var(--ink);
-  }
-  .hub-switch-item.is-current {
-    background: #ffffff;
-    color: var(--ink);
-    box-shadow: 0 1px 4px rgba(15, 23, 28, 0.1);
-  }
-  .hub-count {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-width: 1.5rem;
-    padding: 0.05rem 0.45rem;
-    border-radius: 999px;
-    font-size: 0.78rem;
-    background: rgba(20, 24, 27, 0.07);
-    color: var(--muted);
-    font-variant-numeric: tabular-nums;
-  }
-  .hub-switch-item.is-current .hub-count {
-    background: var(--teal-soft);
-    color: var(--teal);
-  }
-  .sim-tabs {
-    display: flex;
-    flex-direction: column;
-    gap: 0.48rem;
-    margin: 0.75rem 0 0.65rem;
-    padding: 0.95rem 1.15rem;
-    background: var(--sheet);
-    border: 1px solid var(--line);
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-sm);
-  }
-  .sim-group {
-    display: grid;
-    grid-template-columns: 10.5rem minmax(0, 1fr);
-    gap: 0.35rem 0.85rem;
-    align-items: start;
-  }
-  .sim-group + .sim-group {
-    padding-top: 0.48rem;
-    border-top: 1px solid var(--line);
-  }
-  .sim-group-label {
-    font-size: 0.8rem;
-    font-weight: 700;
-    color: var(--brick);
-    padding-top: 0.44rem;
-    line-height: 1.3;
-  }
-  .sim-group-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.35rem;
-  }
-  .sim-tabs a {
-    display: inline-flex;
-    align-items: center;
-    min-height: 36px;
-    padding: 0.25rem 0.78rem;
-    border: 1px solid var(--line);
-    border-radius: var(--radius-pill);
-    background: var(--paper);
-    color: var(--ink);
-    font-size: 0.87rem;
-    line-height: 1.25;
-    text-decoration: none;
-    font-weight: 550;
-    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
-  }
-  .sim-tabs a:hover {
-    border-color: rgba(15, 76, 92, 0.32);
-    background: var(--teal-soft);
-    color: var(--teal);
-  }
-  .sim-tabs a[aria-current] {
-    background: var(--teal);
-    border-color: var(--teal);
-    color: var(--on-teal);
-    font-weight: 600;
-    box-shadow: 0 2px 6px rgba(15, 76, 92, 0.2);
-  }
-  .sim-panel[hidden] { display: none; }
-  .hub-dir-heading { margin-top: 2.25rem; }
-  .card-links { margin-top: auto; padding-top: 0.45rem; font-size: 0.92rem; font-weight: 600; }
-  @media (max-width: 48rem) {
-    .sim-group { grid-template-columns: 1fr; gap: 0.28rem; }
-    .sim-group-label { padding-top: 0; }
-    .sim-tabs a { min-height: 44px; }
+  .sim-heading, .picker, .neighbours, .library-tools { display: flex; gap: .65rem 1.1rem; align-items: center; flex-wrap: wrap; }
+  .sim-heading { justify-content: space-between; margin-bottom: 1rem; }
+  h1 { margin: 0; font-size: clamp(1.6rem, 3.5vw, 2.5rem); }
+  .sim-heading a, .library-link, .lesson { font-weight: 600; font-size: .95rem; }
+  .picker select { flex: 1 1 18rem; min-width: 0; max-width: 40rem; font-weight: 600; color: var(--teal); }
+  .neighbours { margin-left: auto; gap: .65rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .neighbours a { width: 44px; font-size: 1.18rem; padding: 0; }
+  .library-tools { align-items: end; padding: 1rem; background: white; border-radius: var(--radius-lg); }
+  .library-tools label { flex: 1 1 9rem; font-size: .9rem; font-weight: 600; }
+  .library-tools label + label { flex-grow: 3; }
+  .library-tools p { margin: 0 0 .6rem; }
+  .directory { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%,21rem), 1fr)); gap: .9rem; list-style: none; padding: 0; }
+  li { padding: 1.15rem; display: flex; flex-direction: column; background: var(--sheet); border: 1px solid var(--line); border-radius: var(--radius-lg); }
+  li:has([aria-current]), li:hover { border-color: var(--teal); }
+  h3 { margin: .3rem 0; }
+  li p:not(.kicker) { margin: .25rem 0 1rem; color: var(--muted); }
+  .lesson { margin-top: auto; align-self: start; }
+  .lesson summary { cursor: pointer; color: var(--teal); }
+  .lesson a { display: block; padding-block: .45rem; }
+  @media (max-width: 42rem) {
+    .picker { gap: .4rem; }
+    .picker select { flex-basis: 100%; }
+    .neighbours { gap: .35rem; font-size: .88rem; }
+    .library-tools label + label { flex-basis: 100%; }
+    .library-tools { gap: .6rem; }
+    .library-tools p { margin-right: auto; }
+    .directory { grid-template-columns: 1fr; }
   }
 </style>

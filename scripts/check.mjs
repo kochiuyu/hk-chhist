@@ -990,6 +990,15 @@ if (
     return [round1(fit.ox + (x - fit.minX) * fit.scale), round1(fit.oy + (fit.maxY - y) * fit.scale)];
   }
 
+  const challenges = new Map();
+  const questionsByLocale = new Map(LOCALES.map(locale => [locale, new Map()]));
+  for (const grade of [...Object.keys(grades), ...Object.keys(dseLessons)]) {
+    const entries = readJson(`src/data/${grade}/simulation-challenges.json`);
+    for (const [id, challenge] of Object.entries(entries)) {
+      challenges.set(`${grade}/${id}`, challenge);
+    }
+  }
+
   for (const spec of expected) {
     const grade = spec.grade ?? 's1';
     const isSenior = grade === 's4' || grade === 's5' || grade === 's6';
@@ -998,6 +1007,26 @@ if (
     const gComics = isSenior ? allJuniorComics : new Set(grades[grade].comics.map((comic) => comic.id));
     const sim = readJson(`src/data/${grade}/simulations/${spec.file}`);
     walkLocalized(sim, `${grade}.simulations.${spec.id}`);
+    const key = `${grade}/${sim.id}`;
+    const challenge = challenges.get(key);
+    challenges.delete(key);
+    if (!challenge) {
+      fail(`${key} missing simulation challenge`);
+    } else {
+      const { from, to, question, evidence, explanation } = challenge;
+      if (!Number.isInteger(from) || !Number.isInteger(to) || from < 0 || from >= to || to >= sim.phases.length) {
+        fail(`${key} invalid simulation challenge phases ${from} to ${to}`);
+      }
+      if (![question, evidence, explanation].every(isLocalized)) {
+        fail(`${key} incomplete simulation challenge translation`);
+      } else {
+        for (const [locale, seen] of questionsByLocale) {
+          const prompt = question[locale].trim();
+          if (seen.has(prompt)) fail(`${key} repeats ${locale} simulation question from ${seen.get(prompt)}`);
+          seen.set(prompt, key);
+        }
+      }
+    }
     const factionIds = sim.factions.map((faction) => faction.id);
     const territoryIds = sim.territories.map((territory) => territory.id);
     if (sim.id !== spec.id) fail(`${spec.id} id mismatch`);
@@ -1061,6 +1090,7 @@ if (
       }
     }
   }
+  for (const key of challenges.keys()) fail(`orphan simulation challenge ${key}`);
 }
 
 {

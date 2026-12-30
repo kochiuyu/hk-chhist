@@ -1,4 +1,5 @@
-// Automated visual, geometric, and interactive QA for all S1 SVG simulations.
+// Automated visual, geometric, and interactive QA for all S1–S6 SVG simulations.
+import assert from 'node:assert/strict';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createServer } from 'node:net';
 import { once } from 'node:events';
@@ -621,6 +622,99 @@ async function auditInteractions(page, simId, locale, annexedYears) {
   }, { id: simId, loc: locale, annexedMap: annexedYears });
 }
 
+// Check the shared library and player once per locale and viewport. Use a
+// non-default map so serving the opening map for every URL cannot pass.
+async function checkPlayer(page, hub, locale) {
+  const id = 'qin-unification-war';
+  const grade = page.locator('[data-filter-grade]');
+  const query = page.locator('[data-filter-map]');
+  const results = page.locator('[data-sim-tab]:visible');
+  await query.fill(locale === 'en' ? '臨淄' : 'Linzi');
+  assert(await page.locator(`[data-sim-tab="${id}"]`).isVisible());
+  assert(await results.count() < simIds.length);
+  await grade.selectOption('s6');
+  assert(await page.locator(`[data-sim-tab="${id}"]`).isHidden());
+  await grade.selectOption('s1');
+  assert(await page.locator(`[data-sim-tab="${id}"]`).isVisible());
+  await query.fill('no-map-with-this-name');
+  assert(await page.locator('[data-no-maps]').isVisible());
+  await page.locator('[data-clear-search]').click();
+  assert.equal(await results.count(), simIds.length);
+
+  const hash = '#sim-' + id;
+  const url = hub + id + '/';
+  await page.goto(hub + hash);
+  await page.waitForURL(url + hash);
+  const root = page.locator(`[data-war-sim="${id}"][data-ready="true"]`);
+  await root.waitFor();
+  const map = root.locator('.war-sim-svg-wrap > svg');
+  const frame = () => map.getAttribute('viewBox');
+  const original = await frame();
+  await root.locator('[data-map-in]').click();
+  const enlarged = await frame();
+  assert.notEqual(enlarged, original);
+  await map.press('ArrowRight');
+  assert.notEqual(await frame(), enlarged, 'Arrow key did not pan the map');
+  assert.equal(await root.getAttribute('data-phase'), '0', 'Panning advanced the simulation');
+  await root.locator('[data-map-fit]').click();
+  assert.equal(await frame(), original);
+  await root.locator('.layers summary').click();
+  for (const [key, selector] of [['names', '.capital text'], ['routes', '[data-arrow]'], ['relief', '.rivers']]) {
+    const layer = root.locator(`[data-map-layer="${key}"]`);
+    const sample = map.locator(selector).first();
+    await layer.uncheck();
+    assert(await sample.isHidden(), key + ' layer did not hide');
+    await layer.check();
+    assert(await sample.isVisible(), key + ' layer did not return');
+  }
+  const areas = root.locator('[data-map-layer="areas"]');
+  const territory = await map.locator('.territory').first().elementHandle();
+  await areas.uncheck();
+  await page.waitForFunction(node => Number(getComputedStyle(node).fillOpacity) === 0, territory);
+  await areas.check();
+  await page.waitForFunction(node => Number(getComputedStyle(node).fillOpacity) > 0, territory);
+  await root.locator('.layers summary').click();
+
+  await root.locator('[data-phase-step="3"]').click();
+  const priorTitle = await root.locator('[data-phase-label]').textContent();
+  await root.locator('[data-locate]').selectOption('xianyang');
+  const name = await root.locator('[data-locate] option:checked').textContent();
+  assert(await root.locator('[data-info-card]').isVisible());
+  assert((await root.locator('[data-info-title]').innerText()).includes(name));
+  const located = await frame();
+  assert.notEqual(located, original);
+  const compare = root.locator('[data-sim-compare]');
+  const task = root.locator('[data-comparison]');
+  await compare.click();
+  assert(await task.isVisible());
+  assert.equal(await task.locator('[data-compare-step]').count(), 2);
+  for (const button of await task.locator('[data-compare-step]').all()) {
+    await button.click();
+    assert.equal(await button.getAttribute('aria-pressed'), 'true');
+    assert.equal(await root.getAttribute('data-phase'), await button.getAttribute('data-compare-step'));
+    assert.equal(await frame(), located, 'Comparison moved the map');
+  }
+  await task.locator('summary').click();
+  await task.locator('[data-mark]').first().selectOption('2');
+  await task.locator('[data-mark]').last().selectOption('1');
+  assert.equal(await task.locator('output').innerText(), '3 / 4');
+  await compare.click();
+  assert(await task.isHidden());
+  assert.equal(await root.getAttribute('data-phase'), '3');
+  // Test a real shared link without writing to the system clipboard.
+  await page.evaluate(() => { Object.defineProperty(navigator, 'clipboard', { value: undefined }); });
+  await root.locator('[data-step-link]').click();
+  const shared = await root.locator('[data-link-copy]:visible').inputValue();
+  assert.equal(shared, url + '?step=4' + hash);
+  await root.locator('[data-sim-reset]').click();
+  assert.equal(await root.getAttribute('data-phase'), '0');
+  assert.equal(await frame(), original);
+  await page.goto(shared);
+  await root.waitFor();
+  assert.equal(await root.getAttribute('data-phase'), '3');
+  assert.equal(await root.locator('[data-phase-label]').textContent(), priorTitle);
+}
+
 const staticIssues = checkStaticGeometry();
 const annexedBySim = Object.fromEntries(simIds.map((simId) => {
   const file = ['s1', 's2', 's3', 's4', 's5', 's6']
@@ -654,13 +748,13 @@ try {
       });
 
       await page.goto(`${base}${prefix}simulations/`, { waitUntil: 'networkidle' });
-      // Wait for fonts so text bounding boxes match final rendering.
-      await page.evaluate(() => document.fonts.ready);
+      await checkPlayer(page, `${base}${prefix}simulations/`, locale);
 
       for (const simId of simIds) {
         await page.locator(`[data-sim-tab="${simId}"]`).click();
-        const root = page.locator(`[data-war-sim="${simId}"]`);
+        const root = page.locator(`[data-war-sim="${simId}"][data-ready="true"]`);
         await root.waitFor({ state: 'visible' });
+        await page.evaluate(() => document.fonts.ready);
         await root.scrollIntoViewIfNeeded();
         const steps = await root.locator('[data-phase-step]').count();
         for (let step = 0; step < steps; step++) {
