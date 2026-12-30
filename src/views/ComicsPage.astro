@@ -1,5 +1,6 @@
 ---
 import StudyFilters from '../components/StudyFilters.astro';
+import ComicCollage from '../components/ComicCollage.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
@@ -40,7 +41,6 @@ const base = import.meta.env.BASE_URL;
       {allComics.map((comic) => {
         const period = getPeriod(comic.periodId);
         const topic = getTopic(comic.periodId, comic.topicId);
-        const cover = comic.panels[0];
         const figures = figuresInComic(comic);
         const detailHref = localeHref(locale, `comics/${comic.id}`, base);
         const lessonHref = `${localeHref(locale, topicPath(comic.periodId, comic.topicId), base)}#comic-${comic.id}`;
@@ -70,29 +70,20 @@ const base = import.meta.env.BASE_URL;
             data-period={comic.periodId}
             data-search={searchText}
           >
+            <ComicCollage {comic} {locale} />
             <div class="card-meta">
-              <p class="kicker">{periodLabel(period, locale)}</p>
-              <span class="badge panel-count">{panelCount}</span>
+              <span>{uiText(comic.grade, locale)} · {periodLabel(period, locale)}</span>
+              <span>{panelCount}</span>
             </div>
-            <a class="cover-link" href={detailHref}>
-              <img
-                class="comic-cover"
-                src={`${base}${cover.image}`}
-                width={cover.width}
-                height={cover.height}
-                alt={cover.alt[locale]}
-                loading="lazy"
-              />
-            </a>
-            <h2><a href={detailHref}>{comic.title[locale]}</a></h2>
-            <p class="topic-name">{topic.name[locale]}</p>
-            {comic.lead && <p class="summary">{comic.lead[locale]}</p>}
-            {figures.length > 0 && (
-              <p class="cast">
-                <span>{uiText('comicFigures', locale)}{locale === 'en' ? ': ' : '：'}</span>
-                {figures.map((figure) => figure.name[locale]).join(' · ')}
-              </p>
-            )}
+            <h2><a href={detailHref + '?theater=1&panel=1'}>{comic.title[locale]}</a></h2>
+            <details class="comic-info">
+              <summary>{uiText('comicSynopsis', locale)}</summary>
+              <p class="topic-name">{topic.name[locale]}</p>
+              {comic.lead && <p>{comic.lead[locale]}</p>}
+              {figures.length > 0 && (
+                <p>{uiText('comicFigures', locale)} · {figures.map(figure => figure.name[locale]).join(' · ')}</p>
+              )}
+            </details>
             <div class="card-actions no-print">
               <a class="more" href={detailHref}>{uiText('comicReadFull', locale)} →</a>
               <a class="more lesson-link" href={lessonHref}>{uiText('comicOpenLesson', locale)} →</a>
@@ -107,103 +98,49 @@ const base = import.meta.env.BASE_URL;
 
 <style>
   .comic-directory {
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
-    align-items: stretch;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+    gap: 1rem;
+    align-items: start;
   }
-  .comic-card {
-    gap: 0.55rem;
-  }
+  .comic-card { padding: .75rem; gap: .4rem; border-radius: var(--radius-md); }
   .card-meta {
     display: flex;
-    align-items: center;
+    align-items: baseline;
     justify-content: space-between;
-    gap: 0.5rem;
+    gap: .5rem;
+    color: var(--brick);
+    font-size: .8rem;
+    font-weight: 600;
   }
-  .card-meta .kicker {
-    margin: 0;
-  }
-  .panel-count {
-    flex-shrink: 0;
-    font-size: 0.78rem;
-  }
-  .cover-link {
-    display: block;
-    text-decoration: none;
-    margin: 0.1rem 0 0.2rem;
-    overflow: hidden;
-    border-radius: 10px;
-    border: 1px solid var(--line);
-    background: #14181b;
-  }
-  .comic-cover {
-    display: block;
-    width: 100%;
-    height: auto;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
-    transition: transform 0.28s ease;
-  }
-  .cover-link:hover .comic-cover,
-  .cover-link:focus-visible .comic-cover {
-    transform: scale(1.035);
-  }
+  .card-meta span:last-child { flex-shrink: 0; color: var(--muted); }
   .comic-card h2 {
     font-family: var(--serif);
-    font-size: 1.22rem;
-    line-height: 1.35;
+    font-size: 1.1rem;
+    line-height: 1.4;
+    text-wrap: pretty;
   }
-  .comic-card h2 a {
-    color: var(--ink);
-    text-decoration: none;
-  }
-  .comic-card h2 a:hover,
-  .comic-card h2 a:focus-visible {
-    color: var(--teal);
-    text-decoration: underline;
-  }
-  .topic-name {
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: var(--brick);
-  }
-  .summary {
-    font-size: 0.95rem;
-    color: var(--muted);
-    display: -webkit-box;
-    -webkit-line-clamp: 3;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-  }
-  .cast {
-    font-size: 0.88rem;
-    color: var(--muted);
-  }
-  .cast span {
-    color: var(--teal);
-    font-weight: 600;
-  }
+  .comic-card h2 a:hover, .comic-card h2 a:focus-visible { text-decoration: underline; }
+  .comic-info { color: var(--muted); font-size: .9rem; }
+  .comic-info summary { cursor: pointer; padding-block: .28rem; }
+  .comic-info p { margin-block: .4rem; }
+  .comic-info .topic-name { font-weight: 600; color: var(--ink); }
   .card-actions {
     margin-top: auto;
-    padding-top: 0.55rem;
     border-top: 1px solid var(--line);
     display: flex;
     flex-wrap: wrap;
-    gap: 0.25rem 1rem;
-    align-items: center;
+    justify-content: space-between;
+    gap: .1rem .5rem;
   }
   .card-actions .more {
-    margin-top: 0;
-    font-weight: 650;
-    font-size: 0.95rem;
-    padding-block: 0.25rem;
+    margin: 0;
+    padding: .35rem 0 0;
+    font-size: .9rem;
+    min-height: 2.25rem;
+    align-items: center;
   }
-  .card-actions .lesson-link {
-    font-weight: 500;
-    color: var(--muted);
-  }
-  .card-actions .lesson-link:hover {
-    color: var(--teal-deep);
-  }
+  .card-actions .lesson-link { font-weight: 500; color: var(--muted); }
+  .card-actions .lesson-link:hover { color: var(--teal-deep); }
   .comics-quick-start {
     display: flex;
     flex-wrap: wrap;

@@ -444,10 +444,30 @@ for (const figure of figures) {
   if (!existsSync(image) || !statSync(image).isFile()) fail(`missing built figure portrait ${figure.portrait.file}`);
 }
 
+function thumbnailPath(comic, panel) {
+  return `comic-thumbs/${comic.id}/${panel.id}.webp`;
+}
+
+function checkComicPreview(file, html, comic) {
+  for (const panel of comic.panels) {
+    const thumbnail = `${BASE}/${thumbnailPath(comic, panel)}`;
+    if (!html.includes(`srcset="${thumbnail}`)) fail(`${file} missing comic preview ${thumbnail}`);
+  }
+}
+
 for (const comic of comics) {
   for (const panel of comic.panels) {
     const image = join(DIST, panel.image);
     if (!existsSync(image) || !statSync(image).isFile()) fail(`missing built comic image ${panel.image}`);
+    const thumbnail = join(DIST, thumbnailPath(comic, panel));
+    if (!existsSync(thumbnail) || !statSync(thumbnail).isFile()) {
+      fail(`missing built comic thumbnail ${thumbnail}`);
+    } else {
+      const bytes = readFileSync(thumbnail);
+      if (bytes.toString('ascii', 0, 4) !== 'RIFF' || bytes.toString('ascii', 8, 12) !== 'WEBP') {
+        fail(`invalid WebP comic thumbnail ${thumbnail}`);
+      }
+    }
   }
   for (const [prefix, locale] of localeMeta) {
     const route = `${prefix}${comic.grade}/${comic.periodId}/${comic.topicId}/`;
@@ -461,6 +481,7 @@ for (const comic of comics) {
     if (!html.includes(`id="comic-${comic.id}"`) || !text.includes(comic.title[locale])) {
       fail(`${file} does not render comic ${comic.id}`);
     }
+    checkComicPreview(file, html, comic);
     for (const panel of comic.panels) {
       const src = `${BASE}/${panel.image}`;
       if (!html.includes(`src="${src}"`)) fail(`${file} missing comic image ${src}`);
@@ -545,6 +566,7 @@ for (const [prefix, locale] of localeMeta) {
       if (!text.includes(comic.title[locale])) fail(`${directory} missing ${locale} title for ${comic.id}`);
       const cover = comic.panels[0];
       if (!html.includes(`src="${BASE}/${cover.image}"`)) fail(`${directory} missing cover image ${cover.image}`);
+      checkComicPreview(directory, html, comic);
     }
   }
   for (const comic of comics) {
@@ -595,7 +617,8 @@ for (const file of htmlFiles) {
   }
   anchors.set(file, ids);
   for (const match of html.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
-    hrefs.push({ file, href: match[1] });
+    // Astro escapes query separators as &#38;. Decode before checking fragments.
+    hrefs.push({ file, href: match[1].replaceAll(/&(?:#38|amp);/g, '&') });
   }
 }
 

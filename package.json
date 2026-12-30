@@ -15,6 +15,7 @@
     "check:nameplates": "node scripts/check-nameplates.mjs",
     "check:bubbles": "node scripts/check-bubbles.mjs",
     "check:diagrams": "node scripts/check-diagrams.mjs",
+    "check:comic-previews": "node scripts/check-comic-previews.mjs",
     "check:directories": "node scripts/check-directories.mjs",
     "check:simulations": "node scripts/check-simulations.mjs"
   },
@@ -22,7 +23,8 @@
     "node": ">=22"
   },
   "dependencies": {
-    "astro": "^5.16.0"
+    "astro": "^5.16.0",
+    "sharp": "^0.34.5"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.4",

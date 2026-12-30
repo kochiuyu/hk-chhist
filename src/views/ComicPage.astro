@@ -68,6 +68,7 @@ for (let i = 0; i < allComics.length; i += 1) {
     data-label-next-panel={uiText('comicNextPanel', locale)}
     data-label-prev-comic={uiText('comicPrev', locale)}
     data-label-next-comic={uiText('comicNext', locale)}
+    data-label-back={uiText('studyReturn', locale)}
     data-label-theater-enter={uiText('comicTheaterEnter', locale)}
     data-label-theater-exit={uiText('comicTheaterExit', locale)}
     data-label-progress={uiText('comicProgress', locale)}
@@ -86,8 +87,11 @@ for (let i = 0; i < allComics.length; i += 1) {
         if (!root) return;
         let initial = 'focus';
         try {
-          const param = new URLSearchParams(location.search).get('mode');
-          if (param === 'stream' || param === 'focus') {
+          const params = new URLSearchParams(location.search);
+          const param = params.get('mode');
+          if (params.get('theater') === '1') {
+            root.setAttribute('data-fullscreen', 'true');
+          } else if (param === 'stream' || param === 'focus') {
             initial = param;
             localStorage.setItem('hkchhist-comic-mode', param);
           } else {
@@ -156,6 +160,12 @@ for (let i = 0; i < allComics.length; i += 1) {
 
       <div class="reader-meta">
         <span class="progress-pill" data-comic-counter>{progressLabel}</span>
+        <button type="button" class="secondary theater-options" data-theater-options
+          aria-expanded="false" aria-label={uiText('comicLayersLabel', locale)} title={uiText('comicLayersLabel', locale)}>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M1 6h4m4 0h10M1 14h10m4 0h4" /><circle cx="7" cy="6" r="2" /><circle cx="13" cy="14" r="2" />
+          </svg>
+        </button>
         <button
           type="button"
           class="secondary theater-btn"
@@ -776,7 +786,7 @@ for (let i = 0; i < allComics.length; i += 1) {
     padding: 0.45rem clamp(0.5rem, 2vw, 1.5rem) 0.55rem;
     background: #111417;
     color: #f1efe9;
-    overflow-y: auto;
+    overflow: hidden;
   }
   .comic-page[data-fullscreen="true"] .reader-bar {
     position: sticky;
@@ -893,14 +903,111 @@ for (let i = 0; i < allComics.length; i += 1) {
     border-color: rgba(255, 255, 255, 0.2);
     color: #f1efe9;
   }
-  .comic-page[data-fullscreen="true"] .panel-dots :global(.panel-dot) {
-    background: rgba(255, 255, 255, 0.28);
+  .comic-page[data-fullscreen="true"] .panel-dots {
+    counter-reset: panel;
+    gap: clamp(3px, 1vw, 8px);
   }
+  .comic-page[data-fullscreen="true"] .panel-dots :global(.panel-dot) {
+    counter-increment: panel;
+    width: clamp(29px, 8vw, 38px);
+    height: clamp(29px, 8vw, 38px);
+    background: #30363a;
+    color: white;
+    font-size: .95rem;
+  }
+  .comic-page[data-fullscreen="true"] .panel-dots :global(.panel-dot)::before { content: counter(panel); }
   .comic-page[data-fullscreen="true"] .panel-dots :global(.panel-dot[aria-current="step"]) {
     background: #e2b15a;
+    color: #14181b;
   }
-  .comic-page[data-fullscreen="true"] .reader-hint {
-    color: rgba(241, 239, 233, 0.65);
+  .comic-page[data-fullscreen="true"] .panel-dots :global(.panel-dot:is(:focus-visible,:hover)) {
+    outline: 2px solid white;
+    outline-offset: 1px;
+  }
+  /* Keep the artwork and the next/previous controls together. Only long
+     transcripts need extra space, and changing panel returns to the artwork. */
+  .theater-options { display: none; }
+  .comic-page[data-fullscreen="true"] .reader-hint { display: none; }
+  .comic-page[data-fullscreen="true"] :is(.reader-bar, .focus-controls) { flex: none; }
+  .comic-page[data-fullscreen="true"] :global(.comic-strip.standalone) {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+    overscroll-behavior: contain;
+    scrollbar-color: #646b70 transparent;
+  }
+  .comic-page[data-fullscreen="true"] :global(.caption-bar .caption-link strong) { color: #f0b96b; }
+  .comic-page[data-fullscreen="true"] :global(.comic-script) { font-size: 1rem; line-height: 1.45; }
+  .comic-page[data-fullscreen="true"] :global(.comic-script p) { margin: .2rem 0; }
+  .comic-page[data-fullscreen="true"] :global(.caption-bar) { font-size: .95rem; }
+  @media (max-width: 58rem), (max-height: 38rem) {
+    .comic-page[data-fullscreen="true"] .reader-bar {
+      flex-wrap: nowrap;
+      gap: .4rem;
+      padding: 0;
+      margin-bottom: .24rem;
+      border: none;
+      box-shadow: none;
+    }
+    .comic-page[data-fullscreen="true"] .jump-group { flex: 1; order: 0; max-width: none; }
+    .comic-page[data-fullscreen="true"] .progress-pill,
+    .comic-page[data-fullscreen="true"] .mode-switch { display: none; }
+    .comic-page[data-fullscreen="true"] .reader-meta { gap: .32rem; }
+    .comic-page[data-fullscreen="true"] .theater-btn { padding-inline: .6rem; }
+    .comic-page[data-fullscreen="true"] .theater-options {
+      display: inline-flex;
+      width: 44px;
+      padding: 0;
+      border-radius: 50%;
+      background: #272b2e;
+      border-color: #515558;
+      color: white;
+    }
+    .comic-page[data-fullscreen="true"] .theater-options[aria-expanded="true"] { color: var(--ink); background: white; }
+    .comic-page[data-fullscreen="true"]:not(.show-options) :global(.comic-tools) { display: none; }
+    .comic-page[data-fullscreen="true"].show-options .reader-bar { flex-wrap: wrap; }
+    .comic-page[data-fullscreen="true"].show-options .mode-switch { display: flex; order: 1; flex: 1 0 100%; }
+    .comic-page[data-fullscreen="true"] .focus-controls {
+      flex-wrap: nowrap;
+      gap: .5rem;
+      margin-block: .25rem 0;
+    }
+    .comic-page[data-fullscreen="true"] .panel-dots { order: 0; flex: 1; margin: 0; }
+    .comic-page[data-fullscreen="true"] .focus-nav-btn { min-width: 0; flex: 0 1 auto; }
+  }
+  @media (max-width: 34rem) {
+    .comic-page[data-fullscreen="true"] .jump-group .icon-btn { display: none; }
+    .comic-page[data-fullscreen="true"] :global(.comic-strip.standalone) {
+      display: flex;
+      flex-direction: column;
+    }
+    .comic-page[data-fullscreen="true"] :global(.comic-strip.standalone > div) { margin-block: auto; }
+    .comic-page[data-fullscreen="true"] .focus-nav-btn {
+      flex: 0 0 3.5rem;
+      font-size: 0;
+      padding: 0;
+    }
+    .comic-page[data-fullscreen="true"] .focus-nav-btn::before { content: '←'; font-size: 1.4rem; }
+    .comic-page[data-fullscreen="true"] .focus-next-btn::before { content: '→'; }
+    .comic-page[data-fullscreen="true"] :global(.caption-bar) { display: block; padding: .45rem .65rem; }
+    .comic-page[data-fullscreen="true"] :global(.panel-badge) { float: left; margin-right: .45rem; }
+  }
+  @media (max-height: 33rem) and (min-width: 32rem) {
+    .comic-page[data-reader-ready="1"][data-fullscreen="true"] :global(.comic-panel) {
+      display: grid;
+      grid-template-columns: min(60%, calc((100dvh - 7.5rem) * 4 / 3)) minmax(0, 1fr);
+      width: 100%;
+      align-items: start;
+      gap: .5rem;
+    }
+    .comic-page[data-fullscreen="true"] :global(.stage) { grid-row: 1 / span 2; position: sticky; top: 0; }
+    .comic-page[data-fullscreen="true"] :global(.comic-script),
+    .comic-page[data-fullscreen="true"] :global(.caption-bar) {
+      grid-column: 2;
+      font-size: .9rem;
+      padding: .4rem;
+    }
+    .comic-page[data-fullscreen="true"] :global(.caption-bar) { display: block; }
   }
 
   /* Bottom comic pager */

@@ -132,6 +132,7 @@ export function initComicReader() {
   const prevComicBtn = root.querySelector<HTMLButtonElement>('[data-comic-prev-btn]');
   const nextComicBtn = root.querySelector<HTMLButtonElement>('[data-comic-next-btn]');
   const counterEl = root.querySelector<HTMLElement>('[data-comic-counter]');
+  const optionsBtn = root.querySelector<HTMLButtonElement>('[data-theater-options]');
   const theaterBtn = root.querySelector<HTMLButtonElement>('[data-theater-btn]');
   const modeBtns = [...root.querySelectorAll<HTMLButtonElement>('[data-mode-btn]')];
   const focusControls = root.querySelector<HTMLElement>('[data-focus-controls]');
@@ -178,7 +179,13 @@ export function initComicReader() {
   if (!initialEntry) return;
 
   let activeComicIndex = Number(initialEntry.dataset.entryIndex ?? 0);
-  let activePanelIndex = 0;
+  // A collage link opens the selected panel without changing the student's
+  // saved reading mode. A link opened directly still has a normal reader exit.
+  const preview = root.dataset.fullscreen === 'true';
+  const panel = Number(new URLSearchParams(location.search).get('panel'));
+  let activePanelIndex = preview && Number.isInteger(panel) && panel > 0 ? panel - 1 : 0;
+  let returnToPreview = preview && history.length > 1 && !!document.referrer
+    && new URL(document.referrer).origin === location.origin;
   let mode: ReaderMode = root.dataset.mode === 'stream' ? 'stream' : 'focus';
   let fullscreen = root.dataset.fullscreen === 'true';
   let loadingFocus = false;
@@ -336,13 +343,16 @@ export function initComicReader() {
     updatePagerSlot(pagerPrevSlot, index > 0 ? comics[index - 1] : undefined, 'prev');
     updatePagerSlot(pagerNextSlot, index < comics.length - 1 ? comics[index + 1] : undefined, 'next');
 
-    const currentParams = new URLSearchParams(location.search);
-    const nextUrl = currentParams.has('mode')
-      ? `${meta.href}?mode=${encodeURIComponent(mode)}`
-      : meta.href;
-    if (location.pathname + location.search !== nextUrl) {
-      history.replaceState(null, '', nextUrl);
-    }
+    syncReaderUrl();
+  }
+
+  function syncReaderUrl() {
+    const href = comics[activeComicIndex].href;
+    const params = new URLSearchParams(location.search);
+    let url = href;
+    if (preview && fullscreen) url += '?theater=1&panel=' + (activePanelIndex + 1);
+    else if (params.has('mode')) url += '?mode=' + mode;
+    if (location.pathname + location.search !== url) history.replaceState(history.state, '', url);
   }
 
   function renderFocusState() {
@@ -359,6 +369,8 @@ export function initComicReader() {
     if (activePanelIndex < 0) activePanelIndex = 0;
     if (activePanelIndex >= panels.length) activePanelIndex = panels.length - 1;
 
+    if (fullscreen) activeEntry.querySelector<HTMLElement>('.comic-strip')!.scrollTop = 0;
+    if (preview) syncReaderUrl();
     if (list) list.dataset.panelsInit = '1';
     panels.forEach((li, idx) => {
       if (idx === activePanelIndex) li.dataset.activePanel = 'true';
@@ -460,27 +472,33 @@ export function initComicReader() {
   }
 
   function setFullscreen(on: boolean) {
+    if (!on && returnToPreview) {
+      history.back();
+      return;
+    }
     if (on && mode !== 'focus') setMode('focus', { persist: true });
     fullscreen = on;
+    root!.classList.remove('show-options');
+    optionsBtn?.setAttribute('aria-expanded', 'false');
     root!.dataset.fullscreen = String(on);
     document.documentElement.classList.toggle('has-comic-theater', on);
+    for (const element of document.querySelectorAll<HTMLElement>('.skip, .masthead, .crumbs, .site-footer')) {
+      element.inert = on;
+    }
     if (theaterBtn) {
       theaterBtn.setAttribute('aria-pressed', String(on));
-      theaterBtn.textContent = on ? labels.theaterExit : labels.theaterEnter;
+      theaterBtn.textContent = returnToPreview ? '× ' + root!.dataset.labelBack
+        : on ? labels.theaterExit : labels.theaterEnter;
     }
+    if (preview) syncReaderUrl();
   }
 
   function setMode(next: ReaderMode, options: { persist?: boolean; scrollToActive?: boolean } = {}) {
     mode = next;
     root!.dataset.mode = next;
     if (next === 'stream' && fullscreen) {
-      fullscreen = false;
-      root!.dataset.fullscreen = 'false';
-      document.documentElement.classList.remove('has-comic-theater');
-      if (theaterBtn) {
-        theaterBtn.setAttribute('aria-pressed', 'false');
-        theaterBtn.textContent = labels.theaterEnter;
-      }
+      returnToPreview = false;
+      setFullscreen(false);
     }
     if (options.persist !== false) {
       try {
@@ -564,6 +582,12 @@ export function initComicReader() {
     });
   }
 
+  optionsBtn?.addEventListener('click', () => {
+    const open = root.classList.toggle('show-options');
+    optionsBtn.setAttribute('aria-expanded', String(open));
+    const strip = getEntryElement(activeComicIndex)?.querySelector<HTMLElement>('.comic-strip');
+    if (strip) strip.scrollTop = 0;
+  });
   theaterBtn?.addEventListener('click', () => setFullscreen(!fullscreen));
   prevComicBtn?.addEventListener('click', () => void goToComic(activeComicIndex - 1, 'first'));
   nextComicBtn?.addEventListener('click', () => void goToComic(activeComicIndex + 1, 'first'));
@@ -660,6 +684,8 @@ export function initComicReader() {
     if (fullscreen) {
       const absX = Math.abs(event.deltaX);
       const absY = Math.abs(event.deltaY);
+      const strip = getEntryElement(activeComicIndex)?.querySelector<HTMLElement>('.comic-strip');
+      if (absY > absX && strip && strip.scrollHeight > strip.clientHeight + 1) return;
       if (absY >= 24 || absX >= 24) {
         event.preventDefault();
         if (now - lastWheelAt < WHEEL_COOLDOWN_MS) return;
@@ -683,12 +709,12 @@ export function initComicReader() {
   document.addEventListener('keydown', (event) => {
     if (event.ctrlKey || event.metaKey || event.altKey) return;
     const target = event.target as HTMLElement | null;
-    if (target && target.closest('input, select, textarea, [contenteditable="true"]')) return;
     if (event.key === 'Escape' && fullscreen) {
       event.preventDefault();
       setFullscreen(false);
       return;
     }
+    if (target && target.closest('input, select, textarea, [contenteditable="true"]')) return;
     if (event.key === 'f' || event.key === 'F') {
       event.preventDefault();
       setFullscreen(!fullscreen);
@@ -754,5 +780,6 @@ export function initComicReader() {
 
   // Initialize state cleanly without overwriting URL unless needed
   setMode(mode, { persist: false });
+  if (preview) setFullscreen(true);
   syncActiveMetadata(activeComicIndex);
 }

@@ -29,6 +29,9 @@ function lessonPath(comic) {
 }
 
 async function showOverlays(page) {
+  await page.locator('details[data-inline-comic]:not([open])').evaluateAll(details => {
+    for (const item of details) item.open = true;
+  });
   for (const strip of await page.locator('[data-comic]').all()) {
     const overlays = strip.locator('.overlays').first();
     if (await overlays.isVisible()) continue;

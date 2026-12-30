@@ -101,9 +101,12 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
           <a href={`#diagram-${diagram.id}`}>{diagram.title[locale]} ↓</a>
         ))}
         {visual && <a href={`#visual-${topicId}`}>{uiText('visualStudy', locale)} ↓</a>}
-        {comics.map((comic) => (
-          <a href={`#comic-${comic.id}`}>{comic.title[locale]} ↓</a>
-        ))}
+        {comics.length > 1 ? (
+          <details class="comic-shortcuts">
+            <summary>{uiText('navComics', locale)} ({comics.length})</summary>
+            {comics.map(comic => <a href={`#comic-${comic.id}`}>{comic.title[locale]} ↓</a>)}
+          </details>
+        ) : comics.length === 1 && <a href={`#comic-${comics[0].id}`}>{comics[0].title[locale]} ↓</a>}
         <a href="#photos">{uiText('photoGallery', locale)} ↓</a>
         {maps.map((map) => (
           <a class="map-link" href={`${periodHref}#map-${mapKey(map)}`} title={map.title[locale]}>
@@ -183,16 +186,16 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
               {section.explanation.paragraphs.map((paragraph) => <p>{paragraph[locale]}</p>)}
             </div>
             {visual?.section === section.id && <LessonVisual {visual} {locale} />}
-            {comics.filter((comic) => comic.section === section.id).map((comic) => (
-              <>
-                <ComicStrip {comic} {locale} />
-                <p class="comic-reader-link no-print">
-                  <a href={localeHref(locale, `comics/${comic.id}`, base)}>
-                    {uiText('comicOpenReader', locale)}{locale === 'en' ? ': ' : '：'}{uiText('comicModeFocus', locale)} / {uiText('comicModeStream', locale)} →
-                  </a>
-                </p>
-              </>
-            ))}
+            {comics.some(comic => comic.section === section.id) && (
+              <aside class="lesson-comics" aria-label={uiText('navComics', locale)}>
+                <div class="comic-shelf-head no-print">
+                  <strong>{uiText('navComics', locale)}</strong>
+                  <a href={localeHref(locale, 'comics', base)}>{uiText('comicsAllLink', locale)} →</a>
+                </div>
+                {comics.filter(comic => comic.section === section.id).map(comic =>
+                  <ComicStrip {comic} {locale} />)}
+              </aside>
+            )}
             <div class="case-study">
               <h4 id={`case-${section.id}`}>{section.caseStudy.title[locale]}</h4>
               {section.caseStudy.paragraphs.map((paragraph) => <p>{paragraph[locale]}</p>)}
@@ -390,6 +393,8 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
     font-size: 0.82rem;
     text-decoration: none;
   }
+  .comic-shortcuts { width: 100%; }
+  .comic-shortcuts a { margin-bottom: .3rem; }
   .shortcuts a:hover { background: var(--teal-soft); color: var(--teal); }
   .shortcuts .source-link { background: var(--brick-soft); color: var(--brick); }
   .shortcuts .source-link:hover { background: #f6e0d8; color: var(--brick); }
@@ -533,31 +538,24 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
     .more a:not([rel]) { order: 1; }
     .shortcuts { font-size: 0.88rem; }
   }
-  .comic-reader-link {
-    margin: -1.35rem 0 1.65rem;
+  .lesson-comics {
+    margin: 1.2rem 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: .75rem;
   }
-  .comic-reader-link a {
-    display: inline-flex;
-    align-items: center;
-    min-height: 36px;
-    padding: 0.2rem 0.85rem;
-    background: var(--sheet);
-    border: 1px solid var(--line);
-    border-radius: var(--radius-pill);
-    box-shadow: var(--shadow-xs);
-    color: var(--teal);
-    font-size: 0.86rem;
-    font-weight: 600;
-    text-decoration: none;
-    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  .comic-shelf-head {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    color: var(--brick);
+    font-size: .95rem;
   }
-  .comic-reader-link a:hover {
-    background: var(--teal-soft);
-    border-color: rgba(15, 76, 92, 0.3);
-    color: var(--teal-deep);
-  }
+  .comic-shelf-head a { font-size: .88rem; }
   @media print {
-    .lesson { display: block; }
+    .lesson, .lesson-comics { display: block; }
     .lesson, .reading { max-width: none; }
     section { margin-bottom: 1rem; }
     a[data-term] { color: inherit; text-decoration: none; }

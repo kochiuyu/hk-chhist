@@ -1,0 +1,67 @@
+---
+import { uiText } from '../lib/data';
+import { localeHref } from '../lib/i18n';
+import type { ComicSeries, Locale } from '../lib/types';
+
+interface Props { comic: ComicSeries; locale: Locale }
+const { comic, locale } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const href = localeHref(locale, `comics/${comic.id}`, base);
+const enter = uiText('comicFullScreen', locale);
+---
+
+<div class="comic-collage" role="group" aria-label={comic.title[locale]}>
+  {comic.panels.map((panel, index) => {
+    const label = uiText('comicPanel', locale).replace('{n}', String(index + 1));
+    const thumb = `${base}comic-thumbs/${comic.id}/${panel.id}.webp${import.meta.env.DEV ? '/' : ''}`;
+    return (
+      <a data-preview-panel={index + 1} href={`${href}?theater=1&panel=${index + 1}`}
+        aria-label={`${enter} · ${label} · ${panel.caption.title[locale]}`}
+        title={`${label} · ${panel.caption.title[locale]}`}>
+        <img src={base + panel.image} srcset={thumb} width={panel.width} height={panel.height}
+          alt={panel.alt[locale]} loading="lazy" decoding="async" />
+        <span aria-hidden="true">{index + 1}</span>
+      </a>
+    );
+  })}
+</div>
+
+<style>
+  .comic-collage {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 3px;
+    overflow: hidden;
+    border-radius: var(--radius-sm);
+    background: var(--sheet);
+  }
+  .comic-collage a {
+    position: relative;
+    display: block;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: var(--surface-subtle);
+  }
+  .comic-collage a:first-child { grid-column: span 2; grid-row: span 2; }
+  .comic-collage img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .comic-collage span {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    padding: .1rem .32rem;
+    border-top-right-radius: 4px;
+    color: white;
+    background: rgb(15 19 23 / 78%);
+    font: 700 .72rem/1.2 var(--sans);
+  }
+  .comic-collage a:focus-visible {
+    outline: 3px solid white;
+    outline-offset: -5px;
+    border-radius: 0;
+  }
+  .comic-collage a:is(:focus-visible, :hover) span { background: var(--teal); }
+  @media (prefers-reduced-motion: no-preference) {
+    .comic-collage img { transition: transform .2s ease; }
+    .comic-collage a:is(:focus-visible, :hover) img { transform: scale(1.07); }
+  }
+</style>
