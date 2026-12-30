@@ -32,6 +32,8 @@ const diagrams = [
   'qin-rapid-collapse',
   'han-recovery-to-emperor-wu',
   'shu-cloth-western-regions',
+  'zhangqian-vs-banchao-comparison',
+  'silk-road-two-way-exchange',
   'cave-temples-cultural-exchange',
   'sui-founding-to-unification',
   'grand-canal-benefit-burden',

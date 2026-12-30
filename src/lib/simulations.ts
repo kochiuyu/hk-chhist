@@ -10,6 +10,7 @@ import qinUnificationWar from '../data/s1/simulations/qin-unification-war.json';
 import qinExpansionCollapse from '../data/s1/simulations/qin-expansion-collapse.json';
 import chuHanContention from '../data/s1/simulations/chu-han-contention.json';
 import hanXiongnuSilkRoad from '../data/s1/simulations/han-xiongnu-silk-road.json';
+import zhangqianBanchaoMissions from '../data/s1/simulations/zhangqian-banchao-missions.json';
 import threeKingdomsJin from '../data/s1/simulations/three-kingdoms-jin.json';
 import chibiFeishuiTactical from '../data/s1/simulations/chibi-feishui-tactical.json';
 import yongjiaFeishui from '../data/s1/simulations/yongjia-feishui-southern-northern.json';
@@ -69,6 +70,7 @@ export const warSimulations: WarSimulationData[] = [
   qinExpansionCollapse as unknown as WarSimulationData,
   chuHanContention as unknown as WarSimulationData,
   hanXiongnuSilkRoad as unknown as WarSimulationData,
+  zhangqianBanchaoMissions as unknown as WarSimulationData,
   threeKingdomsJin as unknown as WarSimulationData,
   chibiFeishuiTactical as unknown as WarSimulationData,
   yongjiaFeishui as unknown as WarSimulationData,

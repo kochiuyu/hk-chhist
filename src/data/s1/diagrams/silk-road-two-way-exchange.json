@@ -1,0 +1,486 @@
+{
+  "id": "silk-road-two-way-exchange",
+  "grade": "s1",
+  "topicId": "han-politics-exchange",
+  "periodId": "qin-han",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "雙向交流示意",
+    "zh-CN": "双向交流示意",
+    "en": "Two-way exchange"
+  },
+  "title": {
+    "zh-HK": "漢代絲綢之路雙向交流",
+    "zh-CN": "汉代丝绸之路双向交流",
+    "en": "Han Silk Road exchange in both directions"
+  },
+  "subtitle": {
+    "zh-HK": "看漢地貨物和技藝怎樣西傳，西域物產、良馬、樂舞和佛教怎樣東來。",
+    "zh-CN": "看汉地货物和技艺怎样西传，西域物产、良马、乐舞和佛教怎样东来。",
+    "en": "See how Han goods and crafts moved west, and how western crops, horses, music and Buddhism came east."
+  },
+  "disclaimer": {
+    "zh-HK": "這是交流示意圖，不是地圖。綠洲位置見課題地圖模擬。貨物可以幾經轉手，每個商人只走一段路。造紙術西傳是後來逐漸發生的，圖中不寫成一次運到西方。",
+    "zh-CN": "这是交流示意图，不是地图。绿洲位置见课题地图模拟。货物可以几经转手，每个商人只走一段路。造纸术西传是后来逐渐发生的，图中不写成一次运到西方。",
+    "en": "This is an exchange diagram, not a map. Oasis positions belong on the topic map. Goods could change hands many times, each trader covering one stretch. Papermaking spread west gradually later; the diagram does not show a single shipment."
+  },
+  "nodes": [
+    {
+      "id": "w-head",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 180, "y": 20, "w": 600, "h": 52,
+      "label": { "zh-HK": "漢地向西流傳的貨物與技藝", "zh-CN": "汉地向西流传的货物与技艺", "en": "Han goods and crafts moving west" },
+      "note": {
+        "zh-HK": "絲綢、漆器、鐵器向西流傳。造紙術其後也逐漸西傳。",
+        "zh-CN": "丝绸、漆器、铁器向西流传。造纸术其后也逐渐西传。",
+        "en": "Silk, lacquerware and iron goods travelled west. Papermaking later spread westward as well."
+      }
+    },
+    {
+      "id": "silk",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 28, "y": 96, "w": 216, "h": 86,
+      "label": { "zh-HK": "絲綢", "zh-CN": "丝绸", "en": "Silk" },
+      "sublabel": { "zh-HK": "漢地向西的主要貨物", "zh-CN": "汉地向西的主要货物", "en": "a main Han export west" },
+      "note": {
+        "zh-HK": "絲綢由漢地向西流傳。商人往往只走一段路，絲綢在綠洲轉手後繼續西行。",
+        "zh-CN": "丝绸由汉地向西流传。商人往往只走一段路，丝绸在绿洲转手后继续西行。",
+        "en": "Silk moved west from Han lands. Traders often covered only one stretch, and the silk continued after changing hands at oases."
+      }
+    },
+    {
+      "id": "lacquer",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 260, "y": 96, "w": 216, "h": 86,
+      "label": { "zh-HK": "漆器", "zh-CN": "漆器", "en": "Lacquerware" },
+      "sublabel": { "zh-HK": "漢地工藝品西傳", "zh-CN": "汉地工艺品西传", "en": "Han craft goods west" },
+      "note": {
+        "zh-HK": "漆器與絲綢一樣向西流傳，說明西行的不只是一種貨物。",
+        "zh-CN": "漆器与丝绸一样向西流传，说明西行的不只是一种货物。",
+        "en": "Lacquerware travelled west with silk, showing that more than one kind of goods moved in that direction."
+      }
+    },
+    {
+      "id": "iron",
+      "kind": "card",
+      "tone": "ink",
+      "x": 492, "y": 96, "w": 216, "h": 86,
+      "label": { "zh-HK": "鐵器", "zh-CN": "铁器", "en": "Iron goods" },
+      "sublabel": { "zh-HK": "漢地鐵器西傳", "zh-CN": "汉地铁器西传", "en": "Han ironwork west" },
+      "note": {
+        "zh-HK": "鐵器也向西流傳。讀交流時，要把貨物和後面東來的作物、良馬分開。",
+        "zh-CN": "铁器也向西流传。读交流时，要把货物和后面东来的作物、良马分开。",
+        "en": "Iron goods also moved west. When reading the exchange, keep these goods separate from the crops and horses that came east."
+      }
+    },
+    {
+      "id": "paper",
+      "kind": "card",
+      "tone": "jade",
+      "x": 724, "y": 96, "w": 208, "h": 86,
+      "label": { "zh-HK": "造紙術", "zh-CN": "造纸术", "en": "Papermaking" },
+      "sublabel": { "zh-HK": "其後逐漸西傳", "zh-CN": "其后逐渐西传", "en": "spread west later" },
+      "note": {
+        "zh-HK": "造紙術其後逐漸西傳。它與絲綢、漆器、鐵器同屬西傳，但時間較後，不是張騫第一次出使時已經完成。",
+        "zh-CN": "造纸术其后逐渐西传。它与丝绸、漆器、铁器同属西传，但时间较后，不是张骞第一次出使时已经完成。",
+        "en": "Papermaking spread west later. It belongs with the westward movement of silk, lacquer and iron, but not as something already completed on Zhang Qian’s first mission."
+      }
+    },
+    {
+      "id": "w-band",
+      "kind": "band",
+      "tone": "ochre",
+      "x": 48, "y": 214, "w": 864, "h": 76,
+      "label": { "zh-HK": "西傳：絲綢、漆器、鐵器，其後還有造紙術", "zh-CN": "西传：丝绸、漆器、铁器，其后还有造纸术", "en": "Westbound: silk, lacquer, iron, and later papermaking" },
+      "note": {
+        "zh-HK": "漢地向西輸出貨物和技藝。這些物品可以幾經轉手，沿多條相連的絲路遠傳。",
+        "zh-CN": "汉地向西输出货物和技艺。这些物品可以几经转手，沿多条相连的丝路远传。",
+        "en": "Han lands sent goods and crafts west. These items could change hands and travel far along connected Silk Road routes."
+      }
+    },
+    {
+      "id": "e-head",
+      "kind": "seal",
+      "tone": "jade",
+      "x": 180, "y": 20, "w": 600, "h": 52,
+      "label": { "zh-HK": "西域向東傳入的物產與文化", "zh-CN": "西域向东传入的物产与文化", "en": "Western goods and culture moving east" },
+      "note": {
+        "zh-HK": "葡萄、苜蓿、核桃、石榴、大宛良馬、西域樂舞向東傳入，佛教也隨僧侶和商旅逐漸東傳。",
+        "zh-CN": "葡萄、苜蓿、核桃、石榴、大宛良马、西域乐舞向东传入，佛教也随僧侣和商旅逐渐东传。",
+        "en": "Grapes, alfalfa, walnuts, pomegranates, Dayuan horses and Central Asian music and dance came east, as did Buddhism with monks and traders."
+      }
+    },
+    {
+      "id": "grapes",
+      "kind": "card",
+      "tone": "jade",
+      "x": 28, "y": 92, "w": 216, "h": 78,
+      "label": { "zh-HK": "葡萄", "zh-CN": "葡萄", "en": "Grapes" },
+      "sublabel": { "zh-HK": "西域作物東傳", "zh-CN": "西域作物东传", "en": "western crop east" },
+      "note": {
+        "zh-HK": "葡萄由西域向東傳入漢地，是絲綢之路東來物產的一例。",
+        "zh-CN": "葡萄由西域向东传入汉地，是丝绸之路东来物产的一例。",
+        "en": "Grapes came east from the Western Regions into Han lands, one example of eastbound products."
+      }
+    },
+    {
+      "id": "alfalfa",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 260, "y": 92, "w": 216, "h": 78,
+      "label": { "zh-HK": "苜蓿", "zh-CN": "苜蓿", "en": "Alfalfa" },
+      "sublabel": { "zh-HK": "可作飼料的作物", "zh-CN": "可作饲料的作物", "en": "fodder crop" },
+      "note": {
+        "zh-HK": "苜蓿與葡萄一同被課文列為東傳作物。它可作牲畜飼料，與良馬東來互相配合。",
+        "zh-CN": "苜蓿与葡萄一同被课文列为东传作物。它可作牲畜饲料，与良马东来互相配合。",
+        "en": "The lesson lists alfalfa with grapes among eastbound crops. It could feed animals and travelled with the demand for horses."
+      }
+    },
+    {
+      "id": "walnut",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 492, "y": 92, "w": 216, "h": 78,
+      "label": { "zh-HK": "核桃", "zh-CN": "核桃", "en": "Walnuts" },
+      "sublabel": { "zh-HK": "西域果品東傳", "zh-CN": "西域果品东传", "en": "western fruit east" },
+      "note": {
+        "zh-HK": "核桃是向東傳入的西域果品之一。",
+        "zh-CN": "核桃是向东传入的西域果品之一。",
+        "en": "Walnuts were among the western fruits that came east."
+      }
+    },
+    {
+      "id": "pomegranate",
+      "kind": "card",
+      "tone": "ink",
+      "x": 724, "y": 92, "w": 208, "h": 78,
+      "label": { "zh-HK": "石榴", "zh-CN": "石榴", "en": "Pomegranates" },
+      "sublabel": { "zh-HK": "西域果品東傳", "zh-CN": "西域果品东传", "en": "western fruit east" },
+      "note": {
+        "zh-HK": "石榴也由西域向東傳入。讀圖時可把果品和良馬、樂舞分開。",
+        "zh-CN": "石榴也由西域向东传入。读图时可以把果品和良马、乐舞分开。",
+        "en": "Pomegranates also came east. When reading the diagram, keep fruit separate from horses and music."
+      }
+    },
+    {
+      "id": "horses",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 28, "y": 190, "w": 288, "h": 78,
+      "label": { "zh-HK": "大宛良馬", "zh-CN": "大宛良马", "en": "Dayuan horses" },
+      "sublabel": { "zh-HK": "後世稱為汗血馬", "zh-CN": "后世称为汗血马", "en": "later called sweat-blood horses" },
+      "note": {
+        "zh-HK": "大宛良馬向東傳入，後世稱為汗血馬。良馬與苜蓿等飼料作物一併東來。",
+        "zh-CN": "大宛良马向东传入，后世称为汗血马。良马与苜蓿等饲料作物一并东来。",
+        "en": "Fine Dayuan horses came east and were later called sweat-blood horses. They travelled with fodder crops such as alfalfa."
+      }
+    },
+    {
+      "id": "music",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 336, "y": 190, "w": 288, "h": 78,
+      "label": { "zh-HK": "西域樂舞", "zh-CN": "西域乐舞", "en": "Western music and dance" },
+      "sublabel": { "zh-HK": "中亞樂舞東傳", "zh-CN": "中亚乐舞东传", "en": "Central Asian arts east" },
+      "note": {
+        "zh-HK": "西域樂舞向東傳入。商路運送貨物，也運送表演藝術。",
+        "zh-CN": "西域乐舞向东传入。商路运送货物，也运送表演艺术。",
+        "en": "Central Asian music and dance came east. The routes carried performing arts as well as goods."
+      }
+    },
+    {
+      "id": "buddhism",
+      "kind": "card",
+      "tone": "jade",
+      "x": 644, "y": 190, "w": 288, "h": 78,
+      "label": { "zh-HK": "佛教東傳", "zh-CN": "佛教东传", "en": "Buddhism eastward" },
+      "sublabel": { "zh-HK": "隨僧侶和商旅", "zh-CN": "随僧侣和商旅", "en": "with monks and traders" },
+      "note": {
+        "zh-HK": "佛教隨僧侶和商旅逐漸東傳。它與葡萄、良馬同屬東來，但傳入的是信仰。",
+        "zh-CN": "佛教随僧侣和商旅逐渐东传。它与葡萄、良马同属东来，但传入的是信仰。",
+        "en": "Buddhist teachings came east with monks and traders. Like grapes and horses they moved east, but what travelled was a belief."
+      }
+    },
+    {
+      "id": "e-band",
+      "kind": "band",
+      "tone": "jade",
+      "x": 48, "y": 292, "w": 864, "h": 76,
+      "label": { "zh-HK": "東傳：作物、良馬、樂舞與佛教", "zh-CN": "东传：作物、良马、乐舞与佛教", "en": "Eastbound: crops, horses, music and Buddhism" },
+      "note": {
+        "zh-HK": "絲綢之路是雙向交流。漢地貨物西傳的同時，西域物產、良馬、樂舞和佛教也向東傳入。",
+        "zh-CN": "丝绸之路是双向交流。汉地货物西传的同时，西域物产、良马、乐舞和佛教也向东传入。",
+        "en": "Silk Road exchange ran both ways. While Han goods moved west, western products, horses, music and Buddhism came east."
+      }
+    },
+    {
+      "id": "r-head",
+      "kind": "seal",
+      "tone": "ink",
+      "x": 180, "y": 20, "w": 600, "h": 52,
+      "label": { "zh-HK": "綠洲接力：每個商人只走一段", "zh-CN": "绿洲接力：每个商人只走一段", "en": "Oasis relay: each trader covers one stretch" },
+      "note": {
+        "zh-HK": "一匹布可以幾經轉手，每個商人只走一段路。絲綢之路就是多條商路連成的網絡。",
+        "zh-CN": "一匹布可以几经转手，每个商人只走一段路。丝绸之路就是多条商路连成的网络。",
+        "en": "A length of cloth could change hands many times, each trader covering only part of the journey. The Silk Road was a network of connected routes."
+      }
+    },
+    {
+      "id": "han-start",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 28, "y": 100, "w": 168, "h": 86,
+      "label": { "zh-HK": "長安或洛陽", "zh-CN": "长安或洛阳", "en": "Chang’an or Luoyang" },
+      "sublabel": { "zh-HK": "漢使與貨物出發", "zh-CN": "汉使与货物出发", "en": "missions and goods leave" },
+      "note": {
+        "zh-HK": "西漢以長安為都，東漢以洛陽為都。使者與貨物都要先向西出發。",
+        "zh-CN": "西汉以长安为都，东汉以洛阳为都。使者与货物都要先向西出发。",
+        "en": "Western Han used Chang’an and Eastern Han used Luoyang. Envoys and goods still had to set out west."
+      }
+    },
+    {
+      "id": "hexi",
+      "kind": "card",
+      "tone": "ink",
+      "x": 216, "y": 100, "w": 168, "h": 86,
+      "label": { "zh-HK": "河西走廊", "zh-CN": "河西走廊", "en": "Hexi Corridor" },
+      "sublabel": { "zh-HK": "通往西域的門戶", "zh-CN": "通往西域的门户", "en": "gateway to the west" },
+      "note": {
+        "zh-HK": "從長安向西，先經狹長的河西走廊。漢廷其後在河西設郡、駐兵和屯田。",
+        "zh-CN": "从长安向西，先经狭长的河西走廊。汉廷其后在河西设郡、驻兵和屯田。",
+        "en": "West of Chang’an travellers followed the Hexi Corridor. Han later set commanderies, garrisons and farm colonies there."
+      }
+    },
+    {
+      "id": "oases",
+      "kind": "card",
+      "tone": "jade",
+      "x": 404, "y": 100, "w": 168, "h": 86,
+      "label": { "zh-HK": "塔里木綠洲", "zh-CN": "塔里木绿洲", "en": "Tarim oases" },
+      "sublabel": { "zh-HK": "換糧草、牲畜、嚮導", "zh-CN": "换粮草、牲畜、向导", "en": "fodder, animals, guides" },
+      "note": {
+        "zh-HK": "到敦煌附近再分道，沿塔里木南北邊緣的綠洲前進。旅人可在綠洲換取糧草、牲畜和嚮導。",
+        "zh-CN": "到敦煌附近再分道，沿塔里木南北边缘的绿洲前进。旅人可在绿洲换取粮草、牲畜和向导。",
+        "en": "Near Dunhuang routes split along Tarim oases. Travellers could obtain fodder, animals and guides at each stop."
+      }
+    },
+    {
+      "id": "central",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 592, "y": 100, "w": 168, "h": 86,
+      "label": { "zh-HK": "大宛、大夏", "zh-CN": "大宛、大夏", "en": "Dayuan, Bactria" },
+      "sublabel": { "zh-HK": "蔥嶺以西", "zh-CN": "葱岭以西", "en": "west of the Pamirs" },
+      "note": {
+        "zh-HK": "張騫經大宛到達大夏。大宛良馬也由這一帶向東傳入。",
+        "zh-CN": "张骞经大宛到达大夏。大宛良马也由这一带向东传入。",
+        "en": "Zhang Qian reached Bactria by way of Dayuan. Fine Dayuan horses also came east from this region."
+      }
+    },
+    {
+      "id": "far-west",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 780, "y": 100, "w": 152, "h": 86,
+      "label": { "zh-HK": "安息、身毒", "zh-CN": "安息、身毒", "en": "Parthia, Shendu" },
+      "sublabel": { "zh-HK": "副使與轉運所至", "zh-CN": "副使与转运所至", "en": "deputies and onward trade" },
+      "note": {
+        "zh-HK": "張騫副使到過安息、身毒。貨物可以繼續轉手，不必由同一隊人走完全程。",
+        "zh-CN": "张骞副使到过安息、身毒。货物可以继续转手，不必由同一队人走完全程。",
+        "en": "Zhang Qian’s deputies reached Parthia and Shendu. Goods could keep changing hands without one party travelling the whole way."
+      }
+    },
+    {
+      "id": "handoff",
+      "kind": "card",
+      "tone": "ink",
+      "x": 28, "y": 214, "w": 440, "h": 78,
+      "label": { "zh-HK": "分段轉手", "zh-CN": "分段转手", "en": "Handoff by stages" },
+      "sublabel": { "zh-HK": "不是一人走完全程", "zh-CN": "不是一人走完全程", "en": "not one person’s whole journey" },
+      "note": {
+        "zh-HK": "貨物西運、良馬和作物東來，都要經過綠洲一站一站轉手。遠行的人寧可繞路經過水源。",
+        "zh-CN": "货物西运、良马和作物东来，都要经过绿洲一站一站转手。远行的人宁可绕路经过水源。",
+        "en": "Goods moving west, and horses and crops moving east, changed hands from oasis to oasis. Travellers preferred a longer route with water."
+      }
+    },
+    {
+      "id": "both-ways",
+      "kind": "card",
+      "tone": "jade",
+      "x": 492, "y": 214, "w": 440, "h": 78,
+      "label": { "zh-HK": "同一網絡，兩個方向", "zh-CN": "同一网络，两个方向", "en": "One network, two directions" },
+      "sublabel": { "zh-HK": "西傳貨物，東來物產與信仰", "zh-CN": "西传货物，东来物产与信仰", "en": "goods west; products and beliefs east" },
+      "note": {
+        "zh-HK": "同一條綠洲網絡既運送西傳的絲綢漆器，也運送東來的葡萄、良馬、樂舞和佛教。",
+        "zh-CN": "同一条绿洲网络既运送西传的丝绸漆器，也运送东来的葡萄、良马、乐舞和佛教。",
+        "en": "The same oasis network carried silk and lacquer west, and grapes, horses, music and Buddhism east."
+      }
+    },
+    {
+      "id": "r-band",
+      "kind": "band",
+      "tone": "ink",
+      "x": 48, "y": 320, "w": 864, "h": 76,
+      "label": { "zh-HK": "絲綢之路是多條商路連成的接力網絡", "zh-CN": "丝绸之路是多条商路连成的接力网络", "en": "The Silk Road was a relay network of connected routes" },
+      "note": {
+        "zh-HK": "讀雙向交流時，先看貨物和信仰往哪個方向走，再看它們怎樣在綠洲轉手，不要畫成一人走完全程。",
+        "zh-CN": "读双向交流时，先看货物和信仰往哪个方向走，再看它们怎样在绿洲转手，不要画成一人走完全程。",
+        "en": "When reading two-way exchange, first note the direction of goods and beliefs, then how they changed hands at oases. Do not draw one person travelling the whole way."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "w-silk-lac", "from": "silk", "to": "lacquer", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "w-lac-iron", "from": "lacquer", "to": "iron", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "w-iron-paper", "from": "iron", "to": "paper", "route": "straight", "style": "dashed", "tone": "jade", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "其後", "zh-CN": "其后", "en": "later" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "w-silk-band", "from": "silk", "to": "w-band", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 198 },
+    { "id": "w-paper-band", "from": "paper", "to": "w-band", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 198 },
+    { "id": "e-grape-alf", "from": "grapes", "to": "alfalfa", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-alf-wal", "from": "alfalfa", "to": "walnut", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-wal-pom", "from": "walnut", "to": "pomegranate", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-grape-horse", "from": "grapes", "to": "horses", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "e-alf-music", "from": "alfalfa", "to": "music", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 180 },
+    { "id": "e-pom-bud", "from": "pomegranate", "to": "buddhism", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "e-horse-band", "from": "horses", "to": "e-band", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 280 },
+    { "id": "e-bud-band", "from": "buddhism", "to": "e-band", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 280 },
+    { "id": "r-han-hexi", "from": "han-start", "to": "hexi", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "西行", "zh-CN": "西行", "en": "west" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "r-hexi-oas", "from": "hexi", "to": "oases", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "分道", "zh-CN": "分道", "en": "split" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "r-oas-cen", "from": "oases", "to": "central", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "轉手", "zh-CN": "转手", "en": "handoff" }, "labelOffset": { "x": 0, "y": -12 }, "labelOffsetEn": { "x": 0, "y": -12 } },
+    { "id": "r-cen-far", "from": "central", "to": "far-west", "route": "straight", "style": "solid", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left", "label": { "zh-HK": "再轉", "zh-CN": "再转", "en": "again" }, "labelOffset": { "x": 0, "y": -48 }, "labelOffsetEn": { "x": 0, "y": -48 } },
+    { "id": "r-oas-hand", "from": "oases", "to": "handoff", "route": "straight", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "r-cen-both", "from": "central", "to": "both-ways", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top" },
+    { "id": "r-hand-band", "from": "handoff", "to": "r-band", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 308 },
+    { "id": "r-both-band", "from": "both-ways", "to": "r-band", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 308 }
+  ],
+  "modes": [
+    {
+      "id": "westbound",
+      "label": { "zh-HK": "西傳", "zh-CN": "西传", "en": "Westbound" },
+      "steps": [
+        {
+          "id": "w-goods",
+          "label": { "zh-HK": "絲綢漆器鐵器", "zh-CN": "丝绸漆器铁器", "en": "Silk, lacquer, iron" },
+          "summary": {
+            "zh-HK": "絲綢、漆器、鐵器由漢地向西流傳。商人往往只走一段路。",
+            "zh-CN": "丝绸、漆器、铁器由汉地向西流传。商人往往只走一段路。",
+            "en": "Silk, lacquerware and iron goods moved west from Han lands. Traders often covered only one stretch."
+          },
+          "takeaway": {
+            "zh-HK": "西傳的不只是絲綢一種貨物。",
+            "zh-CN": "西传的不只是丝绸一种货物。",
+            "en": "More than silk travelled west."
+          },
+          "visibleNodes": ["w-head", "silk", "lacquer", "iron"],
+          "highlightNodes": ["silk", "lacquer", "iron"],
+          "visibleEdges": ["w-silk-lac", "w-lac-iron"],
+          "highlightEdges": ["w-silk-lac", "w-lac-iron"]
+        },
+        {
+          "id": "w-craft",
+          "label": { "zh-HK": "造紙術其後西傳", "zh-CN": "造纸术其后西传", "en": "Papermaking later" },
+          "summary": {
+            "zh-HK": "造紙術其後逐漸西傳。它與絲綢、漆器、鐵器同屬西傳，但時間較後。",
+            "zh-CN": "造纸术其后逐渐西传。它与丝绸、漆器、铁器同属西传，但时间较后。",
+            "en": "Papermaking spread west later. It belongs with silk, lacquer and iron, but at a later date."
+          },
+          "takeaway": {
+            "zh-HK": "漢地向西輸出貨物，也輸出技藝。",
+            "zh-CN": "汉地向西输出货物，也输出技艺。",
+            "en": "Han lands sent crafts west as well as goods."
+          },
+          "visibleNodes": ["w-head", "silk", "lacquer", "iron", "paper", "w-band"],
+          "highlightNodes": ["paper", "w-band"],
+          "visibleEdges": ["w-silk-lac", "w-lac-iron", "w-iron-paper", "w-silk-band", "w-paper-band"],
+          "highlightEdges": ["w-iron-paper", "w-paper-band"]
+        }
+      ]
+    },
+    {
+      "id": "eastbound",
+      "label": { "zh-HK": "東傳", "zh-CN": "东传", "en": "Eastbound" },
+      "steps": [
+        {
+          "id": "e-crops",
+          "label": { "zh-HK": "作物與果品", "zh-CN": "作物与果品", "en": "Crops and fruit" },
+          "summary": {
+            "zh-HK": "葡萄、苜蓿、核桃、石榴由西域向東傳入。",
+            "zh-CN": "葡萄、苜蓿、核桃、石榴由西域向东传入。",
+            "en": "Grapes, alfalfa, walnuts and pomegranates came east from the Western Regions."
+          },
+          "takeaway": {
+            "zh-HK": "東來的先是可以種植和食用的物產。",
+            "zh-CN": "东来的先是可以种植和食用的物产。",
+            "en": "The first eastbound items to notice are crops and fruit."
+          },
+          "visibleNodes": ["e-head", "grapes", "alfalfa", "walnut", "pomegranate"],
+          "highlightNodes": ["grapes", "alfalfa", "walnut", "pomegranate"],
+          "visibleEdges": ["e-grape-alf", "e-alf-wal", "e-wal-pom"],
+          "highlightEdges": ["e-grape-alf", "e-wal-pom"]
+        },
+        {
+          "id": "e-culture",
+          "label": { "zh-HK": "良馬、樂舞與佛教", "zh-CN": "良马、乐舞与佛教", "en": "Horses, music, Buddhism" },
+          "summary": {
+            "zh-HK": "大宛良馬、西域樂舞向東傳入，佛教也隨僧侶和商旅逐漸東傳。",
+            "zh-CN": "大宛良马、西域乐舞向东传入，佛教也随僧侣和商旅逐渐东传。",
+            "en": "Dayuan horses and western music and dance came east, as did Buddhism with monks and traders."
+          },
+          "takeaway": {
+            "zh-HK": "商路運送貨物，也運送信仰和表演藝術。",
+            "zh-CN": "商路运送货物，也运送信仰和表演艺术。",
+            "en": "The routes carried beliefs and performing arts as well as goods."
+          },
+          "visibleNodes": ["e-head", "grapes", "alfalfa", "walnut", "pomegranate", "horses", "music", "buddhism", "e-band"],
+          "highlightNodes": ["horses", "music", "buddhism", "e-band"],
+          "visibleEdges": ["e-grape-alf", "e-alf-wal", "e-wal-pom", "e-grape-horse", "e-alf-music", "e-pom-bud", "e-horse-band", "e-bud-band"],
+          "highlightEdges": ["e-horse-band", "e-bud-band"]
+        }
+      ]
+    },
+    {
+      "id": "relay",
+      "label": { "zh-HK": "綠洲接力", "zh-CN": "绿洲接力", "en": "Oasis relay" },
+      "steps": [
+        {
+          "id": "r-hops",
+          "label": { "zh-HK": "分段西行", "zh-CN": "分段西行", "en": "Stage by stage" },
+          "summary": {
+            "zh-HK": "從長安或洛陽向西，經河西走廊和塔里木綠洲，再往大宛、大夏以至安息、身毒。",
+            "zh-CN": "从长安或洛阳向西，经河西走廊和塔里木绿洲，再往大宛、大夏以至安息、身毒。",
+            "en": "From Chang’an or Luoyang the route ran west through Hexi and the Tarim oases, then to Dayuan, Bactria, Parthia and Shendu."
+          },
+          "takeaway": {
+            "zh-HK": "遠路靠多段短途接起來。",
+            "zh-CN": "远路靠多段短途接起来。",
+            "en": "A long journey was joined together by several shorter stretches."
+          },
+          "visibleNodes": ["r-head", "han-start", "hexi", "oases", "central", "far-west"],
+          "highlightNodes": ["hexi", "oases", "central"],
+          "visibleEdges": ["r-han-hexi", "r-hexi-oas", "r-oas-cen", "r-cen-far"],
+          "highlightEdges": ["r-hexi-oas", "r-oas-cen"]
+        },
+        {
+          "id": "r-network",
+          "label": { "zh-HK": "雙向同一網絡", "zh-CN": "双向同一网络", "en": "Two ways, one network" },
+          "summary": {
+            "zh-HK": "貨物西運、良馬和作物東來，都經過綠洲轉手。絲綢之路是多條商路連成的網絡。",
+            "zh-CN": "货物西运、良马和作物东来，都经过绿洲转手。丝绸之路是多条商路连成的网络。",
+            "en": "Goods moving west, and horses and crops moving east, changed hands at oases. The Silk Road was a network of connected routes."
+          },
+          "takeaway": {
+            "zh-HK": "不要把雙向交流畫成一人走完全程。",
+            "zh-CN": "不要把双向交流画成一人走完全程。",
+            "en": "Do not draw two-way exchange as one person travelling the whole way."
+          },
+          "visibleNodes": ["r-head", "han-start", "hexi", "oases", "central", "far-west", "handoff", "both-ways", "r-band"],
+          "highlightNodes": ["handoff", "both-ways", "r-band"],
+          "visibleEdges": ["r-han-hexi", "r-hexi-oas", "r-oas-cen", "r-cen-far", "r-oas-hand", "r-cen-both", "r-hand-band", "r-both-band"],
+          "highlightEdges": ["r-hand-band", "r-both-band"]
+        }
+      ]
+    }
+  ]
+}

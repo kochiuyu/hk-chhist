@@ -1,0 +1,1475 @@
+{
+  "id": "zhangqian-banchao-missions",
+  "grade": "s1",
+  "topicId": "han-politics-exchange",
+  "periodId": "qin-han",
+  "baseMapId": "silk-road-overland",
+  "showPasses": false,
+  "terrainLabelOffsets": {
+    "tian-shan": {
+      "dx": 8,
+      "dy": -18
+    },
+    "pamirs": {
+      "dx": -4,
+      "dy": -42
+    },
+    "kunlun": {
+      "dx": 0,
+      "dy": 18
+    },
+    "qilian": {
+      "dx": -8,
+      "dy": 16
+    }
+  },
+  "riverLabelOffsets": {
+    "tarim-river": {
+      "dx": -28,
+      "dy": 0
+    },
+    "amu-darja": {
+      "dx": -18,
+      "dy": -8
+    }
+  },
+  "homeFactionId": "han",
+  "balanceMode": "network",
+  "balanceTitle": {
+    "zh-HK": "西域經營範圍",
+    "zh-CN": "西域经营范围",
+    "en": "Western Regions reach"
+  },
+  "title": {
+    "zh-HK": "張騫與班超經營西域",
+    "zh-CN": "张骞与班超经营西域",
+    "en": "Zhang Qian and Ban Chao in the Western Regions"
+  },
+  "subtitle": {
+    "zh-HK": "前 138–公元 97 年｜由張騫兩使到甘英西行",
+    "zh-CN": "前 138–公元 97 年｜由张骞两使到甘英西行",
+    "en": "138 BCE–97 CE · From Zhang Qian’s two missions to Gan Ying"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，分區邊界貼合地形、高原與水系，只顯示相對範圍與進軍方向，並非精確古界。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，分区边界贴合地形、高原与水系，只显示相对范围与进军方向，并非精确古界。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Zones snap to terrain basins, plateaus and rivers to show approximate extent and directions, not precise ancient borders."
+  },
+  "openingLabel": {
+    "zh-HK": "漢與西域",
+    "zh-CN": "汉与西域",
+    "en": "Han and the west"
+  },
+  "unifiedNote": {
+    "zh-HK": "張騫開路、都護護路、班超再通，漢使最遠到達安息與波斯灣一帶。",
+    "zh-CN": "张骞开路、都护护路、班超再通，汉使最远到达安息与波斯湾一带。",
+    "en": "Zhang Qian opened the routes, the Protectorate guarded them, and Ban Chao restored contact. Han envoys reached Parthia and the Persian Gulf area."
+  },
+  "factions": [
+    {
+      "id": "han",
+      "name": {
+        "zh-HK": "漢",
+        "zh-CN": "汉",
+        "en": "Han"
+      },
+      "color": "#8c2f2a",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "xiongnu",
+      "name": {
+        "zh-HK": "匈奴",
+        "zh-CN": "匈奴",
+        "en": "Xiongnu"
+      },
+      "color": "#3d5a4c",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "western",
+      "name": {
+        "zh-HK": "西域",
+        "zh-CN": "西域",
+        "en": "Western Regions"
+      },
+      "color": "#3d6f78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "central-asia",
+      "name": {
+        "zh-HK": "中亞",
+        "zh-CN": "中亚",
+        "en": "Central Asia"
+      },
+      "color": "#6a4d7a",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "west-asia",
+      "name": {
+        "zh-HK": "西亞",
+        "zh-CN": "西亚",
+        "en": "West Asia"
+      },
+      "color": "#8a5a2b",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "guanzhong",
+      "faction": "han",
+      "annexedYear": null,
+      "d": "M720.2 295.9L718.9 255.3L716.5 222.8L754.4 205.9L801.6 194.3L836.1 179.9L863.2 175.2L901.5 170.3L937.2 198.7L966 253.4L979.6 317.7L918.1 351.5L837.5 371.2L754.9 373.4L724.1 339.1Z",
+      "label": {
+        "x": 806.8,
+        "y": 264.9
+      },
+      "note": {
+        "zh-HK": "關中與中原。西漢以長安為都，東漢以洛陽為都，遣使西域都由此出發。",
+        "zh-CN": "关中与中原。西汉以长安为都，东汉以洛阳为都，遣使西域都由此出发。",
+        "en": "Guanzhong and the Central Plains. Western Han missions left Chang’an; Eastern Han missions left Luoyang."
+      },
+      "name": {
+        "zh-HK": "漢朝本部",
+        "zh-CN": "汉朝本部",
+        "en": "Han heartland"
+      },
+      "capitalId": "changan"
+    },
+    {
+      "id": "steppe",
+      "faction": "xiongnu",
+      "annexedYear": null,
+      "d": "M600.5 226.6L572.7 194.2L592 152.5L634.3 125.5L689.9 105.9L756.4 98.3L810.1 109.9L851.6 137.1L863.2 175.2L836.1 179.9L801.6 194.3L754.4 205.9L716.5 222.8L677.8 213.4L637.4 215.6Z",
+      "label": {
+        "x": 708.7,
+        "y": 157.3
+      },
+      "note": {
+        "zh-HK": "匈奴控制漠南漠北。張騫首次西使時，河西一帶仍受匈奴控制。",
+        "zh-CN": "匈奴控制漠南漠北。张骞首次西使时，河西一带仍受匈奴控制。",
+        "en": "The Xiongnu held the steppe. When Zhang Qian first went west, Hexi was still under Xiongnu control."
+      },
+      "name": {
+        "zh-HK": "匈奴草原",
+        "zh-CN": "匈奴草原",
+        "en": "Xiongnu steppe"
+      },
+      "capitalId": null
+    },
+    {
+      "id": "hexi",
+      "faction": "xiongnu",
+      "annexedYear": -121,
+      "d": "M694.8 291.6L662.1 284.8L627.6 277.4L599.5 302.4L597.6 262.4L600.5 226.6L637.4 215.6L677.8 213.4L716.5 222.8L718.9 255.3L720.2 295.9Z",
+      "label": {
+        "x": 660.5,
+        "y": 260.1
+      },
+      "note": {
+        "zh-HK": "河西走廊介於祁連山與北面沙漠之間，是中原通往西域的門戶。",
+        "zh-CN": "河西走廊介于祁连山与北面沙漠之间，是中原通往西域的门户。",
+        "en": "The Hexi Corridor, between the Qilian mountains and the northern desert, was the gateway from the Central Plains to the Western Regions."
+      },
+      "name": {
+        "zh-HK": "河西走廊",
+        "zh-CN": "河西走廊",
+        "en": "Hexi Corridor"
+      },
+      "capitalId": "dunhuang"
+    },
+    {
+      "id": "tarim",
+      "faction": "western",
+      "annexedYear": -60,
+      "d": "M597.6 262.4L599.5 302.4L548 322.2L490 329.1L431.7 325.4L386.4 312.2L383.5 287.3L383.6 256.5L394.7 228.1L427.4 197.8L465.4 186.6L515.8 184.2L563.3 185.8L600.5 226.6Z",
+      "label": {
+        "x": 492.2,
+        "y": 316.7
+      },
+      "note": {
+        "zh-HK": "塔里木盆地南北緣有綠洲城邦。西域都護駐烏壘，監察南北道。",
+        "zh-CN": "塔里木盆地南北缘有绿洲城邦。西域都护驻乌垒，监察南北道。",
+        "en": "Oasis states lined the Tarim Basin. The Protector-General based at Wulei oversaw the northern and southern routes."
+      },
+      "labelEn": {
+        "x": 499.4,
+        "y": 315
+      },
+      "name": {
+        "zh-HK": "西域（塔里木）",
+        "zh-CN": "西域（塔里木）",
+        "en": "Tarim oases"
+      },
+      "capitalId": "wulei"
+    },
+    {
+      "id": "central-asia",
+      "faction": "central-asia",
+      "annexedYear": null,
+      "d": "M334.4 322.8L279.4 327.7L232.1 313L228.7 293.4L228.4 271.3L265.9 238L314.9 218L360.3 212.8L394.7 228.1L383.6 256.5L383.5 287.3L386.4 312.2Z",
+      "label": {
+        "x": 277,
+        "y": 268
+      },
+      "note": {
+        "zh-HK": "大宛、康居、大月氏、大夏在蔥嶺以西。張騫西使原為聯絡大月氏。",
+        "zh-CN": "大宛、康居、大月氏、大夏在葱岭以西。张骞西使原为联络大月氏。",
+        "en": "Dayuan, Kangju, the Yuezhi and Bactria lay west of the Pamirs. Zhang Qian’s first mission sought the Yuezhi."
+      },
+      "name": {
+        "zh-HK": "中亞（蔥嶺以西）",
+        "zh-CN": "中亚（葱岭以西）",
+        "en": "Central Asia"
+      },
+      "capitalId": "dayuan"
+    },
+    {
+      "id": "west-asia",
+      "faction": "west-asia",
+      "annexedYear": null,
+      "d": "M175.9 347.8L105 373.4L33.4 363.2L24.9 317.8L53.4 269.3L113 244.1L176.2 246.4L228.4 271.3L228.7 293.4L232.1 313Z",
+      "label": {
+        "x": 107.8,
+        "y": 310.2
+      },
+      "note": {
+        "zh-HK": "安息與條支在中亞以西。甘英經安息到達波斯灣一帶，未再渡海前往大秦。",
+        "zh-CN": "安息与条支在中亚以西。甘英经安息到达波斯湾一带，未再渡海前往大秦。",
+        "en": "Parthia and Tiaozhi lay west of Central Asia. Gan Ying passed through Parthia to the Persian Gulf area and did not sail on to Daqin."
+      },
+      "name": {
+        "zh-HK": "西亞（安息、條支）",
+        "zh-CN": "西亚（安息、条支）",
+        "en": "West Asia"
+      },
+      "capitalId": "parthia"
+    }
+  ],
+  "capitals": [
+    {
+      "id": "changan",
+      "faction": "han",
+      "name": {
+        "zh-HK": "長安",
+        "zh-CN": "长安",
+        "en": "Chang’an"
+      },
+      "lon": 108.94,
+      "lat": 34.26,
+      "x": 802.6,
+      "y": 306.7,
+      "label": {
+        "dx": 14,
+        "dy": -10
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": -10
+      },
+      "note": {
+        "zh-HK": "西漢都城。張騫兩次西使由此出發。",
+        "zh-CN": "西汉都城。张骞两次西使由此出发。",
+        "en": "Western Han capital. Zhang Qian set out from here on both missions."
+      },
+      "territoryId": "guanzhong",
+      "phases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "luoyang",
+      "faction": "han",
+      "name": {
+        "zh-HK": "洛陽",
+        "zh-CN": "洛阳",
+        "en": "Luoyang"
+      },
+      "lon": 112.45,
+      "lat": 34.62,
+      "x": 842.7,
+      "y": 289.1,
+      "label": {
+        "dx": 12,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "東漢都城。班超由此西行，後來也回到洛陽。",
+        "zh-CN": "东汉都城。班超由此西行，后来也回到洛阳。",
+        "en": "Eastern Han capital. Ban Chao went west from here and later returned."
+      },
+      "territoryId": "guanzhong",
+      "phases": [
+        3
+      ]
+    },
+    {
+      "id": "dunhuang",
+      "faction": "han",
+      "name": {
+        "zh-HK": "敦煌",
+        "zh-CN": "敦煌",
+        "en": "Dunhuang"
+      },
+      "lon": 94.66,
+      "lat": 40.14,
+      "x": 617.9,
+      "y": 251.7,
+      "label": {
+        "dx": 12,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "河西西端。出敦煌後，路線沿塔里木綠洲分道。",
+        "zh-CN": "河西西端。出敦煌后，路线沿塔里木绿洲分道。",
+        "en": "Western end of Hexi. Beyond Dunhuang the routes followed Tarim oases."
+      },
+      "territoryId": "hexi",
+      "phases": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "wusun",
+      "faction": "western",
+      "name": {
+        "zh-HK": "烏孫",
+        "zh-CN": "乌孙",
+        "en": "Wusun"
+      },
+      "lon": 81.33,
+      "lat": 43.92,
+      "x": 465.6,
+      "y": 203,
+      "label": {
+        "dx": 0,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 0,
+        "dy": -16
+      },
+      "note": {
+        "zh-HK": "張騫第二次出使的主要對象。烏孫在天山北麓一帶。",
+        "zh-CN": "张骞第二次出使的主要对象。乌孙在天山北麓一带。",
+        "en": "Chief destination of Zhang Qian’s second mission, north of the Tian Shan."
+      },
+      "territoryId": "tarim",
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "shanshan",
+      "faction": "western",
+      "name": {
+        "zh-HK": "鄯善",
+        "zh-CN": "鄯善",
+        "en": "Shanshan"
+      },
+      "lon": 88.17,
+      "lat": 39.03,
+      "x": 544.8,
+      "y": 275.7,
+      "label": {
+        "dx": 14,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "塔里木東南綠洲。班超在此夜襲匈奴使者，鄯善轉而親漢。",
+        "zh-CN": "塔里木东南绿洲。班超在此夜袭匈奴使者，鄯善转而亲汉。",
+        "en": "A south-eastern Tarim oasis. Ban Chao attacked the Xiongnu envoys here, and Shanshan turned towards Han."
+      },
+      "territoryId": "tarim",
+      "phases": [
+        3
+      ]
+    },
+    {
+      "id": "yutian",
+      "faction": "western",
+      "name": {
+        "zh-HK": "于闐",
+        "zh-CN": "于阗",
+        "en": "Yutian"
+      },
+      "lon": 79.93,
+      "lat": 37.11,
+      "x": 448.2,
+      "y": 307.2,
+      "label": {
+        "dx": 16,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 18,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "塔里木南道綠洲。班超其後聯絡于闐。",
+        "zh-CN": "塔里木南道绿洲。班超其后联络于阗。",
+        "en": "A southern Tarim oasis. Ban Chao later secured ties at Yutian."
+      },
+      "territoryId": "tarim",
+      "phases": [
+        3
+      ]
+    },
+    {
+      "id": "wulei",
+      "faction": "han",
+      "name": {
+        "zh-HK": "烏壘",
+        "zh-CN": "乌垒",
+        "en": "Wulei"
+      },
+      "lon": 84.25,
+      "lat": 41.76,
+      "x": 498.2,
+      "y": 235.7,
+      "label": {
+        "dx": 0,
+        "dy": -16
+      },
+      "labelEn": {
+        "dx": 0,
+        "dy": -16
+      },
+      "note": {
+        "zh-HK": "西漢西域都護駐地。都護由此協調綠洲各國和南北道交通。",
+        "zh-CN": "西汉西域都护驻地。都护由此协调绿洲各国和南北道交通。",
+        "en": "Seat of the Western Han Protector-General, who coordinated oasis states and the two Tarim routes."
+      },
+      "territoryId": "tarim",
+      "phases": [
+        2
+      ]
+    },
+    {
+      "id": "qiuci",
+      "faction": "western",
+      "name": {
+        "zh-HK": "龜茲",
+        "zh-CN": "龟兹",
+        "en": "Qiuci"
+      },
+      "lon": 82.96,
+      "lat": 41.72,
+      "x": 483.7,
+      "y": 236.6,
+      "label": {
+        "dx": -14,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "天山南麓綠洲，位於塔里木北道。班超後來移駐龜茲。",
+        "zh-CN": "天山南麓绿洲，位于塔里木北道。班超后来移驻龟兹。",
+        "en": "An oasis south of the Tian Shan on the northern Tarim route. Ban Chao later moved his seat to Qiuci."
+      },
+      "territoryId": "tarim",
+      "phases": [
+        3
+      ]
+    },
+    {
+      "id": "shule",
+      "faction": "western",
+      "name": {
+        "zh-HK": "疏勒",
+        "zh-CN": "疏勒",
+        "en": "Shule"
+      },
+      "lon": 75.99,
+      "lat": 39.47,
+      "x": 403.4,
+      "y": 269.1,
+      "label": {
+        "dx": 12,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "塔里木西緣綠洲。班超在疏勒立足，經營西域。",
+        "zh-CN": "塔里木西缘绿洲。班超在疏勒立足，经营西域。",
+        "en": "A western Tarim oasis. Ban Chao used Shule as a base for work in the Western Regions."
+      },
+      "territoryId": "tarim",
+      "phases": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "dayuan",
+      "faction": "central-asia",
+      "name": {
+        "zh-HK": "大宛",
+        "zh-CN": "大宛",
+        "en": "Dayuan"
+      },
+      "lon": 71.78,
+      "lat": 40.38,
+      "x": 356.2,
+      "y": 251.2,
+      "label": {
+        "dx": -12,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": -14,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "費爾干納一帶。張騫首次西使經大宛，第二次又派副使到大宛。",
+        "zh-CN": "费尔干纳一带。张骞首次西使经大宛，第二次又派副使到大宛。",
+        "en": "The Fergana region. Zhang Qian passed Dayuan on the first mission and sent deputies there on the second."
+      },
+      "territoryId": "central-asia",
+      "phases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "kangju",
+      "faction": "central-asia",
+      "name": {
+        "zh-HK": "康居",
+        "zh-CN": "康居",
+        "en": "Kangju"
+      },
+      "lon": 69.59,
+      "lat": 42.32,
+      "x": 335,
+      "y": 218.9,
+      "label": {
+        "dx": 12,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "張騫首次西使經康居前往大月氏。第二次出使又派副使到康居。",
+        "zh-CN": "张骞首次西使经康居前往大月氏。第二次出使又派副使到康居。",
+        "en": "Zhang Qian passed Kangju on the way to the Yuezhi, and later sent deputies there."
+      },
+      "territoryId": "central-asia",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "daxia",
+      "faction": "central-asia",
+      "name": {
+        "zh-HK": "大夏",
+        "zh-CN": "大夏",
+        "en": "Bactria"
+      },
+      "lon": 66.9,
+      "lat": 36.76,
+      "x": 292.4,
+      "y": 299.2,
+      "label": {
+        "dx": 0,
+        "dy": 20
+      },
+      "labelEn": {
+        "dx": 0,
+        "dy": 22
+      },
+      "note": {
+        "zh-HK": "張騫在大夏見到蜀布和邛竹杖。當時大月氏已遷到這一帶。",
+        "zh-CN": "张骞在大夏见到蜀布和邛竹杖。当时大月氏已迁到这一带。",
+        "en": "In Bactria Zhang Qian saw Shu cloth and Qiong bamboo staffs. The Yuezhi had settled in this region."
+      },
+      "territoryId": "central-asia",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "shendu",
+      "faction": "central-asia",
+      "name": {
+        "zh-HK": "身毒",
+        "zh-CN": "身毒",
+        "en": "Shendu"
+      },
+      "lon": 72.83,
+      "lat": 33.75,
+      "x": 358.8,
+      "y": 354,
+      "label": {
+        "dx": 14,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "古印度。張騫聽說蜀布由商人從身毒買來。第二次出使又派副使前往。",
+        "zh-CN": "古印度。张骞听说蜀布由商人从身毒买来。第二次出使又派副使前往。",
+        "en": "Ancient India. Zhang Qian heard that merchants bought Shu cloth in Shendu. Deputies were later sent there."
+      },
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "parthia",
+      "faction": "west-asia",
+      "name": {
+        "zh-HK": "安息",
+        "zh-CN": "安息",
+        "en": "Parthia"
+      },
+      "lon": 51.39,
+      "lat": 35.69,
+      "x": 106.3,
+      "y": 272.8,
+      "label": {
+        "dx": 12,
+        "dy": -14
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": -14
+      },
+      "note": {
+        "zh-HK": "張騫副使曾到安息。公元 97 年甘英西行也經安息。",
+        "zh-CN": "张骞副使曾到安息。公元 97 年甘英西行也经安息。",
+        "en": "Zhang Qian’s deputies reached Parthia. Gan Ying also passed through Parthia in 97 CE."
+      },
+      "territoryId": "west-asia",
+      "phases": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "tiaozhi",
+      "faction": "west-asia",
+      "name": {
+        "zh-HK": "條支",
+        "zh-CN": "条支",
+        "en": "Tiaozhi"
+      },
+      "lon": 47.8,
+      "lat": 30.5,
+      "x": 38.2,
+      "y": 334.1,
+      "label": {
+        "dx": 12,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "波斯灣一帶。甘英到此聽說航程漫長，未再前往大秦。",
+        "zh-CN": "波斯湾一带。甘英到此听说航程漫长，未再前往大秦。",
+        "en": "The Persian Gulf area. Gan Ying heard how long the voyage could be and did not continue to Daqin."
+      },
+      "territoryId": "west-asia",
+      "phases": [
+        4
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "zhang-qian-first",
+      "year": -138,
+      "yearLabel": {
+        "zh-HK": "前 138–126 年",
+        "zh-CN": "前 138–126 年",
+        "en": "138–126 BCE"
+      },
+      "stepLabel": {
+        "zh-HK": "首次西使",
+        "zh-CN": "首次西使",
+        "en": "First mission"
+      },
+      "balanceNote": {
+        "zh-HK": "張騫穿過匈奴控制的河西，經大宛、康居到達大夏。",
+        "zh-CN": "张骞穿过匈奴控制的河西，经大宛、康居到达大夏。",
+        "en": "Zhang Qian crosses Xiongnu-held Hexi and reaches Bactria by way of Dayuan and Kangju."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "張騫首次出使西域",
+        "zh-CN": "张骞首次出使西域",
+        "en": "Zhang Qian’s first western mission"
+      },
+      "summary": {
+        "zh-HK": "漢武帝派張騫聯絡大月氏夾擊匈奴。張騫被匈奴扣留十多年，仍持漢節，後來經大宛、康居到達大月氏和大夏。大月氏無意東返作戰。張騫在大夏見到蜀布和邛竹杖，公元前 126 年帶回西域地理與交通消息。",
+        "zh-CN": "汉武帝派张骞联络大月氏夹击匈奴。张骞被匈奴扣留十多年，仍持汉节，后来经大宛、康居到达大月氏和大夏。大月氏无意东返作战。张骞在大夏见到蜀布和邛竹杖，公元前 126 年带回西域地理与交通消息。",
+        "en": "Emperor Wu sent Zhang Qian to ally with the Yuezhi against the Xiongnu. Detained for more than ten years, he kept the Han tally, then reached the Yuezhi and Bactria through Dayuan and Kangju. The Yuezhi would not fight east. In Bactria he saw Shu cloth and Qiong bamboo staffs, and in 126 BCE he brought back news of western routes."
+      },
+      "keyTakeaway": {
+        "zh-HK": "軍事結盟沒有成功，沿途見聞卻成為後來再使西域的依據。",
+        "zh-CN": "军事结盟没有成功，沿途见闻却成为后来再使西域的依据。",
+        "en": "The military alliance failed, yet the journey supplied the knowledge later missions used."
+      },
+      "ownership": {
+        "guanzhong": "han",
+        "hexi": "xiongnu",
+        "tarim": "western",
+        "steppe": "xiongnu",
+        "central-asia": "central-asia",
+        "west-asia": "west-asia"
+      },
+      "arrows": [
+        {
+          "id": "zhang-first",
+          "from": [
+            802.6,
+            306.7
+          ],
+          "to": [
+            292.4,
+            299.2
+          ],
+          "controlPoint": [
+            356.2,
+            251.2
+          ],
+          "waypoints": [
+            [
+              802.6,
+              306.7
+            ],
+            [
+              707,
+              267.2
+            ],
+            [
+              617.9,
+              251.7
+            ],
+            [
+              356.2,
+              251.2
+            ],
+            [
+              335,
+              218.9
+            ],
+            [
+              292.4,
+              299.2
+            ]
+          ],
+          "label": {
+            "zh-HK": "首次西使",
+            "zh-CN": "首次西使",
+            "en": "First mission"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 641.6,
+            "y": 213.4
+          },
+          "labelPosEn": {
+            "x": 641.1,
+            "y": 210.4
+          }
+        },
+        {
+          "id": "zhang-return",
+          "from": [
+            292.4,
+            299.2
+          ],
+          "to": [
+            802.6,
+            306.7
+          ],
+          "controlPoint": [
+            544.8,
+            275.7
+          ],
+          "waypoints": [
+            [
+              292.4,
+              299.2
+            ],
+            [
+              403.4,
+              269.1
+            ],
+            [
+              544.8,
+              275.7
+            ],
+            [
+              617.9,
+              251.7
+            ],
+            [
+              802.6,
+              306.7
+            ]
+          ],
+          "label": {
+            "zh-HK": "返回長安",
+            "zh-CN": "返回长安",
+            "en": "Return"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 614.6,
+            "y": 328.7
+          },
+          "labelPosEn": {
+            "x": 610.1,
+            "y": 332.3
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "changan",
+        "dunhuang",
+        "dayuan",
+        "kangju",
+        "daxia"
+      ],
+      "relatedFigures": [
+        "emperor-wu",
+        "zhang-qian"
+      ],
+      "relatedComics": [
+        "zhangqian-western-regions"
+      ]
+    },
+    {
+      "id": "zhang-qian-second",
+      "year": -119,
+      "yearLabel": {
+        "zh-HK": "前 119–115 年",
+        "zh-CN": "前 119–115 年",
+        "en": "119–115 BCE"
+      },
+      "stepLabel": {
+        "zh-HK": "再使烏孫",
+        "zh-CN": "再使乌孙",
+        "en": "Wusun mission"
+      },
+      "balanceNote": {
+        "zh-HK": "河西已歸漢。張騫出使烏孫，副使分赴大宛、安息、身毒。",
+        "zh-CN": "河西已归汉。张骞出使乌孙，副使分赴大宛、安息、身毒。",
+        "en": "Hexi is now Han. Zhang Qian goes to the Wusun; deputies travel to Dayuan, Parthia and Shendu."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "張騫再使烏孫與副使四出",
+        "zh-CN": "张骞再使乌孙与副使四出",
+        "en": "Zhang Qian’s Wusun mission and deputy envoys"
+      },
+      "summary": {
+        "zh-HK": "公元前 119 年，張騫率約三百人，攜金帛和牛羊再使西域，以烏孫為主要對象。他又派副使分赴大宛、康居、大月氏、大夏、安息、身毒。各國後來回派使者，漢與西域的外交和商貿往來逐漸成為常規。",
+        "zh-CN": "公元前 119 年，张骞率约三百人，携金帛和牛羊再使西域，以乌孙为主要对象。他又派副使分赴大宛、康居、大月氏、大夏、安息、身毒。各国后来回派使者，汉与西域的外交和商贸往来逐渐成为常规。",
+        "en": "In 119 BCE Zhang Qian led about three hundred men with gold, silk and cattle, aiming chiefly at the Wusun. Deputies went to Dayuan, Kangju, the Yuezhi, Bactria, Parthia and Shendu. Return missions followed, and diplomacy and trade became more regular."
+      },
+      "keyTakeaway": {
+        "zh-HK": "第二次出使不再只找一個盟國，而是同時聯絡多個西方政權。",
+        "zh-CN": "第二次出使不再只找一个盟国，而是同时联络多个西方政权。",
+        "en": "The second mission sought contact with several western states, not a single ally."
+      },
+      "ownership": {
+        "guanzhong": "han",
+        "hexi": "han",
+        "tarim": "western",
+        "steppe": "xiongnu",
+        "central-asia": "central-asia",
+        "west-asia": "west-asia"
+      },
+      "arrows": [
+        {
+          "id": "zhang-wusun",
+          "from": [
+            802.6,
+            306.7
+          ],
+          "to": [
+            465.6,
+            203
+          ],
+          "controlPoint": [
+            617.9,
+            251.7
+          ],
+          "waypoints": [
+            [
+              802.6,
+              306.7
+            ],
+            [
+              617.9,
+              251.7
+            ],
+            [
+              465.6,
+              203
+            ]
+          ],
+          "label": {
+            "zh-HK": "再使烏孫",
+            "zh-CN": "再使乌孙",
+            "en": "To Wusun"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 634.5,
+            "y": 195.9
+          },
+          "labelPosEn": {
+            "x": 636.2,
+            "y": 192.6
+          }
+        },
+        {
+          "id": "deputy-dayuan",
+          "from": [
+            465.6,
+            203
+          ],
+          "to": [
+            356.2,
+            251.2
+          ],
+          "controlPoint": [
+            403.4,
+            269.1
+          ],
+          "waypoints": [
+            [
+              465.6,
+              203
+            ],
+            [
+              403.4,
+              269.1
+            ],
+            [
+              356.2,
+              251.2
+            ]
+          ],
+          "label": {
+            "zh-HK": "副使大宛",
+            "zh-CN": "副使大宛",
+            "en": "Deputy to Dayuan"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 386.2,
+            "y": 222.8
+          },
+          "labelPosEn": {
+            "x": 384.2,
+            "y": 219.6
+          }
+        },
+        {
+          "id": "deputy-anxi",
+          "from": [
+            356.2,
+            251.2
+          ],
+          "to": [
+            106.3,
+            272.8
+          ],
+          "controlPoint": [
+            292.4,
+            299.2
+          ],
+          "waypoints": [
+            [
+              356.2,
+              251.2
+            ],
+            [
+              292.4,
+              299.2
+            ],
+            [
+              106.3,
+              272.8
+            ]
+          ],
+          "label": {
+            "zh-HK": "副使安息",
+            "zh-CN": "副使安息",
+            "en": "Deputy to Parthia"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 202,
+            "y": 249.6
+          },
+          "labelPosEn": {
+            "x": 200.4,
+            "y": 246.1
+          }
+        },
+        {
+          "id": "deputy-shendu",
+          "from": [
+            292.4,
+            299.2
+          ],
+          "to": [
+            358.8,
+            354
+          ],
+          "controlPoint": [
+            358.8,
+            354
+          ],
+          "waypoints": [
+            [
+              292.4,
+              299.2
+            ],
+            [
+              358.8,
+              354
+            ]
+          ],
+          "label": {
+            "zh-HK": "副使身毒",
+            "zh-CN": "副使身毒",
+            "en": "Deputy to Shendu"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 295.7,
+            "y": 370.6
+          },
+          "labelPosEn": {
+            "x": 292.7,
+            "y": 373.3
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "changan",
+        "dunhuang",
+        "wusun",
+        "dayuan",
+        "parthia",
+        "shendu"
+      ],
+      "relatedFigures": [
+        "emperor-wu",
+        "zhang-qian"
+      ],
+      "relatedComics": [
+        "zhangqian-western-regions"
+      ]
+    },
+    {
+      "id": "protectorate-60",
+      "year": -60,
+      "yearLabel": {
+        "zh-HK": "前 60 年",
+        "zh-CN": "前 60 年",
+        "en": "60 BCE"
+      },
+      "stepLabel": {
+        "zh-HK": "西域都護",
+        "zh-CN": "西域都护",
+        "en": "Protectorate"
+      },
+      "balanceNote": {
+        "zh-HK": "漢宣帝設西域都護，鄭吉駐烏壘，監察塔里木南北道。",
+        "zh-CN": "汉宣帝设西域都护，郑吉驻乌垒，监察塔里木南北道。",
+        "en": "Emperor Xuan sets up the Protectorate. Zheng Ji at Wulei oversees both Tarim routes."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "西漢設西域都護府",
+        "zh-CN": "西汉设西域都护府",
+        "en": "Western Han establishes the Protectorate"
+      },
+      "summary": {
+        "zh-HK": "公元前 60 年，漢宣帝設西域都護，鄭吉出任首任都護，駐烏壘。都護協調綠洲各國和沿途防務，保護絲路交通。塔里木南北道由此得到較持續的監察。",
+        "zh-CN": "公元前 60 年，汉宣帝设西域都护，郑吉出任首任都护，驻乌垒。都护协调绿洲各国和沿途防务，保护丝路交通。塔里木南北道由此得到较持续的监察。",
+        "en": "In 60 BCE Emperor Xuan established the Protectorate of the Western Regions. Zheng Ji, the first Protector-General, was based at Wulei. The office coordinated oasis states and route defence, giving the northern and southern Tarim roads more continuous oversight."
+      },
+      "keyTakeaway": {
+        "zh-HK": "都護把一次次出使，轉為較常設的官職。",
+        "zh-CN": "都护把一次次出使，转为较常设的官职。",
+        "en": "The Protectorate turned repeated missions into a more standing office."
+      },
+      "ownership": {
+        "guanzhong": "han",
+        "hexi": "han",
+        "tarim": "han",
+        "steppe": "xiongnu",
+        "central-asia": "central-asia",
+        "west-asia": "west-asia"
+      },
+      "arrows": [
+        {
+          "id": "north-route",
+          "from": [
+            617.9,
+            251.7
+          ],
+          "to": [
+            403.4,
+            269.1
+          ],
+          "controlPoint": [
+            498.2,
+            235.7
+          ],
+          "waypoints": [
+            [
+              617.9,
+              251.7
+            ],
+            [
+              563.2,
+              251.5
+            ],
+            [
+              498.2,
+              235.7
+            ],
+            [
+              483.7,
+              236.6
+            ],
+            [
+              403.4,
+              269.1
+            ]
+          ],
+          "label": {
+            "zh-HK": "北道",
+            "zh-CN": "北道",
+            "en": "North route"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 509.5,
+            "y": 253.2
+          },
+          "labelPosEn": {
+            "x": 507.3,
+            "y": 256.4
+          }
+        },
+        {
+          "id": "south-route",
+          "from": [
+            617.9,
+            251.7
+          ],
+          "to": [
+            403.4,
+            269.1
+          ],
+          "controlPoint": [
+            448.2,
+            307.2
+          ],
+          "waypoints": [
+            [
+              617.9,
+              251.7
+            ],
+            [
+              544.8,
+              275.7
+            ],
+            [
+              448.2,
+              307.2
+            ],
+            [
+              403.4,
+              269.1
+            ]
+          ],
+          "label": {
+            "zh-HK": "南道",
+            "zh-CN": "南道",
+            "en": "South route"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 450.5,
+            "y": 361.3
+          },
+          "labelPosEn": {
+            "x": 447.9,
+            "y": 364.3
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "wulei"
+      ],
+      "relatedFigures": [
+        "zheng-ji",
+        "emperor-xuan-han"
+      ],
+      "relatedComics": [
+        "western-regions-protectorate"
+      ]
+    },
+    {
+      "id": "ban-chao-91",
+      "year": 73,
+      "yearLabel": {
+        "zh-HK": "公元 73–91 年",
+        "zh-CN": "公元 73–91 年",
+        "en": "73–91 CE"
+      },
+      "stepLabel": {
+        "zh-HK": "班超再通",
+        "zh-CN": "班超再通",
+        "en": "Ban Chao"
+      },
+      "balanceNote": {
+        "zh-HK": "班超由洛陽經敦煌、鄯善、于闐、疏勒到龜茲，91 年出任都護。",
+        "zh-CN": "班超由洛阳经敦煌、鄯善、于阗、疏勒到龟兹，91 年出任都护。",
+        "en": "Ban Chao travels from Luoyang through Dunhuang, Shanshan, Yutian and Shule to Qiuci, and becomes Protector-General in 91 CE."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "班超經營西域與復置都護",
+        "zh-CN": "班超经营西域与复置都护",
+        "en": "Ban Chao restores contact and the Protectorate"
+      },
+      "summary": {
+        "zh-HK": "公元 73 年，班超投筆從戎，由洛陽西行。他在鄯善夜襲匈奴使者，其後聯絡于闐、疏勒等地，聯合綠洲政權，削弱北匈奴的影響。公元 91 年，班超出任西域都護，移駐龜茲。",
+        "zh-CN": "公元 73 年，班超投笔从戎，由洛阳西行。他在鄯善夜袭匈奴使者，其后联络于阗、疏勒等地，联合绿洲政权，削弱北匈奴的影响。公元 91 年，班超出任西域都护，移驻龟兹。",
+        "en": "In 73 CE Ban Chao set aside clerical work and went west from Luoyang. At Shanshan he attacked the Xiongnu envoys, then secured Yutian and Shule and reduced Northern Xiongnu influence. In 91 CE he became Protector-General and moved his seat to Qiuci."
+      },
+      "keyTakeaway": {
+        "zh-HK": "班超兵力不多，靠聯合綠洲政權恢復東漢在西域的聯繫。",
+        "zh-CN": "班超兵力不多，靠联合绿洲政权恢复东汉在西域的联系。",
+        "en": "With few troops, Ban Chao restored Eastern Han contact by winning oasis allies."
+      },
+      "ownership": {
+        "guanzhong": "han",
+        "hexi": "han",
+        "tarim": "han",
+        "steppe": "xiongnu",
+        "central-asia": "central-asia",
+        "west-asia": "west-asia"
+      },
+      "arrows": [
+        {
+          "id": "ban-west",
+          "from": [
+            842.7,
+            289.1
+          ],
+          "to": [
+            483.7,
+            236.6
+          ],
+          "controlPoint": [
+            448.2,
+            307.2
+          ],
+          "waypoints": [
+            [
+              842.7,
+              289.1
+            ],
+            [
+              617.9,
+              251.7
+            ],
+            [
+              544.8,
+              275.7
+            ],
+            [
+              448.2,
+              307.2
+            ],
+            [
+              403.4,
+              269.1
+            ],
+            [
+              483.7,
+              236.6
+            ]
+          ],
+          "label": {
+            "zh-HK": "班超西行",
+            "zh-CN": "班超西行",
+            "en": "Ban Chao west"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 753.8,
+            "y": 323.2
+          },
+          "labelPosEn": {
+            "x": 759.4,
+            "y": 325.1
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "luoyang",
+        "dunhuang",
+        "shanshan",
+        "yutian",
+        "shule",
+        "qiuci"
+      ],
+      "relatedFigures": [
+        "ban-chao"
+      ],
+      "relatedComics": [
+        "banchao-western-regions"
+      ]
+    },
+    {
+      "id": "gan-ying-97",
+      "year": 97,
+      "yearLabel": {
+        "zh-HK": "公元 97 年",
+        "zh-CN": "公元 97 年",
+        "en": "97 CE"
+      },
+      "stepLabel": {
+        "zh-HK": "甘英西行",
+        "zh-CN": "甘英西行",
+        "en": "Gan Ying"
+      },
+      "balanceNote": {
+        "zh-HK": "班超派甘英經安息到條支，止於波斯灣一帶。",
+        "zh-CN": "班超派甘英经安息到条支，止于波斯湾一带。",
+        "en": "Ban Chao sends Gan Ying through Parthia to Tiaozhi on the Persian Gulf."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "班超遣甘英出使大秦",
+        "zh-CN": "班超遣甘英出使大秦",
+        "en": "Ban Chao sends Gan Ying towards Daqin"
+      },
+      "summary": {
+        "zh-HK": "公元 97 年，班超派甘英出使大秦。甘英經塔里木和安息到達條支，來到波斯灣一帶。他聽說航程漫長而折返，沒有到達大秦本土，卻帶回西亞更遠地方的見聞。",
+        "zh-CN": "公元 97 年，班超派甘英出使大秦。甘英经塔里木和安息到达条支，来到波斯湾一带。他听说航程漫长而折返，没有到达大秦本土，却带回西亚更远地方的见闻。",
+        "en": "In 97 CE Ban Chao sent Gan Ying towards Daqin. Gan Ying crossed the Tarim and Parthia to Tiaozhi on the Persian Gulf. He turned back after hearing how long the voyage could be, and did not enter the Roman heartland, yet his reports widened Han knowledge of western Asia."
+      },
+      "keyTakeaway": {
+        "zh-HK": "甘英走到當時漢使西行最遠的沿海一帶，大秦本土仍在更遠的西方。",
+        "zh-CN": "甘英走到当时汉使西行最远的沿海一带，大秦本土仍在更远的西方。",
+        "en": "Gan Ying reached the farthest coast then visited by a Han envoy. The Roman heartland still lay farther west."
+      },
+      "ownership": {
+        "guanzhong": "han",
+        "hexi": "han",
+        "tarim": "han",
+        "steppe": "xiongnu",
+        "central-asia": "central-asia",
+        "west-asia": "west-asia"
+      },
+      "arrows": [
+        {
+          "id": "gan-west",
+          "from": [
+            403.4,
+            269.1
+          ],
+          "to": [
+            38.2,
+            334.1
+          ],
+          "controlPoint": [
+            106.3,
+            272.8
+          ],
+          "waypoints": [
+            [
+              403.4,
+              269.1
+            ],
+            [
+              292.4,
+              299.2
+            ],
+            [
+              106.3,
+              272.8
+            ],
+            [
+              38.2,
+              334.1
+            ]
+          ],
+          "label": {
+            "zh-HK": "甘英西行",
+            "zh-CN": "甘英西行",
+            "en": "Gan Ying west"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 185.8,
+            "y": 328.1
+          },
+          "labelPosEn": {
+            "x": 182.7,
+            "y": 330.5
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "shule",
+        "parthia",
+        "tiaozhi"
+      ],
+      "relatedFigures": [
+        "ban-chao",
+        "gan-ying"
+      ],
+      "relatedComics": [
+        "banchao-western-regions"
+      ]
+    }
+  ]
+}
