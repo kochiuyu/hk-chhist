@@ -1,0 +1,623 @@
+{
+  "id": "s6-intellectuals-and-times",
+  "grade": "s6",
+  "topicId": "c7",
+  "alsoTopicIds": [
+    "c8",
+    "c9",
+    "c10",
+    "c11"
+  ],
+  "periodId": "s6-3",
+  "baseMapId": "eurasia-silk-road",
+  "showPasses": false,
+  "riverLabelOffsets": {
+    "huai-river": {
+      "dx": 12,
+      "dy": 16
+    }
+  },
+  "homeFactionId": "court",
+  "balanceMode": "network",
+  "balanceTitle": {
+    "zh-HK": "進言對象轉變",
+    "zh-CN": "进言对象转变",
+    "en": "Audience & power"
+  },
+  "title": {
+    "zh-HK": "五位知識分子：從向君主進言到面向公眾",
+    "zh-CN": "五位知识分子：从向君主进言到面向公众",
+    "en": "Five Intellectuals and Their Times"
+  },
+  "subtitle": {
+    "zh-HK": "春秋–民國｜孔子、司馬遷、王安石、何啟與梁啟超的處境與方法",
+    "zh-CN": "春秋–民国｜孔子、司马迁、王安石、何启与梁启超的处境与方法",
+    "en": "Spring & Autumn–Republic · Confucius, Sima Qian, Wang Anshi, Ho Kai & Liang Qichao"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，政區方塊與路線只標示相對位置與走向，並非精確界線或實際控制線。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，政区方块与路线只标示相对位置与走向，并非精确界线或实际控制线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Region zones and routes show relative positions and directions, not exact borders or control lines."
+  },
+  "openingLabel": {
+    "zh-HK": "春秋晚期",
+    "zh-CN": "春秋晚期",
+    "en": "Late Spring & Autumn"
+  },
+  "unifiedNote": {
+    "zh-HK": "從私學授徒、史書體例、變法財政到醫院議政與跨國報刊，知識分子擴大輿論影響卻仍須區分「傳播主張」與「實行權力」。",
+    "zh-CN": "从私学授徒、史书体例、变法财政到医院议政与跨国报刊，知识分子扩大舆论影响却仍须区分“传播主张”与“实行权力”。",
+    "en": "Expanding audiences—from princes to newspapers—never removed the gap between persuading readers and holding power to implement reforms."
+  },
+  "factions": [
+    {
+      "id": "court",
+      "name": {
+        "zh-HK": "古典／史官／變法",
+        "zh-CN": "古典／史官／变法",
+        "en": "Classics / court"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "hk-civic",
+      "name": {
+        "zh-HK": "香港專業公共生活",
+        "zh-CN": "香港专业公共生活",
+        "en": "HK public life"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "press",
+      "name": {
+        "zh-HK": "報刊與新史學",
+        "zh-CN": "报刊与新史学",
+        "en": "Press & reform"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "exile",
+      "name": {
+        "zh-HK": "海外出版網絡",
+        "zh-CN": "海外出版网络",
+        "en": "Exile print"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "north-core",
+      "faction": "court",
+      "annexedYear": null,
+      "d": "M535.1 179.3L674.6 162L691 249.7L540.7 268.5Z",
+      "label": {
+        "x": 565.7,
+        "y": 196.2
+      },
+      "note": {
+        "zh-HK": "孔子（曲阜）、司馬遷（長安）與王安石（開封）分別在禮崩之世、大一統帝國與宋代邊防財政壓力下面對君主與士人。",
+        "zh-CN": "孔子（曲阜）、司马迁（长安）与王安石（开封）分别在礼崩之世、大一统帝国与宋代边防财政压力下面对君主与士人。",
+        "en": "Qufu, Chang’an and Kaifeng framed Confucius, Sima Qian and Wang Anshi across distinct institutional constraints."
+      },
+      "name": {
+        "zh-HK": "中原與關中",
+        "zh-CN": "中原与关中",
+        "en": "Heartland"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "east-press",
+      "faction": "press",
+      "annexedYear": null,
+      "d": "M648 259.5L723.2 245.8L741.1 329.5L660.7 344.1Z",
+      "label": {
+        "x": 772.9,
+        "y": 327.3
+      },
+      "note": {
+        "zh-HK": "1896 年梁啟超在上海主持《時務報》，把變法議論透過報刊帶向朝廷以外的更廣讀者。",
+        "zh-CN": "1896 年梁启超在上海主持《时务报》，把变法议论透过报刊带向朝廷以外的更广读者。",
+        "en": "Liang Qichao’s Shiwu Bao (Shanghai, 1896) carried reform arguments beyond the court."
+      },
+      "name": {
+        "zh-HK": "上海",
+        "zh-CN": "上海",
+        "en": "Shanghai"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "hk-zone",
+      "faction": "hk-civic",
+      "annexedYear": null,
+      "d": "M610.7 367.9L696.8 355.5L705.7 405.9L616.3 418.7Z",
+      "label": {
+        "x": 600.9,
+        "y": 430.1
+      },
+      "note": {
+        "zh-HK": "何啟（1859–1914）兼通醫律，1887 年創辦雅麗氏利濟醫院與西醫書院，1890–1914 年任立法局非官守議員並著《新政真詮》。",
+        "zh-CN": "何启（1859–1914）兼通医律，1887 年创办雅丽氏利济医院与西医书院，1890–1914 年任立法局非官守议员并著《新政真诠》。",
+        "en": "Ho Kai combined medicine, law, hospital education (1887) and LegCo advocacy (1890–1914) in Hong Kong."
+      },
+      "name": {
+        "zh-HK": "香港",
+        "zh-CN": "香港",
+        "en": "Hong Kong"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "qufu",
+      "faction": "court",
+      "name": {
+        "zh-HK": "魯曲阜",
+        "zh-CN": "鲁曲阜",
+        "en": "Qufu"
+      },
+      "lon": 116.99,
+      "lat": 35.6,
+      "x": 662.5,
+      "y": 227.6,
+      "label": {
+        "dx": 16,
+        "dy": -10
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -10
+      },
+      "note": {
+        "zh-HK": "孔子以「正名」與「仁」重建秩序，開私學並按弟子習性施教。",
+        "zh-CN": "孔子以“正名”与“仁”重建秩序，开私学并按弟子习性施教。",
+        "en": "Confucius taught private disciples tailored to each learner’s character."
+      },
+      "territoryId": "north-core",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "changan",
+      "faction": "court",
+      "name": {
+        "zh-HK": "長安",
+        "zh-CN": "长安",
+        "en": "Chang’an"
+      },
+      "lon": 108.94,
+      "lat": 34.26,
+      "x": 587.8,
+      "y": 254.1,
+      "label": {
+        "dx": -16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "司馬遷承父命並於前 99 年李陵禍後忍辱完成一百三十篇《史記》。",
+        "zh-CN": "司马迁承父命并于前 99 年李陵祸后忍辱完成一百三十篇《史记》。",
+        "en": "Where Sima Qian completed the 130-chapter Shiji after 99 BCE."
+      },
+      "territoryId": "north-core",
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "kaifeng",
+      "faction": "court",
+      "name": {
+        "zh-HK": "開封",
+        "zh-CN": "开封",
+        "en": "Kaifeng"
+      },
+      "lon": 114.35,
+      "lat": 34.8,
+      "x": 638.9,
+      "y": 241.1,
+      "label": {
+        "dx": 16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "1069 年王安石推行青苗、免役等新法，引起黨爭與農戶現金壓力辯論。",
+        "zh-CN": "1069 年王安石推行青苗、免役等新法，引起党争与农户现金压力辩论。",
+        "en": "Wang Anshi launched the 1069 New Policies under Emperor Shenzong."
+      },
+      "territoryId": "north-core",
+      "phases": [
+        2
+      ]
+    },
+    {
+      "id": "hk",
+      "faction": "hk-civic",
+      "name": {
+        "zh-HK": "香港",
+        "zh-CN": "香港",
+        "en": "Hong Kong"
+      },
+      "lon": 114.17,
+      "lat": 22.32,
+      "x": 658.9,
+      "y": 392.2,
+      "label": {
+        "dx": 16,
+        "dy": -10
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -10
+      },
+      "note": {
+        "zh-HK": "何啟創醫院書院（孫中山 1892 首批畢業生）並出任委任議員。",
+        "zh-CN": "何启创医院书院（孙中山 1892 首批毕业生）并出任委任议员。",
+        "en": "Alice Hospital, College of Medicine (1887) and LegCo service."
+      },
+      "territoryId": "hk-zone",
+      "phases": [
+        3
+      ]
+    },
+    {
+      "id": "shanghai",
+      "faction": "press",
+      "name": {
+        "zh-HK": "上海",
+        "zh-CN": "上海",
+        "en": "Shanghai"
+      },
+      "lon": 121.47,
+      "lat": 31.23,
+      "x": 715.2,
+      "y": 272,
+      "label": {
+        "dx": 16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "1896 年梁啟超主筆《時務報》推廣維新論述。",
+        "zh-CN": "1896 年梁启超主笔《时务报》推广维新论述。",
+        "en": "Site of Shiwu Bao (1896)."
+      },
+      "territoryId": "east-press",
+      "phases": [
+        4
+      ]
+    },
+    {
+      "id": "yokohama",
+      "faction": "exile",
+      "name": {
+        "zh-HK": "橫濱",
+        "zh-CN": "横滨",
+        "en": "Yokohama"
+      },
+      "lon": 139.64,
+      "lat": 35.44,
+      "x": 872.6,
+      "y": 175,
+      "label": {
+        "dx": -16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "戊戌政變後梁啟超流亡辦《清議報》《新民叢報》，避開部分清廷監管。",
+        "zh-CN": "戊戌政变后梁启超流亡办《清议报》《新民丛报》，避开部分清廷监管。",
+        "en": "Exile base for Qingyi Bao and Xinmin Congbao."
+      },
+      "phases": [
+        4
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "confucius-qufu",
+      "year": -500,
+      "yearLabel": {
+        "zh-HK": "春秋晚期",
+        "zh-CN": "春秋晚期",
+        "en": "c. 500 BCE"
+      },
+      "stepLabel": {
+        "zh-HK": "孔子正名授徒",
+        "zh-CN": "孔子正名授徒",
+        "en": "Confucius"
+      },
+      "balanceNote": {
+        "zh-HK": "周遊列國的政治挫折與私學傳承的影響，須分開衡量。",
+        "zh-CN": "周游列国的政治挫折与私学传承的影响，须分开衡量。",
+        "en": "Separate short-term political rejection from lasting educational influence."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "孔子：正名、仁與因材施教",
+        "zh-CN": "孔子：正名、仁与因材施教",
+        "en": "Confucius: zhengming, ren and private teaching"
+      },
+      "summary": {
+        "zh-HK": "面對三桓專政與禮崩樂壞，孔子以周禮「正名」配以「仁」重建角色責任。他未能長期執政，卻藉私人授徒把學習擴展至世官之外，並按子路與冉有不同習性施教。",
+        "zh-CN": "面对三桓专政与礼崩乐坏，孔子以周礼“正名”配以“仁”重建角色责任。他未能长期执政，却藉私人授徒把学习扩展至世官之外，并按子路与冉有不同习性施教。",
+        "en": "Though sidelined by princes hungry for quick strength, Confucius opened learning beyond hereditary nobles and tailored answers to each student’s temperament."
+      },
+      "keyTakeaway": {
+        "zh-HK": "政治受挫不等於歷史影響微弱；讀《論語》須分清原時代與後世儒學。",
+        "zh-CN": "政治受挫不等于历史影响微弱；读《论语》须分清原时代与后世儒学。",
+        "en": "Distinguish Confucius’s own context from later state Confucianism."
+      },
+      "ownership": {
+        "north-core": "court",
+        "east-press": "court",
+        "hk-zone": "court"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "qufu"
+      ],
+      "relatedFigures": [
+        "confucius",
+        "duke-huan-qi",
+        "mencius"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "sima-qian-shiji",
+      "year": -99,
+      "yearLabel": {
+        "zh-HK": "前 99 年前後",
+        "zh-CN": "前 99 年前后",
+        "en": "c. 99 BCE"
+      },
+      "stepLabel": {
+        "zh-HK": "司馬遷史記",
+        "zh-CN": "司马迁史记",
+        "en": "Sima Qian"
+      },
+      "balanceNote": {
+        "zh-HK": "《史記》體例與互見法本身就是對歷史人物與社會角色的判斷。",
+        "zh-CN": "《史记》体例与互见法本身就是对历史人物与社会角色的判断。",
+        "en": "Shiji’s chapter placements and cross-referencing express historical judgement."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "司馬遷：李陵之禍、五體例與互見法",
+        "zh-CN": "司马迁：李陵之祸、五体例与互见法",
+        "en": "Sima Qian: Li Ling, five formats and hujianfa"
+      },
+      "summary": {
+        "zh-HK": "前 99 年司馬遷因替李陵辯解受宮刑，在父命與既有草稿基礎上完成一百三十篇《史記》。他列項羽於本紀、陳涉於世家並立《貨殖列傳》，亦以互見法分散記述同一事件。",
+        "zh-CN": "前 99 年司马迁因替李陵辩解受宫刑，在父命与既有草稿基础上完成一百三十篇《史记》。他列项羽于本纪、陈涉于世家并立《货殖列传》，亦以互见法分散记录同一事件。",
+        "en": "After his 99 BCE punishment, Sima Qian completed 130 chapters placing Xiang Yu in Imperial Annals and merchants in biographies—cross-referencing events across chapters."
+      },
+      "keyTakeaway": {
+        "zh-HK": "史書結構並非中性清單：把誰寫進哪一類、分篇合讀皆蘊含史家評價。",
+        "zh-CN": "史书结构并非中性清单：把谁写进哪一类、分篇合读皆蕴含史家评价。",
+        "en": "Read paired chapters together because classification itself judges significance."
+      },
+      "ownership": {
+        "north-core": "court",
+        "east-press": "court",
+        "hk-zone": "court"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "changan"
+      ],
+      "relatedFigures": [
+        "sima-qian",
+        "xiang-yu",
+        "liu-bang",
+        "emperor-wu"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "wang-anshi-1069",
+      "year": 1069,
+      "yearLabel": {
+        "zh-HK": "1069 年起",
+        "zh-CN": "1069 年起",
+        "en": "1069+"
+      },
+      "stepLabel": {
+        "zh-HK": "王安石新法",
+        "zh-CN": "王安石新法",
+        "en": "Wang Anshi"
+      },
+      "balanceNote": {
+        "zh-HK": "青苗與免役原欲理財減負，惟執行誘因與缺現金農戶令效果因戶而異。",
+        "zh-CN": "青苗与免役原欲理财减负，惟执行诱因与缺现金农户令效果因户而异。",
+        "en": "Cash-based service taxes affected wealthy and cash-poor households differently."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "王安石熙豐變法：財政理想與執行張力",
+        "zh-CN": "王安石熙丰变法：财政理想与执行张力",
+        "en": "Wang Anshi’s New Policies: design vs. execution"
+      },
+      "summary": {
+        "zh-HK": "北宋面臨遼夏邊防與龐大軍政開支。王安石 1069 年起推青苗、免役、方田均稅、市易與保甲，並改科舉重經義。惟免役錢令缺現金農戶承壓，若官員以放貸數目爭升遷亦變相強迫負債。",
+        "zh-CN": "北宋面临辽夏边防与庞大军政开支。王安石 1069 年起推青苗、免役、方田均税、市易与保甲，并改科举重经义。惟免役钱令缺现金农户承压，若官员以放贷数目争升迁亦变相强迫负债。",
+        "en": "Facing defense deficits, Wang pushed Green Sprouts loans and cash service commutation—yet officials chasing quotas and peasant cash shortages reshaped real outcomes."
+      },
+      "keyTakeaway": {
+        "zh-HK": "評估變法須兼看「政策本意」「執行誘因」與「不同階層負擔」。",
+        "zh-CN": "评估变法须兼看“政策本意”“执行诱因”与“不同阶层负担”。",
+        "en": "Never assume a single policy saved or burdened every household equally."
+      },
+      "ownership": {
+        "north-core": "court",
+        "east-press": "court",
+        "hk-zone": "court"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "kaifeng"
+      ],
+      "relatedFigures": [
+        "fan-zhongyan",
+        "wang-anshi",
+        "sima-guang"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "ho-kai-hk",
+      "year": 1887,
+      "yearLabel": {
+        "zh-HK": "1887–1914 年",
+        "zh-CN": "1887–1914 年",
+        "en": "1887–1914"
+      },
+      "stepLabel": {
+        "zh-HK": "何啟與香港",
+        "zh-CN": "何启与香港",
+        "en": "Ho Kai (HK)"
+      },
+      "balanceNote": {
+        "zh-HK": "受訓練、取證書與獲准執業是三件事；委任議員有渠道卻無普選授權。",
+        "zh-CN": "受训练、取证书与获准执业是三件事；委任议员有渠道却无普选授权。",
+        "en": "Training, credentials and licensing differed; appointment gave access without votes."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "何啟：雅麗氏醫院、西醫書院與議政著述",
+        "zh-CN": "何启：雅丽氏医院、西医书院与议政著述",
+        "en": "Ho Kai: Hong Kong medicine, law and public life"
+      },
+      "summary": {
+        "zh-HK": "何啟留英習醫與法律後返港，1887 年創雅麗氏利濟醫院及香港華人西醫書院（孫中山 1892 首批畢業生），1890–1914 年任立法局非官守議員並合著《新政真詮》倡導改革。",
+        "zh-CN": "何启留英习医与法律后返港，1887 年创雅丽氏利济医院及香港华人西医书院（孙中山 1892 首批毕业生），1890–1914 年任立法局非官守议员并合著《新政真诠》倡导改革。",
+        "en": "Bridging English law, medicine and colonial administration, Ho Kai founded a teaching hospital (1887) and advocated reforms inside LegCo and print."
+      },
+      "keyTakeaway": {
+        "zh-HK": "專業教育與殖民地議政提供新公共空間，但也受家庭資源與委任體制所限。",
+        "zh-CN": "专业教育与殖民地议政提供新公共空间，但也受家庭资源与委任体制所限。",
+        "en": "Track graduates’ careers and institutional limits—not founding ceremonies alone."
+      },
+      "ownership": {
+        "north-core": "court",
+        "east-press": "press",
+        "hk-zone": "hk-civic"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "hk"
+      ],
+      "relatedFigures": [
+        "zhang-zhidong",
+        "sun-yat-sen"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "liang-qichao-press",
+      "year": 1902,
+      "yearLabel": {
+        "zh-HK": "1896–1929 年",
+        "zh-CN": "1896–1929 年",
+        "en": "1896–1929"
+      },
+      "stepLabel": {
+        "zh-HK": "梁啟超報刊史學",
+        "zh-CN": "梁启超报刊史学",
+        "en": "Liang Qichao"
+      },
+      "balanceNote": {
+        "zh-HK": "橫濱出版避開部分清廷監管，但擴大輿論影響不等於取得政策執行權。",
+        "zh-CN": "横滨出版避开部分清廷监管，但扩大舆论影响不等于取得政策执行权。",
+        "en": "Exile print widened reach, yet decrees and funds still controlled implementation."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "梁啟超：《時務報》、流亡報刊與《新史學》",
+        "zh-CN": "梁启超：《时务报》、流亡报刊与《新史学》",
+        "en": "Liang Qichao: Shiwu Bao, Yokohama press and New History"
+      },
+      "summary": {
+        "zh-HK": "梁啟超 1896 年在上海主筆《時務報》；戊戌政變後流亡橫濱辦《清議報》《新民叢報》，跨國出版介紹國民與憲政。民國後任司法總長並反對稱帝，亦以《新史學》倡寫國民社會史。",
+        "zh-CN": "梁启超 1896 年在上海主笔《时务报》；戊戌政变后流亡横滨办《清议报》《新民丛报》，跨国出版介绍国民与宪政。民国后任司法总长并反对称帝，亦以《新史学》倡写国民社会史。",
+        "en": "From Shanghai’s Shiwu Bao to Yokohama exile journals, Liang bypassed Qing censors and pioneered New History centered on citizens rather than dynastic genealogies."
+      },
+      "keyTakeaway": {
+        "zh-HK": "辦報地點改變監管風險與傳播網絡，但制度改革仍仰賴執政權力配合。",
+        "zh-CN": "办报地点改变监管风险与传播网络，但制度改革仍仰赖执政权力配合。",
+        "en": "Public persuasion and executive authority remain two distinct thresholds."
+      },
+      "ownership": {
+        "north-core": "court",
+        "east-press": "press",
+        "hk-zone": "hk-civic"
+      },
+      "arrows": [
+        {
+          "id": "yk-sh-1902",
+          "from": [
+            872.6,
+            175
+          ],
+          "to": [
+            715.2,
+            272
+          ],
+          "controlPoint": [
+            803.3,
+            238.8
+          ],
+          "label": {
+            "zh-HK": "跨國報刊流通",
+            "zh-CN": "跨国报刊流通",
+            "en": "Exile print"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 800,
+            "y": 204
+          },
+          "labelPosEn": {
+            "x": 800,
+            "y": 204
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "shanghai",
+        "yokohama"
+      ],
+      "relatedFigures": [
+        "kang-youwei",
+        "liang-qichao",
+        "cai-e"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

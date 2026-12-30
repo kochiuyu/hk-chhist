@@ -62,6 +62,12 @@ import s4SongToQingAutocracyEmpire from '../data/s4/diagrams/s4-song-to-qing-aut
 import s5LateQingSovereigntyReform from '../data/s5/diagrams/s5-late-qing-sovereignty-reform.json';
 import s5RepublicCoalitionsLegitimacy from '../data/s5/diagrams/s5-republic-coalitions-legitimacy.json';
 import s5PrcProductionOpeningDiplomacy from '../data/s5/diagrams/s5-prc-production-opening-diplomacy.json';
+import s620cCultureDebates from '../data/s6/diagrams/s6-20c-culture-debates.json';
+import s6ThreeBasinsResources from '../data/s6/diagrams/s6-three-basins-resources.json';
+import s6FiveIntellectualsPaths from '../data/s6/diagrams/s6-five-intellectuals-paths.json';
+import s6LandArmyExamEvolution from '../data/s6/diagrams/s6-land-army-exam-evolution.json';
+import s6FourReligionsAdaptation from '../data/s6/diagrams/s6-four-religions-adaptation.json';
+import s6WomensStatusMetrics from '../data/s6/diagrams/s6-womens-status-metrics.json';
 import type {
   DiagramAnchor,
   DiagramEdge,
@@ -135,6 +141,12 @@ export const institutionalDiagrams: InstitutionalDiagramData[] = [
   s5LateQingSovereigntyReform as unknown as InstitutionalDiagramData,
   s5RepublicCoalitionsLegitimacy as unknown as InstitutionalDiagramData,
   s5PrcProductionOpeningDiplomacy as unknown as InstitutionalDiagramData,
+  s620cCultureDebates as unknown as InstitutionalDiagramData,
+  s6ThreeBasinsResources as unknown as InstitutionalDiagramData,
+  s6FiveIntellectualsPaths as unknown as InstitutionalDiagramData,
+  s6LandArmyExamEvolution as unknown as InstitutionalDiagramData,
+  s6FourReligionsAdaptation as unknown as InstitutionalDiagramData,
+  s6WomensStatusMetrics as unknown as InstitutionalDiagramData,
 ];
 
 export const diagramsById = new Map(institutionalDiagrams.map((item) => [item.id, item]));

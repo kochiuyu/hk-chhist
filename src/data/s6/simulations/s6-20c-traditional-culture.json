@@ -1,0 +1,733 @@
+{
+  "id": "s6-20c-traditional-culture",
+  "grade": "s6",
+  "topicId": "c1",
+  "alsoTopicIds": [
+    "c2",
+    "c3"
+  ],
+  "periodId": "s6-1",
+  "baseMapId": "eurasia-silk-road",
+  "showPasses": false,
+  "homeFactionId": "new-culture",
+  "balanceMode": "network",
+  "balanceTitle": {
+    "zh-HK": "文化網絡",
+    "zh-CN": "文化网络",
+    "en": "Cultural network"
+  },
+  "title": {
+    "zh-HK": "二十世紀中國傳統文化的論爭與轉化",
+    "zh-CN": "二十世纪中国传统文化的论争与转化",
+    "en": "Traditional Culture in Twentieth-Century China"
+  },
+  "subtitle": {
+    "zh-HK": "1905–1980s｜《國粹學報》、《新青年》、整理國故、新亞書院與文化熱",
+    "zh-CN": "1905–1980s｜《国粹学报》、《新青年》、整理国故、新亚书院与文化热",
+    "en": "1905–1980s · Guocui, New Youth, vernacular scholarship, New Asia College & Cultural Fever"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，政區方塊與路線只標示相對位置與走向，並非精確界線或實際控制線。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，政区方块与路线只标示相对位置与走向，并非精确界线或实际控制线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Region zones and routes show relative positions and directions, not exact borders or control lines."
+  },
+  "openingLabel": {
+    "zh-HK": "1905–1915 年",
+    "zh-CN": "1905–1915 年",
+    "en": "1905–1915"
+  },
+  "unifiedNote": {
+    "zh-HK": "二十世紀對傳統的批判、考證、破壞與重釋往往並行存在；改變刊物、語體與教學空間本身就是傳承方式的轉換。",
+    "zh-CN": "二十世纪对传统的批判、考证、破坏与重释往往并行存在；改变刊物、语体与教学空间本身就是传承方式的转换。",
+    "en": "Critique, textual study, rupture and reinterpretation coexisted throughout the century—new media and campuses reshaped how tradition lived."
+  },
+  "factions": [
+    {
+      "id": "new-culture",
+      "name": {
+        "zh-HK": "新文化／白話",
+        "zh-CN": "新文化／白话",
+        "en": "New Culture"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "guocui",
+      "name": {
+        "zh-HK": "國粹／整理",
+        "zh-CN": "国粹／整理",
+        "en": "Preservation"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "revolution",
+      "name": {
+        "zh-HK": "革命／破四舊",
+        "zh-CN": "革命／破四旧",
+        "en": "Class critique"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "overseas",
+      "name": {
+        "zh-HK": "港台／新儒家",
+        "zh-CN": "港台／新儒家",
+        "en": "New Confucian"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "north-peking",
+      "faction": "new-culture",
+      "annexedYear": null,
+      "d": "M534.3 167.5L672.4 150.3L691 249.7L540.7 268.5Z",
+      "label": {
+        "x": 565.7,
+        "y": 196.2
+      },
+      "note": {
+        "zh-HK": "北京大學吸引多元學者，1919 年山東爭議引發五四示威；八十年代內地恢復古籍整理並興起「文化熱」。",
+        "zh-CN": "北京大学吸引多元学者，1919 年山东争议引发五四示威；八十年代内地恢复古籍整理并兴起“文化热”。",
+        "en": "Peking University brought rival scholars together; in the 1980s, classics editing resumed alongside the Cultural Fever."
+      },
+      "name": {
+        "zh-HK": "北京",
+        "zh-CN": "北京",
+        "en": "Beijing"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "east-shanghai",
+      "faction": "guocui",
+      "annexedYear": null,
+      "d": "M648 259.5L723.2 245.8L741.1 329.5L660.7 344.1Z",
+      "label": {
+        "x": 772.9,
+        "y": 327.3
+      },
+      "note": {
+        "zh-HK": "上海先後創刊《國粹學報》（1905）與《青年雜誌》（1915），報刊與白話出版擴大讀者群。",
+        "zh-CN": "上海先后创刊《国粹学报》（1905）与《青年杂志》（1915），报刊与白话出版扩大读者群。",
+        "en": "Shanghai launched Guocui Xuebao (1905) and Youth Magazine (1915), expanding print debates."
+      },
+      "name": {
+        "zh-HK": "上海",
+        "zh-CN": "上海",
+        "en": "Shanghai"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "south-hk",
+      "faction": "overseas",
+      "annexedYear": null,
+      "d": "M610.7 367.9L696.8 355.5L705.7 405.9L616.3 418.7Z",
+      "label": {
+        "x": 600.9,
+        "y": 430.1
+      },
+      "note": {
+        "zh-HK": "1949 年創辦香港新亞書院，1958 年唐君毅、牟宗三、徐復觀、張君勱聯名發表文化宣言，推動現代新儒家。",
+        "zh-CN": "1949 年创办香港新亚书院，1958 年唐君毅、牟宗三、徐复观、张君劢联名发表文化宣言，推动现代新儒家。",
+        "en": "New Asia College (Hong Kong, 1949) and the 1958 Manifesto anchored overseas New Confucianism."
+      },
+      "name": {
+        "zh-HK": "香港",
+        "zh-CN": "香港",
+        "en": "Hong Kong"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "taiwan-link",
+      "faction": "overseas",
+      "annexedYear": null,
+      "d": "M709 345.9L750.4 337.5L759.8 380.3L717.1 389Z",
+      "label": {
+        "x": 772,
+        "y": 400
+      },
+      "note": {
+        "zh-HK": "戰後台灣校園、出版界與海外講學與香港構成跨地域人文傳承網絡。",
+        "zh-CN": "战后台湾校园、出版界与海外讲学与香港构成跨地域人文传承网络。",
+        "en": "Postwar campuses and publishers linked Taiwan and Hong Kong in a transnational network."
+      },
+      "name": {
+        "zh-HK": "台灣",
+        "zh-CN": "台湾",
+        "en": "Taiwan"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "beijing",
+      "faction": "new-culture",
+      "name": {
+        "zh-HK": "北京",
+        "zh-CN": "北京",
+        "en": "Beijing"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 648.6,
+      "y": 177.4,
+      "label": {
+        "dx": 14,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "北大、1919 年五四示威、古史辨與八十年代文化熱中心。",
+        "zh-CN": "北大、1919 年五四示威、古史辨与八十年代文化热中心。",
+        "en": "Peking University, May Fourth (1919) and 1980s Cultural Fever."
+      },
+      "territoryId": "north-peking",
+      "phases": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "shanghai",
+      "faction": "guocui",
+      "name": {
+        "zh-HK": "上海",
+        "zh-CN": "上海",
+        "en": "Shanghai"
+      },
+      "lon": 121.47,
+      "lat": 31.23,
+      "x": 715.2,
+      "y": 272,
+      "label": {
+        "dx": 16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "1905《國粹學報》與 1915《青年雜誌》（翌年易名《新青年》）創刊地。",
+        "zh-CN": "1905《国粹学报》与 1915《青年杂志》（翌年易名《新青年》）创刊地。",
+        "en": "Birthplace of Guocui Xuebao (1905) and New Youth (1915–16)."
+      },
+      "territoryId": "east-shanghai",
+      "phases": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "hk",
+      "faction": "overseas",
+      "name": {
+        "zh-HK": "香港新亞",
+        "zh-CN": "香港新亚",
+        "en": "HK New Asia"
+      },
+      "lon": 114.17,
+      "lat": 22.32,
+      "x": 658.9,
+      "y": 392.2,
+      "label": {
+        "dx": 14,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "1949 年新亞書院與 1958 年宣言延續儒家心性與現代對話。",
+        "zh-CN": "1949 年新亚书院与 1958 年宣言延续儒家心性与现代对话。",
+        "en": "New Asia College (1949) and 1958 Manifesto."
+      },
+      "territoryId": "south-hk",
+      "phases": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "taipei",
+      "faction": "overseas",
+      "name": {
+        "zh-HK": "台北",
+        "zh-CN": "台北",
+        "en": "Taipei"
+      },
+      "lon": 121.56,
+      "lat": 25.03,
+      "x": 731.2,
+      "y": 346.1,
+      "label": {
+        "dx": 16,
+        "dy": 10
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": 10
+      },
+      "note": {
+        "zh-HK": "跨地域出版、講學與新儒家討論據點。",
+        "zh-CN": "跨地域出版、讲学与新儒家讨论据点。",
+        "en": "Postwar publishing and lecture hub."
+      },
+      "territoryId": "taiwan-link",
+      "phases": [
+        3
+      ]
+    },
+    {
+      "id": "tokyo",
+      "faction": "guocui",
+      "name": {
+        "zh-HK": "東京",
+        "zh-CN": "东京",
+        "en": "Tokyo"
+      },
+      "lon": 139.69,
+      "lat": 35.69,
+      "x": 872,
+      "y": 172,
+      "label": {
+        "dx": -16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "清末留日學生接觸民族主義、進化論與近代學術分科之地。",
+        "zh-CN": "清末留日学生接触民族主义、进化论与近代学术分科之地。",
+        "en": "Where late Qing students encountered nationalism and modern disciplines."
+      },
+      "phases": [
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "guocui-and-new-youth",
+      "year": 1915,
+      "yearLabel": {
+        "zh-HK": "1905–1915 年",
+        "zh-CN": "1905–1915 年",
+        "en": "1905–1915"
+      },
+      "stepLabel": {
+        "zh-HK": "國粹與新青年",
+        "zh-CN": "国粹与新青年",
+        "en": "1905–1915"
+      },
+      "balanceNote": {
+        "zh-HK": "用新式期刊保存古學與用白話批判禮教，都在改變知識傳播方式。",
+        "zh-CN": "用新式期刊保存古学与用白话批判礼教，都在改变知识传播方式。",
+        "en": "Both preservation journals and New Youth used modern print to remake tradition."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "留日學術、《國粹學報》與《青年雜誌》",
+        "zh-CN": "留日学术、《国粹学报》与《青年杂志》",
+        "en": "Guocui Xuebao (1905) and Youth Magazine (1915)"
+      },
+      "summary": {
+        "zh-HK": "清末留日學生將近代學術分科與民族主義帶回上海，1905 年創辦《國粹學報》保存古學。1915 年陳獨秀創辦《青年雜誌》（翌年易名《新青年》），從政治制度追問到家庭名分與教育。",
+        "zh-CN": "清末留日学生将近代学术分科与民族主义带回上海，1905 年创办《国粹学报》保存古学。1915 年陈独秀创办《青年杂志》（翌年易名《新青年》），从政治制度追问到家庭名分与教育。",
+        "en": "Returning students launched Guocui Xuebao (1905) in Shanghai; Chen Duxiu founded Youth Magazine (1915) linking politics, family norms and education."
+      },
+      "keyTakeaway": {
+        "zh-HK": "用新式期刊保存古籍本身已改變傳承形式；愛國與反傳統亦非完全等同。",
+        "zh-CN": "用新式期刊保存古籍本身已改变传承形式；爱国与反传统亦非完全等同。",
+        "en": "Using modern periodicals already transformed how classical learning circulated."
+      },
+      "ownership": {
+        "north-peking": "guocui",
+        "east-shanghai": "new-culture",
+        "south-hk": "guocui",
+        "taiwan-link": "guocui"
+      },
+      "arrows": [
+        {
+          "id": "tk-sh-1905",
+          "from": [
+            872,
+            172
+          ],
+          "to": [
+            715.2,
+            272
+          ],
+          "controlPoint": [
+            803.3,
+            237.2
+          ],
+          "label": {
+            "zh-HK": "留學與期刊",
+            "zh-CN": "留学与期刊",
+            "en": "Print & ideas"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 800,
+            "y": 204
+          },
+          "labelPosEn": {
+            "x": 800,
+            "y": 204
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "tokyo",
+        "shanghai"
+      ],
+      "relatedFigures": [
+        "liang-qichao",
+        "chen-duxiu"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "two-may-fourths-vernacular",
+      "year": 1919,
+      "yearLabel": {
+        "zh-HK": "1915–1923 年",
+        "zh-CN": "1915–1923 年",
+        "en": "1915–1923"
+      },
+      "stepLabel": {
+        "zh-HK": "白話與整理國故",
+        "zh-CN": "白话与整理国故",
+        "en": "May 4 & Vernacular"
+      },
+      "balanceNote": {
+        "zh-HK": "分開狹義五四（1919 外交抗議）與廣義新文化（1915 起思想語體論爭）。",
+        "zh-CN": "分开狭义五四（1919 外交抗议）与广义新文化（1915 起思想语体论争）。",
+        "en": "Separate 1919 diplomacy protests from the broader 1915+ cultural debate."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "兩個「五四」、白話文與《紅樓夢》版本考證",
+        "zh-CN": "两个“五四”、白话文与《红楼梦》版本考证",
+        "en": "Two May Fourths, vernacular prose and textual criticism"
+      },
+      "summary": {
+        "zh-HK": "《新青年》北遷北大後與學生刊物擴大公共爭論。胡適提倡白話寫作，將古典小說納入文學史並考證《紅樓夢》版本；顧頡剛追問古史層累形成，梁漱溟則探索儒學的現代資源。",
+        "zh-CN": "《新青年》北迁北大后与学生刊物扩大公共争论。胡适提倡白话写作，将古典小说纳入文学史并考证《红楼梦》版本；顾颉刚追问古史层累形成，梁漱溟则探索儒学的现代资源。",
+        "en": "At Peking University, Hu Shi backed vernacular writing and textual studies of Dream of the Red Chamber, while others pursued ancient-history criticism or Confucian renewal."
+      },
+      "keyTakeaway": {
+        "zh-HK": "白話普及不等於傳統中斷：重寫舊題材與版本考證反而擴大讀者接觸面。",
+        "zh-CN": "白话普及不等于传统中断：重写旧题材与版本考证反而扩大读者接触面。",
+        "en": "Vernacular prose reshaped access to—rather than simply erased—older texts."
+      },
+      "ownership": {
+        "north-peking": "new-culture",
+        "east-shanghai": "new-culture",
+        "south-hk": "guocui",
+        "taiwan-link": "guocui"
+      },
+      "arrows": [
+        {
+          "id": "sh-bj-1917",
+          "from": [
+            715.2,
+            272
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            696.6,
+            214.3
+          ],
+          "label": {
+            "zh-HK": "新青年北遷",
+            "zh-CN": "新青年北迁",
+            "en": "New Youth north"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 742,
+            "y": 214
+          },
+          "labelPosEn": {
+            "x": 742,
+            "y": 214
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "shanghai",
+        "beijing"
+      ],
+      "relatedFigures": [
+        "hu-shi",
+        "chen-duxiu",
+        "cai-yuanpei"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "class-analysis-four-olds",
+      "year": 1966,
+      "yearLabel": {
+        "zh-HK": "1949–1976 年",
+        "zh-CN": "1949–1976 年",
+        "en": "1949–1976"
+      },
+      "stepLabel": {
+        "zh-HK": "革命與破四舊",
+        "zh-CN": "革命与破四旧",
+        "en": "1949–1976"
+      },
+      "balanceNote": {
+        "zh-HK": "分清婚姻／土改改變社會基礎，以及文革「破四舊」的強制破壞。",
+        "zh-CN": "分清婚姻／土改改变社会基础，以及文革“破四旧”的强制破坏。",
+        "en": "Distinguish structural social reforms from coercive destruction of heritage."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "階級分析、社會改造與「破四舊」",
+        "zh-CN": "阶级分析、社会改造与“破四旧”",
+        "en": "Class analysis, social reform and Four Olds"
+      },
+      "summary": {
+        "zh-HK": "1949 年後土地改革、婚姻法與教育重組動搖宗族經濟基礎。1966 年文革「破四舊」更把舊物、宗教場所與師長列為攻擊對象，與五四時期的學術辯論與版本考證性質截然不同。",
+        "zh-CN": "1949 年后土地改革、婚姻法与教育重组动摇宗族经济基础。1966 年文革“破四旧”更把旧物、宗教场所与师长列为攻击对象，与五四时期的学术辩论与版本考证性质截然不同。",
+        "en": "Post-1949 land and marriage reforms eroded lineage bases; during the Cultural Revolution, attacking the “Four Olds” replaced scholarly debate with coercive destruction."
+      },
+      "keyTakeaway": {
+        "zh-HK": "區分「學術批判」與「強制破壞」，是評估二十世紀傳統命運的關鍵。",
+        "zh-CN": "区分“学术批判”与“强制破坏”，是评估二十世纪传统命运的关键。",
+        "en": "Keep intellectual critique distinct from physical coercion and destruction."
+      },
+      "ownership": {
+        "north-peking": "revolution",
+        "east-shanghai": "revolution",
+        "south-hk": "overseas",
+        "taiwan-link": "overseas"
+      },
+      "arrows": [
+        {
+          "id": "bj-sh-1966",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            715.2,
+            272
+          ],
+          "controlPoint": [
+            667.2,
+            235.1
+          ],
+          "label": {
+            "zh-HK": "破四舊衝擊",
+            "zh-CN": "破四旧冲击",
+            "en": "Four Olds"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 742,
+            "y": 214
+          },
+          "labelPosEn": {
+            "x": 742,
+            "y": 214
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "shanghai"
+      ],
+      "relatedFigures": [
+        "mao-zedong-prc"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "hk-new-asia-1958",
+      "year": 1958,
+      "yearLabel": {
+        "zh-HK": "1949–1958 年",
+        "zh-CN": "1949–1958 年",
+        "en": "1949–1958"
+      },
+      "stepLabel": {
+        "zh-HK": "新亞與宣言",
+        "zh-CN": "新亚与宣言",
+        "en": "1958 Manifesto"
+      },
+      "balanceNote": {
+        "zh-HK": "香港新亞書院、港台出版與海外講學保存人文研究並回應民主科學。",
+        "zh-CN": "香港新亚书院、港台出版与海外讲学保存人文研究并回应民主科学。",
+        "en": "New Asia College and the 1958 Manifesto reinterpreted Confucianism for modernity."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "香港新亞書院與 1958 年文化宣言",
+        "zh-CN": "香港新亚书院与 1958 年文化宣言",
+        "en": "HK New Asia College and the 1958 Manifesto"
+      },
+      "summary": {
+        "zh-HK": "1949 年南來學者在香港創辦新亞書院延續人文教育。1958 年唐君毅、牟宗三、徐復觀、張君勱聯名發表〈為中國文化敬告世界人士宣言〉，向海外學界闡釋儒家心性並回應民主科學挑戰。",
+        "zh-CN": "1949 年南来学者在香港创办新亚书院延续人文教育。1958 年唐君毅、牟宗三、徐复观、张君劢联名发表〈为中国文化敬告世界人士宣言〉，向海外学界阐释儒家心性并回应民主科学挑战。",
+        "en": "Scholars founded New Asia College in Hong Kong (1949); in 1958 four New Confucians addressed global readers, placing Confucian ethics beside democracy and science."
+      },
+      "keyTakeaway": {
+        "zh-HK": "1958 年宣言面向海外學界重釋心性，說明傳統可藉跨地域對話延續。",
+        "zh-CN": "1958 年宣言面向海外学界重释心性，说明传统可藉跨地域对话延续。",
+        "en": "Reinterpretation across diaspora campuses kept Confucian debate alive."
+      },
+      "ownership": {
+        "north-peking": "revolution",
+        "east-shanghai": "revolution",
+        "south-hk": "overseas",
+        "taiwan-link": "overseas"
+      },
+      "arrows": [
+        {
+          "id": "hk-tw-1958",
+          "from": [
+            658.9,
+            392.2
+          ],
+          "to": [
+            731.2,
+            346.1
+          ],
+          "controlPoint": [
+            704.7,
+            384.3
+          ],
+          "label": {
+            "zh-HK": "新儒家網絡",
+            "zh-CN": "新儒家网络",
+            "en": "Academic ties"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 702,
+            "y": 422
+          },
+          "labelPosEn": {
+            "x": 702,
+            "y": 422
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "hk",
+        "taipei"
+      ],
+      "relatedFigures": [
+        "liang-qichao"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "1980s-cultural-fever",
+      "year": 1985,
+      "yearLabel": {
+        "zh-HK": "1980 年代",
+        "zh-CN": "1980 年代",
+        "en": "1980s"
+      },
+      "stepLabel": {
+        "zh-HK": "文化熱與回流",
+        "zh-CN": "文化热与回流",
+        "en": "1980s debates"
+      },
+      "balanceNote": {
+        "zh-HK": "古籍整理、西方譯介與現代新儒家同時並存，帶出文物保存誰作主的問題。",
+        "zh-CN": "古籍整理、西方译介与现代新儒家同时并存，带出文物保存谁作主的问题。",
+        "en": "Multiple frameworks returned in the 1980s alongside debates over heritage choices."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "八十年代古籍整理與「文化熱」多元對話",
+        "zh-CN": "八十年代古籍整理与“文化热”多元对话",
+        "en": "1980s classics editing and Cultural Fever"
+      },
+      "summary": {
+        "zh-HK": "改革開放後內地恢復古籍整理，翻譯西方著作與討論現代化的「文化熱」同步興起。馬克思主義、現代新儒家與西方學說並存競爭，文物保護亦引發「誰決定保存甚麼」的公共反思。",
+        "zh-CN": "改革开放后内地恢复古籍整理，翻译西方著作与讨论现代化的“文化热”同步兴起。马克思主义、现代新儒家与西方学说并存竞争，文物保护亦引发“谁决定保存什么”的公共反思。",
+        "en": "During the 1980s, classics editing, Western translations and New Confucian exchanges resumed simultaneously—raising fresh questions over who decides what heritage to preserve."
+      },
+      "keyTakeaway": {
+        "zh-HK": "文化延續並非單向復興或斷裂，而是多元價值在當代重新協商。",
+        "zh-CN": "文化延续并非单向复兴或断裂，而是多元价值在当代重新协商。",
+        "en": "Cultural continuity emerges through competing reinterpretations."
+      },
+      "ownership": {
+        "north-peking": "new-culture",
+        "east-shanghai": "guocui",
+        "south-hk": "overseas",
+        "taiwan-link": "overseas"
+      },
+      "arrows": [
+        {
+          "id": "hk-bj-1985",
+          "from": [
+            658.9,
+            392.2
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            635.8,
+            285.7
+          ],
+          "label": {
+            "zh-HK": "文化交流",
+            "zh-CN": "文化交流",
+            "en": "Dialogue"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 540,
+            "y": 356
+          },
+          "labelPosEn": {
+            "x": 522,
+            "y": 378
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "hk"
+      ],
+      "relatedFigures": [
+        "deng-xiaoping"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

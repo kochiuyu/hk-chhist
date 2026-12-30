@@ -1,0 +1,202 @@
+{
+  "id": "s6-womens-status-metrics",
+  "grade": "s6",
+  "topicId": "c19",
+  "alsoTopicIds": ["c20", "c21"],
+  "periodId": "s6-6",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "中六單元六比較示意",
+    "zh-CN": "中六单元六比较示意",
+    "en": "S6 Unit 6 comparison"
+  },
+  "title": {
+    "zh-HK": "中國女性地位變遷：規範、教育、參政與勞動圖",
+    "zh-CN": "中国女性地位变迁：规范、教育、参政与劳动图",
+    "en": "Women’s Status: Norms, Schooling, Rights and Work"
+  },
+  "subtitle": {
+    "zh-HK": "區分史料偏誤與日常勞動、辦報請願與法定選權，以及法律條文與居住家庭條件。",
+    "zh-CN": "区分史料偏误与日常劳动、办报请愿与法定选权，以及法律条文与居住家庭条件。",
+    "en": "Separate idealised norms from labour, petitioning from voting law, and rights from housing realities."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按高中中六選修課程（c19–c21）整理女性史多維比較架構，屬教學示意。",
+    "zh-CN": "此图按高中中六选修课程（c19–c21）整理女性史多维比较架构，属教学示意。",
+    "en": "This teaching schematic summarises the core comparisons in S6 Elective lessons c19–c21."
+  },
+  "nodes": [
+    {
+      "id": "norms-sources",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 36, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "典範規範與族譜偏誤", "zh-CN": "典范规范与族谱偏误", "en": "Norms & genealogy bias" },
+      "sublabel": { "zh-HK": "三從四德 · 旌表節婦 · 絲織女工", "zh-CN": "三从四德 · 旌表节妇 · 丝织女工", "en": "widow honours · silk income" },
+      "note": {
+        "zh-HK": "班昭《女誡》與旌表制度反映家族聲望需要，族譜因而詳記守節而少記再嫁與謀生者。江南養蠶繅絲女工可賺現金，卻未必擁有支配收益權；不能把習俗全歸於理學。",
+        "zh-CN": "班昭《女诫》与旌表制度反映家族声望需要，族谱因而详记守节而少记再嫁与谋生者。江南养蚕缫丝女工可赚现金，却未必拥有支配收益权；不能把习俗全归于理学。",
+        "en": "Genealogies highlighted commended widows to boost lineage prestige, understating remarriage and work. Silk cash rarely guaranteed control over earnings."
+      }
+    },
+    {
+      "id": "schools-1907",
+      "kind": "card",
+      "tone": "jade",
+      "x": 342, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "女學、秋瑾與受薪教職", "zh-CN": "女学、秋瑾与受薪教职", "en": "Girls’ schools & Qiu Jin" },
+      "sublabel": { "zh-HK": "1907 女學章程 · 師範 · 中國女報", "zh-CN": "1907 女学章程 · 师范 · 中国女报", "en": "1907 edict · paid teaching" },
+      "note": {
+        "zh-HK": "1907 年清廷頒布女子小學堂與師範學堂章程，將女學納入學制並提供受薪教職。秋瑾留日辦《中國女報》兼投身革命，把反纏足、教育自主與救國結合。",
+        "zh-CN": "1907 年清廷颁布女子小学堂与师范学堂章程，将女学纳入学制并提供受薪教职。秋瑾留日办《中国女报》兼投身革命，把反缠足、教育自主与救国结合。",
+        "en": "The 1907 school statutes brought girls into formal schooling and salaried teaching. Qiu Jin linked unbinding feet, press work and revolution."
+      }
+    },
+    {
+      "id": "suffrage-mills",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 648, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "請願參政與工廠女工", "zh-CN": "请愿参政与工厂女工", "en": "Suffrage & factory wages" },
+      "sublabel": { "zh-HK": "1912 女子參政同盟 · 紗廠低薪", "zh-CN": "1912 女子参政同盟 · 纱厂低薪", "en": "1912 petition · mill hours" },
+      "note": {
+        "zh-HK": "1912 年唐群英等組織女子參政同盟會請願，但臨時約法未確立婦女選權。紡織廠女工增加家庭議價可能，卻受長工時、低薪與家長代領工資所限，與受教育者處境迥異。",
+        "zh-CN": "1912 年唐群英等组织女子参政同盟会请愿，但临时约法未确立妇女选权。纺织厂女工增加家庭议价可能，却受长工时、低薪与家长代领工资所限，与受教育者处境迥异。",
+        "en": "Petitioning widened debate without changing 1912 voting law. Mill wages improved leverage for some, yet long hours and parental collection curbed autonomy."
+      }
+    },
+    {
+      "id": "marriage-housing",
+      "kind": "card",
+      "tone": "jade",
+      "x": 86, "y": 212, "w": 368, "h": 116,
+      "label": { "zh-HK": "1950／1980 婚姻法與居住條件", "zh-CN": "1950／1980 婚姻法与居住条件", "en": "Marriage laws & housing" },
+      "sublabel": { "zh-HK": "一夫一妻 · 單位分房 · 農村耕地資格", "zh-CN": "一夫一妻 · 单位分房 · 农村耕地资格", "en": "free choice · danwei · land ties" },
+      "note": {
+        "zh-HK": "1950 年婚姻法確立婚姻自由與男女平等，並禁干涉寡婦再婚。然而城鎮分房繫於工作單位、農村耕地繫於集體成員，遷居與撫養仍限制真實離婚或再婚選擇。",
+        "zh-CN": "1950 年婚姻法确立婚姻自由与男女平等，并禁干涉寡妇再婚。然而城镇分房系于工作单位、农村耕地系于集体成员，迁居与抚养仍限制真实离婚或再婚选择。",
+        "en": "The 1950 and 1980 laws backed free marriage, yet work-unit housing and collective land ties still shaped whether couples could actually move or divorce."
+      }
+    },
+    {
+      "id": "work-fertility",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 506, "y": 212, "w": 368, "h": 116,
+      "label": { "zh-HK": "教育、托兒、生育與改組風險", "zh-CN": "教育、托儿、生育与重组风险", "en": "Education, childcare & fertility" },
+      "sublabel": { "zh-HK": "單位托兒 · 1986 義務教育 · 生育政策", "zh-CN": "单位托儿 · 1986 义务教育 · 生育政策", "en": "double shift · 1986 law · 1980s" },
+      "note": {
+        "zh-HK": "集體化與單位托兒擴大就業，但工分差距與家務雙肩仍在；掃盲與 1986 年義務教育法擴升學。約 1980 年起一孩政策縮減照顧時間，亦伴隨強制執行與重男偏好壓力，沿海打工與國企改組各帶新機遇與風險。",
+        "zh-CN": "集体化与单位托儿扩大就业，但工分差距与家务双肩仍在；扫盲与 1986 年义务教育法扩升学。约 1980 年起一孩政策缩减照顾时间，亦伴随强制执行与重男偏好压力，沿海打工与国企改组各带新机遇与风险。",
+        "en": "Childcare widened work while housework stayed uneven; the 1986 law raised schooling. Stricter fertility policy eased care time yet raised coercion and son-preference pressures."
+      }
+    },
+    {
+      "id": "outcome",
+      "kind": "band",
+      "tone": "ink",
+      "x": 96, "y": 416, "w": 768, "h": 92,
+      "label": { "zh-HK": "評價女性地位必須拆開四把尺：法律、教育、勞動收入與家庭實權", "zh-CN": "评价女性地位必须拆开四把尺：法律、教育、劳动收入与家庭实权", "en": "Measure status separately across law, education, wages and family power" },
+      "sublabel": { "zh-HK": "各階層與城鄉差異極大，不可用單一典範或單一法律概括全體女性", "zh-CN": "各阶层与城乡差异极大，不可用单一典范或单一法律概括全体女性", "en": "Class and urban–rural gaps prevent any single norm or statute from speaking for all" },
+      "note": {
+        "zh-HK": "從族譜旌表到當代招聘歧視，只有同時查核史料形成背景、階層差異與實際支配資源，才能作出穩妥歷史判斷。",
+        "zh-CN": "从族谱旌表到当代招聘歧视，只有同时查核史料形成背景、阶层差异与实际支配资源，才能作出稳妥历史判断。",
+        "en": "Always test source bias, class differences and real control over housing, income and care responsibilities."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-n-s", "from": "norms-sources", "to": "schools-1907", "route": "straight", "style": "dashed", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-s-m", "from": "schools-1907", "to": "suffrage-mills", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-s-mh", "from": "schools-1907", "to": "marriage-housing", "route": "orthogonal", "style": "solid", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 166 },
+    { "id": "e-m-wf", "from": "suffrage-mills", "to": "work-fertility", "route": "orthogonal", "style": "solid", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 166 },
+    { "id": "e-mh-out", "from": "marriage-housing", "to": "outcome", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 },
+    { "id": "e-wf-out", "from": "work-fertility", "to": "outcome", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 }
+  ],
+  "modes": [
+    {
+      "id": "norms-to-1949",
+      "label": { "zh-HK": "傳統至二十世紀前期", "zh-CN": "传统至二十世纪前期", "en": "Tradition to 1940s" },
+      "steps": [
+        {
+          "id": "s-bias",
+          "label": { "zh-HK": "1. 族譜為何偏愛節婦", "zh-CN": "1. 族谱为何偏爱节妇", "en": "1. Source bias & silk" },
+          "summary": {
+            "zh-HK": "族譜詳記旌表節婦以增聲望，少記再嫁與謀生者；絲織創收未必轉化為支配權。",
+            "zh-CN": "族谱详记旌表节妇以增声望，少记再嫁与谋生者；丝织创收未必转化为支配权。",
+            "en": "Most-recorded lives need not be the most common; cash income did not guarantee authority."
+          },
+          "takeaway": {
+            "zh-HK": "史料常見的典範，未必等同人口中最普遍的經驗。",
+            "zh-CN": "史料常见的典范，未必等同人口中最普遍的经验。",
+            "en": "Check why a source recorded one type of woman over another."
+          },
+          "visibleNodes": ["norms-sources", "schools-1907", "suffrage-mills", "marriage-housing", "work-fertility", "outcome"],
+          "highlightNodes": ["norms-sources"],
+          "visibleEdges": ["e-n-s", "e-s-m", "e-s-mh", "e-m-wf", "e-mh-out", "e-wf-out"],
+          "highlightEdges": ["e-n-s"]
+        },
+        {
+          "id": "s-1907-1912",
+          "label": { "zh-HK": "2. 辦報請願與選權", "zh-CN": "2. 办报请愿与选权", "en": "2. Schooling vs. vote" },
+          "summary": {
+            "zh-HK": "1907 女學開啟受薪教職；1912 女子參政同盟會擴大政治辯論，卻未改變臨時約法選舉資格。",
+            "zh-CN": "1907 女学开启受薪教职；1912 女子参政同盟会扩大政治辩论，却未改变临时约法选举资格。",
+            "en": "Formal schools opened salaries; petitioning did not secure statutory suffrage in 1912."
+          },
+          "takeaway": {
+            "zh-HK": "參與公共辯論與法定投票資格屬兩件不同的事。",
+            "zh-CN": "参与公共辩论与法定投票资格属两件不同的事。",
+            "en": "Public voice grew faster than legal voting rights or factory autonomy."
+          },
+          "visibleNodes": ["norms-sources", "schools-1907", "suffrage-mills", "marriage-housing", "work-fertility", "outcome"],
+          "highlightNodes": ["schools-1907", "suffrage-mills"],
+          "visibleEdges": ["e-n-s", "e-s-m", "e-s-mh", "e-m-wf", "e-mh-out", "e-wf-out"],
+          "highlightEdges": ["e-s-m"]
+        }
+      ]
+    },
+    {
+      "id": "post-1949-women",
+      "label": { "zh-HK": "1949 後權利與現實", "zh-CN": "1949 后权利与现实", "en": "Post-1949 realities" },
+      "steps": [
+        {
+          "id": "s-housing",
+          "label": { "zh-HK": "1. 婚姻自由與住房", "zh-CN": "1. 婚姻自由与住房", "en": "1. Law meets housing" },
+          "summary": {
+            "zh-HK": "1950 與 1980 婚姻法確立自由原則，但單位分房、耕地資格與照顧責任仍約束實際選擇。",
+            "zh-CN": "1950 与 1980 婚姻法确立自由原则，但单位分房、耕地资格与照顾责任仍约束实际选择。",
+            "en": "Divorce and residence rules depended on work-unit flats and collective land membership."
+          },
+          "takeaway": {
+            "zh-HK": "法律賦權須放回住房、口糧與親屬條件中檢視。",
+            "zh-CN": "法律赋权须放回住房、口粮与亲属条件中检视。",
+            "en": "Statutory equality works differently under constrained housing."
+          },
+          "visibleNodes": ["schools-1907", "suffrage-mills", "marriage-housing", "work-fertility", "outcome"],
+          "highlightNodes": ["marriage-housing"],
+          "visibleEdges": ["e-s-mh", "e-m-wf", "e-mh-out", "e-wf-out"],
+          "highlightEdges": ["e-s-mh", "e-mh-out"]
+        },
+        {
+          "id": "s-work",
+          "label": { "zh-HK": "2. 托兒、生育與勞動", "zh-CN": "2. 托儿、生育与劳动", "en": "2. Care & labour shifts" },
+          "summary": {
+            "zh-HK": "托兒與義務教育擴大機會，惟工分家務差距猶存；生育收緊及改組亦帶來新風險。",
+            "zh-CN": "托儿与义务教育扩大机会，惟工分家务差距犹存；生育收紧及改组亦带来新风险。",
+            "en": "Rising schooling and urban wages coexisted with care burdens and restructuring risks."
+          },
+          "takeaway": {
+            "zh-HK": "不可用「法律進步」單一指標取代對職場與家庭實權的檢視。",
+            "zh-CN": "不可用“法律进步”单一指标取代对职场与家庭实权的检视。",
+            "en": "No single metric—law, jobs or school—captures every woman’s position."
+          },
+          "visibleNodes": ["schools-1907", "suffrage-mills", "marriage-housing", "work-fertility", "outcome"],
+          "highlightNodes": ["work-fertility", "outcome"],
+          "visibleEdges": ["e-s-mh", "e-m-wf", "e-mh-out", "e-wf-out"],
+          "highlightEdges": ["e-m-wf", "e-wf-out"]
+        }
+      ]
+    }
+  ]
+}

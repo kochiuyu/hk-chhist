@@ -1,0 +1,681 @@
+{
+  "id": "s6-womens-status-change",
+  "grade": "s6",
+  "topicId": "c19",
+  "alsoTopicIds": [
+    "c20",
+    "c21"
+  ],
+  "periodId": "s6-6",
+  "baseMapId": "eurasia-silk-road",
+  "showPasses": false,
+  "homeFactionId": "tradition",
+  "balanceMode": "network",
+  "balanceTitle": {
+    "zh-HK": "多維度指標比較",
+    "zh-CN": "多维度指标比较",
+    "en": "Status indicators"
+  },
+  "title": {
+    "zh-HK": "女性社會地位：典範、女學勞動與當代權利",
+    "zh-CN": "女性社会地位：典范、女学劳动与当代权利",
+    "en": "Women’s Social Status and Change"
+  },
+  "subtitle": {
+    "zh-HK": "漢–當代｜四德族譜、1907 女學、1912 參政、1950 婚姻法與生育勞動",
+    "zh-CN": "汉–当代｜四德族谱、1907 女学、1912 参政、1950 婚姻法与生育劳动",
+    "en": "Han–present · Prescribed norms, 1907 schools, 1912 suffrage, 1950 Marriage Law & work"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，政區方塊與路線只標示相對位置與走向，並非精確界線或實際控制線。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，政区方块与路线只标示相对位置与走向，并非精确界线或实际控制线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Region zones and routes show relative positions and directions, not exact borders or control lines."
+  },
+  "openingLabel": {
+    "zh-HK": "傳統典範與勞動",
+    "zh-CN": "传统典范与劳动",
+    "en": "Norms & labour"
+  },
+  "unifiedNote": {
+    "zh-HK": "不可把三個時代簡化為直線進步：必須用相同指標（婚姻、教育、工資支配與法律執行）比較城鄉與階層差異。",
+    "zh-CN": "不可把三个时代简化为直线进步：必须用相同指标（婚姻、教育、工资支配与法律执行）比较城乡与阶层差异。",
+    "en": "Avoid assuming linear progress: test marriage, schooling, wage control and enforcement consistently across classes and regions."
+  },
+  "factions": [
+    {
+      "id": "tradition",
+      "name": {
+        "zh-HK": "典範／家內勞動",
+        "zh-CN": "典范／家内劳动",
+        "en": "Norms & silk"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "modern-ed",
+      "name": {
+        "zh-HK": "女學／參政",
+        "zh-CN": "女学／参政",
+        "en": "Schools & vote"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "law-work",
+      "name": {
+        "zh-HK": "1950 婚姻法",
+        "zh-CN": "1950 婚姻法",
+        "en": "Law & units"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "market",
+      "name": {
+        "zh-HK": "市場／生育轉型",
+        "zh-CN": "市场／生育转型",
+        "en": "Market & shifts"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "north-policy",
+      "faction": "law-work",
+      "annexedYear": null,
+      "d": "M534.8 174.6L673.7 157.3L691 249.7L540.7 268.5Z",
+      "label": {
+        "x": 565.7,
+        "y": 196.2
+      },
+      "note": {
+        "zh-HK": "1907 年清廷頒布女子小學與師範章程；1950 年《婚姻法》確立婚姻自由；1986 年《義務教育法》擴大升學機會。",
+        "zh-CN": "1907 年清廷颁布女子小学与师范章程；1950 年《婚姻法》确立婚姻自由；1986 年《义务教育法》扩大升学机会。",
+        "en": "Beijing enacted the 1907 girls’ school rules, 1950 Marriage Law and 1986 compulsory education law."
+      },
+      "name": {
+        "zh-HK": "北方與都城",
+        "zh-CN": "北方与都城",
+        "en": "North"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "jiangnan-textile",
+      "faction": "tradition",
+      "annexedYear": null,
+      "d": "M648 259.5L723.2 245.8L741.1 329.5L660.7 344.1Z",
+      "label": {
+        "x": 772.9,
+        "y": 327.3
+      },
+      "note": {
+        "zh-HK": "傳統江南農戶養蠶織布靠女性創收；晚清民國上海紡織廠僱用大量女工，1912 年南京亦見女子參政請願。",
+        "zh-CN": "传统江南农户养蚕织布靠女性创收；晚清民国上海纺织厂雇用大量女工，1912 年南京亦见女子参政请愿。",
+        "en": "Jiangnan silk labour transitioned into Shanghai textile mills and 1912 suffrage petitions in Nanjing."
+      },
+      "name": {
+        "zh-HK": "江南滬寧",
+        "zh-CN": "江南沪宁",
+        "en": "Jiangnan"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "coastal-prd",
+      "faction": "market",
+      "annexedYear": null,
+      "d": "M610.7 367.9L696.8 355.5L705.7 405.9L616.3 418.7Z",
+      "label": {
+        "x": 600.9,
+        "y": 430.1
+      },
+      "note": {
+        "zh-HK": "改革開放後沿海工廠提供外出就業機會，同時伴隨國企改組與招聘性別歧視的新風險。",
+        "zh-CN": "改革开放后沿海工厂提供外出就业机会，同时伴随国企改组与招聘性别歧视的新风险。",
+        "en": "Post-1978 coastal factories opened migrant jobs alongside new workplace risks."
+      },
+      "name": {
+        "zh-HK": "沿海特區",
+        "zh-CN": "沿海特区",
+        "en": "Coastal SEZ"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "changan",
+      "faction": "tradition",
+      "name": {
+        "zh-HK": "長安",
+        "zh-CN": "长安",
+        "en": "Chang’an"
+      },
+      "lon": 108.94,
+      "lat": 34.26,
+      "x": 587.8,
+      "y": 254.1,
+      "label": {
+        "dx": -16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "班昭撰《女誡》兼學者與規範傳遞者；唐代馬球俑只反映特定階層形象。",
+        "zh-CN": "班昭撰《女诫》兼学者与规范传递者；唐代马球俑只反映特定阶层形象。",
+        "en": "Ban Zhao’s Lessons for Women; elite Tang polo figurines."
+      },
+      "territoryId": "north-policy",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "beijing",
+      "faction": "law-work",
+      "name": {
+        "zh-HK": "北京",
+        "zh-CN": "北京",
+        "en": "Beijing"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 648.6,
+      "y": 177.4,
+      "label": {
+        "dx": 14,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "1907 女學章程、五四女學生示威、1950 婚姻法與 1986 義務教育法。",
+        "zh-CN": "1907 女学章程、五四女学生示威、1950 婚姻法与 1986 义务教育法。",
+        "en": "1907 school rules, 1919 students, 1950 Marriage Law & 1986 law."
+      },
+      "territoryId": "north-policy",
+      "phases": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "nanjing",
+      "faction": "modern-ed",
+      "name": {
+        "zh-HK": "南京",
+        "zh-CN": "南京",
+        "en": "Nanjing"
+      },
+      "lon": 118.79,
+      "lat": 32.06,
+      "x": 687.1,
+      "y": 267.1,
+      "label": {
+        "dx": 2,
+        "dy": -28
+      },
+      "labelEn": {
+        "dx": 2,
+        "dy": -28
+      },
+      "note": {
+        "zh-HK": "1912 年唐群英組女子參政同盟會請願；臨時約法未寫入婦女選舉權。",
+        "zh-CN": "1912 年唐群英组女子参政同盟会请愿；临时约法未写入妇女选举权。",
+        "en": "1912 suffrage petitions omitted from the Provisional Constitution."
+      },
+      "territoryId": "jiangnan-textile",
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "shanghai",
+      "faction": "modern-ed",
+      "name": {
+        "zh-HK": "上海",
+        "zh-CN": "上海",
+        "en": "Shanghai"
+      },
+      "lon": 121.47,
+      "lat": 31.23,
+      "x": 715.2,
+      "y": 272,
+      "label": {
+        "dx": 16,
+        "dy": -8
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -8
+      },
+      "note": {
+        "zh-HK": "晚清女學與《中國女報》、近代紡織女工及女職員聚集地。",
+        "zh-CN": "晚清女学与《中国女报》、近代纺织女工及女职员聚集地。",
+        "en": "Hub for girls’ schools, newspapers and industrial female labour."
+      },
+      "territoryId": "jiangnan-textile",
+      "phases": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "tokyo",
+      "faction": "modern-ed",
+      "name": {
+        "zh-HK": "東京",
+        "zh-CN": "东京",
+        "en": "Tokyo"
+      },
+      "lon": 139.69,
+      "lat": 35.69,
+      "x": 872,
+      "y": 172,
+      "label": {
+        "dx": -16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "秋瑾留日聯繫反纏足、女學自主與救國革命。",
+        "zh-CN": "秋瑾留日联系反缠足、女学自主与救国革命。",
+        "en": "Where Qiu Jin studied, tying women’s autonomy to revolution."
+      },
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "shenzhen",
+      "faction": "market",
+      "name": {
+        "zh-HK": "深圳／沿海",
+        "zh-CN": "深圳／沿海",
+        "en": "Shenzhen"
+      },
+      "lon": 114.06,
+      "lat": 22.54,
+      "x": 657.3,
+      "y": 389.8,
+      "label": {
+        "dx": 16,
+        "dy": -10
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -10
+      },
+      "note": {
+        "zh-HK": "八九十年代外出打工女性增進收入，同時面臨戶籍與就業歧視挑戰。",
+        "zh-CN": "八九十年代外出打工女性增进收入，同时面临户籍与就业歧视挑战。",
+        "en": "Coastal factory jobs expanded income amid hukou and hiring barriers."
+      },
+      "territoryId": "coastal-prd",
+      "phases": [
+        4
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "norms-vs-silk-labour",
+      "year": 1600,
+      "yearLabel": {
+        "zh-HK": "漢–明清",
+        "zh-CN": "汉–明清",
+        "en": "Han–Qing"
+      },
+      "stepLabel": {
+        "zh-HK": "四德與絲織勞動",
+        "zh-CN": "四德与丝织劳动",
+        "en": "Norms & labour"
+      },
+      "balanceNote": {
+        "zh-HK": "族譜偏好詳記旌表節婦，未必代表人口最普遍經歷；創收亦不等於支配權。",
+        "zh-CN": "族谱偏好详记旌表节妇，未必代表人口最普遍经历；创收亦不等于支配权。",
+        "en": "Genealogy bias overrepresents commended widows; earning cash did not guarantee control."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "三從四德、族譜旌表與江南蠶桑勞動",
+        "zh-CN": "三从四德、族谱旌表与江南蚕桑劳动",
+        "en": "Three Obediences, genealogy bias and silk labour"
+      },
+      "summary": {
+        "zh-HK": "班昭《女誡》、宋明理學與元明清旌表節婦強化守節規範，惟各地纏足風俗不可全歸因於單一學說。江南女性養蠶繅絲賺取現金，卻未必擁有支配收入的權利。",
+        "zh-CN": "班昭《女诫》、宋明理学与元明清旌表节妇强化守节规范，惟各地缠足风俗不可全归因于单一学说。江南女性养蚕缫丝赚取现金，却未必拥有支配收入的权利。",
+        "en": "Lineage records highlighted virtuous widows for honour while obscuring remarried or working women; Jiangnan silk workers brought home cash without assured control."
+      },
+      "keyTakeaway": {
+        "zh-HK": "研究傳統女性須分開法律身分、家庭決策、教育與勞動貢獻四項指標。",
+        "zh-CN": "研究传统女性须分开法律身份、家庭决策、教育与劳动贡献四项指标。",
+        "en": "Separate legal status, household say, education and labour contributions."
+      },
+      "ownership": {
+        "north-policy": "tradition",
+        "jiangnan-textile": "tradition",
+        "coastal-prd": "tradition"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "changan",
+        "shanghai"
+      ],
+      "relatedFigures": [
+        "fu-hao",
+        "wang-zhaojun",
+        "feng-dowager",
+        "princess-pingyang",
+        "wu-zetian"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "girls-schools-suffrage",
+      "year": 1912,
+      "yearLabel": {
+        "zh-HK": "1907–1919 年",
+        "zh-CN": "1907–1919 年",
+        "en": "1907–1919"
+      },
+      "stepLabel": {
+        "zh-HK": "女學與參政",
+        "zh-CN": "女学与参政",
+        "en": "1907–1919"
+      },
+      "balanceNote": {
+        "zh-HK": "辦報、請願與就學擴大公共參與，並未自動寫入法定選舉權。",
+        "zh-CN": "办报、请愿与就学扩大公共参与，并未自动写入法定选举权。",
+        "en": "Civic voice in press and petitions did not automatically grant voting rights."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1907 女學章程、秋瑾與 1912 年參政請願",
+        "zh-CN": "1907 女学章程、秋瑾与 1912 年参政请愿",
+        "en": "1907 girls’ schools, Qiu Jin and 1912 suffrage"
+      },
+      "summary": {
+        "zh-HK": "1907 年清廷將女子小學與師範納入學制，提供受薪教職。秋瑾留日辦《中國女報》倡反纏足與救國。1912 年唐群英請願爭取參政，但《臨時約法》未明文確立婦女選舉權。",
+        "zh-CN": "1907 年清廷将女子小学与师范纳入学制，提供受薪教职。秋瑾留日办《中国女报》倡反缠足与救国。1912 年唐群英请愿争取参政，但《临时约法》未明文确立妇女选举权。",
+        "en": "State rules formalized girls’ schooling (1907), opening teaching salaries; Qiu Jin linked education and revolution, yet the 1912 constitution left women without votes."
+      },
+      "keyTakeaway": {
+        "zh-HK": "參與政治辯論與取得法定選舉資格是兩件不同的事。",
+        "zh-CN": "参与政治辩论与取得法定选举资格是两件不同的事。",
+        "en": "Distinguish public activism from legal enfranchisement."
+      },
+      "ownership": {
+        "north-policy": "modern-ed",
+        "jiangnan-textile": "modern-ed",
+        "coastal-prd": "modern-ed"
+      },
+      "arrows": [
+        {
+          "id": "tk-sh-1907",
+          "from": [
+            872,
+            172
+          ],
+          "to": [
+            715.2,
+            272
+          ],
+          "controlPoint": [
+            803.3,
+            237.2
+          ],
+          "label": {
+            "zh-HK": "秋瑾與新女學",
+            "zh-CN": "秋瑾与新女学",
+            "en": "Qiu Jin & press"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 800,
+            "y": 204
+          },
+          "labelPosEn": {
+            "x": 800,
+            "y": 204
+          }
+        },
+        {
+          "id": "sh-nj-1912",
+          "from": [
+            715.2,
+            272
+          ],
+          "to": [
+            687.1,
+            267.1
+          ],
+          "controlPoint": [
+            698.1,
+            287.3
+          ],
+          "label": {
+            "zh-HK": "請願爭選舉權",
+            "zh-CN": "请愿争选举权",
+            "en": "Vote petition"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 626,
+            "y": 222
+          },
+          "labelPosEn": {
+            "x": 626,
+            "y": 222
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "tokyo",
+        "shanghai",
+        "nanjing",
+        "beijing"
+      ],
+      "relatedFigures": [
+        "liang-qichao",
+        "chen-duxiu",
+        "hu-shi",
+        "cai-yuanpei"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "urban-mills-paid-work",
+      "year": 1930,
+      "yearLabel": {
+        "zh-HK": "1920–1940 年代",
+        "zh-CN": "1920–1940 年代",
+        "en": "1920s–1940s"
+      },
+      "stepLabel": {
+        "zh-HK": "工廠女工與自主",
+        "zh-CN": "工厂女工与自主",
+        "en": "Paid work"
+      },
+      "balanceNote": {
+        "zh-HK": "工資提高議價能力，惟長工時、低薪與家長代領亦削弱自主。",
+        "zh-CN": "工资提高议价能力，惟长工时、低薪与家长代领亦削弱自主。",
+        "en": "Paid work raised leverage yet low pay and family collection limited autonomy."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "城市女工、職業女性與階層落差",
+        "zh-CN": "城市女工、职业女性与阶层落差",
+        "en": "Textile mills, salaried women and class gaps"
+      },
+      "summary": {
+        "zh-HK": "近代紡織工廠大量僱用女工，城市同時出現女職員、售貨員與作家。工資雖提升家庭議價空間，但長工時、低薪與家長代領工資令童工女工與受教育職業女性處境懸殊。",
+        "zh-CN": "近代纺织工厂大量雇用女工，城市同时出现女职员、售货员与作家。工资虽提升家庭议价空间，但长工时、低薪与家长代领工资令童工女工与受教育职业女性处境悬殊。",
+        "en": "Urban jobs ranged from salaried clerks and writers to exhausted mill hands whose wages were sometimes collected by parents—showing class shaped modern autonomy."
+      },
+      "keyTakeaway": {
+        "zh-HK": "單靠「走出家庭領工資」不足以證明各階層女性已獲同等自主。",
+        "zh-CN": "单靠“走出家庭领工资”不足以证明各阶层女性已获同等自主。",
+        "en": "Wages shifted bargaining power differently for educated clerks versus mill workers."
+      },
+      "ownership": {
+        "north-policy": "modern-ed",
+        "jiangnan-textile": "modern-ed",
+        "coastal-prd": "modern-ed"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "shanghai"
+      ],
+      "relatedFigures": [
+        "hu-shi",
+        "cai-yuanpei"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "marriage-law-1950",
+      "year": 1950,
+      "yearLabel": {
+        "zh-HK": "1950–1976 年",
+        "zh-CN": "1950–1976 年",
+        "en": "1950–1976"
+      },
+      "stepLabel": {
+        "zh-HK": "婚姻法與單位",
+        "zh-CN": "婚姻法与单位",
+        "en": "1950 Law"
+      },
+      "balanceNote": {
+        "zh-HK": "法律條文確立自由平等；住房分配、耕地與親屬壓力則左右實際執行。",
+        "zh-CN": "法律条文确立自由平等；住房分配、耕地与亲属压力则左右实际执行。",
+        "en": "Legal equality met housing, land, work-point and kinship constraints."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "1950《婚姻法》、公共勞動與托兒分工",
+        "zh-CN": "1950《婚姻法》、公共劳动与托儿分工",
+        "en": "1950 Marriage Law, units and work-point gaps"
+      },
+      "summary": {
+        "zh-HK": "1950 年《婚姻法》禁止干涉寡婦再婚並確立男女平等。城鎮單位托兒助就業，農村集體工分仍有性別差距且家務常由女性承擔，住房與耕地更影響遷移與離婚自由。",
+        "zh-CN": "1950 年《婚姻法》禁止干涉寡妇再婚并确立男女平等。城镇单位托儿助就业，农村集体工分仍有性别差距且家务常由女性承担，住房与耕地更影响迁移与离婚自由。",
+        "en": "The 1950 Marriage Law outlawed interference in remarriage, yet urban housing, rural collective membership, unequal work points and domestic chores shaped real choices."
+      },
+      "keyTakeaway": {
+        "zh-HK": "檢驗法律效力須對照各地離婚判決、執行案例及居住條件。",
+        "zh-CN": "检验法律效力须对照各地离婚判决、执行案例及居住条件。",
+        "en": "Pair statute books with court records, housing rules and enforcement."
+      },
+      "ownership": {
+        "north-policy": "law-work",
+        "jiangnan-textile": "law-work",
+        "coastal-prd": "law-work"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "beijing"
+      ],
+      "relatedFigures": [
+        "mao-zedong-prc",
+        "liu-shaoqi"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "education-fertility-market",
+      "year": 1986,
+      "yearLabel": {
+        "zh-HK": "1970s–1990s",
+        "zh-CN": "1970s–1990s",
+        "en": "1970s–1990s"
+      },
+      "stepLabel": {
+        "zh-HK": "教育生育與市場",
+        "zh-CN": "教育生育与市场",
+        "en": "1970s–1990s"
+      },
+      "balanceNote": {
+        "zh-HK": "生育減少縮短照顧時間，強制執行與重男偏好、國企下崗卻帶來新壓力。",
+        "zh-CN": "生育减少缩短照顾时间，强制执行与重男偏好、国企下岗却带来新压力。",
+        "en": "Lower fertility and schooling coincided with son preference and market risks."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "義務教育、一孩政策與沿海就業轉型",
+        "zh-CN": "义务教育、一孩政策与沿海就业转型",
+        "en": "Compulsory schooling, fertility policy and coastal jobs"
+      },
+      "summary": {
+        "zh-HK": "七十年代晚婚少生、約 1980 年一孩政策收緊，1986 年《義務教育法》擴大升學。沿海工廠帶來打工機會，惟重男偏好、強制執行、國企改組與招聘歧視亦帶來新風險。",
+        "zh-CN": "七十年代晚婚少生、约 1980 年一孩政策收紧，1986 年《义务教育法》扩大升学。沿海工厂带来打工机会，惟重男偏好、强制执行、国企改组与招聘歧视亦带来新风险。",
+        "en": "The 1986 school law and coastal factories widened options, even as stricter fertility rules, son preference, SOE restructuring and hiring bias created new pressures."
+      },
+      "keyTakeaway": {
+        "zh-HK": "用同一組指標跨時期比對，才能看見進步與新風險並存的複雜圖景。",
+        "zh-CN": "用同一组指标跨时期比对，才能看见进步与新风险并存的复杂图景。",
+        "en": "Consistent indicators reveal gains alongside persistent and new pressures."
+      },
+      "ownership": {
+        "north-policy": "law-work",
+        "jiangnan-textile": "market",
+        "coastal-prd": "market"
+      },
+      "arrows": [
+        {
+          "id": "bj-sz-1986",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            657.3,
+            389.8
+          ],
+          "controlPoint": [
+            670.9,
+            282.9
+          ],
+          "label": {
+            "zh-HK": "外出就業潮",
+            "zh-CN": "外出就业潮",
+            "en": "Migrant jobs"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 540,
+            "y": 356
+          },
+          "labelPosEn": {
+            "x": 522,
+            "y": 378
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "shenzhen"
+      ],
+      "relatedFigures": [
+        "deng-xiaoping"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

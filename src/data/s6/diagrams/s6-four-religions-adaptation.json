@@ -1,0 +1,202 @@
+{
+  "id": "s6-four-religions-adaptation",
+  "grade": "s6",
+  "topicId": "c16",
+  "alsoTopicIds": ["c15", "c17", "c18"],
+  "periodId": "s6-5",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "中六單元五比較示意",
+    "zh-CN": "中六单元五比较示意",
+    "en": "S6 Unit 5 comparison"
+  },
+  "title": {
+    "zh-HK": "四大宗教傳入、調適、競逐與衝突圖",
+    "zh-CN": "四大宗教传入、调适、竞逐与冲突图",
+    "en": "Daoism, Buddhism, Islam and Christianity: Adaptation"
+  },
+  "subtitle": {
+    "zh-HK": "對照道經編目、佛經翻譯、宋元蕃坊與青花瓷，以及耶穌會曆算與禮儀之爭。",
+    "zh-CN": "对照道经编目、佛经翻译、宋元蕃坊与青花瓷，以及耶稣会历算与礼仪之争。",
+    "en": "Compare Daoist catalogues, Buddhist translation, Song–Yuan Islam and Jesuit science vs. rites."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按高中中六選修課程（c15–c18）整理宗教文化交流比較架構，屬教學示意。",
+    "zh-CN": "此图按高中中六选修课程（c15–c18）整理宗教文化交流比较架构，属教学示意。",
+    "en": "This teaching schematic summarises the core comparisons in S6 Elective lessons c15–c18."
+  },
+  "nodes": [
+    {
+      "id": "daoism",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 36, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "道教組織與經目權威", "zh-CN": "道教组织与经目权威", "en": "Daoist canon & rites" },
+      "sublabel": { "zh-HK": "天師道 · 三洞經目 · 446 禁佛", "zh-CN": "天师道 · 三洞经目 · 446 禁佛", "en": "Lu Xiujing · 446 Wei ban" },
+      "note": {
+        "zh-HK": "天師道在巴蜀兼行地方治理；葛洪結合養生與儒倫，南朝陸修靜整理三洞經目確立傳法次序。北魏寇謙之改革獲太武帝支持，446 年禁佛並與佛教互相吸收劫運戒律。",
+        "zh-CN": "天师道在巴蜀兼行地方治理；葛洪结合养生与儒伦，南朝陆修静整理三洞经目确立传法次序。北魏寇谦之改革获太武帝支持，446 年禁佛并与佛教互相吸收劫运戒律。",
+        "en": "Cataloguing texts into the Three Caverns decided who could transmit teachings. Rivalry brought the 446 ban alongside shared ideas of precepts and salvation."
+      }
+    },
+    {
+      "id": "buddhism",
+      "kind": "card",
+      "tone": "jade",
+      "x": 342, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "佛教譯場與唐代交融", "zh-CN": "佛教译场与唐代交融", "en": "Buddhism & translation" },
+      "sublabel": { "zh-HK": "玄奘義淨 · 「般若」音譯 · 845", "zh-CN": "玄奘义净 · “般若”音译 · 845", "en": "Xuanzang · Yijing · 845 purge" },
+      "note": {
+        "zh-HK": "玄奘陸赴那爛陀並主譯場，義淨海行記戒律。譯經須權衡意譯易混與音譯（「般若」）難懂；禪淨、俗講與石窟促成本土化，惟免役寺產引發 845 年會昌滅佛。",
+        "zh-CN": "玄奘陆赴那烂陀并主译场，义净海行记戒律。译经须权衡意译易混与音译（“般若”）难懂；禅净、俗讲与石窟促成本土化，惟免役寺产引发 845 年会昌灭佛。",
+        "en": "Tang bureaus balanced native terms against transliteration (prajna). Monastic growth mingled with fiscal friction, erupting in the 845 suppression."
+      }
+    },
+    {
+      "id": "islam",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 648, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "宋元伊斯蘭跨地域社群", "zh-CN": "宋元伊斯兰跨地域社群", "en": "Song–Yuan Islam networks" },
+      "sublabel": { "zh-HK": "市舶蕃坊 · 回回曆 · 青花瓷", "zh-CN": "市舶蕃坊 · 回回历 · 青花瓷", "en": "fanfang · astronomy · cobalt" },
+      "note": {
+        "zh-HK": "宋市舶司下蕃坊以信用與清真寺維繫貿易。元「色目人」屬廣泛法定類別而非等同穆斯林；札馬魯丁進天文儀器、賽典赤治雲南，景德鎮青花瓷更融合西亞鈷料與海外市場。",
+        "zh-CN": "宋市舶司下蕃坊以信用与清真寺维系贸易。元“色目人”属广泛法定类别而非等同穆斯林；札马鲁丁进天文仪器、赛典赤治云南，景德镇青花瓷更融合西亚钴料与海外市场。",
+        "en": "Under Yuan, Semu was a legal status wider than Muslim. Astronomy, Yunnan administration and cobalt-glazed porcelain all reflected cross-regional exchange."
+      }
+    },
+    {
+      "id": "jesuit-science",
+      "kind": "card",
+      "tone": "jade",
+      "x": 86, "y": 212, "w": 368, "h": 116,
+      "label": { "zh-HK": "耶穌會適應與 1629 曆法改革", "zh-CN": "耶稣会适应与 1629 历法改革", "en": "Jesuits, Euclid & 1629 calendar" },
+      "sublabel": { "zh-HK": "利瑪竇 · 1607《幾何原本》 · 日食驗算", "zh-CN": "利玛窦 · 1607《几何原本》 · 日食验算", "en": "Ricci · Xu Guangqi · eclipse test" },
+      "note": {
+        "zh-HK": "利瑪竇穿儒服於 1601 年入京，1607 年與徐光啟譯《幾何原本》前六卷。1629 年日食推算促使明廷修曆，清初亦留用湯若望、南懷仁；接受技術不等於改信宗教。",
+        "zh-CN": "利玛窦穿儒服于 1601 年入京，1607 年与徐光启译《几何原本》前六卷。1629 年日食推算促使明廷修历，清初亦留用汤若望、南怀仁；接受技术不等于改信宗教。",
+        "en": "Eclipse accuracy drove the 1629 calendar reform and Qing retention of Jesuit astronomers—separating practical state need from religious conversion."
+      }
+    },
+    {
+      "id": "rites-conflict",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 506, "y": 212, "w": 368, "h": 116,
+      "label": { "zh-HK": "禮儀之爭與 1724 雍正禁教", "zh-CN": "礼仪之争与 1724 雍正禁教", "en": "Rites Controversy & 1724 ban" },
+      "sublabel": { "zh-HK": "祭祖尊孔 · 1692 容教 · 誰有解釋權", "zh-CN": "祭祖尊孔 · 1692 容教 · 谁有解释权", "en": "1692 edict · Rome vs. Kangxi" },
+      "note": {
+        "zh-HK": "祭祖尊孔與「天／上帝」譯名引發教內爭論。康熙 1692 年容教，羅馬禁令後爭議升級為誰有權解釋中國禮俗；1724 年雍正禁教，仍留用部分技術人員。",
+        "zh-CN": "祭祖尊孔与“天／上帝”译名引发教内争论。康熙 1692 年容教，罗马禁令后争议升级为谁有权解释中国礼俗；1724 年雍正禁教，仍留用部分技术人员。",
+        "en": "After Rome opposed ancestral rites, the clash became who held authority over Chinese custom. Yongzheng banned preaching (1724) while keeping specialists."
+      }
+    },
+    {
+      "id": "outcome",
+      "kind": "band",
+      "tone": "ink",
+      "x": 96, "y": 416, "w": 768, "h": 92,
+      "label": { "zh-HK": "技術可由預報檢驗，禮儀意義卻涉及權威歸屬：交融與衝突長期並存", "zh-CN": "技术可由预报检验，礼仪意义却涉及权威归属：交融与冲突长期并存", "en": "Astronomical tests verified technique; rites turned on who held authority" },
+      "sublabel": { "zh-HK": "追蹤物件須分「原料來源、製作者與買主」；評估宗教須分「技術、信仰與政治」", "zh-CN": "追踪物件须分“原料来源、制作者与买主”；评估宗教须分“技术、信仰与政治”", "en": "Distinguish inputs, makers and buyers—and separate skill, faith and state control" },
+      "note": {
+        "zh-HK": "四大宗教在中國既經歷譯詞、科儀與器物的創造性融合，亦屢因免役財政、經目資格或禮俗解釋權與朝廷發生磨擦。",
+        "zh-CN": "四大宗教在中国既经历译词、科仪与器物的创造性融合，亦屡因免役财政、经目资格或礼俗解释权与朝廷发生摩擦。",
+        "en": "Creative exchange in language, ritual and craft coexisted with recurring friction over tax exemptions, canon authority and political loyalty."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-d-b", "from": "daoism", "to": "buddhism", "route": "straight", "style": "dashed", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-b-i", "from": "buddhism", "to": "islam", "route": "straight", "style": "dashed", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-b-j", "from": "buddhism", "to": "jesuit-science", "route": "orthogonal", "style": "dashed", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 166 },
+    { "id": "e-j-r", "from": "jesuit-science", "to": "rites-conflict", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-j-out", "from": "jesuit-science", "to": "outcome", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 },
+    { "id": "e-r-out", "from": "rites-conflict", "to": "outcome", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 }
+  ],
+  "modes": [
+    {
+      "id": "medieval-exchange",
+      "label": { "zh-HK": "道佛競合與宋元", "zh-CN": "道佛竞合与宋元", "en": "Dao, Buddha & Islam" },
+      "steps": [
+        {
+          "id": "s-dao-bud",
+          "label": { "zh-HK": "1. 經目與譯詞", "zh-CN": "1. 经目与译词", "en": "1. Canons & translation" },
+          "summary": {
+            "zh-HK": "三洞經目界定傳法資格；佛經音譯「般若」避免混同本地概念，交融與 446／845 衝突並存。",
+            "zh-CN": "三洞经目界定传法资格；佛经音译“般若”避免混同本地概念，交融与 446／845 冲突并存。",
+            "en": "Canon lists and translation choices reshaped vocabulary alongside periodic bans."
+          },
+          "takeaway": {
+            "zh-HK": "外來輸入與本土創造同時推動宗教演化。",
+            "zh-CN": "外来输入与本土创造同时推动宗教演化。",
+            "en": "Imported texts and Chinese synthesis operated together."
+          },
+          "visibleNodes": ["daoism", "buddhism", "islam", "jesuit-science", "rites-conflict", "outcome"],
+          "highlightNodes": ["daoism", "buddhism"],
+          "visibleEdges": ["e-d-b", "e-b-i", "e-b-j", "e-j-r", "e-j-out", "e-r-out"],
+          "highlightEdges": ["e-d-b"]
+        },
+        {
+          "id": "s-islam",
+          "label": { "zh-HK": "2. 蕃坊與青花瓷", "zh-CN": "2. 蕃坊与青花瓷", "en": "2. Semu & porcelain" },
+          "summary": {
+            "zh-HK": "宋蕃坊靠宗教信用維繫海貿；元代跨區域流動結合西亞鈷料、景德鎮窯工與海外買主。",
+            "zh-CN": "宋蕃坊靠宗教信用维系海贸；元代跨区域流动结合西亚钴料、景德镇窑工与海外买主。",
+            "en": "Empire mobility turned trade networks into scientific and artistic exchange."
+          },
+          "takeaway": {
+            "zh-HK": "勿把「色目人」等同穆斯林，也勿混淆原料、窯工與市場來源。",
+            "zh-CN": "勿把“色目人”等同穆斯林，也勿混淆原料、窑工与市场来源。",
+            "en": "Inputs, artisans and buyers in one vessel can come from different regions."
+          },
+          "visibleNodes": ["daoism", "buddhism", "islam", "jesuit-science", "rites-conflict", "outcome"],
+          "highlightNodes": ["islam"],
+          "visibleEdges": ["e-d-b", "e-b-i", "e-b-j", "e-j-r", "e-j-out", "e-r-out"],
+          "highlightEdges": ["e-b-i"]
+        }
+      ]
+    },
+    {
+      "id": "jesuit-rites",
+      "label": { "zh-HK": "曆算與禮儀之爭", "zh-CN": "历算与礼仪之争", "en": "Science & Rites" },
+      "steps": [
+        {
+          "id": "s-calendar",
+          "label": { "zh-HK": "1. 1629 曆法驗算", "zh-CN": "1. 1629 历法验算", "en": "1. Eclipse test (1629)" },
+          "summary": {
+            "zh-HK": "日食誤差可被檢驗，推動徐光啟引入西洋算法修曆；清初沿用傳教士處理行政技術。",
+            "zh-CN": "日食误差可被检验，推动徐光启引入西洋算法修历；清初沿用传教士处理行政技术。",
+            "en": "Astronomy met an empirical test that dynastic ritual needed."
+          },
+          "takeaway": {
+            "zh-HK": "官府重用曆算技術不等於接納基督宗教教義。",
+            "zh-CN": "官府重用历算技术不等于接纳基督宗教教义。",
+            "en": "Hiring astronomers for state calendars did not imply conversion."
+          },
+          "visibleNodes": ["buddhism", "jesuit-science", "rites-conflict", "outcome"],
+          "highlightNodes": ["jesuit-science"],
+          "visibleEdges": ["e-b-j", "e-j-r", "e-j-out", "e-r-out"],
+          "highlightEdges": ["e-b-j", "e-j-out"]
+        },
+        {
+          "id": "s-rites",
+          "label": { "zh-HK": "2. 1724 解釋權衝突", "zh-CN": "2. 1724 解释权冲突", "en": "2. Rites clash (1724)" },
+          "summary": {
+            "zh-HK": "祭祖敬孔的意義無法以日食試驗裁決，當羅馬禁令觸及解釋權，遂演變為雍正禁教。",
+            "zh-CN": "祭祖敬孔的意义无法以日食试验裁决，当罗马禁令触及解释权，遂演变为雍正禁教。",
+            "en": "When Rome contested ancestral rites, the dispute became sovereignty over custom."
+          },
+          "takeaway": {
+            "zh-HK": "文化適應可在技術層面成功，同時在權威層面受阻。",
+            "zh-CN": "文化适应可在技术层面成功，同时在权威层面受阻。",
+            "en": "Accommodation succeeded technically while hitting limits over authority."
+          },
+          "visibleNodes": ["buddhism", "jesuit-science", "rites-conflict", "outcome"],
+          "highlightNodes": ["rites-conflict", "outcome"],
+          "visibleEdges": ["e-b-j", "e-j-r", "e-j-out", "e-r-out"],
+          "highlightEdges": ["e-j-r", "e-r-out"]
+        }
+      ]
+    }
+  ]
+}

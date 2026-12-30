@@ -1,0 +1,808 @@
+{
+  "id": "s6-religions-cultural-exchange",
+  "grade": "s6",
+  "topicId": "c16",
+  "alsoTopicIds": [
+    "c15",
+    "c17",
+    "c18"
+  ],
+  "periodId": "s6-5",
+  "baseMapId": "eurasia-silk-road",
+  "showPasses": false,
+  "riverLabelOffsets": {
+    "huai-river": {
+      "dx": 12,
+      "dy": 16
+    }
+  },
+  "homeFactionId": "buddhism",
+  "balanceMode": "network",
+  "balanceTitle": {
+    "zh-HK": "宗教傳播與交融",
+    "zh-CN": "宗教传播与交融",
+    "en": "Faith & exchange"
+  },
+  "title": {
+    "zh-HK": "道、佛、伊斯蘭與基督宗教的傳播及調和",
+    "zh-CN": "道、佛、伊斯兰与基督宗教的传播及调和",
+    "en": "Four Religions, Transmission and Adaptation"
+  },
+  "subtitle": {
+    "zh-HK": "漢–清初｜三洞經典、譯場求法、泉州蕃坊景德鎮青花與禮儀之爭",
+    "zh-CN": "汉–清初｜三洞经典、译场求法、泉州蕃坊景德镇青花与礼仪之争",
+    "en": "Han–early Qing · Daoist canons, translation bureaus, Quanzhou fanfang & Jesuit rites"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，政區方塊與路線只標示相對位置與走向，並非精確界線或實際控制線。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，政区方块与路线只标示相对位置与走向，并非精确界线或实际控制线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Region zones and routes show relative positions and directions, not exact borders or control lines."
+  },
+  "openingLabel": {
+    "zh-HK": "東晉–北魏",
+    "zh-CN": "东晋–北魏",
+    "en": "Jin–N. Wei"
+  },
+  "unifiedNote": {
+    "zh-HK": "宗教傳播並非單向輸入：經典編目、詞彙翻譯、原料器物流向及朝廷對曆算與禮俗的取捨，處處展現雙向參與。",
+    "zh-CN": "宗教传播并非单向输入：经典编目、词汇翻译、原料器物流向及朝廷对历算与礼俗的取舍，处处展现双向参与。",
+    "en": "Transmission was never one-way: canons, translation choices, ceramics and court astronomy all depended on local negotiation."
+  },
+  "factions": [
+    {
+      "id": "daoism",
+      "name": {
+        "zh-HK": "道教／整理",
+        "zh-CN": "道教／整理",
+        "en": "Daoism"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "buddhism",
+      "name": {
+        "zh-HK": "佛教／譯場",
+        "zh-CN": "佛教／译场",
+        "en": "Buddhism"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "islam",
+      "name": {
+        "zh-HK": "伊斯蘭／海絲",
+        "zh-CN": "伊斯兰／海丝",
+        "en": "Islam / trade"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "christian",
+      "name": {
+        "zh-HK": "耶穌會／曆算",
+        "zh-CN": "耶稣会／历算",
+        "en": "Jesuits / math"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "north-capitals",
+      "faction": "daoism",
+      "annexedYear": null,
+      "d": "M534.8 174.6L673.7 157.3L691 249.7L540.7 268.5Z",
+      "label": {
+        "x": 565.7,
+        "y": 196.2
+      },
+      "note": {
+        "zh-HK": "洛陽、長安與北京為譯經場、北魏道佛衝突與明清曆局（1629 日食推算）及 1692/1724 禮儀之爭舞台。",
+        "zh-CN": "洛阳、长安与北京为译经场、北魏道佛冲突与明清历局（1629 日食推算）及 1692/1724 礼仪之争舞台。",
+        "en": "Luoyang, Chang’an and Beijing hosted translation bureaus, Wei debates, the 1629 calendar bureau and the Rites Controversy."
+      },
+      "name": {
+        "zh-HK": "北方譯場",
+        "zh-CN": "北方译场",
+        "en": "North"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "india-nalanda",
+      "faction": "buddhism",
+      "annexedYear": null,
+      "d": "M277.7 323.8L421.3 336.3L418.4 427.7L264.8 414.4Z",
+      "label": {
+        "x": 303.2,
+        "y": 418.1
+      },
+      "note": {
+        "zh-HK": "唐代玄奘經中亞陸路、義淨乘商船經東南亞同赴印度那爛陀寺求法取經。",
+        "zh-CN": "唐代玄奘经中亚陆路、义净乘商船经东南亚同赴印度那烂陀寺求法取经。",
+        "en": "Both Xuanzang (overland) and Yijing (by sea) studied texts and discipline at Nalanda."
+      },
+      "name": {
+        "zh-HK": "那爛陀",
+        "zh-CN": "那烂陀",
+        "en": "Nalanda"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "yunnan-islam",
+      "faction": "islam",
+      "annexedYear": null,
+      "d": "M477.8 324.6L594.9 317.9L604.3 409L478.9 416.2Z",
+      "label": {
+        "x": 547.7,
+        "y": 413.7
+      },
+      "note": {
+        "zh-HK": "元代賽典赤在雲南興修水利與推動地方教育，顯示宗教社群成員亦深度參與地方行政。",
+        "zh-CN": "元代赛典赤在云南兴修水利与推动地方教育，显示宗教社群成员亦深度参与地方行政。",
+        "en": "Sayyid Ajall built irrigation and schools in Yuan Yunnan—linking community and statecraft."
+      },
+      "name": {
+        "zh-HK": "雲南",
+        "zh-CN": "云南",
+        "en": "Yunnan"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "coast-ports",
+      "faction": "islam",
+      "annexedYear": null,
+      "d": "M608 343.6L716.1 327.1L730.6 401.3L616.3 418.7Z",
+      "label": {
+        "x": 734.3,
+        "y": 403
+      },
+      "note": {
+        "zh-HK": "宋元泉州廣州市舶司與蕃坊、清真寺支撐穆斯林商旅；十六世紀葡萄牙據澳門後耶穌會士由此入京。",
+        "zh-CN": "宋元泉州广州市舶司与蕃坊、清真寺支撑穆斯林商旅；十六世纪葡萄牙据澳门后耶稣会士由此入京。",
+        "en": "Quanzhou’s fanfang and mosques sustained Muslim trade; Macao later served as the Jesuit entry point."
+      },
+      "name": {
+        "zh-HK": "東南港市",
+        "zh-CN": "东南港市",
+        "en": "South Ports"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "changan",
+      "faction": "buddhism",
+      "name": {
+        "zh-HK": "長安",
+        "zh-CN": "长安",
+        "en": "Chang’an"
+      },
+      "lon": 108.94,
+      "lat": 34.26,
+      "x": 587.8,
+      "y": 254.1,
+      "label": {
+        "dx": -16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "玄奘譯場與法相宗；845 年會昌滅佛見證交融與財政衝突並存。",
+        "zh-CN": "玄奘译场与法相宗；845 年会昌灭佛见证交融与财政冲突并存。",
+        "en": "Xuanzang’s translation bureau; 845 Huichang suppression."
+      },
+      "territoryId": "north-capitals",
+      "phases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "luoyang",
+      "faction": "buddhism",
+      "name": {
+        "zh-HK": "洛陽",
+        "zh-CN": "洛阳",
+        "en": "Luoyang"
+      },
+      "lon": 112.45,
+      "lat": 34.62,
+      "x": 621,
+      "y": 245.8,
+      "label": {
+        "dx": 16,
+        "dy": -10
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -10
+      },
+      "note": {
+        "zh-HK": "東漢安世高、支婁迦讖譯經處；龍門造像呈中原衣冠交融。",
+        "zh-CN": "东汉安世高、支娄迦谶译经处；龙门造像呈中原衣冠交融。",
+        "en": "Early Han translations and Longmen cave patronage."
+      },
+      "territoryId": "north-capitals",
+      "phases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "nalanda",
+      "faction": "buddhism",
+      "name": {
+        "zh-HK": "那爛陀寺",
+        "zh-CN": "那烂陀寺",
+        "en": "Nalanda"
+      },
+      "lon": 85.44,
+      "lat": 25.13,
+      "x": 350.9,
+      "y": 367.4,
+      "label": {
+        "dx": -16,
+        "dy": -10
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -10
+      },
+      "note": {
+        "zh-HK": "玄奘與義淨皆在此研習佛理與戒律並攜回典籍。",
+        "zh-CN": "玄奘与义净皆在此研习佛理与戒律并携回典籍。",
+        "en": "Monastic center studied by Xuanzang and Yijing."
+      },
+      "territoryId": "india-nalanda",
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "kunming",
+      "faction": "islam",
+      "name": {
+        "zh-HK": "雲南賽典赤",
+        "zh-CN": "云南赛典赤",
+        "en": "Yunnan"
+      },
+      "lon": 102.71,
+      "lat": 25.04,
+      "x": 533.5,
+      "y": 371.2,
+      "label": {
+        "dx": -16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "元代賽典赤在雲南修水利興學。",
+        "zh-CN": "元代赛典赤在云南修水利兴学。",
+        "en": "Sayyid Ajall’s Yunnan irrigation and schooling."
+      },
+      "territoryId": "yunnan-islam",
+      "phases": [
+        2
+      ]
+    },
+    {
+      "id": "quanzhou",
+      "faction": "islam",
+      "name": {
+        "zh-HK": "泉州蕃坊",
+        "zh-CN": "泉州蕃坊",
+        "en": "Quanzhou"
+      },
+      "lon": 118.68,
+      "lat": 24.87,
+      "x": 701.6,
+      "y": 353.8,
+      "label": {
+        "dx": 16,
+        "dy": 12
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": 12
+      },
+      "note": {
+        "zh-HK": "宋元海港市舶與清真寺社群樞紐，景德鎮青花亦借西亞鈷料遠銷海外。",
+        "zh-CN": "宋元海港市舶与清真寺社群枢纽，景德镇青花亦借西亚钴料远销海外。",
+        "en": "Song–Yuan maritime hub with fanfang, mosques and export ceramics."
+      },
+      "territoryId": "coast-ports",
+      "phases": [
+        2
+      ]
+    },
+    {
+      "id": "macao",
+      "faction": "christian",
+      "name": {
+        "zh-HK": "澳門",
+        "zh-CN": "澳门",
+        "en": "Macao"
+      },
+      "lon": 113.54,
+      "lat": 22.19,
+      "x": 652.3,
+      "y": 394.8,
+      "label": {
+        "dx": -16,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "十六世紀葡萄牙據點，耶穌會士由此學習漢語進入內地。",
+        "zh-CN": "十六世纪葡萄牙据点，耶稣会士由此学习汉语进入内地。",
+        "en": "Jesuit gateway into Ming China."
+      },
+      "territoryId": "coast-ports",
+      "phases": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "beijing",
+      "faction": "christian",
+      "name": {
+        "zh-HK": "北京",
+        "zh-CN": "北京",
+        "en": "Beijing"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 648.6,
+      "y": 177.4,
+      "label": {
+        "dx": 14,
+        "dy": 14
+      },
+      "labelEn": {
+        "dx": 14,
+        "dy": 14
+      },
+      "note": {
+        "zh-HK": "1601 利瑪竇定居、1607 譯《幾何原本》、1629 修曆、1692 容許傳教與 1724 禁教留技。",
+        "zh-CN": "1601 利玛窦定居、1607 译《几何原本》、1629 修历、1692 容许传教与 1724 禁教留技。",
+        "en": "Ricci (1601), Euclid (1607), 1629 calendar and 1692/1724 edicts."
+      },
+      "territoryId": "north-capitals",
+      "phases": [
+        3,
+        4
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "daoism-wei-synthesis",
+      "year": 446,
+      "yearLabel": {
+        "zh-HK": "東晉–北魏",
+        "zh-CN": "东晋–北魏",
+        "en": "Jin–N. Wei"
+      },
+      "stepLabel": {
+        "zh-HK": "道教經典與衝突",
+        "zh-CN": "道教经典与冲突",
+        "en": "Daoism & Wei"
+      },
+      "balanceNote": {
+        "zh-HK": "陸修靜整理三洞經目關乎傳法權威；衝突之餘靈寶經亦借鑑佛教觀念。",
+        "zh-CN": "陆修静整理三洞经目关乎传法权威；冲突之余灵宝经亦借鉴佛教观念。",
+        "en": "Canons defined transmission authority while rival faiths borrowed ideas."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "道教三洞編目、446 年滅佛與互相借鑑",
+        "zh-CN": "道教三洞编目、446 年灭佛与互相借鉴",
+        "en": "Daoist Sandong canons, 446 Wei ban and borrowing"
+      },
+      "summary": {
+        "zh-HK": "東晉葛洪融合養生與儒理，南朝陸修靜整理三洞經目確立傳法次序。北魏寇謙之改革天師道獲太武帝支持，446 年一度禁佛（文成帝復佛）；同時靈寶經吸收佛教劫運與普度觀念。",
+        "zh-CN": "东晋葛洪融合养生与儒理，南朝陆修静整理三洞经目确立传法次序。北魏寇谦之改革天师道获太武帝支持，446 年一度禁佛（文成帝复佛）；同时灵宝经吸收佛教劫运与普度观念。",
+        "en": "Lu Xiujing catalogued the Three Caverns to establish ritual authority. Northern Wei briefly banned Buddhism in 446, yet Daoist scriptures absorbed Buddhist concepts."
+      },
+      "keyTakeaway": {
+        "zh-HK": "經書目錄決定「誰有資格傳法」；宗教競逐與互相借鑑常同步發生。",
+        "zh-CN": "经书目录决定“谁有资格传法”；宗教竞逐与互相借鉴常同步发生。",
+        "en": "Catalogues settled authority; rivalry and mutual borrowing went hand in hand."
+      },
+      "ownership": {
+        "north-capitals": "daoism",
+        "india-nalanda": "buddhism",
+        "yunnan-islam": "daoism",
+        "coast-ports": "daoism"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "luoyang",
+        "changan"
+      ],
+      "relatedFigures": [
+        "taiwu",
+        "tanyao",
+        "emperor-xiaowen"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "buddhism-translation-routes",
+      "year": 645,
+      "yearLabel": {
+        "zh-HK": "東漢–唐代",
+        "zh-CN": "东汉–唐代",
+        "en": "Han–Tang"
+      },
+      "stepLabel": {
+        "zh-HK": "陸海求法譯經",
+        "zh-CN": "陆海求法译经",
+        "en": "Buddhism"
+      },
+      "balanceNote": {
+        "zh-HK": "保留音譯（如「般若」）配解說，既保存外來概念也創造中文新詞。",
+        "zh-CN": "保留音译（如“般若”）配解说，既保存外来概念也创造中文新词。",
+        "en": "Translation balanced familiar terms against transliteration like prajna."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "玄奘陸路、義淨海路與唐代譯場交融",
+        "zh-CN": "玄奘陆路、义净海路与唐代译场交融",
+        "en": "Xuanzang, Yijing and Tang translation bureaus"
+      },
+      "summary": {
+        "zh-HK": "玄奘經中亞陸路赴那爛陀，義淨乘商船經東南亞求法並記戒律。唐譯場對照原本與潤飾漢文，保留如「般若」等音譯配解說。845 年會昌滅佛則反映寺院免役引發財政爭議。",
+        "zh-CN": "玄奘经中亚陆路赴那烂陀，义净乘商船经东南亚求法并记戒律。唐译场对照原本与润饰汉文，保留如“般若”等音译配解说。845 年会昌灭佛则反映寺院免役引发财政争议。",
+        "en": "Merchants carried Yijing while Xuanzang crossed Central Asia. Translation bureaus forged new terms; the 845 Huichang crackdown exposed fiscal strains over exemptions."
+      },
+      "keyTakeaway": {
+        "zh-HK": "譯詞與石窟衣冠題記皆證明受眾主動參與改造，非單向輸入。",
+        "zh-CN": "译词与石窟衣冠题记皆证明受众主动参与改造，非单向输入。",
+        "en": "Active translation and local patronage refute a one-way import model."
+      },
+      "ownership": {
+        "north-capitals": "buddhism",
+        "india-nalanda": "buddhism",
+        "yunnan-islam": "buddhism",
+        "coast-ports": "buddhism"
+      },
+      "arrows": [
+        {
+          "id": "ca-nl-645",
+          "from": [
+            587.8,
+            254.1
+          ],
+          "to": [
+            350.9,
+            367.4
+          ],
+          "controlPoint": [
+            477.1,
+            327
+          ],
+          "label": {
+            "zh-HK": "玄奘陸路",
+            "zh-CN": "玄奘陆路",
+            "en": "Xuanzang"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 472,
+            "y": 294
+          },
+          "labelPosEn": {
+            "x": 472,
+            "y": 294
+          }
+        },
+        {
+          "id": "qz-ml-671",
+          "from": [
+            701.6,
+            353.8
+          ],
+          "to": [
+            534.5,
+            604.3
+          ],
+          "controlPoint": [
+            603.1,
+            469.1
+          ],
+          "label": {
+            "zh-HK": "義淨海路",
+            "zh-CN": "义净海路",
+            "en": "Yijing sea"
+          },
+          "kind": "sea",
+          "labelPos": {
+            "x": 632,
+            "y": 536
+          },
+          "labelPosEn": {
+            "x": 632,
+            "y": 536
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "changan",
+        "luoyang",
+        "nalanda"
+      ],
+      "relatedFigures": [
+        "tanyao",
+        "xuanzang",
+        "yijing",
+        "jia-dan"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "song-yuan-islam-celadon",
+      "year": 1279,
+      "yearLabel": {
+        "zh-HK": "宋元時期",
+        "zh-CN": "宋元时期",
+        "en": "Song–Yuan"
+      },
+      "stepLabel": {
+        "zh-HK": "蕃坊曆算青花",
+        "zh-CN": "蕃坊历算青花",
+        "en": "Islam / Yuan"
+      },
+      "balanceNote": {
+        "zh-HK": "元代「色目人」不等於穆斯林；景德鎮青花結合西亞鈷料與海外市場。",
+        "zh-CN": "元代“色目人”不等于穆斯林；景德镇青花结合西亚钴料与海外市场。",
+        "en": "Semu was a legal category, not a synonym for Muslim; ceramics mixed global inputs."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "泉州蕃坊、回回司天監與雲南賽典赤",
+        "zh-CN": "泉州蕃坊、回回司天监与云南赛典赤",
+        "en": "Quanzhou fanfang, Yuan astronomy and Sayyid Ajall"
+      },
+      "summary": {
+        "zh-HK": "宋代廣州、泉州市舶與蕃坊、清真寺支撐長途信用貿易。元代札馬魯丁引入天文曆算，賽典赤於雲南興水利辦學；景德鎮青花瓷更結合西亞鈷料與外銷紋樣。",
+        "zh-CN": "宋代广州、泉州市舶与蕃坊、清真寺支撑长途信用贸易。元代扎马鲁丁引入天文历算，赛典赤于云南兴水利办学；景德镇青花瓷更结合西亚钴料与外销纹样。",
+        "en": "Maritime mosques and credit sustained Song–Yuan trade, while Yuan astronomers and Yunnan officials contributed governance alongside blue-and-white export porcelain."
+      },
+      "keyTakeaway": {
+        "zh-HK": "追查器物交流須分清原料來源、製作者身分與買主喜好三條路徑。",
+        "zh-CN": "追查器物交流须分清原料来源、制作者身份与买主喜好三条路径。",
+        "en": "Cobalt origin, potter identity and buyer taste often point to different regions."
+      },
+      "ownership": {
+        "north-capitals": "islam",
+        "india-nalanda": "buddhism",
+        "yunnan-islam": "islam",
+        "coast-ports": "islam"
+      },
+      "arrows": [
+        {
+          "id": "qz-bj-1279",
+          "from": [
+            701.6,
+            353.8
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            692.3,
+            260.4
+          ],
+          "label": {
+            "zh-HK": "海貿與曆算",
+            "zh-CN": "海贸与历算",
+            "en": "Trade & science"
+          },
+          "kind": "sea",
+          "labelPos": {
+            "x": 766,
+            "y": 232
+          },
+          "labelPosEn": {
+            "x": 766,
+            "y": 232
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "quanzhou",
+        "kunming",
+        "beijing"
+      ],
+      "relatedFigures": [
+        "jia-dan",
+        "kublai",
+        "yelu-chucai",
+        "guo-shoujing"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "jesuits-science-1607-29",
+      "year": 1629,
+      "yearLabel": {
+        "zh-HK": "明末 1583–1644",
+        "zh-CN": "明末 1583–1644",
+        "en": "1583–1644"
+      },
+      "stepLabel": {
+        "zh-HK": "利瑪竇與曆局",
+        "zh-CN": "利玛窦与历局",
+        "en": "Ricci & Calendar"
+      },
+      "balanceNote": {
+        "zh-HK": "1629 年日食推算促使修曆；接受算法出於行政需要，未必等於接受信仰。",
+        "zh-CN": "1629 年日食推算促使修历；接受算法出于行政需要，未必等于接受信仰。",
+        "en": "Adopting astronomy served dynastic ritual needs without implying conversion."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "澳門入京、《幾何原本》與 1629 年修曆",
+        "zh-CN": "澳门入京、《几何原本》与 1629 年修历",
+        "en": "Macao to Beijing: Euclid (1607) and 1629 calendar"
+      },
+      "summary": {
+        "zh-HK": "利瑪竇經澳門學漢語穿儒服，1601 年居北京，1607 年與徐光啟譯《幾何原本》前六卷。1629 年日食推算推動修曆，清初亦留用湯若望、南懷仁掌技術職務。",
+        "zh-CN": "利玛窦经澳门学汉语穿儒服，1601 年居北京，1607 年与徐光启译《几何原本》前六卷。1629 年日食推算推动修历，清初亦留用汤若望、南怀仁掌技术职务。",
+        "en": "From Macao, Matteo Ricci adapted Confucian dress, co-translated Euclid (1607) and opened the way for Jesuits to assist the 1629 eclipse calendar reform."
+      },
+      "keyTakeaway": {
+        "zh-HK": "曆法失準關乎農時與朝廷禮典；科學驗證可選用人才卻不能裁決信仰。",
+        "zh-CN": "历法失准关乎农时与朝廷礼典；科学验证可选用人才却不能裁决信仰。",
+        "en": "Eclipse tests validated calculations, not the religious meaning of ancestor rites."
+      },
+      "ownership": {
+        "north-capitals": "christian",
+        "india-nalanda": "buddhism",
+        "yunnan-islam": "islam",
+        "coast-ports": "christian"
+      },
+      "arrows": [
+        {
+          "id": "mc-bj-1601",
+          "from": [
+            652.3,
+            394.8
+          ],
+          "to": [
+            648.6,
+            177.4
+          ],
+          "controlPoint": [
+            632.5,
+            286.4
+          ],
+          "label": {
+            "zh-HK": "利瑪竇北上",
+            "zh-CN": "利玛窦北上",
+            "en": "Ricci north"
+          },
+          "kind": "migration",
+          "labelPos": {
+            "x": 540,
+            "y": 356
+          },
+          "labelPosEn": {
+            "x": 522,
+            "y": 378
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "macao",
+        "beijing"
+      ],
+      "relatedFigures": [
+        "matteo-ricci"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "rites-controversy-1724",
+      "year": 1724,
+      "yearLabel": {
+        "zh-HK": "1692–1724 年",
+        "zh-CN": "1692–1724 年",
+        "en": "1692–1724"
+      },
+      "stepLabel": {
+        "zh-HK": "禮儀之爭禁教",
+        "zh-CN": "礼仪之争禁教",
+        "en": "1724 Rites"
+      },
+      "balanceNote": {
+        "zh-HK": "康熙 1692 容許傳教；羅馬禁祭祖尊孔後，雍正 1724 禁教仍留部分技術人員。",
+        "zh-CN": "康熙 1692 容许传教；罗马禁祭祖尊孔后，雍正 1724 禁教仍留部分技术人员。",
+        "en": "Rome’s ban turned rites into a sovereignty dispute—yet Qing kept experts."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "禮儀之爭：誰有權解釋中國禮俗？",
+        "zh-CN": "礼仪之争：谁有权解释中国礼俗？",
+        "en": "The Rites Controversy: 1692 toleration to 1724 ban"
+      },
+      "summary": {
+        "zh-HK": "祭祖、尊孔及「天／上帝」譯名引發教會分歧。康熙 1692 年容許傳教，羅馬發出禁令後爭論升格為解釋權衝突；雍正 1724 年禁教，惟仍留用部分傳教士負責曆算技藝。",
+        "zh-CN": "祭祖、尊孔及“天／上帝”译名引发教会分歧。康熙 1692 年容许传教，罗马发出禁令后争论升格为解释权冲突；雍正 1724 年禁教，惟仍留用部分传教士负责历算技艺。",
+        "en": "Debates over ancestor rites and divine names escalated after Roman prohibitions; Yongzheng banned missionary preaching in 1724 while retaining court technicians."
+      },
+      "keyTakeaway": {
+        "zh-HK": "禁教與留用技術人員並存，展現清廷區分「政治禮俗主權」與「實用知識」。",
+        "zh-CN": "禁教与留用技术人员并存，展现清廷区分“政治礼俗主权”与“实用知识”。",
+        "en": "Qing separated ritual sovereignty from useful astronomical expertise."
+      },
+      "ownership": {
+        "north-capitals": "christian",
+        "india-nalanda": "buddhism",
+        "yunnan-islam": "islam",
+        "coast-ports": "christian"
+      },
+      "arrows": [
+        {
+          "id": "bj-mc-1724",
+          "from": [
+            648.6,
+            177.4
+          ],
+          "to": [
+            652.3,
+            394.8
+          ],
+          "controlPoint": [
+            668.4,
+            285.8
+          ],
+          "label": {
+            "zh-HK": "禁教限澳",
+            "zh-CN": "禁教限澳",
+            "en": "Restricted 1724"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 540,
+            "y": 356
+          },
+          "labelPosEn": {
+            "x": 522,
+            "y": 378
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "beijing",
+        "macao"
+      ],
+      "relatedFigures": [
+        "kangxi",
+        "yongzheng",
+        "matteo-ricci"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

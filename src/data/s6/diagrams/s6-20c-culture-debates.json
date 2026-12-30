@@ -1,0 +1,202 @@
+{
+  "id": "s6-20c-culture-debates",
+  "grade": "s6",
+  "topicId": "c1",
+  "alsoTopicIds": ["c2", "c3"],
+  "periodId": "s6-1",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "中六單元一比較示意",
+    "zh-CN": "中六单元一比较示意",
+    "en": "S6 Unit 1 comparison"
+  },
+  "title": {
+    "zh-HK": "二十世紀中國傳統文化的論爭與轉化圖",
+    "zh-CN": "二十世纪中国传统文化的论争与转化图",
+    "en": "Debates and Continuity of Traditional Culture (20th c.)"
+  },
+  "subtitle": {
+    "zh-HK": "比較國粹、新文化、整理國故與階級批判，以及港台新儒家與八十年代文化熱的傳承差異。",
+    "zh-CN": "比较国粹、新文化、整理国故与阶级批判，以及港台新儒家与八十年代文化热的传承差异。",
+    "en": "Compare preservation, New Culture, textual study, class critique, New Confucianism and the 1980s Cultural Fever."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按高中中六選修課程（c1–c3）整理核心機制與論述架構，屬教學示意。",
+    "zh-CN": "此图按高中中六选修课程（c1–c3）整理核心机制与论述架构，属教学示意。",
+    "en": "This teaching schematic summarises the core comparisons in S6 Elective lessons c1–c3."
+  },
+  "nodes": [
+    {
+      "id": "guocui",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 36, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "保存國粹與期刊", "zh-CN": "保存国粹与期刊", "en": "Preservation & print" },
+      "sublabel": { "zh-HK": "1905《國粹學報》 · 民族認同", "zh-CN": "1905《国粹学报》 · 民族认同", "en": "Guocui (1905) · identity" },
+      "note": {
+        "zh-HK": "留日學生接觸民族主義與近代學術分科後，於 1905 年在上海創刊《國粹學報》。先肯定文化價值，同時用新式期刊與結社保存古學，本身已改變傳承形式。",
+        "zh-CN": "留日学生接触民族主义与近代学术分科后，于 1905 年在上海创刊《国粹学报》。先肯定文化价值，同时用新式期刊与结社保存古学，本身已改变传承形式。",
+        "en": "Students returning from Japan launched Guocui Xuebao in Shanghai (1905). Using modern journals and associations already changed how inherited learning circulated."
+      }
+    },
+    {
+      "id": "new-youth",
+      "kind": "card",
+      "tone": "jade",
+      "x": 342, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "《新青年》與兩個五四", "zh-CN": "《新青年》与两个五四", "en": "New Youth & May 4th" },
+      "sublabel": { "zh-HK": "1915 禮教批判 · 1919 外交抗議", "zh-CN": "1915 礼教批判 · 1919 外交抗议", "en": "1915 critique · 1919 protest" },
+      "note": {
+        "zh-HK": "1915 年陳獨秀創辦《青年雜誌》（翌年易名《新青年》），把政治挫折追溯到家庭名分與教育；魯迅以〈狂人日記〉反諷道德語言。1919 年山東外交抗議則動員學生、工人與商人。",
+        "zh-CN": "1915 年陈独秀创办《青年杂志》（翌年易名《新青年》），把政治挫折追溯到家庭名分与教育；鲁迅以〈狂人日记〉反讽道德语言。1919 年山东外交抗议则动员学生、工人与商人。",
+        "en": "Youth Magazine (1915) linked failed republicanism to family norms, while Lu Xun’s irony exposed hidden harm. The 1919 Shandong protest broadened outreach without making all patriots anti-traditional."
+      }
+    },
+    {
+      "id": "vernacular-gugu",
+      "kind": "card",
+      "tone": "jade",
+      "x": 648, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "白話文與整理國故", "zh-CN": "白话文与整理国故", "en": "Vernacular & criticism" },
+      "sublabel": { "zh-HK": "《紅樓夢》版本 · 層累古史", "zh-CN": "《红楼梦》版本 · 层累古史", "en": "Red Chamber · dating texts" },
+      "note": {
+        "zh-HK": "胡適提倡白話並以版本、年代整理舊小說，顧頡剛檢視古史層累。整理國故與保存國粹同樣讓古籍流傳，分歧在於是否先賦予價值、還是容許證據推翻舊說。",
+        "zh-CN": "胡适提倡白话并以版本、年代整理旧小说，顾颉刚检视古史层累。整理国故与保存国粹同样让古籍流传，分歧在于是否先赋予价值、还是容许证据推翻旧说。",
+        "en": "Hu Shi promoted vernacular prose and dated Dream of the Red Chamber; Gu Jiegang analysed layered antiquity. Unlike preservation, critical reorganisation let evidence overturn inherited authority."
+      }
+    },
+    {
+      "id": "class-four-olds",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 86, "y": 212, "w": 368, "h": 116,
+      "label": { "zh-HK": "階級分析與文革「破四舊」", "zh-CN": "阶级分析与文革“破四旧”", "en": "Class analysis & Four Olds" },
+      "sublabel": { "zh-HK": "1949 後土改婚改 · 1966 強制破壞", "zh-CN": "1949 后土改婚改 · 1966 强制破坏", "en": "land & marriage laws · 1966 coercion" },
+      "note": {
+        "zh-HK": "1949 年後土地改革、婚姻法及教育重組動搖宗族經濟基礎；1966 年「破四舊」更攻擊舊物、宗教場所與師長，與五四時期的學術辯論與版本考證性質截然不同。",
+        "zh-CN": "1949 年后土地改革、婚姻法及教育重组动摇宗族经济基础；1966 年“破四旧”更攻击旧物、宗教场所与师长，与五四时期的学术辩论与版本考证性质截然不同。",
+        "en": "Post-1949 redistribution and marriage laws altered lineage bases; Cultural Revolution attacks on the Four Olds replaced scholarly critique with coercion and destruction."
+      }
+    },
+    {
+      "id": "new-asia-1980s",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 506, "y": 212, "w": 368, "h": 116,
+      "label": { "zh-HK": "新亞書院與八十年代文化熱", "zh-CN": "新亚书院与八十年代文化热", "en": "New Asia & 1980s debates" },
+      "sublabel": { "zh-HK": "1958 宣言 · 1982 憲法文物條款", "zh-CN": "1958 宣言 · 1982 宪法文物条款", "en": "1958 Manifesto · 1982 heritage" },
+      "note": {
+        "zh-HK": "1949 年香港新亞書院延續人文教學，1958 年唐君毅、牟宗三等發表宣言面向海外討論民主與科學。1982 年憲法納文物保護，同時內地古籍整理、西方譯介與文化熱並行。",
+        "zh-CN": "1949 年香港新亚书院延续人文教学，1958 年唐君毅、牟宗三等发表宣言面向海外讨论民主与科学。1982 年宪法纳文物保护，同时内地古籍整理、西方译介与文化热并行。",
+        "en": "New Asia College (1949) and the 1958 Manifesto kept Confucianism in global debate. In the 1980s, Article 22 heritage law ran beside classics editing and translated Western theory."
+      }
+    },
+    {
+      "id": "outcome",
+      "kind": "band",
+      "tone": "ink",
+      "x": 96, "y": 416, "w": 768, "h": 92,
+      "label": { "zh-HK": "文物存留不等於禮俗延續：重釋、媒體與學者網絡同樣塑造傳統", "zh-CN": "文物存留不等于礼俗延续：重释、媒体与学者网络同样塑造传统", "en": "Surviving buildings differ from living arguments and daily custom" },
+      "sublabel": { "zh-HK": "比較須分「學術批判 vs 強制破壞」及「物質保存 vs 思想辯論」", "zh-CN": "比较须分“学术批判 vs 强制破坏”及“物质保存 vs 思想辩论”", "en": "Separate critique from coercion, and material conservation from active debate" },
+      "note": {
+        "zh-HK": "單看文廟建築或憲法條文不能證明民間仍按儒家禮制生活；同理，1949 年後物質古蹟保護較賴政府經費，思想傳承則更靠師生、出版與跨地域對話。",
+        "zh-CN": "单看文庙建筑或宪法条文不能证明民间仍按儒家礼制生活；同理，1949 年后物质古迹保护较赖政府经费，思想传承则更靠师生、出版与跨地域对话。",
+        "en": "A surviving temple cannot measure observance; governments lead physical conservation, whereas teachers, publishers and readers keep ideas alive across borders."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-g-n", "from": "guocui", "to": "new-youth", "route": "straight", "style": "dashed", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-n-v", "from": "new-youth", "to": "vernacular-gugu", "route": "straight", "style": "solid", "tone": "jade", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-n-c", "from": "new-youth", "to": "class-four-olds", "route": "orthogonal", "style": "solid", "tone": "cinnabar", "fromAnchor": "bottom", "toAnchor": "top", "mid": 166 },
+    { "id": "e-v-na", "from": "vernacular-gugu", "to": "new-asia-1980s", "route": "orthogonal", "style": "dashed", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 166 },
+    { "id": "e-c-out", "from": "class-four-olds", "to": "outcome", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 },
+    { "id": "e-na-out", "from": "new-asia-1980s", "to": "outcome", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 }
+  ],
+  "modes": [
+    {
+      "id": "may4-methods",
+      "label": { "zh-HK": "國粹與新文化", "zh-CN": "国粹与新文化", "en": "1905–1920s methods" },
+      "steps": [
+        {
+          "id": "s-guocui-ny",
+          "label": { "zh-HK": "1. 分開兩個五四", "zh-CN": "1. 分开两个五四", "en": "1. Two May Fourths" },
+          "summary": {
+            "zh-HK": "1905 年《國粹學報》與 1915 年《青年雜誌》皆早於 1919 年外交示威；參與愛國抗議不等於全盤反傳統。",
+            "zh-CN": "1905 年《国粹学报》与 1915 年《青年杂志》皆早于 1919 年外交示威；参与爱国抗议不等于全盘反传统。",
+            "en": "Both Guocui Xuebao (1905) and Youth Magazine (1915) preceded the 1919 Shandong protests."
+          },
+          "takeaway": {
+            "zh-HK": "媒體形式本身已改變古學傳承，須分開時間線與動機。",
+            "zh-CN": "媒体形式本身已改变古学传承，须分开时间线与动机。",
+            "en": "Modern print transformed transmission before 1919 even began."
+          },
+          "visibleNodes": ["guocui", "new-youth", "vernacular-gugu", "class-four-olds", "new-asia-1980s", "outcome"],
+          "highlightNodes": ["guocui", "new-youth"],
+          "visibleEdges": ["e-g-n", "e-n-v", "e-n-c", "e-v-na", "e-c-out", "e-na-out"],
+          "highlightEdges": ["e-g-n"]
+        },
+        {
+          "id": "s-vernacular",
+          "label": { "zh-HK": "2. 白話與考證並行", "zh-CN": "2. 白话与考证并行", "en": "2. Vernacular & editing" },
+          "summary": {
+            "zh-HK": "胡適提倡口語表達，同時考證《紅樓夢》版本；整理國故容許研究推翻舊結論，與國粹派價值次序不同。",
+            "zh-CN": "胡适提倡口语表达，同时考证《红楼梦》版本；整理国故容许研究推翻旧结论，与国粹派价值次序不同。",
+            "en": "Hu Shi paired vernacular writing with edition checks—reorganisation allowed evidence to overturn old authority."
+          },
+          "takeaway": {
+            "zh-HK": "表達方式（白話）與研究方法（考證）並不矛盾，亦非銷毀古籍。",
+            "zh-CN": "表达方式（白话）与研究方法（考证）并不矛盾，亦非销毁古籍。",
+            "en": "Changing medium or method expanded—rather than erased—the canon."
+          },
+          "visibleNodes": ["guocui", "new-youth", "vernacular-gugu", "class-four-olds", "new-asia-1980s", "outcome"],
+          "highlightNodes": ["vernacular-gugu"],
+          "visibleEdges": ["e-g-n", "e-n-v", "e-n-c", "e-v-na", "e-c-out", "e-na-out"],
+          "highlightEdges": ["e-n-v"]
+        }
+      ]
+    },
+    {
+      "id": "post-1949",
+      "label": { "zh-HK": "1949 後的傳承", "zh-CN": "1949 后的传承", "en": "Post-1949 paths" },
+      "steps": [
+        {
+          "id": "s-rupture",
+          "label": { "zh-HK": "1. 社會改造與破四舊", "zh-CN": "1. 社会改造与破四旧", "en": "1. Class & rupture" },
+          "summary": {
+            "zh-HK": "土改與婚姻法重組宗族基礎；文革「破四舊」把舊物與師長列作攻擊目標，須與學術批判嚴格區分。",
+            "zh-CN": "土改与婚姻法重组宗族基础；文革“破四旧”把旧物与师长列作攻击目标，须与学术批判严格区分。",
+            "en": "Structural laws eroded lineages; attacking the Four Olds turned critique into coercion."
+          },
+          "takeaway": {
+            "zh-HK": "判斷文化延續須先界定破壞、改造與辯論三種性質。",
+            "zh-CN": "判断文化延续须先界定破坏、改造与辩论三种性质。",
+            "en": "Distinguish structural reform from physical destruction of heritage."
+          },
+          "visibleNodes": ["new-youth", "vernacular-gugu", "class-four-olds", "new-asia-1980s", "outcome"],
+          "highlightNodes": ["class-four-olds"],
+          "visibleEdges": ["e-n-c", "e-v-na", "e-c-out", "e-na-out"],
+          "highlightEdges": ["e-n-c", "e-c-out"]
+        },
+        {
+          "id": "s-network",
+          "label": { "zh-HK": "2. 跨地域與八十年代", "zh-CN": "2. 跨地域与八十年代", "en": "2. Diaspora & 1980s" },
+          "summary": {
+            "zh-HK": "香港新亞書院與 1958 年宣言靠學者網絡保存心性辯論；八十年代恢復古籍整理並興起多元文化熱。",
+            "zh-CN": "香港新亚书院与 1958 年宣言靠学者网络保存心性辩论；八十年代恢复古籍整理并兴起多元文化热。",
+            "en": "New Asia and the 1958 Manifesto kept debates alive abroad before 1980s mainland exchanges reopened."
+          },
+          "takeaway": {
+            "zh-HK": "政府主導物質保存，思想活力則取決於校園、出版與讀者重釋。",
+            "zh-CN": "政府主导物质保存，思想活力则取决于校园、出版与读者重释。",
+            "en": "States fund buildings; schools and publishing sustain live arguments."
+          },
+          "visibleNodes": ["new-youth", "vernacular-gugu", "class-four-olds", "new-asia-1980s", "outcome"],
+          "highlightNodes": ["new-asia-1980s", "outcome"],
+          "visibleEdges": ["e-n-c", "e-v-na", "e-c-out", "e-na-out"],
+          "highlightEdges": ["e-v-na", "e-na-out"]
+        }
+      ]
+    }
+  ]
+}

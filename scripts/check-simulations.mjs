@@ -51,6 +51,12 @@ const simIds = [
   's5-treaty-ports-reforms-1911',
   's5-republic-frontiers-war-transition',
   's5-prc-economy-hk-diplomacy',
+  's6-20c-traditional-culture',
+  's6-three-river-basins-capitals',
+  's6-intellectuals-and-times',
+  's6-land-military-exam-systems',
+  's6-religions-cultural-exchange',
+  's6-womens-status-change',
 ];
 
 const locales = [
@@ -106,6 +112,12 @@ const keyShots = {
   's5-treaty-ports-reforms-1911': [0, 2, 4],
   's5-republic-frontiers-war-transition': [0, 2, 4],
   's5-prc-economy-hk-diplomacy': [0, 2, 4],
+  's6-20c-traditional-culture': [0, 2, 4],
+  's6-three-river-basins-capitals': [0, 2, 4],
+  's6-intellectuals-and-times': [0, 2, 4],
+  's6-land-military-exam-systems': [0, 2, 4],
+  's6-religions-cultural-exchange': [0, 2, 4],
+  's6-womens-status-change': [0, 2, 4],
 };
 
 // Pure-Node polygon geometry helpers for territory self-intersection and overlap checks.

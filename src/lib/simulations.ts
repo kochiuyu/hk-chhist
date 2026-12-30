@@ -43,6 +43,12 @@ import s4SongYuanMingQingCentralization from '../data/s4/simulations/s4-song-yua
 import s5TreatyPortsReforms1911 from '../data/s5/simulations/s5-treaty-ports-reforms-1911.json';
 import s5RepublicFrontiersWarTransition from '../data/s5/simulations/s5-republic-frontiers-war-transition.json';
 import s5PrcEconomyHkDiplomacy from '../data/s5/simulations/s5-prc-economy-hk-diplomacy.json';
+import s620cTraditionalCulture from '../data/s6/simulations/s6-20c-traditional-culture.json';
+import s6ThreeRiverBasinsCapitals from '../data/s6/simulations/s6-three-river-basins-capitals.json';
+import s6IntellectualsAndTimes from '../data/s6/simulations/s6-intellectuals-and-times.json';
+import s6LandMilitaryExamSystems from '../data/s6/simulations/s6-land-military-exam-systems.json';
+import s6ReligionsCulturalExchange from '../data/s6/simulations/s6-religions-cultural-exchange.json';
+import s6WomensStatusChange from '../data/s6/simulations/s6-womens-status-change.json';
 import type { SimulationBaseMap, WarSimulationData } from './types';
 
 export const DEFAULT_SIMULATION_MAP_ID = 'china-warring-states';
@@ -96,6 +102,12 @@ export const warSimulations: WarSimulationData[] = [
   s5TreatyPortsReforms1911 as unknown as WarSimulationData,
   s5RepublicFrontiersWarTransition as unknown as WarSimulationData,
   s5PrcEconomyHkDiplomacy as unknown as WarSimulationData,
+  s620cTraditionalCulture as unknown as WarSimulationData,
+  s6ThreeRiverBasinsCapitals as unknown as WarSimulationData,
+  s6IntellectualsAndTimes as unknown as WarSimulationData,
+  s6LandMilitaryExamSystems as unknown as WarSimulationData,
+  s6ReligionsCulturalExchange as unknown as WarSimulationData,
+  s6WomensStatusChange as unknown as WarSimulationData,
 ];
 
 export const simulationsById = new Map(warSimulations.map((item) => [item.id, item]));
