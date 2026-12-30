@@ -1,4 +1,4 @@
-import { linkTerms } from '../src/lib/term-links.mjs';
+import { linkStudyGuide, linkTerms } from '../src/lib/term-links.mjs';
 import { compareDates, datesAreDistinct } from '../src/lib/chronology.mjs';
 import { hasHorizontalEllipsis, splitVerticalComicSpeech, verticalizeComicSpeech, VERTICAL_DASH } from '../src/lib/comic-speech.mjs';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
@@ -2539,8 +2539,85 @@ for (const term of glossary) {
     }
   }
 }
+
+const quizPassages = new Map(Object.values(grades).flatMap(({ quizzes }) =>
+  quizzes.questions.filter(q => q.source).map(q => [q.id, q])));
+const sourceBooks = new Map(['sources', 'seminar-sources', 'witnesses'].map(name =>
+  [name, readJson(`src/data/dse/${name}.json`)]));
+
+function checkRequirements(topic) {
+  const paragraphs = topic.sections.flatMap(section => section.body);
+  const points = [...paragraphs, ...topic.keyPoints].flatMap(p => p.point ? [p.point] : []);
+  const outline = curriculum.periods.find(p => p.id === topic.periodId)?.topics.find(t => t.id === topic.id);
+  if (!outline || !points.length || !Number.isInteger(topic.frameworkPage) || topic.frameworkPage < 1) {
+    return fail(`incomplete curriculum references in ${topic.id}`);
+  }
+  const ids = new Set(points.map(p => p.id));
+  if (ids.size !== points.length) fail(`duplicate study point in ${topic.id}`);
+  for (const point of points) {
+    if (!/^[a-z0-9-]+$/.test(point.id ?? '') || !isLocalized(point.phrase) || !isLocalized(point.heading)) {
+      return fail(`invalid study point in ${topic.id}`);
+    }
+  }
+  for (const elective of outline.electives ?? []) {
+    if (!ids.has(topic.electiveLinks?.[elective.id])) fail(`missing elective target for ${elective.id}`);
+  }
+  if (!Object.keys(topic.reviewLinks ?? {}).length) fail(`missing review links in ${topic.id}`);
+  for (const [id, phrase] of Object.entries(topic.reviewLinks ?? {})) {
+    if (!isLocalized(phrase) || !paragraphs.some(p => p.point?.id === id)) fail(`invalid review link ${id} in ${topic.id}`);
+  }
+  // Two Hong Kong outcomes are additional rows in the EDB framework.
+  // Other local outcomes are already in the main expected learning content.
+  const separateLocal = ['song-politics-economy', 'qing-multiethnic'].includes(topic.id);
+  for (const locale of LOCALES) {
+    try {
+      const { requirements, extended, hongKong, keyPoints } = linkStudyGuide(topic, outline, locale);
+      const rows = [...requirements, ...extended, ...hongKong];
+      const linked = rows.flat().filter(p => p.id);
+      if (linked.length !== ids.size || rows.some(row => !row.some(p => p.id))) {
+        fail(`unlinked curriculum row or explanation in ${topic.id} (${locale})`);
+      }
+      const content = [...outline.expected, ...(outline.extended ?? []), ...(separateLocal ? [outline.hongKong] : [])];
+      for (const [parts, text] of [[rows, content], [keyPoints, topic.keyPoints]]) {
+        if (parts.length !== text.length || parts.some((row, i) => row.map(part => part.text).join('') !== text[i][locale])) {
+          fail(`study links changed the text for ${topic.id} (${locale})`);
+        }
+      }
+    } catch (error) {
+      fail(error.message);
+    }
+  }
+}
+
 for (const topic of allTopics) {
+  checkRequirements(topic);
+  const passages = new Set();
   for (const section of topic.sections) {
+    if (!section.body.some(p => p.point)) fail(`no curriculum target in ${section.id}`);
+    for (const { evidence, subheading } of section.body) {
+      if (subheading && !isLocalized(subheading)) fail(`missing subheading translation in ${section.id}`);
+      if (!evidence) continue;
+      const { sourceId, collection } = evidence;
+      let passage = evidence;
+      if (collection === 'quiz') {
+        const q = quizPassages.get(sourceId);
+        if (q?.topicId !== topic.id || q?.noteAnchor !== section.id) fail(`unrelated quiz source ${sourceId} in ${section.id}`);
+        passage = q?.source;
+      } else if (collection) {
+        passage = sourceBooks.get(collection)?.[sourceId];
+      }
+      if (!passage) {
+        fail(`missing source ${sourceId} in ${section.id}`);
+        continue;
+      }
+      checkCitation(passage, section.id);
+      if (passages.has(passage.original)) fail(`duplicate lesson passage in ${topic.id}`);
+      passages.add(passage.original);
+      if (collection && !isLocalized(evidence.reading ?? passage.reading)) fail(`missing source reading in ${section.id}`);
+      if (!isLocalized(evidence.question) || !isLocalized(evidence.answer)) fail(`missing source question or answer in ${section.id}`);
+    }
+    const reference = section.caseStudy?.reference;
+    if (reference && (!isLocalized(reference.label) || !isHttps(reference.url))) fail(`invalid case study reference in ${section.id}`);
     const refs = Object.entries(section.terms ?? {});
     if (!refs.length) fail(`missing glossary links in ${section.id}`);
     for (const [id, phrase] of refs) {
@@ -2566,6 +2643,7 @@ for (const topic of allTopics) {
       fail(`incomplete comparison in ${section.id}`);
     }
   }
+  if (passages.size < 5) fail(`missing written source practice in ${topic.id}`);
 }
 
 // Check shared maps, practice sets and source studies.
@@ -2725,9 +2803,16 @@ for (const figure of figures) {
     if (!curriculumTopicIds.has(topicId)) fail(`figure ${figure.id} unknown topic ${topicId}`);
   }
 }
+function isHttps(url) {
+  return URL.canParse(url) && new URL(url).protocol === 'https:';
+}
 function checkSource(source, id) {
-  if (!isLocalized(source.citation) || !isLocalized(source.reading)) fail(`${id} missing citation or reading`);
-  if (!source.original?.trim() || !URL.canParse(source.url) || new URL(source.url).protocol !== 'https:') {
+  checkCitation(source, id);
+  if (!isLocalized(source.reading)) fail(`${id} missing reading`);
+}
+function checkCitation(source, id) {
+  if (!isLocalized(source.citation)) fail(`${id} missing citation`);
+  if (!source.original?.trim() || !isHttps(source.url)) {
     fail(`${id} missing original text or HTTPS source link`);
   }
 }
@@ -3158,7 +3243,7 @@ if (grades.s1.comics.findIndex((comic) => comic.id === 'qin-unification-standard
 if (![...comicIds].includes('lingqu-lingnan')) fail('missing Lingqu and Lingnan comic series');
 const lingqu = grades.s1.comics.find((comic) => comic.id === 'lingqu-lingnan');
 if (lingqu && (lingqu.topicId !== 'qin-unification' || lingqu.periodId !== 'qin-han'
-    || lingqu.section !== 'qin-effects' || lingqu.timelineEventId !== 'lingnan-214'
+    || lingqu.section !== 'qin-measures' || lingqu.timelineEventId !== 'lingnan-214'
     || lingqu.panels.length !== 5
     || lingqu.title['zh-HK'] !== '開鑿靈渠、平定嶺南（前 214 年）'
     || lingqu.title.en !== 'Digging the Lingqu Canal and Pacifying Lingnan (214 BCE)')) {
@@ -3336,6 +3421,68 @@ for (const [code, path] of Object.entries(paths)) {
     fail('invalid historical sequence ' + code);
   }
 }
+// Each activity belongs to one passage per linked lesson, including secondary
+// topic links. A shared senior player can start on a different step each time.
+const numbered = (name, entries) => entries.map((_, i) => name + '-' + (i + 1));
+const seniorMedia = dse('lesson-media');
+for (const grade of [...Object.keys(grades), ...Object.keys(dseLessons)]) {
+  const junior = grades[grade];
+  const placements = junior ? readJson(`src/data/${grade}/lesson-media.json`) : seniorMedia;
+  const catalogue = { comics: junior?.comics ?? [] };
+  for (const kind of ['simulations', 'diagrams']) {
+    const dir = `src/data/${grade}/${kind}`;
+    catalogue[kind] = readdirSync(dir).filter(file => file.endsWith('.json')).map(file => readJson(join(dir, file)));
+  }
+  for (const key of Object.keys(placements)) {
+    if (junior ? !junior.topics.some(topic => topic.id === key) : !Object.hasOwn(chapters, key)) {
+      fail('Unknown lesson for media ' + key);
+    }
+  }
+  for (const lesson of junior?.topics ?? dseLessons[grade]) {
+    const key = lesson.id ?? lesson.code;
+    const anchors = junior ? lesson.sections.flatMap(section => [
+      ...numbered('body', section.body),
+      ...numbered('explanation', section.explanation.paragraphs),
+      ...numbered('case', section.caseStudy.paragraphs),
+    ].map(anchor => section.id + '/' + anchor)) : [
+      ...numbered('opening', chapters[key].opening.paragraphs),
+      ...numbered('path', paths[key].stages), 'cases', 'comparison',
+    ];
+    const remaining = new Map();
+    for (const [kind, items] of Object.entries(catalogue)) {
+      for (const item of items) {
+        if (item.topicId === key || item.alsoTopicIds?.includes(key)) remaining.set(kind + '/' + item.id, item);
+      }
+    }
+    let previous = -1;
+    for (const entry of placements[key] ?? []) {
+      const anchor = (entry.section ? entry.section + '/' : '') + entry.after;
+      const index = anchors.indexOf(anchor);
+      const label = key + '/' + anchor;
+      if (index <= previous) fail('Missing, repeated or unordered lesson passage ' + label);
+      previous = index;
+      if (entry.cue !== undefined && !isLocalized(entry.cue)) fail('Missing activity translation at ' + label);
+      if (!Object.keys(catalogue).some(kind => entry[kind]?.length)) fail('Empty placement at ' + label);
+      for (const [field, kind] of [['phase', 'simulations'], ['stage', 'diagrams']]) {
+        if (entry[field] === undefined) continue;
+        const item = remaining.get(kind + '/' + entry[kind]?.[0]);
+        const length = item?.phases?.length ?? item?.modes?.flatMap(mode => mode.steps).length ?? 0;
+        if (entry[kind]?.length !== 1 || !Number.isInteger(entry[field]) || entry[field] < 1 || entry[field] > length) {
+          fail(`Invalid ${field} at ${label}`);
+        }
+      }
+      for (const kind of Object.keys(catalogue)) {
+        for (const id of entry[kind] ?? []) {
+          const name = kind + '/' + id;
+          if (kind === 'comics' && remaining.get(name)?.section !== entry.section) fail('Wrong section for ' + name);
+          if (!remaining.delete(name)) fail(`Unexpected or duplicate ${name} at ${label}`);
+        }
+      }
+    }
+    for (const name of remaining.keys()) fail(`Missing placement for ${name} in ${key}`);
+  }
+}
+
 const policyLines = dse('policy-lines');
 for (const [code, diagram] of Object.entries(policyLines)) {
   if (!Object.hasOwn(paths, code) || !isLocalized(diagram.title) || diagram.lines.length !== 2
@@ -3412,6 +3559,62 @@ for (const [code, reading] of Object.entries(witnesses)) {
   }
   seenExtracts.add(reading.original);
 }
+
+// EDB Curriculum and Assessment Guide, §2.2.1. These are PDF page numbers.
+// B2 and B3 share the two reform/revolution points. C12–14 have separate
+// rows for the seven subpoints. C4–6 give each geographic subpoint a heading.
+const seniorCoverage = {
+  a1: [20, 2], a2: [20, 3], a3: [21, 4], a4: [21, 2], a5: [22, 2], a6: [22, 2],
+  a7: [23, 2], a8: [23, 2], a9: [24, 2], a10: [24, 2], a11: [24, 1],
+  b1: [25, 2], b2: [25, 2], b3: [25, 2], b4: [26, 2], b5: [26, 1], b6: [26, 3],
+  b7: [27, 3], b8: [27, 1], b9: [28, 2], b10: [28, 2], b11: [28, 1], b12: [28, 1], b13: [29, 2],
+  c1: [31, 1], c2: [31, 2], c3: [31, 2], c4: [33, 2], c5: [33, 2], c6: [34, 2],
+  c7: [35, 1], c8: [35, 1], c9: [35, 1], c10: [35, 1], c11: [35, 1],
+  c12: [37, 4], c13: [37, 4], c14: [38, 5], c15: [39, 2], c16: [39, 2],
+  c17: [39, 2], c18: [40, 2], c19: [41, 2], c20: [42, 2], c21: [42, 1],
+};
+const geographyTopics = {
+  c4: ['自然環境與農耕文化', '戰亂對國都興廢與政治發展的影響', '長安的盛衰', '長安的文化面貌'],
+  c5: ['自然環境與水利開發', '江南開發與經濟重心南移', '背海建都的特點', '工商業與文化的發展'],
+  c6: ['自然環境與農業開拓', '海外貿易與工商發展', '一口通商與十三行貿易', '商品經濟與文化交流'],
+};
+const guides = dse('requirements');
+const backgrounds = dse('period-backgrounds');
+const usedReadings = new Set();
+const learningPoints = new Set();
+if (Object.keys(guides).length !== enrolled.size || backgrounds.length !== 8 ||
+    backgrounds.some(p => !p.codes.length || p.codes.some(c => !enrolled.has(c)) ||
+      !isLocalized(p.title) || !isLocalized(p.body))) fail('invalid senior curriculum or period overviews');
+for (const [code, unit] of enrolled) {
+  const [page, size] = seniorCoverage[code] ?? [];
+  const { rows, test } = guides[code] ?? {};
+  const overviewCount = backgrounds.filter(p => p.codes.includes(code)).length;
+  if (!page || rows?.length !== size || overviewCount !== (unit.startsWith('s6') ? 0 : 1)) {
+    fail('missing learning points or wrong period for ' + code);
+    continue;
+  }
+  for (const row of rows) {
+    if (row.page !== page || !isLocalized(row.point) || !row.parts.length) fail('invalid EDB reference for ' + code);
+    learningPoints.add(row.point['zh-HK']);
+    for (const part of row.parts) {
+      if (!isLocalized(part.title) || !isLocalized(part.body)) fail('incomplete senior reading for ' + code);
+      for (const lang of LOCALES) {
+        const key = lang + ':' + part.body[lang];
+        if (usedReadings.has(key)) fail('repeated senior reading for ' + code);
+        usedReadings.add(key);
+      }
+    }
+  }
+  const headings = rows.flatMap(r => r.parts.map(part => part.title['zh-HK']));
+  if (headings.length < 5 || geographyTopics[code]?.some(label => !headings.includes(label))) {
+    fail('incomplete detailed coverage for ' + code);
+  }
+  if (!isLocalized(test?.prompt) || test.model?.length !== 2 || !test.model.every(isLocalized) ||
+      LOCALES.some(lang => test.prompt[lang] === witnesses[code]?.question[lang])) {
+    fail('missing or repeated contextual source exercise for ' + code);
+  }
+}
+if (learningPoints.size !== 88) fail('missing distinct learning points in senior curriculum');
 
 const mockEssays = dse('mock-essays');
 const mockGroups = ['paper1', 's6-1', 's6-2', 's6-3', 's6-4', 's6-5', 's6-6'];
@@ -3579,6 +3782,61 @@ for (const place of placeAtlas.places ?? []) {
 }
 for (const key of ['navPlaces', 'placesTitle', 'placesIntro', 'placesSearch', 'placesPeriodS3', 'placesAllLink']) {
   if (!isLocalized(ui[key])) fail(`UI key ${key} incomplete`);
+}
+
+// Each self-check links to the curriculum reading that teaches the answer.
+// The same ID is used for a question across all locales and revision views.
+const practiceIds = new Set(questions.keys());
+for (const grade of [...Object.keys(grades), ...Object.keys(dseLessons)]) {
+  const bank = readJson(`src/data/practice/${grade}.json`);
+  const lessons = grades[grade]?.topics ?? dseLessons[grade];
+  if (Object.keys(bank).length !== lessons.length) fail(`${grade}: unexpected chapter quiz count`);
+  for (const lesson of lessons) {
+    const key = lesson.code ?? lesson.id;
+    const items = bank[key] ?? [];
+    const readings = new Map();
+    if (lesson.sections) {
+      for (const section of lesson.sections) {
+        let paragraphs;
+        for (const paragraph of section.body) {
+          if (paragraph.point) {
+            paragraphs = [];
+            readings.set('study-' + paragraph.point.id, paragraphs);
+          }
+          paragraphs?.push(paragraph);
+        }
+      }
+    } else {
+      guides[key].rows.forEach((row, i) => row.parts.forEach((part, j) =>
+        readings.set(`study-${key}-${i + 1}-${j + 1}`, [part.body])));
+    }
+    const choices = items.filter(q => !q.accepted);
+    if (choices.length < 5 || items.length - choices.length < 5 ||
+        new Set(choices.map(q => q.answer)).size !== 4) fail(`${key}: unbalanced chapter practice`);
+    for (const locale of LOCALES) {
+      if (new Set(items.map(q => q.stem[locale])).size !== items.length) fail(`${key}: repeated ${locale} prompt`);
+    }
+    for (const q of items) {
+      if (!q.id?.startsWith(`q-${q.accepted ? 'blank' : 'study'}-${key}-`) || practiceIds.has(q.id) ||
+          !readings.has(q.noteAnchor) || !isLocalized(q.stem)) fail(`${key}: invalid practice item ${q.id}`);
+      practiceIds.add(q.id);
+      if (q.accepted) {
+        for (const locale of LOCALES) {
+          const forms = q.accepted[locale];
+          if (q.stem[locale].split('_').length !== 2 || !Array.isArray(forms) || !forms.length ||
+              forms.some(text => typeof text !== 'string' || !text.trim()) || new Set(forms).size !== forms.length) {
+            fail(`${q.id}: invalid ${locale} blank or answer variants`);
+          } else if (!readings.get(q.noteAnchor)?.some(p =>
+            forms.some(answer => p[locale].toLowerCase().includes(answer.toLowerCase())))) {
+            fail(`${q.id}: no accepted ${locale} answer in the linked reading`);
+          }
+        }
+      } else if (q.options?.length !== 4 || !q.options.every(isLocalized) || !isLocalized(q.explanation) ||
+          ![0,1,2,3].includes(q.answer) || LOCALES.some(lang => new Set(q.options.map(o => o[lang])).size !== 4)) {
+        fail(`${q.id}: invalid choice or explanation`);
+      }
+    }
+  }
 }
 
 if (errors.length) {

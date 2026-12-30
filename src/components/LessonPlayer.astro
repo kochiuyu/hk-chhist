@@ -1,0 +1,107 @@
+---
+import { uiText } from '../lib/data';
+import { localeHref } from '../lib/i18n';
+import type { Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  kind: 'simulations' | 'diagrams';
+  title: string;
+  first: boolean;
+}
+const { locale, kind, title, first } = Astro.props;
+const map = kind === 'simulations';
+const alias = map ? 'war-simulation' : 'institutional-diagram';
+---
+<details class="activity" id={first ? alias : undefined} data-lesson-player data-print-expand>
+  <summary class="no-print">
+    <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+      {map
+        ? <path d="M2 5 9 2l6 3 7-3v17l-7 3-6-3-7 3z M9 2v17M15 5v17" />
+        : <path d="M8 2h8v6H8zM2 16h7v6H2zM15 16h7v6h-7zM12 8v4M5.5 16v-4h13v4" />}
+    </svg>
+    <span class="label">
+      <strong>{uiText(map ? 'simLessonLink' : 'diagramLessonLink', locale)}</strong>
+      <span>{title}</span>
+    </span>
+    <span class="close">{uiText('collapseActivity', locale)}<span class="sr-only"> · {title}</span></span>
+  </summary>
+  <slot />
+  <a class="no-print" href={localeHref(locale, kind, import.meta.env.BASE_URL)}>
+    {uiText(map ? 'simAllLink' : 'diagramHubLink', locale)} →
+  </a>
+</details>
+
+<script>
+  for (const activity of document.querySelectorAll<HTMLDetailsElement>('[data-lesson-player]')) {
+    const summary = activity.querySelector('summary')!;
+    const player = activity.querySelector<HTMLElement>('[data-war-sim], [data-inst-diagram]')!;
+    summary.addEventListener('click', () => {
+      if (!activity.open) requestAnimationFrame(() => activity.scrollIntoView());
+    });
+    activity.addEventListener('toggle', () => {
+      if (!activity.open) player.dispatchEvent(new Event(player.hasAttribute('data-war-sim') ? 'war-sim:pause' : 'diagram:pause'));
+    });
+  }
+
+  // Links from the guide, shared steps, and the old section anchors all
+  // land on the player. Some browsers don't reveal closed details on a hash.
+  function revealPlayer() {
+    const target = document.getElementById(location.hash.slice(1));
+    const activity = target?.closest<HTMLDetailsElement>('[data-lesson-player]');
+    if (!activity) return;
+    activity.open = true;
+    requestAnimationFrame(() => activity.scrollIntoView());
+  }
+  revealPlayer();
+  window.addEventListener('hashchange', revealPlayer);
+</script>
+
+<style>
+  .activity {
+    --close-height: 2.8rem;
+    margin-block: .75rem;
+    scroll-margin-top: var(--study-offset, 0px);
+  }
+  summary {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    padding: .75rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    color: var(--teal-deep);
+    background: var(--sheet);
+    line-height: 1.45;
+    cursor: pointer;
+    list-style: none;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary:hover, summary:focus-visible { border-color: var(--teal); background: var(--teal-soft); }
+  summary::after {
+    content: '';
+    flex: none;
+    width: .52rem;
+    height: .52rem;
+    margin: 0 .2rem .3rem auto;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+  }
+  svg { flex: none; color: var(--teal); }
+  .label { overflow-wrap: anywhere; font-weight: 650; }
+  strong { display: block; font-size: .82rem; color: var(--brick); }
+  .close { display: none; }
+  .activity[open] > summary { height: var(--close-height); padding-block: 0; }
+  .activity[open] > summary::after { transform: rotate(225deg); margin-block: .3rem 0; }
+  .activity[open] .label { display: none; }
+  .activity[open] .close { display: block; font-size: .92rem; font-weight: 650; }
+  .activity > a { display: inline-block; padding-block: .5rem; font-size: .9rem; }
+  @media screen {
+    .activity :global(.study-viewer:not(.is-expanded)) {
+      margin: 0;
+      height: calc(100dvh - var(--study-offset, 0px) - var(--close-height) - 8px);
+      scroll-margin-top: calc(var(--study-offset, 0px) + var(--close-height));
+    }
+  }
+</style>

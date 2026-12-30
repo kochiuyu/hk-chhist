@@ -5,7 +5,7 @@ import { studyText } from '../lib/studies';
 
 interface Props {
   locale: Locale;
-  kind: 'mapQ' | 'imageTask' | 'analyse' | 'essay' | 'dbqA' | 'dbqB' | 'dbqC' | 'extension' | 'shortSource';
+  kind: 'mapQ' | 'imageTask' | 'analyse' | 'essay' | 'dbqA' | 'dbqB' | 'dbqC' | 'extension' | 'shortSource' | 'contextTask';
   id: string;
   prompt: string;
   response: string[];
@@ -27,8 +27,9 @@ const total = scheme.reduce((sum, [, points]) => sum + points, 0);
 <section id={id} class:list={['task', { essay }]} data-course-task>
   <p class="kicker">{t(kind)} · {total} {t('point')}{essay && ' · ' + t('timing')}</p>
   <h3><label for={id + '-entry'}>{prompt}</label></h3>
+  <slot />
   {instruction && <p>{instruction}</p>}
-  {criteria && <a class="no-print note" href={kind === 'shortSource' ? '#source-test' : kind === 'extension' ? '#seminar' : '#dbq'}>↑ {t('dbqReturn')}</a>}
+  {criteria && <a class="no-print note" href={kind === 'shortSource' || kind === 'contextTask' ? '#source-test' : kind === 'extension' ? '#seminar' : '#dbq'}>↑ {t('dbqReturn')}</a>}
   {!short && <p class="note no-print">{t('write')}</p>}
   <textarea id={id + '-entry'} rows={essay ? 12 : total === 8 ? 9 : short ? 2 : 5} class="no-print" autocomplete="off" placeholder={t('answer')}></textarea>
   <div class="paper-lines" aria-hidden="true">

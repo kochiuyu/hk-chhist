@@ -1,4 +1,6 @@
 ---
+import { senior, stages, studyText } from '../lib/studies';
+import { unitName } from '../lib/dse';
 import { periodLabel, curriculum, timelineLevels, uiText } from '../lib/data';
 import type { Locale } from '../lib/types';
 
@@ -18,6 +20,7 @@ const [search, conceal, show, reveal] = {
     <select id={`${kind}-grade`} data-filter="grade">
       <option value="all">{uiText('filterAll', locale)}</option>
       {curriculum.grades.map((grade) => <option value={grade.id}>{grade.name[locale]}</option>)}
+      {kind === 'revision' && stages.map((grade) => <option value={grade}>{studyText(locale)(grade)}</option>)}
     </select>
   </div>}
   {search && <div class="query">
@@ -29,6 +32,7 @@ const [search, conceal, show, reveal] = {
     <select id={`${kind}-period`} data-filter="period">
       <option value="all">{uiText('filterAll', locale)}</option>
       {curriculum.periods.map((period) => <option data-grade={period.grade} value={period.id}>{periodLabel(period, locale)}</option>)}
+      {kind === 'revision' && senior.map((unit) => <option data-grade={unit.grade} value={unit.id}>{unitName(unit.id, locale)}</option>)}
     </select>
   </div>}
   {kind !== 'revision' && kind !== 'comic' && (

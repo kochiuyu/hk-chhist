@@ -1,0 +1,193 @@
+{
+  "five-dynasties-song-unification": [
+    {
+      "section": "song-founding-policies",
+      "after": "body-1",
+      "comics": ["chenqiao-song-founding"]
+    },
+    {
+      "section": "song-founding-policies",
+      "after": "body-3",
+      "diagrams": ["song-centralization-policy"]
+    },
+    {
+      "section": "song-founding-policies",
+      "after": "explanation-1",
+      "simulations": ["five-dynasties-song-unification"]
+    },
+    {
+      "section": "song-founding-policies",
+      "after": "explanation-3",
+      "comics": ["southern-tang-wuyue-song"],
+      "cue": {
+        "zh-HK": "南唐和吳越都歸入宋朝，兩地的君主各自作了甚麼選擇？",
+        "zh-CN": "南唐和吴越都归入宋朝，两地的君主各自作了什么选择？",
+        "en": "Southern Tang and Wuyue both came under Song rule. What choices did their rulers make?"
+      }
+    }
+  ],
+  "song-politics-economy": [
+    {
+      "section": "literati-reform",
+      "after": "case-3",
+      "comics": ["song-qingli-xining-reforms"]
+    },
+    {
+      "section": "commerce-cities",
+      "after": "body-2",
+      "diagrams": ["song-jiaozi-commerce"]
+    },
+    {
+      "section": "southern-trade-hk",
+      "after": "body-3",
+      "comics": ["yuefei-wentianxiang-song"],
+      "cue": {
+        "zh-HK": "宋室兩次南行，相隔一百多年。岳飛和文天祥各自抵抗哪一支軍隊？",
+        "zh-CN": "宋室两次南行，相隔一百多年。岳飞和文天祥各自抵抗哪一支军队？",
+        "en": "The Song court fled south twice, more than a century apart. Which armies did Yue Fei and Wen Tianxiang each face?"
+      }
+    },
+    {
+      "section": "frontier-extended",
+      "after": "body-2",
+      "simulations": ["song-liao-jin-mongol"]
+    }
+  ],
+  "yuan-governance": [
+    {
+      "section": "mongol-rise",
+      "after": "explanation-2",
+      "simulations": ["mongol-yuan-eurasia"]
+    },
+    {
+      "section": "mongol-rise",
+      "after": "case-1",
+      "comics": ["mongol-rise-yelu-chucai"],
+      "cue": {
+        "zh-HK": "蒙古軍攻入華北後，耶律楚材為何建議保留農田？",
+        "zh-CN": "蒙古军攻入华北后，耶律楚材为何建议保留农田？",
+        "en": "After Mongol forces entered northern China, why did Yelü Chucai advise them to preserve the farmland?"
+      }
+    },
+    {
+      "section": "yuan-ethnic",
+      "after": "body-2",
+      "diagrams": ["yuan-provinces-four-classes"]
+    },
+    {
+      "section": "yuan-ethnic",
+      "after": "explanation-1",
+      "comics": ["kublai-yuan-guoshoujing"]
+    }
+  ],
+  "ming-autocracy": [
+    {
+      "section": "late-yuan-founding",
+      "after": "body-2",
+      "simulations": ["ming-founding-beijing"]
+    },
+    {
+      "section": "late-yuan-founding",
+      "after": "case-2",
+      "comics": ["zhuyuanzhang-founding-ming"]
+    },
+    {
+      "section": "autocratic-measures",
+      "after": "body-3",
+      "diagrams": ["ming-autocracy-structure"]
+    },
+    {
+      "section": "autocratic-measures",
+      "after": "case-1",
+      "comics": ["jianwen-yongle-jingnan"],
+      "cue": {
+        "zh-HK": "選拔大臣入閣的明成祖，當年怎樣從鎮守北平的燕王成為皇帝？",
+        "zh-CN": "选拔大臣入阁的明成祖，当年怎样从镇守北平的燕王成为皇帝？",
+        "en": "The Yongle emperor chose officials for the Grand Secretariat. How had he risen from Prince of Yan in Beiping to emperor?"
+      }
+    }
+  ],
+  "ming-rise-fall": [
+    {
+      "section": "zheng-he",
+      "after": "body-2",
+      "comics": ["zhenghe-maritime-voyages"]
+    },
+    {
+      "section": "wall-beijing",
+      "after": "body-2",
+      "simulations": ["zheng-he-ming-frontiers"],
+      "cue": {
+        "zh-HK": "鄭和的船隊南下時，明成祖也在營建北京。從地圖看，新都離北方防線有多近？",
+        "zh-CN": "郑和的船队南下时，明成祖也在营建北京。从地图看，新都离北方防线有多近？",
+        "en": "While Zheng He’s fleets sailed south, the Yongle emperor was building Beijing. How close was the new capital to the northern defences?"
+      }
+    },
+    {
+      "section": "wall-beijing",
+      "after": "case-1",
+      "comics": ["yuqian-qijiguang-defence"]
+    },
+    {
+      "section": "late-ming",
+      "after": "body-2",
+      "diagrams": ["ming-fiscal-crisis-loop"]
+    },
+    {
+      "section": "late-ming",
+      "after": "explanation-1",
+      "comics": ["zhangjuzheng-ricci-late-ming"],
+      "cue": {
+        "zh-HK": "晚明的海外往來帶來白銀，也帶來新的數學知識。利瑪竇和徐光啟合譯了哪一本書？",
+        "zh-CN": "晚明的海外往来带来白银，也带来新的数学知识。利玛窦和徐光启合译了哪一本书？",
+        "en": "Overseas contacts brought silver and new mathematical ideas to late Ming China. Which book did Matteo Ricci and Xu Guangqi translate together?"
+      }
+    }
+  ],
+  "qing-multiethnic": [
+    {
+      "section": "unification-golden",
+      "after": "body-2",
+      "simulations": ["qing-multiethnic-consolidation"]
+    },
+    {
+      "section": "ethnic-policies",
+      "after": "body-3",
+      "diagrams": ["qing-multiethnic-governance"]
+    }
+  ],
+  "qing-external-internal": [
+    {
+      "section": "opium-wars-hk",
+      "after": "body-3",
+      "simulations": ["opium-wars-hong-kong-treaties"],
+      "cue": {
+        "zh-HK": "先在地圖上找出兩次戰後割讓的土地，再看英國何時取得新界的管治權。",
+        "zh-CN": "先在地图上找出两次战后割让的土地，再看英国何时取得新界的管治权。",
+        "en": "Find the land ceded after each war on the map. When did Britain gain control of the New Territories?"
+      }
+    },
+    {
+      "section": "jiawu-nt",
+      "after": "case-3",
+      "diagrams": ["late-qing-treaty-impact"]
+    }
+  ],
+  "late-qing-reforms": [
+    {
+      "section": "self-strengthening",
+      "after": "body-2",
+      "simulations": ["late-qing-reforms-network"],
+      "cue": {
+        "zh-HK": "在圖上找出開平和上海。兩地的企業怎樣支援輪船運輸？",
+        "zh-CN": "在图上找出开平和上海。两地的企业怎样支援轮船运输？",
+        "en": "Find Kaiping and Shanghai on the map. How did businesses in each place support steamship transport?"
+      }
+    },
+    {
+      "section": "new-policies",
+      "after": "body-2",
+      "diagrams": ["late-qing-three-reforms"]
+    }
+  ]
+}

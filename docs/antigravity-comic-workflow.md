@@ -98,6 +98,8 @@ Keep `id`, `periodId`, `topicIds`, names, readings, dates, role, significance, q
 
 ### Comics
 
+Place each new strip in the matching [lesson passage](lesson-media.md) in `src/data/<grade>/lesson-media.json`. Keep the section in both files consistent so that the reader links back to the same topic.
+
 Each strip stores `id`, `grade`, `periodId`, `topicId`, `section`, optional `timelineEventId`, trilingual `title` and `lead`, and `panels`. Each panel stores:
 
 - `image`: site-relative path such as `images/comics/<strip-id>/panel-01.jpg`

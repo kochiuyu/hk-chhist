@@ -226,7 +226,7 @@ function boot(root: HTMLElement) {
   });
 
   const stage = location.hash === '#' + root.id ? new URLSearchParams(location.search).get('stage') : null;
-  const i = Number(stage) - 1;
+  const i = Number(stage ?? root.dataset.initialStage) - 1;
   if (stage === 'practice') setPractice(true);
   else jump(Number.isInteger(i) && i >= 0 && i <= last ? i : 0);
   root.dataset.ready = 'true';

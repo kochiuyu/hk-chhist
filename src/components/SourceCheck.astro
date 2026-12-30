@@ -1,0 +1,51 @@
+---
+import { allQuestions, uiText } from '../lib/data';
+import sources from '../data/dse/sources.json';
+import seminars from '../data/dse/seminar-sources.json';
+import witnesses from '../data/dse/witnesses.json';
+import type { LessonPassage, Locale, SourceCheck } from '../lib/types';
+
+interface Props { locale: Locale; evidence: SourceCheck }
+const { locale, evidence } = Astro.props;
+const collections = { sources, 'seminar-sources': seminars, witnesses };
+function passage(check: SourceCheck): LessonPassage {
+  if (!('sourceId' in check)) return check;
+  const { collection, sourceId } = check;
+  const entry = collection === 'quiz'
+    ? allQuestions.find(q => q.id === sourceId)?.source
+    : (collections[collection] as Record<string, LessonPassage>)[sourceId];
+  if (!entry) throw new Error(`Missing source ${sourceId} in ${collection}`);
+  return { ...entry, reading: check.reading ?? entry.reading };
+}
+const source = passage(evidence);
+---
+<div class="source-check">
+  <figure>
+    <blockquote lang={source.lang ?? 'zh-Hant'} cite={source.url}>{source.original}</blockquote>
+    <figcaption><a href={source.url}>{source.citation[locale]} ↗</a></figcaption>
+  </figure>
+  {source.reading && <p class="reading">{source.reading[locale]}</p>}
+  <p>{evidence.question[locale]}</p>
+  <details data-print-expand>
+    <summary>{uiText('answerKey', locale)}</summary>
+    <p>{evidence.answer[locale]}</p>
+  </details>
+</div>
+
+<style>
+  figure { margin: 0; }
+  .source-check {
+    margin: 1.25rem 0;
+    max-width: var(--measure);
+    padding: 1rem 1.15rem .5rem;
+    border-inline-start: .2rem solid var(--brick);
+    background: var(--sheet);
+    break-inside: avoid;
+  }
+  blockquote { margin: 0; font: 600 1.2rem/1.65 var(--serif); }
+  figcaption { font-size: .88rem; margin-top: .3rem; }
+  p { margin: .65rem 0 .3rem; line-height: 1.75; }
+  .reading { color: var(--muted); font-size: .95rem; }
+  summary { cursor: pointer; font-weight: 650; color: var(--teal); padding: .55rem 0; }
+  details[open] p { margin: 0 0 .5rem; }
+</style>

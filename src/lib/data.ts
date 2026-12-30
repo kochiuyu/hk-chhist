@@ -18,6 +18,7 @@ import s1TopicsJson from '../data/s1/topics.json';
 import s1FiguresJson from '../data/s1/figures.json';
 import s1GlossaryJson from '../data/s1/glossary.json';
 import s1TimelineJson from '../data/s1/timeline.json';
+import { chapterQuizzes } from './chapter-questions';
 import s1QuizzesJson from '../data/s1/quizzes.json';
 import s2PeriodsJson from '../data/s2/periods.json';
 import s2TopicsJson from '../data/s2/topics.json';
@@ -43,6 +44,7 @@ import type {
   LessonTable,
   LessonVisual,
   PeriodContent,
+  QuizItem,
   QuizQuestion,
   QuizSet,
   Reading,
@@ -143,9 +145,11 @@ export function figuresForEvent(event: TimelineEvent) {
 export const timelineLevels = {
   core: 'timelineCore', supplement: 'timelineSupplement', extension: 'timelineExtension',
 };
-export const allQuestions = [...s1Questions, ...s2Questions, ...s3Questions];
+const chapters = chapterQuizzes([...s1QuizSets, ...s2QuizSets, ...s3QuizSets]);
+export const allQuestions: QuizItem[] = [...s1Questions, ...s2Questions, ...s3Questions, ...chapters.questions];
+const questionsById = new Map(allQuestions.map((q) => [q.id, q]));
 export const imagesByQuestion = new Map(allQuestions.filter((q) => q.image).map((q) => [q.id, q.image]));
-export const allQuizSets = [...s1QuizSets, ...s2QuizSets, ...s3QuizSets];
+export const allQuizSets = chapters.sets;
 
 // Search already folds tone marks. Include joined spellings and unnumbered Jyutping too.
 export function pronunciationSearch({ jyutping, pinyin }: Reading) {
@@ -207,9 +211,9 @@ export function getQuizSet(id: string): QuizSet {
   return set;
 }
 
-export function questionsForSet(set: QuizSet): QuizQuestion[] {
+export function questionsForSet(set: QuizSet): QuizItem[] {
   return set.questionIds.map((id) => {
-    const question = allQuestions.find((item) => item.id === id);
+    const question = questionsById.get(id);
     if (!question) throw new Error(`Unknown question: ${id}`);
     return question;
   });

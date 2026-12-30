@@ -170,6 +170,23 @@ async function checkLessonVisual(page, topic, locale) {
   assert.equal(await panel.locator('details[open] p:visible').textContent(), answer[locale]);
 }
 
+async function checkStudyGuide(page, topic, locale) {
+  const body = topic.sections.flatMap(section => section.body);
+  const targets = [...body, ...topic.keyPoints].flatMap(p => p.point ? ['#study-' + p.point.id] : []);
+  const exercises = body.flatMap(p => p.evidence ? [p.evidence] : []);
+  const guide = page.locator('.outline');
+  assert.deepEqual((await guide.locator('a.requirement').evaluateAll(nodes => nodes.map(a => a.hash))).sort(),
+    targets.sort(), page.url());
+  assert.deepEqual(await guide.locator('.elective a').evaluateAll(nodes => nodes.map(a => a.hash).sort()),
+    Object.values(topic.electiveLinks ?? {}).map(id => '#study-' + id).sort(), page.url());
+  assert(await page.locator('.outline a[href^="#"], .points a.requirement, .study-point a.return')
+    .evaluateAll(nodes => nodes.every(a => document.getElementById(a.hash.slice(1)))), page.url());
+  assert.deepEqual(await page.locator('.source-check > p:last-of-type').allTextContents(),
+    exercises.map(e => e.question[locale]), page.url());
+  assert.deepEqual(await page.locator('.source-check details p').allTextContents(),
+    exercises.map(e => e.answer[locale]), page.url());
+}
+
 async function checkTermLinks(page, root, width) {
   const locale = await page.locator('html').getAttribute('lang');
   for (const size of [width, width < 800 ? 1200 : 320]) {
@@ -177,6 +194,7 @@ async function checkTermLinks(page, root, width) {
     for (const topic of topics) {
       await page.goto(`${root}${topic.grade}/${topic.periodId}/${topic.id}/`);
       await checkWidth(page);
+      await checkStudyGuide(page, topic, locale);
       await checkLessonVisual(page, topic, locale);
       assert.equal(await page.locator('.study-table tbody tr').count(), 3);
       assert((await page.locator('[data-quiz-q]').count()) >= 23);
@@ -223,15 +241,15 @@ async function checkTermLinks(page, root, width) {
         assert.equal(link.short, term.short[locale]);
         assert.equal(link.example, term.example[locale]);
       }
-      assert.deepEqual(await page.locator('.explanation h4:visible').allTextContents(),
+      assert.deepEqual(await page.locator('.explanation > h4:visible').allTextContents(),
         topic.sections.map((s) => s.explanation.title[locale]));
-      assert.deepEqual(await page.locator('.explanation p:visible').allTextContents(),
+      assert.deepEqual(await page.locator('.explanation > p:visible').allTextContents(),
         topic.sections.flatMap((s) => s.explanation.paragraphs.map((p) => p[locale])));
       const readingLinks = await page.locator('.reading-source').evaluateAll((links) =>
         links.map((link) => [link.closest('section').id, link.hash]));
       const sources = lessonSources.filter((q) => q.topicId === topic.id);
       assert.deepEqual(readingLinks.sort(), sources.map((q) => [q.noteAnchor, '#' + q.id]).sort());
-      assert.equal(await page.locator('.case-study h4:visible').count(), topic.sections.length);
+      assert.equal(await page.locator('.case-study > h4:visible').count(), topic.sections.length);
       assert.equal(await page.locator('.section-dates:has(a) summary').count(), topic.sections.length);
       assert.equal(await page.locator('.compare').count(), topic.sections.filter((s) => s.comparison).length);
     }
@@ -733,8 +751,10 @@ async function checkWrittenPractice(page, root) {
   assert.equal(await page.locator('textarea').first().inputValue(), 'A student response');
   await page.locator('.next a').last().click();
   assert(await page.locator('.unit:target').isVisible());
-  await page.locator('.unit:target summary').click();
-  assert.equal(await page.locator('.unit:target details li').count(), 3);
+  await page.locator('.unit:target .unit-points summary').click();
+  assert(await page.locator('.unit:target .unit-points li a').first().isVisible());
+  await page.locator('.unit:target aside summary').click();
+  assert.equal(await page.locator('.unit:target aside details li').count(), 3);
   await checkWidth(page);
   await page.locator('#papers a[href$="/studies/paper/"]').click();
   await page.waitForURL(root + 'studies/paper/');
@@ -813,7 +833,7 @@ async function checkWrittenPractice(page, root) {
   assert.equal(await chapter.locator('blockquote[cite]').count(), 3);
   await chapter.locator('#chapter-dates summary').click();
   await chapter.locator('#chapter-maps > summary').click();
-  assert.equal(await chapter.locator('svg:visible').count(), 2);
+  assert.equal(await chapter.locator('#chapter-maps svg:visible').count(), 2);
   await checkWidth(page);
   await page.locator('.jump a[href="#chapter-texts"]').click();
   const steps = chapter.locator('#chapter-texts:target .step');
@@ -858,6 +878,7 @@ async function checkWrittenPractice(page, root) {
   await page.evaluate(() => window.dispatchEvent(new Event('afterprint')));
   await page.emulateMedia({ media: 'screen' });
   assert.equal(await page.locator('[data-source-sheet]').count(), 0);
+  const openBeforePrint = await chapter.locator('details').evaluateAll(list => list.map(el => el.open));
   await chapter.locator('[data-chapter-print]').click();
   await page.emulateMedia({ media: 'print' });
   assert.equal(await page.locator('.course > :visible').count(), 1);
@@ -866,7 +887,7 @@ async function checkWrittenPractice(page, root) {
   assert.equal(await steps.locator('p:visible').count(), 3);
   await page.evaluate(() => window.dispatchEvent(new Event('afterprint')));
   await page.emulateMedia({ media: 'screen' });
-  assert.equal(await chapter.locator('details[open]').count(), 3);
+  assert.deepEqual(await chapter.locator('details').evaluateAll(list => list.map(el => el.open)), openBeforePrint);
   assert(await preview.isVisible());
   assert.equal(await count.textContent(), '2');
   assert.equal(await steps.locator('p:visible').count(), 1);
@@ -946,13 +967,31 @@ async function checkWrittenDrafts(page, root) {
 }
 
 async function checkSeniorPractice(page, root) {
-  await page.goto(root + 'studies/s4/a1/');
+  for (const [grade, code] of [['s6', 'c14'], ['s5', 'b12'], ['s4', 'a1']]) {
+    await page.goto(root + 'studies/' + grade + '/' + code + '/');
+    const guide = page.locator('.outline');
+    await page.locator('.jump a[href="#requirements"]').press('Enter');
+    await guide.locator('#requirements:target').waitFor();
+    assert.equal(await guide.locator('.background').count(), grade === 's6' ? 0 : 1);
+    assert.deepEqual(await guide.locator('ul a').allTextContents(), await page.locator('.study-point h4').allTextContents());
+    await guide.locator('ul a').last().click();
+    const point = page.locator('.study-point:target');
+    assert(await point.locator('p').isVisible());
+    await point.locator('.return').click();
+    await guide.locator('.try').click();
+    const question = page.locator('#context:target');
+    assert.equal(await question.locator('blockquote').textContent(), await page.locator('#source-test blockquote').textContent());
+    await question.locator('summary').press('Enter');
+    for (const field of await question.locator('select').all()) await field.selectOption('2');
+    assert.equal(await question.locator('output').textContent(), '4 / 4');
+    await checkWidth(page);
+  }
   await page.locator('.jump a[href="#turning-points"]').click();
   const path = page.locator('#turning-points:target');
-  assert.equal(await path.locator('li').count(), 3);
-  assert(await path.locator('details p').isHidden());
-  await path.locator('summary').press('Enter');
-  assert(await path.locator('details p').isVisible());
+  assert.equal(await path.locator(':scope > ol > li').count(), 3);
+  assert(await path.locator('.challenge details p').isHidden());
+  await path.locator('.challenge summary').press('Enter');
+  assert(await path.locator('.challenge details p').isVisible());
   await checkWidth(page);
   await page.locator('.jump a[href="#source-test"]').click();
   const evidence = page.locator('#source-test:target');
@@ -1070,6 +1109,7 @@ async function checkDraftTransfer() {
   const incoming = '梁啟超\n<em>變法</em> ☀';
   await source.goto(base + route);
   await source.locator('#step-1').fill(incoming);
+  await source.locator('#context-entry').fill('Historical context');
   await source.locator('#essay-entry').fill('Same essay');
   await source.goto(base + 'studies/paper/');
   const paper = source.locator('textarea').first();
@@ -1082,7 +1122,7 @@ async function checkDraftTransfer() {
   assert.match(download.suggestedFilename(), /\.json$/);
   const bytes = readFileSync(await download.path());
   const backup = JSON.parse(bytes);
-  assert.equal(backup.answers.length, 3);
+  assert.equal(backup.answers.length, 4);
   assert(!bytes.includes('private'));
   await source.close();
 
@@ -1114,9 +1154,9 @@ async function checkDraftTransfer() {
   await load();
   await preview.waitFor();
   for (const kind of ['new', 'different', 'same']) {
-    assert.equal(await preview.locator('[data-' + kind + ']').textContent(), '1');
+    assert.equal(await preview.locator('[data-' + kind + ']').textContent(), kind === 'new' ? '2' : '1');
   }
-  assert.equal(await apply.locator('span').textContent(), '1');
+  assert.equal(await apply.locator('span').textContent(), '2');
   const conflict = preview.locator('.choice').filter({ hasText: 'Local answer' });
   await conflict.locator('summary').click();
   assert.equal(await conflict.locator('[data-incoming]').textContent(), incoming);
@@ -1137,6 +1177,7 @@ async function checkDraftTransfer() {
   await apply.click();
   await target.goto(base + 'zh-cn/' + route);
   assert.equal(await target.locator('#step-1').inputValue(), incoming);
+  assert.equal(await target.locator('#context-entry').inputValue(), 'Historical context');
   assert.equal(await target.locator('#essay-entry').inputValue(), 'Same essay');
 
   // Simulate running out of storage after replacing one existing answer.
@@ -1198,12 +1239,150 @@ async function checkPrinting(page, root) {
   await page.emulateMedia({ media: 'screen' });
 }
 
+async function checkLessonMedia(page, root) {
+  const lesson = root + 's1/qin-han/qin-unification/';
+  await page.goto(lesson);
+  const outline = page.locator('.outline');
+  await outline.locator('summary').press('Enter');
+  const requirements = outline.locator('a.requirement');
+  assert.equal(await requirements.count(), 16);
+  assert(await requirements.evaluateAll(links => links.every(a => document.getElementById(a.hash.slice(1)))));
+  const review = page.locator('.points a.requirement');
+  assert.deepEqual((await review.evaluateAll(links => links.map(a => a.hash.slice(1)))).sort(),
+    (await page.locator('.study-point').evaluateAll(points => points.map(p => p.id))).sort());
+  assert.equal(await page.locator('.source-check').count(), 9);
+  await outline.locator('a[href="#study-qin-law"]').click();
+  const law = page.locator('#study-qin-law:target');
+  assert(await law.isVisible());
+  const evidence = page.locator('#study-qin-law ~ .source-check').first();
+  await evidence.locator('summary').press('Enter');
+  assert(await evidence.locator('details p').isVisible());
+  await evidence.locator('summary').press('Enter');
+  await law.locator('a[href="#requirements"]').click();
+  assert(await page.locator('#requirements:target').isVisible());
+  await outline.locator('summary').press('Enter');
+  const index = page.locator('.media-shortcuts:has(a[href="#diagram-lingqu-flash-locks"])');
+  const canal = page.locator('#qin-measures .case-study .lesson-media[data-after="case-1"] [data-lesson-player]');
+  assert.equal(await page.locator('[data-lesson-player][open]').count(), 0);
+  assert.equal(await page.locator('#qin-measures .case-study [data-after="case-2"] #comic-lingqu-lingnan').count(), 1);
+  assert.equal(await page.locator('#qin-measures .explanation #sim-qin-unification-war').count(), 1);
+  assert.equal(await page.locator('#qin-fall #sim-qin-expansion-collapse').count(), 1);
+  await index.locator('summary').press('Enter');
+  await index.locator('a[href="#diagram-lingqu-flash-locks"]').click();
+  await canal.locator('[data-inst-diagram]:visible').waitFor();
+  await canal.locator('[data-diagram-next]').click();
+  await canal.locator(':scope > summary').press('Enter');
+  assert(await canal.locator('[data-inst-diagram]').isHidden());
+  await canal.locator(':scope > summary').press('Enter');
+  assert.equal(await canal.locator('[data-inst-diagram]').getAttribute('data-stage'), '2');
+  await checkWidth(page);
+  await page.goto(lesson + '#war-simulation');
+  assert(await page.locator('#war-simulation #sim-qin-unification-war').isVisible());
+
+  const senior = root + 'studies/s4/a2/';
+  await page.goto(senior);
+  const diagram = page.locator('#in-depth .opening [data-inst-diagram]');
+  const simulation = page.locator('#turning-points [data-war-sim]');
+  assert.equal(await diagram.getAttribute('data-stage'), '2');
+  assert.equal(await simulation.getAttribute('data-phase'), '1');
+  await page.locator('.jump a[href^="#sim-"]').click();
+  assert(await simulation.isVisible());
+  await checkWidth(page);
+  await page.goto(senior + '?step=1#' + await simulation.getAttribute('id'));
+  assert(await simulation.isVisible());
+  assert.equal(await simulation.getAttribute('data-phase'), '0');
+  await page.goto(senior + '?stage=practice#' + await diagram.getAttribute('id'));
+  assert(await diagram.locator('[data-diagram-practice]').isVisible());
+  await checkWidth(page);
+}
+
+async function checkChapterPractice(page, root) {
+  await page.goto(root + 's1/qin-han/qin-unification/#self-check');
+  const visible = page.locator('[data-quiz-q]:visible');
+  const blanks = page.locator('[data-mode=blank]');
+  const total = page.locator('[data-progress] [data-total]');
+  assert.equal(await visible.count(), 35);
+  await page.locator('[data-mode=choice]').click();
+  assert.equal(await visible.count(), 30);
+  const [question] = data('s1', 'practice')['qin-unification'];
+  await answer(page, question, true);
+  await blanks.click();
+  assert.equal(await total.innerText(), '5');
+  assert.equal(await visible.count(), 5);
+  const first = page.locator('#q-blank-qin-unification-1');
+  const input = first.locator('input');
+  await input.press('Enter');
+  assert.equal(await page.locator('[data-progress-checked]').innerText(), '0');
+  assert(await first.locator('[data-explain]').isHidden());
+  await input.fill('渠');
+  await input.press('Enter');
+  assert(await first.locator('.right-answer').isVisible());
+  assert.equal(await page.locator('[data-progress-missed]').innerText(), '1');
+  await page.locator('[data-retry-missed]').click();
+  assert.equal(await visible.count(), 1);
+  assert.equal(await input.inputValue(), '');
+  for (const form of ['灵渠', '靈渠', '  LÍNG QÚ  ']) {
+    await input.fill(form);
+    assert(await first.locator('[data-explain]').isHidden());
+    await input.press('Enter');
+    assert.equal(await page.locator('[data-progress-right]').innerText(), '1');
+    assert(await first.locator('[data-explain]').isVisible());
+    assert(await first.evaluate((el) => el.classList.contains('is-correct')));
+  }
+  await first.locator('[data-reset]').click();
+  assert.equal(await input.inputValue(), '');
+  await page.locator('[data-retry-missed]').click();
+  assert.equal(await visible.count(), 5);
+  await page.locator('[data-mode=all]').click();
+  assert.equal(await page.locator('[data-progress-right]').innerText(), '2');
+  await checkWidth(page);
+
+  await page.goto(root + 'revision/');
+  await page.selectOption('#revision-grade', 's4');
+  assert.equal(await page.locator('[data-item]:visible').count(), 11);
+  await page.selectOption('#revision-period', 's4-1');
+  assert.equal(await page.locator('[data-item]:visible').count(), 3);
+  await page.locator('[data-item] a[href$="/revision/topic-a1/"]').click();
+  assert.equal(await visible.count(), 10);
+  await blanks.click();
+  const senior = page.locator('#q-blank-a1-1');
+  await senior.locator('input').fill('Wu');
+  await senior.locator('[data-check]').click();
+  assert(await senior.locator('.right-answer').isVisible());
+  await page.evaluate(() => { window.print = () => {}; });
+  for (const mode of ['worksheet', 'answers']) {
+    await page.locator('[data-print-quiz=' + mode + ']').click();
+    await page.emulateMedia({ media: 'print' });
+    assert.equal(await visible.count(), 5);
+    assert.equal(await page.locator('[data-fill]:visible').count(), 0);
+    assert.equal(await page.locator('.right-answer:visible').count(), mode === 'answers' ? 5 : 0);
+    await page.evaluate(() => window.dispatchEvent(new Event('afterprint')));
+    await page.emulateMedia({ media: 'screen' });
+  }
+  await senior.locator('[data-explain] a[href*="#study-"]').click();
+  await page.waitForURL(root + 'studies/s4/a1/#study-a1-1-1');
+  assert(await page.locator('#study-a1-1-1').isVisible());
+  await page.locator('.jump a[href="#self-check"]').click();
+  assert.equal(await page.locator('[data-progress-missed]').innerText(), '1');
+  await checkWidth(page);
+  // The same result can be revised in a different language.
+  await page.goto((root === base ? base + 'en/' : base) + 'revision/missed/');
+  assert.equal(await visible.count(), 1);
+  await senior.locator('input').fill('武庚');
+  await senior.locator('input').press('Enter');
+  assert(await page.locator('[data-review-done]').isVisible());
+  await page.goto(root + 'revision/');
+  await page.locator('[data-clear-progress]').click();
+  await page.locator('[data-erase]').click();
+}
+
 async function checkReview(page, root) {
   const source = questions.find((q) => q.source);
   const map = questions.find((q) => q.map && q.periodId !== source.periodId);
   await page.goto(`${root}s1/${source.periodId}/${source.topicId}/#${source.id}`);
   // Diagram practice and map layers have their own inputs, independent of the lesson quiz.
   const diagram = page.locator('[data-inst-diagram]').first();
+  await page.locator('[data-lesson-player]:has([data-inst-diagram]) > summary').first().click();
   await diagram.locator('[data-practice-toggle]').click();
   const practiceChoice = diagram.locator('[data-mc] input').first();
   await practiceChoice.check();
@@ -1423,7 +1602,9 @@ try {
     await checkPronunciation(page, root);
     await checkFigureReadings(page, root);
     await checkTermLinks(page, root, width);
+    await checkLessonMedia(page, root);
     await checkReview(page, root);
+    await checkChapterPractice(page, root);
     await checkPrinting(page, root);
     await checkWrittenPractice(page, root);
     await checkWrittenDrafts(page, root);

@@ -8,7 +8,8 @@ import type { InstitutionalDiagramData, Locale, Localized } from '../lib/types';
 interface Props {
   locale: Locale;
   diagram: InstitutionalDiagramData;
-  headingLevel?: 'h2' | 'h3';
+  headingLevel?: 'h2' | 'h3' | 'h4';
+  initialStage?: number;
 }
 
 const { locale, diagram, headingLevel = 'h2' } = Astro.props;
@@ -49,6 +50,7 @@ function visible(ids: string[], id: string) {
 <section
   class="inst-diagram"
   id={uid}
+  data-initial-stage={Astro.props.initialStage}
   data-inst-diagram={diagram.id}
   data-mode={firstMode.id}
   data-step="0"

@@ -54,14 +54,47 @@ export interface CurriculumFile {
 }
 
 interface LessonReading {
+  reference?: { url: string; label: Localized };
   title: Localized;
   paragraphs: Localized[];
 }
 
+// The phrase is quoted verbatim from the learning requirements, while
+// the heading can pose a question in language students use.
+interface StudyPoint {
+  id: string;
+  // A repeated word such as 影響 can refer to different rows.
+  scope?: 'expected' | 'extended' | 'hongKong';
+  row?: number;
+  phrase: Localized;
+  heading: Localized;
+}
+
+export interface LessonPassage {
+  lang?: 'zh-Hant' | 'zh-Hans';
+  reading?: Localized;
+  url: string;
+  citation: Localized;
+  original: string;
+}
+
+// A source can be cited here or shared with a quiz or senior source collection.
+// Each written prompt and model answer is specific to this lesson.
+export type SourceCheck = {
+  question: Localized;
+  answer: Localized;
+} & (LessonPassage | {
+  collection: 'quiz' | 'sources' | 'seminar-sources' | 'witnesses';
+  sourceId: string;
+  reading?: Localized;
+});
+
+type StudyParagraph = Localized & { point?: StudyPoint };
+
 export interface StudySection {
   id: string;
   heading: Localized;
-  body: Localized[];
+  body: (StudyParagraph & { subheading?: Localized; evidence?: SourceCheck })[];
   explanation: LessonReading;
   caseStudy: LessonReading;
   terms: Partial<Record<string, Localized>>;
@@ -76,7 +109,10 @@ export interface TopicContent {
   periodId: string;
   summary: Localized;
   sections: StudySection[];
-  keyPoints: Localized[];
+  keyPoints: StudyParagraph[];
+  reviewLinks: Partial<Record<string, Localized>>;
+  electiveLinks?: Partial<Record<string, string>>;
+  frameworkPage: number;
 }
 
 export interface PeriodContent {
@@ -162,6 +198,7 @@ export interface PhotoNote {
 }
 
 export interface QuizQuestion {
+  seniorGrade?: 's4' | 's5' | 's6';
   /** Sequence questions number the events in the order given here. */
   timeline?: { skill: 'sequence' | 'connection'; eventIds: string[] };
   /** Reuse a credited image from a companion question in the same lesson. */
@@ -198,9 +235,17 @@ export interface QuizQuestion {
   explanation: Localized;
 }
 
+export type BlankQuestion = Omit<QuizQuestion, 'options' | 'answer' | 'explanation'> & {
+  /** First entry in each language is the displayed answer. */
+  accepted: Record<Locale, string[]>;
+};
+
+export type QuizItem = QuizQuestion | BlankQuestion;
+
 export interface QuizSet {
+  seniorGrade?: QuizQuestion['seniorGrade'];
   id: string;
-  kind: 'topic' | 'period' | 's1' | 's2' | 's3';
+  kind: 'topic' | 'senior' | 'period' | 's1' | 's2' | 's3';
   periodId?: string;
   topicId?: string;
   title: Localized;

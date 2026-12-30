@@ -282,6 +282,7 @@ for (const prefix of localePrefixes) {
       fail(`profile missing portrait at ${route}`);
     }
   }
+  for (const { code } of courses) expected.push(`${prefix}revision/topic-${code}/`);
   for (const set of quizzes.sets) expected.push(`${prefix}revision/${set.id}/`);
 }
 

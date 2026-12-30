@@ -1,11 +1,13 @@
 ---
+import LessonMedia from './LessonMedia.astro';
+import type { LessonMedia as Media } from '../lib/lesson-media';
 import PolicyLines from './PolicyLines.astro';
 import CourseText from './CourseText.astro';
 import type { GlossaryTerm, Locale } from '../lib/types';
 import paths from '../data/dse/paths.json';
 
-interface Props { code: string; locale: Locale; terms: GlossaryTerm[] }
-const { code, locale, terms } = Astro.props;
+interface Props { media: Media; code: string; locale: Locale; terms: GlossaryTerm[] }
+const { media, code, locale, terms } = Astro.props;
 const path = paths[code as keyof typeof paths];
 const text = {
   'zh-HK': ['歷史轉折', '試作解釋', '參考答案', '課程及評估指引', '頁'],
@@ -24,6 +26,7 @@ const guide = 'https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/p
         <h4>{stage.title[locale]}</h4>
         <p><CourseText {locale} {terms} anchor={'path-'+i} text={stage.body[locale]} /></p>
       </div>
+      <LessonMedia {media} {locale} after={`path-${i + 1}`} />
     </li>)}
   </ol>
   <PolicyLines {locale} {code} />
@@ -43,9 +46,12 @@ const guide = 'https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/p
   p { margin:0; line-height:1.8; }
   h4 { font: bold 1.14rem/1.5 var(--serif); margin:0 0 .3rem; color:var(--teal-deep); }
   ol { margin:0; padding:0; list-style:none; }
-  li { display:grid; grid-template-columns: minmax(7rem, 21%) 1fr; gap:1.5rem; position:relative; }
+  li { display:grid; grid-template-columns: minmax(7rem, 21%) minmax(0,1fr); column-gap:1.5rem; position:relative; }
   li:not(:last-child)::after { content:''; position:absolute; left:21%; inset-block:.72rem -.72rem; border-inline-start:1px solid var(--line); }
   li::before { content:''; position:absolute; left:21%; top:.72rem; width:.68rem; height:.68rem; border-radius:50%; background:var(--brick); transform:translate(-45%, -50%); z-index:1; }
+  li > :global(.lesson-media) { grid-column: 2; margin-block-start: 0; }
+  li > :global(.lesson-media:has(.activity[open])) { grid-column: 1 / -1; }
+  li:has(:global(.activity[open]))::after { display:none; }
   .when { padding-right:1rem; font-weight:700; color:var(--brick); line-height:1.5; font-variant-numeric:tabular-nums; }
   .explain { padding-bottom:1.2rem; }
   .challenge { background:var(--sheet); border-inline-start:4px solid var(--teal); padding:1rem 1.25rem .65rem; }
@@ -55,13 +61,14 @@ const guide = 'https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/p
   @media (max-width: 720px) {
     li { display:block; padding-inline-start:1.3rem; }
     li::before,li:not(:last-child)::after { left:.35rem; }
+    li > :global(.lesson-media:has(.activity[open])) { margin-inline-start: -1.3rem; }
     .when { margin-bottom:.25rem; }
     .challenge { padding:.7rem .85rem .4rem; }
   }
   @media print {
     section { max-width:none; margin:3mm auto; }
     li { grid-template-columns:21% 1fr; }
-    li,.challenge { break-inside:avoid; }
+    li:not(:has(:global(.lesson-media))),.challenge { break-inside:avoid; }
     h3,h4 { break-after:avoid; font-size:12pt; }
     p,.when,summary { font-size:10pt; line-height:1.45; }
     .explain,.challenge { padding-block:2mm; }
