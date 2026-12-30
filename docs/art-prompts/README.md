@@ -45,6 +45,12 @@ The five existing S1 comics keep their current panel filenames rather than the `
 | S2 Wave 1 comic specs | 11 Song, Yuan & Ming comic specs below | 11 S2 strips (55 panels) covering Song–Yuan–Ming figures and topics | `art/s2-wave1-comics` | [`comics/s2-wave1-prompts-log.md`](./comics/s2-wave1-prompts-log.md) | In progress (6/11 merged) |
 | S2 Wave 2 comic specs | 7 Qing comic specs below | 7 S2 strips (35 panels) covering Early/High/Late Qing figures and topics | `art/s2-wave2-comics` | `docs/art-prompts/comics/s2-wave2-prompts-log.md` | Spec ready |
 | S3 comic specs | 13 Republican China, PRC & Handover comic specs below | 13 S3 strips (65 panels) covering all 28 S3 figures and 6 S3 topics | `art/s3-comics` | `docs/art-prompts/comics/s3-prompts-log.md` | Spec ready |
+| Portrait spec | [`portraits/s1-wave5-portraits-spec.md`](./portraits/s1-wave5-portraits-spec.md) | 21 Wave 5 S1 portraits covering Major Events figures | `art/s1-wave5-portraits` | `public/images/figures/<id>.jpg` | Spec ready |
+| Portrait spec | [`portraits/s2-wave3-portraits-spec.md`](./portraits/s2-wave3-portraits-spec.md) | 12 Wave 3 S2 portraits covering Major Events figures | `art/s2-wave3-portraits` | `public/images/figures/<id>.jpg` | Spec ready |
+| Portrait spec | [`portraits/s3-wave2-portraits-spec.md`](./portraits/s3-wave2-portraits-spec.md) | 3 Wave 2 S3 portraits (`zhu-de`, `richard-nixon`, `henry-kissinger`) | `art/s3-wave2-portraits` | `public/images/figures/<id>.jpg` | Spec ready |
+| S1 Wave 5 comic specs | 15 S1 Major Events comic specs below | 15 S1 strips (75 panels) covering remaining S1 Major Events | `art/s1-wave5-comics` | `docs/art-prompts/comics/s1-wave5-prompts-log.md` | Spec ready |
+| S2 Wave 3 comic specs | 6 S2 Major Events comic specs below | 6 S2 strips (30 panels) covering remaining S2 Major Events | `art/s2-wave3-comics` | `docs/art-prompts/comics/s2-wave3-prompts-log.md` | Spec ready |
+| S3 Wave 2 comic specs | 5 S3 Major Events comic specs below | 5 S3 strips (25 panels) covering remaining S3 Major Events | `art/s3-wave2-comics` | `docs/art-prompts/comics/s3-wave2-prompts-log.md` | Spec ready |
 
 ### Existing S1 comic regeneration specs (5 — merged on `main`)
 
@@ -205,6 +211,59 @@ All 28 S3 canonical portraits are already merged on `main`. Output path: `public
 
 S3 branch: `art/s3-comics`. Planned prompt log: `docs/art-prompts/comics/s3-prompts-log.md`. These 13 strips contain 65 panels, covering all 28 S3 figures and all 6 S3 topics.
 
+### S1 Wave 5 comic specs (15 — ready after S1 Wave 5 portraits)
+
+Prerequisite: 21 new S1 portraits from [`portraits/s1-wave5-portraits-spec.md`](./portraits/s1-wave5-portraits-spec.md) (`art/s1-wave5-portraits`). Together with S1 Waves 1–4 and `relatedComics`, these 15 strips (75 panels) complete 100% of S1 Major Events (93/93). Output path: `public/images/comics/<slug>/panel-01.jpg` … `panel-05.jpg`.
+
+| # | Slug | Spec | Covers | Figures |
+| --- | --- | --- | --- | --- |
+| 54 | `yangshao-liangzhu-origins` | [`comics/yangshao-liangzhu-origins.md`](./comics/yangshao-liangzhu-origins.md) | 仰韶彩陶與良渚玉琮：中華文明多元起源 | *(ensemble, no named IDs)* |
+| 55 | `gonghe-regency-841bc` | [`comics/gonghe-regency-841bc.md`](./comics/gonghe-regency-841bc.md) | 國人暴動與共和行政 | `king-li-zhou`, `duke-mu-shao` |
+| 56 | `three-jin-wuling-archery` | [`comics/three-jin-wuling-archery.md`](./comics/three-jin-wuling-archery.md) | 三家分晉與趙武靈王胡服騎射 | `king-wuling-zhao` |
+| 57 | `qin-books-shaqiu-crisis` | [`comics/qin-books-shaqiu-crisis.md`](./comics/qin-books-shaqiu-crisis.md) | 焚書坑儒爭議與沙丘之變 | `qin-shi-huang`, `li-si`, `zhao-gao`, `qin-er-shi` |
+| 58 | `julu-battle-qin-fall` | [`comics/julu-battle-qin-fall.md`](./comics/julu-battle-qin-fall.md) | 巨鹿之戰與秦朝滅亡 | `xiang-yu`, `liu-bang`, `qin-er-shi` |
+| 59 | `han-wu-governance-nanyue-west` | [`comics/han-wu-governance-nanyue-west.md`](./comics/han-wu-governance-nanyue-west.md) | 察舉、推恩令、平南越與西域都護 | `emperor-wu`, `zhufu-yan`, `zheng-ji` |
+| 60 | `eastern-han-consort-partisans` | [`comics/eastern-han-consort-partisans.md`](./comics/eastern-han-consort-partisans.md) | 東漢外戚專權與第一次黨錮之禍 | `liang-ji`, `li-ying` |
+| 61 | `dongzhuo-caocao-xudu` | [`comics/dongzhuo-caocao-xudu.md`](./comics/dongzhuo-caocao-xudu.md) | 董卓入洛陽與曹操迎獻帝至許 | `dong-zhuo`, `emperor-xian-han`, `cao-cao` |
+| 62 | `yiling-luxun-fire` | [`comics/yiling-luxun-fire.md`](./comics/yiling-luxun-fire.md) | 夷陵之戰：陸遜火攻蜀營 | `lu-xun`, `liu-bei`, `sun-quan` |
+| 63 | `gaopingling-sima-yi` | [`comics/gaopingling-sima-yi.md`](./comics/gaopingling-sima-yi.md) | 高平陵之變與司馬氏掌權 | `sima-yi`, `cao-shuang` |
+| 64 | `liuyuan-western-jin-jiangnan` | [`comics/liuyuan-western-jin-jiangnan.md`](./comics/liuyuan-western-jin-jiangnan.md) | 劉淵建漢、西晉滅亡與江南僑州郡縣 | `liu-yuan`, `emperor-yuan-jin`, `wang-dao` |
+| 65 | `kumarajiva-changan-translation` | [`comics/kumarajiva-changan-translation.md`](./comics/kumarajiva-changan-translation.md) | 鳩摩羅什長安譯經與文化交融 | `kumarajiva` |
+| 66 | `liuyu-northern-southern-dynasties` | [`comics/liuyu-northern-southern-dynasties.md`](./comics/liuyu-northern-southern-dynasties.md) | 劉裕建宋、北魏統一北方與北周滅齊 | `liu-yu`, `taiwu` |
+| 67 | `sui-goguryeo-jiangdu-mutiny` | [`comics/sui-goguryeo-jiangdu-mutiny.md`](./comics/sui-goguryeo-jiangdu-mutiny.md) | 隋征高句麗受挫與江都兵變 | `emperor-yang-sui`, `yuwen-huaji` |
+| 68 | `late-tang-taxes-factions` | [`comics/late-tang-taxes-factions.md`](./comics/late-tang-taxes-factions.md) | 兩稅法、永貞革新、牛李黨爭與甘露之變 | `yang-yan`, `wang-shuwen`, `tang-wenzong` |
+
+S1 Wave 5 branch: `art/s1-wave5-comics`. Planned prompt log: `docs/art-prompts/comics/s1-wave5-prompts-log.md`. These 15 strips contain 75 panels.
+
+### S2 Wave 3 comic specs (6 — ready after S2 Wave 3 portraits)
+
+Prerequisite: 12 new S2 portraits from [`portraits/s2-wave3-portraits-spec.md`](./portraits/s2-wave3-portraits-spec.md) (`art/s2-wave3-portraits`). Together with S2 Waves 1–2 and `relatedComics`, these 6 strips (30 panels) complete 100% of S2 Major Events (70/70). Output path: `public/images/comics/<slug>/panel-01.jpg` … `panel-05.jpg`.
+
+| # | Slug | Spec | Covers | Figures |
+| --- | --- | --- | --- | --- |
+| 19 | `five-dynasties-zhuwen-shijingtang` | [`comics/five-dynasties-zhuwen-shijingtang.md`](./comics/five-dynasties-zhuwen-shijingtang.md) | 朱溫代唐與石敬瑭建後晉 | `zhu-wen`, `shi-jingtang` |
+| 20 | `song-jiaozi-quanzhou-hk-salt` | [`comics/song-jiaozi-quanzhou-hk-salt.md`](./comics/song-jiaozi-quanzhou-hk-salt.md) | 交子、泉州港與香港鹽珠：宋代商貿與科技 | `bi-sheng`, `shen-kuo` |
+| 21 | `yuan-exams-red-turbans` | [`comics/yuan-exams-red-turbans.md`](./comics/yuan-exams-red-turbans.md) | 元朝科舉重開與紅巾軍起義 | `zhu-yuanzhang` |
+| 22 | `late-ming-hongtaiji-qing-1644` | [`comics/late-ming-hongtaiji-qing-1644.md`](./comics/late-ming-hongtaiji-qing-1644.md) | 明清易代：陝西民變、皇太極建清與清軍入關 | `li-zicheng`, `chongzhen`, `nurhaci`, `hong-taiji`, `wu-sangui` |
+| 23 | `guangzhou-second-opium-kowloon` | [`comics/guangzhou-second-opium-kowloon.md`](./comics/guangzhou-second-opium-kowloon.md) | 丁稅定額、廣州一口通商與第二次鴉片戰爭 | `kangxi`, `qianlong`, `emperor-xianfeng`, `prince-gong` |
+| 24 | `boxer-new-policies-1911` | [`comics/boxer-new-policies-1911.md`](./comics/boxer-new-policies-1911.md) | 八國聯軍、清末新政與武昌起義 | `empress-dowager-cixi`, `emperor-guangxu`, `li-hongzhang` |
+
+S2 Wave 3 branch: `art/s2-wave3-comics`. Planned prompt log: `docs/art-prompts/comics/s2-wave3-prompts-log.md`. These 6 strips contain 30 panels.
+
+### S3 Wave 2 comic specs (5 — ready after S3 Wave 2 portraits)
+
+Prerequisite: 3 new S3 portraits from [`portraits/s3-wave2-portraits-spec.md`](./portraits/s3-wave2-portraits-spec.md) (`art/s3-wave2-portraits`). Together with S3 Wave 1 (13 strips), these 5 strips (25 panels) complete 100% of S3 Major Events (74/74). Strictly neutral textbook zero-emblem/zero-star/zero-pin/zero-gore rules apply. Output path: `public/images/comics/<slug>/panel-01.jpg` … `panel-05.jpg`.
+
+| # | Slug | Spec | Covers | Figures |
+| --- | --- | --- | --- | --- |
+| 14 | `revive-china-cpc-nanjing-1894-1927` | [`comics/revive-china-cpc-nanjing-1894-1927.md`](./comics/revive-china-cpc-nanjing-1894-1927.md) | 興中會、二十一條、中共一大與南京國府 | `sun-yat-sen`, `yuan-shikai`, `chen-duxiu`, `chiang-kai-shek` |
+| 15 | `nanjing-1937-memory-testimony` | [`comics/nanjing-1937-memory-testimony.md`](./comics/nanjing-1937-memory-testimony.md) | 南京陷落、庇護與歷史記憶 | `chiang-kai-shek` |
+| 16 | `early-prc-constitution-korea-1949-1956` | [`comics/early-prc-constitution-korea-1949-1956.md`](./comics/early-prc-constitution-korea-1949-1956.md) | 建國綱領、韓戰、首部憲法與三大改造 | `mao-zedong-prc`, `zhou-enlai`, `zhu-de`, `liu-shaoqi` |
+| 17 | `great-leap-sino-soviet-hk-1949-1967` | [`comics/great-leap-sino-soviet-hk-1949-1967.md`](./comics/great-leap-sino-soviet-hk-1949-1967.md) | 移民來港、大躍進、蘇聯撤專家與六七反思 | `liu-shaoqi`, `zhou-enlai` |
+| 18 | `us-china-coastal-wto-cepa-1979-2003` | [`comics/us-china-coastal-wto-cepa-1979-2003.md`](./comics/us-china-coastal-wto-cepa-1979-2003.md) | 中美建交、沿海開放、入世與 CEPA | `richard-nixon`, `henry-kissinger`, `deng-xiaoping`, `tung-chee-hwa` |
+
+S3 Wave 2 branch: `art/s3-wave2-comics`. Planned prompt log: `docs/art-prompts/comics/s3-wave2-prompts-log.md`. These 5 strips contain 25 panels. Together, all 115 comic specs cover 237/237 Important Events across S1–S3.
+
 ## Antigravity quick start — S1 Waves 1–4, S2 Waves 1–2, and S3 comics
 
 Copy one of the blocks below. Follow [`docs/antigravity-comic-workflow.md`](../antigravity-comic-workflow.md) for branch, JSON wiring, verification, and pull-request rules. Never push to `main`. Never merge.
@@ -289,6 +348,42 @@ References: public/images/figures/<id>.jpg listed in that slug’s spec (keep ma
 Log every verbatim prompt in docs/art-prompts/comics/s3-prompts-log.md
 ```
 
+**Whole S1 Wave 5 (Major Events — after S1 Wave 5 portraits):**
+
+```text
+Branch: art/s1-wave5-comics
+Prerequisite: 21 portraits from docs/art-prompts/portraits/s1-wave5-portraits-spec.md (art/s1-wave5-portraits)
+Read: docs/art-prompts/README.md and every file in the S1 Wave 5 table above
+For each slug: generate public/images/comics/<slug>/panel-01.jpg … panel-05.jpg
+Size: 1152×864 RGB JPG, quality ~90, completely text-free
+References: public/images/figures/<id>.jpg listed in that slug’s spec
+Log every verbatim prompt in docs/art-prompts/comics/s1-wave5-prompts-log.md
+```
+
+**Whole S2 Wave 3 (Major Events — after S2 Wave 3 portraits):**
+
+```text
+Branch: art/s2-wave3-comics
+Prerequisite: 12 portraits from docs/art-prompts/portraits/s2-wave3-portraits-spec.md (art/s2-wave3-portraits)
+Read: docs/art-prompts/README.md and every file in the S2 Wave 3 table above
+For each slug: generate public/images/comics/<slug>/panel-01.jpg … panel-05.jpg
+Size: 1152×864 RGB JPG, quality ~90, completely text-free
+References: public/images/figures/<id>.jpg listed in that slug’s spec
+Log every verbatim prompt in docs/art-prompts/comics/s2-wave3-prompts-log.md
+```
+
+**Whole S3 Wave 2 (Major Events — after S3 Wave 2 portraits):**
+
+```text
+Branch: art/s3-wave2-comics
+Prerequisite: 3 portraits from docs/art-prompts/portraits/s3-wave2-portraits-spec.md (art/s3-wave2-portraits)
+Read: docs/art-prompts/README.md and every file in the S3 Wave 2 table above
+For each slug: generate public/images/comics/<slug>/panel-01.jpg … panel-05.jpg
+Size: 1152×864 RGB JPG, quality ~90, completely text-free and emblem/star/pin-free
+References: public/images/figures/<id>.jpg listed in that slug’s spec
+Log every verbatim prompt in docs/art-prompts/comics/s3-wave2-prompts-log.md
+```
+
 **One comic by slug:**
 
 ```text
@@ -300,7 +395,8 @@ If the slug is in the Wave 1 table, portraits are already on main.
 If the slug is in the Wave 2 table, wait until those portrait files exist.
 If the slug is in the Wave 3 table, wait until those portrait files exist.
 If the slug is in the Wave 4 table, wait until those portrait files exist.
-For S2 and S3 slugs, all canonical portraits are already on main.
+For S2 Waves 1–2 and S3 Wave 1 slugs, all canonical portraits are already on main.
+For S1 Wave 5, S2 Wave 3, and S3 Wave 2 slugs, wait until their wave portraits exist.
 Log prompts in the matching wave log, and name the slug in each log entry.
 ```
 
@@ -322,6 +418,12 @@ Replace `hongmen-banquet` with any slug from the tables above. The spec filename
 12. Generate the 11 S2 Wave 1 comics (Song, Yuan & Ming) on `art/s2-wave1-comics` (or `art/comic-<slug>`). All 38 S2 portraits are already on `main`.
 13. Generate the 7 S2 Wave 2 comics (Qing) on `art/s2-wave2-comics` (or `art/comic-<slug>`).
 14. Generate the 13 S3 comics (Republican China, PRC & Handover) on `art/s3-comics` (or `art/comic-<slug>`). All 28 S3 portraits are already on `main`.
+15. Generate the 21 S1 Wave 5 portraits on `art/s1-wave5-portraits`, using [`portraits/s1-wave5-portraits-spec.md`](./portraits/s1-wave5-portraits-spec.md). Log prompts in `docs/art-prompts/portraits/s1-wave5-prompts-log.md`.
+16. After S1 Wave 5 portraits exist, generate the 15 S1 Wave 5 comics on `art/s1-wave5-comics` (completing 93/93 S1 Major Events).
+17. Generate the 12 S2 Wave 3 portraits on `art/s2-wave3-portraits`, using [`portraits/s2-wave3-portraits-spec.md`](./portraits/s2-wave3-portraits-spec.md). Log prompts in `docs/art-prompts/portraits/s2-wave3-prompts-log.md`.
+18. After S2 Wave 3 portraits exist, generate the 6 S2 Wave 3 comics on `art/s2-wave3-comics` (completing 70/70 S2 Major Events).
+19. Generate the 3 S3 Wave 2 portraits on `art/s3-wave2-portraits`, using [`portraits/s3-wave2-portraits-spec.md`](./portraits/s3-wave2-portraits-spec.md). Log prompts in `docs/art-prompts/portraits/s3-wave2-prompts-log.md`.
+20. After S3 Wave 2 portraits exist, generate the 5 S3 Wave 2 comics on `art/s3-wave2-comics` (completing 74/74 S3 Major Events).
 
 Never push either refresh, the Wave 2, Wave 3 or Wave 4 portraits, the new comics, or the S2/S3 portraits directly to `main`.
 
@@ -337,7 +439,7 @@ Every generated image committed by Antigravity must have a matching entry in its
 
 ## Branch naming
 
-Use feature branches such as `art/s1-portraits` (or `art/s1-portraits-batch1`) and `art/comic-<comic-id>`. For this S1 refresh, use `art/s1-refresh-14-portraits` and `art/s1-refresh-5-comics`. For Wave 2 S1 portraits, use `art/s1-wave2-portraits`. For Wave 3 S1 portraits, use `art/s1-wave3-portraits`. For Wave 4 S1 portraits, use `art/s1-wave4-portraits`. For new S1 comics, use `art/s1-wave1-comics`, `art/s1-wave2-comics`, `art/s1-wave3-comics`, or `art/s1-wave4-comics`, or `art/comic-<slug>` for a single strip. For S2 and S3 portraits, use `art/s2-portraits` and `art/s3-portraits`. For S2 and S3 comics, use `art/s2-wave1-comics`, `art/s2-wave2-comics`, and `art/s3-comics`. Never push directly to `main`.
+Use feature branches such as `art/s1-portraits` (or `art/s1-portraits-batch1`) and `art/comic-<comic-id>`. For this S1 refresh, use `art/s1-refresh-14-portraits` and `art/s1-refresh-5-comics`. For Wave 2–5 S1 portraits, use `art/s1-wave2-portraits`, `art/s1-wave3-portraits`, `art/s1-wave4-portraits`, and `art/s1-wave5-portraits`. For new S1 comics, use `art/s1-wave1-comics`, `art/s1-wave2-comics`, `art/s1-wave3-comics`, `art/s1-wave4-comics`, or `art/s1-wave5-comics`, or `art/comic-<slug>` for a single strip. For S2 and S3 portraits, use `art/s2-portraits`, `art/s2-wave3-portraits`, `art/s3-portraits`, and `art/s3-wave2-portraits`. For S2 and S3 comics, use `art/s2-wave1-comics`, `art/s2-wave2-comics`, `art/s2-wave3-comics`, `art/s3-comics`, and `art/s3-wave2-comics`. Never push directly to `main`.
 
 ## Visual consistency and distinction
 
