@@ -21,6 +21,8 @@ The interactive maps on this site and the later `video-factory` SVG/Manim render
 | `src/data/s1/simulations/sui-founding-conquest-chen.json` | Sui founding and the conquest of Chen, 577–589. Crossing arrows are schematic. |
 | `src/data/s1/simulations/sui-grand-canal.json` | Sui Grand Canal network, 605–611. |
 | `src/data/s1/simulations/han-xiongnu-silk-road.json` | Han–Xiongnu wars and the overland Silk Road, 138 BCE–97 CE. |
+| `src/data/s1/simulations/zhangqian-banchao-missions.json` | Zhang Qian’s two missions, the 60 BCE Protectorate, Ban Chao’s return and Gan Ying’s journey to Tiaozhi, 138 BCE–97 CE. |
+| `scripts/project-s1-zhangqian-banchao.mjs` | Projects the Zhang Qian and Ban Chao mission atlas onto the Silk Road overland map. |
 | `src/data/s1/simulations/chibi-feishui-tactical.json` | Red Cliffs and Feishui compared on the Middle Yangtze–Huai theatre, 208 / 383. |
 | `src/data/s1/simulations/tang-empire-maritime-routes.json` | Tang land and sea routes, including Guangzhou and Tuen Mun, 618–755. |
 | `src/data/s1/simulations/tang-cultural-diplomacy-map.json` | Tang cultural exchange: Xuanzang, Princess Wencheng, Jianzhen and Japanese missions. |
@@ -117,6 +119,7 @@ node scripts/project-s1-batch1-simulations.mjs
 node scripts/project-s1-batch2-simulations.mjs
 node scripts/build-s1-batch3-base-maps.mjs
 node scripts/project-s1-batch3-simulations.mjs
+node scripts/project-s1-zhangqian-banchao.mjs
 node scripts/project-s1-batch-e-simulations.mjs
 node scripts/build-s1-batch-h-base-map.mjs
 node scripts/project-s1-batch-h-simulations.mjs

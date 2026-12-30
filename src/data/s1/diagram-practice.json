@@ -1080,6 +1080,100 @@
       "en": "“A possible route for Shu cloth” fits the evidence. The diagram shows a trader covering one stretch. The cloth could have changed hands several times before reaching Bactria, so we cannot trace a single merchant’s whole journey."
     }
   },
+  "zhangqian-vs-banchao-comparison": {
+    "mode": "compare",
+    "step": "c-result",
+    "question": {
+      "zh-HK": "比較圖中西漢和東漢兩欄，哪一項最能說明兩朝經營西域的共同制度？",
+      "zh-CN": "比较图中西汉和东汉两栏，哪一项最能说明两朝经营西域的共同制度？",
+      "en": "Comparing the Western Han and Eastern Han columns, which point best shows the institution both dynasties used in the Western Regions?"
+    },
+    "choices": [
+      {
+        "zh-HK": "兩朝都只靠一次結盟便結束匈奴威脅",
+        "zh-CN": "两朝都只靠一次结盟便结束匈奴威胁",
+        "en": "Both dynasties ended the Xiongnu threat with a single alliance"
+      },
+      {
+        "zh-HK": "兩朝都設過西域都護，把往來轉為較常設的官職",
+        "zh-CN": "两朝都设过西域都护，把往来转为较常设的官职",
+        "en": "Both dynasties used a Protector-General and turned contact into a more standing office"
+      },
+      {
+        "zh-HK": "張騫和班超都由同一座都城出發",
+        "zh-CN": "张骞和班超都由同一座都城出发",
+        "en": "Zhang Qian and Ban Chao both set out from the same capital"
+      },
+      {
+        "zh-HK": "甘英已經到達大秦本土，完成張騫未竟的結盟",
+        "zh-CN": "甘英已经到达大秦本土，完成张骞未竟的结盟",
+        "en": "Gan Ying reached the Roman heartland and completed the alliance Zhang Qian had missed"
+      }
+    ],
+    "answer": 1,
+    "rationale": {
+      "zh-HK": "西漢在公元前 60 年設西域都護，東漢班超於公元 91 年再任都護。兩人出發的都城不同，甘英也沒有到達大秦本土。",
+      "zh-CN": "西汉在公元前 60 年设西域都护，东汉班超于公元 91 年再任都护。两人出发的都城不同，甘英也没有到达大秦本土。",
+      "en": "Western Han set up the Protectorate in 60 BCE, and Ban Chao held the same office again in 91 CE. The two men left different capitals, and Gan Ying did not enter the Roman heartland."
+    },
+    "prompt": {
+      "zh-HK": "有同學說：「張騫和班超都是出使西域，所以做法完全相同。」你會怎樣根據圖中背景、方法和所至修正這句話？",
+      "zh-CN": "有同学说：“张骞和班超都是出使西域，所以做法完全相同。”你会怎样根据图中背景、方法和所至修正这句话？",
+      "en": "A classmate says Zhang Qian and Ban Chao both went to the Western Regions, so their methods were the same. How would you correct that using the diagram’s setting, method and reach?"
+    },
+    "model": {
+      "zh-HK": "兩人都經營西域，但張騫由長安出發，先求大月氏結盟，再使烏孫並派副使；班超由洛陽出發，以小支部隊聯合鄯善、于闐、疏勒。張騫打開往來，班超恢復聯繫，兩朝都曾設西域都護。",
+      "zh-CN": "两人都经营西域，但张骞由长安出发，先求大月氏结盟，再使乌孙并派副使；班超由洛阳出发，以小支部队联合鄯善、于阗、疏勒。张骞打开往来，班超恢复联系，两朝都曾设西域都护。",
+      "en": "Both men worked in the Western Regions, yet Zhang Qian left Chang’an, first seeking a Yuezhi alliance and later going to the Wusun with deputies. Ban Chao left Luoyang and, with a small force, won Shanshan, Yutian and Shule. Zhang Qian opened contact, Ban Chao restored it, and both dynasties used a Protectorate."
+    }
+  },
+  "silk-road-two-way-exchange": {
+    "mode": "eastbound",
+    "step": "e-culture",
+    "question": {
+      "zh-HK": "圖中哪一項屬於向東傳入的信仰，而不是作物或良馬？",
+      "zh-CN": "图中哪一项属于向东传入的信仰，而不是作物或良马？",
+      "en": "Which item in the diagram is a belief coming east, rather than a crop or a horse?"
+    },
+    "choices": [
+      {
+        "zh-HK": "葡萄由西域傳入漢地",
+        "zh-CN": "葡萄由西域传入汉地",
+        "en": "Grapes coming from the Western Regions into Han lands"
+      },
+      {
+        "zh-HK": "大宛良馬向東傳入",
+        "zh-CN": "大宛良马向东传入",
+        "en": "Fine Dayuan horses coming east"
+      },
+      {
+        "zh-HK": "佛教隨僧侶和商旅逐漸東傳",
+        "zh-CN": "佛教随僧侣和商旅逐渐东传",
+        "en": "Buddhist teachings coming east with monks and traders"
+      },
+      {
+        "zh-HK": "絲綢由漢地向西流傳",
+        "zh-CN": "丝绸由汉地向西流传",
+        "en": "Silk moving west from Han lands"
+      }
+    ],
+    "answer": 2,
+    "rationale": {
+      "zh-HK": "葡萄和良馬是東來的物產。絲綢屬西傳貨物。佛教隨僧侶和商旅東傳，傳入的是信仰。",
+      "zh-CN": "葡萄和良马是东来的物产。丝绸属西传货物。佛教随僧侣和商旅东传，传入的是信仰。",
+      "en": "Grapes and horses are eastbound products. Silk is a westbound good. Buddhism came east with monks and traders as a belief."
+    },
+    "prompt": {
+      "zh-HK": "有同學把圖題寫成「漢朝把絲綢運到西方」。你會怎樣改寫，才能同時包括東傳的物產和信仰？",
+      "zh-CN": "有同学把图题写成“汉朝把丝绸运到西方”。你会怎样改写，才能同时包括东传的物产和信仰？",
+      "en": "A classmate titles the diagram “Han silk sent to the west”. How would you rewrite the title so that eastbound products and beliefs are included as well?"
+    },
+    "model": {
+      "zh-HK": "可改為「漢代絲綢之路的雙向交流」。絲綢、漆器、鐵器向西流傳，造紙術其後也逐漸西傳；葡萄、苜蓿、良馬、樂舞和佛教則向東傳入。貨物還可以在綠洲幾經轉手。",
+      "zh-CN": "可改为“汉代丝绸之路的双向交流”。丝绸、漆器、铁器向西流传，造纸术其后也逐渐西传；葡萄、苜蓿、良马、乐舞和佛教则向东传入。货物还可以在绿洲几经转手。",
+      "en": "“Two-way exchange on the Han Silk Road” fits better. Silk, lacquer and iron goods moved west, and papermaking later spread west as well. Grapes, alfalfa, horses, music and Buddhism came east. Goods could also change hands at oases."
+    }
+  },
   "spring-autumn-hegemony-vs-annexation": {
     "mode": "compare",
     "step": "c-rulers",

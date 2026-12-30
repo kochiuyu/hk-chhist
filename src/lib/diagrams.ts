@@ -22,6 +22,8 @@ import springAutumnHegemonyVsAnnexation from '../data/s1/diagrams/spring-autumn-
 import qinRapidCollapse from '../data/s1/diagrams/qin-rapid-collapse.json';
 import hanRecoveryToEmperorWu from '../data/s1/diagrams/han-recovery-to-emperor-wu.json';
 import shuClothWesternRegions from '../data/s1/diagrams/shu-cloth-western-regions.json';
+import zhangqianVsBanchaoComparison from '../data/s1/diagrams/zhangqian-vs-banchao-comparison.json';
+import silkRoadTwoWayExchange from '../data/s1/diagrams/silk-road-two-way-exchange.json';
 import caveTemplesCulturalExchange from '../data/s1/diagrams/cave-temples-cultural-exchange.json';
 import suiFoundingToUnification from '../data/s1/diagrams/sui-founding-to-unification.json';
 import grandCanalBenefitBurden from '../data/s1/diagrams/grand-canal-benefit-burden.json';
@@ -101,6 +103,8 @@ export const institutionalDiagrams: InstitutionalDiagramData[] = [
   qinRapidCollapse as unknown as InstitutionalDiagramData,
   hanRecoveryToEmperorWu as unknown as InstitutionalDiagramData,
   shuClothWesternRegions as unknown as InstitutionalDiagramData,
+  zhangqianVsBanchaoComparison as unknown as InstitutionalDiagramData,
+  silkRoadTwoWayExchange as unknown as InstitutionalDiagramData,
   caveTemplesCulturalExchange as unknown as InstitutionalDiagramData,
   suiFoundingToUnification as unknown as InstitutionalDiagramData,
   grandCanalBenefitBurden as unknown as InstitutionalDiagramData,

@@ -54,6 +54,10 @@ The five existing S1 comics keep their current panel filenames rather than the `
 | Portrait spec | [`portraits/s1-qin-han-gaps-portraits-spec.md`](./portraits/s1-qin-han-gaps-portraits-spec.md) | 9 S1 Qin–Han gap portraits for remaining `/events/` comic rows | `art/s1-qin-han-gaps-portraits` | `public/images/figures/<id>.jpg` | Spec ready |
 | S1 Qin–Han gap comic specs | 10 Qin–Han comic specs below | 10 S1 strips (50 panels) covering remaining Qin–Han `/events/` rows | `art/s1-qin-han-gaps-comics` | `docs/art-prompts/comics/s1-qin-han-gaps-prompts-log.md` | Spec ready |
 | Handoff | [`s1-qin-han-gaps-handoff.md`](./s1-qin-han-gaps-handoff.md) | Portrait count, 10 spec paths, `relatedComics` notes, Antigravity checklist | `art/s1-qin-han-gaps-portraits` then `art/s1-qin-han-gaps-comics` | portraits then comics | Spec ready |
+| Portrait spec | [`portraits/s1-western-regions-expansion-portraits-spec.md`](./portraits/s1-western-regions-expansion-portraits-spec.md) | 1 S1 portrait for `gan-ying` | `art/s1-western-regions-expansion-portraits` | `public/images/figures/gan-ying.jpg` | Spec ready |
+| Comic spec | [`comics/zhangqian-second-mission-wusun.md`](./comics/zhangqian-second-mission-wusun.md) | 張騫再使烏孫與絲路開通 | `art/s1-western-regions-expansion-comics` | `public/images/comics/zhangqian-second-mission-wusun/panel-0N.jpg` | Spec ready |
+| Comic spec | [`comics/banchao-ganying-western-regions.md`](./comics/banchao-ganying-western-regions.md) | 班超鎮西域與甘英出使大秦 | `art/s1-western-regions-expansion-comics` | `public/images/comics/banchao-ganying-western-regions/panel-0N.jpg` | Spec ready |
+| Handoff | [`s1-zhangqian-banchao-handoff.md`](./s1-zhangqian-banchao-handoff.md) | Portrait count, 2 spec paths, `relatedComics` notes, Antigravity checklist | `art/s1-western-regions-expansion-portraits` then `art/s1-western-regions-expansion-comics` | portraits then comics | Spec ready |
 
 ### Existing S1 comic regeneration specs (5 — merged on `main`)
 
@@ -449,6 +453,7 @@ Replace `hongmen-banquet` with any slug from the tables above. The spec filename
 20. After S3 Wave 2 portraits exist, generate the 5 S3 Wave 2 comics on `art/s3-wave2-comics` (completing 74/74 S3 Major Events).
 21. Generate the 9 S1 Qin–Han gap portraits on `art/s1-qin-han-gaps-portraits`, using [`portraits/s1-qin-han-gaps-portraits-spec.md`](./portraits/s1-qin-han-gaps-portraits-spec.md). Log prompts in `docs/art-prompts/portraits/s1-qin-han-gaps-portraits-prompts-log.md`.
 22. After those portraits exist, generate the 10 S1 Qin–Han gap comics on `art/s1-qin-han-gaps-comics`, following [`s1-qin-han-gaps-handoff.md`](./s1-qin-han-gaps-handoff.md). After wiring `fenshu-kengru`, add `"qin-measures-212bc": "fenshu-kengru"` to `relatedComics`.
+23. Generate the `gan-ying` portrait on `art/s1-western-regions-expansion-portraits`, using [`portraits/s1-western-regions-expansion-portraits-spec.md`](./portraits/s1-western-regions-expansion-portraits-spec.md). Then generate the two Western Regions expansion comics, following [`s1-zhangqian-banchao-handoff.md`](./s1-zhangqian-banchao-handoff.md).
 
 Never push any portrait or comic wave directly to `main`, and never merge PRs yourself.
 
