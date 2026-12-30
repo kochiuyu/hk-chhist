@@ -1,0 +1,202 @@
+{
+  "id": "s6-land-army-exam-evolution",
+  "grade": "s6",
+  "topicId": "c12",
+  "alsoTopicIds": ["c13", "c14"],
+  "periodId": "s6-4",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "中六單元四比較示意",
+    "zh-CN": "中六单元四比较示意",
+    "en": "S6 Unit 4 comparison"
+  },
+  "title": {
+    "zh-HK": "田制、兵制與科舉制度演變及流弊圖",
+    "zh-CN": "田制、兵制与科举制度演变及流弊图",
+    "en": "Land, Military and Examination Systems: Trade-offs"
+  },
+  "subtitle": {
+    "zh-HK": "對照均田至兩稅、唐府兵與明衞所募兵，以及科舉防弊措施與 1397 年南北分卷。",
+    "zh-CN": "对照均田至两税、唐府兵与明卫所募兵，以及科举防弊措施与 1397 年南北分卷。",
+    "en": "Compare Equal-field to Two-Tax, Fubing/Weisuo/levies, and exam fairness vs. 1397 regional quotas."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按高中中六選修課程（c12–c14）整理制度演變比較架構，屬教學示意。",
+    "zh-CN": "此图按高中中六选修课程（c12–c14）整理制度演变比较架构，属教学示意。",
+    "en": "This teaching schematic summarises the core comparisons in S6 Elective lessons c12–c14."
+  },
+  "nodes": [
+    {
+      "id": "land-equal",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 36, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "井田理想與均田兩稅", "zh-CN": "井田理想与均田两税", "en": "Well-field, Equal & Two-Tax" },
+      "sublabel": { "zh-HK": "485 均田 · 口分／永業 · 780 兩稅", "zh-CN": "485 均田 · 口分／永业 · 780 两税", "en": "485 grants · 780 property tax" },
+      "note": {
+        "zh-HK": "北魏 485 年借荒地行均田並配三長制。唐代規定丁男受田百畝（八十畝口分、二十畝永業），但狹鄉寬鄉實收不一；兼併與逃戶破壞還授後，780 年兩稅法改按現居與資產徵稅。",
+        "zh-CN": "北魏 485 年借荒地行均田并配三长制。唐代规定丁男受田百亩（八十亩口分、二十亩永业），但狭乡宽乡实收不一；兼并与逃户破坏还授后，780 年两税法改按现居与资产征税。",
+        "en": "Statutory 100-mu grants (80 koufen, 20 yongye) never matched scarce land evenly. The 780 Two-Tax Law shifted taxation to actual residence and wealth."
+      }
+    },
+    {
+      "id": "tang-fubing",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 342, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "唐府兵轉向邊鎮募兵", "zh-CN": "唐府兵转向边镇募兵", "en": "Tang Fubing to Jiedushi" },
+      "sublabel": { "zh-HK": "折衝府自備 · 健兒長駐 · 兼領", "zh-CN": "折冲府自备 · 健儿长驻 · 兼领", "en": "farmer-soldiers · pay & command" },
+      "note": {
+        "zh-HK": "府兵平時務農、輪番宿衞，依賴均田與兵戶自備裝備；疆域擴大後換防失靈，開元改設長期健兒守邊。安史之亂涉及多鎮兼領與軍政權集中，不能單歸咎於募兵本身。",
+        "zh-CN": "府兵平时务农、轮番宿卫，依赖均田与兵户自备装备；疆域扩大后换防失灵，开元改设长期健儿守边。安史之乱涉及多镇兼领与军政权集中，不能单归咎于募兵本身。",
+        "en": "Fubing depended on intact land grants. Frontier expansion brought long-term paid troops; rebellion stemmed from combined pay, promotion and command under jiedushi."
+      }
+    },
+    {
+      "id": "ming-weisuo",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 648, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "明衞所失靈與戚繼光", "zh-CN": "明卫所失灵与戚继光", "en": "Ming Weisuo & Qi Jiguang" },
+      "sublabel": { "zh-HK": "世襲屯田 · 鴛鴦陣 · 薊鎮敵台", "zh-CN": "世袭屯田 · 鸳鸯阵 · 蓟镇敌台", "en": "hereditary farms · new tactics" },
+      "note": {
+        "zh-HK": "明衞所依軍籍世襲及屯田養兵，異於唐府兵輪番；軍田遭佔與逃亡致名冊脫節。戚繼光在浙江募練鴛鴦陣抗倭，北調薊鎮後又因應騎兵修敵台練協同。",
+        "zh-CN": "明卫所依军籍世袭及屯田养兵，异于唐府兵轮番；军田遭占与逃亡致名册脱节。戚继光在浙江募练鸳鸯阵抗倭，北调蓟镇后又因应骑兵修敌台练协同。",
+        "en": "Unlike Fubing rotation, Ming Weisuo tied hereditary households to garrison farms. After decay, Qi Jiguang raised paid units tailored separately to pirates and northern cavalry."
+      }
+    },
+    {
+      "id": "exam-process",
+      "kind": "card",
+      "tone": "jade",
+      "x": 86, "y": 212, "w": 368, "h": 116,
+      "label": { "zh-HK": "唐宋明科舉防弊與內容", "zh-CN": "唐宋明科举防弊与内容", "en": "Exam rules: Tang, Song and Ming" },
+      "sublabel": { "zh-HK": "糊名謄錄 · 殿試 · 八股與策問", "zh-CN": "糊名誊录 · 殿试 · 八股与策问", "en": "blind grading · court control" },
+      "note": {
+        "zh-HK": "唐兼重明經、進士與門蔭；宋擴大取士並用殿試、糊名與謄錄防舞弊。明經生員、舉人、貢士至殿試，首場八股重四書五經指定注解，後場仍有策問。",
+        "zh-CN": "唐兼重明经、进士与门荫；宋扩大取士并用殿试、糊名与誊录防舞弊。明经生员、举人、贡士至殿试，首场八股重四书五经指定注解，后场仍有策问。",
+        "en": "Song palace exams, covered names and copyists reduced favouritism. Ming exams paired eight-legged commentary on the Classics with policy essays."
+      }
+    },
+    {
+      "id": "exam-quota",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 506, "y": 212, "w": 368, "h": 116,
+      "label": { "zh-HK": "1397 年南北分卷與流動限制", "zh-CN": "1397 年南北分卷与流动限制", "en": "1397 North–South quota debate" },
+      "sublabel": { "zh-HK": "同榜優勢 vs 地域公平 · 1905 停試", "zh-CN": "同榜优势 vs 地域公平 · 1905 停试", "en": "merit vs regional balance · 1905" },
+      "note": {
+        "zh-HK": "1397 年會試初榜全為南方人，引發洪武重試及日後南北分卷：同榜利教育發達地區，分卷卻令程度相近者因籍貫而異果。另須考量家庭供養脫產讀書的門檻，直至 1905 年停科舉。",
+        "zh-CN": "1397 年会试初榜全为南方人，引发洪武重试及日后南北分卷：同榜利教育发达地区，分卷却令程度相近者因籍贯而异果。另须考量家庭供养脱产读书的门槛，直至 1905 年停科举。",
+        "en": "When southerners swept the 1397 pass list, Hongwu forced a re-exam leading to regional quotas—pitting equal scoring against geographic balance until 1905."
+      }
+    },
+    {
+      "id": "outcome",
+      "kind": "band",
+      "tone": "ink",
+      "x": 96, "y": 416, "w": 768, "h": 92,
+      "label": { "zh-HK": "法定條文不等於實際運作：土地、軍餉與地域差距反覆催生變革", "zh-CN": "法定条文不等于实际运作：土地、军饷与地域差距反复催生变革", "en": "Statute diverged from reality under land, fiscal and regional strain" },
+      "sublabel": { "zh-HK": "每個補救方案皆帶來新矛盾：募兵看統兵權，分卷看公平定義", "zh-CN": "每个补救方案皆带来新矛盾：募兵看统兵权，分卷看公平定义", "en": "Every fix traded one risk for another: command control or rival fairness rules" },
+      "note": {
+        "zh-HK": "評估三大制度須同時比較規定本身、人口與財政條件，以及受惠與受損群體，避免把後世流弊直接當成制度原意。",
+        "zh-CN": "评估三大制度须同时比较规定本身、人口与财政条件，以及受惠与受损群体，避免把后世流弊直接当成制度原意。",
+        "en": "Analyse statutory design separately from population pressure, revenue limits and who gained or lost when rules eroded."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-l-f", "from": "land-equal", "to": "tang-fubing", "route": "straight", "style": "solid", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-f-m", "from": "tang-fubing", "to": "ming-weisuo", "route": "straight", "style": "dashed", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-f-ep", "from": "tang-fubing", "to": "exam-process", "route": "orthogonal", "style": "dashed", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 166 },
+    { "id": "e-m-eq", "from": "ming-weisuo", "to": "exam-quota", "route": "orthogonal", "style": "dashed", "tone": "ochre", "fromAnchor": "bottom", "toAnchor": "top", "mid": 166 },
+    { "id": "e-ep-out", "from": "exam-process", "to": "outcome", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 },
+    { "id": "e-eq-out", "from": "exam-quota", "to": "outcome", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 }
+  ],
+  "modes": [
+    {
+      "id": "land-and-army",
+      "label": { "zh-HK": "田制與兵制連動", "zh-CN": "田制与兵制联动", "en": "Land & military" },
+      "steps": [
+        {
+          "id": "s-equal-fubing",
+          "label": { "zh-HK": "1. 均田崩潰與府兵", "zh-CN": "1. 均田崩溃与府兵", "en": "1. Land erodes Fubing" },
+          "summary": {
+            "zh-HK": "狹鄉實收不足、兼併破壞口分歸還，780 年兩稅法承認難以按丁授田；府兵亦難維持自備輪番。",
+            "zh-CN": "狭乡实收不足、兼并破坏口分归还，780 年两税法承认难以按丁授田；府兵亦难维持自备轮番。",
+            "en": "Without reliable land grants, self-equipped Fubing gave way to paid frontier troops."
+          },
+          "takeaway": {
+            "zh-HK": "長期募兵不等於必然叛亂，關鍵在糧餉與調兵權歸屬。",
+            "zh-CN": "长期募兵不等于必然叛乱，关键在粮饷与调兵权归属。",
+            "en": "Rebellion came from unchecked regional command, not paid service alone."
+          },
+          "visibleNodes": ["land-equal", "tang-fubing", "ming-weisuo", "exam-process", "exam-quota", "outcome"],
+          "highlightNodes": ["land-equal", "tang-fubing"],
+          "visibleEdges": ["e-l-f", "e-f-m", "e-f-ep", "e-m-eq", "e-ep-out", "e-eq-out"],
+          "highlightEdges": ["e-l-f"]
+        },
+        {
+          "id": "s-weisuo",
+          "label": { "zh-HK": "2. 明衞所與練兵", "zh-CN": "2. 明卫所与练兵", "en": "2. Weisuo vs. Qi Jiguang" },
+          "summary": {
+            "zh-HK": "明衞所採軍籍世襲屯田，異於唐府兵輪番；戚繼光因敵情改換訓練（浙南鴛鴦陣與薊鎮敵台）。",
+            "zh-CN": "明卫所采军籍世袭屯田，异于唐府兵轮番；戚继光因敌情改换训练（浙南鸳鸯阵与蓟镇敌台）。",
+            "en": "Weisuo relied on hereditary garrison farms; Qi Jiguang matched tactics to each theatre."
+          },
+          "takeaway": {
+            "zh-HK": "募兵提供訓練時間，但效忠對象仍取決於軍餉與監管。",
+            "zh-CN": "募兵提供训练时间，但效忠对象仍取决于军饷与监管。",
+            "en": "Longer drills built skill; pay and oversight decided loyalty."
+          },
+          "visibleNodes": ["land-equal", "tang-fubing", "ming-weisuo", "exam-process", "exam-quota", "outcome"],
+          "highlightNodes": ["ming-weisuo"],
+          "visibleEdges": ["e-l-f", "e-f-m", "e-f-ep", "e-m-eq", "e-ep-out", "e-eq-out"],
+          "highlightEdges": ["e-f-m"]
+        }
+      ]
+    },
+    {
+      "id": "exam-fairness",
+      "label": { "zh-HK": "科舉防弊與公平", "zh-CN": "科举防弊与公平", "en": "Exam fairness" },
+      "steps": [
+        {
+          "id": "s-blind",
+          "label": { "zh-HK": "1. 程序防弊與內容", "zh-CN": "1. 程序防弊与内容", "en": "1. Rules & format" },
+          "summary": {
+            "zh-HK": "宋代糊名、謄錄與殿試強化程序防弊與皇權控制；明代八股定型但後場仍保留策問。",
+            "zh-CN": "宋代糊名、誊录与殿试强化程序防弊与皇权控制；明代八股定型但后场仍保留策问。",
+            "en": "Anonymous grading checked bias while still favouring households able to fund years of study."
+          },
+          "takeaway": {
+            "zh-HK": "公平閱卷不能自動消除家庭藏書與脫產備考的差距。",
+            "zh-CN": "公平阅卷不能自动消除家庭藏书与脱产备考的差距。",
+            "en": "Blind scoring reduced favouritism without equalizing study resources."
+          },
+          "visibleNodes": ["tang-fubing", "ming-weisuo", "exam-process", "exam-quota", "outcome"],
+          "highlightNodes": ["exam-process"],
+          "visibleEdges": ["e-f-ep", "e-m-eq", "e-ep-out", "e-eq-out"],
+          "highlightEdges": ["e-f-ep", "e-ep-out"]
+        },
+        {
+          "id": "s-1397",
+          "label": { "zh-HK": "2. 1397 南北分卷", "zh-CN": "2. 1397 南北分卷", "en": "2. 1397 quota trade-off" },
+          "summary": {
+            "zh-HK": "1397 年初榜全屬南方引發重試；分卷平衡地區代表，卻令相近程度考生因籍貫結果各異。",
+            "zh-CN": "1397 年初榜全属南方引发重试；分卷平衡地区代表，却令相近程度考生因籍贯结果各异。",
+            "en": "Unified ranking favoured richer school regions; quotas balanced regions at the cost of equal cutoffs."
+          },
+          "takeaway": {
+            "zh-HK": "同一榜次與地域分卷代表兩套截然不同的公平標準。",
+            "zh-CN": "同一榜次与地域分卷代表两套截然不同的公平标准。",
+            "en": "Single-list merit and regional quotas embody rival definitions of fairness."
+          },
+          "visibleNodes": ["tang-fubing", "ming-weisuo", "exam-process", "exam-quota", "outcome"],
+          "highlightNodes": ["exam-quota", "outcome"],
+          "visibleEdges": ["e-f-ep", "e-m-eq", "e-ep-out", "e-eq-out"],
+          "highlightEdges": ["e-m-eq", "e-eq-out"]
+        }
+      ]
+    }
+  ]
+}

@@ -72,6 +72,12 @@ const diagrams = [
   's5-late-qing-sovereignty-reform',
   's5-republic-coalitions-legitimacy',
   's5-prc-production-opening-diplomacy',
+  's6-20c-culture-debates',
+  's6-three-basins-resources',
+  's6-five-intellectuals-paths',
+  's6-land-army-exam-evolution',
+  's6-four-religions-adaptation',
+  's6-womens-status-metrics',
 ];
 const locales = [
   ['zh-HK', ''],

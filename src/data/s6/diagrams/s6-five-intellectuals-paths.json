@@ -1,0 +1,202 @@
+{
+  "id": "s6-five-intellectuals-paths",
+  "grade": "s6",
+  "topicId": "c7",
+  "alsoTopicIds": ["c8", "c9", "c10", "c11"],
+  "periodId": "s6-3",
+  "viewBox": "0 0 960 560",
+  "kicker": {
+    "zh-HK": "中六單元三比較示意",
+    "zh-CN": "中六单元三比较示意",
+    "en": "S6 Unit 3 comparison"
+  },
+  "title": {
+    "zh-HK": "五位知識分子的處境、方法與影響範圍圖",
+    "zh-CN": "五位知识分子的处境、方法与影响范围图",
+    "en": "Five Intellectuals: Constraints, Methods and Audiences"
+  },
+  "subtitle": {
+    "zh-HK": "對照孔子、司馬遷、王安石、何啟與梁啟超，如何從向君主進言延伸至面向公眾輿論。",
+    "zh-CN": "对照孔子、司马迁、王安石、何启与梁启超，如何从向君主进言延伸至面向公众舆论。",
+    "en": "Compare Confucius, Sima Qian, Wang Anshi, Ho Kai and Liang Qichao from princes to newspapers."
+  },
+  "disclaimer": {
+    "zh-HK": "此圖按高中中六選修課程（c7–c11）整理人物比較架構，屬教學示意。",
+    "zh-CN": "此图按高中中六选修课程（c7–c11）整理人物比较架构，属教学示意。",
+    "en": "This teaching schematic summarises the core comparisons in S6 Elective lessons c7–c11."
+  },
+  "nodes": [
+    {
+      "id": "confucius",
+      "kind": "seal",
+      "tone": "ochre",
+      "x": 36, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "孔子：禮仁與私學", "zh-CN": "孔子：礼仁与私学", "en": "Confucius: rites & school" },
+      "sublabel": { "zh-HK": "正名 · 因材施教 · 政挫而學傳", "zh-CN": "正名 · 因材施教 · 政挫而学传", "en": "tailored counsel · disciples" },
+      "note": {
+        "zh-HK": "春秋禮崩樂壞之世，孔子以「正名」「仁」回應失序；雖未長期執政，但私學與因材施教（對子路與冉有給相反勸告）留下深遠傳統，須分開原時代與後世儒學。",
+        "zh-CN": "春秋礼崩乐坏之世，孔子以“正名”“仁”回应失序；虽未长期执政，但私学与因材施教（对子路与冉有给相反劝告）留下深远传统，须分开原时代与后世儒学。",
+        "en": "Without lasting office, Confucius built private teaching—tailoring advice to Zilu vs. Ran You. Separate his own era from later state Confucianism."
+      }
+    },
+    {
+      "id": "sima-qian",
+      "kind": "card",
+      "tone": "ochre",
+      "x": 342, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "司馬遷：史家責任", "zh-CN": "司马迁：史家责任", "en": "Sima Qian: Shiji & craft" },
+      "sublabel": { "zh-HK": "前 99 李陵禍 · 五體與互見法", "zh-CN": "前 99 李陵祸 · 五体与互见法", "en": "130 chapters · cross-reading" },
+      "note": {
+        "zh-HK": "任太史令兼具檔案便利與發言限制。承父志並於前 99 年受宮刑後完成一百三十篇《史記》，以五體分類表達判斷，並藉「互見法」分散記述楚漢爭雄。",
+        "zh-CN": "任太史令兼具档案便利与发言限制。承父志并于前 99 年受宫刑后完成一百三十篇《史记》，以五体分类表达判断，并借“互见法”分散记述楚汉争雄。",
+        "en": "Office gave archives yet restricted speech. After 99 BCE he completed the 130-chapter Shiji, dividing events across biographies to show rival perspectives."
+      }
+    },
+    {
+      "id": "wang-anshi",
+      "kind": "card",
+      "tone": "cinnabar",
+      "x": 648, "y": 28, "w": 276, "h": 92,
+      "label": { "zh-HK": "王安石：熙豐變法", "zh-CN": "王安石：熙丰变法", "en": "Wang Anshi: New Policies" },
+      "sublabel": { "zh-HK": "1069 青苗免役 · 現金與黨爭", "zh-CN": "1069 青苗免役 · 现金与党争", "en": "1069 loans · labour fee" },
+      "note": {
+        "zh-HK": "面對遼夏邊防與財冗，1069 年獲神宗支持推行青苗、免役、方田、保甲與太學三舍法。免役使富戶免離鄉，缺現金農戶卻承擔新壓；若官員衝業績亦易生流弊。",
+        "zh-CN": "面对辽夏边防与财冗，1069 年获神宗支持推行青苗、免役、方田、保甲与太学三舍法。免役使富户免离乡，缺现金农户却承担新压；若官员冲业绩亦易生流弊。",
+        "en": "Backed by Shenzong (1069), Wang sought revenue via growth. Cash-based exemptions helped rich households yet pressed farmers short of coin."
+      }
+    },
+    {
+      "id": "ho-kai",
+      "kind": "card",
+      "tone": "jade",
+      "x": 86, "y": 212, "w": 368, "h": 116,
+      "label": { "zh-HK": "何啟：香港專業公共生活", "zh-CN": "何启：香港专业公共生活", "en": "Ho Kai: Hong Kong public life" },
+      "sublabel": { "zh-HK": "1887 醫院書院 · 1890 立法局 · 《新政真詮》", "zh-CN": "1887 医院书院 · 1890 立法局 · 《新政真诠》", "en": "hospital 1887 · LegCo · limits" },
+      "note": {
+        "zh-HK": "兼通醫律並熟殖民程序，1887 年辦雅麗氏醫院與西醫書院（孫中山 1892 首批畢業生），1890–1914 年任委任議員並著政論。委任渠道能發聲，卻無普選授權。",
+        "zh-CN": "兼通医律并熟殖民程序，1887 年办雅丽氏医院与西医书院（孙中山 1892 首批毕业生），1890–1914 年任委任议员并著政论。委任渠道能发声，却无普选授权。",
+        "en": "Medicine, law and Alice Hospital (1887) opened a seat on LegCo (1890–1914). Appointment gave access to government without an elected mandate."
+      }
+    },
+    {
+      "id": "liang-qichao",
+      "kind": "card",
+      "tone": "jade",
+      "x": 506, "y": 212, "w": 368, "h": 116,
+      "label": { "zh-HK": "梁啟超：跨國報刊與新史學", "zh-CN": "梁启超：跨国报刊与新史学", "en": "Liang Qichao: press & history" },
+      "sublabel": { "zh-HK": "1896《時務報》 · 橫濱出版 · 國民史", "zh-CN": "1896《时务报》 · 横滨出版 · 国民史", "en": "Shanghai 1896 · Yokohama exile" },
+      "note": {
+        "zh-HK": "1896 年在上海主持《時務報》，政變後流亡橫濱辦《清議報》《新民叢報》，避開部分清廷監管但仍受發行與識字限制；《新史學》主張寫國民而非只寫帝王家譜。",
+        "zh-CN": "1896 年在上海主持《时务报》，政变后流亡横滨办《清议报》《新民丛报》，避开部分清廷监管但仍受发行与识字限制；《新史学》主张写国民而非只写帝王家谱。",
+        "en": "Shiwu Bao (1896) and Yokohama exile journals bypassed Qing censors while facing literacy limits; New History centred citizens over dynastic genealogies."
+      }
+    },
+    {
+      "id": "outcome",
+      "kind": "band",
+      "tone": "ink",
+      "x": 96, "y": 416, "w": 768, "h": 92,
+      "label": { "zh-HK": "對象由君主擴展至公眾，但「擴大影響力」仍不等於「擁有執行權」", "zh-CN": "对象由君主扩展至公众，但“扩大影响力”仍不等于“拥有执行权”", "en": "Wider public audiences still differed from holding power to enforce policy" },
+      "sublabel": { "zh-HK": "評估須兼顧制度處境、資訊載體、受益群體與執行代價", "zh-CN": "评估须兼顾制度处境、信息载体、受益群体与执行代价", "en": "Weigh institutional setting, media reach, winners and implementation cost" },
+      "note": {
+        "zh-HK": "私學、史書、變法、醫院議政與海外報刊各自面對不同的權力約束；評價五人皆須把當下政治成敗與長遠文化影響分開衡量。",
+        "zh-CN": "私学、史书、变法、医院议政与海外报刊各自面对不同的权力约束；评价五人皆须把当下政治成败与长远文化影响分开衡量。",
+        "en": "Each figure operated under distinct constraints—separate immediate policy results from long-term intellectual or professional legacies."
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e-c-s", "from": "confucius", "to": "sima-qian", "route": "straight", "style": "dashed", "tone": "ochre", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-s-w", "from": "sima-qian", "to": "wang-anshi", "route": "straight", "style": "dashed", "tone": "cinnabar", "fromAnchor": "right", "toAnchor": "left" },
+    { "id": "e-s-hk", "from": "sima-qian", "to": "ho-kai", "route": "orthogonal", "style": "dashed", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 166 },
+    { "id": "e-w-lq", "from": "wang-anshi", "to": "liang-qichao", "route": "orthogonal", "style": "dashed", "tone": "jade", "fromAnchor": "bottom", "toAnchor": "top", "mid": 166 },
+    { "id": "e-hk-out", "from": "ho-kai", "to": "outcome", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 },
+    { "id": "e-lq-out", "from": "liang-qichao", "to": "outcome", "route": "orthogonal", "style": "solid", "tone": "ink", "fromAnchor": "bottom", "toAnchor": "top", "mid": 374 }
+  ],
+  "modes": [
+    {
+      "id": "classical-court",
+      "label": { "zh-HK": "古典與朝廷", "zh-CN": "古典与朝廷", "en": "Classical & court" },
+      "steps": [
+        {
+          "id": "s-conf-sima",
+          "label": { "zh-HK": "1. 私學與互見法", "zh-CN": "1. 私学与互见法", "en": "1. Teaching & history" },
+          "summary": {
+            "zh-HK": "孔子藉私學延續判斷力；司馬遷在檔案便利與發言限制間完成《史記》並運用互見法。",
+            "zh-CN": "孔子借私学延续判断力；司马迁在档案便利与发言限制间完成《史记》并运用互见法。",
+            "en": "Confucius worked via disciples; Sima Qian balanced court archives and speech limits using cross-references."
+          },
+          "takeaway": {
+            "zh-HK": "即使受挫或無權，著述與教學仍可產生跨世代影響。",
+            "zh-CN": "即使受挫或无权，著述与教学仍可产生跨世代影响。",
+            "en": "Immediate office never exhausted a scholar’s long-term impact."
+          },
+          "visibleNodes": ["confucius", "sima-qian", "wang-anshi", "ho-kai", "liang-qichao", "outcome"],
+          "highlightNodes": ["confucius", "sima-qian"],
+          "visibleEdges": ["e-c-s", "e-s-w", "e-s-hk", "e-w-lq", "e-hk-out", "e-lq-out"],
+          "highlightEdges": ["e-c-s"]
+        },
+        {
+          "id": "s-wang",
+          "label": { "zh-HK": "2. 變法與執行代價", "zh-CN": "2. 变法与执行代价", "en": "2. Reform trade-offs" },
+          "summary": {
+            "zh-HK": "王安石獲君主授權變法，但免役現金負擔與官員業績誘因令各地損益不均並引發黨爭。",
+            "zh-CN": "王安石获君主授权变法，但免役现金负担与官员业绩诱因令各地损益不均并引发党争。",
+            "en": "Policy power brought execution risk: cash taxes and quotas hit households unevenly."
+          },
+          "takeaway": {
+            "zh-HK": "政策設計意圖須與地方財政及執行誘因分開評估。",
+            "zh-CN": "政策设计意图须与地方财政及执行诱因分开评估。",
+            "en": "Separate reform intent from cash burdens and bureaucratic incentives."
+          },
+          "visibleNodes": ["confucius", "sima-qian", "wang-anshi", "ho-kai", "liang-qichao", "outcome"],
+          "highlightNodes": ["wang-anshi"],
+          "visibleEdges": ["e-c-s", "e-s-w", "e-s-hk", "e-w-lq", "e-hk-out", "e-lq-out"],
+          "highlightEdges": ["e-s-w"]
+        }
+      ]
+    },
+    {
+      "id": "modern-public",
+      "label": { "zh-HK": "近代公共空間", "zh-CN": "近代公共空间", "en": "Modern public sphere" },
+      "steps": [
+        {
+          "id": "s-hokai",
+          "label": { "zh-HK": "1. 香港專業與議政", "zh-CN": "1. 香港专业与议政", "en": "1. Ho Kai’s channels" },
+          "summary": {
+            "zh-HK": "何啟藉醫律訓練、醫院辦學與委任立法局席位參與公共事務，同時受限於非普選制度。",
+            "zh-CN": "何启借医律训练、医院办学与委任立法局席位参与公共事务，同时受限于非普选制度。",
+            "en": "Training, diplomas and local licensing are distinct; check where graduates practised."
+          },
+          "takeaway": {
+            "zh-HK": "專業資格與制度渠道決定了發聲方式與權力上限。",
+            "zh-CN": "专业资格与制度渠道决定了发声方式与权力上限。",
+            "en": "Appointed seats opened dialogue without electoral authority."
+          },
+          "visibleNodes": ["sima-qian", "wang-anshi", "ho-kai", "liang-qichao", "outcome"],
+          "highlightNodes": ["ho-kai"],
+          "visibleEdges": ["e-s-hk", "e-w-lq", "e-hk-out", "e-lq-out"],
+          "highlightEdges": ["e-s-hk", "e-hk-out"]
+        },
+        {
+          "id": "s-liang",
+          "label": { "zh-HK": "2. 流亡報刊與新史學", "zh-CN": "2. 流亡报刊与新史学", "en": "2. Transnational press" },
+          "summary": {
+            "zh-HK": "梁啟超在橫濱辦報避開部分監管並傳閱至內地，但輿論影響仍須與取得執政權分開看。",
+            "zh-CN": "梁启超在横滨办报避开部分监管并传阅至内地，但舆论影响仍须与取得执政权分开看。",
+            "en": "Exile journals bypassed Qing censors yet relied on distribution networks and literacy."
+          },
+          "takeaway": {
+            "zh-HK": "出版地點改變言論空間，卻不自動賦予立法與執行權。",
+            "zh-CN": "出版地点改变言论空间，却不自动赋予立法与执行权。",
+            "en": "Location shaped speech freedom, not direct state power."
+          },
+          "visibleNodes": ["sima-qian", "wang-anshi", "ho-kai", "liang-qichao", "outcome"],
+          "highlightNodes": ["liang-qichao", "outcome"],
+          "visibleEdges": ["e-s-hk", "e-w-lq", "e-hk-out", "e-lq-out"],
+          "highlightEdges": ["e-w-lq", "e-lq-out"]
+        }
+      ]
+    }
+  ]
+}

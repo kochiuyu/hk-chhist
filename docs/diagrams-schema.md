@@ -70,6 +70,12 @@ The interactive SVG diagrams on this site and the later `video-factory` renderer
 | `src/data/s5/diagrams/s5-late-qing-sovereignty-reform.json` | S5 Unit 1: 1842–1901 sovereignty/debt squeeze, self-strengthening to New Policies and 1911 railway crisis. Topics: `b1`, `b2`, `b3`. |
 | `src/data/s5/diagrams/s5-republic-coalitions-legitimacy.json` | S5 Unit 2: Early Republic law vs. armies, Mongolia/Tibet divergence, two United Fronts and 1945–49. Topics: `b4`, `b5`, `b6`, `b7`, `b8`. |
 | `src/data/s5/diagrams/s5-prc-production-opening-diplomacy.json` | S5 Unit 3: 1st FYP vs. Great Leap quotas, CR, reform/dual-track pricing, HK/Macao and UN vs. bilateral diplomacy. Topics: `b9`, `b10`, `b11`, `b12`, `b13`. |
+| `src/data/s6/diagrams/s6-20c-culture-debates.json` | S6 Unit 1: Guocui, New Youth/May 4th, vernacular textual study, Four Olds, New Asia 1958 & 1980s debates. Topics: `c1`, `c2`, `c3`. |
+| `src/data/s6/diagrams/s6-three-basins-resources.json` | S6 Unit 2: Yellow/Sanmenxia depots, Yangzi polders & Lin'an guilds, Pearl multi-node Canton and Hanyang freight. Topics: `c4`, `c5`, `c6`. |
+| `src/data/s6/diagrams/s6-five-intellectuals-paths.json` | S6 Unit 3: Confucius, Sima Qian, Wang Anshi, Ho Kai and Liang Qichao—constraints, media and execution power. Topics: `c7`, `c8`, `c9`, `c10`, `c11`. |
+| `src/data/s6/diagrams/s6-land-army-exam-evolution.json` | S6 Unit 4: Equal-field to Two-Tax, Fubing/Weisuo/Qi Jiguang, Song blind grading and 1397 regional quotas. Topics: `c12`, `c13`, `c14`. |
+| `src/data/s6/diagrams/s6-four-religions-adaptation.json` | S6 Unit 5: Daoist Three Caverns, Buddhist translation/845 purge, Song–Yuan Islam and Jesuit calendar vs. 1724 Rites. Topics: `c15`, `c16`, `c17`, `c18`. |
+| `src/data/s6/diagrams/s6-womens-status-metrics.json` | S6 Unit 6: Genealogy bias & silk income, 1907 schools/1912 suffrage, 1950 Marriage Law, childcare & fertility policy. Topics: `c19`, `c20`, `c21`. |
 | `src/lib/diagrams.ts` | Loads the registered diagram files, indexes them by topic, and computes edge paths from node boxes. |
 | `src/components/InstitutionalDiagram.astro` | Publication-grade SVG renderer with mode tabs, Prev / Next / Play, and clickable node notes. |
 

@@ -65,6 +65,13 @@ The interactive maps on this site and the later `video-factory` SVG/Manim render
 | `src/data/s5/simulations/s5-republic-frontiers-war-transition.json` | S5 Unit 2 (`b4`–`b8`): Dual centres, Mongolia/Tibet divergence, United Fronts, wartime depth and civil war. |
 | `src/data/s5/simulations/s5-prc-economy-hk-diplomacy.json` | S5 Unit 3 (`b9`–`b13`): 1st FYP/GLF, CR, contracting/SEZs, HK/Macao handovers and 1971–79 diplomacy. |
 | `scripts/project-s5-simulations.mjs` | Projects all 3 S5 HKDSE simulations onto `china-warring-states` or `eurasia-silk-road`. |
+| `src/data/s6/simulations/s6-20c-traditional-culture.json` | S6 Unit 1 (`c1`–`c3`): Guocui, New Youth, vernacular scholarship, Four Olds, New Asia 1958 & 1980s debates. |
+| `src/data/s6/simulations/s6-three-river-basins-capitals.json` | S6 Unit 2 (`c4`–`c6`): Yellow/Chang'an/Sanmenxia, Yangzi polders/Lin'an, Pearl hongs and Hanyang freight. |
+| `src/data/s6/simulations/s6-intellectuals-and-times.json` | S6 Unit 3 (`c7`–`c11`): Confucius, Sima Qian, Wang Anshi, Ho Kai (HK) and Liang Qichao. |
+| `src/data/s6/simulations/s6-land-military-exam-systems.json` | S6 Unit 4 (`c12`–`c14`): Equal-field/Two-Tax, Fubing/Weisuo/Qi Jiguang and 1397 exam quotas. |
+| `src/data/s6/simulations/s6-religions-cultural-exchange.json` | S6 Unit 5 (`c15`–`c18`): Daoism, Buddhism, Song–Yuan Islam and Jesuit science vs. 1724 Rites clash. |
+| `src/data/s6/simulations/s6-womens-status-change.json` | S6 Unit 6 (`c19`–`c21`): Norms/genealogy bias, 1907 schools/1912 suffrage, 1950 Marriage Law & fertility/work. |
+| `scripts/project-s6-simulations.mjs` | Projects all 6 S6 HKDSE elective simulations onto `eurasia-silk-road` or `china-warring-states`. |
 
 Later S1/S2/S3 simulations should add another file under `src/data/s1/simulations/` (or the matching grade folder) and register it in `src/lib/simulations.ts`.
 
@@ -240,6 +247,15 @@ Reform & Opening, the PRD and Hong Kong’s Handover (`reform-opening`, `pearl-r
 - `s5-treaty-ports-reforms-1911` (`b1`, also `b2`, `b3`; `china-warring-states`): 北京 39.90°N, 116.40°E; 天津／開平 39.13°N, 117.20°E; 威海／北洋 37.51°N, 122.12°E; 上海／江南局 31.23°N, 121.47°E; 寧波 29.87°N, 121.55°E; 南京 32.06°N, 118.79°E; 武昌 30.55°N, 114.30°E; 成都 30.67°N, 104.07°E.
 - `s5-republic-frontiers-war-transition` (`b5`, also `b4`, `b6`, `b7`, `b8`; `eurasia-silk-road`): 北京／北平 39.90°N, 116.40°E; 廣州／黃埔 23.13°N, 113.26°E; 庫倫 47.92°N, 106.91°E; 恰克圖 50.35°N, 106.45°E; 拉薩 29.65°N, 91.17°E; 西姆拉方向 31.10°N, 77.17°E; 延安 36.59°N, 109.49°E; 南京 32.06°N, 118.79°E; 瀋陽 41.80°N, 123.43°E; 重慶 29.56°N, 106.55°E; 昆明／聯大 25.04°N, 102.71°E.
 - `s5-prc-economy-hk-diplomacy` (`b11`, also `b9`, `b10`, `b12`, `b13`; `eurasia-silk-road`): 北京 39.90°N, 116.40°E; 瀋陽／鞍山方向 41.80°N, 123.43°E; 大慶 46.59°N, 125.10°E; 上海 31.23°N, 121.47°E; 安徽包產 31.86°N, 117.28°E; 深圳／港澳 22.32°N, 114.17°E; 台北 25.03°N, 121.56°E; 中蘇邊境 43.24°N, 76.89°E.
+
+## S6 HKDSE elective simulations (`AllGradeId` + `alsoTopicIds`)
+
+- `s6-20c-traditional-culture` (`c1`, also `c2`, `c3`; `eurasia-silk-road`): 北京 39.90°N, 116.40°E; 上海 31.23°N, 121.47°E; 香港新亞 22.32°N, 114.17°E; 台北 25.03°N, 121.56°E; 東京 35.69°N, 139.69°E.
+- `s6-three-river-basins-capitals` (`c4`, also `c5`, `c6`; `eurasia-silk-road`): 長安 34.26°N, 108.94°E; 洛陽／三門 34.62°N, 112.45°E; 揚州 32.39°N, 119.41°E; 臨安 30.27°N, 120.15°E; 漢陽鐵廠 30.55°N, 114.30°E; 廣州／黃埔 23.13°N, 113.26°E.
+- `s6-intellectuals-and-times` (`c7`, also `c8`, `c9`, `c10`, `c11`; `eurasia-silk-road`): 魯曲阜 35.60°N, 116.99°E; 長安 34.26°N, 108.94°E; 開封 34.80°N, 114.35°E; 香港 22.32°N, 114.17°E; 上海 31.23°N, 121.47°E; 橫濱 35.44°N, 139.64°E.
+- `s6-land-military-exam-systems` (`c12`, also `c13`, `c14`; `china-warring-states`): 平城 40.08°N, 113.30°E; 長安 34.26°N, 108.94°E; 范陽 39.90°N, 116.40°E; 開封 34.80°N, 114.35°E; 南京 32.06°N, 118.79°E; 寧波／浙江 29.87°N, 121.55°E.
+- `s6-religions-cultural-exchange` (`c16`, also `c15`, `c17`, `c18`; `eurasia-silk-road`): 長安 34.26°N, 108.94°E; 洛陽 34.62°N, 112.45°E; 那爛陀 25.13°N, 85.44°E; 雲南 25.04°N, 102.71°E; 泉州／景德鎮方向 24.87°N, 118.68°E; 澳門 22.19°N, 113.54°E; 北京 39.90°N, 116.40°E.
+- `s6-womens-status-change` (`c19`, also `c20`, `c21`; `eurasia-silk-road`): 長安 34.26°N, 108.94°E; 北京 39.90°N, 116.40°E; 南京 32.06°N, 118.79°E; 上海 31.23°N, 121.47°E; 東京 35.69°N, 139.69°E; 深圳／沿海 22.54°N, 114.06°E.
 
 Verified projected places:
 

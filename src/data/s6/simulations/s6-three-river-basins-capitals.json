@@ -1,0 +1,744 @@
+{
+  "id": "s6-three-river-basins-capitals",
+  "grade": "s6",
+  "topicId": "c4",
+  "alsoTopicIds": [
+    "c5",
+    "c6"
+  ],
+  "periodId": "s6-2",
+  "baseMapId": "eurasia-silk-road",
+  "showPasses": false,
+  "riverLabelOffsets": {
+    "huai-river": {
+      "dx": 12,
+      "dy": 16
+    }
+  },
+  "homeFactionId": "yellow",
+  "balanceMode": "network",
+  "balanceTitle": {
+    "zh-HK": "流域與資源",
+    "zh-CN": "流域与资源",
+    "en": "Basins & freight"
+  },
+  "title": {
+    "zh-HK": "三大流域：唐長安、南宋臨安與廣州十三行",
+    "zh-CN": "三大流域：唐长安、南宋临安与广州十三行",
+    "en": "Yellow, Yangzi and Pearl River Basins"
+  },
+  "subtitle": {
+    "zh-HK": "戰國–晚清｜鄭國渠三門轉運、圩田瓦舍、桑基魚塘黃埔與漢陽鐵廠運費",
+    "zh-CN": "战国–晚清｜郑国渠三门转运、圩田瓦舍、桑基鱼塘黄埔与汉阳铁厂运费",
+    "en": "Qin–late Qing · Granary transfers, polders & Lin’an, Pearl River nodes and Hanyang freight"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，政區方塊與路線只標示相對位置與走向，並非精確界線或實際控制線。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，政区方块与路线只标示相对位置与走向，并非精确界线或实际控制线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Region zones and routes show relative positions and directions, not exact borders or control lines."
+  },
+  "openingLabel": {
+    "zh-HK": "黃河流域",
+    "zh-CN": "黄河流域",
+    "en": "Yellow River"
+  },
+  "unifiedNote": {
+    "zh-HK": "地理環境提供條件，卻不單獨決定城市興衰或廠址：倉儲轉運、水利協作、貿易節點與兩段運費同樣關鍵。",
+    "zh-CN": "地理环境提供条件，却不单独决定城市兴衰或厂址：仓储转运、水利协作、贸易节点与两段运费同样关键。",
+    "en": "Rivers shaped possibilities, not destiny: depots, drainage cooperation, multi-node ports and input/output freight decided real outcomes."
+  },
+  "factions": [
+    {
+      "id": "yellow",
+      "name": {
+        "zh-HK": "黃河／關中",
+        "zh-CN": "黄河／关中",
+        "en": "Yellow basin"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "yangzi",
+      "name": {
+        "zh-HK": "長江／臨安",
+        "zh-CN": "长江／临安",
+        "en": "Yangzi basin"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "pearl",
+      "name": {
+        "zh-HK": "珠江／廣州",
+        "zh-CN": "珠江／广州",
+        "en": "Pearl basin"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "industry",
+      "name": {
+        "zh-HK": "近代工業選址",
+        "zh-CN": "近代工业选址",
+        "en": "Industrial freight"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "yellow-basin",
+      "faction": "yellow",
+      "annexedYear": null,
+      "d": "M531.7 198.7L650.9 185.5L662.5 257.2L536 271.2Z",
+      "label": {
+        "x": 531.5,
+        "y": 196.3
+      },
+      "note": {
+        "zh-HK": "關中南靠秦嶺、東扼潼關，秦修鄭國渠灌溉渭河平原；但唐長安人口膨脹後仰賴東南漕糧逆流經三門險段。",
+        "zh-CN": "关中南靠秦岭、东扼潼关，秦修郑国渠灌溉渭河平原；但唐长安人口膨胀后依赖东南漕粮逆流经三门险段。",
+        "en": "Guanzhong’s irrigation and passes sustained Tang Chang’an until growing demand forced canal grain up through Sanmenxia."
+      },
+      "name": {
+        "zh-HK": "黃河關中",
+        "zh-CN": "黄河关中",
+        "en": "Yellow"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "yangzi-basin",
+      "faction": "yangzi",
+      "annexedYear": null,
+      "d": "M604.6 267.7L719.8 249L737 330.3L614 350.3Z",
+      "label": {
+        "x": 779.4,
+        "y": 354.6
+      },
+      "note": {
+        "zh-HK": "長江下游築圩排水將濕地化為良田，惟圍湖造田亦縮減蓄洪空間；南宋臨安背海建都，帶動行商與瓦舍娛樂。",
+        "zh-CN": "长江下游筑圩排水将湿地化为良田，惟围湖造田亦缩减蓄洪空间；南宋临安背海建都，带动行商与瓦舍娱乐。",
+        "en": "Lowland polders raised harvests (while cutting flood buffers) and powered Southern Song Lin’an’s guilds and washe theatres."
+      },
+      "name": {
+        "zh-HK": "長江下游",
+        "zh-CN": "长江下游",
+        "en": "Yangzi"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "pearl-basin",
+      "faction": "pearl",
+      "annexedYear": null,
+      "d": "M594.2 362.2L695.5 348.3L705.7 405.9L599.9 420.5Z",
+      "label": {
+        "x": 659.9,
+        "y": 427.9
+      },
+      "note": {
+        "zh-HK": "珠三角發展桑基魚塘；1757 年清廷把西洋商船集中廣州，實際上由澳門候風補給、黃埔泊船與十三行商館協作。",
+        "zh-CN": "珠三角发展桑基鱼塘；1757 年清廷把西洋商船集中广州，实际上由澳门候风补给、黄埔泊船与十三行商馆协作。",
+        "en": "Pearl River dike-ponds fed export crafts; the 1757 “single port” actually coordinated Macao, Whampoa and the Canton hongs."
+      },
+      "name": {
+        "zh-HK": "珠江三角洲",
+        "zh-CN": "珠江三角洲",
+        "en": "Pearl"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "changan",
+      "faction": "yellow",
+      "name": {
+        "zh-HK": "長安",
+        "zh-CN": "长安",
+        "en": "Chang’an"
+      },
+      "lon": 108.94,
+      "lat": 34.26,
+      "x": 587.8,
+      "y": 254.1,
+      "label": {
+        "dx": -16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "承隋大興格局，東西市與西域粟特商旅連通。",
+        "zh-CN": "承隋大兴格局，东西市与西域粟特商旅连通。",
+        "en": "Grid capital linked to Sogdian trade via West Market."
+      },
+      "territoryId": "yellow-basin",
+      "phases": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "luoyang",
+      "faction": "yellow",
+      "name": {
+        "zh-HK": "洛陽／三門",
+        "zh-CN": "洛阳／三门",
+        "en": "Luoyang"
+      },
+      "lon": 112.45,
+      "lat": 34.62,
+      "x": 621,
+      "y": 245.8,
+      "label": {
+        "dx": 0,
+        "dy": -18
+      },
+      "labelEn": {
+        "dx": 0,
+        "dy": -18
+      },
+      "note": {
+        "zh-HK": "裴耀卿設倉分段轉運，卸糧陸運繞過三門急流再裝船。",
+        "zh-CN": "裴耀卿设仓分段转运，卸粮陆运绕过三门急流再装船。",
+        "en": "Pei Yaoqing’s depots bypassed rapids overland."
+      },
+      "territoryId": "yellow-basin",
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "yangzhou",
+      "faction": "yangzi",
+      "name": {
+        "zh-HK": "揚州",
+        "zh-CN": "扬州",
+        "en": "Yangzhou"
+      },
+      "lon": 119.41,
+      "lat": 32.39,
+      "x": 692.4,
+      "y": 262,
+      "label": {
+        "dx": 16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "江淮漕糧北運樞紐，轉運亦加重沿線疏浚與役夫負擔。",
+        "zh-CN": "江淮漕粮北运枢纽，转运亦加重沿线疏浚与役夫负担。",
+        "en": "Canal transfer hub balancing revenue and dredging labour."
+      },
+      "territoryId": "yangzi-basin",
+      "phases": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "hangzhou",
+      "faction": "yangzi",
+      "name": {
+        "zh-HK": "臨安",
+        "zh-CN": "临安",
+        "en": "Lin’an"
+      },
+      "lon": 120.15,
+      "lat": 30.27,
+      "x": 704.5,
+      "y": 286.1,
+      "label": {
+        "dx": 12,
+        "dy": 30
+      },
+      "labelEn": {
+        "dx": 12,
+        "dy": 30
+      },
+      "note": {
+        "zh-HK": "南宋行在，行會供應採購、瓦舍勾欄聚集演藝消費。",
+        "zh-CN": "南宋行在，行会供应采购、瓦舍勾栏聚集演艺消费。",
+        "en": "Southern Song capital with guilds and theatre districts."
+      },
+      "territoryId": "yangzi-basin",
+      "phases": [
+        2
+      ]
+    },
+    {
+      "id": "hanyang",
+      "faction": "industry",
+      "name": {
+        "zh-HK": "漢陽鐵廠",
+        "zh-CN": "汉阳铁厂",
+        "en": "Hanyang"
+      },
+      "lon": 114.3,
+      "lat": 30.55,
+      "x": 645.9,
+      "y": 292.5,
+      "label": {
+        "dx": -16,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "大冶鐵礦與萍鄉煤礦不在同地，須比較原料與成品兩段運費。",
+        "zh-CN": "大冶铁矿与萍乡煤矿不在同地，须比较原料与成品两段运费。",
+        "en": "Ironworks relying on Daye ore and distant Pingxiang coal."
+      },
+      "territoryId": "yangzi-basin",
+      "phases": [
+        4
+      ]
+    },
+    {
+      "id": "guangzhou",
+      "faction": "pearl",
+      "name": {
+        "zh-HK": "廣州／黃埔",
+        "zh-CN": "广州／黄埔",
+        "en": "Guangzhou"
+      },
+      "lon": 113.26,
+      "lat": 23.13,
+      "x": 647.8,
+      "y": 383.8,
+      "label": {
+        "dx": -16,
+        "dy": -10
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -10
+      },
+      "note": {
+        "zh-HK": "1757 年起洋船泊黃埔，由行商擔保稅款並與澳門分工。",
+        "zh-CN": "1757 年起洋船泊黄埔，由行商担保税款并与澳门分工。",
+        "en": "Canton hongs, Whampoa anchorage and Macao staging."
+      },
+      "territoryId": "pearl-basin",
+      "phases": [
+        3
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "yellow-basin-changan",
+      "year": 713,
+      "yearLabel": {
+        "zh-HK": "秦漢–盛唐",
+        "zh-CN": "秦汉–盛唐",
+        "en": "Qin–Tang"
+      },
+      "stepLabel": {
+        "zh-HK": "關中與坊市",
+        "zh-CN": "关中与坊市",
+        "en": "Chang’an"
+      },
+      "balanceNote": {
+        "zh-HK": "鄭國渠與潼關地利支撐關中；東西市與西市商路帶來跨文化交流。",
+        "zh-CN": "郑国渠与潼关地利支撑关中；东西市与西市商路带来跨文化交流。",
+        "en": "Wei irrigation and passes anchored Tang Chang’an’s cosmopolitan markets."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "渭河平原、鄭國渠與唐長安坊市",
+        "zh-CN": "渭河平原、郑国渠与唐长安坊市",
+        "en": "Wei Valley irrigation and Tang Chang’an"
+      },
+      "summary": {
+        "zh-HK": "關中憑藉鄭國渠灌溉與秦嶺、潼關防守優勢成為古都核心。唐長安設宮城、皇城、里坊與東西市，西市連通河西商路，聚集粟特商人、佛寺與胡樂。",
+        "zh-CN": "关中凭借郑国渠灌溉与秦岭、潼关防守优势成为古都核心。唐长安设宫城、皇城、里坊与东西市，西市连通河西商路，聚集粟特商人、佛寺与胡乐。",
+        "en": "Zhengguo Canal irrigation and Tongguan Pass anchored Chang’an’s walled wards, where the West Market linked China to Sogdian merchants and foreign faiths."
+      },
+      "keyTakeaway": {
+        "zh-HK": "都城選址兼顧灌溉、防守與商路，惟人口擴張後漸受近郊供給所限。",
+        "zh-CN": "都城选址兼顾灌溉、防守与商路，惟人口扩张后渐受近郊供给所限。",
+        "en": "Local agriculture eventually hit limits as Chang’an’s population grew."
+      },
+      "ownership": {
+        "yellow-basin": "yellow",
+        "yangzi-basin": "yangzi",
+        "pearl-basin": "pearl"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "changan"
+      ],
+      "relatedFigures": [
+        "li-bing",
+        "yuwen-kai",
+        "xuanzang",
+        "tang-xuanzong"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "sanmenxia-transfer",
+      "year": 734,
+      "yearLabel": {
+        "zh-HK": "開元年間",
+        "zh-CN": "开元年间",
+        "en": "Kaiyuan"
+      },
+      "stepLabel": {
+        "zh-HK": "三門轉運",
+        "zh-CN": "三门转运",
+        "en": "Sanmenxia"
+      },
+      "balanceNote": {
+        "zh-HK": "裴耀卿設倉「上岸」陸運繞過急流，以裝卸成本換取較低沉船損耗。",
+        "zh-CN": "裴耀卿设仓“上岸”陆运绕过急流，以装卸成本换取较低沉船损耗。",
+        "en": "Extra depot handling cut shipwreck losses along the Yellow River rapids."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "漕糧為何要「上岸」？三門分段轉運",
+        "zh-CN": "漕粮为何要“上岸”？三门分段转运",
+        "en": "Why canal grain went ashore at Sanmenxia"
+      },
+      "summary": {
+        "zh-HK": "江淮穀糧經運河北上再溯黃河西進長安，惟三門水急多險。玄宗時裴耀卿在險段兩端建倉，先卸糧改陸運繞過急流再裝船，減少沉船與候水損失。",
+        "zh-CN": "江淮谷粮经运河北上再溯黄河西进长安，惟三门水急多险。玄宗时裴耀卿在险段两端建仓，先卸粮改陆运绕过急流再装船，减少沉船与候水损失。",
+        "en": "Pei Yaoqing added depots flanking the Sanmenxia rapids so grain could move briefly overland—paying loading costs to avoid wrecks and seasonal waits."
+      },
+      "keyTakeaway": {
+        "zh-HK": "評估交通改革須比較全程損耗與役夫成本，而非單看航線是否相連。",
+        "zh-CN": "评估交通改革须比较全程损耗与役夫成本，而非单看航线是否相连。",
+        "en": "Evaluate total voyage losses and local labour—not just whether rivers connect."
+      },
+      "ownership": {
+        "yellow-basin": "yellow",
+        "yangzi-basin": "yangzi",
+        "pearl-basin": "pearl"
+      },
+      "arrows": [
+        {
+          "id": "yz-ly-734",
+          "from": [
+            692.4,
+            262
+          ],
+          "to": [
+            621,
+            245.8
+          ],
+          "controlPoint": [
+            661.1,
+            234.4
+          ],
+          "label": {
+            "zh-HK": "運河北輸",
+            "zh-CN": "运河北输",
+            "en": "Canal north"
+          },
+          "kind": "canal",
+          "labelPos": {
+            "x": 738,
+            "y": 196
+          },
+          "labelPosEn": {
+            "x": 738,
+            "y": 196
+          }
+        },
+        {
+          "id": "ly-ca-734",
+          "from": [
+            621,
+            245.8
+          ],
+          "to": [
+            587.8,
+            254.1
+          ],
+          "controlPoint": [
+            608.8,
+            267.4
+          ],
+          "label": {
+            "zh-HK": "倉儲轉運",
+            "zh-CN": "仓储转运",
+            "en": "Depot haul"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 618,
+            "y": 196
+          },
+          "labelPosEn": {
+            "x": 618,
+            "y": 196
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "yangzhou",
+        "luoyang",
+        "changan"
+      ],
+      "relatedFigures": [
+        "emperor-yang-sui",
+        "tang-xuanzong"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "yangzi-polders-linan",
+      "year": 1180,
+      "yearLabel": {
+        "zh-HK": "魏晉–南宋",
+        "zh-CN": "魏晋–南宋",
+        "en": "Jin–S. Song"
+      },
+      "stepLabel": {
+        "zh-HK": "圩田與臨安",
+        "zh-CN": "圩田与临安",
+        "en": "Yangzi & Lin’an"
+      },
+      "balanceNote": {
+        "zh-HK": "築圩排水增加穩產，同時圍湖造田亦會把洪澇風險轉往下游。",
+        "zh-CN": "筑圩排水增加稳产，同时围湖造田亦会把洪涝风险转往下游。",
+        "en": "Polders turned wetlands productive while shifting flood risk downstream."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "長江下游圩田、行會與南宋臨安",
+        "zh-CN": "长江下游圩田、行会与南宋临安",
+        "en": "Yangzi polders, guilds and Southern Song Lin’an"
+      },
+      "summary": {
+        "zh-HK": "跨朝南遷帶動長江下游水利築圩與稻作蠶桑分工。南宋臨安背海建都，北接運河、南連錢塘江，「行」組織供應官府採購，瓦舍勾欄則發展固定娛樂行業。",
+        "zh-CN": "跨朝南迁带动长江下游水利筑圩与稻作蚕桑分工。南宋临安背海建都，北接运河、南连钱塘江，“行”组织供应官府采购，瓦舍勾栏则发展固定娱乐行业。",
+        "en": "Successive migrations transformed Yangzi lowlands into dense farm and market networks, supporting Lin’an’s procurement guilds and permanent entertainment quarters."
+      },
+      "keyTakeaway": {
+        "zh-HK": "東南財賦地位源於跨朝累積；海口位置兼有退路便利與受襲風險。",
+        "zh-CN": "东南财赋地位源于跨朝累积；海口位置兼有退路便利与受袭风险。",
+        "en": "Maritime access offered both commercial wealth and strategic exposure."
+      },
+      "ownership": {
+        "yellow-basin": "yellow",
+        "yangzi-basin": "yangzi",
+        "pearl-basin": "pearl"
+      },
+      "arrows": [
+        {
+          "id": "yz-hz-1180",
+          "from": [
+            692.4,
+            262
+          ],
+          "to": [
+            704.5,
+            286.1
+          ],
+          "controlPoint": [
+            682.4,
+            282.1
+          ],
+          "label": {
+            "zh-HK": "運河市鎮",
+            "zh-CN": "运河市镇",
+            "en": "Canal hubs"
+          },
+          "kind": "canal",
+          "labelPos": {
+            "x": 636,
+            "y": 230
+          },
+          "labelPosEn": {
+            "x": 636,
+            "y": 230
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "yangzhou",
+        "hangzhou"
+      ],
+      "relatedFigures": [
+        "wang-dao",
+        "qian-chu",
+        "yue-fei"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "pearl-thirteen-hongs",
+      "year": 1757,
+      "yearLabel": {
+        "zh-HK": "明清–1842 年",
+        "zh-CN": "明清–1842 年",
+        "en": "Ming–1842"
+      },
+      "stepLabel": {
+        "zh-HK": "珠江十三行",
+        "zh-CN": "珠江十三行",
+        "en": "Canton Hongs"
+      },
+      "balanceNote": {
+        "zh-HK": "所謂「一口」行政集中廣州，地理上卻是澳門、黃埔與商館區多點協作。",
+        "zh-CN": "所谓“一口”行政集中广州，地理上却是澳门、黄埔与商馆区多点协作。",
+        "en": "“Single-port” administration actually linked Macao, Whampoa and Canton factories."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "桑基魚塘、黃埔泊船與十三行多節點網絡",
+        "zh-CN": "桑基鱼塘、黄埔泊船与十三行多节点网络",
+        "en": "Dike-ponds, Whampoa and the Canton hong system"
+      },
+      "summary": {
+        "zh-HK": "珠三角桑基魚塘結合水陸資源支撐出口絲瓷。1757 年清廷把西洋商船貿易集中廣州，洋船停黃埔經小艇運往商館，澳門提供候風居住與補給，行商擔保稅款。",
+        "zh-CN": "珠三角桑基鱼塘结合水陆资源支撑出口丝瓷。1757 年清廷把西洋商船贸易集中广州，洋船停黄埔经小艇运往商馆，澳门提供候风居住与补给，行商担保税款。",
+        "en": "Dike-ponds supported silk and porcelain exports; large foreign ships anchored at Whampoa while Macao served for staging and the hongs handled tax guarantees."
+      },
+      "keyTakeaway": {
+        "zh-HK": "行政上「一口通商」不等於空間上只有單一碼頭或單一角色。",
+        "zh-CN": "行政上“一口通商”不等于空间上只有单一码头或单一角色。",
+        "en": "Separate administrative concentration from multi-node maritime geography."
+      },
+      "ownership": {
+        "yellow-basin": "yellow",
+        "yangzi-basin": "yangzi",
+        "pearl-basin": "pearl"
+      },
+      "arrows": [
+        {
+          "id": "hz-gz-1757",
+          "from": [
+            704.5,
+            286.1
+          ],
+          "to": [
+            647.8,
+            383.8
+          ],
+          "controlPoint": [
+            658.9,
+            324.9
+          ],
+          "label": {
+            "zh-HK": "絲瓷外銷",
+            "zh-CN": "丝瓷外销",
+            "en": "Silk & porcelain"
+          },
+          "kind": "sea",
+          "labelPos": {
+            "x": 742,
+            "y": 392
+          },
+          "labelPosEn": {
+            "x": 752,
+            "y": 392
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "guangzhou"
+      ],
+      "relatedFigures": [
+        "zheng-he",
+        "matteo-ricci",
+        "qianlong",
+        "lin-zexu"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "hanyang-freight-choice",
+      "year": 1890,
+      "yearLabel": {
+        "zh-HK": "晚清洋務",
+        "zh-CN": "晚清洋务",
+        "en": "Late Qing"
+      },
+      "stepLabel": {
+        "zh-HK": "漢陽鐵廠選址",
+        "zh-CN": "汉阳铁厂选址",
+        "en": "Hanyang freight"
+      },
+      "balanceNote": {
+        "zh-HK": "靠近長江與市場可減成品運費，卻同時承受遠距離運入燃料的成本。",
+        "zh-CN": "靠近长江与市场可减成品运费，却同时承受远距离运入燃料的成本。",
+        "en": "Market access on a river could still mean costly fuel hauls."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "漢陽鐵廠：水運是否決定工業選址？",
+        "zh-CN": "汉阳铁厂：水运是否决定工业选址？",
+        "en": "Hanyang Ironworks: waterways vs. total freight"
+      },
+      "summary": {
+        "zh-HK": "漢陽鐵廠位處長江沿岸，方便運入大冶鐵礦並外銷成品，但後來採用的萍鄉煤礦距離較遠。單憑河道地圖不足以預測設廠地點，須比較原料、燃料與成品各段運費及官員決策。",
+        "zh-CN": "汉阳铁厂位处长江沿岸，方便运入大冶铁矿并外销成品，但后来采用的萍乡煤矿距离较远。单凭河道地图不足以预测设厂地点，须比较原料、燃料与成品各段运费及官员决策。",
+        "en": "Though Hanyang lay on the Yangzi for Daye ore and buyers, hauling Pingxiang coal added heavy freight—showing rivers alone never dictated factory siting."
+      },
+      "keyTakeaway": {
+        "zh-HK": "水運提供必要條件，卻必須與兩段運費、燃料分佈及行政決定一併比較。",
+        "zh-CN": "水运提供必要条件，却必须与两段运费、燃料分布及行政决定一并比较。",
+        "en": "Measure freight per tonne of output across ore, coal and finished goods."
+      },
+      "ownership": {
+        "yellow-basin": "yellow",
+        "yangzi-basin": "industry",
+        "pearl-basin": "pearl"
+      },
+      "arrows": [
+        {
+          "id": "gz-hy-1890",
+          "from": [
+            647.8,
+            383.8
+          ],
+          "to": [
+            645.9,
+            292.5
+          ],
+          "controlPoint": [
+            626.9,
+            338.6
+          ],
+          "label": {
+            "zh-HK": "原料燃料權衡",
+            "zh-CN": "原料燃料权衡",
+            "en": "Freight trade-off"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 540,
+            "y": 356
+          },
+          "labelPosEn": {
+            "x": 522,
+            "y": 378
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "hanyang"
+      ],
+      "relatedFigures": [
+        "lin-zexu"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

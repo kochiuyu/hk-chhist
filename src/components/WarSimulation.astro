@@ -315,7 +315,11 @@ const initialNorthY = Math.max(32, map.north.y);
             </g>
             <g class="river-labels" aria-hidden="true">
               {map.rivers.filter((river) => !river.hideLabel).map((river) => {
-                const lbl = mapLabel(river, locale) as { x: number; y: number; angle?: number };
+                const baseLbl = mapLabel(river, locale) as { x: number; y: number; angle?: number };
+                const nudge = simulation.riverLabelOffsets?.[river.id];
+                const lbl = nudge
+                  ? { ...baseLbl, x: baseLbl.x + (nudge.dx ?? 0), y: baseLbl.y + (nudge.dy ?? 0) }
+                  : baseLbl;
                 return (
                   <text
                     x={lbl.x}

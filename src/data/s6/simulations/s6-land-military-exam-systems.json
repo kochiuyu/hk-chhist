@@ -1,0 +1,733 @@
+{
+  "id": "s6-land-military-exam-systems",
+  "grade": "s6",
+  "topicId": "c12",
+  "alsoTopicIds": [
+    "c13",
+    "c14"
+  ],
+  "periodId": "s6-4",
+  "baseMapId": "china-warring-states",
+  "showPasses": false,
+  "homeFactionId": "land",
+  "balanceMode": "conflict",
+  "balanceTitle": {
+    "zh-HK": "三大制度演變",
+    "zh-CN": "三大制度演变",
+    "en": "Institutional shifts"
+  },
+  "title": {
+    "zh-HK": "田制、兵制與科舉：理想規則與現實演變",
+    "zh-CN": "田制、兵制与科举：理想规则与现实演变",
+    "en": "Land, Military and Examination Systems"
+  },
+  "subtitle": {
+    "zh-HK": "戰國–1905 年｜井田均田兩稅、府兵衞所募兵與科舉南北分卷",
+    "zh-CN": "战国–1905 年｜井田均田两税、府兵卫所募兵与科举南北分卷",
+    "en": "Warring States–1905 · Equal-field to Two-Tax, Fubing/Weisuo/levies and exam quotas"
+  },
+  "schematicDisclaimer": {
+    "zh-HK": "此圖為歷史示意圖：海岸、河流與山川按真實地理投影繪製，政區方塊與路線只標示相對位置與走向，並非精確古界或軍線。",
+    "zh-CN": "此图为历史示意图：海岸、河流与山川按真实地理投影绘制，政区方块与路线只标示相对位置与走向，并非精确古界或军线。",
+    "en": "This schematic historical map uses a real geographic projection for coasts, rivers and mountains. Region zones and routes show relative positions and directions, not exact ancient borders."
+  },
+  "openingLabel": {
+    "zh-HK": "485 年均田令",
+    "zh-CN": "485 年均田令",
+    "en": "485 Equal-field"
+  },
+  "unifiedNote": {
+    "zh-HK": "田制、兵制與科舉皆會因人口、兼併與地域差距而變質；法定標準不等於人人實收，募兵與分卷也各自帶來新矛盾。",
+    "zh-CN": "田制、兵制与科举皆会因人口、兼并与地域差距而变质；法定标准不等于人人实收，募兵与分卷也各自带来新矛盾。",
+    "en": "Statutory ideals eroded under land sales, fiscal stress and regional gaps—each fix traded one problem for another."
+  },
+  "factions": [
+    {
+      "id": "land",
+      "name": {
+        "zh-HK": "田制／授田兩稅",
+        "zh-CN": "田制／授田两税",
+        "en": "Land & tax"
+      },
+      "color": "#8a6a32",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "army",
+      "name": {
+        "zh-HK": "兵制／府兵募兵",
+        "zh-CN": "兵制／府兵募兵",
+        "en": "Military"
+      },
+      "color": "#7a2e24",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "exam",
+      "name": {
+        "zh-HK": "科舉／南北分卷",
+        "zh-CN": "科举／南北分卷",
+        "en": "Exams & quotas"
+      },
+      "color": "#2a7a78",
+      "ink": "#fff8ee"
+    },
+    {
+      "id": "coastal",
+      "name": {
+        "zh-HK": "海防／募兵操練",
+        "zh-CN": "海防／募兵操练",
+        "en": "Coastal levy"
+      },
+      "color": "#5d5347",
+      "ink": "#fff8ee"
+    }
+  ],
+  "territories": [
+    {
+      "id": "north-frontier",
+      "faction": "land",
+      "annexedYear": null,
+      "d": "M254.4 -21.5L712 -28.9L725.5 147L246.5 154.6Z",
+      "label": {
+        "x": 333,
+        "y": 64.3
+      },
+      "note": {
+        "zh-HK": "北魏平城 485 年頒均田令並配三長制清查戶口；唐開元改行長期健兒守邊，范陽節度使兼領兵財。",
+        "zh-CN": "北魏平城 485 年颁均田令并配三长制清查户口；唐开元改行长期健儿守边，范阳节度使兼领兵财。",
+        "en": "Pingcheng launched the 485 Equal-field edict; later Fanyang concentrated frontier levies and funds."
+      },
+      "name": {
+        "zh-HK": "北疆邊鎮",
+        "zh-CN": "北疆边镇",
+        "en": "North Frontier"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "guanzhong",
+      "faction": "land",
+      "annexedYear": null,
+      "d": "M24 145.8L346 165.2L341 423.4L-2 402.8Z",
+      "label": {
+        "x": 169.6,
+        "y": 411.7
+      },
+      "note": {
+        "zh-HK": "唐初在關中設折衝府行府兵制，平時務農輪番宿衞；均田口分田與永業田因人口增長與兼併漸難足額授還。",
+        "zh-CN": "唐初在关中设折冲府行府兵制，平时务农轮番宿卫；均田口分田与永业田因人口增长与兼并渐难足额授还。",
+        "en": "Tang Fubing soldier-farmers depended on Equal-field land grants that weakened as estates consolidated."
+      },
+      "name": {
+        "zh-HK": "關中府兵",
+        "zh-CN": "关中府兵",
+        "en": "Guanzhong"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "central-plains",
+      "faction": "exam",
+      "annexedYear": null,
+      "d": "M351.8 165.3L775.9 150.2L798.9 407.5L347.2 423.6Z",
+      "label": {
+        "x": 572.4,
+        "y": 259.1
+      },
+      "note": {
+        "zh-HK": "宋代開封擴大科舉取士，推行殿試、糊名與謄錄防弊；1905 年清廷終止科舉。",
+        "zh-CN": "宋代开封扩大科举取士，推行殿试、糊名与誊录防弊；1905 年清廷终止科举。",
+        "en": "Song expanded exams with palace finals, sealed names and copied scripts to curb bias."
+      },
+      "name": {
+        "zh-HK": "中原科舉",
+        "zh-CN": "中原科举",
+        "en": "Central Exams"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "west-rear",
+      "faction": "land",
+      "annexedYear": null,
+      "d": "M-2.7 410.2L295.8 429.7L289.1 653L-25.2 632.4Z",
+      "label": {
+        "x": 145.1,
+        "y": 538.3
+      },
+      "note": {
+        "zh-HK": "狹鄉與寬鄉土地供應不同，法定丁男受田百畝不等於各地實收一致。",
+        "zh-CN": "狭乡与宽乡土地供应不同，法定丁男受田百亩不等于各地实收一致。",
+        "en": "Dense and sparse regions diverged sharply from the statutory 100-mu grant."
+      },
+      "name": {
+        "zh-HK": "寬狹鄉差異",
+        "zh-CN": "宽狭乡差异",
+        "en": "Regional Land"
+      },
+      "showLabel": true
+    },
+    {
+      "id": "jiangnan",
+      "faction": "exam",
+      "annexedYear": null,
+      "d": "M302 429.9L832.2 411.8L853.8 634.1L295.6 653.2Z",
+      "label": {
+        "x": 686.2,
+        "y": 578.5
+      },
+      "note": {
+        "zh-HK": "1397 年明會試初榜全屬南方人引發爭端，遂行南北分卷。明中葉衞所廢弛後戚繼光於浙江募兵組鴛鴦陣抗倭。",
+        "zh-CN": "1397 年明会试初榜全属南方人引发争端，遂行南北分卷。明中叶卫所废弛后戚继光于浙江募兵组鸳鸯阵抗倭。",
+        "en": "The 1397 southern sweep triggered Ming regional quotas; Qi Jiguang trained Zhejiang levies against raiders."
+      },
+      "name": {
+        "zh-HK": "江南與海防",
+        "zh-CN": "江南与海防",
+        "en": "Jiangnan"
+      },
+      "showLabel": true
+    }
+  ],
+  "capitals": [
+    {
+      "id": "pingcheng",
+      "faction": "land",
+      "name": {
+        "zh-HK": "平城",
+        "zh-CN": "平城",
+        "en": "Pingcheng"
+      },
+      "lon": 113.3,
+      "lat": 40.08,
+      "x": 449,
+      "y": 51.5,
+      "label": {
+        "dx": 16,
+        "dy": 16
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": 16
+      },
+      "note": {
+        "zh-HK": "485 年馮太后與孝文帝頒行均田令。",
+        "zh-CN": "485 年冯太后与孝文帝颁行均田令。",
+        "en": "485 Northern Wei Equal-field decree."
+      },
+      "territoryId": "north-frontier",
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "changan",
+      "faction": "army",
+      "name": {
+        "zh-HK": "長安",
+        "zh-CN": "长安",
+        "en": "Chang’an"
+      },
+      "lon": 108.94,
+      "lat": 34.26,
+      "x": 276.2,
+      "y": 335,
+      "label": {
+        "dx": -16,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "唐初府兵宿衞與 780 年兩稅法轉折中樞。",
+        "zh-CN": "唐初府兵宿卫与 780 年两税法转折中枢。",
+        "en": "Seat of Tang Fubing and the 780 Two-Tax Law."
+      },
+      "territoryId": "guanzhong",
+      "phases": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "fanyang",
+      "faction": "army",
+      "name": {
+        "zh-HK": "范陽／薊鎮",
+        "zh-CN": "范阳／蓟镇",
+        "en": "Fanyang / Jizhen"
+      },
+      "lon": 116.4,
+      "lat": 39.9,
+      "x": 565,
+      "y": 57.8,
+      "label": {
+        "dx": -16,
+        "dy": 18
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": 18
+      },
+      "note": {
+        "zh-HK": "開元邊鎮坐大處；明後期戚繼光亦曾調駐薊鎮防騎兵。",
+        "zh-CN": "开元边镇坐大处；明后期戚继光亦曾调驻蓟镇防骑兵。",
+        "en": "Tang frontier command; later Qi Jiguang’s northern post."
+      },
+      "territoryId": "north-frontier",
+      "phases": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "kaifeng",
+      "faction": "exam",
+      "name": {
+        "zh-HK": "開封",
+        "zh-CN": "开封",
+        "en": "Kaifeng"
+      },
+      "lon": 114.35,
+      "lat": 34.8,
+      "x": 492.6,
+      "y": 310.4,
+      "label": {
+        "dx": -16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "宋推行糊名、謄錄與王安石經義科舉改革。",
+        "zh-CN": "宋推行糊名、誊录与王安石经义科举改革。",
+        "en": "Song anonymous grading and examination reforms."
+      },
+      "territoryId": "central-plains",
+      "phases": [
+        4
+      ]
+    },
+    {
+      "id": "nanjing",
+      "faction": "exam",
+      "name": {
+        "zh-HK": "南京",
+        "zh-CN": "南京",
+        "en": "Nanjing"
+      },
+      "lon": 118.79,
+      "lat": 32.06,
+      "x": 677.3,
+      "y": 438.3,
+      "label": {
+        "dx": -16,
+        "dy": -12
+      },
+      "labelEn": {
+        "dx": -16,
+        "dy": -12
+      },
+      "note": {
+        "zh-HK": "1397 年明會試初榜全為南方人，引發洪武重試與南北分卷。",
+        "zh-CN": "1397 年明会试初榜全为南方人，引发洪武重试与南北分卷。",
+        "en": "Site of the 1397 North–South exam quota crisis."
+      },
+      "territoryId": "jiangnan",
+      "phases": [
+        4
+      ]
+    },
+    {
+      "id": "ningbo",
+      "faction": "coastal",
+      "name": {
+        "zh-HK": "浙江募兵",
+        "zh-CN": "浙江募兵",
+        "en": "Zhejiang"
+      },
+      "lon": 121.55,
+      "lat": 29.87,
+      "x": 799.9,
+      "y": 537.2,
+      "label": {
+        "dx": 16,
+        "dy": -10
+      },
+      "labelEn": {
+        "dx": 16,
+        "dy": -10
+      },
+      "note": {
+        "zh-HK": "戚繼光募兵編「鴛鴦陣」配合長短兵器抗倭。",
+        "zh-CN": "戚继光募兵编“鸳鸯阵”配合长短兵器抗倭。",
+        "en": "Qi Jiguang’s Mandarin Duck formation against pirates."
+      },
+      "territoryId": "jiangnan",
+      "phases": [
+        3
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "well-field-equal-field",
+      "year": 485,
+      "yearLabel": {
+        "zh-HK": "先秦–485 年",
+        "zh-CN": "先秦–485 年",
+        "en": "Zhou–485 CE"
+      },
+      "stepLabel": {
+        "zh-HK": "井田至均田",
+        "zh-CN": "井田至均田",
+        "en": "Equal-field"
+      },
+      "balanceNote": {
+        "zh-HK": "井田是討論仁政的理想方案；北魏 485 均田令才把分田與三長編戶相連。",
+        "zh-CN": "井田是讨论仁政的理想方案；北魏 485 均田令才把分田与三长编户相连。",
+        "en": "Well-field was an ideal; the 485 decree tied actual grants to household registers."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "從井田理想到北魏均田令",
+        "zh-CN": "从井田理想到北魏均田令",
+        "en": "From well-field ideal to Northern Wei equal fields"
+      },
+      "summary": {
+        "zh-HK": "《孟子》描述的井田屬仁政理想，不能假定西周各地整齊劃田。北魏 485 年在戰亂荒地基礎上頒均田令並配三長制清查戶口，把授田、露田桑田與租調賦役緊密連動。",
+        "zh-CN": "《孟子》描述的井田属仁政理想，不能假定西周各地整齐划田。北魏 485 年在战乱荒地基础上颁均田令并配三长制清查户口，把授田、露田桑田与租调赋役紧密连动。",
+        "en": "Mencius’s well-field was a moral blueprint, not universal survey grid; Northern Wei’s 485 edict paired empty lands with Three Elders registration and taxes."
+      },
+      "keyTakeaway": {
+        "zh-HK": "研究制度須分清「理想記載」與「實際授田條件」。",
+        "zh-CN": "研究制度须分清“理想记载”与“实际授田条件”。",
+        "en": "Separate idealized blueprints from land and census capacity on the ground."
+      },
+      "ownership": {
+        "north-frontier": "land",
+        "guanzhong": "land",
+        "central-plains": "land",
+        "west-rear": "land",
+        "jiangnan": "land"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "pingcheng"
+      ],
+      "relatedFigures": [
+        "shang-yang",
+        "feng-dowager",
+        "emperor-xiaowen",
+        "emperor-wen-sui"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "koufentian-two-tax-780",
+      "year": 780,
+      "yearLabel": {
+        "zh-HK": "唐初–780 年",
+        "zh-CN": "唐初–780 年",
+        "en": "Tang–780"
+      },
+      "stepLabel": {
+        "zh-HK": "均田瓦解兩稅",
+        "zh-CN": "均田瓦解两税",
+        "en": "780 Two-Tax"
+      },
+      "balanceNote": {
+        "zh-HK": "口分田無法按時收回，改按現居與財產徵收兩稅法。",
+        "zh-CN": "口分田无法按时收回，改按现居与财产征收两税法。",
+        "en": "Unable to guarantee 100-mu grants, Tang pivoted to residence- and wealth-based taxes."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "口分田、永業田失靈與 780 年兩稅法",
+        "zh-CN": "口分田、永业田失灵与 780 年两税法",
+        "en": "End of equal fields and the 780 Two-Tax Law"
+      },
+      "summary": {
+        "zh-HK": "唐令常以丁男百畝為標（八十畝口分田還官、二十畝永業田傳子），惟狹鄉不足且兼併逃戶頻生，口分田難如期收回。780 年兩稅法改按現居與財產徵稅，放棄足額授田假設。",
+        "zh-CN": "唐令常以丁男百亩为标（八十亩口分田还官、二十亩永业田传子），惟狭乡不足且兼并逃户频生，口分田难如期收回。780 年两税法改按现居与财产征税，放弃足额授田假设。",
+        "en": "When Tang’s 80-mu returnable grants could no longer be reclaimed amid sales and flight, the 780 Two-Tax Law shifted taxation to actual residence and property."
+      },
+      "keyTakeaway": {
+        "zh-HK": "法定百畝不等於人人實收；兩稅法承認國家已難按丁授田。",
+        "zh-CN": "法定百亩不等于人人实收；两税法承认国家已难按丁授田。",
+        "en": "Tax reform formally acknowledged the gap between statute and real landholding."
+      },
+      "ownership": {
+        "north-frontier": "land",
+        "guanzhong": "land",
+        "central-plains": "land",
+        "west-rear": "land",
+        "jiangnan": "land"
+      },
+      "arrows": [],
+      "highlightCapitals": [
+        "changan"
+      ],
+      "relatedFigures": [
+        "emperor-xiaowen"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "fubing-to-jiedushi",
+      "year": 737,
+      "yearLabel": {
+        "zh-HK": "唐初–開元",
+        "zh-CN": "唐初–开元",
+        "en": "Tang–Kaiyuan"
+      },
+      "stepLabel": {
+        "zh-HK": "府兵轉募兵",
+        "zh-CN": "府兵转募兵",
+        "en": "Fubing → Levies"
+      },
+      "balanceNote": {
+        "zh-HK": "府兵靠兵戶自耕輪番；遠戍改用長期健兒卻讓節度使兼握兵財。",
+        "zh-CN": "府兵靠兵户自耕轮番；远戍改用长期健儿却让节度使兼握兵财。",
+        "en": "Professional frontier soldiers improved readiness while shifting loyalty outward."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "唐代府兵制瓦解與邊鎮長期募兵",
+        "zh-CN": "唐代府兵制瓦解与边镇长期募兵",
+        "en": "From Tang Fubing militias to standing frontier armies"
+      },
+      "summary": {
+        "zh-HK": "唐初府兵平時務農、輪番宿衞並自備部分裝備，節省常年軍餉。惟疆域擴大後遠戍難換防，開元改設長期健兒守邊；節度使兼領糧餉人事，加上安祿山兼鎮三區終致失控。",
+        "zh-CN": "唐初府兵平时务农、轮番宿卫并自备部分装备，节省常年军饷。惟疆域扩大后远戍难换防，开元改设长期健儿守边；节度使兼领粮饷人事，加上安禄山兼镇三区终致失控。",
+        "en": "Self-equipped Fubing militias broke down on distant frontiers, replaced by paid regulars whose commanders accumulated funds, patronage and multi-region commands."
+      },
+      "keyTakeaway": {
+        "zh-HK": "長期募兵不等於必然叛亂；關鍵在於糧餉、人事與調兵權落在誰手。",
+        "zh-CN": "长期募兵不等于必然叛乱；关键在于粮饷、人事与调兵权落在谁手。",
+        "en": "Recruitment type mattered less than who controlled pay, promotion and deployment."
+      },
+      "ownership": {
+        "north-frontier": "army",
+        "guanzhong": "army",
+        "central-plains": "land",
+        "west-rear": "land",
+        "jiangnan": "land"
+      },
+      "arrows": [
+        {
+          "id": "ca-fy-737",
+          "from": [
+            276.2,
+            335
+          ],
+          "to": [
+            565,
+            57.8
+          ],
+          "controlPoint": [
+            408.1,
+            183.4
+          ],
+          "label": {
+            "zh-HK": "兵力外移邊鎮",
+            "zh-CN": "兵力外移边镇",
+            "en": "Troops to frontier"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 400,
+            "y": 170
+          },
+          "labelPosEn": {
+            "x": 400,
+            "y": 170
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "changan",
+        "fanyang"
+      ],
+      "relatedFigures": [
+        "li-jing",
+        "an-lushan",
+        "guo-ziyi"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "weisuo-qi-jiguang",
+      "year": 1561,
+      "yearLabel": {
+        "zh-HK": "明初–嘉靖",
+        "zh-CN": "明初–嘉靖",
+        "en": "Ming–1560s"
+      },
+      "stepLabel": {
+        "zh-HK": "衞所與募兵",
+        "zh-CN": "卫所与募兵",
+        "en": "Weisuo & Qi"
+      },
+      "balanceNote": {
+        "zh-HK": "世襲屯田衞所名冊與實數脫節；戚繼光因戰場差異分別調整浙江與薊鎮練兵。",
+        "zh-CN": "世袭屯田卫所名册与实数脱节；戚继光因战场差异分别调整浙江与蓟镇练兵。",
+        "en": "Hereditary garrisons decayed; Qi adapted training to pirates vs. cavalry."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "明代衞所廢弛與戚繼光浙江、薊鎮練兵",
+        "zh-CN": "明代卫所废弛与戚继光浙江、蓟镇练兵",
+        "en": "Ming Weisuo decay and Qi Jiguang’s new levies"
+      },
+      "summary": {
+        "zh-HK": "明初衞所採世襲軍籍與屯田供養，異於唐代輪番府兵。軍田被侵佔逃亡後，戚繼光在浙江募兵編「鴛鴦陣」抗倭；後調北疆薊鎮則修敵台、練車步騎協同防範蒙古騎兵。",
+        "zh-CN": "明初卫所采世袭军籍与屯田供养，异于唐代轮番府兵。军田被侵占逃亡后，戚继光在浙江募兵编“鸳鸯阵”抗倭；后调北疆蓟镇则修敌台、练车步骑协同防范蒙古骑兵。",
+        "en": "As hereditary Weisuo farms emptied out, Qi Jiguang drilled paid coastal levies in Mandarin Duck squads, then adapted fortifications and combined arms for the northern frontier."
+      },
+      "keyTakeaway": {
+        "zh-HK": "募兵提供訓練時間，戰力取決於軍餉、操練及能否配合地形敵情。",
+        "zh-CN": "募兵提供训练时间，战力取决于军饷、操练及能否配合地形敌情。",
+        "en": "Paid training succeeded only with reliable pay and terrain-matched tactics."
+      },
+      "ownership": {
+        "north-frontier": "coastal",
+        "guanzhong": "land",
+        "central-plains": "land",
+        "west-rear": "land",
+        "jiangnan": "coastal"
+      },
+      "arrows": [
+        {
+          "id": "nb-fy-1567",
+          "from": [
+            799.9,
+            537.2
+          ],
+          "to": [
+            565,
+            57.8
+          ],
+          "controlPoint": [
+            698.6,
+            289.6
+          ],
+          "label": {
+            "zh-HK": "南倭北虜調防",
+            "zh-CN": "南倭北虏调防",
+            "en": "South to North"
+          },
+          "kind": "campaign",
+          "labelPos": {
+            "x": 750,
+            "y": 298
+          },
+          "labelPosEn": {
+            "x": 750,
+            "y": 298
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "ningbo",
+        "fanyang"
+      ],
+      "relatedFigures": [
+        "yu-qian",
+        "qi-jiguang"
+      ],
+      "relatedComics": []
+    },
+    {
+      "id": "exams-regional-quotas",
+      "year": 1397,
+      "yearLabel": {
+        "zh-HK": "唐宋明–1905 年",
+        "zh-CN": "唐宋明–1905 年",
+        "en": "Tang–1905"
+      },
+      "stepLabel": {
+        "zh-HK": "科舉南北分卷",
+        "zh-CN": "科举南北分卷",
+        "en": "Exam quotas"
+      },
+      "balanceNote": {
+        "zh-HK": "全國同榜易受藏書資源差距影響；地域分卷則令相近程度因籍貫異果。",
+        "zh-CN": "全国同榜易受藏书资源差距影响；地域分卷则令相近程度因籍贯异果。",
+        "en": "Single rankings favored book-rich south; quotas redefined fairness by region."
+      },
+      "fallen": null,
+      "label": {
+        "zh-HK": "科舉選拔演變與 1397 年南北分卷爭議",
+        "zh-CN": "科举选拔演变与 1397 年南北分卷争议",
+        "en": "Civil exams and the 1397 North–South quota debate"
+      },
+      "summary": {
+        "zh-HK": "唐兼重門蔭，宋以殿試糊名謄錄擴大公正。明代三級考試八股定型；1397 年會試初榜全為南方人引爆不滿，朝廷遂行南北分卷。功名提升流動但家藏書籍者仍佔優勢，至 1905 年停廢。",
+        "zh-CN": "唐兼重门荫，宋以殿试糊名誊录扩大公正。明代三级考试八股定型；1397 年会试初榜全为南方人引爆不满，朝廷遂行南北分卷。功名提升流动但家藏书籍者仍占优势，至 1905 年停废。",
+        "en": "Song anonymized grading; Ming’s 1397 southern sweep led to regional quotas balancing unequal access to books and tutors until examinations ended in 1905."
+      },
+      "keyTakeaway": {
+        "zh-HK": "「統一試卷」與「分區名額」背後反映兩種不同的公平標準。",
+        "zh-CN": "“统一试卷”与“分区名额”背后反映两种不同的公平标准。",
+        "en": "Merit-blind rankings and regional quotas represent competing definitions of fairness."
+      },
+      "ownership": {
+        "north-frontier": "exam",
+        "guanzhong": "exam",
+        "central-plains": "exam",
+        "west-rear": "exam",
+        "jiangnan": "exam"
+      },
+      "arrows": [
+        {
+          "id": "nj-kf-1397",
+          "from": [
+            677.3,
+            438.3
+          ],
+          "to": [
+            492.6,
+            310.4
+          ],
+          "controlPoint": [
+            574.7,
+            389.1
+          ],
+          "label": {
+            "zh-HK": "南北名額平衡",
+            "zh-CN": "南北名额平衡",
+            "en": "Quota balance"
+          },
+          "kind": "trade",
+          "labelPos": {
+            "x": 584,
+            "y": 382
+          },
+          "labelPosEn": {
+            "x": 584,
+            "y": 382
+          }
+        }
+      ],
+      "highlightCapitals": [
+        "kaifeng",
+        "nanjing"
+      ],
+      "relatedFigures": [
+        "tang-taizong",
+        "wu-zetian",
+        "fan-zhongyan",
+        "wang-anshi",
+        "zhu-yuanzhang",
+        "liang-qichao"
+      ],
+      "relatedComics": []
+    }
+  ]
+}

@@ -111,6 +111,12 @@ const simulations = [
   JSON.parse(readFileSync('src/data/s5/simulations/s5-treaty-ports-reforms-1911.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s5/simulations/s5-republic-frontiers-war-transition.json', 'utf8')),
   JSON.parse(readFileSync('src/data/s5/simulations/s5-prc-economy-hk-diplomacy.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s6/simulations/s6-20c-traditional-culture.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s6/simulations/s6-three-river-basins-capitals.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s6/simulations/s6-intellectuals-and-times.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s6/simulations/s6-land-military-exam-systems.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s6/simulations/s6-religions-cultural-exchange.json', 'utf8')),
+  JSON.parse(readFileSync('src/data/s6/simulations/s6-womens-status-change.json', 'utf8')),
 ];
 for (const prefix of localePrefixes) {
   const locale = prefix === 'en/' ? 'en' : prefix === 'zh-cn/' ? 'zh-CN' : 'zh-HK';
@@ -209,6 +215,12 @@ for (const prefix of localePrefixes) {
     JSON.parse(readFileSync('src/data/s5/diagrams/s5-late-qing-sovereignty-reform.json', 'utf8')),
     JSON.parse(readFileSync('src/data/s5/diagrams/s5-republic-coalitions-legitimacy.json', 'utf8')),
     JSON.parse(readFileSync('src/data/s5/diagrams/s5-prc-production-opening-diplomacy.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s6/diagrams/s6-20c-culture-debates.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s6/diagrams/s6-three-basins-resources.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s6/diagrams/s6-five-intellectuals-paths.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s6/diagrams/s6-land-army-exam-evolution.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s6/diagrams/s6-four-religions-adaptation.json', 'utf8')),
+    JSON.parse(readFileSync('src/data/s6/diagrams/s6-womens-status-metrics.json', 'utf8')),
   ];
   const diagramHub = join(DIST, `${prefix}diagrams/index.html`);
   if (existsSync(diagramHub)) {
