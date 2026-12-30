@@ -68,6 +68,7 @@ for (const prefix of localePrefixes) {
   expected.push(`${prefix}revision/missed/`);
   expected.push(`${prefix}simulations/`);
   expected.push(`${prefix}diagrams/`);
+  expected.push(`${prefix}places/`);
 }
 
 const simulations = [
@@ -300,6 +301,25 @@ for (const grade of ['s1', 's2', 's3']) {
     const list = importantByPeriod.get(event.periodId) ?? [];
     list.push(event);
     importantByPeriod.set(event.periodId, list);
+  }
+}
+const placeAtlas = JSON.parse(readFileSync('src/data/place-names.json', 'utf8'));
+for (const [prefix, locale] of localeMeta) {
+  const file = join(DIST, `${prefix}places/index.html`);
+  if (!existsSync(file)) {
+    fail(`missing route ${BASE}/${prefix}places/`);
+    continue;
+  }
+  const html = readFileSync(file, 'utf8');
+  const text = html.replaceAll('&#39;', "'").replaceAll('&apos;', "'").replaceAll('&quot;', '"').replaceAll('&amp;', '&');
+  if (!html.includes(`href="${BASE}/${prefix}places/"`)) fail(`${file} missing places navigation`);
+  if (!html.includes('data-places')) fail(`${file} missing places explorer`);
+  if (!html.includes('id="places-data"')) fail(`${file} missing places data`);
+  if (!html.includes(`src="${BASE}/places.js"`) && !html.includes(`src="${BASE}places.js"`)) fail(`${file} missing places.js`);
+  for (const place of placeAtlas.places) {
+    if (!html.includes(`data-place-pin="${place.id}"`)) fail(`${file} missing map pin ${place.id}`);
+    if (!html.includes(`id="place-row-${place.id}"`)) fail(`${file} missing table row ${place.id}`);
+    if (!text.includes(place.modern[locale])) fail(`${file} missing ${locale} modern name for ${place.id}`);
   }
 }
 for (const [prefix, locale] of localeMeta) {

@@ -387,6 +387,64 @@ async function checkFilters(page, root) {
   }
 }
 
+async function checkPlaces(page, root) {
+  const placesNav = page.locator('#main-menu a[href$="/places/"]');
+  assert.equal(await placesNav.count(), 1);
+  await page.goto(root + 'places/');
+  assert.equal(await page.locator('#main-menu a[aria-current="page"]').getAttribute('href'), new URL(root + 'places/').pathname);
+  const atlas = JSON.parse(readFileSync('src/data/place-names.json', 'utf8'));
+  assert.equal(await page.locator('[data-place-pin]').count(), atlas.places.length);
+  assert.equal(await page.locator('[data-place-row]').count(), atlas.places.length);
+  await page.locator('[data-places-search]').fill(root.includes('/en/') ? "Chang'an" : '長安');
+  await page.waitForTimeout(50);
+  assert.equal(await page.locator('[data-place-pin]:not(.is-hidden)').count(), 1);
+  assert.equal(await page.locator('[data-place-pin="xian"]').evaluate((node) => node.classList.contains('is-hidden')), false);
+  await page.locator('[data-place-pin="xian"] circle').click();
+  assert(await page.locator('[data-places-detail]').isVisible());
+  assert.match(await page.locator('[data-places-modern]').innerText(), root.includes('/en/') ? /Xi.?an/ : /西安/);
+  await page.locator('[data-places-search]').fill('');
+  await page.locator('[data-places-period="sui-tang"]').click();
+  assert.equal(await page.locator('[data-place-label="xian"]').textContent(), root.includes('/en/') ? 'Daxing / Chang’an' : root.includes('/zh-cn/') ? '大兴／长安' : '大興／長安');
+  await page.locator('[data-places-period="all"]').click();
+  await checkWidth(page);
+  await checkPlaceLabels(page);
+  await page.locator('[data-places-period="sui-tang"]').click();
+  await checkPlaceLabels(page);
+  await page.locator('[data-places-period="all"]').click();
+}
+
+async function checkPlaceLabels(page) {
+  const boxes = await page.locator('[data-place-label]').evaluateAll((labels) => labels
+    .filter((label) => label.closest('[data-place-pin]') && !label.closest('[data-place-pin]').classList.contains('is-hidden'))
+    .map((label) => {
+      const local = label.getBBox();
+      const pin = label.closest('[data-place-pin]');
+      const matrix = pin.transform.baseVal.consolidate().matrix;
+      return {
+        id: label.getAttribute('data-place-label'),
+        x: local.x + matrix.e,
+        y: local.y + matrix.f,
+        w: local.width,
+        h: local.height,
+      };
+    }));
+  const view = await page.locator('.places-map svg').evaluate((svg) => {
+    const box = svg.viewBox.baseVal;
+    return { x: box.x, y: box.y, width: box.width, height: box.height };
+  });
+  for (const box of boxes) {
+    assert(box.x >= view.x - 1 && box.y >= view.y - 1 && box.x + box.w <= view.x + view.width + 1 && box.y + box.h <= view.y + view.height + 1, `Clipped label ${box.id}`);
+  }
+  for (let i = 0; i < boxes.length; i++) {
+    for (let j = i + 1; j < boxes.length; j++) {
+      const a = boxes[i];
+      const b = boxes[j];
+      const hit = a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y;
+      assert(!hit, `Overlapping labels ${a.id} and ${b.id}`);
+    }
+  }
+}
+
 async function checkEvents(page, root) {
   const eventsNav = page.locator('#main-menu a[href$="/events/"]');
   assert.equal(await eventsNav.count(), 1);
@@ -1243,6 +1301,7 @@ try {
     await checkMaps(page, root);
     await checkFilters(page, root);
     await checkComics(page, root);
+    await checkPlaces(page, root);
     await checkEvents(page, root);
     await checkTimeline(page, root);
     await checkTimelineExplorer(page, root);
@@ -1268,6 +1327,16 @@ try {
     await checkTimelineExplorer(page, root);
     await page.close();
     console.log(`Checked timeline explorer ${prefix || 'zh-HK'} at ${width}x${height}`);
+  }
+
+  for (const [width, height] of [[1280, 900], [390, 844]]) {
+    const page = await openPage(width, { hasTouch: width < 800 });
+    await page.setViewportSize({ width, height });
+    await page.goto(base + 'places/');
+    await checkPlaces(page, base);
+    await checkWidth(page);
+    await page.close();
+    console.log(`Checked places at ${width}x${height}`);
   }
 
   await checkDraftPrivacy();

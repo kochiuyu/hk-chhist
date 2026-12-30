@@ -1,0 +1,44 @@
+import atlas from '../data/place-names.json';
+import type { Localized } from './types';
+
+export interface PlaceLessonLink {
+  periodId: string;
+  topicId: string;
+}
+
+export interface PlaceTimelineStep {
+  dynasty: Localized;
+  name: Localized;
+}
+
+export interface PlaceRecord {
+  id: string;
+  kind: string;
+  lon: number;
+  lat: number;
+  x: number;
+  y: number;
+  coordSource: string;
+  modern: Localized;
+  short: Localized;
+  region: Localized;
+  aliases: string[];
+  periodNames: Record<string, Localized>;
+  timeline: PlaceTimelineStep[];
+  significance: Localized;
+  lessons: PlaceLessonLink[];
+  simulations: string[];
+  events: string[];
+  label: { dx: number; dy: number; anchor: 'start' | 'middle' | 'end' };
+}
+
+export interface PlaceAtlas {
+  mapId: string;
+  viewBox: string;
+  mobileViewBox: string;
+  periodFilters: string[];
+  places: PlaceRecord[];
+}
+
+export const placeAtlas = atlas as PlaceAtlas;
+export const historicalPlaces = placeAtlas.places;

@@ -1,0 +1,228 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import { localeHref } from '../lib/i18n';
+import { getPeriod, getTimelineEvent, getTopic, periodLabel, topicPath, uiText } from '../lib/data';
+import { historicalPlaces, placeAtlas } from '../lib/places';
+import { getSimulationMap, getWarSimulation } from '../lib/simulations';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const map = getSimulationMap(placeAtlas.mapId);
+const uid = `places-${locale}`;
+const filters = [
+  { id: 'all', label: uiText('placesPeriodAll', locale) },
+  { id: 'prehistoric-xia-shang-zhou', label: `${uiText('s1', locale)} · ${periodLabel(getPeriod('prehistoric-xia-shang-zhou'), locale)}` },
+  { id: 'qin-han', label: `${uiText('s1', locale)} · ${periodLabel(getPeriod('qin-han'), locale)}` },
+  { id: 'three-kingdoms-jin-nb', label: `${uiText('s1', locale)} · ${periodLabel(getPeriod('three-kingdoms-jin-nb'), locale)}` },
+  { id: 'sui-tang', label: `${uiText('s1', locale)} · ${periodLabel(getPeriod('sui-tang'), locale)}` },
+  { id: 'song-yuan', label: `${uiText('s2', locale)} · ${periodLabel(getPeriod('song-yuan'), locale)}` },
+  { id: 'ming', label: `${uiText('s2', locale)} · ${periodLabel(getPeriod('ming'), locale)}` },
+  { id: 'qing', label: `${uiText('s2', locale)} · ${periodLabel(getPeriod('qing'), locale)}` },
+  { id: 's3', label: uiText('placesPeriodS3', locale) },
+];
+
+function searchBlob(place: (typeof historicalPlaces)[number]) {
+  return [
+    place.id,
+    ...place.aliases,
+    ...Object.values(place.modern),
+    ...Object.values(place.short),
+    ...Object.values(place.region),
+    ...Object.values(place.periodNames).flatMap((name) => Object.values(name)),
+    ...place.timeline.flatMap((step) => [...Object.values(step.dynasty), ...Object.values(step.name)]),
+  ].join(' ').toLowerCase();
+}
+
+const clientPlaces = historicalPlaces.map((place) => ({
+  id: place.id,
+  kind: place.kind,
+  x: place.x,
+  y: place.y,
+  modern: place.modern[locale],
+  short: place.short[locale],
+  region: place.region[locale],
+  periodNames: Object.fromEntries(Object.entries(place.periodNames).map(([id, name]) => [id, name[locale]])),
+  allPeriodName: place.short[locale],
+  timeline: place.timeline.map((step) => ({ dynasty: step.dynasty[locale], name: step.name[locale] })),
+  significance: place.significance[locale],
+  search: searchBlob(place),
+  lessons: place.lessons.map((lesson) => ({
+    href: localeHref(locale, topicPath(lesson.periodId, lesson.topicId), base),
+    label: getTopic(lesson.periodId, lesson.topicId).name[locale],
+  })),
+  simulations: place.simulations.map((id) => ({
+    href: `${localeHref(locale, 'simulations', base)}#sim-${id}`,
+    label: getWarSimulation(id).title[locale],
+  })),
+  events: place.events.map((id) => {
+    const event = getTimelineEvent(id);
+    if (!event) throw new Error(`Unknown place event: ${id}`);
+    return {
+      href: `${localeHref(locale, 'timeline', base)}#event-${id}`,
+      label: event.title[locale],
+    };
+  }),
+}));
+---
+
+<Base
+  locale={locale}
+  current="places"
+  title={`${uiText('placesTitle', locale)} · ${uiText('siteTitle', locale)}`}
+  description={uiText('placesIntro', locale)}
+>
+  <div class="places-page" data-places data-locale={locale}>
+    <Crumbs locale={locale} items={[{ label: uiText('navPlaces', locale) }]} />
+    <p class="kicker">{uiText('placesKicker', locale)}</p>
+    <h1>{uiText('placesTitle', locale)}</h1>
+    <p class="lede">{uiText('placesIntro', locale)}</p>
+    <p class="note">{uiText('placesNote', locale).replace('{n}', String(historicalPlaces.length))}</p>
+
+    <div class="places-toolbar no-print">
+      <label class="places-search">
+        <span>{uiText('placesSearch', locale)}</span>
+        <input type="search" data-places-search placeholder={uiText('placesSearchHint', locale)} autocomplete="off" />
+      </label>
+      <div class="places-periods" role="group" aria-label={uiText('placesPeriodNav', locale)}>
+        {filters.map((filter, index) => (
+          <button type="button" data-places-period={filter.id} aria-pressed={index === 0 ? 'true' : 'false'}>
+            {filter.label}
+          </button>
+        ))}
+      </div>
+    </div>
+
+    <div class="places-layout">
+      <figure class="places-map">
+        <div class="places-svg-wrap">
+          <svg
+            viewBox={placeAtlas.viewBox}
+            role="img"
+            aria-labelledby={`${uid}-map-title`}
+            aria-describedby={`${uid}-map-desc`}
+          >
+            <title id={`${uid}-map-title`}>{uiText('placesTitle', locale)}</title>
+            <desc id={`${uid}-map-desc`}>{uiText('placesMapNote', locale)}</desc>
+            <defs>
+              <pattern id={`${uid}-parchment`} width="22" height="22" patternUnits="userSpaceOnUse">
+                <rect width="22" height="22" fill="#f4efe4"></rect>
+                <circle cx="4" cy="6" r="0.55" fill="#e7dcc6" opacity="0.55"></circle>
+                <circle cx="15" cy="16" r="0.45" fill="#eadfcb" opacity="0.4"></circle>
+              </pattern>
+              <clipPath id={`${uid}-frame`}>
+                <rect x={placeAtlas.viewBox.split(' ')[0]} y={placeAtlas.viewBox.split(' ')[1]} width={placeAtlas.viewBox.split(' ')[2]} height={placeAtlas.viewBox.split(' ')[3]}></rect>
+              </clipPath>
+            </defs>
+            <g clip-path={`url(#${uid}-frame)`}>
+              <rect class="places-sea" x={placeAtlas.viewBox.split(' ')[0]} y={placeAtlas.viewBox.split(' ')[1]} width={placeAtlas.viewBox.split(' ')[2]} height={placeAtlas.viewBox.split(' ')[3]} fill={map.sea.fill}></rect>
+              <path d={map.land.coast ?? map.land.d} fill="none" stroke={map.sea.shallow ?? '#c3d4dc'} stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d={map.land.d} fill={`url(#${uid}-parchment)`}></path>
+              {map.grid.d && <path d={map.grid.d} fill="none" stroke={map.grid.stroke} stroke-opacity={map.grid.opacity} stroke-width="0.7"></path>}
+              {(map.lakes ?? []).map((lake) => (
+                <path class="places-lake" d={lake.d}></path>
+              ))}
+              {map.rivers.filter((river) => ['yellow-river', 'yangtze-river', 'huai-river', 'pearl-river', 'tarim-river'].includes(river.id)).map((river) => (
+                <path d={river.d} fill="none" stroke="#7aa0b0" stroke-width="1.1" stroke-linecap="round"></path>
+              ))}
+              <path d={map.land.coast ?? map.land.d} fill="none" stroke={map.land.stroke} stroke-width={map.land.strokeWidth} stroke-linecap="round" stroke-linejoin="round"></path>
+            </g>
+            <g class="places-pins">
+              {historicalPlaces.map((place) => (
+                <g
+                  class="places-pin"
+                  data-place-pin={place.id}
+                  data-search={searchBlob(place)}
+                  transform={`translate(${place.x} ${place.y})`}
+                >
+                  <circle r="4.2" tabindex="0" role="button" aria-label={`${place.modern[locale]} · ${place.periodNames['qin-han'][locale]}`}></circle>
+                  <text
+                    class="places-label"
+                    data-place-label={place.id}
+                    x={place.label.dx}
+                    y={place.label.dy}
+                    text-anchor={place.label.anchor}
+                  >{place.short[locale]}</text>
+                </g>
+              ))}
+            </g>
+          </svg>
+        </div>
+        <figcaption class="note">{uiText('placesMapNote', locale)}</figcaption>
+      </figure>
+
+      <aside class="places-inspector" data-places-inspector aria-live="polite">
+        <h2>{uiText('placesInspector', locale)}</h2>
+        <p class="note" data-places-empty>{uiText('placesInspectorHint', locale)}</p>
+        <div data-places-detail hidden>
+          <p class="kicker" data-places-kind></p>
+          <h3 data-places-modern></h3>
+          <p data-places-region></p>
+          <h4>{uiText('placesTimeline', locale)}</h4>
+          <ol data-places-timeline></ol>
+          <h4>{uiText('placesSignificance', locale)}</h4>
+          <p data-places-significance></p>
+          <h4>{uiText('placesLinks', locale)}</h4>
+          <ul data-places-links></ul>
+        </div>
+      </aside>
+    </div>
+
+    <section class="places-table-wrap">
+      <h2>{uiText('placesTableTitle', locale)}</h2>
+      <p class="note">{uiText('placesTableNote', locale)}</p>
+      <div class="places-table">
+        <table>
+          <caption class="sr-only">{uiText('placesTableTitle', locale)}</caption>
+          <thead>
+            <tr>
+              <th scope="col"><button type="button" data-places-sort="period">{uiText('placesColPeriod', locale)}</button></th>
+              <th scope="col"><button type="button" data-places-sort="modern">{uiText('placesColModern', locale)}</button></th>
+              <th scope="col"><button type="button" data-places-sort="region">{uiText('placesColRegion', locale)}</button></th>
+              <th scope="col">{uiText('placesColTimeline', locale)}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {historicalPlaces.map((place) => (
+              <tr
+                id={`place-row-${place.id}`}
+                data-place-row={place.id}
+                data-search={searchBlob(place)}
+                data-modern={place.modern[locale]}
+                data-region={place.region[locale]}
+              >
+                <th scope="row">
+                  <button type="button" data-place-open={place.id} data-period-name>{place.modern[locale]}</button>
+                </th>
+                <td>{place.modern[locale]}</td>
+                <td>{place.region[locale]}</td>
+                <td>{place.timeline.map((step) => `${step.dynasty[locale]} ${step.name[locale]}`).join(' → ')}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+  <script type="application/json" id="places-data" set:html={JSON.stringify({
+    locale,
+    places: clientPlaces,
+    kinds: {
+      capital: uiText('placesKindCapital', locale),
+      port: uiText('placesKindPort', locale),
+      hongkong: uiText('placesKindHongKong', locale),
+      frontier: uiText('placesKindFrontier', locale),
+      pass: uiText('placesKindPass', locale),
+      battle: uiText('placesKindBattle', locale),
+      city: uiText('placesKindCity', locale),
+    },
+    labels: {
+      lessons: uiText('placesLessonLink', locale),
+      simulations: uiText('placesSimLink', locale),
+      events: uiText('placesEventLink', locale),
+    },
+  })} />
+  <script is:inline src={`${base}places.js`}></script>
+</Base>

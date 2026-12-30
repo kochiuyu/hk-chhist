@@ -544,6 +544,38 @@ input[type="checkbox"] {
   .grid { grid-template-columns: 1fr; }
 }
 
+.places-toolbar { display: grid; gap: 0.85rem; margin: 1.1rem 0 1.25rem; }
+.places-search { display: grid; gap: 0.35rem; max-width: 28rem; }
+.places-search input { width: 100%; min-height: 2.6rem; padding: 0.45rem 0.7rem; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--sheet); font: inherit; }
+.places-periods { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.places-periods button { min-height: 2.3rem; padding: 0.3rem 0.7rem; border: 1px solid var(--line-strong); border-radius: var(--radius-pill); background: var(--sheet); color: var(--ink); font: inherit; cursor: pointer; }
+.places-periods button[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: var(--on-teal); }
+.places-layout { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(16rem, 0.9fr); gap: 1rem; align-items: start; }
+.places-map { margin: 0; max-width: 100%; min-width: 0; }
+.places-svg-wrap { overflow-x: auto; overflow-y: hidden; max-width: 100%; border: 1px solid var(--line); border-radius: var(--radius-md); background: #d4e2e8; }
+.places-map svg { display: block; width: 100%; height: auto; min-height: 22rem; }
+.places-layout, .places-inspector, .places-table-wrap, .places-table { min-width: 0; max-width: 100%; }
+.places-lake { fill: #c5d7e0; stroke: #8e8575; stroke-width: 0.4; }
+.places-pin { cursor: pointer; }
+.places-pin circle { fill: #b53d2e; stroke: #fff8ee; stroke-width: 1.1; }
+.places-pin.is-selected circle, .places-pin:focus-within circle { fill: #0f4c5c; }
+.places-pin.is-match circle { fill: #8a5a12; }
+.places-pin.is-hidden { display: none; }
+.places-label { font-size: 10px; fill: #1d2428; paint-order: stroke; stroke: #f7f6f2; stroke-width: 2.4px; cursor: pointer; }
+.places-inspector { padding: 0.9rem 1rem; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--sheet); box-shadow: var(--shadow-xs); }
+.places-inspector h2, .places-inspector h3, .places-inspector h4 { margin-top: 0; }
+.places-inspector ol, .places-inspector ul { padding-left: 1.15rem; }
+.places-table-wrap { margin-top: 1.6rem; }
+.places-table { overflow: auto; }
+.places-table table { width: 100%; min-width: 40rem; border-collapse: collapse; background: var(--sheet); }
+.places-table th, .places-table td { padding: 0.55rem 0.65rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.places-table thead button, .places-table [data-place-open] { border: 0; background: none; padding: 0; color: var(--teal); font: inherit; cursor: pointer; text-align: left; }
+.places-table tr.is-selected { background: var(--teal-soft); }
+@media (max-width: 860px) {
+  .places-layout { grid-template-columns: 1fr; }
+  .places-map svg { width: 42rem; max-width: none; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     scroll-behavior: auto !important;
