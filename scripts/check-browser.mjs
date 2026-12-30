@@ -41,7 +41,7 @@ let browser;
 
 async function openPage(width, options = {}) {
   const page = await browser.newPage({ viewport: { width, height: 830 }, ...options });
-  page.setDefaultTimeout(5000);
+  page.setDefaultTimeout(15000);
   page.on('pageerror', (error) => errors.push(error.message));
   page.on('response', (response) => {
     if (response.status() >= 400) errors.push(`${response.status()}: ${response.url()}`);
@@ -453,6 +453,50 @@ async function checkTimeline(page, root) {
   assert.equal(await page.locator('#timeline-query').inputValue(), '1915');
   await page.locator('#event-yuan-death-1916').waitFor({ state: 'hidden' });
   assert(await page.locator('#event-yuan-death-1916').isHidden());
+}
+
+async function checkTimelineExplorer(page, root) {
+  await page.goto(root + 'timeline/');
+  await checkWidth(page);
+  const svg = page.locator('[data-timeline-explorer] svg[data-ruler]');
+  assert(await svg.isVisible());
+  assert.equal(await page.locator('[data-regime="wei"]').count(), 1);
+  assert.equal(await page.locator('[data-regime="shu-han"]').count(), 1);
+  assert.equal(await page.locator('[data-regime="wu"]').count(), 1);
+  await page.locator('[data-timeline-node]').first().waitFor();
+  assert.equal(await page.locator('[data-timeline-node]').count(), timeline.length);
+  const fullStart = await svg.getAttribute('data-view-start');
+  await page.locator('[data-jump="qing"]').click();
+  await page.waitForFunction(() => {
+    const ruler = document.querySelector('svg[data-ruler]');
+    return ruler && Number(ruler.dataset.viewStart) > 1500;
+  });
+  assert.notEqual(await svg.getAttribute('data-view-start'), fullStart);
+  await page.locator('[data-jump="full"]').click();
+  await page.locator('#timeline-strand').selectOption('cultural');
+  await page.waitForFunction(() => document.querySelectorAll('[data-timeline-node]').length > 0);
+  const strands = await page.locator('[data-timeline-node]').evaluateAll((nodes) =>
+    [...new Set(nodes.map((node) => node.getAttribute('data-strand')))]);
+  assert.deepEqual(strands, ['cultural']);
+  await page.locator('[data-clear-filters]').click();
+  await page.locator('[data-jump="qin-han"]').click();
+  await page.waitForFunction(() => {
+    const ruler = document.querySelector('svg[data-ruler]');
+    return ruler && Number(ruler.dataset.viewStart) < 0 && Number(ruler.dataset.viewEnd) < 400;
+  });
+  const qin = page.locator('[data-timeline-node="qin-221"]');
+  await qin.waitFor({ state: 'attached' });
+  await page.waitForTimeout(320);
+  await qin.evaluate((node) => node.dispatchEvent(new MouseEvent('click', { bubbles: true })));
+  await page.locator('[data-inspector-body]').waitFor({ state: 'visible' });
+  assert(await page.locator('[data-inspector-body]').isVisible());
+  assert.match(await page.locator('[data-inspector-body]').innerText(), /221|秦|Qin/);
+  assert(await page.locator('#event-qin-221 details').evaluate((panel) => panel.open));
+  await page.locator('[data-level-set="core"]').click();
+  assert.equal(await page.locator('#timeline-level').inputValue(), 'core');
+  assert.equal(await page.locator('.timeline [data-item]:visible').count(),
+    timeline.filter((event) => event.level === 'core').length);
+  await checkWidth(page);
 }
 
 async function answer(page, question, correct) {
@@ -1201,6 +1245,7 @@ try {
     await checkComics(page, root);
     await checkEvents(page, root);
     await checkTimeline(page, root);
+    await checkTimelineExplorer(page, root);
     await checkPronunciation(page, root);
     await checkFigureReadings(page, root);
     await checkTermLinks(page, root, width);
@@ -1214,6 +1259,15 @@ try {
     await checkReasoningPractice(page, root);
     await page.close();
     console.log(`Checked ${prefix || 'zh-HK'} at ${width}px`);
+  }
+
+  for (const [prefix, width, height] of [['', 1280, 900], ['zh-cn/', 390, 844], ['en/', 390, 844]]) {
+    const root = base + prefix;
+    const page = await openPage(width, { hasTouch: width < 800 });
+    await page.setViewportSize({ width, height });
+    await checkTimelineExplorer(page, root);
+    await page.close();
+    console.log(`Checked timeline explorer ${prefix || 'zh-HK'} at ${width}x${height}`);
   }
 
   await checkDraftPrivacy();

@@ -2448,6 +2448,29 @@ const { figures } = grades.s1;
 const timeline = Object.values(grades).flatMap((grade) => grade.timeline);
 if (new Set(timeline.map((event) => event.id)).size !== timeline.length) fail('duplicate timeline ID');
 if (timeline.length < 505) fail('incomplete S1–S3 timeline');
+const dynastyRuler = readJson('src/data/dynasty-ruler.json');
+walkLocalized(dynastyRuler, 'dynasty-ruler');
+const timelineByEventId = new Map(timeline.map((event) => [event.id, event]));
+const regimeIds = new Set();
+for (const regime of dynastyRuler.regimes ?? []) {
+  if (!regime.id || regimeIds.has(regime.id)) fail(`duplicate or missing dynasty regime id ${regime.id}`);
+  regimeIds.add(regime.id);
+  if (![0, 1, 2].includes(regime.lane)) fail(`dynasty regime ${regime.id} has invalid lane`);
+  if (!(regime.start < regime.end)) fail(`dynasty regime ${regime.id} has inverted span`);
+  if (regime.startEvent) {
+    const event = timelineByEventId.get(regime.startEvent);
+    if (!event) fail(`dynasty regime ${regime.id} unknown start event ${regime.startEvent}`);
+    else if (event.year !== regime.start) fail(`dynasty regime ${regime.id} start ${regime.start} != ${regime.startEvent} (${event.year})`);
+  }
+  if (regime.endEvent) {
+    const event = timelineByEventId.get(regime.endEvent);
+    if (!event) fail(`dynasty regime ${regime.id} unknown end event ${regime.endEvent}`);
+    else if (event.year !== regime.end) fail(`dynasty regime ${regime.id} end ${regime.end} != ${regime.endEvent} (${event.year})`);
+  }
+}
+for (const id of ['wei', 'shu-han', 'wu', 'eastern-jin', 'sixteen-kingdoms', 'southern-dynasties', 'northern-wei', 'northern-song', 'liao', 'western-xia', 'southern-song', 'jin', 'mongols', 'republic', 'anti-japanese-war', 'civil-war', 'prc']) {
+  if (!regimeIds.has(id)) fail(`dynasty ruler missing parallel regime ${id}`);
+}
 const periods = Object.values(grades).flatMap((grade) => grade.periods);
 const quizzes = {
   questions: Object.values(grades).flatMap((grade) => grade.quizzes.questions),
