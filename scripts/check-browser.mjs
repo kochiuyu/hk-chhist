@@ -55,7 +55,10 @@ async function checkWidth(page) {
 
 async function checkPeriodGuides(page, root) {
   for (const grade of grades) {
+    const tab = page.locator(`[data-grade-tab="${grade}"]`);
+    if (await tab.count()) await tab.click();
     const guide = page.locator(`#periods-${grade}`);
+    assert(await guide.isVisible(), `#periods-${grade} should be visible`);
     const heading = await guide.locator('h2').innerText();
     assert.equal(await guide.locator('nav').getAttribute('aria-label'), heading);
     const expected = periods.filter((period) => period.grade === grade);

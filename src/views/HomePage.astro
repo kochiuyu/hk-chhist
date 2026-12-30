@@ -6,150 +6,798 @@ import PeriodGuide from '../components/PeriodGuide.astro';
 import Base from '../layouts/Base.astro';
 import { localeHref } from '../lib/i18n';
 import { warSimulations } from '../lib/simulations';
-import { allComics, curriculum, periodLabel, periodsByGrade, uiText } from '../lib/data';
-import type { Locale } from '../lib/types';
+import { institutionalDiagrams } from '../lib/diagrams';
+import { historicalPlaces } from '../lib/places';
+import { importantEventCount } from '../lib/events';
+import {
+  allComics,
+  allFigures,
+  allTimeline,
+  curriculum,
+  getComic,
+  getFigure,
+  getPeriod,
+  periodLabel,
+  uiText,
+} from '../lib/data';
+import type { ComicSeries, FigureRecord, Locale } from '../lib/types';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const s1Periods = periodsByGrade('s1');
+
+function featuredComic(id: string): ComicSeries {
+  const comic = getComic(id);
+  if (!comic.panels[0]) throw new Error(`Featured comic has no panels: ${id}`);
+  return comic;
+}
+
+function featuredFigure(id: string): FigureRecord {
+  const figure = getFigure(id);
+  if (!figure.portrait) throw new Error(`Featured figure has no portrait: ${id}`);
+  return figure;
+}
+
+const heroComics = ['yu-shang-dynasties', 'chibi-red-cliffs', 'jingke-assassination'].map(featuredComic);
+const heroFigures = ['qin-shi-huang', 'wu-zetian'].map(featuredFigure);
+const featuredComics = ['yu-shang-dynasties', 'jingke-assassination', 'chibi-red-cliffs', 'zhenghe-maritime-voyages'].map(featuredComic);
+const featuredFigures = [
+  'yu-the-great',
+  'confucius',
+  'qin-shi-huang',
+  'tang-taizong',
+  'wu-zetian',
+  'yue-fei',
+  'zheng-he',
+  'sun-yat-sen',
+].map(featuredFigure);
+
+const scaleItems = [
+  { count: curriculum.periods.length, label: uiText('homeScalePeriods', locale) },
+  { count: allComics.length, label: uiText('homeScaleComics', locale) },
+  { count: warSimulations.length, label: uiText('homeScaleSimulations', locale) },
+  { count: institutionalDiagrams.length, label: uiText('homeScaleDiagrams', locale) },
+  { count: allFigures.length, label: uiText('homeScaleFigures', locale) },
+  { count: allTimeline.length, label: uiText('homeScaleEvents', locale) },
+];
+
+const comicPreview = featuredComics[0].panels[0];
+const simPreview = featuredComic('chibi-red-cliffs').panels[0];
+const diagramComic = featuredComic('qin-unification-standards');
+const diagramPreview = diagramComic.panels[2] ?? diagramComic.panels[0];
+const eventPreview = featuredComic('chenqiao-song-founding').panels[0];
+const figureStrip = featuredFigures.slice(0, 4);
+
+const studios = [
+  {
+    href: localeHref(locale, 'comics', base),
+    title: uiText('navComics', locale),
+    count: allComics.length,
+    desc: uiText('homeStudioComics', locale),
+    preview: 'comic' as const,
+  },
+  {
+    href: localeHref(locale, 'simulations', base),
+    title: uiText('simSectionTitle', locale),
+    count: warSimulations.length,
+    desc: uiText('homeStudioSimulations', locale),
+    preview: 'sim' as const,
+  },
+  {
+    href: localeHref(locale, 'diagrams', base),
+    title: uiText('diagramHubTitle', locale),
+    count: institutionalDiagrams.length,
+    desc: uiText('homeStudioDiagrams', locale),
+    preview: 'diagram' as const,
+  },
+  {
+    href: localeHref(locale, 'timeline', base),
+    title: uiText('navTimeline', locale),
+    count: allTimeline.length,
+    desc: uiText('homeStudioTimeline', locale),
+    preview: 'timeline' as const,
+  },
+  {
+    href: localeHref(locale, 'places', base),
+    title: uiText('placesTitle', locale),
+    count: historicalPlaces.length,
+    desc: uiText('homeStudioPlaces', locale),
+    preview: 'places' as const,
+  },
+  {
+    href: localeHref(locale, 'events', base),
+    title: uiText('navEvents', locale),
+    count: importantEventCount,
+    desc: uiText('homeStudioEvents', locale),
+    preview: 'events' as const,
+  },
+  {
+    href: localeHref(locale, 'figures', base),
+    title: uiText('navFigures', locale),
+    count: allFigures.length,
+    desc: uiText('homeStudioFigures', locale),
+    preview: 'figures' as const,
+  },
+];
+
+const strands = ['political', 'cultural', 'hongkong'] as const;
 ---
 
 <Base locale={locale} title={`${uiText('homeTitle', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('homeLede', locale)}>
-  <div class="intro">
-    <div>
-      <p class="kicker">{uiText('levels', locale)} · {studyText(locale)('seniorShort')} · HKDSE</p>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="kicker">{uiText('homeKicker', locale)} · {uiText('levels', locale)} · {studyText(locale)('seniorShort')} · HKDSE</p>
       <h1>{uiText('subject', locale)}</h1>
       <p class="lede">{uiText('homeLede', locale)}</p>
       <div class="page-actions">
-        <a class="button" href={localeHref(locale, 's1', base)}>{uiText('startS1', locale)} →</a>
-        <a class="button secondary" href={localeHref(locale, 's2', base)}>{uiText('startS2', locale)}</a>
-        <a class="button secondary" href={localeHref(locale, 's3', base)}>{uiText('startS3', locale)}</a>
-        <a class="button secondary" href={localeHref(locale, 'simulations', base)}>{uiText('navSimulations', locale)}</a>
-        <a class="button secondary" href={localeHref(locale, 'revision/s1-sources', base)}>{uiText('sourcePractice', locale)}</a>
-        <a class="button secondary" href={studyHref(locale)}>{studyText(locale)('allSets')} →</a>
+        <a class="button" href={localeHref(locale, 's1', base)}>{uiText('startS1', locale)} →</a>
+        <a class="button secondary" href="#studios">{uiText('homeExploreStudios', locale)}</a>
+        <a class="button secondary" href={studyHref(locale)}>{uiText('homeSeniorCta', locale)}</a>
       </div>
+      <ul class="scale-strip" aria-label={uiText('homeScaleLabel', locale)}>
+        {scaleItems.map((item) => (
+          <li>
+            <strong>{item.count}</strong>
+            <span>{item.label}</span>
+          </li>
+        ))}
+      </ul>
     </div>
-    <img src={`${base}river.svg`} alt="" width="720" height="400" fetchpriority="high" />
-  </div>
 
-  <ResumeLesson locale={locale} />
-  {curriculum.grades.map(({ id }, index) => (
-    <section id={`periods-${id}`}>
-      <div class="period-heading">
-        <div>
-          <h2>{uiText(`${id}PeriodPicker`, locale)}</h2>
-          {index === 0 && <p class="note">{uiText('periodIntro', locale)}</p>}
-        </div>
-        {index === 0 && <a href="#curriculum">{uiText('viewCurriculum', locale)} ↓</a>}
-      </div>
-      <PeriodGuide {locale} grade={id} />
-    </section>
-  ))}
-
-  <section class="sim-spotlight">
-    <p class="kicker">{uiText('simKicker', locale)} · {uiText('s1', locale)}</p>
-    <h2>{uiText('simSectionTitle', locale)}</h2>
-    <p>{uiText('simHomeIntro', locale)}</p>
-    <div class="page-actions">
-      <a class="button" href={localeHref(locale, 'simulations', base)}>{uiText('simAllLink', locale)} ({warSimulations.length}) →</a>
-      {s1Periods.map((period) => (
-        <a href={`${localeHref(locale, `s1/${period.id}`, base)}#simulations`}>{periodLabel(period, locale)} →</a>
+    <figure class="hero-collage" aria-label={uiText('homeHeroVisual', locale)}>
+      <img class="hero-river" src={`${base}river.svg`} alt="" width="720" height="400" />
+      {heroComics.map((comic, index) => {
+        const panel = comic.panels[0];
+        return (
+          <a
+            class:list={['hero-panel', `hero-panel-${index + 1}`]}
+            href={localeHref(locale, `comics/${comic.id}`, base)}
+          >
+            <img
+              src={base + panel.image}
+              width={panel.width}
+              height={panel.height}
+              alt={panel.alt[locale]}
+              loading="eager"
+              decoding="async"
+              fetchpriority={index === 0 ? 'high' : 'auto'}
+            />
+          </a>
+        );
+      })}
+      {heroFigures.map((figure, index) => (
+        <a
+          class:list={['hero-portrait', `hero-portrait-${index + 1}`]}
+          href={`${localeHref(locale, 'figures', base)}#person-${figure.id}`}
+        >
+          <img
+            src={base + figure.portrait!.file}
+            width={figure.portrait!.width}
+            height={figure.portrait!.height}
+            alt={figure.portrait!.alt[locale]}
+            loading="eager"
+            decoding="async"
+          />
+        </a>
       ))}
-      <a href={localeHref(locale, 'diagrams', base)}>{uiText('diagramHubLink', locale)} →</a>
-      <a href={localeHref(locale, 'comics', base)}>{uiText('comicsAllLink', locale)} ({allComics.length}) →</a>
-      <a href={localeHref(locale, 'events', base)}>{uiText('eventsAllLink', locale)} →</a>
-      <a href={localeHref(locale, 'places', base)}>{uiText('placesAllLink', locale)} →</a>
-    </div>
+    </figure>
   </section>
 
-  <section class="senior-study">
-    <p class="kicker">{studyText(locale)('seniorShort')} · {studyText(locale)('fromCourse')}</p>
-    <h2>{studyText(locale)('senior')}</h2>
-    <p>{studyText(locale)('seniorIntro')}</p>
-    <div class="page-actions">
-      <a class="button" href={studyHref(locale, 'exams')}>{courseText(locale)('practice')} →</a>
-      {stages.map((s) => <a href={studyHref(locale,s)}>{studyText(locale)(s)} · {studyText(locale)(`${s}title`)} →</a>)}
+  <ResumeLesson locale={locale} />
+
+  <section id="studios" class="studios">
+    <p class="kicker">{uiText('homeStudiosKicker', locale)}</p>
+    <h2>{uiText('homeStudiosTitle', locale)}</h2>
+    <p class="note">{uiText('homeStudiosIntro', locale)}</p>
+    <ul class="studio-grid">
+      {studios.map((studio) => (
+        <li class:list={{ 'studio-wide': studio.preview === 'figures' }}>
+          <a class:list={['studio-card', { 'studio-card-wide': studio.preview === 'figures' }]} href={studio.href}>
+            <div class:list={['studio-preview', `preview-${studio.preview}`]} aria-hidden="true">
+              {studio.preview === 'comic' && (
+                <img src={base + comicPreview.image} width={comicPreview.width} height={comicPreview.height} alt="" loading="lazy" decoding="async" />
+              )}
+              {studio.preview === 'sim' && (
+                <img src={base + simPreview.image} width={simPreview.width} height={simPreview.height} alt="" loading="lazy" decoding="async" />
+              )}
+              {studio.preview === 'diagram' && (
+                <img src={base + diagramPreview.image} width={diagramPreview.width} height={diagramPreview.height} alt="" loading="lazy" decoding="async" />
+              )}
+              {studio.preview === 'events' && (
+                <img src={base + eventPreview.image} width={eventPreview.width} height={eventPreview.height} alt="" loading="lazy" decoding="async" />
+              )}
+              {studio.preview === 'figures' && (
+                <span class="figure-preview-row">
+                  {figureStrip.map((figure) => figure.portrait && (
+                    <img src={base + figure.portrait.file} width={figure.portrait.width} height={figure.portrait.height} alt="" loading="lazy" decoding="async" />
+                  ))}
+                </span>
+              )}
+              {studio.preview === 'timeline' && (
+                <span class="motif-timeline">
+                  <b class="band band-zhou"></b>
+                  <b class="band band-qin"></b>
+                  <b class="band band-han"></b>
+                  <b class="band band-tang"></b>
+                  <b class="band band-song"></b>
+                  <i></i><i></i><i></i><i></i><i></i>
+                </span>
+              )}
+              {studio.preview === 'places' && (
+                <span class="motif-places">
+                  <img src={`${base}river.svg`} width="720" height="400" alt="" />
+                  <i></i><i></i><i></i>
+                </span>
+              )}
+            </div>
+            <div class="studio-body">
+              <p class="studio-count">{studio.count}</p>
+              <h3>{studio.title}</h3>
+              <p>{studio.desc}</p>
+              <span class="studio-open">{uiText('homeStudioOpen', locale)} →</span>
+            </div>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="featured-comics">
+    <div class="section-heading">
+      <div>
+        <p class="kicker">{uiText('homeFeaturedComicsKicker', locale)}</p>
+        <h2>{uiText('homeFeaturedComicsTitle', locale)}</h2>
+        <p class="note">{uiText('homeFeaturedComicsIntro', locale)}</p>
+      </div>
+      <a href={localeHref(locale, 'comics', base)}>{uiText('comicsAllLink', locale)} →</a>
     </div>
+    <ul class="comic-strip">
+      {featuredComics.map((comic) => {
+        const panel = comic.panels[0];
+        const period = getPeriod(comic.periodId);
+        return (
+          <li>
+            <a class="comic-card" href={localeHref(locale, `comics/${comic.id}`, base)}>
+              <img
+                src={base + panel.image}
+                width={panel.width}
+                height={panel.height}
+                alt={panel.alt[locale]}
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="badge">{uiText(comic.grade, locale)} · {periodLabel(period, locale)}</span>
+              <h3>{comic.title[locale]}</h3>
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+
+  <section class="featured-figures">
+    <div class="section-heading">
+      <div>
+        <p class="kicker">{uiText('homeFeaturedFiguresKicker', locale)}</p>
+        <h2>{uiText('homeFeaturedFiguresTitle', locale)}</h2>
+        <p class="note">{uiText('homeFeaturedFiguresIntro', locale)}</p>
+      </div>
+      <a href={localeHref(locale, 'figures', base)}>{uiText('homeViewAllFigures', locale)} →</a>
+    </div>
+    <ul class="figure-strip">
+      {featuredFigures.map((figure) => {
+        const period = getPeriod(figure.periodId);
+        return (
+          <li>
+            <a class="figure-card" href={`${localeHref(locale, 'figures', base)}#person-${figure.id}`}>
+              <img
+                src={base + figure.portrait!.file}
+                width={figure.portrait!.width}
+                height={figure.portrait!.height}
+                alt={figure.portrait!.alt[locale]}
+                loading="lazy"
+                decoding="async"
+              />
+              <strong>{figure.name[locale]}</strong>
+              <span>{periodLabel(period, locale)}</span>
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+
+  <section class="grade-explorer" data-grade-explorer>
+    <p class="kicker">{uiText('homeExplorerKicker', locale)}</p>
+    <div class="section-heading">
+      <div>
+        <h2>{uiText('homeExplorerTitle', locale)}</h2>
+        <p class="note">{uiText('homeExplorerIntro', locale)}</p>
+      </div>
+      <a href="#curriculum">{uiText('viewCurriculum', locale)} ↓</a>
+    </div>
+    <nav class="grade-tabs" data-grade-tabs aria-label={uiText('homeGradeTabs', locale)}>
+      {curriculum.grades.map((grade) => (
+        <a data-grade-tab={grade.id} href={`#periods-${grade.id}`}>{grade.name[locale]}</a>
+      ))}
+    </nav>
+    {curriculum.grades.map((grade) => {
+      const total = grade.strandLessons.political + grade.strandLessons.cultural + grade.strandLessons.hongkong;
+      return (
+        <section id={`periods-${grade.id}`} class="grade-panel" data-grade-panel={grade.id}>
+          <div class="period-heading">
+            <div>
+              <h2>{uiText(`${grade.id}PeriodPicker`, locale)}</h2>
+              <p class="note">{uiText('periodIntro', locale)}</p>
+            </div>
+            <a href={localeHref(locale, grade.id, base)}>{uiText(`start${grade.id.toUpperCase()}`, locale)} →</a>
+          </div>
+          <div class="strand-meter" role="img" aria-label={`${uiText('homeGradeStrandBar', locale)}: ${uiText('political', locale)} ${grade.strandLessons.political}, ${uiText('cultural', locale)} ${grade.strandLessons.cultural}, ${uiText('hongKong', locale)} ${grade.strandLessons.hongkong}`}>
+            <div class="strand-bar">
+              {strands.map((id) => (
+                <span class={`strand-${id}`} style={`flex-grow: ${grade.strandLessons[id]}`}></span>
+              ))}
+            </div>
+            <p class="strand-legend">
+              {uiText('suggestedLessons', locale)} {grade.lessons} {uiText('lessons', locale)}
+              · {uiText('political', locale)} {grade.strandLessons.political}
+              · {uiText('cultural', locale)} {grade.strandLessons.cultural}
+              · {uiText('hongKong', locale)} {grade.strandLessons.hongkong}
+              <span class="sr-only"> / {total}</span>
+            </p>
+          </div>
+          <PeriodGuide {locale} grade={grade.id} />
+        </section>
+      );
+    })}
   </section>
 
   <section id="curriculum">
     <p class="kicker">{uiText('homeKicker', locale)}</p>
     <h2>{uiText('threeStrands', locale)}</h2>
     <p class="note">{uiText('strandNote', locale)} {uiText('yearAllocation', locale)}</p>
+    <div class="strand-meter curriculum-meter" role="img" aria-label={`${uiText('homeStrandBar', locale)}: ${uiText('political', locale)} ${curriculum.totals.strands.political.percent}%, ${uiText('cultural', locale)} ${curriculum.totals.strands.cultural.percent}%, ${uiText('hongKong', locale)} ${curriculum.totals.strands.hongkong.percent}%`}>
+      <div class="strand-bar">
+        {strands.map((id) => (
+          <span class={`strand-${id}`} style={`flex-grow: ${curriculum.totals.strands[id].lessons}`}></span>
+        ))}
+      </div>
+    </div>
     <ul class="grid strands">
-      {(['political', 'cultural', 'hongkong'] as const).map((id) => (
+      {strands.map((id) => (
         <li class="card">
+          <p class="strand-swatch" data-strand={id}></p>
           <h3>{curriculum.strands[id][locale]}</h3>
           <p>{curriculum.totals.strands[id].lessons} {uiText('lessons', locale)} · {curriculum.totals.strands[id].percent}%</p>
         </li>
       ))}
     </ul>
-
   </section>
 
-  <h2>{uiText('ninePeriods', locale)}</h2>
-  {curriculum.grades.map((grade) => (
-    <section>
-      <h3>
-        <a href={localeHref(locale, grade.id, base)}>{grade.name[locale]}</a>
-        {' '}
-        <span class={grade.status === 'upcoming' ? 'badge soon' : 'badge'}>
-          {grade.status === 'upcoming' ? uiText('comingSoon', locale) : uiText('available', locale)}
-        </span>
-      </h3>
-      <p class="note">
-        {uiText('suggestedLessons', locale)} {grade.lessons} {uiText('lessons', locale)}
-        · {uiText('political', locale)} {grade.strandLessons.political}
-        · {uiText('cultural', locale)} {grade.strandLessons.cultural}
-        · {uiText('hongKong', locale)} {grade.strandLessons.hongkong}
-      </p>
-      <ul class="grid">
-        {curriculum.periods.filter((period) => period.grade === grade.id).map((period) => (
-          <li>
-            <a class="card" href={localeHref(locale, `${grade.id}/${period.id}`, base)}>
-              <h3>{period.name[locale]}</h3>
-              <p>{period.focus[locale]}</p>
-              <p>{period.lessons} {uiText('lessons', locale)}</p>
-            </a>
-          </li>
-        ))}
-      </ul>
-    </section>
-  ))}
-
+  <section class="senior-study">
+    <p class="kicker">{uiText('homeSeniorKicker', locale)} · {studyText(locale)('fromCourse')}</p>
+    <h2>{studyText(locale)('senior')}</h2>
+    <p>{studyText(locale)('seniorIntro')}</p>
+    <div class="page-actions">
+      <a class="button" href={studyHref(locale, 'exams')}>{courseText(locale)('practice')} →</a>
+      {stages.map((s) => <a href={studyHref(locale, s)}>{studyText(locale)(s)} · {studyText(locale)(`${s}title`)} →</a>)}
+    </div>
+  </section>
 </Base>
 
+<script is:inline>
+  (function () {
+    const root = document.querySelector('[data-grade-explorer]');
+    if (!root) return;
+    const tablist = root.querySelector('[data-grade-tabs]');
+    const tabs = Array.from(root.querySelectorAll('[data-grade-tab]'));
+    const panels = Array.from(root.querySelectorAll('[data-grade-panel]'));
+    if (!tablist || !tabs.length || !panels.length) return;
+
+    function gradeFromHash() {
+      const match = String(location.hash || '').match(/^#periods-(s[123])$/);
+      return match ? match[1] : 's1';
+    }
+
+    function show(grade, focusTab) {
+      tabs.forEach(function (tab) {
+        const on = tab.getAttribute('data-grade-tab') === grade;
+        tab.setAttribute('aria-selected', on ? 'true' : 'false');
+        tab.tabIndex = on ? 0 : -1;
+      });
+      panels.forEach(function (panel) {
+        panel.hidden = panel.getAttribute('data-grade-panel') !== grade;
+      });
+      if (focusTab) {
+        const active = tabs.find(function (tab) { return tab.getAttribute('data-grade-tab') === grade; });
+        if (active) active.focus();
+      }
+    }
+
+    tablist.setAttribute('role', 'tablist');
+    tabs.forEach(function (tab) {
+      const grade = tab.getAttribute('data-grade-tab');
+      tab.id = 'tab-' + grade;
+      tab.setAttribute('role', 'tab');
+      tab.setAttribute('aria-controls', 'periods-' + grade);
+    });
+    panels.forEach(function (panel) {
+      const grade = panel.getAttribute('data-grade-panel');
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('aria-labelledby', 'tab-' + grade);
+    });
+
+    show(gradeFromHash());
+    if (/^#periods-s[123]$/.test(location.hash)) {
+      const target = document.getElementById(location.hash.slice(1));
+      if (target) target.scrollIntoView();
+    }
+
+    tabs.forEach(function (tab, index) {
+      tab.addEventListener('click', function (event) {
+        event.preventDefault();
+        const grade = tab.getAttribute('data-grade-tab');
+        history.replaceState(null, '', '#periods-' + grade);
+        show(grade);
+      });
+      tab.addEventListener('keydown', function (event) {
+        let next = index;
+        if (event.key === 'ArrowRight' || event.key === 'ArrowDown') next = (index + 1) % tabs.length;
+        else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') next = (index - 1 + tabs.length) % tabs.length;
+        else if (event.key === 'Home') next = 0;
+        else if (event.key === 'End') next = tabs.length - 1;
+        else return;
+        event.preventDefault();
+        const grade = tabs[next].getAttribute('data-grade-tab');
+        history.replaceState(null, '', '#periods-' + grade);
+        show(grade, true);
+      });
+    });
+
+    window.addEventListener('hashchange', function () {
+      show(gradeFromHash());
+    });
+  })();
+</script>
+
 <style>
-  .sim-spotlight {
-    margin-top: 2.5rem;
-    padding: 1.65rem 1.85rem;
-    border-radius: 20px;
-    border: 1px solid rgba(181, 61, 46, 0.14);
-    background: linear-gradient(145deg, #ffffff 0%, #fdf8f5 100%);
-    box-shadow: var(--shadow-sm);
-  }
-  .sim-spotlight h2 { margin-block: 0.35rem 0.55rem; }
-  .sim-spotlight p { max-width: var(--measure); color: var(--muted); }
-  .sim-spotlight .page-actions { margin-top: 1rem; gap: 0.5rem 0.85rem; }
-  .sim-spotlight .page-actions a:not(.button) {
-    display: inline-flex;
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    gap: 1.5rem 1.75rem;
     align-items: center;
-    padding: 0.36rem 0.78rem;
-    border-radius: var(--radius-pill);
-    background: rgba(255, 255, 255, 0.85);
-    border: 1px solid var(--line);
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: var(--ink);
-    text-decoration: none;
-    transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+    padding-bottom: 1.4rem;
+    border-bottom: 1px solid var(--line);
   }
-  .sim-spotlight .page-actions a:not(.button):hover {
-    border-color: rgba(15, 76, 92, 0.35);
+  .hero-copy { position: relative; z-index: 1; padding: 0.4rem 0 0.6rem; }
+  h1 {
+    font-size: clamp(2.35rem, 4.6vw, 3.65rem);
+    color: var(--ink);
+    letter-spacing: -0.025em;
+  }
+  .hero .lede { margin: 0.9rem 0 1.25rem; max-width: 42ch; font-size: 1.12rem; }
+  .hero .page-actions { gap: 0.55rem; }
+  .hero .button { border-radius: var(--radius-pill); padding: 0.5rem 1.1rem; font-size: 0.92rem; }
+  .hero .button.secondary {
+    background: rgba(255, 255, 255, 0.9);
+    border-color: var(--line);
+    color: var(--ink);
+  }
+  .hero .button.secondary:hover {
     background: #ffffff;
+    border-color: rgba(15, 76, 92, 0.35);
     color: var(--teal);
   }
+  .scale-strip {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.55rem;
+    margin: 1.25rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .scale-strip li {
+    padding: 0.55rem 0.7rem;
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    box-shadow: var(--shadow-xs);
+  }
+  .scale-strip strong {
+    display: block;
+    font: 700 1.28rem/1.1 var(--display);
+    color: var(--teal-deep);
+    font-variant-numeric: tabular-nums;
+  }
+  .scale-strip span { color: var(--muted); font-size: 0.78rem; font-weight: 600; }
+
+  .hero-collage {
+    position: relative;
+    min-height: 26rem;
+    margin: 0;
+    padding: 1rem;
+    overflow: hidden;
+    background:
+      linear-gradient(180deg, rgba(247, 246, 242, 0.2), rgba(247, 246, 242, 0.72)),
+      var(--gold-soft);
+    border: 1px solid rgba(20, 24, 27, 0.1);
+    border-radius: 24px;
+    box-shadow: var(--shadow-md);
+  }
+  .hero-river {
+    position: absolute;
+    inset: auto -8% -12% -6%;
+    width: 118%;
+    height: auto;
+    opacity: 0.28;
+    pointer-events: none;
+  }
+  .hero-panel, .hero-portrait {
+    position: absolute;
+    display: block;
+    overflow: hidden;
+    background: var(--sheet);
+    border: 3px solid #fff;
+    box-shadow: var(--shadow-md);
+    text-decoration: none;
+  }
+  .hero-panel img, .hero-portrait img, .comic-card img, .figure-card img, .studio-preview img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .hero-panel-1 {
+    left: 6%;
+    top: 8%;
+    width: 62%;
+    aspect-ratio: 4 / 3;
+    border-radius: 16px;
+    z-index: 2;
+  }
+  .hero-panel-2 {
+    right: 5%;
+    top: 14%;
+    width: 38%;
+    aspect-ratio: 4 / 3;
+    border-radius: 14px;
+    z-index: 3;
+  }
+  .hero-panel-3 {
+    left: 10%;
+    bottom: 8%;
+    width: 40%;
+    aspect-ratio: 4 / 3;
+    border-radius: 14px;
+    z-index: 3;
+  }
+  .hero-portrait {
+    width: 22%;
+    aspect-ratio: 4 / 5;
+    border-radius: 14px;
+    z-index: 4;
+  }
+  .hero-portrait-1 { right: 8%; bottom: 10%; }
+  .hero-portrait-2 { right: 26%; bottom: 6%; }
+
+  .studios, .featured-comics, .featured-figures, .grade-explorer { margin-top: 2.6rem; }
+  .studios h2, .featured-comics h2, .featured-figures h2, .grade-explorer h2 { margin-top: 0.2rem; }
+  .section-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.75rem 1.25rem;
+    flex-wrap: wrap;
+    align-items: end;
+    margin-bottom: 1rem;
+  }
+  .section-heading h2, .section-heading .note, .section-heading .kicker { margin: 0; }
+  .section-heading .note { margin-top: 0.4rem; }
+  .section-heading > a { font-size: 0.92rem; font-weight: 650; text-decoration: none; }
+  .section-heading > a:hover { text-decoration: underline; }
+
+  .studio-grid, .comic-strip, .figure-strip {
+    display: grid;
+    gap: 1rem;
+    margin: 1.15rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .studio-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .studio-wide { grid-column: 1 / -1; }
+  .studio-card-wide { display: grid; grid-template-columns: minmax(16rem, 0.9fr) minmax(0, 1.1fr); }
+  .studio-card-wide .studio-preview { aspect-ratio: auto; min-height: 11.5rem; }
+  .figure-preview-row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.45rem;
+    height: 100%;
+    padding: 0.7rem;
+  }
+  .figure-preview-row img {
+    height: 100%;
+    border-radius: 12px;
+    object-position: center 18%;
+  }
+  .studio-card, .comic-card, .figure-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    color: inherit;
+    text-decoration: none;
+    transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
+  }
+  .studio-card:hover, .studio-card:focus-visible,
+  .comic-card:hover, .comic-card:focus-visible,
+  .figure-card:hover, .figure-card:focus-visible {
+    border-color: rgba(15, 76, 92, 0.28);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+    color: inherit;
+  }
+  .studio-preview {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: linear-gradient(145deg, #f7f1e4, #e7eef0);
+  }
+  .preview-figures img { object-position: center 18%; }
+  .studio-body { display: flex; flex-direction: column; gap: 0.35rem; padding: 1rem 1.1rem 1.15rem; flex: 1; }
+  .studio-count {
+    margin: 0;
+    color: var(--brick);
+    font: 700 1.35rem/1 var(--display);
+    font-variant-numeric: tabular-nums;
+  }
+  .studio-body h3 { margin: 0; }
+  .studio-body p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+  .studio-open { margin-top: auto; padding-top: 0.45rem; color: var(--teal); font-weight: 650; font-size: 0.9rem; }
+
+  .motif-timeline, .motif-places {
+    position: absolute;
+    inset: 0;
+  }
+  .motif-timeline {
+    display: grid;
+    align-content: center;
+    gap: 0.45rem;
+    padding: 1.1rem 1.2rem;
+  }
+  .motif-timeline .band {
+    display: block;
+    height: 0.72rem;
+    border-radius: var(--radius-pill);
+  }
+  .band-zhou { width: 78%; background: #c9b48a; }
+  .band-qin { width: 42%; background: #b53d2e; }
+  .band-han { width: 64%; background: #0f4c5c; }
+  .band-tang { width: 70%; background: #8a5e1e; }
+  .band-song { width: 56%; background: #2c5b7c; }
+  .motif-timeline i {
+    position: absolute;
+    width: 0.7rem;
+    height: 0.7rem;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid var(--teal);
+    box-shadow: 0 0 0 3px rgba(15, 76, 92, 0.12);
+  }
+  .motif-timeline i:nth-of-type(1) { left: 18%; top: 28%; }
+  .motif-timeline i:nth-of-type(2) { left: 36%; top: 42%; border-color: var(--brick); }
+  .motif-timeline i:nth-of-type(3) { left: 54%; top: 56%; }
+  .motif-timeline i:nth-of-type(4) { left: 68%; top: 38%; border-color: #8a5e1e; }
+  .motif-timeline i:nth-of-type(5) { left: 82%; top: 62%; }
+  .motif-places img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.88;
+  }
+  .motif-places i {
+    position: absolute;
+    width: 0.95rem;
+    height: 0.95rem;
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+    background: var(--brick);
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.7);
+  }
+  .motif-places i:nth-child(2) { left: 22%; top: 34%; }
+  .motif-places i:nth-child(3) { left: 51%; top: 52%; background: var(--teal); }
+  .motif-places i:nth-child(4) { left: 73%; top: 28%; background: #8a5e1e; }
+
+  .comic-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .comic-card img { aspect-ratio: 4 / 3; height: auto; }
+  .comic-card .badge { margin: 0.8rem 0.9rem 0; }
+  .comic-card h3 { margin: 0.45rem 0.9rem 1rem; font-size: 1rem; }
+
+  .figure-strip { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+  .figure-card { padding: 0.55rem; }
+  .figure-card img {
+    aspect-ratio: 4 / 5;
+    height: auto;
+    border-radius: 12px;
+    background: var(--surface-subtle);
+  }
+  .figure-card strong { margin: 0.55rem 0.15rem 0; font-size: 0.92rem; }
+  .figure-card span { margin: 0.1rem 0.15rem 0.25rem; color: var(--muted); font-size: 0.78rem; }
+
+  .grade-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin: 1.1rem 0 0.4rem;
+  }
+  .grade-tabs a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.4rem 1.05rem;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--line-strong);
+    background: var(--sheet);
+    color: var(--ink);
+    font-weight: 650;
+    text-decoration: none;
+  }
+  .grade-tabs a[aria-selected="true"],
+  .grade-tabs a:hover {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: #fff;
+  }
+  .grade-tabs a:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 3px;
+  }
+  .grade-panel { margin-top: 1.1rem; }
+  .period-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    flex-wrap: wrap;
+    align-items: baseline;
+    margin: 0.4rem 0 0.85rem;
+  }
+  .period-heading h2, .period-heading .note { margin: 0; }
+  .period-heading a { font-size: 0.92rem; font-weight: 600; text-decoration: none; }
+  .period-heading a:hover { text-decoration: underline; }
+
+  .strand-meter { margin: 0 0 1rem; }
+  .strand-bar {
+    display: flex;
+    overflow: hidden;
+    height: 0.72rem;
+    border-radius: var(--radius-pill);
+    background: var(--surface-subtle);
+    border: 1px solid var(--line);
+  }
+  .strand-bar span { display: block; min-width: 0.4rem; }
+  .strand-political { background: #b53d2e; }
+  .strand-cultural { background: #0f4c5c; }
+  .strand-hongkong { background: #8a5e1e; }
+  .strand-legend { margin: 0.45rem 0 0; color: var(--muted); font-size: 0.92rem; }
+  .curriculum-meter { margin: 1rem 0 1.15rem; }
+  .strand-swatch {
+    width: 2.4rem;
+    height: 0.42rem;
+    border-radius: var(--radius-pill);
+    margin: 0;
+  }
+  .strand-swatch[data-strand="political"] { background: #b53d2e; }
+  .strand-swatch[data-strand="cultural"] { background: #0f4c5c; }
+  .strand-swatch[data-strand="hongkong"] { background: #8a5e1e; }
+
+  #curriculum { margin-top: 2.75rem; border-top: 1px solid var(--line); padding-top: 2.2rem; }
+  #curriculum h2 { margin-top: 0; }
+  .strands { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .strands .card { background: var(--sheet); }
+  .strands .card p { color: var(--muted); font-size: 0.95rem; font-weight: 500; }
+
   .senior-study {
     margin-top: 1.5rem;
     padding: 1.65rem 1.85rem;
@@ -172,61 +820,52 @@ const s1Periods = periodsByGrade('s1');
     font-weight: 600;
     color: var(--ink);
     text-decoration: none;
-    transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
   }
   .senior-study .page-actions a:not(.button):hover {
     border-color: rgba(15, 76, 92, 0.35);
     background: #ffffff;
     color: var(--teal);
   }
-  .intro {
-    display: grid;
-    grid-template-columns: 48% 52%;
-    align-items: center;
-    border-bottom: 1px solid var(--line);
-    padding-bottom: 0.5rem;
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
   }
-  .intro > div { position: relative; z-index: 1; padding: 1.8rem 0 2.2rem; }
-  .intro img { display: block; width: 108%; height: auto; margin-left: -8%; align-self: end; }
-  h1 {
-    font-size: clamp(2.35rem, 4.6vw, 3.65rem);
-    color: var(--ink);
-    letter-spacing: -0.025em;
+
+  @media (max-width: 72rem) {
+    .figure-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .studio-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
-  .intro .lede { margin: 0.9rem 0 1.45rem; max-width: 42ch; font-size: 1.12rem; }
-  .intro .page-actions { gap: 0.5rem; }
-  .intro .button {
-    border-radius: var(--radius-pill);
-    padding: 0.5rem 1.1rem;
-    font-size: 0.92rem;
+  @media (max-width: 64rem) {
+    .hero { grid-template-columns: 1fr; }
+    .hero-collage { min-height: 22rem; }
+    .comic-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
-  .intro .button.secondary {
-    background: rgba(255, 255, 255, 0.9);
-    border-color: var(--line);
-    color: var(--ink);
-  }
-  .intro .button.secondary:hover {
-    background: #ffffff;
-    border-color: rgba(15, 76, 92, 0.35);
-    color: var(--teal);
-  }
-  .period-heading { display: flex; justify-content: space-between; gap: 0.5rem 1rem; flex-wrap: wrap; align-items: baseline; margin: 2.1rem 0 1rem; }
-  .period-heading h2, .period-heading .note { margin: 0; }
-  .period-heading a { font-size: 0.92rem; font-weight: 600; text-decoration: none; }
-  .period-heading a:hover { text-decoration: underline; }
-  #curriculum { margin-top: 2.75rem; border-top: 1px solid var(--line); padding-top: 2.2rem; }
-  #curriculum h2 { margin-top: 0; }
-  .strands { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .strands .card { background: var(--sheet); }
-  .strands .card p { color: var(--muted); font-size: 0.95rem; font-weight: 500; }
   @media (max-width: 48rem) {
-    .intro { grid-template-columns: 1fr; }
-    .intro > div { padding: 0.75rem 0 0; }
-    .intro img { width: min(100%, 27rem); margin-left: auto; }
-    .intro .lede { margin: 0.65rem 0 1.1rem; }
-    .intro .button { font-size: 0.9rem; padding-inline: 0.85rem; }
-    .sim-spotlight, .senior-study { padding: 1.25rem; border-radius: 16px; }
-    .strands { grid-template-columns: 1fr; }
+    .hero-copy { padding: 0.2rem 0 0; }
+    .hero .lede { margin: 0.65rem 0 1.1rem; }
+    .hero .button { font-size: 0.9rem; padding-inline: 0.85rem; }
+    .scale-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .hero-collage { min-height: 19.5rem; padding: 0.75rem; border-radius: 18px; }
+    .hero-panel-1 { width: 68%; }
+    .hero-portrait { width: 26%; }
+    .studio-grid, .comic-strip, .strands { grid-template-columns: 1fr; }
+    .studio-card-wide { display: flex; }
+    .figure-preview-row { min-height: 10.5rem; }
+    .figure-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .senior-study { padding: 1.25rem; border-radius: 16px; }
   }
-  @media print { .intro img { display: none; } .intro { display: block; } }
+  @media print {
+    .hero-collage, .grade-tabs, .studio-preview { display: none; }
+    .hero { display: block; }
+    .grade-panel[hidden] { display: block !important; }
+    .studio-card, .comic-card, .figure-card { box-shadow: none; }
+  }
 </style>
