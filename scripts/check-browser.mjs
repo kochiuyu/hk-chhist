@@ -1657,8 +1657,9 @@ try {
   const offline = await openPage(375, { javaScriptEnabled: false });
   await offline.goto(base + 'en/studies/s4/a5/');
   assert(await offline.locator('#drafts').isHidden());
-  assert(await offline.locator('noscript p').isVisible());
-  assert.match(await offline.locator('noscript p').innerText(), /Autosave requires JavaScript/);
+  const autosaveNote = offline.locator('noscript p').filter({ hasText: 'Autosave requires JavaScript' });
+  assert(await autosaveNote.isVisible());
+  assert.match(await autosaveNote.innerText(), /Autosave requires JavaScript/);
   await offline.goto(base + 'en/s1/qin-han/');
   assert.equal(await offline.locator('[data-map-view]:visible').count(), atlas['map-qin-han'].length);
   await offline.locator('.quiz-q summary').first().click();
