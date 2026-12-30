@@ -4,7 +4,7 @@ GitHub branch and prompt-logging conventions: [`docs/art-prompts/README.md`](../
 
 **Handoff for Antigravity**
 
-- Commit portraits to branch `art/s3-wave2-portraits` (branched from latest `origin/main`). Never push to `main` and never merge — unless the user explicitly enables direct pushes.
+- Commit portraits to branch `art/s3-wave2-portraits` (or the combined wave branch, branched from latest `origin/main`). Never push to `main` and never merge.
 - Save each file to `public/images/figures/<id>.jpg` using the exact filenames below.
 - Log every verbatim prompt in `docs/art-prompts/portraits/s3-wave2-prompts-log.md`.
 - Match the unified neutral documentary Hong Kong manhua (`港漫`) ink-wash style already used across all 28 S3 portraits on `main` ([`s3-portraits-spec.md`](./s3-portraits-spec.md)).
