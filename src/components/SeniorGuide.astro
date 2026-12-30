@@ -1,0 +1,87 @@
+---
+import { courseText } from '../lib/dse';
+import { guideFor } from '../lib/senior-guide';
+import { frameworks } from '../lib/studies';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale; code: string }
+const { locale, code } = Astro.props;
+const t = courseText(locale);
+const { rows, period } = guideFor(code);
+const guidePage = (page: number) => frameworks.guide + '#page=' + page;
+const skills = [
+  ['methodFind', 'sources', 'docs'],
+  ['methodCompare', 'workshop', 'workshop'],
+  ['methodVerify', 'source-test', 'shortSource'],
+  ['methodAssess', 'essay', 'essay'],
+] as const;
+---
+<details class="outline" data-print-expand>
+  <summary>{t('requirements')} · {code.toUpperCase()}</summary>
+  <div id="requirements">
+    <div class="instructions">
+      <p>{t('pointHelp')}</p>
+      <a href={guidePage(rows[0].page)}>{t('officialGuide')} (PDF) ↗</a>
+    </div>
+    <p class="note">{t('translationNote')}</p>
+    {period ? (
+      <details class="background" data-print-expand>
+        <summary>{t('periodOverview')} · {period.title[locale]}</summary>
+        <p class="note">{t('contextOnly')} <a href={guidePage(code.startsWith('a') ? 19 : 25)}>PDF ↗</a></p>
+        <p>{period.body[locale]}</p>
+      </details>
+    ) : (
+      <p class="note">{t('chooseUnit')} <a href={guidePage(30)}>PDF ↗</a></p>
+    )}
+    {/^c(7|8|9|10|11)$/.test(code) && <p>{t('scholarThemes')}</p>}
+    <ol>
+      {rows.map(row => (
+        <li>
+          <a class="point" href={'#' + row.id}>{row.point[locale]}</a>
+          <ul>{row.parts.map(part => <li><a href={'#' + part.id}>{part.title[locale]}</a></li>)}</ul>
+        </li>
+      ))}
+    </ol>
+    <details class="skills">
+      <summary>{t('inquirySkills')}</summary>
+      <ol>
+        {skills.map(([prompt, id, label]) => (
+          <li>{t(prompt)} <a href={'#' + id}>{t(label)} ↓</a></li>
+        ))}
+      </ol>
+      <a href={guidePage(43)}>{t('officialGuide')} (PDF) ↗</a>
+    </details>
+    <a class="try" href="#context">{t('contextTask')} ↓</a>
+  </div>
+</details>
+<style>
+  .outline {
+    margin: 1.2rem 0;
+    padding: 0 clamp(.8rem, 3vw, 1.4rem);
+    border: 1px solid var(--line);
+    border-radius: .85rem;
+    background: var(--sheet);
+    box-shadow: var(--shadow-xs);
+  }
+  summary { cursor: pointer; color: var(--teal-deep); font-weight: 700; padding: .85rem 0; }
+  .outline > summary { font: 700 1.12rem/1.6 var(--sans); }
+  .instructions { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .2rem .9rem; }
+  .instructions p, .note { margin: 0; }
+  .instructions a, .note { font-size: .92rem; }
+  .note { color: var(--muted); margin-top: .35rem; }
+  .background, .skills { margin-top: .8rem; border-block-start: 1px solid var(--line); }
+  .background p { max-width: 80ch; margin-block: 0 .7rem; }
+  ol { padding-inline-start: 1.5rem; margin: .5rem 0; }
+  li::marker { color: var(--brick); }
+  ol > li { margin: .55rem 0; }
+  .point { font-weight: 700; color: var(--teal-deep); }
+  ul { list-style: none; display: flex; flex-wrap: wrap; padding: .25rem 0; gap: .1rem 1.2rem; }
+  ul a { display: inline-block; padding: .3rem 0; font-size: .96rem; line-height: 1.55; text-underline-offset: .2em; }
+  .try { display: inline-block; padding: .4rem 0 1rem; font-weight: 650; }
+  @media print {
+    .outline { box-shadow: none; border: none; padding: 0; }
+    summary { padding: 0; }
+    .try, .skills, .instructions, ol, #requirements > p { display: none; }
+    .background { margin-top: 0; border: none; font-size: 10pt; }
+  }
+</style>

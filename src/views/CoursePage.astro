@@ -12,6 +12,8 @@ import MapDrawing from '../components/MapDrawing.astro';
 import CourseText from '../components/CourseText.astro';
 import paths from '../data/dse/paths.json';
 import Chapter from '../components/Chapter.astro';
+import SeniorGuide from '../components/SeniorGuide.astro';
+import { guideFor } from '../lib/senior-guide';
 import MockList from '../components/MockList.astro';
 import PaperList from '../components/PaperList.astro';
 import DataQuestion from '../components/DataQuestion.astro';
@@ -62,6 +64,7 @@ const assessment = elective ? t('paper2') : t('paper1');
       <p class="lede">{lesson ? lesson.essay[locale] : t('practiceNote')}</p>
       <nav class="jump no-print" aria-label={uiText('contents', locale)}>
         {lesson ? <>
+          <a href="#requirements">{t('requirements')}</a>
           <a href="#in-depth">{t('deep')}</a>
           {media.simulations.length > 0 && <a href={`#sim-${media.simulations[0].id}`}>{uiText('simSectionTitle', locale)} ({media.simulations.length})</a>}
           {media.diagrams.length > 0 && <a href={`#diagram-${media.diagrams[0].id}`}>{uiText('diagramLessonLink', locale)} ({media.diagrams.length})</a>}
@@ -93,6 +96,7 @@ const assessment = elective ? t('paper2') : t('paper1');
 
     {lesson ? <>
       <DraftControls {locale} />
+      <SeniorGuide {locale} {code} />
       <Chapter {chapter} {lesson} {locale} {media} />
       <div class="spread">
         <section id="notes">
@@ -105,6 +109,10 @@ const assessment = elective ? t('paper2') : t('paper1');
             <h3><span>04</span> {lesson.focus.title[locale]}</h3>
             <p><CourseText terms={chapter.terms} {locale} anchor="focus" text={lesson.focus.body[locale]} /></p>
           </div>
+          <nav class="review-links no-print" aria-label={t('pointReading')}>
+            <b>{t('pointReading')}</b>
+            {guideFor(code).rows.map(row => <a href={'#' + row.id}>{row.point[locale]} ↑</a>)}
+          </nav>
         </section>
         <section id="maps">
           <h2>{t('map')}</h2>
@@ -242,6 +250,11 @@ const assessment = elective ? t('paper2') : t('paper1');
   </article>
 </Base>
 <style>
+  /* The sticky navigation wraps in English and at tablet widths. */
+  .course :global(:is(.study-point, .curriculum-readings h3, #context, #source-test, #notes, #context-entry)) {
+    scroll-margin-top: calc(var(--study-offset, 10rem) + 1rem);
+  }
+  .course :global(#requirements) { scroll-margin-top: calc(var(--study-offset, 10rem) + 3.8rem); }
   .course { max-width: 64rem; margin: auto; overflow-wrap: anywhere; }
   header .lede { font: 500 1.22rem/1.62 var(--serif); color: var(--muted); margin-block: .65rem 1.35rem; }
   .jump, .neighbours, .themes { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; }
@@ -257,6 +270,8 @@ const assessment = elective ? t('paper2') : t('paper1');
   }
   .jump a { padding: 0.25rem 0.6rem; border-radius: var(--radius-pill); color: var(--muted); text-decoration: none; }
   .jump a:hover { background: var(--surface-subtle); color: var(--ink); }
+  .jump a[href="#requirements"] { color: var(--teal-deep); background: var(--teal-soft); font-weight: 700; }
+  .review-links { display: grid; gap: .5rem; margin: 1.25rem 0; font-size: .95rem; }
   .neighbours { justify-content: space-between; border-top: 1px solid var(--line); padding: 1.1rem 0; font-weight: 600; margin-top: 1.75rem; }
   .neighbours a { flex: 1 1 12rem; }
   .spread, .sources { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1rem,3vw,2.35rem); align-items: start; }
@@ -354,6 +369,7 @@ const assessment = elective ? t('paper2') : t('paper1');
 </style>
 
 <script>
+  import '../lib/study-reader';
   const switcher = document.querySelector<HTMLElement>('.map-switch');
   if (switcher) {
     const buttons = switcher.querySelectorAll<HTMLButtonElement>('[data-switch]');

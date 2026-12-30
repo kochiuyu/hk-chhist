@@ -1,5 +1,6 @@
 ---
 import { courseLink, courseText, unitLessons, unitName } from '../lib/dse';
+import { guideFor } from '../lib/senior-guide';
 import DraftControls from '../components/DraftControls.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
@@ -94,6 +95,17 @@ const first = study && byTopic.get(study.topic)!;
         <section id={u.id} class="unit">
           <p class="kicker">{t(stage)} · {String(index + 1).padStart(2, '0')}</p>
           <h2>{unitName(u.id,locale)}</h2>
+          <details class="unit-points no-print">
+            <summary>{d('requirements')}</summary>
+            {unitLessons(u.id).map(item => (
+              <div>
+                <a href={courseLink(item, locale) + '#requirements'}><b>{item.code.toUpperCase()} · {item.title[locale]}</b></a>
+                <ul>{guideFor(item.code).rows.map(row => (
+                  <li><a href={courseLink(item, locale) + '#' + row.id}>{row.point[locale]}</a></li>
+                ))}</ul>
+              </div>
+            ))}
+          </details>
           <ol class="course-list">
             {unitLessons(u.id).map((item) => (
               <li><a href={courseLink(item,locale)}>
@@ -276,6 +288,11 @@ const first = study && byTopic.get(study.topic)!;
   }
   .case-list small { display: block; color: var(--muted); margin-bottom: .25rem; }
   .unit { border: 1px solid var(--line); background: var(--sheet); }
+  .unit-points { padding: .6rem 1rem; background: var(--teal-soft); border-radius: .6rem; }
+  .unit-points summary { font-weight: 700; color: var(--teal-deep); cursor: pointer; }
+  .unit-points div { margin-block-start: 1rem; }
+  .unit-points ul { padding-inline-start: 1.3rem; margin: .35rem 0; }
+  .unit-points li { padding-block: .18rem; }
   .unit h2 { margin-top: .5rem; }
   .unit p { max-width: 74ch; }
   .focus { color: var(--teal); font-weight: 700; font-size: 1.15rem; }

@@ -751,8 +751,10 @@ async function checkWrittenPractice(page, root) {
   assert.equal(await page.locator('textarea').first().inputValue(), 'A student response');
   await page.locator('.next a').last().click();
   assert(await page.locator('.unit:target').isVisible());
-  await page.locator('.unit:target summary').click();
-  assert.equal(await page.locator('.unit:target details li').count(), 3);
+  await page.locator('.unit:target .unit-points summary').click();
+  assert(await page.locator('.unit:target .unit-points li a').first().isVisible());
+  await page.locator('.unit:target aside summary').click();
+  assert.equal(await page.locator('.unit:target aside details li').count(), 3);
   await checkWidth(page);
   await page.locator('#papers a[href$="/studies/paper/"]').click();
   await page.waitForURL(root + 'studies/paper/');
@@ -965,7 +967,25 @@ async function checkWrittenDrafts(page, root) {
 }
 
 async function checkSeniorPractice(page, root) {
-  await page.goto(root + 'studies/s4/a1/');
+  for (const [grade, code] of [['s6', 'c14'], ['s5', 'b12'], ['s4', 'a1']]) {
+    await page.goto(root + 'studies/' + grade + '/' + code + '/');
+    const guide = page.locator('.outline');
+    await page.locator('.jump a[href="#requirements"]').press('Enter');
+    await guide.locator('#requirements:target').waitFor();
+    assert.equal(await guide.locator('.background').count(), grade === 's6' ? 0 : 1);
+    assert.deepEqual(await guide.locator('ul a').allTextContents(), await page.locator('.study-point h4').allTextContents());
+    await guide.locator('ul a').last().click();
+    const point = page.locator('.study-point:target');
+    assert(await point.locator('p').isVisible());
+    await point.locator('.return').click();
+    await guide.locator('.try').click();
+    const question = page.locator('#context:target');
+    assert.equal(await question.locator('blockquote').textContent(), await page.locator('#source-test blockquote').textContent());
+    await question.locator('summary').press('Enter');
+    for (const field of await question.locator('select').all()) await field.selectOption('2');
+    assert.equal(await question.locator('output').textContent(), '4 / 4');
+    await checkWidth(page);
+  }
   await page.locator('.jump a[href="#turning-points"]').click();
   const path = page.locator('#turning-points:target');
   assert.equal(await path.locator(':scope > ol > li').count(), 3);
@@ -1089,6 +1109,7 @@ async function checkDraftTransfer() {
   const incoming = '梁啟超\n<em>變法</em> ☀';
   await source.goto(base + route);
   await source.locator('#step-1').fill(incoming);
+  await source.locator('#context-entry').fill('Historical context');
   await source.locator('#essay-entry').fill('Same essay');
   await source.goto(base + 'studies/paper/');
   const paper = source.locator('textarea').first();
@@ -1101,7 +1122,7 @@ async function checkDraftTransfer() {
   assert.match(download.suggestedFilename(), /\.json$/);
   const bytes = readFileSync(await download.path());
   const backup = JSON.parse(bytes);
-  assert.equal(backup.answers.length, 3);
+  assert.equal(backup.answers.length, 4);
   assert(!bytes.includes('private'));
   await source.close();
 
@@ -1133,9 +1154,9 @@ async function checkDraftTransfer() {
   await load();
   await preview.waitFor();
   for (const kind of ['new', 'different', 'same']) {
-    assert.equal(await preview.locator('[data-' + kind + ']').textContent(), '1');
+    assert.equal(await preview.locator('[data-' + kind + ']').textContent(), kind === 'new' ? '2' : '1');
   }
-  assert.equal(await apply.locator('span').textContent(), '1');
+  assert.equal(await apply.locator('span').textContent(), '2');
   const conflict = preview.locator('.choice').filter({ hasText: 'Local answer' });
   await conflict.locator('summary').click();
   assert.equal(await conflict.locator('[data-incoming]').textContent(), incoming);
@@ -1156,6 +1177,7 @@ async function checkDraftTransfer() {
   await apply.click();
   await target.goto(base + 'zh-cn/' + route);
   assert.equal(await target.locator('#step-1').inputValue(), incoming);
+  assert.equal(await target.locator('#context-entry').inputValue(), 'Historical context');
   assert.equal(await target.locator('#essay-entry').inputValue(), 'Same essay');
 
   // Simulate running out of storage after replacing one existing answer.

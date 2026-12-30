@@ -28,6 +28,7 @@ const choices = library ? [
       ...Object.fromEntries(l.maps.map((_, i) => ['map-question-' + i + '-entry', d('mapQ') + ' ' + (i+1)])),
       'compare-entry': d('compare'),
       'witness-entry': d('shortSource'),
+      'context-entry': d('contextTask'),
       ...(seminarFor(l.code).task ? { 'elective-entry': d('extension') } : {}),
       'visual-entry': d('imageTask'), 'analysis-entry': d('analyse'), 'essay-entry': d('essay'),
       'dbq-a-entry': d('dbqA'), 'dbq-b-entry': d('dbqB'), 'dbq-c-entry': d('dbqC'),

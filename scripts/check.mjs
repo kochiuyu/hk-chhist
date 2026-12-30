@@ -3508,6 +3508,62 @@ for (const [code, reading] of Object.entries(witnesses)) {
   seenExtracts.add(reading.original);
 }
 
+// EDB Curriculum and Assessment Guide, §2.2.1. These are PDF page numbers.
+// B2 and B3 share the two reform/revolution points. C12–14 have separate
+// rows for the seven subpoints. C4–6 give each geographic subpoint a heading.
+const seniorCoverage = {
+  a1: [20, 2], a2: [20, 3], a3: [21, 4], a4: [21, 2], a5: [22, 2], a6: [22, 2],
+  a7: [23, 2], a8: [23, 2], a9: [24, 2], a10: [24, 2], a11: [24, 1],
+  b1: [25, 2], b2: [25, 2], b3: [25, 2], b4: [26, 2], b5: [26, 1], b6: [26, 3],
+  b7: [27, 3], b8: [27, 1], b9: [28, 2], b10: [28, 2], b11: [28, 1], b12: [28, 1], b13: [29, 2],
+  c1: [31, 1], c2: [31, 2], c3: [31, 2], c4: [33, 2], c5: [33, 2], c6: [34, 2],
+  c7: [35, 1], c8: [35, 1], c9: [35, 1], c10: [35, 1], c11: [35, 1],
+  c12: [37, 4], c13: [37, 4], c14: [38, 5], c15: [39, 2], c16: [39, 2],
+  c17: [39, 2], c18: [40, 2], c19: [41, 2], c20: [42, 2], c21: [42, 1],
+};
+const geographyTopics = {
+  c4: ['自然環境與農耕文化', '戰亂對國都興廢與政治發展的影響', '長安的盛衰', '長安的文化面貌'],
+  c5: ['自然環境與水利開發', '江南開發與經濟重心南移', '背海建都的特點', '工商業與文化的發展'],
+  c6: ['自然環境與農業開拓', '海外貿易與工商發展', '一口通商與十三行貿易', '商品經濟與文化交流'],
+};
+const guides = dse('requirements');
+const backgrounds = dse('period-backgrounds');
+const usedReadings = new Set();
+const learningPoints = new Set();
+if (Object.keys(guides).length !== enrolled.size || backgrounds.length !== 8 ||
+    backgrounds.some(p => !p.codes.length || p.codes.some(c => !enrolled.has(c)) ||
+      !isLocalized(p.title) || !isLocalized(p.body))) fail('invalid senior curriculum or period overviews');
+for (const [code, unit] of enrolled) {
+  const [page, size] = seniorCoverage[code] ?? [];
+  const { rows, test } = guides[code] ?? {};
+  const overviewCount = backgrounds.filter(p => p.codes.includes(code)).length;
+  if (!page || rows?.length !== size || overviewCount !== (unit.startsWith('s6') ? 0 : 1)) {
+    fail('missing learning points or wrong period for ' + code);
+    continue;
+  }
+  for (const row of rows) {
+    if (row.page !== page || !isLocalized(row.point) || !row.parts.length) fail('invalid EDB reference for ' + code);
+    learningPoints.add(row.point['zh-HK']);
+    for (const part of row.parts) {
+      if (!isLocalized(part.title) || !isLocalized(part.body)) fail('incomplete senior reading for ' + code);
+      for (const lang of LOCALES) {
+        const key = lang + ':' + part.body[lang];
+        if (usedReadings.has(key)) fail('repeated senior reading for ' + code);
+        usedReadings.add(key);
+      }
+    }
+  }
+  const headings = rows.flatMap(r => r.parts.map(part => part.title['zh-HK']));
+  if (headings.length < 5 || geographyTopics[code]?.some(label => !headings.includes(label))) {
+    fail('incomplete detailed coverage for ' + code);
+  }
+  if (!isLocalized(test?.prompt) || test.model?.length !== 2 || !test.model.every(isLocalized) ||
+      LOCALES.some(lang => test.prompt[lang] === witnesses[code]?.question[lang])) {
+    fail('missing or repeated contextual source exercise for ' + code);
+  }
+}
+if (learningPoints.size !== 88) fail('missing distinct learning points in senior curriculum');
+
 const mockEssays = dse('mock-essays');
 const mockGroups = ['paper1', 's6-1', 's6-2', 's6-3', 's6-4', 's6-5', 's6-6'];
 if (mockEssays.length !== 24 || ['zh-HK','zh-CN','en'].some(locale =>

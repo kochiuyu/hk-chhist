@@ -1,5 +1,6 @@
 ---
 import LessonMedia from './LessonMedia.astro';
+import CurriculumReadings from './CurriculumReadings.astro';
 import type { LessonMedia as Media } from '../lib/lesson-media';
 import { lessons, type chapterFor, courseLink, courseText, type Lesson } from '../lib/dse';
 import { localeHref } from '../lib/i18n';
@@ -46,6 +47,7 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
       </>
     ))}
   </div>
+  <CurriculumReadings {locale} {terms} code={lesson.code} />
   <HistoricalPath {media} {locale} {terms} code={lesson.code} />
   <table class="argument">
     <thead>

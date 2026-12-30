@@ -1,0 +1,53 @@
+---
+import { courseText } from '../lib/dse';
+import { guideFor } from '../lib/senior-guide';
+import type { GlossaryTerm, Locale } from '../lib/types';
+import CourseText from './CourseText.astro';
+
+interface Props { code: string; locale: Locale; terms: GlossaryTerm[] }
+const { code, locale, terms } = Astro.props;
+const { rows } = guideFor(code);
+const t = courseText(locale);
+---
+<div class="curriculum-readings">
+  {rows.map(row => (
+    <section aria-labelledby={row.id}>
+      <h3 id={row.id}>{row.point[locale]}</h3>
+      {row.parts.map(part => (
+        <div class="study-point" id={part.id}>
+          <h4>{part.title[locale]}</h4>
+          <p><CourseText {terms} {locale} anchor={'term-' + part.id} text={part.body[locale]} /></p>
+          <a class="return no-print" href="#requirements">↑ {t('returnGuide')}</a>
+        </div>
+      ))}
+    </section>
+  ))}
+  <nav class="no-print" aria-label={t('pointReading')}>
+    <a href="#requirements">↑ {t('returnGuide')}</a>
+    <a href="#context">{t('contextTask')} ↓</a>
+    <a href="#notes">{t('quick')} ↓</a>
+  </nav>
+</div>
+<style>
+  .curriculum-readings { max-width: 80ch; margin: 1.5rem auto; }
+  section { border-top: 1px solid var(--line); margin-top: 1.4rem; }
+  h3 { font-size: 1.3rem; line-height: 1.5; margin: 1.3rem 0 .85rem; }
+  h4 { color: var(--teal-deep); font: 680 1.1rem/1.55 var(--sans); margin: 0; }
+  .study-point { margin: 1.2rem 0; }
+  p { margin: .45rem 0 0; line-height: 1.9; max-width: none; }
+  nav { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; font-size: .95rem; }
+  @media screen {
+    .return { display: none; padding-top: .35rem; font-size: .92rem; }
+    .study-point:target .return, h3:target + .study-point .return { display: inline-block; }
+    .study-point:target h4, h3:target {
+      background: var(--teal-soft); border-left: .2rem solid var(--teal); padding: .4rem .7rem;
+    }
+  }
+  @media print {
+    .curriculum-readings { max-width: none; margin: 0; }
+    section, .study-point { margin: 2mm 0; }
+    .study-point { break-inside: avoid; }
+    h3, h4 { font-size: 11pt; margin: 1mm 0; break-after: avoid; }
+    p { margin: 0; font-size: 10pt; line-height: 1.45; }
+  }
+</style>
