@@ -51,6 +51,9 @@ The five existing S1 comics keep their current panel filenames rather than the `
 | S1 Wave 5 comic specs | 15 S1 Major Events comic specs below | 15 S1 strips (75 panels) covering remaining S1 Major Events | `art/s1-wave5-comics` | `docs/art-prompts/comics/s1-wave5-prompts-log.md` | Spec ready |
 | S2 Wave 3 comic specs | 6 S2 Major Events comic specs below | 6 S2 strips (30 panels) covering remaining S2 Major Events | `art/s2-wave3-comics` | `docs/art-prompts/comics/s2-wave3-prompts-log.md` | Spec ready |
 | S3 Wave 2 comic specs | 5 S3 Major Events comic specs below | 5 S3 strips (25 panels) covering remaining S3 Major Events | `art/s3-wave2-comics` | `docs/art-prompts/comics/s3-wave2-prompts-log.md` | Spec ready |
+| Portrait spec | [`portraits/s1-qin-han-gaps-portraits-spec.md`](./portraits/s1-qin-han-gaps-portraits-spec.md) | 9 S1 Qin–Han gap portraits for remaining `/events/` comic rows | `art/s1-qin-han-gaps-portraits` | `public/images/figures/<id>.jpg` | Spec ready |
+| S1 Qin–Han gap comic specs | 10 Qin–Han comic specs below | 10 S1 strips (50 panels) covering remaining Qin–Han `/events/` rows | `art/s1-qin-han-gaps-comics` | `docs/art-prompts/comics/s1-qin-han-gaps-prompts-log.md` | Spec ready |
+| Handoff | [`s1-qin-han-gaps-handoff.md`](./s1-qin-han-gaps-handoff.md) | Portrait count, 10 spec paths, `relatedComics` notes, Antigravity checklist | `art/s1-qin-han-gaps-portraits` then `art/s1-qin-han-gaps-comics` | portraits then comics | Spec ready |
 
 ### Existing S1 comic regeneration specs (5 — merged on `main`)
 
@@ -264,6 +267,25 @@ Prerequisite: 3 new S3 portraits from [`portraits/s3-wave2-portraits-spec.md`](.
 
 S3 Wave 2 branch: `art/s3-wave2-comics`. Planned prompt log: `docs/art-prompts/comics/s3-wave2-prompts-log.md`. These 5 strips contain 25 panels. Together, all 115 comic specs cover 237/237 Important Events across S1–S3.
 
+### S1 Qin–Han gap comic specs (10 — ready after 9 gap portraits)
+
+Prerequisite: 9 new S1 portraits from [`portraits/s1-qin-han-gaps-portraits-spec.md`](./portraits/s1-qin-han-gaps-portraits-spec.md) (`art/s1-qin-han-gaps-portraits`). Master handoff: [`s1-qin-han-gaps-handoff.md`](./s1-qin-han-gaps-handoff.md). `qin-measures-214bc` already maps to the existing `lingqu-lingnan` strip. After `fenshu-kengru` is wired, add `"qin-measures-212bc": "fenshu-kengru"` to `relatedComics`. Output path: `public/images/comics/<slug>/panel-01.jpg` … `panel-05.jpg`.
+
+| # | Slug | Spec | Covers | Figures |
+| --- | --- | --- | --- | --- |
+| 1 | `fenshu-kengru` | [`comics/fenshu-kengru.md`](./comics/fenshu-kengru.md) | 焚書坑儒 (`qin-measures-213bc`, also `qin-measures-212bc`) | `qin-shi-huang`, `li-si` |
+| 2 | `shaqiu-plot-huhai` | [`comics/shaqiu-plot-huhai.md`](./comics/shaqiu-plot-huhai.md) | 沙丘之變與胡亥繼位 (`qin-fall-210bc`) | `qin-shi-huang`, `zhao-gao`, `li-si`, `qin-er-shi` |
+| 3 | `julu-battle-xiangyu` | [`comics/julu-battle-xiangyu.md`](./comics/julu-battle-xiangyu.md) | 巨鹿之戰：破釜沉舟 (`qin-fall-207bc`) | `xiang-yu` |
+| 4 | `qin-fall-xianyang` | [`comics/qin-fall-xianyang.md`](./comics/qin-fall-xianyang.md) | 劉邦入咸陽與秦朝滅亡 (`qin-fall-207`) | `liu-bang`, `ziying` |
+| 5 | `han-chaju-xiaolian` | [`comics/han-chaju-xiaolian.md`](./comics/han-chaju-xiaolian.md) | 漢武帝推行察舉孝廉 (`han-founding-wu-134bc`) | `emperor-wu` |
+| 6 | `han-tui-en-ling` | [`comics/han-tui-en-ling.md`](./comics/han-tui-en-ling.md) | 主父偃獻策與推恩令 (`han-founding-wu-127bc`) | `emperor-wu`, `zhufu-yan` |
+| 7 | `han-nanyue-panyu` | [`comics/han-nanyue-panyu.md`](./comics/han-nanyue-panyu.md) | 漢平南越與番禺歸漢 (`nanyue-annexed`) | `emperor-wu` |
+| 8 | `western-regions-protectorate` | [`comics/western-regions-protectorate.md`](./comics/western-regions-protectorate.md) | 鄭吉與西域都護府設立 (`western-regions-60bc`) | `emperor-xuan-han`, `zheng-ji` |
+| 9 | `han-huandi-liangji` | [`comics/han-huandi-liangji.md`](./comics/han-huandi-liangji.md) | 漢桓帝聯宦官誅梁冀 (`consort-eunuch-159`) | `emperor-huan-han`, `liang-ji` |
+| 10 | `eastern-han-danggu` | [`comics/eastern-han-danggu.md`](./comics/eastern-han-danggu.md) | 東漢黨錮之禍 (`consort-eunuch-166`) | `li-ying`, `emperor-huan-han` |
+
+S1 Qin–Han gaps branch: `art/s1-qin-han-gaps-comics`. Planned prompt log: `docs/art-prompts/comics/s1-qin-han-gaps-prompts-log.md`. These 10 strips contain 50 panels.
+
 ## Antigravity quick start — S1 Waves 1–4, S2 Waves 1–2, and S3 comics
 
 Copy one of the blocks below. Follow [`docs/antigravity-comic-workflow.md`](../antigravity-comic-workflow.md) for branch, JSON wiring, verification, and pull-request rules. Never push to `main`. Never merge.
@@ -397,6 +419,7 @@ If the slug is in the Wave 3 table, wait until those portrait files exist.
 If the slug is in the Wave 4 table, wait until those portrait files exist.
 For S2 Waves 1–2 and S3 Wave 1 slugs, all canonical portraits are already on main.
 For S1 Wave 5, S2 Wave 3, and S3 Wave 2 slugs, wait until their wave portraits exist.
+For S1 Qin–Han gap slugs, wait until the 9 portraits in `s1-qin-han-gaps-portraits-spec.md` exist.
 Log prompts in the matching wave log, and name the slug in each log entry.
 ```
 
@@ -424,6 +447,8 @@ Replace `hongmen-banquet` with any slug from the tables above. The spec filename
 18. After S2 Wave 3 portraits exist, generate the 6 S2 Wave 3 comics on `art/s2-wave3-comics` (completing 70/70 S2 Major Events).
 19. Generate the 3 S3 Wave 2 portraits on `art/s3-wave2-portraits`, using [`portraits/s3-wave2-portraits-spec.md`](./portraits/s3-wave2-portraits-spec.md). Log prompts in `docs/art-prompts/portraits/s3-wave2-prompts-log.md`.
 20. After S3 Wave 2 portraits exist, generate the 5 S3 Wave 2 comics on `art/s3-wave2-comics` (completing 74/74 S3 Major Events).
+21. Generate the 9 S1 Qin–Han gap portraits on `art/s1-qin-han-gaps-portraits`, using [`portraits/s1-qin-han-gaps-portraits-spec.md`](./portraits/s1-qin-han-gaps-portraits-spec.md). Log prompts in `docs/art-prompts/portraits/s1-qin-han-gaps-portraits-prompts-log.md`.
+22. After those portraits exist, generate the 10 S1 Qin–Han gap comics on `art/s1-qin-han-gaps-comics`, following [`s1-qin-han-gaps-handoff.md`](./s1-qin-han-gaps-handoff.md). After wiring `fenshu-kengru`, add `"qin-measures-212bc": "fenshu-kengru"` to `relatedComics`.
 
 Never push either refresh, the Wave 2, Wave 3 or Wave 4 portraits, the new comics, or the S2/S3 portraits directly to `main`.
 
@@ -439,7 +464,7 @@ Every generated image committed by Antigravity must have a matching entry in its
 
 ## Branch naming
 
-Use feature branches such as `art/s1-portraits` (or `art/s1-portraits-batch1`) and `art/comic-<comic-id>`. For this S1 refresh, use `art/s1-refresh-14-portraits` and `art/s1-refresh-5-comics`. For Wave 2–5 S1 portraits, use `art/s1-wave2-portraits`, `art/s1-wave3-portraits`, `art/s1-wave4-portraits`, and `art/s1-wave5-portraits`. For new S1 comics, use `art/s1-wave1-comics`, `art/s1-wave2-comics`, `art/s1-wave3-comics`, `art/s1-wave4-comics`, or `art/s1-wave5-comics`, or `art/comic-<slug>` for a single strip. For S2 and S3 portraits, use `art/s2-portraits`, `art/s2-wave3-portraits`, `art/s3-portraits`, and `art/s3-wave2-portraits`. For S2 and S3 comics, use `art/s2-wave1-comics`, `art/s2-wave2-comics`, `art/s2-wave3-comics`, `art/s3-comics`, and `art/s3-wave2-comics`. Never push directly to `main`.
+Use feature branches such as `art/s1-portraits` (or `art/s1-portraits-batch1`) and `art/comic-<comic-id>`. For this S1 refresh, use `art/s1-refresh-14-portraits` and `art/s1-refresh-5-comics`. For Wave 2–5 S1 portraits, use `art/s1-wave2-portraits`, `art/s1-wave3-portraits`, `art/s1-wave4-portraits`, and `art/s1-wave5-portraits`. For new S1 comics, use `art/s1-wave1-comics`, `art/s1-wave2-comics`, `art/s1-wave3-comics`, `art/s1-wave4-comics`, `art/s1-wave5-comics`, or `art/s1-qin-han-gaps-comics`, or `art/comic-<slug>` for a single strip. For the Qin–Han gap portraits, use `art/s1-qin-han-gaps-portraits`. For S2 and S3 portraits, use `art/s2-portraits`, `art/s2-wave3-portraits`, `art/s3-portraits`, and `art/s3-wave2-portraits`. For S2 and S3 comics, use `art/s2-wave1-comics`, `art/s2-wave2-comics`, `art/s2-wave3-comics`, `art/s3-comics`, and `art/s3-wave2-comics`. Never push directly to `main`.
 
 ## Visual consistency and distinction
 
