@@ -1073,6 +1073,62 @@ async function checkComics(page, root) {
   assert.equal(await strip.getAttribute('data-overlays'), before === 'on' ? 'off' : 'on');
   await strip.locator('[data-comic-toggle]').click();
   assert.equal(await strip.getAttribute('data-overlays'), before);
+
+  // Reader modes: Focus panel stepping, cross-comic transition, Theater, and Stream loading
+  const reader = page.locator('[data-comic-reader]');
+  assert.equal(await reader.getAttribute('data-mode'), 'focus');
+  const activeEntry = reader.locator('[data-comic-entry][data-active-entry="true"]');
+  assert.equal(await activeEntry.getAttribute('data-entry-id'), firstId);
+  assert.equal(await activeEntry.locator('.comic-panels > li[data-active-panel="true"]').count(), 1);
+  assert.equal(await activeEntry.locator('[data-panel-dot]').count(), 0);
+  assert.equal(await reader.locator('[data-panel-dot]').count(), firstComic.panels.length);
+
+  // Click right side of active stage -> Panel 2, ArrowLeft -> Panel 1
+  const activeStage = activeEntry.locator('.comic-panels > li[data-active-panel="true"] .stage');
+  await activeStage.scrollIntoViewIfNeeded();
+  const stageBox = await activeStage.boundingBox();
+  assert(stageBox, 'Active comic stage must have a bounding box');
+  await page.mouse.click(stageBox.x + stageBox.width * 0.78, stageBox.y + stageBox.height * 0.5);
+  assert.equal(await reader.locator('[data-panel-dot="1"]').getAttribute('aria-current'), 'step');
+  await page.keyboard.press('ArrowLeft');
+  assert.equal(await reader.locator('[data-panel-dot="0"]').getAttribute('aria-current'), 'step');
+
+  // Jump to last panel via dot -> Next seamlessly loads comic #2 -> Prev returns to comic #1 last panel
+  const lastDot = firstComic.panels.length - 1;
+  await reader.locator(`[data-panel-dot="${lastDot}"]`).click();
+  assert.equal(await reader.locator(`[data-panel-dot="${lastDot}"]`).getAttribute('aria-current'), 'step');
+  const secondComic = comics[comics.findIndex((comic) => comic.id === firstId) + 1];
+  assert(secondComic, 'Expected a second comic after the first comic');
+  await reader.locator('[data-focus-next]').click();
+  await page.waitForURL(new RegExp(`/comics/${secondComic.id}/$`));
+  assert.equal(await reader.locator('[data-comic-entry][data-active-entry="true"]').getAttribute('data-entry-id'), secondComic.id);
+  assert.equal(await reader.locator('[data-panel-dot="0"]').getAttribute('aria-current'), 'step');
+  await reader.locator('[data-focus-prev]').click();
+  await page.waitForURL(new RegExp(`/comics/${firstId}/$`));
+  assert.equal(await reader.locator('[data-comic-entry][data-active-entry="true"]').getAttribute('data-entry-id'), firstId);
+  assert.equal(await reader.locator(`[data-panel-dot="${lastDot}"]`).getAttribute('aria-current'), 'step');
+
+  // Theater fullscreen toggle + Escape exit
+  await reader.locator('[data-theater-btn]').click();
+  assert.equal(await reader.getAttribute('data-fullscreen'), 'true');
+  await page.keyboard.press('Escape');
+  assert.equal(await reader.getAttribute('data-fullscreen'), 'false');
+
+  // Switch to Stream mode and verify continuous append + zero overflow
+  await reader.locator('[data-mode-btn="stream"]').click();
+  assert.equal(await reader.getAttribute('data-mode'), 'stream');
+  await checkWidth(page);
+  const initialCount = await reader.locator('[data-comic-entry]').count();
+  if (initialCount < 2) {
+    await reader.locator('[data-stream-load-btn]').click();
+    await page.waitForFunction(() => document.querySelectorAll('[data-comic-entry]').length >= 2);
+  }
+  assert((await reader.locator('[data-comic-entry]').count()) >= 2);
+  await checkWidth(page);
+
+  // Restore focus mode for clean test state
+  await reader.locator('[data-mode-btn="focus"]').click();
+  assert.equal(await reader.getAttribute('data-mode'), 'focus');
 }
 
 try {
