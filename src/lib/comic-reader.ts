@@ -531,8 +531,7 @@ export function initComicReader() {
     if (next === 'focus') {
       renderFocusState();
       if (options.scrollToActive) {
-        const entry = getEntryElement(activeComicIndex);
-        entry?.scrollIntoView({ behavior: reducedMotion.matches ? 'auto' : 'smooth', block: 'start' });
+        root!.scrollIntoView({ behavior: reducedMotion.matches ? 'auto' : 'smooth', block: 'start' });
       }
     } else {
       updateStreamSentinel();
