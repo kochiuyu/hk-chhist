@@ -4,9 +4,9 @@ This folder is the GitHub record for historical figure portraits and comic-panel
 
 ## Division of labor
 
-**Antigravity** follows the end-to-end procedure in [`docs/antigravity-comic-workflow.md`](../antigravity-comic-workflow.md): pull latest `main`, work on `art/<wave-slug>`, generate portraits and text-free comic panels, log verbatim prompts, wire `figures.json` / `comics.json`, run the verification commands, push the feature branch, and open a pull request against `main` with `gh pr create --base main`. It never pushes directly to `main` and never merges.
+**Antigravity** follows the end-to-end procedure in [`docs/antigravity-comic-workflow.md`](../antigravity-comic-workflow.md): branch from latest `origin/main` using either one combined wave branch (`art/<wave-slug>`) when portraits and comics are produced together or separate branches (`art/<wave>-portraits`, then `art/<wave>-comics`) when run separately, generate portraits and text-free comic panels, log verbatim prompts, wire `figures.json` / `comics.json`, run the verification commands (including `npm run check:bubbles` and `npm run check:nameplates`), push the feature branch, and open a pull request against `main` with `gh pr create --base main`. It never pushes directly to `main` and never merges.
 
-**HK-ChHist-Web** authors specs, reviews artwork and wiring, and inspects the pull request. GitHub Actions runs `npm run check:nameplates` on every pull request.
+**HK-ChHist-Web** authors specs, reviews artwork and wiring, and inspects the pull request. GitHub Actions runs `npm run check:nameplates`, `npm run check:bubbles`, `npm run check:simulations`, and `npm run check:diagrams` on every pull request.
 
 ## Canonical file paths
 
@@ -14,10 +14,10 @@ This folder is the GitHub record for historical figure portraits and comic-panel
 | --- | --- | --- |
 | Portraits | `public/images/figures/<id>.jpg` | `480×600` px, 4:5 vertical JPG, quality ~90, zero text, watermarks, or borders |
 | Raw comic panels | `public/images/comics/<comic-id>/panel-01.jpg` … `panel-0N.jpg` | `1152×864` px, 4:3 RGB JPG, quality ~90; completely text-free: zero speech bubbles, narration boxes, captions, watermarks, or borders |
-| Portrait specs | `docs/art-prompts/portraits/<level>-portraits-spec.md` | Visual and costume cues for that grade |
-| Portrait prompt logs | `docs/art-prompts/portraits/<level>-prompts-log.md` | Exact prompts for that grade’s portraits |
+| Portrait specs | `docs/art-prompts/portraits/<wave>-portraits-spec.md` | Visual and costume cues for that grade or wave |
+| Portrait prompt logs | `docs/art-prompts/portraits/<wave>-prompts-log.md` | Exact verbatim prompts for that wave’s portraits |
 | Comic specs | `docs/art-prompts/comics/<comic-id>.md` | Panel-by-panel visual brief |
-| Comic prompt logs | `docs/art-prompts/comics/<comic-id>-prompts-log.md` | Exact prompts for that strip |
+| Comic prompt logs | `docs/art-prompts/comics/<wave>-prompts-log.md` (or `<comic-id>-prompts-log.md` for a single strip) | Exact verbatim prompts for that wave or strip |
 
 `<level>` is a grade slug such as `s1`. `<id>` matches the figure id in `figures.json`. `<comic-id>` matches the comic id in `comics.json`.
 
@@ -42,7 +42,7 @@ The five existing S1 comics keep their current panel filenames rather than the `
 | Portrait spec | [`portraits/s3-portraits-spec.md`](./portraits/s3-portraits-spec.md) | 28 S3 portraits across Republican China, PRC, and Hong Kong handover | `art/s3-portraits` | `public/images/figures/<id>.jpg` | Merged |
 | Portrait prompt log | [`portraits/s3-prompts-log.md`](./portraits/s3-prompts-log.md) | Prompts for the 28 S3 portraits | `art/s3-portraits` | `docs/art-prompts/portraits/s3-prompts-log.md` | Merged |
 | Comic prompt logs | `comics/<comic-id>-prompts-log.md`, `comics/s1-wave1-prompts-log.md` … `s1-wave4-prompts-log.md` | Prompts for all 58 S1 comic strips (290 panels) | `art/s1-refresh-5-comics`, `art/s1-wave1-comics` … `art/s1-wave4-comics` | `docs/art-prompts/comics/` | Merged |
-| S2 Wave 1 comic specs | 11 Song, Yuan & Ming comic specs below | 11 S2 strips (55 panels) covering Song–Yuan–Ming figures and topics | `art/s2-wave1-comics` | [`comics/s2-wave1-prompts-log.md`](./comics/s2-wave1-prompts-log.md) | In progress (6/11 merged) |
+| S2 Wave 1 comic specs | 11 Song, Yuan & Ming comic specs below | 11 S2 strips (55 panels) covering Song–Yuan–Ming figures and topics | `art/s2-wave1-comics` | [`comics/s2-wave1-prompts-log.md`](./comics/s2-wave1-prompts-log.md) | Merged |
 | S2 Wave 2 comic specs | 7 Qing comic specs below | 7 S2 strips (35 panels) covering Early/High/Late Qing figures and topics | `art/s2-wave2-comics` | `docs/art-prompts/comics/s2-wave2-prompts-log.md` | Spec ready |
 | S3 comic specs | 13 Republican China, PRC & Handover comic specs below | 13 S3 strips (65 panels) covering all 28 S3 figures and 6 S3 topics | `art/s3-comics` | `docs/art-prompts/comics/s3-prompts-log.md` | Spec ready |
 | Portrait spec | [`portraits/s1-wave5-portraits-spec.md`](./portraits/s1-wave5-portraits-spec.md) | 21 Wave 5 S1 portraits covering Major Events figures | `art/s1-wave5-portraits` | `public/images/figures/<id>.jpg` | Spec ready |
@@ -450,7 +450,7 @@ Replace `hongmen-banquet` with any slug from the tables above. The spec filename
 21. Generate the 9 S1 Qin–Han gap portraits on `art/s1-qin-han-gaps-portraits`, using [`portraits/s1-qin-han-gaps-portraits-spec.md`](./portraits/s1-qin-han-gaps-portraits-spec.md). Log prompts in `docs/art-prompts/portraits/s1-qin-han-gaps-portraits-prompts-log.md`.
 22. After those portraits exist, generate the 10 S1 Qin–Han gap comics on `art/s1-qin-han-gaps-comics`, following [`s1-qin-han-gaps-handoff.md`](./s1-qin-han-gaps-handoff.md). After wiring `fenshu-kengru`, add `"qin-measures-212bc": "fenshu-kengru"` to `relatedComics`.
 
-Never push either refresh, the Wave 2, Wave 3 or Wave 4 portraits, the new comics, or the S2/S3 portraits directly to `main`.
+Never push any portrait or comic wave directly to `main`, and never merge PRs yourself.
 
 ## Prompt log format
 
@@ -464,7 +464,9 @@ Every generated image committed by Antigravity must have a matching entry in its
 
 ## Branch naming
 
-Use feature branches such as `art/s1-portraits` (or `art/s1-portraits-batch1`) and `art/comic-<comic-id>`. For this S1 refresh, use `art/s1-refresh-14-portraits` and `art/s1-refresh-5-comics`. For Wave 2–5 S1 portraits, use `art/s1-wave2-portraits`, `art/s1-wave3-portraits`, `art/s1-wave4-portraits`, and `art/s1-wave5-portraits`. For new S1 comics, use `art/s1-wave1-comics`, `art/s1-wave2-comics`, `art/s1-wave3-comics`, `art/s1-wave4-comics`, `art/s1-wave5-comics`, or `art/s1-qin-han-gaps-comics`, or `art/comic-<slug>` for a single strip. For the Qin–Han gap portraits, use `art/s1-qin-han-gaps-portraits`. For S2 and S3 portraits, use `art/s2-portraits`, `art/s2-wave3-portraits`, `art/s3-portraits`, and `art/s3-wave2-portraits`. For S2 and S3 comics, use `art/s2-wave1-comics`, `art/s2-wave2-comics`, `art/s2-wave3-comics`, `art/s3-comics`, and `art/s3-wave2-comics`. Never push directly to `main`.
+Waves that include both missing portraits and comics may use either a single combined feature branch `art/<wave-slug>` (example: `art/s1-qin-han-gaps`, generating and wiring the portraits before drawing comics that reference them) or separate branches (`art/<wave>-portraits` then `art/<wave>-comics`).
+
+Examples: `art/s1-portraits` (or `art/s1-portraits-batch1`), `art/comic-<comic-id>`, `art/s1-refresh-14-portraits`, `art/s1-refresh-5-comics`, `art/s1-wave2-portraits` … `art/s1-wave5-portraits`, `art/s1-wave1-comics` … `art/s1-wave5-comics`, `art/s1-qin-han-gaps` (or `art/s1-qin-han-gaps-portraits` and `art/s1-qin-han-gaps-comics`), `art/s2-portraits`, `art/s2-wave3-portraits`, `art/s3-portraits`, `art/s3-wave2-portraits`, `art/s2-wave1-comics` … `art/s2-wave3-comics`, `art/s3-comics`, and `art/s3-wave2-comics`. Always branch from latest `origin/main`. Never push directly to `main`, and never merge PRs yourself.
 
 ## Visual consistency and distinction
 

@@ -6,19 +6,19 @@ Read this file first, then the wave specs under [`docs/art-prompts/`](./art-prom
 
 ## 1. Branch and pull request
 
-Never push to `main`. Never merge.
+Never push to `main`. Never merge. GitHub Actions runs Playwright checks (`nameplates`, `bubbles`, `simulations`, and `diagrams`) on `pull_request` only.
 
-1. Pull the latest `main`.
-2. Create a feature branch named `art/<wave-slug>` (examples: `art/s1-wave4-portraits`, `art/s1-wave4-comics`).
+1. Fetch the latest `origin/main`.
+2. Create a feature branch from `origin/main`:
+   - Combined wave (portraits and comics produced together): `art/<wave-slug>` (example: `art/s1-qin-han-gaps`). Still generate and verify required portraits before drawing comics that reference them.
+   - Separate runs: `art/<wave>-portraits` first, then `art/<wave>-comics` (examples: `art/s1-wave4-portraits`, `art/s1-wave4-comics`).
 3. Commit the wave’s images, prompt log, and JSON wiring on that branch.
 4. Push the feature branch.
 5. Open a pull request against `main`:
 
 ```bash
 git fetch origin main
-git checkout main
-git pull origin main
-git checkout -b art/<wave-slug>
+git checkout -b art/<wave-slug> origin/main
 # … generate, wire, verify …
 git push -u origin art/<wave-slug>
 gh pr create --base main --title "<wave title>" --body "<summary of portraits, strips, and checks>"
@@ -92,6 +92,8 @@ When a portrait is added, set `portrait` on the matching figure:
 }
 ```
 
+Wave figures may already exist in `src/data/<grade>/figures.json` with `"portrait": null`. When so, populate only the `portrait` object in place without duplicating entries or reformatting unrelated records.
+
 Keep `id`, `periodId`, `topicIds`, names, readings, dates, role, significance, question, answer, and `noteAnchor` aligned with the existing figure schema. New figures need the full profile in all three languages.
 
 ### Comics
@@ -103,20 +105,29 @@ Each strip stores `id`, `grade`, `periodId`, `topicId`, `section`, optional `tim
 - trilingual `alt`, `narration`, `caption.title`, `caption.text`
 - `nameplates` with optional `figureId`, trilingual `name` and `role`
 - optional `bubbles` with `speaker` and trilingual `text`
+- `faceZones`: array of `{ x, y, w, h, label? }` percentage boxes on the uncropped `4:3` artwork around foreground faces. Required on every panel with `bubbles` (enforced by `npm run check` and checked by `npm run check:bubbles`); recommended on named non-bubble panels; omit placeholder `faceZones` on unnamed 0-bubble panels. Spec files may ship placeholder `faceZones`—always replace them with coordinates measured from the finished generated art.
 - `layout.chinese` and `layout.english` with narration, nameplate, and bubble positions as percentages of the image
 
 A nameplate `figureId` must match a figure whose `zh-HK` name equals the nameplate `zh-HK` name. Comic figures need portraits.
 
+In `src/data/important-events.json`, only add `relatedComics` mappings for new strip IDs once those strips exist in `src/data/<grade>/comics.json` (`npm run check` rejects unknown comic IDs).
+
 ### Language and facts
 
 - Write natural Hong Kong Traditional Chinese (`zh-HK`), Simplified Chinese (`zh-CN`), and English (`en`) for every localized field.
-- Use verified EDB curriculum facts only. Never invent dates, quotations, or dialogue. If a strip has no attested speech, leave `bubbles` out, as neighbouring wired strips do.
+- Use verified EDB curriculum facts only. Never invent historical dates, events, or fake primary-source quotations.
+- Speech bubbles are an optional student-toggleable layer (`data-layer-bubbles`) carrying concise dramatised dialogue inferred from historical context (the site displays `comicDialogueNote` explaining that speech is inferred/dramatised, and specs note this in `lead`). Preserve curated overlay copy from comic specs verbatim; omit `bubbles` (and `layout.*.bubbles`) when a strip has no speech bubbles.
 - Keep source punctuation in `comics.json`. The overlay renders vertical Chinese speech from that source text.
 
 ### Vertical Chinese speech
 
 - Use the standard six-dot ellipsis `……` (two U+2026 characters). The overlay draws it as six vertical dots.
 - Never start a vertical column with punctuation (`，`, `、`, `。`). Place the break so each column begins with a character.
+
+### Speech bubbles and face clearance
+
+- Every panel with `bubbles` must declare artwork-measured `faceZones` so bubble bodies and tails stay inside the stage and clear of narration, nameplates, sibling bubbles, and foreground faces on desktop (`1280×900`), mobile (`390×844`), and focus mode.
+- Keep English speech bubbles wide enough (`.bubble-en` uses `border-radius: 999px` horizontal pills) that text stays clear of the rounded pill ends; verify visually and with `npm run check:bubbles`.
 
 ### Nameplates
 
@@ -134,12 +145,13 @@ npm ci
 npm run check
 npm run build
 npm run check:dist
+npm run check:bubbles
 npm run check:nameplates
 ```
 
-`npm run check` validates curriculum data, locale completeness, comic schema, and artwork paths. `npm run check:dist` checks the built locale routes. `npm run check:nameplates` uses Playwright/Chromium to confirm every comic nameplate stays inside its gold border and clear of sibling plates, on desktop (`1280×900`) and mobile (`390×844`), for `zh-HK`, `zh-CN`, and `en`.
+`npm run check` validates curriculum data, locale completeness, comic schema (including `faceZones` on bubble panels), and artwork paths. `npm run check:dist` checks the built locale routes. `npm run check:bubbles` uses Playwright/Chromium (and supports `--filter <comic-id>` for fast per-strip iteration) to confirm speech bubbles and tails stay inside the stage and clear of narration, nameplates, sibling bubbles, and declared `faceZones` across `zh-HK`, `zh-CN`, and `en` on desktop (`1280×900`), mobile (`390×844`), and focus mode. `npm run check:nameplates` uses Playwright/Chromium to confirm every comic nameplate stays inside its gold border and clear of sibling plates, on desktop (`1280×900`) and mobile (`390×844`), for `zh-HK`, `zh-CN`, and `en`; run it standalone after `npm run build` (~5–6 min across all 6 locale/device pairs).
 
-If Chromium is missing locally, install it and set `CHROMIUM_PATH` when the binary is outside `/usr/bin/chromium` or `/usr/bin/google-chrome`. Skip `check:nameplates` only when Playwright cannot run; GitHub Actions still runs `npm run check:nameplates`, `npm run check:simulations`, and `npm run check:diagrams` on every pull request, including Antigravity pull requests.
+If Chromium is missing locally, install it and set `CHROMIUM_PATH` when the binary is outside `/usr/bin/chromium` or `/usr/bin/google-chrome`. Skip the local Chromium checks only when Playwright cannot run; GitHub Actions still runs `npm run check:nameplates`, `npm run check:bubbles`, `npm run check:simulations`, and `npm run check:diagrams` on every pull request, including Antigravity pull requests.
 
 Fix every failure on the feature branch before `gh pr create --base main`.
 

@@ -53,17 +53,17 @@ Each spec contains metadata, portrait paths, five Nano Banana prompts, and overl
 ## Step-by-step checklist
 
 1. Read [`docs/antigravity-comic-workflow.md`](../antigravity-comic-workflow.md).
-2. Pull latest `main`. Create `art/s1-qin-han-gaps-portraits`.
+2. Fetch latest `origin/main`. Either create one combined wave branch `art/s1-qin-han-gaps` (completing and wiring the portraits before drawing the comics), or split into `art/s1-qin-han-gaps-portraits` followed by `art/s1-qin-han-gaps-comics`.
 3. Generate the 9 portraits from the portrait spec. Save `public/images/figures/<id>.jpg` as `480×600` RGB baseline JPEG. Log verbatim prompts in `docs/art-prompts/portraits/s1-qin-han-gaps-portraits-prompts-log.md`.
 4. Set each new figure’s `portrait` object in `src/data/s1/figures.json`.
-5. Run `npm run check`, `npm run build`, and `npm run check:dist`. Open a portrait PR against `main`. Do not merge.
-6. After portraits exist, create `art/s1-qin-han-gaps-comics`.
+5. If splitting into two PRs, run `npm run check`, `npm run build`, and `npm run check:dist`, then open a portrait PR against `main`. Do not merge.
+6. After portraits exist, create `art/s1-qin-han-gaps-comics` (if using split branches; otherwise stay on `art/s1-qin-han-gaps`).
 7. Generate `public/images/comics/<strip-id>/panel-01.jpg` … `panel-05.jpg` at `1152×864`, text-free, using the ten comic specs.
 8. Log verbatim prompts in `docs/art-prompts/comics/s1-qin-han-gaps-prompts-log.md`.
-9. Wire each strip into `src/data/s1/comics.json` using the overlay JSON in the spec. Recheck nameplate stagger against the finished art.
+9. Wire each strip into `src/data/s1/comics.json` using the overlay JSON in the spec. Replace placeholder `faceZones` with artwork-measured coordinates (omitting placeholder `faceZones` on unnamed 0-bubble panels), and recheck nameplate stagger and bubble placement against the finished art.
 10. Add `"qin-measures-212bc": "fenshu-kengru"` to `relatedComics`.
-11. Run `npm run check`, `npm run build`, `npm run check:dist`, `npm run check:nameplates`, and `npm run check:bubbles`.
-12. Open a comic PR against `main`. Do not merge.
+11. Run `npm run check`, `npm run build`, `npm run check:dist`, `npm run check:bubbles`, and standalone `npm run check:nameplates`.
+12. Open a PR against `main`. Do not merge.
 
 ## relatedComics note
 
