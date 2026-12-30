@@ -104,7 +104,7 @@ async function inkFailures(page, comicId, device) {
   for (let index = 0; index < count; index++) {
     const plate = plates.nth(index);
     if (!(await plate.isVisible())) continue;
-    await plate.scrollIntoViewIfNeeded();
+    await plate.evaluate((el) => el.scrollIntoView({ block: 'center', inline: 'nearest' }));
     const label = (await plate.innerText()).replace(/\s+/g, ' ').trim();
     const panelId = await plate.evaluate((el) => el.closest('.comic-panel')?.id ?? '');
     const vertical = await plate.evaluate((el) => el.classList.contains('plate-zh'));
