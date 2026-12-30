@@ -3328,6 +3328,55 @@ if (!importantEvents.relatedComics || typeof importantEvents.relatedComics !== '
   }
 }
 
+const { projectOn } = await import('./lib/projection.mjs');
+const placeAtlas = readJson('src/data/place-names.json');
+const placeMap = readJson('src/data/simulations/eurasia-silk-road-base-map.json');
+const topicKeys = new Set(curriculum.periods.flatMap((period) => period.topics.map((topic) => `${period.id}/${topic.id}`)));
+const eventIds = new Set(['s1', 's2', 's3'].flatMap((grade) => grades[grade].timeline.map((event) => event.id)));
+const simulationIds = new Set(
+  walkFiles('src/data')
+    .filter((path) => path.includes('/simulations/') && path.endsWith('.json') && !path.endsWith('base-map.json'))
+    .map((path) => readJson(path).id)
+    .filter(Boolean),
+);
+if (placeAtlas.mapId !== 'eurasia-silk-road') fail('place-names.json must reuse the Eurasia Silk Road Albers map');
+if (!Array.isArray(placeAtlas.places) || placeAtlas.places.length < 30 || placeAtlas.places.length > 40) {
+  fail(`place-names.json should contain 30–40 locations, found ${placeAtlas.places?.length ?? 0}`);
+}
+const placeIds = new Set();
+const periodFilters = ['prehistoric-xia-shang-zhou', 'qin-han', 'three-kingdoms-jin-nb', 'sui-tang', 'song-yuan', 'ming', 'qing', 's3'];
+for (const place of placeAtlas.places ?? []) {
+  if (!place.id || placeIds.has(place.id)) fail(`duplicate or missing place id ${place.id}`);
+  placeIds.add(place.id);
+  if (![place.lon, place.lat, place.x, place.y].every((value) => Number.isFinite(value))) fail(`place ${place.id} has invalid coordinates`);
+  if (place.lon < 70 || place.lon > 135 || place.lat < 18 || place.lat > 50) fail(`place ${place.id} coordinates out of expected range`);
+  const [x, y] = projectOn(placeMap, place.lon, place.lat);
+  if (Math.abs(x - place.x) > 0.15 || Math.abs(y - place.y) > 0.15) fail(`place ${place.id} projection mismatch`);
+  for (const field of ['modern', 'short', 'region', 'significance']) {
+    if (!isLocalized(place[field])) fail(`place ${place.id} missing trilingual ${field}`);
+  }
+  if (!Array.isArray(place.aliases) || place.aliases.length < 2) fail(`place ${place.id} needs searchable aliases`);
+  if (!Array.isArray(place.timeline) || place.timeline.length < 2) fail(`place ${place.id} needs a name-change timeline`);
+  for (const [index, step] of (place.timeline ?? []).entries()) {
+    if (!isLocalized(step.dynasty) || !isLocalized(step.name)) fail(`place ${place.id} timeline[${index}] incomplete`);
+  }
+  for (const periodId of periodFilters) {
+    if (!isLocalized(place.periodNames?.[periodId])) fail(`place ${place.id} missing period name ${periodId}`);
+  }
+  for (const lesson of place.lessons ?? []) {
+    if (!topicKeys.has(`${lesson.periodId}/${lesson.topicId}`)) fail(`place ${place.id} unknown lesson ${lesson.periodId}/${lesson.topicId}`);
+  }
+  for (const simulationId of place.simulations ?? []) {
+    if (!simulationIds.has(simulationId)) fail(`place ${place.id} unknown simulation ${simulationId}`);
+  }
+  for (const eventId of place.events ?? []) {
+    if (!eventIds.has(eventId)) fail(`place ${place.id} unknown event ${eventId}`);
+  }
+}
+for (const key of ['navPlaces', 'placesTitle', 'placesIntro', 'placesSearch', 'placesPeriodS3', 'placesAllLink']) {
+  if (!isLocalized(ui[key])) fail(`UI key ${key} incomplete`);
+}
+
 if (errors.length) {
   console.error(`check failed with ${errors.length} error(s):`);
   for (const error of errors) console.error(`- ${error}`);

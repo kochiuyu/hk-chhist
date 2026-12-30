@@ -1,0 +1,133 @@
+#!/usr/bin/env node
+/**
+ * Project curated historical place names onto the Natural Earth Albers
+ * Eurasia Silk Road base map used by the site simulations.
+ *
+ * Usage: node scripts/project-place-names.mjs
+ */
+import { readFileSync, writeFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { projectOn, round1 } from './lib/projection.mjs';
+import { PERIOD_FILTERS, placeSources } from './place-names-source.mjs';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const MAP = JSON.parse(readFileSync(join(ROOT, 'src/data/simulations/eurasia-silk-road-base-map.json'), 'utf8'));
+const OUT = join(ROOT, 'src/data/place-names.json');
+
+function estimateWidth(text) {
+  let width = 0;
+  for (const char of text) width += /[\u3400-\u9fff]/.test(char) ? 11.2 : 6.6;
+  return Math.max(18, width + 3);
+}
+
+function boxesOverlap(a, b, pad = 1.6) {
+  return a.x < b.x + b.w + pad && a.x + a.w + pad > b.x && a.y < b.y + b.h + pad && a.y + a.h + pad > b.y;
+}
+
+function labelBox(x, y, dx, dy, text, anchor) {
+  const w = estimateWidth(text);
+  const h = 13;
+  const left = anchor === 'end' ? x + dx - w : anchor === 'middle' ? x + dx - w / 2 : x + dx;
+  return { x: left, y: y + dy - h + 2, w, h };
+}
+
+function longestLabel(place) {
+  const texts = [
+    place.short['zh-HK'],
+    place.short.en,
+    ...PERIOD_FILTERS.flatMap((id) => [place.periodNames[id]['zh-HK'], place.periodNames[id].en]),
+  ];
+  return texts.reduce((best, text) => (estimateWidth(text) > estimateWidth(best) ? text : best), texts[0]);
+}
+
+function makeOffsets() {
+  const offsets = [];
+  for (const r of [11, 15, 19, 24, 30, 38, 48, 60, 74, 90]) {
+    offsets.push(
+      [r, -3, 'start'],
+      [r, 11, 'start'],
+      [-r, -3, 'end'],
+      [-r, 11, 'end'],
+      [0, -r, 'middle'],
+      [0, r + 5, 'middle'],
+      [Math.round(r * 0.75), -r, 'start'],
+      [-Math.round(r * 0.75), -r, 'end'],
+      [Math.round(r * 0.75), r + 4, 'start'],
+      [-Math.round(r * 0.75), r + 4, 'end'],
+    );
+  }
+  return offsets;
+}
+
+const OFFSETS = makeOffsets();
+
+const projected = placeSources.map((place) => {
+  const [x, y] = projectOn(MAP, place.lon, place.lat);
+  return { ...place, x, y };
+});
+
+const xs = projected.map((place) => place.x);
+const ys = projected.map((place) => place.y);
+const padX = 96;
+const padY = 58;
+const minX = round1(Math.min(...xs) - padX);
+const minY = round1(Math.min(...ys) - padY);
+const maxX = round1(Math.max(...xs) + padX);
+const maxY = round1(Math.max(...ys) + padY);
+const viewBox = `${minX} ${minY} ${round1(maxX - minX)} ${round1(maxY - minY)}`;
+
+function neighbourCount(place) {
+  return projected.filter((other) => other !== place && Math.hypot(other.x - place.x, other.y - place.y) < 42).length;
+}
+
+const ordered = [...projected].sort((a, b) => neighbourCount(b) - neighbourCount(a) || a.id.localeCompare(b.id));
+const occupied = projected.map((place) => ({ x: place.x - 6, y: place.y - 6, w: 12, h: 12 }));
+
+for (const place of ordered) {
+  const text = longestLabel(place);
+  let chosen = null;
+  for (const [dx, dy, anchor] of OFFSETS) {
+    const box = labelBox(place.x, place.y, dx, dy, text, anchor);
+    if (box.x < minX + 3 || box.y < minY + 3 || box.x + box.w > maxX - 3 || box.y + box.h > maxY - 3) continue;
+    if (occupied.some((other) => boxesOverlap(box, other))) continue;
+    chosen = { dx, dy, anchor, box };
+    break;
+  }
+  if (!chosen) {
+    throw new Error(`Unable to place a non-overlapping label for ${place.id} (${text})`);
+  }
+  occupied.push(chosen.box);
+  place.label = { dx: chosen.dx, dy: chosen.dy, anchor: chosen.anchor };
+}
+
+const payload = {
+  mapId: MAP.id,
+  viewBox,
+  mobileViewBox: viewBox,
+  periodFilters: PERIOD_FILTERS,
+  places: projected.map((place) => ({
+    id: place.id,
+    kind: place.kind,
+    lon: place.lon,
+    lat: place.lat,
+    x: place.x,
+    y: place.y,
+    coordSource: place.coordSource,
+    modern: place.modern,
+    short: place.short,
+    region: place.region,
+    aliases: place.aliases,
+    periodNames: place.periodNames,
+    timeline: place.timeline,
+    significance: place.significance,
+    lessons: place.lessons,
+    simulations: place.simulations,
+    events: place.events,
+    label: place.label,
+  })),
+};
+
+writeFileSync(OUT, `${JSON.stringify(payload, null, 2)}\n`);
+console.log(`Wrote ${payload.places.length} places to src/data/place-names.json`);
+console.log(`viewBox ${viewBox}`);
