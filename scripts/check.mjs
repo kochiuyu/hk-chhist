@@ -2049,11 +2049,22 @@ if (
   ];
 
   const activeGrades = [...new Set(expected.map((item) => item.grade ?? 's1'))];
+  const practice = new Map();
+  const guides = new Map();
+  const seenQuestions = new Set();
   for (const grade of activeGrades) {
     const dir = `src/data/${grade}/diagrams`;
     if (!existsSync(dir)) fail(`missing ${dir}`);
     const files = existsSync(dir) ? readdirSync(dir).filter((name) => name.endsWith('.json')).sort() : [];
     const expectedFiles = expected.filter((item) => (item.grade ?? 's1') === grade).map((item) => item.file).sort();
+    const tasks = readJson(`src/data/${grade}/diagram-practice.json`);
+    if (Object.keys(tasks).map(id => id + '.json').sort().join() !== expectedFiles.join()) {
+      fail(`${grade} diagram practice IDs must match the diagrams`);
+    }
+    practice.set(grade, tasks);
+    const cues = readJson(`src/data/${grade}/diagram-guide.json`);
+    if (Object.keys(cues).sort().join() !== Object.keys(tasks).sort().join()) fail(`${grade} diagram guide IDs mismatch`);
+    guides.set(grade, cues);
     if (files.join() !== expectedFiles.join()) {
       fail(`${grade} diagrams files mismatch: ${files.join(', ')}`);
     }
@@ -2064,6 +2075,35 @@ if (
     const isSenior = grade === 's4' || grade === 's5' || grade === 's6';
     const gTopics = new Set(isSenior ? dseLessons[grade].map((l) => l.code) : grades[grade].topics.map((topic) => topic.id));
     const diagram = readJson(`src/data/${grade}/diagrams/${spec.file}`);
+    const guide = guides.get(grade)[diagram.id] ?? {};
+    const steps = diagram.modes.flatMap(m => m.steps.map(s => s.id));
+    if (steps.sort().join() !== Object.keys(guide).sort().join()) fail(`${spec.id} diagram guide step IDs mismatch`);
+    for (const locale of LOCALES) {
+      const cues = steps.map(id => guide[id]?.[locale]?.trim());
+      if (cues.some(cue => !cue) || new Set(cues).size !== cues.length) fail(`${spec.id} missing or repeated ${locale} diagram cues`);
+    }
+    const task = practice.get(grade)[diagram.id];
+    if (!task) {
+      fail(`${spec.id} missing practice`);
+    } else {
+      if (!diagram.modes.find(m => m.id === task.mode)?.steps.some(step => step.id === task.step)) {
+        fail(`${spec.id} practice points to an unknown mode or step`);
+      }
+      if (!Number.isInteger(task.answer) || task.answer < 0 || task.answer >= 4) fail(`${spec.id} invalid practice answer`);
+      if (!Array.isArray(task.choices) || task.choices.length !== 4 ||
+          ![task.question, task.rationale, task.prompt, task.model, ...task.choices].every(isLocalized)) {
+        fail(`${spec.id} incomplete diagram practice translations or choices`);
+      } else {
+        for (const locale of LOCALES) {
+          if (new Set(task.choices.map(c => c[locale].trim())).size !== 4) fail(`${spec.id} repeated ${locale} choice`);
+          for (const text of [task.question, task.prompt]) {
+            const key = locale + '/' + text[locale].trim();
+            if (seenQuestions.has(key)) fail(`${spec.id} duplicate ${locale} diagram question`);
+            seenQuestions.add(key);
+          }
+        }
+      }
+    }
     walkLocalized(diagram, `${grade}.diagrams.${spec.id}`);
     if (diagram.id !== spec.id) fail(`${spec.id} id mismatch`);
     if (diagram.grade !== grade) fail(`${spec.id} grade mismatch`);
@@ -2097,6 +2137,9 @@ if (
     for (const mode of diagram.modes) {
       if (!mode.steps.length) fail(`${spec.id} mode ${mode.id} has no steps`);
       for (const step of mode.steps) {
+        if (!step.highlightNodes.length || ![step.label, step.summary, step.takeaway].every(isLocalized)) {
+          fail(`${spec.id} ${step.id} missing highlighted boxes or walkthrough text`);
+        }
         for (const id of [...step.visibleNodes, ...step.highlightNodes]) {
           if (!nodeIds.includes(id)) fail(`${spec.id} ${step.id} unknown node ${id}`);
         }

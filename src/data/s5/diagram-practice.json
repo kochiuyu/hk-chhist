@@ -1,0 +1,143 @@
+{
+  "s5-late-qing-sovereignty-reform": {
+    "mode": "sovereignty-squeeze",
+    "step": "s-1901",
+    "question": {
+      "zh-HK": "若海關徵收總額上升，但部分稅款須優先償付外債，圖中哪項判斷最合理？",
+      "zh-CN": "若海关征收总额上升，但部分税款须优先偿付外债，图中哪项判断最合理？",
+      "en": "Customs receipts rise, but some must first service foreign debt. Which inference best fits the diagram?"
+    },
+    "choices": [
+      {
+        "zh-HK": "可自由運用的收入未必隨徵收總額增加",
+        "zh-CN": "可自由运用的收入未必随征收总额增加",
+        "en": "Discretionary revenue may fail to rise with gross receipts."
+      },
+      {
+        "zh-HK": "收入增加證明清廷已恢復單方面定稅權",
+        "zh-CN": "收入增加证明清廷已恢复单方面定税权",
+        "en": "Higher receipts establish that the Qing could again set tariffs alone."
+      },
+      {
+        "zh-HK": "以關稅作保只影響稅率，不影響開支",
+        "zh-CN": "以关税作保只影响税率，不影响开支",
+        "en": "Pledging customs revenue affected rates alone and left spending intact."
+      },
+      {
+        "zh-HK": "償付外債使海關收入自動轉為國防經費",
+        "zh-CN": "偿付外债使海关收入自动转为国防经费",
+        "en": "Servicing debt automatically redirected customs funds to defence."
+      }
+    ],
+    "answer": 0,
+    "rationale": {
+      "zh-HK": "還本付息先佔用部分收入。要判斷可用財力，須從總收入扣去已承諾的款項，並另查誰有權訂定稅率。",
+      "zh-CN": "还本付息先占用部分收入。要判断可用财力，须从总收入扣去已承诺的款项，并另查谁有权订定税率。",
+      "en": "Debt service had first claim on some receipts. Assessing spendable funds requires deducting commitments, while authority to set tariff rates is a separate question."
+    },
+    "prompt": {
+      "zh-HK": "比較1842至1860年和1895至1901年的條約壓力，說明清廷在兩個不同的財政環節如何受制。",
+      "zh-CN": "比较1842至1860年和1895至1901年的条约压力，说明清廷在两个不同的财政环节如何受制。",
+      "en": "Compare treaty pressures in 1842–60 and 1895–1901. At which two stages did they constrain Qing finances?"
+    },
+    "model": {
+      "zh-HK": "早期協定關稅使清廷難以單方面調整進口稅率，限制籌款方式。後期巨額賠款及借債以關稅等作保，已收稅款部分須先用於還債，收窄開支選擇。",
+      "zh-CN": "早期协定关税使清廷难以单方面调整进口税率，限制筹款方式。后期巨额赔款及借债以关税等作保，已收税款部分须先用于还债，收窄开支选择。",
+      "en": "Earlier negotiated tariffs limited unilateral changes to import duties, constraining how funds could be raised. Later indemnities and loans pledged revenues including customs receipts, committing part of what had been collected and limiting spending choices."
+    }
+  },
+  "s5-prc-production-opening-diplomacy": {
+    "mode": "opening-diplomacy",
+    "step": "s-un",
+    "question": {
+      "zh-HK": "圖中日本和美國與中華人民共和國建交的年份不同。這一差距最能否定哪一說法？",
+      "zh-CN": "图中日本和美国与中华人民共和国建交的年份不同。这一差距最能否定哪一说法？",
+      "en": "Japan and the United States established relations with the PRC in different years. Which claim does that gap most directly disprove?"
+    },
+    "choices": [
+      {
+        "zh-HK": "1971年聯大決議改變了中國在聯合國的代表權",
+        "zh-CN": "1971年联大决议改变了中国在联合国的代表权",
+        "en": "The 1971 General Assembly resolution changed China’s representation at the UN."
+      },
+      {
+        "zh-HK": "中日建交早於中美建交",
+        "zh-CN": "中日建交早于中美建交",
+        "en": "Japan established ties before the United States."
+      },
+      {
+        "zh-HK": "聯合國代表權一經確定，各會員國便同步與北京建交",
+        "zh-CN": "联合国代表权一经确定，各会员国便同步与北京建交",
+        "en": "Resolving UN representation simultaneously established ties between Beijing and all member states."
+      },
+      {
+        "zh-HK": "各國可透過雙邊談判決定建交時間",
+        "zh-CN": "各国可透过双边谈判决定建交时间",
+        "en": "Governments could settle the timing of relations through bilateral talks."
+      }
+    ],
+    "answer": 2,
+    "rationale": {
+      "zh-HK": "1971年聯大第2758號決議處理中國在聯合國的代表權。中日於1972年、中美於1979年建交，顯示雙邊關係各有進程。",
+      "zh-CN": "1971年联大第2758号决议处理中国在联合国的代表权。中日于1972年、中美于1979年建交，显示双边关系各有进程。",
+      "en": "Resolution 2758 addressed China’s UN representation in 1971. Japan established diplomatic relations in 1972 and the United States in 1979, each on a separate timetable."
+    },
+    "prompt": {
+      "zh-HK": "若研究中國在1970年代外交活動空間的擴大，圖中可用哪兩類指標？各說明其意義。",
+      "zh-CN": "若研究中国在1970年代外交活动空间的扩大，图中可用哪两类指标？各说明其意义。",
+      "en": "Which two indicators in the diagram could measure the expansion of China’s diplomatic opportunities in the 1970s? Explain each."
+    },
+    "model": {
+      "zh-HK": "聯合國席位反映北京代表中國參與多邊議事的機會。與日本及美國正式建交，則反映北京可透過常設外交渠道直接處理雙邊事務。",
+      "zh-CN": "联合国席位反映北京代表中国参与多边议事的机会。与日本及美国正式建交，则反映北京可透过常设外交渠道直接处理双边事务。",
+      "en": "The UN seat measures Beijing’s access to multilateral deliberation on China’s behalf. Formal ties with Japan and the United States show its ability to handle bilateral issues through standing diplomatic channels."
+    }
+  },
+  "s5-republic-coalitions-legitimacy": {
+    "mode": "fronts-1949",
+    "step": "s-fronts",
+    "question": {
+      "zh-HK": "比較黃埔軍校與抗戰期間的軍隊安排，以下哪項最準確描述兩次國共合作的限度？",
+      "zh-CN": "比较黄埔军校与抗战期间的军队安排，以下哪项最准确描述两次国共合作的限度？",
+      "en": "Compare the Whampoa Military Academy with wartime army arrangements. Which inference best captures the limits of the two KMT–CPC alliances?"
+    },
+    "choices": [
+      {
+        "zh-HK": "黃埔軍校成立後兩黨已合併為單一政黨",
+        "zh-CN": "黄埔军校成立后两党已合并为单一政党",
+        "en": "Founding Whampoa merged both parties into one."
+      },
+      {
+        "zh-HK": "共同辦學或協同作戰，仍可保留各自的政治組織",
+        "zh-CN": "共同办学或协同作战，仍可保留各自的政治组织",
+        "en": "Joint training or military coordination could coexist with separate political organisations."
+      },
+      {
+        "zh-HK": "第二次合作以解散雙方原有軍隊為先決條件",
+        "zh-CN": "第二次合作以解散双方原有军队为先决条件",
+        "en": "The second alliance required both armies to disband first."
+      },
+      {
+        "zh-HK": "兩次合作均以共同對付日本侵略為首要目的",
+        "zh-CN": "两次合作均以共同对付日本侵略为首要目的",
+        "en": "Both alliances were formed primarily to resist Japanese invasion."
+      }
+    ],
+    "answer": 1,
+    "rationale": {
+      "zh-HK": "第一次合作有共產黨員以個人身分加入國民黨，兩黨仍各自存在。抗戰時雙方共同抗日，仍各自掌握軍隊。",
+      "zh-CN": "第一次合作有共产党员以个人身分加入国民党，两党仍各自存在。抗战时双方共同抗日，仍各自掌握军队。",
+      "en": "Communists entered the KMT as individuals during the first alliance while both parties survived. During resistance to Japan, they coordinated against a common enemy while retaining separate military forces."
+    },
+    "prompt": {
+      "zh-HK": "為何抗戰時能夠合作，1945年後停戰協議卻難以執行？根據圖中一項軍事安排作答。",
+      "zh-CN": "为何抗战时能够合作，1945年后停战协议却难以执行？根据图中一项军事安排作答。",
+      "en": "Why was cooperation possible during the war against Japan while ceasefires after 1945 proved hard to enforce? Refer to one military arrangement."
+    },
+    "model": {
+      "zh-HK": "兩黨為抵抗日本可以暫時協調各自的軍隊。日本投降後，雙方仍有獨立兵力，若缺乏可信的核查機制，任何一方都可能擔心先撤軍會失去地盤。",
+      "zh-CN": "两党为抵抗日本可以暂时协调各自的军队。日本投降后，双方仍有独立兵力，若缺乏可信的核查机制，任何一方都可能担心先撤军会失去地盘。",
+      "en": "The parties could coordinate separate armies against Japan. After surrender, each still commanded troops. Without credible verification, either side could fear losing territory by withdrawing first."
+    }
+  }
+}

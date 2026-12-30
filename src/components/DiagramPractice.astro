@@ -1,0 +1,117 @@
+---
+import type { Locale, Localized, InstitutionalDiagramData } from '../lib/types';
+import { uiText } from '../lib/data';
+
+interface Props { locale: Locale; diagram: InstitutionalDiagramData }
+interface Exercise {
+  mode: string;
+  step: string;
+  question: Localized;
+  choices: Localized[];
+  answer: number;
+  rationale: Localized;
+  prompt: Localized;
+  model: Localized;
+}
+
+const { locale, diagram } = Astro.props;
+const data = import.meta.glob<Record<string, Exercise>>('../data/s*/diagram-practice.json', { eager: true, import: 'default' });
+const task = data[`../data/${diagram.grade}/diagram-practice.json`][diagram.id];
+const t = (key: string) => uiText(key, locale);
+const uid = 'practice-' + diagram.id;
+---
+<section class="diagram-practice no-print" id={uid} hidden
+  data-diagram-practice data-task-mode={task.mode} data-task-step={task.step}>
+  <p class="note">{t('diagramPracticeHint')}</p>
+  <fieldset data-mc data-answer={task.answer}>
+    <legend><span>1 · {t('diagramMC')}</span>{task.question[locale]}</legend>
+    {task.choices.map((option, i) => (
+      <label>
+        <input type="radio" name={uid} value={i} autocomplete="off" />
+        <b>{'ABCD'[i]}</b>
+        {option[locale]}
+      </label>
+    ))}
+    <button type="button" data-check disabled>{t('checkAnswer')}</button>
+    <button type="button" data-retry class="secondary" hidden>{t('diagramTry')}</button>
+    <div aria-live="polite">
+      <div data-feedback hidden>
+        <strong data-right>{t('correct')}</strong>
+        <strong data-wrong>{t('incorrect')}</strong>
+        <p><b>{t('rightAnswer')} · {'ABCD'[task.answer]}</b></p>
+        <p>{task.rationale[locale]}</p>
+      </div>
+    </div>
+  </fieldset>
+  <div class="short">
+    <h3><span>2 · {t('diagramShort')}</span>{task.prompt[locale]}</h3>
+    <label>{t('diagramResponse')}
+      <textarea rows="3" autocomplete="off"></textarea>
+    </label>
+    <details>
+      <summary>{t('diagramModel')}</summary>
+      <p>{task.model[locale]}</p>
+      <label><input type="checkbox" data-credit autocomplete="off" />{t('diagramEvidence')}</label>
+      <label><input type="checkbox" data-credit autocomplete="off" />{t('diagramReason')}</label>
+      <p>{t('diagramMark')} <output aria-live="polite">0 / 2</output></p>
+    </details>
+  </div>
+</section>
+
+<script>
+  for (const task of document.querySelectorAll<HTMLElement>('[data-diagram-practice]')) {
+    const mc = task.querySelector<HTMLFieldSetElement>('[data-mc]')!;
+    const choices = Array.from(mc.querySelectorAll('input'));
+    const check = mc.querySelector<HTMLButtonElement>('[data-check]')!;
+    const retry = mc.querySelector<HTMLButtonElement>('[data-retry]')!;
+    const feedback = mc.querySelector<HTMLElement>('[data-feedback]')!;
+    mc.addEventListener('change', () => { check.disabled = !choices.some(c => c.checked); });
+    check.addEventListener('click', () => {
+      const right = choices.find(c => c.checked)?.value === mc.dataset.answer;
+      for (const c of choices) {
+        c.disabled = true;
+        c.parentElement!.classList.toggle('right', c.value === mc.dataset.answer);
+        c.parentElement!.classList.toggle('wrong', c.checked && !right);
+      }
+      feedback.querySelector<HTMLElement>('[data-right]')!.hidden = !right;
+      feedback.querySelector<HTMLElement>('[data-wrong]')!.hidden = right;
+      check.hidden = true;
+      retry.hidden = feedback.hidden = false;
+      retry.focus({ preventScroll: true });
+      feedback.scrollIntoView({ block: 'nearest' });
+    });
+    retry.addEventListener('click', () => {
+      for (const c of choices) {
+        c.checked = c.disabled = false;
+        c.parentElement!.classList.remove('right', 'wrong');
+      }
+      retry.hidden = feedback.hidden = check.disabled = true;
+      check.hidden = false;
+      choices[0].focus();
+    });
+    task.querySelector('.short')!.addEventListener('change', () => {
+      task.querySelector('output')!.value = task.querySelectorAll('[data-credit]:checked').length + ' / 2';
+    });
+  }
+</script>
+
+<style>
+  section, fieldset { min-width: 0; }
+  fieldset, legend { border: 0; padding: 0; margin: 0; }
+  legend, h3 { font-size: 1.04rem; line-height: 1.55; font-weight: 700; margin: 0 0 .6rem; }
+  span { display: block; color: var(--brick); font-size: .87rem; margin-bottom: .3rem; }
+  p { margin: .3rem 0 .7rem; }
+  label { display: flex; gap: .5rem; align-items: baseline; padding: .48rem; font-size: .95rem; cursor: pointer; }
+  fieldset label { min-height: 44px; border: 1px solid var(--line); border-radius: var(--radius-md); margin-bottom: .45rem; }
+  label:has(:checked), label.right { border-color: var(--teal); background: var(--teal-soft); }
+  label.wrong { border-color: var(--brick); background: #fff0ec; }
+  [data-right], output { color: var(--teal); }
+  [data-wrong] { color: var(--brick); }
+  input { flex-shrink: 0; margin: 0; }
+  button { margin-block: .25rem .6rem; }
+  .short { padding-top: 1rem; border-top: 1px solid var(--line); margin-top: .6rem; }
+  .short > label { display: block; padding: 0; font-size: .86rem; color: var(--muted); }
+  textarea { font: inherit; font-size: 1rem; display: block; width: 100%; resize: vertical; padding: .5rem; margin-block: .35rem; border-radius: var(--radius-sm); border: 1px solid var(--line-strong); }
+  summary { cursor: pointer; font-weight: 700; color: var(--teal); padding-block: .6rem; }
+  output { font-weight: bold; white-space: nowrap; }
+</style>

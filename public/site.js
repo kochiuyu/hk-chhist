@@ -33,6 +33,12 @@
         link.hash = map.id;
         link.search = '?step=' + (Number(map.dataset.phase) + 1);
       }
+      const diagram = document.querySelector('[data-inst-diagram]:target') ||
+        (!location.hash && document.querySelector('[data-diagram-panel]:not([hidden]) [data-inst-diagram]'));
+      if (diagram && diagram.dataset.ready) {
+        link.hash = diagram.id;
+        link.search = '?stage=' + (diagram.classList.contains('practising') ? 'practice' : diagram.dataset.stage);
+      }
       saveLocale(link.getAttribute('data-locale') || 'zh-HK');
     });
   });

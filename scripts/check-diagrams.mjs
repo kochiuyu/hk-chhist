@@ -159,6 +159,71 @@ async function report(page, diagramId, viewportName) {
   }, { id: diagramId, vp: viewportName });
 }
 
+async function exercisePlayer(root) {
+  return root.evaluate(player => {
+    const issues = [];
+    const find = selector => player.querySelector(selector);
+    const click = selector => find(selector).click();
+    const check = (state, message) => { if (!state) issues.push(message); };
+    const data = JSON.parse(find('[data-diagram-payload]').textContent);
+    const steps = data.modes.flatMap(mode => mode.steps.map(step => ({ mode, step })));
+    const svg = find('[data-diagram-svg]');
+    const frame = svg.parentElement;
+    const task = find('[data-diagram-practice]');
+    click('[data-diagram-reset]');
+    click('[data-diagram-fit]');
+    check(frame.scrollWidth <= frame.clientWidth + 1 && frame.scrollHeight <= frame.clientHeight + 1, 'fit crops diagram');
+    click('[data-diagram-in]');
+    check(frame.scrollWidth > frame.clientWidth, 'zoom in failed');
+    click('[data-diagram-out]');
+    check(frame.scrollWidth <= frame.clientWidth + 1, 'zoom out failed');
+    click('[data-diagram-focus]');
+    for (const [i, { mode, step }] of steps.entries()) {
+      if (i) click('[data-diagram-next]');
+      check(player.dataset.mode === mode.id && Number(player.dataset.stage) === i + 1, 'wrong walkthrough stage');
+      check(find('[data-step-cue]').textContent === step.cue, 'stale reading cue');
+      check(find('[data-step-summary]').textContent === step.summary &&
+        find('[data-step-takeaway]').textContent === step.takeaway, 'stale explanation');
+      check(find('[data-diagram-progress]').value === i + 1, 'progress mismatch');
+      const hot = find('[data-highlight-list] button');
+      hot.click();
+      const node = data.nodes.find(n => n.id === hot.dataset.inspect);
+      check(!find('[data-inspect-card]').hidden && find('[data-inspect-body]').textContent === node.note, 'missing box note');
+      const arrow = find('[data-arrows-list] button');
+      if (arrow) {
+        const target = arrow.dataset.inspect;
+        arrow.click();
+        check(find('[data-node][aria-pressed=true]').dataset.node === target, 'arrow did not follow connection');
+      }
+      click('[data-inspect-close]');
+    }
+    check(find('[data-diagram-next]').disabled, 'next enabled at last step');
+    click('[data-diagram-prev]');
+    click('[data-practice-toggle]');
+    const current = steps[Number(player.dataset.stage) - 1];
+    check(!task.hidden && current.mode.id === task.dataset.taskMode && current.step.id === task.dataset.taskStep,
+      'practice is not showing its evidence');
+    const correct = Number(find('[data-mc]').dataset.answer);
+    const choices = task.querySelectorAll('input[type=radio]');
+    check(find('[data-check]').disabled, 'can submit an empty answer');
+    choices[(correct + 1) % 4].click();
+    click('[data-check]');
+    check(!find('[data-feedback]').hidden && !find('[data-wrong]').hidden && find('label.right input') === choices[correct], 'wrong answer feedback');
+    click('[data-retry]');
+    choices[correct].click();
+    click('[data-check]');
+    check(!find('[data-right]').hidden && find('[data-wrong]').hidden, 'retry failed');
+    click('[data-diagram-practice] summary');
+    task.querySelectorAll('[data-credit]').forEach(c => c.click());
+    check(task.querySelector('output').value === '2 / 2', 'incorrect self-assessment');
+    check(document.documentElement.scrollWidth <= innerWidth, 'practice viewport overflow');
+    click('[data-practice-toggle]');
+    check(task.hidden && Number(player.dataset.stage) === steps.length - 1, 'did not restore walkthrough');
+    click('[data-diagram-reset]');
+    return issues;
+  });
+}
+
 const probe = createServer().listen(0, '127.0.0.1');
 await once(probe, 'listening');
 const { port } = probe.address();
@@ -171,14 +236,16 @@ const failures = [];
 if (shotsDir) mkdirSync(shotsDir, { recursive: true });
 
 try {
-  for (const [locale, prefix] of locales) {
+  await Promise.all(locales.map(async ([locale, prefix]) => {
     for (const [viewportName, viewport] of viewports) {
       const page = await browser.newPage({ viewport });
+      page.on('pageerror', error => failures.push(`${locale} ${viewportName}: ${error.message}`));
       await page.goto(`${base}${prefix}diagrams/`, { waitUntil: 'networkidle' });
       await page.evaluate(() => document.fonts.ready);
       for (const diagramId of diagrams) {
         await page.locator(`[data-diagram-tab="${diagramId}"]`).click();
         const root = page.locator(`[data-inst-diagram="${diagramId}"]`);
+        await root.locator('[data-diagram-step]').first().waitFor();
         await root.scrollIntoViewIfNeeded();
         const modes = await root.locator('[data-diagram-mode]').evaluateAll((buttons) => buttons.map((button) => button.dataset.diagramMode));
         for (const mode of modes) {
@@ -198,6 +265,8 @@ try {
             }
           }
         }
+        const issues = await exercisePlayer(root);
+        if (issues.length) failures.push(`${locale} ${viewportName} ${diagramId}: ${issues.join('; ')}`);
         if (shotsDir && (locale === 'zh-HK' || locale === 'en') && viewportName === 'desktop') {
           await root.locator('[data-diagram-mode]').first().click();
           await root.locator('[data-diagram-step="0"]').click();
@@ -211,8 +280,9 @@ try {
         }
       }
       await page.close();
+      console.log(`Checked ${locale} ${viewportName} walkthroughs, zoom and questions.`);
     }
-  }
+  }));
 } finally {
   await browser.close();
   await server.stop();

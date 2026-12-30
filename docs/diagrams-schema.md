@@ -1,6 +1,6 @@
 # Institutional diagram JSON schema
 
-The interactive SVG diagrams on this site and the later `video-factory` renderer share the same JSON files under `src/data/s1/diagrams/`. Coordinates live in a fixed `960 × 560` viewBox. The website draws nodes, edges, step highlights and the inspection panel from these fields. A later renderer can read the same nodes, edges and trilingual strings without scraping HTML.
+The interactive SVG diagrams on this site and the later `video-factory` renderer share the same JSON files under `src/data/s1/diagrams/` through `src/data/s6/diagrams/`. Coordinates live in a fixed `960 × 560` viewBox. The website draws nodes, edges, step highlights and the inspection panel from these fields. A later renderer can read the same nodes, edges and trilingual strings without scraping HTML.
 
 ## Files
 
@@ -73,7 +73,7 @@ The interactive SVG diagrams on this site and the later `video-factory` renderer
 | `src/data/s6/diagrams/s6-20c-culture-debates.json` | S6 Unit 1: Guocui, New Youth/May 4th, vernacular textual study, Four Olds, New Asia 1958 & 1980s debates. Topics: `c1`, `c2`, `c3`. |
 | `src/data/s6/diagrams/s6-three-basins-resources.json` | S6 Unit 2: Yellow/Sanmenxia depots, Yangzi polders & Lin'an guilds, Pearl multi-node Canton and Hanyang freight. Topics: `c4`, `c5`, `c6`. |
 | `src/data/s6/diagrams/s6-five-intellectuals-paths.json` | S6 Unit 3: Confucius, Sima Qian, Wang Anshi, Ho Kai and Liang Qichao—constraints, media and execution power. Topics: `c7`, `c8`, `c9`, `c10`, `c11`. |
-| `src/data/s6/diagrams/s6-land-army-exam-evolution.json` | S6 Unit 4: Equal-field to Two-Tax, Fubing/Weisuo/Qi Jiguang, Song blind grading and 1397 regional quotas. Topics: `c12`, `c13`, `c14`. |
+| `src/data/s6/diagrams/s6-land-army-exam-evolution.json` | S6 Unit 4: Equal-field to Two-Tax, Fubing/Weisuo/Qi Jiguang, Song blind grading and the 1397 examination dispute and subsequent regional quotas. Topics: `c12`, `c13`, `c14`. |
 | `src/data/s6/diagrams/s6-four-religions-adaptation.json` | S6 Unit 5: Daoist Three Caverns, Buddhist translation/845 purge, Song–Yuan Islam and Jesuit calendar vs. 1724 Rites. Topics: `c15`, `c16`, `c17`, `c18`. |
 | `src/data/s6/diagrams/s6-womens-status-metrics.json` | S6 Unit 6: Genealogy bias & silk income, 1907 schools/1912 suffrage, 1950 Marriage Law, childcare & fertility policy. Topics: `c19`, `c20`, `c21`. |
 | `src/lib/diagrams.ts` | Loads the registered diagram files, indexes them by topic, and computes edge paths from node boxes. |
@@ -132,13 +132,23 @@ Each step contains:
 - `visibleNodes[]`, `highlightNodes[]`
 - `visibleEdges[]`, `highlightEdges[]`
 
-Playback walks the steps of the current mode. Hidden nodes and edges stay in the file so a renderer can fade them rather than rebuild the layout. Highlighted items use the cinnabar or jade accent; other visible items stay in ink.
+Playback follows the steps of each mode in sequence, moving into the next mode at the end of a section. The website numbers the complete sequence starting at 1. Keep the IDs of modes and steps stable. Every step needs at least one highlighted, visible node.
 
-## Interaction contract
+## Reading prompts and exercises
 
-1. Mode tabs switch the teaching frame.
-2. Prev / Next / Play move through that mode’s steps.
-3. Clicking or pressing Enter on a node opens the trilingual `note`.
-4. The inspection panel sits beside the SVG on a wide screen and below it on a narrow screen.
+Each grade has two data files alongside its `diagrams/` directory. Use the same diagram ID as the top-level key in both.
 
-The website uses these rules for classroom playback. `video-factory` can ignore the controls and treat `modes[].steps[]` as a shot list.
+- `diagram-guide.json` maps each step ID to a short reading prompt. Point students towards evidence they can see at that step, such as a split in a waterway or the direction of an arrow. The explanation and takeaway come from the step itself.
+- `diagram-practice.json` identifies the evidence with `mode` and `step` IDs. Supply a multiple-choice `question`, four distinct `choices`, a zero-based `answer` index and a `rationale`. Add a separate short-answer `prompt` and `model` using a diagram detail to explain a historical point.
+
+Prompts, choices, explanations and models use `zh-HK`, `zh-CN` and `en`. Run `npm run check`, `npm run build`, `npm run check:dist` and `npm run check:diagrams` to verify coverage, embeds, layout and interactions.
+
+## Classroom use
+
+1. Use the section tabs to jump to a topic, or step through the full sequence with Previous, Next or Play. Collapse **Step explanation** to let students answer the reading prompt first.
+2. Choose **Fit all** for the whole diagram or **Focus step** to follow the highlighted boxes. Drag to pan and pinch to zoom. With the diagram focused, use the arrow keys to pan, + and − to zoom and 0 to fit.
+3. Select a box with a pointer, Enter or Space to read its note. Follow the links to explore incoming and outgoing arrows.
+4. **Practice** opens the relevant evidence. Returning restores the previous walkthrough step. Written responses are temporary. Shared links contain only the stage and diagram ID.
+5. For a direct link, append `?stage=2#diagram-dujiangyan-irrigation` to the diagram library or a lesson containing that diagram. Use `?stage=practice` with the same fragment to open the questions.
+
+The separate `video-factory` renderer can use `modes[].steps[]` as a shot list.

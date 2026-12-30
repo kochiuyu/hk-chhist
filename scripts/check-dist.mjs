@@ -235,7 +235,8 @@ for (const prefix of localePrefixes) {
     const html = readFileSync(diagramHub, 'utf8');
     for (const diagram of diagrams) {
       if (!html.includes(`data-inst-diagram="${diagram.id}"`)) fail(`${diagramHub} missing diagram ${diagram.id}`);
-      if (!html.includes(diagram.title[locale])) fail(`${diagramHub} missing ${locale} title for ${diagram.id}`);
+      if (!html.includes(`id="practice-${diagram.id}"`)) fail(`${diagramHub} missing practice for ${diagram.id}`);
+      if (!html.replaceAll('&amp;', '&').includes(diagram.title[locale])) fail(`${diagramHub} missing ${locale} title for ${diagram.id}`);
     }
   }
   for (const diagram of diagrams) {
@@ -255,7 +256,8 @@ for (const prefix of localePrefixes) {
       if (!html.includes(`data-inst-diagram="${diagram.id}"`)) fail(`${file} does not embed diagram ${diagram.id}`);
       if (!html.includes(`id="diagram-${diagram.id}"`)) fail(`${file} missing diagram anchor diagram-${diagram.id}`);
       if (!html.includes('id="institutional-diagram"')) fail(`${file} missing institutional-diagram anchor`);
-      if (!html.includes(diagram.title[locale])) fail(`${file} missing ${locale} diagram title ${diagram.id}`);
+      if (!html.includes(`id="practice-${diagram.id}"`)) fail(`${file} missing practice for ${diagram.id}`);
+      if (!html.replaceAll('&amp;', '&').includes(diagram.title[locale])) fail(`${file} missing ${locale} diagram title ${diagram.id}`);
     }
   }
   for (const path of ['', 'paper/', 'exams/', 's4/', 's5/', 's6/']) expected.push(prefix + 'studies/' + path);
@@ -567,6 +569,9 @@ const anchors = new Map();
 for (const file of htmlFiles) {
   const html = readFileSync(file, 'utf8');
   const ids = new Set();
+  if (html.includes('data-inst-diagram=') && (html.match(/\sdata-progress(?=\s|>)/g) ?? []).length > 1) {
+    fail(`${file} duplicate quiz progress element`);
+  }
   for (const [, id] of html.matchAll(/\sid="([^"]+)"/g)) {
     if (ids.has(id)) fail(`${file} duplicate id: ${id}`);
     ids.add(id);

@@ -5,7 +5,6 @@ import InstitutionalDiagram from '../components/InstitutionalDiagram.astro';
 import { localeHref } from '../lib/i18n';
 import { getPeriod, periodLabel, periodsByGrade, uiText } from '../lib/data';
 import { institutionalDiagrams } from '../lib/diagrams';
-import { warSimulations } from '../lib/simulations';
 import { senior, studyHref, studyText } from '../lib/studies';
 import { unitName } from '../lib/dse';
 import type { AllGradeId, Locale } from '../lib/types';
@@ -48,10 +47,9 @@ const itemLessonHref = (grade: AllGradeId, periodId: string, topicId: string) =>
     <div class="diagram-heading">
       <h1>{uiText('diagramHubTitle', locale)}</h1>
       <a class="no-print" href={localeHref(locale, 'simulations', base)}>
-        {uiText('simHubTitle', locale)} ({warSimulations.length}) →
+        {uiText('navSimulations', locale)} →
       </a>
     </div>
-    <p class="lede">{uiText('diagramHubLede', locale)}</p>
     <div class="diagram-picker no-print">
       <select data-diagram-picker aria-label={uiText('diagramChoose', locale)} hidden>
         {allGroups.map(group => {
@@ -72,8 +70,9 @@ const itemLessonHref = (grade: AllGradeId, periodId: string, topicId: string) =>
       </div>
     ))}
 
-    <p class="note">{uiText('diagramHubNote', locale)}</p>
     <h2 class="hub-dir-heading" id="diagram-library">{uiText('diagramAllHeading', locale)}</h2>
+    <p class="lede">{uiText('diagramHubLede', locale)}</p>
+    <p class="note">{uiText('diagramHubNote', locale)}</p>
     <ul class="grid">
       {institutionalDiagrams.map((diagram) => (
         <li class="card">
@@ -103,7 +102,10 @@ const itemLessonHref = (grade: AllGradeId, periodId: string, topicId: string) =>
       if (tab.dataset.diagramTab === id) tab.setAttribute('aria-current', 'true');
       else tab.removeAttribute('aria-current');
     }
-    for (const panel of panels) panel.hidden = panel.dataset.diagramPanel !== id;
+    for (const panel of panels) {
+      const hide = panel.dataset.diagramPanel !== id;
+      if (panel.hidden !== hide) panel.hidden = hide;
+    }
     if (scroll) document.getElementById(`diagram-${id}`)?.scrollIntoView({ block: 'start' });
   }
   function fromHash() {
@@ -112,17 +114,22 @@ const itemLessonHref = (grade: AllGradeId, periodId: string, topicId: string) =>
     if (match) show(id, true);
   }
   show(tabs[0].dataset.diagramTab!);
+  function selectDiagram(id: string, scroll = false) {
+    const url = new URL(location.href);
+    url.searchParams.delete('stage');
+    url.hash = 'diagram-' + id;
+    history.replaceState(null, '', url);
+    show(id, scroll);
+  }
   picker.hidden = false;
   picker.addEventListener('change', () => {
-    history.replaceState(null, '', `#diagram-${picker.value}`);
-    show(picker.value);
+    selectDiagram(picker.value);
   });
   for (const tab of tabs) {
     tab.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      history.replaceState(null, '', tab.hash);
-      show(tab.dataset.diagramTab!, true);
+      selectDiagram(tab.dataset.diagramTab!, true);
     });
   }
   window.addEventListener('hashchange', fromHash);
@@ -130,7 +137,7 @@ const itemLessonHref = (grade: AllGradeId, periodId: string, topicId: string) =>
 </script>
 
 <style>
-  .diagram-hub h1 { margin-bottom: 0.35rem; }
+  .diagram-hub h1 { margin: 0; font-size: clamp(1.55rem, 3.5vw, 2.5rem); }
   .diagram-hub .lede, .diagram-hub .note { margin: 0.28rem 0 0.45rem; }
   .diagram-heading, .diagram-picker { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem 1rem; }
   .diagram-heading { justify-content: space-between; }
@@ -138,6 +145,13 @@ const itemLessonHref = (grade: AllGradeId, periodId: string, topicId: string) =>
   .diagram-picker select { flex: 1 1 18rem; min-width: 0; max-width: min(100%,40rem); color: var(--teal); font-weight: 600; }
   .diagram-picker a, .diagram-heading a { font-size: .95rem; font-weight: 600; }
   .card:has([aria-current]) { border-color: var(--teal); }
+  @media (max-width: 42rem) {
+    .diagram-heading a { display: none; }
+    .diagram-picker { margin: .65rem 0 0; gap: .3rem; }
+    .diagram-picker select { flex-basis: 100%; }
+    .diagram-picker a { font-size: .9rem; }
+    .diagram-panel :global(.inst-diagram) { margin-top: .6rem; }
+  }
   .diagram-panel[hidden] { display: none; }
   .hub-dir-heading { margin-top: 2.25rem; }
   .card-links { margin-top: auto; padding-top: 0.45rem; font-size: 0.92rem; font-weight: 600; }

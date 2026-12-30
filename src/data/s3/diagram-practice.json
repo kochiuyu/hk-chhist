@@ -1,0 +1,284 @@
+{
+  "anti-japanese-protracted-war": {
+    "mode": "war-strategy",
+    "step": "step-fronts",
+    "question": {
+      "zh-HK": "日軍雖佔領城市，仍要抽調兵力保護後方鐵路。圖中哪項行動最能解釋這種情況？",
+      "zh-CN": "日军虽占领城市，仍要抽调兵力保护后方铁路。图中哪项行动最能解释这种情况？",
+      "en": "Even after occupying cities, Japanese forces had to divert troops to protect railways in the rear. Which action best explains this?"
+    },
+    "choices": [
+      {
+        "zh-HK": "正規軍在前線佈防阻擊",
+        "zh-CN": "正规军在前线布防阻击",
+        "en": "Regular forces held defensive lines at the front."
+      },
+      {
+        "zh-HK": "沿海工廠把機器遷往內地",
+        "zh-CN": "沿海工厂把机器迁往内地",
+        "en": "Coastal factories moved machinery inland."
+      },
+      {
+        "zh-HK": "游擊隊襲擊運送補給的路線",
+        "zh-CN": "游击队袭击运送补给的路线",
+        "en": "Guerrillas attacked supply routes."
+      },
+      {
+        "zh-HK": "學校遷往西南繼續授課",
+        "zh-CN": "学校迁往西南继续授课",
+        "en": "Schools moved southwest to continue teaching."
+      }
+    ],
+    "answer": 2,
+    "rationale": {
+      "zh-HK": "鐵路把補給送往前線。敵後游擊隊襲擊鐵路，迫使日軍分兵護路，削弱可投入前線的兵力。",
+      "zh-CN": "铁路把补给送往前线。敌后游击队袭击铁路，迫使日军分兵护路，削弱可投入前线的兵力。",
+      "en": "Railways carried supplies to the front. Guerrilla attacks behind the lines forced Japan to assign troops to guard them, leaving fewer troops for the front."
+    },
+    "prompt": {
+      "zh-HK": "正面阻擊與工廠內遷如何互相配合，使中國能夠持久抗戰？",
+      "zh-CN": "正面阻击与工厂内迁如何互相配合，使中国能够持久抗战？",
+      "en": "How could defence at the front and factory relocation work together to sustain prolonged resistance?"
+    },
+    "model": {
+      "zh-HK": "正面戰場拖慢日軍推進，為搬運機器爭取時間。工廠在內地恢復生產後，又能供應前線所需的物資。",
+      "zh-CN": "正面战场拖慢日军推进，为搬运机器争取时间。工厂在内地恢复生产后，又能供应前线所需的物资。",
+      "en": "Resistance at the front slowed the advance and bought time to move machinery. Once factories resumed production inland, they could supply the forces still fighting."
+    }
+  },
+  "civil-war-turning-point": {
+    "mode": "why-war",
+    "step": "step-inflation",
+    "question": {
+      "zh-HK": "圖中哪項資料最能解釋，為何即使遠離戰場的城市家庭也可能失去對國民政府的信心？",
+      "zh-CN": "图中哪项资料最能解释，为何即使远离战场的城市家庭也可能失去对国民政府的信心？",
+      "en": "Which detail best explains why urban families far from the fighting might lose confidence in the Nationalist government?"
+    },
+    "choices": [
+      {
+        "zh-HK": "物價飛漲，家庭儲蓄購買力急跌",
+        "zh-CN": "物价飞涨，家庭储蓄购买力急跌",
+        "en": "Soaring prices eroded the buying power of family savings."
+      },
+      {
+        "zh-HK": "國軍戰線拉長，部隊難以互相支援",
+        "zh-CN": "国军战线拉长，部队难以互相支援",
+        "en": "Long front lines made it hard for units to support each other."
+      },
+      {
+        "zh-HK": "雙方對接管收復區仍有分歧",
+        "zh-CN": "双方对接管收复区仍有分歧",
+        "en": "The parties disagreed over administering recovered territories."
+      },
+      {
+        "zh-HK": "軍隊整編安排未能落實",
+        "zh-CN": "军队整编安排未能落实",
+        "en": "Plans to reorganise the armies stalled."
+      }
+    ],
+    "answer": 0,
+    "rationale": {
+      "zh-HK": "惡性通脹直接影響日常生活。相同數目的存款能買到的糧食愈來愈少，居民便可能質疑政府穩定經濟的能力。",
+      "zh-CN": "恶性通胀直接影响日常生活。相同数目的存款能买到的粮食愈来愈少，居民便可能质疑政府稳定经济的能力。",
+      "en": "Hyperinflation directly affected daily life. The same savings bought less and less food, giving households reason to question the government’s ability to stabilise the economy."
+    },
+    "prompt": {
+      "zh-HK": "《雙十協定》簽訂後不到一年，全面內戰便爆發。為甚麼和平承諾未能阻止戰事？",
+      "zh-CN": "《双十协定》签订后不到一年，全面内战便爆发。为什么和平承诺未能阻止战事？",
+      "en": "Full-scale civil war broke out less than a year after the Double Tenth Agreement. Why did the peace pledge fail to prevent fighting?"
+    },
+    "model": {
+      "zh-HK": "雙方都贊成和平建國，但誰掌握軍隊、誰接管收復區仍未解決。各自保留武力又爭奪地方控制權，遇上衝突便難靠協定制止。",
+      "zh-CN": "双方都赞成和平建国，但谁掌握军队、谁接管收复区仍未解决。各自保留武力又争夺地方控制权，遇上冲突便难靠协定制止。",
+      "en": "Both sides endorsed peaceful reconstruction but disagreed over army control and the administration of recovered areas. With separate armed forces competing for territory, the agreement offered little means of stopping clashes."
+    }
+  },
+  "kmt-cpc-two-fronts": {
+    "mode": "hk-canton-link",
+    "step": "step-strikes",
+    "question": {
+      "zh-HK": "兩次罷工都牽涉香港和廣州。哪一組線索最能區分兩次罷工的主要訴求和背景？",
+      "zh-CN": "两次罢工都牵涉香港和广州。哪一组线索最能区分两次罢工的主要诉求和背景？",
+      "en": "Both strikes involved Hong Kong and Guangzhou. Which pair best distinguishes their aims and origins?"
+    },
+    "choices": [
+      {
+        "zh-HK": "1922年抵制英貨，1925年海員爭取加薪",
+        "zh-CN": "1922年抵制英货，1925年海员争取加薪",
+        "en": "A British goods boycott in 1922 and a seamen’s pay claim in 1925"
+      },
+      {
+        "zh-HK": "1922年響應五卅慘案，1925年反對削減工資",
+        "zh-CN": "1922年响应五卅惨案，1925年反对削减工资",
+        "en": "A response to the May Thirtieth Incident in 1922 and opposition to wage cuts in 1925"
+      },
+      {
+        "zh-HK": "1922年反對北伐，1925年響應西安事變",
+        "zh-CN": "1922年反对北伐，1925年响应西安事变",
+        "en": "Opposition to the Northern Expedition in 1922 and a response to the Xi’an Incident in 1925"
+      },
+      {
+        "zh-HK": "1922年海員爭取加薪，1925年五卅慘案後抵制英貨",
+        "zh-CN": "1922年海员争取加薪，1925年五卅惨案后抵制英货",
+        "en": "A seamen’s pay claim in 1922 and a British goods boycott after the May Thirtieth Incident in 1925"
+      }
+    ],
+    "answer": 3,
+    "rationale": {
+      "zh-HK": "海員罷工以工資問題為主。三年後省港大罷工有反帝國主義的政治訴求，抵制英貨是行動之一。",
+      "zh-CN": "海员罢工以工资问题为主。三年后省港大罢工有反帝国主义的政治诉求，抵制英货是行动之一。",
+      "en": "The seamen’s strike centred on wages. Three years later the Canton–Hong Kong strike had an anti-imperialist political aim, pursued in part through a boycott of British goods."
+    },
+    "prompt": {
+      "zh-HK": "廣州提供的食宿怎樣間接影響香港的轉口貿易？",
+      "zh-CN": "广州提供的食宿怎样间接影响香港的转口贸易？",
+      "en": "How did food and lodging in Guangzhou indirectly affect Hong Kong’s entrepôt trade?"
+    },
+    "model": {
+      "zh-HK": "食宿支援讓失去工資的工人可以維持罷工。香港碼頭持續缺人裝卸，貨物轉運因而延誤。",
+      "zh-CN": "食宿支援让失去工资的工人可以维持罢工。香港码头持续缺人装卸，货物转运因而延误。",
+      "en": "Food and lodging helped workers sustain a strike without wages. The continuing shortage of dock labour delayed the unloading and onward shipment of goods in Hong Kong."
+    }
+  },
+  "prc-economy-diplomacy-1949-78": {
+    "mode": "diplomacy-hk",
+    "step": "step-diplomacy",
+    "question": {
+      "zh-HK": "有人認為中國從1950年代到1970年代初一直維持相同的對外結盟方向。哪兩項證據最能質疑這說法？",
+      "zh-CN": "有人认为中国从1950年代到1970年代初一直维持相同的对外结盟方向。哪两项证据最能质疑这说法？",
+      "en": "A student claims that China’s international alignment stayed the same from the 1950s to the early 1970s. Which pair of details most challenges this claim?"
+    },
+    "choices": [
+      {
+        "zh-HK": "1955年參加萬隆會議與1965年東江水供港",
+        "zh-CN": "1955年参加万隆会议与1965年东江水供港",
+        "en": "The Bandung Conference in 1955 and water supplies to Hong Kong in 1965"
+      },
+      {
+        "zh-HK": "1950年代聯蘇與1969年中蘇邊境武裝衝突",
+        "zh-CN": "1950年代联苏与1969年中苏边境武装冲突",
+        "en": "Alliance with the USSR in the 1950s and armed border clashes with it in 1969"
+      },
+      {
+        "zh-HK": "1965年東江水供港與1967年香港暴動",
+        "zh-CN": "1965年东江水供港与1967年香港暴动",
+        "en": "Water supplies to Hong Kong in 1965 and the 1967 riots there"
+      },
+      {
+        "zh-HK": "1972年尼克遜訪華與同年中日建交",
+        "zh-CN": "1972年尼克逊访华与同年中日建交",
+        "en": "Nixon’s visit and the establishment of ties with Japan, both in 1972"
+      }
+    ],
+    "answer": 1,
+    "rationale": {
+      "zh-HK": "同一對國家從結盟走到邊境交火，直接顯示關係逆轉。兩項同在1972年的事件本身不足以比較前後兩個年代。",
+      "zh-CN": "同一对国家从结盟走到边境交火，直接显示关系逆转。两项同在1972年的事件本身不足以比较前后两个年代。",
+      "en": "The same two countries went from allies to armed confrontation, direct evidence of a reversal. Two events in 1972 alone cannot compare relations across the decades."
+    },
+    "prompt": {
+      "zh-HK": "為何研究1960年代粵港關係，除了外交事件，還要看供水資料？",
+      "zh-CN": "为何研究1960年代粤港关系，除了外交事件，还要看供水资料？",
+      "en": "Why should a study of Guangdong–Hong Kong relations in the 1960s also examine water supplies?"
+    },
+    "model": {
+      "zh-HK": "1965年東江水開始供港，紓緩香港供水不足。這項民生聯繫顯示，即使冷戰局勢緊張，兩地在日常生活上仍有緊密往來。",
+      "zh-CN": "1965年东江水开始供港，纾缓香港供水不足。这项民生联系显示，即使冷战局势紧张，两地在日常生活上仍有紧密往来。",
+      "en": "Water from the Dong River began reaching Hong Kong in 1965, easing shortages. This link shows how everyday needs connected the two places even amid Cold War tensions."
+    }
+  },
+  "reform-opening-hk-handover": {
+    "mode": "reform-engine",
+    "step": "step-order",
+    "question": {
+      "zh-HK": "香港公司向海外買家接單，再交東莞工場製造。哪項新資料最能證實圖中的「前店後廠」分工？",
+      "zh-CN": "香港公司向海外买家接单，再交东莞工场制造。哪项新资料最能证实图中的「前店后厂」分工？",
+      "en": "A Hong Kong firm takes orders from overseas and sends them to a Dongguan factory. Which additional evidence best confirms the division of labour in the diagram?"
+    },
+    "choices": [
+      {
+        "zh-HK": "東莞報章刊登本地零售商的廣告",
+        "zh-CN": "东莞报章刊登本地零售商的广告",
+        "en": "Dongguan newspapers carry advertisements for local shops."
+      },
+      {
+        "zh-HK": "香港工廠的工人名冊列出裝配工種",
+        "zh-CN": "香港工厂的工人名册列出装配工种",
+        "en": "A Hong Kong factory lists assembly workers on its payroll."
+      },
+      {
+        "zh-HK": "兩地商店售賣同一品牌的製成品",
+        "zh-CN": "两地商店售卖同一品牌的制成品",
+        "en": "Shops in both places sell the same brand."
+      },
+      {
+        "zh-HK": "香港辦理融資的訂單編號與東莞生產紀錄吻合",
+        "zh-CN": "香港办理融资的订单编号与东莞生产纪录吻合",
+        "en": "Hong Kong financing records and Dongguan production logs carry matching order numbers."
+      }
+    ],
+    "answer": 3,
+    "rationale": {
+      "zh-HK": "同一張訂單的紀錄把香港的商業服務與珠三角的生產連起來。兩地出售同一品牌，只能證明銷售範圍。",
+      "zh-CN": "同一张订单的纪录把香港的商业服务与珠三角的生产连起来。两地出售同一品牌，只能证明销售范围。",
+      "en": "A matching order connects commercial services in Hong Kong with manufacturing in the Pearl River Delta. Selling the same brand in both places shows only where it was sold."
+    },
+    "prompt": {
+      "zh-HK": "圖中的家庭聯產承包和設立經濟特區，分別如何改變經濟活動？",
+      "zh-CN": "图中的家庭联产承包和设立经济特区，分别如何改变经济活动？",
+      "en": "How did household contracting and special economic zones each change economic activity?"
+    },
+    "model": {
+      "zh-HK": "承包制讓農戶有較大自主權安排生產，屬對內改革。經濟特區吸引境外資金和技術，為對外開放提供試點。",
+      "zh-CN": "承包制让农户有较大自主权安排生产，属对内改革。经济特区吸引境外资金和技术，为对外开放提供试点。",
+      "en": "Household contracts gave farmers greater discretion over production, a domestic reform. Special economic zones attracted outside capital and technology, providing places to test opening to the world."
+    }
+  },
+  "xinhai-warlords-may4": {
+    "mode": "may4-culture",
+    "step": "step-may4",
+    "question": {
+      "zh-HK": "若以圖中線索解釋1919年北京學生為何在五月上街，哪項最適合作為直接導火線？",
+      "zh-CN": "若以图中线索解释1919年北京学生为何在五月上街，哪项最适合作为直接导火线？",
+      "en": "Which clue best explains why Beijing students took to the streets in May 1919 in particular?"
+    },
+    "choices": [
+      {
+        "zh-HK": "袁世凱死後軍閥爭奪北京",
+        "zh-CN": "袁世凯死后军阀争夺北京",
+        "en": "Warlords fought over Beijing after Yuan Shikai’s death."
+      },
+      {
+        "zh-HK": "胡適提倡用白話文寫作",
+        "zh-CN": "胡适提倡用白话文写作",
+        "en": "Hu Shi advocated writing in the vernacular."
+      },
+      {
+        "zh-HK": "巴黎和會決定把德國在山東的權益轉交日本",
+        "zh-CN": "巴黎和会决定把德国在山东的权益转交日本",
+        "en": "The Paris Peace Conference decided to transfer German rights in Shandong to Japan."
+      },
+      {
+        "zh-HK": "新式女校增加女性讀書機會",
+        "zh-CN": "新式女校增加女性读书机会",
+        "en": "New schools for girls expanded educational opportunities."
+      }
+    ],
+    "answer": 2,
+    "rationale": {
+      "zh-HK": "山東問題的處理結果直接引起學生抗議。軍閥割據和新文化運動則有助解釋較長期的政治及思想背景。",
+      "zh-CN": "山东问题的处理结果直接引起学生抗议。军阀割据和新文化运动则有助解释较长期的政治及思想背景。",
+      "en": "The decision over Shandong prompted the student protests. Warlord rivalry and the New Culture Movement help explain the longer political and intellectual background."
+    },
+    "prompt": {
+      "zh-HK": "怎樣用圖中兩種不同群體的行動，說明五四運動的影響超出校園？",
+      "zh-CN": "怎样用图中两种不同群体的行动，说明五四运动的影响超出校园？",
+      "en": "Use the actions of two groups to show how the May Fourth Movement reached beyond campuses."
+    },
+    "model": {
+      "zh-HK": "工人以罷工停止生產，商人則以罷市暫停營業。兩者把學生的外交抗議擴展至工商活動，增加了政府面對的社會壓力。",
+      "zh-CN": "工人以罢工停止生产，商人则以罢市暂停营业。两者把学生的外交抗议扩展至工商活动，增加了政府面对的社会压力。",
+      "en": "Workers stopped production by striking and merchants closed their shops. They carried the students’ protest over foreign policy into industry and commerce, increasing pressure on the government."
+    }
+  }
+}

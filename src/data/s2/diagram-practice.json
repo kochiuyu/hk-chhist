@@ -1,0 +1,378 @@
+{
+  "late-qing-three-reforms": {
+    "mode": "stages",
+    "step": "step-wx-xz",
+    "question": {
+      "zh-HK": "一份奏摺主張廢除科舉，並為立憲作準備。圖中哪一組措施最能確定它所屬的改革？",
+      "zh-CN": "一份奏折主张废除科举，并为立宪作准备。图中哪一组措施最能确定它所属的改革？",
+      "en": "A memorial calls for ending the civil service examinations and preparing for constitutional rule. Which set of measures best identifies its reform programme?"
+    },
+    "choices": [
+      {
+        "zh-HK": "洋務運動初期的軍事自強",
+        "zh-CN": "洋务运动初期的军事自强",
+        "en": "Military strengthening in the early Self-Strengthening Movement"
+      },
+      {
+        "zh-HK": "清末新政的教育和政治改革",
+        "zh-CN": "清末新政的教育和政治改革",
+        "en": "Educational and political changes under the late Qing New Policies"
+      },
+      {
+        "zh-HK": "洋務運動後期的民用工業建設",
+        "zh-CN": "洋务运动后期的民用工业建设",
+        "en": "Civilian industry in the later Self-Strengthening Movement"
+      },
+      {
+        "zh-HK": "戊戌維新期間的考試改革",
+        "zh-CN": "戊戌维新期间的考试改革",
+        "en": "Examination reform during the Hundred Days’ Reform"
+      }
+    ],
+    "answer": 1,
+    "rationale": {
+      "zh-HK": "戊戌維新曾改變考試內容。圖中把廢除科舉和預備立憲並列在清末新政之下，兩項線索合起來便可分辨。",
+      "zh-CN": "戊戌维新曾改变考试内容。图中把废除科举和预备立宪并列在清末新政之下，两项线索合起来便可分辨。",
+      "en": "The 1898 reforms changed examination content. The diagram places abolition and preparations for constitutional rule together under the New Policies. Both clues matter."
+    },
+    "prompt": {
+      "zh-HK": "清廷希望藉新政保住政權。為何組成皇族內閣反而使部分支持立憲的人失望？",
+      "zh-CN": "清廷希望借新政保住政权。为何组成皇族内阁反而使部分支持立宪的人失望？",
+      "en": "The court hoped the New Policies would preserve Qing rule. Why did forming the Princes’ Cabinet disappoint some supporters of constitutional rule?"
+    },
+    "model": {
+      "zh-HK": "圖中把預備立憲與皇族內閣連在一起。立憲派期望朝廷分權，皇族卻在內閣佔多席，使人懷疑清廷是否真願意分享權力。",
+      "zh-CN": "图中把预备立宪与皇族内阁连在一起。立宪派期望朝廷分权，皇族却在内阁占多席，使人怀疑清廷是否真愿意分享权力。",
+      "en": "The diagram links constitutional preparations with the Princes’ Cabinet. Constitutionalists expected power to be shared. The many imperial relatives in the cabinet cast doubt on the court’s willingness to do so."
+    }
+  },
+  "late-qing-treaty-impact": {
+    "mode": "hk-three",
+    "step": "step-cessions",
+    "question": {
+      "zh-HK": "若只按圖中三份條約的原有條款推算，哪一地區可由起始年份算出租期在1997年屆滿？",
+      "zh-CN": "若只按图中三份条约的原有条款推算，哪一地区可由起始年份算出租期在1997年届满？",
+      "en": "Using only the original terms of the three agreements shown, which area had a lease that can be calculated to expire in 1997?"
+    },
+    "choices": [
+      {
+        "zh-HK": "香港島",
+        "zh-CN": "香港岛",
+        "en": "Hong Kong Island"
+      },
+      {
+        "zh-HK": "界限街以南的九龍",
+        "zh-CN": "界限街以南的九龙",
+        "en": "Kowloon south of Boundary Street"
+      },
+      {
+        "zh-HK": "九龍南部和香港島兩地",
+        "zh-CN": "九龙南部和香港岛两地",
+        "en": "Both southern Kowloon and Hong Kong Island"
+      },
+      {
+        "zh-HK": "新界",
+        "zh-CN": "新界",
+        "en": "The New Territories"
+      }
+    ],
+    "answer": 3,
+    "rationale": {
+      "zh-HK": "1898年加上九十九年便是1997年。1842年及1860年的割讓條款都沒有訂明租期。",
+      "zh-CN": "1898年加上九十九年便是1997年。1842年及1860年的割让条款都没有订明租期。",
+      "en": "Adding 99 years to 1898 gives 1997. The cessions of 1842 and 1860 set no lease period."
+    },
+    "prompt": {
+      "zh-HK": "有人把三份條約都歸入第一次鴉片戰爭的直接後果。怎樣用年份和地區糾正這說法？",
+      "zh-CN": "有人把三份条约都归入第一次鸦片战争的直接后果。怎样用年份和地区纠正这说法？",
+      "en": "Someone attributes all three agreements directly to the First Opium War. Use dates and places to correct the claim."
+    },
+    "model": {
+      "zh-HK": "1842年《南京條約》割讓香港島，才是第一次鴉片戰爭的直接結果。九龍南部在第二次鴉片戰爭後於1860年割讓，新界更到1898年才租借，反映英國分階段擴張。",
+      "zh-CN": "1842年《南京条约》割让香港岛，才是第一次鸦片战争的直接结果。九龙南部在第二次鸦片战争后于1860年割让，新界更到1898年才租借，反映英国分阶段扩张。",
+      "en": "The 1842 cession of Hong Kong Island under the Treaty of Nanjing followed the First Opium War. Southern Kowloon was ceded in 1860 after the Second Opium War, and the New Territories were leased in 1898. Britain expanded in stages."
+    }
+  },
+  "ming-autocracy-structure": {
+    "mode": "piao-pi",
+    "step": "step-red-ink",
+    "question": {
+      "zh-HK": "一份奏章已有內閣的處理建議，卻仍待批紅。依圖判斷，這份建議有何效力？",
+      "zh-CN": "一份奏章已有内阁的处理建议，却仍待批红。依图判断，这份建议有何效力？",
+      "en": "A memorial carries the Grand Secretariat’s recommendation but awaits approval in red. What authority does the recommendation have at this point?"
+    },
+    "choices": [
+      {
+        "zh-HK": "供皇帝作最後決定時參考",
+        "zh-CN": "供皇帝作最后决定时参考",
+        "en": "It advises the emperor before a final decision."
+      },
+      {
+        "zh-HK": "等同皇帝下達的正式命令",
+        "zh-CN": "等同皇帝下达的正式命令",
+        "en": "It already counts as an imperial order."
+      },
+      {
+        "zh-HK": "須由六部投票才能生效",
+        "zh-CN": "须由六部投票才能生效",
+        "en": "It awaits a vote of the Six Ministries."
+      },
+      {
+        "zh-HK": "由代筆宦官依法獨立定奪",
+        "zh-CN": "由代笔宦官依法独立定夺",
+        "en": "A eunuch who writes the reply has independent legal authority."
+      }
+    ],
+    "answer": 0,
+    "rationale": {
+      "zh-HK": "內閣的票擬是建議，代表皇帝裁決的是批紅。即使宦官代筆，批示仍以皇帝名義發出。",
+      "zh-CN": "内阁的票拟是建议，代表皇帝裁决的是批红。即使宦官代笔，批示仍以皇帝名义发出。",
+      "en": "The Secretariat drafted a recommendation. Approval in red conveyed the emperor’s ruling. Even when a eunuch wrote the reply, it went out in the emperor’s name."
+    },
+    "prompt": {
+      "zh-HK": "為何皇權集中與宦官干政可以同時出現？請引用圖中的一個辦事環節。",
+      "zh-CN": "为何皇权集中与宦官干政可以同时出现？请引用图中的一个办事环节。",
+      "en": "How could concentrated imperial authority coexist with eunuch interference? Cite one stage in the diagram."
+    },
+    "model": {
+      "zh-HK": "批紅權集中於皇帝，但皇帝有時交由宦官代筆。宦官接近決策者，又經手批示，便有機會左右傳達的內容。",
+      "zh-CN": "批红权集中于皇帝，但皇帝有时交由宦官代笔。宦官接近决策者，又经手批示，便有机会左右传达的内容。",
+      "en": "Final approval rested with the emperor, who sometimes entrusted the writing to a eunuch. Access to the ruler and control over written replies gave eunuchs opportunities to influence what was communicated."
+    }
+  },
+  "ming-fiscal-crisis-loop": {
+    "mode": "spiral",
+    "step": "step-loop",
+    "question": {
+      "zh-HK": "若要用圖中的因果關係解釋「愈平亂，亂事愈多」，哪一環節最關鍵？",
+      "zh-CN": "若要用图中的因果关系解释「愈平乱，乱事愈多」，哪一环节最关键？",
+      "en": "Which link in the diagram best explains how attempts to suppress unrest could fuel more unrest?"
+    },
+    "choices": [
+      {
+        "zh-HK": "朝廷遷都北京，改變物資運輸路線",
+        "zh-CN": "朝廷迁都北京，改变物资运输路线",
+        "en": "Moving the capital to Beijing changed supply routes."
+      },
+      {
+        "zh-HK": "後金興起，遼東邊防開支上升",
+        "zh-CN": "后金兴起，辽东边防开支上升",
+        "en": "The rise of the Later Jin raised frontier costs in Liaodong."
+      },
+      {
+        "zh-HK": "加稅籌集軍餉，加重農戶負擔",
+        "zh-CN": "加税筹集军饷，加重农户负担",
+        "en": "Extra taxes to pay troops increased the burden on farmers."
+      },
+      {
+        "zh-HK": "陝北連年旱災，農民收成減少",
+        "zh-CN": "陕北连年旱灾，农民收成减少",
+        "en": "Repeated drought in northern Shaanxi reduced harvests."
+      }
+    ],
+    "answer": 2,
+    "rationale": {
+      "zh-HK": "邊患和旱災可解釋最初的壓力。平亂的支出又引起加稅，使更多農戶無法維生，才把民變和新一輪民變連起來。",
+      "zh-CN": "边患和旱灾可解释最初的压力。平乱的支出又引起加税，使更多农户无法维生，才把民变和新一轮民变连起来。",
+      "en": "Frontier threats and drought explain the initial pressure. Suppression brought new taxes that made survival harder for more families, linking one round of unrest to the next."
+    },
+    "prompt": {
+      "zh-HK": "假如受災地區暫停徵收遼餉，農戶和朝廷可能分別受到甚麼影響？",
+      "zh-CN": "假如受灾地区暂停征收辽饷，农户和朝廷可能分别受到甚么影响？",
+      "en": "If the Liaodong levy were suspended in famine areas, how might farmers and the court each be affected?"
+    },
+    "model": {
+      "zh-HK": "失收的農戶可留下更多糧款，投奔起義軍的壓力或會減少。圖中遼東戰事仍在耗費軍餉，朝廷則須另覓財源。",
+      "zh-CN": "失收的农户可留下更多粮款，投奔起义军的压力或会减少。图中辽东战事仍在耗费军饷，朝廷则须另觅财源。",
+      "en": "Families facing failed harvests could keep more resources and might feel less pressure to join rebels. The diagram shows continuing military costs in Liaodong, so the court would need another source of funds."
+    }
+  },
+  "qing-multiethnic-governance": {
+    "mode": "regional",
+    "step": "step-frontier-hk",
+    "question": {
+      "zh-HK": "圖中哪一項政策最直接改變了地方官職由誰繼承或任命？",
+      "zh-CN": "图中哪一项政策最直接改变了地方官职由谁继承或任命？",
+      "en": "Which policy shown most directly changed how local officeholders were chosen?"
+    },
+    "choices": [
+      {
+        "zh-HK": "新疆設伊犁將軍",
+        "zh-CN": "新疆设伊犁将军",
+        "en": "Appointing the General of Ili in Xinjiang"
+      },
+      {
+        "zh-HK": "西南改土歸流",
+        "zh-CN": "西南改土归流",
+        "en": "Replacing hereditary native chiefs in the southwest"
+      },
+      {
+        "zh-HK": "東南沿海推行遷界",
+        "zh-CN": "东南沿海推行迁界",
+        "en": "Evacuating the southeast coast"
+      },
+      {
+        "zh-HK": "蒙古編旗組盟",
+        "zh-CN": "蒙古编旗组盟",
+        "en": "Organising Mongol banners into leagues"
+      }
+    ],
+    "answer": 1,
+    "rationale": {
+      "zh-HK": "改土歸流以朝廷委派、可調任的官員取代世襲土司，改變了地方權力傳給下一任的方式。",
+      "zh-CN": "改土归流以朝廷委派、可调任的官员取代世袭土司，改变了地方权力传给下一任的方式。",
+      "en": "The court replaced hereditary chiefs with appointed officials who could be transferred. This changed how local power passed from one officeholder to the next."
+    },
+    "prompt": {
+      "zh-HK": "新安一帶為何一度要遷界？從居民的生計評估政策的代價。",
+      "zh-CN": "新安一带为何一度要迁界？从居民的生计评估政策的代价。",
+      "en": "Why were people in Xin’an temporarily moved inland? Assess the cost to livelihoods."
+    },
+    "model": {
+      "zh-HK": "圖中顯示新安沿海居民被迫內遷，清廷藉此截斷鄭氏在沿岸獲取的補給。漁民失去出海的便利，農戶也可能要放棄原有田地。",
+      "zh-CN": "图中显示新安沿海居民被迫内迁，清廷借此截断郑氏在沿岸获取的补给。渔民失去出海的便利，农户也可能要放弃原有田地。",
+      "en": "The diagram shows the forced evacuation of the Xin’an coast. The Qing sought to cut supplies to the Zheng forces. Fishing families lost access to the sea and farmers risked losing their fields."
+    }
+  },
+  "song-centralization-policy": {
+    "mode": "measures",
+    "step": "step-three-pillars",
+    "question": {
+      "zh-HK": "一名將領打算仿效五代藩鎮，在地方自行招募和供養精兵。哪兩項措施最直接削弱他的條件？",
+      "zh-CN": "一名将领打算仿效五代藩镇，在地方自行招募和供养精兵。哪两项措施最直接削弱他的条件？",
+      "en": "A commander plans to recruit and maintain an elite local army as regional rulers did in the Five Dynasties. Which pair of measures most directly limits his resources?"
+    },
+    "choices": [
+      {
+        "zh-HK": "精兵編入禁軍，地方餘稅上繳",
+        "zh-CN": "精兵编入禁军，地方余税上缴",
+        "en": "Transfer elite soldiers to the imperial army and remit surplus taxes."
+      },
+      {
+        "zh-HK": "擴大科舉，派文官出任知州",
+        "zh-CN": "扩大科举，派文官出任知州",
+        "en": "Expand examinations and send civil prefects."
+      },
+      {
+        "zh-HK": "文官參與軍務，調兵須經多署審批",
+        "zh-CN": "文官参与军务，调兵须经多署审批",
+        "en": "Involve civil officials and require several approvals for deployment."
+      },
+      {
+        "zh-HK": "派文官任知州，擴大中央官署",
+        "zh-CN": "派文官任知州，扩大中央官署",
+        "en": "Send civil prefects and expand central offices."
+      }
+    ],
+    "answer": 0,
+    "rationale": {
+      "zh-HK": "地方精兵被抽調，將領可直接支配的人手減少。餘稅運往京城，又削弱了自行養兵的財力。",
+      "zh-CN": "地方精兵被抽调，将领可直接支配的人手减少。余税运往京城，又削弱了自行养兵的财力。",
+      "en": "Transferring elite soldiers left fewer men under local command. Sending surplus tax revenue to the capital also cut the funds available to maintain a private army."
+    },
+    "prompt": {
+      "zh-HK": "若邊境突遭襲擊，圖中哪種防止將領擅權的安排可能產生代價？",
+      "zh-CN": "若边境突遭袭击，图中哪种防止将领擅权的安排可能产生代价？",
+      "en": "In a surprise border attack, which safeguard against military power could prove costly?"
+    },
+    "model": {
+      "zh-HK": "圖中顯示調兵要經多個官署審批。這使將領難以私自動兵，卻可能令援軍錯過救急的時機。",
+      "zh-CN": "图中显示调兵要经多个官署审批。这使将领难以私自动兵，却可能令援军错过救急的时机。",
+      "en": "Several offices had to approve troop movements. This limited a commander’s ability to act alone but could delay reinforcements during a sudden attack."
+    }
+  },
+  "song-jiaozi-commerce": {
+    "mode": "jiaozi",
+    "step": "step-voucher",
+    "question": {
+      "zh-HK": "布商聽聞發券商戶無法兌付現錢，便拒收紙券。圖中哪一項條件出了問題？",
+      "zh-CN": "布商听闻发券商户无法兑付现钱，便拒收纸券。图中哪一项条件出了问题？",
+      "en": "A cloth seller hears that an issuer cannot redeem its paper notes and refuses them. Which condition in the diagram has failed?"
+    },
+    "choices": [
+      {
+        "zh-HK": "鐵錢適合遠途搬運",
+        "zh-CN": "铁钱适合远途搬运",
+        "en": "Ease of carrying iron coins over long distances"
+      },
+      {
+        "zh-HK": "官府准許夜市營業",
+        "zh-CN": "官府准许夜市营业",
+        "en": "Official permission to trade at night"
+      },
+      {
+        "zh-HK": "市舶司查驗進出口貨物",
+        "zh-CN": "市舶司查验进出口货物",
+        "en": "Maritime officials inspecting cargo"
+      },
+      {
+        "zh-HK": "市民相信紙券可以兌付",
+        "zh-CN": "市民相信纸券可以兑付",
+        "en": "Confidence that notes can be redeemed"
+      }
+    ],
+    "answer": 3,
+    "rationale": {
+      "zh-HK": "紙券輕便，收款人仍須相信日後可以兌回現錢。商戶無力兌付，紙券就難以繼續流通。",
+      "zh-CN": "纸券轻便，收款人仍须相信日后可以兑回现钱。商户无力兑付，纸券就难以继续流通。",
+      "en": "Notes were light, but sellers still had to trust that they could exchange them for cash. Failure to redeem notes made them harder to circulate."
+    },
+    "prompt": {
+      "zh-HK": "比較四川交子與汴京夜市。它們分別減少了商人面對的哪一種限制？",
+      "zh-CN": "比较四川交子与汴京夜市。它们分别减少了商人面对的哪一种限制？",
+      "en": "Compare Sichuan’s jiaozi with the night markets of Bianjing. Which obstacle to trade did each reduce?"
+    },
+    "model": {
+      "zh-HK": "紙券可代替部分沉重的鐵錢，減輕遠途運錢的負擔。夜市則延長營業時間，使白天未能購物的人也能交易。",
+      "zh-CN": "纸券可代替部分沉重的铁钱，减轻远途运钱的负担。夜市则延长营业时间，使白天未能购物的人也能交易。",
+      "en": "Paper notes replaced some heavy iron coins and eased the burden of carrying money over long distances. Night markets extended trading hours so people who were busy during the day could also buy goods."
+    }
+  },
+  "yuan-provinces-four-classes": {
+    "mode": "admin",
+    "step": "step-branches",
+    "question": {
+      "zh-HK": "元朝某地發生水災，既要就近調糧，又要把災情報往大都。圖中哪種分工最合適？",
+      "zh-CN": "元朝某地发生水灾，既要就近调粮，又要把灾情报往大都。图中哪种分工最合适？",
+      "en": "A Yuan district faces flooding. Grain must be mobilised nearby and a report sent to Dadu. Which division of work fits the diagram?"
+    },
+    "choices": [
+      {
+        "zh-HK": "驛站調糧，行省沿途換馬傳報",
+        "zh-CN": "驿站调粮，行省沿途换马传报",
+        "en": "Relay stations mobilise grain and the province changes horses en route."
+      },
+      {
+        "zh-HK": "宣政院調糧，中書省沿途傳報",
+        "zh-CN": "宣政院调粮，中书省沿途传报",
+        "en": "The Bureau of Buddhist and Tibetan Affairs mobilises grain and the Central Secretariat carries the report."
+      },
+      {
+        "zh-HK": "行省調糧，驛站傳報",
+        "zh-CN": "行省调粮，驿站传报",
+        "en": "The province mobilises grain and relay stations carry the report."
+      },
+      {
+        "zh-HK": "中書省直接調度各村，宣政院傳報",
+        "zh-CN": "中书省直接调度各村，宣政院传报",
+        "en": "The Central Secretariat directs each village and the Buddhist affairs bureau carries the report."
+      }
+    ],
+    "answer": 2,
+    "rationale": {
+      "zh-HK": "行省掌管地方錢糧，可就近處理災情。驛站提供換馬等服務，縮短公文送抵大都的時間。",
+      "zh-CN": "行省掌管地方钱粮，可就近处理灾情。驿站提供换马等服务，缩短公文送抵大都的时间。",
+      "en": "Provincial authorities managed local revenues and grain. Relay stations supplied fresh horses so official reports could reach Dadu faster."
+    },
+    "prompt": {
+      "zh-HK": "「元朝把所有地方事務都交給行省。」圖中有甚麼反例？這反映甚麼管治特點？",
+      "zh-CN": "「元朝把所有地方事务都交给行省。」图中有甚么反例？这反映甚么管治特点？",
+      "en": "“The Yuan entrusted all local affairs to provinces.” Find a counterexample and explain what it reveals about Yuan rule."
+    },
+    "model": {
+      "zh-HK": "圖中另列宣政院處理佛教及西藏事務。可見元廷在一般行省架構以外，也為特定地區和事務設專門機關。",
+      "zh-CN": "图中另列宣政院处理佛教及西藏事务。可见元廷在一般行省架构以外，也为特定地区和事务设专门机关。",
+      "en": "The diagram gives the Bureau of Buddhist and Tibetan Affairs responsibility for Buddhism and Tibet. Alongside regular provinces, the Yuan used specialised agencies for particular regions and functions."
+    }
+  }
+}

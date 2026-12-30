@@ -1,0 +1,2023 @@
+{
+  "cailun-papermaking": {
+    "mode": "compare",
+    "step": "four-materials",
+    "question": {
+      "zh-HK": "一名書吏要抄錄大批文書，送往遠方。他想減輕行李，又要節省開支。圖中哪項選擇最合適？",
+      "zh-CN": "一名书吏要抄录大批文书，送往远方。他想减轻行李，又要节省开支。图中哪项选择最合适？",
+      "en": "A clerk must copy many documents and send them far away. Which choice in the diagram best saves both weight and money?"
+    },
+    "choices": [
+      {
+        "zh-HK": "甲骨，刻文可保存很久",
+        "zh-CN": "甲骨，刻文可保存很久",
+        "en": "Oracle bones, since inscriptions last a long time"
+      },
+      {
+        "zh-HK": "竹木簡，可編連成冊",
+        "zh-CN": "竹木简，可编连成册",
+        "en": "Bamboo and wooden slips, since they can be tied together"
+      },
+      {
+        "zh-HK": "改良紙，輕便而原料易得",
+        "zh-CN": "改良纸，轻便而原料易得",
+        "en": "Improved paper, light and made from readily available materials"
+      },
+      {
+        "zh-HK": "縑帛，輕便而容易捲起",
+        "zh-CN": "缣帛，轻便而容易卷起",
+        "en": "Silk, light and easy to roll up"
+      }
+    ],
+    "answer": 2,
+    "rationale": {
+      "zh-HK": "縑帛也輕便，卻很昂貴。圖中只有改良紙同時具備輕便和原料易得兩項優點，抄錄多份文書時尤其有利。",
+      "zh-CN": "缣帛也轻便，却很昂贵。图中只有改良纸同时具备轻便和原料易得两项优点，抄录多份文书时尤其有利。",
+      "en": "Silk is also light, but expensive. Improved paper combines low weight with readily available materials, a particular advantage when making many copies."
+    },
+    "prompt": {
+      "zh-HK": "有人把蔡倫呈報造紙方法的年份當作簡牘消失的年份。圖中哪一點使你懷疑這個推論？",
+      "zh-CN": "有人把蔡伦呈报造纸方法的年份当作简牍消失的年份。图中哪一点使你怀疑这个推论？",
+      "en": "Someone dates the disappearance of slips to the year Cai Lun reported his method. Which feature of the diagram casts doubt on this conclusion?"
+    },
+    "model": {
+      "zh-HK": "圖末指出普及需要時間。呈報方法只表示朝廷知道這項改良，各地仍要學習造紙和取得紙張，所以紙和簡牘可以並用。",
+      "zh-CN": "图末指出普及需要时间。呈报方法只表示朝廷知道这项改良，各地仍要学习造纸和取得纸张，所以纸和简牍可以并用。",
+      "en": "The diagram says that adoption took time. Reporting the method made it known at court. Communities still had to learn it or obtain paper, so paper and slips could remain in use together."
+    }
+  },
+  "cavalry-meets-yangzi": {
+    "mode": "jin-fleet",
+    "step": "fleet-dual",
+    "question": {
+      "zh-HK": "西晉有強大的陸軍，為何伐吳前仍要在長江上游造船？",
+      "zh-CN": "西晋有强大的陆军，为何伐吴前仍要在长江上游造船？",
+      "en": "Western Jin had powerful land forces. Why build ships upstream on the Yangzi before attacking Wu?"
+    },
+    "choices": [
+      {
+        "zh-HK": "沿江運兵運糧，突破吳軍江防",
+        "zh-CN": "沿江运兵运粮，突破吴军江防",
+        "en": "To move troops and supplies by river and break through Wu’s defences"
+      },
+      {
+        "zh-HK": "把戰場移到北方平原，發揮騎兵優勢",
+        "zh-CN": "把战场移到北方平原，发挥骑兵优势",
+        "en": "To draw the fighting to the northern plains where cavalry had the advantage"
+      },
+      {
+        "zh-HK": "迫使吳軍改由陸路進攻上游",
+        "zh-CN": "迫使吴军改由陆路进攻上游",
+        "en": "To force Wu to march upstream by land"
+      },
+      {
+        "zh-HK": "封鎖長江出海口，等候吳軍斷糧",
+        "zh-CN": "封锁长江出海口，等候吴军断粮",
+        "en": "To blockade the river mouth and wait for Wu to run out of food"
+      }
+    ],
+    "answer": 0,
+    "rationale": {
+      "zh-HK": "上游船隊可順流而下，兼顧進兵和補給。圖中把吳主投降與水軍突破江防相連，單靠陸軍的速度無法解釋這一點。",
+      "zh-CN": "上游船队可顺流而下，兼顾进兵和补给。图中把吴主投降与水军突破江防相连，单靠陆军的速度无法解释这一点。",
+      "en": "An upstream fleet could carry both soldiers and provisions downstream. The diagram links Wu’s surrender to a naval breakthrough, which the speed of land forces alone cannot explain."
+    },
+    "prompt": {
+      "zh-HK": "用圖中的兩條線索解釋長江為何有時利於防守，有時利於進攻。",
+      "zh-CN": "用图中的两条线索解释长江为何有时利于防守，有时利于进攻。",
+      "en": "Use two clues to explain how the Yangzi could help either defenders or attackers."
+    },
+    "model": {
+      "zh-HK": "陸軍到達江邊仍須設法渡江，守軍可以趁機攔截。晉軍備有船隊後，江水反能載着軍隊和糧食順流進入吳境。",
+      "zh-CN": "陆军到达江边仍须设法渡江，守军可以趁机拦截。晋军备有船队后，江水反能载着军队和粮食顺流进入吴境。",
+      "en": "Land forces had to find a way across, giving defenders a chance to intercept them. Once Jin had a fleet, the current helped carry troops and provisions downstream into Wu territory."
+    }
+  },
+  "cave-temples-cultural-exchange": {
+    "mode": "sites",
+    "step": "sites-north",
+    "question": {
+      "zh-HK": "比較雲岡和龍門兩處造像地，哪項推論最有圖中資料支持？",
+      "zh-CN": "比较云冈和龙门两处造像地，哪项推论最有图中资料支持？",
+      "en": "Which inference is best supported by the locations of the Yungang and Longmen carvings?"
+    },
+    "choices": [
+      {
+        "zh-HK": "兩地工匠都來自同一個佛寺",
+        "zh-CN": "两地工匠都来自同一个佛寺",
+        "en": "The craftsmen at both sites came from the same monastery."
+      },
+      {
+        "zh-HK": "重要造像地的分布與北魏都城的位置有關",
+        "zh-CN": "重要造像地的分布与北魏都城的位置有关",
+        "en": "The location of major carving projects was linked to the Northern Wei capital."
+      },
+      {
+        "zh-HK": "龍門先有大佛，北魏才決定遷都",
+        "zh-CN": "龙门先有大佛，北魏才决定迁都",
+        "en": "Buddhas at Longmen prompted Northern Wei to move its capital."
+      },
+      {
+        "zh-HK": "遷都後雲岡的佛像也被運到龍門",
+        "zh-CN": "迁都后云冈的佛像也被运到龙门",
+        "en": "The Yungang statues were moved to Longmen with the capital."
+      }
+    ],
+    "answer": 1,
+    "rationale": {
+      "zh-HK": "雲岡在舊都平城附近，遷都洛陽後龍門又成為重要造像地。這個先後次序支持兩者有關，卻無法證明造像是遷都的原因。",
+      "zh-CN": "云冈在旧都平城附近，迁都洛阳后龙门又成为重要造像地。这个先后次序支持两者有关，却无法证明造像是迁都的原因。",
+      "en": "Yungang lay near the old capital, Pingcheng. Longmen became a major site after the court moved to Luoyang. This sequence suggests a link but cannot show that the carvings caused the move."
+    },
+    "prompt": {
+      "zh-HK": "若要研究北魏佛像的服飾風格有否改變，你會怎樣運用圖中的線索？",
+      "zh-CN": "若要研究北魏佛像的服饰风格有否改变，你会怎样运用图中的线索？",
+      "en": "How would you use the diagram to investigate changes in the clothing depicted on Northern Wei statues?"
+    },
+    "model": {
+      "zh-HK": "可選取有可靠年代的雲岡早期造像和遷都後的龍門造像，比較衣褶的刻法和袍袖的寬窄。再比較同一石窟群內不同年代的造像，減少把地區差異誤當成時代變化的風險。",
+      "zh-CN": "可选取有可靠年代的云冈早期造像和迁都后的龙门造像，比较衣褶的刻法和袍袖的宽窄。再比较同一石窟群内不同年代的造像，减少把地区差异误当成时代变化的风险。",
+      "en": "Compare securely dated early Yungang carvings with Longmen examples made after the move. Examine how the folds are carved and how wide the sleeves are. Also compare carvings from different dates at the same site to reduce the risk of mistaking regional differences for change over time."
+    }
+  },
+  "chibi-three-kingdoms-balance": {
+    "mode": "timing",
+    "step": "years-220-229",
+    "question": {
+      "zh-HK": "按圖中年份，劉備稱帝時，另外兩方的情況如何？",
+      "zh-CN": "按图中年份，刘备称帝时，另外两方的情况如何？",
+      "en": "According to the dates, what was the position of the other two sides when Liu Bei proclaimed himself emperor?"
+    },
+    "choices": [
+      {
+        "zh-HK": "曹操已稱帝，孫權尚未稱帝",
+        "zh-CN": "曹操已称帝，孙权尚未称帝",
+        "en": "Cao Cao had proclaimed himself emperor, but Sun Quan had not."
+      },
+      {
+        "zh-HK": "孫權已稱帝，曹丕尚未稱帝",
+        "zh-CN": "孙权已称帝，曹丕尚未称帝",
+        "en": "Sun Quan had proclaimed himself emperor, but Cao Pi had not."
+      },
+      {
+        "zh-HK": "曹丕和孫權都已稱帝",
+        "zh-CN": "曹丕和孙权都已称帝",
+        "en": "Cao Pi and Sun Quan had both proclaimed themselves emperors."
+      },
+      {
+        "zh-HK": "曹丕已稱帝，孫權尚未稱帝",
+        "zh-CN": "曹丕已称帝，孙权尚未称帝",
+        "en": "Cao Pi had proclaimed himself emperor, but Sun Quan had not."
+      }
+    ],
+    "answer": 3,
+    "rationale": {
+      "zh-HK": "曹丕在 220 年代漢建魏，劉備於 221 年稱帝，孫權到 229 年才稱帝。要分清控制北方的曹操和後來稱帝的曹丕。",
+      "zh-CN": "曹丕在 220 年代汉建魏，刘备于 221 年称帝，孙权到 229 年才称帝。要分清控制北方的曹操和后来称帝的曹丕。",
+      "en": "Cao Pi founded Wei in 220, Liu Bei claimed the imperial title in 221 and Sun Quan followed in 229. Distinguish Cao Cao, who held the north, from his son Cao Pi, who became emperor."
+    },
+    "prompt": {
+      "zh-HK": "為何說赤壁之戰奠定三國鼎立的基礎，卻不能把 208 年當作三方都已稱帝的年份？",
+      "zh-CN": "为何说赤壁之战奠定三国鼎立的基础，却不能把 208 年当作三方都已称帝的年份？",
+      "en": "How did Red Cliffs lay the foundations for three rival kingdoms even though the three imperial titles cannot be dated to 208?"
+    },
+    "model": {
+      "zh-HK": "赤壁一役使曹操未能統一江南，孫權保住江東，劉備其後又取得益州。三方各有根據地後，才在 220 至 229 年間先後稱帝建國。",
+      "zh-CN": "赤壁一役使曹操未能统一江南，孙权保住江东，刘备其后又取得益州。三方各有根据地后，才在 220 至 229 年间先后称帝建国。",
+      "en": "Red Cliffs checked Cao Cao’s advance into the south. Sun Quan kept his eastern base and Liu Bei later gained Yi Province. With separate territorial bases, the three sides established their imperial regimes in stages from 220 to 229."
+    }
+  },
+  "chinese-script-evolution": {
+    "mode": "caution",
+    "step": "caution-all",
+    "question": {
+      "zh-HK": "博物館把一枚寫有隸書的竹簡定為秦代。按圖中證據，應怎樣看待這個判斷？",
+      "zh-CN": "博物馆把一枚写有隶书的竹简定为秦代。按图中证据，应怎样看待这个判断？",
+      "en": "A museum dates a bamboo slip in clerical script to the Qin. How should you assess this claim using the diagram?"
+    },
+    "choices": [
+      {
+        "zh-HK": "應改為西漢，因秦朝只許用小篆書寫",
+        "zh-CN": "应改为西汉，因秦朝只许用小篆书写",
+        "en": "Date it to Western Han because only small seal script was allowed under Qin."
+      },
+      {
+        "zh-HK": "有可能，秦代用小篆作標準，也有人用隸書快寫",
+        "zh-CN": "有可能，秦代用小篆作标准，也有人用隶书快写",
+        "en": "It is possible. Small seal was the standard in Qin, while clerical script served for quicker writing."
+      },
+      {
+        "zh-HK": "應改為西周，因為簡上文字一定早於小篆",
+        "zh-CN": "应改为西周，因为简上文字一定早于小篆",
+        "en": "Date it to Western Zhou because writing on slips must predate small seal script."
+      },
+      {
+        "zh-HK": "可以確定是秦簡，因隸書只在秦代使用",
+        "zh-CN": "可以确定是秦简，因隶书只在秦代使用",
+        "en": "It must be a Qin slip because clerical script was used only under Qin."
+      }
+    ],
+    "answer": 1,
+    "rationale": {
+      "zh-HK": "圖中列出小篆和隸書並見。隸書與秦代相符，但後世也有隸書，還要核對出土地層或簡文紀年。",
+      "zh-CN": "图中列出小篆和隶书并见。隶书与秦代相符，但后世也有隶书，还要核对出土地层或简文纪年。",
+      "en": "The diagram shows both scripts in use together. Clerical script fits a Qin date but continued later. Check the excavation layer or a date recorded on the slip."
+    },
+    "prompt": {
+      "zh-HK": "若要了解周王怎樣冊命臣下，圖中的甲骨和金文哪一種較合適？說明理由。",
+      "zh-CN": "若要了解周王怎样册命臣下，图中的甲骨和金文哪一种较合适？说明理由。",
+      "en": "Which source in the diagram would better show how Zhou kings appointed officials, oracle bones or bronze inscriptions? Explain."
+    },
+    "model": {
+      "zh-HK": "可先查周代金文，因為有些銅器銘文記錄王命和賞賜。圖中的殷墟甲骨屬商代晚期，不能直接記述其後的周王冊命。",
+      "zh-CN": "可先查周代金文，因为有些铜器铭文记录王命和赏赐。图中的殷墟甲骨属商代晚期，不能直接记述其后的周王册命。",
+      "en": "Start with Zhou bronze inscriptions, some of which record royal orders and gifts. The Yinxu oracle bones shown date from late Shang and cannot directly record appointments by later Zhou kings."
+    }
+  },
+  "dujiangyan-irrigation": {
+    "mode": "flood-season",
+    "step": "flood-share",
+    "question": {
+      "zh-HK": "洪水期若飛沙堰被堵塞，圖中哪一項功能會最直接受影響？",
+      "zh-CN": "洪水期若飞沙堰被堵塞，图中哪一项功能会最直接受影响？",
+      "en": "If the Flying Sand Weir were blocked during a flood, which function would be affected most directly?"
+    },
+    "choices": [
+      {
+        "zh-HK": "魚嘴把來水分為兩道",
+        "zh-CN": "鱼嘴把来水分为两道",
+        "en": "Splitting the incoming flow at the Fish Mouth"
+      },
+      {
+        "zh-HK": "寶瓶口限制入平原的水量",
+        "zh-CN": "宝瓶口限制入平原的水量",
+        "en": "Limiting the flow into the plain at the Bottle Neck"
+      },
+      {
+        "zh-HK": "內江排出多餘江水和泥沙",
+        "zh-CN": "内江排出多余江水和泥沙",
+        "en": "Releasing excess water and sediment from the Inner River"
+      },
+      {
+        "zh-HK": "外江沿岷江原有河道下流",
+        "zh-CN": "外江沿岷江原有河道下流",
+        "en": "Carrying the Outer River along the original Min channel"
+      }
+    ],
+    "answer": 2,
+    "rationale": {
+      "zh-HK": "沿內江通向飛沙堰的箭線看，水位高時多餘水沙可從這裏排走。堵塞會使這條泄流通道失效，魚嘴仍可分水。",
+      "zh-CN": "沿内江通向飞沙堰的箭线看，水位高时多余水沙可从这里排走。堵塞会使这条泄流通道失效，鱼嘴仍可分水。",
+      "en": "Follow the arrow from the Inner River to the weir. Excess water and sediment can escape here at high water. A blockage would obstruct that outlet, while the Fish Mouth could still divide the flow."
+    },
+    "prompt": {
+      "zh-HK": "都江堰如何在引水灌田的同時減低水患？用圖中兩處設施說明。",
+      "zh-CN": "都江堰如何在引水灌田的同时减低水患？用图中两处设施说明。",
+      "en": "How could Dujiangyan irrigate farmland while reducing flood risk? Refer to two structures."
+    },
+    "model": {
+      "zh-HK": "魚嘴把部分江水引入內江，其餘沿外江排走。寶瓶口讓內江水流向成都平原，又以狹窄的入口限制入水量，減低洪水湧入農田的風險。",
+      "zh-CN": "鱼嘴把部分江水引入内江，其余沿外江排走。宝瓶口让内江水流向成都平原，又以狭窄的入口限制入水量，减低洪水涌入农田的风险。",
+      "en": "The Fish Mouth diverts part of the flow into the Inner River while the rest passes down the Outer River. The narrow Bottle Neck admits irrigation water to the Chengdu Plain and limits how much can rush into the fields during floods."
+    }
+  },
+  "eastern-han-consort-eunuch": {
+    "mode": "cycle",
+    "step": "stage-4",
+    "question": {
+      "zh-HK": "沿圖中循環走一圈，哪種情況最可能令失勢的外戚再次掌權？",
+      "zh-CN": "沿图中循环走一圈，哪种情况最可能令失势的外戚再次掌权？",
+      "en": "Following the cycle, which development was most likely to bring imperial in-laws back to power?"
+    },
+    "choices": [
+      {
+        "zh-HK": "新帝年幼，太后代為處理政務",
+        "zh-CN": "新帝年幼，太后代为处理政务",
+        "en": "A young emperor succeeded and the empress dowager governed for him."
+      },
+      {
+        "zh-HK": "成年皇帝密聯身邊的宦官",
+        "zh-CN": "成年皇帝密联身边的宦官",
+        "en": "An adult emperor sought the secret help of palace eunuchs."
+      },
+      {
+        "zh-HK": "宦官因協助皇帝而獲封侯",
+        "zh-CN": "宦官因协助皇帝而获封侯",
+        "en": "Eunuchs were rewarded with noble titles for helping the emperor."
+      },
+      {
+        "zh-HK": "地方官為平定民變自行募兵",
+        "zh-CN": "地方官为平定民变自行募兵",
+        "en": "Local officials recruited troops to suppress a revolt."
+      }
+    ],
+    "answer": 0,
+    "rationale": {
+      "zh-HK": "幼帝即位後，太后臨朝，常倚重自己的家族。成年皇帝聯絡宦官，往往是為了擺脫外戚控制，兩個階段的權力流向相反。",
+      "zh-CN": "幼帝即位后，太后临朝，常倚重自己的家族。成年皇帝联络宦官，往往是为了摆脱外戚控制，两个阶段的权力流向相反。",
+      "en": "When a child succeeded, the empress dowager often relied on her own family. An adult emperor might instead turn to eunuchs to escape that family’s control. Power moved in opposite directions at these stages."
+    },
+    "prompt": {
+      "zh-HK": "為何皇帝成功除去有權勢的外戚，仍未必能親自掌握朝政？",
+      "zh-CN": "为何皇帝成功除去有权势的外戚，仍未必能亲自掌握朝政？",
+      "en": "Why might an emperor who removed powerful imperial relatives still struggle to rule personally?"
+    },
+    "model": {
+      "zh-HK": "圖中皇帝靠宦官協助才除去外戚。宦官因功受賞，又能經常接近皇帝，便可能利用這些優勢干預政務，形成另一股專權勢力。",
+      "zh-CN": "图中皇帝靠宦官协助才除去外戚。宦官因功受赏，又能经常接近皇帝，便可能利用这些优势干预政务，形成另一股专权势力。",
+      "en": "The diagram shows the emperor relying on eunuchs to remove his relatives. Rewards for this service and regular access to the ruler then gave the eunuchs opportunities to influence decisions and dominate the court."
+    }
+  },
+  "four-choices-in-disorder": {
+    "mode": "compare",
+    "step": "compare-alliance-strike",
+    "question": {
+      "zh-HK": "假如秦國向六國中的一國提出單獨結盟，圖中哪一項策略最容易直接受到破壞？",
+      "zh-CN": "假如秦国向六国中的一国提出单独结盟，图中哪一项策略最容易直接受到破坏？",
+      "en": "If Qin offered a separate alliance to one of the six states, which strategy in the diagram would be most directly threatened?"
+    },
+    "choices": [
+      {
+        "zh-HK": "勾踐積蓄力量復國",
+        "zh-CN": "勾践积蓄力量复国",
+        "en": "Goujian building up the strength to restore his state"
+      },
+      {
+        "zh-HK": "孔子講學培養人才",
+        "zh-CN": "孔子讲学培养人才",
+        "en": "Confucius training students through teaching"
+      },
+      {
+        "zh-HK": "荊軻利用一次朝見行刺",
+        "zh-CN": "荆轲利用一次朝见行刺",
+        "en": "Jing Ke using a single audience to attempt an assassination"
+      },
+      {
+        "zh-HK": "蘇秦遊說多國合縱抗秦",
+        "zh-CN": "苏秦游说多国合纵抗秦",
+        "en": "Su Qin persuading several states to unite against Qin"
+      }
+    ],
+    "answer": 3,
+    "rationale": {
+      "zh-HK": "合縱要靠各國共同抗秦。一國若為自身利益改與秦結盟，其餘各國便少了一個盟友，也可能互相猜疑。",
+      "zh-CN": "合纵要靠各国共同抗秦。一国若为自身利益改与秦结盟，其余各国便少了一个盟友，也可能互相猜疑。",
+      "en": "The alliance depended on several states resisting Qin together. If one switched sides for its own advantage, the others would lose an ally and might begin to distrust one another."
+    },
+    "prompt": {
+      "zh-HK": "比較蘇秦和荊軻各自面對的主要困難，說明兩人為何都難以扭轉秦國兼併的形勢。",
+      "zh-CN": "比较苏秦和荆轲各自面对的主要困难，说明两人为何都难以扭转秦国兼并的形势。",
+      "en": "Compare the chief difficulty each man faced. Why was it hard for either to halt Qin’s expansion?"
+    },
+    "model": {
+      "zh-HK": "蘇秦要維持多國合作，各國利益有別，同盟容易瓦解。荊軻則把成敗押在一次近身行刺上，一旦失手，秦軍仍可繼續進攻。",
+      "zh-CN": "苏秦要维持多国合作，各国利益有别，同盟容易瓦解。荆轲则把成败押在一次近身行刺上，一旦失手，秦军仍可继续进攻。",
+      "en": "Su Qin needed lasting cooperation among states whose interests differed, so the alliance could break up. Jing Ke depended on one chance to strike at close range. If he failed, Qin’s armies could continue their advance."
+    }
+  },
+  "grand-canal-benefit-burden": {
+    "mode": "together",
+    "step": "together-both",
+    "question": {
+      "zh-HK": "同一條運河，隋末農戶和唐代揚州商人可能有不同評價。圖中哪一組線索最能解釋？",
+      "zh-CN": "同一条运河，隋末农户和唐代扬州商人可能有不同评价。图中哪一组线索最能解释？",
+      "en": "A late Sui farmer and a Tang merchant in Yangzhou might judge the same canal differently. Which pair of clues best explains why?"
+    },
+    "choices": [
+      {
+        "zh-HK": "洛陽是樞紐，揚州是集散地",
+        "zh-CN": "洛阳是枢纽，扬州是集散地",
+        "en": "Luoyang was a hub and Yangzhou a distribution centre."
+      },
+      {
+        "zh-HK": "南糧北運，商人販運絲綢",
+        "zh-CN": "南粮北运，商人贩运丝绸",
+        "en": "Grain travelled north and merchants carried silk."
+      },
+      {
+        "zh-HK": "農忙時民夫被徵走，後來商旅可沿河販貨",
+        "zh-CN": "农忙时民夫被征走，后来商旅可沿河贩货",
+        "en": "Labourers were called away at harvest, while later merchants could ship goods along the canal."
+      },
+      {
+        "zh-HK": "民夫要挖泥築堤，還要負擔遠征徭役",
+        "zh-CN": "民夫要挖泥筑堤，还要负担远征徭役",
+        "en": "Labourers dug and built banks and also had to serve on campaigns."
+      }
+    ],
+    "answer": 2,
+    "rationale": {
+      "zh-HK": "農戶要承擔離田服役的損失，商人卻能利用已建成的水道運貨。兩人的身分和所處年代都會影響他們怎樣衡量運河的得失。",
+      "zh-CN": "农户要承担离田服役的损失，商人却能利用已建成的水道运货。两人的身分和所处年代都会影响他们怎样衡量运河的得失。",
+      "en": "Farmers lost working time in the fields. Merchants could use the completed waterway to move goods. Occupation and timing both affected how people judged the canal."
+    },
+    "prompt": {
+      "zh-HK": "「隋朝在 618 年滅亡，可見大運河沒有長遠價值。」用圖中一項唐代事例回應。",
+      "zh-CN": "「隋朝在 618 年灭亡，可见大运河没有长远价值。」用图中一项唐代事例回应。",
+      "en": "“The Sui fell in 618, so the Grand Canal had no lasting value.” Respond with one Tang example from the diagram."
+    },
+    "model": {
+      "zh-HK": "唐代仍靠運河運送漕糧，揚州也成為貨物集散地。這說明即使修築時的徭役加深了隋末危機，水路仍可長期支持糧食供應和商業。",
+      "zh-CN": "唐代仍靠运河运送漕粮，扬州也成为货物集散地。这说明即使修筑时的徭役加深了隋末危机，水路仍可长期支持粮食供应和商业。",
+      "en": "Under the Tang the canal still carried tax grain, and Yangzhou became a distribution centre. Even though labour demands worsened the Sui crisis, the waterway continued to support food supplies and trade."
+    }
+  },
+  "han-recovery-to-emperor-wu": {
+    "mode": "military",
+    "step": "m-costs",
+    "question": {
+      "zh-HK": "圖中「運糧與戰馬」和「鹽鐵官營」之間的箭線，應如何理解？",
+      "zh-CN": "图中「运粮与战马」和「盐铁官营」之间的箭线，应如何理解？",
+      "en": "How should we read the arrow from grain transport and warhorses to state control of salt and iron?"
+    },
+    "choices": [
+      {
+        "zh-HK": "遠征得勝後，軍費下降，朝廷才有餘力經營鹽鐵",
+        "zh-CN": "远征得胜后，军费下降，朝廷才有余力经营盐铁",
+        "en": "Victory lowered military costs, leaving the court money to run salt and iron production."
+      },
+      {
+        "zh-HK": "遠征需要持續補給，促使朝廷另闢財源",
+        "zh-CN": "远征需要持续补给，促使朝廷另辟财源",
+        "en": "Campaigns needed regular supplies, prompting the court to seek revenue."
+      },
+      {
+        "zh-HK": "鹽鐵官營使軍隊可以用鹽鐵代替糧草",
+        "zh-CN": "盐铁官营使军队可以用盐铁代替粮草",
+        "en": "State control allowed the army to replace grain and fodder with salt and iron."
+      },
+      {
+        "zh-HK": "鹽鐵官營使漢初朝廷有能力實行和親",
+        "zh-CN": "盐铁官营使汉初朝廷有能力实行和亲",
+        "en": "State control enabled the early Han court to arrange marriage alliances."
+      }
+    ],
+    "answer": 1,
+    "rationale": {
+      "zh-HK": "長途運糧和補充戰馬都耗費金錢。朝廷控制鹽鐵經營，可把相關收益用於邊防。圖中和親贈物則屬較早階段。",
+      "zh-CN": "长途运粮和补充战马都耗费金钱。朝廷控制盐铁经营，可把相关收益用于边防。图中和亲赠物则属较早阶段。",
+      "en": "Transporting grain over long distances and replacing horses cost money. State control let the court use salt and iron revenue for frontier defence. Marriage alliances belong to an earlier stage of the diagram."
+    },
+    "prompt": {
+      "zh-HK": "評價漢武帝的對外政策時，為何既要看河西的戰果，又要看後來的鹽鐵會議？",
+      "zh-CN": "评价汉武帝的对外政策时，为何既要看河西的战果，又要看后来的盐铁会议？",
+      "en": "Why consider both the Hexi campaign and the later salt and iron debate when judging Emperor Wu’s foreign policy?"
+    },
+    "model": {
+      "zh-HK": "霍去病出擊河西，有助打通向西的通道。為應付軍費而推行的鹽鐵官營，直到武帝死後仍引起爭論，可見軍事成果也伴隨長久的財政和民生問題。",
+      "zh-CN": "霍去病出击河西，有助打通向西的通道。为应付军费而推行的盐铁官营，直到武帝死后仍引起争论，可见军事成果也伴随长久的财政和民生问题。",
+      "en": "Huo Qubing’s campaign in Hexi helped open a route west. State control of salt and iron, used to help fund defence, was still debated after Emperor Wu’s death. The gains came with lasting concerns about public finances and livelihoods."
+    }
+  },
+  "han-tui-en-ling": {
+    "mode": "favour",
+    "step": "tree",
+    "question": {
+      "zh-HK": "一位諸侯王有幾個兒子。按「推恩令」的分支圖，為何受封的人增加，王國反而逐漸削弱？",
+      "zh-CN": "一位诸侯王有几个儿子。按「推恩令」的分支图，为何受封的人增加，王国反而逐渐削弱？",
+      "en": "A prince has several sons. In the branching diagram of the Edict of Grace, why does the kingdom weaken as more sons receive titles?"
+    },
+    "choices": [
+      {
+        "zh-HK": "每位受封者都須把全部封地交還朝廷",
+        "zh-CN": "每位受封者都须把全部封地交还朝廷",
+        "en": "Each new title holder must surrender all his land to the court."
+      },
+      {
+        "zh-HK": "幾位兒子輪流管理同一個完整王國",
+        "zh-CN": "几位儿子轮流管理同一个完整王国",
+        "en": "The sons take turns ruling the whole kingdom."
+      },
+      {
+        "zh-HK": "朝廷另撥土地給兒子，原王國維持不變",
+        "zh-CN": "朝廷另拨土地给儿子，原王国维持不变",
+        "en": "The court grants other land to the sons, leaving the kingdom intact."
+      },
+      {
+        "zh-HK": "原有封地逐代分割，一人能支配的兵糧減少",
+        "zh-CN": "原有封地逐代分割，一人能支配的兵粮减少",
+        "en": "The original territory is repeatedly divided, reducing the troops and grain one ruler controls."
+      }
+    ],
+    "answer": 3,
+    "rationale": {
+      "zh-HK": "圖中的分支都來自同一王國。多個兒子受封，留給單一繼承人的土地便縮小，能徵集的兵源和糧食也隨之減少。",
+      "zh-CN": "图中的分支都来自同一王国。多个儿子受封，留给单一继承人的土地便缩小，能征集的兵源和粮食也随之减少。",
+      "en": "The branches all start from one kingdom. Grants to several sons leave a smaller territory for any single heir and reduce the manpower and grain available to him."
+    },
+    "prompt": {
+      "zh-HK": "與朝廷一次強行削去大片封地相比，推恩令為何較容易在王族內部獲得支持？",
+      "zh-CN": "与朝廷一次强行削去大片封地相比，推恩令为何较容易在王族内部获得支持？",
+      "en": "Why might the Edict of Grace attract more support within a ruling family than a sudden seizure of its territory?"
+    },
+    "model": {
+      "zh-HK": "圖中原可由一人繼承的土地，分給幾名王子封侯。原先分不到土地的兒子有機會受封，因此王族內部也有人願意支持這項分割王國的政策。",
+      "zh-CN": "图中原可由一人继承的土地，分给几名王子封侯。原先分不到土地的儿子有机会受封，因此王族内部也有人愿意支持这项分割王国的政策。",
+      "en": "The diagram shows several sons receiving estates out of land that could have passed to one heir. Sons who might otherwise have received no land now stood to gain, giving some family members a reason to support division."
+    }
+  },
+  "hundred-schools-matrix": {
+    "mode": "inner",
+    "step": "mencius-xunzi",
+    "question": {
+      "zh-HK": "一位老師先問學生看見幼童遇險時有何感受，再引導他們把這份關懷推及他人。這最切合圖中哪條思路？",
+      "zh-CN": "一位老师先问学生看见幼童遇险时有何感受，再引导他们把这份关怀推及他人。这最切合图中哪条思路？",
+      "en": "A teacher asks how pupils feel on seeing a child in danger, then encourages them to extend that concern to others. Which line of thought best fits?"
+    },
+    "choices": [
+      {
+        "zh-HK": "孟子，從惻隱之心培養仁德",
+        "zh-CN": "孟子，从恻隐之心培养仁德",
+        "en": "Mencius, cultivating benevolence from compassion"
+      },
+      {
+        "zh-HK": "荀子，先反覆練習禮儀以改變行為",
+        "zh-CN": "荀子，先反复练习礼仪以改变行为",
+        "en": "Xunzi, beginning with repeated ritual practice to shape conduct"
+      },
+      {
+        "zh-HK": "墨子，先衡量兼愛能否消除國與國之爭",
+        "zh-CN": "墨子，先衡量兼爱能否消除国与国之争",
+        "en": "Mozi, first asking whether impartial care can end conflict between states"
+      },
+      {
+        "zh-HK": "韓非，先訂立賞罰規範行為",
+        "zh-CN": "韩非，先订立赏罚规范行为",
+        "en": "Han Fei, first setting rewards and penalties to regulate conduct"
+      }
+    ],
+    "answer": 0,
+    "rationale": {
+      "zh-HK": "課堂從遇見別人受苦時自然產生的同情心出發，正合孟子把惻隱之心看作仁的開端。單憑有老師教導，還不能判定是荀子的主張。",
+      "zh-CN": "课堂从遇见别人受苦时自然产生的同情心出发，正合孟子把恻隐之心看作仁的开端。单凭有老师教导，还不能判定是荀子的主张。",
+      "en": "The lesson begins with spontaneous sympathy for someone in danger. Mencius saw this as the beginning of benevolence. The presence of a teacher alone does not make the example one of Xunzi’s approach."
+    },
+    "prompt": {
+      "zh-HK": "圖中孟子和荀子的兩條分支為何又匯合起來？說明他們對教育的一項共識和一項分歧。",
+      "zh-CN": "图中孟子和荀子的两条分支为何又汇合起来？说明他们对教育的一项共识和一项分歧。",
+      "en": "Why do the branches for Mencius and Xunzi rejoin? Explain one agreement and one difference about education."
+    },
+    "model": {
+      "zh-HK": "兩人都認為教育有助人成德。孟子重視培養人已有的惻隱之心，荀子則強調通過後天學習和禮義來改變人的行為。",
+      "zh-CN": "两人都认为教育有助人成德。孟子重视培养人已有的恻隐之心，荀子则强调通过后天学习和礼义来改变人的行为。",
+      "en": "Both believed education could develop good character. Mencius stressed nurturing the compassion people already feel. Xunzi stressed changing conduct through learning and observing rules of proper behaviour."
+    }
+  },
+  "jiangnan-development": {
+    "mode": "trade",
+    "step": "trade-uneven",
+    "question": {
+      "zh-HK": "兩處作坊的製瓷技術相若，一處在河港，一處在偏遠山區。若都向建康供貨，圖中哪項因素最可能令河港作坊佔優？",
+      "zh-CN": "两处作坊的制瓷技术相若，一处在河港，一处在偏远山区。若都向建康供货，图中哪项因素最可能令河港作坊占优？",
+      "en": "Two workshops of equal skill supply pottery to Jiankang. One is by a river port and one in remote hills. Which factor most likely favours the port?"
+    },
+    "choices": [
+      {
+        "zh-HK": "河港工匠可免辦戶籍登記",
+        "zh-CN": "河港工匠可免办户籍登记",
+        "en": "Port craftsmen were exempt from household registration."
+      },
+      {
+        "zh-HK": "河港附近的稻田產量一定較高",
+        "zh-CN": "河港附近的稻田产量一定较高",
+        "en": "Rice yields were necessarily higher around the port."
+      },
+      {
+        "zh-HK": "水運方便輸入原料和運出成品",
+        "zh-CN": "水运方便输入原料和运出成品",
+        "en": "Boats could bring in materials and take finished goods to market."
+      },
+      {
+        "zh-HK": "建康居民只准購買河港的瓷器",
+        "zh-CN": "建康居民只准购买河港的瓷器",
+        "en": "Jiankang residents could buy only pottery made at ports."
+      }
+    ],
+    "answer": 2,
+    "rationale": {
+      "zh-HK": "圖中把河港手工業與原料、成品的運輸相連。山區即使能生產同樣的瓷器，也可能因運費高而難以在城內競爭。",
+      "zh-CN": "图中把河港手工业与原料、成品的运输相连。山区即使能生产同样的瓷器，也可能因运费高而难以在城内竞争。",
+      "en": "The diagram connects port industries to the movement of materials and goods. Hill workshops could make similar wares yet struggle to compete in the city because delivery cost more."
+    },
+    "prompt": {
+      "zh-HK": "沿太湖至建康的運米路線，解釋城市人口增加怎樣影響沿河農戶的生計。",
+      "zh-CN": "沿太湖至建康的运米路线，解释城市人口增加怎样影响沿河农户的生计。",
+      "en": "Follow the grain route from Lake Tai to Jiankang. How could a growing urban population affect farming families along the waterways?"
+    },
+    "model": {
+      "zh-HK": "建康居民增加，買米的需求隨之上升。太湖附近的農戶可用小船把餘糧運到市鎮，再由商人轉運入城，因而有更多出售稻米的機會。",
+      "zh-CN": "建康居民增加，买米的需求随之上升。太湖附近的农户可用小船把余粮运到市镇，再由商人转运入城，因而有更多出售稻米的机会。",
+      "en": "More residents in Jiankang meant more buyers for rice. Farmers near Lake Tai could send surplus grain by small boat to market towns, where merchants shipped it on to the city. This gave farming families more opportunities to sell rice."
+    }
+  },
+  "late-tang-central-weakness": {
+    "mode": "loop",
+    "step": "loop-tax-army",
+    "question": {
+      "zh-HK": "晚唐朝廷遇上民變時，為何常要請掌握地方賦稅的節度使出兵？",
+      "zh-CN": "晚唐朝廷遇上民变时，为何常要请掌握地方赋税的节度使出兵？",
+      "en": "Why did the late Tang court often call on regional commanders who kept local taxes to suppress revolts?"
+    },
+    "choices": [
+      {
+        "zh-HK": "地方保留賦稅，令中央能直接招募更多士兵",
+        "zh-CN": "地方保留赋税，令中央能直接招募更多士兵",
+        "en": "Tax retention in the regions let the court recruit more troops directly."
+      },
+      {
+        "zh-HK": "地方留用錢糧，削弱了中央供養軍隊的能力",
+        "zh-CN": "地方留用钱粮，削弱了中央供养军队的能力",
+        "en": "Local retention of money and grain reduced the court’s ability to support troops."
+      },
+      {
+        "zh-HK": "節度使只管收稅，兵權仍由中央獨掌",
+        "zh-CN": "节度使只管收税，兵权仍由中央独掌",
+        "en": "Regional commanders collected taxes, but only the court controlled troops."
+      },
+      {
+        "zh-HK": "節度使把稅收全數上繳，須靠出兵換取糧餉",
+        "zh-CN": "节度使把税收全数上缴，须靠出兵换取粮饷",
+        "en": "Commanders remitted all taxes and needed to fight to receive their pay."
+      }
+    ],
+    "answer": 1,
+    "rationale": {
+      "zh-HK": "河北三鎮既有軍隊又掌握賦稅。地方留下的物資愈多，中央可用來養兵的便愈少，平亂時更要倚靠地方軍隊。",
+      "zh-CN": "河北三镇既有军队又掌握赋税。地方留下的物资愈多，中央可用来养兵的便愈少，平乱时更要倚靠地方军队。",
+      "en": "The three Hebei commands held troops and tax revenue. The more resources they kept, the less the court could spend on its own forces and the more it needed regional armies in a crisis."
+    },
+    "prompt": {
+      "zh-HK": "有人說「朝廷只要借兵平定起義，就可恢復對藩鎮的控制」。用圖中軍權與財權的關係評估。",
+      "zh-CN": "有人说「朝廷只要借兵平定起义，就可恢复对藩镇的控制」。用图中军权与财权的关系评估。",
+      "en": "“Once borrowed troops put down a revolt, the court could regain control of the regions.” Assess this claim using the link between military and financial power."
+    },
+    "model": {
+      "zh-HK": "即使民變暫時平息，節度使仍掌握本地賦稅和軍隊。中央若未恢復收入，便難以自養足夠兵力，下次有事仍要向藩鎮求援。",
+      "zh-CN": "即使民变暂时平息，节度使仍掌握本地赋税和军队。中央若未恢复收入，便难以自养足够兵力，下次有事仍要向藩镇求援。",
+      "en": "Even after a revolt ended, commanders still held local revenue and troops. Unless the court recovered its income, it would struggle to maintain enough soldiers and would need regional support again in the next crisis."
+    }
+  },
+  "li-shimin-throne": {
+    "mode": "prestige",
+    "step": "pre-hulao",
+    "question": {
+      "zh-HK": "621 年虎牢之戰後，圖中哪兩項情況同時存在，最能解釋唐初的儲位之爭？",
+      "zh-CN": "621 年虎牢之战后，图中哪两项情况同时存在，最能解释唐初的储位之争？",
+      "en": "Which two conditions coexisted after the Battle of Hulao in 621 and best explain the Tang succession struggle?"
+    },
+    "choices": [
+      {
+        "zh-HK": "李建成仍為太子，李世民戰敗失勢",
+        "zh-CN": "李建成仍为太子，李世民战败失势",
+        "en": "Li Jiancheng remained crown prince and Li Shimin lost influence after defeat."
+      },
+      {
+        "zh-HK": "李世民已獲立為太子，李建成剛攻下洛陽",
+        "zh-CN": "李世民已获立为太子，李建成刚攻下洛阳",
+        "en": "Li Shimin had become crown prince and Li Jiancheng had just captured Luoyang."
+      },
+      {
+        "zh-HK": "李淵已經退位，兄弟兩人同時稱帝",
+        "zh-CN": "李渊已经退位，兄弟两人同时称帝",
+        "en": "Li Yuan had abdicated and both brothers claimed the imperial title."
+      },
+      {
+        "zh-HK": "李建成仍為太子，李世民因戰功而威望日增",
+        "zh-CN": "李建成仍为太子，李世民因战功而威望日增",
+        "en": "Li Jiancheng remained crown prince while Li Shimin gained prestige through victory."
+      }
+    ],
+    "answer": 3,
+    "rationale": {
+      "zh-HK": "高祖已立長子李建成為太子。次子李世民在虎牢取勝，聲望日增，卻沒有因此自動取得儲位。",
+      "zh-CN": "高祖已立长子李建成为太子。次子李世民在虎牢取胜，声望日增，却没有因此自动取得储位。",
+      "en": "Gaozu had made his eldest son Li Jiancheng crown prince. Victory at Hulao raised the prestige of his second son Li Shimin without automatically making him heir."
+    },
+    "prompt": {
+      "zh-HK": "為何說虎牢之戰既有助唐朝鞏固統治，又加劇皇室內部矛盾？",
+      "zh-CN": "为何说虎牢之战既有助唐朝巩固统治，又加剧皇室内部矛盾？",
+      "en": "How could victory at Hulao strengthen Tang rule yet intensify conflict within the imperial family?"
+    },
+    "model": {
+      "zh-HK": "李世民擊敗援軍後，守洛陽的王世充投降，唐廷取得中原要地。這項戰功也提高了李世民的威望，使他更有實力與太子李建成競爭。",
+      "zh-CN": "李世民击败援军后，守洛阳的王世充投降，唐廷取得中原要地。这项战功也提高了李世民的威望，使他更有实力与太子李建成竞争。",
+      "en": "After Li Shimin defeated the relief army, Wang Shichong surrendered Luoyang, giving the Tang a key position in the Central Plains. The victory also gave Li Shimin the prestige to challenge Crown Prince Li Jiancheng."
+    }
+  },
+  "lingqu-flash-locks": {
+    "mode": "locks",
+    "step": "step-fill",
+    "question": {
+      "zh-HK": "在圖示的陡門模型中，糧船從低水位一側進入閘室。若下游陡門一直開着，最可能出現甚麼問題？",
+      "zh-CN": "在图示的陡门模型中，粮船从低水位一侧进入闸室。若下游陡门一直开着，最可能出现甚么问题？",
+      "en": "In the model, a grain boat enters the chamber from the lower side. What problem is most likely if the lower gate stays open?"
+    },
+    "choices": [
+      {
+        "zh-HK": "閘室的水會迅速升至比上游更高",
+        "zh-CN": "闸室的水会迅速升至比上游更高",
+        "en": "The chamber would quickly fill above the upstream level."
+      },
+      {
+        "zh-HK": "引入的水會流走，難以把船升至上游水位",
+        "zh-CN": "引入的水会流走，难以把船升至上游水位",
+        "en": "Incoming water would escape, making it hard to raise the boat to the upstream level."
+      },
+      {
+        "zh-HK": "鏵嘴會停止分水，湘江的水全部轉入南渠",
+        "zh-CN": "铧嘴会停止分水，湘江的水全部转入南渠",
+        "en": "The Ploughshare would stop dividing the flow and send all Xiang water into the south canal."
+      },
+      {
+        "zh-HK": "南渠的水會改由北渠流向漓江",
+        "zh-CN": "南渠的水会改由北渠流向漓江",
+        "en": "Water from the south canal would pass through the north canal into the Li."
+      }
+    ],
+    "answer": 1,
+    "rationale": {
+      "zh-HK": "關閉下游陡門才能把上游來水留在閘室，水位上升便會托起糧船。鏵嘴負責分水，不能代替陡門蓄水。",
+      "zh-CN": "关闭下游陡门才能把上游来水留在闸室，水位上升便会托起粮船。铧嘴负责分水，不能代替陡门蓄水。",
+      "en": "Closing the lower gate retains water from upstream so the rising level lifts the boat. The Ploughshare divides the flow and cannot perform the job of the gate."
+    },
+    "prompt": {
+      "zh-HK": "用圖中兩條水系解釋靈渠對秦軍運糧的用途，再說明這幅圖在研究秦代工程時的一項限制。",
+      "zh-CN": "用图中两条水系解释灵渠对秦军运粮的用途，再说明这幅图在研究秦代工程时的一项限制。",
+      "en": "Use the two river systems to explain how the Lingqu helped supply Qin forces. Give one limit of this diagram as evidence of Qin engineering."
+    },
+    "model": {
+      "zh-HK": "靈渠把長江水系的湘江和珠江水系的漓江連接起來，便利運糧到嶺南。陡門圖是後人用來解釋水位差的模型，不能據此斷定秦代已有圖中這套閘門。",
+      "zh-CN": "灵渠把长江水系的湘江和珠江水系的漓江连接起来，便利运粮到岭南。陡门图是后人用来解释水位差的模型，不能据此断定秦代已有图中这套闸门。",
+      "en": "The canal linked the Xiang in the Yangzi system with the Li in the Pearl River system, helping grain reach Lingnan. The gate arrangement is a later teaching model. It cannot establish that Qin engineers used exactly these gates."
+    }
+  },
+  "nine-rank-vs-imperial-exam": {
+    "mode": "compare",
+    "step": "effects",
+    "question": {
+      "zh-HK": "一名家世普通、熟讀經書的士人，為何在隋唐科舉制下可能比在後期九品中正制下多了一條出路？",
+      "zh-CN": "一名家世普通、熟读经书的士人，为何在隋唐科举制下可能比在后期九品中正制下多了一条出路？",
+      "en": "Why might a well-read man from a modest family have more opportunities under Sui and Tang examinations than under the later Nine-Rank system?"
+    },
+    "choices": [
+      {
+        "zh-HK": "可透過朝廷考試展示學問，減少對門第評價的依賴",
+        "zh-CN": "可透过朝廷考试展示学问，减少对门第评价的依赖",
+        "en": "He could demonstrate learning in court examinations and depend less on family standing."
+      },
+      {
+        "zh-HK": "可以承襲父親的官職，免受朝廷考核",
+        "zh-CN": "可以承袭父亲的官职，免受朝廷考核",
+        "en": "He could inherit his father’s post without assessment."
+      },
+      {
+        "zh-HK": "中正官專門按家世選拔平民子弟",
+        "zh-CN": "中正官专门按家世选拔平民子弟",
+        "en": "Rank assessors sought commoners specifically on the basis of ancestry."
+      },
+      {
+        "zh-HK": "只要識字，便可由地方直接任命為中央官員",
+        "zh-CN": "只要识字，便可由地方直接任命为中央官员",
+        "en": "Literacy alone allowed local authorities to appoint him to a central post."
+      }
+    ],
+    "answer": 0,
+    "rationale": {
+      "zh-HK": "圖中九品中正制的一支由重門第通向仕途較窄。科舉把考試表現列為選才依據，令部分缺乏顯赫家世的讀書人也有競爭機會。",
+      "zh-CN": "图中九品中正制的一支由重门第通向仕途较窄。科举把考试表现列为选才依据，令部分缺乏显赫家世的读书人也有竞争机会。",
+      "en": "One branch links emphasis on pedigree to narrow career prospects. Examinations gave some educated men without distinguished ancestors a chance to compete on the strength of their work."
+    },
+    "prompt": {
+      "zh-HK": "「科舉擴大了選才範圍，因此各家子弟入仕的機會完全相同。」你是否同意？",
+      "zh-CN": "「科举扩大了选才范围，因此各家子弟入仕的机会完全相同。」你是否同意？",
+      "en": "“Examinations widened recruitment, so sons of all families had equal chances of office.” Do you agree?"
+    },
+    "model": {
+      "zh-HK": "科舉讓朝廷從更多應試者中選才，的確擴大了範圍。不過，家學深厚或有財力聘師的家庭較能支持子弟長期備考，家世仍會影響機會。",
+      "zh-CN": "科举让朝廷从更多应试者中选才，的确扩大了范围。不过，家学深厚或有财力聘师的家庭较能支持子弟长期备考，家世仍会影响机会。",
+      "en": "Examinations let the court recruit from a wider pool. Yet families with a tradition of scholarship or money for tutors could better support years of study. Family circumstances still affected a candidate’s chances."
+    }
+  },
+  "northern-peoples-coming-together": {
+    "mode": "living",
+    "step": "live-learn",
+    "question": {
+      "zh-HK": "哪一組例子最能說明圖中的「互相學習」是雙向的？",
+      "zh-CN": "哪一组例子最能说明图中的「互相学习」是双向的？",
+      "en": "Which pair of examples best shows that learning in the diagram went both ways?"
+    },
+    "choices": [
+      {
+        "zh-HK": "內徙者學習耕作，又學習漢文",
+        "zh-CN": "内徙者学习耕作，又学习汉文",
+        "en": "Migrants learned farming and also learned written Chinese."
+      },
+      {
+        "zh-HK": "北方漢人學習騎射，又開始食用乳製品",
+        "zh-CN": "北方汉人学习骑射，又开始食用乳制品",
+        "en": "Northern Han people learned mounted archery and began eating dairy foods."
+      },
+      {
+        "zh-HK": "內徙者學習漢文，北方漢人也逐漸熟悉騎射",
+        "zh-CN": "内徙者学习汉文，北方汉人也逐渐熟悉骑射",
+        "en": "Migrants learned written Chinese while northern Han people became familiar with mounted archery."
+      },
+      {
+        "zh-HK": "部分內徙者在邊郡生活，部分住在中原",
+        "zh-CN": "部分内徙者在边郡生活，部分住在中原",
+        "en": "Some migrants lived in frontier districts and others on the Central Plains."
+      }
+    ],
+    "answer": 2,
+    "rationale": {
+      "zh-HK": "漢文和騎射的例子同時指出兩方各自學到的事物。只列內徙者或只列漢人的兩項改變，都只能說明其中一個方向。",
+      "zh-CN": "汉文和骑射的例子同时指出两方各自学到的事物。只列内徙者或只列汉人的两项改变，都只能说明其中一个方向。",
+      "en": "Written Chinese and mounted archery illustrate what each group learned from the other. Two changes within one group show only one direction of exchange."
+    },
+    "prompt": {
+      "zh-HK": "圖中雜居和從軍兩條線索，怎樣幫助我們解釋不同族群之間的文化交流？",
+      "zh-CN": "图中杂居和从军两条线索，怎样帮助我们解释不同族群之间的文化交流？",
+      "en": "How do mixed settlement and military service help explain cultural exchange among different groups?"
+    },
+    "model": {
+      "zh-HK": "各族雜居，日常接觸使人有機會學習鄰居的耕作方法和飲食習慣。共同從軍又讓士兵在訓練和作戰時互相傳授騎射技術。",
+      "zh-CN": "各族杂居，日常接触使人有机会学习邻居的耕作方法和饮食习惯。共同从军又让士兵在训练和作战时互相传授骑射技术。",
+      "en": "Living as neighbours created opportunities to pick up farming methods and food habits. Serving together also let soldiers exchange riding and archery skills while training and fighting."
+    }
+  },
+  "plural-unity-artefacts": {
+    "mode": "evidence",
+    "step": "ev-limit",
+    "question": {
+      "zh-HK": "考古學家在良渚以外發現形狀相近的玉琮。單憑圖中這項相似之處，哪一推論最穩妥？",
+      "zh-CN": "考古学家在良渚以外发现形状相近的玉琮。单凭图中这项相似之处，哪一推论最稳妥？",
+      "en": "Archaeologists find jade cong resembling those of Liangzhu at another site. What is the safest inference from this similarity alone?"
+    },
+    "choices": [
+      {
+        "zh-HK": "兩地居民必定使用同一族名",
+        "zh-CN": "两地居民必定使用同一族名",
+        "en": "Both communities must have used the same name for their people."
+      },
+      {
+        "zh-HK": "兩地玉琮必定來自良渚同一作坊",
+        "zh-CN": "两地玉琮必定来自良渚同一作坊",
+        "en": "All the cong must have come from a single Liangzhu workshop."
+      },
+      {
+        "zh-HK": "兩地當時已由同一君主統治",
+        "zh-CN": "两地当时已由同一君主统治",
+        "en": "One ruler already governed both places."
+      },
+      {
+        "zh-HK": "兩地可能有文化往來，仍須比對更多證據",
+        "zh-CN": "两地可能有文化往来，仍须比对更多证据",
+        "en": "The communities may have had cultural contact, and further evidence is needed."
+      }
+    ],
+    "answer": 3,
+    "rationale": {
+      "zh-HK": "外形相近可提示器物或製作觀念曾經流傳，卻不能確定工匠身分、居民族屬或政治隸屬。",
+      "zh-CN": "外形相近可提示器物或制作观念曾经流传，却不能确定工匠身分、居民族属或政治隶属。",
+      "en": "Similar forms suggest that objects or ideas about making them may have travelled. Shape alone cannot identify the craftsmen, the people’s identity or who ruled them."
+    },
+    "prompt": {
+      "zh-HK": "若要查考兩件玉琮是否出自同一作坊，除外形外還要比較甚麼？說明這項比較的作用。",
+      "zh-CN": "若要查考两件玉琮是否出自同一作坊，除外形外还要比较甚么？说明这项比较的作用。",
+      "en": "How could you investigate whether two jade cong came from the same workshop? Explain the value of a comparison beyond shape."
+    },
+    "model": {
+      "zh-HK": "可比較兩件玉琮的鑽孔和切割痕跡。這些痕跡反映所用工具和加工手法，若多項細節吻合，便較有理由進一步追查兩件器物是否有共同來源。",
+      "zh-CN": "可比较两件玉琮的钻孔和切割痕迹。这些痕迹反映所用工具和加工手法，若多项细节吻合，便较有理由进一步追查两件器物是否有共同来源。",
+      "en": "Compare drill holes and cutting marks. They reveal tools and working techniques. Several matching details would give stronger grounds for investigating a shared workshop."
+    }
+  },
+  "qin-central-commandery": {
+    "mode": "compare",
+    "step": "side-by-side",
+    "question": {
+      "zh-HK": "某地長官去世後，朝廷從外地另派官員接任。這最符合圖中哪一項制度特徵？",
+      "zh-CN": "某地长官去世后，朝廷从外地另派官员接任。这最符合图中哪一项制度特征？",
+      "en": "A local official dies and the court sends a replacement from another region. Which feature of the diagram fits this case best?"
+    },
+    "choices": [
+      {
+        "zh-HK": "西周分封制下，封國由家族世襲",
+        "zh-CN": "西周分封制下，封国由家族世袭",
+        "en": "Family succession in a Western Zhou fief"
+      },
+      {
+        "zh-HK": "秦朝郡縣制下，地方官由中央任免",
+        "zh-CN": "秦朝郡县制下，地方官由中央任免",
+        "en": "Central appointment and dismissal of local officials under Qin"
+      },
+      {
+        "zh-HK": "西周諸侯按時朝覲周天子",
+        "zh-CN": "西周诸侯按时朝觐周天子",
+        "en": "Visits by Western Zhou lords to their king"
+      },
+      {
+        "zh-HK": "西周諸侯遇戰事須出兵",
+        "zh-CN": "西周诸侯遇战事须出兵",
+        "en": "The duty of Western Zhou lords to supply troops in wartime"
+      }
+    ],
+    "answer": 1,
+    "rationale": {
+      "zh-HK": "題目的關鍵是誰決定繼任人。朝廷另派官員，符合郡縣官職不得世襲的安排。朝覲和出兵屬諸侯的義務，沒有交代誰接任。",
+      "zh-CN": "题目的关键是谁决定继任人。朝廷另派官员，符合郡县官职不得世袭的安排。朝觐和出兵属诸侯的义务，没有交代谁接任。",
+      "en": "The key is who chooses the successor. A court appointment fits the non-hereditary nature of Qin local office. Court visits and military service concern a lord’s duties and tell us little about succession."
+    },
+    "prompt": {
+      "zh-HK": "西周諸侯要向天子納貢，為何仍說秦朝郡縣制更有利於中央集權？",
+      "zh-CN": "西周诸侯要向天子纳贡，为何仍说秦朝郡县制更有利于中央集权？",
+      "en": "Western Zhou lords owed tribute to the king. Why did the Qin commandery and county system still give the centre greater control?"
+    },
+    "model": {
+      "zh-HK": "諸侯雖須納貢，其家族仍可世代掌管封國。秦朝地方官不能把官職傳給兒子，朝廷能更換人選，地方官因而更受中央約束。",
+      "zh-CN": "诸侯虽须纳贡，其家族仍可世代掌管封国。秦朝地方官不能把官职传给儿子，朝廷能更换人选，地方官因而更受中央约束。",
+      "en": "Even while paying tribute, a lord’s family could retain its territory across generations. Qin officials could not pass their posts to sons. The court’s power to replace them made local officeholders more accountable to the centre."
+    }
+  },
+  "qin-rapid-collapse": {
+    "mode": "revolt",
+    "step": "r-daze",
+    "question": {
+      "zh-HK": "圖中哪條線索最能解釋，為何秦始皇死後，民間的不滿仍有可能演變成大規模反抗？",
+      "zh-CN": "图中哪条线索最能解释，为何秦始皇死后，民间的不满仍有可能演变成大规模反抗？",
+      "en": "Which clue best explains why popular discontent could grow into widespread resistance after the First Emperor died?"
+    },
+    "choices": [
+      {
+        "zh-HK": "始皇在巡行途中病逝",
+        "zh-CN": "始皇在巡行途中病逝",
+        "en": "The First Emperor died during a tour."
+      },
+      {
+        "zh-HK": "胡亥以秦二世身分繼位",
+        "zh-CN": "胡亥以秦二世身分继位",
+        "en": "Huhai succeeded as the Second Emperor."
+      },
+      {
+        "zh-HK": "二世繼位後，百姓的徭役負擔並未減輕",
+        "zh-CN": "二世继位后，百姓的徭役负担并未减轻",
+        "en": "Labour obligations remained heavy under the Second Emperor."
+      },
+      {
+        "zh-HK": "大澤鄉起義比始皇去世晚一年",
+        "zh-CN": "大泽乡起义比始皇去世晚一年",
+        "en": "The Dazexiang uprising occurred a year after the First Emperor’s death."
+      }
+    ],
+    "answer": 2,
+    "rationale": {
+      "zh-HK": "繼位和年份交代事情的先後，持續的徭役才說明百姓為何仍有不滿。陳勝、吳廣起事後，其他地方也有人響應。",
+      "zh-CN": "继位和年份交代事情的先后，持续的徭役才说明百姓为何仍有不满。陈胜、吴广起事后，其他地方也有人响应。",
+      "en": "The succession and dates establish the sequence. Continuing labour demands explain why grievances persisted and why others might join after Chen Sheng and Wu Guang rose up."
+    },
+    "prompt": {
+      "zh-HK": "「各地相繼響應」能否證明所有反秦者都想建立同一個政權？用圖中例子說明。",
+      "zh-CN": "「各地相继响应」能否证明所有反秦者都想建立同一个政权？用图中例子说明。",
+      "en": "Does the spread of the uprising prove that everyone opposing Qin wanted the same future government? Use evidence from the diagram."
+    },
+    "model": {
+      "zh-HK": "不能。圖中既有大澤鄉起義，也有舊六國的人招兵。有人希望擺脫沉重徭役，有人想恢復舊國，共同反秦不代表他們已議定由誰統治。",
+      "zh-CN": "不能。图中既有大泽乡起义，也有旧六国的人招兵。有人希望摆脱沉重徭役，有人想恢复旧国，共同反秦不代表他们已议定由谁统治。",
+      "en": "No. The diagram shows both the Dazexiang rising and recruitment in the former six states. Some wanted relief from labour demands, while others hoped to restore old states. Opposition to Qin did not mean agreement on who should rule."
+    }
+  },
+  "qin-unification-standards": {
+    "mode": "money-measures",
+    "step": "banliang-units",
+    "question": {
+      "zh-HK": "秦朝兩縣商人已用半兩錢報米價，卻發現兩地用來量一斗米的容器大小不同。圖中哪一項措施最能直接解決這問題？",
+      "zh-CN": "秦朝两县商人已用半两钱报米价，却发现两地用来量一斗米的容器大小不同。图中哪一项措施最能直接解决这问题？",
+      "en": "Merchants in two Qin counties quote rice prices in banliang coins, but their measures of one dou hold different amounts. Which reform most directly solves this problem?"
+    },
+    "choices": [
+      {
+        "zh-HK": "統一「量」，使一斗的容積相同",
+        "zh-CN": "统一「量」，使一斗的容积相同",
+        "en": "Standardise capacity so a dou holds the same volume."
+      },
+      {
+        "zh-HK": "統一「度」，使一尺的長度相同",
+        "zh-CN": "统一「度」，使一尺的长度相同",
+        "en": "Standardise length so a chi has the same length."
+      },
+      {
+        "zh-HK": "統一「衡」，使一斤的重量相同",
+        "zh-CN": "统一「衡」，使一斤的重量相同",
+        "en": "Standardise weight so a jin has the same weight."
+      },
+      {
+        "zh-HK": "統一錢幣的形狀，使用圓形方孔錢",
+        "zh-CN": "统一钱币的形状，使用圆形方孔钱",
+        "en": "Standardise coin shape by using round coins with square holes."
+      }
+    ],
+    "answer": 0,
+    "rationale": {
+      "zh-HK": "斗是量度容積的單位。兩地已用相同貨幣，還要使量器所容的米量一致，才可直接比較每斗米的價格。",
+      "zh-CN": "斗是量度容积的单位。两地已用相同货币，还要使量器所容的米量一致，才可直接比较每斗米的价格。",
+      "en": "A dou measures capacity. The merchants already use the same currency. Their measuring vessels must also hold equal volumes before prices per dou can be compared directly."
+    },
+    "prompt": {
+      "zh-HK": "統一貨幣和度量衡後，兩縣米價仍有差異。這是否表示改革失敗？解釋你的判斷。",
+      "zh-CN": "统一货币和度量衡后，两县米价仍有差异。这是否表示改革失败？解释你的判断。",
+      "en": "Rice prices still differ between the counties after the reforms. Does this mean the reforms failed? Explain."
+    },
+    "model": {
+      "zh-HK": "未必。使用相同的錢幣和量器，已讓商人可以比較同一容積米的售價。各地收成和運費仍有差別，因此價格可以不同。",
+      "zh-CN": "未必。使用相同的钱币和量器，已让商人可以比较同一容积米的售价。各地收成和运费仍有差别，因此价格可以不同。",
+      "en": "Not necessarily. Common coins and measures let merchants compare prices for equal volumes of rice. Harvests and transport costs could still vary between places, so prices might differ."
+    }
+  },
+  "shu-cloth-western-regions": {
+    "mode": "relay",
+    "step": "p-read",
+    "question": {
+      "zh-HK": "張騫的記述中，哪一項是他親眼見到的？",
+      "zh-CN": "张骞的记述中，哪一项是他亲眼见到的？",
+      "en": "Which detail did Zhang Qian observe for himself?"
+    },
+    "choices": [
+      {
+        "zh-HK": "蜀地商人在身毒交貨",
+        "zh-CN": "蜀地商人在身毒交货",
+        "en": "Shu traders delivering cloth in Shendu"
+      },
+      {
+        "zh-HK": "大夏商人向身毒商人付款",
+        "zh-CN": "大夏商人向身毒商人付款",
+        "en": "Bactrian traders paying merchants in Shendu"
+      },
+      {
+        "zh-HK": "大夏當地有蜀地出產的布",
+        "zh-CN": "大夏当地有蜀地出产的布",
+        "en": "Cloth from Shu available in Bactria"
+      },
+      {
+        "zh-HK": "同一商隊從蜀地走到大夏",
+        "zh-CN": "同一商队从蜀地走到大夏",
+        "en": "One caravan travelling from Shu to Bactria"
+      }
+    ],
+    "answer": 2,
+    "rationale": {
+      "zh-HK": "張騫在大夏見到蜀布。商人告訴他布是從身毒買來的，他沒有親眼看見那次交易。",
+      "zh-CN": "张骞在大夏见到蜀布。商人告诉他布是从身毒买来的，他没有亲眼看见那次交易。",
+      "en": "Zhang Qian saw Shu cloth in Bactria. Traders told him they had bought it in Shendu. He did not witness that sale."
+    },
+    "prompt": {
+      "zh-HK": "有同學把圖中各段連成一條線，題為「一名蜀商的旅程」。你會怎樣修改這個圖題？為甚麼？",
+      "zh-CN": "有同学把图中各段连成一条线，题为“一名蜀商的旅程”。你会怎样修改这个图题？为什么？",
+      "en": "A classmate joins the arrows and titles the diagram “One Shu merchant’s journey”. Suggest a better title and explain your choice."
+    },
+    "model": {
+      "zh-HK": "可改為「蜀布可能的轉運路線」。圖中商人只走其中一段，布匹可經多人轉手才到大夏，無法據此追蹤一名蜀商的全程。",
+      "zh-CN": "可改为“蜀布可能的转运路线”。图中商人只走其中一段，布匹可经多人转手才到大夏，无法据此追踪一名蜀商的全程。",
+      "en": "“A possible route for Shu cloth” fits the evidence. The diagram shows a trader covering one stretch. The cloth could have changed hands several times before reaching Bactria, so we cannot trace a single merchant’s whole journey."
+    }
+  },
+  "spring-autumn-hegemony-vs-annexation": {
+    "mode": "compare",
+    "step": "c-rulers",
+    "question": {
+      "zh-HK": "甲國戰敗後，國君仍在位，但要聽從乙國召集，出席盟會。這最符合圖中哪一種情況？",
+      "zh-CN": "甲国战败后，国君仍在位，但要听从乙国召集，出席盟会。这最符合图中哪一种情况？",
+      "en": "State A loses a war. Its ruler keeps his throne but must attend meetings called by State B. Which outcome fits the diagram?"
+    },
+    "choices": [
+      {
+        "zh-HK": "乙國藉戰勝取得盟主地位",
+        "zh-CN": "乙国借战胜取得盟主地位",
+        "en": "B wins leadership of the alliance."
+      },
+      {
+        "zh-HK": "乙國把甲國土地直接改為縣",
+        "zh-CN": "乙国把甲国土地直接改为县",
+        "en": "B turns A’s lands into its own counties."
+      },
+      {
+        "zh-HK": "甲國藉盟會取得乙國的土地",
+        "zh-CN": "甲国借盟会取得乙国的土地",
+        "en": "A gains B’s land through the meetings."
+      },
+      {
+        "zh-HK": "甲國國君接替乙國國君領導諸侯",
+        "zh-CN": "甲国国君接替乙国国君领导诸侯",
+        "en": "A’s ruler replaces B’s as leader of the lords."
+      }
+    ],
+    "answer": 0,
+    "rationale": {
+      "zh-HK": "甲國保留國君，乙國取得號令諸侯的權力。這符合春秋爭霸常見的結果。",
+      "zh-CN": "甲国保留国君，乙国取得号令诸侯的权力。这符合春秋争霸常见的结果。",
+      "en": "A keeps its ruler while B gains the power to summon other lords. This was a common result of struggles for leadership in the Spring and Autumn period."
+    },
+    "prompt": {
+      "zh-HK": "若乙國改以兼併為目標，甲國戰敗後，當地居民可能面對甚麼管治上的轉變？",
+      "zh-CN": "若乙国改以兼并为目标，甲国战败后，当地居民可能面对什么管治上的转变？",
+      "en": "If B aimed at annexation, how might government change for people living in A after defeat?"
+    },
+    "model": {
+      "zh-HK": "圖中兼併的一方以奪地滅國為目標。甲國國君可能失位，居民和土地轉由乙國直接管轄。",
+      "zh-CN": "图中兼并的一方以夺地灭国为目标。甲国国君可能失位，居民和土地转由乙国直接管辖。",
+      "en": "The annexation branch shows conquest of territory as the aim. A’s ruler could lose his throne, bringing the people and land of A directly under B’s rule."
+    }
+  },
+  "sui-census-granary-loop": {
+    "mode": "cycle",
+    "step": "step-yicang",
+    "question": {
+      "zh-HK": "某縣義倉存糧充足，賑災時卻漏掉不少新遷入的家庭。圖中哪項工作最能補救這個問題？",
+      "zh-CN": "某县义仓存粮充足，赈灾时却漏掉不少新迁入的家庭。图中哪项工作最能补救这个问题？",
+      "en": "A county has ample grain, yet many newly arrived families miss out on famine relief. Which action in the cycle best addresses the problem?"
+    },
+    "choices": [
+      {
+        "zh-HK": "增建倉窖，分散儲糧",
+        "zh-CN": "增建仓窖，分散储粮",
+        "en": "Build more granaries to spread the stocks."
+      },
+      {
+        "zh-HK": "調高每戶繳納的糧額",
+        "zh-CN": "调高每户缴纳的粮额",
+        "en": "Raise each household’s grain contribution."
+      },
+      {
+        "zh-HK": "按舊戶籍重新分配田地",
+        "zh-CN": "按旧户籍重新分配田地",
+        "en": "Reallocate fields using the old registers."
+      },
+      {
+        "zh-HK": "清查現住人口，更新戶籍",
+        "zh-CN": "清查现住人口，更新户籍",
+        "en": "Count current residents and update the rolls."
+      }
+    ],
+    "answer": 3,
+    "rationale": {
+      "zh-HK": "漏發的原因可能是新住戶未入冊。核實戶口才知道哪些家庭需要救濟，增建糧倉仍會漏掉這些人。",
+      "zh-CN": "漏发的原因可能是新住户未入册。核实户口才知道哪些家庭需要救济，增建粮仓仍会漏掉这些人。",
+      "en": "New arrivals may be missing from the rolls. Checking who lives there helps identify households needing aid. Extra storage would still leave their names off the list."
+    },
+    "prompt": {
+      "zh-HK": "按圖中平年和災年的需要，分別說明戶籍有甚麼用途。",
+      "zh-CN": "按图中平年和灾年的需要，分别说明户籍有什么用途。",
+      "en": "Use the cycle to explain one use of household registers in a normal year and another after a crop failure."
+    },
+    "model": {
+      "zh-HK": "平年按登記人口授田、徵稅，有助官府掌握糧源。災年可按各地戶口估計缺糧人數，安排義倉發糧。",
+      "zh-CN": "平年按登记人口授田、征税，有助官府掌握粮源。灾年可按各地户口估计缺粮人数，安排义仓发粮。",
+      "en": "In normal years the registers guided land allotments and tax collection, helping officials plan grain supplies. After a poor harvest, household counts helped them estimate local need and organise distributions from relief granaries."
+    }
+  },
+  "sui-founding-to-unification": {
+    "mode": "unify",
+    "step": "unify-govern",
+    "question": {
+      "zh-HK": "若要證明隋廷已開始把南方納入日常管治，哪一項證據最切合圖中最後一步？",
+      "zh-CN": "若要证明隋廷已开始把南方纳入日常管治，哪一项证据最切合图中最后一步？",
+      "en": "Which evidence best fits the final step showing that Sui rule had reached everyday life in the south?"
+    },
+    "choices": [
+      {
+        "zh-HK": "隋軍渡江所用的船隻數目",
+        "zh-CN": "隋军渡江所用的船只数目",
+        "en": "The number of boats used to cross the river"
+      },
+      {
+        "zh-HK": "南方各縣按隋制編成的稅冊",
+        "zh-CN": "南方各县按隋制编成的税册",
+        "en": "Southern county tax rolls drawn up under Sui rules"
+      },
+      {
+        "zh-HK": "隋軍攻入建康的行軍記錄",
+        "zh-CN": "隋军攻入建康的行军记录",
+        "en": "A record of the Sui army entering Jiankang"
+      },
+      {
+        "zh-HK": "陳朝末代君主被俘的記載",
+        "zh-CN": "陈朝末代君主被俘的记载",
+        "en": "An account of the capture of the last Chen ruler"
+      }
+    ],
+    "answer": 1,
+    "rationale": {
+      "zh-HK": "按隋制編製稅冊，顯示新朝的制度已在地方運作。渡江、入城和俘獲君主主要反映軍事進展。",
+      "zh-CN": "按隋制编制税册，显示新朝的制度已在地方运作。渡江、入城和俘获君主主要反映军事进展。",
+      "en": "County tax rolls show local officials applying Sui rules. The boats, entry into the capital and capture of the ruler mainly tell us about the military campaign."
+    },
+    "prompt": {
+      "zh-HK": "「隋朝在581年建立，當年便完成統一。」根據圖中的年份和政權變化，改正這句話。",
+      "zh-CN": "“隋朝在581年建立，当年便完成统一。”根据图中的年份和政权变化，改正这句话。",
+      "en": "“The Sui unified the realm in 581, the year the dynasty began.” Correct this claim using dates and the change of rulers shown here."
+    },
+    "model": {
+      "zh-HK": "581年楊堅在北方建隋，南方仍由陳朝統治。到589年隋軍攻入陳都建康、滅陳，才完成南北統一。",
+      "zh-CN": "581年杨坚在北方建隋，南方仍由陈朝统治。到589年隋军攻入陈都建康、灭陈，才完成南北统一。",
+      "en": "Yang Jian founded the Sui in the north in 581 while the Chen still ruled the south. In 589 Sui forces took Jiankang, the Chen capital, ending Chen rule and reuniting north and south."
+    }
+  },
+  "sui-grand-canal-waterways": {
+    "mode": "five-basins",
+    "step": "hub-network",
+    "question": {
+      "zh-HK": "若通濟渠淤塞，沿圖中路線北運的江南糧船會在哪一段遇到困難？",
+      "zh-CN": "若通济渠淤塞，沿图中路线北运的江南粮船会在哪一段遇到困难？",
+      "en": "If the Tongji Canal silted up, which part of a northbound grain journey from the south would be disrupted there?"
+    },
+    "choices": [
+      {
+        "zh-HK": "由淮河水系接往黃河水系",
+        "zh-CN": "由淮河水系接往黄河水系",
+        "en": "From the Huai basin to the Yellow River basin"
+      },
+      {
+        "zh-HK": "由錢塘江水系接往長江水系",
+        "zh-CN": "由钱塘江水系接往长江水系",
+        "en": "From the Qiantang basin to the Yangzi basin"
+      },
+      {
+        "zh-HK": "由長江水系接往淮河水系",
+        "zh-CN": "由长江水系接往淮河水系",
+        "en": "From the Yangzi basin to the Huai basin"
+      },
+      {
+        "zh-HK": "由黃河水系接往海河水系",
+        "zh-CN": "由黄河水系接往海河水系",
+        "en": "From the Yellow River basin to the Hai basin"
+      }
+    ],
+    "answer": 0,
+    "rationale": {
+      "zh-HK": "通濟渠把淮河水系和黃河水系接通。長江至淮河一段靠邗溝，繼續北上到海河水系則要經永濟渠。",
+      "zh-CN": "通济渠把淮河水系和黄河水系接通。长江至淮河一段靠邗沟，继续北上到海河水系则要经永济渠。",
+      "en": "The Tongji linked the Huai and Yellow River systems. The Hangou linked the Yangzi and Huai, and the Yongji carried traffic farther north towards the Hai basin."
+    },
+    "prompt": {
+      "zh-HK": "東部本來已有多條大河，隋朝為何還要開鑿運河？以洛陽的作用說明。",
+      "zh-CN": "东部本来已有多条大河，隋朝为何还要开凿运河？以洛阳的作用说明。",
+      "en": "With so many rivers already in eastern China, why did the Sui dig canals? Explain using Luoyang’s role."
+    },
+    "model": {
+      "zh-HK": "圖中多條大河大致向東流，南北間運糧要跨越不同水系。運河把水系接通，洛陽便可集中和轉運南糧，供應北方。",
+      "zh-CN": "图中多条大河大致向东流，南北间运粮要跨越不同水系。运河把水系接通，洛阳便可集中和转运南粮，供应北方。",
+      "en": "The main rivers shown run broadly eastwards, so grain moving north had to cross river systems. The canals linked these systems, allowing Luoyang to collect southern grain and forward it to northern destinations."
+    }
+  },
+  "tang-changan-grid": {
+    "mode": "curfew",
+    "step": "curfew-night",
+    "question": {
+      "zh-HK": "西市商人聽到暮鼓，想前往東城某坊探友。按圖中制度，他首先要考慮甚麼？",
+      "zh-CN": "西市商人听到暮鼓，想前往东城某坊探友。按图中制度，他首先要考虑什么？",
+      "en": "At the dusk drum, a Western Market trader wants to visit a friend in an eastern ward. Which rule matters most?"
+    },
+    "choices": [
+      {
+        "zh-HK": "朱雀大街是否只供官員通行",
+        "zh-CN": "朱雀大街是否只供官员通行",
+        "en": "Whether only officials can use Vermilion Bird Avenue"
+      },
+      {
+        "zh-HK": "西市商人是否只准居於西城",
+        "zh-CN": "西市商人是否只准居于西城",
+        "en": "Whether western traders must live in western wards"
+      },
+      {
+        "zh-HK": "坊門關閉後一般人能否夜行",
+        "zh-CN": "坊门关闭后一般人能否夜行",
+        "en": "Whether people may travel after the ward gates close"
+      },
+      {
+        "zh-HK": "東市與西市是否輪流開放",
+        "zh-CN": "东市与西市是否轮流开放",
+        "en": "Whether the two markets open on alternate days"
+      }
+    ],
+    "answer": 2,
+    "rationale": {
+      "zh-HK": "暮鼓表示關閉坊門、實施宵禁。即使知道由西向東的路線，商人仍受夜間出行規定限制。",
+      "zh-CN": "暮鼓表示关闭坊门、实施宵禁。即使知道由西向东的路线，商人仍受夜间出行规定限制。",
+      "en": "The dusk drum signalled the closing of ward gates and the start of curfew. Even a trader familiar with the route had to observe restrictions on night travel."
+    },
+    "prompt": {
+      "zh-HK": "有同學說「長安有東西兩市，可見居民隨時隨地都能買賣」。用圖中的空間和時間安排回應。",
+      "zh-CN": "有同学说“长安有东西两市，可见居民随时随地都能买卖”。用图中的空间和时间安排回应。",
+      "en": "“Two markets prove that Chang’an residents could trade anywhere at any time.” Test this claim against the layout and drum signals."
+    },
+    "model": {
+      "zh-HK": "圖中東西兩市是指定交易區，與住宅坊分開。晨鼓開市，暮鼓閉坊宵禁，交易地點和出行時間都受管制。",
+      "zh-CN": "图中东西两市是指定交易区，与住宅坊分开。晨鼓开市，暮鼓闭坊宵禁，交易地点和出行时间都受管制。",
+      "en": "The Eastern and Western Markets were designated trading areas separate from residential wards. The dawn drum opened the markets and the dusk drum brought a curfew, so the city regulated both place and time."
+    }
+  },
+  "tang-guangzhou-tuen-mun": {
+    "mode": "garrison",
+    "step": "garrison-apart",
+    "question": {
+      "zh-HK": "假如一艘來歷不明的船由南海駛往廣州，屯門駐軍有甚麼位置上的優勢？",
+      "zh-CN": "假如一艘来历不明的船由南海驶往广州，屯门驻军有什么位置上的优势？",
+      "en": "An unidentified ship approaches Guangzhou from the South China Sea. What advantage does the Tuen Mun garrison have?"
+    },
+    "choices": [
+      {
+        "zh-HK": "在廣州城內直接巡查貨倉",
+        "zh-CN": "在广州城内直接巡查货仓",
+        "en": "It can inspect warehouses inside Guangzhou."
+      },
+      {
+        "zh-HK": "在船隻溯江前監察入海口",
+        "zh-CN": "在船只溯江前监察入海口",
+        "en": "It can watch the estuary before ships go upriver."
+      },
+      {
+        "zh-HK": "在船隻抵港後封鎖珠江上游",
+        "zh-CN": "在船只抵港后封锁珠江上游",
+        "en": "It can block the upper river after ships reach port."
+      },
+      {
+        "zh-HK": "在廣州港內指揮船隻靠岸",
+        "zh-CN": "在广州港内指挥船只靠岸",
+        "en": "It can direct ships to berths in Guangzhou harbour."
+      }
+    ],
+    "answer": 1,
+    "rationale": {
+      "zh-HK": "從南海來的船先到珠江口，再溯江到廣州。屯門接近這條進港航道，駐軍有機會及早察覺威脅。",
+      "zh-CN": "从南海来的船先到珠江口，再溯江到广州。屯门接近这条进港航道，驻军有机会及早察觉威胁。",
+      "en": "Ships reached the Pearl River estuary before sailing upriver to Guangzhou. Tuen Mun’s position near the approach gave its guards a chance to spot threats early."
+    },
+    "prompt": {
+      "zh-HK": "有人建議把屯門駐軍全調回廣州城。指出此舉對城防的一項好處和對航道的一項風險。",
+      "zh-CN": "有人建议把屯门驻军全调回广州城。指出此举对城防的一项好处和对航道的一项风险。",
+      "en": "Suppose the entire garrison moved back to Guangzhou. Give one possible benefit for the city and one risk for the sea lane."
+    },
+    "model": {
+      "zh-HK": "集中兵力可加強廣州城的守衞。但圖中屯門位於珠江口一帶，撤走駐軍會削弱對入港船隻的監察，縮短城內守軍的應變時間。",
+      "zh-CN": "集中兵力可加强广州城的守卫。但图中屯门位于珠江口一带，撤走驻军会削弱对入港船只的监察，缩短城内守军的应变时间。",
+      "en": "Concentrating troops could strengthen the city’s defences. The diagram places Tuen Mun near the estuary. Withdrawing its guards would reduce surveillance of incoming ships and leave the city less time to react."
+    }
+  },
+  "tang-horse-riding-woman-figurine": {
+    "mode": "whose",
+    "step": "whose-wealthy",
+    "question": {
+      "zh-HK": "研究者在多座厚葬的唐墓中找到騎馬女俑。為甚麼增加這類墓葬的數目，仍難以推算全國女子騎馬的比例？",
+      "zh-CN": "研究者在多座厚葬的唐墓中找到骑马女俑。为什么增加这类墓葬的数目，仍难以推算全国女子骑马的比例？",
+      "en": "Researchers find female rider figurines in many lavish Tang tombs. Why is it still hard to estimate the share of women who rode horses nationwide?"
+    },
+    "choices": [
+      {
+        "zh-HK": "陪葬品只能用來研究製陶工藝",
+        "zh-CN": "陪葬品只能用来研究制陶工艺",
+        "en": "Burial goods can tell us only about pottery techniques."
+      },
+      {
+        "zh-HK": "各地墓葬的年代一定相隔很遠",
+        "zh-CN": "各地墓葬的年代一定相隔很远",
+        "en": "The tombs must all date from widely different periods."
+      },
+      {
+        "zh-HK": "騎馬女俑只反映墓主人本人的活動",
+        "zh-CN": "骑马女俑只反映墓主人本人的活动",
+        "en": "Each figurine depicts only the tomb owner’s activities."
+      },
+      {
+        "zh-HK": "樣本仍集中在有能力厚葬的家庭",
+        "zh-CN": "样本仍集中在有能力厚葬的家庭",
+        "en": "The sample still favours families able to afford lavish burials."
+      }
+    ],
+    "answer": 3,
+    "rationale": {
+      "zh-HK": "即使再研究多座同類墓葬，普通家庭的情況仍可能很少出現在材料中。俑的數量也不能直接換算成騎馬者的人數。",
+      "zh-CN": "即使再研究多座同类墓葬，普通家庭的情况仍可能很少出现在材料中。俑的数量也不能直接换算成骑马者的人数。",
+      "en": "Adding more tombs of the same kind can still leave ordinary families poorly represented. Counts of figurines also cannot be converted directly into counts of riders."
+    },
+    "prompt": {
+      "zh-HK": "若要研究唐代婦女的生活，婚書可以怎樣補充女俑提供的資料？舉一項婚姻方面的發現。",
+      "zh-CN": "若要研究唐代妇女的生活，婚书可以怎样补充女俑提供的资料？举一项婚姻方面的发现。",
+      "en": "How can marriage papers add to what the figurines tell us about Tang women? Give one finding about marriage."
+    },
+    "model": {
+      "zh-HK": "女俑呈現女性騎馬出遊的形象，難以交代家庭如何安排婚事。婚書可讓人考察婚姻安排，例如婦女可以再嫁，而婚事往往由父母作主。",
+      "zh-CN": "女俑呈现女性骑马出游的形象，难以交代家庭如何安排婚事。婚书可让人考察婚姻安排，例如妇女可以再嫁，而婚事往往由父母作主。",
+      "en": "Figurines depict women riding outdoors but say little about who arranged marriages. Marriage documents help researchers examine family decisions. Women could remarry, although parents often arranged the match."
+    }
+  },
+  "tang-juntian-fubing-shift": {
+    "mode": "late",
+    "step": "late-tax-commands",
+    "question": {
+      "zh-HK": "某地按兩稅法收到的稅款增加，長安朝廷可動用的錢卻沒有增加。圖中哪個因素最能解釋這個現象？",
+      "zh-CN": "某地按两税法收到的税款增加，长安朝廷可动用的钱却没有增加。图中哪个因素最能解释这个现象？",
+      "en": "A region collects more under the twice-yearly tax, yet the court in Chang’an has no more money to spend. Which factor best explains this?"
+    },
+    "choices": [
+      {
+        "zh-HK": "當地藩鎮截留部分稅款養兵",
+        "zh-CN": "当地藩镇截留部分税款养兵",
+        "en": "The regional command keeps revenue to maintain troops."
+      },
+      {
+        "zh-HK": "官府按民戶現居地徵收賦稅",
+        "zh-CN": "官府按民户现居地征收赋税",
+        "en": "Officials tax households where they currently live."
+      },
+      {
+        "zh-HK": "地方按民戶資產評定納稅額",
+        "zh-CN": "地方按民户资产评定纳税额",
+        "en": "Local officials assess tax according to household wealth."
+      },
+      {
+        "zh-HK": "官府分夏秋兩季收取賦稅",
+        "zh-CN": "官府分夏秋两季收取赋税",
+        "en": "Officials collect payments in summer and autumn."
+      }
+    ],
+    "answer": 0,
+    "rationale": {
+      "zh-HK": "按住處、資產及季節徵稅，說明地方怎樣收稅。藩鎮若把稅款留作軍費，即使地方多收，中央也未必多得。",
+      "zh-CN": "按住处、资产及季节征税，说明地方怎样收税。藩镇若把税款留作军费，即使地方多收，中央也未必多得。",
+      "en": "Residence, wealth and season explain how officials collected tax. A regional commander who kept revenue for the army could prevent higher collections from reaching the court."
+    },
+    "prompt": {
+      "zh-HK": "圖中列出兩稅法和藩鎮掌兵財。兩稅法回應了哪項舊制度的困難？為何仍難解決中央的軍事問題？",
+      "zh-CN": "图中列出两税法和藩镇掌兵财。两税法回应了哪项旧制度的困难？为何仍难解决中央的军事问题？",
+      "en": "What difficulty in the old system did the tax reform address? Why did it leave the court’s military problem unresolved?"
+    },
+    "model": {
+      "zh-HK": "授田和原有戶籍難以維持，改按現居地和資產徵稅有助掌握稅源。部分藩鎮仍控制軍隊和財賦，中央難以調動這些兵力。",
+      "zh-CN": "授田和原有户籍难以维持，改按现居地和资产征税有助掌握税源。部分藩镇仍控制军队和财赋，中央难以调动这些兵力。",
+      "en": "Land allotments and the old household rolls had become hard to maintain. Taxing current residents according to wealth helped identify taxpayers. Some regional commanders still controlled troops and revenue, limiting the court’s ability to deploy those forces."
+    }
+  },
+  "tang-open-society-hub": {
+    "mode": "maritime",
+    "step": "maritime-envoys",
+    "question": {
+      "zh-HK": "遣唐使來華和鑑真東渡，兩者怎樣促進日本吸收唐代文化？",
+      "zh-CN": "遣唐使来华和鉴真东渡，两者怎样促进日本吸收唐代文化？",
+      "en": "How did Japanese missions and Jianzhen’s voyage both help Tang culture reach Japan?"
+    },
+    "choices": [
+      {
+        "zh-HK": "兩批人都由日本出發，到長安求學",
+        "zh-CN": "两批人都由日本出发，到长安求学",
+        "en": "Both groups went from Japan to study in Chang’an."
+      },
+      {
+        "zh-HK": "兩批人都由唐廷派往日本傳授佛法",
+        "zh-CN": "两批人都由唐廷派往日本传授佛法",
+        "en": "The Tang court sent both groups to teach Buddhism in Japan."
+      },
+      {
+        "zh-HK": "日本派人來唐學習，唐朝僧人也赴日傳法",
+        "zh-CN": "日本派人来唐学习，唐朝僧人也赴日传法",
+        "en": "Japanese visitors studied in Tang China and a Tang monk taught in Japan."
+      },
+      {
+        "zh-HK": "日本商人來廣州貿易，唐商則赴日經商",
+        "zh-CN": "日本商人来广州贸易，唐商则赴日经商",
+        "en": "Japanese merchants traded in Guangzhou and Tang merchants in Japan."
+      }
+    ],
+    "answer": 2,
+    "rationale": {
+      "zh-HK": "日本使團有留學生和僧人隨行，鑑真則從唐朝前往日本。人員往來的方向不同，兩者都有助唐代知識傳入日本。",
+      "zh-CN": "日本使团有留学生和僧人随行，鉴真则从唐朝前往日本。人员往来的方向不同，两者都有助唐代知识传入日本。",
+      "en": "Japanese missions brought students and monks to China. Jianzhen travelled from Tang China to Japan. People moved in opposite directions, yet both journeys helped knowledge reach Japan."
+    },
+    "prompt": {
+      "zh-HK": "若只記下遣唐使朝見皇帝的日期，會遺漏哪些交流？以使團成員和他們帶回的東西說明。",
+      "zh-CN": "若只记下遣唐使朝见皇帝的日期，会遗漏哪些交流？以使团成员和他们带回的东西说明。",
+      "en": "What exchanges would a list of dates when envoys met the emperor miss? Consider who travelled and what they carried back."
+    },
+    "model": {
+      "zh-HK": "隨使團來華的學生和僧人可在唐朝學習。回國時帶走典籍、佛像或制度知識，讓未曾到唐朝的人也有機會接觸這些文化。",
+      "zh-CN": "随使团来华的学生和僧人可在唐朝学习。回国时带走典籍、佛像或制度知识，让未曾到唐朝的人也有机会接触这些文化。",
+      "en": "Students and monks accompanying the envoys could study in Tang China. They brought home texts, Buddhist images or knowledge of institutions, making these accessible to people who had never visited China."
+    }
+  },
+  "tang-three-departments": {
+    "mode": "edict",
+    "step": "step-3",
+    "question": {
+      "zh-HK": "一份減免賦稅的詔書草案漏列受災州縣。若按圖中的回頭箭線處理，下一步是甚麼？",
+      "zh-CN": "一份减免赋税的诏书草案漏列受灾州县。若按图中的回头箭线处理，下一步是什么？",
+      "en": "A draft tax relief edict leaves out disaster areas. If officials follow the return arrow, what happens next?"
+    },
+    "choices": [
+      {
+        "zh-HK": "中書省交尚書省立即執行",
+        "zh-CN": "中书省交尚书省立即执行",
+        "en": "The Secretariat sends it straight to the Department of State."
+      },
+      {
+        "zh-HK": "門下省退回中書省重議",
+        "zh-CN": "门下省退回中书省重议",
+        "en": "The Chancellery returns it to the Secretariat for reconsideration."
+      },
+      {
+        "zh-HK": "尚書省退回門下省重新草擬",
+        "zh-CN": "尚书省退回门下省重新草拟",
+        "en": "The Department of State asks the Chancellery to redraft it."
+      },
+      {
+        "zh-HK": "門下省直接命令六部執行",
+        "zh-CN": "门下省直接命令六部执行",
+        "en": "The Chancellery orders the Six Ministries to carry it out."
+      }
+    ],
+    "answer": 1,
+    "rationale": {
+      "zh-HK": "回頭箭線由負責覆核的門下省指向負責草擬的中書省，表示門下省可行使封駁權，要求重議。",
+      "zh-CN": "回头箭线由负责复核的门下省指向负责草拟的中书省，表示门下省可行使封驳权，要求重议。",
+      "en": "The return arrow runs from the Chancellery, which reviewed drafts, to the Secretariat, which wrote them. It shows the reviewing office could send a draft back."
+    },
+    "prompt": {
+      "zh-HK": "若把圖中的回頭箭線刪去，讀者會低估門下省的哪項作用？用救災的例子解釋。",
+      "zh-CN": "若把图中的回头箭线删去，读者会低估门下省的哪项作用？用救灾的例子解释。",
+      "en": "What power of the Chancellery would readers overlook if the return arrow disappeared? Explain using disaster relief."
+    },
+    "model": {
+      "zh-HK": "讀者可能以為門下省只負責轉交詔令。門下省可以封駁有遺漏的草案，讓中書省在執行前補正，使漏列的災民也有機會得到減免。",
+      "zh-CN": "读者可能以为门下省只负责转交诏令。门下省可以封驳有遗漏的草案，让中书省在执行前补正，使漏列的灾民也有机会得到减免。",
+      "en": "Readers might think the Chancellery simply forwarded orders. Its power to reject a draft gave the Secretariat a chance to add omitted areas before implementation, so residents there could qualify for relief."
+    }
+  },
+  "wei-jin-gentry-pedigree": {
+    "mode": "career",
+    "step": "generation-loop",
+    "question": {
+      "zh-HK": "某士族子弟獲高評後入仕。圖中哪一個發展最能解釋他的下一代也較易入仕？",
+      "zh-CN": "某士族子弟获高评后入仕。图中哪一个发展最能解释他的下一代也较易入仕？",
+      "en": "A young man from a powerful clan gains a high rating and enters office. Which development best explains why his children may also find it easier to enter office?"
+    },
+    "choices": [
+      {
+        "zh-HK": "他入仕後，地方不再設中正官",
+        "zh-CN": "他入仕后，地方不再设中正官",
+        "en": "Local assessors are abolished once he takes office."
+      },
+      {
+        "zh-HK": "他獲高評，寒門子弟便可免評入仕",
+        "zh-CN": "他获高评，寒门子弟便可免评入仕",
+        "en": "His rating exempts poorer candidates from assessment."
+      },
+      {
+        "zh-HK": "他的官職按法例直接傳給長子",
+        "zh-CN": "他的官职按法例直接传给长子",
+        "en": "His eldest son inherits his official post by law."
+      },
+      {
+        "zh-HK": "家族藉聯姻和莊園累積更多資源",
+        "zh-CN": "家族借联姻和庄园累积更多资源",
+        "en": "Marriage alliances and estates add to the clan’s resources."
+      }
+    ],
+    "answer": 3,
+    "rationale": {
+      "zh-HK": "圖中有一條由仕途經聯姻、莊園再回到家族資源的路線。下一代可受惠於這些資源，並非直接承襲父親的官職。",
+      "zh-CN": "图中有一条由仕途经联姻、庄园再回到家族资源的路线。下一代可受惠于这些资源，并非直接承袭父亲的官职。",
+      "en": "The loop leads from office through marriage and estates back to family resources. Those resources could help the next generation without a son directly inheriting his father’s job."
+    },
+    "prompt": {
+      "zh-HK": "兩名才學相近的青年，一人出身士族，一人出身寒門。參照循環圖，解釋他們的仕途為何可能不同。",
+      "zh-CN": "两名才学相近的青年，一人出身士族，一人出身寒门。参照循环图，解释他们的仕途为何可能不同。",
+      "en": "Two young men are equally capable. One belongs to a powerful clan and the other has a humble background. Why might their careers differ?"
+    },
+    "model": {
+      "zh-HK": "評級漸重門第，士族子弟有家世和人脈支持，較易獲高評入仕。寒門缺少世代積累的關係和財力，即使才學相近，也較難進入同一圈子。",
+      "zh-CN": "评级渐重门第，士族子弟有家世和人脉支持，较易获高评入仕。寒门缺少世代积累的关系和财力，即使才学相近，也较难进入同一圈子。",
+      "en": "As assessors gave family standing more weight, clan connections could help the first man gain a high rating and enter office. The other lacked generations of accumulated contacts and wealth, making the same path harder even with equal ability."
+    }
+  },
+  "well-field-shangyang": {
+    "mode": "fields",
+    "step": "open-private",
+    "question": {
+      "zh-HK": "一戶農家正考慮花數年開墾荒地。圖中哪兩項改變最能加強他們長期耕作的意願？",
+      "zh-CN": "一户农家正考虑花数年开垦荒地。图中哪两项改变最能加强他们长期耕作的意愿？",
+      "en": "A farming family is deciding whether to spend years clearing new land. Which pair of changes most directly encourages long-term cultivation?"
+    },
+    "choices": [
+      {
+        "zh-HK": "保留舊田界，定期把耕地重新分配",
+        "zh-CN": "保留旧田界，定期把耕地重新分配",
+        "en": "Keep old boundaries and redistribute fields regularly."
+      },
+      {
+        "zh-HK": "打破舊田界，承認土地私有",
+        "zh-CN": "打破旧田界，承认土地私有",
+        "en": "Remove old boundaries and recognise private ownership."
+      },
+      {
+        "zh-HK": "按軍功授爵，統一各地的度量衡",
+        "zh-CN": "按军功授爵，统一各地的度量衡",
+        "en": "Reward military merit and standardise weights and measures."
+      },
+      {
+        "zh-HK": "增設縣官，按戶籍徵收賦稅",
+        "zh-CN": "增设县官，按户籍征收赋税",
+        "en": "Appoint county officials and tax registered households."
+      }
+    ],
+    "answer": 1,
+    "rationale": {
+      "zh-HK": "打破舊田界使開墾較方便，承認土地私有讓農戶有望長期享用開墾成果。兩者分別影響能否擴耕和是否值得投工。",
+      "zh-CN": "打破旧田界使开垦较方便，承认土地私有让农户有望长期享用开垦成果。两者分别影响能否扩耕和是否值得投工。",
+      "en": "Removing old boundaries made expansion easier. Recognising ownership gave families a reason to expect lasting benefits from their work. These measures affected both opportunity and incentive."
+    },
+    "prompt": {
+      "zh-HK": "圖末問到土地私有與軍糧的關係。試補寫從農戶決定到國家供應軍糧的兩個環節。",
+      "zh-CN": "图末问到土地私有与军粮的关系。试补写从农户决定到国家供应军粮的两个环节。",
+      "en": "The final box asks how private land could help feed an army. Supply two links from household decisions to army supplies."
+    },
+    "model": {
+      "zh-HK": "農戶能保有土地，便較願意開荒、改善耕地，糧食產量有望增加。國家可從增加的收穫中徵取糧稅，供養軍隊。",
+      "zh-CN": "农户能保有土地，便较愿意开荒、改善耕地，粮食产量有望增加。国家可从增加的收获中征取粮税，供养军队。",
+      "en": "Families who could keep their land had more reason to clear and improve fields, potentially raising grain output. The state could collect grain taxes from the larger harvest to feed soldiers."
+    }
+  },
+  "western-jin-north-south-regimes": {
+    "mode": "north",
+    "step": "north-sui",
+    "question": {
+      "zh-HK": "為甚麼圖中南北兩條政權線到589年才匯合？",
+      "zh-CN": "为什么图中南北两条政权线到589年才汇合？",
+      "en": "Why do the northern and southern lines of rulers meet only in 589?"
+    },
+    "choices": [
+      {
+        "zh-HK": "北齊和北周在這一年共同建立隋朝",
+        "zh-CN": "北齐和北周在这一年共同建立隋朝",
+        "en": "Northern Qi and Northern Zhou jointly founded the Sui that year."
+      },
+      {
+        "zh-HK": "陳朝在這一年攻入北方，結束隋朝統治",
+        "zh-CN": "陈朝在这一年攻入北方，结束隋朝统治",
+        "en": "Chen forces entered the north and ended Sui rule that year."
+      },
+      {
+        "zh-HK": "隋在這一年滅陳，結束南北分治",
+        "zh-CN": "隋在这一年灭陈，结束南北分治",
+        "en": "The Sui conquered Chen that year, ending divided rule."
+      },
+      {
+        "zh-HK": "楊堅在這一年建立隋朝，取代北周",
+        "zh-CN": "杨坚在这一年建立隋朝，取代北周",
+        "en": "Yang Jian founded the Sui and replaced Northern Zhou that year."
+      }
+    ],
+    "answer": 2,
+    "rationale": {
+      "zh-HK": "隋朝建立於581年，當時南方仍有陳朝。到589年隋滅陳，南北才同屬一個政權。",
+      "zh-CN": "隋朝建立于581年，当时南方仍有陈朝。到589年隋灭陈，南北才同属一个政权。",
+      "en": "The Sui began in 581 while the Chen still ruled the south. The two regions came under one ruler when the Sui conquered Chen in 589."
+    },
+    "prompt": {
+      "zh-HK": "若時間表只列「北齊、北周、隋」，讀者會漏看哪一段同時發生的歷史？這會怎樣影響對統一的理解？",
+      "zh-CN": "若时间表只列“北齐、北周、隋”，读者会漏看哪一段同时发生的历史？这会怎样影响对统一的理解？",
+      "en": "A timeline lists only Northern Qi, Northern Zhou and Sui. What parallel history is missing, and how might that distort the story of reunification?"
+    },
+    "model": {
+      "zh-HK": "北方政權更替時，南方也有自己的王朝，南朝最後一個是陳。只看北方容易把楊堅代周建隋誤作全國統一，忽略其後滅陳的戰事。",
+      "zh-CN": "北方政权更替时，南方也有自己的王朝，南朝最后一个是陈。只看北方容易把杨坚代周建隋误作全国统一，忽略其后灭陈的战事。",
+      "en": "While northern rulers changed, the south had its own dynasties, ending with Chen. Following only the northern line could make Yang Jian’s takeover seem like national reunification and hide the later campaign against Chen."
+    }
+  },
+  "western-zhou-feudalism": {
+    "mode": "duties",
+    "step": "two-way",
+    "question": {
+      "zh-HK": "一位諸侯受封後帶同方物到王都朝見天子。圖中哪條路線最能說明這次行動？",
+      "zh-CN": "一位诸侯受封后带同方物到王都朝见天子。图中哪条路线最能说明这次行动？",
+      "en": "After receiving a fief, a lord travels to the royal capital with local produce to meet the king. Which route best explains this visit?"
+    },
+    "choices": [
+      {
+        "zh-HK": "由諸侯向天子朝覲納貢",
+        "zh-CN": "由诸侯向天子朝觐纳贡",
+        "en": "A lord attends court and presents tribute."
+      },
+      {
+        "zh-HK": "由天子向諸侯授土授民",
+        "zh-CN": "由天子向诸侯授土授民",
+        "en": "The king grants land and people to a lord."
+      },
+      {
+        "zh-HK": "由諸侯向天子交還封地",
+        "zh-CN": "由诸侯向天子交还封地",
+        "en": "A lord returns his territory to the king."
+      },
+      {
+        "zh-HK": "由天子向諸侯分配貢品",
+        "zh-CN": "由天子向诸侯分配贡品",
+        "en": "The king distributes tribute among the lords."
+      }
+    ],
+    "answer": 0,
+    "rationale": {
+      "zh-HK": "諸侯親自朝見天子是朝覲，獻上地方物產是納貢。兩者都屬圖中由諸侯向上的義務。",
+      "zh-CN": "诸侯亲自朝见天子是朝觐，献上地方物产是纳贡。两者都属图中由诸侯向上的义务。",
+      "en": "Meeting the king fulfilled the duty to attend court. Offering local produce was tribute. Both obligations run upwards from the lord to the king."
+    },
+    "prompt": {
+      "zh-HK": "根據圖中相反方向的箭線，解釋天子分出土地後，為何仍可得到軍事支援。",
+      "zh-CN": "根据图中相反方向的箭线，解释天子分出土地后，为何仍可得到军事支援。",
+      "en": "Use the opposing arrows to explain why the king could still obtain military support after granting land away."
+    },
+    "model": {
+      "zh-HK": "天子授予諸侯土地和管治當地人民的權力，讓諸侯有資源養兵。諸侯負有出兵拱衞王室的義務，天子可在戰事中得到支援。",
+      "zh-CN": "天子授予诸侯土地和管治当地人民的权力，让诸侯有资源养兵。诸侯负有出兵拱卫王室的义务，天子可在战事中得到支援。",
+      "en": "The king granted lords land and authority over local people, giving them resources to maintain troops. In return they owed military service to the royal house, so the king could call on them in wartime."
+    }
+  },
+  "wu-zetian-to-kaiyuan": {
+    "mode": "restore",
+    "step": "restore-yao",
+    "question": {
+      "zh-HK": "一名同學在唐中宗復位處畫上粗線，表示「所有舊臣都被撤換」。圖中哪項證據最能推翻這個說法？",
+      "zh-CN": "一名同学在唐中宗复位处画上粗线，表示“所有旧臣都被撤换”。图中哪项证据最能推翻这个说法？",
+      "en": "A student draws a line at Zhongzong’s restoration to show that “all the old officials were replaced”. Which evidence best challenges this?"
+    },
+    "choices": [
+      {
+        "zh-HK": "武則天重視科舉取士",
+        "zh-CN": "武则天重视科举取士",
+        "en": "Wu Zetian gave examinations a larger role."
+      },
+      {
+        "zh-HK": "唐中宗恢復唐朝國號",
+        "zh-CN": "唐中宗恢复唐朝国号",
+        "en": "Zhongzong restored the Tang dynasty."
+      },
+      {
+        "zh-HK": "開元年間朝廷整頓吏治",
+        "zh-CN": "开元年间朝廷整顿吏治",
+        "en": "The Kaiyuan government reformed the civil service."
+      },
+      {
+        "zh-HK": "武則天任用過的姚崇後來仍受重用",
+        "zh-CN": "武则天任用过的姚崇后来仍受重用",
+        "en": "Yao Chong, who served under Wu, later held high office again."
+      }
+    ],
+    "answer": 3,
+    "rationale": {
+      "zh-HK": "「所有」是這個說法的關鍵。姚崇在武則天時已受任用，開元初年又獲重用，一個這樣的例子已足以推翻全數撤換的說法。",
+      "zh-CN": "“所有”是这个说法的关键。姚崇在武则天时已受任用，开元初年又获重用，一个这样的例子已足以推翻全数撤换的说法。",
+      "en": "The claim hinges on “all”. Yao Chong served under Wu and returned to prominence early in the Kaiyuan era. One such case disproves a claim of total replacement."
+    },
+    "prompt": {
+      "zh-HK": "圖中兩條線都指向姚崇。若要研究武則天任用的人才對開元政治的影響，除了姚崇，還要查甚麼？",
+      "zh-CN": "图中两条线都指向姚崇。若要研究武则天任用的人才对开元政治的影响，除了姚崇，还要查什么？",
+      "en": "Two lines lead to Yao Chong. What else would you check to judge how far officials who served under Wu influenced Kaiyuan government?"
+    },
+    "model": {
+      "zh-HK": "圖中姚崇的仕途顯示部分人才跨越政權更替。可再比對武則天與開元時期的官員名冊和施政記錄，了解有多少舊臣獲重用及參與了哪些改革。",
+      "zh-CN": "图中姚崇的仕途显示部分人才跨越政权更替。可再比对武则天与开元时期的官员名册和施政记录，了解有多少旧臣获重用及参与了哪些改革。",
+      "en": "Yao Chong’s career shows that some officials served across the change of rulers. Comparing lists of officials and policy records from both periods could reveal how many returned to senior posts and which reforms they helped shape."
+    }
+  },
+  "xia-shang-zhou-succession-evidence": {
+    "mode": "evidence",
+    "step": "evidence-fuhao",
+    "question": {
+      "zh-HK": "要考證婦好曾否參與征戰，哪兩項材料放在一起最有說服力？",
+      "zh-CN": "要考证妇好曾否参与征战，哪两项材料放在一起最有说服力？",
+      "en": "Which pair of sources gives the strongest evidence of Fu Hao’s involvement in warfare?"
+    },
+    "choices": [
+      {
+        "zh-HK": "殷墟的城址和婦好墓的禮器",
+        "zh-CN": "殷墟的城址和妇好墓的礼器",
+        "en": "The city remains at Yinxu and ritual vessels in her tomb"
+      },
+      {
+        "zh-HK": "提及婦好征戰的卜辭和婦好墓的兵器",
+        "zh-CN": "提及妇好征战的卜辞和妇好墓的兵器",
+        "en": "Oracle inscriptions on her campaigns and weapons in her tomb"
+      },
+      {
+        "zh-HK": "商湯滅夏的記載和殷墟的城址",
+        "zh-CN": "商汤灭夏的记载和殷墟的城址",
+        "en": "Accounts of the Shang conquest of Xia and the city at Yinxu"
+      },
+      {
+        "zh-HK": "婦好墓的禮器和刻有她名字的酒器",
+        "zh-CN": "妇好墓的礼器和刻有她名字的酒器",
+        "en": "Ritual vessels and a wine vessel bearing her name"
+      }
+    ],
+    "answer": 1,
+    "rationale": {
+      "zh-HK": "卜辭記下婦好與征戰的關係，墓中的兵器可作旁證。城址和禮器較能反映都邑面貌及墓主身分。",
+      "zh-CN": "卜辞记下妇好与征战的关系，墓中的兵器可作旁证。城址和礼器较能反映都邑面貌及墓主身份。",
+      "en": "The inscriptions link Fu Hao to campaigns, with the weapons providing supporting evidence. The city remains and ritual vessels tell us more about the capital and her status."
+    },
+    "prompt": {
+      "zh-HK": "「只要墓中有兵器，便可確定墓主親自領兵。」指出這推論的一項限制，再說明刻有婦好名字的青銅器有何用處。",
+      "zh-CN": "“只要墓中有兵器，便可确定墓主亲自领兵。”指出这推论的一项限制，再说明刻有妇好名字的青铜器有何用处。",
+      "en": "“Weapons in a tomb prove that its occupant led troops.” Identify one weakness in this reasoning and explain how bronzes bearing Fu Hao’s name help."
+    },
+    "model": {
+      "zh-HK": "兵器可能用來顯示墓主地位，單憑隨葬品難以確定她曾經領兵。青銅器上的名字有助辨認墓主，讓研究者把墓中材料與提及婦好的卜辭對照。",
+      "zh-CN": "兵器可能用来显示墓主地位，单凭随葬品难以确定她曾经领兵。青铜器上的名字有助辨认墓主，让研究者把墓中材料与提及妇好的卜辞对照。",
+      "en": "Weapons could have been buried to display rank, so they alone cannot establish command in battle. Her name on bronzes helps identify the tomb’s occupant, allowing scholars to compare the finds with oracle inscriptions mentioning her."
+    }
+  },
+  "xiaowen-sinicization": {
+    "mode": "impact",
+    "step": "impact-garrisons",
+    "question": {
+      "zh-HK": "圖中由新都洛陽伸出的兩條路線，最能支持哪項判斷？",
+      "zh-CN": "图中由新都洛阳伸出的两条路线，最能支持哪项判断？",
+      "en": "Which interpretation best fits the two paths from Luoyang, the new capital?"
+    },
+    "choices": [
+      {
+        "zh-HK": "遷都使北方邊鎮成為朝廷的新中心",
+        "zh-CN": "迁都使北方边镇成为朝廷的新中心",
+        "en": "The move made the northern garrisons the new centre of court life."
+      },
+      {
+        "zh-HK": "通婚使六鎮軍人的待遇隨即改善",
+        "zh-CN": "通婚使六镇军人的待遇随即改善",
+        "en": "Intermarriage immediately improved conditions in the Six Garrisons."
+      },
+      {
+        "zh-HK": "遷都後族群交往增加，部分邊軍卻感到受冷落",
+        "zh-CN": "迁都后族群交往增加，部分边军却感到受冷落",
+        "en": "Groups mixed more after the move, yet some frontier troops felt neglected."
+      },
+      {
+        "zh-HK": "邊鎮先發生叛亂，才促使孝文帝遷都",
+        "zh-CN": "边镇先发生叛乱，才促使孝文帝迁都",
+        "en": "A frontier revolt prompted Emperor Xiaowen to move the capital."
+      }
+    ],
+    "answer": 2,
+    "rationale": {
+      "zh-HK": "一條路線經通婚連到民族融和，另一條指向六鎮軍人地位下降。朝廷與不同地方的群體受到的影響有別。",
+      "zh-CN": "一条路线经通婚连到民族融和，另一条指向六镇军人地位下降。朝廷与不同地方的群体受到的影响有别。",
+      "en": "One path links intermarriage to closer contact between groups. The other shows garrison soldiers losing status. The changes affected people at court and on the frontier differently."
+    },
+    "prompt": {
+      "zh-HK": "同學認為「六鎮起兵完全是遷都造成的」。根據圖中線索，說明這個解釋有何根據和限制。",
+      "zh-CN": "同学认为“六镇起兵完全是迁都造成的”。根据图中线索，说明这个解释有何根据和限制。",
+      "en": "“The move alone caused the Six Garrisons revolt.” What supports this explanation, and where does it go too far?"
+    },
+    "model": {
+      "zh-HK": "遷都後，北方邊軍地位和待遇下降，積怨可能促成起兵。但圖中沒有比較其他可能的因素，難以斷定遷都是唯一原因。",
+      "zh-CN": "迁都后，北方边军地位和待遇下降，积怨可能促成起兵。但图中没有比较其他可能的因素，难以断定迁都是唯一原因。",
+      "en": "After the move, northern soldiers lost standing and faced worse conditions. Their grievances could have contributed to revolt. The diagram does not weigh other possible causes, so it cannot establish the move as the sole cause."
+    }
+  },
+  "xuanzang-brought-back": {
+    "mode": "records",
+    "step": "records-read",
+    "question": {
+      "zh-HK": "《大唐西域記》記述某地節慶，玄奘卻未到過該地。撰寫歷史報告時，最恰當的處理方法是甚麼？",
+      "zh-CN": "《大唐西域记》记述某地节庆，玄奘却未到过该地。撰写历史报告时，最恰当的处理方法是什么？",
+      "en": "The Record of the Western Regions describes a festival in a place Xuanzang never visited. How should a history report use this passage?"
+    },
+    "choices": [
+      {
+        "zh-HK": "標明這是轉述，再找當地記錄核對",
+        "zh-CN": "标明这是转述，再找当地记录核对",
+        "en": "Label it a second-hand account and check local records."
+      },
+      {
+        "zh-HK": "因為書中有詳細描寫，便列為親眼所見",
+        "zh-CN": "因为书中有详细描写，便列为亲眼所见",
+        "en": "Treat the detailed description as an eyewitness account."
+      },
+      {
+        "zh-HK": "因為內容來自傳聞，便斷定當地沒有這節慶",
+        "zh-CN": "因为内容来自传闻，便断定当地没有这节庆",
+        "en": "Conclude from its second-hand origin that the festival never existed."
+      },
+      {
+        "zh-HK": "只要其他書抄錄此段，便當作多名目擊者的證詞",
+        "zh-CN": "只要其他书抄录此段，便当作多名目击者的证词",
+        "en": "Count later copies of the passage as separate eyewitness accounts."
+      }
+    ],
+    "answer": 0,
+    "rationale": {
+      "zh-HK": "圖中把親踐和傳聞分開。轉述仍有參考價值，但核對時要找獨立來源，抄自同一段的記述不算另一名目擊者的證詞。",
+      "zh-CN": "图中把亲践和传闻分开。转述仍有参考价值，但核对时要找独立来源，抄自同一段的记述不算另一名目击者的证词。",
+      "en": "The diagram distinguishes visits from hearsay. A report from others can be useful, but checking it requires an independent source. Copying a passage adds no new witness."
+    },
+    "prompt": {
+      "zh-HK": "若能證明玄奘曾到過某地，是否就能把他記下的一項習俗視為當地人人遵守的規矩？說明應怎樣查證。",
+      "zh-CN": "若能证明玄奘曾到过某地，是否就能把他记下的一项习俗视为当地人人遵守的规矩？说明应怎样查证。",
+      "en": "If Xuanzang visited a place, does that establish that everyone there followed a custom he described? Explain how to check."
+    },
+    "model": {
+      "zh-HK": "親臨當地能增加他直接觀察的機會，但他可能只接觸過部分居民。可比較同時期其他旅人或當地人的獨立記錄，看不同群體是否都遵守這項習俗。",
+      "zh-CN": "亲临当地能增加他直接观察的机会，但他可能只接触过部分居民。可比较同时期其他旅人或当地人的独立记录，看不同群体是否都遵守这项习俗。",
+      "en": "A visit gave him a chance to observe directly, yet he may have met only some residents. Compare independent accounts by other travellers or local people of the same period to see whether different groups observed the custom."
+    }
+  },
+  "zhangheng-seismoscope": {
+    "mode": "report",
+    "step": "report-ball",
+    "question": {
+      "zh-HK": "按復原圖，西面的龍口吐出銅丸，其餘七龍不動。朝廷最適宜根據這個訊號採取哪項行動？",
+      "zh-CN": "按复原图，西面的龙口吐出铜丸，其余七龙不动。朝廷最适宜根据这个信号采取哪项行动？",
+      "en": "In the reconstruction, the western dragon drops a ball and the other seven remain still. Which action could the court reasonably take from that signal?"
+    },
+    "choices": [
+      {
+        "zh-HK": "估計西方災區與京城相距多少里",
+        "zh-CN": "估计西方灾区与京城相距多少里",
+        "en": "Estimate the distance to the affected area in the west."
+      },
+      {
+        "zh-HK": "按落下的銅丸數目評定震動強弱",
+        "zh-CN": "按落下的铜丸数目评定震动强弱",
+        "en": "Rate the shaking by the number of balls released."
+      },
+      {
+        "zh-HK": "推算西方下一次地震發生的日期",
+        "zh-CN": "推算西方下一次地震发生的日期",
+        "en": "Calculate the date of the next earthquake in the west."
+      },
+      {
+        "zh-HK": "向京城以西各地查問有沒有地震",
+        "zh-CN": "向京城以西各地查问有没有地震",
+        "en": "Ask districts west of the capital for reports of an earthquake."
+      }
+    ],
+    "answer": 3,
+    "rationale": {
+      "zh-HK": "圖中八龍各代表一個方位。西面吐丸只為查問方向提供線索，無法量出震中距離、震動強弱或預測下次地震。",
+      "zh-CN": "图中八龙各代表一个方位。西面吐丸只为查问方向提供线索，无法量出震中距离、震动强弱或预测下次地震。",
+      "en": "The eight dragons stand for directions. A ball from the western dragon suggests where officials should enquire. It cannot measure distance or strength or predict the next earthquake."
+    },
+    "prompt": {
+      "zh-HK": "《後漢書》記載隴西地震與吐丸訊號相符。這項記載對復原圖有何參考價值？又有甚麼不能證實？",
+      "zh-CN": "《后汉书》记载陇西地震与吐丸信号相符。这项记载对复原图有何参考价值？又有什么不能证实？",
+      "en": "The Book of the Later Han describes a Longxi earthquake that matched the signal. How does this account help us read the reconstruction, and what can it leave uncertain?"
+    },
+    "model": {
+      "zh-HK": "記載可用來解釋古人怎樣把吐丸的方位與遠方傳來的震報核對。原器已失，一次相符的記載無法證明圖中都柱和牙機的構造與原器完全相同。",
+      "zh-CN": "记载可用来解释古人怎样把吐丸的方位与远方传来的震报核对。原器已失，一次相符的记载无法证明图中都柱和牙机的构造与原器完全相同。",
+      "en": "The account illustrates how officials could check the direction of a signal against a report from far away. The original instrument is lost, so one matching report cannot confirm the exact design of the central column and trigger shown here."
+    }
+  },
+  "zhou-lords-later-hegemony": {
+    "mode": "hegemony",
+    "step": "heg-both",
+    "question": {
+      "zh-HK": "圖中「諸侯如蕃屏」與「主持盟會」看似不同，兩者都以哪一項地方實力為基礎？",
+      "zh-CN": "图中“诸侯如蕃屏”与“主持盟会”看似不同，两者都以哪一项地方实力为基础？",
+      "en": "Guarding the royal house and leading alliances look like different tasks. Which local strength helped lords do both?"
+    },
+    "choices": [
+      {
+        "zh-HK": "天子定期從王都派兵駐守各國",
+        "zh-CN": "天子定期从王都派兵驻守各国",
+        "en": "The king regularly stationed royal troops in each state."
+      },
+      {
+        "zh-HK": "諸侯能就地徵糧養兵，調動軍隊",
+        "zh-CN": "诸侯能就地征粮养兵，调动军队",
+        "en": "Lords could collect grain locally and mobilise their own troops."
+      },
+      {
+        "zh-HK": "諸侯每次用兵之前都要到王都納貢",
+        "zh-CN": "诸侯每次用兵之前都要到王都纳贡",
+        "en": "Lords had to present tribute in the capital before each campaign."
+      },
+      {
+        "zh-HK": "各國國君輪流接管王室的軍隊",
+        "zh-CN": "各国国君轮流接管王室的军队",
+        "en": "State rulers took turns commanding the royal army."
+      }
+    ],
+    "answer": 1,
+    "rationale": {
+      "zh-HK": "諸侯掌握本地糧食和軍隊，既可迅速出兵保衞王室，也可憑軍力號召其他諸侯參與盟會。",
+      "zh-CN": "诸侯掌握本地粮食和军队，既可迅速出兵保卫王室，也可凭军力号召其他诸侯参与盟会。",
+      "en": "Control of local grain and troops let lords send help to the king quickly. The same military strength could give a lord enough influence to summon others to an alliance meeting."
+    },
+    "prompt": {
+      "zh-HK": "若諸侯在周初已有軍隊，為何到王室東遷後更有條件爭霸？沿圖中兩條路線解釋。",
+      "zh-CN": "若诸侯在周初已有军队，为何到王室东迁后更有条件争霸？沿图中两条路线解释。",
+      "en": "Lords already had armies early in the Zhou. Why did they have greater opportunities to compete for leadership after the court moved east? Follow two paths in the diagram."
+    },
+    "model": {
+      "zh-HK": "封國世襲，諸侯在當地長期積累糧食和兵力，與王室的親屬關係卻漸疏遠。東遷後王室更倚賴諸侯，強國便有機會運用這些實力召集諸侯、主持盟會。",
+      "zh-CN": "封国世袭，诸侯在当地长期积累粮食和兵力，与王室的亲属关系却渐疏远。东迁后王室更倚赖诸侯，强国便有机会运用这些实力召集诸侯、主持盟会。",
+      "en": "Hereditary rule let lords build up local supplies and armies over generations while family ties to the king weakened. After the move the court relied more on the lords, giving powerful states a chance to use their strength to call and lead meetings."
+    }
+  }
+}

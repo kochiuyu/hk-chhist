@@ -1,0 +1,190 @@
+{
+  "s4-han-court-weijin-elites": {
+    "mode": "weijin-elites",
+    "step": "s-south",
+    "question": {
+      "zh-HK": "一位南朝寒門官員經常代皇帝擬詔，高門仍重視與名門通婚。依圖應如何解釋兩者並存？",
+      "zh-CN": "一位南朝寒门官员经常代皇帝拟诏，高门仍重视与名门通婚。依图应如何解释两者并存？",
+      "en": "A Southern Dynasties official of humble birth often drafted edicts, while elite families still sought prestigious marriages. How can both be true?"
+    },
+    "choices": [
+      {
+        "zh-HK": "擬詔者可自行決定詔令，故已取代君主",
+        "zh-CN": "拟诏者可自行决定诏令，故已取代君主",
+        "en": "Drafting edicts gave the secretary the ruler’s power of decision."
+      },
+      {
+        "zh-HK": "通婚網絡足以證明士族仍壟斷全部宮廷文書",
+        "zh-CN": "通婚网络足以证明士族仍垄断全部宫廷文书",
+        "en": "Elite marriage networks demonstrate a monopoly over court documents."
+      },
+      {
+        "zh-HK": "寒門任職顯示九品中正制已按才幹公平取士",
+        "zh-CN": "寒门任职显示九品中正制已按才干公平取士",
+        "en": "One humble appointment shows the Nine-Rank System had become meritocratic."
+      },
+      {
+        "zh-HK": "機要職務的分配和門第聲望可以有不同步的變化",
+        "zh-CN": "机要职务的分配和门第声望可以有不同步的变化",
+        "en": "Access to confidential duties and inherited prestige could change at different rates."
+      }
+    ],
+    "answer": 3,
+    "rationale": {
+      "zh-HK": "皇帝可用寒門中書舍人繞過高門辦事。士族卻仍能靠婚姻、家世維持社會優勢，兩種權勢的來源有別。",
+      "zh-CN": "皇帝可用寒门中书舍人绕过高门办事。士族却仍能靠婚姻、家世维持社会优势，两种权势的来源有别。",
+      "en": "Rulers could use secretaries from modest families to bypass grandees. Aristocrats still drew social advantages from marriage and ancestry. These forms of influence had different foundations."
+    },
+    "prompt": {
+      "zh-HK": "以圖中北魏的通婚政策為例，評析「族群交融一定令寒門更易上升」。",
+      "zh-CN": "以图中北魏的通婚政策为例，评析「族群交融一定令寒门更易上升」。",
+      "en": "Use Northern Wei marriage policy to assess the claim that closer ethnic ties always widened opportunities for people of humble origin."
+    },
+    "model": {
+      "zh-HK": "鮮卑勳貴與中原大姓通婚，確實跨越了族群界線。然而配婚仍重門第，婚姻帶來的政治聯繫主要留在兩地上層，低階軍戶未必受惠。",
+      "zh-CN": "鲜卑勋贵与中原大姓通婚，确实跨越了族群界线。然而配婚仍重门第，婚姻带来的政治联系主要留在两地上层，低阶军户未必受惠。",
+      "en": "Marriages between Xianbei nobles and prominent Central Plains lineages crossed ethnic boundaries. Rank still governed matches, keeping the resulting political ties largely within elites and offering little to low-ranking military households."
+    }
+  },
+  "s4-song-to-qing-autocracy-empire": {
+    "mode": "song-yuan-central",
+    "step": "s-yuan",
+    "question": {
+      "zh-HK": "某元代行省負責徵集江南漕糧。若要判斷行省有多大財政自主權，最需追查甚麼？",
+      "zh-CN": "某元代行省负责征集江南漕粮。若要判断行省有多大财政自主权，最需追查甚么？",
+      "en": "A Yuan province collects tribute grain in Jiangnan. Which further enquiry best tests the extent of its fiscal autonomy?"
+    },
+    "choices": [
+      {
+        "zh-HK": "該省每年收集多少石糧食？",
+        "zh-CN": "该省每年收集多少石粮食？",
+        "en": "How much grain did the province collect each year?"
+      },
+      {
+        "zh-HK": "誰有權決定糧食的去向和用途？",
+        "zh-CN": "谁有权决定粮食的去向和用途？",
+        "en": "Who decided the destination and use of the grain?"
+      },
+      {
+        "zh-HK": "該省倉庫可容納多少艘船的貨物？",
+        "zh-CN": "该省仓库可容纳多少艘船的货物？",
+        "en": "How many shiploads could its granaries hold?"
+      },
+      {
+        "zh-HK": "沿海航道比陸路快多少天？",
+        "zh-CN": "沿海航道比陆路快多少天？",
+        "en": "How much time did shipping save over land transport?"
+      }
+    ],
+    "answer": 1,
+    "rationale": {
+      "zh-HK": "徵集規模反映辦事能力。圖中漕糧可由中央調往大都，顯示行省雖能大量徵收，支配用途卻受中央制約。",
+      "zh-CN": "征集规模反映办事能力。图中漕粮可由中央调往大都，显示行省虽能大量征收，支配用途却受中央制约。",
+      "en": "The amount collected measures administrative capacity. The centre could direct shipments to Dadu, showing that a province’s extensive collection powers came with limits on disposal."
+    },
+    "prompt": {
+      "zh-HK": "宋代分權與元代行省統籌，為何都能服務中央集權？各舉一項機制。",
+      "zh-CN": "宋代分权与元代行省统筹，为何都能服务中央集权？各举一项机制。",
+      "en": "How could Song divisions of power and Yuan provincial coordination both serve central control? Give one mechanism for each."
+    },
+    "model": {
+      "zh-HK": "宋以通判牽制地方長官，減少地方官獨攬權力的機會。元讓行省統籌徵收，中央再跨區調運，得以動用遠方資源。",
+      "zh-CN": "宋以通判牵制地方长官，减少地方官独揽权力的机会。元让行省统筹征收，中央再跨区调运，得以动用远方资源。",
+      "en": "Song supervisory officials checked prefects, reducing opportunities to monopolise local power. Yuan provinces coordinated collection while the centre directed shipments across regions, making distant resources available to the court."
+    }
+  },
+  "s4-sui-tang-golden-ages-survival": {
+    "mode": "tang-survival",
+    "step": "s-suiyang",
+    "question": {
+      "zh-HK": "若以「保全唐廷的財政命脈」評估757年睢陽之戰，哪項證據最切合這個準則？",
+      "zh-CN": "若以「保全唐廷的财政命脉」评估757年睢阳之战，哪项证据最切合这个准则？",
+      "en": "If the criterion for judging the defence of Suiyang in 757 is protecting Tang finances, which evidence is most relevant?"
+    },
+    "choices": [
+      {
+        "zh-HK": "張巡、許遠最終未能保住睢陽城池",
+        "zh-CN": "张巡、许远最终未能保住睢阳城池",
+        "en": "Zhang Xun and Xu Yuan eventually lost the city."
+      },
+      {
+        "zh-HK": "叛亂初期兩京先後失守",
+        "zh-CN": "叛乱初期两京先后失守",
+        "en": "Both capitals fell early in the rebellion."
+      },
+      {
+        "zh-HK": "守軍牽制叛軍，爭取時間保護江淮糧稅來源",
+        "zh-CN": "守军牵制叛军，争取时间保护江淮粮税来源",
+        "en": "The defenders delayed the rebels, buying time to protect Jianghuai’s grain and tax base."
+      },
+      {
+        "zh-HK": "安史之亂後部分藩鎮仍保有兵權",
+        "zh-CN": "安史之乱后部分藩镇仍保有兵权",
+        "en": "Some regional commanders retained armies after the rebellion."
+      }
+    ],
+    "answer": 2,
+    "rationale": {
+      "zh-HK": "準則着眼於收入能否維持。睢陽拖住叛軍，減輕江淮受到的即時威脅，使唐廷較有機會繼續取得漕糧與鹽稅。",
+      "zh-CN": "准则着眼于收入能否维持。睢阳拖住叛军，减轻江淮受到的即时威胁，使唐廷较有机会继续取得漕粮与盐税。",
+      "en": "The criterion concerns continuity of revenue. Holding up the rebels reduced the immediate threat to Jianghuai and improved the court’s chances of receiving grain and salt revenue."
+    },
+    "prompt": {
+      "zh-HK": "唐廷能延續至907年，是否足以證明它已恢復原有的地方控制力？據圖提出一項保留。",
+      "zh-CN": "唐廷能延续至907年，是否足以证明它已恢复原有的地方控制力？据图提出一项保留。",
+      "en": "Does the dynasty’s survival until 907 establish that it regained its former control over the provinces? Use the diagram to qualify the claim."
+    },
+    "model": {
+      "zh-HK": "圖中把財賦保留和向藩鎮妥協並列。唐廷仍能獲得江淮財源，卻容許部分河北藩鎮保留實權，因此王朝延續與地方控制力恢復須分開衡量。",
+      "zh-CN": "图中把财赋保留和向藩镇妥协并列。唐廷仍能获得江淮财源，却容许部分河北藩镇保留实权，因此王朝延续与地方控制力恢复须分开衡量。",
+      "en": "The diagram pairs continuing revenues with concessions to regional commands. The court drew on Jianghuai while tolerating substantial local power in parts of Hebei. Dynastic survival and restored provincial control require separate measures."
+    }
+  },
+  "s4-zhou-qin-han-governance": {
+    "mode": "qin-han-compare",
+    "step": "s-han",
+    "question": {
+      "zh-HK": "有人以漢武帝設太學為據，認為儒學足以解釋其全部施政。圖中哪一組材料最能補充這個解釋？",
+      "zh-CN": "有人以汉武帝设太学为据，认为儒学足以解释其全部施政。图中哪一组材料最能补充这个解释？",
+      "en": "A student uses Emperor Wu’s Imperial Academy to explain all his policies through Confucian learning. Which evidence best fills the gap?"
+    },
+    "choices": [
+      {
+        "zh-HK": "鹽鐵專賣與均輸平準籌措軍費",
+        "zh-CN": "盐铁专卖与均输平准筹措军费",
+        "en": "Salt and iron monopolies and state distribution policies helped meet military costs."
+      },
+      {
+        "zh-HK": "太學講授經典與察舉重視德行",
+        "zh-CN": "太学讲授经典与察举重视德行",
+        "en": "The Academy taught classics and recommendations valued conduct."
+      },
+      {
+        "zh-HK": "秦簡記錄倉糧與官吏責任",
+        "zh-CN": "秦简记录仓粮与官吏责任",
+        "en": "Qin slips recorded grain stocks and official accountability."
+      },
+      {
+        "zh-HK": "商鞅推行什伍編戶與統一量器",
+        "zh-CN": "商鞅推行什伍编户与统一量器",
+        "en": "Shang Yang grouped households and standardised measures."
+      }
+    ],
+    "answer": 0,
+    "rationale": {
+      "zh-HK": "太學有助解釋人才培養。漢武帝又以官營和調節物資等手段支應戰爭，還須從財政需求與國家干預來理解。",
+      "zh-CN": "太学有助解释人才培养。汉武帝又以官营和调节物资等手段支应战争，还须从财政需求与国家干预来理解。",
+      "en": "The Academy helps explain official training. Emperor Wu also used state enterprises and commodity management to sustain warfare, which calls for attention to fiscal needs and state intervention."
+    },
+    "prompt": {
+      "zh-HK": "比較秦始皇的倉簿和漢武帝的鹽鐵專賣。兩者如何從不同方面增強中央動員資源的能力？",
+      "zh-CN": "比较秦始皇的仓簿和汉武帝的盐铁专卖。两者如何从不同方面增强中央动员资源的能力？",
+      "en": "Compare Qin granary registers and Emperor Wu’s salt and iron monopolies. How did they strengthen central mobilisation in different ways?"
+    },
+    "model": {
+      "zh-HK": "秦以統一標準和倉簿核對地方存糧，便於查核官吏及調糧。漢把鹽鐵經營收益集中於國家，為長期用兵提供財源。",
+      "zh-CN": "秦以统一标准和仓簿核对地方存粮，便于查核官吏及调粮。汉把盐铁经营收益集中于国家，为长期用兵提供财源。",
+      "en": "Qin standards and registers made local grain stocks comparable, helping officials audit stores and organise transfers. Han monopolies channelled income from salt and iron to the state to support prolonged campaigns."
+    }
+  }
+}

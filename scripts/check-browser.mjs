@@ -1202,10 +1202,16 @@ async function checkReview(page, root) {
   const source = questions.find((q) => q.source);
   const map = questions.find((q) => q.map && q.periodId !== source.periodId);
   await page.goto(`${root}s1/${source.periodId}/${source.topicId}/#${source.id}`);
+  // Diagram practice and map layers have their own inputs, independent of the lesson quiz.
+  const diagram = page.locator('[data-inst-diagram]').first();
+  await diagram.locator('[data-practice-toggle]').click();
+  const practiceChoice = diagram.locator('[data-mc] input').first();
+  await practiceChoice.check();
   await answer(page, source, false);
   await page.locator('[data-retry-missed]').click();
   assert.equal(await page.locator('[data-quiz-q]:visible').count(), 1);
-  assert.equal(await page.locator('input:checked').count(), 0);
+  assert.equal(await page.locator('[data-quiz-q] input:checked').count(), 0);
+  assert(await practiceChoice.isChecked());
   assert.equal(await page.locator('[data-explain]:visible').count(), 0);
 
   await page.goto(root + 'revision/s1-maps/');
