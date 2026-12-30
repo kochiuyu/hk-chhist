@@ -59,6 +59,7 @@ for (const prefix of localePrefixes) {
   expected.push(`${prefix}s2/`);
   expected.push(`${prefix}s3/`);
   expected.push(`${prefix}timeline/`);
+  expected.push(`${prefix}events/`);
   expected.push(`${prefix}figures/`);
   expected.push(`${prefix}comics/`);
   for (const comic of comics) expected.push(`${prefix}comics/${comic.id}/`);
@@ -246,6 +247,65 @@ const localeMeta = [
   ['zh-cn/', 'zh-CN'],
   ['en/', 'en'],
 ];
+
+const importantEvents = JSON.parse(readFileSync('src/data/important-events.json', 'utf8'));
+const extraEventIds = new Set(importantEvents.extraEventIds);
+const relatedComics = importantEvents.relatedComics;
+const timelines = {
+  s1: JSON.parse(readFileSync('src/data/s1/timeline.json', 'utf8')),
+  s2: JSON.parse(readFileSync('src/data/s2/timeline.json', 'utf8')),
+  s3: JSON.parse(readFileSync('src/data/s3/timeline.json', 'utf8')),
+};
+const comicsByEvent = new Map(comics.filter((comic) => comic.timelineEventId).map((comic) => [comic.timelineEventId, comic]));
+const comicById = new Map(comics.map((comic) => [comic.id, comic]));
+const importantByPeriod = new Map();
+for (const grade of ['s1', 's2', 's3']) {
+  for (const event of timelines[grade]) {
+    if (event.level !== 'core' && !extraEventIds.has(event.id)) continue;
+    const list = importantByPeriod.get(event.periodId) ?? [];
+    list.push(event);
+    importantByPeriod.set(event.periodId, list);
+  }
+}
+for (const [prefix, locale] of localeMeta) {
+  const file = join(DIST, `${prefix}events/index.html`);
+  if (!existsSync(file)) {
+    fail(`missing route ${BASE}/${prefix}events/`);
+    continue;
+  }
+  const html = readFileSync(file, 'utf8');
+  const text = html.replaceAll('&#39;', "'").replaceAll('&apos;', "'").replaceAll('&quot;', '"').replaceAll('&amp;', '&');
+  if (!html.includes(`href="${BASE}/${prefix}events/"`)) fail(`${file} missing events navigation`);
+  for (const period of curriculum.periods) {
+    if (!html.includes(`id="period-${period.id}"`)) fail(`${file} missing period ${period.id}`);
+    const events = importantByPeriod.get(period.id) ?? [];
+    if (!events.length) fail(`important events missing for ${period.id}`);
+    for (const event of events) {
+      if (!html.includes(`id="event-row-${event.id}"`)) fail(`${file} missing event row ${event.id}`);
+      if (!text.includes(event.title[locale]) || !text.includes(event.yearLabel[locale])) {
+        fail(`${file} missing ${locale} text for ${event.id}`);
+      }
+      if (!html.includes(`href="${BASE}/${prefix}timeline/#event-${event.id}"`)) {
+        fail(`${file} missing timeline link for ${event.id}`);
+      }
+      const own = comicsByEvent.get(event.id);
+      const relatedId = relatedComics[event.id];
+      const comic = own ?? (relatedId ? comicById.get(relatedId) : undefined);
+      if (comic) {
+        if (!html.includes(`href="${BASE}/${prefix}comics/${comic.id}/"`)) {
+          fail(`${file} missing comic link for ${event.id}`);
+        }
+      } else if (event.periodId && (period.grade === 's2' || period.grade === 's3')) {
+        const none = locale === 'en' ? 'No comic yet' : '尚未有港漫';
+        if (!text.includes(none)) fail(`${file} missing no-comic label`);
+      }
+    }
+  }
+  for (const id of extraEventIds) {
+    if (!html.includes(`id="event-row-${id}"`)) fail(`${file} missing extra event ${id}`);
+  }
+}
+
 for (const figure of figures) {
   if (!figure.portrait) continue;
   const image = join(DIST, figure.portrait.file);

@@ -1,0 +1,197 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import { localeHref } from '../lib/i18n';
+import { curriculum, periodLabel, topicPath, uiText } from '../lib/data';
+import { comicCoverage, extraEventIds, importantEventCount, importantEventsByGrade } from '../lib/events';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const extraIds = new Set(extraEventIds);
+const grades = curriculum.grades.map((grade) => ({
+  grade,
+  periods: importantEventsByGrade(grade.id),
+}));
+---
+
+<Base
+  locale={locale}
+  current="events"
+  title={`${uiText('navEvents', locale)} · ${uiText('siteTitle', locale)}`}
+  description={uiText('eventsIntro', locale)}
+>
+  <Crumbs locale={locale} items={[{ label: uiText('navEvents', locale) }]} />
+  <p class="kicker">{uiText('levels', locale)}</p>
+  <h1>{uiText('navEvents', locale)}</h1>
+  <p class="lede">{uiText('eventsIntro', locale)}</p>
+  <p class="note">{uiText('eventsNote', locale).replace('{n}', String(importantEventCount))}</p>
+
+  <nav class="period-jump no-print" aria-label={uiText('eventsPeriodNav', locale)}>
+    {grades.map(({ grade, periods }) => (
+      <div class="period-jump-group">
+        <span class="period-jump-label">{grade.name[locale]}</span>
+        <div class="period-jump-links">
+          {periods.map(({ period, events }) => (
+            <a href={`#period-${period.id}`}>{periodLabel(period, locale)} ({events.length})</a>
+          ))}
+        </div>
+      </div>
+    ))}
+  </nav>
+
+  {grades.map(({ grade, periods }) => (
+    <section class="grade-block" id={`grade-${grade.id}`}>
+      <h2>{grade.name[locale]}</h2>
+      {periods.map(({ period, events }) => (
+        <section class="period-block" id={`period-${period.id}`}>
+          <h3>{periodLabel(period, locale)}</h3>
+          <p class="note">{uiText('eventsPeriodCount', locale).replace('{n}', String(events.length))}</p>
+          <div class="events-table">
+            <table>
+              <caption class="sr-only">{periodLabel(period, locale)}</caption>
+              <thead>
+                <tr>
+                  <th scope="col">{uiText('eventsDate', locale)}</th>
+                  <th scope="col">{uiText('eventsEvent', locale)}</th>
+                  <th scope="col">{uiText('eventsComic', locale)}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {events.map((event) => {
+                  const coverage = comicCoverage(event);
+                  const comicHref = coverage.comic
+                    ? localeHref(locale, `comics/${coverage.comic.id}`, base)
+                    : undefined;
+                  const lessonHref = coverage.comic
+                    ? `${localeHref(locale, topicPath(coverage.comic.periodId, coverage.comic.topicId), base)}#comic-${coverage.comic.id}`
+                    : undefined;
+                  return (
+                    <tr id={`event-row-${event.id}`}>
+                      <th scope="row">{event.yearLabel[locale]}</th>
+                      <td>
+                        <a href={`${localeHref(locale, 'timeline', base)}#event-${event.id}`}>{event.title[locale]}</a>
+                        {extraIds.has(event.id) && <span class="badge">{uiText('timelineSupplement', locale)}</span>}
+                      </td>
+                      <td>
+                        {coverage.kind === 'none' && uiText('eventsComicNone', locale)}
+                        {coverage.kind === 'own' && coverage.comic && comicHref && (
+                          <>
+                            <a href={comicHref}>{uiText('eventsComicOwn', locale)}</a>
+                            {' · '}
+                            <a href={comicHref}>{coverage.comic.title[locale]}</a>
+                            {lessonHref && (
+                              <>
+                                {' · '}
+                                <a href={lessonHref}>{uiText('comicOpenLesson', locale)}</a>
+                              </>
+                            )}
+                          </>
+                        )}
+                        {coverage.kind === 'related' && coverage.comic && comicHref && (
+                          <>
+                            <a href={comicHref}>{uiText('eventsComicRelated', locale)}</a>
+                            {' · '}
+                            <a href={comicHref}>{coverage.comic.title[locale]}</a>
+                            {lessonHref && (
+                              <>
+                                {' · '}
+                                <a href={lessonHref}>{uiText('comicOpenLesson', locale)}</a>
+                              </>
+                            )}
+                          </>
+                        )}
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      ))}
+    </section>
+  ))}
+</Base>
+
+<style>
+  .period-jump {
+    display: flex;
+    flex-direction: column;
+    gap: 0.38rem;
+    margin: 0.9rem 0 0.4rem;
+    padding: 0.7rem 0.85rem;
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+  }
+  .period-jump-group {
+    display: grid;
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+    gap: 0.35rem 0.75rem;
+    align-items: start;
+  }
+  .period-jump-group + .period-jump-group {
+    padding-top: 0.38rem;
+    border-top: 1px dashed var(--line);
+  }
+  .period-jump-label {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--brick);
+    padding-top: 0.42rem;
+    line-height: 1.3;
+  }
+  .period-jump-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.32rem;
+  }
+  .period-jump a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    padding: 0.24rem 0.62rem;
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    background: var(--paper);
+    font-size: 0.88rem;
+    line-height: 1.25;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .period-jump a:hover {
+    border-color: var(--teal);
+    background: #eef4f3;
+  }
+  .grade-block { margin-top: 1.6rem; }
+  .period-block { margin-top: 1.1rem; }
+  .period-block h3 { margin-bottom: 0.25rem; }
+  .events-table {
+    margin-block: 0.7rem 1.2rem;
+    border-top: 3px solid var(--teal);
+    overflow-x: auto;
+  }
+  table { width: 100%; border-collapse: collapse; text-align: start; line-height: 1.5; }
+  th, td { text-align: start; vertical-align: top; border-bottom: 1px solid var(--line); padding: 0.6rem; }
+  thead { background: var(--teal); color: var(--on-teal); }
+  tbody th { color: var(--teal); font-weight: 650; white-space: nowrap; }
+  tbody tr:nth-child(even) { background: #e5eeeb; }
+  td .badge { margin-inline-start: 0.4rem; }
+  @media (max-width: 48rem) {
+    .period-jump-group { grid-template-columns: 1fr; gap: 0.25rem; }
+    .period-jump-label { padding-top: 0; }
+    .period-jump a { min-height: 44px; }
+  }
+  @media (max-width: 40rem) {
+    table { font-size: 0.94rem; }
+    th, td { padding: 0.45rem 0.35rem; }
+    tbody th { white-space: normal; }
+  }
+  @media print {
+    .events-table { break-inside: avoid; overflow: visible; }
+    thead { color: black; background: none; }
+    th, td { padding: 0.25rem; }
+  }
+</style>

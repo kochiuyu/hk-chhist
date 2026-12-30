@@ -44,6 +44,8 @@ const base = import.meta.env.BASE_URL;
         <p>
           <a href={localeHref(locale, '', base)}>{uiText('siteTitle', locale)}</a>
           {' · '}
+          <a href={localeHref(locale, 'events', base)}>{uiText('navEvents', locale)}</a>
+          {' · '}
           <a href={localeHref(locale, 'comics', base)}>{uiText('navComics', locale)}</a>
           {' · '}
           <a href={localeHref(locale, 'simulations', base)}>{uiText('navSimulations', locale)}</a>
