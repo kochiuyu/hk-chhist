@@ -200,7 +200,16 @@ export interface PhotoNote {
 export interface QuizQuestion {
   seniorGrade?: 's4' | 's5' | 's6';
   /** Sequence questions number the events in the order given here. */
-  timeline?: { skill: 'sequence' | 'connection'; eventIds: string[] };
+  timeline?: { skill: 'sequence' | 'connection' | 'earliest' | 'latest'; eventIds: string[] };
+  /** Reuse senior lesson resources, with a neutral caption for the workshop picture. */
+  courseMap?: string;
+  courseSource?: string;
+  /** Translation alone when the original reading includes a discussion question. */
+  courseReading?: Localized;
+  workshopCaption?: Localized;
+  /** Indices of the comparison table rows in the order shown for outcomes X, Y, Z. */
+  matching?: number[];
+  extract?: Localized;
   /** Reuse a credited image from a companion question in the same lesson. */
   imageFrom?: string;
   image?: {

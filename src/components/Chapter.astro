@@ -80,7 +80,7 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
         <tr><th scope="col">{t('dateLabel')}</th><th scope="col">{t('whyBefore')}</th><th scope="col">{t('whatChanged')}</th></tr>
       </thead>
       <tbody>
-        {events.map((e) => <tr>
+        {events.map((e) => <tr id={'chapter-date-'+e.id}>
           <th scope="row"><a href={path('timeline')+'#event-'+e.id}>{e.yearLabel[locale]}</a> {e.title[locale]}</th>
           <td>{e.background[locale]}</td>
           <td>{e.detail[locale]}</td>
@@ -100,7 +100,7 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
           <p><a href={courseLink(lessons.find(item => item.code === code)!, locale)+'#profile-'+person.id}>{code.toUpperCase()} · {person.name[locale]} →</a></p>
         ))}
       </article>)}
-      {people.map((person) => <article>
+      {people.map((person) => <article id={'chapter-person-'+person.id}>
         <h3><a href={path('figures/'+person.id)}>{person.name[locale]}</a> <small>{person.dates[locale]}</small></h3>
         <Pronunciation {locale} entry={person} />
         <strong>{person.role[locale]}</strong>
@@ -115,7 +115,7 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
   <details id="chapter-terms">
     <summary>{t('concepts')} <small>{terms.length}</small></summary>
     <div class="grid">
-      {terms.map((term) => <article>
+      {terms.map((term) => <article id={'chapter-term-'+term.id}>
         <h3><a href={path('glossary')+'#term-'+term.id}>{term.term[locale]}</a></h3>
         <p>{term.definition[locale]}</p>
         <p class="example">{term.example[locale]}</p>

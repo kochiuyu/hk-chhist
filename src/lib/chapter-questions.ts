@@ -10,7 +10,8 @@ import c from '../data/dse/s6.json';
 import type { QuizItem, QuizSet, QuizQuestion, BlankQuestion } from './types';
 
 type ChapterItem = Omit<QuizQuestion, 'topicId' | 'periodId'> | Omit<BlankQuestion, 'topicId' | 'periodId'>;
-const chapters: Record<string, ChapterItem[]> = { ...s1, ...s2, ...s3, ...s4, ...s5, ...s6 };
+// JSON widens the timeline skill to string. The data check verifies each skill and answer.
+const chapters = { ...s1, ...s2, ...s3, ...s4, ...s5, ...s6 } as Record<string, ChapterItem[]>;
 
 export function chapterQuizzes(junior: QuizSet[]) {
   const senior: QuizSet[] = [...a, ...b, ...c].map(({ grade, code, title, unit }) => ({

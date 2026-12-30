@@ -2770,20 +2770,31 @@ for (const [id, study] of Object.entries(localSources)) {
 }
 
 const eventById = new Map(timeline.map((event) => [event.id, event]));
-function checkTimelineQuestion(question) {
+function checkTimelineQuestion(question, chapter) {
   const { skill, eventIds } = question.timeline;
   const events = eventIds.map((id) => eventById.get(id));
-  if (!['sequence', 'connection'].includes(skill) || events.length !== (skill === 'sequence' ? 3 : 2)
-      || new Set(eventIds).size !== events.length || events.some((e) => e?.periodId !== question.periodId)
-      || !events.some((e) => e.topicId === question.topicId)) {
+  const sizes = chapter ? { sequence: 3, earliest: 4, latest: 4 } : { sequence: 3, connection: 2 };
+  const inScope = chapter ? eventIds.every(id => chapter.events.includes(id))
+    : events.every(e => e?.periodId === question.periodId) && events.some(e => e?.topicId === question.topicId);
+  if (events.length !== sizes[skill] || new Set(eventIds).size !== events.length || !inScope || events.some(e => !e)) {
     fail(`invalid timeline events for ${question.id}`);
     return;
   }
-  if (skill !== 'sequence') return;
+  if (skill === 'connection') return;
   const ordered = [...events].sort(compareDates);
   for (let i = 1; i < ordered.length; i++) {
     const a = ordered[i - 1], b = ordered[i];
     if (!datesAreDistinct(a, b)) fail(`ambiguous dates in ${question.id}`);
+  }
+  if (skill !== 'sequence') {
+    const target = skill === 'earliest' ? ordered[0] : ordered.at(-1);
+    for (const locale of LOCALES) {
+      const options = question.options.map(o => o[locale]);
+      if (options[question.answer] !== target.title[locale] || events.some(e => !options.includes(e.title[locale]))) {
+        fail(`invalid ${locale} chronological comparison in ${question.id}`);
+      }
+    }
+    return;
   }
   const correct = ordered.map((e) => events.indexOf(e) + 1).join(' → ');
   for (const locale of LOCALES) {
@@ -3735,6 +3746,37 @@ for (const key of ['navPlaces', 'placesTitle', 'placesIntro', 'placesSearch', 'p
 // Each self-check links to the curriculum reading that teaches the answer.
 // The same ID is used for a question across all locales and revision views.
 const practiceIds = new Set(questions.keys());
+function checkPracticeReference(q, lesson, readings) {
+  if (q.accepted || !lesson.code) return readings.has(q.noteAnchor);
+  const chapter = chapters[lesson.code];
+  const anchor = q.noteAnchor;
+  const matchesAnswer = label => label && LOCALES.every(lang => label[lang] === q.options?.[q.answer]?.[lang]);
+  if (q.courseSource) {
+    if (q.courseReading) {
+      const doc = texts[q.courseSource] ?? furtherTexts.get(q.courseSource) ?? questions.get(q.courseSource)?.source;
+      if (!isLocalized(q.courseReading) || !LOCALES.every(lang => doc?.reading[lang].startsWith(q.courseReading[lang]))) return false;
+    }
+    return (anchor === 'chapter-texts' && chapter.sources.includes(q.courseSource)) ||
+      (anchor === 'sources' && lesson.sources.includes(q.courseSource));
+  }
+  if (q.courseMap) return lesson.maps.includes(q.courseMap) && anchor === 'atlas-' + lesson.maps.indexOf(q.courseMap);
+  if (q.workshopCaption) return anchor === 'workshop' && isLocalized(q.workshopCaption);
+  if (q.matching) {
+    if ([...q.matching].sort().join() !== '0,1,2') return false;
+    const answer = [0, 1, 2].map(i => (i + 1) + '–' + 'XYZ'[q.matching.indexOf(i)]).join(' · ');
+    return anchor === 'compare' && LOCALES.every(locale => q.options[q.answer]?.[locale] === answer);
+  }
+  if (q.timeline) {
+    checkTimelineQuestion(q, chapter);
+    return q.timeline.eventIds.some(id => anchor === 'chapter-date-' + id);
+  }
+  if (q.extract) return guides[lesson.code].rows.some((row, i) => row.parts.some((part, j) =>
+    anchor === `study-${lesson.code}-${i + 1}-${j + 1}` && matchesAnswer(part.title) &&
+    LOCALES.every(lang => q.extract[lang] && part.body[lang].startsWith(q.extract[lang]))));
+  if (readings.has(anchor)) return true;
+  return chapter.people.some(id => anchor === 'chapter-person-' + id && matchesAnswer(profiles.find(p => p.id === id)?.name))
+    || chapter.terms.some(id => anchor === 'chapter-term-' + id && matchesAnswer(glossary.find(t => t.id === id)?.term));
+}
 for (const grade of [...Object.keys(grades), ...Object.keys(dseLessons)]) {
   const bank = readJson(`src/data/practice/${grade}.json`);
   const lessons = grades[grade]?.topics ?? dseLessons[grade];
@@ -3759,14 +3801,20 @@ for (const grade of [...Object.keys(grades), ...Object.keys(dseLessons)]) {
         readings.set(`study-${key}-${i + 1}-${j + 1}`, [part.body])));
     }
     const choices = items.filter(q => !q.accepted);
-    if (choices.length < 5 || items.length - choices.length < 5 ||
+    const existing = lesson.code ? 0 : quizSets.get('topic-' + key)?.questionIds.length;
+    if (choices.length + existing !== 30 || items.length - choices.length < 10 ||
         new Set(choices.map(q => q.answer)).size !== 4) fail(`${key}: unbalanced chapter practice`);
+    if (lesson.code && (!choices.some(q => q.courseMap) || !choices.some(q => q.workshopCaption) ||
+        new Set(choices.map(q => q.courseSource).filter(Boolean)).size < 2 ||
+        !choices.some(q => q.timeline?.skill === 'sequence') || !choices.some(q => q.matching))) {
+      fail(`${key}: missing senior evidence questions`);
+    }
     for (const locale of LOCALES) {
       if (new Set(items.map(q => q.stem[locale])).size !== items.length) fail(`${key}: repeated ${locale} prompt`);
     }
     for (const q of items) {
       if (!q.id?.startsWith(`q-${q.accepted ? 'blank' : 'study'}-${key}-`) || practiceIds.has(q.id) ||
-          !readings.has(q.noteAnchor) || !isLocalized(q.stem)) fail(`${key}: invalid practice item ${q.id}`);
+          !checkPracticeReference(q, lesson, readings) || !isLocalized(q.stem)) fail(`${key}: invalid practice item ${q.id}`);
       practiceIds.add(q.id);
       if (q.accepted) {
         for (const locale of LOCALES) {

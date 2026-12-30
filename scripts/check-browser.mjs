@@ -1301,14 +1301,14 @@ async function checkChapterPractice(page, root) {
   const visible = page.locator('[data-quiz-q]:visible');
   const blanks = page.locator('[data-mode=blank]');
   const total = page.locator('[data-progress] [data-total]');
-  assert.equal(await visible.count(), 35);
+  assert.equal(await visible.count(), 40);
   await page.locator('[data-mode=choice]').click();
   assert.equal(await visible.count(), 30);
   const [question] = data('s1', 'practice')['qin-unification'];
   await answer(page, question, true);
   await blanks.click();
-  assert.equal(await total.innerText(), '5');
-  assert.equal(await visible.count(), 5);
+  assert.equal(await total.innerText(), '10');
+  assert.equal(await visible.count(), 10);
   const first = page.locator('#q-blank-qin-unification-1');
   const input = first.locator('input');
   await input.press('Enter');
@@ -1332,7 +1332,7 @@ async function checkChapterPractice(page, root) {
   await first.locator('[data-reset]').click();
   assert.equal(await input.inputValue(), '');
   await page.locator('[data-retry-missed]').click();
-  assert.equal(await visible.count(), 5);
+  assert.equal(await visible.count(), 10);
   await page.locator('[data-mode=all]').click();
   assert.equal(await page.locator('[data-progress-right]').innerText(), '2');
   await checkWidth(page);
@@ -1343,7 +1343,21 @@ async function checkChapterPractice(page, root) {
   await page.selectOption('#revision-period', 's4-1');
   assert.equal(await page.locator('[data-item]:visible').count(), 3);
   await page.locator('[data-item] a[href$="/revision/topic-a1/"]').click();
-  assert.equal(await visible.count(), 10);
+  assert.equal(await visible.count(), 40);
+  await page.locator('[data-mode=choice]').click();
+  assert.equal(await visible.count(), 30);
+  for (const [selector, count] of [['.quiz-map svg', 1], ['.quiz-picture img', 1],
+    ['.source blockquote', 2], ['.event-list li', 3], ['.pairs li', 6], ['.extract', 1]]) {
+    assert.equal(await visible.locator(selector).count(), count, selector);
+  }
+  const chapter = data('s4', 'practice').a1;
+  const matching = chapter.find(q => q.matching);
+  await answer(page, matching, true);
+  const sequence = chapter.find(q => q.timeline?.skill === 'sequence');
+  await answer(page, sequence, true);
+  assert.equal(await page.locator('#' + sequence.id + ' .event-key a:visible').count(), 3);
+  assert.equal(await page.locator('[data-progress-right]').innerText(), '2');
+  await checkWidth(page);
   await blanks.click();
   const senior = page.locator('#q-blank-a1-1');
   await senior.locator('input').fill('Wu');
@@ -1353,9 +1367,9 @@ async function checkChapterPractice(page, root) {
   for (const mode of ['worksheet', 'answers']) {
     await page.locator('[data-print-quiz=' + mode + ']').click();
     await page.emulateMedia({ media: 'print' });
-    assert.equal(await visible.count(), 5);
+    assert.equal(await visible.count(), 10);
     assert.equal(await page.locator('[data-fill]:visible').count(), 0);
-    assert.equal(await page.locator('.right-answer:visible').count(), mode === 'answers' ? 5 : 0);
+    assert.equal(await page.locator('.right-answer:visible').count(), mode === 'answers' ? 10 : 0);
     await page.evaluate(() => window.dispatchEvent(new Event('afterprint')));
     await page.emulateMedia({ media: 'screen' });
   }
