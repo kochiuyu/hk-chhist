@@ -12,6 +12,13 @@ const { locale } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const map = getSimulationMap(placeAtlas.mapId);
 const uid = `places-${locale}`;
+const regionFilters = [
+  { id: 'all', label: uiText('placesRegionAll', locale) },
+  { id: 'north', label: uiText('placesRegionNorth', locale) },
+  { id: 'jiangnan', label: uiText('placesRegionJiangnan', locale) },
+  { id: 'gba', label: uiText('placesRegionGba', locale) },
+  { id: 'west', label: uiText('placesRegionWest', locale) },
+];
 const filters = [
   { id: 'all', label: uiText('placesPeriodAll', locale) },
   { id: 'prehistoric-xia-shang-zhou', label: `${uiText('s1', locale)} · ${periodLabel(getPeriod('prehistoric-xia-shang-zhou'), locale)}` },
@@ -40,6 +47,8 @@ function searchBlob(place: (typeof historicalPlaces)[number]) {
 const clientPlaces = historicalPlaces.map((place) => ({
   id: place.id,
   kind: place.kind,
+  mapRegion: place.mapRegion || '',
+  labelPriority: Boolean(place.labelPriority),
   x: place.x,
   y: place.y,
   modern: place.modern[locale],
@@ -110,13 +119,26 @@ const clientPlaces = historicalPlaces.map((place) => ({
           </button>
         ))}
       </div>
+      <div class="places-periods" role="group" aria-label={uiText('placesRegionNav', locale)}>
+        {regionFilters.map((filter, index) => (
+          <button type="button" data-places-region={filter.id} aria-pressed={index === 0 ? 'true' : 'false'}>
+            {filter.label}
+          </button>
+        ))}
+      </div>
     </div>
 
     <div class="places-layout">
       <figure class="places-map">
+        <div class="places-map-controls no-print">
+          <button type="button" data-places-zoom="in" aria-label={uiText('placesZoomIn', locale)}>+</button>
+          <button type="button" data-places-zoom="out" aria-label={uiText('placesZoomOut', locale)}>−</button>
+          <button type="button" data-places-zoom="reset">{uiText('placesZoomReset', locale)}</button>
+        </div>
         <div class="places-svg-wrap">
           <svg
             viewBox={placeAtlas.viewBox}
+            data-home-viewbox={placeAtlas.viewBox}
             role="img"
             aria-labelledby={`${uid}-map-title`}
             aria-describedby={`${uid}-map-desc`}
@@ -152,6 +174,7 @@ const clientPlaces = historicalPlaces.map((place) => ({
                   class="places-pin"
                   data-place-pin={place.id}
                   data-search={searchBlob(place)}
+                  data-map-region={place.mapRegion}
                   transform={`translate(${place.x} ${place.y})`}
                 >
                   <circle r="4.2" tabindex="0" role="button" aria-label={`${place.modern[locale]} · ${place.periodNames['qin-han'][locale]}`}></circle>
@@ -207,6 +230,7 @@ const clientPlaces = historicalPlaces.map((place) => ({
 
     <section class="places-cards-wrap">
       <h2>{uiText('placesCardsTitle', locale)}</h2>
+      <p class="note" data-places-count>{uiText('placesCardCount', locale).replace('{n}', String(historicalPlaces.length))}</p>
       <p class="note">{uiText('placesCardsNote', locale)}</p>
       <div class="places-grid">
         {historicalPlaces.map((place) => (
@@ -214,6 +238,7 @@ const clientPlaces = historicalPlaces.map((place) => ({
             class="places-card"
             data-place-card={place.id}
             data-search={searchBlob(place)}
+            data-map-region={place.mapRegion}
           >
             <button type="button" class="places-card-open" data-place-open={place.id}>
               {place.visitableSite ? (
@@ -262,6 +287,7 @@ const clientPlaces = historicalPlaces.map((place) => ({
                 id={`place-row-${place.id}`}
                 data-place-row={place.id}
                 data-search={searchBlob(place)}
+                data-map-region={place.mapRegion}
                 data-modern={place.modern[locale]}
                 data-region={place.region[locale]}
               >
@@ -295,6 +321,7 @@ const clientPlaces = historicalPlaces.map((place) => ({
       simulations: uiText('placesSimLink', locale),
       events: uiText('placesEventLink', locale),
       openPhoto: uiText('placesOpenPhoto', locale),
+      cardCount: uiText('placesCardCount', locale),
       visitableBadge: uiText('placesVisitableBadge', locale),
       illustrationBadge: uiText('placesIllustrationBadge', locale),
       illustrationCredit: uiText('placesIllustrationCredit', locale),

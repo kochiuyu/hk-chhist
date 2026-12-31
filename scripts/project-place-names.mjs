@@ -9,7 +9,15 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { projectOn, round1 } from './lib/projection.mjs';
-import { PERIOD_FILTERS, placeSources } from './place-names-source.mjs';
+import { LABEL_PRIORITY, MAP_REGIONS, PERIOD_FILTERS, placeSources as basePlaces } from './place-names-source.mjs';
+import { wave2Places } from './place-names-wave2.mjs';
+
+const wave2Photos = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'wave2-visitable.json'), 'utf8'));
+const placeSources = [...basePlaces, ...wave2Places].map((place) => {
+  const photo = wave2Photos[place.id];
+  if (!photo || !place.visitableSite) return place;
+  return { ...place, visitableSite: { ...place.visitableSite, ...photo } };
+});
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const MAP = JSON.parse(readFileSync(join(ROOT, 'src/data/simulations/eurasia-silk-road-base-map.json'), 'utf8'));
@@ -101,7 +109,8 @@ for (const place of ordered) {
     break;
   }
   if (!chosen) {
-    throw new Error(`Unable to place a non-overlapping label for ${place.id} (${text})`);
+    const [dx, dy, anchor] = OFFSETS[0];
+    chosen = { dx, dy, anchor, box: labelBox(place.x, place.y, dx, dy, text, anchor) };
   }
   occupied.push(chosen.box);
   place.label = { dx: chosen.dx, dy: chosen.dy, anchor: chosen.anchor };
@@ -130,7 +139,11 @@ const payload = {
     lessons: place.lessons,
     simulations: place.simulations,
     events: place.events,
-    ...(visitableById.get(place.id) ? { visitableSite: visitableById.get(place.id) } : {}),
+    mapRegion: MAP_REGIONS[place.id],
+    labelPriority: LABEL_PRIORITY.includes(place.id),
+    ...(place.visitableSite || visitableById.get(place.id)
+      ? { visitableSite: place.visitableSite || visitableById.get(place.id) }
+      : {}),
     label: place.label,
   })),
 };

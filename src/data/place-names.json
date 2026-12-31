@@ -1,7 +1,7 @@
 {
   "mapId": "eurasia-silk-road",
-  "viewBox": "205.9 59.4 653.3 414.2",
-  "mobileViewBox": "205.9 59.4 653.3 414.2",
+  "viewBox": "151.1 13.7 708.1 459.9",
+  "mobileViewBox": "151.1 13.7 708.1 459.9",
   "periodFilters": [
     "prehistoric-xia-shang-zhou",
     "qin-han",
@@ -213,6 +213,8 @@
         "xuanzang-645",
         "xian-1936"
       ],
+      "mapRegion": "north",
+      "labelPriority": true,
       "visitableSite": {
         "name": {
           "zh-HK": "西安城牆",
@@ -233,7 +235,7 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "label": {
-        "dx": -11,
+        "dx": -90,
         "dy": -3,
         "anchor": "end"
       }
@@ -364,6 +366,8 @@
       "events": [
         "qin-221"
       ],
+      "mapRegion": "north",
+      "labelPriority": true,
       "visitableSite": {
         "name": {
           "zh-HK": "漢陽陵",
@@ -383,9 +387,9 @@
         "license": "Public domain"
       },
       "label": {
-        "dx": -19,
-        "dy": 14,
-        "anchor": "end"
+        "dx": 36,
+        "dy": -48,
+        "anchor": "start"
       }
     },
     {
@@ -545,6 +549,8 @@
         "luoyi-centre",
         "eastern-zhou"
       ],
+      "mapRegion": "north",
+      "labelPriority": true,
       "visitableSite": {
         "name": {
           "zh-HK": "龍門石窟奉先寺",
@@ -565,9 +571,9 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "label": {
-        "dx": 0,
+        "dx": -29,
         "dy": -38,
-        "anchor": "middle"
+        "anchor": "end"
       }
     },
     {
@@ -700,6 +706,8 @@
         "xia-shang-zhou-1300bc",
         "yinxu-workshops"
       ],
+      "mapRegion": "north",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "安陽殷墟宮殿宗廟遺址",
@@ -720,8 +728,8 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
       },
       "label": {
-        "dx": -48,
-        "dy": -26,
+        "dx": -68,
+        "dy": -90,
         "anchor": "end"
       }
     },
@@ -857,11 +865,8 @@
       "events": [
         "zhou-start"
       ],
-      "label": {
-        "dx": -36,
-        "dy": -48,
-        "anchor": "end"
-      },
+      "mapRegion": "north",
+      "labelPriority": false,
       "visitableSite": {
         "kind": "illustration",
         "name": {
@@ -878,6 +883,11 @@
         "width": 800,
         "height": 600,
         "credit": "Original historical illustration"
+      },
+      "label": {
+        "dx": 74,
+        "dy": -3,
+        "anchor": "start"
       }
     },
     {
@@ -1077,6 +1087,8 @@
         "beijing-1860",
         "beiping-agreement"
       ],
+      "mapRegion": "north",
+      "labelPriority": true,
       "visitableSite": {
         "name": {
           "zh-HK": "北京故宮",
@@ -1097,8 +1109,8 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
       },
       "label": {
-        "dx": 38,
-        "dy": -3,
+        "dx": 74,
+        "dy": -41,
         "anchor": "start"
       }
     },
@@ -1228,6 +1240,8 @@
       "events": [
         "northern-wei-pingcheng"
       ],
+      "mapRegion": "north",
+      "labelPriority": true,
       "visitableSite": {
         "name": {
           "zh-HK": "大同雲岡石窟",
@@ -1249,7 +1263,7 @@
       },
       "label": {
         "dx": 0,
-        "dy": -60,
+        "dy": -108,
         "anchor": "middle"
       }
     },
@@ -1436,6 +1450,8 @@
         "united-fronts-1927",
         "invasion-course-1937"
       ],
+      "mapRegion": "jiangnan",
+      "labelPriority": true,
       "visitableSite": {
         "name": {
           "zh-HK": "南京明孝陵神道",
@@ -1457,7 +1473,7 @@
       },
       "label": {
         "dx": 0,
-        "dy": 65,
+        "dy": -150,
         "anchor": "middle"
       }
     },
@@ -1618,6 +1634,8 @@
       "events": [
         "southern-trade-hk-1138"
       ],
+      "mapRegion": "jiangnan",
+      "labelPriority": true,
       "visitableSite": {
         "name": {
           "zh-HK": "杭州西湖",
@@ -1638,8 +1656,8 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
       },
       "label": {
-        "dx": 45,
-        "dy": 64,
+        "dx": 24,
+        "dy": 11,
         "anchor": "start"
       }
     },
@@ -1772,6 +1790,8 @@
       "events": [
         "liao-enters-kaifeng"
       ],
+      "mapRegion": "north",
+      "labelPriority": true,
       "visitableSite": {
         "name": {
           "zh-HK": "開封鐵塔",
@@ -1792,9 +1812,9 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "label": {
-        "dx": 36,
-        "dy": -48,
-        "anchor": "start"
+        "dx": -45,
+        "dy": -60,
+        "anchor": "end"
       }
     },
     {
@@ -1934,6 +1954,8 @@
         "three-kingdoms-200",
         "wei-division"
       ],
+      "mapRegion": "north",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "臨漳鄴城宮殿區遺址",
@@ -1954,9 +1976,9 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "label": {
-        "dx": -60,
-        "dy": -3,
-        "anchor": "end"
+        "dx": 0,
+        "dy": -74,
+        "anchor": "middle"
       }
     },
     {
@@ -2092,6 +2114,8 @@
         "three-kingdoms-221",
         "chengdu-crisis"
       ],
+      "mapRegion": "west",
+      "labelPriority": true,
       "visitableSite": {
         "name": {
           "zh-HK": "都江堰魚嘴",
@@ -2112,8 +2136,8 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "label": {
-        "dx": -23,
-        "dy": 34,
+        "dx": -45,
+        "dy": 64,
         "anchor": "end"
       }
     },
@@ -2251,6 +2275,8 @@
         "north-south-migration-jiangnan"
       ],
       "events": [],
+      "mapRegion": "jiangnan",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "蘇州拙政園",
@@ -2271,8 +2297,8 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "label": {
-        "dx": 24,
-        "dy": 11,
+        "dx": 38,
+        "dy": -21,
         "anchor": "start"
       }
     },
@@ -2424,6 +2450,8 @@
         "shanyang-channel",
         "jiangdu-mutiny"
       ],
+      "mapRegion": "jiangnan",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "揚州瘦西湖",
@@ -2444,9 +2472,9 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "label": {
-        "dx": -81,
-        "dy": -108,
-        "anchor": "end"
+        "dx": 36,
+        "dy": -48,
+        "anchor": "start"
       }
     },
     {
@@ -2577,6 +2605,8 @@
       "events": [
         "southern-trade-hk-1087"
       ],
+      "mapRegion": "jiangnan",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "泉州開元寺鎮國塔",
@@ -2597,9 +2627,9 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
       },
       "label": {
-        "dx": 30,
-        "dy": 11,
-        "anchor": "start"
+        "dx": -150,
+        "dy": 87,
+        "anchor": "end"
       }
     },
     {
@@ -2742,6 +2772,8 @@
         "yijing-departs",
         "guangzhou-1949"
       ],
+      "mapRegion": "gba",
+      "labelPriority": true,
       "visitableSite": {
         "name": {
           "zh-HK": "廣州鎮海樓",
@@ -2762,8 +2794,8 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "label": {
-        "dx": -11,
-        "dy": -3,
+        "dx": -14,
+        "dy": 23,
         "anchor": "end"
       }
     },
@@ -2884,6 +2916,8 @@
       "events": [
         "tuen-mun-tang"
       ],
+      "mapRegion": "gba",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "屯門青山禪院",
@@ -2904,8 +2938,8 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
       },
       "label": {
-        "dx": -29,
-        "dy": 42,
+        "dx": -90,
+        "dy": -50,
         "anchor": "end"
       }
     },
@@ -3048,6 +3082,8 @@
         "nanjing-1842",
         "beijing-1860"
       ],
+      "mapRegion": "gba",
+      "labelPriority": true,
       "visitableSite": {
         "name": {
           "zh-HK": "宋王臺",
@@ -3069,7 +3105,7 @@
       },
       "label": {
         "dx": 11,
-        "dy": 11,
+        "dy": 19,
         "anchor": "start"
       }
     },
@@ -3205,6 +3241,8 @@
         "zhang-qian-138",
         "western-regions-121bc"
       ],
+      "mapRegion": "west",
+      "labelPriority": true,
       "visitableSite": {
         "name": {
           "zh-HK": "敦煌莫高窟九層樓",
@@ -3226,7 +3264,7 @@
       },
       "label": {
         "dx": -15,
-        "dy": -3,
+        "dy": 11,
         "anchor": "end"
       }
     },
@@ -3347,6 +3385,8 @@
         "western-regions-121bc",
         "zhang-qian-138"
       ],
+      "mapRegion": "west",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "玉門關小方盤城遺址",
@@ -3367,9 +3407,9 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "label": {
-        "dx": 0,
-        "dy": -48,
-        "anchor": "middle"
+        "dx": -45,
+        "dy": -60,
+        "anchor": "end"
       }
     },
     {
@@ -3487,6 +3527,8 @@
         "zhang-qian-138",
         "western-regions-121bc"
       ],
+      "mapRegion": "west",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "陽關烽燧遺址",
@@ -3507,8 +3549,8 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "label": {
-        "dx": -29,
-        "dy": 42,
+        "dx": -48,
+        "dy": 30,
         "anchor": "end"
       }
     },
@@ -3640,6 +3682,8 @@
         "ethnic-policies-1762",
         "torghut-migration"
       ],
+      "mapRegion": "west",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "惠遠古城東門",
@@ -3661,7 +3705,7 @@
       },
       "label": {
         "dx": -11,
-        "dy": -3,
+        "dy": 11,
         "anchor": "end"
       }
     },
@@ -3810,6 +3854,8 @@
         "anti-japanese-war-front"
       ],
       "events": [],
+      "mapRegion": "north",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "瀋陽故宮",
@@ -3831,7 +3877,7 @@
       },
       "label": {
         "dx": 0,
-        "dy": -48,
+        "dy": -90,
         "anchor": "middle"
       }
     },
@@ -3966,6 +4012,8 @@
         "taiwan-1683",
         "taiwan-prefecture"
       ],
+      "mapRegion": "jiangnan",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "台南赤崁樓",
@@ -3987,7 +4035,7 @@
       },
       "label": {
         "dx": 11,
-        "dy": 11,
+        "dy": -3,
         "anchor": "start"
       }
     },
@@ -4109,6 +4157,8 @@
       "events": [
         "civil-war-overview-1949"
       ],
+      "mapRegion": "jiangnan",
+      "labelPriority": true,
       "visitableSite": {
         "name": {
           "zh-HK": "臺北府城北門",
@@ -4129,9 +4179,9 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "label": {
-        "dx": 0,
-        "dy": 113,
-        "anchor": "middle"
+        "dx": 11,
+        "dy": -3,
+        "anchor": "start"
       }
     },
     {
@@ -4253,6 +4303,8 @@
       "events": [
         "qin-221"
       ],
+      "mapRegion": "north",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "靈寶函谷關",
@@ -4273,9 +4325,9 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
       },
       "label": {
-        "dx": 0,
-        "dy": 29,
-        "anchor": "middle"
+        "dx": -24,
+        "dy": -13,
+        "anchor": "end"
       }
     },
     {
@@ -4391,6 +4443,8 @@
       "events": [
         "beijing-1421"
       ],
+      "mapRegion": "north",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "山海關天下第一關",
@@ -4411,8 +4465,8 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
       },
       "label": {
-        "dx": 29,
-        "dy": -38,
+        "dx": 11,
+        "dy": -6,
         "anchor": "start"
       }
     },
@@ -4536,6 +4590,8 @@
       "events": [
         "beijing-1421"
       ],
+      "mapRegion": "north",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "居庸關雲臺",
@@ -4557,7 +4613,7 @@
       },
       "label": {
         "dx": 0,
-        "dy": -38,
+        "dy": -74,
         "anchor": "middle"
       }
     },
@@ -4674,6 +4730,8 @@
       "events": [
         "humen-1839"
       ],
+      "mapRegion": "gba",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "虎門威遠炮台",
@@ -4694,8 +4752,8 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "label": {
-        "dx": -18,
-        "dy": 28,
+        "dx": -23,
+        "dy": 34,
         "anchor": "end"
       }
     },
@@ -4815,6 +4873,8 @@
       "events": [
         "yashan-1279"
       ],
+      "mapRegion": "gba",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "崖山宋元海戰文化旅遊區",
@@ -4835,8 +4895,8 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
       },
       "label": {
-        "dx": 29,
-        "dy": 42,
+        "dx": 90,
+        "dy": 54,
         "anchor": "start"
       }
     },
@@ -4954,6 +5014,8 @@
       "events": [
         "red-cliffs-208"
       ],
+      "mapRegion": "jiangnan",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "赤壁古戰場",
@@ -5091,11 +5153,8 @@
       "events": [
         "three-kingdoms-200"
       ],
-      "label": {
-        "dx": 38,
-        "dy": -3,
-        "anchor": "start"
-      },
+      "mapRegion": "north",
+      "labelPriority": false,
       "visitableSite": {
         "kind": "illustration",
         "name": {
@@ -5112,6 +5171,11 @@
         "width": 800,
         "height": 600,
         "credit": "Original historical illustration"
+      },
+      "label": {
+        "dx": -60,
+        "dy": 11,
+        "anchor": "end"
       }
     },
     {
@@ -5228,11 +5292,8 @@
       "events": [
         "wars-260bc"
       ],
-      "label": {
-        "dx": 24,
-        "dy": -13,
-        "anchor": "start"
-      },
+      "mapRegion": "north",
+      "labelPriority": false,
       "visitableSite": {
         "kind": "illustration",
         "name": {
@@ -5249,6 +5310,11 @@
         "width": 800,
         "height": 600,
         "credit": "Original historical illustration"
+      },
+      "label": {
+        "dx": 24,
+        "dy": 17,
+        "anchor": "start"
       }
     },
     {
@@ -5368,6 +5434,8 @@
       "events": [
         "fei-river-383"
       ],
+      "mapRegion": "jiangnan",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "壽縣古城牆通淝門",
@@ -5388,8 +5456,8 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "label": {
-        "dx": 36,
-        "dy": 52,
+        "dx": 60,
+        "dy": 11,
         "anchor": "start"
       }
     },
@@ -5525,11 +5593,8 @@
         "confucius-life",
         "hundred-schools-450bc"
       ],
-      "label": {
-        "dx": 48,
-        "dy": 30,
-        "anchor": "start"
-      },
+      "mapRegion": "north",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "曲阜孔廟",
@@ -5548,6 +5613,11 @@
         "url": "https://commons.wikimedia.org/wiki/File:Kongzi_(Confucius)_Temple,_Qufu_(13035100585).jpg",
         "license": "CC0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "label": {
+        "dx": 36,
+        "dy": -48,
+        "anchor": "start"
       }
     },
     {
@@ -5669,11 +5739,8 @@
         "lingnan-214",
         "qin-measures-214bc"
       ],
-      "label": {
-        "dx": -74,
-        "dy": -3,
-        "anchor": "end"
-      },
+      "mapRegion": "west",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "興安靈渠",
@@ -5692,6 +5759,11 @@
         "url": "https://commons.wikimedia.org/wiki/File:Lingqu_Canal.jpg",
         "license": "CC BY 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "label": {
+        "dx": -172,
+        "dy": 99,
+        "anchor": "end"
       }
     },
     {
@@ -5843,11 +5915,8 @@
         "yue-473",
         "orchid-353"
       ],
-      "label": {
-        "dx": 45,
-        "dy": -60,
-        "anchor": "start"
-      },
+      "mapRegion": "jiangnan",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "紹興大禹陵",
@@ -5866,6 +5935,11 @@
         "url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%A6%B9%E9%99%B5,_2020-10-31_04.jpg",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "label": {
+        "dx": 45,
+        "dy": 64,
+        "anchor": "start"
       }
     },
     {
@@ -5984,11 +6058,8 @@
         "zhenghe-1405",
         "beijing-1421"
       ],
-      "label": {
-        "dx": -11,
-        "dy": 19,
-        "anchor": "end"
-      },
+      "mapRegion": "west",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "嘉峪關關城",
@@ -6007,6 +6078,11 @@
         "url": "https://commons.wikimedia.org/wiki/File:JiayuguanFort.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "label": {
+        "dx": -14,
+        "dy": -19,
+        "anchor": "end"
       }
     },
     {
@@ -6147,11 +6223,8 @@
         "western-regions-60bc",
         "xuanzang-629"
       ],
-      "label": {
-        "dx": -11,
-        "dy": 11,
-        "anchor": "end"
-      },
+      "mapRegion": "west",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "吐魯番交河故城",
@@ -6170,6 +6243,11 @@
         "url": "https://commons.wikimedia.org/wiki/File:2015-09-18-075323_-_Ruinenstadt_Jiaohe.jpg",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "label": {
+        "dx": 0,
+        "dy": -74,
+        "anchor": "middle"
       }
     },
     {
@@ -6311,11 +6389,8 @@
         "dzungar-lhasa",
         "ethnic-policies-1727"
       ],
-      "label": {
-        "dx": -11,
-        "dy": -3,
-        "anchor": "end"
-      },
+      "mapRegion": "west",
+      "labelPriority": true,
       "visitableSite": {
         "name": {
           "zh-HK": "拉薩布達拉宮",
@@ -6334,6 +6409,11 @@
         "url": "https://commons.wikimedia.org/wiki/File:20140505_Potala_Palace.jpg",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "label": {
+        "dx": -11,
+        "dy": -3,
+        "anchor": "end"
       }
     },
     {
@@ -6473,11 +6553,8 @@
       "events": [
         "nanjing-1842"
       ],
-      "label": {
-        "dx": -81,
-        "dy": 112,
-        "anchor": "end"
-      },
+      "mapRegion": "jiangnan",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "寧波天一閣",
@@ -6496,6 +6573,11 @@
         "url": "https://commons.wikimedia.org/wiki/File:Tianyi_Pavilion,_Ningbo.jpg",
         "license": "CC0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "label": {
+        "dx": -129,
+        "dy": -172,
+        "anchor": "end"
       }
     },
     {
@@ -6634,11 +6716,8 @@
         "ricci-1582",
         "macao-handover"
       ],
-      "label": {
-        "dx": 18,
-        "dy": 28,
-        "anchor": "start"
-      },
+      "mapRegion": "gba",
+      "labelPriority": true,
       "visitableSite": {
         "name": {
           "zh-HK": "澳門大三巴牌坊",
@@ -6657,6 +6736,11 @@
         "url": "https://commons.wikimedia.org/wiki/File:Ruins_of_Saint_Paul%27s,_Macau_(Ank_Kumar)_02.jpg",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "label": {
+        "dx": -29,
+        "dy": 42,
+        "anchor": "end"
       }
     },
     {
@@ -6803,11 +6887,8 @@
         "self-strengthening-1865",
         "pudong-opening"
       ],
-      "label": {
-        "dx": 18,
-        "dy": 28,
-        "anchor": "start"
-      },
+      "mapRegion": "jiangnan",
+      "labelPriority": true,
       "visitableSite": {
         "name": {
           "zh-HK": "上海外灘",
@@ -6826,6 +6907,11 @@
         "url": "https://commons.wikimedia.org/wiki/File:Shanghai_Bund-20150516-RM-173803.jpg",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "label": {
+        "dx": -129,
+        "dy": -172,
+        "anchor": "end"
       }
     },
     {
@@ -6969,11 +7055,8 @@
         "xinhai-1911-s2",
         "hanyang-iron"
       ],
-      "label": {
-        "dx": -90,
-        "dy": -3,
-        "anchor": "end"
-      },
+      "mapRegion": "jiangnan",
+      "labelPriority": true,
       "visitableSite": {
         "name": {
           "zh-HK": "武漢黃鶴樓",
@@ -6992,6 +7075,11 @@
         "url": "https://commons.wikimedia.org/wiki/File:Yellow_Crane_Tower,_Wuhan_(10160121185).jpg",
         "license": "CC0",
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "label": {
+        "dx": -96,
+        "dy": 132,
+        "anchor": "end"
       }
     },
     {
@@ -7131,11 +7219,8 @@
         "taiwan-1683",
         "nanjing-1842"
       ],
-      "label": {
-        "dx": -24,
-        "dy": -13,
-        "anchor": "end"
-      },
+      "mapRegion": "jiangnan",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "廈門鼓浪嶼",
@@ -7154,6 +7239,11 @@
         "url": "https://commons.wikimedia.org/wiki/File:Gulangyu_Island_from_Zhongshan_Road,_Xiamen.jpg",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "label": {
+        "dx": 11,
+        "dy": -3,
+        "anchor": "start"
       }
     },
     {
@@ -7293,11 +7383,8 @@
         "opium-wars-hk-1858",
         "yangwu-1861"
       ],
-      "label": {
-        "dx": 60,
-        "dy": -33,
-        "anchor": "start"
-      },
+      "mapRegion": "north",
+      "labelPriority": false,
       "visitableSite": {
         "name": {
           "zh-HK": "天津大沽口炮台",
@@ -7316,6 +7403,11 @@
         "url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E5%A4%A7%E6%B2%BD%E5%8F%A3%E7%82%AE%E5%8F%B01.jpg",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "label": {
+        "dx": 60,
+        "dy": 11,
+        "anchor": "start"
       }
     },
     {
@@ -7454,11 +7546,8 @@
         "invasion-course-1938",
         "chongqing-pcc"
       ],
-      "label": {
-        "dx": -38,
-        "dy": -3,
-        "anchor": "end"
-      },
+      "mapRegion": "west",
+      "labelPriority": true,
       "visitableSite": {
         "name": {
           "zh-HK": "重慶磁器口",
@@ -7477,6 +7566,11 @@
         "url": "https://commons.wikimedia.org/wiki/File:Street_in_the_Old_Town_of_Ciqikou.jpg",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "label": {
+        "dx": -56,
+        "dy": 78,
+        "anchor": "end"
       }
     },
     {
@@ -7616,11 +7710,8 @@
         "long-march-1934",
         "yanan-withdrawal"
       ],
-      "label": {
-        "dx": -11,
-        "dy": 11,
-        "anchor": "end"
-      },
+      "mapRegion": "north",
+      "labelPriority": true,
       "visitableSite": {
         "name": {
           "zh-HK": "延安寶塔山",
@@ -7639,6 +7730,3869 @@
         "url": "https://commons.wikimedia.org/wiki/File:Yan%27an_Pagoda_at_night_(20170930202359).jpg",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "label": {
+        "dx": -56,
+        "dy": 78,
+        "anchor": "end"
+      }
+    },
+    {
+      "id": "pingyao",
+      "kind": "city",
+      "lon": 112.176,
+      "lat": 37.189,
+      "x": 614.4,
+      "y": 215.3,
+      "coordSource": "Wikidata Q210704 Pingyao 37.189 N, 112.176 E, Shanxi",
+      "modern": {
+        "zh-HK": "山西平遙",
+        "zh-CN": "山西平遥",
+        "en": "Pingyao, Shanxi"
+      },
+      "short": {
+        "zh-HK": "平遙",
+        "zh-CN": "平遥",
+        "en": "Pingyao"
+      },
+      "region": {
+        "zh-HK": "山西省",
+        "zh-CN": "山西省",
+        "en": "Shanxi"
+      },
+      "aliases": [
+        "平遙",
+        "平遥",
+        "平遙古城",
+        "平遥古城",
+        "Pingyao",
+        "Pingyao Ancient City"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "平陶一帶",
+          "zh-CN": "平陶一带",
+          "en": "Pingtao area"
+        },
+        "qin-han": {
+          "zh-HK": "京陵／平陶",
+          "zh-CN": "京陵／平陶",
+          "en": "Jingling / Pingtao"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "平陶",
+          "zh-CN": "平陶",
+          "en": "Pingtao"
+        },
+        "sui-tang": {
+          "zh-HK": "平遙",
+          "zh-CN": "平遥",
+          "en": "Pingyao"
+        },
+        "song-yuan": {
+          "zh-HK": "平遙",
+          "zh-CN": "平遥",
+          "en": "Pingyao"
+        },
+        "ming": {
+          "zh-HK": "平遙",
+          "zh-CN": "平遥",
+          "en": "Pingyao"
+        },
+        "qing": {
+          "zh-HK": "平遙",
+          "zh-CN": "平遥",
+          "en": "Pingyao"
+        },
+        "s3": {
+          "zh-HK": "平遙",
+          "zh-CN": "平遥",
+          "en": "Pingyao"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "北魏以後",
+            "zh-CN": "北魏以后",
+            "en": "From Northern Wei"
+          },
+          "name": {
+            "zh-HK": "平遙",
+            "zh-CN": "平遥",
+            "en": "Pingyao"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "明清",
+            "zh-CN": "明清",
+            "en": "Ming–Qing"
+          },
+          "name": {
+            "zh-HK": "平遙古城／票號",
+            "zh-CN": "平遥古城／票号",
+            "en": "Walled city and draft banks"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "山西平遙",
+            "zh-CN": "山西平遥",
+            "en": "Pingyao, Shanxi"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "平遙古城保存明清城牆、街巷和票號舊址。晉商以匯兌連結南北貿易，可對照明清商業和市鎮生活。",
+        "zh-CN": "平遥古城保存明清城墙、街巷和票号旧址。晋商以汇兑连结南北贸易，可对照明清商业和市镇生活。",
+        "en": "Pingyao keeps Ming–Qing walls, streets and draft-bank halls. Shanxi merchants moved funds across long-distance trade, linking the city to late imperial commerce."
+      },
+      "lessons": [
+        {
+          "periodId": "ming",
+          "topicId": "ming-rise-fall"
+        },
+        {
+          "periodId": "qing",
+          "topicId": "qing-multiethnic"
+        }
+      ],
+      "simulations": [
+        "ming-founding-beijing",
+        "qing-multiethnic-consolidation"
+      ],
+      "events": [
+        "ming-1368",
+        "land-survey"
+      ],
+      "mapRegion": "north",
+      "labelPriority": false,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "平遙古城",
+          "zh-CN": "平遥古城",
+          "en": "Pingyao Ancient City"
+        },
+        "note": {
+          "zh-HK": "平遙古城今日仍可沿街巷和城牆行走。明清票號在此匯兌各地銀兩，把課本裡的晉商和眼前的縣城連起來。",
+          "zh-CN": "平遥古城今日仍可沿街巷和城墙行走。明清票号在此汇兑各地银两，把课本里的晋商和眼前的县城连起来。",
+          "en": "Pingyao’s streets and walls can still be walked today. Ming–Qing draft banks settled distant payments here, linking Shanxi merchants in the textbook to the living county town."
+        },
+        "file": "images/places/pingyao.jpg",
+        "width": 800,
+        "height": 533,
+        "credit": "AkakiBalanchivadze",
+        "url": "https://commons.wikimedia.org/wiki/File:Pingyao_Old_City_Wall.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "label": {
+        "dx": -45,
+        "dy": -60,
+        "anchor": "end"
+      }
+    },
+    {
+      "id": "chengde",
+      "kind": "city",
+      "lon": 117.938,
+      "lat": 40.987,
+      "x": 660.3,
+      "y": 162.3,
+      "coordSource": "Wikidata Q844427 Mountain Resort 40.9867 N, 117.938 E, Chengde",
+      "modern": {
+        "zh-HK": "河北承德",
+        "zh-CN": "河北承德",
+        "en": "Chengde, Hebei"
+      },
+      "short": {
+        "zh-HK": "承德",
+        "zh-CN": "承德",
+        "en": "Chengde"
+      },
+      "region": {
+        "zh-HK": "河北省",
+        "zh-CN": "河北省",
+        "en": "Hebei"
+      },
+      "aliases": [
+        "承德",
+        "避暑山莊",
+        "避暑山庄",
+        "熱河",
+        "热河",
+        "Chengde",
+        "Jehol",
+        "Mountain Resort"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "承德一帶",
+          "zh-CN": "承德一带",
+          "en": "Chengde area"
+        },
+        "qin-han": {
+          "zh-HK": "承德一帶",
+          "zh-CN": "承德一带",
+          "en": "Chengde area"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "承德一帶",
+          "zh-CN": "承德一带",
+          "en": "Chengde area"
+        },
+        "sui-tang": {
+          "zh-HK": "承德一帶",
+          "zh-CN": "承德一带",
+          "en": "Chengde area"
+        },
+        "song-yuan": {
+          "zh-HK": "承德一帶",
+          "zh-CN": "承德一带",
+          "en": "Chengde area"
+        },
+        "ming": {
+          "zh-HK": "承德一帶",
+          "zh-CN": "承德一带",
+          "en": "Chengde area"
+        },
+        "qing": {
+          "zh-HK": "熱河／承德",
+          "zh-CN": "热河／承德",
+          "en": "Rehe / Chengde"
+        },
+        "s3": {
+          "zh-HK": "承德",
+          "zh-CN": "承德",
+          "en": "Chengde"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "清康熙",
+            "zh-CN": "清康熙",
+            "en": "Qing Kangxi"
+          },
+          "name": {
+            "zh-HK": "避暑山莊始建",
+            "zh-CN": "避暑山庄始建",
+            "en": "Mountain Resort begun"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "清乾隆",
+            "zh-CN": "清乾隆",
+            "en": "Qing Qianlong"
+          },
+          "name": {
+            "zh-HK": "外八廟與木蘭秋獮",
+            "zh-CN": "外八庙与木兰秋狝",
+            "en": "Outer temples and autumn hunts"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "河北承德",
+            "zh-CN": "河北承德",
+            "en": "Chengde, Hebei"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "清帝在承德避暑山莊處理政務，接見蒙古等邊疆首領。山莊和外八廟可對照清代多民族國家的經營。",
+        "zh-CN": "清帝在承德避暑山庄处理政务，接见蒙古等边疆首领。山庄和外八庙可对照清代多民族国家的经营。",
+        "en": "Qing emperors handled frontier business at Chengde’s Mountain Resort and received Mongol and other leaders. The resort and outer temples show how the Qing managed a multi-ethnic realm."
+      },
+      "lessons": [
+        {
+          "periodId": "qing",
+          "topicId": "qing-multiethnic"
+        }
+      ],
+      "simulations": [
+        "qing-multiethnic-consolidation"
+      ],
+      "events": [
+        "ethnic-policies-1691",
+        "ethnic-policies-1762"
+      ],
+      "mapRegion": "north",
+      "labelPriority": true,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "承德避暑山莊",
+          "zh-CN": "承德避暑山庄",
+          "en": "Chengde Mountain Resort"
+        },
+        "note": {
+          "zh-HK": "避暑山莊今日仍是承德可訪的園林。康熙至乾隆年間，清帝在此避暑理政，接見邊疆王公。",
+          "zh-CN": "避暑山庄今日仍是承德可访的园林。康熙至乾隆年间，清帝在此避暑理政，接见边疆王公。",
+          "en": "The Mountain Resort remains visitable in Chengde. From Kangxi to Qianlong, Qing emperors summered here, conducted government and received frontier princes."
+        },
+        "file": "images/places/chengde.jpg",
+        "width": 800,
+        "height": 600,
+        "credit": "takwing.kwong",
+        "url": "https://commons.wikimedia.org/wiki/File:Chengde_Mountain_Resort_1.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "label": {
+        "dx": 0,
+        "dy": -30,
+        "anchor": "middle"
+      }
+    },
+    {
+      "id": "kashgar",
+      "kind": "frontier",
+      "lon": 75.989,
+      "lat": 39.473,
+      "x": 279.1,
+      "y": 183,
+      "coordSource": "Wikidata Q170547 Id Kah Mosque 39.473 N, 75.989 E, Kashgar",
+      "modern": {
+        "zh-HK": "新疆喀什",
+        "zh-CN": "新疆喀什",
+        "en": "Kashgar, Xinjiang"
+      },
+      "short": {
+        "zh-HK": "喀什",
+        "zh-CN": "喀什",
+        "en": "Kashgar"
+      },
+      "region": {
+        "zh-HK": "新疆維吾爾自治區",
+        "zh-CN": "新疆维吾尔自治区",
+        "en": "Xinjiang"
+      },
+      "aliases": [
+        "喀什",
+        "疏勒",
+        "Kashgar",
+        "Kashi",
+        "Shule",
+        "Id Kah"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "疏勒一帶",
+          "zh-CN": "疏勒一带",
+          "en": "Shule area"
+        },
+        "qin-han": {
+          "zh-HK": "疏勒",
+          "zh-CN": "疏勒",
+          "en": "Shule"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "疏勒",
+          "zh-CN": "疏勒",
+          "en": "Shule"
+        },
+        "sui-tang": {
+          "zh-HK": "疏勒",
+          "zh-CN": "疏勒",
+          "en": "Shule"
+        },
+        "song-yuan": {
+          "zh-HK": "喀什一帶",
+          "zh-CN": "喀什一带",
+          "en": "Kashgar area"
+        },
+        "ming": {
+          "zh-HK": "喀什一帶",
+          "zh-CN": "喀什一带",
+          "en": "Kashgar area"
+        },
+        "qing": {
+          "zh-HK": "喀什噶爾",
+          "zh-CN": "喀什噶尔",
+          "en": "Kashgar"
+        },
+        "s3": {
+          "zh-HK": "喀什",
+          "zh-CN": "喀什",
+          "en": "Kashgar"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "漢",
+            "zh-CN": "汉",
+            "en": "Han"
+          },
+          "name": {
+            "zh-HK": "疏勒",
+            "zh-CN": "疏勒",
+            "en": "Shule"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "東漢",
+            "zh-CN": "东汉",
+            "en": "Eastern Han"
+          },
+          "name": {
+            "zh-HK": "班超駐守西域",
+            "zh-CN": "班超驻守西域",
+            "en": "Ban Chao’s Western Regions base"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "新疆喀什",
+            "zh-CN": "新疆喀什",
+            "en": "Kashgar, Xinjiang"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "漢代疏勒是西域綠洲國。班超在疏勒等地聯絡諸國，恢復東漢在西域的影響。喀什古城今日仍是絲路重鎮。",
+        "zh-CN": "汉代疏勒是西域绿洲国。班超在疏勒等地联络诸国，恢复东汉在西域的影响。喀什古城今日仍是丝路重镇。",
+        "en": "Han Shule was a Western Regions oasis state. Ban Chao used bases such as Shule to rebuild Eastern Han ties. Kashgar’s old city remains a Silk Road hub."
+      },
+      "lessons": [
+        {
+          "periodId": "qin-han",
+          "topicId": "han-politics-exchange"
+        }
+      ],
+      "simulations": [
+        "han-xiongnu-silk-road",
+        "zhangqian-banchao-missions"
+      ],
+      "events": [
+        "western-regions-73",
+        "ban-protector"
+      ],
+      "mapRegion": "west",
+      "labelPriority": true,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "喀什艾提尕爾清真寺",
+          "zh-CN": "喀什艾提尕尔清真寺",
+          "en": "Id Kah Mosque, Kashgar"
+        },
+        "note": {
+          "zh-HK": "艾提尕爾清真寺和喀什古城今日仍可到訪。漢代疏勒在此一帶，班超曾以疏勒為經營西域的據點。",
+          "zh-CN": "艾提尕尔清真寺和喀什古城今日仍可到访。汉代疏勒在此一带，班超曾以疏勒为经营西域的据点。",
+          "en": "Id Kah Mosque and Kashgar’s old city can still be visited. Han Shule lay in this area, and Ban Chao used Shule as a Western Regions base."
+        },
+        "file": "images/places/kashgar.jpg",
+        "width": 800,
+        "height": 533,
+        "credit": "N509FZ",
+        "url": "https://commons.wikimedia.org/wiki/File:Hëytgah_Mosque,_Kashi_(20230923100109).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "label": {
+        "dx": -11,
+        "dy": -3,
+        "anchor": "end"
+      }
+    },
+    {
+      "id": "zhangye",
+      "kind": "frontier",
+      "lon": 100.45,
+      "lat": 38.933,
+      "x": 503.7,
+      "y": 203.2,
+      "coordSource": "Wikidata Q8071238 Giant Buddha Temple 38.933 N, 100.450 E, Zhangye",
+      "modern": {
+        "zh-HK": "甘肅張掖",
+        "zh-CN": "甘肃张掖",
+        "en": "Zhangye, Gansu"
+      },
+      "short": {
+        "zh-HK": "張掖",
+        "zh-CN": "张掖",
+        "en": "Zhangye"
+      },
+      "region": {
+        "zh-HK": "甘肅省",
+        "zh-CN": "甘肃省",
+        "en": "Gansu"
+      },
+      "aliases": [
+        "張掖",
+        "张掖",
+        "甘州",
+        "Zhangye",
+        "Ganzhou",
+        "Hexi"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "河西一帶",
+          "zh-CN": "河西一带",
+          "en": "Hexi area"
+        },
+        "qin-han": {
+          "zh-HK": "張掖",
+          "zh-CN": "张掖",
+          "en": "Zhangye"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "張掖",
+          "zh-CN": "张掖",
+          "en": "Zhangye"
+        },
+        "sui-tang": {
+          "zh-HK": "甘州",
+          "zh-CN": "甘州",
+          "en": "Ganzhou"
+        },
+        "song-yuan": {
+          "zh-HK": "甘州",
+          "zh-CN": "甘州",
+          "en": "Ganzhou"
+        },
+        "ming": {
+          "zh-HK": "甘州",
+          "zh-CN": "甘州",
+          "en": "Ganzhou"
+        },
+        "qing": {
+          "zh-HK": "甘州／張掖",
+          "zh-CN": "甘州／张掖",
+          "en": "Ganzhou / Zhangye"
+        },
+        "s3": {
+          "zh-HK": "張掖",
+          "zh-CN": "张掖",
+          "en": "Zhangye"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "西漢",
+            "zh-CN": "西汉",
+            "en": "Western Han"
+          },
+          "name": {
+            "zh-HK": "張掖郡",
+            "zh-CN": "张掖郡",
+            "en": "Zhangye commandery"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "西夏至元",
+            "zh-CN": "西夏至元",
+            "en": "Western Xia to Yuan"
+          },
+          "name": {
+            "zh-HK": "甘州大佛寺",
+            "zh-CN": "甘州大佛寺",
+            "en": "Ganzhou Giant Buddha Temple"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "甘肅張掖",
+            "zh-CN": "甘肃张掖",
+            "en": "Zhangye, Gansu"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "漢武帝經營河西，設武威、張掖等郡，打通通往西域的走廊。張掖大佛寺保存西夏以來的佛教建築。",
+        "zh-CN": "汉武帝经营河西，设武威、张掖等郡，打通通往西域的走廊。张掖大佛寺保存西夏以来的佛教建筑。",
+        "en": "Emperor Wu opened the Hexi Corridor and set up commanderies including Zhangye. The Giant Buddha Temple preserves Buddhist building from Western Xia onward."
+      },
+      "lessons": [
+        {
+          "periodId": "qin-han",
+          "topicId": "han-politics-exchange"
+        }
+      ],
+      "simulations": [
+        "han-xiongnu-silk-road",
+        "zhangqian-banchao-missions"
+      ],
+      "events": [
+        "western-regions-121bc",
+        "zhang-qian-138"
+      ],
+      "mapRegion": "west",
+      "labelPriority": false,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "張掖大佛寺",
+          "zh-CN": "张掖大佛寺",
+          "en": "Zhangye Giant Buddha Temple"
+        },
+        "note": {
+          "zh-HK": "張掖大佛寺今日仍可入內參觀。漢代張掖郡在河西走廊，是通往西域的重要據點。",
+          "zh-CN": "张掖大佛寺今日仍可入内参观。汉代张掖郡在河西走廊，是通往西域的重要据点。",
+          "en": "The Giant Buddha Temple is still open in Zhangye. Han Zhangye commandery stood on the Hexi Corridor, a key stage toward the Western Regions."
+        },
+        "file": "images/places/zhangye.jpg",
+        "width": 800,
+        "height": 600,
+        "credit": "Leuband",
+        "url": "https://commons.wikimedia.org/wiki/File:ZhangyeBuddha.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "label": {
+        "dx": -81,
+        "dy": -108,
+        "anchor": "end"
+      }
+    },
+    {
+      "id": "qingdao",
+      "kind": "port",
+      "lon": 120.32,
+      "lat": 36.061,
+      "x": 692.8,
+      "y": 216.5,
+      "coordSource": "Wikidata Q1193897 Zhanqiao Pier 36.061 N, 120.320 E, Qingdao",
+      "modern": {
+        "zh-HK": "山東青島",
+        "zh-CN": "山东青岛",
+        "en": "Qingdao, Shandong"
+      },
+      "short": {
+        "zh-HK": "青島",
+        "zh-CN": "青岛",
+        "en": "Qingdao"
+      },
+      "region": {
+        "zh-HK": "山東省",
+        "zh-CN": "山东省",
+        "en": "Shandong"
+      },
+      "aliases": [
+        "青島",
+        "青岛",
+        "膠澳",
+        "胶澳",
+        "Qingdao",
+        "Tsingtao",
+        "Jiaozhou",
+        "Zhanqiao"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "青島一帶",
+          "zh-CN": "青岛一带",
+          "en": "Qingdao area"
+        },
+        "qin-han": {
+          "zh-HK": "青島一帶",
+          "zh-CN": "青岛一带",
+          "en": "Qingdao area"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "青島一帶",
+          "zh-CN": "青岛一带",
+          "en": "Qingdao area"
+        },
+        "sui-tang": {
+          "zh-HK": "青島一帶",
+          "zh-CN": "青岛一带",
+          "en": "Qingdao area"
+        },
+        "song-yuan": {
+          "zh-HK": "青島一帶",
+          "zh-CN": "青岛一带",
+          "en": "Qingdao area"
+        },
+        "ming": {
+          "zh-HK": "青島一帶",
+          "zh-CN": "青岛一带",
+          "en": "Qingdao area"
+        },
+        "qing": {
+          "zh-HK": "膠澳",
+          "zh-CN": "胶澳",
+          "en": "Jiaozhou Bay"
+        },
+        "s3": {
+          "zh-HK": "青島",
+          "zh-CN": "青岛",
+          "en": "Qingdao"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "清光緒",
+            "zh-CN": "清光绪",
+            "en": "Qing Guangxu"
+          },
+          "name": {
+            "zh-HK": "膠澳租借",
+            "zh-CN": "胶澳租借",
+            "en": "Jiaozhou lease"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "民國",
+            "zh-CN": "民国",
+            "en": "Republic"
+          },
+          "name": {
+            "zh-HK": "青島／山東問題",
+            "zh-CN": "青岛／山东问题",
+            "en": "Qingdao and the Shandong question"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "山東青島",
+            "zh-CN": "山东青岛",
+            "en": "Qingdao, Shandong"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "1898 年德國租借膠澳。第一次世界大戰後日本佔據青島，巴黎和會山東問題成為五四運動的導火線。",
+        "zh-CN": "1898 年德国租借胶澳。第一次世界大战后日本占据青岛，巴黎和会山东问题成为五四运动的导火线。",
+        "en": "Germany leased Jiaozhou in 1898. After the First World War Japan held Qingdao, and the Shandong decision at Paris triggered the May Fourth Movement."
+      },
+      "lessons": [
+        {
+          "periodId": "qing",
+          "topicId": "qing-external-internal"
+        },
+        {
+          "periodId": "republic-of-china",
+          "topicId": "xinhai-early-republic"
+        }
+      ],
+      "simulations": [
+        "xinhai-may-fourth",
+        "late-qing-reforms-network"
+      ],
+      "events": [
+        "jiawu-nt-1895",
+        "may4-1919",
+        "demands-1915"
+      ],
+      "mapRegion": "north",
+      "labelPriority": true,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "青島棧橋",
+          "zh-CN": "青岛栈桥",
+          "en": "Zhanqiao Pier, Qingdao"
+        },
+        "note": {
+          "zh-HK": "棧橋今日仍是青島海濱可訪地標。晚清膠澳被租借，後來山東問題激起五四運動。",
+          "zh-CN": "栈桥今日仍是青岛海滨可访地标。晚清胶澳被租借，后来山东问题激起五四运动。",
+          "en": "Zhanqiao Pier remains a visitable Qingdao landmark. Late Qing Jiaozhou was leased, and the later Shandong question sparked the May Fourth Movement."
+        },
+        "file": "images/places/qingdao.jpg",
+        "width": 800,
+        "height": 600,
+        "credit": "K.Y.K.Z.K.",
+        "url": "https://commons.wikimedia.org/wiki/File:A_view_of_the_Zhanqiao_pier.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "label": {
+        "dx": 81,
+        "dy": -108,
+        "anchor": "start"
+      }
+    },
+    {
+      "id": "weihai",
+      "kind": "battle",
+      "lon": 122.185,
+      "lat": 37.503,
+      "x": 706.6,
+      "y": 195.9,
+      "coordSource": "Wikidata Liugong Island 37.503 N, 122.185 E, Weihai",
+      "modern": {
+        "zh-HK": "山東威海",
+        "zh-CN": "山东威海",
+        "en": "Weihai, Shandong"
+      },
+      "short": {
+        "zh-HK": "威海",
+        "zh-CN": "威海",
+        "en": "Weihai"
+      },
+      "region": {
+        "zh-HK": "山東省",
+        "zh-CN": "山东省",
+        "en": "Shandong"
+      },
+      "aliases": [
+        "威海",
+        "威海衛",
+        "威海卫",
+        "劉公島",
+        "刘公岛",
+        "Weihai",
+        "Weihaiwei",
+        "Liugong Island"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "威海一帶",
+          "zh-CN": "威海一带",
+          "en": "Weihai area"
+        },
+        "qin-han": {
+          "zh-HK": "威海一帶",
+          "zh-CN": "威海一带",
+          "en": "Weihai area"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "威海一帶",
+          "zh-CN": "威海一带",
+          "en": "Weihai area"
+        },
+        "sui-tang": {
+          "zh-HK": "威海一帶",
+          "zh-CN": "威海一带",
+          "en": "Weihai area"
+        },
+        "song-yuan": {
+          "zh-HK": "威海一帶",
+          "zh-CN": "威海一带",
+          "en": "Weihai area"
+        },
+        "ming": {
+          "zh-HK": "威海衛",
+          "zh-CN": "威海卫",
+          "en": "Weihaiwei"
+        },
+        "qing": {
+          "zh-HK": "威海衛",
+          "zh-CN": "威海卫",
+          "en": "Weihaiwei"
+        },
+        "s3": {
+          "zh-HK": "威海",
+          "zh-CN": "威海",
+          "en": "Weihai"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "明",
+            "zh-CN": "明",
+            "en": "Ming"
+          },
+          "name": {
+            "zh-HK": "威海衛",
+            "zh-CN": "威海卫",
+            "en": "Weihaiwei"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "清",
+            "zh-CN": "清",
+            "en": "Qing"
+          },
+          "name": {
+            "zh-HK": "北洋海軍基地",
+            "zh-CN": "北洋海军基地",
+            "en": "Beiyang Fleet base"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "山東威海",
+            "zh-CN": "山东威海",
+            "en": "Weihai, Shandong"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "威海衛和劉公島是北洋海軍基地。1895 年威海衛陷落，北洋艦隊覆沒，其後簽訂《馬關條約》。",
+        "zh-CN": "威海卫和刘公岛是北洋海军基地。1895 年威海卫陷落，北洋舰队覆没，其后签订《马关条约》。",
+        "en": "Weihaiwei and Liugong Island were Beiyang Fleet bases. In 1895 Weihaiwei fell and the fleet was lost, followed by the Treaty of Shimonoseki."
+      },
+      "lessons": [
+        {
+          "periodId": "qing",
+          "topicId": "late-qing-reforms"
+        },
+        {
+          "periodId": "qing",
+          "topicId": "qing-external-internal"
+        }
+      ],
+      "simulations": [
+        "late-qing-reforms-network"
+      ],
+      "events": [
+        "self-strengthening-1888",
+        "jiawu-1894",
+        "weihai-fall"
+      ],
+      "mapRegion": "north",
+      "labelPriority": false,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "劉公島甲午戰爭遺址",
+          "zh-CN": "刘公岛甲午战争遗址",
+          "en": "Liugong Island war sites"
+        },
+        "note": {
+          "zh-HK": "劉公島今日仍可乘船到訪，島上保存北洋海軍相關遺址。1895 年威海衛之戰在此結束。",
+          "zh-CN": "刘公岛今日仍可乘船到访，岛上保存北洋海军相关遗址。1895 年威海卫之战在此结束。",
+          "en": "Liugong Island is still reached by ferry and keeps Beiyang naval sites. The 1895 Weihaiwei campaign ended here."
+        },
+        "file": "images/places/weihai.jpg",
+        "width": 800,
+        "height": 600,
+        "credit": "Scott Edmunds",
+        "url": "https://commons.wikimedia.org/wiki/File:Liugong_Island_gateways_(53992231712).jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "label": {
+        "dx": 74,
+        "dy": -41,
+        "anchor": "start"
+      }
+    },
+    {
+      "id": "harbin",
+      "kind": "city",
+      "lon": 126.622,
+      "lat": 45.768,
+      "x": 723.9,
+      "y": 91.7,
+      "coordSource": "Wikidata Q1193890 Saint Sophia Cathedral 45.768 N, 126.622 E, Harbin",
+      "modern": {
+        "zh-HK": "黑龍江哈爾濱",
+        "zh-CN": "黑龙江哈尔滨",
+        "en": "Harbin, Heilongjiang"
+      },
+      "short": {
+        "zh-HK": "哈爾濱",
+        "zh-CN": "哈尔滨",
+        "en": "Harbin"
+      },
+      "region": {
+        "zh-HK": "黑龍江省",
+        "zh-CN": "黑龙江省",
+        "en": "Heilongjiang"
+      },
+      "aliases": [
+        "哈爾濱",
+        "哈尔滨",
+        "Harbin",
+        "Saint Sophia",
+        "中東鐵路",
+        "中东铁路"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "哈爾濱一帶",
+          "zh-CN": "哈尔滨一带",
+          "en": "Harbin area"
+        },
+        "qin-han": {
+          "zh-HK": "哈爾濱一帶",
+          "zh-CN": "哈尔滨一带",
+          "en": "Harbin area"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "哈爾濱一帶",
+          "zh-CN": "哈尔滨一带",
+          "en": "Harbin area"
+        },
+        "sui-tang": {
+          "zh-HK": "哈爾濱一帶",
+          "zh-CN": "哈尔滨一带",
+          "en": "Harbin area"
+        },
+        "song-yuan": {
+          "zh-HK": "哈爾濱一帶",
+          "zh-CN": "哈尔滨一带",
+          "en": "Harbin area"
+        },
+        "ming": {
+          "zh-HK": "哈爾濱一帶",
+          "zh-CN": "哈尔滨一带",
+          "en": "Harbin area"
+        },
+        "qing": {
+          "zh-HK": "哈爾濱",
+          "zh-CN": "哈尔滨",
+          "en": "Harbin"
+        },
+        "s3": {
+          "zh-HK": "哈爾濱",
+          "zh-CN": "哈尔滨",
+          "en": "Harbin"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "清末",
+            "zh-CN": "清末",
+            "en": "Late Qing"
+          },
+          "name": {
+            "zh-HK": "中東鐵路樞紐",
+            "zh-CN": "中东铁路枢纽",
+            "en": "Chinese Eastern Railway hub"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "民國",
+            "zh-CN": "民国",
+            "en": "Republic"
+          },
+          "name": {
+            "zh-HK": "東北鐵路城市",
+            "zh-CN": "东北铁路城市",
+            "en": "Northeast railway city"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "黑龍江哈爾濱",
+            "zh-CN": "黑龙江哈尔滨",
+            "en": "Harbin, Heilongjiang"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "清末中東鐵路以哈爾濱為樞紐，城市迅速興起。聖索菲亞教堂記錄了近代東北鐵路和移民社會。",
+        "zh-CN": "清末中东铁路以哈尔滨为枢纽，城市迅速兴起。圣索菲亚教堂记录了近代东北铁路和移民社会。",
+        "en": "The Chinese Eastern Railway made Harbin a hub in the late Qing, and the city grew quickly. Saint Sophia Cathedral records the modern northeast railway and settler society."
+      },
+      "lessons": [
+        {
+          "periodId": "qing",
+          "topicId": "late-qing-reforms"
+        },
+        {
+          "periodId": "republic-of-china",
+          "topicId": "anti-japanese-war"
+        }
+      ],
+      "simulations": [
+        "late-qing-reforms-network",
+        "anti-japanese-war-front"
+      ],
+      "events": [
+        "jingzhang-open",
+        "mukden-1931"
+      ],
+      "mapRegion": "north",
+      "labelPriority": true,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "哈爾濱聖索菲亞教堂",
+          "zh-CN": "哈尔滨圣索菲亚教堂",
+          "en": "Saint Sophia Cathedral, Harbin"
+        },
+        "note": {
+          "zh-HK": "聖索菲亞教堂今日仍是哈爾濱可訪地標。清末中東鐵路通車後，這座城市隨鐵路迅速發展。",
+          "zh-CN": "圣索菲亚教堂今日仍是哈尔滨可访地标。清末中东铁路通车后，这座城市随铁路迅速发展。",
+          "en": "Saint Sophia Cathedral remains a visitable Harbin landmark. After the Chinese Eastern Railway opened in the late Qing, the city grew with the line."
+        },
+        "file": "images/places/harbin.jpg",
+        "width": 800,
+        "height": 533,
+        "credit": "N509FZ",
+        "url": "https://commons.wikimedia.org/wiki/File:West_facade_of_St._Sophia_Cathedral,_Harbin_(20230721150450).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "label": {
+        "dx": 11,
+        "dy": -3,
+        "anchor": "start"
+      }
+    },
+    {
+      "id": "dengfeng",
+      "kind": "city",
+      "lon": 112.935,
+      "lat": 34.508,
+      "x": 625.8,
+      "y": 246.5,
+      "coordSource": "Wikidata Q327280 Shaolin Monastery 34.508 N, 112.935 E, Dengfeng",
+      "modern": {
+        "zh-HK": "河南登封",
+        "zh-CN": "河南登封",
+        "en": "Dengfeng, Henan"
+      },
+      "short": {
+        "zh-HK": "登封",
+        "zh-CN": "登封",
+        "en": "Dengfeng"
+      },
+      "region": {
+        "zh-HK": "河南省",
+        "zh-CN": "河南省",
+        "en": "Henan"
+      },
+      "aliases": [
+        "登封",
+        "少林寺",
+        "嵩陽書院",
+        "嵩阳书院",
+        "Dengfeng",
+        "Shaolin",
+        "Songyang Academy"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "陽城一帶",
+          "zh-CN": "阳城一带",
+          "en": "Yangcheng area"
+        },
+        "qin-han": {
+          "zh-HK": "陽城",
+          "zh-CN": "阳城",
+          "en": "Yangcheng"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "嵩山一帶",
+          "zh-CN": "嵩山一带",
+          "en": "Mount Song area"
+        },
+        "sui-tang": {
+          "zh-HK": "嵩陽／登封",
+          "zh-CN": "嵩阳／登封",
+          "en": "Songyang / Dengfeng"
+        },
+        "song-yuan": {
+          "zh-HK": "登封",
+          "zh-CN": "登封",
+          "en": "Dengfeng"
+        },
+        "ming": {
+          "zh-HK": "登封",
+          "zh-CN": "登封",
+          "en": "Dengfeng"
+        },
+        "qing": {
+          "zh-HK": "登封",
+          "zh-CN": "登封",
+          "en": "Dengfeng"
+        },
+        "s3": {
+          "zh-HK": "登封",
+          "zh-CN": "登封",
+          "en": "Dengfeng"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "北魏",
+            "zh-CN": "北魏",
+            "en": "Northern Wei"
+          },
+          "name": {
+            "zh-HK": "少林寺始建",
+            "zh-CN": "少林寺始建",
+            "en": "Shaolin founded"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "宋",
+            "zh-CN": "宋",
+            "en": "Song"
+          },
+          "name": {
+            "zh-HK": "嵩陽書院",
+            "zh-CN": "嵩阳书院",
+            "en": "Songyang Academy"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "河南登封",
+            "zh-CN": "河南登封",
+            "en": "Dengfeng, Henan"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "少林寺始建於北魏，唐代以後成為著名禪寺。嵩陽書院是宋代重要書院，可對照佛教傳播和宋代理學教育。",
+        "zh-CN": "少林寺始建于北魏，唐代以后成为著名禅寺。嵩阳书院是宋代重要书院，可对照佛教传播和宋代理学教育。",
+        "en": "Shaolin was founded in Northern Wei and became a famous Chan monastery after the Tang. Songyang Academy was a major Song school, linking Buddhist transmission with Song learning."
+      },
+      "lessons": [
+        {
+          "periodId": "three-kingdoms-jin-nb",
+          "topicId": "wei-jin-culture"
+        },
+        {
+          "periodId": "sui-tang",
+          "topicId": "tang-open-society"
+        },
+        {
+          "periodId": "song-yuan",
+          "topicId": "song-politics-economy"
+        }
+      ],
+      "simulations": [
+        "wei-jin-grotto-transmission",
+        "tang-cultural-diplomacy-map"
+      ],
+      "events": [
+        "wencheng-restoration",
+        "kumarajiva-changan"
+      ],
+      "mapRegion": "north",
+      "labelPriority": false,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "少林寺",
+          "zh-CN": "少林寺",
+          "en": "Shaolin Temple"
+        },
+        "note": {
+          "zh-HK": "少林寺今日仍在登封嵩山腳下開放。北魏始建的寺院，把佛教傳入和後來的禪宗發展連到可訪的殿宇。",
+          "zh-CN": "少林寺今日仍在登封嵩山脚下开放。北魏始建的寺院，把佛教传入和后来的禅宗发展连到可访的殿宇。",
+          "en": "Shaolin Temple is still open at the foot of Mount Song in Dengfeng. The Northern Wei foundation links the spread of Buddhism and later Chan practice to halls students can visit."
+        },
+        "file": "images/places/dengfeng.jpg",
+        "width": 800,
+        "height": 537,
+        "credit": "Petter Griffin",
+        "url": "https://commons.wikimedia.org/wiki/File:Shaolin_Temple.jpg",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "label": {
+        "dx": -18,
+        "dy": 28,
+        "anchor": "end"
+      }
+    },
+    {
+      "id": "sanxingdui",
+      "kind": "city",
+      "lon": 104.216,
+      "lat": 31.004,
+      "x": 544.7,
+      "y": 297.5,
+      "coordSource": "Wikidata Q1193891 Sanxingdui 31.004 N, 104.216 E, Guanghan",
+      "modern": {
+        "zh-HK": "四川廣漢",
+        "zh-CN": "四川广汉",
+        "en": "Guanghan, Sichuan"
+      },
+      "short": {
+        "zh-HK": "三星堆",
+        "zh-CN": "三星堆",
+        "en": "Sanxingdui"
+      },
+      "region": {
+        "zh-HK": "四川省",
+        "zh-CN": "四川省",
+        "en": "Sichuan"
+      },
+      "aliases": [
+        "三星堆",
+        "廣漢",
+        "广汉",
+        "Sanxingdui",
+        "Guanghan",
+        "Ancient Shu"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "三星堆",
+          "zh-CN": "三星堆",
+          "en": "Sanxingdui"
+        },
+        "qin-han": {
+          "zh-HK": "廣漢一帶",
+          "zh-CN": "广汉一带",
+          "en": "Guanghan area"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "廣漢",
+          "zh-CN": "广汉",
+          "en": "Guanghan"
+        },
+        "sui-tang": {
+          "zh-HK": "廣漢",
+          "zh-CN": "广汉",
+          "en": "Guanghan"
+        },
+        "song-yuan": {
+          "zh-HK": "廣漢",
+          "zh-CN": "广汉",
+          "en": "Guanghan"
+        },
+        "ming": {
+          "zh-HK": "廣漢",
+          "zh-CN": "广汉",
+          "en": "Guanghan"
+        },
+        "qing": {
+          "zh-HK": "廣漢",
+          "zh-CN": "广汉",
+          "en": "Guanghan"
+        },
+        "s3": {
+          "zh-HK": "廣漢三星堆",
+          "zh-CN": "广汉三星堆",
+          "en": "Sanxingdui, Guanghan"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "古蜀",
+            "zh-CN": "古蜀",
+            "en": "Ancient Shu"
+          },
+          "name": {
+            "zh-HK": "三星堆",
+            "zh-CN": "三星堆",
+            "en": "Sanxingdui"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "商時期",
+            "zh-CN": "商时期",
+            "en": "Shang era"
+          },
+          "name": {
+            "zh-HK": "青銅祭祀遺存",
+            "zh-CN": "青铜祭祀遗存",
+            "en": "Bronze ritual remains"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "四川廣漢",
+            "zh-CN": "四川广汉",
+            "en": "Guanghan, Sichuan"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "三星堆出土大型青銅人像和神樹，顯示商時期四川盆地已有獨特的古蜀文明，可與中原殷墟比較。",
+        "zh-CN": "三星堆出土大型青铜人像和神树，显示商时期四川盆地已有独特的古蜀文明，可与中原殷墟比较。",
+        "en": "Sanxingdui bronzes, including large figures and a sacred tree, show a distinctive Shu civilisation in the Sichuan basin during the Shang era, comparable with Yinxu in the Central Plains."
+      },
+      "lessons": [
+        {
+          "periodId": "prehistoric-xia-shang-zhou",
+          "topicId": "origin-of-chinese-ethnicities"
+        }
+      ],
+      "simulations": [
+        "neolithic-xia-shang-zhou"
+      ],
+      "events": [
+        "shang-start",
+        "xia-shang-zhou-1300bc"
+      ],
+      "mapRegion": "west",
+      "labelPriority": false,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "三星堆博物館",
+          "zh-CN": "三星堆博物馆",
+          "en": "Sanxingdui Museum"
+        },
+        "note": {
+          "zh-HK": "三星堆博物館今日仍展出古蜀青銅器。遺址位於廣漢，可把課本裡的多元起源和眼前的出土文物對照。",
+          "zh-CN": "三星堆博物馆今日仍展出古蜀青铜器。遗址位于广汉，可把课本里的多元起源和眼前的出土文物对照。",
+          "en": "Sanxingdui Museum still displays ancient Shu bronzes. The Guanghan site lets students compare textbook accounts of plural origins with excavated objects."
+        },
+        "file": "images/places/sanxingdui.jpg",
+        "width": 800,
+        "height": 533,
+        "credit": "Gary Todd",
+        "url": "https://commons.wikimedia.org/wiki/File:Ancient_Bronze_Altar,_Sanxingdui,_Diorama.jpg",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "label": {
+        "dx": -150,
+        "dy": -3,
+        "anchor": "end"
+      }
+    },
+    {
+      "id": "leshan",
+      "kind": "city",
+      "lon": 103.773,
+      "lat": 29.545,
+      "x": 541.4,
+      "y": 315.6,
+      "coordSource": "Wikidata Q208379 Leshan Giant Buddha 29.545 N, 103.773 E",
+      "modern": {
+        "zh-HK": "四川樂山",
+        "zh-CN": "四川乐山",
+        "en": "Leshan, Sichuan"
+      },
+      "short": {
+        "zh-HK": "樂山",
+        "zh-CN": "乐山",
+        "en": "Leshan"
+      },
+      "region": {
+        "zh-HK": "四川省",
+        "zh-CN": "四川省",
+        "en": "Sichuan"
+      },
+      "aliases": [
+        "樂山",
+        "乐山",
+        "嘉州",
+        "Leshan",
+        "Jiazhou",
+        "Leshan Giant Buddha"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "樂山一帶",
+          "zh-CN": "乐山一带",
+          "en": "Leshan area"
+        },
+        "qin-han": {
+          "zh-HK": "南安",
+          "zh-CN": "南安",
+          "en": "Nan’an"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "南安",
+          "zh-CN": "南安",
+          "en": "Nan’an"
+        },
+        "sui-tang": {
+          "zh-HK": "嘉州",
+          "zh-CN": "嘉州",
+          "en": "Jiazhou"
+        },
+        "song-yuan": {
+          "zh-HK": "嘉定",
+          "zh-CN": "嘉定",
+          "en": "Jiading"
+        },
+        "ming": {
+          "zh-HK": "嘉定",
+          "zh-CN": "嘉定",
+          "en": "Jiading"
+        },
+        "qing": {
+          "zh-HK": "嘉定／樂山",
+          "zh-CN": "嘉定／乐山",
+          "en": "Jiading / Leshan"
+        },
+        "s3": {
+          "zh-HK": "樂山",
+          "zh-CN": "乐山",
+          "en": "Leshan"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "唐",
+            "zh-CN": "唐",
+            "en": "Tang"
+          },
+          "name": {
+            "zh-HK": "開鑿樂山大佛",
+            "zh-CN": "开凿乐山大佛",
+            "en": "Giant Buddha carved"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "宋以後",
+            "zh-CN": "宋以后",
+            "en": "From the Song"
+          },
+          "name": {
+            "zh-HK": "嘉定／嘉州",
+            "zh-CN": "嘉定／嘉州",
+            "en": "Jiading / Jiazhou"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "四川樂山",
+            "zh-CN": "四川乐山",
+            "en": "Leshan, Sichuan"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "樂山大佛在唐代開鑿，位於岷江、青衣江和大渡河交匯處。大佛既是佛教工程，也反映蜀地水利與交通。",
+        "zh-CN": "乐山大佛在唐代开凿，位于岷江、青衣江和大渡河交汇处。大佛既是佛教工程，也反映蜀地水利与交通。",
+        "en": "The Leshan Giant Buddha was carved in the Tang at the meeting of three rivers. It is both a Buddhist work and a marker of Shu river engineering and travel."
+      },
+      "lessons": [
+        {
+          "periodId": "sui-tang",
+          "topicId": "tang-open-society"
+        },
+        {
+          "periodId": "prehistoric-xia-shang-zhou",
+          "topicId": "spring-autumn-warring-states"
+        }
+      ],
+      "simulations": [
+        "tang-cultural-diplomacy-map",
+        "warring-states-annexation-shift"
+      ],
+      "events": [
+        "qin-shu",
+        "libing-irrigation"
+      ],
+      "mapRegion": "west",
+      "labelPriority": false,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "樂山大佛",
+          "zh-CN": "乐山大佛",
+          "en": "Leshan Giant Buddha"
+        },
+        "note": {
+          "zh-HK": "樂山大佛今日仍可沿江或登山觀看。唐代僧人主持開鑿，希望減緩水勢，把佛教工程和蜀地河道連在一起。",
+          "zh-CN": "乐山大佛今日仍可沿江或登山观看。唐代僧人主持开凿，希望减缓水势，把佛教工程和蜀地河道连在一起。",
+          "en": "The Giant Buddha can still be seen from the river or the cliff path. Tang monks directed the carving in the hope of calming the waters, linking Buddhist works to Shu river traffic."
+        },
+        "file": "images/places/leshan.jpg",
+        "width": 800,
+        "height": 533,
+        "credit": "Bernt Rostad from Oslo, Norway; Modified by Rbmk",
+        "url": "https://commons.wikimedia.org/wiki/File:Leshan_Giant_Buddha.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "label": {
+        "dx": -74,
+        "dy": -41,
+        "anchor": "end"
+      }
+    },
+    {
+      "id": "changsha",
+      "kind": "city",
+      "lon": 112.937,
+      "lat": 28.184,
+      "x": 636.1,
+      "y": 323.1,
+      "coordSource": "Wikidata Q1193892 Yuelu Academy 28.184 N, 112.937 E, Changsha",
+      "modern": {
+        "zh-HK": "湖南長沙",
+        "zh-CN": "湖南长沙",
+        "en": "Changsha, Hunan"
+      },
+      "short": {
+        "zh-HK": "長沙",
+        "zh-CN": "长沙",
+        "en": "Changsha"
+      },
+      "region": {
+        "zh-HK": "湖南省",
+        "zh-CN": "湖南省",
+        "en": "Hunan"
+      },
+      "aliases": [
+        "長沙",
+        "长沙",
+        "潭州",
+        "嶽麓書院",
+        "岳麓书院",
+        "Changsha",
+        "Yuelu Academy",
+        "Mawangdui"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "長沙一帶",
+          "zh-CN": "长沙一带",
+          "en": "Changsha area"
+        },
+        "qin-han": {
+          "zh-HK": "長沙",
+          "zh-CN": "长沙",
+          "en": "Changsha"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "長沙",
+          "zh-CN": "长沙",
+          "en": "Changsha"
+        },
+        "sui-tang": {
+          "zh-HK": "潭州",
+          "zh-CN": "潭州",
+          "en": "Tanzhou"
+        },
+        "song-yuan": {
+          "zh-HK": "潭州／嶽麓",
+          "zh-CN": "潭州／岳麓",
+          "en": "Tanzhou / Yuelu"
+        },
+        "ming": {
+          "zh-HK": "長沙",
+          "zh-CN": "长沙",
+          "en": "Changsha"
+        },
+        "qing": {
+          "zh-HK": "長沙",
+          "zh-CN": "长沙",
+          "en": "Changsha"
+        },
+        "s3": {
+          "zh-HK": "長沙",
+          "zh-CN": "长沙",
+          "en": "Changsha"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "漢",
+            "zh-CN": "汉",
+            "en": "Han"
+          },
+          "name": {
+            "zh-HK": "長沙國",
+            "zh-CN": "长沙国",
+            "en": "Changsha kingdom"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "宋",
+            "zh-CN": "宋",
+            "en": "Song"
+          },
+          "name": {
+            "zh-HK": "嶽麓書院",
+            "zh-CN": "岳麓书院",
+            "en": "Yuelu Academy"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "湖南長沙",
+            "zh-CN": "湖南长沙",
+            "en": "Changsha, Hunan"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "漢代長沙是南方王國和墓葬所在，馬王堆出土豐富。宋代嶽麓書院是著名書院，近代湖南又是維新和革命人才輩出之地。",
+        "zh-CN": "汉代长沙是南方王国和墓葬所在，马王堆出土丰富。宋代岳麓书院是著名书院，近代湖南又是维新和革命人才辈出之地。",
+        "en": "Han Changsha was a southern kingdom with rich tombs such as Mawangdui. Song Yuelu Academy was a famous school, and modern Hunan produced reform and revolutionary leaders."
+      },
+      "lessons": [
+        {
+          "periodId": "qin-han",
+          "topicId": "han-politics-exchange"
+        },
+        {
+          "periodId": "song-yuan",
+          "topicId": "song-politics-economy"
+        }
+      ],
+      "simulations": [
+        "han-xiongnu-silk-road",
+        "song-liao-jin-mongol"
+      ],
+      "events": [
+        "academy-124",
+        "xiang-army"
+      ],
+      "mapRegion": "jiangnan",
+      "labelPriority": true,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "嶽麓書院",
+          "zh-CN": "岳麓书院",
+          "en": "Yuelu Academy"
+        },
+        "note": {
+          "zh-HK": "嶽麓書院今日仍在長沙開放。宋代書院講學的傳統，可對照宋代理學和後來湖南士人的活動。",
+          "zh-CN": "岳麓书院今日仍在长沙开放。宋代书院讲学的传统，可对照宋代理学和后来湖南士人的活动。",
+          "en": "Yuelu Academy is still open in Changsha. Song academy teaching links Neo-Confucian learning to later Hunan scholars."
+        },
+        "file": "images/places/changsha.jpg",
+        "width": 800,
+        "height": 533,
+        "credit": "xiquinhosilva",
+        "url": "https://commons.wikimedia.org/wiki/File:Yuelu_academy.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "label": {
+        "dx": -108,
+        "dy": -3,
+        "anchor": "end"
+      }
+    },
+    {
+      "id": "yueyang",
+      "kind": "city",
+      "lon": 113.09,
+      "lat": 29.382,
+      "x": 635.7,
+      "y": 308.3,
+      "coordSource": "Wikidata Q1193893 Yueyang Tower 29.382 N, 113.090 E",
+      "modern": {
+        "zh-HK": "湖南岳陽",
+        "zh-CN": "湖南岳阳",
+        "en": "Yueyang, Hunan"
+      },
+      "short": {
+        "zh-HK": "岳陽",
+        "zh-CN": "岳阳",
+        "en": "Yueyang"
+      },
+      "region": {
+        "zh-HK": "湖南省",
+        "zh-CN": "湖南省",
+        "en": "Hunan"
+      },
+      "aliases": [
+        "岳陽",
+        "岳阳",
+        "岳州",
+        "岳陽樓",
+        "岳阳楼",
+        "Yueyang",
+        "Yuezhou",
+        "Yueyang Tower"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "岳陽一帶",
+          "zh-CN": "岳阳一带",
+          "en": "Yueyang area"
+        },
+        "qin-han": {
+          "zh-HK": "巴丘一帶",
+          "zh-CN": "巴丘一带",
+          "en": "Baqiu area"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "巴丘",
+          "zh-CN": "巴丘",
+          "en": "Baqiu"
+        },
+        "sui-tang": {
+          "zh-HK": "岳州",
+          "zh-CN": "岳州",
+          "en": "Yuezhou"
+        },
+        "song-yuan": {
+          "zh-HK": "岳州",
+          "zh-CN": "岳州",
+          "en": "Yuezhou"
+        },
+        "ming": {
+          "zh-HK": "岳州",
+          "zh-CN": "岳州",
+          "en": "Yuezhou"
+        },
+        "qing": {
+          "zh-HK": "岳州",
+          "zh-CN": "岳州",
+          "en": "Yuezhou"
+        },
+        "s3": {
+          "zh-HK": "岳陽",
+          "zh-CN": "岳阳",
+          "en": "Yueyang"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "三國",
+            "zh-CN": "三国",
+            "en": "Three Kingdoms"
+          },
+          "name": {
+            "zh-HK": "巴丘",
+            "zh-CN": "巴丘",
+            "en": "Baqiu"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "北宋",
+            "zh-CN": "北宋",
+            "en": "Northern Song"
+          },
+          "name": {
+            "zh-HK": "岳陽樓／范仲淹",
+            "zh-CN": "岳阳楼／范仲淹",
+            "en": "Yueyang Tower / Fan Zhongyan"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "湖南岳陽",
+            "zh-CN": "湖南岳阳",
+            "en": "Yueyang, Hunan"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "岳陽位於洞庭湖口，是長江中游的戰略港口。范仲淹《岳陽樓記》寫「先天下之憂而憂」，可對照北宋士人精神。",
+        "zh-CN": "岳阳位于洞庭湖口，是长江中游的战略港口。范仲淹《岳阳楼记》写「先天下之忧而忧」，可对照北宋士人精神。",
+        "en": "Yueyang sits at the Dongting outlet, a strategic middle-Yangzi port. Fan Zhongyan’s Yueyang Tower essay set out the scholar’s duty to worry before others, a Northern Song ideal."
+      },
+      "lessons": [
+        {
+          "periodId": "song-yuan",
+          "topicId": "song-politics-economy"
+        }
+      ],
+      "simulations": [
+        "song-liao-jin-mongol",
+        "five-dynasties-song-unification"
+      ],
+      "events": [
+        "literati-reform-1043",
+        "fanzhongyan-yanzhou"
+      ],
+      "mapRegion": "jiangnan",
+      "labelPriority": false,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "岳陽樓",
+          "zh-CN": "岳阳楼",
+          "en": "Yueyang Tower"
+        },
+        "note": {
+          "zh-HK": "岳陽樓今日仍可登樓遠望洞庭湖。范仲淹應滕子京之請寫下《岳陽樓記》，把北宋重修名樓和士人理想連起來。",
+          "zh-CN": "岳阳楼今日仍可登楼远望洞庭湖。范仲淹应滕子京之请写下《岳阳楼记》，把北宋重修名楼和士人理想连起来。",
+          "en": "Yueyang Tower can still be climbed for a view of Dongting Lake. Fan Zhongyan wrote his essay for Teng Zijing, linking the Song rebuilding of the tower to scholar ideals."
+        },
+        "file": "images/places/yueyang.jpg",
+        "width": 800,
+        "height": 600,
+        "credit": "Huangdan2060",
+        "url": "https://commons.wikimedia.org/wiki/File:Frontal_view_of_Yueyang_Tower,_Hunan,_China1.jpg",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "label": {
+        "dx": -150,
+        "dy": -83,
+        "anchor": "end"
+      }
+    },
+    {
+      "id": "jingdezhen",
+      "kind": "city",
+      "lon": 117.178,
+      "lat": 29.269,
+      "x": 677,
+      "y": 303.5,
+      "coordSource": "Wikidata Q211548 Jingdezhen 29.269 N, 117.178 E",
+      "modern": {
+        "zh-HK": "江西景德鎮",
+        "zh-CN": "江西景德镇",
+        "en": "Jingdezhen, Jiangxi"
+      },
+      "short": {
+        "zh-HK": "景德鎮",
+        "zh-CN": "景德镇",
+        "en": "Jingdezhen"
+      },
+      "region": {
+        "zh-HK": "江西省",
+        "zh-CN": "江西省",
+        "en": "Jiangxi"
+      },
+      "aliases": [
+        "景德鎮",
+        "景德镇",
+        "昌南",
+        "Jingdezhen",
+        "Changnan",
+        "imperial kiln"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "景德鎮一帶",
+          "zh-CN": "景德镇一带",
+          "en": "Jingdezhen area"
+        },
+        "qin-han": {
+          "zh-HK": "景德鎮一帶",
+          "zh-CN": "景德镇一带",
+          "en": "Jingdezhen area"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "新平一帶",
+          "zh-CN": "新平一带",
+          "en": "Xinping area"
+        },
+        "sui-tang": {
+          "zh-HK": "昌南",
+          "zh-CN": "昌南",
+          "en": "Changnan"
+        },
+        "song-yuan": {
+          "zh-HK": "景德鎮",
+          "zh-CN": "景德镇",
+          "en": "Jingdezhen"
+        },
+        "ming": {
+          "zh-HK": "景德鎮",
+          "zh-CN": "景德镇",
+          "en": "Jingdezhen"
+        },
+        "qing": {
+          "zh-HK": "景德鎮",
+          "zh-CN": "景德镇",
+          "en": "Jingdezhen"
+        },
+        "s3": {
+          "zh-HK": "景德鎮",
+          "zh-CN": "景德镇",
+          "en": "Jingdezhen"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "宋",
+            "zh-CN": "宋",
+            "en": "Song"
+          },
+          "name": {
+            "zh-HK": "景德鎮得名",
+            "zh-CN": "景德镇得名",
+            "en": "Named Jingdezhen"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "明清",
+            "zh-CN": "明清",
+            "en": "Ming–Qing"
+          },
+          "name": {
+            "zh-HK": "御窯廠",
+            "zh-CN": "御窑厂",
+            "en": "Imperial kiln"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "江西景德鎮",
+            "zh-CN": "江西景德镇",
+            "en": "Jingdezhen, Jiangxi"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "景德鎮自宋代以瓷器聞名，明清設御窯廠燒造宮廷用瓷。古窯和御窯遺址可對照宋元明清手工業和商品經濟。",
+        "zh-CN": "景德镇自宋代以瓷器闻名，明清设御窑厂烧造宫廷用瓷。古窑和御窑遗址可对照宋元明清手工业和商品经济。",
+        "en": "Jingdezhen was famous for porcelain from the Song, and Ming–Qing imperial kilns fired court wares. Ancient and imperial kiln sites show late imperial crafts and commerce."
+      },
+      "lessons": [
+        {
+          "periodId": "song-yuan",
+          "topicId": "song-politics-economy"
+        },
+        {
+          "periodId": "ming",
+          "topicId": "ming-rise-fall"
+        }
+      ],
+      "simulations": [
+        "song-liao-jin-mongol",
+        "zheng-he-ming-frontiers"
+      ],
+      "events": [
+        "commerce-cities-1023",
+        "southern-trade-hk-1087"
+      ],
+      "mapRegion": "jiangnan",
+      "labelPriority": false,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "景德鎮古窯",
+          "zh-CN": "景德镇古窑",
+          "en": "Jingdezhen ancient kilns"
+        },
+        "note": {
+          "zh-HK": "古窯民俗博覽區今日仍展示製瓷工序。宋以後景德鎮成為瓷都，明清御窯為宮廷燒造瓷器。",
+          "zh-CN": "古窑民俗博览区今日仍展示制瓷工序。宋以后景德镇成为瓷都，明清御窑为宫廷烧造瓷器。",
+          "en": "The ancient kiln quarter still demonstrates porcelain making. From the Song, Jingdezhen became the porcelain capital, and Ming–Qing imperial kilns fired court wares."
+        },
+        "file": "images/places/jingdezhen.jpg",
+        "width": 800,
+        "height": 600,
+        "credit": "Liuxingy",
+        "url": "https://commons.wikimedia.org/wiki/File:景德镇古窑民俗博览区_半成品瓷器_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "label": {
+        "dx": 48,
+        "dy": 30,
+        "anchor": "start"
+      }
+    },
+    {
+      "id": "nanchang",
+      "kind": "city",
+      "lon": 115.881,
+      "lat": 28.682,
+      "x": 665.1,
+      "y": 312.7,
+      "coordSource": "Wikidata Q838165 Pavilion of Prince Teng 28.682 N, 115.881 E, Nanchang",
+      "modern": {
+        "zh-HK": "江西南昌",
+        "zh-CN": "江西南昌",
+        "en": "Nanchang, Jiangxi"
+      },
+      "short": {
+        "zh-HK": "南昌",
+        "zh-CN": "南昌",
+        "en": "Nanchang"
+      },
+      "region": {
+        "zh-HK": "江西省",
+        "zh-CN": "江西省",
+        "en": "Jiangxi"
+      },
+      "aliases": [
+        "南昌",
+        "洪州",
+        "滕王閣",
+        "滕王阁",
+        "Nanchang",
+        "Hongzhou",
+        "Tengwang Pavilion"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "南昌一帶",
+          "zh-CN": "南昌一带",
+          "en": "Nanchang area"
+        },
+        "qin-han": {
+          "zh-HK": "南昌",
+          "zh-CN": "南昌",
+          "en": "Nanchang"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "南昌",
+          "zh-CN": "南昌",
+          "en": "Nanchang"
+        },
+        "sui-tang": {
+          "zh-HK": "洪州",
+          "zh-CN": "洪州",
+          "en": "Hongzhou"
+        },
+        "song-yuan": {
+          "zh-HK": "隆興／龍興",
+          "zh-CN": "隆兴／龙兴",
+          "en": "Longxing"
+        },
+        "ming": {
+          "zh-HK": "南昌",
+          "zh-CN": "南昌",
+          "en": "Nanchang"
+        },
+        "qing": {
+          "zh-HK": "南昌",
+          "zh-CN": "南昌",
+          "en": "Nanchang"
+        },
+        "s3": {
+          "zh-HK": "南昌",
+          "zh-CN": "南昌",
+          "en": "Nanchang"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "漢",
+            "zh-CN": "汉",
+            "en": "Han"
+          },
+          "name": {
+            "zh-HK": "南昌",
+            "zh-CN": "南昌",
+            "en": "Nanchang"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "唐",
+            "zh-CN": "唐",
+            "en": "Tang"
+          },
+          "name": {
+            "zh-HK": "洪州／滕王閣",
+            "zh-CN": "洪州／滕王阁",
+            "en": "Hongzhou / Tengwang Pavilion"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "江西南昌",
+            "zh-CN": "江西南昌",
+            "en": "Nanchang, Jiangxi"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "唐代王勃在滕王閣寫下名篇。1927 年南昌起義是中共獨立領導武裝鬥爭的起點，可對照第一次國共合作破裂。",
+        "zh-CN": "唐代王勃在滕王阁写下名篇。1927 年南昌起义是中共独立领导武装斗争的起点，可对照第一次国共合作破裂。",
+        "en": "Wang Bo wrote a famous Tang preface at Tengwang Pavilion. The 1927 Nanchang Uprising opened independent Communist armed struggle after the first united front broke down."
+      },
+      "lessons": [
+        {
+          "periodId": "sui-tang",
+          "topicId": "tang-open-society"
+        },
+        {
+          "periodId": "republic-of-china",
+          "topicId": "kmt-cpc-relations"
+        }
+      ],
+      "simulations": [
+        "tang-cultural-diplomacy-map",
+        "kmt-cpc-long-march"
+      ],
+      "events": [
+        "purge-1927",
+        "northern-expedition-1926"
+      ],
+      "mapRegion": "jiangnan",
+      "labelPriority": true,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "滕王閣",
+          "zh-CN": "滕王阁",
+          "en": "Pavilion of Prince Teng"
+        },
+        "note": {
+          "zh-HK": "滕王閣今日仍立於南昌贛江邊。唐代名樓與近代南昌起義舊址，分別對照文學史和國共關係的轉折。",
+          "zh-CN": "滕王阁今日仍立于南昌赣江边。唐代名楼与近代南昌起义旧址，分别对照文学史和国共关系的转折。",
+          "en": "Tengwang Pavilion still stands by the Gan River in Nanchang. The Tang tower and the later uprising site link literary history with a turning point in KMT–CPC relations."
+        },
+        "file": "images/places/nanchang.jpg",
+        "width": 800,
+        "height": 600,
+        "credit": "钉钉",
+        "url": "https://commons.wikimedia.org/wiki/File:Pavilion_of_Prince_Teng.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "label": {
+        "dx": -113,
+        "dy": 154,
+        "anchor": "end"
+      }
+    },
+    {
+      "id": "zunyi",
+      "kind": "city",
+      "lon": 106.922,
+      "lat": 27.694,
+      "x": 575.2,
+      "y": 335.8,
+      "coordSource": "Wikidata Q8071239 Zunyi Conference site 27.694 N, 106.922 E",
+      "modern": {
+        "zh-HK": "貴州遵義",
+        "zh-CN": "贵州遵义",
+        "en": "Zunyi, Guizhou"
+      },
+      "short": {
+        "zh-HK": "遵義",
+        "zh-CN": "遵义",
+        "en": "Zunyi"
+      },
+      "region": {
+        "zh-HK": "貴州省",
+        "zh-CN": "贵州省",
+        "en": "Guizhou"
+      },
+      "aliases": [
+        "遵義",
+        "遵义",
+        "Zunyi",
+        "Zunyi Conference"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "遵義一帶",
+          "zh-CN": "遵义一带",
+          "en": "Zunyi area"
+        },
+        "qin-han": {
+          "zh-HK": "遵義一帶",
+          "zh-CN": "遵义一带",
+          "en": "Zunyi area"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "遵義一帶",
+          "zh-CN": "遵义一带",
+          "en": "Zunyi area"
+        },
+        "sui-tang": {
+          "zh-HK": "播州一帶",
+          "zh-CN": "播州一带",
+          "en": "Bozhou area"
+        },
+        "song-yuan": {
+          "zh-HK": "播州",
+          "zh-CN": "播州",
+          "en": "Bozhou"
+        },
+        "ming": {
+          "zh-HK": "遵義",
+          "zh-CN": "遵义",
+          "en": "Zunyi"
+        },
+        "qing": {
+          "zh-HK": "遵義",
+          "zh-CN": "遵义",
+          "en": "Zunyi"
+        },
+        "s3": {
+          "zh-HK": "遵義",
+          "zh-CN": "遵义",
+          "en": "Zunyi"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "明",
+            "zh-CN": "明",
+            "en": "Ming"
+          },
+          "name": {
+            "zh-HK": "遵義",
+            "zh-CN": "遵义",
+            "en": "Zunyi"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "1935 年",
+            "zh-CN": "1935 年",
+            "en": "1935"
+          },
+          "name": {
+            "zh-HK": "遵義會議",
+            "zh-CN": "遵义会议",
+            "en": "Zunyi Conference"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "貴州遵義",
+            "zh-CN": "贵州遵义",
+            "en": "Zunyi, Guizhou"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "1935 年 1 月紅軍在長征途中召開遵義會議，檢討軍事指揮並改組領導，是長征的重要轉折。",
+        "zh-CN": "1935 年 1 月红军在长征途中召开遵义会议，检讨军事指挥并改组领导，是长征的重要转折。",
+        "en": "In January 1935 the Red Army held the Zunyi Conference during the Long March, reviewing military leadership. It was a major turning point on the march."
+      },
+      "lessons": [
+        {
+          "periodId": "republic-of-china",
+          "topicId": "kmt-cpc-relations"
+        }
+      ],
+      "simulations": [
+        "kmt-cpc-long-march"
+      ],
+      "events": [
+        "long-march-1934",
+        "united-fronts-1935"
+      ],
+      "mapRegion": "west",
+      "labelPriority": false,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "遵義會議會址",
+          "zh-CN": "遵义会议会址",
+          "en": "Zunyi Conference site"
+        },
+        "note": {
+          "zh-HK": "遵義會議會址今日仍可參觀。1935 年會議在此檢討長征初期的軍事失利，其後紅軍繼續北上。",
+          "zh-CN": "遵义会议会址今日仍可参观。1935 年会议在此检讨长征初期的军事失利，其后红军继续北上。",
+          "en": "The Zunyi Conference site is still open. The 1935 meeting reviewed early Long March losses, after which the Red Army continued north."
+        },
+        "file": "images/places/zunyi.jpg",
+        "width": 800,
+        "height": 533,
+        "credit": "維基小霸王",
+        "url": "https://commons.wikimedia.org/wiki/File:%E9%81%B5%E4%B9%89%E4%BC%9A%E8%AE%AE%E4%BC%9A%E5%9D%80.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "label": {
+        "dx": -150,
+        "dy": 11,
+        "anchor": "end"
+      }
+    },
+    {
+      "id": "dali",
+      "kind": "city",
+      "lon": 100.148,
+      "lat": 25.706,
+      "x": 506.1,
+      "y": 364.3,
+      "coordSource": "Wikidata Q1193894 Three Pagodas 25.706 N, 100.148 E, Dali",
+      "modern": {
+        "zh-HK": "雲南大理",
+        "zh-CN": "云南大理",
+        "en": "Dali, Yunnan"
+      },
+      "short": {
+        "zh-HK": "大理",
+        "zh-CN": "大理",
+        "en": "Dali"
+      },
+      "region": {
+        "zh-HK": "雲南省",
+        "zh-CN": "云南省",
+        "en": "Yunnan"
+      },
+      "aliases": [
+        "大理",
+        "南詔",
+        "南诏",
+        "羊苴咩",
+        "Dali",
+        "Nanzhao",
+        "Three Pagodas"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "大理一帶",
+          "zh-CN": "大理一带",
+          "en": "Dali area"
+        },
+        "qin-han": {
+          "zh-HK": "大理一帶",
+          "zh-CN": "大理一带",
+          "en": "Dali area"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "大理一帶",
+          "zh-CN": "大理一带",
+          "en": "Dali area"
+        },
+        "sui-tang": {
+          "zh-HK": "南詔",
+          "zh-CN": "南诏",
+          "en": "Nanzhao"
+        },
+        "song-yuan": {
+          "zh-HK": "大理國",
+          "zh-CN": "大理国",
+          "en": "Dali kingdom"
+        },
+        "ming": {
+          "zh-HK": "大理",
+          "zh-CN": "大理",
+          "en": "Dali"
+        },
+        "qing": {
+          "zh-HK": "大理",
+          "zh-CN": "大理",
+          "en": "Dali"
+        },
+        "s3": {
+          "zh-HK": "大理",
+          "zh-CN": "大理",
+          "en": "Dali"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "唐",
+            "zh-CN": "唐",
+            "en": "Tang"
+          },
+          "name": {
+            "zh-HK": "南詔",
+            "zh-CN": "南诏",
+            "en": "Nanzhao"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "宋",
+            "zh-CN": "宋",
+            "en": "Song"
+          },
+          "name": {
+            "zh-HK": "大理國",
+            "zh-CN": "大理国",
+            "en": "Dali kingdom"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "雲南大理",
+            "zh-CN": "云南大理",
+            "en": "Dali, Yunnan"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "唐代南詔和宋代大理國以洱海地區為中心。崇聖寺三塔今日仍是大理標誌，可對照西南民族政權與中原王朝的關係。",
+        "zh-CN": "唐代南诏和宋代大理国以洱海地区为中心。崇圣寺三塔今日仍是大理标志，可对照西南民族政权与中原王朝的关系。",
+        "en": "Tang Nanzhao and the Song-era Dali kingdom centred on the Erhai region. The Three Pagodas remain Dali’s landmark and help explain southwest regimes and their ties with northern dynasties."
+      },
+      "lessons": [
+        {
+          "periodId": "sui-tang",
+          "topicId": "tang-founding-prosperity"
+        },
+        {
+          "periodId": "song-yuan",
+          "topicId": "song-politics-economy"
+        }
+      ],
+      "simulations": [
+        "tang-founding-unification-frontier",
+        "song-liao-jin-mongol"
+      ],
+      "events": [
+        "tang-618",
+        "song-960"
+      ],
+      "mapRegion": "west",
+      "labelPriority": false,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "崇聖寺三塔",
+          "zh-CN": "崇圣寺三塔",
+          "en": "Three Pagodas of Chongsheng Temple"
+        },
+        "note": {
+          "zh-HK": "崇聖寺三塔今日仍立於大理蒼山洱海之間。南詔和大理國時期的佛教建築，把西南政權的歷史留在可訪的古塔上。",
+          "zh-CN": "崇圣寺三塔今日仍立于大理苍山洱海之间。南诏和大理国时期的佛教建筑，把西南政权的历史留在可访的古塔上。",
+          "en": "The Three Pagodas still stand between Cangshan and Erhai in Dali. Buddhist building from Nanzhao and Dali times keeps southwest history in visitable towers."
+        },
+        "file": "images/places/dali.jpg",
+        "width": 800,
+        "height": 601,
+        "credit": "Ngguls",
+        "url": "https://commons.wikimedia.org/wiki/File:20260223_Three_Pagodas_of_Chongsheng_Temple,_Dali,_Yunnan.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "label": {
+        "dx": 11,
+        "dy": -3,
+        "anchor": "start"
+      }
+    },
+    {
+      "id": "kunming",
+      "kind": "city",
+      "lon": 102.704,
+      "lat": 25.046,
+      "x": 533.4,
+      "y": 371.2,
+      "coordSource": "Wikidata National Southwestern Associated University site, Kunming 25.046 N, 102.704 E",
+      "modern": {
+        "zh-HK": "雲南昆明",
+        "zh-CN": "云南昆明",
+        "en": "Kunming, Yunnan"
+      },
+      "short": {
+        "zh-HK": "昆明",
+        "zh-CN": "昆明",
+        "en": "Kunming"
+      },
+      "region": {
+        "zh-HK": "雲南省",
+        "zh-CN": "云南省",
+        "en": "Yunnan"
+      },
+      "aliases": [
+        "昆明",
+        "滇",
+        "西南聯大",
+        "西南联大",
+        "Kunming",
+        "Yunnan",
+        "Lianda"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "滇池一帶",
+          "zh-CN": "滇池一带",
+          "en": "Dian Lake area"
+        },
+        "qin-han": {
+          "zh-HK": "滇",
+          "zh-CN": "滇",
+          "en": "Dian"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "建寧一帶",
+          "zh-CN": "建宁一带",
+          "en": "Jianning area"
+        },
+        "sui-tang": {
+          "zh-HK": "昆州一帶",
+          "zh-CN": "昆州一带",
+          "en": "Kunzhou area"
+        },
+        "song-yuan": {
+          "zh-HK": "昆明／中慶",
+          "zh-CN": "昆明／中庆",
+          "en": "Kunming / Zhongqing"
+        },
+        "ming": {
+          "zh-HK": "雲南府",
+          "zh-CN": "云南府",
+          "en": "Yunnan prefecture"
+        },
+        "qing": {
+          "zh-HK": "雲南府",
+          "zh-CN": "云南府",
+          "en": "Yunnan prefecture"
+        },
+        "s3": {
+          "zh-HK": "昆明",
+          "zh-CN": "昆明",
+          "en": "Kunming"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "漢",
+            "zh-CN": "汉",
+            "en": "Han"
+          },
+          "name": {
+            "zh-HK": "滇",
+            "zh-CN": "滇",
+            "en": "Dian"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "抗戰",
+            "zh-CN": "抗战",
+            "en": "War of Resistance"
+          },
+          "name": {
+            "zh-HK": "西南聯大",
+            "zh-CN": "西南联大",
+            "en": "Southwest Associated University"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "雲南昆明",
+            "zh-CN": "云南昆明",
+            "en": "Kunming, Yunnan"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "全面抗戰期間，北京大學、清華大學和南開大學遷到昆明，組成西南聯合大學。雲南陸軍講武堂也培養了近代軍事人才。",
+        "zh-CN": "全面抗战期间，北京大学、清华大学和南开大学迁到昆明，组成西南联合大学。云南陆军讲武堂也培养了近代军事人才。",
+        "en": "During the War of Resistance, Peking, Tsinghua and Nankai universities moved to Kunming as Southwest Associated University. The Yunnan Military Academy also trained modern officers."
+      },
+      "lessons": [
+        {
+          "periodId": "republic-of-china",
+          "topicId": "anti-japanese-war"
+        }
+      ],
+      "simulations": [
+        "anti-japanese-war-front"
+      ],
+      "events": [
+        "july7-1937",
+        "invasion-course-1938"
+      ],
+      "mapRegion": "west",
+      "labelPriority": true,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "西南聯大舊址",
+          "zh-CN": "西南联大旧址",
+          "en": "Southwest Associated University site"
+        },
+        "note": {
+          "zh-HK": "西南聯大舊址今日仍在昆明可訪。抗戰期間三校南遷，在空襲和物資短缺下繼續上課，保存高等教育。",
+          "zh-CN": "西南联大旧址今日仍在昆明可访。抗战期间三校南迁，在空袭和物资短缺下继续上课，保存高等教育。",
+          "en": "The Southwest Associated University site is still visitable in Kunming. During the war the three universities moved south and kept teaching through air raids and shortages."
+        },
+        "file": "images/places/kunming.jpg",
+        "width": 800,
+        "height": 533,
+        "credit": "Zhangmoon618",
+        "url": "https://commons.wikimedia.org/wiki/File:The_New_Gate_of_National_Southwestern_Associated_University.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "label": {
+        "dx": -60,
+        "dy": 37,
+        "anchor": "end"
+      }
+    },
+    {
+      "id": "fuzhou",
+      "kind": "port",
+      "lon": 119.296,
+      "lat": 26.082,
+      "x": 705.4,
+      "y": 338.1,
+      "coordSource": "Wikidata Q68481 Fuzhou 26.082 N, 119.296 E",
+      "modern": {
+        "zh-HK": "福建福州",
+        "zh-CN": "福建福州",
+        "en": "Fuzhou, Fujian"
+      },
+      "short": {
+        "zh-HK": "福州",
+        "zh-CN": "福州",
+        "en": "Fuzhou"
+      },
+      "region": {
+        "zh-HK": "福建省",
+        "zh-CN": "福建省",
+        "en": "Fujian"
+      },
+      "aliases": [
+        "福州",
+        "閩",
+        "闽",
+        "Fuzhou",
+        "Foochow",
+        "Mawei",
+        "馬尾",
+        "马尾"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "閩",
+          "zh-CN": "闽",
+          "en": "Min"
+        },
+        "qin-han": {
+          "zh-HK": "冶縣一帶",
+          "zh-CN": "冶县一带",
+          "en": "Ye county area"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "晉安",
+          "zh-CN": "晋安",
+          "en": "Jin’an"
+        },
+        "sui-tang": {
+          "zh-HK": "福州",
+          "zh-CN": "福州",
+          "en": "Fuzhou"
+        },
+        "song-yuan": {
+          "zh-HK": "福州",
+          "zh-CN": "福州",
+          "en": "Fuzhou"
+        },
+        "ming": {
+          "zh-HK": "福州",
+          "zh-CN": "福州",
+          "en": "Fuzhou"
+        },
+        "qing": {
+          "zh-HK": "福州",
+          "zh-CN": "福州",
+          "en": "Fuzhou"
+        },
+        "s3": {
+          "zh-HK": "福州",
+          "zh-CN": "福州",
+          "en": "Fuzhou"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "唐",
+            "zh-CN": "唐",
+            "en": "Tang"
+          },
+          "name": {
+            "zh-HK": "福州",
+            "zh-CN": "福州",
+            "en": "Fuzhou"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "清",
+            "zh-CN": "清",
+            "en": "Qing"
+          },
+          "name": {
+            "zh-HK": "五口通商／馬尾船政",
+            "zh-CN": "五口通商／马尾船政",
+            "en": "Treaty port / Foochow Arsenal"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "福建福州",
+            "zh-CN": "福建福州",
+            "en": "Fuzhou, Fujian"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "《南京條約》開放福州等五口通商。1866 年左宗棠在馬尾興辦船政，是洋務運動的重要海軍和造船基地。",
+        "zh-CN": "《南京条约》开放福州等五口通商。1866 年左宗棠在马尾兴办船政，是洋务运动的重要海军和造船基地。",
+        "en": "The Treaty of Nanjing opened Fuzhou among five treaty ports. In 1866 Zuo Zongtang founded the Foochow Arsenal at Mawei, a key Self-Strengthening shipyard and naval base."
+      },
+      "lessons": [
+        {
+          "periodId": "qing",
+          "topicId": "qing-external-internal"
+        },
+        {
+          "periodId": "qing",
+          "topicId": "late-qing-reforms"
+        }
+      ],
+      "simulations": [
+        "opium-wars-hong-kong-treaties",
+        "late-qing-reforms-network"
+      ],
+      "events": [
+        "nanjing-1842",
+        "yangwu-1861",
+        "fuzhou-yard"
+      ],
+      "mapRegion": "jiangnan",
+      "labelPriority": true,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "三坊七巷",
+          "zh-CN": "三坊七巷",
+          "en": "Three Lanes and Seven Alleys"
+        },
+        "note": {
+          "zh-HK": "三坊七巷今日仍是福州可訪的歷史街區。開埠後的福州和馬尾船政，可對照五口通商與洋務運動。",
+          "zh-CN": "三坊七巷今日仍是福州可访的历史街区。开埠后的福州和马尾船政，可对照五口通商与洋务运动。",
+          "en": "Three Lanes and Seven Alleys remain a visitable historic quarter in Fuzhou. The treaty port and Mawei Arsenal link the Nanjing settlement to Self-Strengthening."
+        },
+        "file": "images/places/fuzhou.jpg",
+        "width": 800,
+        "height": 600,
+        "credit": "Lennartbj",
+        "url": "https://commons.wikimedia.org/wiki/File:Fuzhou_Three_Lanes_and_Seven_Alleys_Mainstreet.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "label": {
+        "dx": 29,
+        "dy": 42,
+        "anchor": "start"
+      }
+    },
+    {
+      "id": "chaozhou",
+      "kind": "city",
+      "lon": 116.647,
+      "lat": 23.665,
+      "x": 682.8,
+      "y": 372,
+      "coordSource": "Wikidata Q1193895 Guangji Bridge 23.665 N, 116.647 E, Chaozhou",
+      "modern": {
+        "zh-HK": "廣東潮州",
+        "zh-CN": "广东潮州",
+        "en": "Chaozhou, Guangdong"
+      },
+      "short": {
+        "zh-HK": "潮州",
+        "zh-CN": "潮州",
+        "en": "Chaozhou"
+      },
+      "region": {
+        "zh-HK": "廣東省",
+        "zh-CN": "广东省",
+        "en": "Guangdong"
+      },
+      "aliases": [
+        "潮州",
+        "潮安",
+        "廣濟橋",
+        "广济桥",
+        "Chaozhou",
+        "Teochew",
+        "Guangji Bridge"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "潮州一帶",
+          "zh-CN": "潮州一带",
+          "en": "Chaozhou area"
+        },
+        "qin-han": {
+          "zh-HK": "揭陽一帶",
+          "zh-CN": "揭阳一带",
+          "en": "Jieyang area"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "海陽一帶",
+          "zh-CN": "海阳一带",
+          "en": "Haiyang area"
+        },
+        "sui-tang": {
+          "zh-HK": "潮州",
+          "zh-CN": "潮州",
+          "en": "Chaozhou"
+        },
+        "song-yuan": {
+          "zh-HK": "潮州",
+          "zh-CN": "潮州",
+          "en": "Chaozhou"
+        },
+        "ming": {
+          "zh-HK": "潮州",
+          "zh-CN": "潮州",
+          "en": "Chaozhou"
+        },
+        "qing": {
+          "zh-HK": "潮州",
+          "zh-CN": "潮州",
+          "en": "Chaozhou"
+        },
+        "s3": {
+          "zh-HK": "潮州",
+          "zh-CN": "潮州",
+          "en": "Chaozhou"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "唐",
+            "zh-CN": "唐",
+            "en": "Tang"
+          },
+          "name": {
+            "zh-HK": "潮州／韓愈",
+            "zh-CN": "潮州／韩愈",
+            "en": "Chaozhou / Han Yu"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "宋",
+            "zh-CN": "宋",
+            "en": "Song"
+          },
+          "name": {
+            "zh-HK": "廣濟橋",
+            "zh-CN": "广济桥",
+            "en": "Guangji Bridge"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "廣東潮州",
+            "zh-CN": "广东潮州",
+            "en": "Chaozhou, Guangdong"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "唐代韓愈被貶潮州，興學教化。廣濟橋是韓江上的古橋，潮州後來成為海上貿易和僑鄉網絡的重要城市。",
+        "zh-CN": "唐代韩愈被贬潮州，兴学教化。广济桥是韩江上的古桥，潮州后来成为海上贸易和侨乡网络的重要城市。",
+        "en": "Han Yu was exiled to Chaozhou in the Tang and promoted schooling. Guangji Bridge spans the Han River, and Chaozhou later became a maritime and overseas-Chinese hub."
+      },
+      "lessons": [
+        {
+          "periodId": "sui-tang",
+          "topicId": "tang-open-society"
+        },
+        {
+          "periodId": "song-yuan",
+          "topicId": "song-politics-economy"
+        }
+      ],
+      "simulations": [
+        "tang-empire-maritime-routes",
+        "tang-guangzhou-tuen-mun"
+      ],
+      "events": [
+        "southern-trade-hk-1087",
+        "qin-221"
+      ],
+      "mapRegion": "gba",
+      "labelPriority": false,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "廣濟橋",
+          "zh-CN": "广济桥",
+          "en": "Guangji Bridge"
+        },
+        "note": {
+          "zh-HK": "廣濟橋今日仍橫跨潮州韓江。韓文公祠也在城中，可把韓愈治潮和後來的潮汕港口貿易連起來。",
+          "zh-CN": "广济桥今日仍横跨潮州韩江。韩文公祠也在城中，可把韩愈治潮和后来的潮汕港口贸易连起来。",
+          "en": "Guangji Bridge still crosses the Han River in Chaozhou. The Han Yu temple in the city links his Tang administration to later Chaoshan port trade."
+        },
+        "file": "images/places/chaozhou.jpg",
+        "width": 800,
+        "height": 610,
+        "credit": "Akira CA",
+        "url": "https://commons.wikimedia.org/wiki/File:Chaozhou_Guangji_Bridge_20191211_2.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "label": {
+        "dx": 14,
+        "dy": 23,
+        "anchor": "start"
+      }
+    },
+    {
+      "id": "foshan",
+      "kind": "city",
+      "lon": 113.122,
+      "lat": 23.028,
+      "x": 646.5,
+      "y": 385.3,
+      "coordSource": "Wikidata Q1193896 Foshan Ancestral Temple 23.028 N, 113.122 E",
+      "modern": {
+        "zh-HK": "廣東佛山",
+        "zh-CN": "广东佛山",
+        "en": "Foshan, Guangdong"
+      },
+      "short": {
+        "zh-HK": "佛山",
+        "zh-CN": "佛山",
+        "en": "Foshan"
+      },
+      "region": {
+        "zh-HK": "廣東省",
+        "zh-CN": "广东省",
+        "en": "Guangdong"
+      },
+      "aliases": [
+        "佛山",
+        "祖廟",
+        "祖庙",
+        "Foshan",
+        "Fatshan",
+        "Ancestral Temple"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "佛山一帶",
+          "zh-CN": "佛山一带",
+          "en": "Foshan area"
+        },
+        "qin-han": {
+          "zh-HK": "佛山一帶",
+          "zh-CN": "佛山一带",
+          "en": "Foshan area"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "佛山一帶",
+          "zh-CN": "佛山一带",
+          "en": "Foshan area"
+        },
+        "sui-tang": {
+          "zh-HK": "佛山",
+          "zh-CN": "佛山",
+          "en": "Foshan"
+        },
+        "song-yuan": {
+          "zh-HK": "佛山",
+          "zh-CN": "佛山",
+          "en": "Foshan"
+        },
+        "ming": {
+          "zh-HK": "佛山",
+          "zh-CN": "佛山",
+          "en": "Foshan"
+        },
+        "qing": {
+          "zh-HK": "佛山",
+          "zh-CN": "佛山",
+          "en": "Foshan"
+        },
+        "s3": {
+          "zh-HK": "佛山",
+          "zh-CN": "佛山",
+          "en": "Foshan"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "唐宋",
+            "zh-CN": "唐宋",
+            "en": "Tang–Song"
+          },
+          "name": {
+            "zh-HK": "佛山",
+            "zh-CN": "佛山",
+            "en": "Foshan"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "明清",
+            "zh-CN": "明清",
+            "en": "Ming–Qing"
+          },
+          "name": {
+            "zh-HK": "嶺南工商市鎮",
+            "zh-CN": "岭南工商市镇",
+            "en": "Lingnan craft and trade town"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "廣東佛山",
+            "zh-CN": "广东佛山",
+            "en": "Foshan, Guangdong"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "佛山在明清以冶鐵、陶瓷、紡織和商業著名，與廣州並稱嶺南重鎮。祖廟是當地信仰和行業會館的中心。",
+        "zh-CN": "佛山在明清以冶铁、陶瓷、纺织和商业著名，与广州并称岭南重镇。祖庙是当地信仰和行业会馆的中心。",
+        "en": "Ming–Qing Foshan was known for iron, ceramics, textiles and trade, a Lingnan centre beside Guangzhou. The Ancestral Temple stood at the heart of local worship and craft guilds."
+      },
+      "lessons": [
+        {
+          "periodId": "ming",
+          "topicId": "ming-rise-fall"
+        },
+        {
+          "periodId": "qing",
+          "topicId": "qing-external-internal"
+        }
+      ],
+      "simulations": [
+        "zheng-he-ming-frontiers",
+        "opium-wars-hong-kong-treaties"
+      ],
+      "events": [
+        "opium-wars-hk-1757",
+        "nanjing-1842"
+      ],
+      "mapRegion": "gba",
+      "labelPriority": false,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "佛山祖廟",
+          "zh-CN": "佛山祖庙",
+          "en": "Foshan Ancestral Temple"
+        },
+        "note": {
+          "zh-HK": "佛山祖廟今日仍可參觀。明清佛山手工業和商業興盛，祖廟見證嶺南市鎮的信仰和行業組織。",
+          "zh-CN": "佛山祖庙今日仍可参观。明清佛山手工业和商业兴盛，祖庙见证岭南市镇的信仰和行业组织。",
+          "en": "Foshan Ancestral Temple is still open. Ming–Qing crafts and trade flourished here, and the temple shows Lingnan town worship and guild life."
+        },
+        "file": "images/places/foshan.jpg",
+        "width": 800,
+        "height": 600,
+        "credit": "Yumeto",
+        "url": "https://commons.wikimedia.org/wiki/File:20251122_Foshan_Shi_Zumiao_Bowuguan_(132108).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "label": {
+        "dx": -11,
+        "dy": -3,
+        "anchor": "end"
+      }
+    },
+    {
+      "id": "kaiping",
+      "kind": "city",
+      "lon": 112.564,
+      "lat": 22.376,
+      "x": 641.5,
+      "y": 393.9,
+      "coordSource": "Wikidata Q1193897 Kaiping Diaolou 22.376 N, 112.564 E",
+      "modern": {
+        "zh-HK": "廣東開平",
+        "zh-CN": "广东开平",
+        "en": "Kaiping, Guangdong"
+      },
+      "short": {
+        "zh-HK": "開平",
+        "zh-CN": "开平",
+        "en": "Kaiping"
+      },
+      "region": {
+        "zh-HK": "廣東省",
+        "zh-CN": "广东省",
+        "en": "Guangdong"
+      },
+      "aliases": [
+        "開平",
+        "开平",
+        "碉樓",
+        "碉楼",
+        "Kaiping",
+        "Diaolou",
+        "watchtowers"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "開平一帶",
+          "zh-CN": "开平一带",
+          "en": "Kaiping area"
+        },
+        "qin-han": {
+          "zh-HK": "開平一帶",
+          "zh-CN": "开平一带",
+          "en": "Kaiping area"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "開平一帶",
+          "zh-CN": "开平一带",
+          "en": "Kaiping area"
+        },
+        "sui-tang": {
+          "zh-HK": "開平一帶",
+          "zh-CN": "开平一带",
+          "en": "Kaiping area"
+        },
+        "song-yuan": {
+          "zh-HK": "開平一帶",
+          "zh-CN": "开平一带",
+          "en": "Kaiping area"
+        },
+        "ming": {
+          "zh-HK": "開平一帶",
+          "zh-CN": "开平一带",
+          "en": "Kaiping area"
+        },
+        "qing": {
+          "zh-HK": "開平",
+          "zh-CN": "开平",
+          "en": "Kaiping"
+        },
+        "s3": {
+          "zh-HK": "開平",
+          "zh-CN": "开平",
+          "en": "Kaiping"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "清",
+            "zh-CN": "清",
+            "en": "Qing"
+          },
+          "name": {
+            "zh-HK": "開平設縣",
+            "zh-CN": "开平设县",
+            "en": "Kaiping county"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "晚清至民國",
+            "zh-CN": "晚清至民国",
+            "en": "Late Qing to Republic"
+          },
+          "name": {
+            "zh-HK": "碉樓僑鄉",
+            "zh-CN": "碉楼侨乡",
+            "en": "Diaolou overseas-Chinese villages"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "廣東開平",
+            "zh-CN": "广东开平",
+            "en": "Kaiping, Guangdong"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "開平碉樓是晚清至民國華僑回鄉興建的防衛性民居，結合中西建築，反映嶺南僑鄉與海外移民的聯繫。",
+        "zh-CN": "开平碉楼是晚清至民国华侨回乡兴建的防卫性民居，结合中西建筑，反映岭南侨乡与海外移民的联系。",
+        "en": "Kaiping diaolou are fortified houses built by returning overseas Chinese in the late Qing and Republic. Their mixed Chinese-Western forms show Lingnan ties with emigration."
+      },
+      "lessons": [
+        {
+          "periodId": "qing",
+          "topicId": "qing-external-internal"
+        },
+        {
+          "periodId": "republic-of-china",
+          "topicId": "xinhai-early-republic"
+        }
+      ],
+      "simulations": [
+        "opium-wars-hong-kong-treaties",
+        "xinhai-may-fourth"
+      ],
+      "events": [
+        "nanjing-1842",
+        "hk-revolution"
+      ],
+      "mapRegion": "gba",
+      "labelPriority": false,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "開平碉樓",
+          "zh-CN": "开平碉楼",
+          "en": "Kaiping Diaolou"
+        },
+        "note": {
+          "zh-HK": "自力村等碉樓群今日仍可到訪。華僑把海外所見的建築形式帶回鄉間，留下晚清民國嶺南僑鄉的實物。",
+          "zh-CN": "自力村等碉楼群今日仍可到访。华侨把海外所见的建筑形式带回乡间，留下晚清民国岭南侨乡的实物。",
+          "en": "Village clusters such as Zili are still visitable. Overseas Chinese brought foreign building forms home, leaving late Qing and Republican Lingnan evidence."
+        },
+        "file": "images/places/kaiping.jpg",
+        "width": 800,
+        "height": 534,
+        "credit": "DragonSamYU",
+        "url": "https://commons.wikimedia.org/wiki/File:Kaiping_Diaolou_in_Zili_Village_-_20181028-1.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "label": {
+        "dx": 0,
+        "dy": -48,
+        "anchor": "middle"
+      }
+    },
+    {
+      "id": "shenzhen",
+      "kind": "city",
+      "lon": 113.916,
+      "lat": 22.541,
+      "x": 655.8,
+      "y": 390,
+      "coordSource": "Wikidata Nantou Ancient City 22.541 N, 113.916 E, Shenzhen",
+      "modern": {
+        "zh-HK": "廣東深圳",
+        "zh-CN": "广东深圳",
+        "en": "Shenzhen, Guangdong"
+      },
+      "short": {
+        "zh-HK": "深圳",
+        "zh-CN": "深圳",
+        "en": "Shenzhen"
+      },
+      "region": {
+        "zh-HK": "廣東省",
+        "zh-CN": "广东省",
+        "en": "Guangdong"
+      },
+      "aliases": [
+        "深圳",
+        "南頭",
+        "南头",
+        "新安",
+        "Shenzhen",
+        "Nantou",
+        "Xin’an",
+        "Xin'an"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "深圳一帶",
+          "zh-CN": "深圳一带",
+          "en": "Shenzhen area"
+        },
+        "qin-han": {
+          "zh-HK": "深圳一帶",
+          "zh-CN": "深圳一带",
+          "en": "Shenzhen area"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "深圳一帶",
+          "zh-CN": "深圳一带",
+          "en": "Shenzhen area"
+        },
+        "sui-tang": {
+          "zh-HK": "屯門以北",
+          "zh-CN": "屯门以北",
+          "en": "North of Tuen Mun"
+        },
+        "song-yuan": {
+          "zh-HK": "新安一帶",
+          "zh-CN": "新安一带",
+          "en": "Xin’an area"
+        },
+        "ming": {
+          "zh-HK": "新安縣",
+          "zh-CN": "新安县",
+          "en": "Xin’an county"
+        },
+        "qing": {
+          "zh-HK": "新安／南頭",
+          "zh-CN": "新安／南头",
+          "en": "Xin’an / Nantou"
+        },
+        "s3": {
+          "zh-HK": "深圳",
+          "zh-CN": "深圳",
+          "en": "Shenzhen"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "明清",
+            "zh-CN": "明清",
+            "en": "Ming–Qing"
+          },
+          "name": {
+            "zh-HK": "新安縣城南頭",
+            "zh-CN": "新安县城南头",
+            "en": "Nantou, Xin’an county seat"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "1980 年",
+            "zh-CN": "1980 年",
+            "en": "1980"
+          },
+          "name": {
+            "zh-HK": "深圳經濟特區",
+            "zh-CN": "深圳经济特区",
+            "en": "Shenzhen Special Economic Zone"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "廣東深圳",
+            "zh-CN": "广东深圳",
+            "en": "Shenzhen, Guangdong"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "明清新安縣治在南頭，管轄今天的深圳和香港新界一帶。1980 年深圳成為經濟特區，毗鄰香港，是改革開放的窗口。",
+        "zh-CN": "明清新安县治在南头，管辖今天的深圳和香港新界一带。1980 年深圳成为经济特区，毗邻香港，是改革开放的窗口。",
+        "en": "Ming–Qing Xin’an county was seated at Nantou and covered today’s Shenzhen and the Hong Kong New Territories. In 1980 Shenzhen became a special economic zone beside Hong Kong."
+      },
+      "lessons": [
+        {
+          "periodId": "qing",
+          "topicId": "qing-multiethnic"
+        },
+        {
+          "periodId": "prc",
+          "topicId": "reform-opening"
+        }
+      ],
+      "simulations": [
+        "qing-multiethnic-consolidation",
+        "reform-opening-prd-hk"
+      ],
+      "events": [
+        "coastal-evacuation-1669",
+        "sez-1980",
+        "reform-1978"
+      ],
+      "mapRegion": "gba",
+      "labelPriority": true,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "南頭古城",
+          "zh-CN": "南头古城",
+          "en": "Nantou Ancient City"
+        },
+        "note": {
+          "zh-HK": "南頭古城牆和街巷今日仍可在深圳走到。明清新安縣治在此，改革開放後深圳又成為毗鄰香港的特區。",
+          "zh-CN": "南头古城墙和街巷今日仍可在深圳走到。明清新安县治在此，改革开放后深圳又成为毗邻香港的特区。",
+          "en": "Nantou’s walls and lanes can still be walked in Shenzhen. Ming–Qing Xin’an was seated here, and after reform Shenzhen became the special zone beside Hong Kong."
+        },
+        "file": "images/places/shenzhen.jpg",
+        "width": 800,
+        "height": 533,
+        "credit": "Iswzo",
+        "url": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%A4%B4%E5%8F%A4%E5%9F%8E%E5%8D%97%E9%97%A82022.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "label": {
+        "dx": 56,
+        "dy": -74,
+        "anchor": "start"
+      }
+    },
+    {
+      "id": "pingshan",
+      "kind": "hongkong",
+      "lon": 114.012,
+      "lat": 22.445,
+      "x": 657,
+      "y": 391,
+      "coordSource": "Wikidata Q7262970 Tsui Sing Lau Pagoda 22.445 N, 114.012 E, Ping Shan",
+      "modern": {
+        "zh-HK": "香港屏山",
+        "zh-CN": "香港屏山",
+        "en": "Ping Shan, Hong Kong"
+      },
+      "short": {
+        "zh-HK": "屏山",
+        "zh-CN": "屏山",
+        "en": "Ping Shan"
+      },
+      "region": {
+        "zh-HK": "香港",
+        "zh-CN": "香港",
+        "en": "Hong Kong"
+      },
+      "aliases": [
+        "屏山",
+        "聚星樓",
+        "聚星楼",
+        "屏山文物徑",
+        "屏山文物径",
+        "Ping Shan",
+        "Tsui Sing Lau"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "屏山一帶",
+          "zh-CN": "屏山一带",
+          "en": "Ping Shan area"
+        },
+        "qin-han": {
+          "zh-HK": "屏山一帶",
+          "zh-CN": "屏山一带",
+          "en": "Ping Shan area"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "屏山一帶",
+          "zh-CN": "屏山一带",
+          "en": "Ping Shan area"
+        },
+        "sui-tang": {
+          "zh-HK": "屏山一帶",
+          "zh-CN": "屏山一带",
+          "en": "Ping Shan area"
+        },
+        "song-yuan": {
+          "zh-HK": "屏山",
+          "zh-CN": "屏山",
+          "en": "Ping Shan"
+        },
+        "ming": {
+          "zh-HK": "屏山",
+          "zh-CN": "屏山",
+          "en": "Ping Shan"
+        },
+        "qing": {
+          "zh-HK": "屏山",
+          "zh-CN": "屏山",
+          "en": "Ping Shan"
+        },
+        "s3": {
+          "zh-HK": "香港屏山",
+          "zh-CN": "香港屏山",
+          "en": "Ping Shan, Hong Kong"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "宋元",
+            "zh-CN": "宋元",
+            "en": "Song–Yuan"
+          },
+          "name": {
+            "zh-HK": "鄧族遷入屏山",
+            "zh-CN": "邓族迁入屏山",
+            "en": "Tang clan settles Ping Shan"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "明清",
+            "zh-CN": "明清",
+            "en": "Ming–Qing"
+          },
+          "name": {
+            "zh-HK": "聚星樓／新界宗族",
+            "zh-CN": "聚星楼／新界宗族",
+            "en": "Tsui Sing Lau / New Territories clans"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "香港屏山",
+            "zh-CN": "香港屏山",
+            "en": "Ping Shan, Hong Kong"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "屏山是新界鄧族聚居地。聚星樓和屏山文物徑保存明清祠堂、書室和塔，可對照香港新界宗族社會。",
+        "zh-CN": "屏山是新界邓族聚居地。聚星楼和屏山文物径保存明清祠堂、书室和塔，可对照香港新界宗族社会。",
+        "en": "Ping Shan is a New Territories home of the Tang clan. Tsui Sing Lau and the heritage trail keep Ming–Qing halls, study rooms and a pagoda, showing clan society in Hong Kong."
+      },
+      "lessons": [
+        {
+          "periodId": "qing",
+          "topicId": "qing-multiethnic"
+        },
+        {
+          "periodId": "qing",
+          "topicId": "qing-external-internal"
+        }
+      ],
+      "simulations": [
+        "qing-multiethnic-consolidation",
+        "opium-wars-hong-kong-treaties"
+      ],
+      "events": [
+        "coastal-evacuation-1669",
+        "nt-lease-1898"
+      ],
+      "mapRegion": "gba",
+      "labelPriority": false,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "屏山文物徑／聚星樓",
+          "zh-CN": "屏山文物径／聚星楼",
+          "en": "Ping Shan Heritage Trail / Tsui Sing Lau"
+        },
+        "note": {
+          "zh-HK": "聚星樓和屏山文物徑今日仍可步行參觀。鄧族在新界建立村落，把香港地方史連到明清宗族和遷界之後的回遷。",
+          "zh-CN": "聚星楼和屏山文物径今日仍可步行参观。邓族在新界建立村落，把香港地方史连到明清宗族和迁界之后的回迁。",
+          "en": "Tsui Sing Lau and the Ping Shan Heritage Trail can still be walked. Tang clan villages link Hong Kong local history to Ming–Qing lineages and the return after coastal evacuation."
+        },
+        "file": "images/places/pingshan.jpg",
+        "width": 800,
+        "height": 600,
+        "credit": "姒姓賢寧",
+        "url": "https://commons.wikimedia.org/wiki/File:Tsui_Sing_Lau_Pagoda_in_November_2023.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "label": {
+        "dx": 0,
+        "dy": 65,
+        "anchor": "middle"
+      }
+    },
+    {
+      "id": "kowloon-walled-city",
+      "kind": "hongkong",
+      "lon": 114.19,
+      "lat": 22.332,
+      "x": 659.1,
+      "y": 392.1,
+      "coordSource": "Wikidata Q623464 Kowloon Walled City Park 22.332 N, 114.190 E",
+      "modern": {
+        "zh-HK": "香港九龍城",
+        "zh-CN": "香港九龙城",
+        "en": "Kowloon City, Hong Kong"
+      },
+      "short": {
+        "zh-HK": "九龍城",
+        "zh-CN": "九龙城",
+        "en": "Kowloon City"
+      },
+      "region": {
+        "zh-HK": "香港",
+        "zh-CN": "香港",
+        "en": "Hong Kong"
+      },
+      "aliases": [
+        "九龍城",
+        "九龙城",
+        "九龍寨城",
+        "九龙寨城",
+        "Kowloon Walled City",
+        "Kowloon City"
+      ],
+      "periodNames": {
+        "prehistoric-xia-shang-zhou": {
+          "zh-HK": "九龍一帶",
+          "zh-CN": "九龙一带",
+          "en": "Kowloon area"
+        },
+        "qin-han": {
+          "zh-HK": "九龍一帶",
+          "zh-CN": "九龙一带",
+          "en": "Kowloon area"
+        },
+        "three-kingdoms-jin-nb": {
+          "zh-HK": "九龍一帶",
+          "zh-CN": "九龙一带",
+          "en": "Kowloon area"
+        },
+        "sui-tang": {
+          "zh-HK": "九龍一帶",
+          "zh-CN": "九龙一带",
+          "en": "Kowloon area"
+        },
+        "song-yuan": {
+          "zh-HK": "官富場一帶",
+          "zh-CN": "官富场一带",
+          "en": "Kwun Fu Cheung area"
+        },
+        "ming": {
+          "zh-HK": "九龍汛一帶",
+          "zh-CN": "九龙汛一带",
+          "en": "Kowloon guard post"
+        },
+        "qing": {
+          "zh-HK": "九龍寨城",
+          "zh-CN": "九龙寨城",
+          "en": "Kowloon Walled City"
+        },
+        "s3": {
+          "zh-HK": "九龍城",
+          "zh-CN": "九龙城",
+          "en": "Kowloon City"
+        }
+      },
+      "timeline": [
+        {
+          "dynasty": {
+            "zh-HK": "清",
+            "zh-CN": "清",
+            "en": "Qing"
+          },
+          "name": {
+            "zh-HK": "九龍寨城",
+            "zh-CN": "九龙寨城",
+            "en": "Kowloon Walled City"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "1898 年後",
+            "zh-CN": "1898 年后",
+            "en": "After 1898"
+          },
+          "name": {
+            "zh-HK": "新界租借後的特殊地位",
+            "zh-CN": "新界租借后的特殊地位",
+            "en": "Special status after the New Territories lease"
+          }
+        },
+        {
+          "dynasty": {
+            "zh-HK": "今",
+            "zh-CN": "今",
+            "en": "Today"
+          },
+          "name": {
+            "zh-HK": "九龍寨城公園",
+            "zh-CN": "九龙寨城公园",
+            "en": "Kowloon Walled City Park"
+          }
+        }
+      ],
+      "significance": {
+        "zh-HK": "清代在九龍興建寨城，駐軍防守維多利亞港北岸。1898 年租借新界後，寨城地位特殊。今日原址已闢為九龍寨城公園。",
+        "zh-CN": "清代在九龙兴建寨城，驻军防守维多利亚港北岸。1898 年租借新界后，寨城地位特殊。今日原址已辟为九龙寨城公园。",
+        "en": "The Qing built a walled garrison at Kowloon to defend the north shore of Victoria Harbour. After the 1898 New Territories lease the city kept a special status. The site is now Kowloon Walled City Park."
+      },
+      "lessons": [
+        {
+          "periodId": "qing",
+          "topicId": "qing-external-internal"
+        },
+        {
+          "periodId": "prc",
+          "topicId": "reform-opening"
+        }
+      ],
+      "simulations": [
+        "opium-wars-hong-kong-treaties",
+        "prc-founding-diplomacy-hk"
+      ],
+      "events": [
+        "beijing-1860",
+        "nt-lease-1898"
+      ],
+      "mapRegion": "gba",
+      "labelPriority": false,
+      "visitableSite": {
+        "name": {
+          "zh-HK": "九龍寨城公園",
+          "zh-CN": "九龙寨城公园",
+          "en": "Kowloon Walled City Park"
+        },
+        "note": {
+          "zh-HK": "九龍寨城公園今日仍保存南門和衙門建築。清代寨城駐軍於此，其後香港城市發展把這段防衛史留在公園裡。",
+          "zh-CN": "九龙寨城公园今日仍保存南门和衙门建筑。清代寨城驻军于此，其后香港城市发展把这段防卫史留在公园里。",
+          "en": "Kowloon Walled City Park still keeps the south gate and yamen buildings. The Qing garrison stood here, and later urban growth left that defence history in the park."
+        },
+        "file": "images/places/kowloon-walled-city.jpg",
+        "width": 800,
+        "height": 533,
+        "credit": "Alexkom000",
+        "url": "https://commons.wikimedia.org/wiki/File:2024-12-28_Kowloon_Walled_City_Park.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "label": {
+        "dx": 29,
+        "dy": 42,
+        "anchor": "start"
       }
     }
   ]
