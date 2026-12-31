@@ -428,6 +428,14 @@ async function checkPlaces(page, root) {
   assert(await page.locator('[data-places-visitable]').isVisible());
   assert.match(await page.locator('[data-places-visitable-name]').innerText(), root.includes('/en/') ? /Xi.?an City Wall/ : /西安城[牆墙]/);
   assert.equal(await page.locator('[data-place-card="xian"] img').count(), 1);
+  await page.locator('[data-places-search]').fill(root.includes('/en/') ? 'Chaoge' : '朝歌');
+  await page.waitForTimeout(50);
+  assert.equal(await page.locator('[data-place-pin]:not(.is-hidden)').count(), 1);
+  await page.locator('[data-place-pin="chaoge"] circle').click();
+  assert(await page.locator('[data-places-visitable]').isVisible());
+  assert.match(await page.locator('[data-places-visitable-badge]').innerText(), root.includes('/en/') ? /Illustrated scene/ : root.includes('/zh-cn/') ? /港漫场景插画/ : /港漫場景插畫/);
+  assert.match(await page.locator('[data-places-visitable-illustration-credit]').innerText(), root.includes('/en/') ? /Original historical illustration/ : root.includes('/zh-cn/') ? /原创港漫历史插画/ : /原創港漫歷史插畫/);
+  assert.equal(await page.locator('[data-place-card="chaoge"] img').count(), 1);
   await page.locator('[data-places-search]').fill('');
   await page.locator('[data-places-period="sui-tang"]').click();
   assert.equal(await page.locator('[data-place-label="xian"]').textContent(), root.includes('/en/') ? 'Daxing / Chang’an' : root.includes('/zh-cn/') ? '大兴／长安' : '大興／長安');

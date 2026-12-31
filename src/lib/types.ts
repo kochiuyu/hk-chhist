@@ -4,14 +4,16 @@ export type Locale = (typeof LOCALES)[number];
 export type Localized = Record<Locale, string>;
 
 export interface VisitableSite {
+  /** Real Wikimedia Commons photographs default to `photo`. */
+  kind?: 'photo' | 'illustration';
   name: Localized;
   note: Localized;
   file: string;
   width: number;
   height: number;
   credit: string;
-  url: string;
-  license: string;
+  url?: string;
+  license?: string;
   licenseUrl?: string;
 }
 

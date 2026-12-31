@@ -584,6 +584,10 @@ input[type="checkbox"] {
   font-size: 0.82rem;
   font-weight: 700;
 }
+.places-visitable-badge.is-illustration {
+  background: var(--teal-soft);
+  color: var(--teal);
+}
 .places-visitable a[data-places-visitable-link] { display: block; }
 .places-visitable img {
   display: block;

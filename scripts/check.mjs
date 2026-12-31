@@ -3758,8 +3758,8 @@ const simulationIds = new Set(
     .filter(Boolean),
 );
 if (placeAtlas.mapId !== 'eurasia-silk-road') fail('place-names.json must reuse the Eurasia Silk Road Albers map');
-if (!Array.isArray(placeAtlas.places) || placeAtlas.places.length < 30 || placeAtlas.places.length > 40) {
-  fail(`place-names.json should contain 30–40 locations, found ${placeAtlas.places?.length ?? 0}`);
+if (!Array.isArray(placeAtlas.places) || placeAtlas.places.length < 45 || placeAtlas.places.length > 55) {
+  fail(`place-names.json should contain 45–55 locations, found ${placeAtlas.places?.length ?? 0}`);
 }
 const placeIds = new Set();
 const periodFilters = ['prehistoric-xia-shang-zhou', 'qin-han', 'three-kingdoms-jin-nb', 'sui-tang', 'song-yuan', 'ming', 'qing', 's3'];
@@ -3792,10 +3792,8 @@ for (const place of placeAtlas.places ?? []) {
   }
   if (place.visitableSite) {
     const site = place.visitableSite;
-    const licenseOk = /^(Public domain|CC0|CC BY(?:-SA)?(?: \d\.\d)?)$/.test(site.license || '');
-    const licenseUrlOk = !site.licenseUrl
-      ? site.license === 'Public domain'
-      : /^https?:\/\/creativecommons\.org\//.test(site.licenseUrl);
+    const kind = site.kind ?? 'photo';
+    if (kind !== 'photo' && kind !== 'illustration') fail(`place ${place.id} visitableSite kind must be photo or illustration`);
     if (!isLocalized(site.name) || !isLocalized(site.note)) fail(`place ${place.id} visitableSite needs trilingual name and note`);
     if (site.file !== `images/places/${place.id}.jpg` || !existsSync(`public/${site.file}`)) {
       fail(`place ${place.id} visitableSite file missing or unexpected`);
@@ -3803,14 +3801,22 @@ for (const place of placeAtlas.places ?? []) {
     if (!(site.width > 0 && site.height > 0) || site.width < site.height) {
       fail(`place ${place.id} visitableSite needs positive landscape dimensions`);
     }
-    if (!site.credit?.trim() || !site.url?.startsWith('https://commons.wikimedia.org/wiki/File:') || !licenseOk || !licenseUrlOk) {
-      fail(`place ${place.id} visitableSite needs Commons credit, file URL and open license`);
+    if (kind === 'illustration') {
+      if (!site.credit?.trim()) fail(`place ${place.id} illustration visitableSite needs a credit`);
+    } else {
+      const licenseOk = /^(Public domain|CC0|CC BY(?:-SA)?(?: \d\.\d)?)$/.test(site.license || '');
+      const licenseUrlOk = !site.licenseUrl
+        ? site.license === 'Public domain'
+        : /^https?:\/\/creativecommons\.org\//.test(site.licenseUrl);
+      if (!site.credit?.trim() || !site.url?.startsWith('https://commons.wikimedia.org/wiki/File:') || !licenseOk || !licenseUrlOk) {
+        fail(`place ${place.id} visitableSite needs Commons credit, file URL and open license`);
+      }
     }
   }
 }
 const visitableCount = (placeAtlas.places ?? []).filter((place) => place.visitableSite).length;
-if (visitableCount < 30) fail(`place-names.json should keep verified visitable photos for most locations, found ${visitableCount}`);
-for (const key of ['navPlaces', 'placesTitle', 'placesIntro', 'placesSearch', 'placesPeriodS3', 'placesAllLink', 'placesVisitableBadge', 'placesCardsTitle']) {
+if (visitableCount < 48) fail(`place-names.json should keep a visual for every location, found ${visitableCount}`);
+for (const key of ['navPlaces', 'placesTitle', 'placesIntro', 'placesSearch', 'placesPeriodS3', 'placesAllLink', 'placesVisitableBadge', 'placesIllustrationBadge', 'placesIllustrationCredit', 'placesCardsTitle']) {
   if (!isLocalized(ui[key])) fail(`UI key ${key} incomplete`);
 }
 
