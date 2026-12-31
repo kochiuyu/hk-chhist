@@ -666,6 +666,61 @@ for (const [prefix, fields] of draftFields) {
   }
 }
 
+const glossaryTerms = [
+  ...JSON.parse(readFileSync('src/data/s1/glossary.json', 'utf8')),
+  ...JSON.parse(readFileSync('src/data/s2/glossary.json', 'utf8')),
+  ...JSON.parse(readFileSync('src/data/s3/glossary.json', 'utf8')),
+];
+const glossaryVisuals = JSON.parse(readFileSync('src/data/glossary-visuals.json', 'utf8'));
+const firstSimulationId = JSON.parse(readFileSync('src/data/s1/simulations/neolithic-xia-shang-zhou.json', 'utf8')).id;
+for (const [prefix, locale] of localeMeta) {
+  const file = join(DIST, `${prefix}glossary/index.html`);
+  if (!existsSync(file)) {
+    fail(`missing route ${BASE}/${prefix}glossary/`);
+    continue;
+  }
+  const html = readFileSync(file, 'utf8');
+  const text = html.replaceAll('&#39;', "'").replaceAll('&apos;', "'").replaceAll('&quot;', '"').replaceAll('&amp;', '&');
+  if (!html.includes('data-glossary-lightbox')) fail(`${file} missing glossary illustration lightbox`);
+  if (!html.includes('glossary.js')) fail(`${file} missing glossary.js`);
+  const manhua = locale === 'en' ? 'Historical Scene' : locale === 'zh-CN' ? '历史场景' : '歷史場景';
+  const diagramBadge = locale === 'en' ? 'Visual Diagram' : locale === 'zh-CN' ? '制度图解' : '制度圖解';
+  if (!text.includes(manhua) || !text.includes(diagramBadge)) fail(`${file} missing glossary visual-style badges`);
+  for (const term of glossaryTerms) {
+    if (!html.includes(`id="term-${term.id}"`)) fail(`${file} missing glossary term ${term.id}`);
+    const src = `${BASE}/images/glossary/${term.id}.jpg`;
+    if (!html.includes(`src="${src}"`)) fail(`${file} missing glossary illustration ${term.id}`);
+    if (!html.includes('loading="lazy"') || !html.includes('decoding="async"') || !html.includes('width="768"') || !html.includes('height="512"')) {
+      fail(`${file} glossary illustrations missing lazy 3:2 image attributes`);
+    }
+    const image = join(DIST, `images/glossary/${term.id}.jpg`);
+    if (!existsSync(image) || !statSync(image).isFile() || statSync(image).size === 0) {
+      fail(`missing built glossary illustration ${term.id}`);
+    }
+    const visual = glossaryVisuals[term.id];
+    if (!visual || (visual.visualStyle !== 'concrete_manhua' && visual.visualStyle !== 'institutional_diagram')) {
+      fail(`glossary ${term.id} missing valid visualStyle in built check`);
+    }
+    for (const diagramId of visual?.diagrams ?? []) {
+      const href = `${BASE}/${prefix}diagrams/#diagram-${diagramId}`;
+      if (!html.includes(`href="${href}"`)) fail(`${file} missing diagram link ${diagramId} for ${term.id}`);
+      const diagramPage = join(DIST, `${prefix}diagrams/index.html`);
+      if (!existsSync(diagramPage) || !readFileSync(diagramPage, 'utf8').includes(`id="diagram-${diagramId}"`)) {
+        fail(`built diagrams page missing ${diagramId}`);
+      }
+    }
+    for (const simulationId of visual?.simulations ?? []) {
+      const route = simulationId === firstSimulationId ? 'simulations/' : `simulations/${simulationId}/`;
+      const href = `${BASE}/${prefix}${route}#sim-${simulationId}`;
+      if (!html.includes(`href="${href}"`)) fail(`${file} missing simulation link ${simulationId} for ${term.id}`);
+      const simPage = join(DIST, `${prefix}${route}index.html`);
+      if (!existsSync(simPage) || !readFileSync(simPage, 'utf8').includes(`id="sim-${simulationId}"`)) {
+        fail(`built simulation page missing ${simulationId}`);
+      }
+    }
+  }
+}
+
 const origin = 'https://example.org';
 let fragments = 0;
 for (const { file, href } of hrefs) {
