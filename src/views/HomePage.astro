@@ -3,6 +3,7 @@ import { courseText } from '../lib/dse';
 import { studyText, studyHref, stages, senior } from '../lib/studies';
 import ResumeLesson from '../components/ResumeLesson.astro';
 import PeriodGuide from '../components/PeriodGuide.astro';
+import SeniorUnitSymbol from '../components/SeniorUnitSymbol.astro';
 import Base from '../layouts/Base.astro';
 import { localeHref } from '../lib/i18n';
 import { warSimulations } from '../lib/simulations';
@@ -371,7 +372,10 @@ const strands = ['political', 'cultural', 'hongkong'] as const;
               {units.map((unit, index) => (
                 <li>
                   <a class="senior-unit" href={`${studyHref(locale, grade)}#${unit.id}`}>
-                    <span class="number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+                    <div class="motif">
+                      <SeniorUnitSymbol unit={unit.id} />
+                      <span class="number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+                    </div>
                     <strong>{unit.title[locale]}</strong>
                     <span class="unit-question">{unit.question[locale]}</span>
                     <span class="arrow" aria-hidden="true">→</span>
@@ -834,15 +838,21 @@ const strands = ['political', 'cultural', 'hongkong'] as const;
     position: relative;
     display: flex;
     flex-direction: column;
-    gap: 0.55rem;
+    gap: 0.75rem;
     min-height: 100%;
     padding: 1.15rem 1.25rem 1.35rem;
     color: var(--ink);
     text-decoration: none;
   }
+  .senior-unit .motif {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--accent);
+  }
   .senior-unit .number {
     display: inline-flex;
-    align-self: start;
+    align-items: center;
     padding: 0.18rem 0.6rem;
     border-radius: var(--radius-pill);
     background: color-mix(in srgb, var(--accent) 11%, #ffffff);
@@ -857,15 +867,17 @@ const strands = ['political', 'cultural', 'hongkong'] as const;
     padding-right: 1.2rem;
   }
   .senior-unit:hover strong, .senior-unit:focus-visible strong { color: var(--teal); }
-  .unit-question { color: var(--muted); font-size: 0.92rem; line-height: 1.45; }
+  .unit-question { color: var(--muted); font-size: 0.92rem; line-height: 1.45; padding-right: 1.1rem; }
   .senior-unit .arrow {
     position: absolute;
     right: 1.15rem;
-    top: 1.2rem;
+    bottom: 1.2rem;
     color: var(--accent);
     font-size: 1.15rem;
     line-height: 1;
+    transition: transform 0.16s ease;
   }
+  .senior-unit:hover .arrow { transform: translateX(3px); }
 
   .strand-meter { margin: 0 0 1rem; }
   .strand-bar {
@@ -964,6 +976,10 @@ const strands = ['political', 'cultural', 'hongkong'] as const;
     .figure-preview-row { min-height: 10.5rem; }
     .figure-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .senior-study { padding: 1.25rem; border-radius: 16px; }
+    .senior-unit { padding: 0.85rem; }
+    .senior-unit .motif :global(svg) { width: 2.6rem; height: 2.35rem; }
+    .senior-unit strong { font-size: 1.06rem; }
+    .senior-unit .arrow { right: 0.8rem; bottom: 0.9rem; }
   }
   @media print {
     .hero-collage, .grade-tabs, .studio-preview { display: none; }
