@@ -58,5 +58,6 @@ const base = import.meta.env.BASE_URL;
     </footer>
     <script is:inline src={`${base}site.js`}></script>
     {current === 'timeline' && <script is:inline src={`${base}timeline.js?v=3`}></script>}
+    {current === 'glossary' && <script is:inline src={`${base}glossary.js?v=1`}></script>}
   </body>
 </html>

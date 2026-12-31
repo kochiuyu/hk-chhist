@@ -3929,6 +3929,56 @@ for (const grade of [...Object.keys(grades), ...Object.keys(dseLessons)]) {
   }
 }
 
+const glossaryVisuals = readJson('src/data/glossary-visuals.json');
+const glossaryVisualStyles = new Set(['concrete_manhua', 'institutional_diagram']);
+const glossaryImageDir = 'public/images/glossary';
+const allDiagramIds = new Set(
+  ['s1', 's2', 's3', 's4', 's5', 's6'].flatMap((grade) =>
+    readdirSync(`src/data/${grade}/diagrams`).filter((name) => name.endsWith('.json')).map((name) => name.replace(/\.json$/, '')),
+  ),
+);
+const allSimulationIds = new Set(
+  ['s1', 's2', 's3', 's4', 's5', 's6'].flatMap((grade) =>
+    readdirSync(`src/data/${grade}/simulations`).filter((name) => name.endsWith('.json')).map((name) => name.replace(/\.json$/, '')),
+  ),
+);
+if (!existsSync(glossaryImageDir)) fail('missing public/images/glossary');
+else {
+  const imageIds = new Set(glossary.map((term) => term.id));
+  const imageFiles = readdirSync(glossaryImageDir).filter((name) => name.endsWith('.jpg'));
+  for (const term of glossary) {
+    const path = `${glossaryImageDir}/${term.id}.jpg`;
+    if (!existsSync(path) || statSync(path).size === 0) fail(`missing glossary illustration ${term.id}`);
+    const visual = glossaryVisuals[term.id];
+    if (!visual) fail(`missing glossary visual ${term.id}`);
+    else {
+      if (!glossaryVisualStyles.has(visual.visualStyle)) fail(`glossary ${term.id} has invalid visualStyle`);
+      if (!Array.isArray(visual.diagrams) || !Array.isArray(visual.simulations)) {
+        fail(`glossary ${term.id} visual links must be arrays`);
+      } else {
+        if (new Set(visual.diagrams).size !== visual.diagrams.length) fail(`glossary ${term.id} repeats a diagram`);
+        if (new Set(visual.simulations).size !== visual.simulations.length) fail(`glossary ${term.id} repeats a simulation`);
+        for (const diagramId of visual.diagrams) {
+          if (!allDiagramIds.has(diagramId)) fail(`glossary ${term.id} unknown diagram ${diagramId}`);
+        }
+        for (const simulationId of visual.simulations) {
+          if (!allSimulationIds.has(simulationId)) fail(`glossary ${term.id} unknown simulation ${simulationId}`);
+        }
+      }
+    }
+  }
+  for (const name of imageFiles) {
+    if (!imageIds.has(name.slice(0, -4))) fail(`orphan glossary illustration ${name}`);
+  }
+  if (imageFiles.length !== glossary.length) {
+    fail(`glossary illustration count ${imageFiles.length} != ${glossary.length}`);
+  }
+  if (glossary.length !== 182) fail(`glossary term count ${glossary.length} != 182`);
+  for (const id of Object.keys(glossaryVisuals)) {
+    if (!imageIds.has(id)) fail(`orphan glossary visual ${id}`);
+  }
+}
+
 if (errors.length) {
   console.error(`check failed with ${errors.length} error(s):`);
   for (const error of errors) console.error(`- ${error}`);
