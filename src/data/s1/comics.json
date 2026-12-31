@@ -19949,6 +19949,570 @@
     ]
   },
   {
+    "id": "zhangqian-second-mission-wusun",
+    "grade": "s1",
+    "periodId": "qin-han",
+    "topicId": "han-politics-exchange",
+    "section": "western-regions",
+    "title": {
+      "zh-HK": "張騫再使烏孫與絲路開通（公元前 119–前 115 年）",
+      "zh-CN": "张骞再使乌孙与丝路开通（公元前 119–前 115 年）",
+      "en": "Zhang Qian’s Second Mission to the Wusun (119–115 BCE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，重溫張騫再率約三百人攜金帛牛羊出使烏孫，並派副使分赴大宛、康居、大月氏、大夏、安息、身毒。圖中對白為據史事推演的情境演繹。",
+      "zh-CN": "五格港漫，重温张骞再率约三百人携金帛牛羊出使乌孙，并派副使分赴大宛、康居、大月氏、大夏、安息、身毒。图中对白为据史事推演的情境演绎。",
+      "en": "Five panels follow Zhang Qian’s second mission with about three hundred men, gold, silk and cattle to the Wusun, and the deputy envoys sent onward. Speech is dramatised from the historical situation."
+    },
+    "panels": [
+      {
+        "id": "wu-sends-again",
+        "image": "images/comics/zhangqian-second-mission-wusun/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "漢武帝坐於左側殿上，張騫立於右側持節杖。畫面沒有任何文字。",
+          "zh-CN": "汉武帝坐于左侧殿上，张骞立于右侧持节杖。画面没有任何文字。",
+          "en": "Emperor Wu sits at left in the hall while Zhang Qian stands at right holding the envoy staff. There is no writing."
+        },
+        "narration": {
+          "zh-HK": "公元前 119 年，漢武帝再派張騫出使西域，這次以烏孫為主要對象。",
+          "zh-CN": "公元前 119 年，汉武帝再派张骞出使西域，这次以乌孙为主要对象。",
+          "en": "In 119 BCE Emperor Wu sends Zhang Qian west again, this time aiming chiefly at the Wusun."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "再使西域",
+            "zh-CN": "再使西域",
+            "en": "A second western mission"
+          },
+          "text": {
+            "zh-HK": "第二次出使不再只尋找一個盟國。",
+            "zh-CN": "第二次出使不再只寻找一个盟国。",
+            "en": "The second mission was no longer seeking only one ally."
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "emperor-wu",
+            "name": {
+              "zh-HK": "漢武帝",
+              "zh-CN": "汉武帝",
+              "en": "Emperor Wu of Han"
+            },
+            "role": {
+              "zh-HK": "漢帝",
+              "zh-CN": "汉帝",
+              "en": "Han emperor"
+            }
+          },
+          {
+            "figureId": "zhang-qian",
+            "name": {
+              "zh-HK": "張騫",
+              "zh-CN": "张骞",
+              "en": "Zhang Qian"
+            },
+            "role": {
+              "zh-HK": "漢使",
+              "zh-CN": "汉使",
+              "en": "Han envoy"
+            }
+          }
+        ],
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 74
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 62
+              },
+              {
+                "x": 78,
+                "y": 70
+              }
+            ],
+            "bubbles": [
+              {
+                "x": 35,
+                "y": 17,
+                "w": 16,
+                "tail": "left",
+                "breakAt": 8
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 96
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 78
+              },
+              {
+                "x": 78,
+                "y": 84
+              }
+            ],
+            "bubbles": [
+              {
+                "x": 31,
+                "y": 17,
+                "w": 39,
+                "tail": "left"
+              }
+            ]
+          }
+        },
+        "faceZones": [
+          {
+            "x": 22,
+            "y": 27,
+            "w": 6,
+            "h": 12,
+            "label": "emperor-wu"
+          },
+          {
+            "x": 73.5,
+            "y": 33,
+            "w": 5.5,
+            "h": 10,
+            "label": "zhang-qian"
+          },
+          {
+            "x": 1,
+            "y": 45,
+            "w": 4,
+            "h": 8,
+            "label": "attendant-1"
+          },
+          {
+            "x": 54,
+            "y": 54,
+            "w": 4,
+            "h": 7,
+            "label": "courtier-1"
+          },
+          {
+            "x": 60,
+            "y": 54,
+            "w": 4,
+            "h": 7,
+            "label": "courtier-2"
+          },
+          {
+            "x": 94,
+            "y": 48,
+            "w": 5,
+            "h": 9,
+            "label": "soldier-1"
+          }
+        ],
+        "bubbles": [
+          {
+            "speaker": "emperor-wu",
+            "text": {
+              "zh-HK": "此行以烏孫為主，再遣副使分赴各國……",
+              "zh-CN": "此行以乌孙为主，再遣副使分赴各国……",
+              "en": "Make the Wusun the main aim, then send deputies onward…"
+            }
+          }
+        ]
+      },
+      {
+        "id": "three-hundred-west",
+        "image": "images/comics/zhangqian-second-mission-wusun/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "張騫率領隊伍和牛羊沿河西走廊西行。畫面沒有任何文字。",
+          "zh-CN": "张骞率领队伍和牛羊沿河西走廊西行。画面没有任何文字。",
+          "en": "Zhang Qian leads a column and cattle west along the Hexi Corridor. There is no writing."
+        },
+        "narration": {
+          "zh-HK": "張騫率領約三百人，攜帶金帛和牛羊，由長安經河西走廊西行。",
+          "zh-CN": "张骞率领约三百人，携带金帛和牛羊，由长安经河西走廊西行。",
+          "en": "Zhang Qian leads about three hundred men with gold, silk and cattle west from Chang’an through the Hexi Corridor."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "金帛牛羊",
+            "zh-CN": "金帛牛羊",
+            "en": "Gold, silk and cattle"
+          },
+          "text": {
+            "zh-HK": "這次出使帶備禮物，準備與烏孫往來。",
+            "zh-CN": "这次出使带备礼物，准备与乌孙往来。",
+            "en": "This mission carried gifts for contact with the Wusun."
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "zhang-qian",
+            "name": {
+              "zh-HK": "張騫",
+              "zh-CN": "张骞",
+              "en": "Zhang Qian"
+            },
+            "role": {
+              "zh-HK": "漢使",
+              "zh-CN": "汉使",
+              "en": "Han envoy"
+            }
+          }
+        ],
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 74
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 70
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 96
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 84
+              }
+            ]
+          }
+        },
+        "faceZones": [
+          {
+            "x": 45,
+            "y": 23,
+            "w": 15,
+            "h": 27,
+            "label": "zhang-qian"
+          }
+        ]
+      },
+      {
+        "id": "arrive-wusun",
+        "image": "images/comics/zhangqian-second-mission-wusun/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "張騫在草原營帳前與烏孫領袖會面。畫面沒有任何文字。",
+          "zh-CN": "张骞在草原营帐前与乌孙领袖会面。画面没有任何文字。",
+          "en": "Zhang Qian meets Wusun leaders before grassland tents. There is no writing."
+        },
+        "narration": {
+          "zh-HK": "張騫到達烏孫，以禮物和使者身分與當地領袖會面。",
+          "zh-CN": "张骞到达乌孙，以礼物和使者身分与当地领袖会面。",
+          "en": "Zhang Qian reaches the Wusun and meets local leaders as a Han envoy with gifts."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "出使烏孫",
+            "zh-CN": "出使乌孙",
+            "en": "Mission to the Wusun"
+          },
+          "text": {
+            "zh-HK": "烏孫是這次出使的主要對象。",
+            "zh-CN": "乌孙是这次出使的主要对象。",
+            "en": "The Wusun were the main object of this mission."
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "zhang-qian",
+            "name": {
+              "zh-HK": "張騫",
+              "zh-CN": "张骞",
+              "en": "Zhang Qian"
+            },
+            "role": {
+              "zh-HK": "漢使",
+              "zh-CN": "汉使",
+              "en": "Han envoy"
+            }
+          }
+        ],
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 74
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 70
+              }
+            ],
+            "bubbles": [
+              {
+                "x": 39,
+                "y": 15,
+                "w": 14,
+                "tail": "left",
+                "breakAt": 5
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 96
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 84
+              }
+            ],
+            "bubbles": [
+              {
+                "x": 37,
+                "y": 17,
+                "w": 35,
+                "tail": "left"
+              }
+            ]
+          }
+        },
+        "faceZones": [
+          {
+            "x": 24,
+            "y": 26,
+            "w": 10,
+            "h": 18,
+            "label": "zhang-qian"
+          },
+          {
+            "x": 55,
+            "y": 41,
+            "w": 9,
+            "h": 16,
+            "label": "wusun-elder"
+          },
+          {
+            "x": 74,
+            "y": 31,
+            "w": 9,
+            "h": 17,
+            "label": "wusun-chief"
+          },
+          {
+            "x": 91,
+            "y": 38,
+            "w": 7,
+            "h": 14,
+            "label": "wusun-guard"
+          }
+        ],
+        "bubbles": [
+          {
+            "speaker": "zhang-qian",
+            "text": {
+              "zh-HK": "漢廷願與烏孫往來……",
+              "zh-CN": "汉廷愿与乌孙往来……",
+              "en": "The Han court seeks contact with the Wusun…"
+            }
+          }
+        ]
+      },
+      {
+        "id": "deputies-onward",
+        "image": "images/comics/zhangqian-second-mission-wusun/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "張騫在綠洲路口目送副使分道西行。畫面沒有任何文字。",
+          "zh-CN": "张骞在绿洲路口目送副使分道西行。画面没有任何文字。",
+          "en": "Zhang Qian watches deputy envoys leave an oasis crossroads on separate tracks. There is no writing."
+        },
+        "narration": {
+          "zh-HK": "張騫派副使分赴大宛、康居、大月氏、大夏、安息、身毒等地。",
+          "zh-CN": "张骞派副使分赴大宛、康居、大月氏、大夏、安息、身毒等地。",
+          "en": "Zhang Qian sends deputy envoys to Dayuan, Kangju, the Yuezhi, Bactria, Parthia and Shendu."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "副使四出",
+            "zh-CN": "副使四出",
+            "en": "Deputies sent onward"
+          },
+          "text": {
+            "zh-HK": "漢廷開始同時聯絡多個西域和中亞政權。",
+            "zh-CN": "汉廷开始同时联络多个西域和中亚政权。",
+            "en": "The Han court now sought contact with several western states at once."
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "zhang-qian",
+            "name": {
+              "zh-HK": "張騫",
+              "zh-CN": "张骞",
+              "en": "Zhang Qian"
+            },
+            "role": {
+              "zh-HK": "漢使",
+              "zh-CN": "汉使",
+              "en": "Han envoy"
+            }
+          }
+        ],
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 74
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 70
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 96
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 84
+              }
+            ]
+          }
+        },
+        "faceZones": [
+          {
+            "x": 44,
+            "y": 29,
+            "w": 12,
+            "h": 22,
+            "label": "zhang-qian"
+          }
+        ]
+      },
+      {
+        "id": "regular-contact",
+        "image": "images/comics/zhangqian-second-mission-wusun/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "張騫返回長安，西域使者牽着牲畜隨後到來。畫面沒有任何文字。",
+          "zh-CN": "张骞返回长安，西域使者牵着牲畜随后到来。画面没有任何文字。",
+          "en": "Zhang Qian returns towards Chang’an as western envoys arrive behind him with pack animals. There is no writing."
+        },
+        "narration": {
+          "zh-HK": "各國後來回派使者。漢與西域的外交和商貿往來逐漸成為常規。",
+          "zh-CN": "各国后来回派使者。汉与西域的外交和商贸往来逐渐成为常规。",
+          "en": "Return missions followed. Diplomacy and trade with the west became more regular."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "絲路開通",
+            "zh-CN": "丝路开通",
+            "en": "Regular western contact"
+          },
+          "text": {
+            "zh-HK": "第二次出使把一次尋盟，轉為較常往來的道路。",
+            "zh-CN": "第二次出使把一次寻盟，转为较常往来的道路。",
+            "en": "The second mission turned a search for one ally into more regular contact."
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "zhang-qian",
+            "name": {
+              "zh-HK": "張騫",
+              "zh-CN": "张骞",
+              "en": "Zhang Qian"
+            },
+            "role": {
+              "zh-HK": "漢使",
+              "zh-CN": "汉使",
+              "en": "Han envoy"
+            }
+          }
+        ],
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 74
+            },
+            "nameplates": [
+              {
+                "x": 86,
+                "y": 66
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 96
+            },
+            "nameplates": [
+              {
+                "x": 78,
+                "y": 82
+              }
+            ]
+          }
+        },
+        "faceZones": [
+          {
+            "x": 66,
+            "y": 24,
+            "w": 10,
+            "h": 20,
+            "label": "zhang-qian"
+          },
+          {
+            "x": 33,
+            "y": 51,
+            "w": 6,
+            "h": 11,
+            "label": "envoy-1"
+          },
+          {
+            "x": 47,
+            "y": 50,
+            "w": 6,
+            "h": 11,
+            "label": "envoy-2"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "dongzhongshu-simaqian",
     "grade": "s1",
     "periodId": "qin-han",
@@ -23161,6 +23725,557 @@
             "w": 5,
             "h": 8,
             "label": "messenger-1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "banchao-ganying-western-regions",
+    "grade": "s1",
+    "periodId": "qin-han",
+    "topicId": "han-politics-exchange",
+    "section": "western-regions",
+    "timelineEventId": "western-regions-97",
+    "title": {
+      "zh-HK": "班超鎮西域與甘英出使大秦（公元 91–97 年）",
+      "zh-CN": "班超镇西域与甘英出使大秦（公元 91–97 年）",
+      "en": "Ban Chao Holds the Western Regions and Sends Gan Ying (91–97 CE)"
+    },
+    "lead": {
+      "zh-HK": "五格港漫，重溫班超於公元 91 年出任西域都護，以及公元 97 年派甘英經安息到條支、止於波斯灣一帶。圖中對白為據史事推演的情境演繹。",
+      "zh-CN": "五格港漫，重温班超于公元 91 年出任西域都护，以及公元 97 年派甘英经安息到条支、止于波斯湾一带。图中对白为据史事推演的情境演绎。",
+      "en": "Five panels follow Ban Chao’s appointment as Protector-General in 91 CE and Gan Ying’s 97 CE journey through Parthia to Tiaozhi on the Persian Gulf. Speech is dramatised from the historical situation."
+    },
+    "panels": [
+      {
+        "id": "appointed-protector",
+        "image": "images/comics/banchao-ganying-western-regions/panel-01.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "班超披甲立於西域綠洲據點，接待各地使者。畫面沒有任何文字。",
+          "zh-CN": "班超披甲立于西域绿洲据点，接待各地使者。画面没有任何文字。",
+          "en": "Ban Chao stands in armour at a Western Regions oasis seat, receiving envoys. There is no writing."
+        },
+        "narration": {
+          "zh-HK": "公元 91 年，班超出任西域都護，東漢在西域的經營再有較穩定的官職。",
+          "zh-CN": "公元 91 年，班超出任西域都护，东汉在西域的经营再有较稳定的官职。",
+          "en": "In 91 CE Ban Chao becomes Protector-General, giving Eastern Han work in the west a more stable office again."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "復置都護",
+            "zh-CN": "复置都护",
+            "en": "Protectorate restored"
+          },
+          "text": {
+            "zh-HK": "都護要協調綠洲各國，交通才較能維持。",
+            "zh-CN": "都护要协调绿洲各国，交通才较能维持。",
+            "en": "A Protector-General had to coordinate oasis states if travel was to continue."
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "ban-chao",
+            "name": {
+              "zh-HK": "班超",
+              "zh-CN": "班超",
+              "en": "Ban Chao"
+            },
+            "role": {
+              "zh-HK": "西域都護",
+              "zh-CN": "西域都护",
+              "en": "Protector-General"
+            }
+          }
+        ],
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 74
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 70
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 96
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 84
+              }
+            ]
+          }
+        },
+        "faceZones": [
+          {
+            "x": 28,
+            "y": 28,
+            "w": 7,
+            "h": 13,
+            "label": "ban-chao"
+          },
+          {
+            "x": 60,
+            "y": 34,
+            "w": 7,
+            "h": 12,
+            "label": "envoy-1"
+          },
+          {
+            "x": 75,
+            "y": 37,
+            "w": 5,
+            "h": 9,
+            "label": "envoy-2"
+          },
+          {
+            "x": 84,
+            "y": 35,
+            "w": 6,
+            "h": 10,
+            "label": "envoy-3"
+          }
+        ]
+      },
+      {
+        "id": "seat-qiuci",
+        "image": "images/comics/banchao-ganying-western-regions/panel-02.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "班超率小隊走向天山南麓的綠洲城。畫面沒有任何文字。",
+          "zh-CN": "班超率小队走向天山南麓的绿洲城。画面没有任何文字。",
+          "en": "Ban Chao leads a small party towards an oasis town south of the mountains. There is no writing."
+        },
+        "narration": {
+          "zh-HK": "班超移駐龜茲，並在疏勒等地留守，利用多個據點維持交通和聯絡。",
+          "zh-CN": "班超移驻龟兹，并在疏勒等地留守，利用多个据点维持交通和联络。",
+          "en": "Ban Chao moves his seat to Qiuci and keeps posts such as Shule, using several centres to maintain communications."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "據點相連",
+            "zh-CN": "据点相连",
+            "en": "Linked posts"
+          },
+          "text": {
+            "zh-HK": "兵力不多，更要靠綠洲據點維持聯絡。",
+            "zh-CN": "兵力不多，更要靠绿洲据点维持联络。",
+            "en": "With few troops, linked oasis posts kept contact open."
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "ban-chao",
+            "name": {
+              "zh-HK": "班超",
+              "zh-CN": "班超",
+              "en": "Ban Chao"
+            },
+            "role": {
+              "zh-HK": "西域都護",
+              "zh-CN": "西域都护",
+              "en": "Protector-General"
+            }
+          }
+        ],
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 74
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 70
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 96
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 84
+              }
+            ]
+          }
+        },
+        "faceZones": [
+          {
+            "x": 56,
+            "y": 24,
+            "w": 8,
+            "h": 14,
+            "label": "ban-chao"
+          }
+        ]
+      },
+      {
+        "id": "send-gan-ying",
+        "image": "images/comics/banchao-ganying-western-regions/panel-03.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "班超在左側把空白符節交給右側的甘英。畫面沒有任何文字。",
+          "zh-CN": "班超在左侧把空白符节交给右侧的甘英。画面没有任何文字。",
+          "en": "Ban Chao at left hands a blank tally to Gan Ying at right. There is no writing."
+        },
+        "narration": {
+          "zh-HK": "公元 97 年，班超派甘英出使大秦，即漢人對羅馬帝國的稱呼。",
+          "zh-CN": "公元 97 年，班超派甘英出使大秦，即汉人对罗马帝国的称呼。",
+          "en": "In 97 CE Ban Chao sends Gan Ying towards Daqin, the Han name for the Roman Empire."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "西使大秦",
+            "zh-CN": "西使大秦",
+            "en": "Mission towards Daqin"
+          },
+          "text": {
+            "zh-HK": "這次出使要把漢使的西行推到更遠的地方。",
+            "zh-CN": "这次出使要把汉使的西行推到更远的地方。",
+            "en": "The mission aimed to send a Han envoy farther west than before."
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "ban-chao",
+            "name": {
+              "zh-HK": "班超",
+              "zh-CN": "班超",
+              "en": "Ban Chao"
+            },
+            "role": {
+              "zh-HK": "西域都護",
+              "zh-CN": "西域都护",
+              "en": "Protector-General"
+            }
+          },
+          {
+            "figureId": "gan-ying",
+            "name": {
+              "zh-HK": "甘英",
+              "zh-CN": "甘英",
+              "en": "Gan Ying"
+            },
+            "role": {
+              "zh-HK": "漢使",
+              "zh-CN": "汉使",
+              "en": "Han envoy"
+            }
+          }
+        ],
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 74
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 62
+              },
+              {
+                "x": 78,
+                "y": 70
+              }
+            ],
+            "bubbles": [
+              {
+                "x": 40,
+                "y": 16,
+                "w": 15,
+                "tail": "left",
+                "breakAt": 7
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 96
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 78
+              },
+              {
+                "x": 78,
+                "y": 84
+              }
+            ],
+            "bubbles": [
+              {
+                "x": 36.5,
+                "y": 17,
+                "w": 28.5,
+                "tail": "left"
+              }
+            ]
+          }
+        },
+        "faceZones": [
+          {
+            "x": 23,
+            "y": 24,
+            "w": 11,
+            "h": 22,
+            "label": "ban-chao"
+          },
+          {
+            "x": 68,
+            "y": 27,
+            "w": 10,
+            "h": 21,
+            "label": "gan-ying"
+          }
+        ],
+        "bubbles": [
+          {
+            "speaker": "ban-chao",
+            "text": {
+              "zh-HK": "你西行往大秦，沿途記下所見……",
+              "zh-CN": "你西行往大秦，沿途记下所见……",
+              "en": "Travel west towards Daqin and note what you see…"
+            }
+          }
+        ]
+      },
+      {
+        "id": "reach-tiaozhi",
+        "image": "images/comics/banchao-ganying-western-regions/panel-04.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "甘英立於波斯灣一帶的海岸，遠望水面。畫面沒有任何文字。",
+          "zh-CN": "甘英立于波斯湾一带的海岸，远望水面。画面没有任何文字。",
+          "en": "Gan Ying stands on a Persian Gulf shore looking out over the water. There is no writing."
+        },
+        "narration": {
+          "zh-HK": "甘英經安息到達條支，來到波斯灣一帶。",
+          "zh-CN": "甘英经安息到达条支，来到波斯湾一带。",
+          "en": "Gan Ying travels through Parthia to Tiaozhi and reaches the Persian Gulf area."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "止於條支",
+            "zh-CN": "止于条支",
+            "en": "As far as Tiaozhi"
+          },
+          "text": {
+            "zh-HK": "漢使西行至此，已遠超張騫當年到達的大夏。",
+            "zh-CN": "汉使西行至此，已远超张骞当年到达的大夏。",
+            "en": "A Han envoy had now gone farther west than Bactria, where Zhang Qian had arrived."
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "gan-ying",
+            "name": {
+              "zh-HK": "甘英",
+              "zh-CN": "甘英",
+              "en": "Gan Ying"
+            },
+            "role": {
+              "zh-HK": "漢使",
+              "zh-CN": "汉使",
+              "en": "Han envoy"
+            }
+          }
+        ],
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 74
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 70
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 96
+            },
+            "nameplates": [
+              {
+                "x": 2,
+                "y": 84
+              }
+            ]
+          }
+        },
+        "faceZones": [
+          {
+            "x": 31,
+            "y": 23,
+            "w": 12,
+            "h": 22,
+            "label": "gan-ying"
+          },
+          {
+            "x": 50,
+            "y": 48,
+            "w": 8,
+            "h": 14,
+            "label": "sailor-1"
+          }
+        ]
+      },
+      {
+        "id": "turn-back",
+        "image": "images/comics/banchao-ganying-western-regions/panel-05.jpg",
+        "width": 1152,
+        "height": 864,
+        "alt": {
+          "zh-HK": "甘英在海岸轉身折返，沒有登船出海。畫面沒有任何文字。",
+          "zh-CN": "甘英在海岸转身折返，没有登船出海。画面没有任何文字。",
+          "en": "Gan Ying turns back from the shore without boarding a ship. There is no writing."
+        },
+        "narration": {
+          "zh-HK": "甘英聽說渡海航程漫長，便折返。他沒有到達大秦本土，卻帶回西亞更遠地方的見聞。",
+          "zh-CN": "甘英听说渡海航程漫长，便折返。他没有到达大秦本土，却带回西亚更远地方的见闻。",
+          "en": "Hearing that the sea voyage could be very long, Gan Ying turns back. He does not enter the Roman heartland, yet his reports widen Han knowledge of western Asia."
+        },
+        "caption": {
+          "title": {
+            "zh-HK": "見聞東返",
+            "zh-CN": "见闻东返",
+            "en": "Reports brought east"
+          },
+          "text": {
+            "zh-HK": "讀甘英的報告時，要分開親眼所見和轉述所得。",
+            "zh-CN": "读甘英的报告时，要分开亲眼所见和转述所得。",
+            "en": "When reading Gan Ying’s report, separate what he saw from what others told him."
+          }
+        },
+        "nameplates": [
+          {
+            "figureId": "gan-ying",
+            "name": {
+              "zh-HK": "甘英",
+              "zh-CN": "甘英",
+              "en": "Gan Ying"
+            },
+            "role": {
+              "zh-HK": "漢使",
+              "zh-CN": "汉使",
+              "en": "Han envoy"
+            }
+          }
+        ],
+        "layout": {
+          "chinese": {
+            "narration": {
+              "x": 2,
+              "y": 1.6,
+              "w": 74
+            },
+            "nameplates": [
+              {
+                "x": 86,
+                "y": 66
+              }
+            ],
+            "bubbles": [
+              {
+                "x": 45,
+                "y": 16,
+                "w": 15,
+                "tail": "right",
+                "breakAt": 8
+              }
+            ]
+          },
+          "english": {
+            "narration": {
+              "x": 2,
+              "y": 1.8,
+              "w": 96
+            },
+            "nameplates": [
+              {
+                "x": 78,
+                "y": 82
+              }
+            ],
+            "bubbles": [
+              {
+                "x": 2,
+                "y": 22,
+                "w": 54,
+                "tail": "right"
+              }
+            ]
+          }
+        },
+        "faceZones": [
+          {
+            "x": 59.5,
+            "y": 24,
+            "w": 6,
+            "h": 12,
+            "label": "gan-ying"
+          },
+          {
+            "x": 23,
+            "y": 41.5,
+            "w": 3.5,
+            "h": 5.5,
+            "label": "party-1"
+          },
+          {
+            "x": 29.5,
+            "y": 41.5,
+            "w": 4,
+            "h": 6.5,
+            "label": "party-2"
+          },
+          {
+            "x": 38,
+            "y": 44.5,
+            "w": 3.5,
+            "h": 6,
+            "label": "party-3"
+          }
+        ],
+        "bubbles": [
+          {
+            "speaker": "gan-ying",
+            "text": {
+              "zh-HK": "航程太長，且先把沿途見聞帶回……",
+              "zh-CN": "航程太长，且先把沿途见闻带回……",
+              "en": "The voyage is too long—I’ll take these reports back…"
+            }
           }
         ]
       }
