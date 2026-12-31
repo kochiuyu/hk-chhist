@@ -259,7 +259,12 @@
     item.classList.add('is-selected');
     const title = document.createElement('h3');
     title.textContent = event.title;
-    body.replaceChildren(title, item.querySelector('.explanation').cloneNode(true));
+    const scene = item.querySelector('[data-scene]');
+    body.replaceChildren(
+      ...(scene ? [scene.cloneNode(true)] : []),
+      title,
+      item.querySelector('.explanation').cloneNode(true),
+    );
     const date = item.querySelector('[data-memory]').textContent;
     const era = item.querySelector('.era').textContent;
     choices.hidden = true;
@@ -432,6 +437,37 @@
     filter();
     openHash();
   });
+  const lightbox = find('[data-scene-lightbox]');
+  const lightboxImg = lightbox.querySelector('[data-scene-full]');
+  const lightboxMeta = lightbox.querySelector('[data-scene-meta]');
+  const lightboxTitle = lightbox.querySelector('[data-scene-title]');
+  const lightboxDesc = lightbox.querySelector('[data-scene-desc]');
+  function openScene(button) {
+    lightboxImg.src = button.dataset.src;
+    lightboxImg.alt = button.dataset.title;
+    lightboxMeta.textContent = [button.dataset.date, button.dataset.era].filter(Boolean).join(' · ');
+    lightboxTitle.textContent = button.dataset.title;
+    lightboxDesc.textContent = button.dataset.desc;
+    if (!lightbox.open) lightbox.showModal();
+    lightbox.querySelector('[data-close-scene]').focus();
+  }
+  function closeScene() {
+    if (lightbox.open) lightbox.close();
+  }
+  root.addEventListener('click', event => {
+    const button = event.target.closest('[data-scene]');
+    if (!button || !root.contains(button)) return;
+    event.preventDefault();
+    openScene(button);
+  });
+  find('[data-close-scene]').addEventListener('click', closeScene);
+  lightbox.addEventListener('click', event => {
+    if (event.target === lightbox) closeScene();
+  });
+  lightbox.addEventListener('close', () => {
+    lightboxImg.removeAttribute('src');
+  });
+
   chart.hidden = find('.level-switch').hidden = false;
   filter();
   openHash();

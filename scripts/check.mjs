@@ -2651,6 +2651,22 @@ const { figures } = grades.s1;
 const timeline = Object.values(grades).flatMap((grade) => grade.timeline);
 if (new Set(timeline.map((event) => event.id)).size !== timeline.length) fail('duplicate timeline ID');
 if (timeline.length < 505) fail('incomplete S1–S3 timeline');
+const timelineImageDir = 'public/images/timeline';
+if (!existsSync(timelineImageDir)) fail('missing public/images/timeline');
+else {
+  const imageIds = new Set(timeline.map((event) => event.id));
+  const imageFiles = readdirSync(timelineImageDir).filter((name) => name.endsWith('.jpg'));
+  for (const event of timeline) {
+    const path = `${timelineImageDir}/${event.id}.jpg`;
+    if (!existsSync(path) || statSync(path).size === 0) fail(`missing timeline illustration ${event.id}`);
+  }
+  for (const name of imageFiles) {
+    if (!imageIds.has(name.slice(0, -4))) fail(`orphan timeline illustration ${name}`);
+  }
+  if (imageFiles.length !== timeline.length) {
+    fail(`timeline illustration count ${imageFiles.length} != ${timeline.length}`);
+  }
+}
 const dynastyRuler = readJson('src/data/dynasty-ruler.json');
 walkLocalized(dynastyRuler, 'dynasty-ruler');
 const timelineByEventId = new Map(timeline.map((event) => [event.id, event]));
