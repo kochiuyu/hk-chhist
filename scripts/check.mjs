@@ -3774,8 +3774,8 @@ const simulationIds = new Set(
     .filter(Boolean),
 );
 if (placeAtlas.mapId !== 'eurasia-silk-road') fail('place-names.json must reuse the Eurasia Silk Road Albers map');
-if (!Array.isArray(placeAtlas.places) || placeAtlas.places.length !== 200) {
-  fail(`place-names.json should contain 200 locations, found ${placeAtlas.places?.length ?? 0}`);
+if (!Array.isArray(placeAtlas.places) || placeAtlas.places.length !== 250) {
+  fail(`place-names.json should contain 250 locations, found ${placeAtlas.places?.length ?? 0}`);
 }
 const placeIds = new Set();
 const periodFilters = ['prehistoric-xia-shang-zhou', 'qin-han', 'three-kingdoms-jin-nb', 'sui-tang', 'song-yuan', 'ming', 'qing', 's3'];
@@ -3784,7 +3784,7 @@ for (const place of placeAtlas.places ?? []) {
   placeIds.add(place.id);
   if (!['north', 'jiangnan', 'gba', 'west'].includes(place.mapRegion)) fail(`place ${place.id} needs a mapRegion`);
   if (![place.lon, place.lat, place.x, place.y].every((value) => Number.isFinite(value))) fail(`place ${place.id} has invalid coordinates`);
-  if (place.lon < 70 || place.lon > 135 || place.lat < 18 || place.lat > 50) fail(`place ${place.id} coordinates out of expected range`);
+  if (place.lon < 70 || place.lon > 135 || place.lat < 18 || place.lat > 54) fail(`place ${place.id} coordinates out of expected range`);
   const [x, y] = projectOn(placeMap, place.lon, place.lat);
   if (Math.abs(x - place.x) > 0.15 || Math.abs(y - place.y) > 0.15) fail(`place ${place.id} projection mismatch`);
   for (const field of ['modern', 'short', 'region', 'significance']) {
@@ -3832,7 +3832,7 @@ for (const place of placeAtlas.places ?? []) {
   }
 }
 const visitableCount = (placeAtlas.places ?? []).filter((place) => place.visitableSite).length;
-if (visitableCount < 200) fail(`place-names.json should keep a visual for every location, found ${visitableCount}`);
+if (visitableCount < 250) fail(`place-names.json should keep a visual for every location, found ${visitableCount}`);
 for (const key of ['navPlaces', 'placesTitle', 'placesIntro', 'placesSearch', 'placesPeriodS3', 'placesAllLink', 'placesVisitableBadge', 'placesIllustrationBadge', 'placesIllustrationCredit', 'placesCardsTitle', 'placesRegionNav', 'placesRegionHongKong', 'placesZoomReset', 'placesCardCount']) {
   if (!isLocalized(ui[key])) fail(`UI key ${key} incomplete`);
 }
