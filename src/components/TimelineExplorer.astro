@@ -17,6 +17,8 @@ interface Props {
 
 const { locale, events } = Astro.props;
 const href = (path: string) => localeHref(locale, path, import.meta.env.BASE_URL);
+const base = import.meta.env.BASE_URL;
+const sceneSrc = (id: string) => `${base}images/timeline/${id}.jpg`;
 
 function resources(event: TimelineEvent) {
   const { periodId, topicId, noteAnchor } = event;
@@ -179,6 +181,18 @@ const t = (key: Parameters<typeof uiText>[0]) => uiText(key, locale);
               <span data-memory id={`date-${event.id}`}>{event.yearLabel[locale]}</span>
               <span class="era">{event.era[locale]}</span>
             </div>
+            <div class="event-card">
+            <button type="button" class="scene-thumb no-print" data-scene
+              data-src={sceneSrc(event.id)}
+              data-date={event.yearLabel[locale]}
+              data-era={event.era[locale]}
+              data-title={event.title[locale]}
+              data-desc={event.background[locale]}
+              aria-label={`${t('timelineSceneEnlarge')}：${event.title[locale]}`}>
+              <img src={sceneSrc(event.id)} width="768" height="512" alt={event.title[locale]}
+                loading="lazy" decoding="async" />
+              <span class="scene-badge">{t('timelineSceneBadge')}</span>
+            </button>
             <details data-print-expand>
               <summary>
                 <span class="meta">
@@ -212,6 +226,7 @@ const t = (key: Parameters<typeof uiText>[0]) => uiText(key, locale);
                 </div>
               </div>
             </details>
+            </div>
           </li>
         );
       })}
@@ -219,6 +234,14 @@ const t = (key: Parameters<typeof uiText>[0]) => uiText(key, locale);
   </details>
   <p data-empty hidden>{uiText('noResults', locale)}</p>
   <p class="events-link"><a href={href('events')}>{t('timelineEventsLink')}</a></p>
+  <dialog class="scene-lightbox no-print" data-scene-lightbox aria-labelledby="scene-lightbox-title">
+    <button type="button" class="scene-close" data-close-scene aria-label={t('timelineSceneClose')}>×</button>
+    <img data-scene-full width="768" height="512" alt="" decoding="async" />
+    <p class="scene-meta" data-scene-meta></p>
+    <h2 id="scene-lightbox-title" data-scene-title></h2>
+    <p class="scene-desc" data-scene-desc></p>
+    <p class="scene-caption">{t('timelineSceneBadge')} · {t('timelineSceneNote')}</p>
+  </dialog>
   <script type="application/json" data-timeline-payload set:html={JSON.stringify(payload)} />
 </div>
 
@@ -280,6 +303,7 @@ const t = (key: Parameters<typeof uiText>[0]) => uiText(key, locale);
   [data-cluster] :global(button) { justify-content: start; text-align: left; gap: 1rem; padding: .5rem .75rem; }
   [data-cluster] :global(b) { font-variant-numeric: tabular-nums; color: var(--brick); }
   [data-inspector-body] :global(h3) { margin: .4rem 0; font: 700 1.25rem/1.4 var(--serif); }
+  [data-inspector-body] :global(.scene-thumb) { display: block; width: min(36rem, 100%); margin: .35rem 0 .7rem; }
   [data-inspector-body] :global(.explanation) { margin: .4rem 0 0; }
   .list-heading { flex-wrap: wrap; margin: 1.4rem 0 .7rem; }
   .list-heading h2 { margin: 0; }
@@ -313,16 +337,68 @@ const t = (key: Parameters<typeof uiText>[0]) => uiText(key, locale);
   li { position: relative; display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 1.5rem; padding-bottom: 0.9rem; scroll-margin-top: 7.5rem; }
   li::before { content: ''; position: absolute; inset: 0 auto 0 13rem; width: 2px; background: var(--line); }
   li::after { content: ''; position: absolute; top: 1.4rem; left: calc(13rem - 5px); width: 12px; height: 12px; border-radius: 50%; background: var(--brick); box-shadow: 0 0 0 4px var(--paper); }
-  li.is-selected details { border-color: rgba(15, 76, 92, 0.55); box-shadow: var(--shadow-sm); }
-  .year { padding: 0.9rem 2.4rem 0 0; text-align: right; color: var(--brick); font-weight: 700; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
-  .era { display: block; color: var(--muted); font-weight: 500; font-size: 0.85rem; margin-top: 0.1rem; }
-  .timeline details {
+  li.is-selected .event-card { border-color: rgba(15, 76, 92, 0.55); box-shadow: var(--shadow-sm); }
+  .event-card {
+    display: grid;
+    grid-template-columns: minmax(8.5rem, 13.5rem) minmax(0, 1fr);
+    gap: 0;
     border: 1px solid var(--line);
     border-radius: 14px;
     background: var(--sheet);
     box-shadow: var(--shadow-xs);
+    overflow: hidden;
   }
-  .timeline details[open], li:target details { border-color: rgba(15, 76, 92, 0.42); box-shadow: var(--shadow-sm); }
+  .scene-thumb {
+    position: relative;
+    display: block;
+    align-self: start;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: var(--surface-subtle);
+    color: inherit;
+    cursor: zoom-in;
+    box-shadow: none;
+    min-width: 0;
+    min-height: 0;
+    font: inherit;
+  }
+  .scene-thumb:hover { background: var(--surface-subtle); }
+  .scene-thumb img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    background: var(--surface-subtle);
+  }
+  .scene-badge {
+    position: absolute;
+    left: .45rem;
+    bottom: .45rem;
+    padding: .12rem .45rem;
+    border-radius: var(--radius-pill);
+    background: rgba(247, 246, 242, 0.92);
+    color: var(--muted);
+    font-size: .68rem;
+    font-weight: 600;
+    letter-spacing: .01em;
+    line-height: 1.3;
+    pointer-events: none;
+  }
+  .scene-thumb:focus-visible { outline: 2px solid var(--teal); outline-offset: -2px; }
+  .year { padding: 0.9rem 2.4rem 0 0; text-align: right; color: var(--brick); font-weight: 700; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+  .era { display: block; color: var(--muted); font-weight: 500; font-size: 0.85rem; margin-top: 0.1rem; }
+  .timeline details {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    min-width: 0;
+  }
+  .timeline details[open], li:target .event-card { border-color: rgba(15, 76, 92, 0.42); }
+  li:target .event-card { box-shadow: var(--shadow-sm); }
   .timeline summary { display: block; position: relative; cursor: pointer; padding: 0.85rem 3rem 0.9rem 1.2rem; list-style: none; }
   .timeline summary::-webkit-details-marker { display: none; }
   .timeline summary::after { content: ''; position: absolute; top: 1.35rem; right: 1.35rem; width: 0.5rem; height: 0.5rem; border: solid var(--muted); border-width: 0 1.8px 1.8px 0; transform: rotate(45deg); }
@@ -342,13 +418,55 @@ const t = (key: Parameters<typeof uiText>[0]) => uiText(key, locale);
     .year { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.75rem; padding: 0.35rem 0 0.5rem; text-align: left; }
     .timeline summary { padding: 0.8rem 2.35rem 0.85rem 0.95rem; }
     .explanation { margin-inline: 0.95rem; }
+    .event-card { grid-template-columns: 1fr; }
+    .scene-thumb img { height: auto; }
   }
+  .scene-lightbox {
+    width: min(52rem, calc(100vw - 1.5rem));
+    max-height: calc(100vh - 1.5rem);
+    padding: 1rem 1rem 1.1rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    background: var(--sheet);
+    color: var(--ink);
+    box-shadow: var(--shadow-lg);
+  }
+  .scene-lightbox::backdrop { background: rgba(20, 24, 27, 0.55); }
+  .scene-lightbox img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 10px;
+    background: var(--surface-subtle);
+  }
+  .scene-close {
+    position: absolute;
+    top: .55rem;
+    right: .55rem;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0;
+    font-size: 1.4rem;
+    background: var(--sheet);
+    color: var(--ink);
+    border-color: var(--line-strong);
+  }
+  .scene-close:hover { background: var(--surface-subtle); color: var(--ink); }
+  .scene-lightbox { position: relative; }
+  .scene-meta { margin: .75rem 0 .15rem; color: var(--brick); font-weight: 700; font-size: .92rem; }
+  .scene-lightbox h2 { margin: 0 0 .4rem; font: 700 1.25rem/1.35 var(--serif); }
+  .scene-desc { margin: 0 0 .55rem; max-width: var(--measure); }
+  .scene-caption { margin: 0; color: var(--muted); font-size: .82rem; }
   @media print {
     .explorer, .inspector, .events-link, .list-panel > summary { display: none; }
     li { break-inside: avoid; display: block; padding: 0.6rem 0; border-bottom: 1px solid #ccc; }
     li::before, li::after, .timeline summary::after { display: none; }
     .year { padding: 0; text-align: left; }
     .era { display: inline; margin-left: 1rem; }
+    .event-card { display: block; border: none; box-shadow: none; }
+    .scene-thumb { display: none; }
     .timeline details { display: block; border: none; box-shadow: none; }
     .meta { display: none; }
     .explanation { margin: 0; border: none; }

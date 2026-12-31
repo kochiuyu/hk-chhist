@@ -449,8 +449,15 @@ for (const [prefix, locale] of localeMeta) {
   for (const grade of ['s1', 's2', 's3']) {
     for (const event of timelines[grade]) {
       if (!html.includes(`id="event-${event.id}"`)) fail(`${file} missing timeline event ${event.id}`);
+      const src = `${BASE}/images/timeline/${event.id}.jpg`;
+      if (!html.includes(`src="${src}"`)) fail(`${file} missing timeline illustration ${event.id}`);
+      const image = join(DIST, `images/timeline/${event.id}.jpg`);
+      if (!existsSync(image) || !statSync(image).isFile() || statSync(image).size === 0) {
+        fail(`missing built timeline illustration ${event.id}`);
+      }
     }
   }
+  if (!html.includes('data-scene-lightbox')) fail(`${file} missing timeline illustration lightbox`);
   const eventsHref = `${BASE}/${prefix}events/`;
   if (!html.includes(`href="${eventsHref}"`)) fail(`${file} missing important events link`);
 }
