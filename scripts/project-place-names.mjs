@@ -14,14 +14,16 @@ import { wave2Places } from './place-names-wave2.mjs';
 import { wave3Places } from './place-names-wave3.mjs';
 import { wave4Places } from './place-names-wave4.mjs';
 import { wave5Places } from './place-names-wave5.mjs';
+import { wave6Places } from './place-names-wave6.mjs';
 
 const wavePhotos = {
   ...JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'wave2-visitable.json'), 'utf8')),
   ...JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'wave3-visitable.json'), 'utf8')),
   ...JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'wave4-visitable.json'), 'utf8')),
   ...JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'wave5-visitable.json'), 'utf8')),
+  ...JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'wave6-visitable.json'), 'utf8')),
 };
-const placeSources = [...basePlaces, ...wave2Places, ...wave3Places, ...wave4Places, ...wave5Places].map((place) => {
+const placeSources = [...basePlaces, ...wave2Places, ...wave3Places, ...wave4Places, ...wave5Places, ...wave6Places].map((place) => {
   const photo = wavePhotos[place.id];
   if (!photo || !place.visitableSite) return place;
   return { ...place, visitableSite: { ...place.visitableSite, ...photo } };
