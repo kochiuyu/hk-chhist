@@ -55,7 +55,10 @@ async function checkWidth(page) {
 
 async function checkPeriodGuides(page, root) {
   for (const grade of grades) {
+    const tab = page.locator(`[data-grade-tab="${grade}"]`);
+    if (await tab.count()) await tab.click();
     const guide = page.locator(`#periods-${grade}`);
+    assert(await guide.isVisible(), `#periods-${grade} should be visible`);
     const heading = await guide.locator('h2').innerText();
     assert.equal(await guide.locator('nav').getAttribute('aria-label'), heading);
     const expected = periods.filter((period) => period.grade === grade);
@@ -1654,8 +1657,9 @@ try {
   const offline = await openPage(375, { javaScriptEnabled: false });
   await offline.goto(base + 'en/studies/s4/a5/');
   assert(await offline.locator('#drafts').isHidden());
-  assert(await offline.locator('noscript p').isVisible());
-  assert.match(await offline.locator('noscript p').innerText(), /Autosave requires JavaScript/);
+  const autosaveNote = offline.locator('noscript p').filter({ hasText: 'Autosave requires JavaScript' });
+  assert(await autosaveNote.isVisible());
+  assert.match(await autosaveNote.innerText(), /Autosave requires JavaScript/);
   await offline.goto(base + 'en/s1/qin-han/');
   assert.equal(await offline.locator('[data-map-view]:visible').count(), atlas['map-qin-han'].length);
   await offline.locator('.quiz-q summary').first().click();
