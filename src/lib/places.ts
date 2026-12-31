@@ -32,6 +32,8 @@ export interface PlaceRecord {
   simulations: string[];
   events: string[];
   visitableSite?: VisitableSite;
+  mapRegion?: 'north' | 'jiangnan' | 'gba' | 'west';
+  labelPriority?: boolean;
   label: { dx: number; dy: number; anchor: 'start' | 'middle' | 'end' };
 }
 

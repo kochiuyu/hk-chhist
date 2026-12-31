@@ -1755,3 +1755,30 @@ export const placeSources = [
     events: ['long-march-1934', 'yanan-withdrawal'],
   },
 ];
+
+export const MAP_REGIONS = {
+  xian: 'north', xianyang: 'north', luoyang: 'north', yinxu: 'north', chaoge: 'north',
+  beijing: 'north', datong: 'north', kaifeng: 'north', yecheng: 'north', shenyang: 'north',
+  hangu: 'north', shanhaiguan: 'north', juyong: 'north', guandu: 'north', changping: 'north',
+  qufu: 'north', tianjin: 'north', yanan: 'north', pingyao: 'north', chengde: 'north',
+  qingdao: 'north', weihai: 'north', harbin: 'north', dengfeng: 'north',
+  nanjing: 'jiangnan', hangzhou: 'jiangnan', suzhou: 'jiangnan', yangzhou: 'jiangnan',
+  quanzhou: 'jiangnan', chibi: 'jiangnan', feishui: 'jiangnan', shaoxing: 'jiangnan',
+  ningbo: 'jiangnan', shanghai: 'jiangnan', wuhan: 'jiangnan', xiamen: 'jiangnan',
+  changsha: 'jiangnan', yueyang: 'jiangnan', jingdezhen: 'jiangnan', nanchang: 'jiangnan',
+  fuzhou: 'jiangnan', tainan: 'jiangnan', taipei: 'jiangnan',
+  guangzhou: 'gba', tuenmun: 'gba', hongkong: 'gba', humen: 'gba', yashan: 'gba',
+  macau: 'gba', chaozhou: 'gba', foshan: 'gba', kaiping: 'gba', shenzhen: 'gba',
+  pingshan: 'gba', 'kowloon-walled-city': 'gba',
+  dunhuang: 'west', yumen: 'west', yangguan: 'west', ili: 'west', jiayuguan: 'west',
+  turpan: 'west', lhasa: 'west', chengdu: 'west', chongqing: 'west', lingqu: 'west',
+  kashgar: 'west', zhangye: 'west', sanxingdui: 'west', leshan: 'west', zunyi: 'west',
+  dali: 'west', kunming: 'west',
+};
+
+export const LABEL_PRIORITY = [
+  'xian', 'luoyang', 'beijing', 'nanjing', 'hangzhou', 'kaifeng', 'chengdu',
+  'guangzhou', 'hongkong', 'shanghai', 'wuhan', 'dunhuang', 'lhasa', 'chongqing',
+  'taipei', 'kashgar', 'harbin', 'qingdao', 'changsha', 'kunming', 'fuzhou',
+  'nanchang', 'shenzhen', 'macau', 'xianyang', 'datong', 'yanan', 'chengde',
+];

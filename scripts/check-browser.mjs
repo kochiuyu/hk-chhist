@@ -449,7 +449,10 @@ async function checkPlaces(page, root) {
 
 async function checkPlaceLabels(page) {
   const boxes = await page.locator('[data-place-label]').evaluateAll((labels) => labels
-    .filter((label) => label.closest('[data-place-pin]') && !label.closest('[data-place-pin]').classList.contains('is-hidden'))
+    .filter((label) => {
+      const pin = label.closest('[data-place-pin]');
+      return pin && !pin.classList.contains('is-hidden') && !pin.classList.contains('is-label-hidden');
+    })
     .map((label) => {
       const local = label.getBBox();
       const pin = label.closest('[data-place-pin]');
