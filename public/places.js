@@ -43,11 +43,11 @@
       .replace(/['’]/g, '');
   }
 
-  const hongKongIds = new Set(['hongkong', 'central-hk', 'sheungwan', 'stanley', 'kowloon-walled-city', 'tuenmun', 'pingshan', 'yuenlong', 'taipo', 'saikung', 'lantau']);
+  const hongKongIds = new Set(['hongkong', 'central-hk', 'sheungwan', 'stanley', 'kowloon-walled-city', 'tuenmun', 'pingshan', 'yuenlong', 'fanling', 'taipo', 'saikung', 'lantau', 'cheungchau']);
   const gbaCoreIds = new Set([
     'guangzhou', 'foshan', 'humen', 'shenzhen', 'hongkong', 'central-hk', 'sheungwan', 'stanley',
-    'tuenmun', 'pingshan', 'yuenlong', 'taipo', 'saikung', 'lantau', 'kowloon-walled-city', 'macau',
-    'kaiping', 'yashan', 'zhongshan', 'zhuhai', 'zhaoqing', 'huizhou', 'meizhou',
+    'tuenmun', 'pingshan', 'yuenlong', 'fanling', 'taipo', 'saikung', 'lantau', 'cheungchau', 'kowloon-walled-city', 'macau',
+    'kaiping', 'yashan', 'zhongshan', 'zhuhai', 'zhaoqing', 'huizhou', 'meizhou', 'shaoguan', 'zhanjiang',
   ]);
   const jiangnanCoreIds = new Set([
     'shanghai', 'suzhou', 'wuxi', 'zhenjiang', 'yangzhou', 'nanjing',
@@ -172,7 +172,7 @@
 
   function labelOffsets(pxPerUnit) {
     const unit = pxPerUnit > 0 ? pxPerUnit : 1;
-    const radii = revealMatchingLabels() ? [7, 9, 11, 13, 15, 18, 22, 26, 30] : [7, 9, 11, 13, 15];
+    const radii = revealMatchingLabels() ? [7, 9, 11, 13, 15, 18, 22, 26, 30, 34, 36] : [7, 9, 11, 13, 15];
     const options = [];
     for (const r of radii) {
       options.push(
@@ -240,7 +240,7 @@
       let chosenBox = null;
       let chosenDistance = Infinity;
       const skipSecondary = !reveal && !focused && !place.labelPriority;
-      const maxPushPx = reveal ? 32 : focused || place.labelPriority ? 16 : 14;
+      const maxPushPx = reveal ? 36 : focused || place.labelPriority ? 16 : 14;
       if (!skipSecondary) for (const option of offsets) {
         const box = measuredBox(label, place.x, place.y, option[0], option[1], option[2]);
         const distancePx = nearestDistance(box, place.x, place.y) * pxPerUnit;
@@ -273,12 +273,14 @@
     if (!reveal) return;
     const fallbackOffsets = [];
     const unit = pxPerUnit > 0 ? pxPerUnit : 1;
-    for (const r of [34, 40, 46, 54, 62]) {
+    for (const r of [34, 40, 46, 54, 62, 72, 84]) {
       fallbackOffsets.push(
         [r / unit, -2 / unit, 'start'], [-r / unit, -2 / unit, 'end'],
         [0, (-r - 1) / unit, 'middle'], [0, (r + 8) / unit, 'middle'],
         [(r * 0.72) / unit, (r + 6) / unit, 'start'], [(-r * 0.72) / unit, (r + 6) / unit, 'end'],
         [(r * 0.72) / unit, -r / unit, 'start'], [(-r * 0.72) / unit, -r / unit, 'end'],
+        [(r * 0.4) / unit, (-r - 2) / unit, 'start'], [(-r * 0.4) / unit, (-r - 2) / unit, 'end'],
+        [r / unit, 8 / unit, 'start'], [-r / unit, 8 / unit, 'end'],
       );
     }
     for (const pin of pending) {
@@ -292,7 +294,7 @@
       for (const option of fallbackOffsets) {
         const box = measuredBox(label, place.x, place.y, option[0], option[1], option[2]);
         const distancePx = nearestDistance(box, place.x, place.y) * pxPerUnit;
-        if (distancePx > 64) continue;
+        if (distancePx > 88) continue;
         const edge = 2 / pxPerUnit;
         if (box.x < view.x + edge || box.y < view.y + edge || box.x + box.w > view.x + view.w - edge || box.y + box.h > view.y + view.h - edge) continue;
         if (pinBoxes.some((other) => other.id !== place.id && overlaps(box, other, pxPerUnit))) continue;
