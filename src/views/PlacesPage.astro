@@ -33,6 +33,7 @@ function searchBlob(place: (typeof historicalPlaces)[number]) {
     ...Object.values(place.region),
     ...Object.values(place.periodNames).flatMap((name) => Object.values(name)),
     ...place.timeline.flatMap((step) => [...Object.values(step.dynasty), ...Object.values(step.name)]),
+    ...(place.visitableSite ? Object.values(place.visitableSite.name) : []),
   ].join(' ').toLowerCase();
 }
 
@@ -65,6 +66,19 @@ const clientPlaces = historicalPlaces.map((place) => ({
       label: event.title[locale],
     };
   }),
+  visitableSite: place.visitableSite
+    ? {
+        name: place.visitableSite.name[locale],
+        note: place.visitableSite.note[locale],
+        src: `${base}${place.visitableSite.file}`,
+        width: place.visitableSite.width,
+        height: place.visitableSite.height,
+        credit: place.visitableSite.credit,
+        url: place.visitableSite.url,
+        license: place.visitableSite.license,
+        licenseUrl: place.visitableSite.licenseUrl ?? '',
+      }
+    : null,
 }));
 ---
 
@@ -160,6 +174,23 @@ const clientPlaces = historicalPlaces.map((place) => ({
           <p class="kicker" data-places-kind></p>
           <h3 data-places-modern></h3>
           <p data-places-region></p>
+          <figure class="places-visitable" data-places-visitable hidden>
+            <p class="places-visitable-badge">{uiText('placesVisitableBadge', locale)}</p>
+            <a data-places-visitable-link href="#">
+              <img data-places-visitable-img alt="" width="800" height="533" />
+            </a>
+            <figcaption>
+              <p class="kicker">{uiText('placesVisitableNote', locale)}</p>
+              <strong data-places-visitable-name></strong>
+              <p data-places-visitable-note></p>
+              <p class="no-print"><a data-places-visitable-open href="#">{uiText('placesOpenPhoto', locale)} ↗</a></p>
+              <small>
+                <a data-places-visitable-credit href="#"></a>
+                · {uiText('placesCommons', locale)} ·
+                <a data-places-visitable-license href="#"></a>
+              </small>
+            </figcaption>
+          </figure>
           <h4>{uiText('placesTimeline', locale)}</h4>
           <ol data-places-timeline></ol>
           <h4>{uiText('placesSignificance', locale)}</h4>
@@ -169,6 +200,41 @@ const clientPlaces = historicalPlaces.map((place) => ({
         </div>
       </aside>
     </div>
+
+    <section class="places-cards-wrap">
+      <h2>{uiText('placesCardsTitle', locale)}</h2>
+      <p class="note">{uiText('placesCardsNote', locale)}</p>
+      <div class="places-grid">
+        {historicalPlaces.map((place) => (
+          <article
+            class="places-card"
+            data-place-card={place.id}
+            data-search={searchBlob(place)}
+          >
+            <button type="button" class="places-card-open" data-place-open={place.id}>
+              {place.visitableSite ? (
+                <span class="places-card-photo">
+                  <img
+                    src={`${base}${place.visitableSite.file}`}
+                    width={place.visitableSite.width}
+                    height={place.visitableSite.height}
+                    alt={place.visitableSite.name[locale]}
+                    loading="lazy"
+                  />
+                  <span class="places-visitable-badge">{uiText('placesVisitableBadge', locale)}</span>
+                </span>
+              ) : (
+                <span class="places-card-photo places-card-empty">{uiText('placesNoPhoto', locale)}</span>
+              )}
+              <span class="places-card-body">
+                <strong>{place.modern[locale]}</strong>
+                <span>{place.visitableSite ? place.visitableSite.name[locale] : place.region[locale]}</span>
+              </span>
+            </button>
+          </article>
+        ))}
+      </div>
+    </section>
 
     <section class="places-table-wrap">
       <h2>{uiText('placesTableTitle', locale)}</h2>
@@ -222,6 +288,7 @@ const clientPlaces = historicalPlaces.map((place) => ({
       lessons: uiText('placesLessonLink', locale),
       simulations: uiText('placesSimLink', locale),
       events: uiText('placesEventLink', locale),
+      openPhoto: uiText('placesOpenPhoto', locale),
     },
   })} />
   <script is:inline src={`${base}places.js`}></script>

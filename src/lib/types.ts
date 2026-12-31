@@ -3,6 +3,18 @@ export type Locale = (typeof LOCALES)[number];
 
 export type Localized = Record<Locale, string>;
 
+export interface VisitableSite {
+  name: Localized;
+  note: Localized;
+  file: string;
+  width: number;
+  height: number;
+  credit: string;
+  url: string;
+  license: string;
+  licenseUrl?: string;
+}
+
 export type StrandId = 'political' | 'cultural' | 'hongkong';
 export type GradeId = 's1' | 's2' | 's3';
 export type AllGradeId = GradeId | 's4' | 's5' | 's6';

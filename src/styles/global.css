@@ -571,9 +571,73 @@ input[type="checkbox"] {
 .places-table th, .places-table td { padding: 0.55rem 0.65rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 .places-table thead button, .places-table [data-place-open] { border: 0; background: none; padding: 0; color: var(--teal); font: inherit; cursor: pointer; text-align: left; }
 .places-table tr.is-selected { background: var(--teal-soft); }
+.places-visitable { margin: 0.85rem 0 1rem; }
+.places-visitable[hidden] { display: none; }
+.places-visitable-badge {
+  display: inline-flex;
+  align-items: center;
+  margin: 0 0 0.45rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: var(--radius-pill);
+  background: var(--brick-soft);
+  color: var(--brick);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+.places-visitable a[data-places-visitable-link] { display: block; }
+.places-visitable img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  border-radius: var(--radius-sm);
+  background: var(--surface-subtle);
+}
+.places-visitable figcaption { margin-top: 0.55rem; }
+.places-visitable figcaption p { margin: 0.35rem 0; }
+.places-visitable small { display: block; color: var(--muted); }
+.places-cards-wrap { margin-top: 1.6rem; }
+.places-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+.places-card { min-width: 0; }
+.places-card-open {
+  display: grid;
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--sheet);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+  box-shadow: var(--shadow-xs);
+}
+.places-card.is-selected .places-card-open { border-color: var(--teal); box-shadow: 0 0 0 2px var(--teal-soft); }
+.places-card-photo { position: relative; display: block; aspect-ratio: 16 / 10; background: var(--surface-subtle); }
+.places-card-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.places-card-photo .places-visitable-badge { position: absolute; left: 0.55rem; bottom: 0.55rem; margin: 0; }
+.places-card-empty {
+  display: grid;
+  place-items: center;
+  padding: 0.8rem;
+  color: var(--muted);
+  text-align: center;
+  font-size: 0.92rem;
+}
+.places-card-body { display: grid; gap: 0.2rem; padding: 0.7rem 0.8rem 0.85rem; }
+.places-card-body span { color: var(--muted); font-size: 0.92rem; }
 @media (max-width: 860px) {
   .places-layout { grid-template-columns: 1fr; }
   .places-map svg { width: 42rem; max-width: none; }
+  .places-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .places-grid { grid-template-columns: 1fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -606,7 +670,9 @@ input[type="checkbox"] {
   .grid li + li { margin-top: 0.5rem; }
   .grid .card { display: block; height: auto; padding: 0.5rem 0.75rem; border-radius: 0; box-shadow: none; border-width: 1px; }
   .grid .card p { margin-block: 0.2rem; }
-  .card, .callout, .extended, .elective, .quiz-q, figure { break-inside: avoid; box-shadow: none; }
+  .card, .callout, .extended, .elective, .quiz-q, figure, .places-card { break-inside: avoid; box-shadow: none; }
+  .places-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .places-card-open { box-shadow: none; }
   h1, h2, h3, summary, legend { break-after: avoid; }
   h1 { font-size: 19pt; }
   h2 { font-size: 15pt; margin-top: 1rem; }

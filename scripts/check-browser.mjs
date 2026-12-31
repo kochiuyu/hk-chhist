@@ -417,6 +417,7 @@ async function checkPlaces(page, root) {
   const atlas = JSON.parse(readFileSync('src/data/place-names.json', 'utf8'));
   assert.equal(await page.locator('[data-place-pin]').count(), atlas.places.length);
   assert.equal(await page.locator('[data-place-row]').count(), atlas.places.length);
+  assert.equal(await page.locator('[data-place-card]').count(), atlas.places.length);
   await page.locator('[data-places-search]').fill(root.includes('/en/') ? "Chang'an" : '長安');
   await page.waitForTimeout(50);
   assert.equal(await page.locator('[data-place-pin]:not(.is-hidden)').count(), 1);
@@ -424,6 +425,9 @@ async function checkPlaces(page, root) {
   await page.locator('[data-place-pin="xian"] circle').click();
   assert(await page.locator('[data-places-detail]').isVisible());
   assert.match(await page.locator('[data-places-modern]').innerText(), root.includes('/en/') ? /Xi.?an/ : /西安/);
+  assert(await page.locator('[data-places-visitable]').isVisible());
+  assert.match(await page.locator('[data-places-visitable-name]').innerText(), root.includes('/en/') ? /Xi.?an City Wall/ : /西安城[牆墙]/);
+  assert.equal(await page.locator('[data-place-card="xian"] img').count(), 1);
   await page.locator('[data-places-search]').fill('');
   await page.locator('[data-places-period="sui-tang"]').click();
   assert.equal(await page.locator('[data-place-label="xian"]').textContent(), root.includes('/en/') ? 'Daxing / Chang’an' : root.includes('/zh-cn/') ? '大兴／长安' : '大興／長安');
