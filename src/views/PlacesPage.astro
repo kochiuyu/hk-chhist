@@ -157,16 +157,16 @@ const clientPlaces = historicalPlaces.map((place) => ({
             </defs>
             <g clip-path={`url(#${uid}-frame)`}>
               <rect class="places-sea" x={placeAtlas.viewBox.split(' ')[0]} y={placeAtlas.viewBox.split(' ')[1]} width={placeAtlas.viewBox.split(' ')[2]} height={placeAtlas.viewBox.split(' ')[3]} fill={map.sea.fill}></rect>
-              <path d={map.land.coast ?? map.land.d} fill="none" stroke={map.sea.shallow ?? '#c3d4dc'} stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d={map.land.coast ?? map.land.d} fill="none" stroke={map.sea.shallow ?? '#c3d4dc'} stroke-width="7" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path>
               <path d={map.land.d} fill={`url(#${uid}-parchment)`}></path>
-              {map.grid.d && <path d={map.grid.d} fill="none" stroke={map.grid.stroke} stroke-opacity={map.grid.opacity} stroke-width="0.7"></path>}
+              {map.grid.d && <path d={map.grid.d} fill="none" stroke={map.grid.stroke} stroke-opacity={map.grid.opacity} stroke-width="0.7" vector-effect="non-scaling-stroke"></path>}
               {(map.lakes ?? []).map((lake) => (
-                <path class="places-lake" d={lake.d}></path>
+                <path class="places-lake" d={lake.d} vector-effect="non-scaling-stroke"></path>
               ))}
               {map.rivers.filter((river) => ['yellow-river', 'yangtze-river', 'huai-river', 'pearl-river', 'tarim-river'].includes(river.id)).map((river) => (
-                <path d={river.d} fill="none" stroke="#7aa0b0" stroke-width="1.1" stroke-linecap="round"></path>
+                <path d={river.d} fill="none" stroke="#7aa0b0" stroke-width="1.25" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
               ))}
-              <path d={map.land.coast ?? map.land.d} fill="none" stroke={map.land.stroke} stroke-width={map.land.strokeWidth} stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d={map.land.coast ?? map.land.d} fill="none" stroke={map.land.stroke} stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path>
             </g>
             <g class="places-pins">
               {historicalPlaces.map((place) => (
@@ -178,6 +178,7 @@ const clientPlaces = historicalPlaces.map((place) => ({
                   transform={`translate(${place.x} ${place.y})`}
                 >
                   <circle r="4.2" tabindex="0" role="button" aria-label={`${place.modern[locale]} · ${place.periodNames['qin-han'][locale]}`}></circle>
+                  <line class="places-leader" data-place-leader visibility="hidden" x1="0" y1="0" x2="0" y2="0" vector-effect="non-scaling-stroke"></line>
                   <text
                     class="places-label"
                     data-place-label={place.id}

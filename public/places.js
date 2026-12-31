@@ -59,8 +59,8 @@
   }
 
   function clampView(next) {
-    const minW = home.w / 8;
-    const minH = home.h / 8;
+    const minW = home.w / 18;
+    const minH = home.h / 18;
     const w = Math.min(home.w, Math.max(minW, next.w));
     const h = Math.min(home.h, Math.max(minH, next.h));
     const x = Math.min(home.x + home.w - w, Math.max(home.x, next.x));
@@ -76,10 +76,14 @@
     const fontPx = compact ? 12 : 11;
     svg.style.setProperty('--places-label-size', `${fontPx / pxPerUnit}px`);
     svg.style.setProperty('--places-label-stroke', `${2.6 / pxPerUnit}px`);
+    svg.style.setProperty('--places-pin-stroke', `${1.2 / pxPerUnit}px`);
     const radius = (compact ? 4.6 : 4.2) / pxPerUnit;
+    const stroke = 1.2 / pxPerUnit;
     pins.forEach((pin) => {
       const circle = pin.querySelector('circle');
-      if (circle) circle.setAttribute('r', String(radius));
+      if (!circle) return;
+      circle.setAttribute('r', String(radius));
+      circle.setAttribute('stroke-width', String(stroke));
     });
     return pxPerUnit;
   }
@@ -130,8 +134,9 @@
     applyView();
   }
 
-  function overlaps(a, b) {
-    const pad = svg && svg.getBoundingClientRect().width < 560 ? 3.4 : 1.8;
+  function overlaps(a, b, pxPerUnit) {
+    const padPx = svg && svg.getBoundingClientRect().width < 560 ? 2.2 : 1.4;
+    const pad = padPx / (pxPerUnit || 1);
     return a.x < b.x + b.w + pad && a.x + a.w + pad > b.x && a.y < b.y + b.h + pad && a.y + a.h + pad > b.y;
   }
 
@@ -140,38 +145,71 @@
     label.setAttribute('y', String(dy));
     label.setAttribute('text-anchor', anchor);
     const local = label.getBBox();
-    return { x: x + local.x, y: y + local.y, w: local.width, h: local.height };
+    return { x: x + local.x, y: y + local.y, w: local.width, h: local.height, local };
   }
 
-  const OFFSETS = [];
-  for (const r of [11, 15, 19, 24, 30, 38, 48, 60, 74, 90, 108, 128]) {
-    OFFSETS.push(
-      [r, -3, 'start'], [r, 11, 'start'], [-r, -3, 'end'], [-r, 11, 'end'],
-      [0, -r, 'middle'], [0, r + 5, 'middle'],
-      [Math.round(r * 0.75), -r, 'start'], [-Math.round(r * 0.75), -r, 'end'],
-      [Math.round(r * 0.75), r + 4, 'start'], [-Math.round(r * 0.75), r + 4, 'end'],
-    );
+  function nearestDistance(box, x, y) {
+    const nx = Math.max(box.x, Math.min(x, box.x + box.w));
+    const ny = Math.max(box.y, Math.min(y, box.y + box.h));
+    return Math.hypot(nx - x, ny - y);
+  }
+
+  function labelOffsets(pxPerUnit) {
+    const unit = pxPerUnit > 0 ? pxPerUnit : 1;
+    const radii = [7, 9, 11, 13, 15];
+    const options = [];
+    for (const r of radii) {
+      options.push(
+        [r, -2, 'start'], [-r, -2, 'end'],
+        [0, -r - 1, 'middle'], [0, r + 8, 'middle'],
+        [r * 0.72, r + 6, 'start'], [-r * 0.72, r + 6, 'end'],
+        [r * 0.72, -r, 'start'], [-r * 0.72, -r, 'end'],
+        [r, 8, 'start'], [-r, 8, 'end'],
+        [r * 0.4, -r - 2, 'start'], [-r * 0.4, -r - 2, 'end'],
+      );
+    }
+    return options.map(([dx, dy, anchor]) => [dx / unit, dy / unit, anchor]);
+  }
+
+  function setLeader(pin, box, distancePx) {
+    const line = pin.querySelector('[data-place-leader]');
+    if (!line) return;
+    if (!box || distancePx <= 8) {
+      line.setAttribute('visibility', 'hidden');
+      return;
+    }
+    const local = box.local;
+    const nx = Math.max(local.x, Math.min(0, local.x + local.width));
+    const ny = Math.max(local.y, Math.min(0, local.y + local.height));
+    line.setAttribute('visibility', 'visible');
+    line.setAttribute('x1', '0');
+    line.setAttribute('y1', '0');
+    line.setAttribute('x2', String(nx));
+    line.setAttribute('y2', String(ny));
   }
 
   function neighbourCount(place) {
     return places.filter((other) => other !== place && Math.hypot(other.x - place.x, other.y - place.y) < 42).length;
   }
 
-  function revealAllMatching() {
-    return Boolean(query) || region !== 'all' || zoomLevel() >= 1.45;
+  function revealMatchingLabels() {
+    return Boolean(query) || region !== 'all' || period !== 'all' || zoomLevel() >= 1.2;
   }
 
   function placeLabels() {
     if (!svg) return;
-    const occupied = places.map((place) => ({ x: place.x - 6, y: place.y - 6, w: 12, h: 12 }));
+    const pxPerUnit = syncMapScale();
+    const pinRadius = 5.2 / pxPerUnit;
+    const pinBoxes = places.map((place) => ({ id: place.id, x: place.x - pinRadius, y: place.y - pinRadius, w: pinRadius * 2, h: pinRadius * 2 }));
+    const occupied = [];
     const visible = pins.filter((pin) => !pin.classList.contains('is-hidden'));
-    const compact = svg.getBoundingClientRect().width < 560;
-    const force = revealAllMatching();
+    const reveal = revealMatchingLabels();
+    const offsets = labelOffsets(pxPerUnit);
     visible.sort((a, b) => {
       const left = byId.get(a.dataset.placePin);
       const right = byId.get(b.dataset.placePin);
-      const leftForce = Number(left?.id === selectedId || left?.id === hoverId || left?.labelPriority);
-      const rightForce = Number(right?.id === selectedId || right?.id === hoverId || right?.labelPriority);
+      const leftForce = Number(left?.id === selectedId || left?.id === hoverId) * 2 + Number(left?.labelPriority);
+      const rightForce = Number(right?.id === selectedId || right?.id === hoverId) * 2 + Number(right?.labelPriority);
       return rightForce - leftForce || neighbourCount(right) - neighbourCount(left) || String(a.dataset.placePin).localeCompare(String(b.dataset.placePin));
     });
     for (const pin of visible) {
@@ -180,26 +218,39 @@
       if (!place || !label) continue;
       label.textContent = periodName(place);
       pin.classList.remove('is-label-hidden');
-      let chosen = OFFSETS[0];
+      const focused = place.id === selectedId || place.id === hoverId;
+      let chosen = offsets[0];
       let chosenBox = null;
-      for (const option of OFFSETS) {
+      let chosenDistance = Infinity;
+      const skipSecondary = !reveal && !focused && !place.labelPriority;
+      const maxPushPx = reveal || focused || place.labelPriority ? 16 : 14;
+      if (!skipSecondary) for (const option of offsets) {
         const box = measuredBox(label, place.x, place.y, option[0], option[1], option[2]);
-        if (box.x < view.x + 2 || box.y < view.y + 2 || box.x + box.w > view.x + view.w - 2 || box.y + box.h > view.y + view.h - 2) continue;
-        if (occupied.some((other) => overlaps(box, other))) continue;
+        const distancePx = nearestDistance(box, place.x, place.y) * pxPerUnit;
+        if (distancePx > maxPushPx) continue;
+        const edge = 2 / pxPerUnit;
+        if (box.x < view.x + edge || box.y < view.y + edge || box.x + box.w > view.x + view.w - edge || box.y + box.h > view.y + view.h - edge) continue;
+        if (pinBoxes.some((other) => other.id !== place.id && overlaps(box, other, pxPerUnit))) continue;
+        if (occupied.some((other) => overlaps(box, other, pxPerUnit))) continue;
         chosen = option;
         chosenBox = box;
+        chosenDistance = distancePx;
         break;
       }
-      const mustShow = force || place.id === selectedId || place.id === hoverId;
-      if (!chosenBox && !mustShow) {
+      if (!chosenBox && !focused) {
         pin.classList.add('is-label-hidden');
+        setLeader(pin, null, 0);
         continue;
       }
-      if (!chosenBox) chosenBox = measuredBox(label, place.x, place.y, chosen[0], chosen[1], chosen[2]);
+      if (!chosenBox) {
+        chosenBox = measuredBox(label, place.x, place.y, chosen[0], chosen[1], chosen[2]);
+        chosenDistance = nearestDistance(chosenBox, place.x, place.y) * pxPerUnit;
+      }
       occupied.push(chosenBox);
       label.setAttribute('x', String(chosen[0]));
       label.setAttribute('y', String(chosen[1]));
       label.setAttribute('text-anchor', chosen[2]);
+      setLeader(pin, chosenBox, chosenDistance);
     }
   }
 
@@ -343,6 +394,11 @@
       else if (region === 'gba') {
         const core = new Set(['guangzhou', 'foshan', 'humen', 'shenzhen', 'hongkong', 'tuenmun', 'pingshan', 'kowloon-walled-city', 'macau', 'kaiping', 'yashan']);
         zoomToPlaces(places.filter((place) => core.has(place.id)));
+        if (view.w > home.w / 16) {
+          const cx = view.x + view.w / 2;
+          const cy = view.y + view.h / 2;
+          zoomAt(view.w / (home.w / 16), cx, cy);
+        }
       } else zoomToPlaces(places.filter(matches));
     });
   });

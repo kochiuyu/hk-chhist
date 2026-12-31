@@ -558,14 +558,16 @@ input[type="checkbox"] {
 .places-map svg { display: block; width: 100%; height: auto; min-height: 22rem; cursor: grab; --places-zoom: 1; }
 .places-map svg:active { cursor: grabbing; }
 .places-layout, .places-inspector, .places-table-wrap, .places-table { min-width: 0; max-width: 100%; }
-.places-lake { fill: #c5d7e0; stroke: #8e8575; stroke-width: 0.4; }
+.places-lake { fill: #c5d7e0; stroke: #8e8575; stroke-width: 0.7; }
 .places-pin { cursor: pointer; }
-.places-pin circle { fill: #b53d2e; stroke: #fff8ee; stroke-width: 1.1; }
+.places-pin circle { fill: #b91c1c; stroke: #ffffff; stroke-width: var(--places-pin-stroke, 1.2px); }
+.places-leader { stroke: #8a6a58; stroke-width: 0.75; opacity: 0.72; pointer-events: none; }
 .places-pin.is-selected circle, .places-pin:focus-within circle { fill: #0f4c5c; }
 .places-pin.is-match circle { fill: #8a5a12; }
 .places-pin.is-hidden { display: none; }
 .places-label { font-size: var(--places-label-size, 10px); fill: #1d2428; paint-order: stroke; stroke: #f7f6f2; stroke-width: var(--places-label-stroke, 2.4px); cursor: pointer; }
-.places-pin.is-label-hidden .places-label { opacity: 0; pointer-events: none; }
+.places-pin.is-label-hidden .places-label, .places-pin.is-label-hidden .places-leader, .places-pin.is-hidden .places-leader { opacity: 0; pointer-events: none; }
+.places-pin:hover .places-leader, .places-pin:focus-within .places-leader, .places-pin.is-selected .places-leader { opacity: 0.72; }
 .places-pin:hover .places-label, .places-pin:focus-within .places-label, .places-pin.is-selected .places-label { opacity: 1; }
 .places-inspector { padding: 0.9rem 1rem; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--sheet); box-shadow: var(--shadow-xs); }
 .places-inspector h2, .places-inspector h3, .places-inspector h4 { margin-top: 0; }
