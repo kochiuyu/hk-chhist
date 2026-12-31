@@ -341,6 +341,8 @@ for (const [prefix, locale] of localeMeta) {
   if (!html.includes('data-places')) fail(`${file} missing places explorer`);
   if (!html.includes('data-places-zoom="in"')) fail(`${file} missing places zoom controls`);
   if (!html.includes('data-places-region="gba"')) fail(`${file} missing places region filter`);
+  if (!html.includes('data-places-region="hongkong"')) fail(`${file} missing places Hong Kong region filter`);
+  if (!html.includes('data-places-region="jiangnan"')) fail(`${file} missing places Jiangnan region filter`);
   if (!html.includes('data-places-count')) fail(`${file} missing places card count`);
   if (!html.includes('id="places-data"')) fail(`${file} missing places data`);
   if (!html.includes(`src="${BASE}/places.js"`) && !html.includes(`src="${BASE}places.js"`)) fail(`${file} missing places.js`);

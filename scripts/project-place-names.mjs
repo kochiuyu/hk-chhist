@@ -11,10 +11,14 @@ import { fileURLToPath } from 'node:url';
 import { projectOn, round1 } from './lib/projection.mjs';
 import { LABEL_PRIORITY, MAP_REGIONS, PERIOD_FILTERS, placeSources as basePlaces } from './place-names-source.mjs';
 import { wave2Places } from './place-names-wave2.mjs';
+import { wave3Places } from './place-names-wave3.mjs';
 
-const wave2Photos = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'wave2-visitable.json'), 'utf8'));
-const placeSources = [...basePlaces, ...wave2Places].map((place) => {
-  const photo = wave2Photos[place.id];
+const wavePhotos = {
+  ...JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'wave2-visitable.json'), 'utf8')),
+  ...JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'wave3-visitable.json'), 'utf8')),
+};
+const placeSources = [...basePlaces, ...wave2Places, ...wave3Places].map((place) => {
+  const photo = wavePhotos[place.id];
   if (!photo || !place.visitableSite) return place;
   return { ...place, visitableSite: { ...place.visitableSite, ...photo } };
 });
