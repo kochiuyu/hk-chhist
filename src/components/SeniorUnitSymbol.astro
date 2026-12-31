@@ -1,0 +1,103 @@
+---
+interface Props { unit: string }
+const { unit } = Astro.props;
+---
+<svg viewBox="0 0 72 64" width="68" height="60" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  {unit === 's4-1' && (
+    <g>
+      <path d="M16 18V8H22V18M34 18V8H40V18M10 18H46V23H10ZM13 23L15 34Q18 44 28 44T41 34L43 23M18 42L16 56H21L24 44M38 42L40 56H35L32 44" />
+      <path d="M14 28H42M18 36Q28 42 38 36" />
+      <path d="M50 14H66V50H50ZM50 26H66M50 38H66M58 14V50" />
+    </g>
+  )}
+  {unit === 's4-2' && (
+    <g>
+      <path d="M4 36L16 18 24 26 36 8 50 30 56 22 68 38" />
+      <path d="M8 44Q28 50 64 42L54 54H18ZM20 46V38H30V47M42 45V14" />
+      <path d="M42 16Q28 24 24 38L42 40ZM42 24L32 28M42 32L28 34" />
+      <path d="M4 58Q14 54 24 58T44 58T64 58" />
+    </g>
+  )}
+  {unit === 's4-3' && (
+    <g>
+      <path d="M8 30H30V56H8ZM8 30L19 18L30 30M14 40H24V56M12 36H26" />
+      <path d="M36 22Q42 18 48 22Q54 18 60 22L56 26H40ZM42 26V34M54 26V34M40 34Q36 38 32 37L36 41H60L64 37Q60 38 56 34M38 41V52H58V41M34 53H62" />
+      <path d="M34 58H66M38 48H62L58 54H42Z" />
+    </g>
+  )}
+  {unit === 's4-4' && (
+    <g>
+      <path d="M10 20Q20 18 24 10H48Q52 18 62 20L56 24H16ZM22 18H50M18 24V42H54V24M26 24V42M46 24V42M14 42H58" />
+      <path d="M30 42V34Q36 28 42 34V42" />
+      <path d="M16 50H56M14 48Q10 50 14 56H58Q62 50 58 48" />
+      <path d="M22 52H50" />
+    </g>
+  )}
+  {unit === 's5-1' && (
+    <g>
+      <path d="M6 54V28H24V54M10 28V16H16V28M12 36H18M12 44H18" />
+      <path d="M28 42H64L58 54H34ZM40 42V26H50V42M50 30H58V36H50M36 26H42" />
+      <path d="M4 58Q14 54 24 58T44 58T64 58" />
+    </g>
+  )}
+  {unit === 's5-2' && (
+    <g>
+      <path d="M10 54V30H50V54M10 30L30 14L50 30M18 30V54M42 30V54M26 54V40A4 4 0 0 1 34 40V54" />
+      <path d="M54 10V46M54 12H66L61 20L66 28H54" />
+      <path d="M6 56H54" />
+    </g>
+  )}
+  {unit === 's5-3' && (
+    <g>
+      <path d="M6 50H32M8 44H30M12 38H28M16 32H26M20 26H24" />
+      <path d="M38 50V28H46V50M48 50V18H58V50M60 50V32H66V50M50 24H56M40 34H44" />
+      <path d="M4 56Q14 52 24 56T44 56T64 56" />
+    </g>
+  )}
+  {unit === 's6-1' && (
+    <g>
+      <path d="M8 14H34V52H8ZM21 14V52M12 22H18M24 22H30M12 30H18M24 30H30" />
+      <path d="M46 8L56 18 40 42 32 36Z" />
+      <path d="M32 36L26 54 38 48" />
+      <path d="M48 12L52 16" />
+    </g>
+  )}
+  {unit === 's6-2' && (
+    <g>
+      <path d="M4 40L16 20 26 30 38 10 54 36" />
+      <path d="M6 46Q20 52 36 46T58 50" />
+      <circle cx="56" cy="18" r="11" />
+      <path d="M56 9V27M47 18H65M56 18L62 12" />
+      <path d="M8 58H40" />
+    </g>
+  )}
+  {unit === 's6-3' && (
+    <g>
+      <path d="M14 26Q24 24 28 14H44Q48 24 58 26L53 30H19ZM26 22H46M22 30V46M50 30V46M18 46H54" />
+      <path d="M32 46V38Q36 34 40 38V46" />
+      <path d="M16 54H56M14 52Q10 54 14 58H58Q62 54 58 52" />
+    </g>
+  )}
+  {unit === 's6-4' && (
+    <g>
+      <path d="M8 22Q20 20 24 10H42Q46 20 58 22L52 26H14ZM20 20H46M16 26V50H50V26M24 26V50M42 26V50M12 50H54" />
+      <path d="M28 50V38H38V50" />
+      <path d="M54 8H66V16H54ZM52 16H68V30H52ZM56 20H64M56 25H64" />
+    </g>
+  )}
+  {unit === 's6-5' && (
+    <g>
+      <path d="M36 4V10Q30 16 20 15L26 19H46L52 15Q42 16 36 10M28 19V24M44 19V24M26 22Q22 27 14 26L19 30H53L58 26Q50 27 46 22M24 30V35M48 30V35M25 33Q20 38 12 37L17 41H55L60 37Q52 38 47 33M20 41V52H52V41M16 53H56" />
+      <path d="M10 52V40M10 40Q7 34 12 30M14 52V42" />
+    </g>
+  )}
+  {unit === 's6-6' && (
+    <g>
+      <circle cx="24" cy="26" r="14" />
+      <circle cx="24" cy="26" r="8" />
+      <path d="M24 40V54M18 54H30" />
+      <path d="M46 10V40M40 16H56M42 40Q50 46 58 40" />
+      <path d="M44 22H54M44 28H54" />
+    </g>
+  )}
+</svg>

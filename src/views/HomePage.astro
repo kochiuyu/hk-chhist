@@ -1,8 +1,9 @@
 ---
 import { courseText } from '../lib/dse';
-import { studyText, studyHref, stages } from '../lib/studies';
+import { studyText, studyHref, stages, senior } from '../lib/studies';
 import ResumeLesson from '../components/ResumeLesson.astro';
 import PeriodGuide from '../components/PeriodGuide.astro';
+import SeniorUnitSymbol from '../components/SeniorUnitSymbol.astro';
 import Base from '../layouts/Base.astro';
 import { localeHref } from '../lib/i18n';
 import { warSimulations } from '../lib/simulations';
@@ -320,6 +321,9 @@ const strands = ['political', 'cultural', 'hongkong'] as const;
       {curriculum.grades.map((grade) => (
         <a data-grade-tab={grade.id} href={`#periods-${grade.id}`}>{grade.name[locale]}</a>
       ))}
+      {stages.map((grade) => (
+        <a data-grade-tab={grade} href={`#periods-${grade}`}>{studyText(locale)(grade)}</a>
+      ))}
     </nav>
     {curriculum.grades.map((grade) => {
       const total = grade.strandLessons.political + grade.strandLessons.cultural + grade.strandLessons.hongkong;
@@ -347,6 +351,39 @@ const strands = ['political', 'cultural', 'hongkong'] as const;
             </p>
           </div>
           <PeriodGuide {locale} grade={grade.id} />
+        </section>
+      );
+    })}
+    {stages.map((grade) => {
+      const units = senior.filter((unit) => unit.grade === grade);
+      const t = studyText(locale);
+      const yearTitle = `${t(grade)} · ${t(`${grade}title`)}`;
+      return (
+        <section id={`periods-${grade}`} class="grade-panel" data-grade-panel={grade}>
+          <div class="period-heading">
+            <div>
+              <h2>{yearTitle}</h2>
+              <p class="note">{t(`${grade}intro`)}</p>
+            </div>
+            <a href={studyHref(locale, grade)}>{uiText('homeOpenSeniorYear', locale)} →</a>
+          </div>
+          <nav aria-label={yearTitle}>
+            <ol class="senior-units">
+              {units.map((unit, index) => (
+                <li>
+                  <a class="senior-unit" href={`${studyHref(locale, grade)}#${unit.id}`}>
+                    <div class="motif">
+                      <SeniorUnitSymbol unit={unit.id} />
+                      <span class="number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+                    </div>
+                    <strong>{unit.title[locale]}</strong>
+                    <span class="unit-question">{unit.question[locale]}</span>
+                    <span class="arrow" aria-hidden="true">→</span>
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </nav>
         </section>
       );
     })}
@@ -380,7 +417,7 @@ const strands = ['political', 'cultural', 'hongkong'] as const;
     <p>{studyText(locale)('seniorIntro')}</p>
     <div class="page-actions">
       <a class="button" href={studyHref(locale, 'exams')}>{courseText(locale)('practice')} →</a>
-      {stages.map((s) => <a href={studyHref(locale, s)}>{studyText(locale)(s)} · {studyText(locale)(`${s}title`)} →</a>)}
+      <a href={studyHref(locale)}>{studyText(locale)('allSets')} →</a>
     </div>
   </section>
 </Base>
@@ -395,7 +432,7 @@ const strands = ['political', 'cultural', 'hongkong'] as const;
     if (!tablist || !tabs.length || !panels.length) return;
 
     function gradeFromHash() {
-      const match = String(location.hash || '').match(/^#periods-(s[123])$/);
+      const match = String(location.hash || '').match(/^#periods-(s[1-6])$/);
       return match ? match[1] : 's1';
     }
 
@@ -428,7 +465,7 @@ const strands = ['political', 'cultural', 'hongkong'] as const;
     });
 
     show(gradeFromHash());
-    if (/^#periods-s[123]$/.test(location.hash)) {
+    if (/^#periods-s[1-6]$/.test(location.hash)) {
       const target = document.getElementById(location.hash.slice(1));
       if (target) target.scrollIntoView();
     }
@@ -735,7 +772,9 @@ const strands = ['political', 'cultural', 'hongkong'] as const;
   .grade-tabs a {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     min-height: 44px;
+    min-width: 3.4rem;
     padding: 0.4rem 1.05rem;
     border-radius: var(--radius-pill);
     border: 1px solid var(--line-strong);
@@ -743,6 +782,7 @@ const strands = ['political', 'cultural', 'hongkong'] as const;
     color: var(--ink);
     font-weight: 650;
     text-decoration: none;
+    white-space: nowrap;
   }
   .grade-tabs a[aria-selected="true"],
   .grade-tabs a:hover {
@@ -766,6 +806,78 @@ const strands = ['political', 'cultural', 'hongkong'] as const;
   .period-heading h2, .period-heading .note { margin: 0; }
   .period-heading a { font-size: 0.92rem; font-weight: 600; text-decoration: none; }
   .period-heading a:hover { text-decoration: underline; }
+
+  .senior-units {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .senior-units > li {
+    --accent: #b53d2e;
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+    transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
+  }
+  .senior-units > li:nth-child(2) { --accent: #1d635c; }
+  .senior-units > li:nth-child(3) { --accent: #8a5e1e; }
+  .senior-units > li:nth-child(4) { --accent: #2c5b7c; }
+  .senior-units > li:nth-child(5) { --accent: #0f4c5c; }
+  .senior-units > li:nth-child(6) { --accent: #b53d2e; }
+  .senior-units > li:hover, .senior-units > li:focus-within {
+    border-color: color-mix(in srgb, var(--accent) 32%, transparent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+  }
+  .senior-unit {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    min-height: 100%;
+    padding: 1.15rem 1.25rem 1.35rem;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .senior-unit .motif {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--accent);
+  }
+  .senior-unit .number {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.18rem 0.6rem;
+    border-radius: var(--radius-pill);
+    background: color-mix(in srgb, var(--accent) 11%, #ffffff);
+    color: var(--accent);
+    font: 700 0.8rem/1.2 var(--sans);
+    letter-spacing: 0.04em;
+    font-variant-numeric: tabular-nums;
+  }
+  .senior-unit strong {
+    font: 700 1.12rem/1.35 var(--serif);
+    text-wrap: balance;
+    padding-right: 1.2rem;
+  }
+  .senior-unit:hover strong, .senior-unit:focus-visible strong { color: var(--teal); }
+  .unit-question { color: var(--muted); font-size: 0.92rem; line-height: 1.45; padding-right: 1.1rem; }
+  .senior-unit .arrow {
+    position: absolute;
+    right: 1.15rem;
+    bottom: 1.2rem;
+    color: var(--accent);
+    font-size: 1.15rem;
+    line-height: 1;
+    transition: transform 0.16s ease;
+  }
+  .senior-unit:hover .arrow { transform: translateX(3px); }
 
   .strand-meter { margin: 0 0 1rem; }
   .strand-bar {
@@ -842,6 +954,7 @@ const strands = ['political', 'cultural', 'hongkong'] as const;
   @media (max-width: 72rem) {
     .figure-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     .studio-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .senior-units { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   @media (max-width: 64rem) {
     .hero { grid-template-columns: 1fr; }
@@ -856,16 +969,22 @@ const strands = ['political', 'cultural', 'hongkong'] as const;
     .hero-collage { min-height: 19.5rem; padding: 0.75rem; border-radius: 18px; }
     .hero-panel-1 { width: 68%; }
     .hero-portrait { width: 26%; }
-    .studio-grid, .comic-strip, .strands { grid-template-columns: 1fr; }
+    .studio-grid, .comic-strip, .strands, .senior-units { grid-template-columns: 1fr; }
+    .grade-tabs { gap: 0.4rem; }
+    .grade-tabs a { flex: 1 1 calc(33.333% - 0.4rem); padding-inline: 0.7rem; }
     .studio-card-wide { display: flex; }
     .figure-preview-row { min-height: 10.5rem; }
     .figure-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .senior-study { padding: 1.25rem; border-radius: 16px; }
+    .senior-unit { padding: 0.85rem; }
+    .senior-unit .motif :global(svg) { width: 2.6rem; height: 2.35rem; }
+    .senior-unit strong { font-size: 1.06rem; }
+    .senior-unit .arrow { right: 0.8rem; bottom: 0.9rem; }
   }
   @media print {
     .hero-collage, .grade-tabs, .studio-preview { display: none; }
     .hero { display: block; }
     .grade-panel[hidden] { display: block !important; }
-    .studio-card, .comic-card, .figure-card { box-shadow: none; }
+    .studio-card, .comic-card, .figure-card, .senior-units > li { box-shadow: none; }
   }
 </style>
