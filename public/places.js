@@ -10,6 +10,7 @@
   const periodButtons = [...root.querySelectorAll('[data-places-period]')];
   const pins = [...root.querySelectorAll('[data-place-pin]')];
   const rows = [...root.querySelectorAll('[data-place-row]')];
+  const cards = [...root.querySelectorAll('[data-place-card]')];
   const inspector = root.querySelector('[data-places-inspector]');
   const empty = root.querySelector('[data-places-empty]');
   const detail = root.querySelector('[data-places-detail]');
@@ -111,6 +112,35 @@
       return item;
     }));
     detail.querySelector('[data-places-significance]').textContent = place.significance;
+    const visitable = detail.querySelector('[data-places-visitable]');
+    if (visitable) {
+      const site = place.visitableSite;
+      visitable.hidden = !site;
+      if (site) {
+        const image = visitable.querySelector('[data-places-visitable-img]');
+        const link = visitable.querySelector('[data-places-visitable-link]');
+        const open = visitable.querySelector('[data-places-visitable-open]');
+        const credit = visitable.querySelector('[data-places-visitable-credit]');
+        const license = visitable.querySelector('[data-places-visitable-license]');
+        image.src = site.src;
+        image.alt = site.name;
+        image.width = site.width;
+        image.height = site.height;
+        link.href = site.src;
+        open.href = site.src;
+        visitable.querySelector('[data-places-visitable-name]').textContent = site.name;
+        visitable.querySelector('[data-places-visitable-note]').textContent = site.note;
+        credit.href = site.url;
+        credit.textContent = site.credit;
+        license.textContent = site.license;
+        if (site.licenseUrl) {
+          license.href = site.licenseUrl;
+          license.hidden = false;
+        } else {
+          license.removeAttribute('href');
+        }
+      }
+    }
     const links = detail.querySelector('[data-places-links]');
     const items = [];
     for (const lesson of place.lessons) items.push([payload.labels.lessons, lesson]);
@@ -126,6 +156,7 @@
     }));
     pins.forEach((pin) => pin.classList.toggle('is-selected', pin.dataset.placePin === id));
     rows.forEach((row) => row.classList.toggle('is-selected', row.dataset.placeRow === id));
+    cards.forEach((card) => card.classList.toggle('is-selected', card.dataset.placeCard === id));
     root.querySelector(`[data-place-pin="${id}"]`)?.scrollIntoView({ block: 'nearest', inline: 'center' });
     inspector?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   }
@@ -146,6 +177,10 @@
       const name = row.querySelector('[data-period-name]');
       if (name && place) name.textContent = periodName(place);
       row.dataset.period = place ? periodName(place) : '';
+    }
+    for (const card of cards) {
+      const place = byId.get(card.dataset.placeCard);
+      card.hidden = !(place && matches(place));
     }
     placeLabels();
   }
@@ -195,6 +230,13 @@
     row.querySelector('[data-place-open]')?.addEventListener('click', () => {
       renderInspector(row.dataset.placeRow);
       root.querySelector(`[data-place-pin="${row.dataset.placeRow}"]`)?.scrollIntoView({ block: 'center', inline: 'center' });
+    });
+  });
+
+  cards.forEach((card) => {
+    card.querySelector('[data-place-open]')?.addEventListener('click', () => {
+      renderInspector(card.dataset.placeCard);
+      root.querySelector(`[data-place-pin="${card.dataset.placeCard}"]`)?.scrollIntoView({ block: 'center', inline: 'center' });
     });
   });
 

@@ -14,6 +14,8 @@ import { PERIOD_FILTERS, placeSources } from './place-names-source.mjs';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const MAP = JSON.parse(readFileSync(join(ROOT, 'src/data/simulations/eurasia-silk-road-base-map.json'), 'utf8'));
 const OUT = join(ROOT, 'src/data/place-names.json');
+const existing = JSON.parse(readFileSync(OUT, 'utf8'));
+const visitableById = new Map((existing.places ?? []).map((place) => [place.id, place.visitableSite]));
 
 function estimateWidth(text) {
   let width = 0;
@@ -124,6 +126,7 @@ const payload = {
     lessons: place.lessons,
     simulations: place.simulations,
     events: place.events,
+    ...(visitableById.get(place.id) ? { visitableSite: visitableById.get(place.id) } : {}),
     label: place.label,
   })),
 };

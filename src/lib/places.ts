@@ -1,5 +1,5 @@
 import atlas from '../data/place-names.json';
-import type { Localized } from './types';
+import type { Localized, VisitableSite } from './types';
 
 export interface PlaceLessonLink {
   periodId: string;
@@ -29,6 +29,7 @@ export interface PlaceRecord {
   lessons: PlaceLessonLink[];
   simulations: string[];
   events: string[];
+  visitableSite?: VisitableSite;
   label: { dx: number; dy: number; anchor: 'start' | 'middle' | 'end' };
 }
 

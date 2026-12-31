@@ -344,7 +344,14 @@ for (const [prefix, locale] of localeMeta) {
   for (const place of placeAtlas.places) {
     if (!html.includes(`data-place-pin="${place.id}"`)) fail(`${file} missing map pin ${place.id}`);
     if (!html.includes(`id="place-row-${place.id}"`)) fail(`${file} missing table row ${place.id}`);
+    if (!html.includes(`data-place-card="${place.id}"`)) fail(`${file} missing place card ${place.id}`);
     if (!text.includes(place.modern[locale])) fail(`${file} missing ${locale} modern name for ${place.id}`);
+    if (place.visitableSite) {
+      if (!html.includes(`src="${BASE}/${place.visitableSite.file}"`)) fail(`${file} missing visitable photo for ${place.id}`);
+      if (!text.includes(place.visitableSite.name[locale])) fail(`${file} missing ${locale} visitable site name for ${place.id}`);
+      const image = join(DIST, place.visitableSite.file);
+      if (!existsSync(image) || !statSync(image).isFile()) fail(`missing built place photo ${place.visitableSite.file}`);
+    }
   }
 }
 for (const [prefix, locale] of localeMeta) {

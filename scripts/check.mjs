@@ -3790,8 +3790,27 @@ for (const place of placeAtlas.places ?? []) {
   for (const eventId of place.events ?? []) {
     if (!eventIds.has(eventId)) fail(`place ${place.id} unknown event ${eventId}`);
   }
+  if (place.visitableSite) {
+    const site = place.visitableSite;
+    const licenseOk = /^(Public domain|CC0|CC BY(?:-SA)?(?: \d\.\d)?)$/.test(site.license || '');
+    const licenseUrlOk = !site.licenseUrl
+      ? site.license === 'Public domain'
+      : /^https?:\/\/creativecommons\.org\//.test(site.licenseUrl);
+    if (!isLocalized(site.name) || !isLocalized(site.note)) fail(`place ${place.id} visitableSite needs trilingual name and note`);
+    if (site.file !== `images/places/${place.id}.jpg` || !existsSync(`public/${site.file}`)) {
+      fail(`place ${place.id} visitableSite file missing or unexpected`);
+    }
+    if (!(site.width > 0 && site.height > 0) || site.width < site.height) {
+      fail(`place ${place.id} visitableSite needs positive landscape dimensions`);
+    }
+    if (!site.credit?.trim() || !site.url?.startsWith('https://commons.wikimedia.org/wiki/File:') || !licenseOk || !licenseUrlOk) {
+      fail(`place ${place.id} visitableSite needs Commons credit, file URL and open license`);
+    }
+  }
 }
-for (const key of ['navPlaces', 'placesTitle', 'placesIntro', 'placesSearch', 'placesPeriodS3', 'placesAllLink']) {
+const visitableCount = (placeAtlas.places ?? []).filter((place) => place.visitableSite).length;
+if (visitableCount < 30) fail(`place-names.json should keep verified visitable photos for most locations, found ${visitableCount}`);
+for (const key of ['navPlaces', 'placesTitle', 'placesIntro', 'placesSearch', 'placesPeriodS3', 'placesAllLink', 'placesVisitableBadge', 'placesCardsTitle']) {
   if (!isLocalized(ui[key])) fail(`UI key ${key} incomplete`);
 }
 
