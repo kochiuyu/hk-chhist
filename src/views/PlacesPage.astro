@@ -68,14 +68,17 @@ const clientPlaces = historicalPlaces.map((place) => ({
   }),
   visitableSite: place.visitableSite
     ? {
+        kind: place.visitableSite.kind === 'illustration' ? 'illustration' : 'photo',
         name: place.visitableSite.name[locale],
         note: place.visitableSite.note[locale],
         src: `${base}${place.visitableSite.file}`,
         width: place.visitableSite.width,
         height: place.visitableSite.height,
-        credit: place.visitableSite.credit,
-        url: place.visitableSite.url,
-        license: place.visitableSite.license,
+        credit: place.visitableSite.kind === 'illustration'
+          ? uiText('placesIllustrationCredit', locale)
+          : place.visitableSite.credit,
+        url: place.visitableSite.url ?? '',
+        license: place.visitableSite.license ?? '',
         licenseUrl: place.visitableSite.licenseUrl ?? '',
       }
     : null,
@@ -175,7 +178,7 @@ const clientPlaces = historicalPlaces.map((place) => ({
           <h3 data-places-modern></h3>
           <p data-places-region></p>
           <figure class="places-visitable" data-places-visitable hidden>
-            <p class="places-visitable-badge">{uiText('placesVisitableBadge', locale)}</p>
+            <p class="places-visitable-badge" data-places-visitable-badge>{uiText('placesVisitableBadge', locale)}</p>
             <a data-places-visitable-link href="#">
               <img data-places-visitable-img alt="" width="800" height="533" />
             </a>
@@ -184,11 +187,12 @@ const clientPlaces = historicalPlaces.map((place) => ({
               <strong data-places-visitable-name></strong>
               <p data-places-visitable-note></p>
               <p class="no-print"><a data-places-visitable-open href="#">{uiText('placesOpenPhoto', locale)} ↗</a></p>
-              <small>
+              <small data-places-visitable-photo-credit>
                 <a data-places-visitable-credit href="#"></a>
                 · {uiText('placesCommons', locale)} ·
                 <a data-places-visitable-license href="#"></a>
               </small>
+              <small data-places-visitable-illustration-credit hidden>{uiText('placesIllustrationCredit', locale)}</small>
             </figcaption>
           </figure>
           <h4>{uiText('placesTimeline', locale)}</h4>
@@ -221,7 +225,9 @@ const clientPlaces = historicalPlaces.map((place) => ({
                     alt={place.visitableSite.name[locale]}
                     loading="lazy"
                   />
-                  <span class="places-visitable-badge">{uiText('placesVisitableBadge', locale)}</span>
+                  <span class:list={['places-visitable-badge', { 'is-illustration': place.visitableSite.kind === 'illustration' }]}>
+                    {place.visitableSite.kind === 'illustration' ? uiText('placesIllustrationBadge', locale) : uiText('placesVisitableBadge', locale)}
+                  </span>
                 </span>
               ) : (
                 <span class="places-card-photo places-card-empty">{uiText('placesNoPhoto', locale)}</span>
@@ -289,6 +295,9 @@ const clientPlaces = historicalPlaces.map((place) => ({
       simulations: uiText('placesSimLink', locale),
       events: uiText('placesEventLink', locale),
       openPhoto: uiText('placesOpenPhoto', locale),
+      visitableBadge: uiText('placesVisitableBadge', locale),
+      illustrationBadge: uiText('placesIllustrationBadge', locale),
+      illustrationCredit: uiText('placesIllustrationCredit', locale),
     },
   })} />
   <script is:inline src={`${base}places.js`}></script>

@@ -51,12 +51,14 @@
   }
 
   const OFFSETS = [];
-  for (const r of [11, 15, 19, 24, 30, 38, 48, 60, 74, 90]) {
+  for (const r of [11, 15, 19, 24, 30, 38, 48, 60, 74, 90, 108, 128, 150, 172]) {
     OFFSETS.push(
       [r, -3, 'start'], [r, 11, 'start'], [-r, -3, 'end'], [-r, 11, 'end'],
       [0, -r, 'middle'], [0, r + 5, 'middle'],
       [Math.round(r * 0.75), -r, 'start'], [-Math.round(r * 0.75), -r, 'end'],
       [Math.round(r * 0.75), r + 4, 'start'], [-Math.round(r * 0.75), r + 4, 'end'],
+      [r, -Math.round(r * 0.55), 'start'], [-r, -Math.round(r * 0.55), 'end'],
+      [r, Math.round(r * 0.55) + 4, 'start'], [-r, Math.round(r * 0.55) + 4, 'end'],
     );
   }
 
@@ -122,6 +124,10 @@
         const open = visitable.querySelector('[data-places-visitable-open]');
         const credit = visitable.querySelector('[data-places-visitable-credit]');
         const license = visitable.querySelector('[data-places-visitable-license]');
+        const badge = visitable.querySelector('[data-places-visitable-badge]');
+        const photoCredit = visitable.querySelector('[data-places-visitable-photo-credit]');
+        const illustrationCredit = visitable.querySelector('[data-places-visitable-illustration-credit]');
+        const illustration = site.kind === 'illustration';
         image.src = site.src;
         image.alt = site.name;
         image.width = site.width;
@@ -130,14 +136,25 @@
         open.href = site.src;
         visitable.querySelector('[data-places-visitable-name]').textContent = site.name;
         visitable.querySelector('[data-places-visitable-note]').textContent = site.note;
-        credit.href = site.url;
-        credit.textContent = site.credit;
-        license.textContent = site.license;
-        if (site.licenseUrl) {
-          license.href = site.licenseUrl;
-          license.hidden = false;
-        } else {
-          license.removeAttribute('href');
+        if (badge) {
+          badge.textContent = illustration ? payload.labels.illustrationBadge : payload.labels.visitableBadge;
+          badge.classList.toggle('is-illustration', illustration);
+        }
+        if (photoCredit) photoCredit.hidden = illustration;
+        if (illustrationCredit) {
+          illustrationCredit.hidden = !illustration;
+          illustrationCredit.textContent = payload.labels.illustrationCredit || site.credit;
+        }
+        if (!illustration) {
+          credit.href = site.url;
+          credit.textContent = site.credit;
+          license.textContent = site.license;
+          if (site.licenseUrl) {
+            license.href = site.licenseUrl;
+            license.hidden = false;
+          } else {
+            license.removeAttribute('href');
+          }
         }
       }
     }

@@ -351,6 +351,12 @@ for (const [prefix, locale] of localeMeta) {
       if (!text.includes(place.visitableSite.name[locale])) fail(`${file} missing ${locale} visitable site name for ${place.id}`);
       const image = join(DIST, place.visitableSite.file);
       if (!existsSync(image) || !statSync(image).isFile()) fail(`missing built place photo ${place.visitableSite.file}`);
+      const kind = place.visitableSite.kind ?? 'photo';
+      if (kind !== 'photo' && kind !== 'illustration') fail(`${file} unexpected visitable kind for ${place.id}`);
+      if (kind === 'illustration') {
+        const badge = locale === 'en' ? 'Illustrated scene' : locale === 'zh-CN' ? '港漫场景插画' : '港漫場景插畫';
+        if (!text.includes(badge)) fail(`${file} missing illustration badge for ${place.id}`);
+      }
     }
   }
 }

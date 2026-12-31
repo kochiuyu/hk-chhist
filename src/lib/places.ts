@@ -1,6 +1,8 @@
 import atlas from '../data/place-names.json';
 import type { Localized, VisitableSite } from './types';
 
+export type { VisitableSite };
+
 export interface PlaceLessonLink {
   periodId: string;
   topicId: string;

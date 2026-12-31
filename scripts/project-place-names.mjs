@@ -45,7 +45,7 @@ function longestLabel(place) {
 
 function makeOffsets() {
   const offsets = [];
-  for (const r of [11, 15, 19, 24, 30, 38, 48, 60, 74, 90]) {
+  for (const r of [11, 15, 19, 24, 30, 38, 48, 60, 74, 90, 108, 128, 150, 172]) {
     offsets.push(
       [r, -3, 'start'],
       [r, 11, 'start'],
@@ -57,6 +57,10 @@ function makeOffsets() {
       [-Math.round(r * 0.75), -r, 'end'],
       [Math.round(r * 0.75), r + 4, 'start'],
       [-Math.round(r * 0.75), r + 4, 'end'],
+      [r, -Math.round(r * 0.55), 'start'],
+      [-r, -Math.round(r * 0.55), 'end'],
+      [r, Math.round(r * 0.55) + 4, 'start'],
+      [-r, Math.round(r * 0.55) + 4, 'end'],
     );
   }
   return offsets;
@@ -71,8 +75,8 @@ const projected = placeSources.map((place) => {
 
 const xs = projected.map((place) => place.x);
 const ys = projected.map((place) => place.y);
-const padX = 96;
-const padY = 58;
+const padX = 128;
+const padY = 78;
 const minX = round1(Math.min(...xs) - padX);
 const minY = round1(Math.min(...ys) - padY);
 const maxX = round1(Math.max(...xs) + padX);
