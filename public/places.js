@@ -43,15 +43,16 @@
       .replace(/['’]/g, '');
   }
 
-  const hongKongIds = new Set(['hongkong', 'central-hk', 'stanley', 'kowloon-walled-city', 'tuenmun', 'pingshan', 'taipo', 'lantau']);
+  const hongKongIds = new Set(['hongkong', 'central-hk', 'sheungwan', 'stanley', 'kowloon-walled-city', 'tuenmun', 'pingshan', 'yuenlong', 'taipo', 'saikung', 'lantau']);
   const gbaCoreIds = new Set([
-    'guangzhou', 'foshan', 'humen', 'shenzhen', 'hongkong', 'central-hk', 'stanley',
-    'tuenmun', 'pingshan', 'taipo', 'lantau', 'kowloon-walled-city', 'macau',
-    'kaiping', 'yashan', 'zhongshan', 'zhuhai',
+    'guangzhou', 'foshan', 'humen', 'shenzhen', 'hongkong', 'central-hk', 'sheungwan', 'stanley',
+    'tuenmun', 'pingshan', 'yuenlong', 'taipo', 'saikung', 'lantau', 'kowloon-walled-city', 'macau',
+    'kaiping', 'yashan', 'zhongshan', 'zhuhai', 'zhaoqing', 'huizhou', 'meizhou',
   ]);
   const jiangnanCoreIds = new Set([
     'shanghai', 'suzhou', 'wuxi', 'zhenjiang', 'yangzhou', 'nanjing',
     'hangzhou', 'liangzhu', 'shaoxing', 'hemudu', 'ningbo',
+    'jiaxing', 'huzhou', 'changzhou', 'nantong', 'huaian',
   ]);
 
   function matches(place) {
