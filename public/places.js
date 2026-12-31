@@ -43,8 +43,23 @@
       .replace(/['’]/g, '');
   }
 
+  const hongKongIds = new Set(['hongkong', 'central-hk', 'stanley', 'kowloon-walled-city', 'tuenmun', 'pingshan', 'taipo', 'lantau']);
+  const gbaCoreIds = new Set([
+    'guangzhou', 'foshan', 'humen', 'shenzhen', 'hongkong', 'central-hk', 'stanley',
+    'tuenmun', 'pingshan', 'taipo', 'lantau', 'kowloon-walled-city', 'macau',
+    'kaiping', 'yashan', 'zhongshan', 'zhuhai',
+  ]);
+  const jiangnanCoreIds = new Set([
+    'shanghai', 'suzhou', 'wuxi', 'zhenjiang', 'yangzhou', 'nanjing',
+    'hangzhou', 'liangzhu', 'shaoxing', 'hemudu', 'ningbo',
+  ]);
+
   function matches(place) {
-    if (region !== 'all' && place.mapRegion !== region) return false;
+    if (region === 'hongkong') {
+      if (!hongKongIds.has(place.id)) return false;
+    } else if (region !== 'all' && place.mapRegion !== region) {
+      return false;
+    }
     if (!query) return true;
     return fold(place.search).includes(fold(query));
   }
@@ -156,7 +171,7 @@
 
   function labelOffsets(pxPerUnit) {
     const unit = pxPerUnit > 0 ? pxPerUnit : 1;
-    const radii = [7, 9, 11, 13, 15];
+    const radii = revealMatchingLabels() ? [7, 9, 11, 13, 15, 18, 22, 26, 30] : [7, 9, 11, 13, 15];
     const options = [];
     for (const r of radii) {
       options.push(
@@ -212,6 +227,7 @@
       const rightForce = Number(right?.id === selectedId || right?.id === hoverId) * 2 + Number(right?.labelPriority);
       return rightForce - leftForce || neighbourCount(right) - neighbourCount(left) || String(a.dataset.placePin).localeCompare(String(b.dataset.placePin));
     });
+    const pending = [];
     for (const pin of visible) {
       const place = byId.get(pin.dataset.placePin);
       const label = pin.querySelector('[data-place-label]');
@@ -223,7 +239,7 @@
       let chosenBox = null;
       let chosenDistance = Infinity;
       const skipSecondary = !reveal && !focused && !place.labelPriority;
-      const maxPushPx = reveal || focused || place.labelPriority ? 16 : 14;
+      const maxPushPx = reveal ? 32 : focused || place.labelPriority ? 16 : 14;
       if (!skipSecondary) for (const option of offsets) {
         const box = measuredBox(label, place.x, place.y, option[0], option[1], option[2]);
         const distancePx = nearestDistance(box, place.x, place.y) * pxPerUnit;
@@ -240,12 +256,53 @@
       if (!chosenBox && !focused) {
         pin.classList.add('is-label-hidden');
         setLeader(pin, null, 0);
+        pending.push(pin);
         continue;
       }
       if (!chosenBox) {
         chosenBox = measuredBox(label, place.x, place.y, chosen[0], chosen[1], chosen[2]);
         chosenDistance = nearestDistance(chosenBox, place.x, place.y) * pxPerUnit;
       }
+      occupied.push(chosenBox);
+      label.setAttribute('x', String(chosen[0]));
+      label.setAttribute('y', String(chosen[1]));
+      label.setAttribute('text-anchor', chosen[2]);
+      setLeader(pin, chosenBox, chosenDistance);
+    }
+    if (!reveal) return;
+    const fallbackOffsets = [];
+    const unit = pxPerUnit > 0 ? pxPerUnit : 1;
+    for (const r of [34, 40, 46, 54, 62]) {
+      fallbackOffsets.push(
+        [r / unit, -2 / unit, 'start'], [-r / unit, -2 / unit, 'end'],
+        [0, (-r - 1) / unit, 'middle'], [0, (r + 8) / unit, 'middle'],
+        [(r * 0.72) / unit, (r + 6) / unit, 'start'], [(-r * 0.72) / unit, (r + 6) / unit, 'end'],
+        [(r * 0.72) / unit, -r / unit, 'start'], [(-r * 0.72) / unit, -r / unit, 'end'],
+      );
+    }
+    for (const pin of pending) {
+      const place = byId.get(pin.dataset.placePin);
+      const label = pin.querySelector('[data-place-label]');
+      if (!place || !label) continue;
+      if (place.x < view.x || place.x > view.x + view.w || place.y < view.y || place.y > view.y + view.h) continue;
+      let chosenBox = null;
+      let chosen = null;
+      let chosenDistance = Infinity;
+      for (const option of fallbackOffsets) {
+        const box = measuredBox(label, place.x, place.y, option[0], option[1], option[2]);
+        const distancePx = nearestDistance(box, place.x, place.y) * pxPerUnit;
+        if (distancePx > 64) continue;
+        const edge = 2 / pxPerUnit;
+        if (box.x < view.x + edge || box.y < view.y + edge || box.x + box.w > view.x + view.w - edge || box.y + box.h > view.y + view.h - edge) continue;
+        if (pinBoxes.some((other) => other.id !== place.id && overlaps(box, other, pxPerUnit))) continue;
+        if (occupied.some((other) => overlaps(box, other, pxPerUnit))) continue;
+        chosen = option;
+        chosenBox = box;
+        chosenDistance = distancePx;
+        break;
+      }
+      if (!chosenBox) continue;
+      pin.classList.remove('is-label-hidden');
       occupied.push(chosenBox);
       label.setAttribute('x', String(chosen[0]));
       label.setAttribute('y', String(chosen[1]));
@@ -392,12 +449,25 @@
       sortRows();
       if (region === 'all') resetView();
       else if (region === 'gba') {
-        const core = new Set(['guangzhou', 'foshan', 'humen', 'shenzhen', 'hongkong', 'tuenmun', 'pingshan', 'kowloon-walled-city', 'macau', 'kaiping', 'yashan']);
-        zoomToPlaces(places.filter((place) => core.has(place.id)));
+        zoomToPlaces(places.filter((place) => gbaCoreIds.has(place.id)));
         if (view.w > home.w / 16) {
           const cx = view.x + view.w / 2;
           const cy = view.y + view.h / 2;
           zoomAt(view.w / (home.w / 16), cx, cy);
+        }
+      } else if (region === 'hongkong') {
+        zoomToPlaces(places.filter((place) => hongKongIds.has(place.id)));
+        if (view.w > home.w / 18) {
+          const cx = view.x + view.w / 2;
+          const cy = view.y + view.h / 2;
+          zoomAt(view.w / (home.w / 18), cx, cy);
+        }
+      } else if (region === 'jiangnan') {
+        zoomToPlaces(places.filter((place) => jiangnanCoreIds.has(place.id)));
+        if (view.w > home.w / 8) {
+          const cx = view.x + view.w / 2;
+          const cy = view.y + view.h / 2;
+          zoomAt(view.w / (home.w / 8), cx, cy);
         }
       } else zoomToPlaces(places.filter(matches));
     });
