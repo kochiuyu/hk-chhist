@@ -4116,6 +4116,34 @@ if (!existsSync(glossaryImageDir)) fail('missing public/images/glossary');
 else {
   const imageIds = new Set(glossary.map((term) => term.id));
   const imageFiles = readdirSync(glossaryImageDir).filter((name) => name.endsWith('.jpg'));
+  const companionFiles = new Set();
+  const dualVisualIds = [
+    'muye-battlefield', 'julu-battlefield', 'gaixia-battlefield', 'red-cliffs', 'suiyang-fortress',
+    'yamen', 'yellow-sea-battle', 'dagu-forts', 'taierzhuang-battlefield',
+    'chengpu-battlefield', 'changping-battlefield', 'guandu-battlefield', 'yiling-battlefield',
+    'feishui-battlefield', 'tumubao-fortress', 'sarhu-battlefield', 'xiangyang-fortress', 'songhu-battlefield',
+  ];
+  function jpegInfo(path) {
+    const data = readFileSync(path);
+    if (data.length < 4 || data[0] !== 0xff || data[1] !== 0xd8) return null;
+    let i = 2;
+    while (i < data.length - 8) {
+      if (data[i] !== 0xff) {
+        i += 1;
+        continue;
+      }
+      const marker = data[i + 1];
+      if (marker === 0xc0 || marker === 0xc1 || marker === 0xc2) {
+        return { height: data.readUInt16BE(i + 5), width: data.readUInt16BE(i + 7), components: data[i + 9] };
+      }
+      if (marker === 0xd8 || marker === 0xd9 || marker === 0x01 || (marker >= 0xd0 && marker <= 0xd7)) {
+        i += 2;
+        continue;
+      }
+      i += 2 + data.readUInt16BE(i + 2);
+    }
+    return null;
+  }
   for (const term of glossary) {
     const path = `${glossaryImageDir}/${term.id}.jpg`;
     if (!existsSync(path) || statSync(path).size === 0) fail(`missing glossary illustration ${term.id}`);
@@ -4135,14 +4163,48 @@ else {
           if (!allSimulationIds.has(simulationId)) fail(`glossary ${term.id} unknown simulation ${simulationId}`);
         }
       }
+      const hasCompanion = Boolean(visual.companionImage || visual.companionStyle);
+      if (hasCompanion) {
+        if (!visual.companionImage || !visual.companionStyle) fail(`glossary ${term.id} companion visual is incomplete`);
+        else {
+          if (!glossaryVisualStyles.has(visual.companionStyle)) fail(`glossary ${term.id} has invalid companionStyle`);
+          if (visual.companionStyle === visual.visualStyle) fail(`glossary ${term.id} companionStyle must differ from visualStyle`);
+          const expected = visual.companionStyle === 'historical_map' ? `${term.id}-map.jpg` : `${term.id}-scene.jpg`;
+          if (visual.companionImage !== expected) fail(`glossary ${term.id} companionImage ${visual.companionImage} != ${expected}`);
+          const companionPath = `${glossaryImageDir}/${visual.companionImage}`;
+          if (!existsSync(companionPath) || statSync(companionPath).size === 0) fail(`missing glossary companion illustration ${visual.companionImage}`);
+          else {
+            const info = jpegInfo(companionPath);
+            if (!info || info.width !== 768 || info.height !== 512 || info.components !== 3) {
+              fail(`glossary companion ${visual.companionImage} must be a 768x512 RGB JPEG`);
+            }
+          }
+          companionFiles.add(visual.companionImage);
+        }
+      }
+    }
+  }
+  if (dualVisualIds.length !== 18) fail('dual-visual battle list must contain 18 ids');
+  for (const id of dualVisualIds) {
+    const visual = glossaryVisuals[id];
+    if (!visual?.companionImage || !visual?.companionStyle) fail(`dual-visual battle ${id} is missing a companion visual`);
+    const styles = new Set([visual?.visualStyle, visual?.companionStyle]);
+    if (!styles.has('concrete_manhua') || !styles.has('historical_map')) {
+      fail(`dual-visual battle ${id} must include both a historical scene and a battle map`);
+    }
+  }
+  for (const [id, visual] of Object.entries(glossaryVisuals)) {
+    if ((visual.companionImage || visual.companionStyle) && !dualVisualIds.includes(id)) {
+      fail(`unexpected companion visual on ${id}`);
     }
   }
   for (const name of imageFiles) {
-    if (!imageIds.has(name.slice(0, -4))) fail(`orphan glossary illustration ${name}`);
+    if (!imageIds.has(name.slice(0, -4)) && !companionFiles.has(name)) fail(`orphan glossary illustration ${name}`);
   }
-  if (imageFiles.length !== glossary.length) {
-    fail(`glossary illustration count ${imageFiles.length} != ${glossary.length}`);
+  if (imageFiles.length !== glossary.length + companionFiles.size) {
+    fail(`glossary illustration count ${imageFiles.length} != ${glossary.length + companionFiles.size}`);
   }
+  if (companionFiles.size !== 18) fail(`glossary companion illustration count ${companionFiles.size} != 18`);
   if (glossary.length !== 436) fail(`glossary term count ${glossary.length} != 436`);
   for (const id of Object.keys(glossaryVisuals)) {
     if (!imageIds.has(id)) fail(`orphan glossary visual ${id}`);
@@ -4181,6 +4243,21 @@ const historicalMapIds = Object.entries(glossaryVisuals)
   .filter(([, visual]) => visual.visualStyle === 'historical_map')
   .map(([id]) => id);
 if (historicalMapIds.length !== 141) fail(`historical_map count ${historicalMapIds.length} != 141`);
+const extraLocatorIds = [
+  'muye-battlefield', 'julu-battlefield', 'gaixia-battlefield', 'red-cliffs', 'suiyang-fortress',
+  'yamen', 'yellow-sea-battle', 'dagu-forts', 'taierzhuang-battlefield',
+  'chu-han', 'jingkang-incident', 'red-turbans', 'taiping', 'jiawu-war', 'boxers', 'xinhai',
+  'northern-expedition', 'long-march', 'mukden', 'july-seventh', 'hk-occupation', 'east-river-column',
+  'civil-war', 'campaigns',
+  'yangshao', 'liangzhu', 'hemudu-culture', 'hongshan-culture', 'sanxingdui-site', 'qufu-confucian-site',
+  'yungang-longmen-grottos', 'mogao-caves', 'leechenguk-han-tomb', 'tuen-mun', 'bianjing', 'dadu',
+  'beijing-capital', 'ming-wall', 'jingdezhen-porcelain', 'chengde-mountain-resort', 'lhasa-tibet-city',
+  'yuanmingyuan-gardens', 'guanfuchang-sung-wong-toi', 'hk-lineage-walled-villages', 'zunyi-conference-site',
+  'whampoa-academy', 'lingnan', 'western-regions', 'silk-road', 'southward-migration', 'grand-canal',
+  'xuanzang-journey', 'zheng-he-voyages', 'treaty-ports', 'foreign-concessions', 'chenqiao',
+  'southern-crossing', 'xian-incident', 'liberation-hk', 'bandung-conference',
+];
+const locatorIds = [...historicalMapIds, ...extraLocatorIds];
 function locatorCoordOk(lon, lat) {
   return Number.isFinite(lon) && Number.isFinite(lat)
     && lon >= locatorFrame.lon0 && lon <= locatorFrame.lon1
@@ -4191,7 +4268,7 @@ function locatorProjectedOk(lon, lat) {
   const [vx, vy, vw, vh] = locatorView;
   return x >= vx && x <= vx + vw && y >= vy && y <= vy + vh;
 }
-for (const id of historicalMapIds) {
+for (const id of locatorIds) {
   const locator = glossaryMapLocators[id];
   if (!locator) {
     fail(`missing glossary map locator ${id}`);
@@ -4226,12 +4303,16 @@ for (const id of historicalMapIds) {
     }
   }
 }
+for (const id of extraLocatorIds) {
+  if (historicalMapIds.includes(id)) fail(`extra glossary locator ${id} is already a historical_map`);
+}
 for (const id of Object.keys(glossaryMapLocators)) {
-  if (!historicalMapIds.includes(id)) fail(`orphan glossary map locator ${id}`);
+  if (!locatorIds.includes(id)) fail(`orphan glossary map locator ${id}`);
 }
-if (Object.keys(glossaryMapLocators).length !== historicalMapIds.length) {
-  fail(`glossary map locator count ${Object.keys(glossaryMapLocators).length} != ${historicalMapIds.length}`);
+if (Object.keys(glossaryMapLocators).length !== locatorIds.length) {
+  fail(`glossary map locator count ${Object.keys(glossaryMapLocators).length} != ${locatorIds.length}`);
 }
+if (locatorIds.length !== 201) fail(`glossary locator id count ${locatorIds.length} != 201`);
 
 if (errors.length) {
   console.error(`check failed with ${errors.length} error(s):`);

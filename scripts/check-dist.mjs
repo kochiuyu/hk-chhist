@@ -755,14 +755,18 @@ const glossaryVisuals = JSON.parse(readFileSync('src/data/glossary-visuals.json'
 const glossaryMapLocators = JSON.parse(readFileSync('src/data/glossary-map-locators.json', 'utf8'));
 if (glossaryTerms.length !== 436) fail(`glossary term count ${glossaryTerms.length} != 436`);
 const builtGlossaryImages = readdirSync(join(DIST, 'images/glossary')).filter((name) => name.endsWith('.jpg'));
-if (builtGlossaryImages.length !== 436) fail(`built glossary illustration count ${builtGlossaryImages.length} != 436`);
+if (builtGlossaryImages.length !== 454) fail(`built glossary illustration count ${builtGlossaryImages.length} != 454`);
 const historicalMapIds = Object.entries(glossaryVisuals)
   .filter(([, visual]) => visual.visualStyle === 'historical_map')
   .map(([id]) => id);
 if (historicalMapIds.length !== 141) fail(`historical_map count ${historicalMapIds.length} != 141`);
-if (Object.keys(glossaryMapLocators).length !== 141) {
-  fail(`glossary map locator count ${Object.keys(glossaryMapLocators).length} != 141`);
+if (Object.keys(glossaryMapLocators).length !== 201) {
+  fail(`glossary map locator count ${Object.keys(glossaryMapLocators).length} != 201`);
 }
+const dualVisualIds = Object.entries(glossaryVisuals)
+  .filter(([, visual]) => visual.companionImage && visual.companionStyle)
+  .map(([id]) => id);
+if (dualVisualIds.length !== 18) fail(`dual-visual glossary count ${dualVisualIds.length} != 18`);
 const firstSimulationId = JSON.parse(readFileSync('src/data/s1/simulations/neolithic-xia-shang-zhou.json', 'utf8')).id;
 for (const [prefix, locale] of localeMeta) {
   const file = join(DIST, `${prefix}glossary/index.html`);
@@ -786,7 +790,16 @@ for (const [prefix, locale] of localeMeta) {
   const manhua = locale === 'en' ? 'Historical Scene' : locale === 'zh-CN' ? '历史场景' : '歷史場景';
   const diagramBadge = locale === 'en' ? 'Visual Diagram' : locale === 'zh-CN' ? '制度图解' : '制度圖解';
   const mapBadge = locale === 'en' ? 'Historical Map' : locale === 'zh-CN' ? '历史地图' : '歷史地圖';
-  if (!text.includes(manhua) || !text.includes(diagramBadge) || !text.includes(mapBadge)) fail(`${file} missing glossary visual-style badges`);
+    if (!text.includes(manhua) || !text.includes(diagramBadge) || !text.includes(mapBadge)) fail(`${file} missing glossary visual-style badges`);
+  const sceneToggle = locale === 'en' ? 'Scene' : locale === 'zh-CN' ? '场景' : '場景';
+  const mapToggle = locale === 'en' ? 'Map' : locale === 'zh-CN' ? '地图' : '地圖';
+  const sceneTab = locale === 'en' ? 'Historical Scene' : locale === 'zh-CN' ? '历史场景' : '歷史場景';
+  const mapTab = locale === 'en' ? 'Battle Map' : locale === 'zh-CN' ? '历史地图' : '歷史地圖';
+  if (!text.includes(sceneToggle) || !text.includes(mapToggle)) fail(`${file} missing glossary scene/map toggle labels`);
+  if (!text.includes(sceneTab) || !text.includes(mapTab)) fail(`${file} missing glossary lightbox scene/map tabs`);
+  if (!html.includes('data-visual-filter="historical_map"') || !html.includes('data-visual-filter="concrete_manhua"')) {
+    fail(`${file} missing glossary visual-style filter pills`);
+  }
   for (const term of glossaryTerms) {
     if (!html.includes(`id="term-${term.id}"`)) fail(`${file} missing glossary term ${term.id}`);
     const src = `${BASE}/images/glossary/${term.id}.jpg`;
@@ -802,15 +815,29 @@ for (const [prefix, locale] of localeMeta) {
     if (!visual || !['concrete_manhua', 'institutional_diagram', 'historical_map'].includes(visual.visualStyle)) {
       fail(`glossary ${term.id} missing valid visualStyle in built check`);
     }
-    if (visual?.visualStyle === 'historical_map') {
+    if (visual?.companionImage) {
+      const companion = join(DIST, `images/glossary/${visual.companionImage}`);
+      if (!existsSync(companion) || !statSync(companion).isFile() || statSync(companion).size === 0) {
+        fail(`missing built glossary companion illustration ${visual.companionImage}`);
+      }
+      if (!html.includes(`data-companion-src="${BASE}/images/glossary/${visual.companionImage}"`)) {
+        fail(`${file} missing companion image for ${term.id}`);
+      }
+      if (!html.includes(`id="term-${term.id}"`) || !html.includes('data-visual-toggle')) {
+        fail(`${file} missing scene/map toggle for ${term.id}`);
+      }
+    }
+    if (glossaryMapLocators[term.id]) {
       if (!html.includes(`data-locator-id="${term.id}"`)) fail(`${file} missing card China locator ${term.id}`);
       if (!html.includes(`data-locator-highlight="${term.id}"`)) fail(`${file} missing lightbox China locator highlight ${term.id}`);
     } else if (html.includes(`data-locator-id="${term.id}"`)) {
-      fail(`${file} unexpected China locator on non-map term ${term.id}`);
+      fail(`${file} unexpected China locator on term ${term.id}`);
     }
   }
   const builtLocatorCount = [...html.matchAll(/data-locator-id="/g)].length;
-  if (builtLocatorCount !== 141) fail(`${file} expected 141 China locator cards, found ${builtLocatorCount}`);
+  if (builtLocatorCount !== 201) fail(`${file} expected 201 China locator cards, found ${builtLocatorCount}`);
+  const builtToggleCount = [...html.matchAll(/data-visual-toggle/g)].length;
+  if (builtToggleCount !== 18) fail(`${file} expected 18 scene/map toggles, found ${builtToggleCount}`);
   for (const term of glossaryTerms) {
     const visual = glossaryVisuals[term.id];
     for (const diagramId of visual?.diagrams ?? []) {

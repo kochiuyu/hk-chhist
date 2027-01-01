@@ -46,6 +46,7 @@ const [search, conceal, show, reveal] = {
       </select>
     </div>
   )}
+  {kind === 'glossary' && <input type="hidden" data-filter="visual" value="all" />}
   {kind === 'timeline' && <div>
     <label for="timeline-level">{uiText('timelineLevel', locale)}</label>
     <select id="timeline-level" data-filter="level">
