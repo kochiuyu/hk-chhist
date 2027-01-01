@@ -6,6 +6,12 @@ export type Localized = Record<Locale, string>;
 export interface VisitableSite {
   /** Real Wikimedia Commons photographs default to `photo`. */
   kind?: 'photo' | 'illustration';
+  /** Landmark slug used by visitableSites[] galleries. */
+  id?: string;
+  lat?: number;
+  lon?: number;
+  x?: number;
+  y?: number;
   name: Localized;
   note: Localized;
   file: string;

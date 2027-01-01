@@ -399,6 +399,26 @@ for (const [prefix, locale] of localeMeta) {
         fail(`${dataFile} missing illustration kind for ${place.id}`);
       }
     }
+    if (place.visitableSites?.length) {
+      const gallery = entry.vs ?? entry.visitableSites;
+      if (!Array.isArray(gallery) || gallery.length !== place.visitableSites.length) {
+        fail(`${dataFile} missing visitableSites gallery for ${place.id}`);
+      } else {
+        for (const [index, site] of place.visitableSites.entries()) {
+          const packed = gallery[index];
+          if ((packed?.n ?? packed?.name) !== site.name[locale]) fail(`${dataFile} missing ${locale} gallery name for ${site.id}`);
+          const image = join(DIST, site.file);
+          if (!existsSync(image) || !statSync(image).isFile()) fail(`missing built landmark photo ${site.file}`);
+          else {
+            const bytes = readFileSync(image);
+            if (bytes[0] !== 0xff || bytes[1] !== 0xd8) fail(`built landmark photo ${site.file} is not a JPEG`);
+          }
+          if (!Number.isFinite(packed?.px ?? packed?.x) || !Number.isFinite(packed?.py ?? packed?.y)) {
+            fail(`${dataFile} missing projected gallery coordinates for ${site.id}`);
+          }
+        }
+      }
+    }
   }
   const illustrationBadge = locale === 'en' ? 'Illustrated scene' : locale === 'zh-CN' ? '港漫场景插画' : '港漫場景插畫';
   if (placeAtlas.places.some((place) => place.visitableSite?.kind === 'illustration') && payload.labels?.illustrationBadge !== illustrationBadge) {

@@ -71,9 +71,7 @@ const LICENSE_URLS: Record<string, string> = {
   'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0',
 };
 
-function compactSite(place: (typeof historicalPlaces)[number], locale: Locale) {
-  const site = place.visitableSite;
-  if (!site) return undefined;
+function compactSite(site: NonNullable<(typeof historicalPlaces)[number]['visitableSite']>, locale: Locale, fileId?: string) {
   const illustration = site.kind === 'illustration';
   const payload: Record<string, unknown> = {
     n: site.name[locale],
@@ -88,7 +86,19 @@ function compactSite(place: (typeof historicalPlaces)[number], locale: Locale) {
     if (site.license) payload.l = site.license;
     if (site.licenseUrl && LICENSE_URLS[site.license ?? ''] !== site.licenseUrl) payload.h = site.licenseUrl;
   }
+  if (site.id) payload.i = site.id;
+  if (Number.isFinite(site.x) && Number.isFinite(site.y)) {
+    payload.px = site.x;
+    payload.py = site.y;
+  }
+  const expectedFile = fileId ? `images/places/${fileId}.jpg` : '';
+  if (site.file && site.file !== expectedFile) payload.p = site.file;
   return payload;
+}
+
+function compactGallery(place: (typeof historicalPlaces)[number], locale: Locale) {
+  if (!place.visitableSites?.length) return undefined;
+  return place.visitableSites.map((site) => compactSite(site, locale, site.id));
 }
 
 export function placesClientPayload(locale: Locale, base: string) {
@@ -132,8 +142,10 @@ export function placesClientPayload(locale: Locale, base: string) {
         return id;
       });
     }
-    const site = compactSite(place, locale);
+    const site = place.visitableSite ? compactSite(place.visitableSite, locale, place.id) : undefined;
     if (site) entry.f = site;
+    const gallery = compactGallery(place, locale);
+    if (gallery) entry.vs = gallery;
     return entry;
   });
 
@@ -178,6 +190,11 @@ export function placesClientPayload(locale: Locale, base: string) {
       allPins: uiText('placesAllPins', locale),
       pinCount: uiText('placesPinCount', locale),
       lodCount: uiText('placesLodCount', locale),
+      sitesBadge: uiText('placesSitesBadge', locale),
+      galleryPrev: uiText('placesGalleryPrev', locale),
+      galleryNext: uiText('placesGalleryNext', locale),
+      galleryCount: uiText('placesGalleryCount', locale),
+      zoomLandmarks: uiText('placesZoomLandmarks', locale),
       regionNorth: uiText('placesRegionNorth', locale),
       regionJiangnan: uiText('placesRegionJiangnan', locale),
       regionGba: uiText('placesRegionGba', locale),

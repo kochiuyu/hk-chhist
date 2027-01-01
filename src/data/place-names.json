@@ -238,7 +238,129 @@
         "dx": 11,
         "dy": -3,
         "anchor": "start"
-      }
+      },
+      "visitableSites": [
+        {
+          "id": "xian-city-wall",
+          "lat": 34.2506,
+          "lon": 108.9424,
+          "name": {
+            "zh-HK": "西安城牆",
+            "zh-CN": "西安城墙",
+            "en": "Xi’an City Wall"
+          },
+          "note": {
+            "zh-HK": "今日登上西安城牆，仍可沿明代城垣俯瞰舊城，想像漢唐長安作為絲路東端都城的規模。",
+            "zh-CN": "今日登上西安城墙，仍可沿明代城垣俯瞰旧城，想象汉唐长安作为丝路东端都城的规模。",
+            "en": "Walking the Xi’an city wall today, students can look down on the old city and picture Han and Tang Chang’an as the eastern Silk Road capital."
+          },
+          "file": "images/places/xian.jpg",
+          "width": 800,
+          "height": 600,
+          "credit": "Ideophagous",
+          "url": "https://commons.wikimedia.org/wiki/File:Xi%27an_city_walls.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "x": 587.8,
+          "y": 254.2
+        },
+        {
+          "id": "xian-giant-wild-goose-pagoda",
+          "lat": 34.2186,
+          "lon": 108.9642,
+          "name": {
+            "zh-HK": "大雁塔",
+            "zh-CN": "大雁塔",
+            "en": "Giant Wild Goose Pagoda"
+          },
+          "note": {
+            "zh-HK": "大雁塔建於唐長安大慈恩寺，玄奘曾在此譯經。今日仍可登塔，對照唐代長安的佛教與絲路交流。",
+            "zh-CN": "大雁塔建于唐长安大慈恩寺，玄奘曾在此译经。今日仍可登塔，对照唐代长安的佛教与丝路交流。",
+            "en": "The Giant Wild Goose Pagoda stands at Tang Chang’an’s Ci’en Temple, where Xuanzang translated scriptures. It still links Tang Buddhism with Silk Road exchange."
+          },
+          "file": "images/places/xian-giant-wild-goose-pagoda.jpg",
+          "width": 800,
+          "height": 600,
+          "credit": "Alex Kwok",
+          "url": "https://commons.wikimedia.org/wiki/File:Giant_Wild_Goose_Pagoda.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0",
+          "x": 588.1,
+          "y": 254.5
+        },
+        {
+          "id": "xian-beilin",
+          "lat": 34.2556,
+          "lon": 108.9535,
+          "name": {
+            "zh-HK": "西安碑林博物館",
+            "zh-CN": "西安碑林博物馆",
+            "en": "Beilin Museum, Xi’an"
+          },
+          "note": {
+            "zh-HK": "碑林保存大量歷代石經與碑刻，包括唐開成石經。學生可在此看到長安作為文化中心留下的文字遺產。",
+            "zh-CN": "碑林保存大量历代石经与碑刻，包括唐开成石经。学生可在此看到长安作为文化中心留下的文字遗产。",
+            "en": "The Beilin holds stone classics and steles, including the Tang Kaicheng Stone Classics, showing Chang’an as a centre of written culture."
+          },
+          "file": "images/places/xian-beilin.jpg",
+          "width": 800,
+          "height": 533,
+          "credit": "Gary Todd from Xinzheng, China",
+          "url": "https://commons.wikimedia.org/wiki/File:Beilin_Stone_Museum_(9913373825).jpg",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "x": 587.9,
+          "y": 254.1
+        },
+        {
+          "id": "xian-daming-palace",
+          "lat": 34.2915,
+          "lon": 108.964,
+          "name": {
+            "zh-HK": "大明宮國家遺址公園",
+            "zh-CN": "大明宫国家遗址公园",
+            "en": "Daming Palace National Heritage Park"
+          },
+          "note": {
+            "zh-HK": "大明宮是唐長安的主要朝會宮殿，丹鳳門遺址今已保護展示。可對照唐代中央政府所在的宮城格局。",
+            "zh-CN": "大明宫是唐长安的主要朝会宫殿，丹凤门遗址今已保护展示。可对照唐代中央政府所在的宫城格局。",
+            "en": "Daming Palace was the main audience palace of Tang Chang’an. The Danfeng Gate remains help students picture the Tang imperial city."
+          },
+          "file": "images/places/xian-daming-palace.jpg",
+          "width": 800,
+          "height": 531,
+          "credit": "xiquinhosilva",
+          "url": "https://commons.wikimedia.org/wiki/File:Daming_Palace_National_Heritage_Park_-_Danfeng_Gate_01.jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "x": 588,
+          "y": 253.7
+        },
+        {
+          "id": "xian-small-wild-goose-pagoda",
+          "lat": 34.239,
+          "lon": 108.9414,
+          "name": {
+            "zh-HK": "小雁塔",
+            "zh-CN": "小雁塔",
+            "en": "Small Wild Goose Pagoda"
+          },
+          "note": {
+            "zh-HK": "小雁塔屬唐長安薦福寺，與大雁塔同為唐代佛塔。今日仍立於西安城南，可對照長安城的寺院分布。",
+            "zh-CN": "小雁塔属唐长安荐福寺，与大雁塔同为唐代佛塔。今日仍立于西安城南，可对照长安城的寺院分布。",
+            "en": "The Small Wild Goose Pagoda belonged to Tang Chang’an’s Jianfu Temple. It still stands south of Xi’an and helps map the Tang city’s monasteries."
+          },
+          "file": "images/places/xian-small-wild-goose-pagoda.jpg",
+          "width": 800,
+          "height": 533,
+          "credit": "Gary Todd from Xinzheng, China",
+          "url": "https://commons.wikimedia.org/wiki/File:Xiaoyan_%22Little_Wild_Goose%22_Pagoda_(9911881194).jpg",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "x": 587.8,
+          "y": 254.3
+        }
+      ]
     },
     {
       "id": "xianyang",
@@ -574,7 +696,105 @@
         "dx": -113,
         "dy": 154,
         "anchor": "end"
-      }
+      },
+      "visitableSites": [
+        {
+          "id": "luoyang-longmen",
+          "lat": 34.5554,
+          "lon": 112.4706,
+          "name": {
+            "zh-HK": "龍門石窟奉先寺",
+            "zh-CN": "龙门石窟奉先寺",
+            "en": "Longmen Grottoes, Fengxian Temple"
+          },
+          "note": {
+            "zh-HK": "洛陽龍門石窟的奉先寺大佛仍可近看，把東漢和隋唐以洛陽為重要都城的佛教營造帶到眼前。",
+            "zh-CN": "洛阳龙门石窟的奉先寺大佛仍可近看，把东汉和隋唐以洛阳为重要都城的佛教营造带到眼前。",
+            "en": "The Fengxian Temple Buddha at Luoyang’s Longmen Grottoes is still visitable, bringing Eastern Han and Sui–Tang Luoyang into view."
+          },
+          "file": "images/places/luoyang.jpg",
+          "width": 800,
+          "height": 549,
+          "credit": "Shenshi0603",
+          "url": "https://commons.wikimedia.org/wiki/File:%E9%BE%99%E9%97%A8%E7%9F%B3%E7%AA%9F.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "x": 621.3,
+          "y": 246.6
+        },
+        {
+          "id": "luoyang-white-horse-temple",
+          "lat": 34.722,
+          "lon": 112.605,
+          "name": {
+            "zh-HK": "白馬寺",
+            "zh-CN": "白马寺",
+            "en": "White Horse Temple"
+          },
+          "note": {
+            "zh-HK": "白馬寺相傳為東漢洛陽的第一座佛寺，今日仍可到訪。可對照佛教傳入中原與東漢都城洛陽。",
+            "zh-CN": "白马寺相传为东汉洛阳的第一座佛寺，今日仍可到访。可对照佛教传入中原与东汉都城洛阳。",
+            "en": "White Horse Temple is traditionally the first Buddhist temple in Eastern Han Luoyang and is still visitable, linking Buddhism’s arrival with the Han capital."
+          },
+          "file": "images/places/luoyang-white-horse-temple.jpg",
+          "width": 800,
+          "height": 533,
+          "credit": "Gary Todd",
+          "url": "https://commons.wikimedia.org/wiki/File:2011-06_White_Horse_Temple_10.jpg",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "x": 622.3,
+          "y": 244.4
+        },
+        {
+          "id": "luoyang-tiantang-mingtang",
+          "lat": 34.6758,
+          "lon": 112.4535,
+          "name": {
+            "zh-HK": "隋唐洛陽城天堂明堂遺址",
+            "zh-CN": "隋唐洛阳城天堂明堂遗址",
+            "en": "Tiantang and Mingtang site, Luoyang"
+          },
+          "note": {
+            "zh-HK": "武則天時期洛陽的明堂與天堂遺址今已展示。可對照武周以洛陽為神都，以及隋唐東都的宮城規模。",
+            "zh-CN": "武则天时期洛阳的明堂与天堂遗址今已展示。可对照武周以洛阳为神都，以及隋唐东都的宫城规模。",
+            "en": "The Mingtang and Tiantang remains from Wu Zetian’s Luoyang are on display, showing Luoyang as the Wu Zhou sacred capital and Sui–Tang eastern capital."
+          },
+          "file": "images/places/luoyang-tiantang-mingtang.jpg",
+          "width": 800,
+          "height": 533,
+          "credit": "Windmemories",
+          "url": "https://commons.wikimedia.org/wiki/File:20230124_Tiantang_and_Mingtang.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "x": 621,
+          "y": 245.1
+        },
+        {
+          "id": "luoyang-erlitou",
+          "lat": 34.6935,
+          "lon": 112.6905,
+          "name": {
+            "zh-HK": "二里頭夏都遺址博物館",
+            "zh-CN": "二里头夏都遗址博物馆",
+            "en": "Erlitou Site Museum of the Xia Capital"
+          },
+          "note": {
+            "zh-HK": "二里頭遺址位於洛陽盆地，博物館展示宮殿基址與青銅器。可對照早期王朝都城與夏文化的考古認識。",
+            "zh-CN": "二里头遗址位于洛阳盆地，博物馆展示宫殿基址与青铜器。可对照早期王朝都城与夏文化的考古认识。",
+            "en": "The Erlitou site in the Luoyang basin displays palace foundations and bronzes, linking archaeology with early dynastic capitals and Xia culture."
+          },
+          "file": "images/places/luoyang-erlitou.jpg",
+          "width": 800,
+          "height": 533,
+          "credit": "Windmemories",
+          "url": "https://commons.wikimedia.org/wiki/File:20240815_Erlitou_Xia_Capital_Site_Museum_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "x": 623.2,
+          "y": 244.6
+        }
+      ]
     },
     {
       "id": "yinxu",
@@ -1112,7 +1332,129 @@
         "dx": 11,
         "dy": -3,
         "anchor": "start"
-      }
+      },
+      "visitableSites": [
+        {
+          "id": "beijing-forbidden-city",
+          "lat": 39.9163,
+          "lon": 116.3972,
+          "name": {
+            "zh-HK": "北京故宮",
+            "zh-CN": "北京故宫",
+            "en": "Forbidden City, Beijing"
+          },
+          "note": {
+            "zh-HK": "從景山俯瞰故宮，仍可看見明清宮城的中軸，對照明永樂遷都北京和後來的京師格局。",
+            "zh-CN": "从景山俯瞰故宫，仍可看见明清宫城的中轴，对照明永乐迁都北京和后来的京师格局。",
+            "en": "From Jingshan, the Forbidden City’s Ming–Qing axis is still visible, matching the Yongle move of the capital to Beijing."
+          },
+          "file": "images/places/beijing.jpg",
+          "width": 800,
+          "height": 400,
+          "credit": "Pixelflake",
+          "url": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "x": 648.5,
+          "y": 177.2
+        },
+        {
+          "id": "beijing-temple-of-heaven",
+          "lat": 39.8822,
+          "lon": 116.4066,
+          "name": {
+            "zh-HK": "北京天壇",
+            "zh-CN": "北京天坛",
+            "en": "Temple of Heaven, Beijing"
+          },
+          "note": {
+            "zh-HK": "天壇祈年殿仍可參觀。明清皇帝在此祭天，可對照明成祖遷都北京後的禮制與京師格局。",
+            "zh-CN": "天坛祈年殿仍可参观。明清皇帝在此祭天，可对照明成祖迁都北京后的礼制与京师格局。",
+            "en": "The Hall of Prayer for Good Harvests is still visitable. Ming and Qing emperors worshipped Heaven here, matching Beijing’s role after the Yongle move of the capital."
+          },
+          "file": "images/places/beijing-temple-of-heaven.jpg",
+          "width": 800,
+          "height": 533,
+          "credit": "Shujianyang",
+          "url": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_20160323_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "x": 648.7,
+          "y": 177.6
+        },
+        {
+          "id": "beijing-summer-palace",
+          "lat": 39.9998,
+          "lon": 116.2755,
+          "name": {
+            "zh-HK": "頤和園",
+            "zh-CN": "颐和园",
+            "en": "Summer Palace"
+          },
+          "note": {
+            "zh-HK": "頤和園昆明湖與萬壽山仍可遊覽。這座清漪園後來成為晚清宮廷園林，可對照清代經營北京西郊。",
+            "zh-CN": "颐和园昆明湖与万寿山仍可游览。这座清漪园后来成为晚清宫廷园林，可对照清代经营北京西郊。",
+            "en": "Kunming Lake and Longevity Hill at the Summer Palace remain visitable. The Qing garden shows how the court developed Beijing’s western suburbs."
+          },
+          "file": "images/places/beijing-summer-palace.jpg",
+          "width": 800,
+          "height": 600,
+          "credit": "Lettucecup",
+          "url": "https://commons.wikimedia.org/wiki/File:Summer_Palace,_Beijing.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "x": 647.3,
+          "y": 176.4
+        },
+        {
+          "id": "beijing-old-summer-palace",
+          "lat": 40.0086,
+          "lon": 116.2983,
+          "name": {
+            "zh-HK": "圓明園遺址",
+            "zh-CN": "圆明园遗址",
+            "en": "Old Summer Palace ruins"
+          },
+          "note": {
+            "zh-HK": "圓明園西洋樓遺址仍可憑弔。1860 年英法聯軍焚燬此園，是認識晚清變局的重要現場。",
+            "zh-CN": "圆明园西洋楼遗址仍可凭吊。1860 年英法联军焚毁此园，是认识晚清变局的重要现场。",
+            "en": "The Western-style ruins at Yuanmingyuan can still be visited. Anglo-French forces burned the garden in 1860, a key site for the late-Qing crisis."
+          },
+          "file": "images/places/beijing-old-summer-palace.jpg",
+          "width": 800,
+          "height": 600,
+          "credit": "Leiem",
+          "url": "https://commons.wikimedia.org/wiki/File:Ruins_of_Old_Summer_Palace_(Yuanmingyuan)_-_2019_-_03.jpg",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "x": 647.5,
+          "y": 176.3
+        },
+        {
+          "id": "beijing-badaling",
+          "lat": 40.3564,
+          "lon": 116.0118,
+          "name": {
+            "zh-HK": "八達嶺長城",
+            "zh-CN": "八达岭长城",
+            "en": "Badaling Great Wall"
+          },
+          "note": {
+            "zh-HK": "八達嶺明長城仍可登臨。明代修築長城拱衛北京，學生可把長城與京師防衛連起來。",
+            "zh-CN": "八达岭明长城仍可登临。明代修筑长城拱卫北京，学生可把长城与京师防卫连起来。",
+            "en": "The Ming wall at Badaling can still be climbed. Ming rebuilding of the Great Wall guarded Beijing and links the wall to capital defence."
+          },
+          "file": "images/places/beijing-badaling.jpg",
+          "width": 800,
+          "height": 513,
+          "credit": "CEphoto, Uwe Aranas",
+          "url": "https://commons.wikimedia.org/wiki/File:Badaling_China_Great-Wall-of-China-01.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "x": 644.2,
+          "y": 172.6
+        }
+      ]
     },
     {
       "id": "datong",
@@ -1475,7 +1817,105 @@
         "dx": 11,
         "dy": -3,
         "anchor": "start"
-      }
+      },
+      "visitableSites": [
+        {
+          "id": "nanjing-ming-xiaoling",
+          "lat": 32.0518,
+          "lon": 118.8412,
+          "name": {
+            "zh-HK": "南京明孝陵神道",
+            "zh-CN": "南京明孝陵神道",
+            "en": "Ming Xiaoling Spirit Way, Nanjing"
+          },
+          "note": {
+            "zh-HK": "南京明孝陵神道石象仍夾道而立，學生可把明初定都應天，以及後來南京作為六朝古都的記憶連起來。",
+            "zh-CN": "南京明孝陵神道石象仍夹道而立，学生可把明初定都应天，以及后来南京作为六朝古都的记忆连起来。",
+            "en": "Stone animals still line the Ming Xiaoling spirit way in Nanjing, linking the early Ming capital with the city’s longer history as a southern capital."
+          },
+          "file": "images/places/nanjing.jpg",
+          "width": 800,
+          "height": 487,
+          "credit": "Kimon Berlin",
+          "url": "https://commons.wikimedia.org/wiki/File:Ming_Xiaoling_Mausoleum_Spirit_Way.jpg",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "x": 687.6,
+          "y": 267.1
+        },
+        {
+          "id": "nanjing-sun-yat-sen-mausoleum",
+          "lat": 32.0645,
+          "lon": 118.8489,
+          "name": {
+            "zh-HK": "中山陵",
+            "zh-CN": "中山陵",
+            "en": "Sun Yat-sen Mausoleum"
+          },
+          "note": {
+            "zh-HK": "中山陵建於紫金山，是孫中山的陵墓。可對照民國定都南京，以及近代革命記憶如何落在這座古都。",
+            "zh-CN": "中山陵建于紫金山，是孙中山的陵墓。可对照民国定都南京，以及近代革命记忆如何落在这座古都。",
+            "en": "Sun Yat-sen’s mausoleum on Purple Mountain links Nanjing’s Republican capital years with modern revolutionary memory."
+          },
+          "file": "images/places/nanjing-sun-yat-sen-mausoleum.jpg",
+          "width": 800,
+          "height": 600,
+          "credit": "Chainwit.",
+          "url": "https://commons.wikimedia.org/wiki/File:China-Nanjing_(2024)_Mausoleum_of_Sun_Yat_Sen_%E4%B8%AD%E5%B1%B1%E9%99%B5_-_img_01.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "x": 687.7,
+          "y": 266.9
+        },
+        {
+          "id": "nanjing-zhonghua-gate",
+          "lat": 32.0146,
+          "lon": 118.777,
+          "name": {
+            "zh-HK": "南京城牆中華門",
+            "zh-CN": "南京城墙中华门",
+            "en": "Zhonghua Gate, Nanjing"
+          },
+          "note": {
+            "zh-HK": "中華門是明南京城牆的南門甕城，今日仍可登上城牆。可對照明初定都應天府時修築的京城防禦。",
+            "zh-CN": "中华门是明南京城墙的南门瓮城，今日仍可登上城墙。可对照明初定都应天府时修筑的京城防御。",
+            "en": "Zhonghua Gate is the southern barbican of the Ming Nanjing wall and can still be climbed, showing the early-Ming capital’s defences."
+          },
+          "file": "images/places/nanjing-zhonghua-gate.jpg",
+          "width": 800,
+          "height": 600,
+          "credit": "Chainwit.",
+          "url": "https://commons.wikimedia.org/wiki/File:2024Apr_-_Nanjing_-_East_Zhonghua_Gate_%E4%B8%AD%E5%8D%8E%E4%B8%9C%E9%97%A8_-_img_01.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "x": 687.1,
+          "y": 267.6
+        },
+        {
+          "id": "nanjing-confucius-temple",
+          "lat": 32.0214,
+          "lon": 118.7886,
+          "name": {
+            "zh-HK": "夫子廟與江南貢院",
+            "zh-CN": "夫子庙与江南贡院",
+            "en": "Confucius Temple and Jiangnan Examination Hall"
+          },
+          "note": {
+            "zh-HK": "夫子廟與江南貢院一帶仍可步行參觀。明清江南士人在此應考，可對照科舉與南京的文化地位。",
+            "zh-CN": "夫子庙与江南贡院一带仍可步行参观。明清江南士人在此应考，可对照科举与南京的文化地位。",
+            "en": "The Confucius Temple and Jiangnan Examination Hall area can still be walked. Ming–Qing candidates sat exams here, linking Nanjing with the examination system."
+          },
+          "file": "images/places/nanjing-confucius-temple.jpg",
+          "width": 800,
+          "height": 600,
+          "credit": "そらみみ",
+          "url": "https://commons.wikimedia.org/wiki/File:Gate_of_Nanjing_Fuzi_Temple_2.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "x": 687.2,
+          "y": 267.5
+        }
+      ]
     },
     {
       "id": "hangzhou",
@@ -1659,7 +2099,105 @@
         "dx": 11,
         "dy": -3,
         "anchor": "start"
-      }
+      },
+      "visitableSites": [
+        {
+          "id": "hangzhou-west-lake",
+          "lat": 30.242,
+          "lon": 120.1485,
+          "name": {
+            "zh-HK": "杭州西湖",
+            "zh-CN": "杭州西湖",
+            "en": "West Lake, Hangzhou"
+          },
+          "note": {
+            "zh-HK": "西湖三潭印月和遠方的雷峰塔仍可遊覽，讓南宋臨安的湖山與今日杭州對上。",
+            "zh-CN": "西湖三潭印月和远方的雷峰塔仍可游览，让南宋临安的湖山与今日杭州对上。",
+            "en": "Three Pools Mirroring the Moon and distant Leifeng Pagoda are still visitable, matching Southern Song Lin’an with today’s Hangzhou."
+          },
+          "file": "images/places/hangzhou.jpg",
+          "width": 800,
+          "height": 600,
+          "credit": "Takashishin",
+          "url": "https://commons.wikimedia.org/wiki/File:West_Lake,_Hangzhou_2025.jpg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "x": 704.5,
+          "y": 286.4
+        },
+        {
+          "id": "hangzhou-six-harmonies-pagoda",
+          "lat": 30.1986,
+          "lon": 120.1272,
+          "name": {
+            "zh-HK": "六和塔",
+            "zh-CN": "六和塔",
+            "en": "Six Harmonies Pagoda"
+          },
+          "note": {
+            "zh-HK": "六和塔立於錢塘江畔，初建於吳越，南宋重建。今日仍可登臨，對照臨安作為南宋都城的江防與信仰。",
+            "zh-CN": "六和塔立于钱塘江畔，初建于吴越，南宋重建。今日仍可登临，对照临安作为南宋都城的江防与信仰。",
+            "en": "Six Harmonies Pagoda overlooks the Qiantang River. First built under Wuyue and rebuilt in the Southern Song, it links Lin’an with river defence and belief."
+          },
+          "file": "images/places/hangzhou-six-harmonies-pagoda.jpg",
+          "width": 800,
+          "height": 553,
+          "credit": "Sekino Tadashi",
+          "url": "https://commons.wikimedia.org/wiki/File:Liuhe_Pagoda_on_the_side_of_Qiantang_River.jpg",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "x": 704.4,
+          "y": 287
+        },
+        {
+          "id": "hangzhou-yue-fei-temple",
+          "lat": 30.2536,
+          "lon": 120.136,
+          "name": {
+            "zh-HK": "岳王廟",
+            "zh-CN": "岳王庙",
+            "en": "Yue Fei Temple"
+          },
+          "note": {
+            "zh-HK": "岳王廟祭祀南宋抗金名將岳飛，鄰近西湖。可對照南宋偏安臨安，以及後世紀念忠義的歷史記憶。",
+            "zh-CN": "岳王庙祭祀南宋抗金名将岳飞，邻近西湖。可对照南宋偏安临安，以及后世纪念忠义的历史记忆。",
+            "en": "Yue Fei Temple by West Lake honours the Southern Song general. It links Lin’an’s wartime capital with later memories of loyalty."
+          },
+          "file": "images/places/hangzhou-yue-fei-temple.jpg",
+          "width": 800,
+          "height": 500,
+          "credit": "Tyg728",
+          "url": "https://commons.wikimedia.org/wiki/File:Yue_Fei_Temple,_Hangzhou_20161002.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "x": 704.4,
+          "y": 286.3
+        },
+        {
+          "id": "hangzhou-leifeng-pagoda",
+          "lat": 30.231,
+          "lon": 120.1489,
+          "name": {
+            "zh-HK": "雷峰塔",
+            "zh-CN": "雷峰塔",
+            "en": "Leifeng Pagoda"
+          },
+          "note": {
+            "zh-HK": "雷峰塔在西湖南岸，吳越始建，今塔為後來重建。可與西湖湖山一起，對照南宋臨安的都城景觀。",
+            "zh-CN": "雷峰塔在西湖南岸，吴越始建，今塔为后来重建。可与西湖湖山一起，对照南宋临安的都城景观。",
+            "en": "Leifeng Pagoda stands on the south shore of West Lake. Founded under Wuyue and later rebuilt, it belongs to the landscape of Southern Song Lin’an."
+          },
+          "file": "images/places/hangzhou-leifeng-pagoda.jpg",
+          "width": 800,
+          "height": 600,
+          "credit": "HoweyYuan",
+          "url": "https://commons.wikimedia.org/wiki/File:Leifeng_Pagoda_(20240729).jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "x": 704.6,
+          "y": 286.6
+        }
+      ]
     },
     {
       "id": "kaifeng",
@@ -1815,7 +2353,105 @@
         "dx": -128,
         "dy": 11,
         "anchor": "end"
-      }
+      },
+      "visitableSites": [
+        {
+          "id": "kaifeng-iron-pagoda",
+          "lat": 34.8164,
+          "lon": 114.3653,
+          "name": {
+            "zh-HK": "開封鐵塔",
+            "zh-CN": "开封铁塔",
+            "en": "Iron Pagoda, Kaifeng"
+          },
+          "note": {
+            "zh-HK": "開封鐵塔建於北宋皇祐年間，今日仍矗立園中，可對照汴京作為五代和北宋都城的繁華。",
+            "zh-CN": "开封铁塔建于北宋皇祐年间，今日仍矗立园中，可对照汴京作为五代和北宋都城的繁华。",
+            "en": "Kaifeng’s Iron Pagoda, built in the Northern Song, still stands in its park and recalls Bianjing as a Five Dynasties and Song capital."
+          },
+          "file": "images/places/kaifeng.jpg",
+          "width": 800,
+          "height": 533,
+          "credit": "Windmemories",
+          "url": "https://commons.wikimedia.org/wiki/File:20250622_Iron_Pagoda_Park_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "x": 639,
+          "y": 240.9
+        },
+        {
+          "id": "kaifeng-daxiangguo",
+          "lat": 34.79,
+          "lon": 114.3512,
+          "name": {
+            "zh-HK": "大相國寺",
+            "zh-CN": "大相国寺",
+            "en": "Daxiangguo Temple"
+          },
+          "note": {
+            "zh-HK": "大相國寺是北宋汴京的大寺，寺市繁華見於《東京夢華錄》。今日仍可入寺，對照北宋都城的宗教與商業。",
+            "zh-CN": "大相国寺是北宋汴京的大寺，寺市繁华见于《东京梦华录》。今日仍可入寺，对照北宋都城的宗教与商业。",
+            "en": "Daxiangguo Temple was a great monastery of Northern Song Bianjing, famous for its markets. It is still visitable and shows the Song capital’s religion and commerce."
+          },
+          "file": "images/places/kaifeng-daxiangguo.jpg",
+          "width": 800,
+          "height": 533,
+          "credit": "Gary Todd",
+          "url": "https://commons.wikimedia.org/wiki/File:Daxiangguo_Temple_01.jpg",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "x": 638.9,
+          "y": 241.2
+        },
+        {
+          "id": "kaifeng-longting",
+          "lat": 34.8042,
+          "lon": 114.3482,
+          "name": {
+            "zh-HK": "龍亭",
+            "zh-CN": "龙亭",
+            "en": "Dragon Pavilion, Kaifeng"
+          },
+          "note": {
+            "zh-HK": "龍亭建於明代周王府舊址，北望潘楊湖。可對照開封由北宋宮城一帶演變到後來的城市記憶。",
+            "zh-CN": "龙亭建于明代周王府旧址，北望潘杨湖。可对照开封由北宋宫城一带演变到后来的城市记忆。",
+            "en": "The Dragon Pavilion stands on the former Ming Zhou princely palace and looks over the lakes, linking Kaifeng’s later cityscape with the Song palace area."
+          },
+          "file": "images/places/kaifeng-longting.jpg",
+          "width": 800,
+          "height": 600,
+          "credit": "Yumeto",
+          "url": "https://commons.wikimedia.org/wiki/File:20250531_Long_Ting.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "x": 638.9,
+          "y": 241.1
+        },
+        {
+          "id": "kaifeng-city-wall",
+          "lat": 34.7972,
+          "lon": 114.3075,
+          "name": {
+            "zh-HK": "開封城牆",
+            "zh-CN": "开封城墙",
+            "en": "Kaifeng City Wall"
+          },
+          "note": {
+            "zh-HK": "開封城牆历经黃河水患仍有段落保存，今日部分城垣可供參觀。可對照汴京之後開封城的防禦與重建。",
+            "zh-CN": "开封城墙历经黄河水患仍有段落保存，今日部分城垣可供参观。可对照汴京之后开封城的防御与重建。",
+            "en": "Stretches of Kaifeng’s wall survive despite Yellow River floods. Remaining ramparts show how the city was defended and rebuilt after its years as Bianjing."
+          },
+          "file": "images/places/kaifeng-city-wall.jpg",
+          "width": 800,
+          "height": 533,
+          "credit": "Gary Todd",
+          "url": "https://commons.wikimedia.org/wiki/File:Kaifeng_City_Wall_1.jpg",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "x": 638.5,
+          "y": 241.2
+        }
+      ]
     },
     {
       "id": "yecheng",
@@ -2139,7 +2775,105 @@
         "dx": 11,
         "dy": -3,
         "anchor": "start"
-      }
+      },
+      "visitableSites": [
+        {
+          "id": "chengdu-dujiangyan",
+          "lat": 31.0036,
+          "lon": 103.6097,
+          "name": {
+            "zh-HK": "都江堰魚嘴",
+            "zh-CN": "都江堰鱼嘴",
+            "en": "Dujiangyan Fish Mouth"
+          },
+          "note": {
+            "zh-HK": "都江堰魚嘴仍在分水，學生可把蜀地水利和成都作為西南政治中心的條件放在一起看。",
+            "zh-CN": "都江堰鱼嘴仍在分水，学生可把蜀地水利和成都作为西南政治中心的条件放在一起看。",
+            "en": "The Fish Mouth at Dujiangyan still divides the river, linking Sichuan irrigation with Chengdu’s role as a southwestern centre."
+          },
+          "file": "images/places/chengdu.jpg",
+          "width": 800,
+          "height": 600,
+          "credit": "星星",
+          "url": "https://commons.wikimedia.org/wiki/File:%E9%83%BD%E6%B1%9F%E5%A0%B0%E9%B1%BC%E5%98%B4.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "x": 538.6,
+          "y": 297.9
+        },
+        {
+          "id": "chengdu-wuhou-shrine",
+          "lat": 30.6462,
+          "lon": 104.0478,
+          "name": {
+            "zh-HK": "武侯祠",
+            "zh-CN": "武侯祠",
+            "en": "Wuhou Shrine"
+          },
+          "note": {
+            "zh-HK": "武侯祠祭祀諸葛亮與劉備，是成都認識蜀漢的重要場所。可對照三國時期蜀漢以成都為都。",
+            "zh-CN": "武侯祠祭祀诸葛亮与刘备，是成都认识蜀汉的重要场所。可对照三国时期蜀汉以成都为都。",
+            "en": "Wuhou Shrine honours Zhuge Liang and Liu Bei. It is Chengdu’s key site for Shu Han, when the kingdom made Chengdu its capital."
+          },
+          "file": "images/places/chengdu-wuhou-shrine.jpg",
+          "width": 800,
+          "height": 467,
+          "credit": "Daderot",
+          "url": "https://commons.wikimedia.org/wiki/File:Pond_pavilion_-_Wuhou_Shrine_-_Chengdu,_China_-_DSC05438.jpg",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "x": 543.3,
+          "y": 302
+        },
+        {
+          "id": "chengdu-du-fu-cottage",
+          "lat": 30.6601,
+          "lon": 104.0284,
+          "name": {
+            "zh-HK": "杜甫草堂",
+            "zh-CN": "杜甫草堂",
+            "en": "Du Fu Thatched Cottage"
+          },
+          "note": {
+            "zh-HK": "杜甫草堂紀念詩人在安史之亂後寓居成都的歲月。可對照唐代詩史，以及戰亂中士人流寓西南。",
+            "zh-CN": "杜甫草堂纪念诗人在安史之乱后寓居成都的岁月。可对照唐代诗史，以及战乱中士人流寓西南。",
+            "en": "Du Fu Thatched Cottage recalls the poet’s years in Chengdu after the An Lushan Rebellion, linking Tang literature with wartime refuge in the southwest."
+          },
+          "file": "images/places/chengdu-du-fu-cottage.jpg",
+          "width": 800,
+          "height": 533,
+          "credit": "User:唐戈",
+          "url": "https://commons.wikimedia.org/wiki/File:Du_Fu_cao_tang.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0",
+          "x": 543.1,
+          "y": 301.8
+        },
+        {
+          "id": "chengdu-jinsha",
+          "lat": 30.6814,
+          "lon": 104.0122,
+          "name": {
+            "zh-HK": "金沙遺址博物館",
+            "zh-CN": "金沙遗址博物馆",
+            "en": "Jinsha Site Museum"
+          },
+          "note": {
+            "zh-HK": "金沙遺址出土金面具、太陽神鳥金飾等古蜀文物。可對照成都平原早期文明，以及後來蜀地城市的起源。",
+            "zh-CN": "金沙遗址出土金面具、太阳神鸟金饰等古蜀文物。可对照成都平原早期文明，以及后来蜀地城市的起源。",
+            "en": "Jinsha finds include gold masks and the Sun Bird gold foil. The museum links early Chengdu Plain civilisation with the later history of Shu cities."
+          },
+          "file": "images/places/chengdu-jinsha.jpg",
+          "width": 800,
+          "height": 454,
+          "credit": "xiquinhosilva",
+          "url": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E6%B2%99%E9%81%97%E5%9D%80%E5%8D%9A%E7%89%A9%E9%A6%86_Jinsha_Site_Museum_5.jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "x": 542.9,
+          "y": 301.6
+        }
+      ]
     },
     {
       "id": "suzhou",
@@ -2300,7 +3034,105 @@
         "dx": 11,
         "dy": -3,
         "anchor": "start"
-      }
+      },
+      "visitableSites": [
+        {
+          "id": "suzhou-humble-administrators-garden",
+          "lat": 31.326,
+          "lon": 120.629,
+          "name": {
+            "zh-HK": "蘇州拙政園",
+            "zh-CN": "苏州拙政园",
+            "en": "Humble Administrator’s Garden, Suzhou"
+          },
+          "note": {
+            "zh-HK": "拙政園見山樓仍倒映池中，可對照姑蘇舊地後來成為江南運河城市的園林生活。",
+            "zh-CN": "拙政园见山楼仍倒映池中，可对照姑苏旧地后来成为江南运河城市的园林生活。",
+            "en": "Jianshan Tower in the Humble Administrator’s Garden still reflects in the pond, linking old Gusu with later Jiangnan canal-city gardens."
+          },
+          "file": "images/places/suzhou.jpg",
+          "width": 800,
+          "height": 527,
+          "credit": "ScareCriterion12",
+          "url": "https://commons.wikimedia.org/wiki/File:%E6%8B%99%E6%94%BF%E5%9B%AD%E8%A7%81%E5%B1%B1%E6%A5%BC2024.11_(2).jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "x": 706.7,
+          "y": 272.5
+        },
+        {
+          "id": "suzhou-tiger-hill",
+          "lat": 31.3384,
+          "lon": 120.5802,
+          "name": {
+            "zh-HK": "虎丘塔",
+            "zh-CN": "虎丘塔",
+            "en": "Tiger Hill Pagoda"
+          },
+          "note": {
+            "zh-HK": "虎丘雲岩寺塔始建於五代，是蘇州古城的標誌。可對照吳地舊事與後來江南城市的佛教建築。",
+            "zh-CN": "虎丘云岩寺塔始建于五代，是苏州古城的标志。可对照吴地旧事与后来江南城市的佛教建筑。",
+            "en": "The Yunyan Temple Pagoda on Tiger Hill dates from the Five Dynasties and remains Suzhou’s landmark, linking Wu traditions with later Jiangnan Buddhism."
+          },
+          "file": "images/places/suzhou-tiger-hill.jpg",
+          "width": 800,
+          "height": 528,
+          "credit": "云在动",
+          "url": "https://commons.wikimedia.org/wiki/File:%E8%99%8E%E4%B8%98%E9%A3%8E%E6%99%AF%E5%8C%BA-%E4%BA%91%E5%B2%A9%E5%AF%BA%E5%A1%94%EF%BC%88%E8%99%8E%E4%B8%98%E5%A1%94%EF%BC%89.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "x": 706.2,
+          "y": 272.4
+        },
+        {
+          "id": "suzhou-hanshan-temple",
+          "lat": 31.3112,
+          "lon": 120.5674,
+          "name": {
+            "zh-HK": "寒山寺",
+            "zh-CN": "寒山寺",
+            "en": "Hanshan Temple"
+          },
+          "note": {
+            "zh-HK": "寒山寺因唐代張繼《楓橋夜泊》而著名，位於運河旁。可對照江南運河城市與唐詩中的姑蘇。",
+            "zh-CN": "寒山寺因唐代张继《枫桥夜泊》而著名，位于运河旁。可对照江南运河城市与唐诗中的姑苏。",
+            "en": "Hanshan Temple by the canal is famous from Zhang Ji’s Tang poem. It links Suzhou’s canal-city setting with literary images of Gusu."
+          },
+          "file": "images/places/suzhou-hanshan-temple.jpg",
+          "width": 800,
+          "height": 533,
+          "credit": "Windmemories",
+          "url": "https://commons.wikimedia.org/wiki/File:20240203_Hanshan_Temple_06.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "x": 706.2,
+          "y": 272.8
+        },
+        {
+          "id": "suzhou-pingjiang-road",
+          "lat": 31.3142,
+          "lon": 120.6324,
+          "name": {
+            "zh-HK": "平江路歷史街區",
+            "zh-CN": "平江路历史街区",
+            "en": "Pingjiang Road historic street"
+          },
+          "note": {
+            "zh-HK": "平江路仍保留河街並行的格局，可對照南宋《平江圖》所記的蘇州城坊巷。學生可把古地圖與今日街區對讀。",
+            "zh-CN": "平江路仍保留河街并行的格局，可对照南宋《平江图》所记的苏州城坊巷。学生可把古地图与今日街区对读。",
+            "en": "Pingjiang Road still keeps parallel streets and canals, matching the Southern Song Pingjiang map and letting students compare the old plan with today’s street."
+          },
+          "file": "images/places/suzhou-pingjiang-road.jpg",
+          "width": 800,
+          "height": 533,
+          "credit": "User:Zhangzhugang",
+          "url": "https://commons.wikimedia.org/wiki/File:Suzhou_Pingjiang_Road.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "x": 706.8,
+          "y": 272.6
+        }
+      ]
     },
     {
       "id": "yangzhou",
@@ -2797,7 +3629,129 @@
         "dx": 81,
         "dy": 112,
         "anchor": "start"
-      }
+      },
+      "visitableSites": [
+        {
+          "id": "guangzhou-zhenhai-tower",
+          "lat": 23.1375,
+          "lon": 113.2644,
+          "name": {
+            "zh-HK": "廣州鎮海樓",
+            "zh-CN": "广州镇海楼",
+            "en": "Zhenhai Tower, Guangzhou"
+          },
+          "note": {
+            "zh-HK": "越秀山鎮海樓今為廣州博物館，登樓可俯瞰這座由番禺發展而來的嶺南港口城市。",
+            "zh-CN": "越秀山镇海楼今为广州博物馆，登楼可俯瞰这座由番禺发展而来的岭南港口城市。",
+            "en": "Zhenhai Tower on Yuexiu Hill is now the Guangzhou Museum, overlooking the Lingnan port that grew from Panyu."
+          },
+          "file": "images/places/guangzhou.jpg",
+          "width": 800,
+          "height": 493,
+          "credit": "ScareCriterion12",
+          "url": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E5%B7%9E%E9%95%87%E6%B5%B7%E6%A5%BC2019.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "x": 647.8,
+          "y": 383.7
+        },
+        {
+          "id": "guangzhou-chen-clan",
+          "lat": 23.1267,
+          "lon": 113.2406,
+          "name": {
+            "zh-HK": "陳家祠",
+            "zh-CN": "陈家祠",
+            "en": "Chen Clan Ancestral Hall"
+          },
+          "note": {
+            "zh-HK": "陳家祠建於清末，今為廣東民間工藝博物館。可對照晚清廣州的宗族社會與嶺南建築工藝。",
+            "zh-CN": "陈家祠建于清末，今为广东民间工艺博物馆。可对照晚清广州的宗族社会与岭南建筑工艺。",
+            "en": "The Chen Clan Ancestral Hall, built in the late Qing, is now a folk-art museum and shows Guangzhou’s lineage society and Lingnan craftsmanship."
+          },
+          "file": "images/places/guangzhou-chen-clan.jpg",
+          "width": 800,
+          "height": 450,
+          "credit": "Shujianyang",
+          "url": "https://commons.wikimedia.org/wiki/File:Chen_Clan_Ancestral_Hall_2025.06_02.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "x": 647.6,
+          "y": 383.9
+        },
+        {
+          "id": "guangzhou-whampoa",
+          "lat": 23.0854,
+          "lon": 113.4236,
+          "name": {
+            "zh-HK": "黃埔軍校舊址",
+            "zh-CN": "黄埔军校旧址",
+            "en": "Whampoa Military Academy site"
+          },
+          "note": {
+            "zh-HK": "黃埔軍校 1924 年在廣州長洲島創辦，舊址仍可參觀。可對照國民革命與近代軍事人才的培養。",
+            "zh-CN": "黄埔军校 1924 年在广州长洲岛创办，旧址仍可参观。可对照国民革命与近代军事人才的培养。",
+            "en": "Whampoa Military Academy opened on Changzhou Island in 1924. The site is still visitable and links Guangzhou with the National Revolution."
+          },
+          "file": "images/places/guangzhou-whampoa.jpg",
+          "width": 800,
+          "height": 600,
+          "credit": "Eduardo Mariz",
+          "url": "https://commons.wikimedia.org/wiki/File:Huangpu_Military_Academy,_Guangzhou.jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "x": 649.6,
+          "y": 384.1
+        },
+        {
+          "id": "guangzhou-shamian",
+          "lat": 23.1086,
+          "lon": 113.2397,
+          "name": {
+            "zh-HK": "沙面歷史建築群",
+            "zh-CN": "沙面历史建筑群",
+            "en": "Shamian Island historic buildings"
+          },
+          "note": {
+            "zh-HK": "沙面在鴉片戰爭後成為英法租界，島上洋樓今日仍可步行參觀。可對照近代廣州的口岸與租界歷史。",
+            "zh-CN": "沙面在鸦片战争后成为英法租界，岛上洋楼今日仍可步行参观。可对照近代广州的口岸与租界历史。",
+            "en": "After the Opium War, Shamian became a British and French concession. Its historic buildings can still be walked and show Guangzhou’s treaty-port past."
+          },
+          "file": "images/places/guangzhou-shamian.jpg",
+          "width": 800,
+          "height": 600,
+          "credit": "Eduardo M. C.",
+          "url": "https://commons.wikimedia.org/wiki/File:Shamian_Island,_Guangzhou_(5929139948).jpg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "x": 647.6,
+          "y": 384.1
+        },
+        {
+          "id": "guangzhou-nanyue-king",
+          "lat": 23.14,
+          "lon": 113.2562,
+          "name": {
+            "zh-HK": "南越王博物院",
+            "zh-CN": "南越王博物院",
+            "en": "Nanyue King Museum"
+          },
+          "note": {
+            "zh-HK": "南越王博物院保存西漢南越國宮署與王墓出土文物。可對照秦漢之際嶺南割據，以及漢武帝平定南越。",
+            "zh-CN": "南越王博物院保存西汉南越国宫署与王墓出土文物。可对照秦汉之际岭南割据，以及汉武帝平定南越。",
+            "en": "The Nanyue King Museum preserves palace remains and tomb finds of the Western Han Nanyue kingdom, linking Lingnan with Qin–Han unification."
+          },
+          "file": "images/places/guangzhou-nanyue-king.jpg",
+          "width": 800,
+          "height": 533,
+          "credit": "Shujianyang",
+          "url": "https://commons.wikimedia.org/wiki/File:Nanyue_King_Mesuem_Site_of_Palace_and_Garden.jpg",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "x": 647.7,
+          "y": 383.7
+        }
+      ]
     },
     {
       "id": "tuenmun",
@@ -6912,7 +7866,105 @@
         "dx": 11,
         "dy": -3,
         "anchor": "start"
-      }
+      },
+      "visitableSites": [
+        {
+          "id": "shanghai-bund",
+          "lat": 31.2397,
+          "lon": 121.4905,
+          "name": {
+            "zh-HK": "上海外灘",
+            "zh-CN": "上海外滩",
+            "en": "The Bund, Shanghai"
+          },
+          "note": {
+            "zh-HK": "外灘今日仍可沿黃浦江行走。1842 年後上海開埠，這裡成為近代商貿區；對岸浦東則連起改革開放後的開發。",
+            "zh-CN": "外滩今日仍可沿黄浦江行走。1842 年后上海开埠，这里成为近代商贸区；对岸浦东则连起改革开放后的开发。",
+            "en": "The Bund can still be walked along the Huangpu. After Shanghai opened in 1842 it became a modern commercial waterfront, while Pudong across the river later marked reform-era development."
+          },
+          "file": "images/places/shanghai.jpg",
+          "width": 800,
+          "height": 544,
+          "credit": "Ermell",
+          "url": "https://commons.wikimedia.org/wiki/File:Shanghai_Bund-20150516-RM-173803.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "x": 715.4,
+          "y": 271.8
+        },
+        {
+          "id": "shanghai-yu-garden",
+          "lat": 31.2272,
+          "lon": 121.4921,
+          "name": {
+            "zh-HK": "豫園",
+            "zh-CN": "豫园",
+            "en": "Yu Garden"
+          },
+          "note": {
+            "zh-HK": "豫園是明代上海縣城的園林，湖心亭仍在園池中。可對照開埠前上海縣城，以及江南園林進入口岸城市。",
+            "zh-CN": "豫园是明代上海县城的园林，湖心亭仍在园池中。可对照开埠前上海县城，以及江南园林进入口岸城市。",
+            "en": "Yu Garden was a Ming garden in Shanghai county town; the Mid-Lake Pavilion still stands. It shows Shanghai before the treaty port and Jiangnan garden culture."
+          },
+          "file": "images/places/shanghai-yu-garden.jpg",
+          "width": 800,
+          "height": 526,
+          "credit": "Peter K Burian",
+          "url": "https://commons.wikimedia.org/wiki/File:Huxinting_Teahouse_at_the_Yu_Garden_pond,_Old_City,_Shanghai.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "x": 715.4,
+          "y": 272
+        },
+        {
+          "id": "shanghai-cpc-first-congress",
+          "lat": 31.2214,
+          "lon": 121.4754,
+          "name": {
+            "zh-HK": "中共一大會址",
+            "zh-CN": "中共一大会址",
+            "en": "Site of the First National Congress of the CPC"
+          },
+          "note": {
+            "zh-HK": "中共一大 1921 年在上海法租界望志路召開，會址今為紀念館。可對照新文化運動後政黨政治的興起。",
+            "zh-CN": "中共一大 1921 年在上海法租界望志路召开，会址今为纪念馆。可对照新文化运动后政党政治的兴起。",
+            "en": "The First CPC Congress met in 1921 on Wangzhi Road in the French Concession. The site is now a memorial and links Shanghai with party politics after the New Culture Movement."
+          },
+          "file": "images/places/shanghai-cpc-first-congress.jpg",
+          "width": 800,
+          "height": 533,
+          "credit": "N509FZ",
+          "url": "https://commons.wikimedia.org/wiki/File:Site_of_the_First_CPC_National_Congress_(20250610163708).jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "x": 715.3,
+          "y": 272.1
+        },
+        {
+          "id": "shanghai-longhua-pagoda",
+          "lat": 31.1754,
+          "lon": 121.4472,
+          "name": {
+            "zh-HK": "龍華塔",
+            "zh-CN": "龙华塔",
+            "en": "Longhua Pagoda"
+          },
+          "note": {
+            "zh-HK": "龍華塔與龍華寺相傳始於吳越，是上海現存最古的佛塔之一。可對照上海開埠前的地方信仰與市鎮。",
+            "zh-CN": "龙华塔与龙华寺相传始于吴越，是上海现存最古的佛塔之一。可对照上海开埠前的地方信仰与市镇。",
+            "en": "Longhua Pagoda and Temple are traditionally traced to Wuyue and remain among Shanghai’s oldest Buddhist monuments, showing the town before the treaty port."
+          },
+          "file": "images/places/shanghai-longhua-pagoda.jpg",
+          "width": 800,
+          "height": 533,
+          "credit": "Stefan Fussan",
+          "url": "https://commons.wikimedia.org/wiki/File:Shanghai_-_Longhua_Tempel_-_0014.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "x": 715.1,
+          "y": 272.7
+        }
+      ]
     },
     {
       "id": "wuhan",
