@@ -10,6 +10,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { projectOn, round1 } from './lib/projection.mjs';
 import { LABEL_PRIORITY, MAP_REGIONS, PERIOD_FILTERS, placeSources as basePlaces } from './place-names-source.mjs';
+import { enrichPlaceAtlas } from './place-dynasty-names.mjs';
 import { wave2Places } from './place-names-wave2.mjs';
 import { wave3Places } from './place-names-wave3.mjs';
 import { wave4Places } from './place-names-wave4.mjs';
@@ -168,6 +169,7 @@ const payload = {
   })),
 };
 
-writeFileSync(OUT, `${JSON.stringify(payload, null, 2)}\n`);
-console.log(`Wrote ${payload.places.length} places to src/data/place-names.json`);
+const enriched = enrichPlaceAtlas(payload);
+writeFileSync(OUT, `${JSON.stringify(enriched, null, 2)}\n`);
+console.log(`Wrote ${enriched.places.length} places to src/data/place-names.json`);
 console.log(`viewBox ${viewBox}`);

@@ -26,6 +26,7 @@ export interface PlaceRecord {
   region: Localized;
   aliases: string[];
   periodNames: Record<string, Localized>;
+  dynastyNames?: Record<string, Localized>;
   timeline: PlaceTimelineStep[];
   significance: Localized;
   lessons: PlaceLessonLink[];
@@ -43,6 +44,8 @@ export interface PlaceAtlas {
   viewBox: string;
   mobileViewBox: string;
   periodFilters: string[];
+  dynastyFilters?: string[];
+  dynastyKeyPlaces?: Record<string, { capitals: string[]; keyCities: string[] }>;
   places: PlaceRecord[];
 }
 

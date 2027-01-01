@@ -417,6 +417,7 @@ async function checkPlaces(page, root) {
   assert.equal(await page.locator('#main-menu a[aria-current="page"]').getAttribute('href'), new URL(root + 'places/').pathname);
   assert.equal(await page.locator('[data-place-card]').count(), 25);
   assert.equal(await page.locator('[data-place-row]').count(), 25);
+  assert.equal(await page.locator('[data-places-period]').count(), 15);
   assert.equal(await page.locator('[data-place-cluster]').count(), 4);
   assert.equal(await page.locator('[data-places-canvas]').getAttribute('data-lod-tier'), '1');
   await page.locator('[data-places-cluster-toggle]').click();
@@ -484,14 +485,34 @@ async function checkPlaces(page, root) {
   await waitForPlacesIdle(page);
   await page.locator('[data-places-cluster-toggle]').click();
   await waitForPlacesIdle(page);
-  await page.locator('[data-places-period="sui-tang"]').click();
-  assert.equal(await page.locator('[data-place-label="xian"]').textContent(), root.includes('/en/') ? 'Daxing / Chang’an' : root.includes('/zh-cn/') ? '大兴／长安' : '大興／長安');
+  await page.locator('[data-places-period="tang"]').click();
+  await waitForPlacesIdle(page);
+  assert.equal(await page.locator('[data-place-cluster]').count(), 0);
+  assert.equal(await page.locator('[data-place-label="xian"]').textContent(), root.includes('/en/') ? 'Chang’an' : root.includes('/zh-cn/') ? '长安' : '長安');
+  assert.equal(await page.locator('[data-place-pin="xian"]').evaluate((node) => node.classList.contains('is-hidden')), false);
+  assert.equal(await page.locator('[data-place-pin="luoyang"]').evaluate((node) => node.classList.contains('is-hidden')), false);
+  assert.equal(await page.locator('[data-place-pin="yangzhou"]').evaluate((node) => node.classList.contains('is-hidden')), false);
+  assert.equal(await page.locator('[data-place-pin="guangzhou"]').evaluate((node) => node.classList.contains('is-hidden')), false);
+  assert.equal(await page.locator('[data-place-pin="dunhuang"]').evaluate((node) => node.classList.contains('is-hidden')), false);
+  await checkPlaceLabels(page);
+  await page.locator('[data-places-period="sui"]').click();
+  await waitForPlacesIdle(page);
+  assert.equal(await page.locator('[data-place-label="xian"]').textContent(), root.includes('/en/') ? 'Daxing' : root.includes('/zh-cn/') ? '大兴' : '大興');
   await page.locator('[data-places-period="all"]').click();
+  await waitForPlacesIdle(page);
   await checkWidth(page);
   await checkPlaceLabels(page);
-  await page.locator('[data-places-period="sui-tang"]').click();
+  await page.locator('[data-places-period="northern-song"]').click();
+  await waitForPlacesIdle(page);
+  assert.equal(await page.locator('[data-place-label="kaifeng"]').textContent(), root.includes('/en/') ? 'Dongjing (Bianjing)' : root.includes('/zh-cn/') ? '东京（汴京）' : '東京（汴京）');
   await checkPlaceLabels(page);
   await page.locator('[data-places-period="all"]').click();
+  await waitForPlacesIdle(page);
+  if (await page.locator('[data-place-cluster]').count() !== 4) {
+    await page.locator('[data-places-cluster-toggle]').click();
+    await waitForPlacesIdle(page);
+  }
+  assert.equal(await page.locator('[data-place-cluster]').count(), 4);
 }
 
 async function waitForPlacesIdle(page) {
