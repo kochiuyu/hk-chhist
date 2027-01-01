@@ -336,7 +336,6 @@ for (const [prefix, locale] of localeMeta) {
     continue;
   }
   const html = readFileSync(file, 'utf8');
-  const text = html.replaceAll('&#39;', "'").replaceAll('&apos;', "'").replaceAll('&quot;', '"').replaceAll('&amp;', '&');
   if (!html.includes(`href="${BASE}/${prefix}places/"`)) fail(`${file} missing places navigation`);
   if (!html.includes('data-places')) fail(`${file} missing places explorer`);
   if (!html.includes('data-places-zoom="in"')) fail(`${file} missing places zoom controls`);
@@ -344,25 +343,51 @@ for (const [prefix, locale] of localeMeta) {
   if (!html.includes('data-places-region="hongkong"')) fail(`${file} missing places Hong Kong region filter`);
   if (!html.includes('data-places-region="jiangnan"')) fail(`${file} missing places Jiangnan region filter`);
   if (!html.includes('data-places-count')) fail(`${file} missing places card count`);
-  if (!html.includes('id="places-data"')) fail(`${file} missing places data`);
+  if (!html.includes('data-places-src=')) fail(`${file} missing places data source`);
+  if (!html.includes('data-places-more')) fail(`${file} missing places show-more control`);
+  if (!html.includes('data-places-cluster-toggle')) fail(`${file} missing places cluster toggle`);
+  if (html.includes('id="places-data"')) fail(`${file} still embeds the full places JSON blob`);
+  if (html.includes('data-search=')) fail(`${file} still duplicates search strings in HTML attributes`);
+  const cardCount = (html.match(/data-place-card="/g) || []).length;
+  if (cardCount !== 24) fail(`${file} should server-render 24 featured cards, found ${cardCount}`);
+  if ((html.match(/data-place-pin="/g) || []).length) fail(`${file} should not server-render map pins`);
+  if ((html.match(/data-place-row="/g) || []).length) fail(`${file} should not server-render table rows`);
   if (!html.includes(`src="${BASE}/places.js"`) && !html.includes(`src="${BASE}places.js"`)) fail(`${file} missing places.js`);
+  const dataFile = locale === 'zh-CN' ? 'data/places-zh-cn.json' : locale === 'en' ? 'data/places-en.json' : 'data/places-zh-hk.json';
+  if (!html.includes(`${BASE}/${dataFile}`) && !html.includes(`${BASE}${dataFile}`)) fail(`${file} missing ${dataFile} reference`);
+  const jsonPath = join(DIST, dataFile);
+  if (!existsSync(jsonPath)) {
+    fail(`missing locale places dataset ${dataFile}`);
+    continue;
+  }
+  const payload = JSON.parse(readFileSync(jsonPath, 'utf8'));
+  if (!Array.isArray(payload.places) || payload.places.length !== placeAtlas.places.length) {
+    fail(`${dataFile} should contain ${placeAtlas.places.length} places, found ${payload.places?.length ?? 0}`);
+  }
+  const payloadById = new Map((payload.places ?? []).map((place) => [place.id, place]));
   for (const place of placeAtlas.places) {
-    if (!html.includes(`data-place-pin="${place.id}"`)) fail(`${file} missing map pin ${place.id}`);
-    if (!html.includes(`id="place-row-${place.id}"`)) fail(`${file} missing table row ${place.id}`);
-    if (!html.includes(`data-place-card="${place.id}"`)) fail(`${file} missing place card ${place.id}`);
-    if (!text.includes(place.modern[locale])) fail(`${file} missing ${locale} modern name for ${place.id}`);
+    const entry = payloadById.get(place.id);
+    if (!entry) {
+      fail(`${dataFile} missing place ${place.id}`);
+      continue;
+    }
+    if (entry.modern !== place.modern[locale]) fail(`${dataFile} missing ${locale} modern name for ${place.id}`);
+    if (!entry.search || typeof entry.search !== 'string') fail(`${dataFile} missing compact search string for ${place.id}`);
     if (place.visitableSite) {
-      if (!html.includes(`src="${BASE}/${place.visitableSite.file}"`)) fail(`${file} missing visitable photo for ${place.id}`);
-      if (!text.includes(place.visitableSite.name[locale])) fail(`${file} missing ${locale} visitable site name for ${place.id}`);
+      if (entry.visitableSite?.src !== `${BASE}/${place.visitableSite.file}`) fail(`${dataFile} missing visitable photo for ${place.id}`);
+      if (entry.visitableSite?.name !== place.visitableSite.name[locale]) fail(`${dataFile} missing ${locale} visitable site name for ${place.id}`);
       const image = join(DIST, place.visitableSite.file);
       if (!existsSync(image) || !statSync(image).isFile()) fail(`missing built place photo ${place.visitableSite.file}`);
       const kind = place.visitableSite.kind ?? 'photo';
       if (kind !== 'photo' && kind !== 'illustration') fail(`${file} unexpected visitable kind for ${place.id}`);
-      if (kind === 'illustration') {
-        const badge = locale === 'en' ? 'Illustrated scene' : locale === 'zh-CN' ? '港漫场景插画' : '港漫場景插畫';
-        if (!text.includes(badge)) fail(`${file} missing illustration badge for ${place.id}`);
+      if (kind === 'illustration' && entry.visitableSite?.kind !== 'illustration') {
+        fail(`${dataFile} missing illustration kind for ${place.id}`);
       }
     }
+  }
+  const illustrationBadge = locale === 'en' ? 'Illustrated scene' : locale === 'zh-CN' ? '港漫场景插画' : '港漫場景插畫';
+  if (placeAtlas.places.some((place) => place.visitableSite?.kind === 'illustration') && payload.labels?.illustrationBadge !== illustrationBadge) {
+    fail(`${dataFile} missing illustration badge label`);
   }
 }
 for (const [prefix, locale] of localeMeta) {
