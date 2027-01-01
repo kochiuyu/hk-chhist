@@ -4100,7 +4100,7 @@ for (const grade of [...Object.keys(grades), ...Object.keys(dseLessons)]) {
 }
 
 const glossaryVisuals = readJson('src/data/glossary-visuals.json');
-const glossaryVisualStyles = new Set(['concrete_manhua', 'institutional_diagram']);
+const glossaryVisualStyles = new Set(['concrete_manhua', 'institutional_diagram', 'historical_map']);
 const glossaryImageDir = 'public/images/glossary';
 const allDiagramIds = new Set(
   ['s1', 's2', 's3', 's4', 's5', 's6'].flatMap((grade) =>
@@ -4143,7 +4143,7 @@ else {
   if (imageFiles.length !== glossary.length) {
     fail(`glossary illustration count ${imageFiles.length} != ${glossary.length}`);
   }
-  if (glossary.length !== 182) fail(`glossary term count ${glossary.length} != 182`);
+  if (glossary.length !== 229) fail(`glossary term count ${glossary.length} != 229`);
   for (const id of Object.keys(glossaryVisuals)) {
     if (!imageIds.has(id)) fail(`orphan glossary visual ${id}`);
   }

@@ -765,7 +765,8 @@ for (const [prefix, locale] of localeMeta) {
   if (!html.includes('glossary.js')) fail(`${file} missing glossary.js`);
   const manhua = locale === 'en' ? 'Historical Scene' : locale === 'zh-CN' ? '历史场景' : '歷史場景';
   const diagramBadge = locale === 'en' ? 'Visual Diagram' : locale === 'zh-CN' ? '制度图解' : '制度圖解';
-  if (!text.includes(manhua) || !text.includes(diagramBadge)) fail(`${file} missing glossary visual-style badges`);
+  const mapBadge = locale === 'en' ? 'Historical Map' : locale === 'zh-CN' ? '历史地图' : '歷史地圖';
+  if (!text.includes(manhua) || !text.includes(diagramBadge) || !text.includes(mapBadge)) fail(`${file} missing glossary visual-style badges`);
   for (const term of glossaryTerms) {
     if (!html.includes(`id="term-${term.id}"`)) fail(`${file} missing glossary term ${term.id}`);
     const src = `${BASE}/images/glossary/${term.id}.jpg`;
@@ -778,7 +779,7 @@ for (const [prefix, locale] of localeMeta) {
       fail(`missing built glossary illustration ${term.id}`);
     }
     const visual = glossaryVisuals[term.id];
-    if (!visual || (visual.visualStyle !== 'concrete_manhua' && visual.visualStyle !== 'institutional_diagram')) {
+    if (!visual || !['concrete_manhua', 'institutional_diagram', 'historical_map'].includes(visual.visualStyle)) {
       fail(`glossary ${term.id} missing valid visualStyle in built check`);
     }
     for (const diagramId of visual?.diagrams ?? []) {
