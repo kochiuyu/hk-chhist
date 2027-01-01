@@ -437,6 +437,19 @@ async function checkPlaces(page, root) {
   assert(await page.locator('[data-places-visitable]').isVisible());
   assert.match(await page.locator('[data-places-visitable-name]').innerText(), root.includes('/en/') ? /Xi.?an City Wall/ : /西安城[牆墙]/);
   assert.equal(await page.locator('[data-place-card="xian"] img').count(), 1);
+  assert.match(await page.locator('[data-place-card="xian"] .places-sites-badge').textContent(), root.includes('/en/') ? /5 sites/ : root.includes('/zh-cn/') ? /5 处古迹/ : /5 處古蹟/);
+  assert(await page.locator('[data-places-gallery]').isVisible());
+  assert.match(await page.locator('[data-places-gallery-count]').innerText(), /1\s*\/\s*5/);
+  await page.locator('[data-places-gallery-next]').click();
+  assert.match(await page.locator('[data-places-gallery-count]').innerText(), /2\s*\/\s*5/);
+  assert.match(await page.locator('[data-places-visitable-name]').innerText(), root.includes('/en/') ? /Giant Wild Goose Pagoda/ : /大雁塔/);
+  await page.locator('[data-places-zoom-landmarks]').click();
+  await waitForPlacesIdle(page);
+  const xianLod = await page.evaluate(() => document.querySelector('[data-places]').__placesMap.getLod());
+  assert(xianLod.zoom >= 14, `Zoom to landmarks should reach tier 5, zoom ${xianLod.zoom}`);
+  assert.equal(await page.locator('[data-places-canvas]').getAttribute('data-lod-tier'), '5');
+  assert((xianLod.landmarks || []).length >= 4, `Xi'an tier 5 should show landmark pins, found ${(xianLod.landmarks || []).length}`);
+  await checkLandmarkLabels(page);
   await page.locator('[data-places-search]').fill(root.includes('/en/') ? 'Chaoge' : '朝歌');
   await page.waitForTimeout(200);
   assert.equal(await page.locator('[data-place-pin]:not(.is-hidden)').count(), 1);
@@ -478,6 +491,38 @@ async function waitForPlacesIdle(page) {
     const root = document.querySelector('[data-places]');
     return root && root.getAttribute('data-places-ready') === 'true' && !root.hasAttribute('data-places-animating');
   });
+}
+
+async function checkLandmarkLabels(page) {
+  await waitForPlacesIdle(page);
+  const boxes = await page.locator('[data-landmark-label]').evaluateAll((labels) => labels
+    .filter((label) => {
+      const pin = label.closest('[data-landmark-pin]');
+      return pin && !pin.classList.contains('is-hidden') && !pin.classList.contains('is-label-hidden');
+    })
+    .map((label) => ({
+      id: label.getAttribute('data-landmark-label'),
+      x: Number(label.dataset.boxX),
+      y: Number(label.dataset.boxY),
+      w: Number(label.dataset.boxW),
+      h: Number(label.dataset.boxH),
+    })));
+  const view = await page.locator('[data-places-canvas]').evaluate((canvas) => {
+    const [x, y, width, height] = String(canvas.dataset.viewBox || canvas.dataset.homeViewbox || '0 0 100 100').trim().split(/\s+/).map(Number);
+    return { x, y, width, height };
+  });
+  for (const box of boxes) {
+    assert(Number.isFinite(box.x) && Number.isFinite(box.y) && box.w > 0 && box.h > 0, `Missing landmark label box ${box.id}`);
+    assert(box.x >= view.x - 1 && box.y >= view.y - 1 && box.x + box.w <= view.x + view.width + 1 && box.y + box.h <= view.y + view.height + 1, `Clipped landmark label ${box.id}`);
+  }
+  for (let i = 0; i < boxes.length; i++) {
+    for (let j = i + 1; j < boxes.length; j++) {
+      const a = boxes[i];
+      const b = boxes[j];
+      const hit = a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y;
+      assert(!hit, `Overlapping landmark labels ${a.id} and ${b.id}`);
+    }
+  }
 }
 
 async function checkPlaceLabels(page) {

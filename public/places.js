@@ -37,7 +37,9 @@
   let sortKey = 'modern';
   let sortDir = 1;
   let selectedId = '';
+  let selectedSiteIndex = 0;
   let hoverId = '';
+  let hoverLandmarkId = '';
   let shownLimit = 25;
   let tableLimit = 25;
   let clusterMode = true;
@@ -75,6 +77,10 @@
   const TIER2_ZOOM = 1.8;
   const TIER3_ZOOM = 3.8;
   const TIER4_ZOOM = 8;
+  const TIER5_ZOOM = 14;
+  const MAX_ZOOM = 64;
+  let lastLandmarkLayouts = new Map();
+  let landmarkPins = [];
   const DEFAULT_NATIONAL_HUBS = [
     'xian', 'luoyang', 'beijing', 'nanjing', 'kaifeng', 'hangzhou',
     'guangzhou', 'hongkong', 'dunhuang', 'lhasa', 'taipei', 'chengdu',
@@ -129,22 +135,31 @@
 
   function expandSite(site, id) {
     if (!site) return null;
-    if (site.name) return site;
+    if (site.name && site.file) return site;
     const illustration = Boolean(site.k);
     const license = site.l || '';
     const file = site.u || '';
+    const landmarkId = site.i || id;
     return {
+      id: site.i || '',
       kind: illustration ? 'illustration' : 'photo',
       name: site.n,
       note: site.o,
-      file: `images/places/${id}.jpg`,
+      file: site.p || `images/places/${landmarkId}.jpg`,
       width: site.w || 800,
       height: site.y,
       credit: illustration ? (payload.labels.illustrationCredit || '') : (site.c || ''),
       url: file ? (file.startsWith('http') ? file : `https://commons.wikimedia.org/wiki/File:${file}`) : '',
       license,
       licenseUrl: site.h || LICENSE_URLS[license] || '',
+      x: site.px,
+      y: site.py,
     };
+  }
+
+  function placeSites(place) {
+    if (place?.visitableSites?.length) return place.visitableSites;
+    return place?.visitableSite ? [place.visitableSite] : [];
   }
 
   function expandPlace(raw) {
@@ -167,6 +182,7 @@
       simulations: raw.v || [],
       events: raw.e || [],
       visitableSite: expandSite(raw.f, raw.i),
+      visitableSites: Array.isArray(raw.vs) ? raw.vs.map((site) => expandSite(site, site.i || raw.i)) : undefined,
     };
   }
 
@@ -183,6 +199,7 @@
       ...names,
       ...timeline,
       place.visitableSite?.name,
+      ...placeSites(place).map((site) => site.name),
     ].join(' '));
     return place._search;
   }
@@ -210,7 +227,8 @@
     if (zoom < TIER2_ZOOM) return 1;
     if (zoom < TIER3_ZOOM) return 2;
     if (zoom < TIER4_ZOOM) return 3;
-    return 4;
+    if (zoom < TIER5_ZOOM) return 4;
+    return 5;
   }
 
   function isNationalHub(place) {
@@ -315,8 +333,8 @@
   }
 
   function clampView(next) {
-    const minW = home.w / 18;
-    const minH = home.h / 18;
+    const minW = home.w / MAX_ZOOM;
+    const minH = home.h / MAX_ZOOM;
     const w = Math.min(home.w, Math.max(minW, next.w));
     const h = Math.min(home.h, Math.max(minH, next.h));
     const x = Math.min(home.x + home.w - w, Math.max(home.x, next.x));
@@ -566,6 +584,23 @@
     return Boolean(query) || lodTier() >= 4 || region === 'hongkong' || region === 'gba';
   }
 
+  function landmarkPinsActive() {
+    return lodTier() >= 5 && !clusterViewActive();
+  }
+
+  function visibleLandmarks() {
+    if (!landmarkPinsActive()) return [];
+    const items = [];
+    for (const place of matchingPlaces()) {
+      for (const site of placeSites(place)) {
+        if (!Number.isFinite(site.x) || !Number.isFinite(site.y)) continue;
+        if (!inViewport(site)) continue;
+        items.push({ place, site, id: site.id || `${place.id}:${site.name}` });
+      }
+    }
+    return items;
+  }
+
   function measureLabel(text) {
     const key = `${fontPx()}|${text}`;
     const cached = labelWidthCache.get(key);
@@ -684,6 +719,19 @@
     tooltip.style.top = `${Math.max(8, screen.y - 8)}px`;
   }
 
+  function showLandmarkTooltip(item, screen) {
+    if (!tooltip || !mapWrap || !item || !screen) return;
+    tooltip.hidden = false;
+    tooltip.replaceChildren();
+    const name = document.createElement('strong');
+    name.textContent = item.site.name;
+    const parent = document.createElement('span');
+    parent.textContent = item.place.modern;
+    tooltip.append(name, parent);
+    tooltip.style.left = `${screen.x}px`;
+    tooltip.style.top = `${Math.max(8, screen.y - 8)}px`;
+  }
+
   function inViewport(place, pad = 0.06) {
     const padX = view.w * pad;
     const padY = view.h * pad;
@@ -785,6 +833,59 @@
       occupied.push(chosen.box);
       occupiedIndex.add(chosen.box);
       layouts.set(place.id, chosen);
+    }
+    return layouts;
+  }
+
+  function layoutLandmarkLabels(landmarks, cityLayouts, pinPlaces) {
+    const layouts = new Map();
+    if (!landmarks.length || !ctx) return layouts;
+    const pad = compact() ? 2.2 : 1.4;
+    const occupiedIndex = createIndex();
+    const pinIndex = createIndex();
+    for (const place of pinPlaces) {
+      const screen = mapToScreen(place.x, place.y);
+      const r = pinRadius(place) + 1.2;
+      pinIndex.add({ id: place.id, x: screen.x - r, y: screen.y - r, w: r * 2, h: r * 2 });
+      const layout = cityLayouts.get(place.id);
+      if (layout) occupiedIndex.add(layout.box);
+    }
+    for (const item of landmarks) {
+      const screen = mapToScreen(item.site.x, item.site.y);
+      const r = 5.2;
+      pinIndex.add({ id: item.id, x: screen.x - r, y: screen.y - r, w: r * 2, h: r * 2 });
+    }
+    const offsets = [];
+    for (const r of [8, 12, 16, 20, 26, 32, 40, 48, 58, 70]) {
+      offsets.push(
+        [r, -2, 'start'], [-r, -2, 'end'],
+        [0, -r - 1, 'middle'], [0, r + 8, 'middle'],
+        [r * 0.72, r + 6, 'start'], [-r * 0.72, r + 6, 'end'],
+        [r * 0.72, -r, 'start'], [-r * 0.72, -r, 'end'],
+      );
+    }
+    const ordered = landmarks.slice().sort((a, b) => {
+      const left = Number(a.id === hoverLandmarkId || (a.place.id === selectedId && placeSites(a.place)[selectedSiteIndex]?.id === a.site.id));
+      const right = Number(b.id === hoverLandmarkId || (b.place.id === selectedId && placeSites(b.place)[selectedSiteIndex]?.id === b.site.id));
+      return right - left || (a.id < b.id ? -1 : 1);
+    });
+    for (const item of ordered) {
+      const text = item.site.name;
+      const screen = mapToScreen(item.site.x, item.site.y);
+      let chosen = null;
+      for (const option of offsets) {
+        const box = labelBox(text, screen.x, screen.y, option[0], option[1], option[2]);
+        const distancePx = nearestDistance(box, screen.x, screen.y);
+        if (distancePx > 78) continue;
+        if (box.x < 2 || box.y < 2 || box.x + box.w > cssW - 2 || box.y + box.h > cssH - 2) continue;
+        if (pinIndex.hits(box, pad, item.id)) continue;
+        if (occupiedIndex.hits(box, pad)) continue;
+        chosen = { text, box, option, distancePx, screen };
+        break;
+      }
+      if (!chosen) continue;
+      occupiedIndex.add(chosen.box);
+      layouts.set(item.id, chosen);
     }
     return layouts;
   }
@@ -987,6 +1088,57 @@
     }
   }
 
+  function drawLandmarks(landmarks, layouts) {
+    if (!landmarks.length) return;
+    ctx.lineCap = 'round';
+    for (const item of landmarks) {
+      const layout = layouts.get(item.id);
+      if (!layout || layout.distancePx <= 8) continue;
+      const box = layout.box;
+      const nx = Math.max(box.x, Math.min(layout.screen.x, box.x + box.w));
+      const ny = Math.max(box.y, Math.min(layout.screen.y, box.y + box.h));
+      ctx.beginPath();
+      ctx.moveTo(layout.screen.x, layout.screen.y);
+      ctx.lineTo(nx, ny);
+      ctx.strokeStyle = 'rgba(168, 122, 42, 0.82)';
+      ctx.lineWidth = 0.8;
+      ctx.stroke();
+    }
+    for (const item of landmarks) {
+      const screen = mapToScreen(item.site.x, item.site.y);
+      const selected = item.place.id === selectedId && placeSites(item.place)[selectedSiteIndex]?.id === item.site.id;
+      const hovered = item.id === hoverLandmarkId;
+      const r = compact() ? 4.4 : 4.1;
+      ctx.beginPath();
+      ctx.moveTo(screen.x, screen.y - r);
+      ctx.lineTo(screen.x + r, screen.y);
+      ctx.lineTo(screen.x, screen.y + r);
+      ctx.lineTo(screen.x - r, screen.y);
+      ctx.closePath();
+      ctx.fillStyle = selected || hovered ? '#0f4c5c' : '#d4a017';
+      ctx.fill();
+      ctx.lineWidth = 1.5;
+      ctx.strokeStyle = selected || hovered ? '#f4d27a' : '#8a1c1c';
+      ctx.stroke();
+    }
+    ctx.font = `600 ${fontPx()}px "WenQuanYi Micro Hei", "Noto Sans CJK TC", "Noto Sans TC", sans-serif`;
+    ctx.textAlign = 'left';
+    ctx.textBaseline = 'alphabetic';
+    ctx.lineJoin = 'round';
+    ctx.miterLimit = 2;
+    for (const item of landmarks) {
+      const layout = layouts.get(item.id);
+      if (!layout) continue;
+      const x = Math.round(layout.box.x);
+      const y = Math.round(layout.box.y + layout.box.h * 0.78);
+      ctx.lineWidth = 2.6;
+      ctx.strokeStyle = '#f7f6f2';
+      ctx.fillStyle = '#5c4310';
+      ctx.strokeText(layout.text, x, y);
+      ctx.fillText(layout.text, x, y);
+    }
+  }
+
   function ensureA11yPins() {
     if (!pinLayer || pins.length === places.length) return;
     const fragment = document.createDocumentFragment();
@@ -1099,13 +1251,17 @@
     const lod = computeLod();
     const pinPlaces = lod.pinPlaces;
     const layouts = layoutLabels(pinPlaces);
+    const landmarks = visibleLandmarks();
+    lastLandmarkLayouts = layoutLandmarkLabels(landmarks, layouts, pinPlaces);
     lod.subclusters = visibleSubclusters(lod.subclusters, pinPlaces, layouts);
     lastLod.subclusters = lod.subclusters;
     if (clusterViewActive()) drawClusters();
     else {
       drawPins(pinPlaces, layouts);
       drawSubclusters(lod.subclusters);
+      drawLandmarks(landmarks, lastLandmarkLayouts);
     }
+    canvas.dataset.landmarkCount = String(landmarks.length);
     canvas.dataset.viewBox = `${view.x} ${view.y} ${view.w} ${view.h}`;
     canvas.dataset.lodTier = String(lod.tier);
     canvas.dataset.lodShown = String(lod.shown);
@@ -1114,10 +1270,14 @@
     syncA11y(pinPlaces, layouts);
     syncClusterToggle();
     updatePinCount();
-    if (hoverId) {
+    if (hoverLandmarkId) {
+      const item = visibleLandmarks().find((entry) => entry.id === hoverLandmarkId);
+      if (item) showLandmarkTooltip(item, mapToScreen(item.site.x, item.site.y));
+    } else if (hoverId) {
       const place = byId.get(hoverId);
       if (place) showTooltip(place, mapToScreen(place.x, place.y));
     }
+    syncLandmarkA11y(landmarks, lastLandmarkLayouts);
   }
 
   function hitTest(clientX, clientY) {
@@ -1135,6 +1295,17 @@
       const screen = mapToScreen(item.x, item.y);
       if (Math.hypot(sx - screen.x, sy - screen.y) <= item.radius + 4) return { type: 'subcluster', id: item.id, members: item.members, screen };
     }
+    let landmarkHit = null;
+    let landmarkDist = 12;
+    for (const item of visibleLandmarks()) {
+      const screen = mapToScreen(item.site.x, item.site.y);
+      const dist = Math.hypot(sx - screen.x, sy - screen.y);
+      if (dist <= 11 && dist < landmarkDist) {
+        landmarkHit = { type: 'landmark', id: item.id, placeId: item.place.id, siteId: item.site.id, screen };
+        landmarkDist = dist;
+      }
+    }
+    if (landmarkHit) return landmarkHit;
     for (const place of visiblePinPlaces()) {
       const screen = mapToScreen(place.x, place.y);
       const dist = Math.hypot(sx - screen.x, sy - screen.y);
@@ -1195,6 +1366,85 @@
     return site?.src || (site?.file ? assetHref(site.file) : '');
   }
 
+  function sitesBadgeText(count) {
+    return (payload.labels.sitesBadge || '{n}').replace('{n}', String(count));
+  }
+
+  function syncLandmarkA11y(landmarks, layouts) {
+    if (!pinLayer) return;
+    const fragmentIds = new Set(landmarks.map((item) => item.id));
+    for (const pin of landmarkPins) {
+      if (!fragmentIds.has(pin.dataset.landmarkPin)) pin.remove();
+    }
+    landmarkPins = [...pinLayer.querySelectorAll('[data-landmark-pin]')];
+    const existing = new Set(landmarkPins.map((pin) => pin.dataset.landmarkPin));
+    for (const item of landmarks) {
+      if (existing.has(item.id)) continue;
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'places-pin is-landmark';
+      button.dataset.landmarkPin = item.id;
+      button.dataset.placeParent = item.place.id;
+      button.dataset.siteId = item.site.id || '';
+      button.setAttribute('aria-label', `${item.site.name} · ${item.place.modern}`);
+      const label = document.createElement('span');
+      label.dataset.landmarkLabel = item.id;
+      button.append(label);
+      pinLayer.append(button);
+    }
+    landmarkPins = [...pinLayer.querySelectorAll('[data-landmark-pin]')];
+    const visible = new Set(landmarks.map((item) => item.id));
+    for (const pin of landmarkPins) {
+      const shown = visible.has(pin.dataset.landmarkPin);
+      pin.classList.toggle('is-hidden', !shown);
+      const layout = layouts.get(pin.dataset.landmarkPin);
+      const label = pin.querySelector('[data-landmark-label]');
+      pin.classList.toggle('is-label-hidden', !shown || !layout);
+      if (!label) continue;
+      const item = landmarks.find((entry) => entry.id === pin.dataset.landmarkPin);
+      if (item && label.textContent !== item.site.name) label.textContent = item.site.name;
+      if (layout && shown) {
+        const mapBox = screenBoxToMap(layout.box);
+        label.dataset.boxX = String(mapBox.x);
+        label.dataset.boxY = String(mapBox.y);
+        label.dataset.boxW = String(mapBox.w);
+        label.dataset.boxH = String(mapBox.h);
+      }
+    }
+  }
+
+  function viewForLandmarks(place) {
+    const sites = placeSites(place).filter((site) => Number.isFinite(site.x) && Number.isFinite(site.y));
+    if (!sites.length) return viewForPlaces([place]);
+    const xs = sites.map((site) => site.x);
+    const ys = sites.map((site) => site.y);
+    const padX = 1.8;
+    const padY = 1.4;
+    let minX = Math.min(...xs) - padX;
+    let minY = Math.min(...ys) - padY;
+    let maxX = Math.max(...xs) + padX;
+    let maxY = Math.max(...ys) + padY;
+    let w = Math.max(home.w / MAX_ZOOM, maxX - minX);
+    let h = Math.max(home.h / MAX_ZOOM, maxY - minY);
+    const aspect = home.w / home.h;
+    if (w / h > aspect) h = w / aspect;
+    else w = h * aspect;
+    const cx = (minX + maxX) / 2;
+    const cy = (minY + maxY) / 2;
+    let next = clampView({ x: cx - w / 2, y: cy - h / 2, w, h });
+    if (home.w / next.w < TIER5_ZOOM) {
+      const targetW = home.w / TIER5_ZOOM;
+      const targetH = home.h / TIER5_ZOOM;
+      next = clampView({ x: cx - targetW / 2, y: cy - targetH / 2, w: targetW, h: targetH });
+    }
+    return next;
+  }
+
+  function zoomToLandmarks(place, immediate) {
+    if (clusterMode && clusterViewActive()) clusterMode = false;
+    animateTo(viewForLandmarks(place), Boolean(immediate));
+  }
+
   function cardMarkup(place) {
     const article = document.createElement('article');
     article.className = 'places-card';
@@ -1220,6 +1470,13 @@
       badge.className = illustration ? 'places-visitable-badge is-illustration' : 'places-visitable-badge';
       badge.textContent = illustration ? payload.labels.illustrationBadge : payload.labels.visitableBadge;
       photo.append(image, badge);
+      const siteCount = placeSites(place).length;
+      if (siteCount > 1) {
+        const sitesBadge = document.createElement('span');
+        sitesBadge.className = 'places-sites-badge';
+        sitesBadge.textContent = sitesBadgeText(siteCount);
+        photo.append(sitesBadge);
+      }
     } else {
       photo.classList.add('places-card-empty');
       photo.textContent = payload.labels.noPhoto || '';
@@ -1329,7 +1586,14 @@
   function renderInspector(id, options) {
     const place = byId.get(id);
     if (!place || !detail || !empty) return;
+    if (id !== selectedId) selectedSiteIndex = 0;
     selectedId = id;
+    const sites = placeSites(place);
+    if (options?.siteId) {
+      const index = sites.findIndex((site) => site.id === options.siteId);
+      if (index >= 0) selectedSiteIndex = index;
+    }
+    if (selectedSiteIndex >= sites.length) selectedSiteIndex = 0;
     empty.hidden = true;
     detail.hidden = false;
     detail.querySelector('[data-places-kind]').textContent = payload.kinds[place.kind] || place.kind;
@@ -1344,7 +1608,7 @@
     detail.querySelector('[data-places-significance]').textContent = place.significance;
     const visitable = detail.querySelector('[data-places-visitable]');
     if (visitable) {
-      const site = place.visitableSite;
+      const site = sites[selectedSiteIndex] || place.visitableSite;
       visitable.hidden = !site;
       if (site) {
         const src = siteSrc(site);
@@ -1386,6 +1650,7 @@
             license.removeAttribute('href');
           }
         }
+        renderGallery(sites);
       }
     }
     const links = detail.querySelector('[data-places-links]');
@@ -1405,15 +1670,64 @@
     rows.forEach((row) => row.classList.toggle('is-selected', row.dataset.placeRow === id));
     cards.forEach((card) => card.classList.toggle('is-selected', card.dataset.placeCard === id));
     if (!options || options.hash !== false) setHash(id);
-    if (clusterViewActive()) {
+    if (options?.keepView) {
+      requestDraw();
+    } else if (clusterViewActive()) {
       clusterMode = false;
       zoomToPlaces([place], false);
-    } else if (!inViewport(place, 0)) {
+    } else if (!inViewport(place, 0) && !placeSites(place).some((site) => inViewport(site, 0))) {
       zoomToPlaces([place], false);
     } else {
       requestDraw();
     }
     if (!options || options.scroll !== false) inspector?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }
+
+  function renderGallery(sites) {
+    const gallery = detail?.querySelector('[data-places-gallery]');
+    if (!gallery) return;
+    const multi = sites.length > 1;
+    gallery.hidden = !multi;
+    if (!multi) return;
+    const count = gallery.querySelector('[data-places-gallery-count]');
+    if (count) {
+      count.textContent = (payload.labels.galleryCount || '{current} / {total}')
+        .replace('{current}', String(selectedSiteIndex + 1))
+        .replace('{total}', String(sites.length));
+    }
+    const thumbs = gallery.querySelector('[data-places-gallery-thumbs]');
+    if (thumbs) {
+      thumbs.replaceChildren(...sites.map((site, index) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.dataset.placesGalleryIndex = String(index);
+        button.setAttribute('aria-pressed', String(index === selectedSiteIndex));
+        button.setAttribute('aria-label', site.name);
+        const image = document.createElement('img');
+        image.src = siteSrc(site);
+        image.alt = '';
+        image.width = 80;
+        image.height = 54;
+        image.loading = 'lazy';
+        image.decoding = 'async';
+        button.append(image);
+        return button;
+      }));
+    }
+    const zoom = gallery.querySelector('[data-places-zoom-landmarks]');
+    if (zoom) zoom.textContent = payload.labels.zoomLandmarks || zoom.textContent;
+    const prev = gallery.querySelector('[data-places-gallery-prev]');
+    const next = gallery.querySelector('[data-places-gallery-next]');
+    if (prev) prev.textContent = payload.labels.galleryPrev || prev.textContent;
+    if (next) next.textContent = payload.labels.galleryNext || next.textContent;
+  }
+
+  function shiftGallery(delta) {
+    const place = byId.get(selectedId);
+    const sites = placeSites(place);
+    if (sites.length < 2) return;
+    selectedSiteIndex = (selectedSiteIndex + delta + sites.length) % sites.length;
+    renderInspector(selectedId, { hash: false, scroll: false, keepView: true, siteId: sites[selectedSiteIndex].id });
   }
 
   function applyFilters(options) {
@@ -1534,10 +1848,37 @@
         if (item) zoomToPlaces(item.members, false);
         return;
       }
+      const landmark = event.target.closest('[data-landmark-pin]');
+      if (landmark && root.contains(landmark)) {
+        if (dragMoved) return;
+        renderInspector(landmark.dataset.placeParent, { siteId: landmark.dataset.siteId, keepView: true });
+        return;
+      }
       const pin = event.target.closest('[data-place-pin]');
       if (pin && root.contains(pin)) {
         if (dragMoved) return;
         renderInspector(pin.dataset.placePin);
+        return;
+      }
+      if (event.target.closest('[data-places-gallery-prev]')) {
+        shiftGallery(-1);
+        return;
+      }
+      if (event.target.closest('[data-places-gallery-next]')) {
+        shiftGallery(1);
+        return;
+      }
+      const thumb = event.target.closest('[data-places-gallery-index]');
+      if (thumb && root.contains(thumb)) {
+        const place = byId.get(selectedId);
+        const sites = placeSites(place);
+        const index = Number(thumb.dataset.placesGalleryIndex);
+        if (sites[index]) renderInspector(selectedId, { hash: false, scroll: false, keepView: true, siteId: sites[index].id });
+        return;
+      }
+      if (event.target.closest('[data-places-zoom-landmarks]')) {
+        const place = byId.get(selectedId);
+        if (place) zoomToLandmarks(place, false);
         return;
       }
       const open = event.target.closest('[data-place-open]');
@@ -1639,13 +1980,22 @@
         const hit = hitTest(event.clientX, event.clientY);
         hoverHit = hit;
         canvas.classList.toggle('is-hot', Boolean(hit));
-        if (hit?.type === 'pin') {
-          const changed = hoverId !== hit.id;
+        if (hit?.type === 'landmark') {
+          const changed = hoverLandmarkId !== hit.id || hoverId;
+          hoverLandmarkId = hit.id;
+          hoverId = '';
+          const item = visibleLandmarks().find((entry) => entry.id === hit.id);
+          if (item) showLandmarkTooltip(item, hit.screen);
+          if (changed) requestDraw();
+        } else if (hit?.type === 'pin') {
+          const changed = hoverId !== hit.id || hoverLandmarkId;
           hoverId = hit.id;
+          hoverLandmarkId = '';
           showTooltip(byId.get(hit.id), hit.screen);
           if (changed) requestDraw();
-        } else if (hoverId) {
+        } else if (hoverId || hoverLandmarkId) {
           hoverId = '';
+          hoverLandmarkId = '';
           hideTooltip();
           requestDraw();
         }
@@ -1669,12 +2019,14 @@
         if (dragMoved || pinchStart) return;
         if (hit?.type === 'cluster') selectRegion(hit.id, true);
         else if (hit?.type === 'subcluster') zoomToPlaces(hit.members, false);
+        else if (hit?.type === 'landmark') renderInspector(hit.placeId, { siteId: hit.siteId, keepView: true });
         else if (hit?.type === 'pin') renderInspector(hit.id);
       });
       canvas.addEventListener('pointercancel', endPointer);
       canvas.addEventListener('pointerleave', () => {
-        if (hoverId) {
+        if (hoverId || hoverLandmarkId) {
           hoverId = '';
+          hoverLandmarkId = '';
           hoverHit = null;
           hideTooltip();
           canvas.classList.remove('is-hot');
@@ -1759,7 +2111,14 @@
         labels: lastLod.pinPlaces.length,
         clusters: clusterViewActive() ? clusterItems().length : lastLod.subclusters.length,
         pinIds: lastLod.pinPlaces.map((place) => place.id),
+        landmarks: visibleLandmarks().map((item) => item.id),
+        maxZoom: MAX_ZOOM,
       }),
+      zoomToLandmarks: (id) => {
+        const place = byId.get(id);
+        if (place) zoomToLandmarks(place, true);
+      },
+      selectSite: (placeId, siteId) => renderInspector(placeId, { siteId, keepView: true, scroll: false }),
       getLabelBoxes: () => [...(pinLayer?.querySelectorAll('[data-place-label]') || [])]
         .filter((label) => {
           const pin = label.closest('[data-place-pin]');

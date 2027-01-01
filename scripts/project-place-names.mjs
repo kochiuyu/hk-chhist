@@ -40,6 +40,7 @@ const MAP = JSON.parse(readFileSync(join(ROOT, 'src/data/simulations/eurasia-sil
 const OUT = join(ROOT, 'src/data/place-names.json');
 const existing = JSON.parse(readFileSync(OUT, 'utf8'));
 const visitableById = new Map((existing.places ?? []).map((place) => [place.id, place.visitableSite]));
+const visitableSitesById = new Map((existing.places ?? []).map((place) => [place.id, place.visitableSites]));
 
 function estimateWidth(text) {
   let width = 0;
@@ -159,6 +160,9 @@ const payload = {
     labelPriority: LABEL_PRIORITY.includes(place.id),
     ...(place.visitableSite || visitableById.get(place.id)
       ? { visitableSite: place.visitableSite || visitableById.get(place.id) }
+      : {}),
+    ...(place.visitableSites || visitableSitesById.get(place.id)
+      ? { visitableSites: place.visitableSites || visitableSitesById.get(place.id) }
       : {}),
     label: place.label,
   })),

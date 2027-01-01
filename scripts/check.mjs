@@ -3762,6 +3762,26 @@ if (!importantEvents.relatedComics || typeof importantEvents.relatedComics !== '
   }
 }
 
+function readJpegSize(path) {
+  const buf = readFileSync(path);
+  if (buf.length < 4 || buf[0] !== 0xff || buf[1] !== 0xd8) return null;
+  let offset = 2;
+  while (offset < buf.length - 8) {
+    if (buf[offset] !== 0xff) {
+      offset += 1;
+      continue;
+    }
+    const marker = buf[offset + 1];
+    if (marker === 0xc0 || marker === 0xc1 || marker === 0xc2) {
+      return { height: buf.readUInt16BE(offset + 5), width: buf.readUInt16BE(offset + 7) };
+    }
+    const size = buf.readUInt16BE(offset + 2);
+    if (!size) break;
+    offset += 2 + size;
+  }
+  return null;
+}
+
 const { projectOn } = await import('./lib/projection.mjs');
 const placeAtlas = readJson('src/data/place-names.json');
 const placeMap = readJson('src/data/simulations/eurasia-silk-road-base-map.json');
@@ -3830,10 +3850,61 @@ for (const place of placeAtlas.places ?? []) {
       }
     }
   }
+  if (place.visitableSites) {
+    if (!Array.isArray(place.visitableSites) || place.visitableSites.length < 2) {
+      fail(`place ${place.id} visitableSites must list at least two landmarks`);
+    }
+    const siteIds = new Set();
+    for (const [index, site] of (place.visitableSites ?? []).entries()) {
+      if (!site?.id || siteIds.has(site.id)) fail(`place ${place.id} visitableSites[${index}] needs a unique id`);
+      siteIds.add(site.id);
+      if (!isLocalized(site.name) || !isLocalized(site.note)) fail(`place ${place.id} visitableSites[${index}] needs trilingual name and note`);
+      if (![site.lon, site.lat, site.x, site.y].every((value) => Number.isFinite(value))) {
+        fail(`place ${place.id} visitableSites[${index}] has invalid coordinates`);
+      }
+      const [x, y] = projectOn(placeMap, site.lon, site.lat);
+      if (Math.abs(x - site.x) > 0.15 || Math.abs(y - site.y) > 0.15) {
+        fail(`place ${place.id} visitableSites[${index}] projection mismatch`);
+      }
+      if (!site.file?.startsWith('images/places/') || !site.file.endsWith('.jpg') || !existsSync(`public/${site.file}`)) {
+        fail(`place ${place.id} visitableSites[${index}] file missing or unexpected`);
+      } else {
+        const jpeg = readJpegSize(`public/${site.file}`);
+        if (!jpeg) fail(`place ${place.id} visitableSites[${index}] is not a JPEG`);
+        else if (jpeg.width !== site.width || jpeg.height !== site.height) {
+          fail(`place ${place.id} visitableSites[${index}] dimensions ${site.width}x${site.height} do not match JPEG ${jpeg.width}x${jpeg.height}`);
+        }
+      }
+      if (!(site.width > 0 && site.height > 0) || site.width < site.height) {
+        fail(`place ${place.id} visitableSites[${index}] needs positive landscape dimensions`);
+      }
+      const licenseOk = /^(Public domain|CC0|CC BY(?:-SA)?(?: \d\.\d)?)$/.test(site.license || '');
+      const licenseUrlOk = !site.licenseUrl
+        ? site.license === 'Public domain'
+        : /^https?:\/\/creativecommons\.org\//.test(site.licenseUrl);
+      if (!site.credit?.trim() || !site.url?.startsWith('https://commons.wikimedia.org/wiki/File:') || !licenseOk || !licenseUrlOk) {
+        fail(`place ${place.id} visitableSites[${index}] needs Commons credit, file URL and open license`);
+      }
+    }
+    const primary = place.visitableSites[0];
+    if (place.visitableSite && (primary?.file !== place.visitableSite.file || primary?.name?.['zh-HK'] !== place.visitableSite.name['zh-HK'])) {
+      fail(`place ${place.id} visitableSites[0] must keep the existing primary visitableSite`);
+    }
+  }
 }
 const visitableCount = (placeAtlas.places ?? []).filter((place) => place.visitableSite).length;
 if (visitableCount < 400) fail(`place-names.json should keep a visual for every location, found ${visitableCount}`);
-for (const key of ['navPlaces', 'placesTitle', 'placesIntro', 'placesSearch', 'placesPeriodS3', 'placesAllLink', 'placesVisitableBadge', 'placesIllustrationBadge', 'placesIllustrationCredit', 'placesCardsTitle', 'placesRegionNav', 'placesRegionHongKong', 'placesZoomReset', 'placesCardCount', 'placesShownCount', 'placesShowMore', 'placesShowMoreRows', 'placesClusters', 'placesAllPins', 'placesPinCount', 'placesLodCount']) {
+const galleryCapitals = ['beijing', 'xian', 'nanjing', 'luoyang', 'hangzhou', 'guangzhou', 'kaifeng', 'suzhou', 'chengdu', 'shanghai'];
+for (const id of galleryCapitals) {
+  const place = (placeAtlas.places ?? []).find((entry) => entry.id === id);
+  const count = place?.visitableSites?.length ?? 0;
+  if (count < 4 || count > 5) fail(`capital ${id} should have 4–5 visitableSites, found ${count}`);
+}
+const extraLandmarkPhotos = (placeAtlas.places ?? []).reduce((sum, place) => sum + Math.max(0, (place.visitableSites?.length ?? 0) - 1), 0);
+if (extraLandmarkPhotos < 32 || extraLandmarkPhotos > 38) {
+  fail(`expected 32–38 extra capital landmark photos, found ${extraLandmarkPhotos}`);
+}
+for (const key of ['navPlaces', 'placesTitle', 'placesIntro', 'placesSearch', 'placesPeriodS3', 'placesAllLink', 'placesVisitableBadge', 'placesIllustrationBadge', 'placesIllustrationCredit', 'placesCardsTitle', 'placesRegionNav', 'placesRegionHongKong', 'placesZoomReset', 'placesCardCount', 'placesShownCount', 'placesShowMore', 'placesShowMoreRows', 'placesClusters', 'placesAllPins', 'placesPinCount', 'placesLodCount', 'placesSitesBadge', 'placesGalleryPrev', 'placesGalleryNext', 'placesGalleryCount', 'placesZoomLandmarks']) {
   if (!isLocalized(ui[key])) fail(`UI key ${key} incomplete`);
 }
 const placesBaseMap = readJson('src/data/places-base-map.json');
