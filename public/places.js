@@ -43,12 +43,12 @@
       .replace(/['’]/g, '');
   }
 
-  const hongKongIds = new Set(['hongkong', 'central-hk', 'sheungwan', 'aberdeen', 'stanley', 'kowloon-walled-city', 'shatin', 'tuenmun', 'pingshan', 'yuenlong', 'fanling', 'taipo', 'saikung', 'lantau', 'cheungchau', 'tsuenwan', 'wanchai', 'saiyingpun', 'tsimshatsui']);
+  const hongKongIds = new Set(['hongkong', 'central-hk', 'sheungwan', 'aberdeen', 'stanley', 'kowloon-walled-city', 'shatin', 'tuenmun', 'pingshan', 'yuenlong', 'fanling', 'taipo', 'saikung', 'lantau', 'cheungchau', 'tsuenwan', 'wanchai', 'saiyingpun', 'tsimshatsui', 'shamshuipo', 'pokfulam']);
   const gbaCoreIds = new Set([
     'guangzhou', 'foshan', 'humen', 'shenzhen', 'hongkong', 'central-hk', 'sheungwan', 'aberdeen', 'stanley',
     'tuenmun', 'pingshan', 'yuenlong', 'fanling', 'taipo', 'saikung', 'lantau', 'cheungchau', 'kowloon-walled-city', 'shatin', 'macau',
     'kaiping', 'yashan', 'zhongshan', 'zhuhai', 'zhaoqing', 'huizhou', 'meizhou', 'shaoguan', 'zhanjiang', 'dongguan',
-    'tsuenwan', 'wanchai', 'yangjiang', 'saiyingpun', 'tsimshatsui', 'qingyuan',
+    'tsuenwan', 'wanchai', 'yangjiang', 'saiyingpun', 'tsimshatsui', 'qingyuan', 'shamshuipo', 'pokfulam', 'maoming',
   ]);
   const jiangnanCoreIds = new Set([
     'shanghai', 'suzhou', 'wuxi', 'zhenjiang', 'yangzhou', 'nanjing',

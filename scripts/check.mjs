@@ -3774,8 +3774,8 @@ const simulationIds = new Set(
     .filter(Boolean),
 );
 if (placeAtlas.mapId !== 'eurasia-silk-road') fail('place-names.json must reuse the Eurasia Silk Road Albers map');
-if (!Array.isArray(placeAtlas.places) || placeAtlas.places.length !== 350) {
-  fail(`place-names.json should contain 350 locations, found ${placeAtlas.places?.length ?? 0}`);
+if (!Array.isArray(placeAtlas.places) || placeAtlas.places.length !== 400) {
+  fail(`place-names.json should contain 400 locations, found ${placeAtlas.places?.length ?? 0}`);
 }
 const placeIds = new Set();
 const periodFilters = ['prehistoric-xia-shang-zhou', 'qin-han', 'three-kingdoms-jin-nb', 'sui-tang', 'song-yuan', 'ming', 'qing', 's3'];
@@ -3832,7 +3832,7 @@ for (const place of placeAtlas.places ?? []) {
   }
 }
 const visitableCount = (placeAtlas.places ?? []).filter((place) => place.visitableSite).length;
-if (visitableCount < 350) fail(`place-names.json should keep a visual for every location, found ${visitableCount}`);
+if (visitableCount < 400) fail(`place-names.json should keep a visual for every location, found ${visitableCount}`);
 for (const key of ['navPlaces', 'placesTitle', 'placesIntro', 'placesSearch', 'placesPeriodS3', 'placesAllLink', 'placesVisitableBadge', 'placesIllustrationBadge', 'placesIllustrationCredit', 'placesCardsTitle', 'placesRegionNav', 'placesRegionHongKong', 'placesZoomReset', 'placesCardCount']) {
   if (!isLocalized(ui[key])) fail(`UI key ${key} incomplete`);
 }
