@@ -752,7 +752,17 @@ const glossaryTerms = [
   ...JSON.parse(readFileSync('src/data/s3/glossary.json', 'utf8')),
 ];
 const glossaryVisuals = JSON.parse(readFileSync('src/data/glossary-visuals.json', 'utf8'));
-if (glossaryTerms.length !== 304) fail(`glossary term count ${glossaryTerms.length} != 304`);
+const glossaryMapLocators = JSON.parse(readFileSync('src/data/glossary-map-locators.json', 'utf8'));
+if (glossaryTerms.length !== 436) fail(`glossary term count ${glossaryTerms.length} != 436`);
+const builtGlossaryImages = readdirSync(join(DIST, 'images/glossary')).filter((name) => name.endsWith('.jpg'));
+if (builtGlossaryImages.length !== 436) fail(`built glossary illustration count ${builtGlossaryImages.length} != 436`);
+const historicalMapIds = Object.entries(glossaryVisuals)
+  .filter(([, visual]) => visual.visualStyle === 'historical_map')
+  .map(([id]) => id);
+if (historicalMapIds.length !== 141) fail(`historical_map count ${historicalMapIds.length} != 141`);
+if (Object.keys(glossaryMapLocators).length !== 141) {
+  fail(`glossary map locator count ${Object.keys(glossaryMapLocators).length} != 141`);
+}
 const firstSimulationId = JSON.parse(readFileSync('src/data/s1/simulations/neolithic-xia-shang-zhou.json', 'utf8')).id;
 for (const [prefix, locale] of localeMeta) {
   const file = join(DIST, `${prefix}glossary/index.html`);
@@ -798,6 +808,11 @@ for (const [prefix, locale] of localeMeta) {
     } else if (html.includes(`data-locator-id="${term.id}"`)) {
       fail(`${file} unexpected China locator on non-map term ${term.id}`);
     }
+  }
+  const builtLocatorCount = [...html.matchAll(/data-locator-id="/g)].length;
+  if (builtLocatorCount !== 141) fail(`${file} expected 141 China locator cards, found ${builtLocatorCount}`);
+  for (const term of glossaryTerms) {
+    const visual = glossaryVisuals[term.id];
     for (const diagramId of visual?.diagrams ?? []) {
       const href = `${BASE}/${prefix}diagrams/#diagram-${diagramId}`;
       if (!html.includes(`href="${href}"`)) fail(`${file} missing diagram link ${diagramId} for ${term.id}`);
