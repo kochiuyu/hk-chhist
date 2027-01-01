@@ -4149,6 +4149,90 @@ else {
   }
 }
 
+const glossaryMapLocators = readJson('src/data/glossary-map-locators.json');
+const glossaryLocatorBase = readJson('src/data/glossary-locator-base.json');
+const eurasiaMap = readJson('src/data/simulations/eurasia-silk-road-base-map.json');
+const locatorFrame = eurasiaMap.projection.frame;
+const locatorView = String(glossaryLocatorBase.viewBox || '').split(/\s+/).map(Number);
+const locatorComponent = readFileSync('src/components/ChinaLocator.astro', 'utf8');
+if (!locatorComponent.includes('<g id="china-locator-base"')) fail('China locator base must be a <g> so <use> keeps the same origin');
+if (locatorComponent.includes('<symbol id="china-locator-base"')) fail('China locator base must not use a symbol viewBox');
+if (!locatorComponent.includes('id="china-locator-clip"')) fail('China locator base must clip to the locator viewBox');
+if (glossaryLocatorBase.sourceMapId !== 'eurasia-silk-road') fail('glossary locator base must reuse the Eurasia Silk Road map');
+if (glossaryLocatorBase.sourcePlacesMapId !== 'places-base-map') fail('glossary locator base must reuse the places Natural Earth silhouette');
+if (!glossaryLocatorBase.land?.d || glossaryLocatorBase.land.d.length < 1000) fail('glossary locator base missing simplified coastline');
+{
+  const [vx, vy, vw, vh] = locatorView;
+  const coords = [...String(glossaryLocatorBase.land.d).matchAll(/-?\d*\.?\d+/g)].map((match) => Number(match[0]));
+  for (let i = 0; i < coords.length; i += 2) {
+    const x = coords[i];
+    const y = coords[i + 1];
+    if (x < vx - 0.05 || x > vx + vw + 0.05 || y < vy - 0.05 || y > vy + vh + 0.05) {
+      fail(`glossary locator land coordinate ${x},${y} sits outside the locator viewBox`);
+      break;
+    }
+  }
+}
+if (!Array.isArray(glossaryLocatorBase.rivers) || glossaryLocatorBase.rivers.map((river) => river.id).join(',') !== 'yellow-river,yangtze-river') {
+  fail('glossary locator base must include Yellow River and Yangtze River');
+}
+if (locatorView.length !== 4 || locatorView.some((value) => !Number.isFinite(value))) fail('glossary locator base has invalid viewBox');
+const historicalMapIds = Object.entries(glossaryVisuals)
+  .filter(([, visual]) => visual.visualStyle === 'historical_map')
+  .map(([id]) => id);
+if (historicalMapIds.length !== 32) fail(`historical_map count ${historicalMapIds.length} != 32`);
+function locatorCoordOk(lon, lat) {
+  return Number.isFinite(lon) && Number.isFinite(lat)
+    && lon >= locatorFrame.lon0 && lon <= locatorFrame.lon1
+    && lat >= locatorFrame.lat0 && lat <= locatorFrame.lat1;
+}
+function locatorProjectedOk(lon, lat) {
+  const [x, y] = projectOn(eurasiaMap, lon, lat);
+  const [vx, vy, vw, vh] = locatorView;
+  return x >= vx && x <= vx + vw && y >= vy && y <= vy + vh;
+}
+for (const id of historicalMapIds) {
+  const locator = glossaryMapLocators[id];
+  if (!locator) {
+    fail(`missing glossary map locator ${id}`);
+    continue;
+  }
+  if (locator.scope !== 'china' && locator.scope !== 'eurasia') fail(`glossary locator ${id} has invalid scope`);
+  if (!Array.isArray(locator.center) || locator.center.length !== 2 || !locatorCoordOk(locator.center[0], locator.center[1])) {
+    fail(`glossary locator ${id} has invalid center`);
+  } else if (!locatorProjectedOk(locator.center[0], locator.center[1])) {
+    fail(`glossary locator ${id} center projects outside the locator viewBox`);
+  }
+  if (!isLocalized(locator.caption)) fail(`glossary locator ${id} caption incomplete`);
+  if (locator.bbox) {
+    if (!Array.isArray(locator.bbox) || locator.bbox.length !== 4 || locator.bbox.some((value) => !Number.isFinite(value))) {
+      fail(`glossary locator ${id} has invalid bbox`);
+    } else {
+      const [minLon, minLat, maxLon, maxLat] = locator.bbox;
+      if (!(minLon < maxLon && minLat < maxLat)) fail(`glossary locator ${id} bbox is inverted`);
+      for (const [lon, lat] of [[minLon, minLat], [minLon, maxLat], [maxLon, minLat], [maxLon, maxLat], locator.center]) {
+        if (!locatorCoordOk(lon, lat) || !locatorProjectedOk(lon, lat)) fail(`glossary locator ${id} bbox is outside locator bounds`);
+      }
+    }
+  }
+  if (locator.points) {
+    if (!Array.isArray(locator.points) || locator.points.length < 2) fail(`glossary locator ${id} needs at least two route points`);
+    else {
+      for (const point of locator.points) {
+        if (!Array.isArray(point) || point.length !== 2 || !locatorCoordOk(point[0], point[1]) || !locatorProjectedOk(point[0], point[1])) {
+          fail(`glossary locator ${id} has an out-of-bounds route point`);
+        }
+      }
+    }
+  }
+}
+for (const id of Object.keys(glossaryMapLocators)) {
+  if (!historicalMapIds.includes(id)) fail(`orphan glossary map locator ${id}`);
+}
+if (Object.keys(glossaryMapLocators).length !== historicalMapIds.length) {
+  fail(`glossary map locator count ${Object.keys(glossaryMapLocators).length} != ${historicalMapIds.length}`);
+}
+
 if (errors.length) {
   console.error(`check failed with ${errors.length} error(s):`);
   for (const error of errors) console.error(`- ${error}`);
