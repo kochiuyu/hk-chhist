@@ -1,0 +1,322 @@
+{
+  "hexi-corridor": {
+    "scope": "china",
+    "center": [100.45, 38.93],
+    "bbox": [93.4, 36.6, 104.6, 41.6],
+    "caption": {
+      "zh-HK": "甘肅西北部・黃河以西",
+      "zh-CN": "甘肃西北部・黄河以西",
+      "en": "NW Gansu · West of the Yellow River"
+    }
+  },
+  "hetao-region": {
+    "scope": "china",
+    "center": [108.85, 40.65],
+    "bbox": [105.6, 38.7, 112.4, 41.9],
+    "caption": {
+      "zh-HK": "黃河河套・內蒙古與寧夏",
+      "zh-CN": "黄河河套・内蒙古与宁夏",
+      "en": "Yellow River bend · Inner Mongolia and Ningxia"
+    }
+  },
+  "guanzhong-region": {
+    "scope": "china",
+    "center": [108.94, 34.26],
+    "bbox": [106.4, 33.7, 110.6, 35.3],
+    "caption": {
+      "zh-HK": "渭河盆地・函谷關以西",
+      "zh-CN": "渭河盆地・函谷关以西",
+      "en": "Wei River basin · West of Hangu Pass"
+    }
+  },
+  "central-plains": {
+    "scope": "china",
+    "center": [113.65, 34.75],
+    "bbox": [111.4, 33.4, 115.6, 36.1],
+    "caption": {
+      "zh-HK": "黃河中下游・洛陽與開封一帶",
+      "zh-CN": "黄河中下游・洛阳与开封一带",
+      "en": "Middle Yellow River · Luoyang and Kaifeng"
+    }
+  },
+  "jiangnan-region": {
+    "scope": "china",
+    "center": [120.16, 31.05],
+    "bbox": [118.4, 29.4, 121.9, 32.6],
+    "caption": {
+      "zh-HK": "長江下游以南・太湖一帶",
+      "zh-CN": "长江下游以南・太湖一带",
+      "en": "South of the lower Yangtze · Lake Tai"
+    }
+  },
+  "bashu-region": {
+    "scope": "china",
+    "center": [104.07, 30.67],
+    "bbox": [102.4, 28.4, 108.1, 32.9],
+    "caption": {
+      "zh-HK": "四川盆地・成都平原",
+      "zh-CN": "四川盆地・成都平原",
+      "en": "Sichuan Basin · Chengdu Plain"
+    }
+  },
+  "jingzhou-region": {
+    "scope": "china",
+    "center": [112.21, 30.35],
+    "bbox": [110.4, 27.4, 114.6, 32.1],
+    "caption": {
+      "zh-HK": "長江中游・湖北與湖南",
+      "zh-CN": "长江中游・湖北与湖南",
+      "en": "Middle Yangtze · Hubei and Hunan"
+    }
+  },
+  "lingqu-canal": {
+    "scope": "china",
+    "center": [110.66, 25.62],
+    "points": [[110.52, 25.82], [110.66, 25.62], [110.78, 25.42]],
+    "caption": {
+      "zh-HK": "廣西興安・湘江與灕江之間",
+      "zh-CN": "广西兴安・湘江与漓江之间",
+      "en": "Xing’an, Guangxi · Between the Xiang and Li rivers"
+    }
+  },
+  "mobei-monan": {
+    "scope": "china",
+    "center": [105.0, 43.4],
+    "bbox": [96.0, 37.4, 118.0, 48.0],
+    "caption": {
+      "zh-HK": "戈壁南北・蒙古高原",
+      "zh-CN": "戈壁南北・蒙古高原",
+      "en": "North and south of the Gobi · Mongolian Plateau"
+    }
+  },
+  "maritime-silk-road": {
+    "scope": "eurasia",
+    "center": [113.26, 23.13],
+    "points": [[113.26, 23.13], [113.95, 22.37], [112.2, 16.4], [109.2, 13.8], [105.8, 8.2], [103.4, 4.6]],
+    "caption": {
+      "zh-HK": "廣州與屯門出海・南海至南洋",
+      "zh-CN": "广州与屯门出海・南海至南洋",
+      "en": "Guangzhou and Tuen Mun · South China Sea to Nanyang"
+    }
+  },
+  "heshuo-three-commands": {
+    "scope": "china",
+    "center": [115.8, 38.2],
+    "bbox": [114.0, 36.0, 118.6, 40.6],
+    "caption": {
+      "zh-HK": "河北一帶・黃河以北",
+      "zh-CN": "河北一带・黄河以北",
+      "en": "Hebei · North of the Yellow River"
+    }
+  },
+  "wusun-region": {
+    "scope": "eurasia",
+    "center": [81.33, 43.92],
+    "bbox": [79.4, 42.4, 84.6, 45.1],
+    "caption": {
+      "zh-HK": "伊犁河谷・天山北麓",
+      "zh-CN": "伊犁河谷・天山北麓",
+      "en": "Ili valley · Northern Tian Shan"
+    }
+  },
+  "loulan-shanshan": {
+    "scope": "china",
+    "center": [89.9, 40.5],
+    "bbox": [87.8, 38.4, 92.6, 41.6],
+    "caption": {
+      "zh-HK": "羅布泊一帶・塔里木盆地東緣",
+      "zh-CN": "罗布泊一带・塔里木盆地东缘",
+      "en": "Lop Nur · Eastern Tarim Basin"
+    }
+  },
+  "yumen-yangguan-passes": {
+    "scope": "china",
+    "center": [93.96, 40.14],
+    "points": [[93.86, 40.35], [94.66, 40.14], [94.06, 39.93]],
+    "caption": {
+      "zh-HK": "敦煌附近・河西走廊西端",
+      "zh-CN": "敦煌附近・河西走廊西端",
+      "en": "Near Dunhuang · Western Hexi Corridor"
+    }
+  },
+  "daxia-bactria": {
+    "scope": "eurasia",
+    "center": [66.9, 36.76],
+    "bbox": [64.4, 35.4, 70.6, 38.6],
+    "caption": {
+      "zh-HK": "中亞西部・今阿富汗北部",
+      "zh-CN": "中亚西部・今阿富汗北部",
+      "en": "Western Central Asia · Northern Afghanistan"
+    }
+  },
+  "xiongnu-region": {
+    "scope": "china",
+    "center": [104.0, 46.2],
+    "bbox": [90.0, 41.0, 118.0, 48.0],
+    "caption": {
+      "zh-HK": "蒙古高原・長城以北",
+      "zh-CN": "蒙古高原・长城以北",
+      "en": "Mongolian Plateau · North of the Great Wall"
+    }
+  },
+  "five-hu-migration": {
+    "scope": "china",
+    "center": [110.0, 37.5],
+    "points": [[104.5, 42.5], [108.5, 39.0], [112.4, 34.8]],
+    "caption": {
+      "zh-HK": "北方邊地南下・進入中原",
+      "zh-CN": "北方边地南下・进入中原",
+      "en": "Northern frontier · Moving into the Central Plains"
+    }
+  },
+  "nanyue-kingdom": {
+    "scope": "china",
+    "center": [113.26, 23.13],
+    "bbox": [108.4, 20.8, 116.6, 25.6],
+    "caption": {
+      "zh-HK": "嶺南・番禺一帶",
+      "zh-CN": "岭南・番禺一带",
+      "en": "Lingnan · Around Panyu"
+    }
+  },
+  "turkic-khaganate": {
+    "scope": "eurasia",
+    "center": [96.0, 44.5],
+    "bbox": [80.0, 38.0, 116.0, 48.0],
+    "caption": {
+      "zh-HK": "蒙古高原與西域",
+      "zh-CN": "蒙古高原与西域",
+      "en": "Mongolian Plateau and the Western Regions"
+    }
+  },
+  "tibetan-empire": {
+    "scope": "china",
+    "center": [91.17, 29.65],
+    "bbox": [84.5, 27.0, 100.5, 36.2],
+    "caption": {
+      "zh-HK": "青藏高原・拉薩一帶",
+      "zh-CN": "青藏高原・拉萨一带",
+      "en": "Qinghai–Tibet Plateau · Around Lhasa"
+    }
+  },
+  "korean-three-kingdoms": {
+    "scope": "china",
+    "center": [127.0, 37.5],
+    "bbox": [124.4, 34.4, 129.6, 42.6],
+    "caption": {
+      "zh-HK": "朝鮮半島",
+      "zh-CN": "朝鲜半岛",
+      "en": "Korean Peninsula"
+    }
+  },
+  "huai-river-basin": {
+    "scope": "china",
+    "center": [117.0, 33.0],
+    "bbox": [114.4, 31.4, 120.1, 34.6],
+    "caption": {
+      "zh-HK": "淮河流域・黃河與長江之間",
+      "zh-CN": "淮河流域・黄河与长江之间",
+      "en": "Huai River basin · Between the Yellow and Yangtze rivers"
+    }
+  },
+  "sixteen-prefectures": {
+    "scope": "china",
+    "center": [114.8, 40.1],
+    "bbox": [112.4, 38.7, 118.2, 41.6],
+    "caption": {
+      "zh-HK": "燕雲一帶・今北京與大同",
+      "zh-CN": "燕云一带・今北京与大同",
+      "en": "Yan-Yun belt · Beijing and Datong"
+    }
+  },
+  "liaodong-northeast": {
+    "scope": "china",
+    "center": [123.4, 41.8],
+    "bbox": [119.4, 39.4, 128.2, 45.6],
+    "caption": {
+      "zh-HK": "遼東與東北",
+      "zh-CN": "辽东与东北",
+      "en": "Liaodong and the Northeast"
+    }
+  },
+  "taiwan-island": {
+    "scope": "china",
+    "center": [121.0, 23.7],
+    "bbox": [120.0, 21.9, 122.0, 25.3],
+    "caption": {
+      "zh-HK": "臺灣島・東南沿海之外",
+      "zh-CN": "台湾岛・东南沿海之外",
+      "en": "Taiwan · Off the southeast coast"
+    }
+  },
+  "nanyang-southeast-asia": {
+    "scope": "eurasia",
+    "center": [108.0, 10.5],
+    "bbox": [100.0, 4.4, 120.0, 18.0],
+    "caption": {
+      "zh-HK": "南海以南・中南半島與南洋北緣",
+      "zh-CN": "南海以南・中南半岛与南洋北缘",
+      "en": "South of the South China Sea · Indochina and northern Nanyang"
+    }
+  },
+  "khitan-liao": {
+    "scope": "china",
+    "center": [119.0, 43.6],
+    "bbox": [116.0, 41.0, 124.2, 46.2],
+    "caption": {
+      "zh-HK": "西拉木倫河一帶・東北西南部",
+      "zh-CN": "西拉木伦河一带・东北西南部",
+      "en": "Shira Muren · Southwestern Northeast"
+    }
+  },
+  "jurchen-jin": {
+    "scope": "china",
+    "center": [127.2, 45.4],
+    "bbox": [123.0, 41.2, 132.2, 48.0],
+    "caption": {
+      "zh-HK": "長白山與黑龍江流域",
+      "zh-CN": "长白山与黑龙江流域",
+      "en": "Changbai Mountains and Heilongjiang basin"
+    }
+  },
+  "mongol-empire": {
+    "scope": "eurasia",
+    "center": [102.84, 47.2],
+    "bbox": [90.0, 40.0, 120.0, 48.0],
+    "caption": {
+      "zh-HK": "漠北哈拉和林・其後入主中原",
+      "zh-CN": "漠北哈拉和林・其后入主中原",
+      "en": "Karakorum north of the Gobi · Later ruling China"
+    }
+  },
+  "dzungar-khanate": {
+    "scope": "eurasia",
+    "center": [82.0, 44.5],
+    "bbox": [78.0, 42.0, 90.2, 47.2],
+    "caption": {
+      "zh-HK": "天山北路・伊犁一帶",
+      "zh-CN": "天山北路・伊犁一带",
+      "en": "Northern Tian Shan · Around Ili"
+    }
+  },
+  "pearl-river-delta": {
+    "scope": "china",
+    "center": [113.55, 22.55],
+    "bbox": [112.5, 21.8, 114.5, 23.5],
+    "caption": {
+      "zh-HK": "珠江口・廣州與香港一帶",
+      "zh-CN": "珠江口・广州与香港一带",
+      "en": "Pearl River mouth · Guangzhou and Hong Kong"
+    }
+  },
+  "manchukuo-region": {
+    "scope": "china",
+    "center": [125.3, 43.9],
+    "bbox": [119.4, 40.4, 132.8, 47.4],
+    "caption": {
+      "zh-HK": "中國東北",
+      "zh-CN": "中国东北",
+      "en": "Northeast China"
+    }
+  }
+}
