@@ -356,6 +356,7 @@ for (const [prefix, locale] of localeMeta) {
   if (html.includes('-parchment')) fail(`${file} still uses the SVG parchment pattern`);
   const htmlBytes = Buffer.byteLength(html);
   if (htmlBytes > 90_000) fail(`${file} is ${htmlBytes} bytes; places HTML should stay under 90 KB`);
+  if (!html.includes('data-places-dynasty-hint')) fail(`${file} missing dynasty multi-select hint`);
   const cardCount = (html.match(/data-place-card="/g) || []).length;
   if (cardCount !== 25) fail(`${file} should server-render 25 featured cards, found ${cardCount}`);
   if ((html.match(/data-place-pin="/g) || []).length) fail(`${file} should not server-render map pins`);
@@ -376,6 +377,9 @@ for (const [prefix, locale] of localeMeta) {
   if (!Array.isArray(payload.periodFilters) || payload.periodFilters.length !== 14) {
     fail(`${dataFile} should expose 14 dynasty filters`);
   }
+  if (!payload.dynastyKeyPlaces || typeof payload.dynastyKeyPlaces !== 'object') {
+    fail(`${dataFile} missing dynastyKeyPlaces`);
+  }
   if (!Array.isArray(payload.nameDict) || !payload.nameDict.length) {
     fail(`${dataFile} missing dynasty name dictionary`);
   }
@@ -394,6 +398,14 @@ for (const [prefix, locale] of localeMeta) {
     const site = entry.f ?? entry.visitableSite;
     if (modern !== place.modern[locale]) fail(`${dataFile} missing ${locale} modern name for ${place.id}`);
     if (!Array.isArray(entry.n) || entry.n.length !== 14) fail(`${dataFile} ${place.id} should list 14 dynasty names`);
+    if (!Number.isInteger(entry.d) || entry.d < 1 || entry.d > 0b11111111111111) {
+      fail(`${dataFile} ${place.id} needs a non-zero 14-bit relevant dynasty mask`);
+    }
+    const expectedMask = (place.relevantDynasties || []).reduce((mask, dynastyId) => {
+      const index = payload.periodFilters.indexOf(dynastyId);
+      return index >= 0 ? mask | (1 << index) : mask;
+    }, 0);
+    if (entry.d !== expectedMask) fail(`${dataFile} ${place.id} relevant dynasty mask mismatch`);
     if (!Array.isArray(payload.nameDict)) fail(`${dataFile} missing dynasty name dictionary`);
     if (entry.search) fail(`${dataFile} still stores a precomputed search blob for ${place.id}`);
     if (!Array.isArray(aliases) || aliases.length < 2) fail(`${dataFile} missing aliases for ${place.id}`);

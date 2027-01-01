@@ -27,6 +27,7 @@ export interface PlaceRecord {
   aliases: string[];
   periodNames: Record<string, Localized>;
   dynastyNames?: Record<string, Localized>;
+  relevantDynasties?: string[];
   timeline: PlaceTimelineStep[];
   significance: Localized;
   lessons: PlaceLessonLink[];

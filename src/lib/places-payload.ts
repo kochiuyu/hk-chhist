@@ -1,6 +1,6 @@
 import { LOCALE_PATH } from './i18n';
 import { getTimelineEvent, getTopic, topicPath, uiText } from './data';
-import { historicalPlaces } from './places';
+import { historicalPlaces, placeAtlas } from './places';
 import { getWarSimulation, warSimulations } from './simulations';
 import type { Locale } from './types';
 
@@ -146,6 +146,10 @@ export function placesClientPayload(locale: Locale, base: string) {
       ...place.timeline.flatMap((step) => [step.dynasty[locale], step.name[locale]]),
     ]);
     const aliases = place.aliases.filter((alias) => !knownNames.has(alias));
+    const relevantMask = PLACE_DYNASTY_FILTERS.reduce((mask, id, index) => (
+      place.relevantDynasties?.includes(id) ? mask | (1 << index) : mask
+    ), 0);
+    if (!relevantMask) throw new Error(`Place ${place.id} needs at least one relevant dynasty`);
     const entry: Record<string, unknown> = {
       i: place.id,
       k: place.kind,
@@ -157,6 +161,7 @@ export function placesClientPayload(locale: Locale, base: string) {
       g: place.region[locale],
       a: aliases.length >= 2 ? aliases : place.aliases,
       n: dynastyNames.map((name) => (name === place.short[locale] ? -1 : internName(name))),
+      d: relevantMask,
       t: place.timeline.map((step) => [step.dynasty[locale], step.name[locale]]),
       z: place.significance[locale],
     };
@@ -196,6 +201,7 @@ export function placesClientPayload(locale: Locale, base: string) {
     firstSimulationId: warSimulations[0].id,
     pageSize: PLACES_PAGE_SIZE,
     periodFilters: [...PLACE_DYNASTY_FILTERS],
+    dynastyKeyPlaces: placeAtlas.dynastyKeyPlaces,
     nameDict,
     hongKongIds: [...HONG_KONG_PLACE_IDS],
     gbaCoreIds: [...GBA_CORE_IDS],
@@ -221,6 +227,8 @@ export function placesClientPayload(locale: Locale, base: string) {
       openPhoto: uiText('placesOpenPhoto', locale),
       cardCount: uiText('placesCardCount', locale),
       shownCount: uiText('placesShownCount', locale),
+      relevantCount: uiText('placesRelevantCount', locale),
+      dynastyMultiHint: uiText('placesDynastyMultiHint', locale),
       showMore: uiText('placesShowMore', locale),
       showMoreRows: uiText('placesShowMoreRows', locale),
       visitableBadge: uiText('placesVisitableBadge', locale),

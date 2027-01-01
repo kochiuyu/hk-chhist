@@ -60,11 +60,17 @@ const filters = [
       </label>
       <div class="places-periods" role="group" aria-label={uiText('placesPeriodNav', locale)}>
         {filters.map((filter, index) => (
-          <button type="button" data-places-period={filter.id} aria-pressed={index === 0 ? 'true' : 'false'}>
+          <button
+            type="button"
+            data-places-period={filter.id}
+            aria-pressed={index === 0 ? 'true' : 'false'}
+            title={filter.id === 'all' ? uiText('placesPeriodAll', locale) : uiText('placesDynastyMultiHint', locale)}
+          >
             {filter.label}
           </button>
         ))}
       </div>
+      <p class="note places-dynasty-hint" data-places-dynasty-hint>{uiText('placesDynastyMultiHint', locale)}</p>
       <div class="places-periods" role="group" aria-label={uiText('placesRegionNav', locale)}>
         {regionFilters.map((filter, index) => (
           <button type="button" data-places-region={filter.id} aria-pressed={index === 0 ? 'true' : 'false'}>

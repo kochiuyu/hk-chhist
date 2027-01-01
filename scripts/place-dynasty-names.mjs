@@ -4,7 +4,7 @@
  *
  * Usage: node scripts/place-dynasty-names.mjs
  */
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -489,6 +489,390 @@ export function deriveDynastyNames(place) {
   return names;
 }
 
+const PERIOD_TO_DYNASTIES = {
+  'prehistoric-xia-shang-zhou': ['xia-shang-zhou'],
+  'qin-han': ['qin', 'han'],
+  'three-kingdoms-jin-nb': ['three-kingdoms', 'jin-nb'],
+  'sui-tang': ['sui', 'tang'],
+  'song-yuan': ['northern-song', 'southern-song', 'yuan'],
+  ming: ['ming'],
+  qing: ['qing'],
+  'republic-of-china': ['roc'],
+  prc: ['prc'],
+  's4-1': ['xia-shang-zhou', 'qin'],
+  's5-1': ['qing', 'roc'],
+  's6-1': ['roc', 'prc'],
+  's6-3': ['roc', 'prc'],
+  's6-4': ['xia-shang-zhou', 'qin', 'han', 'ming', 'qing'],
+  's6-5': ['han', 'tang', 'ming', 'qing'],
+};
+
+const SIM_DYNASTY_OVERRIDES = {
+  'qin-unification-war': ['qin'],
+  'qin-expansion-collapse': ['qin'],
+  'chu-han-contention': ['qin', 'han'],
+  'han-xiongnu-silk-road': ['han'],
+  'zhangqian-banchao-missions': ['han'],
+  'warring-states-annexation-shift': ['xia-shang-zhou'],
+  'western-zhou-spring-autumn': ['xia-shang-zhou'],
+  'neolithic-xia-shang-zhou': ['xia-shang-zhou'],
+  's4-enfeoffment-to-commanderies': ['xia-shang-zhou', 'qin'],
+  'three-kingdoms-jin': ['three-kingdoms', 'jin-nb'],
+  'chibi-feishui-tactical': ['three-kingdoms', 'jin-nb'],
+  'north-south-migration-jiangnan': ['jin-nb'],
+  'yongjia-feishui-southern-northern': ['jin-nb'],
+  'wei-jin-grotto-transmission': ['jin-nb', 'sui', 'tang'],
+  'sui-founding-conquest-chen': ['sui'],
+  'sui-grand-canal': ['sui', 'tang'],
+  'an-lushan-rebellion': ['tang'],
+  'tang-cultural-diplomacy-map': ['tang'],
+  'tang-empire-maritime-routes': ['tang'],
+  'tang-founding-unification-frontier': ['tang'],
+  'tang-guangzhou-tuen-mun': ['tang'],
+  's4-sui-tang-prosperity-rebellion': ['sui', 'tang'],
+  'five-dynasties-song-unification': ['northern-song'],
+  'song-liao-jin-mongol': ['northern-song', 'southern-song', 'yuan'],
+  'mongol-yuan-eurasia': ['yuan'],
+  's4-song-yuan-ming-qing-centralization': ['northern-song', 'southern-song', 'yuan', 'ming', 'qing'],
+  'ming-founding-beijing': ['ming'],
+  'zheng-he-ming-frontiers': ['ming'],
+  'qing-multiethnic-consolidation': ['qing'],
+  'late-qing-reforms-network': ['qing'],
+  'opium-wars-hong-kong-treaties': ['qing'],
+  'xinhai-may-fourth': ['qing', 'roc'],
+  'anti-japanese-war-front': ['roc'],
+  'kmt-cpc-long-march': ['roc'],
+  'civil-war-cross-strait': ['roc', 'prc'],
+  'prc-founding-diplomacy-hk': ['prc'],
+  'reform-opening-prd-hk': ['prc'],
+  's6-three-river-basins-capitals': ['xia-shang-zhou', 'qin', 'han', 'sui', 'tang', 'northern-song', 'southern-song', 'yuan', 'ming', 'qing'],
+};
+
+const FORCE_RELEVANT = {
+  'xia-shang-zhou': ['yinxu', 'xian', 'luoyang', 'qufu', 'linzi', 'guangzhou', 'chengdu', 'nanjing', 'suzhou', 'chaoge', 'handan', 'xinzheng', 'shangqiu', 'sanxingdui', 'liangzhu', 'hemudu'],
+  qin: ['yinxu', 'xian', 'luoyang', 'xianyang', 'qufu', 'linzi', 'guangzhou', 'chengdu', 'nanjing', 'hangzhou', 'suzhou'],
+};
+
+const FORCE_IRRELEVANT = {
+  'xia-shang-zhou': ['shenzhen', 'qingdao', 'harbin', 'dalian', 'wanchai', 'tsimshatsui', 'saiyingpun', 'pokfulam', 'taipei', 'keelung', 'baise'],
+  qin: ['shenzhen', 'qingdao', 'harbin', 'dalian', 'wanchai', 'tsimshatsui', 'saiyingpun', 'pokfulam', 'taipei', 'keelung', 'baise', 'tuenmun'],
+};
+
+const SKIP_RELEVANCE_LABEL = /^(今|現代|近代考古|後世)$/;
+const ANCIENT_LABEL = /新石器|舊石器|傳說|先秦|夏|商|周|春秋|戰國|先周|兩周|商周|古蜀|龍山|紅山|青銅|禹貢|古代|西周|東周|夏末|商末|商時期|商周/;
+
+function addIds(hit, ids) {
+  for (const id of ids || []) {
+    if (DYNASTY_FILTERS.includes(id)) hit.add(id);
+  }
+}
+
+function dynastiesFromStart(start) {
+  const index = DYNASTY_FILTERS.indexOf(start);
+  return index >= 0 ? DYNASTY_FILTERS.slice(index) : [];
+}
+
+export function dynastiesForYear(year) {
+  if (!Number.isFinite(year)) return [];
+  if (year < -221) return ['xia-shang-zhou'];
+  if (year <= -207) return ['qin'];
+  if (year <= 220) return ['han'];
+  if (year < 265) return ['three-kingdoms'];
+  if (year <= 280) return ['three-kingdoms', 'jin-nb'];
+  if (year <= 580) return ['jin-nb'];
+  if (year <= 617) return ['sui'];
+  if (year <= 907) return ['tang'];
+  if (year <= 959) return ['northern-song'];
+  if (year <= 1126) return ['northern-song'];
+  if (year <= 1271) return ['southern-song'];
+  if (year <= 1279) return ['southern-song', 'yuan'];
+  if (year <= 1368) return ['yuan'];
+  if (year <= 1644) return ['ming'];
+  if (year <= 1911) return ['qing'];
+  if (year === 1912) return ['qing', 'roc'];
+  if (year < 1949) return ['roc'];
+  if (year === 1949) return ['roc', 'prc'];
+  return ['prc'];
+}
+
+function yearsInLabel(text) {
+  const years = [];
+  const source = String(text || '');
+  if (source === '221') return [221];
+  if (source === '222 年' || source === '222') return [222];
+  if (source === '229') return [229];
+  if (source === '617 年') return [617];
+  if (source === '1206') return [1206];
+  const matches = source.matchAll(/(\d{3,4})/g);
+  for (const match of matches) {
+    const value = Number(match[1]);
+    if (value >= 1200 && value <= 2100) years.push(value);
+  }
+  return years;
+}
+
+function startDynastyForAfter(text) {
+  if (/三國/.test(text)) return 'three-kingdoms';
+  if (/秦漢/.test(text)) return 'qin';
+  if (/漢/.test(text)) return 'han';
+  if (/魏晉|南北朝|北魏|南朝/.test(text)) return 'jin-nb';
+  if (/隋唐/.test(text)) return 'sui';
+  if (/隋/.test(text)) return 'sui';
+  if (/唐/.test(text)) return 'tang';
+  if (/南宋/.test(text)) return 'southern-song';
+  if (/北宋/.test(text)) return 'northern-song';
+  if (/五代/.test(text)) return 'northern-song';
+  if (/宋/.test(text)) return 'northern-song';
+  if (/元/.test(text)) return 'yuan';
+  if (/明/.test(text)) return 'ming';
+  if (/清/.test(text)) return 'qing';
+  if (/民國|民初/.test(text)) return 'roc';
+  if (/開埠|1898/.test(text)) return 'qing';
+  return '';
+}
+
+export function dynastiesForTimelineLabel(label) {
+  const text = String(label || '').trim();
+  if (!text || SKIP_RELEVANCE_LABEL.test(text)) return [];
+  const years = yearsInLabel(text);
+  if (years.length) {
+    const hit = new Set();
+    for (const year of years) addIds(hit, dynastiesForYear(year));
+    if (/以後|以后|之後|之后/.test(text) && years.length === 1) addIds(hit, dynastiesFromStart(dynastiesForYear(years[0])[0]));
+    return [...hit];
+  }
+
+  const hit = new Set();
+  if (/清以前/.test(text)) addIds(hit, ['ming']);
+  if (/以後|以后|之後|之后/.test(text)) {
+    const start = startDynastyForAfter(text);
+    if (start) addIds(hit, [start, ...(start === 'qin' && /秦漢/.test(text) ? ['han'] : [])]);
+    return [...hit];
+  }
+
+  if (ANCIENT_LABEL.test(text) && !/戰國秦|秦帝國|秦末|^秦$|秦漢|漢|三國|晉|隋|唐|宋|元|明|清|民國/.test(text)) {
+    addIds(hit, ['xia-shang-zhou']);
+  }
+  if (/戰國秦|秦帝國|秦末|秦漢之際|^秦$|秦漢|秦漢南越/.test(text) || text === '221') addIds(hit, ['qin']);
+  if (/秦漢|西漢|東漢|漢代|漢武帝|漢西域|漢晉|漢魏|漢唐|^漢$|漢至隋唐|秦漢南越/.test(text)) addIds(hit, ['han']);
+  if (/三國|蜀漢|曹魏|三國吳|三國兩晉|漢魏/.test(text)) addIds(hit, ['three-kingdoms']);
+  if (/東晉|南朝|北魏|十六國|魏晉|南北朝|曹魏東魏北齊|漢晉|高句麗|蜀漢/.test(text)) addIds(hit, ['jin-nb']);
+  if (/^隋|隋唐|隋大業|漢至隋唐/.test(text)) addIds(hit, ['sui']);
+  if (/^唐|唐代|唐開元|晚唐|唐吐蕃|隋唐|唐宋|漢唐|魏晉至唐|北魏至唐|西秦至唐|吐蕃|漢至隋唐/.test(text)) addIds(hit, ['tang']);
+  if (/北宋|五代北宋|五代後周|兩宋|^宋$|宋代|宋元|唐宋|遼|金|西夏|北宋慶曆|北宋皇祐|遼金|遼清寧/.test(text)) addIds(hit, ['northern-song']);
+  if (/南宋|兩宋|^宋$|宋代|宋元|宋末|南宋淳熙|南宋末|南宋至元/.test(text)) addIds(hit, ['southern-song']);
+  if (/^元|元代|元末|蒙古|宋元|元明|元明清|西夏至元|金元|南宋至元|金元明清/.test(text)) addIds(hit, ['yuan']);
+  if (/^明|明代|明初|明洪武|明永樂|明嘉靖|明隆慶|明萬曆|明天啟|明鄭|明末|明清|元明|元明清|金元明清|明清之際/.test(text)) addIds(hit, ['ming']);
+  if (/^清|清代|清末|清初|晚清|清光緒|清康熙|清雍正|清乾隆|清咸豐|清同治|清順治|清中葉|清後期|明清|太平天國|元明清|清末民初|晚清至民國|十九世紀|開埠/.test(text)) addIds(hit, ['qing']);
+  if (/民國|抗戰|二十世紀|清末民初|晚清至民國|土地革命|近現代|近代(?!考古)/.test(text)) addIds(hit, ['roc']);
+  if (/二十世紀中葉|近現代|現代/.test(text)) addIds(hit, ['prc']);
+  if (/近代(?!考古)/.test(text)) addIds(hit, ['qing']);
+  return [...hit];
+}
+
+function walkJsonFiles(dir, acc = []) {
+  for (const name of readdirSync(dir)) {
+    const path = join(dir, name);
+    if (statSync(path).isDirectory()) walkJsonFiles(path, acc);
+    else if (path.endsWith('.json')) acc.push(path);
+  }
+  return acc;
+}
+
+function loadAtlasContext() {
+  const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+  const eventYears = new Map();
+  const eventsById = new Map();
+  for (const grade of ['s1', 's2', 's3']) {
+    const events = JSON.parse(readFileSync(join(root, `src/data/${grade}/timeline.json`), 'utf8'));
+    for (const event of events) {
+      eventYears.set(event.id, event.year);
+      eventsById.set(event.id, event);
+    }
+  }
+  const simulationDynasties = new Map();
+  for (const file of walkJsonFiles(join(root, 'src/data'))) {
+    if (!file.includes('/simulations/') || file.endsWith('base-map.json')) continue;
+    const sim = JSON.parse(readFileSync(file, 'utf8'));
+    if (!sim?.id) continue;
+    if (SIM_DYNASTY_OVERRIDES[sim.id]) {
+      simulationDynasties.set(sim.id, SIM_DYNASTY_OVERRIDES[sim.id]);
+      continue;
+    }
+    simulationDynasties.set(sim.id, PERIOD_TO_DYNASTIES[sim.periodId] || []);
+  }
+  return { eventYears, eventsById, simulationDynasties };
+}
+
+function timelineHits(place) {
+  const hit = new Set();
+  for (const step of place.timeline || []) {
+    addIds(hit, dynastiesForTimelineLabel(step.dynasty?.['zh-HK'] || ''));
+  }
+  return hit;
+}
+
+function isArchaeologicalRuin(place) {
+  const labels = (place.timeline || []).map((step) => step.dynasty?.['zh-HK'] || '');
+  const historical = labels.filter((label) => label && label !== '今' && label !== '現代');
+  const onlyAncient = historical.every((label) => {
+    if (label === '近代考古' || /秦漢以後|漢以後/.test(label)) return true;
+    const ids = dynastiesForTimelineLabel(label);
+    return ids.length > 0 && ids.every((id) => id === 'xia-shang-zhou' || id === 'qin' || id === 'han');
+  }) && historical.some((label) => /新石器|舊石器|紅山|龍山|晚商|近代考古|古蜀|良渚|河姆渡/.test(label) || label === '近代考古');
+  const significance = `${place.significance?.['zh-HK'] || ''} ${place.short?.['zh-HK'] || ''}`;
+  const ruinWords = /遺址|遺存|出土|考古|古城|遺址博物館|殷墟|三星堆|良渚|河姆渡|紅山/.test(significance);
+  const laterLessons = (place.lessons || []).some((lesson) => !['prehistoric-xia-shang-zhou'].includes(lesson.periodId));
+  if (['yinxu', 'sanxingdui', 'liangzhu', 'hemudu', 'chifeng'].includes(place.id)) return true;
+  return onlyAncient && ruinWords && !laterLessons;
+}
+
+function placeNeedles(place) {
+  return [
+    place.id,
+    place.short?.['zh-HK'],
+    place.short?.['zh-CN'],
+    place.short?.en,
+    place.modern?.['zh-HK'],
+    ...(place.aliases || []),
+  ].filter((value) => value && String(value).length >= 2);
+}
+
+function eventMentionsPlace(place, event) {
+  if (!event) return false;
+  const blob = `${event.title?.['zh-HK'] || ''} ${event.detail?.['zh-HK'] || ''} ${event.title?.en || ''} ${event.detail?.en || ''}`;
+  return placeNeedles(place).some((needle) => blob.includes(needle));
+}
+
+function addPeriodCandidates(hit, periodId, timeline) {
+  const candidates = PERIOD_TO_DYNASTIES[periodId] || [];
+  if (!candidates.length) return;
+  if (candidates.length === 1) {
+    addIds(hit, candidates);
+    return;
+  }
+  const overlap = candidates.filter((id) => timeline.has(id) || hit.has(id));
+  addIds(hit, overlap.length ? overlap : candidates);
+}
+
+function significanceHits(place) {
+  const text = `${place.significance?.['zh-HK'] || ''} ${place.significance?.en || ''}`;
+  const hit = new Set();
+  const checks = [
+    ['xia-shang-zhou', /夏|商|西周|東周|春秋|戰國|新石器|良渚|殷墟|甲骨|鎬京|洛邑|古蜀/],
+    ['qin', /秦代|秦朝|秦帝國|秦始皇|秦統一|秦漢|咸陽|靈渠|南越/],
+    ['han', /漢代|西漢|東漢|漢朝|漢武帝|張騫|絲路|西域都護|秦漢|南越/],
+    ['three-kingdoms', /三國|蜀漢|曹魏|孫吳|赤壁|建業/],
+    ['jin-nb', /兩晉|東晉|南北朝|北魏|淝水|建康|平城/],
+    ['sui', /隋代|隋朝|隋唐|大運河|大興/],
+    ['tang', /唐代|唐朝|隋唐|長安|安史|玄奘|遣唐/],
+    ['northern-song', /北宋|汴京|東京|遼|西夏|澶淵/],
+    ['southern-song', /南宋|臨安|崖山|宋室/],
+    ['yuan', /元代|元朝|大都|蒙古|忽必烈/],
+    ['ming', /明代|明朝|永樂|鄭和|北京|應天|澳門/],
+    ['qing', /清代|清朝|晚清|鴉片|條約|開埠|租借|洋務|辛亥/],
+    ['roc', /民國|辛亥|五四|北伐|抗戰|內戰|南京國民|陪都/],
+    ['prc', /中華人民共和國|共和國|改革開放|回歸|特區|1949|新中國/],
+  ];
+  for (const [id, pattern] of checks) {
+    if (pattern.test(text)) hit.add(id);
+  }
+  return hit;
+}
+
+export function deriveRelevantDynasties(place, context, dynastyKeyPlaces) {
+  const timeline = timelineHits(place);
+  const hit = new Set(timeline);
+  const significance = significanceHits(place);
+
+  for (const lesson of place.lessons || []) {
+    const candidates = PERIOD_TO_DYNASTIES[lesson.periodId] || [];
+    if (candidates.length === 1) addIds(hit, candidates);
+    else addIds(hit, candidates.filter((id) => timeline.has(id) || significance.has(id)));
+  }
+  for (const simulationId of place.simulations || []) {
+    const mapped = context.simulationDynasties.get(simulationId) || [];
+    if (mapped.length === 1) {
+      if (timeline.has(mapped[0]) || significance.has(mapped[0]) || hit.has(mapped[0])) addIds(hit, mapped);
+    } else {
+      addIds(hit, mapped.filter((id) => timeline.has(id) || significance.has(id) || hit.has(id)));
+    }
+  }
+  for (const eventId of place.events || []) {
+    const year = context.eventYears.get(eventId);
+    const mapped = dynastiesForYear(year);
+    const event = context.eventsById.get(eventId);
+    if (eventMentionsPlace(place, event) || mapped.some((id) => timeline.has(id) || significance.has(id))) {
+      addIds(hit, mapped);
+    }
+  }
+
+  for (const id of significance) {
+    if (timeline.has(id) || hit.has(id)) hit.add(id);
+    else if (['roc', 'prc'].includes(id) && !isArchaeologicalRuin(place)) hit.add(id);
+  }
+
+  for (const dynastyId of DYNASTY_FILTERS) {
+    const spec = dynastyKeyPlaces?.[dynastyId];
+    if (!spec) continue;
+    if ((spec.capitals || []).includes(place.id) || (spec.keyCities || []).includes(place.id)) hit.add(dynastyId);
+  }
+
+  if (!isArchaeologicalRuin(place)) {
+    for (const [index, step] of (place.timeline || []).entries()) {
+      const label = step.dynasty?.['zh-HK'] || '';
+      if (!/以後|以后|之後|之后|開埠/.test(label)) continue;
+      const laterSteps = (place.timeline || []).slice(index + 1).filter((item) => {
+        const next = item.dynasty?.['zh-HK'] || '';
+        return next && next !== '今' && next !== '現代';
+      });
+      const continuingName = !/餘杭|餘姚|一帶|一带/.test(step.name?.['zh-HK'] || '');
+      if (!laterSteps.length && !continuingName) continue;
+      const start = startDynastyForAfter(label) || (yearsInLabel(label)[0] ? dynastiesForYear(yearsInLabel(label)[0])[0] : '');
+      if (start) addIds(hit, dynastiesFromStart(start));
+    }
+  }
+
+  if (!isArchaeologicalRuin(place) && ['capital', 'city', 'port', 'hongkong', 'frontier'].includes(place.kind)) {
+    hit.add('roc');
+    hit.add('prc');
+  }
+  if ((place.kind === 'battle' || place.kind === 'pass') && (timeline.has('roc') || timeline.has('prc') || significance.has('roc') || significance.has('prc'))) {
+    if (timeline.has('roc') || significance.has('roc')) hit.add('roc');
+    if (timeline.has('prc') || significance.has('prc')) hit.add('prc');
+  }
+
+  for (const [dynastyId, ids] of Object.entries(FORCE_RELEVANT)) {
+    if (ids.includes(place.id)) hit.add(dynastyId);
+  }
+  for (const [dynastyId, ids] of Object.entries(FORCE_IRRELEVANT)) {
+    if (ids.includes(place.id)) hit.delete(dynastyId);
+  }
+
+  if (place.id === 'tuenmun') {
+    const citedQinHan = (place.timeline || []).some((step) => /秦|漢/.test(step.dynasty?.['zh-HK'] || ''));
+    if (!citedQinHan) {
+      hit.delete('qin');
+      hit.delete('han');
+    }
+  }
+
+  if (!hit.size) {
+    if (timeline.size) addIds(hit, [...timeline]);
+    else if ((place.lessons || [])[0]) addPeriodCandidates(hit, place.lessons[0].periodId, timeline);
+    else addIds(hit, ['roc', 'prc']);
+  }
+
+  return DYNASTY_FILTERS.filter((id) => hit.has(id));
+}
+
+export function relevantDynastyMask(ids) {
+  return (ids || []).reduce((mask, id) => {
+    const index = DYNASTY_FILTERS.indexOf(id);
+    return index >= 0 ? mask | (1 << index) : mask;
+  }, 0);
+}
+
 function existingIds(atlas) {
   return new Set((atlas.places || []).map((place) => place.id));
 }
@@ -520,13 +904,15 @@ function resolveKeyPlaces(atlas) {
 
 export function enrichPlaceAtlas(atlas) {
   const dynastyKeyPlaces = resolveKeyPlaces(atlas);
+  const context = loadAtlasContext();
   return {
     ...atlas,
     dynastyFilters: [...DYNASTY_FILTERS],
     dynastyKeyPlaces,
     places: atlas.places.map((place) => ({
       ...place,
-      dynastyNames: deriveDynastyNames(place),
+      dynastyNames: place.dynastyNames || deriveDynastyNames(place),
+      relevantDynasties: deriveRelevantDynasties(place, context, dynastyKeyPlaces),
     })),
   };
 }
@@ -587,7 +973,13 @@ if (isDirectRun) {
   console.log(`Wrote dynasty names for ${next.places.length} places`);
   for (const dynastyId of DYNASTY_FILTERS) {
     const spec = next.dynastyKeyPlaces[dynastyId];
-    console.log(`${dynastyId}: capitals ${spec.capitals.join(',')} key ${spec.keyCities.length}`);
+    const relevant = next.places.filter((place) => place.relevantDynasties.includes(dynastyId)).length;
+    console.log(`${dynastyId}: capitals ${spec.capitals.join(',')} key ${spec.keyCities.length} relevant ${relevant}`);
+  }
+  const empty = next.places.filter((place) => !place.relevantDynasties?.length);
+  if (empty.length) {
+    console.error('Places missing relevant dynasties:', empty.map((place) => place.id).join(','));
+    process.exit(1);
   }
   if (missing.length) {
     console.error('Canonical mismatches:\n' + missing.join('\n'));
