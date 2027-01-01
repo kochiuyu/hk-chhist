@@ -1,10 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
-import { localeHref } from '../lib/i18n';
-import { getPeriod, getTimelineEvent, getTopic, periodLabel, topicPath, uiText } from '../lib/data';
+import { getPeriod, periodLabel, uiText } from '../lib/data';
 import { historicalPlaces, placeAtlas } from '../lib/places';
-import { simulationPath, getSimulationMap, getWarSimulation } from '../lib/simulations';
+import { featuredHistoricalPlaces, placesDataFile } from '../lib/places-payload';
+import { getSimulationMap } from '../lib/simulations';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
@@ -12,6 +12,8 @@ const { locale } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const map = getSimulationMap(placeAtlas.mapId);
 const uid = `places-${locale}`;
+const featuredPlaces = featuredHistoricalPlaces();
+const dataHref = `${base}${placesDataFile(locale)}`;
 const regionFilters = [
   { id: 'all', label: uiText('placesRegionAll', locale) },
   { id: 'north', label: uiText('placesRegionNorth', locale) },
@@ -31,68 +33,6 @@ const filters = [
   { id: 'qing', label: `${uiText('s2', locale)} · ${periodLabel(getPeriod('qing'), locale)}` },
   { id: 's3', label: uiText('placesPeriodS3', locale) },
 ];
-
-function searchBlob(place: (typeof historicalPlaces)[number]) {
-  return [
-    place.id,
-    ...place.aliases,
-    ...Object.values(place.modern),
-    ...Object.values(place.short),
-    ...Object.values(place.region),
-    ...Object.values(place.periodNames).flatMap((name) => Object.values(name)),
-    ...place.timeline.flatMap((step) => [...Object.values(step.dynasty), ...Object.values(step.name)]),
-    ...(place.visitableSite ? Object.values(place.visitableSite.name) : []),
-  ].join(' ').toLowerCase();
-}
-
-const clientPlaces = historicalPlaces.map((place) => ({
-  id: place.id,
-  kind: place.kind,
-  mapRegion: place.mapRegion || '',
-  labelPriority: Boolean(place.labelPriority),
-  x: place.x,
-  y: place.y,
-  modern: place.modern[locale],
-  short: place.short[locale],
-  region: place.region[locale],
-  periodNames: Object.fromEntries(Object.entries(place.periodNames).map(([id, name]) => [id, name[locale]])),
-  allPeriodName: place.short[locale],
-  timeline: place.timeline.map((step) => ({ dynasty: step.dynasty[locale], name: step.name[locale] })),
-  significance: place.significance[locale],
-  search: searchBlob(place),
-  lessons: place.lessons.map((lesson) => ({
-    href: localeHref(locale, topicPath(lesson.periodId, lesson.topicId), base),
-    label: getTopic(lesson.periodId, lesson.topicId).name[locale],
-  })),
-  simulations: place.simulations.map((id) => ({
-    href: `${localeHref(locale, simulationPath(id), base)}#sim-${id}`,
-    label: getWarSimulation(id).title[locale],
-  })),
-  events: place.events.map((id) => {
-    const event = getTimelineEvent(id);
-    if (!event) throw new Error(`Unknown place event: ${id}`);
-    return {
-      href: `${localeHref(locale, 'timeline', base)}#event-${id}`,
-      label: event.title[locale],
-    };
-  }),
-  visitableSite: place.visitableSite
-    ? {
-        kind: place.visitableSite.kind === 'illustration' ? 'illustration' : 'photo',
-        name: place.visitableSite.name[locale],
-        note: place.visitableSite.note[locale],
-        src: `${base}${place.visitableSite.file}`,
-        width: place.visitableSite.width,
-        height: place.visitableSite.height,
-        credit: place.visitableSite.kind === 'illustration'
-          ? uiText('placesIllustrationCredit', locale)
-          : place.visitableSite.credit,
-        url: place.visitableSite.url ?? '',
-        license: place.visitableSite.license ?? '',
-        licenseUrl: place.visitableSite.licenseUrl ?? '',
-      }
-    : null,
-}));
 ---
 
 <Base
@@ -101,7 +41,7 @@ const clientPlaces = historicalPlaces.map((place) => ({
   title={`${uiText('placesTitle', locale)} · ${uiText('siteTitle', locale)}`}
   description={uiText('placesIntro', locale)}
 >
-  <div class="places-page" data-places data-locale={locale}>
+  <div class="places-page" data-places data-locale={locale} data-places-src={dataHref}>
     <Crumbs locale={locale} items={[{ label: uiText('navPlaces', locale) }]} />
     <p class="kicker">{uiText('placesKicker', locale)}</p>
     <h1>{uiText('placesTitle', locale)}</h1>
@@ -135,6 +75,8 @@ const clientPlaces = historicalPlaces.map((place) => ({
           <button type="button" data-places-zoom="in" aria-label={uiText('placesZoomIn', locale)}>+</button>
           <button type="button" data-places-zoom="out" aria-label={uiText('placesZoomOut', locale)}>−</button>
           <button type="button" data-places-zoom="reset">{uiText('placesZoomReset', locale)}</button>
+          <button type="button" data-places-cluster-toggle aria-pressed="true">{uiText('placesClusters', locale)}</button>
+          <span class="places-pin-count" data-places-pin-count>{uiText('placesPinCount', locale).replace('{n}', '0')}</span>
         </div>
         <div class="places-svg-wrap">
           <svg
@@ -169,28 +111,10 @@ const clientPlaces = historicalPlaces.map((place) => ({
               ))}
               <path d={map.land.coast ?? map.land.d} fill="none" stroke={map.land.stroke} stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path>
             </g>
-            <g class="places-pins">
-              {historicalPlaces.map((place) => (
-                <g
-                  class="places-pin"
-                  data-place-pin={place.id}
-                  data-search={searchBlob(place)}
-                  data-map-region={place.mapRegion}
-                  transform={`translate(${place.x} ${place.y})`}
-                >
-                  <circle r="4.2" tabindex="0" role="button" aria-label={`${place.modern[locale]} · ${place.periodNames['qin-han'][locale]}`}></circle>
-                  <line class="places-leader" data-place-leader visibility="hidden" x1="0" y1="0" x2="0" y2="0" vector-effect="non-scaling-stroke"></line>
-                  <text
-                    class="places-label"
-                    data-place-label={place.id}
-                    x={place.label.dx}
-                    y={place.label.dy}
-                    text-anchor={place.label.anchor}
-                  >{place.short[locale]}</text>
-                </g>
-              ))}
-            </g>
+            <g class="places-clusters" data-places-clusters></g>
+            <g class="places-pins" data-places-pins></g>
           </svg>
+          <div class="places-tooltip" data-places-tooltip hidden></div>
         </div>
         <figcaption class="note">{uiText('placesMapNote', locale)}</figcaption>
       </figure>
@@ -205,7 +129,7 @@ const clientPlaces = historicalPlaces.map((place) => ({
           <figure class="places-visitable" data-places-visitable hidden>
             <p class="places-visitable-badge" data-places-visitable-badge>{uiText('placesVisitableBadge', locale)}</p>
             <a data-places-visitable-link href="#">
-              <img data-places-visitable-img alt="" width="800" height="533" />
+              <img data-places-visitable-img alt="" width="800" height="533" decoding="async" />
             </a>
             <figcaption>
               <p class="kicker">{uiText('placesVisitableNote', locale)}</p>
@@ -232,14 +156,13 @@ const clientPlaces = historicalPlaces.map((place) => ({
 
     <section class="places-cards-wrap">
       <h2>{uiText('placesCardsTitle', locale)}</h2>
-      <p class="note" data-places-count>{uiText('placesCardCount', locale).replace('{n}', String(historicalPlaces.length))}</p>
+      <p class="note" data-places-count>{uiText('placesShownCount', locale).replace('{shown}', String(featuredPlaces.length)).replace('{total}', String(historicalPlaces.length))}</p>
       <p class="note">{uiText('placesCardsNote', locale)}</p>
-      <div class="places-grid">
-        {historicalPlaces.map((place) => (
+      <div class="places-grid" data-places-grid>
+        {featuredPlaces.map((place) => (
           <article
             class="places-card"
             data-place-card={place.id}
-            data-search={searchBlob(place)}
             data-map-region={place.mapRegion}
           >
             <button type="button" class="places-card-open" data-place-open={place.id}>
@@ -251,6 +174,7 @@ const clientPlaces = historicalPlaces.map((place) => ({
                     height={place.visitableSite.height}
                     alt={place.visitableSite.name[locale]}
                     loading="lazy"
+                    decoding="async"
                   />
                   <span class:list={['places-visitable-badge', { 'is-illustration': place.visitableSite.kind === 'illustration' }]}>
                     {place.visitableSite.kind === 'illustration' ? uiText('placesIllustrationBadge', locale) : uiText('placesVisitableBadge', locale)}
@@ -267,6 +191,11 @@ const clientPlaces = historicalPlaces.map((place) => ({
           </article>
         ))}
       </div>
+      <p class="places-more-wrap no-print">
+        <button type="button" class="places-more" data-places-more hidden={featuredPlaces.length >= historicalPlaces.length}>
+          {uiText('placesShowMore', locale)}
+        </button>
+      </p>
     </section>
 
     <section class="places-table-wrap">
@@ -283,51 +212,10 @@ const clientPlaces = historicalPlaces.map((place) => ({
               <th scope="col">{uiText('placesColTimeline', locale)}</th>
             </tr>
           </thead>
-          <tbody>
-            {historicalPlaces.map((place) => (
-              <tr
-                id={`place-row-${place.id}`}
-                data-place-row={place.id}
-                data-search={searchBlob(place)}
-                data-map-region={place.mapRegion}
-                data-modern={place.modern[locale]}
-                data-region={place.region[locale]}
-              >
-                <th scope="row">
-                  <button type="button" data-place-open={place.id} data-period-name>{place.modern[locale]}</button>
-                </th>
-                <td>{place.modern[locale]}</td>
-                <td>{place.region[locale]}</td>
-                <td>{place.timeline.map((step) => `${step.dynasty[locale]} ${step.name[locale]}`).join(' → ')}</td>
-              </tr>
-            ))}
-          </tbody>
+          <tbody data-places-table-body></tbody>
         </table>
       </div>
     </section>
   </div>
-  <script type="application/json" id="places-data" set:html={JSON.stringify({
-    locale,
-    places: clientPlaces,
-    kinds: {
-      capital: uiText('placesKindCapital', locale),
-      port: uiText('placesKindPort', locale),
-      hongkong: uiText('placesKindHongKong', locale),
-      frontier: uiText('placesKindFrontier', locale),
-      pass: uiText('placesKindPass', locale),
-      battle: uiText('placesKindBattle', locale),
-      city: uiText('placesKindCity', locale),
-    },
-    labels: {
-      lessons: uiText('placesLessonLink', locale),
-      simulations: uiText('placesSimLink', locale),
-      events: uiText('placesEventLink', locale),
-      openPhoto: uiText('placesOpenPhoto', locale),
-      cardCount: uiText('placesCardCount', locale),
-      visitableBadge: uiText('placesVisitableBadge', locale),
-      illustrationBadge: uiText('placesIllustrationBadge', locale),
-      illustrationCredit: uiText('placesIllustrationCredit', locale),
-    },
-  })} />
   <script is:inline src={`${base}places.js`}></script>
 </Base>
