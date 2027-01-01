@@ -3833,7 +3833,7 @@ for (const place of placeAtlas.places ?? []) {
 }
 const visitableCount = (placeAtlas.places ?? []).filter((place) => place.visitableSite).length;
 if (visitableCount < 400) fail(`place-names.json should keep a visual for every location, found ${visitableCount}`);
-for (const key of ['navPlaces', 'placesTitle', 'placesIntro', 'placesSearch', 'placesPeriodS3', 'placesAllLink', 'placesVisitableBadge', 'placesIllustrationBadge', 'placesIllustrationCredit', 'placesCardsTitle', 'placesRegionNav', 'placesRegionHongKong', 'placesZoomReset', 'placesCardCount', 'placesShownCount', 'placesShowMore', 'placesShowMoreRows', 'placesClusters', 'placesAllPins', 'placesPinCount']) {
+for (const key of ['navPlaces', 'placesTitle', 'placesIntro', 'placesSearch', 'placesPeriodS3', 'placesAllLink', 'placesVisitableBadge', 'placesIllustrationBadge', 'placesIllustrationCredit', 'placesCardsTitle', 'placesRegionNav', 'placesRegionHongKong', 'placesZoomReset', 'placesCardCount', 'placesShownCount', 'placesShowMore', 'placesShowMoreRows', 'placesClusters', 'placesAllPins', 'placesPinCount', 'placesLodCount']) {
   if (!isLocalized(ui[key])) fail(`UI key ${key} incomplete`);
 }
 const placesBaseMap = readJson('src/data/places-base-map.json');

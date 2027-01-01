@@ -570,6 +570,14 @@ input[type="checkbox"] {
 .places-map-controls button { min-width: 2.4rem; min-height: 2.3rem; padding: 0.25rem 0.7rem; border: 1px solid var(--line-strong); border-radius: var(--radius-pill); background: var(--sheet); color: var(--ink); font: inherit; cursor: pointer; }
 .places-map-controls button[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: var(--on-teal); }
 .places-pin-count { padding: 0 0.45rem; color: var(--muted); font-size: 0.88rem; }
+.places-pin-count.is-lod {
+  padding: 0.18rem 0.6rem;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--teal-soft) 78%, var(--sheet));
+  color: var(--teal);
+  font-size: 0.78rem;
+  letter-spacing: 0.01em;
+}
 .places-svg-wrap { position: relative; overflow: hidden; max-width: 100%; border: 1px solid var(--line); border-radius: var(--radius-md); background: #d4e2e8; touch-action: none; }
 .places-canvas { display: block; width: 100%; height: auto; aspect-ratio: 960 / 640; min-height: 22rem; cursor: grab; touch-action: none; }
 .places-canvas:active { cursor: grabbing; }
