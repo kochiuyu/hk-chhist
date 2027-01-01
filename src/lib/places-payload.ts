@@ -1,10 +1,10 @@
-import { localeHref } from './i18n';
+import { LOCALE_PATH } from './i18n';
 import { getTimelineEvent, getTopic, topicPath, uiText } from './data';
 import { historicalPlaces } from './places';
-import { getWarSimulation, simulationPath } from './simulations';
+import { getWarSimulation, warSimulations } from './simulations';
 import type { Locale } from './types';
 
-export const PLACES_PAGE_SIZE = 24;
+export const PLACES_PAGE_SIZE = 25;
 
 export const HONG_KONG_PLACE_IDS = [
   'hongkong', 'central-hk', 'sheungwan', 'aberdeen', 'stanley', 'kowloon-walled-city', 'shatin',
@@ -16,7 +16,7 @@ export const GBA_CORE_IDS = [
   'guangzhou', 'foshan', 'humen', 'shenzhen', 'hongkong', 'central-hk', 'sheungwan', 'aberdeen', 'stanley',
   'tuenmun', 'pingshan', 'yuenlong', 'fanling', 'taipo', 'saikung', 'lantau', 'cheungchau', 'kowloon-walled-city', 'shatin', 'macau',
   'kaiping', 'yashan', 'zhongshan', 'zhuhai', 'zhaoqing', 'huizhou', 'meizhou', 'shaoguan', 'zhanjiang', 'dongguan',
-  'tsuenwan', 'wanchai', 'yangjiang', 'saiyingpun', 'tsimshatsui', 'shamshuipo', 'pokfulam',
+  'tsuenwan', 'wanchai', 'yangjiang', 'saiyingpun', 'tsimshatsui', 'qingyuan', 'shamshuipo', 'pokfulam', 'maoming',
 ] as const;
 
 export const JIANGNAN_CORE_IDS = [
@@ -25,18 +25,16 @@ export const JIANGNAN_CORE_IDS = [
   'jiaxing', 'huzhou', 'changzhou', 'nantong', 'huaian',
 ] as const;
 
-export function searchBlob(place: (typeof historicalPlaces)[number]) {
-  return [
-    place.id,
-    ...place.aliases,
-    ...Object.values(place.modern),
-    ...Object.values(place.short),
-    ...Object.values(place.region),
-    ...Object.values(place.periodNames).flatMap((name) => Object.values(name)),
-    ...place.timeline.flatMap((step) => [...Object.values(step.dynasty), ...Object.values(step.name)]),
-    ...(place.visitableSite ? Object.values(place.visitableSite.name) : []),
-  ].join(' ').toLowerCase();
-}
+export const PLACE_PERIOD_FILTERS = [
+  'prehistoric-xia-shang-zhou',
+  'qin-han',
+  'three-kingdoms-jin-nb',
+  'sui-tang',
+  'song-yuan',
+  'ming',
+  'qing',
+  's3',
+] as const;
 
 export function orderedHistoricalPlaces() {
   const priority = historicalPlaces.filter((place) => place.labelPriority);
@@ -54,62 +52,98 @@ export function placesDataFile(locale: Locale) {
   return 'data/places-zh-hk.json';
 }
 
+const COMMONS_FILE_PREFIX = 'https://commons.wikimedia.org/wiki/File:';
+const LICENSE_URLS: Record<string, string> = {
+  CC0: 'https://creativecommons.org/publicdomain/zero/1.0/',
+  'CC BY 2.0': 'https://creativecommons.org/licenses/by/2.0',
+  'CC BY 2.5': 'https://creativecommons.org/licenses/by/2.5',
+  'CC BY 3.0': 'https://creativecommons.org/licenses/by/3.0',
+  'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0',
+  'CC BY-SA 2.0': 'https://creativecommons.org/licenses/by-sa/2.0',
+  'CC BY-SA 2.5': 'https://creativecommons.org/licenses/by-sa/2.5',
+  'CC BY-SA 3.0': 'https://creativecommons.org/licenses/by-sa/3.0',
+  'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0',
+};
+
+function compactSite(place: (typeof historicalPlaces)[number], locale: Locale) {
+  const site = place.visitableSite;
+  if (!site) return undefined;
+  const illustration = site.kind === 'illustration';
+  const payload: Record<string, unknown> = {
+    n: site.name[locale],
+    o: site.note[locale],
+    y: site.height,
+  };
+  if (site.width !== 800) payload.w = site.width;
+  if (illustration) payload.k = 1;
+  else {
+    if (site.credit) payload.c = site.credit;
+    if (site.url) payload.u = site.url.startsWith(COMMONS_FILE_PREFIX) ? site.url.slice(COMMONS_FILE_PREFIX.length) : site.url;
+    if (site.license) payload.l = site.license;
+    if (site.licenseUrl && LICENSE_URLS[site.license ?? ''] !== site.licenseUrl) payload.h = site.licenseUrl;
+  }
+  return payload;
+}
+
 export function placesClientPayload(locale: Locale, base: string) {
-  const places = orderedHistoricalPlaces().map((place) => ({
-    id: place.id,
-    kind: place.kind,
-    mapRegion: place.mapRegion || '',
-    labelPriority: Boolean(place.labelPriority),
-    x: place.x,
-    y: place.y,
-    modern: place.modern[locale],
-    short: place.short[locale],
-    region: place.region[locale],
-    periodNames: Object.fromEntries(Object.entries(place.periodNames).map(([id, name]) => [id, name[locale]])),
-    allPeriodName: place.short[locale],
-    timeline: place.timeline.map((step) => ({ dynasty: step.dynasty[locale], name: step.name[locale] })),
-    significance: place.significance[locale],
-    search: searchBlob(place),
-    lessons: place.lessons.map((lesson) => ({
-      href: localeHref(locale, topicPath(lesson.periodId, lesson.topicId), base),
-      label: getTopic(lesson.periodId, lesson.topicId).name[locale],
-    })),
-    simulations: place.simulations.map((id) => ({
-      href: `${localeHref(locale, simulationPath(id), base)}#sim-${id}`,
-      label: getWarSimulation(id).title[locale],
-    })),
-    events: place.events.map((id) => {
-      const event = getTimelineEvent(id);
-      if (!event) throw new Error(`Unknown place event: ${id}`);
-      return {
-        href: `${localeHref(locale, 'timeline', base)}#event-${id}`,
-        label: event.title[locale],
-      };
-    }),
-    visitableSite: place.visitableSite
-      ? {
-          kind: place.visitableSite.kind === 'illustration' ? 'illustration' : 'photo',
-          name: place.visitableSite.name[locale],
-          note: place.visitableSite.note[locale],
-          src: `${base}${place.visitableSite.file}`,
-          width: place.visitableSite.width,
-          height: place.visitableSite.height,
-          credit: place.visitableSite.kind === 'illustration'
-            ? uiText('placesIllustrationCredit', locale)
-            : place.visitableSite.credit,
-          url: place.visitableSite.url ?? '',
-          license: place.visitableSite.license ?? '',
-          licenseUrl: place.visitableSite.licenseUrl ?? '',
-        }
-      : null,
-  }));
+  const lessonLabels: Record<string, string> = {};
+  const simulationLabels: Record<string, string> = {};
+  const eventLabels: Record<string, string> = {};
+  const places = orderedHistoricalPlaces().map((place) => {
+    const entry: Record<string, unknown> = {
+      i: place.id,
+      k: place.kind,
+      r: place.mapRegion || '',
+      x: place.x,
+      y: place.y,
+      m: place.modern[locale],
+      s: place.short[locale],
+      g: place.region[locale],
+      a: place.aliases,
+      n: PLACE_PERIOD_FILTERS.map((id) => place.periodNames[id][locale]),
+      t: place.timeline.map((step) => [step.dynasty[locale], step.name[locale]]),
+      z: place.significance[locale],
+    };
+    if (place.labelPriority) entry.p = 1;
+    if (place.lessons.length) {
+      entry.l = place.lessons.map((lesson) => {
+        const path = topicPath(lesson.periodId, lesson.topicId);
+        lessonLabels[path] = getTopic(lesson.periodId, lesson.topicId).name[locale];
+        return path;
+      });
+    }
+    if (place.simulations.length) {
+      entry.v = place.simulations.map((id) => {
+        simulationLabels[id] = getWarSimulation(id).title[locale];
+        return id;
+      });
+    }
+    if (place.events.length) {
+      entry.e = place.events.map((id) => {
+        const event = getTimelineEvent(id);
+        if (!event) throw new Error(`Unknown place event: ${id}`);
+        eventLabels[id] = event.title[locale];
+        return id;
+      });
+    }
+    const site = compactSite(place, locale);
+    if (site) entry.f = site;
+    return entry;
+  });
 
   return {
     locale,
+    base,
+    localePrefix: LOCALE_PATH[locale],
+    firstSimulationId: warSimulations[0].id,
     pageSize: PLACES_PAGE_SIZE,
+    periodFilters: [...PLACE_PERIOD_FILTERS],
     hongKongIds: [...HONG_KONG_PLACE_IDS],
     gbaCoreIds: [...GBA_CORE_IDS],
     jiangnanCoreIds: [...JIANGNAN_CORE_IDS],
+    lessonLabels,
+    simulationLabels,
+    eventLabels,
     places,
     kinds: {
       capital: uiText('placesKindCapital', locale),
@@ -128,6 +162,7 @@ export function placesClientPayload(locale: Locale, base: string) {
       cardCount: uiText('placesCardCount', locale),
       shownCount: uiText('placesShownCount', locale),
       showMore: uiText('placesShowMore', locale),
+      showMoreRows: uiText('placesShowMoreRows', locale),
       visitableBadge: uiText('placesVisitableBadge', locale),
       illustrationBadge: uiText('placesIllustrationBadge', locale),
       illustrationCredit: uiText('placesIllustrationCredit', locale),

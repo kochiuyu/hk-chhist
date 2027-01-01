@@ -3833,9 +3833,13 @@ for (const place of placeAtlas.places ?? []) {
 }
 const visitableCount = (placeAtlas.places ?? []).filter((place) => place.visitableSite).length;
 if (visitableCount < 400) fail(`place-names.json should keep a visual for every location, found ${visitableCount}`);
-for (const key of ['navPlaces', 'placesTitle', 'placesIntro', 'placesSearch', 'placesPeriodS3', 'placesAllLink', 'placesVisitableBadge', 'placesIllustrationBadge', 'placesIllustrationCredit', 'placesCardsTitle', 'placesRegionNav', 'placesRegionHongKong', 'placesZoomReset', 'placesCardCount', 'placesShownCount', 'placesShowMore', 'placesClusters', 'placesAllPins', 'placesPinCount']) {
+for (const key of ['navPlaces', 'placesTitle', 'placesIntro', 'placesSearch', 'placesPeriodS3', 'placesAllLink', 'placesVisitableBadge', 'placesIllustrationBadge', 'placesIllustrationCredit', 'placesCardsTitle', 'placesRegionNav', 'placesRegionHongKong', 'placesZoomReset', 'placesCardCount', 'placesShownCount', 'placesShowMore', 'placesShowMoreRows', 'placesClusters', 'placesAllPins', 'placesPinCount']) {
   if (!isLocalized(ui[key])) fail(`UI key ${key} incomplete`);
 }
+const placesBaseMap = readJson('src/data/places-base-map.json');
+if (placesBaseMap.sourceMapId !== 'eurasia-silk-road') fail('places-base-map.json must be simplified from the Eurasia Silk Road atlas');
+if (!placesBaseMap.land?.d || placesBaseMap.land.d.length > 90000) fail('places-base-map.json land path is missing or unexpectedly large');
+if (placesBaseMap.land.fill !== '#f4efe4') fail('places-base-map.json must use a solid parchment fill');
 
 // Each self-check links to the curriculum reading that teaches the answer.
 // The same ID is used for a question across all locales and revision views.

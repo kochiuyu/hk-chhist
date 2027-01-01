@@ -344,12 +344,19 @@ for (const [prefix, locale] of localeMeta) {
   if (!html.includes('data-places-region="jiangnan"')) fail(`${file} missing places Jiangnan region filter`);
   if (!html.includes('data-places-count')) fail(`${file} missing places card count`);
   if (!html.includes('data-places-src=')) fail(`${file} missing places data source`);
+  if (!html.includes('data-places-map=')) fail(`${file} missing places map source`);
+  if (!html.includes('data-places-land')) fail(`${file} missing places land path hook`);
   if (!html.includes('data-places-more')) fail(`${file} missing places show-more control`);
+  if (!html.includes('data-places-table-more')) fail(`${file} missing places table show-more control`);
   if (!html.includes('data-places-cluster-toggle')) fail(`${file} missing places cluster toggle`);
+  if (!html.includes('data-places-stage')) fail(`${file} missing places GPU map stage`);
   if (html.includes('id="places-data"')) fail(`${file} still embeds the full places JSON blob`);
   if (html.includes('data-search=')) fail(`${file} still duplicates search strings in HTML attributes`);
+  if (html.includes('-parchment')) fail(`${file} still uses the SVG parchment pattern`);
+  const htmlBytes = Buffer.byteLength(html);
+  if (htmlBytes > 90_000) fail(`${file} is ${htmlBytes} bytes; places HTML should stay under 90 KB`);
   const cardCount = (html.match(/data-place-card="/g) || []).length;
-  if (cardCount !== 24) fail(`${file} should server-render 24 featured cards, found ${cardCount}`);
+  if (cardCount !== 25) fail(`${file} should server-render 25 featured cards, found ${cardCount}`);
   if ((html.match(/data-place-pin="/g) || []).length) fail(`${file} should not server-render map pins`);
   if ((html.match(/data-place-row="/g) || []).length) fail(`${file} should not server-render table rows`);
   if (!html.includes(`src="${BASE}/places.js"`) && !html.includes(`src="${BASE}places.js"`)) fail(`${file} missing places.js`);
@@ -360,27 +367,34 @@ for (const [prefix, locale] of localeMeta) {
     fail(`missing locale places dataset ${dataFile}`);
     continue;
   }
+  const mapPath = join(DIST, 'data/places-map.json');
+  if (!existsSync(mapPath)) fail('missing places map dataset data/places-map.json');
+  const jsonBytes = statSync(jsonPath).size;
+  if (jsonBytes > 500_000) fail(`${dataFile} is ${jsonBytes} bytes; locale JSON should stay under 500 KB`);
   const payload = JSON.parse(readFileSync(jsonPath, 'utf8'));
   if (!Array.isArray(payload.places) || payload.places.length !== placeAtlas.places.length) {
     fail(`${dataFile} should contain ${placeAtlas.places.length} places, found ${payload.places?.length ?? 0}`);
   }
-  const payloadById = new Map((payload.places ?? []).map((place) => [place.id, place]));
+  const payloadById = new Map((payload.places ?? []).map((place) => [place.i || place.id, place]));
   for (const place of placeAtlas.places) {
     const entry = payloadById.get(place.id);
     if (!entry) {
       fail(`${dataFile} missing place ${place.id}`);
       continue;
     }
-    if (entry.modern !== place.modern[locale]) fail(`${dataFile} missing ${locale} modern name for ${place.id}`);
-    if (!entry.search || typeof entry.search !== 'string') fail(`${dataFile} missing compact search string for ${place.id}`);
+    const modern = entry.m ?? entry.modern;
+    const aliases = entry.a ?? entry.aliases;
+    const site = entry.f ?? entry.visitableSite;
+    if (modern !== place.modern[locale]) fail(`${dataFile} missing ${locale} modern name for ${place.id}`);
+    if (entry.search) fail(`${dataFile} still stores a precomputed search blob for ${place.id}`);
+    if (!Array.isArray(aliases) || aliases.length < 2) fail(`${dataFile} missing aliases for ${place.id}`);
     if (place.visitableSite) {
-      if (entry.visitableSite?.src !== `${BASE}/${place.visitableSite.file}`) fail(`${dataFile} missing visitable photo for ${place.id}`);
-      if (entry.visitableSite?.name !== place.visitableSite.name[locale]) fail(`${dataFile} missing ${locale} visitable site name for ${place.id}`);
+      if ((site?.n ?? site?.name) !== place.visitableSite.name[locale]) fail(`${dataFile} missing ${locale} visitable site name for ${place.id}`);
       const image = join(DIST, place.visitableSite.file);
       if (!existsSync(image) || !statSync(image).isFile()) fail(`missing built place photo ${place.visitableSite.file}`);
       const kind = place.visitableSite.kind ?? 'photo';
       if (kind !== 'photo' && kind !== 'illustration') fail(`${file} unexpected visitable kind for ${place.id}`);
-      if (kind === 'illustration' && entry.visitableSite?.kind !== 'illustration') {
+      if (kind === 'illustration' && site?.k !== 1 && site?.kind !== 'illustration') {
         fail(`${dataFile} missing illustration kind for ${place.id}`);
       }
     }
