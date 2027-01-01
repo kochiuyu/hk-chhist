@@ -317,5 +317,567 @@
       "zh-CN": "中国东北中南部（局部示意）",
       "en": "Central and southern Northeast China (partial view)"
     }
+  },
+  "yellow-river-basin": {
+    "scope": "china",
+    "center": [110.4, 36.6],
+    "bbox": [103.5, 33.4, 119.2, 41.2],
+    "caption": {
+      "zh-HK": "黃河中游・河套至中原",
+      "zh-CN": "黄河中游・河套至中原",
+      "en": "Middle Yellow River · Hetao to the Central Plains"
+    }
+  },
+  "yangtze-river-basin": {
+    "scope": "china",
+    "center": [112.2, 30.6],
+    "bbox": [106, 28.2, 118.8, 32.8],
+    "caption": {
+      "zh-HK": "長江中游・宜昌至武漢一帶",
+      "zh-CN": "长江中游・宜昌至武汉一带",
+      "en": "Middle Yangtze · Yichang to Wuhan"
+    }
+  },
+  "pearl-river-basin": {
+    "scope": "china",
+    "center": [111.5, 23.4],
+    "bbox": [106.2, 21.6, 116.2, 26.4],
+    "caption": {
+      "zh-HK": "西江、北江、東江・華南水系",
+      "zh-CN": "西江、北江、东江・华南水系",
+      "en": "West, North and East rivers · South China"
+    }
+  },
+  "liao-river-basin": {
+    "scope": "china",
+    "center": [122.6, 42.3],
+    "bbox": [119.6, 40.6, 125.4, 44.2],
+    "caption": {
+      "zh-HK": "遼河水系・今遼寧一帶",
+      "zh-CN": "辽河水系・今辽宁一带",
+      "en": "Liao River system · Today’s Liaoning"
+    }
+  },
+  "yin-erlituo-sites": {
+    "scope": "china",
+    "center": [114.32, 36.12],
+    "points": [[112.69, 34.7], [114.32, 36.12]],
+    "caption": {
+      "zh-HK": "偃師二里頭與安陽殷墟",
+      "zh-CN": "偃师二里头与安阳殷墟",
+      "en": "Erlitou at Yanshi and Yinxu at Anyang"
+    }
+  },
+  "haojing-luoyi": {
+    "scope": "china",
+    "center": [108.94, 34.26],
+    "points": [[108.94, 34.26], [112.45, 34.62]],
+    "caption": {
+      "zh-HK": "鎬京與洛邑・西安與洛陽一帶",
+      "zh-CN": "镐京与洛邑・西安与洛阳一带",
+      "en": "Haojing and Luoyi · Xi’an and Luoyang"
+    }
+  },
+  "hangu-pass": {
+    "scope": "china",
+    "center": [110.92, 34.63],
+    "caption": {
+      "zh-HK": "河南靈寶・關中東門",
+      "zh-CN": "河南灵宝・关中东门",
+      "en": "Lingbao, Henan · Eastern gate of Guanzhong"
+    }
+  },
+  "hanzhong-region": {
+    "scope": "china",
+    "center": [107.02, 33.07],
+    "bbox": [106.2, 32.4, 108.2, 33.6],
+    "caption": {
+      "zh-HK": "漢水上游・秦嶺以南",
+      "zh-CN": "汉水上游・秦岭以南",
+      "en": "Upper Han River · South of the Qinling"
+    }
+  },
+  "dujiangyan-chengdu-plain": {
+    "scope": "china",
+    "center": [103.6, 31.01],
+    "bbox": [103.3, 30.3, 104.6, 31.3],
+    "points": [[103.62, 31], [104.07, 30.67]],
+    "caption": {
+      "zh-HK": "都江堰與成都平原",
+      "zh-CN": "都江堰与成都平原",
+      "en": "Dujiangyan and the Chengdu Plain"
+    }
+  },
+  "nanhai-commandery-panyu": {
+    "scope": "china",
+    "center": [113.26, 23.13],
+    "caption": {
+      "zh-HK": "番禺・秦南海郡治所一帶",
+      "zh-CN": "番禺・秦南海郡治所一带",
+      "en": "Panyu · Seat of Qin Nanhai Commandery"
+    }
+  },
+  "changan-capital": {
+    "scope": "china",
+    "center": [108.94, 34.26],
+    "caption": {
+      "zh-HK": "今西安一帶・漢唐長安",
+      "zh-CN": "今西安一带・汉唐长安",
+      "en": "Around today’s Xi’an · Han and Tang Chang’an"
+    }
+  },
+  "luoyang-capital": {
+    "scope": "china",
+    "center": [112.45, 34.62],
+    "caption": {
+      "zh-HK": "洛陽・黃河中游",
+      "zh-CN": "洛阳・黄河中游",
+      "en": "Luoyang · Middle Yellow River"
+    }
+  },
+  "jiangdong-region": {
+    "scope": "china",
+    "center": [120, 31.2],
+    "bbox": [118.4, 29.2, 121.9, 32.4],
+    "caption": {
+      "zh-HK": "長江下游東南・今蘇南與浙江",
+      "zh-CN": "长江下游东南・今苏南与浙江",
+      "en": "Southeast of the lower Yangtze · Southern Jiangsu and Zhejiang"
+    }
+  },
+  "jiankang-capital": {
+    "scope": "china",
+    "center": [118.79, 32.06],
+    "caption": {
+      "zh-HK": "建康・今南京",
+      "zh-CN": "建康・今南京",
+      "en": "Jiankang · Today’s Nanjing"
+    }
+  },
+  "han-river": {
+    "scope": "china",
+    "center": [112.14, 32.03],
+    "points": [[107.02, 33.07], [109.03, 32.68], [112.14, 32.04], [114.3, 30.59]],
+    "caption": {
+      "zh-HK": "漢水・漢中經襄陽至武漢",
+      "zh-CN": "汉水・汉中经襄阳至武汉",
+      "en": "Han River · Hanzhong through Xiangyang to Wuhan"
+    }
+  },
+  "qinling-mountains": {
+    "scope": "china",
+    "center": [108.2, 33.7],
+    "bbox": [105.4, 32.8, 111.2, 34.5],
+    "caption": {
+      "zh-HK": "秦嶺・關中與漢中之間",
+      "zh-CN": "秦岭・关中与汉中之间",
+      "en": "Qinling · Between Guanzhong and Hanzhong"
+    }
+  },
+  "pingcheng-capital": {
+    "scope": "china",
+    "center": [113.3, 40.08],
+    "caption": {
+      "zh-HK": "平城・今山西大同",
+      "zh-CN": "平城・今山西大同",
+      "en": "Pingcheng · Today’s Datong, Shanxi"
+    }
+  },
+  "tongguan-pass": {
+    "scope": "china",
+    "center": [110.25, 34.61],
+    "caption": {
+      "zh-HK": "潼關・黃河與秦嶺之間",
+      "zh-CN": "潼关・黄河与秦岭之间",
+      "en": "Tongguan · Between the Yellow River and the Qinling"
+    }
+  },
+  "youzhou-fanyang": {
+    "scope": "china",
+    "center": [116.4, 39.9],
+    "points": [[116.4, 39.9], [115.97, 39.49]],
+    "caption": {
+      "zh-HK": "幽州與范陽・今北京一帶",
+      "zh-CN": "幽州与范阳・今北京一带",
+      "en": "Youzhou and Fanyang · Around today’s Beijing"
+    }
+  },
+  "hedong-region": {
+    "scope": "china",
+    "center": [112.4, 37.6],
+    "bbox": [110.2, 34.6, 114.6, 40.7],
+    "caption": {
+      "zh-HK": "河東・今山西高原",
+      "zh-CN": "河东・今山西高原",
+      "en": "Hedong · Today’s Shanxi plateau"
+    }
+  },
+  "dunhuang-oasis": {
+    "scope": "china",
+    "center": [94.66, 40.14],
+    "caption": {
+      "zh-HK": "敦煌・河西走廊西端",
+      "zh-CN": "敦煌・河西走廊西端",
+      "en": "Dunhuang · West end of the Hexi Corridor"
+    }
+  },
+  "tarim-silk-road-routes": {
+    "scope": "china",
+    "center": [83.5, 39.5],
+    "bbox": [75.2, 36.2, 91.2, 42.4],
+    "points": [[94.66, 40.14], [89.19, 42.95], [82.96, 41.72], [75.99, 39.47], [79.92, 37.11], [85.53, 38.15]],
+    "caption": {
+      "zh-HK": "塔里木盆地・南北綠洲商路",
+      "zh-CN": "塔里木盆地・南北绿洲商路",
+      "en": "Tarim Basin · Northern and southern oasis routes"
+    }
+  },
+  "kucha-oasis": {
+    "scope": "china",
+    "center": [82.96, 41.72],
+    "caption": {
+      "zh-HK": "龜茲・今新疆庫車一帶",
+      "zh-CN": "龟兹・今新疆库车一带",
+      "en": "Kucha · Around today’s Kuqa, Xinjiang"
+    }
+  },
+  "khotan-oasis": {
+    "scope": "china",
+    "center": [79.92, 37.11],
+    "caption": {
+      "zh-HK": "于闐・今新疆和田一帶",
+      "zh-CN": "于阗・今新疆和田一带",
+      "en": "Khotan · Around today’s Hotan, Xinjiang"
+    }
+  },
+  "shule-oasis": {
+    "scope": "china",
+    "center": [75.99, 39.47],
+    "caption": {
+      "zh-HK": "疏勒・今新疆喀什",
+      "zh-CN": "疏勒・今新疆喀什",
+      "en": "Shule · Today’s Kashgar, Xinjiang"
+    }
+  },
+  "gaochang-turpan": {
+    "scope": "china",
+    "center": [89.19, 42.95],
+    "caption": {
+      "zh-HK": "高昌・吐魯番盆地",
+      "zh-CN": "高昌・吐鲁番盆地",
+      "en": "Gaochang · Turpan Basin"
+    }
+  },
+  "hexi-four-commanderies": {
+    "scope": "china",
+    "center": [100.45, 38.93],
+    "bbox": [94.2, 37.4, 103.2, 40.6],
+    "points": [[102.64, 37.93], [100.45, 38.93], [98.51, 39.74], [94.66, 40.14]],
+    "caption": {
+      "zh-HK": "武威、張掖、酒泉、敦煌",
+      "zh-CN": "武威、张掖、酒泉、敦煌",
+      "en": "Wuwei, Zhangye, Jiuquan and Dunhuang"
+    }
+  },
+  "annam-vietnam": {
+    "scope": "eurasia",
+    "center": [105.85, 21.03],
+    "bbox": [103.4, 18.6, 108.2, 23.2],
+    "caption": {
+      "zh-HK": "安南・今越南北部",
+      "zh-CN": "安南・今越南北部",
+      "en": "Annam · Today’s northern Vietnam"
+    }
+  },
+  "guangzhou-port": {
+    "scope": "china",
+    "center": [113.26, 23.13],
+    "caption": {
+      "zh-HK": "廣州・珠江口北岸",
+      "zh-CN": "广州・珠江口北岸",
+      "en": "Guangzhou · North shore of the Pearl River mouth"
+    }
+  },
+  "linan-capital": {
+    "scope": "china",
+    "center": [120.15, 30.27],
+    "caption": {
+      "zh-HK": "臨安・今杭州",
+      "zh-CN": "临安・今杭州",
+      "en": "Lin’an · Today’s Hangzhou"
+    }
+  },
+  "xiangyang-fortress": {
+    "scope": "china",
+    "center": [112.14, 32.03],
+    "points": [[112.14, 32.01], [112.15, 32.05]],
+    "caption": {
+      "zh-HK": "襄陽與樊城・漢水兩岸",
+      "zh-CN": "襄阳与樊城・汉水两岸",
+      "en": "Xiangyang and Fancheng · Both banks of the Han River"
+    }
+  },
+  "yunnan-guizhou": {
+    "scope": "china",
+    "center": [104.6, 26.2],
+    "bbox": [100, 22.6, 109.4, 29],
+    "caption": {
+      "zh-HK": "雲貴高原・昆明與貴陽一帶",
+      "zh-CN": "云贵高原・昆明与贵阳一带",
+      "en": "Yunnan–Guizhou plateau · Kunming and Guiyang"
+    }
+  },
+  "shanhai-pass": {
+    "scope": "china",
+    "center": [119.75, 40.01],
+    "caption": {
+      "zh-HK": "山海關・明長城東端",
+      "zh-CN": "山海关・明长城东端",
+      "en": "Shanhai Pass · East end of the Ming wall"
+    }
+  },
+  "jiayu-juyong-passes": {
+    "scope": "china",
+    "center": [98.22, 39.8],
+    "points": [[98.22, 39.8], [116.07, 40.29]],
+    "caption": {
+      "zh-HK": "嘉峪關與居庸關・長城西端與京師北口",
+      "zh-CN": "嘉峪关与居庸关・长城西端与京师北口",
+      "en": "Jiayu Pass and Juyong Pass · West end of the wall and the capital’s northern gate"
+    }
+  },
+  "mongol-khanates": {
+    "scope": "eurasia",
+    "center": [103, 46.4],
+    "bbox": [90, 40.2, 120, 47.9],
+    "caption": {
+      "zh-HK": "地圖可見的東部汗國範圍・漠北與中原以北",
+      "zh-CN": "地图可见的东部汗国范围・漠北与中原以北",
+      "en": "Eastern khanate lands visible on this map · North of the Gobi and the Central Plains"
+    }
+  },
+  "goryeo-joseon-korea": {
+    "scope": "china",
+    "center": [127, 37.5],
+    "bbox": [124.6, 34.4, 129.6, 42.4],
+    "caption": {
+      "zh-HK": "朝鮮半島・高麗與李氏朝鮮",
+      "zh-CN": "朝鲜半岛・高丽与李氏朝鲜",
+      "en": "Korean peninsula · Goryeo and Joseon"
+    }
+  },
+  "quanzhou-port": {
+    "scope": "china",
+    "center": [118.67, 24.87],
+    "caption": {
+      "zh-HK": "泉州・福建沿海",
+      "zh-CN": "泉州・福建沿海",
+      "en": "Quanzhou · Fujian coast"
+    }
+  },
+  "zhenghe-indian-ocean-ports": {
+    "scope": "eurasia",
+    "center": [72.4, 18.9],
+    "points": [[75.45, 11.2], [73.4, 15.4], [72.4, 18.9], [69.2, 21.2], [67.2, 23.6]],
+    "caption": {
+      "zh-HK": "古里可見・印度洋航線東部（忽魯謨斯在地圖西側之外）",
+      "zh-CN": "古里可见・印度洋航线东部（忽鲁谟斯在地图西侧之外）",
+      "en": "Calicut visible · Eastern Indian Ocean route (Hormuz lies west of this map)"
+    }
+  },
+  "penghu-islands": {
+    "scope": "china",
+    "center": [119.57, 23.57],
+    "caption": {
+      "zh-HK": "澎湖・台灣海峽",
+      "zh-CN": "澎湖・台湾海峡",
+      "en": "Penghu · Taiwan Strait"
+    }
+  },
+  "xinjiang-region": {
+    "scope": "china",
+    "center": [81.33, 43.92],
+    "bbox": [74.8, 36, 95.5, 47.8],
+    "caption": {
+      "zh-HK": "新疆與伊犁・天山南北",
+      "zh-CN": "新疆与伊犁・天山南北",
+      "en": "Xinjiang and Ili · North and south of the Tian Shan"
+    }
+  },
+  "tibet-region": {
+    "scope": "china",
+    "center": [91.17, 29.65],
+    "bbox": [84.5, 27.2, 98.8, 36],
+    "caption": {
+      "zh-HK": "西藏・拉薩一帶",
+      "zh-CN": "西藏・拉萨一带",
+      "en": "Tibet · Around Lhasa"
+    }
+  },
+  "qinghai-region": {
+    "scope": "china",
+    "center": [96.8, 35.8],
+    "bbox": [89.6, 31.6, 103, 39.2],
+    "caption": {
+      "zh-HK": "青海・青藏高原東北部",
+      "zh-CN": "青海・青藏高原东北部",
+      "en": "Qinghai · Northeast of the plateau"
+    }
+  },
+  "macau-region": {
+    "scope": "china",
+    "center": [113.54, 22.2],
+    "caption": {
+      "zh-HK": "澳門・珠江口西側",
+      "zh-CN": "澳门・珠江口西侧",
+      "en": "Macau · West side of the Pearl River mouth"
+    }
+  },
+  "sino-russian-border": {
+    "scope": "china",
+    "center": [130.3, 45.4],
+    "bbox": [127.2, 43.2, 133.4, 47.4],
+    "caption": {
+      "zh-HK": "外東北邊疆可見部分・黑龍江與烏蘇里江一帶",
+      "zh-CN": "外东北边疆可见部分・黑龙江与乌苏里江一带",
+      "en": "Visible outer-northeast frontier · Amur and Ussuri area on this map"
+    }
+  },
+  "humen-fortress": {
+    "scope": "china",
+    "center": [113.66, 22.74],
+    "caption": {
+      "zh-HK": "虎門・珠江口",
+      "zh-CN": "虎门・珠江口",
+      "en": "Humen · Pearl River mouth"
+    }
+  },
+  "shanghai-port": {
+    "scope": "china",
+    "center": [121.47, 31.23],
+    "caption": {
+      "zh-HK": "上海・長江口南岸",
+      "zh-CN": "上海・长江口南岸",
+      "en": "Shanghai · South bank of the Yangtze mouth"
+    }
+  },
+  "hk-three-territories": {
+    "scope": "china",
+    "center": [114.17, 22.32],
+    "bbox": [113.83, 22.15, 114.42, 22.56],
+    "caption": {
+      "zh-HK": "香港島、九龍半島與新界",
+      "zh-CN": "香港岛、九龙半岛与新界",
+      "en": "Hong Kong Island, Kowloon Peninsula and the New Territories"
+    }
+  },
+  "north-china-region": {
+    "scope": "china",
+    "center": [115.5, 37.5],
+    "bbox": [110.5, 34.4, 122.6, 41.2],
+    "caption": {
+      "zh-HK": "華北・黃河中下游以北",
+      "zh-CN": "华北・黄河中下游以北",
+      "en": "North China · North of the middle and lower Yellow River"
+    }
+  },
+  "jinggangshan-south-jiangxi": {
+    "scope": "china",
+    "center": [114.16, 26.57],
+    "bbox": [113.6, 25.2, 116.6, 27.2],
+    "points": [[114.16, 26.57], [116.03, 25.89]],
+    "caption": {
+      "zh-HK": "井岡山與贛南・瑞金一帶",
+      "zh-CN": "井冈山与赣南・瑞金一带",
+      "en": "Jinggangshan and southern Jiangxi · Around Ruijin"
+    }
+  },
+  "north-shaanxi-yanan": {
+    "scope": "china",
+    "center": [109.49, 36.6],
+    "bbox": [107.6, 35.4, 110.8, 38.4],
+    "caption": {
+      "zh-HK": "陝北與延安",
+      "zh-CN": "陕北与延安",
+      "en": "Northern Shaanxi and Yan’an"
+    }
+  },
+  "chongqing-wartime-capital": {
+    "scope": "china",
+    "center": [106.55, 29.56],
+    "caption": {
+      "zh-HK": "重慶・長江上游",
+      "zh-CN": "重庆・长江上游",
+      "en": "Chongqing · Upper Yangtze"
+    }
+  },
+  "shandong-jiaozhou": {
+    "scope": "china",
+    "center": [120.15, 36.15],
+    "bbox": [114.8, 34.4, 122.7, 38.4],
+    "caption": {
+      "zh-HK": "山東與膠州灣・青島一帶",
+      "zh-CN": "山东与胶州湾・青岛一带",
+      "en": "Shandong and Jiaozhou Bay · Around Qingdao"
+    }
+  },
+  "wuchang-wuhan": {
+    "scope": "china",
+    "center": [114.3, 30.55],
+    "caption": {
+      "zh-HK": "武昌・武漢三鎮",
+      "zh-CN": "武昌・武汉三镇",
+      "en": "Wuchang · The Wuhan cities"
+    }
+  },
+  "outer-mongolia": {
+    "scope": "china",
+    "center": [106.9, 46.8],
+    "bbox": [96, 42.4, 116.5, 47.9],
+    "caption": {
+      "zh-HK": "外蒙古・地圖可見的漠北部分",
+      "zh-CN": "外蒙古・地图可见的漠北部分",
+      "en": "Outer Mongolia · Northern portion visible on this map"
+    }
+  },
+  "burma-road": {
+    "scope": "china",
+    "center": [100.2, 24.4],
+    "points": [[102.71, 25.04], [100.23, 25.6], [98.58, 24.43], [97.85, 24.01]],
+    "caption": {
+      "zh-HK": "滇緬公路・昆明通往滇西邊境",
+      "zh-CN": "滇缅公路・昆明通往滇西边境",
+      "en": "Burma Road · Kunming toward the western Yunnan frontier"
+    }
+  },
+  "taiwan-strait-islands": {
+    "scope": "china",
+    "center": [119.35, 24.35],
+    "points": [[118.85, 24.45], [119.35, 24.35], [119.85, 25.55], [120.15, 26.15]],
+    "caption": {
+      "zh-HK": "台灣海峽・金門與馬祖外側海域",
+      "zh-CN": "台湾海峡・金门与马祖外侧海域",
+      "en": "Taiwan Strait · Waters off Kinmen and Matsu"
+    }
+  },
+  "yalu-river": {
+    "scope": "china",
+    "center": [126.19, 41.13],
+    "points": [[124.39, 40.12], [125.4, 40.85], [126.19, 41.13], [126.92, 41.81]],
+    "caption": {
+      "zh-HK": "鴨綠江・中朝界河",
+      "zh-CN": "鸭绿江・中朝界河",
+      "en": "Yalu River · China–Korea border river"
+    }
+  },
+  "soviet-union": {
+    "scope": "eurasia",
+    "center": [133.1, 44.9],
+    "bbox": [131.2, 42.8, 135, 46.9],
+    "caption": {
+      "zh-HK": "地圖可見的蘇聯東部邊疆・烏蘇里江以東",
+      "zh-CN": "地图可见的苏联东部边疆・乌苏里江以东",
+      "en": "Eastern Soviet frontier visible on this map · East of the Ussuri"
+    }
   }
 }

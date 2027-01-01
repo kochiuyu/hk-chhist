@@ -752,6 +752,7 @@ const glossaryTerms = [
   ...JSON.parse(readFileSync('src/data/s3/glossary.json', 'utf8')),
 ];
 const glossaryVisuals = JSON.parse(readFileSync('src/data/glossary-visuals.json', 'utf8'));
+if (glossaryTerms.length !== 304) fail(`glossary term count ${glossaryTerms.length} != 304`);
 const firstSimulationId = JSON.parse(readFileSync('src/data/s1/simulations/neolithic-xia-shang-zhou.json', 'utf8')).id;
 for (const [prefix, locale] of localeMeta) {
   const file = join(DIST, `${prefix}glossary/index.html`);

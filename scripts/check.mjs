@@ -4143,7 +4143,7 @@ else {
   if (imageFiles.length !== glossary.length) {
     fail(`glossary illustration count ${imageFiles.length} != ${glossary.length}`);
   }
-  if (glossary.length !== 229) fail(`glossary term count ${glossary.length} != 229`);
+  if (glossary.length !== 304) fail(`glossary term count ${glossary.length} != 304`);
   for (const id of Object.keys(glossaryVisuals)) {
     if (!imageIds.has(id)) fail(`orphan glossary visual ${id}`);
   }
@@ -4180,7 +4180,7 @@ if (locatorView.length !== 4 || locatorView.some((value) => !Number.isFinite(val
 const historicalMapIds = Object.entries(glossaryVisuals)
   .filter(([, visual]) => visual.visualStyle === 'historical_map')
   .map(([id]) => id);
-if (historicalMapIds.length !== 32) fail(`historical_map count ${historicalMapIds.length} != 32`);
+if (historicalMapIds.length !== 90) fail(`historical_map count ${historicalMapIds.length} != 90`);
 function locatorCoordOk(lon, lat) {
   return Number.isFinite(lon) && Number.isFinite(lat)
     && lon >= locatorFrame.lon0 && lon <= locatorFrame.lon1
