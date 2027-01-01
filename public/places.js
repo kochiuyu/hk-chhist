@@ -65,7 +65,7 @@
   const labelWidthCache = new Map();
   let a11yKey = '';
   const reduceMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
-  const EASE_MS = 260;
+  const EASE_MS = 300;
   const LERP = 0.34;
   const CONVERGE = 0.0005;
 
@@ -80,7 +80,9 @@
   const TIER5_ZOOM = 14;
   const MAX_ZOOM = 64;
   let lastLandmarkLayouts = new Map();
+  let lastLandmarkScreens = new Map();
   let landmarkPins = [];
+  let previousView = null;
   const DEFAULT_NATIONAL_HUBS = [
     'xian', 'luoyang', 'beijing', 'nanjing', 'kaifeng', 'hangzhou',
     'guangzhou', 'hongkong', 'dunhuang', 'lhasa', 'taipei', 'chengdu',
@@ -601,6 +603,45 @@
     return items;
   }
 
+  function landmarkScreen(item) {
+    return lastLandmarkScreens.get(item.id) || mapToScreen(item.site.x, item.site.y);
+  }
+
+  function separateLandmarkPins(landmarks) {
+    const pts = landmarks.map((item) => {
+      const screen = mapToScreen(item.site.x, item.site.y);
+      return { id: item.id, x: screen.x, y: screen.y };
+    });
+    const minSep = compact() ? 14 : 13;
+    for (let iter = 0; iter < 12; iter++) {
+      let moved = false;
+      for (let i = 0; i < pts.length; i++) {
+        for (let j = i + 1; j < pts.length; j++) {
+          let dx = pts[j].x - pts[i].x;
+          let dy = pts[j].y - pts[i].y;
+          let dist = Math.hypot(dx, dy);
+          if (dist >= minSep) continue;
+          if (dist < 0.01) {
+            const angle = ((i * 47 + j * 19) % 360) * (Math.PI / 180);
+            dx = Math.cos(angle);
+            dy = Math.sin(angle);
+            dist = 1;
+          }
+          const push = (minSep - dist) / 2;
+          const ux = dx / dist;
+          const uy = dy / dist;
+          pts[i].x -= ux * push;
+          pts[i].y -= uy * push;
+          pts[j].x += ux * push;
+          pts[j].y += uy * push;
+          moved = true;
+        }
+      }
+      if (!moved) break;
+    }
+    lastLandmarkScreens = new Map(pts.map((pt) => [pt.id, { x: pt.x, y: pt.y }]));
+  }
+
   function measureLabel(text) {
     const key = `${fontPx()}|${text}`;
     const cached = labelWidthCache.get(key);
@@ -851,17 +892,18 @@
       if (layout) occupiedIndex.add(layout.box);
     }
     for (const item of landmarks) {
-      const screen = mapToScreen(item.site.x, item.site.y);
+      const screen = landmarkScreen(item);
       const r = 5.2;
       pinIndex.add({ id: item.id, x: screen.x - r, y: screen.y - r, w: r * 2, h: r * 2 });
     }
     const offsets = [];
-    for (const r of [8, 12, 16, 20, 26, 32, 40, 48, 58, 70]) {
+    for (const r of [8, 12, 16, 20, 26, 32, 40, 48, 58, 70, 84, 98, 114]) {
       offsets.push(
         [r, -2, 'start'], [-r, -2, 'end'],
         [0, -r - 1, 'middle'], [0, r + 8, 'middle'],
         [r * 0.72, r + 6, 'start'], [-r * 0.72, r + 6, 'end'],
         [r * 0.72, -r, 'start'], [-r * 0.72, -r, 'end'],
+        [r, 8, 'start'], [-r, 8, 'end'],
       );
     }
     const ordered = landmarks.slice().sort((a, b) => {
@@ -871,17 +913,26 @@
     });
     for (const item of ordered) {
       const text = item.site.name;
-      const screen = mapToScreen(item.site.x, item.site.y);
+      const screen = landmarkScreen(item);
       let chosen = null;
       for (const option of offsets) {
         const box = labelBox(text, screen.x, screen.y, option[0], option[1], option[2]);
         const distancePx = nearestDistance(box, screen.x, screen.y);
-        if (distancePx > 78) continue;
+        if (distancePx > 118) continue;
         if (box.x < 2 || box.y < 2 || box.x + box.w > cssW - 2 || box.y + box.h > cssH - 2) continue;
         if (pinIndex.hits(box, pad, item.id)) continue;
         if (occupiedIndex.hits(box, pad)) continue;
         chosen = { text, box, option, distancePx, screen };
         break;
+      }
+      if (!chosen) {
+        for (const option of offsets) {
+          const box = labelBox(text, screen.x, screen.y, option[0], option[1], option[2]);
+          if (box.x < 1 || box.y < 1 || box.x + box.w > cssW - 1 || box.y + box.h > cssH - 1) continue;
+          if (occupiedIndex.hits(box, pad)) continue;
+          chosen = { text, box, option, distancePx: nearestDistance(box, screen.x, screen.y), screen };
+          break;
+        }
       }
       if (!chosen) continue;
       occupiedIndex.add(chosen.box);
@@ -1105,7 +1156,7 @@
       ctx.stroke();
     }
     for (const item of landmarks) {
-      const screen = mapToScreen(item.site.x, item.site.y);
+      const screen = landmarkScreen(item);
       const selected = item.place.id === selectedId && placeSites(item.place)[selectedSiteIndex]?.id === item.site.id;
       const hovered = item.id === hoverLandmarkId;
       const r = compact() ? 4.4 : 4.1;
@@ -1252,6 +1303,7 @@
     const pinPlaces = lod.pinPlaces;
     const layouts = layoutLabels(pinPlaces);
     const landmarks = visibleLandmarks();
+    separateLandmarkPins(landmarks);
     lastLandmarkLayouts = layoutLandmarkLabels(landmarks, layouts, pinPlaces);
     lod.subclusters = visibleSubclusters(lod.subclusters, pinPlaces, layouts);
     lastLod.subclusters = lod.subclusters;
@@ -1272,7 +1324,7 @@
     updatePinCount();
     if (hoverLandmarkId) {
       const item = visibleLandmarks().find((entry) => entry.id === hoverLandmarkId);
-      if (item) showLandmarkTooltip(item, mapToScreen(item.site.x, item.site.y));
+      if (item) showLandmarkTooltip(item, landmarkScreen(item));
     } else if (hoverId) {
       const place = byId.get(hoverId);
       if (place) showTooltip(place, mapToScreen(place.x, place.y));
@@ -1298,7 +1350,7 @@
     let landmarkHit = null;
     let landmarkDist = 12;
     for (const item of visibleLandmarks()) {
-      const screen = mapToScreen(item.site.x, item.site.y);
+      const screen = landmarkScreen(item);
       const dist = Math.hypot(sx - screen.x, sy - screen.y);
       if (dist <= 11 && dist < landmarkDist) {
         landmarkHit = { type: 'landmark', id: item.id, placeId: item.place.id, siteId: item.site.id, screen };
@@ -1418,8 +1470,8 @@
     if (!sites.length) return viewForPlaces([place]);
     const xs = sites.map((site) => site.x);
     const ys = sites.map((site) => site.y);
-    const padX = 1.8;
-    const padY = 1.4;
+    const padX = 3.4;
+    const padY = 2.6;
     let minX = Math.min(...xs) - padX;
     let minY = Math.min(...ys) - padY;
     let maxX = Math.max(...xs) + padX;
@@ -1442,7 +1494,18 @@
 
   function zoomToLandmarks(place, immediate) {
     if (clusterMode && clusterViewActive()) clusterMode = false;
+    previousView = { ...view };
     animateTo(viewForLandmarks(place), Boolean(immediate));
+  }
+
+  function zoomOutFromLandmarks() {
+    if (previousView) {
+      const dest = { ...previousView };
+      previousView = null;
+      animateTo(dest, false);
+      return;
+    }
+    resetView(false);
   }
 
   function cardMarkup(place) {
@@ -1672,6 +1735,9 @@
     if (!options || options.hash !== false) setHash(id);
     if (options?.keepView) {
       requestDraw();
+    } else if (placeSites(place).length > 1) {
+      if (clusterMode && clusterViewActive()) clusterMode = false;
+      zoomToLandmarks(place, false);
     } else if (clusterViewActive()) {
       clusterMode = false;
       zoomToPlaces([place], false);
@@ -1716,6 +1782,8 @@
     }
     const zoom = gallery.querySelector('[data-places-zoom-landmarks]');
     if (zoom) zoom.textContent = payload.labels.zoomLandmarks || zoom.textContent;
+    const zoomOut = gallery.querySelector('[data-places-zoom-out-landmarks]');
+    if (zoomOut) zoomOut.textContent = payload.labels.zoomOutLandmarks || zoomOut.textContent;
     const prev = gallery.querySelector('[data-places-gallery-prev]');
     const next = gallery.querySelector('[data-places-gallery-next]');
     if (prev) prev.textContent = payload.labels.galleryPrev || prev.textContent;
@@ -1879,6 +1947,10 @@
       if (event.target.closest('[data-places-zoom-landmarks]')) {
         const place = byId.get(selectedId);
         if (place) zoomToLandmarks(place, false);
+        return;
+      }
+      if (event.target.closest('[data-places-zoom-out-landmarks]')) {
+        zoomOutFromLandmarks();
         return;
       }
       const open = event.target.closest('[data-place-open]');
@@ -2112,12 +2184,14 @@
         clusters: clusterViewActive() ? clusterItems().length : lastLod.subclusters.length,
         pinIds: lastLod.pinPlaces.map((place) => place.id),
         landmarks: visibleLandmarks().map((item) => item.id),
+        landmarkLabels: [...lastLandmarkLayouts.keys()],
         maxZoom: MAX_ZOOM,
       }),
       zoomToLandmarks: (id) => {
         const place = byId.get(id);
         if (place) zoomToLandmarks(place, true);
       },
+      selectPlace: (placeId) => renderInspector(placeId, { scroll: false }),
       selectSite: (placeId, siteId) => renderInspector(placeId, { siteId, keepView: true, scroll: false }),
       getLabelBoxes: () => [...(pinLayer?.querySelectorAll('[data-place-label]') || [])]
         .filter((label) => {

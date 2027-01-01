@@ -131,7 +131,10 @@ const filters = [
                 <button type="button" data-places-gallery-next>{uiText('placesGalleryNext', locale)}</button>
               </div>
               <div class="places-gallery-thumbs" data-places-gallery-thumbs></div>
-              <button type="button" class="places-gallery-zoom" data-places-zoom-landmarks>{uiText('placesZoomLandmarks', locale)}</button>
+              <div class="places-gallery-actions">
+                <button type="button" class="places-gallery-zoom" data-places-zoom-landmarks>{uiText('placesZoomLandmarks', locale)}</button>
+                <button type="button" class="places-gallery-zoom" data-places-zoom-out-landmarks>{uiText('placesZoomOutLandmarks', locale)}</button>
+              </div>
             </div>
           </figure>
           <h4>{uiText('placesTimeline', locale)}</h4>

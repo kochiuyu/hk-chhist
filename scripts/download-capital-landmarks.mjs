@@ -3,7 +3,7 @@
  * Download and optimize Wikimedia Commons photographs for capital visitableSites.
  * Usage: node scripts/download-capital-landmarks.mjs
  */
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
@@ -17,6 +17,7 @@ const UA = 'hk-chhist-landmarks/1.0 (educational atlas; https://github.com/kochi
 const FILES = Object.fromEntries(
   Object.values(CAPITAL_LANDMARKS).flatMap((sites) => sites.map((site) => [site.id, site.commons])),
 );
+const existingMeta = existsSync(META_OUT) ? JSON.parse(readFileSync(META_OUT, 'utf8')) : {};
 
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
@@ -96,7 +97,8 @@ async function download(url) {
 }
 
 mkdirSync(OUT_DIR, { recursive: true });
-const titles = Object.values(FILES);
+const pending = Object.entries(FILES).filter(([id]) => !(existingMeta[id] && existsSync(join(OUT_DIR, `${id}.jpg`))));
+const titles = pending.map(([, title]) => title);
 const metaByTitle = new Map();
 for (let i = 0; i < titles.length; i += 8) {
   const chunk = titles.slice(i, i + 8);
@@ -114,8 +116,8 @@ for (let i = 0; i < titles.length; i += 8) {
   await sleep(800);
 }
 
-const visitable = {};
-for (const [id, title] of Object.entries(FILES)) {
+const visitable = { ...existingMeta };
+for (const [id, title] of pending) {
   const info = metaByTitle.get(title) || [...metaByTitle.entries()].find(([key]) => key.replace(/_/g, ' ') === title)?.[1];
   if (!info) throw new Error(`No imageinfo for ${id} ${title}`);
   const meta = info.extmetadata || {};
