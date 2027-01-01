@@ -345,11 +345,12 @@ for (const [prefix, locale] of localeMeta) {
   if (!html.includes('data-places-count')) fail(`${file} missing places card count`);
   if (!html.includes('data-places-src=')) fail(`${file} missing places data source`);
   if (!html.includes('data-places-map=')) fail(`${file} missing places map source`);
-  if (!html.includes('data-places-land')) fail(`${file} missing places land path hook`);
+  if (!html.includes('data-places-canvas')) fail(`${file} missing places canvas map`);
   if (!html.includes('data-places-more')) fail(`${file} missing places show-more control`);
   if (!html.includes('data-places-table-more')) fail(`${file} missing places table show-more control`);
   if (!html.includes('data-places-cluster-toggle')) fail(`${file} missing places cluster toggle`);
-  if (!html.includes('data-places-stage')) fail(`${file} missing places GPU map stage`);
+  if (!html.includes('data-places-stage')) fail(`${file} missing places map stage`);
+  if (html.includes('places-svg-stage')) fail(`${file} still uses the CSS-scaled SVG map stage`);
   if (html.includes('id="places-data"')) fail(`${file} still embeds the full places JSON blob`);
   if (html.includes('data-search=')) fail(`${file} still duplicates search strings in HTML attributes`);
   if (html.includes('-parchment')) fail(`${file} still uses the SVG parchment pattern`);

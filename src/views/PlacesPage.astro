@@ -4,18 +4,15 @@ import Crumbs from '../components/Crumbs.astro';
 import { getPeriod, periodLabel, uiText } from '../lib/data';
 import { historicalPlaces, placeAtlas } from '../lib/places';
 import { featuredHistoricalPlaces, placesDataFile } from '../lib/places-payload';
-import placesMap from '../data/places-base-map.json';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const map = placesMap;
 const uid = `places-${locale}`;
 const featuredPlaces = featuredHistoricalPlaces();
 const dataHref = `${base}${placesDataFile(locale)}`;
 const mapHref = `${base}data/places-map.json`;
-const [vbX, vbY, vbW, vbH] = placeAtlas.viewBox.split(' ');
 const regionFilters = [
   { id: 'all', label: uiText('placesRegionAll', locale) },
   { id: 'north', label: uiText('placesRegionNorth', locale) },
@@ -81,31 +78,22 @@ const filters = [
           <span class="places-pin-count" data-places-pin-count>{uiText('placesPinCount', locale).replace('{n}', '0')}</span>
         </div>
         <div class="places-svg-wrap">
-          <div class="places-svg-stage" data-places-stage>
-            <svg
-              viewBox={placeAtlas.viewBox}
-              data-home-viewbox={placeAtlas.viewBox}
-              role="img"
-              aria-labelledby={`${uid}-map-title`}
-              aria-describedby={`${uid}-map-desc`}
-            >
-              <title id={`${uid}-map-title`}>{uiText('placesTitle', locale)}</title>
-              <desc id={`${uid}-map-desc`}>{uiText('placesMapNote', locale)}</desc>
-              <defs>
-                <clipPath id={`${uid}-frame`}>
-                  <rect x={vbX} y={vbY} width={vbW} height={vbH}></rect>
-                </clipPath>
-              </defs>
-              <g clip-path={`url(#${uid}-frame)`}>
-                <rect class="places-sea" x={vbX} y={vbY} width={vbW} height={vbH} fill={map.sea.fill}></rect>
-                <path data-places-coast d="" fill="none" stroke="#c3d4dc" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path>
-                <path data-places-land d="" fill={map.land.fill} stroke={map.land.stroke} stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path>
-                <g data-places-lakes></g>
-                <g data-places-rivers></g>
-              </g>
-              <g class="places-clusters" data-places-clusters></g>
-              <g class="places-pins" data-places-pins></g>
-            </svg>
+          <canvas
+            class="places-canvas"
+            data-places-canvas
+            data-places-stage
+            data-home-viewbox={placeAtlas.viewBox}
+            width="960"
+            height="640"
+            role="application"
+            tabindex="0"
+            aria-label={uiText('placesTitle', locale)}
+            aria-describedby={`${uid}-map-desc`}
+          ></canvas>
+          <p class="sr-only" id={`${uid}-map-desc`}>{uiText('placesMapNote', locale)}</p>
+          <div class="places-map-a11y">
+            <div class="places-clusters" data-places-clusters></div>
+            <div class="places-pins" data-places-pins></div>
           </div>
           <div class="places-tooltip" data-places-tooltip hidden></div>
         </div>

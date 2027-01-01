@@ -571,9 +571,10 @@ input[type="checkbox"] {
 .places-map-controls button[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: var(--on-teal); }
 .places-pin-count { padding: 0 0.45rem; color: var(--muted); font-size: 0.88rem; }
 .places-svg-wrap { position: relative; overflow: hidden; max-width: 100%; border: 1px solid var(--line); border-radius: var(--radius-md); background: #d4e2e8; touch-action: none; }
-.places-svg-stage { transform-origin: 0 0; will-change: transform; }
-.places-map svg { display: block; width: 100%; height: auto; min-height: 22rem; cursor: grab; --places-zoom: 1; }
-.places-map svg:active { cursor: grabbing; }
+.places-canvas { display: block; width: 100%; height: auto; aspect-ratio: 960 / 640; min-height: 22rem; cursor: grab; touch-action: none; }
+.places-canvas:active { cursor: grabbing; }
+.places-canvas.is-hot { cursor: pointer; }
+.places-map-a11y { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
 .places-layout, .places-inspector, .places-table-wrap, .places-table { min-width: 0; max-width: 100%; }
 .places-lake { fill: #c5d7e0; stroke: #8e8575; stroke-width: 0.7; }
 .places-pin { cursor: pointer; }
@@ -703,7 +704,7 @@ input[type="checkbox"] {
   .places-layout { grid-template-columns: 1fr; }
   .places-inspector { position: static; }
   .places-map-controls { position: static; margin: 0 0 0.55rem; background: transparent; border: 0; box-shadow: none; padding: 0; }
-  .places-map svg { width: 100%; max-width: none; min-height: 18rem; }
+  .places-canvas { width: 100%; max-width: none; min-height: 18rem; }
   .places-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 560px) {
