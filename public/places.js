@@ -21,9 +21,9 @@
   const tooltip = root.querySelector('[data-places-tooltip]');
   const clusterToggle = root.querySelector('[data-places-cluster-toggle]');
   const pinCountNode = root.querySelector('[data-places-pin-count]');
-  const svg = root.querySelector('.places-map svg');
-  const svgWrap = root.querySelector('.places-svg-wrap');
-  const svgStage = root.querySelector('[data-places-stage]');
+  const canvas = root.querySelector('[data-places-canvas]');
+  const mapWrap = root.querySelector('.places-svg-wrap');
+  const ctx = canvas?.getContext('2d', { alpha: false });
 
   let payload = { locale: root.dataset.locale || 'zh-HK', places: [], kinds: {}, labels: {}, pageSize: 25 };
   let places = [];
@@ -41,21 +41,36 @@
   let shownLimit = 25;
   let tableLimit = 25;
   let clusterMode = true;
-  let interacting = false;
-  const home = parseView(svg?.dataset.homeViewbox || svg?.getAttribute('viewBox') || '0 0 100 100');
+  const home = parseView(canvas?.dataset.homeViewbox || '0 0 960 640');
   let view = { ...home };
-  let committed = { ...home };
+  let targetView = { ...home };
   let dragging = false;
   let dragMoved = false;
   let dragStart = null;
-  let settleTimer = 0;
   let searchTimer = 0;
+  let animRaf = 0;
+  let animMode = '';
+  let easeFrom = null;
+  let easeTo = null;
+  let easeStart = 0;
+  let cssW = 960;
+  let cssH = 640;
+  let dpr = 1;
+  let mapPaths = null;
+  let hoverHit = null;
+  const pointers = new Map();
+  let pinchStart = null;
+  const labelWidthCache = new Map();
+  let a11yKey = '';
+  const reduceMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
+  const EASE_MS = 260;
+  const LERP = 0.34;
+  const CONVERGE = 0.0005;
 
   const hongKongIds = new Set();
   const gbaCoreIds = new Set();
   const jiangnanCoreIds = new Set();
   const clusterRegions = ['north', 'jiangnan', 'gba', 'west'];
-  const SVG_NS = 'http://www.w3.org/2000/svg';
 
   function parseView(text) {
     const [x, y, w, h] = String(text).trim().split(/\s+/).map(Number);
@@ -190,6 +205,22 @@
     return { x, y, w, h };
   }
 
+  function viewsClose(a, b) {
+    return Math.abs(a.x - b.x) < CONVERGE
+      && Math.abs(a.y - b.y) < CONVERGE
+      && Math.abs(a.w - b.w) < CONVERGE
+      && Math.abs(a.h - b.h) < CONVERGE;
+  }
+
+  function lerpView(a, b, t) {
+    return {
+      x: a.x + (b.x - a.x) * t,
+      y: a.y + (b.y - a.y) * t,
+      w: a.w + (b.w - a.w) * t,
+      h: a.h + (b.h - a.h) * t,
+    };
+  }
+
   function regionLabel(id) {
     const labels = payload.labels || {};
     if (id === 'north') return labels.regionNorth || id;
@@ -200,124 +231,147 @@
     return id;
   }
 
-  function wrapPoint(clientX, clientY) {
-    const rect = svgWrap.getBoundingClientRect();
-    const px = rect.width > 0 ? (clientX - rect.left) / rect.width : 0.5;
-    const py = rect.height > 0 ? (clientY - rect.top) / rect.height : 0.5;
+  function compact() {
+    return cssW < 560;
+  }
+
+  function fontPx() {
+    return compact() ? 12 : 11;
+  }
+
+  function pinRadius(place) {
+    if (place?.labelPriority) return compact() ? 4.6 : 4.2;
+    return compact() ? 3.3 : 3.05;
+  }
+
+  function mapToScreen(x, y, current = view) {
     return {
-      x: view.x + px * view.w,
-      y: view.y + py * view.h,
+      x: ((x - current.x) / current.w) * cssW,
+      y: ((y - current.y) / current.h) * cssH,
     };
   }
 
-  function applyGestureTransform() {
-    if (!svgStage || !svgWrap) return;
-    const width = svgWrap.clientWidth || 1;
-    const height = svgWrap.clientHeight || 1;
-    const scale = committed.w / view.w;
-    const tx = -((view.x - committed.x) / committed.w) * width * scale;
-    const ty = -((view.y - committed.y) / committed.h) * height * scale;
-    svgStage.style.transform = `translate3d(${tx}px, ${ty}px, 0) scale(${scale})`;
+  function screenToMap(sx, sy, current = view) {
+    return {
+      x: current.x + (sx / cssW) * current.w,
+      y: current.y + (sy / cssH) * current.h,
+    };
   }
 
-  function clearGestureTransform() {
-    if (!svgStage) return;
-    svgStage.style.transform = '';
+  function canvasPoint(clientX, clientY) {
+    const rect = canvas.getBoundingClientRect();
+    return {
+      sx: clientX - rect.left,
+      sy: clientY - rect.top,
+    };
   }
 
-  function syncMapScale() {
-    if (!svg) return 1;
-    const rect = svg.getBoundingClientRect();
-    const pxPerUnit = rect.width > 0 ? rect.width / view.w : 1;
-    const compact = rect.width < 560;
-    const fontPx = compact ? 12 : 11;
-    svg.style.setProperty('--places-label-size', `${fontPx / pxPerUnit}px`);
-    svg.style.setProperty('--places-label-stroke', `${2.6 / pxPerUnit}px`);
-    svg.style.setProperty('--places-pin-stroke', `${1.2 / pxPerUnit}px`);
-    const primary = (compact ? 4.6 : 4.2) / pxPerUnit;
-    const secondary = (compact ? 3.3 : 3.05) / pxPerUnit;
-    const stroke = 1.2 / pxPerUnit;
-    pins.forEach((pin) => {
-      const circle = pin.querySelector('circle');
-      if (!circle) return;
-      const place = byId.get(pin.dataset.placePin);
-      circle.setAttribute('r', String(place?.labelPriority ? primary : secondary));
-      circle.setAttribute('stroke-width', String(stroke));
-    });
-    clusterLayer?.querySelectorAll('[data-place-cluster]').forEach((cluster) => {
-      const circle = cluster.querySelector('circle');
-      const countText = cluster.querySelector('.places-cluster-count');
-      const nameText = cluster.querySelector('.places-cluster-name');
-      const count = Number(cluster.dataset.count || 0);
-      const radius = Math.max(15, Math.min(22, 11 + Math.sqrt(count) * 0.7)) / pxPerUnit;
-      if (circle) {
-        circle.setAttribute('r', String(radius));
-        circle.setAttribute('stroke-width', String(1.6 / pxPerUnit));
+  function wrapPoint(clientX, clientY, current = view) {
+    const { sx, sy } = canvasPoint(clientX, clientY);
+    return screenToMap(sx, sy, current);
+  }
+
+  function setAnimating(on) {
+    root.toggleAttribute('data-places-animating', on);
+  }
+
+  function stopLoop() {
+    if (animRaf) cancelAnimationFrame(animRaf);
+    animRaf = 0;
+    animMode = '';
+    setAnimating(false);
+  }
+
+  function startLoop() {
+    setAnimating(true);
+    if (animRaf) return;
+    animRaf = requestAnimationFrame(tick);
+  }
+
+  function tick(now) {
+    animRaf = 0;
+    if (animMode === 'ease' && easeFrom && easeTo) {
+      const t = Math.min(1, (now - easeStart) / EASE_MS);
+      const eased = 1 - (1 - t) ** 3;
+      view = clampView(lerpView(easeFrom, easeTo, eased));
+      if (t >= 1) {
+        view = { ...easeTo };
+        targetView = { ...easeTo };
+        animMode = '';
       }
-      if (countText) {
-        countText.setAttribute('font-size', String((compact ? 12 : 11) / pxPerUnit));
-        countText.setAttribute('y', String(4 / pxPerUnit));
+    } else if (animMode === 'lerp') {
+      view = clampView(lerpView(view, targetView, LERP));
+      if (viewsClose(view, targetView)) {
+        view = { ...targetView };
+        animMode = '';
       }
-      if (nameText) {
-        nameText.setAttribute('font-size', String((compact ? 12 : 11) / pxPerUnit));
-        nameText.setAttribute('y', String(radius + 13 / pxPerUnit));
-      }
-    });
-    return pxPerUnit;
+    }
+    draw();
+    if (animMode) startLoop();
+    else setAnimating(false);
   }
 
-  function applyViewBox() {
-    if (!svg) return;
-    svg.setAttribute('viewBox', `${view.x} ${view.y} ${view.w} ${view.h}`);
-    svg.style.setProperty('--places-zoom', String(zoomLevel()));
-    committed = { ...view };
-    clearGestureTransform();
-    syncMapScale();
+  function requestDraw() {
+    if (animMode) {
+      startLoop();
+      return;
+    }
+    draw();
   }
 
-  function applyView(options) {
-    applyViewBox();
-    if (!options || options.labels !== false) settleMap();
+  function animateTo(next, immediate) {
+    const dest = clampView(next);
+    targetView = { ...dest };
+    if (immediate || reduceMotion) {
+      stopLoop();
+      view = { ...dest };
+      draw();
+      return;
+    }
+    easeFrom = { ...view };
+    easeTo = { ...dest };
+    easeStart = performance.now();
+    animMode = 'ease';
+    startLoop();
   }
 
-  function scheduleGesture() {
-    interacting = true;
-    applyGestureTransform();
-    window.clearTimeout(settleTimer);
-    settleTimer = window.setTimeout(() => {
-      interacting = false;
-      applyViewBox();
-      settleMap();
-    }, 120);
-  }
-
-  function settleMap() {
-    interacting = false;
-    syncClustersAndPins();
-    placeLabels();
-    updatePinCount();
+  function zoomTargetAt(factor, cx, cy, source = targetView) {
+    const nextW = source.w / factor;
+    const nextH = source.h / factor;
+    const nx = cx - ((cx - source.x) * nextW) / source.w;
+    const ny = cy - ((cy - source.y) * nextH) / source.h;
+    return clampView({ x: nx, y: ny, w: nextW, h: nextH });
   }
 
   function zoomAt(factor, cx, cy, immediate) {
-    const nextW = view.w / factor;
-    const nextH = view.h / factor;
-    const nx = cx - ((cx - view.x) * nextW) / view.w;
-    const ny = cy - ((cy - view.y) * nextH) / view.h;
-    view = clampView({ x: nx, y: ny, w: nextW, h: nextH });
-    if (immediate) applyView();
-    else scheduleGesture();
+    const next = zoomTargetAt(factor, cx, cy, immediate ? view : targetView);
+    if (immediate) animateTo(next, true);
+    else animateTo(next, false);
   }
 
-  function resetView() {
-    view = { ...home };
-    applyView();
-  }
-
-  function zoomToPlaces(list, immediate) {
-    if (!list.length) {
-      resetView();
+  function wheelZoom(event) {
+    let dy = event.deltaY;
+    if (event.deltaMode === 1) dy *= 16;
+    else if (event.deltaMode === 2) dy *= 400;
+    dy = Math.max(-80, Math.min(80, dy));
+    const factor = Math.exp(-dy * (event.ctrlKey ? 0.008 : 0.0022));
+    const point = wrapPoint(event.clientX, event.clientY, targetView);
+    targetView = zoomTargetAt(factor, point.x, point.y, targetView);
+    if (reduceMotion) {
+      view = { ...targetView };
+      draw();
       return;
     }
+    animMode = 'lerp';
+    startLoop();
+  }
+
+  function resetView(immediate) {
+    animateTo({ ...home }, Boolean(immediate));
+  }
+
+  function viewForPlaces(list) {
+    if (!list.length) return { ...home };
     const xs = list.map((place) => place.x);
     const ys = list.map((place) => place.y);
     const padX = 36;
@@ -333,26 +387,54 @@
     else w = h * aspect;
     const cx = (minX + maxX) / 2;
     const cy = (minY + maxY) / 2;
-    view = clampView({ x: cx - w / 2, y: cy - h / 2, w, h });
-    if (immediate) applyView();
-    else {
-      applyViewBox();
-      settleMap();
-    }
+    return clampView({ x: cx - w / 2, y: cy - h / 2, w, h });
   }
 
-  function overlaps(a, b, pxPerUnit) {
-    const padPx = svg && svg.getBoundingClientRect().width < 560 ? 2.2 : 1.4;
-    const pad = padPx / (pxPerUnit || 1);
+  function zoomToPlaces(list, immediate) {
+    animateTo(viewForPlaces(list), Boolean(immediate));
+  }
+
+  function overlaps(a, b, pad) {
     return a.x < b.x + b.w + pad && a.x + a.w + pad > b.x && a.y < b.y + b.h + pad && a.y + a.h + pad > b.y;
   }
 
-  function measuredBox(label, x, y, dx, dy, anchor) {
-    label.setAttribute('x', String(dx));
-    label.setAttribute('y', String(dy));
-    label.setAttribute('text-anchor', anchor);
-    const local = label.getBBox();
-    return { x: x + local.x, y: y + local.y, w: local.width, h: local.height, local };
+  function createIndex(cell = 28) {
+    const buckets = new Map();
+    let stamp = 1;
+    const key = (cx, cy) => (cx + 512) * 1024 + (cy + 512);
+    return {
+      add(box) {
+        const x0 = Math.floor(box.x / cell);
+        const y0 = Math.floor(box.y / cell);
+        const x1 = Math.floor((box.x + box.w) / cell);
+        const y1 = Math.floor((box.y + box.h) / cell);
+        for (let cx = x0; cx <= x1; cx++) {
+          for (let cy = y0; cy <= y1; cy++) {
+            const id = key(cx, cy);
+            const list = buckets.get(id);
+            if (list) list.push(box);
+            else buckets.set(id, [box]);
+          }
+        }
+      },
+      hits(box, pad, ignoreId) {
+        stamp += 1;
+        const x0 = Math.floor((box.x - pad) / cell);
+        const y0 = Math.floor((box.y - pad) / cell);
+        const x1 = Math.floor((box.x + box.w + pad) / cell);
+        const y1 = Math.floor((box.y + box.h + pad) / cell);
+        for (let cx = x0; cx <= x1; cx++) {
+          for (let cy = y0; cy <= y1; cy++) {
+            for (const other of buckets.get(key(cx, cy)) || []) {
+              if (other._stamp === stamp || (ignoreId && other.id === ignoreId)) continue;
+              other._stamp = stamp;
+              if (overlaps(box, other, pad)) return true;
+            }
+          }
+        }
+        return false;
+      },
+    };
   }
 
   function nearestDistance(box, x, y) {
@@ -365,9 +447,64 @@
     return Boolean(query) || region !== 'all' || period !== 'all' || zoomLevel() >= 1.2;
   }
 
-  function labelOffsets(pxPerUnit) {
-    const unit = pxPerUnit > 0 ? pxPerUnit : 1;
-    const radii = revealMatchingLabels() ? [7, 9, 11, 13, 15, 18, 22, 26, 30, 34, 36] : [7, 9, 11, 13, 15];
+  function measureLabel(text) {
+    const key = `${fontPx()}|${text}`;
+    const cached = labelWidthCache.get(key);
+    if (cached) return cached;
+    ctx.font = `600 ${fontPx()}px "WenQuanYi Micro Hei", "Noto Sans CJK TC", "Noto Sans TC", sans-serif`;
+    const width = ctx.measureText(text).width;
+    const box = { w: width, h: fontPx() * 1.15 };
+    labelWidthCache.set(key, box);
+    return box;
+  }
+
+  function warmDenseLayout() {
+    const savedView = { ...view };
+    const savedCluster = clusterMode;
+    clusterMode = false;
+    view = clampView({ x: home.x + 80, y: home.y + 40, w: home.w / 1.35, h: home.h / 1.35 });
+    layoutLabels(places);
+    clusterMode = savedCluster;
+    view = savedView;
+  }
+
+  function warmLabelGlyphs() {
+    if (!ctx) return;
+    const names = new Set();
+    for (const place of places) {
+      names.add(place.modern);
+      names.add(place.short || place.modern);
+      for (const name of place.periodNames || []) if (name) names.add(name);
+    }
+    for (const id of clusterRegions) names.add(regionLabel(id));
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.font = `600 ${fontPx()}px "WenQuanYi Micro Hei", "Noto Sans CJK TC", "Noto Sans TC", sans-serif`;
+    ctx.lineJoin = 'round';
+    ctx.miterLimit = 2;
+    ctx.lineWidth = 2.6;
+    ctx.strokeStyle = '#f7f6f2';
+    ctx.fillStyle = '#1d2428';
+    let y = 16;
+    for (const name of names) {
+      measureLabel(name);
+      ctx.strokeText(name, 8, y);
+      ctx.fillText(name, 8, y);
+      y += 14;
+      if (y > cssH - 8) y = 16;
+    }
+  }
+
+  function labelBox(text, pinX, pinY, dx, dy, anchor) {
+    const size = measureLabel(text);
+    let x = pinX + dx;
+    if (anchor === 'middle') x -= size.w / 2;
+    else if (anchor === 'end') x -= size.w;
+    const y = pinY + dy - size.h * 0.78;
+    return { x, y, w: size.w, h: size.h };
+  }
+
+  function labelOffsets(dense) {
+    const radii = dense ? [8, 12, 16] : revealMatchingLabels() ? [7, 9, 11, 13, 15, 18, 22, 26, 30, 34, 36] : [7, 9, 11, 13, 15];
     const options = [];
     for (const r of radii) {
       options.push(
@@ -379,28 +516,34 @@
         [r * 0.4, -r - 2, 'start'], [-r * 0.4, -r - 2, 'end'],
       );
     }
-    return options.map(([dx, dy, anchor]) => [dx / unit, dy / unit, anchor]);
+    return options;
   }
 
-  function setLeader(pin, box, distancePx) {
-    const line = pin.querySelector('[data-place-leader]');
-    if (!line) return;
-    if (!box || distancePx <= 8) {
-      line.setAttribute('visibility', 'hidden');
-      return;
+  function fallbackOffsets() {
+    const options = [];
+    for (const r of [34, 40, 46, 54, 62, 72, 84, 96, 108]) {
+      options.push(
+        [r, -2, 'start'], [-r, -2, 'end'],
+        [0, -r - 1, 'middle'], [0, r + 8, 'middle'],
+        [r * 0.72, r + 6, 'start'], [-r * 0.72, r + 6, 'end'],
+        [r * 0.72, -r, 'start'], [-r * 0.72, -r, 'end'],
+        [r * 0.4, -r - 2, 'start'], [-r * 0.4, -r - 2, 'end'],
+        [r, 8, 'start'], [-r, 8, 'end'],
+      );
     }
-    const local = box.local;
-    const nx = Math.max(local.x, Math.min(0, local.x + local.width));
-    const ny = Math.max(local.y, Math.min(0, local.y + local.height));
-    line.setAttribute('visibility', 'visible');
-    line.setAttribute('x1', '0');
-    line.setAttribute('y1', '0');
-    line.setAttribute('x2', String(nx));
-    line.setAttribute('y2', String(ny));
+    return options;
   }
 
+  const neighbourCache = new Map();
   function neighbourCount(place) {
-    return places.filter((other) => other !== place && Math.hypot(other.x - place.x, other.y - place.y) < 42).length;
+    const cached = neighbourCache.get(place.id);
+    if (cached != null) return cached;
+    let count = 0;
+    for (const other of places) {
+      if (other !== place && Math.hypot(other.x - place.x, other.y - place.y) < 42) count += 1;
+    }
+    neighbourCache.set(place.id, count);
+    return count;
   }
 
   function hideTooltip() {
@@ -409,12 +552,8 @@
     tooltip.textContent = '';
   }
 
-  function showTooltip(place, pin) {
-    if (!tooltip || !svgWrap || !place || !pin) return;
-    const circle = pin.querySelector('circle');
-    if (!circle) return;
-    const wrapBox = svgWrap.getBoundingClientRect();
-    const pinBox = circle.getBoundingClientRect();
+  function showTooltip(place, screen) {
+    if (!tooltip || !mapWrap || !place || !screen) return;
     tooltip.hidden = false;
     tooltip.replaceChildren();
     const modern = document.createElement('strong');
@@ -422,124 +561,422 @@
     const historical = document.createElement('span');
     historical.textContent = periodName(place);
     tooltip.append(modern, historical);
-    const left = pinBox.left - wrapBox.left + pinBox.width / 2;
-    const top = pinBox.top - wrapBox.top;
-    tooltip.style.left = `${left}px`;
-    tooltip.style.top = `${Math.max(8, top - 8)}px`;
+    tooltip.style.left = `${screen.x}px`;
+    tooltip.style.top = `${Math.max(8, screen.y - 8)}px`;
   }
 
-  function placeLabels() {
-    if (!svg || interacting) return;
-    if (clusterViewActive()) {
-      pins.forEach((pin) => {
-        pin.classList.add('is-label-hidden');
-        setLeader(pin, null, 0);
-      });
-      return;
-    }
-    const pxPerUnit = syncMapScale();
-    const pinRadius = 5.2 / pxPerUnit;
-    const visiblePlaces = pins.map((pin) => byId.get(pin.dataset.placePin)).filter(Boolean);
-    const pinBoxes = visiblePlaces.map((place) => ({ id: place.id, x: place.x - pinRadius, y: place.y - pinRadius, w: pinRadius * 2, h: pinRadius * 2 }));
-    const occupied = [];
-    const visible = pins.filter((pin) => !pin.classList.contains('is-hidden'));
-    const reveal = revealMatchingLabels();
-    const offsets = labelOffsets(pxPerUnit);
-    visible.sort((a, b) => {
-      const left = byId.get(a.dataset.placePin);
-      const right = byId.get(b.dataset.placePin);
-      const leftForce = Number(left?.id === selectedId || left?.id === hoverId) * 2 + Number(left?.labelPriority);
-      const rightForce = Number(right?.id === selectedId || right?.id === hoverId) * 2 + Number(right?.labelPriority);
-      return rightForce - leftForce || neighbourCount(right) - neighbourCount(left) || String(a.dataset.placePin).localeCompare(String(b.dataset.placePin));
-    });
-    const pending = [];
-    for (const pin of visible) {
-      const place = byId.get(pin.dataset.placePin);
-      const label = pin.querySelector('[data-place-label]');
-      if (!place || !label) continue;
-      label.textContent = periodName(place);
-      pin.classList.remove('is-label-hidden');
-      const focused = place.id === selectedId || place.id === hoverId;
-      let chosen = offsets[0];
-      let chosenBox = null;
-      let chosenDistance = Infinity;
-      const skipSecondary = !reveal && !focused && !place.labelPriority;
-      const maxPushPx = reveal ? 36 : focused || place.labelPriority ? 16 : 14;
-      if (!skipSecondary) for (const option of offsets) {
-        const box = measuredBox(label, place.x, place.y, option[0], option[1], option[2]);
-        const distancePx = nearestDistance(box, place.x, place.y) * pxPerUnit;
-        if (distancePx > maxPushPx) continue;
-        const edge = 2 / pxPerUnit;
-        if (box.x < view.x + edge || box.y < view.y + edge || box.x + box.w > view.x + view.w - edge || box.y + box.h > view.y + view.h - edge) continue;
-        if (pinBoxes.some((other) => other.id !== place.id && overlaps(box, other, pxPerUnit))) continue;
-        if (occupied.some((other) => overlaps(box, other, pxPerUnit))) continue;
-        chosen = option;
-        chosenBox = box;
-        chosenDistance = distancePx;
-        break;
-      }
-      if (!chosenBox && !focused) {
-        pin.classList.add('is-label-hidden');
-        setLeader(pin, null, 0);
-        pending.push(pin);
-        continue;
-      }
-      if (!chosenBox) {
-        chosenBox = measuredBox(label, place.x, place.y, chosen[0], chosen[1], chosen[2]);
-        chosenDistance = nearestDistance(chosenBox, place.x, place.y) * pxPerUnit;
-      }
-      occupied.push(chosenBox);
-      label.setAttribute('x', String(chosen[0]));
-      label.setAttribute('y', String(chosen[1]));
-      label.setAttribute('text-anchor', chosen[2]);
-      setLeader(pin, chosenBox, chosenDistance);
-    }
-    if (!reveal) return;
-    const fallbackOffsets = [];
-    const unit = pxPerUnit > 0 ? pxPerUnit : 1;
-    for (const r of [34, 40, 46, 54, 62, 72, 84, 96, 108]) {
-      fallbackOffsets.push(
-        [r / unit, -2 / unit, 'start'], [-r / unit, -2 / unit, 'end'],
-        [0, (-r - 1) / unit, 'middle'], [0, (r + 8) / unit, 'middle'],
-        [(r * 0.72) / unit, (r + 6) / unit, 'start'], [(-r * 0.72) / unit, (r + 6) / unit, 'end'],
-        [(r * 0.72) / unit, -r / unit, 'start'], [(-r * 0.72) / unit, -r / unit, 'end'],
-        [(r * 0.4) / unit, (-r - 2) / unit, 'start'], [(-r * 0.4) / unit, (-r - 2) / unit, 'end'],
-        [r / unit, 8 / unit, 'start'], [-r / unit, 8 / unit, 'end'],
-      );
-    }
-    for (const pin of pending) {
-      const place = byId.get(pin.dataset.placePin);
-      const label = pin.querySelector('[data-place-label]');
-      if (!place || !label) continue;
-      if (place.x < view.x || place.x > view.x + view.w || place.y < view.y || place.y > view.y + view.h) continue;
-      let chosenBox = null;
-      let chosen = null;
-      let chosenDistance = Infinity;
-      for (const option of fallbackOffsets) {
-        const box = measuredBox(label, place.x, place.y, option[0], option[1], option[2]);
-        const distancePx = nearestDistance(box, place.x, place.y) * pxPerUnit;
-        if (distancePx > 112) continue;
-        const edge = 2 / pxPerUnit;
-        if (box.x < view.x + edge || box.y < view.y + edge || box.x + box.w > view.x + view.w - edge || box.y + box.h > view.y + view.h - edge) continue;
-        if (pinBoxes.some((other) => other.id !== place.id && overlaps(box, other, pxPerUnit))) continue;
-        if (occupied.some((other) => overlaps(box, other, pxPerUnit))) continue;
-        chosen = option;
-        chosenBox = box;
-        chosenDistance = distancePx;
-        break;
-      }
-      if (!chosenBox) continue;
-      pin.classList.remove('is-label-hidden');
-      occupied.push(chosenBox);
-      label.setAttribute('x', String(chosen[0]));
-      label.setAttribute('y', String(chosen[1]));
-      label.setAttribute('text-anchor', chosen[2]);
-      setLeader(pin, chosenBox, chosenDistance);
-    }
+  function inViewport(place, pad = 0.06) {
+    const padX = view.w * pad;
+    const padY = view.h * pad;
+    return place.x >= view.x - padX && place.x <= view.x + view.w + padX
+      && place.y >= view.y - padY && place.y <= view.y + view.h + padY;
   }
 
   function matchingPlaces() {
     return places.filter(matches);
+  }
+
+  function visiblePinPlaces() {
+    if (clusterViewActive()) return [];
+    return matchingPlaces().filter((place) => inViewport(place));
+  }
+
+  function clusterItems() {
+    return clusterRegions.map((id) => {
+      const members = matchingPlaces().filter((place) => place.mapRegion === id);
+      if (!members.length) return null;
+      return {
+        id,
+        count: members.length,
+        x: members.reduce((sum, place) => sum + place.x, 0) / members.length,
+        y: members.reduce((sum, place) => sum + place.y, 0) / members.length,
+        radius: Math.max(15, Math.min(22, 11 + Math.sqrt(members.length) * 0.7)),
+      };
+    }).filter(Boolean);
+  }
+
+  function layoutLabels(pinPlaces) {
+    const layouts = new Map();
+    if (clusterViewActive() || !ctx) return layouts;
+    const pad = compact() ? 2.2 : 1.4;
+    const pinBoxes = pinPlaces.map((place) => {
+      const screen = mapToScreen(place.x, place.y);
+      const r = pinRadius(place) + 1.2;
+      return { id: place.id, x: screen.x - r, y: screen.y - r, w: r * 2, h: r * 2 };
+    });
+    const pinIndex = createIndex();
+    for (const box of pinBoxes) pinIndex.add(box);
+    const occupied = [];
+    const occupiedIndex = createIndex();
+    const reveal = revealMatchingLabels();
+    const offsets = labelOffsets(pinPlaces.length > 180);
+    const ordered = pinPlaces.slice().sort((a, b) => {
+      const leftForce = Number(a.id === selectedId || a.id === hoverId) * 2 + Number(a.labelPriority);
+      const rightForce = Number(b.id === selectedId || b.id === hoverId) * 2 + Number(b.labelPriority);
+      return rightForce - leftForce || neighbourCount(b) - neighbourCount(a) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
+    });
+    const pending = [];
+    for (const place of ordered) {
+      const text = periodName(place);
+      const screen = mapToScreen(place.x, place.y);
+      const focused = place.id === selectedId || place.id === hoverId;
+      const skipSecondary = !reveal && !focused && !place.labelPriority;
+      const maxPushPx = pinPlaces.length > 180 ? 18 : reveal ? 36 : focused || place.labelPriority ? 16 : 14;
+      let chosen = null;
+      if (!skipSecondary) {
+        for (const option of offsets) {
+          const box = labelBox(text, screen.x, screen.y, option[0], option[1], option[2]);
+          const distancePx = nearestDistance(box, screen.x, screen.y);
+          if (distancePx > maxPushPx) continue;
+          if (box.x < 2 || box.y < 2 || box.x + box.w > cssW - 2 || box.y + box.h > cssH - 2) continue;
+          if (pinIndex.hits(box, pad, place.id)) continue;
+          if (occupiedIndex.hits(box, pad)) continue;
+          chosen = { text, box, option, distancePx, screen };
+          break;
+        }
+      }
+      if (!chosen && !focused) {
+        pending.push(place);
+        continue;
+      }
+      if (!chosen) {
+        const option = offsets[0];
+        const box = labelBox(text, screen.x, screen.y, option[0], option[1], option[2]);
+        chosen = { text, box, option, distancePx: nearestDistance(box, screen.x, screen.y), screen };
+      }
+      occupied.push(chosen.box);
+      occupiedIndex.add(chosen.box);
+      layouts.set(place.id, chosen);
+    }
+    if (!reveal) return layouts;
+    if (pinPlaces.length > 180) return layouts;
+    const extras = fallbackOffsets();
+    for (const place of pending) {
+      if (!inViewport(place, 0)) continue;
+      const text = periodName(place);
+      const screen = mapToScreen(place.x, place.y);
+      let chosen = null;
+      for (const option of extras) {
+        const box = labelBox(text, screen.x, screen.y, option[0], option[1], option[2]);
+        const distancePx = nearestDistance(box, screen.x, screen.y);
+        if (distancePx > 112) continue;
+        if (box.x < 2 || box.y < 2 || box.x + box.w > cssW - 2 || box.y + box.h > cssH - 2) continue;
+        if (pinIndex.hits(box, pad, place.id)) continue;
+        if (occupiedIndex.hits(box, pad)) continue;
+        chosen = { text, box, option, distancePx, screen };
+        break;
+      }
+      if (!chosen) continue;
+      occupied.push(chosen.box);
+      occupiedIndex.add(chosen.box);
+      layouts.set(place.id, chosen);
+    }
+    return layouts;
+  }
+
+  function screenBoxToMap(box) {
+    const topLeft = screenToMap(box.x, box.y);
+    const bottomRight = screenToMap(box.x + box.w, box.y + box.h);
+    return {
+      x: topLeft.x,
+      y: topLeft.y,
+      w: bottomRight.x - topLeft.x,
+      h: bottomRight.y - topLeft.y,
+    };
+  }
+
+  function resizeCanvas() {
+    if (!canvas || !mapWrap) return;
+    const rect = mapWrap.getBoundingClientRect();
+    cssW = Math.max(1, Math.round(rect.width));
+    cssH = Math.max(1, Math.round(cssW * (home.h / home.w)));
+    dpr = Math.max(1, window.devicePixelRatio || 1);
+    canvas.style.width = `${cssW}px`;
+    canvas.style.height = `${cssH}px`;
+    canvas.width = Math.round(cssW * dpr);
+    canvas.height = Math.round(cssH * dpr);
+    labelWidthCache.clear();
+  }
+
+  function parseMap(map) {
+    if (!map?.land?.d || typeof Path2D !== 'function') return null;
+    return {
+      sea: map.sea?.fill || '#d4e2e8',
+      landFill: map.land.fill || '#f4efe4',
+      landStroke: map.land.stroke || '#8e8575',
+      land: new Path2D(map.land.d),
+      lakes: (map.lakes || []).map((lake) => new Path2D(lake.d)),
+      rivers: (map.rivers || []).map((river) => new Path2D(river.d)),
+    };
+  }
+
+  function drawGeography() {
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.fillStyle = mapPaths?.sea || '#d4e2e8';
+    ctx.fillRect(0, 0, cssW, cssH);
+    if (!mapPaths) return;
+    const sx = cssW / view.w;
+    const sy = cssH / view.h;
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(0, 0, cssW, cssH);
+    ctx.clip();
+    ctx.setTransform(dpr * sx, 0, 0, dpr * sy, -view.x * dpr * sx, -view.y * dpr * sy);
+    ctx.fillStyle = mapPaths.landFill;
+    ctx.fill(mapPaths.land);
+    ctx.strokeStyle = 'rgba(142, 133, 117, 0.18)';
+    ctx.lineWidth = 0.7 / sx;
+    ctx.beginPath();
+    for (let x = Math.ceil(home.x / 40) * 40; x <= home.x + home.w; x += 40) {
+      ctx.moveTo(x, home.y);
+      ctx.lineTo(x, home.y + home.h);
+    }
+    for (let y = Math.ceil(home.y / 40) * 40; y <= home.y + home.h; y += 40) {
+      ctx.moveTo(home.x, y);
+      ctx.lineTo(home.x + home.w, y);
+    }
+    ctx.stroke();
+    ctx.fillStyle = '#c5d7e0';
+    ctx.strokeStyle = '#8e8575';
+    ctx.lineWidth = 0.7 / sx;
+    for (const lake of mapPaths.lakes) {
+      ctx.fill(lake);
+      ctx.stroke(lake);
+    }
+    ctx.strokeStyle = '#7aa0b0';
+    ctx.lineWidth = 1.25 / sx;
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+    for (const river of mapPaths.rivers) ctx.stroke(river);
+    ctx.strokeStyle = mapPaths.landStroke;
+    ctx.lineWidth = 1.15 / sx;
+    ctx.stroke(mapPaths.land);
+    ctx.restore();
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+
+  function drawClusters() {
+    const items = clusterItems();
+    ctx.font = `700 ${fontPx()}px "WenQuanYi Micro Hei", "Noto Sans CJK TC", "Noto Sans TC", sans-serif`;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    for (const item of items) {
+      const screen = mapToScreen(item.x, item.y);
+      const hot = hoverHit?.type === 'cluster' && hoverHit.id === item.id;
+      ctx.beginPath();
+      ctx.arc(screen.x, screen.y, item.radius, 0, Math.PI * 2);
+      ctx.fillStyle = hot ? '#b91c1c' : 'rgba(15, 76, 92, 0.9)';
+      ctx.fill();
+      ctx.lineWidth = 1.6;
+      ctx.strokeStyle = '#ffffff';
+      ctx.stroke();
+      ctx.fillStyle = '#ffffff';
+      ctx.fillText(String(item.count), Math.round(screen.x), Math.round(screen.y + 0.5));
+      ctx.lineWidth = 2.4;
+      ctx.strokeStyle = '#f7f6f2';
+      ctx.fillStyle = '#1d2428';
+      const nameX = Math.round(screen.x);
+      const nameY = Math.round(screen.y + item.radius + 13);
+      ctx.strokeText(regionLabel(item.id), nameX, nameY);
+      ctx.fillText(regionLabel(item.id), nameX, nameY);
+    }
+  }
+
+  function drawPins(pinPlaces, layouts) {
+    ctx.lineCap = 'round';
+    for (const place of pinPlaces) {
+      const layout = layouts.get(place.id);
+      if (!layout || layout.distancePx <= 8) continue;
+      const box = layout.box;
+      const nx = Math.max(box.x, Math.min(layout.screen.x, box.x + box.w));
+      const ny = Math.max(box.y, Math.min(layout.screen.y, box.y + box.h));
+      ctx.beginPath();
+      ctx.moveTo(layout.screen.x, layout.screen.y);
+      ctx.lineTo(nx, ny);
+      ctx.strokeStyle = 'rgba(138, 106, 88, 0.72)';
+      ctx.lineWidth = 0.75;
+      ctx.stroke();
+    }
+    for (const place of pinPlaces) {
+      const screen = mapToScreen(place.x, place.y);
+      const selected = place.id === selectedId;
+      const hovered = place.id === hoverId;
+      const match = Boolean(query);
+      let fill = place.labelPriority ? '#b91c1c' : '#c45b5b';
+      if (match) fill = '#8a5a12';
+      if (selected || hovered) fill = '#0f4c5c';
+      ctx.beginPath();
+      ctx.arc(screen.x, screen.y, pinRadius(place), 0, Math.PI * 2);
+      ctx.globalAlpha = place.labelPriority || selected || hovered ? 1 : 0.78;
+      ctx.fillStyle = fill;
+      ctx.fill();
+      ctx.globalAlpha = 1;
+      ctx.lineWidth = 1.2;
+      ctx.strokeStyle = '#ffffff';
+      ctx.stroke();
+    }
+    ctx.font = `600 ${fontPx()}px "WenQuanYi Micro Hei", "Noto Sans CJK TC", "Noto Sans TC", sans-serif`;
+    ctx.textAlign = 'left';
+    ctx.textBaseline = 'alphabetic';
+    ctx.lineJoin = 'round';
+    ctx.miterLimit = 2;
+    for (const place of pinPlaces) {
+      const layout = layouts.get(place.id);
+      if (!layout) continue;
+      const x = Math.round(layout.box.x);
+      const y = Math.round(layout.box.y + layout.box.h * 0.78);
+      ctx.lineWidth = 2.6;
+      ctx.strokeStyle = '#f7f6f2';
+      ctx.fillStyle = '#1d2428';
+      ctx.strokeText(layout.text, x, y);
+      ctx.fillText(layout.text, x, y);
+    }
+  }
+
+  function ensureA11yPins() {
+    if (!pinLayer || pins.length === places.length) return;
+    const fragment = document.createDocumentFragment();
+    for (const place of places) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = place.labelPriority ? 'places-pin is-primary' : 'places-pin is-secondary';
+      button.dataset.placePin = place.id;
+      button.dataset.mapRegion = place.mapRegion || '';
+      const qinHan = Array.isArray(place.periodNames) ? place.periodNames[1] : place.periodNames?.['qin-han'];
+      button.setAttribute('aria-label', `${place.modern} · ${qinHan || place.short}`);
+      const label = document.createElement('span');
+      label.dataset.placeLabel = place.id;
+      button.append(label);
+      fragment.append(button);
+    }
+    pinLayer.replaceChildren(fragment);
+    pins = [...pinLayer.querySelectorAll('[data-place-pin]')];
+  }
+
+  function syncA11y(pinPlaces, layouts) {
+    const clustered = clusterViewActive();
+    const matched = matchingPlaces();
+    const matchedIds = new Set(matched.map((place) => place.id));
+    const nextKey = `${clustered ? 1 : 0}|${region}|${period}|${query}|${selectedId}|${matched.map((place) => place.id).join(',')}`;
+    if (clusterLayer) clusterLayer.toggleAttribute('hidden', !clustered);
+    if (pinLayer) pinLayer.toggleAttribute('hidden', clustered);
+    ensureA11yPins();
+    const keyChanged = nextKey !== a11yKey;
+    if (keyChanged) {
+      a11yKey = nextKey;
+      if (clusterLayer) {
+        if (clustered) {
+          const fragment = document.createDocumentFragment();
+          for (const item of clusterItems()) {
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'places-cluster';
+            button.dataset.placeCluster = item.id;
+            button.dataset.count = String(item.count);
+            button.setAttribute('aria-label', `${regionLabel(item.id)} · ${item.count}`);
+            button.textContent = `${regionLabel(item.id)} · ${item.count}`;
+            fragment.append(button);
+          }
+          clusterLayer.replaceChildren(fragment);
+        } else {
+          clusterLayer.replaceChildren();
+        }
+      }
+    }
+    if (clustered) {
+      for (const pin of pins) {
+        pin.classList.add('is-hidden');
+        pin.classList.add('is-label-hidden');
+      }
+      return;
+    }
+    if (animMode && !keyChanged) return;
+    const visibleIds = new Set(pinPlaces.map((place) => place.id));
+    for (const pin of pins) {
+      const place = byId.get(pin.dataset.placePin);
+      const layout = place ? layouts.get(place.id) : null;
+      const shown = matchedIds.has(pin.dataset.placePin);
+      pin.classList.toggle('is-hidden', !shown);
+      pin.classList.toggle('is-match', Boolean(query) && shown);
+      pin.classList.toggle('is-selected', pin.dataset.placePin === selectedId);
+      const labelHidden = !shown || !layout || !visibleIds.has(pin.dataset.placePin);
+      pin.classList.toggle('is-label-hidden', labelHidden);
+      const label = pin.querySelector('[data-place-label]');
+      if (!label || !place) continue;
+      const text = periodName(place);
+      if (label.textContent !== text) label.textContent = text;
+      if (layout && shown && !labelHidden) {
+        const mapBox = screenBoxToMap(layout.box);
+        const boxX = String(mapBox.x);
+        const boxY = String(mapBox.y);
+        const boxW = String(mapBox.w);
+        const boxH = String(mapBox.h);
+        if (label.dataset.boxX !== boxX) label.dataset.boxX = boxX;
+        if (label.dataset.boxY !== boxY) label.dataset.boxY = boxY;
+        if (label.dataset.boxW !== boxW) label.dataset.boxW = boxW;
+        if (label.dataset.boxH !== boxH) label.dataset.boxH = boxH;
+      } else if (label.dataset.boxX) {
+        delete label.dataset.boxX;
+        delete label.dataset.boxY;
+        delete label.dataset.boxW;
+        delete label.dataset.boxH;
+      }
+    }
+  }
+
+  function draw() {
+    if (!canvas || !ctx) return;
+    if (canvas.width !== Math.round(cssW * dpr) || canvas.height !== Math.round(cssH * dpr)) resizeCanvas();
+    drawGeography();
+    const pinPlaces = visiblePinPlaces();
+    const layouts = layoutLabels(pinPlaces);
+    if (clusterViewActive()) drawClusters();
+    else drawPins(pinPlaces, layouts);
+    canvas.dataset.viewBox = `${view.x} ${view.y} ${view.w} ${view.h}`;
+    syncA11y(pinPlaces, layouts);
+    syncClusterToggle();
+    updatePinCount();
+    if (hoverId) {
+      const place = byId.get(hoverId);
+      if (place) showTooltip(place, mapToScreen(place.x, place.y));
+    }
+  }
+
+  function hitTest(clientX, clientY) {
+    const { sx, sy } = canvasPoint(clientX, clientY);
+    if (clusterViewActive()) {
+      for (const item of clusterItems()) {
+        const screen = mapToScreen(item.x, item.y);
+        if (Math.hypot(sx - screen.x, sy - screen.y) <= item.radius + 4) return { type: 'cluster', id: item.id, screen };
+      }
+      return null;
+    }
+    let best = null;
+    let bestDist = 12;
+    for (const place of visiblePinPlaces()) {
+      const screen = mapToScreen(place.x, place.y);
+      const dist = Math.hypot(sx - screen.x, sy - screen.y);
+      if (dist <= Math.max(bestDist, pinRadius(place) + 6) && dist < bestDist + 8) {
+        best = { type: 'pin', id: place.id, screen };
+        bestDist = dist;
+      }
+    }
+    return best;
+  }
+
+  function updatePinCount() {
+    if (!pinCountNode) return;
+    const visible = matchingPlaces().length;
+    const template = payload.labels.pinCount || '{n}';
+    pinCountNode.textContent = template.replace('{n}', String(clusterViewActive() ? clusterRegions.filter((id) => matchingPlaces().some((place) => place.mapRegion === id)).length : visible));
+  }
+
+  function syncClusterToggle() {
+    if (!clusterToggle) return;
+    clusterToggle.setAttribute('aria-pressed', String(clusterMode));
+    clusterToggle.textContent = clusterMode
+      ? (payload.labels.clusters || clusterToggle.textContent)
+      : (payload.labels.allPins || clusterToggle.textContent);
   }
 
   function sortedMatchingPlaces() {
@@ -660,135 +1097,6 @@
     }
   }
 
-  function inViewport(place) {
-    const padX = view.w * 0.06;
-    const padY = view.h * 0.06;
-    return place.x >= view.x - padX && place.x <= view.x + view.w + padX
-      && place.y >= view.y - padY && place.y <= view.y + view.h + padY;
-  }
-
-  function pinPlaces() {
-    if (clusterViewActive()) return [];
-    return matchingPlaces().filter(inViewport);
-  }
-
-  function makePin(place) {
-    const group = document.createElementNS(SVG_NS, 'g');
-    group.setAttribute('class', place.labelPriority ? 'places-pin is-primary' : 'places-pin is-secondary');
-    group.dataset.placePin = place.id;
-    group.dataset.mapRegion = place.mapRegion || '';
-    group.setAttribute('transform', `translate(${place.x} ${place.y})`);
-    const circle = document.createElementNS(SVG_NS, 'circle');
-    circle.setAttribute('r', '4.2');
-    circle.setAttribute('tabindex', '0');
-    circle.setAttribute('role', 'button');
-    const qinHan = Array.isArray(place.periodNames) ? place.periodNames[1] : place.periodNames?.['qin-han'];
-    circle.setAttribute('aria-label', `${place.modern} · ${qinHan || place.short}`);
-    const line = document.createElementNS(SVG_NS, 'line');
-    line.setAttribute('class', 'places-leader');
-    line.dataset.placeLeader = '';
-    line.setAttribute('visibility', 'hidden');
-    line.setAttribute('x1', '0');
-    line.setAttribute('y1', '0');
-    line.setAttribute('x2', '0');
-    line.setAttribute('y2', '0');
-    line.setAttribute('vector-effect', 'non-scaling-stroke');
-    const label = document.createElementNS(SVG_NS, 'text');
-    label.setAttribute('class', 'places-label');
-    label.dataset.placeLabel = place.id;
-    label.textContent = place.short;
-    group.append(circle, line, label);
-    return group;
-  }
-
-  function syncPins() {
-    if (!pinLayer) return;
-    const wanted = pinPlaces();
-    const wantedIds = new Set(wanted.map((place) => place.id));
-    for (const pin of [...pinLayer.querySelectorAll('[data-place-pin]')]) {
-      if (!wantedIds.has(pin.dataset.placePin)) pin.remove();
-    }
-    const existing = new Set([...pinLayer.querySelectorAll('[data-place-pin]')].map((pin) => pin.dataset.placePin));
-    const fragment = document.createDocumentFragment();
-    for (const place of wanted) {
-      if (!existing.has(place.id)) fragment.append(makePin(place));
-    }
-    if (fragment.childNodes.length) pinLayer.append(fragment);
-    pins = [...pinLayer.querySelectorAll('[data-place-pin]')];
-    for (const pin of pins) {
-      const place = byId.get(pin.dataset.placePin);
-      pin.classList.toggle('is-hidden', false);
-      pin.classList.toggle('is-match', Boolean(query));
-      pin.classList.toggle('is-selected', pin.dataset.placePin === selectedId);
-      const label = pin.querySelector('[data-place-label]');
-      if (label && place) label.textContent = periodName(place);
-    }
-  }
-
-  function renderClusters() {
-    if (!clusterLayer) return;
-    const fragment = document.createDocumentFragment();
-    for (const id of clusterRegions) {
-      const members = matchingPlaces().filter((place) => place.mapRegion === id);
-      if (!members.length) continue;
-      const x = members.reduce((sum, place) => sum + place.x, 0) / members.length;
-      const y = members.reduce((sum, place) => sum + place.y, 0) / members.length;
-      const group = document.createElementNS(SVG_NS, 'g');
-      group.setAttribute('class', 'places-cluster');
-      group.dataset.placeCluster = id;
-      group.dataset.count = String(members.length);
-      group.setAttribute('transform', `translate(${x} ${y})`);
-      group.setAttribute('tabindex', '0');
-      group.setAttribute('role', 'button');
-      group.setAttribute('aria-label', `${regionLabel(id)} · ${members.length}`);
-      const circle = document.createElementNS(SVG_NS, 'circle');
-      circle.setAttribute('r', '18');
-      const count = document.createElementNS(SVG_NS, 'text');
-      count.setAttribute('class', 'places-cluster-count');
-      count.setAttribute('text-anchor', 'middle');
-      count.setAttribute('y', '4');
-      count.textContent = String(members.length);
-      const name = document.createElementNS(SVG_NS, 'text');
-      name.setAttribute('class', 'places-cluster-name');
-      name.setAttribute('text-anchor', 'middle');
-      name.setAttribute('y', '32');
-      name.textContent = regionLabel(id);
-      group.append(circle, count, name);
-      fragment.append(group);
-    }
-    clusterLayer.replaceChildren(fragment);
-  }
-
-  function updatePinCount() {
-    if (!pinCountNode) return;
-    const visible = matchingPlaces().length;
-    const template = payload.labels.pinCount || '{n}';
-    pinCountNode.textContent = template.replace('{n}', String(clusterViewActive() ? clusterRegions.filter((id) => matchingPlaces().some((place) => place.mapRegion === id)).length : visible));
-  }
-
-  function syncClusterToggle() {
-    if (!clusterToggle) return;
-    clusterToggle.setAttribute('aria-pressed', String(clusterMode));
-    clusterToggle.textContent = clusterMode
-      ? (payload.labels.clusters || clusterToggle.textContent)
-      : (payload.labels.allPins || clusterToggle.textContent);
-  }
-
-  function syncClustersAndPins() {
-    const clustered = clusterViewActive();
-    if (clusterLayer) clusterLayer.toggleAttribute('hidden', !clustered);
-    if (pinLayer) pinLayer.toggleAttribute('hidden', clustered);
-    if (clustered) {
-      renderClusters();
-      pinLayer?.replaceChildren();
-      pins = [];
-    } else {
-      syncPins();
-    }
-    syncClusterToggle();
-    updatePinCount();
-  }
-
   function setHash(id) {
     const next = id ? `#place-${id}` : '';
     if ((location.hash || '') === next) return;
@@ -899,19 +1207,17 @@
       return item;
     }));
     hideTooltip();
-    pins.forEach((pin) => pin.classList.toggle('is-selected', pin.dataset.placePin === id));
     rows.forEach((row) => row.classList.toggle('is-selected', row.dataset.placeRow === id));
     cards.forEach((card) => card.classList.toggle('is-selected', card.dataset.placeCard === id));
     if (!options || options.hash !== false) setHash(id);
     if (clusterViewActive()) {
       clusterMode = false;
-      zoomToPlaces([place], true);
-    } else if (!inViewport(place)) {
-      zoomToPlaces([place], true);
+      zoomToPlaces([place], false);
+    } else if (!inViewport(place, 0)) {
+      zoomToPlaces([place], false);
     } else {
-      syncClustersAndPins();
+      requestDraw();
     }
-    placeLabels();
     if (!options || options.scroll !== false) inspector?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   }
 
@@ -922,8 +1228,39 @@
     }
     renderCards();
     renderTable();
-    syncClustersAndPins();
-    placeLabels();
+    requestDraw();
+  }
+
+  function regionTargetView(next) {
+    if (next === 'all') return { ...home };
+    if (next === 'gba') {
+      let nextView = viewForPlaces(places.filter((place) => gbaCoreIds.has(place.id)));
+      if (nextView.w > home.w / 16) {
+        const cx = nextView.x + nextView.w / 2;
+        const cy = nextView.y + nextView.h / 2;
+        nextView = zoomTargetAt(nextView.w / (home.w / 16), cx, cy, nextView);
+      }
+      return nextView;
+    }
+    if (next === 'hongkong') {
+      let nextView = viewForPlaces(places.filter((place) => hongKongIds.has(place.id)));
+      if (nextView.w > home.w / 18) {
+        const cx = nextView.x + nextView.w / 2;
+        const cy = nextView.y + nextView.h / 2;
+        nextView = zoomTargetAt(nextView.w / (home.w / 18), cx, cy, nextView);
+      }
+      return nextView;
+    }
+    if (next === 'jiangnan') {
+      let nextView = viewForPlaces(places.filter((place) => jiangnanCoreIds.has(place.id)));
+      if (nextView.w > home.w / 8) {
+        const cx = nextView.x + nextView.w / 2;
+        const cy = nextView.y + nextView.h / 2;
+        nextView = zoomTargetAt(nextView.w / (home.w / 8), cx, cy, nextView);
+      }
+      return nextView;
+    }
+    return viewForPlaces(places.filter((place) => (next === 'hongkong' ? hongKongIds.has(place.id) : place.mapRegion === next)));
   }
 
   function selectRegion(next, zoom) {
@@ -931,29 +1268,7 @@
     regionButtons.forEach((item) => item.setAttribute('aria-pressed', String(item.dataset.placesRegion === region)));
     applyFilters();
     if (!zoom) return;
-    if (region === 'all') resetView();
-    else if (region === 'gba') {
-      zoomToPlaces(places.filter((place) => gbaCoreIds.has(place.id)), true);
-      if (view.w > home.w / 16) {
-        const cx = view.x + view.w / 2;
-        const cy = view.y + view.h / 2;
-        zoomAt(view.w / (home.w / 16), cx, cy, true);
-      }
-    } else if (region === 'hongkong') {
-      zoomToPlaces(places.filter((place) => hongKongIds.has(place.id)), true);
-      if (view.w > home.w / 18) {
-        const cx = view.x + view.w / 2;
-        const cy = view.y + view.h / 2;
-        zoomAt(view.w / (home.w / 18), cx, cy, true);
-      }
-    } else if (region === 'jiangnan') {
-      zoomToPlaces(places.filter((place) => jiangnanCoreIds.has(place.id)), true);
-      if (view.w > home.w / 8) {
-        const cx = view.x + view.w / 2;
-        const cy = view.y + view.h / 2;
-        zoomAt(view.w / (home.w / 8), cx, cy, true);
-      }
-    } else zoomToPlaces(places.filter(matches), true);
+    animateTo(regionTargetView(region), false);
   }
 
   function bindUi() {
@@ -977,11 +1292,11 @@
         query = searchInput.value.trim();
         applyFilters();
         const visible = matchingPlaces();
-        if (!query) resetView();
+        if (!query) resetView(false);
         else if (visible.length === 1) {
-          zoomToPlaces(visible, true);
+          zoomToPlaces(visible, false);
           renderInspector(visible[0].id);
-        } else if (visible.length > 0) zoomToPlaces(visible, true);
+        } else if (visible.length > 0) zoomToPlaces(visible, false);
       }, 120);
     });
 
@@ -1036,32 +1351,6 @@
       }
     });
 
-    root.addEventListener('pointerover', (event) => {
-      const pin = event.target.closest('[data-place-pin]');
-      if (!pin || pin.classList.contains('is-hidden')) return;
-      hoverId = pin.dataset.placePin;
-      showTooltip(byId.get(hoverId), pin);
-    });
-    root.addEventListener('pointerout', (event) => {
-      const pin = event.target.closest('[data-place-pin]');
-      if (!pin) return;
-      if (pin.contains(event.relatedTarget)) return;
-      hoverId = '';
-      hideTooltip();
-    });
-    root.addEventListener('focusin', (event) => {
-      const pin = event.target.closest('[data-place-pin]');
-      if (!pin) return;
-      hoverId = pin.dataset.placePin;
-      showTooltip(byId.get(hoverId), pin);
-    });
-    root.addEventListener('focusout', (event) => {
-      const pin = event.target.closest('[data-place-pin]');
-      if (!pin) return;
-      hoverId = '';
-      hideTooltip();
-    });
-
     root.querySelectorAll('[data-places-sort]').forEach((button) => {
       button.addEventListener('click', () => {
         const key = button.dataset.placesSort;
@@ -1078,111 +1367,194 @@
     root.querySelectorAll('[data-places-zoom]').forEach((button) => {
       button.addEventListener('click', () => {
         const action = button.dataset.placesZoom;
-        if (action === 'reset') resetView();
+        if (action === 'reset') resetView(false);
         else zoomAt(action === 'in' ? 1.35 : 1 / 1.35, view.x + view.w / 2, view.y + view.h / 2, false);
       });
     });
 
-    if (svg && svgWrap) {
-      svgWrap.addEventListener('wheel', (event) => {
+    if (canvas && mapWrap) {
+      mapWrap.addEventListener('wheel', (event) => {
         event.preventDefault();
-        const point = wrapPoint(event.clientX, event.clientY);
-        zoomAt(event.deltaY < 0 ? 1.18 : 1 / 1.18, point.x, point.y, false);
+        wheelZoom(event);
       }, { passive: false });
 
-      svgWrap.addEventListener('pointerdown', (event) => {
-        if (event.target.closest('[data-place-pin], [data-place-cluster]')) return;
+      const onPointerDown = (event) => {
+        canvas.setPointerCapture?.(event.pointerId);
+        pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+        if (pointers.size === 2) {
+          const pts = [...pointers.values()];
+          pinchStart = {
+            dist: Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y) || 1,
+            view: { ...view },
+            mid: wrapPoint((pts[0].x + pts[1].x) / 2, (pts[0].y + pts[1].y) / 2, view),
+          };
+          dragging = false;
+          dragStart = null;
+          return;
+        }
+        const hit = hitTest(event.clientX, event.clientY);
+        if (hit) {
+          dragMoved = false;
+          return;
+        }
         dragging = true;
         dragMoved = false;
-        interacting = true;
         dragStart = { x: event.clientX, y: event.clientY, view: { ...view } };
-        svgWrap.setPointerCapture(event.pointerId);
-      });
-      svgWrap.addEventListener('pointermove', (event) => {
-        if (!dragging || !dragStart) return;
-        const dx = event.clientX - dragStart.x;
-        const dy = event.clientY - dragStart.y;
-        if (Math.hypot(dx, dy) > 3) dragMoved = true;
-        const rect = svgWrap.getBoundingClientRect();
-        view = clampView({
-          x: dragStart.view.x - (dx / rect.width) * dragStart.view.w,
-          y: dragStart.view.y - (dy / rect.height) * dragStart.view.h,
-          w: dragStart.view.w,
-          h: dragStart.view.h,
-        });
-        scheduleGesture();
-      });
-      const endDrag = () => {
-        if (!dragging) return;
-        dragging = false;
-        dragStart = null;
-        interacting = false;
-        window.clearTimeout(settleTimer);
-        applyViewBox();
-        settleMap();
-        setTimeout(() => { dragMoved = false; }, 0);
+        stopLoop();
+        targetView = { ...view };
       };
-      svgWrap.addEventListener('pointerup', endDrag);
-      svgWrap.addEventListener('pointercancel', endDrag);
+
+      const onPointerMove = (event) => {
+        if (pointers.has(event.pointerId)) pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+        if (pointers.size === 2 && pinchStart) {
+          const pts = [...pointers.values()];
+          const dist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y) || 1;
+          const factor = dist / pinchStart.dist;
+          view = zoomTargetAt(factor, pinchStart.mid.x, pinchStart.mid.y, pinchStart.view);
+          targetView = { ...view };
+          requestDraw();
+          return;
+        }
+        if (dragging && dragStart) {
+          const dx = event.clientX - dragStart.x;
+          const dy = event.clientY - dragStart.y;
+          if (Math.hypot(dx, dy) > 3) dragMoved = true;
+          view = clampView({
+            x: dragStart.view.x - (dx / cssW) * dragStart.view.w,
+            y: dragStart.view.y - (dy / cssH) * dragStart.view.h,
+            w: dragStart.view.w,
+            h: dragStart.view.h,
+          });
+          targetView = { ...view };
+          requestDraw();
+          return;
+        }
+        const hit = hitTest(event.clientX, event.clientY);
+        hoverHit = hit;
+        canvas.classList.toggle('is-hot', Boolean(hit));
+        if (hit?.type === 'pin') {
+          const changed = hoverId !== hit.id;
+          hoverId = hit.id;
+          showTooltip(byId.get(hit.id), hit.screen);
+          if (changed) requestDraw();
+        } else if (hoverId) {
+          hoverId = '';
+          hideTooltip();
+          requestDraw();
+        }
+      };
+
+      const endPointer = (event) => {
+        pointers.delete(event.pointerId);
+        if (pointers.size < 2) pinchStart = null;
+        if (dragging) {
+          dragging = false;
+          dragStart = null;
+          setTimeout(() => { dragMoved = false; }, 0);
+        }
+      };
+
+      canvas.addEventListener('pointerdown', onPointerDown);
+      canvas.addEventListener('pointermove', onPointerMove);
+      canvas.addEventListener('pointerup', (event) => {
+        const hit = hitTest(event.clientX, event.clientY);
+        endPointer(event);
+        if (dragMoved || pinchStart) return;
+        if (hit?.type === 'cluster') selectRegion(hit.id, true);
+        else if (hit?.type === 'pin') renderInspector(hit.id);
+      });
+      canvas.addEventListener('pointercancel', endPointer);
+      canvas.addEventListener('pointerleave', () => {
+        if (hoverId) {
+          hoverId = '';
+          hoverHit = null;
+          hideTooltip();
+          canvas.classList.remove('is-hot');
+          requestDraw();
+        }
+      });
+
+      canvas.addEventListener('keydown', (event) => {
+        const pan = 0.12;
+        if (event.key === '+' || event.key === '=') {
+          event.preventDefault();
+          zoomAt(1.35, view.x + view.w / 2, view.y + view.h / 2, false);
+        } else if (event.key === '-' || event.key === '_') {
+          event.preventDefault();
+          zoomAt(1 / 1.35, view.x + view.w / 2, view.y + view.h / 2, false);
+        } else if (event.key === '0') {
+          event.preventDefault();
+          resetView(false);
+        } else if (event.key === 'ArrowLeft') {
+          event.preventDefault();
+          animateTo({ ...view, x: view.x - view.w * pan }, false);
+        } else if (event.key === 'ArrowRight') {
+          event.preventDefault();
+          animateTo({ ...view, x: view.x + view.w * pan }, false);
+        } else if (event.key === 'ArrowUp') {
+          event.preventDefault();
+          animateTo({ ...view, y: view.y - view.h * pan }, false);
+        } else if (event.key === 'ArrowDown') {
+          event.preventDefault();
+          animateTo({ ...view, y: view.y + view.h * pan }, false);
+        }
+      });
     }
 
-    window.addEventListener('resize', () => applyView());
+    window.addEventListener('resize', () => {
+      resizeCanvas();
+      requestDraw();
+    });
     window.addEventListener('hashchange', () => {
       const id = hashPlaceId();
       if (id && byId.has(id)) renderInspector(id, { hash: false });
     });
   }
 
-  function applyBaseMap(map) {
-    const land = root.querySelector('[data-places-land]');
-    const coast = root.querySelector('[data-places-coast]');
-    if (land && map?.land?.d) land.setAttribute('d', map.land.d);
-    if (coast && map?.land?.d) coast.setAttribute('d', map.land.d);
-    const lakes = root.querySelector('[data-places-lakes]');
-    if (lakes) {
-      lakes.replaceChildren(...(map.lakes || []).map((lake) => {
-        const path = document.createElementNS(SVG_NS, 'path');
-        path.setAttribute('class', 'places-lake');
-        path.setAttribute('d', lake.d);
-        path.setAttribute('vector-effect', 'non-scaling-stroke');
-        return path;
-      }));
-    }
-    const rivers = root.querySelector('[data-places-rivers]');
-    if (rivers) {
-      rivers.replaceChildren(...(map.rivers || []).map((river) => {
-        const path = document.createElementNS(SVG_NS, 'path');
-        path.setAttribute('d', river.d);
-        path.setAttribute('fill', 'none');
-        path.setAttribute('stroke', '#7aa0b0');
-        path.setAttribute('stroke-width', '1.25');
-        path.setAttribute('stroke-linecap', 'round');
-        path.setAttribute('vector-effect', 'non-scaling-stroke');
-        return path;
-      }));
-    }
-  }
-
   async function boot() {
     bindUi();
+    resizeCanvas();
     const [response, mapResponse] = await Promise.all([
       fetch(dataUrl),
       mapUrl ? fetch(mapUrl) : Promise.resolve(null),
     ]);
     payload = await response.json();
-    if (mapResponse) applyBaseMap(await mapResponse.json());
+    if (mapResponse) mapPaths = parseMap(await mapResponse.json());
     places = (payload.places || []).map(expandPlace);
     byId = new Map(places.map((place) => [place.id, place]));
+    neighbourCache.clear();
+    for (const place of places) neighbourCount(place);
     shownLimit = payload.pageSize || 25;
     tableLimit = payload.pageSize || 25;
     for (const id of payload.hongKongIds || []) hongKongIds.add(id);
     for (const id of payload.gbaCoreIds || []) gbaCoreIds.add(id);
     for (const id of payload.jiangnanCoreIds || []) jiangnanCoreIds.add(id);
+    warmLabelGlyphs();
+    warmDenseLayout();
+    ensureA11yPins();
     applyFilters();
-    applyView();
+    view = { ...home };
+    targetView = { ...home };
+    draw();
     const deepLink = hashPlaceId();
     if (deepLink && byId.has(deepLink)) renderInspector(deepLink, { hash: false, scroll: false });
     root.setAttribute('data-places-ready', 'true');
+    root.__placesMap = {
+      getView: () => ({ ...view }),
+      isAnimating: () => Boolean(animMode || animRaf),
+      getLabelBoxes: () => [...(pinLayer?.querySelectorAll('[data-place-label]') || [])]
+        .filter((label) => {
+          const pin = label.closest('[data-place-pin]');
+          return pin && !pin.classList.contains('is-label-hidden');
+        })
+        .map((label) => ({
+          id: label.dataset.placeLabel,
+          x: Number(label.dataset.boxX),
+          y: Number(label.dataset.boxY),
+          w: Number(label.dataset.boxW),
+          h: Number(label.dataset.boxH),
+        })),
+    };
   }
 
   boot().catch((error) => {

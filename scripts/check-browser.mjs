@@ -422,7 +422,7 @@ async function checkPlaces(page, root) {
   await page.waitForTimeout(200);
   assert.equal(await page.locator('[data-place-pin]:not(.is-hidden)').count(), 1);
   assert.equal(await page.locator('[data-place-pin="xian"]').evaluate((node) => node.classList.contains('is-hidden')), false);
-  await page.locator('[data-place-pin="xian"] circle').click();
+  await page.locator('[data-place-pin="xian"]').click({ force: true });
   assert(await page.locator('[data-places-detail]').isVisible());
   assert.match(await page.locator('[data-places-modern]').innerText(), root.includes('/en/') ? /Xi.?an/ : /西安/);
   assert(await page.locator('[data-places-visitable]').isVisible());
@@ -431,7 +431,7 @@ async function checkPlaces(page, root) {
   await page.locator('[data-places-search]').fill(root.includes('/en/') ? 'Chaoge' : '朝歌');
   await page.waitForTimeout(200);
   assert.equal(await page.locator('[data-place-pin]:not(.is-hidden)').count(), 1);
-  await page.locator('[data-place-pin="chaoge"] circle').click();
+  await page.locator('[data-place-pin="chaoge"]').click({ force: true });
   assert(await page.locator('[data-places-visitable]').isVisible());
   assert.match(await page.locator('[data-places-visitable-badge]').innerText(), root.includes('/en/') ? /Illustrated scene/ : root.includes('/zh-cn/') ? /港漫场景插画/ : /港漫場景插畫/);
   assert.match(await page.locator('[data-places-visitable-illustration-credit]').innerText(), root.includes('/en/') ? /Original historical illustration/ : root.includes('/zh-cn/') ? /原创港漫历史插画/ : /原創港漫歷史插畫/);
@@ -439,15 +439,16 @@ async function checkPlaces(page, root) {
   await page.locator('[data-places-search]').fill('');
   await page.waitForTimeout(200);
   await page.locator('[data-places-region="hongkong"]').click();
-  await page.waitForTimeout(80);
+  await waitForPlacesIdle(page);
   assert.equal(await page.locator('[data-place-pin]:not(.is-hidden)').count(), 21);
   await checkPlaceLabels(page);
   await page.locator('[data-places-region="jiangnan"]').click();
-  await page.waitForTimeout(80);
+  await waitForPlacesIdle(page);
   await checkPlaceLabels(page);
   await page.locator('[data-places-region="all"]').click();
+  await waitForPlacesIdle(page);
   await page.locator('[data-places-cluster-toggle]').click();
-  await page.waitForTimeout(50);
+  await waitForPlacesIdle(page);
   await page.locator('[data-places-period="sui-tang"]').click();
   assert.equal(await page.locator('[data-place-label="xian"]').textContent(), root.includes('/en/') ? 'Daxing / Chang’an' : root.includes('/zh-cn/') ? '大兴／长安' : '大興／長安');
   await page.locator('[data-places-period="all"]').click();
@@ -458,29 +459,33 @@ async function checkPlaces(page, root) {
   await page.locator('[data-places-period="all"]').click();
 }
 
+async function waitForPlacesIdle(page) {
+  await page.waitForFunction(() => {
+    const root = document.querySelector('[data-places]');
+    return root && root.getAttribute('data-places-ready') === 'true' && !root.hasAttribute('data-places-animating');
+  });
+}
+
 async function checkPlaceLabels(page) {
+  await waitForPlacesIdle(page);
   const boxes = await page.locator('[data-place-label]').evaluateAll((labels) => labels
     .filter((label) => {
       const pin = label.closest('[data-place-pin]');
       return pin && !pin.classList.contains('is-hidden') && !pin.classList.contains('is-label-hidden');
     })
-    .map((label) => {
-      const local = label.getBBox();
-      const pin = label.closest('[data-place-pin]');
-      const matrix = pin.transform.baseVal.consolidate().matrix;
-      return {
-        id: label.getAttribute('data-place-label'),
-        x: local.x + matrix.e,
-        y: local.y + matrix.f,
-        w: local.width,
-        h: local.height,
-      };
-    }));
-  const view = await page.locator('.places-map svg').evaluate((svg) => {
-    const box = svg.viewBox.baseVal;
-    return { x: box.x, y: box.y, width: box.width, height: box.height };
+    .map((label) => ({
+      id: label.getAttribute('data-place-label'),
+      x: Number(label.dataset.boxX),
+      y: Number(label.dataset.boxY),
+      w: Number(label.dataset.boxW),
+      h: Number(label.dataset.boxH),
+    })));
+  const view = await page.locator('[data-places-canvas]').evaluate((canvas) => {
+    const [x, y, width, height] = String(canvas.dataset.viewBox || canvas.dataset.homeViewbox || '0 0 100 100').trim().split(/\s+/).map(Number);
+    return { x, y, width, height };
   });
   for (const box of boxes) {
+    assert(Number.isFinite(box.x) && Number.isFinite(box.y) && box.w > 0 && box.h > 0, `Missing label box ${box.id}`);
     assert(box.x >= view.x - 1 && box.y >= view.y - 1 && box.x + box.w <= view.x + view.width + 1 && box.y + box.h <= view.y + view.height + 1, `Clipped label ${box.id}`);
   }
   for (let i = 0; i < boxes.length; i++) {
