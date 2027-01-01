@@ -1,11 +1,13 @@
 ---
 import Pronunciation from '../components/Pronunciation.astro';
 import StudyFilters from '../components/StudyFilters.astro';
+import ChinaLocator from '../components/ChinaLocator.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
 import { topicPath, getPeriod, lessonLabel, periodLabel, pronunciationSearch, allGlossary, allTopics, uiText } from '../lib/data';
 import { glossaryDiagrams, glossarySimulations, glossaryVisual } from '../lib/glossary-visuals';
+import { glossaryLocatorCaption, glossaryLocatorHighlight, glossaryLocatorViewBox } from '../lib/glossary-map-locators';
 import { simulationPath } from '../lib/simulations';
 import type { Locale } from '../lib/types';
 
@@ -29,6 +31,8 @@ const entries = allGlossary.map((term) => {
     historical_map: ['glossarySceneMap', 'glossaryAltMap'],
   } as const;
   const [styleKey, altKey] = styleKeys[visual.visualStyle];
+  const locator = visual.visualStyle === 'historical_map' ? glossaryLocatorHighlight(term.id) : undefined;
+  const locatorCaption = locator ? glossaryLocatorCaption(term.id, locale) : undefined;
   return {
     term,
     lessons,
@@ -37,8 +41,11 @@ const entries = allGlossary.map((term) => {
     simulations: glossarySimulations(term.id),
     badge: uiText(styleKey, locale),
     alt: `${term.term[locale]} · ${uiText(altKey, locale)}`,
+    locator,
+    locatorCaption,
   };
 });
+const mapLocators = entries.filter((entry) => entry.locator);
 ---
 
 <Base locale={locale} current="glossary" title={`${uiText('navGlossary', locale)} · ${uiText('siteTitle', locale)}`} description={uiText('glossaryIntro', locale)}>
@@ -47,10 +54,11 @@ const entries = allGlossary.map((term) => {
   <p class="lede">{uiText('glossaryIntro', locale)}</p>
   <p class="scene-note">{uiText('glossarySceneNote', locale)}</p>
   <p class="no-print">{uiText('pronunciationHelp', locale)}</p>
+  <ChinaLocator variant="defs" />
   <div data-filter-root data-glossary-visuals>
     <StudyFilters locale={locale} kind="glossary" count={allGlossary.length} />
     <ul class="grid directory">
-      {entries.map(({ term, lessons, visual, diagrams, simulations, badge, alt }) => (
+      {entries.map(({ term, lessons, visual, diagrams, simulations, badge, alt, locator, locatorCaption }) => (
         <li class="card" tabindex="-1" id={`term-${term.id}`} data-item data-grade={getPeriod(term.periodId).grade} data-strand={term.strand} data-period={term.periodId}
           data-visual-style={visual.visualStyle}
           data-search={[
@@ -63,10 +71,17 @@ const entries = allGlossary.map((term) => {
             data-desc={term.definition[locale]}
             data-badge={badge}
             data-alt={alt}
+            data-locator-id={locator ? term.id : undefined}
+            data-locator-caption={locatorCaption}
             aria-label={`${uiText('glossarySceneEnlarge', locale)}：${term.term[locale]}`}>
             <img src={sceneSrc(term.id)} width="768" height="512" alt={alt}
               loading="lazy" decoding="async" />
             <span class="scene-badge" data-style={visual.visualStyle}>{badge}</span>
+            {locator && (
+              <span class="map-locator-inset" aria-hidden="true">
+                <ChinaLocator variant="card" highlight={locator} />
+              </span>
+            )}
           </button>
           <p class="kicker">{periodLabel(getPeriod(term.periodId), locale)}</p>
           <h2>
@@ -108,6 +123,23 @@ const entries = allGlossary.map((term) => {
       <p class="scene-badge-inline" data-glossary-badge></p>
       <h2 id="glossary-lightbox-title" data-glossary-title></h2>
       <p class="scene-desc" data-glossary-desc></p>
+      <figure class="lightbox-locator" data-glossary-locator hidden>
+        <svg class="china-locator china-locator-lightbox" viewBox={glossaryLocatorViewBox} overflow="hidden" role="img" data-glossary-locator-map aria-label={uiText('glossaryLocatorLabel', locale)} focusable="false">
+          <use href="#china-locator-base" data-locator-base></use>
+          {mapLocators.map(({ term, locator }) => locator && (
+            <g data-locator-highlight={term.id} data-locator-overlay style="display:none">
+              {locator.region && <path class="locator-region" d={locator.region}></path>}
+              {locator.route && <path class="locator-route" d={locator.route}></path>}
+              <circle class="locator-halo" cx={locator.cx} cy={locator.cy} r="14"></circle>
+              <circle class="locator-pin" cx={locator.cx} cy={locator.cy} r="5.4"></circle>
+            </g>
+          ))}
+        </svg>
+        <figcaption>
+          <strong>{uiText('glossaryLocatorCaption', locale)}</strong>
+          <span data-glossary-locator-caption></span>
+        </figcaption>
+      </figure>
     </dialog>
   </div>
 </Base>
@@ -172,6 +204,76 @@ const entries = allGlossary.map((term) => {
   .scene-badge[data-style="historical_map"] {
     background: rgba(226, 239, 236, 0.94);
     color: #1d5b56;
+  }
+  .map-locator-inset {
+    position: absolute;
+    right: .4rem;
+    bottom: .4rem;
+    width: 84px;
+    height: 62px;
+    padding: 2px;
+    border: 1px solid rgba(142, 133, 117, 0.55);
+    border-radius: 6px;
+    background: rgba(243, 234, 214, 0.96);
+    box-shadow: 0 2px 8px rgba(20, 24, 27, 0.22);
+    pointer-events: none;
+    overflow: hidden;
+  }
+  .china-locator {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  .locator-region {
+    fill: rgba(181, 61, 46, 0.28);
+    stroke: rgba(181, 61, 46, 0.72);
+    stroke-width: 4.4;
+  }
+  .locator-route {
+    fill: none;
+    stroke: #c9a227;
+    stroke-width: 8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    filter: drop-shadow(0 0 2.5px rgba(201, 162, 39, 0.85));
+  }
+  .locator-halo { fill: rgba(181, 61, 46, 0.28); }
+  .locator-pin {
+    fill: #b53d2e;
+    stroke: #fff8ee;
+    stroke-width: 2.4;
+  }
+  .lightbox-locator {
+    display: flex;
+    align-items: center;
+    gap: .85rem;
+    margin: .85rem 0 0;
+    padding: .55rem .65rem;
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
+    background: #f7f2e6;
+  }
+  .lightbox-locator[hidden] { display: none; }
+  .china-locator-lightbox {
+    flex: 0 0 200px;
+    width: 200px;
+    height: 148px;
+    border-radius: 6px;
+    background: #d7e4ea;
+  }
+  .lightbox-locator figcaption {
+    margin: 0;
+    color: var(--ink);
+    font-size: .9rem;
+    line-height: 1.45;
+  }
+  .lightbox-locator figcaption strong {
+    display: block;
+    margin-bottom: .15rem;
+    color: var(--muted);
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .02em;
   }
   .scene-thumb:focus-visible { outline: 2px solid var(--teal); outline-offset: -2px; }
   .visual-links { display: flex; flex-wrap: wrap; gap: 0.4rem; }
@@ -242,7 +344,12 @@ const entries = allGlossary.map((term) => {
   }
   .scene-lightbox h2 { margin: 0 0 .4rem; font: 700 1.25rem/1.35 var(--serif); }
   .scene-desc { margin: 0; max-width: var(--measure); }
+  @media (max-width: 640px) {
+    .map-locator-inset { width: 72px; height: 54px; }
+    .lightbox-locator { flex-direction: column; align-items: flex-start; }
+    .china-locator-lightbox { flex-basis: auto; width: min(200px, 100%); }
+  }
   @media print {
-    .scene-thumb, .scene-lightbox, .visual-links { display: none; }
+    .scene-thumb, .scene-lightbox, .visual-links, .locator-defs { display: none; }
   }
 </style>

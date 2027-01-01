@@ -17,7 +17,8 @@
     "check:diagrams": "node scripts/check-diagrams.mjs",
     "check:comic-previews": "node scripts/check-comic-previews.mjs",
     "check:directories": "node scripts/check-directories.mjs",
-    "check:simulations": "node scripts/check-simulations.mjs"
+    "check:simulations": "node scripts/check-simulations.mjs",
+    "check:glossary-locators": "node scripts/check-glossary-locators.mjs"
   },
   "engines": {
     "node": ">=22"

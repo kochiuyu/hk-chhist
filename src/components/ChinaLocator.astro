@@ -1,0 +1,81 @@
+---
+import { glossaryLocatorBase, glossaryLocatorViewBox } from '../lib/glossary-map-locators';
+import type { LocatorHighlight } from '../lib/glossary-map-locators';
+
+interface Props {
+  highlight?: LocatorHighlight;
+  variant: 'defs' | 'card' | 'lightbox';
+  label?: string;
+}
+
+const { highlight, variant, label } = Astro.props;
+const viewBox = glossaryLocatorViewBox;
+---
+
+{variant === 'defs' && (
+  <svg class="locator-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <clipPath id="china-locator-clip">
+        <rect x="148" y="52" width="720" height="575"></rect>
+      </clipPath>
+      <g id="china-locator-base" clip-path="url(#china-locator-clip)">
+        <rect x="148" y="52" width="720" height="575" fill={glossaryLocatorBase.sea.fill}></rect>
+        <path d={glossaryLocatorBase.land.d} fill={glossaryLocatorBase.land.fill} stroke={glossaryLocatorBase.land.stroke} stroke-width="3.4"></path>
+        {glossaryLocatorBase.rivers.map((river) => (
+          <path d={river.d} fill="none" stroke={river.stroke} stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"></path>
+        ))}
+      </g>
+    </defs>
+  </svg>
+)}
+
+{variant !== 'defs' && highlight && (
+  <svg
+    class:list={['china-locator', variant === 'card' ? 'china-locator-card' : 'china-locator-lightbox']}
+    viewBox={viewBox}
+    overflow="hidden"
+    role={variant === 'lightbox' ? 'img' : undefined}
+    aria-hidden={variant === 'card' ? 'true' : undefined}
+    aria-label={variant === 'lightbox' ? label : undefined}
+    focusable="false"
+  >
+    <use href="#china-locator-base" data-locator-base></use>
+    <g data-locator-overlay>
+      {highlight.region && <path class="locator-region" d={highlight.region}></path>}
+      {highlight.route && <path class="locator-route" d={highlight.route}></path>}
+      <circle class="locator-halo" cx={highlight.cx} cy={highlight.cy} r={variant === 'card' ? 11 : 14}></circle>
+      <circle class="locator-pin" cx={highlight.cx} cy={highlight.cy} r={variant === 'card' ? 4.2 : 5.4}></circle>
+    </g>
+  </svg>
+)}
+
+<style is:global>
+  .locator-defs {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+  }
+  .china-locator .locator-region,
+  .lightbox-locator .locator-region {
+    fill: rgba(181, 61, 46, 0.32);
+    stroke: rgba(181, 61, 46, 0.82);
+    stroke-width: 4.4;
+  }
+  .china-locator .locator-route,
+  .lightbox-locator .locator-route {
+    fill: none;
+    stroke: #c9a227;
+    stroke-width: 8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .china-locator .locator-halo,
+  .lightbox-locator .locator-halo { fill: rgba(181, 61, 46, 0.3); }
+  .china-locator .locator-pin,
+  .lightbox-locator .locator-pin {
+    fill: #b53d2e;
+    stroke: #fff8ee;
+    stroke-width: 2.4;
+  }
+</style>

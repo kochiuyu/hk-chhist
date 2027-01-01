@@ -763,6 +763,15 @@ for (const [prefix, locale] of localeMeta) {
   const text = html.replaceAll('&#39;', "'").replaceAll('&apos;', "'").replaceAll('&quot;', '"').replaceAll('&amp;', '&');
   if (!html.includes('data-glossary-lightbox')) fail(`${file} missing glossary illustration lightbox`);
   if (!html.includes('glossary.js')) fail(`${file} missing glossary.js`);
+  if (!html.includes('id="china-locator-base"')) fail(`${file} missing shared China locator base`);
+  if (html.includes('<symbol id="china-locator-base"') || html.includes('<symbol id="china-locator-base" ')) {
+    fail(`${file} China locator base must be a <g>, not a symbol with its own viewBox`);
+  }
+  if (!html.includes('data-locator-base')) fail(`${file} missing China locator base use markers`);
+  if (!html.includes('id="china-locator-clip"')) fail(`${file} missing China locator viewBox clip`);
+  if (!html.includes('data-glossary-locator')) fail(`${file} missing lightbox China locator`);
+  const locatorCaption = locale === 'en' ? 'Location:' : locale === 'zh-CN' ? '位置参考：' : '位置參考：';
+  if (!text.includes(locatorCaption)) fail(`${file} missing China locator caption label`);
   const manhua = locale === 'en' ? 'Historical Scene' : locale === 'zh-CN' ? '历史场景' : '歷史場景';
   const diagramBadge = locale === 'en' ? 'Visual Diagram' : locale === 'zh-CN' ? '制度图解' : '制度圖解';
   const mapBadge = locale === 'en' ? 'Historical Map' : locale === 'zh-CN' ? '历史地图' : '歷史地圖';
@@ -781,6 +790,12 @@ for (const [prefix, locale] of localeMeta) {
     const visual = glossaryVisuals[term.id];
     if (!visual || !['concrete_manhua', 'institutional_diagram', 'historical_map'].includes(visual.visualStyle)) {
       fail(`glossary ${term.id} missing valid visualStyle in built check`);
+    }
+    if (visual?.visualStyle === 'historical_map') {
+      if (!html.includes(`data-locator-id="${term.id}"`)) fail(`${file} missing card China locator ${term.id}`);
+      if (!html.includes(`data-locator-highlight="${term.id}"`)) fail(`${file} missing lightbox China locator highlight ${term.id}`);
+    } else if (html.includes(`data-locator-id="${term.id}"`)) {
+      fail(`${file} unexpected China locator on non-map term ${term.id}`);
     }
     for (const diagramId of visual?.diagrams ?? []) {
       const href = `${BASE}/${prefix}diagrams/#diagram-${diagramId}`;
