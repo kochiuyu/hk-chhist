@@ -550,6 +550,8 @@ input[type="checkbox"] {
 .places-periods { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .places-periods button { min-height: 2.3rem; padding: 0.3rem 0.7rem; border: 1px solid var(--line-strong); border-radius: var(--radius-pill); background: var(--sheet); color: var(--ink); font: inherit; cursor: pointer; }
 .places-periods button[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: var(--on-teal); }
+.places-periods button[data-places-period][aria-pressed="true"]:not([data-places-period="all"]) { box-shadow: 0 0 0 2px var(--teal-soft); font-weight: 650; }
+.places-dynasty-hint { margin: -0.35rem 0 0; }
 .places-layout { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(16rem, 0.9fr); gap: 1rem; align-items: start; }
 .places-map { margin: 0; max-width: 100%; min-width: 0; position: relative; }
 .places-map-controls {

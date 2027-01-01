@@ -31,7 +31,7 @@
   let pins = [];
   let rows = [];
   let cards = [];
-  let period = 'all';
+  const selectedDynasties = new Set();
   let region = 'all';
   let query = '';
   let sortKey = 'modern';
@@ -135,10 +135,60 @@
     return `${base.endsWith('/') ? base : `${base}/`}${String(file || '').replace(/^\/+/, '')}`;
   }
 
-  function periodName(place) {
-    if (period === 'all') return place.short || place.modern;
-    const index = (payload.periodFilters || []).indexOf(period);
+  function selectedDynastyList() {
+    return (payload.periodFilters || []).filter((id) => selectedDynasties.has(id));
+  }
+
+  function dynastyBit(dynastyId) {
+    const index = (payload.periodFilters || []).indexOf(dynastyId);
+    return index >= 0 ? (1 << index) : 0;
+  }
+
+  function placeRelevantTo(place, dynastyId) {
+    return Boolean((place.relevantMask || 0) & dynastyBit(dynastyId));
+  }
+
+  function placeMatchesDynasties(place) {
+    if (!selectedDynasties.size) return true;
+    for (const dynastyId of selectedDynasties) {
+      if (placeRelevantTo(place, dynastyId)) return true;
+    }
+    return false;
+  }
+
+  function dynastyNameAt(place, dynastyId) {
+    const index = (payload.periodFilters || []).indexOf(dynastyId);
     return (index >= 0 && place.periodNames?.[index]) || place.short || place.modern;
+  }
+
+  function relevantSelectedDynasties(place) {
+    return selectedDynastyList().filter((id) => placeRelevantTo(place, id));
+  }
+
+  function uniqueDynastyNames(place, dynastyIds) {
+    const names = [];
+    for (const dynastyId of dynastyIds) {
+      const name = dynastyNameAt(place, dynastyId);
+      if (name && names[names.length - 1] !== name) names.push(name);
+    }
+    return names;
+  }
+
+  function periodName(place) {
+    if (!selectedDynasties.size) return place.short || place.modern;
+    const names = uniqueDynastyNames(place, relevantSelectedDynasties(place));
+    if (!names.length) return place.short || place.modern;
+    return names.join(' → ');
+  }
+
+  function mapLabel(place) {
+    if (!selectedDynasties.size) return place.short || place.modern;
+    const names = uniqueDynastyNames(place, relevantSelectedDynasties(place));
+    if (names.length <= 1) return names[0] || place.short || place.modern;
+    const latest = names[names.length - 1];
+    const combo = `${names[0]}／${latest}`;
+    if (combo.length <= 8) return combo;
+    return latest;
   }
 
   const LICENSE_URLS = {
@@ -200,6 +250,7 @@
       region: raw.g,
       aliases: raw.a || [],
       periodNames,
+      relevantMask: Number.isInteger(raw.d) ? raw.d : 0,
       timeline: raw.t || [],
       significance: raw.z,
       lessons: raw.l || [],
@@ -229,6 +280,7 @@
   }
 
   function matches(place) {
+    if (!placeMatchesDynasties(place)) return false;
     if (region === 'hongkong') {
       if (!hongKongIds.has(place.id)) return false;
     } else if (region !== 'all' && place.mapRegion !== region) {
@@ -243,19 +295,25 @@
   }
 
   function dynastySelected() {
-    return period !== 'all';
+    return selectedDynasties.size > 0;
   }
 
   function dynastyFocusIds() {
     const ids = new Set();
     if (!dynastySelected()) return ids;
-    for (const id of dynastyCapitals.get(period) || []) ids.add(id);
-    for (const id of dynastyKeyCities.get(period) || []) ids.add(id);
+    for (const dynastyId of selectedDynasties) {
+      for (const id of dynastyCapitals.get(dynastyId) || []) ids.add(id);
+      for (const id of dynastyKeyCities.get(dynastyId) || []) ids.add(id);
+    }
     return ids;
   }
 
   function isDynastyCapital(place) {
-    return dynastySelected() && (dynastyCapitals.get(period) || []).includes(place.id);
+    if (!dynastySelected()) return false;
+    for (const dynastyId of selectedDynasties) {
+      if ((dynastyCapitals.get(dynastyId) || []).includes(place.id)) return true;
+    }
+    return false;
   }
 
   function isDynastyKeyPlace(place) {
@@ -270,7 +328,7 @@
   }
 
   function clusterViewActive() {
-    return clusterMode && period === 'all' && region === 'all' && !query && zoomLevel() < TIER2_ZOOM;
+    return clusterMode && !selectedDynasties.size && region === 'all' && !query && zoomLevel() < TIER2_ZOOM;
   }
 
   function lodTier() {
@@ -904,7 +962,7 @@
     });
     const pending = [];
     for (const place of ordered) {
-      const text = periodName(place);
+      const text = mapLabel(place);
       const screen = mapToScreen(place.x, place.y);
       const focused = place.id === selectedId || place.id === hoverId;
       const preferLabel = focused || place.labelPriority || isNationalHub(place) || isPrimaryHub(place) || isDynastyKeyPlace(place) || lodTier() >= 3;
@@ -937,7 +995,7 @@
     const extras = fallbackOffsets();
     for (const place of pending) {
       if (!inViewport(place, 0) && place.id !== selectedId) continue;
-      const text = periodName(place);
+      const text = mapLabel(place);
       const screen = mapToScreen(place.x, place.y);
       let chosen = null;
       for (const option of extras) {
@@ -1324,7 +1382,7 @@
     const matched = matchingPlaces();
     const matchedIds = new Set(matched.map((place) => place.id));
     const visibleIds = new Set(pinPlaces.map((place) => place.id));
-    const nextKey = `${clustered ? 1 : 0}|${region}|${period}|${query}|${selectedId}|${lod.tier}|${lod.shown}|${lod.subclusters.map((item) => item.id).join(';')}|${matched.map((place) => place.id).join(',')}`;
+    const nextKey = `${clustered ? 1 : 0}|${region}|${selectedDynastyList().join('+') || 'all'}|${query}|${selectedId}|${lod.tier}|${lod.shown}|${lod.subclusters.map((item) => item.id).join(';')}|${matched.map((place) => place.id).join(',')}`;
     if (clusterLayer) clusterLayer.toggleAttribute('hidden', !(clustered || lod.subclusters.length));
     if (pinLayer) pinLayer.toggleAttribute('hidden', clustered);
     ensureA11yPins();
@@ -1382,7 +1440,7 @@
       pin.classList.toggle('is-label-hidden', labelHidden);
       const label = pin.querySelector('[data-place-label]');
       if (!label || !place) continue;
-      const text = periodName(place);
+      const text = mapLabel(place);
       if (label.textContent !== text) label.textContent = text;
       if (layout && shown && !labelHidden) {
         const mapBox = screenBoxToMap(layout.box);
@@ -1674,10 +1732,14 @@
     const visible = matched.slice(0, shownLimit);
     grid.replaceChildren(...visible.map(cardMarkup));
     cards = [...grid.querySelectorAll('[data-place-card]')];
-    if (countNode && payload.labels.shownCount) {
-      countNode.textContent = payload.labels.shownCount
-        .replace('{shown}', String(visible.length))
-        .replace('{total}', String(matched.length));
+    if (countNode) {
+      if (selectedDynasties.size && payload.labels.relevantCount) {
+        countNode.textContent = payload.labels.relevantCount.replace('{n}', String(matched.length));
+      } else if (payload.labels.shownCount) {
+        countNode.textContent = payload.labels.shownCount
+          .replace('{shown}', String(visible.length))
+          .replace('{total}', String(matched.length));
+      }
     }
     if (moreButton) {
       moreButton.hidden = visible.length >= matched.length;
@@ -1967,10 +2029,21 @@
   }
 
   function bindUi() {
+    function syncDynastyButtons() {
+      periodButtons.forEach((item) => {
+        const id = item.dataset.placesPeriod || 'all';
+        const pressed = id === 'all' ? selectedDynasties.size === 0 : selectedDynasties.has(id);
+        item.setAttribute('aria-pressed', String(pressed));
+      });
+    }
+
     periodButtons.forEach((button) => {
       button.addEventListener('click', () => {
-        period = button.dataset.placesPeriod || 'all';
-        periodButtons.forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
+        const id = button.dataset.placesPeriod || 'all';
+        if (id === 'all') selectedDynasties.clear();
+        else if (selectedDynasties.has(id)) selectedDynasties.delete(id);
+        else selectedDynasties.add(id);
+        syncDynastyButtons();
         applyFilters();
         if (region === 'all' && !query) animateTo({ ...home }, false);
       });
