@@ -418,6 +418,15 @@ async function checkPlaces(page, root) {
   assert.equal(await page.locator('[data-place-card]').count(), 25);
   assert.equal(await page.locator('[data-place-row]').count(), 25);
   assert.equal(await page.locator('[data-place-cluster]').count(), 4);
+  assert.equal(await page.locator('[data-places-canvas]').getAttribute('data-lod-tier'), '1');
+  await page.locator('[data-places-cluster-toggle]').click();
+  await waitForPlacesIdle(page);
+  const nationalPins = await page.locator('[data-place-pin]:not(.is-hidden)').count();
+  assert(nationalPins >= 16 && nationalPins <= 22, `National all-pins view should show 16–22 hubs, found ${nationalPins}`);
+  await checkPlaceLabels(page);
+  await page.locator('[data-places-cluster-toggle]').click();
+  await waitForPlacesIdle(page);
+  assert.equal(await page.locator('[data-place-cluster]').count(), 4);
   await page.locator('[data-places-search]').fill(root.includes('/en/') ? "Chang'an" : '長安');
   await page.waitForTimeout(200);
   assert.equal(await page.locator('[data-place-pin]:not(.is-hidden)').count(), 1);
@@ -444,6 +453,11 @@ async function checkPlaces(page, root) {
   await checkPlaceLabels(page);
   await page.locator('[data-places-region="jiangnan"]').click();
   await waitForPlacesIdle(page);
+  const jiangnanLod = await page.evaluate(() => document.querySelector('[data-places]').__placesMap.getLod());
+  assert(jiangnanLod.zoom >= 1.8 && jiangnanLod.zoom < 3.8, `Jiangnan preset should land in the regional tier, zoom ${jiangnanLod.zoom}`);
+  assert(jiangnanLod.shown >= 12 && jiangnanLod.shown <= 28, `Jiangnan regional view should stay calm, shown ${jiangnanLod.shown}`);
+  assert(jiangnanLod.shown < jiangnanLod.available, 'Jiangnan regional view should hide secondary sites');
+  assert.match(await page.locator('[data-places-pin-count]').innerText(), root.includes('/en/') ? /Zoom in for more/ : /放大查看更多/);
   await checkPlaceLabels(page);
   await page.locator('[data-places-region="all"]').click();
   await waitForPlacesIdle(page);
@@ -1673,14 +1687,22 @@ try {
     console.log(`Checked timeline explorer ${prefix || 'zh-HK'} at ${width}x${height}`);
   }
 
-  for (const [width, height] of [[1280, 900], [390, 844]]) {
+  for (const [prefix, width, height] of [
+    ['', 1280, 900],
+    ['', 390, 844],
+    ['zh-cn/', 1280, 900],
+    ['zh-cn/', 390, 844],
+    ['en/', 1280, 900],
+    ['en/', 390, 844],
+  ]) {
+    const root = base + prefix;
     const page = await openPage(width, { hasTouch: width < 800 });
     await page.setViewportSize({ width, height });
-    await page.goto(base + 'places/');
-    await checkPlaces(page, base);
+    await page.goto(root + 'places/');
+    await checkPlaces(page, root);
     await checkWidth(page);
     await page.close();
-    console.log(`Checked places at ${width}x${height}`);
+    console.log(`Checked places ${prefix || 'zh-HK'} at ${width}x${height}`);
   }
 
   await checkDraftPrivacy();

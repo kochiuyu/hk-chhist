@@ -70,7 +70,17 @@
   const hongKongIds = new Set();
   const gbaCoreIds = new Set();
   const jiangnanCoreIds = new Set();
+  const nationalHubIds = new Set();
   const clusterRegions = ['north', 'jiangnan', 'gba', 'west'];
+  const TIER2_ZOOM = 1.8;
+  const TIER3_ZOOM = 3.8;
+  const TIER4_ZOOM = 8;
+  const DEFAULT_NATIONAL_HUBS = [
+    'xian', 'luoyang', 'beijing', 'nanjing', 'kaifeng', 'hangzhou',
+    'guangzhou', 'hongkong', 'dunhuang', 'lhasa', 'taipei', 'chengdu',
+    'wuhan', 'shanghai', 'shenyang', 'kashgar', 'harbin', 'kunming',
+  ];
+  let lastLod = { tier: 1, pinPlaces: [], hiddenInView: [], available: 0, shown: 0, subclusters: [], searchOverride: false };
 
   function parseView(text) {
     const [x, y, w, h] = String(text).trim().split(/\s+/).map(Number);
@@ -192,7 +202,116 @@
   }
 
   function clusterViewActive() {
-    return clusterMode && region === 'all' && !query && zoomLevel() < 1.2;
+    return clusterMode && region === 'all' && !query && zoomLevel() < TIER2_ZOOM;
+  }
+
+  function lodTier() {
+    const zoom = zoomLevel();
+    if (zoom < TIER2_ZOOM) return 1;
+    if (zoom < TIER3_ZOOM) return 2;
+    if (zoom < TIER4_ZOOM) return 3;
+    return 4;
+  }
+
+  function isNationalHub(place) {
+    return nationalHubIds.has(place.id);
+  }
+
+  function isPrimaryHub(place) {
+    return Boolean(place.labelPriority) || place.kind === 'capital' || place.kind === 'port' || place.kind === 'pass' || isNationalHub(place);
+  }
+
+  function pinScore(place) {
+    let score = 0;
+    if (place.id === selectedId || place.id === hoverId) score += 100;
+    if (isNationalHub(place)) score += 40;
+    if (place.labelPriority) score += 24;
+    if (place.kind === 'capital') score += 16;
+    else if (place.kind === 'port' || place.kind === 'pass') score += 12;
+    else if (place.kind === 'frontier' || place.kind === 'hongkong') score += 8;
+    else if (place.kind === 'battle') score += 4;
+    return score;
+  }
+
+  function declutterPins(list, minPx) {
+    const ordered = list.slice().sort((a, b) => pinScore(b) - pinScore(a) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+    const kept = [];
+    const keptScreens = [];
+    for (const place of ordered) {
+      const screen = mapToScreen(place.x, place.y);
+      const forced = place.id === selectedId || place.id === hoverId;
+      if (!forced && keptScreens.some((other) => Math.hypot(other.x - screen.x, other.y - screen.y) < minPx)) continue;
+      kept.push(place);
+      keptScreens.push(screen);
+    }
+    return kept;
+  }
+
+  function subclusterItems(hiddenPlaces) {
+    if (!hiddenPlaces.length) return [];
+    const cell = compact() ? 52 : 58;
+    const buckets = new Map();
+    for (const place of hiddenPlaces) {
+      const screen = mapToScreen(place.x, place.y);
+      const key = `${Math.floor(screen.x / cell)}:${Math.floor(screen.y / cell)}`;
+      const bucket = buckets.get(key);
+      if (bucket) bucket.push(place);
+      else buckets.set(key, [place]);
+    }
+    const items = [];
+    for (const members of buckets.values()) {
+      if (members.length < 4) continue;
+      items.push({
+        id: members.map((place) => place.id).sort().join(','),
+        count: members.length,
+        members,
+        x: members.reduce((sum, place) => sum + place.x, 0) / members.length,
+        y: members.reduce((sum, place) => sum + place.y, 0) / members.length,
+        radius: Math.max(9, Math.min(13, 7 + Math.sqrt(members.length))),
+      });
+    }
+    return items;
+  }
+
+  function computeLod() {
+    const matched = matchingPlaces();
+    const inView = matched.filter((place) => inViewport(place));
+    const selected = selectedId ? byId.get(selectedId) : null;
+    const hovered = hoverId ? byId.get(hoverId) : null;
+    const searchOverride = Boolean(query);
+    if (clusterViewActive()) {
+      lastLod = { tier: 1, pinPlaces: [], hiddenInView: inView, available: inView.length, shown: 0, subclusters: [], searchOverride };
+      return lastLod;
+    }
+    const tier = lodTier();
+    let candidates = inView;
+    if (!searchOverride) {
+      if (tier === 1) candidates = inView.filter((place) => isNationalHub(place));
+      else if (tier === 2) candidates = inView.filter((place) => isPrimaryHub(place));
+      if (selected && matches(selected) && inViewport(selected) && !candidates.includes(selected)) candidates = candidates.concat(selected);
+      if (hovered && matches(hovered) && inViewport(hovered) && !candidates.includes(hovered)) candidates = candidates.concat(hovered);
+      if (tier === 2 || tier === 3) candidates = declutterPins(candidates, tier === 2 ? 18 : 14);
+      if (tier === 1) {
+        const hubs = candidates.filter((place) => isNationalHub(place) || place.id === selectedId || place.id === hoverId);
+        candidates = hubs.length ? hubs : candidates;
+      }
+    } else {
+      if (selected && !candidates.includes(selected) && inViewport(selected)) candidates = candidates.concat(selected);
+    }
+    if (selected && matches(selected) && !candidates.includes(selected)) candidates = candidates.concat(selected);
+    const shownIds = new Set(candidates.map((place) => place.id));
+    const hiddenInView = inView.filter((place) => !shownIds.has(place.id));
+    const subclusters = !searchOverride && tier >= 2 && tier < 4 ? subclusterItems(hiddenInView) : [];
+    lastLod = {
+      tier,
+      pinPlaces: candidates,
+      hiddenInView,
+      available: inView.length,
+      shown: candidates.length,
+      subclusters,
+      searchOverride,
+    };
+    return lastLod;
   }
 
   function clampView(next) {
@@ -444,7 +563,7 @@
   }
 
   function revealMatchingLabels() {
-    return Boolean(query) || region !== 'all' || period !== 'all' || zoomLevel() >= 1.2;
+    return Boolean(query) || lodTier() >= 4 || region === 'hongkong' || region === 'gba';
   }
 
   function measureLabel(text) {
@@ -463,7 +582,7 @@
     const savedCluster = clusterMode;
     clusterMode = false;
     view = clampView({ x: home.x + 80, y: home.y + 40, w: home.w / 1.35, h: home.h / 1.35 });
-    layoutLabels(places);
+    layoutLabels(places.filter((place) => isNationalHub(place) || place.labelPriority));
     clusterMode = savedCluster;
     view = savedView;
   }
@@ -577,8 +696,7 @@
   }
 
   function visiblePinPlaces() {
-    if (clusterViewActive()) return [];
-    return matchingPlaces().filter((place) => inViewport(place));
+    return computeLod().pinPlaces;
   }
 
   function clusterItems() {
@@ -611,8 +729,8 @@
     const reveal = revealMatchingLabels();
     const offsets = labelOffsets(pinPlaces.length > 180);
     const ordered = pinPlaces.slice().sort((a, b) => {
-      const leftForce = Number(a.id === selectedId || a.id === hoverId) * 2 + Number(a.labelPriority);
-      const rightForce = Number(b.id === selectedId || b.id === hoverId) * 2 + Number(b.labelPriority);
+      const leftForce = Number(a.id === selectedId || a.id === hoverId) * 2 + Number(a.labelPriority) + Number(isNationalHub(a));
+      const rightForce = Number(b.id === selectedId || b.id === hoverId) * 2 + Number(b.labelPriority) + Number(isNationalHub(b));
       return rightForce - leftForce || neighbourCount(b) - neighbourCount(a) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
     });
     const pending = [];
@@ -620,8 +738,9 @@
       const text = periodName(place);
       const screen = mapToScreen(place.x, place.y);
       const focused = place.id === selectedId || place.id === hoverId;
-      const skipSecondary = !reveal && !focused && !place.labelPriority;
-      const maxPushPx = pinPlaces.length > 180 ? 18 : reveal ? 36 : focused || place.labelPriority ? 16 : 14;
+      const preferLabel = focused || place.labelPriority || isNationalHub(place) || isPrimaryHub(place) || lodTier() >= 3;
+      const skipSecondary = !preferLabel;
+      const maxPushPx = pinPlaces.length > 180 ? 18 : reveal ? 36 : preferLabel ? 16 : 14;
       let chosen = null;
       if (!skipSecondary) {
         for (const option of offsets) {
@@ -635,24 +754,20 @@
           break;
         }
       }
-      if (!chosen && !focused) {
+      if (!chosen) {
         pending.push(place);
         continue;
-      }
-      if (!chosen) {
-        const option = offsets[0];
-        const box = labelBox(text, screen.x, screen.y, option[0], option[1], option[2]);
-        chosen = { text, box, option, distancePx: nearestDistance(box, screen.x, screen.y), screen };
       }
       occupied.push(chosen.box);
       occupiedIndex.add(chosen.box);
       layouts.set(place.id, chosen);
     }
-    if (!reveal) return layouts;
+    const useFallback = reveal || lodTier() <= 2 || pending.some((place) => place.id === selectedId || place.id === hoverId);
+    if (!useFallback) return layouts;
     if (pinPlaces.length > 180) return layouts;
     const extras = fallbackOffsets();
     for (const place of pending) {
-      if (!inViewport(place, 0)) continue;
+      if (!inViewport(place, 0) && place.id !== selectedId) continue;
       const text = periodName(place);
       const screen = mapToScreen(place.x, place.y);
       let chosen = null;
@@ -782,6 +897,45 @@
     }
   }
 
+  function subclusterHitsLayout(item, pinPlaces, layouts) {
+    const screen = mapToScreen(item.x, item.y);
+    for (const place of pinPlaces) {
+      const pin = mapToScreen(place.x, place.y);
+      if (Math.hypot(pin.x - screen.x, pin.y - screen.y) < item.radius + 16) return true;
+      const layout = layouts.get(place.id);
+      if (!layout) continue;
+      const box = layout.box;
+      const nx = Math.max(box.x, Math.min(screen.x, box.x + box.w));
+      const ny = Math.max(box.y, Math.min(screen.y, box.y + box.h));
+      if (Math.hypot(nx - screen.x, ny - screen.y) < item.radius + 4) return true;
+    }
+    return false;
+  }
+
+  function visibleSubclusters(items, pinPlaces, layouts) {
+    return items.filter((item) => !subclusterHitsLayout(item, pinPlaces, layouts));
+  }
+
+  function drawSubclusters(items) {
+    if (!items.length) return;
+    ctx.font = `700 ${Math.max(10, fontPx() - 1)}px "WenQuanYi Micro Hei", "Noto Sans CJK TC", "Noto Sans TC", sans-serif`;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    for (const item of items) {
+      const screen = mapToScreen(item.x, item.y);
+      const hot = hoverHit?.type === 'subcluster' && hoverHit.id === item.id;
+      ctx.beginPath();
+      ctx.arc(screen.x, screen.y, item.radius, 0, Math.PI * 2);
+      ctx.fillStyle = hot ? 'rgba(185, 28, 28, 0.88)' : 'rgba(15, 76, 92, 0.62)';
+      ctx.fill();
+      ctx.lineWidth = 1.2;
+      ctx.strokeStyle = 'rgba(255, 255, 255, 0.92)';
+      ctx.stroke();
+      ctx.fillStyle = '#ffffff';
+      ctx.fillText(`+${item.count}`, Math.round(screen.x), Math.round(screen.y + 0.4));
+    }
+  }
+
   function drawPins(pinPlaces, layouts) {
     ctx.lineCap = 'round';
     for (const place of pinPlaces) {
@@ -855,10 +1009,12 @@
 
   function syncA11y(pinPlaces, layouts) {
     const clustered = clusterViewActive();
+    const lod = lastLod;
     const matched = matchingPlaces();
     const matchedIds = new Set(matched.map((place) => place.id));
-    const nextKey = `${clustered ? 1 : 0}|${region}|${period}|${query}|${selectedId}|${matched.map((place) => place.id).join(',')}`;
-    if (clusterLayer) clusterLayer.toggleAttribute('hidden', !clustered);
+    const visibleIds = new Set(pinPlaces.map((place) => place.id));
+    const nextKey = `${clustered ? 1 : 0}|${region}|${period}|${query}|${selectedId}|${lod.tier}|${lod.shown}|${lod.subclusters.map((item) => item.id).join(';')}|${matched.map((place) => place.id).join(',')}`;
+    if (clusterLayer) clusterLayer.toggleAttribute('hidden', !(clustered || lod.subclusters.length));
     if (pinLayer) pinLayer.toggleAttribute('hidden', clustered);
     ensureA11yPins();
     const keyChanged = nextKey !== a11yKey;
@@ -878,6 +1034,19 @@
             fragment.append(button);
           }
           clusterLayer.replaceChildren(fragment);
+        } else if (lod.subclusters.length) {
+          const fragment = document.createDocumentFragment();
+          for (const item of lod.subclusters) {
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'places-cluster places-subcluster';
+            button.dataset.placeSubcluster = item.id;
+            button.dataset.count = String(item.count);
+            button.setAttribute('aria-label', `+${item.count}`);
+            button.textContent = `+${item.count}`;
+            fragment.append(button);
+          }
+          clusterLayer.replaceChildren(fragment);
         } else {
           clusterLayer.replaceChildren();
         }
@@ -891,11 +1060,10 @@
       return;
     }
     if (animMode && !keyChanged) return;
-    const visibleIds = new Set(pinPlaces.map((place) => place.id));
     for (const pin of pins) {
       const place = byId.get(pin.dataset.placePin);
       const layout = place ? layouts.get(place.id) : null;
-      const shown = matchedIds.has(pin.dataset.placePin);
+      const shown = matchedIds.has(pin.dataset.placePin) && visibleIds.has(pin.dataset.placePin);
       pin.classList.toggle('is-hidden', !shown);
       pin.classList.toggle('is-match', Boolean(query) && shown);
       pin.classList.toggle('is-selected', pin.dataset.placePin === selectedId);
@@ -928,11 +1096,21 @@
     if (!canvas || !ctx) return;
     if (canvas.width !== Math.round(cssW * dpr) || canvas.height !== Math.round(cssH * dpr)) resizeCanvas();
     drawGeography();
-    const pinPlaces = visiblePinPlaces();
+    const lod = computeLod();
+    const pinPlaces = lod.pinPlaces;
     const layouts = layoutLabels(pinPlaces);
+    lod.subclusters = visibleSubclusters(lod.subclusters, pinPlaces, layouts);
+    lastLod.subclusters = lod.subclusters;
     if (clusterViewActive()) drawClusters();
-    else drawPins(pinPlaces, layouts);
+    else {
+      drawPins(pinPlaces, layouts);
+      drawSubclusters(lod.subclusters);
+    }
     canvas.dataset.viewBox = `${view.x} ${view.y} ${view.w} ${view.h}`;
+    canvas.dataset.lodTier = String(lod.tier);
+    canvas.dataset.lodShown = String(lod.shown);
+    canvas.dataset.lodAvailable = String(lod.available);
+    root.dataset.placesLodTier = String(lod.tier);
     syncA11y(pinPlaces, layouts);
     syncClusterToggle();
     updatePinCount();
@@ -953,6 +1131,10 @@
     }
     let best = null;
     let bestDist = 12;
+    for (const item of lastLod.subclusters) {
+      const screen = mapToScreen(item.x, item.y);
+      if (Math.hypot(sx - screen.x, sy - screen.y) <= item.radius + 4) return { type: 'subcluster', id: item.id, members: item.members, screen };
+    }
     for (const place of visiblePinPlaces()) {
       const screen = mapToScreen(place.x, place.y);
       const dist = Math.hypot(sx - screen.x, sy - screen.y);
@@ -966,9 +1148,22 @@
 
   function updatePinCount() {
     if (!pinCountNode) return;
-    const visible = matchingPlaces().length;
+    const lod = lastLod;
+    if (clusterViewActive()) {
+      const template = payload.labels.pinCount || '{n}';
+      pinCountNode.classList.remove('is-lod');
+      pinCountNode.textContent = template.replace('{n}', String(clusterRegions.filter((id) => matchingPlaces().some((place) => place.mapRegion === id)).length));
+      return;
+    }
+    if (!lod.searchOverride && lod.shown < lod.available) {
+      const template = payload.labels.lodCount || '{shown} / {total}';
+      pinCountNode.classList.add('is-lod');
+      pinCountNode.textContent = template.replace('{shown}', String(lod.shown)).replace('{total}', String(lod.available));
+      return;
+    }
     const template = payload.labels.pinCount || '{n}';
-    pinCountNode.textContent = template.replace('{n}', String(clusterViewActive() ? clusterRegions.filter((id) => matchingPlaces().some((place) => place.mapRegion === id)).length : visible));
+    pinCountNode.classList.remove('is-lod');
+    pinCountNode.textContent = template.replace('{n}', String(lod.searchOverride ? matchingPlaces().length : lod.shown));
   }
 
   function syncClusterToggle() {
@@ -1251,16 +1446,22 @@
       }
       return nextView;
     }
-    if (next === 'jiangnan') {
-      let nextView = viewForPlaces(places.filter((place) => jiangnanCoreIds.has(place.id)));
-      if (nextView.w > home.w / 8) {
-        const cx = nextView.x + nextView.w / 2;
-        const cy = nextView.y + nextView.h / 2;
-        nextView = zoomTargetAt(nextView.w / (home.w / 8), cx, cy, nextView);
-      }
-      return nextView;
+    if (next === 'jiangnan' || next === 'north' || next === 'west') {
+      const members = next === 'jiangnan'
+        ? places.filter((place) => place.mapRegion === 'jiangnan')
+        : places.filter((place) => place.mapRegion === next);
+      return clampRegionalView(viewForPlaces(members));
     }
     return viewForPlaces(places.filter((place) => (next === 'hongkong' ? hongKongIds.has(place.id) : place.mapRegion === next)));
+  }
+
+  function clampRegionalView(nextView) {
+    const zoom = home.w / nextView.w;
+    const target = Math.min(3.4, Math.max(2.2, zoom));
+    if (Math.abs(target - zoom) < 0.02) return nextView;
+    const cx = nextView.x + nextView.w / 2;
+    const cy = nextView.y + nextView.h / 2;
+    return zoomTargetAt(target / zoom, cx, cy, nextView);
   }
 
   function selectRegion(next, zoom) {
@@ -1325,6 +1526,12 @@
       const cluster = event.target.closest('[data-place-cluster]');
       if (cluster && root.contains(cluster)) {
         selectRegion(cluster.dataset.placeCluster, true);
+        return;
+      }
+      const subcluster = event.target.closest('[data-place-subcluster]');
+      if (subcluster && root.contains(subcluster)) {
+        const item = lastLod.subclusters.find((entry) => entry.id === subcluster.dataset.placeSubcluster);
+        if (item) zoomToPlaces(item.members, false);
         return;
       }
       const pin = event.target.closest('[data-place-pin]');
@@ -1461,6 +1668,7 @@
         endPointer(event);
         if (dragMoved || pinchStart) return;
         if (hit?.type === 'cluster') selectRegion(hit.id, true);
+        else if (hit?.type === 'subcluster') zoomToPlaces(hit.members, false);
         else if (hit?.type === 'pin') renderInspector(hit.id);
       });
       canvas.addEventListener('pointercancel', endPointer);
@@ -1529,6 +1737,7 @@
     for (const id of payload.hongKongIds || []) hongKongIds.add(id);
     for (const id of payload.gbaCoreIds || []) gbaCoreIds.add(id);
     for (const id of payload.jiangnanCoreIds || []) jiangnanCoreIds.add(id);
+    for (const id of payload.nationalHubIds || DEFAULT_NATIONAL_HUBS) nationalHubIds.add(id);
     warmLabelGlyphs();
     warmDenseLayout();
     ensureA11yPins();
@@ -1542,6 +1751,15 @@
     root.__placesMap = {
       getView: () => ({ ...view }),
       isAnimating: () => Boolean(animMode || animRaf),
+      getLod: () => ({
+        tier: lastLod.tier,
+        zoom: zoomLevel(),
+        shown: lastLod.shown,
+        available: lastLod.available,
+        labels: lastLod.pinPlaces.length,
+        clusters: clusterViewActive() ? clusterItems().length : lastLod.subclusters.length,
+        pinIds: lastLod.pinPlaces.map((place) => place.id),
+      }),
       getLabelBoxes: () => [...(pinLayer?.querySelectorAll('[data-place-label]') || [])]
         .filter((label) => {
           const pin = label.closest('[data-place-pin]');

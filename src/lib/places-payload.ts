@@ -25,6 +25,12 @@ export const JIANGNAN_CORE_IDS = [
   'jiaxing', 'huzhou', 'changzhou', 'nantong', 'huaian',
 ] as const;
 
+export const NATIONAL_HUB_IDS = [
+  'xian', 'luoyang', 'beijing', 'nanjing', 'kaifeng', 'hangzhou',
+  'guangzhou', 'hongkong', 'dunhuang', 'lhasa', 'taipei', 'chengdu',
+  'wuhan', 'shanghai', 'shenyang', 'kashgar', 'harbin', 'kunming',
+] as const;
+
 export const PLACE_PERIOD_FILTERS = [
   'prehistoric-xia-shang-zhou',
   'qin-han',
@@ -141,6 +147,7 @@ export function placesClientPayload(locale: Locale, base: string) {
     hongKongIds: [...HONG_KONG_PLACE_IDS],
     gbaCoreIds: [...GBA_CORE_IDS],
     jiangnanCoreIds: [...JIANGNAN_CORE_IDS],
+    nationalHubIds: [...NATIONAL_HUB_IDS],
     lessonLabels,
     simulationLabels,
     eventLabels,
@@ -170,6 +177,7 @@ export function placesClientPayload(locale: Locale, base: string) {
       clusters: uiText('placesClusters', locale),
       allPins: uiText('placesAllPins', locale),
       pinCount: uiText('placesPinCount', locale),
+      lodCount: uiText('placesLodCount', locale),
       regionNorth: uiText('placesRegionNorth', locale),
       regionJiangnan: uiText('placesRegionJiangnan', locale),
       regionGba: uiText('placesRegionGba', locale),
