@@ -12,6 +12,7 @@
     lightboxImg.src = button.dataset.src;
     lightboxImg.alt = button.dataset.alt || button.dataset.title;
     lightboxBadge.textContent = button.dataset.badge || '';
+    lightboxBadge.dataset.style = button.closest('[data-visual-style]')?.dataset.visualStyle || '';
     lightboxTitle.textContent = button.dataset.title || '';
     lightboxDesc.textContent = button.dataset.desc || '';
     if (!lightbox.open) lightbox.showModal();

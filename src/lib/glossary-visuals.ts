@@ -3,7 +3,7 @@ import { diagramsById } from './diagrams';
 import { simulationsById } from './simulations';
 import type { InstitutionalDiagramData, WarSimulationData } from './types';
 
-export type GlossaryVisualStyle = 'concrete_manhua' | 'institutional_diagram';
+export type GlossaryVisualStyle = 'concrete_manhua' | 'institutional_diagram' | 'historical_map';
 
 export interface GlossaryVisual {
   visualStyle: GlossaryVisualStyle;
