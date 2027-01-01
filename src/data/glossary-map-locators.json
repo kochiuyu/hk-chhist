@@ -879,5 +879,491 @@
       "zh-CN": "地图可见的苏联东部边疆・乌苏里江以东",
       "en": "Eastern Soviet frontier visible on this map · East of the Ussuri"
     }
+  },
+  "chengpu-battlefield": {
+    "scope": "china",
+    "center": [115.51, 35.56],
+    "caption": {
+      "zh-HK": "城濮・山東、河南交界一帶",
+      "zh-CN": "城濮・山东、河南交界一带",
+      "en": "Chengpu · Shandong–Henan borderlands"
+    }
+  },
+  "changping-battlefield": {
+    "scope": "china",
+    "center": [112.92, 35.8],
+    "caption": {
+      "zh-HK": "長平・山西高平一帶",
+      "zh-CN": "长平・山西高平一带",
+      "en": "Changping · Around Gaoping, Shanxi"
+    }
+  },
+  "guandu-battlefield": {
+    "scope": "china",
+    "center": [114.02, 34.72],
+    "caption": {
+      "zh-HK": "官渡・河南中牟一帶",
+      "zh-CN": "官渡・河南中牟一带",
+      "en": "Guandu · Around Zhongmu, Henan"
+    }
+  },
+  "yiling-battlefield": {
+    "scope": "china",
+    "center": [111.29, 30.7],
+    "caption": {
+      "zh-HK": "夷陵・湖北宜昌一帶",
+      "zh-CN": "夷陵・湖北宜昌一带",
+      "en": "Yiling · Around Yichang, Hubei"
+    }
+  },
+  "feishui-battlefield": {
+    "scope": "china",
+    "center": [116.78, 32.57],
+    "caption": {
+      "zh-HK": "淝水・安徽壽縣、淮水一帶",
+      "zh-CN": "淝水・安徽寿县、淮水一带",
+      "en": "Fei River · Around Shou County, Anhui"
+    }
+  },
+  "hulao-pass": {
+    "scope": "china",
+    "center": [113.18, 34.85],
+    "caption": {
+      "zh-HK": "虎牢關・河南滎陽西",
+      "zh-CN": "虎牢关・河南荥阳西",
+      "en": "Hulao Pass · West of Xingyang, Henan"
+    }
+  },
+  "yanmen-pass": {
+    "scope": "china",
+    "center": [112.87, 39.19],
+    "caption": {
+      "zh-HK": "雁門關・山西代縣北",
+      "zh-CN": "雁门关・山西代县北",
+      "en": "Yanmen Pass · North of Dai County, Shanxi"
+    }
+  },
+  "jianmen-pass": {
+    "scope": "china",
+    "center": [105.57, 32.22],
+    "caption": {
+      "zh-HK": "劍門關・四川劍閣",
+      "zh-CN": "剑门关・四川剑阁",
+      "en": "Jianmen Pass · Jiange, Sichuan"
+    }
+  },
+  "tumubao-fortress": {
+    "scope": "china",
+    "center": [115.57, 40.38],
+    "caption": {
+      "zh-HK": "土木堡・河北懷來一帶",
+      "zh-CN": "土木堡・河北怀来一带",
+      "en": "Tumu · Around Huailai, Hebei"
+    }
+  },
+  "ming-nine-garrisons": {
+    "scope": "china",
+    "center": [112.4, 40.1],
+    "bbox": [98.5, 36.0, 124.4, 42.4],
+    "points": [[123.18, 41.27], [117.4, 40.05], [115.03, 40.61], [113.3, 40.1], [112.0, 39.3], [109.73, 38.29], [106.23, 38.49], [106.28, 36.0], [100.45, 38.93]],
+    "caption": {
+      "zh-HK": "明代九邊・長城沿線軍鎮",
+      "zh-CN": "明代九边・长城沿线军镇",
+      "en": "Ming nine garrisons · Commands along the northern wall"
+    }
+  },
+  "sarhu-battlefield": {
+    "scope": "china",
+    "center": [124.12, 41.85],
+    "caption": {
+      "zh-HK": "薩爾滸・遼寧撫順以東",
+      "zh-CN": "萨尔浒・辽宁抚顺以东",
+      "en": "Sarhu · East of Fushun, Liaoning"
+    }
+  },
+  "weihaiwei-naval-base": {
+    "scope": "china",
+    "center": [122.12, 37.51],
+    "caption": {
+      "zh-HK": "威海衛・山東半島東端",
+      "zh-CN": "威海卫・山东半岛东端",
+      "en": "Weihaiwei · Eastern tip of the Shandong peninsula"
+    }
+  },
+  "lushun-dalian-ports": {
+    "scope": "china",
+    "center": [121.45, 38.86],
+    "points": [[121.26, 38.81], [121.62, 38.92]],
+    "caption": {
+      "zh-HK": "旅順與大連・遼東半島南端",
+      "zh-CN": "旅顺与大连・辽东半岛南端",
+      "en": "Lüshun and Dalian · Southern tip of the Liaodong peninsula"
+    }
+  },
+  "republican-nanjing": {
+    "scope": "china",
+    "center": [118.8, 32.06],
+    "caption": {
+      "zh-HK": "南京・長江下游民國首都",
+      "zh-CN": "南京・长江下游民国首都",
+      "en": "Nanjing · Republican capital on the lower Yangtze"
+    }
+  },
+  "songhu-battlefield": {
+    "scope": "china",
+    "center": [121.47, 31.23],
+    "bbox": [121.2, 31.05, 121.85, 31.45],
+    "caption": {
+      "zh-HK": "淞滬戰場・上海與吳淞一帶",
+      "zh-CN": "淞沪战场・上海与吴淞一带",
+      "en": "Shanghai–Wusong battlefield · Shanghai and Wusong"
+    }
+  },
+  "nanjing-massacre-memorial": {
+    "scope": "china",
+    "center": [118.8, 32.06],
+    "caption": {
+      "zh-HK": "南京・1937 年大屠殺發生地",
+      "zh-CN": "南京・1937 年大屠杀发生地",
+      "en": "Nanjing · Site of the 1937 massacre"
+    }
+  },
+  "warring-seven-states": {
+    "scope": "china",
+    "center": [113.5, 34.6],
+    "bbox": [106.5, 29.8, 120.4, 40.2],
+    "caption": {
+      "zh-HK": "戰國七雄・關東與關中諸國",
+      "zh-CN": "战国七雄・关东与关中诸国",
+      "en": "Seven Warring States · Guanzhong and the eastern kingdoms"
+    }
+  },
+  "linzi-handan-capitals": {
+    "scope": "china",
+    "center": [116.4, 36.72],
+    "points": [[118.31, 36.83], [114.49, 36.61]],
+    "caption": {
+      "zh-HK": "臨淄與邯鄲・齊、趙都城",
+      "zh-CN": "临淄与邯郸・齐、赵都城",
+      "en": "Linzi and Handan · Capitals of Qi and Zhao"
+    }
+  },
+  "kuaiji-wu-yue": {
+    "scope": "china",
+    "center": [120.45, 30.4],
+    "bbox": [119.8, 29.6, 121.2, 31.5],
+    "caption": {
+      "zh-HK": "會稽與吳、越・長江下游江南",
+      "zh-CN": "会稽与吴、越・长江下游江南",
+      "en": "Kuaiji, Wu and Yue · Jiangnan on the lower Yangtze"
+    }
+  },
+  "xianyang-capital": {
+    "scope": "china",
+    "center": [108.71, 34.33],
+    "caption": {
+      "zh-HK": "咸陽・渭河北岸秦都",
+      "zh-CN": "咸阳・渭河北岸秦都",
+      "en": "Xianyang · Qin capital north of the Wei River"
+    }
+  },
+  "qin-roads-direct-route": {
+    "scope": "china",
+    "center": [109.2, 37.4],
+    "points": [[108.71, 34.33], [108.95, 36.2], [109.5, 38.8], [109.84, 40.66]],
+    "caption": {
+      "zh-HK": "秦馳道與直道・咸陽通往九原",
+      "zh-CN": "秦驰道与直道・咸阳通往九原",
+      "en": "Qin roads and Straight Road · Xianyang toward Jiuyuan"
+    }
+  },
+  "kangju-kingdom": {
+    "scope": "eurasia",
+    "center": [68.0, 41.3],
+    "bbox": [64.5, 39.2, 72.0, 43.8],
+    "caption": {
+      "zh-HK": "康居・錫爾河中游一帶",
+      "zh-CN": "康居・锡尔河中游一带",
+      "en": "Kangju · Middle Syr Darya basin"
+    }
+  },
+  "congling-pamir": {
+    "scope": "eurasia",
+    "center": [73.5, 38.5],
+    "bbox": [71.2, 36.5, 75.8, 40.2],
+    "caption": {
+      "zh-HK": "蔥嶺（帕米爾）・西域西緣高原",
+      "zh-CN": "葱岭（帕米尔）・西域西缘高原",
+      "en": "Congling (Pamirs) · Highland rim west of the Western Regions"
+    }
+  },
+  "yecheng-capital": {
+    "scope": "china",
+    "center": [114.62, 36.33],
+    "caption": {
+      "zh-HK": "鄴城・河北臨漳一帶",
+      "zh-CN": "邺城・河北临漳一带",
+      "en": "Yecheng · Around Linzhang, Hebei"
+    }
+  },
+  "zhengguo-canal": {
+    "scope": "china",
+    "center": [109.05, 34.62],
+    "points": [[108.55, 34.7], [109.05, 34.62], [109.75, 34.55]],
+    "caption": {
+      "zh-HK": "鄭國渠・關中涇水至洛水",
+      "zh-CN": "郑国渠・关中泾水至洛水",
+      "en": "Zhengguo Canal · Jing River to Luo River in Guanzhong"
+    }
+  },
+  "yangzhou-canal-city": {
+    "scope": "china",
+    "center": [119.41, 32.39],
+    "caption": {
+      "zh-HK": "揚州（江都）・運河與長江交匯",
+      "zh-CN": "扬州（江都）・运河与长江交汇",
+      "en": "Yangzhou (Jiangdu) · Canal junction with the Yangtze"
+    }
+  },
+  "suzhou-taihu-region": {
+    "scope": "china",
+    "center": [120.35, 31.25],
+    "bbox": [119.9, 30.9, 120.9, 31.6],
+    "caption": {
+      "zh-HK": "蘇州與太湖流域・江南水鄉",
+      "zh-CN": "苏州与太湖流域・江南水乡",
+      "en": "Suzhou and Lake Tai · Jiangnan lake country"
+    }
+  },
+  "jianghuai-region": {
+    "scope": "china",
+    "center": [118.8, 32.8],
+    "bbox": [116.5, 31.5, 120.8, 34.0],
+    "caption": {
+      "zh-HK": "江淮地區・長江與淮水之間",
+      "zh-CN": "江淮地区・长江与淮水之间",
+      "en": "Jianghuai · Between the Yangtze and the Huai"
+    }
+  },
+  "nanling-meiguan": {
+    "scope": "china",
+    "center": [114.32, 25.32],
+    "bbox": [110.5, 24.3, 116.5, 26.6],
+    "caption": {
+      "zh-HK": "南嶺與梅關古道・嶺南門戶",
+      "zh-CN": "南岭与梅关古道・岭南门户",
+      "en": "Nanling and Meiguan road · Gateway to Lingnan"
+    }
+  },
+  "taiyuan-city": {
+    "scope": "china",
+    "center": [112.55, 37.87],
+    "caption": {
+      "zh-HK": "太原・汾河谷地",
+      "zh-CN": "太原・汾河谷地",
+      "en": "Taiyuan · Fen River valley"
+    }
+  },
+  "nanzhao-dali-kingdoms": {
+    "scope": "china",
+    "center": [100.23, 25.61],
+    "bbox": [98.5, 23.5, 103.5, 27.5],
+    "caption": {
+      "zh-HK": "南詔與大理・雲南洱海一帶",
+      "zh-CN": "南诏与大理・云南洱海一带",
+      "en": "Nanzhao and Dali · Around Erhai, Yunnan"
+    }
+  },
+  "anxi-beiting-protectorates": {
+    "scope": "china",
+    "center": [86.0, 42.8],
+    "points": [[82.9, 41.72], [89.18, 44.0]],
+    "caption": {
+      "zh-HK": "安西與北庭・天山南北都護府",
+      "zh-CN": "安西与北庭・天山南北都护府",
+      "en": "Anxi and Beiting · Protectorates north and south of the Tianshan"
+    }
+  },
+  "sixteen-kingdoms": {
+    "scope": "china",
+    "center": [112.45, 35.5],
+    "bbox": [104.0, 32.5, 120.0, 41.0],
+    "caption": {
+      "zh-HK": "十六國・北方與巴蜀割據政權",
+      "zh-CN": "十六国・北方与巴蜀割据政权",
+      "en": "Sixteen Kingdoms · Northern and Sichuan successor states"
+    }
+  },
+  "yuan-shangdu": {
+    "scope": "china",
+    "center": [116.18, 42.36],
+    "caption": {
+      "zh-HK": "元上都・內蒙古正藍旗一帶",
+      "zh-CN": "元上都・内蒙古正蓝旗一带",
+      "en": "Yuan Shangdu · Around Zhenglan Banner, Inner Mongolia"
+    }
+  },
+  "ningbo-mingzhou-port": {
+    "scope": "china",
+    "center": [121.55, 29.87],
+    "caption": {
+      "zh-HK": "寧波（明州）・浙東港口",
+      "zh-CN": "宁波（明州）・浙东港口",
+      "en": "Ningbo (Mingzhou) · Eastern Zhejiang port"
+    }
+  },
+  "qing-huibu-region": {
+    "scope": "china",
+    "center": [80.0, 39.0],
+    "bbox": [74.5, 36.5, 88.0, 42.0],
+    "caption": {
+      "zh-HK": "清代回部・天山南路綠洲",
+      "zh-CN": "清代回部・天山南路绿洲",
+      "en": "Qing Huibu · Oases south of the Tianshan"
+    }
+  },
+  "shenyang-shengjing": {
+    "scope": "china",
+    "center": [123.43, 41.8],
+    "caption": {
+      "zh-HK": "盛京（瀋陽）・清入關前都城",
+      "zh-CN": "盛京（沈阳）・清入关前都城",
+      "en": "Shengjing (Shenyang) · Qing capital before entering the pass"
+    }
+  },
+  "tianjin-port-city": {
+    "scope": "china",
+    "center": [117.2, 39.13],
+    "caption": {
+      "zh-HK": "天津・海河與渤海灣門戶",
+      "zh-CN": "天津・海河与渤海湾门户",
+      "en": "Tianjin · Hai River gateway to the Bohai Gulf"
+    }
+  },
+  "xinan-county": {
+    "scope": "china",
+    "center": [113.92, 22.54],
+    "bbox": [113.82, 22.15, 114.45, 22.58],
+    "caption": {
+      "zh-HK": "新安縣・南頭縣治與香港一帶",
+      "zh-CN": "新安县・南头县治与香港一带",
+      "en": "Xin’an County · Nantou seat and the Hong Kong area"
+    }
+  },
+  "kowloon-walled-city": {
+    "scope": "china",
+    "center": [114.19, 22.33],
+    "caption": {
+      "zh-HK": "九龍寨城・九龍半島北部",
+      "zh-CN": "九龙寨城・九龙半岛北部",
+      "en": "Kowloon Walled City · Northern Kowloon peninsula"
+    }
+  },
+  "mawei-fuzhou": {
+    "scope": "china",
+    "center": [119.38, 26.03],
+    "points": [[119.3, 26.08], [119.45, 25.99]],
+    "caption": {
+      "zh-HK": "福州與馬尾・閩江下游",
+      "zh-CN": "福州与马尾・闽江下游",
+      "en": "Fuzhou and Mawei · Lower Min River"
+    }
+  },
+  "shenzhen-zhuhai-frontier": {
+    "scope": "china",
+    "center": [113.82, 22.4],
+    "points": [[114.06, 22.54], [113.58, 22.27]],
+    "caption": {
+      "zh-HK": "深圳與珠海・珠江口東西兩岸",
+      "zh-CN": "深圳与珠海・珠江口东西两岸",
+      "en": "Shenzhen and Zhuhai · East and west of the Pearl River mouth"
+    }
+  },
+  "pudong-new-area": {
+    "scope": "china",
+    "center": [121.54, 31.22],
+    "caption": {
+      "zh-HK": "上海浦東・黃浦江以東",
+      "zh-CN": "上海浦东・黄浦江以东",
+      "en": "Pudong, Shanghai · East of the Huangpu River"
+    }
+  },
+  "anshan-daqing-industry": {
+    "scope": "china",
+    "center": [124.05, 43.85],
+    "points": [[122.99, 41.11], [125.1, 46.59]],
+    "caption": {
+      "zh-HK": "鞍山與大慶・遼寧鋼鐵與黑龍江石油",
+      "zh-CN": "鞍山与大庆・辽宁钢铁与黑龙江石油",
+      "en": "Anshan and Daqing · Liaoning steel and Heilongjiang oil"
+    }
+  },
+  "hainan-island": {
+    "scope": "china",
+    "center": [109.75, 19.2],
+    "bbox": [108.6, 18.15, 111.05, 20.15],
+    "caption": {
+      "zh-HK": "海南島・南海北部大島",
+      "zh-CN": "海南岛・南海北部大岛",
+      "en": "Hainan Island · Large island in the northern South China Sea"
+    }
+  },
+  "kunming-wartime-rear": {
+    "scope": "eurasia",
+    "center": [102.71, 25.04],
+    "points": [[94.9, 27.48], [97.8, 27.1], [100.2, 26.2], [102.71, 25.04]],
+    "caption": {
+      "zh-HK": "昆明與駝峰航線・雲南通往阿薩姆",
+      "zh-CN": "昆明与驼峰航线・云南通往阿萨姆",
+      "en": "Kunming and the Hump · Yunnan toward Assam"
+    }
+  },
+  "shenzhen-river-luohu": {
+    "scope": "china",
+    "center": [114.12, 22.53],
+    "caption": {
+      "zh-HK": "深圳河與羅湖・香港與內地界河口岸",
+      "zh-CN": "深圳河与罗湖・香港与内地界河口岸",
+      "en": "Shenzhen River and Lo Wu · Boundary river and crossing"
+    }
+  },
+  "coastal-open-cities": {
+    "scope": "china",
+    "center": [118.5, 30.5],
+    "points": [[121.62, 38.92], [119.6, 39.94], [117.2, 39.13], [121.39, 37.54], [120.38, 36.07], [119.22, 34.6], [120.86, 32.01], [121.47, 31.23], [121.55, 29.87], [120.7, 28.0], [119.3, 26.08], [113.26, 23.13], [110.36, 21.27], [109.12, 21.48]],
+    "caption": {
+      "zh-HK": "十四個沿海開放城市・由大連到北海",
+      "zh-CN": "十四个沿海开放城市・由大连到北海",
+      "en": "Fourteen coastal open cities · From Dalian to Beihai"
+    }
+  },
+  "anshi-rebellion": {
+    "scope": "china",
+    "center": [112.6, 37.1],
+    "points": [[116.4, 39.9], [112.45, 34.62], [108.94, 34.26]],
+    "caption": {
+      "zh-HK": "安史之亂・范陽、洛陽至長安",
+      "zh-CN": "安史之乱・范阳、洛阳至长安",
+      "en": "An Lushan rebellion · Fanyang, Luoyang and Chang’an"
+    }
+  },
+  "three-feudatories-revolt": {
+    "scope": "china",
+    "center": [113.0, 26.5],
+    "points": [[102.71, 25.04], [113.26, 23.13], [119.3, 26.08]],
+    "caption": {
+      "zh-HK": "三藩之亂・雲南、廣東、福建",
+      "zh-CN": "三藩之乱・云南、广东、福建",
+      "en": "Three Feudatories · Yunnan, Guangdong and Fujian"
+    }
+  },
+  "nerchinsk-treaty": {
+    "scope": "china",
+    "center": [125.8, 47.6],
+    "caption": {
+      "zh-HK": "黑龍江邊疆可見部分・尼布楚位於地圖框以北",
+      "zh-CN": "黑龙江边疆可见部分・尼布楚位于地图框以北",
+      "en": "Visible Heilongjiang frontier · Nerchinsk lies north of this map"
+    }
   }
 }

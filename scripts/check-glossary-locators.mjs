@@ -111,7 +111,14 @@ try {
         fail(`${locale} ${width} expected ${mapIds.length} card locators`);
       }
 
-      for (const id of ['hexi-corridor', 'hetao-region', 'taiwan-island', 'maritime-silk-road']) {
+      if (await page.locator('[data-item]').count() !== 436) {
+        fail(`${locale} ${width} expected 436 glossary cards`);
+      }
+      if (await page.locator('.scene-thumb img').count() !== 436) {
+        fail(`${locale} ${width} expected 436 glossary illustrations`);
+      }
+
+      for (const id of mapIds) {
         const cardSvg = page.locator(`#term-${id} .china-locator-card`);
         await cardSvg.scrollIntoViewIfNeeded();
         assertAligned(`${locale} ${width} card ${id}`, await alignment(cardSvg));
