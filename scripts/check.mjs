@@ -3898,13 +3898,13 @@ const galleryCapitals = ['beijing', 'xian', 'nanjing', 'luoyang', 'hangzhou', 'g
 for (const id of galleryCapitals) {
   const place = (placeAtlas.places ?? []).find((entry) => entry.id === id);
   const count = place?.visitableSites?.length ?? 0;
-  if (count < 4 || count > 5) fail(`capital ${id} should have 4–5 visitableSites, found ${count}`);
+  if (count < 7 || count > 9) fail(`capital ${id} should have 7–9 visitableSites, found ${count}`);
 }
 const extraLandmarkPhotos = (placeAtlas.places ?? []).reduce((sum, place) => sum + Math.max(0, (place.visitableSites?.length ?? 0) - 1), 0);
-if (extraLandmarkPhotos < 32 || extraLandmarkPhotos > 38) {
-  fail(`expected 32–38 extra capital landmark photos, found ${extraLandmarkPhotos}`);
+if (extraLandmarkPhotos < 60 || extraLandmarkPhotos > 72) {
+  fail(`expected 60–72 extra capital landmark photos, found ${extraLandmarkPhotos}`);
 }
-for (const key of ['navPlaces', 'placesTitle', 'placesIntro', 'placesSearch', 'placesPeriodS3', 'placesAllLink', 'placesVisitableBadge', 'placesIllustrationBadge', 'placesIllustrationCredit', 'placesCardsTitle', 'placesRegionNav', 'placesRegionHongKong', 'placesZoomReset', 'placesCardCount', 'placesShownCount', 'placesShowMore', 'placesShowMoreRows', 'placesClusters', 'placesAllPins', 'placesPinCount', 'placesLodCount', 'placesSitesBadge', 'placesGalleryPrev', 'placesGalleryNext', 'placesGalleryCount', 'placesZoomLandmarks']) {
+for (const key of ['navPlaces', 'placesTitle', 'placesIntro', 'placesSearch', 'placesPeriodS3', 'placesAllLink', 'placesVisitableBadge', 'placesIllustrationBadge', 'placesIllustrationCredit', 'placesCardsTitle', 'placesRegionNav', 'placesRegionHongKong', 'placesZoomReset', 'placesCardCount', 'placesShownCount', 'placesShowMore', 'placesShowMoreRows', 'placesClusters', 'placesAllPins', 'placesPinCount', 'placesLodCount', 'placesSitesBadge', 'placesGalleryPrev', 'placesGalleryNext', 'placesGalleryCount', 'placesZoomLandmarks', 'placesZoomOutLandmarks']) {
   if (!isLocalized(ui[key])) fail(`UI key ${key} incomplete`);
 }
 const placesBaseMap = readJson('src/data/places-base-map.json');

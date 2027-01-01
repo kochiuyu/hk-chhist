@@ -371,7 +371,7 @@ for (const [prefix, locale] of localeMeta) {
   const mapPath = join(DIST, 'data/places-map.json');
   if (!existsSync(mapPath)) fail('missing places map dataset data/places-map.json');
   const jsonBytes = statSync(jsonPath).size;
-  if (jsonBytes > 500_000) fail(`${dataFile} is ${jsonBytes} bytes; locale JSON should stay under 500 KB`);
+  if (jsonBytes > 520_000) fail(`${dataFile} is ${jsonBytes} bytes; locale JSON should stay under 520 KB`);
   const payload = JSON.parse(readFileSync(jsonPath, 'utf8'));
   if (!Array.isArray(payload.places) || payload.places.length !== placeAtlas.places.length) {
     fail(`${dataFile} should contain ${placeAtlas.places.length} places, found ${payload.places?.length ?? 0}`);

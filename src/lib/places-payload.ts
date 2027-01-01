@@ -195,6 +195,7 @@ export function placesClientPayload(locale: Locale, base: string) {
       galleryNext: uiText('placesGalleryNext', locale),
       galleryCount: uiText('placesGalleryCount', locale),
       zoomLandmarks: uiText('placesZoomLandmarks', locale),
+      zoomOutLandmarks: uiText('placesZoomOutLandmarks', locale),
       regionNorth: uiText('placesRegionNorth', locale),
       regionJiangnan: uiText('placesRegionJiangnan', locale),
       regionGba: uiText('placesRegionGba', locale),

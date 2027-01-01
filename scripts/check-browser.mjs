@@ -432,24 +432,32 @@ async function checkPlaces(page, root) {
   assert.equal(await page.locator('[data-place-pin]:not(.is-hidden)').count(), 1);
   assert.equal(await page.locator('[data-place-pin="xian"]').evaluate((node) => node.classList.contains('is-hidden')), false);
   await page.locator('[data-place-pin="xian"]').click({ force: true });
+  await waitForPlacesIdle(page);
   assert(await page.locator('[data-places-detail]').isVisible());
   assert.match(await page.locator('[data-places-modern]').innerText(), root.includes('/en/') ? /Xi.?an/ : /西安/);
   assert(await page.locator('[data-places-visitable]').isVisible());
   assert.match(await page.locator('[data-places-visitable-name]').innerText(), root.includes('/en/') ? /Xi.?an City Wall/ : /西安城[牆墙]/);
   assert.equal(await page.locator('[data-place-card="xian"] img').count(), 1);
-  assert.match(await page.locator('[data-place-card="xian"] .places-sites-badge').textContent(), root.includes('/en/') ? /5 sites/ : root.includes('/zh-cn/') ? /5 处古迹/ : /5 處古蹟/);
+  assert.match(await page.locator('[data-place-card="xian"] .places-sites-badge').textContent(), root.includes('/en/') ? /9 sites/ : root.includes('/zh-cn/') ? /9 处古迹/ : /9 處古蹟/);
   assert(await page.locator('[data-places-gallery]').isVisible());
-  assert.match(await page.locator('[data-places-gallery-count]').innerText(), /1\s*\/\s*5/);
+  assert.match(await page.locator('[data-places-gallery-count]').innerText(), /1\s*\/\s*9/);
+  const xianAuto = await page.evaluate(() => document.querySelector('[data-places]').__placesMap.getLod());
+  assert(xianAuto.zoom >= 14, `Clicking Xi'an should auto-zoom to tier 5, zoom ${xianAuto.zoom}`);
+  assert.equal(await page.locator('[data-places-canvas]').getAttribute('data-lod-tier'), '5');
+  assert((xianAuto.landmarks || []).length >= 8, `Xi'an auto-zoom should show landmark pins, found ${(xianAuto.landmarks || []).length}`);
   await page.locator('[data-places-gallery-next]').click();
-  assert.match(await page.locator('[data-places-gallery-count]').innerText(), /2\s*\/\s*5/);
+  assert.match(await page.locator('[data-places-gallery-count]').innerText(), /2\s*\/\s*9/);
   assert.match(await page.locator('[data-places-visitable-name]').innerText(), root.includes('/en/') ? /Giant Wild Goose Pagoda/ : /大雁塔/);
+  const afterGallery = await page.evaluate(() => document.querySelector('[data-places]').__placesMap.getLod());
+  assert(afterGallery.zoom >= 14, `Gallery paging should keep the landmark zoom, zoom ${afterGallery.zoom}`);
   await page.locator('[data-places-zoom-landmarks]').click();
   await waitForPlacesIdle(page);
   const xianLod = await page.evaluate(() => document.querySelector('[data-places]').__placesMap.getLod());
   assert(xianLod.zoom >= 14, `Zoom to landmarks should reach tier 5, zoom ${xianLod.zoom}`);
   assert.equal(await page.locator('[data-places-canvas]').getAttribute('data-lod-tier'), '5');
-  assert((xianLod.landmarks || []).length >= 4, `Xi'an tier 5 should show landmark pins, found ${(xianLod.landmarks || []).length}`);
+  assert((xianLod.landmarks || []).length >= 8, `Xi'an tier 5 should show landmark pins, found ${(xianLod.landmarks || []).length}`);
   await checkLandmarkLabels(page);
+  await checkCapitalAutoZoom(page);
   await page.locator('[data-places-search]').fill(root.includes('/en/') ? 'Chaoge' : '朝歌');
   await page.waitForTimeout(200);
   assert.equal(await page.locator('[data-place-pin]:not(.is-hidden)').count(), 1);
@@ -491,6 +499,38 @@ async function waitForPlacesIdle(page) {
     const root = document.querySelector('[data-places]');
     return root && root.getAttribute('data-places-ready') === 'true' && !root.hasAttribute('data-places-animating');
   });
+}
+
+async function checkCapitalAutoZoom(page) {
+  const capitals = [
+    ['beijing', 9],
+    ['xian', 9],
+    ['nanjing', 8],
+    ['luoyang', 7],
+    ['hangzhou', 7],
+    ['guangzhou', 8],
+    ['kaifeng', 7],
+    ['suzhou', 7],
+    ['chengdu', 7],
+    ['shanghai', 8],
+  ];
+  await page.locator('[data-places-search]').fill('');
+  await page.waitForTimeout(200);
+  for (const [id, count] of capitals) {
+    await page.evaluate((placeId) => document.querySelector('[data-places]').__placesMap.selectPlace(placeId), id);
+    await waitForPlacesIdle(page);
+    const lod = await page.evaluate(() => document.querySelector('[data-places]').__placesMap.getLod());
+    assert(lod.zoom >= 14, `${id} auto-zoom should reach tier 5, zoom ${lod.zoom}`);
+    assert((lod.landmarks || []).length >= count, `${id} should show ${count} landmarks, found ${(lod.landmarks || []).length}`);
+    assert.equal((lod.landmarkLabels || []).length, (lod.landmarks || []).length, `${id} should label every visible landmark`);
+    await checkLandmarkLabels(page);
+  }
+  await page.locator('[data-places-zoom="reset"]').click();
+  await waitForPlacesIdle(page);
+  if (await page.locator('[data-places-cluster-toggle]').getAttribute('aria-pressed') !== 'true') {
+    await page.locator('[data-places-cluster-toggle]').click();
+    await waitForPlacesIdle(page);
+  }
 }
 
 async function checkLandmarkLabels(page) {
