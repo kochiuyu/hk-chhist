@@ -4143,7 +4143,7 @@ else {
   if (imageFiles.length !== glossary.length) {
     fail(`glossary illustration count ${imageFiles.length} != ${glossary.length}`);
   }
-  if (glossary.length !== 229) fail(`glossary term count ${glossary.length} != 229`);
+  if (glossary.length !== 304) fail(`glossary term count ${glossary.length} != 304`);
   for (const id of Object.keys(glossaryVisuals)) {
     if (!imageIds.has(id)) fail(`orphan glossary visual ${id}`);
   }

@@ -47,12 +47,16 @@
               "question": { "zh-HK": "有人用「幾曾識干戈」證明南唐四十年沒有戰爭。結合李煜的身分和寫詞時間，指出這種解讀的問題。", "zh-CN": "有人用「几曾识干戈」证明南唐四十年没有战争。结合李煜的身份和写词时间，指出这种解读的问题。", "en": "A reader takes the question about warfare to mean that Southern Tang enjoyed forty years of peace. How do Li Yu’s position and the timing of the poem affect this reading?" },
               "answer": { "zh-HK": "李煜身為亡國君主，追憶宮中生活，與淪為俘虜的遭遇對照。他個人少經戰陣，不能代表邊境居民的經歷。還須核對南唐與後周交戰的記錄。", "zh-CN": "李煜身为亡国君主，追忆宫中生活，与沦为俘虏的遭遇对照。他个人少经战阵，不能代表边境居民的经历。还须核对南唐与后周交战的记录。", "en": "A captive former ruler contrasts palace life with his humiliation. His personal distance from battle tells us little about frontier families. Accounts of fighting between Southern Tang and Later Zhou would help test the claim of forty years of peace." }
             }
-          }
-        ,
+          },
           {
             "zh-HK": "五代期間，北方的契丹／遼已經興起。中原王朝更替頻繁，遼卻逐步取得燕雲並與後來的北宋並立。",
             "zh-CN": "五代期间，北方的契丹／辽已经兴起。中原王朝更替频繁，辽却逐步取得燕云并与后来的北宋并立。",
             "en": "During the Five Dynasties the northern Khitan / Liao had already risen. Central regimes changed quickly, while Liao gained the Yan-Yun lands and later stood beside Northern Song."
+          },
+          {
+            "zh-HK": "五代的後唐、後晉、後漢，統治者多出自沙陀。沙陀本是突厥別部，唐末在河東一帶坐大。",
+            "zh-CN": "五代的后唐、后晋、后汉，统治者多出自沙陀。沙陀本是突厥别部，唐末在河东一带坐大。",
+            "en": "The rulers of Later Tang, Later Jin and Later Han in the Five Dynasties were mostly Shatuo. The Shatuo were a Turkic group who grew powerful in Hedong in late Tang."
           }
         ],
         "explanation": {
@@ -73,7 +77,8 @@
           "five-dynasties": { "zh-HK": "五代十國", "zh-CN": "五代十国", "en": "Five Dynasties and Ten Kingdoms" },
           "fanzhen": { "zh-HK": "藩鎮", "zh-CN": "藩镇", "en": "military regions" },
           "lingnan": { "zh-HK": "嶺南", "zh-CN": "岭南", "en": "Lingnan" },
-          "khitan-liao": { "zh-HK": "契丹／遼", "zh-CN": "契丹／辽", "en": "Khitan / Liao" }
+          "khitan-liao": { "zh-HK": "契丹／遼", "zh-CN": "契丹／辽", "en": "Khitan / Liao" },
+          "shatuo-people": { "zh-HK": "沙陀", "zh-CN": "沙陀", "en": "Shatuo" }
         }
       },
       {
@@ -135,8 +140,7 @@
               "phrase": { "zh-HK": "重文輕武", "zh-CN": "重文轻武", "en": "Appointment of High Officials without Military Background" },
               "heading": { "zh-HK": "重用文臣是否等於朝廷忽視軍備？", "zh-CN": "重用文臣是否等于朝廷忽视军备？", "en": "Did giving civil officials priority mean neglecting defence?" }
             }
-          }
-        ,
+          },
           {
             "zh-HK": "五代時後晉把燕雲十六州割讓給契丹。北宋統一南方後，燕雲一帶仍未收復，北方屏障因此缺失。",
             "zh-CN": "五代时后晋把燕云十六州割让给契丹。北宋统一南方后，燕云一带仍未收复，北方屏障因此缺失。",
@@ -448,12 +452,16 @@
               "heading": { "zh-HK": "大埔海的珍珠如何影響沿岸居民？", "zh-CN": "大埔海的珍珠如何影响沿岸居民？", "en": "What did pearl collecting mean for coastal families around Tai Po?" },
               "scope": "hongKong"
             }
-          }
-        ,
+          },
           {
             "zh-HK": "宋代海商南下，可到達占城等港口。朝廷又從占城引進早熟稻種，海上貿易與農業交流互相關連。",
             "zh-CN": "宋代海商南下，可到达占城等港口。朝廷又从占城引进早熟稻种，海上贸易与农业交流互相关连。",
             "en": "Song sea traders sailing south could reach Champa and other ports. The court also introduced early-ripening rice from Champa, linking maritime trade with agricultural exchange."
+          },
+          {
+            "zh-HK": "南宋以臨安為行在。泉州等港設市舶司，海外貿易支撐南方財政。",
+            "zh-CN": "南宋以临安为行在。泉州等港设市舶司，海外贸易支撑南方财政。",
+            "en": "Southern Song used Lin'an as its temporary capital. Ports such as Quanzhou kept maritime trade offices, and overseas commerce supported southern finances."
           }
         ],
         "explanation": {
@@ -474,7 +482,9 @@
           "southern-crossing": { "zh-HK": "南渡", "zh-CN": "南渡", "en": "move south" },
           "maritime-office": { "zh-HK": "市舶司", "zh-CN": "市舶司", "en": "Maritime Trade Office" },
           "salt-pearls-hk": { "zh-HK": "製鹽業與採珠業", "zh-CN": "制盐业与采珠业", "en": "salt-making and pearl collecting" },
-          "champa-kingdom": { "zh-HK": "占城", "zh-CN": "占城", "en": "Champa" }
+          "champa-kingdom": { "zh-HK": "占城", "zh-CN": "占城", "en": "Champa" },
+          "linan-capital": { "zh-HK": "臨安", "zh-CN": "临安", "en": "Lin'an" },
+          "quanzhou-port": { "zh-HK": "泉州", "zh-CN": "泉州", "en": "Quanzhou" }
         }
       },
       {
@@ -526,12 +536,16 @@
               "heading": { "zh-HK": "蒙古軍怎樣突破長江防線？", "zh-CN": "蒙古军怎样突破长江防线？", "en": "How did the Mongol armies get through the Yangzi defences?" },
               "scope": "extended"
             }
-          }
-        ,
+          },
           {
             "zh-HK": "北宋與西夏（党項）時戰時和，女真／金興起後又滅遼攻宋。紹興和議後，宋金東段大致以淮河流域的淮水為界。這些西北和淮河前線，決定了兩宋的國防形勢。",
             "zh-CN": "北宋与西夏（党项）时战时和，女真／金兴起后又灭辽攻宋。绍兴和议后，宋金东段大致以淮河流域的淮水为界。这些西北和淮河前线，决定了两宋的国防形势。",
             "en": "Northern Song alternated war and peace with Western Xia (Tangut). The Jurchen / Jin then destroyed Liao and attacked Song. After the Shaoxing settlement, the eastern Song–Jin border roughly followed the Huai in the Huai River basin. These northwestern and Huai fronts shaped Song defence."
+          },
+          {
+            "zh-HK": "宋蒙戰爭中，襄陽與樊城夾漢水而立，是進入長江的門戶。兩城失守後，南宋江防動搖。",
+            "zh-CN": "宋蒙战争中，襄阳与樊城夹汉水而立，是进入长江的门户。两城失守后，南宋江防动摇。",
+            "en": "In the Song–Mongol war, Xiangyang and Fancheng stood on opposite banks of the Han and formed the gate into the Yangzi. After the twin cities fell, Southern Song river defence was shaken."
           }
         ],
         "explanation": {
@@ -553,7 +567,8 @@
           "annual-payments": { "zh-HK": "歲幣", "zh-CN": "岁币", "en": "annual payments" },
           "huai-river-basin": { "zh-HK": "淮河流域", "zh-CN": "淮河流域", "en": "Huai River basin" },
           "western-xia": { "zh-HK": "西夏（党項）", "zh-CN": "西夏（党项）", "en": "Western Xia (Tangut)" },
-          "jurchen-jin": { "zh-HK": "女真／金", "zh-CN": "女真／金", "en": "Jurchen / Jin" }
+          "jurchen-jin": { "zh-HK": "女真／金", "zh-CN": "女真／金", "en": "Jurchen / Jin" },
+          "xiangyang-fortress": { "zh-HK": "襄陽與樊城", "zh-CN": "襄阳与樊城", "en": "Xiangyang and Fancheng" }
         }
       }
     ],
@@ -620,12 +635,16 @@
               "answer": { "zh-HK": "經史可供師生研習，學田的收入可維持學校日常開支。軍隊攻下城池後，官員還須安排長期經費和培養熟悉官府文化的人才，才能建立較穩定的管治。", "zh-CN": "经史可供师生研习，学田的收入可维持学校日常开支。军队攻下城池后，官员还须安排长期经费和培养熟悉官府文化的人才，才能建立较稳定的管治。", "en": "Books provided teaching material. Income from school land could cover recurring expenses. Once an army had taken a city, officials needed steady funding and people familiar with the culture of government to make rule more durable." },
               "reading": { "zh-HK": "興建孔廟和明倫堂，購書並撥田供學。", "zh-CN": "兴建孔庙和明伦堂，购书并拨田供学。", "en": "He established a Confucian temple and lecture hall, bought books and endowed school land." }
             }
-          }
-        ,
+          },
           {
             "zh-HK": "蒙古在漠北統一後向外擴張，後來建立元朝。認識蒙古的興起，才能理解元朝為何能統治如此遼闊的疆域。",
             "zh-CN": "蒙古在漠北统一后向外扩张，后来建立元朝。认识蒙古的兴起，才能理解元朝为何能统治如此辽阔的疆域。",
             "en": "After uniting north of the Gobi, the Mongol Empire expanded and later founded the Yuan. Understanding the Mongol rise helps explain how Yuan could rule such a vast territory."
+          },
+          {
+            "zh-HK": "蒙古帝國後來分裂為蒙古諸汗國（欽察、察合台、伊兒等），與統治中國的元朝並立。",
+            "zh-CN": "蒙古帝国后来分裂为蒙古诸汗国（钦察、察合台、伊儿等），与统治中国的元朝并立。",
+            "en": "The Mongol Empire later split into Mongol khanates such as the Golden Horde, Chagatai and Ilkhanate, which stood beside Yuan rule in China."
           }
         ],
         "explanation": {
@@ -645,7 +664,8 @@
         "terms": {
           "dadu": { "zh-HK": "大都", "zh-CN": "大都", "en": "Dadu" },
           "yamen": { "zh-HK": "崖山之戰", "zh-CN": "崖山之战", "en": "Battle of Yamen" },
-          "mongol-empire": { "zh-HK": "蒙古", "zh-CN": "蒙古", "en": "Mongol" }
+          "mongol-empire": { "zh-HK": "蒙古", "zh-CN": "蒙古", "en": "Mongol" },
+          "mongol-khanates": { "zh-HK": "蒙古諸汗國（欽察、察合台、伊兒等）", "zh-CN": "蒙古诸汗国（钦察、察合台、伊儿等）", "en": "Mongol khanates" }
         }
       },
       {
@@ -707,6 +727,11 @@
               "question": { "zh-HK": "這份詔書能否證明元代各組考生中舉的機會相同？指出判斷時要比較的兩項數字。", "zh-CN": "这份诏书能否证明元代各组考生中举的机会相同？指出判断时要比较的两项数字。", "en": "Does the edict establish that candidates from different groups had equal chances of success? Which two figures should be compared for each group?" },
               "answer": { "zh-HK": "詔書列出取士標準，沒有說明各組競爭情況。可把各組錄取人數除以該組應考人數，比較錄取率。名額相同時，應考者較多的一組錄取率較低。", "zh-CN": "诏书列出取士标准，没有说明各组竞争情况。可把各组录取人数除以该组应考人数，比较录取率。名额相同时，应考者较多的一组录取率较低。", "en": "The edict sets priorities for selecting officials but gives no figures on competition. Divide successful candidates by all entrants in each group. With equal quotas, a group with many more entrants would have a lower success rate." }
             }
+          },
+          {
+            "zh-HK": "元代四等人制把居民分為蒙古人、色目人、漢人、南人。色目人主要指西域各族，並不是單一族群的名稱。",
+            "zh-CN": "元代四等人制把居民分为蒙古人、色目人、汉人、南人。色目人主要指西域各族，并不是单一族群的名称。",
+            "en": "The Yuan four-group system ranked people as Mongols, Semu people, Han and Southerners. Semu people mainly meant Western Regions groups and was not the name of a single ethnic group."
           }
         ],
         "explanation": {
@@ -726,7 +751,8 @@
         "terms": {
           "provincial-system": { "zh-HK": "行省制", "zh-CN": "行省制", "en": "provincial system" },
           "relay-stations": { "zh-HK": "驛站", "zh-CN": "驿站", "en": "relay stations" },
-          "four-classes": { "zh-HK": "四等人制", "zh-CN": "四等人制", "en": "four-group classification" }
+          "four-classes": { "zh-HK": "四等人制", "zh-CN": "四等人制", "en": "four-group classification" },
+          "semu-people": { "zh-HK": "色目人", "zh-CN": "色目人", "en": "Semu people" }
         }
       },
       {
@@ -1048,12 +1074,16 @@
               "question": { "zh-HK": "紀念天妃護航的碑文，可能省略哪些船員的實際工作？舉兩例說明這些工作對航行的作用。", "zh-CN": "纪念天妃护航的碑文，可能省略哪些船员的实际工作？举两例说明这些工作对航行的作用。", "en": "What practical work of the crews might a monument thanking the sea goddess leave out? Give two examples and explain their importance." },
               "answer": { "zh-HK": "船員要觀察季風，選擇適合南下和回航的月份，又要在港口補充淡水、糧食。碑文以答謝神恩為主，這些決定航程能否持續的工作便較少受到注意。", "zh-CN": "船员要观察季风，选择适合南下和回航的月份，又要在港口补充淡水、粮食。碑文以答谢神恩为主，这些决定航程能否持续的工作便较少受到注意。", "en": "Crews watched the monsoons to choose months for outward and return journeys. They replenished food and water at ports so ships could continue. An inscription thanking a deity had less reason to detail either task." }
             }
-          }
-        ,
+          },
           {
             "zh-HK": "鄭和船隊下西洋，先經南洋（東南亞），並多次停泊滿剌加。南洋港口是船隊補給、候風和轉運貨物的中轉站。",
             "zh-CN": "郑和船队下西洋，先经南洋（东南亚），并多次停泊满剌加。南洋港口是船队补给、候风和转运货物的中转站。",
             "en": "Zheng He’s fleets crossed Nanyang (Southeast Asia) first and repeatedly anchored at Malacca. Nanyang ports were staging points for supplies, monsoon waits and transhipment."
+          },
+          {
+            "zh-HK": "鄭和船隊進入印度洋後，多次停泊古里與忽魯謨斯，在當地貿易和補給。",
+            "zh-CN": "郑和船队进入印度洋后，多次停泊古里与忽鲁谟斯，在当地贸易和补给。",
+            "en": "After Zheng He’s fleets entered the Indian Ocean, they repeatedly anchored at Calicut and Hormuz to trade and take on supplies."
           }
         ],
         "explanation": {
@@ -1074,7 +1104,8 @@
           "zheng-he-voyages": { "zh-HK": "鄭和下西洋", "zh-CN": "郑和下西洋", "en": "Zheng He’s voyages" },
           "tribute": { "zh-HK": "朝貢", "zh-CN": "朝贡", "en": "tribute" },
           "nanyang-southeast-asia": { "zh-HK": "南洋（東南亞）", "zh-CN": "南洋（东南亚）", "en": "Nanyang (Southeast Asia)" },
-          "malacca-sultanate": { "zh-HK": "滿剌加", "zh-CN": "满剌加", "en": "Malacca" }
+          "malacca-sultanate": { "zh-HK": "滿剌加", "zh-CN": "满剌加", "en": "Malacca" },
+          "zhenghe-indian-ocean-ports": { "zh-HK": "古里與忽魯謨斯", "zh-CN": "古里与忽鲁谟斯", "en": "Calicut and Hormuz" }
         }
       },
       {
@@ -1104,6 +1135,11 @@
               "heading": { "zh-HK": "從宮城南面的太廟和社稷壇能看出甚麼？", "zh-CN": "从宫城南面的太庙和社稷坛能看出什么？", "en": "What do the temple and altar south of the palace reveal about Beijing’s plan?" },
               "row": 1
             }
+          },
+          {
+            "zh-HK": "明長城西端是嘉峪關，北京西北門戶是居庸關。兩處合稱嘉峪關與居庸關，說明明朝既防西北，也守京師。",
+            "zh-CN": "明长城西端是嘉峪关，北京西北门户是居庸关。两处合称嘉峪关与居庸关，说明明朝既防西北，也守京师。",
+            "en": "Jiayu Pass stood at the west end of the Ming wall, and Juyong Pass was Beijing’s northwestern gate. Together they are called Jiayu Pass and Juyong Pass, showing that Ming watched the northwest and also defended the capital."
           }
         ],
         "explanation": {
@@ -1123,7 +1159,8 @@
         "terms": {
           "ming-wall": { "zh-HK": "明長城", "zh-CN": "明长城", "en": "Ming Great Wall" },
           "beijing-capital": { "zh-HK": "北京城", "zh-CN": "北京城", "en": "city of Beijing" },
-          "grand-canal": { "zh-HK": "大運河", "zh-CN": "大运河", "en": "Grand Canal" }
+          "grand-canal": { "zh-HK": "大運河", "zh-CN": "大运河", "en": "Grand Canal" },
+          "jiayu-juyong-passes": { "zh-HK": "嘉峪關與居庸關", "zh-CN": "嘉峪关与居庸关", "en": "Jiayu Pass and Juyong Pass" }
         }
       },
       {
@@ -1153,12 +1190,16 @@
               "heading": { "zh-HK": "為何明廷難以同時守住遼東和內地？", "zh-CN": "为何明廷难以同时守住辽东和内地？", "en": "Why was fighting on two fronts so costly for the Ming?" },
               "row": 2
             }
-          }
-        ,
+          },
           {
             "zh-HK": "晚明既要應付遼東與東北的後金壓力，也要面對瓦剌等蒙古部曾經威脅京師的局面。遼餉加徵，就是為了支撐遼東戰事。",
             "zh-CN": "晚明既要应付辽东与东北的后金压力，也要面对瓦剌等蒙古部曾经威胁京师的局面。辽饷加征，就是为了支撑辽东战事。",
             "en": "Late Ming faced Later Jin pressure in Liaodong and the Northeast, while earlier attacks by the Oirats had already threatened the capital. The Liaodong surcharge was raised to pay for the northeastern war."
+          },
+          {
+            "zh-HK": "明長城東端是山海關。1644 年清軍由此入關，明朝在北方的防線隨之瓦解。",
+            "zh-CN": "明长城东端是山海关。1644 年清军由此入关，明朝在北方的防线随之瓦解。",
+            "en": "Shanhai Pass stood at the east end of the Ming wall. In 1644 Qing forces entered through the pass, and Ming northern defences collapsed."
           }
         ],
         "explanation": {
@@ -1179,7 +1220,8 @@
           "eunuch": { "zh-HK": "宦官", "zh-CN": "宦官", "en": "Eunuchs" },
           "liaodong-tax": { "zh-HK": "遼餉", "zh-CN": "辽饷", "en": "Liaodong surtax" },
           "liaodong-northeast": { "zh-HK": "遼東與東北", "zh-CN": "辽东与东北", "en": "Liaodong and the Northeast" },
-          "oirats-ming": { "zh-HK": "瓦剌", "zh-CN": "瓦剌", "en": "Oirats" }
+          "oirats-ming": { "zh-HK": "瓦剌", "zh-CN": "瓦剌", "en": "Oirats" },
+          "shanhai-pass": { "zh-HK": "山海關", "zh-CN": "山海关", "en": "Shanhai Pass" }
         }
       },
       {
@@ -1226,6 +1268,11 @@
               "answer": { "zh-HK": "問答體可先提出讀者熟悉的疑問，再逐步解說教義。清代編者概述了寫法，沒有記錄明代讀者的反應。可另找當時士人的書信或批註，看看他們同意或質疑甚麼。", "zh-CN": "问答体可先提出读者熟悉的疑问，再逐步解说教义。清代编者概述了写法，没有记录明代读者的反应。可另找当时士人的书信或批注，看看他们同意或质疑什么。", "en": "A dialogue can begin with familiar doubts and explain unfamiliar beliefs step by step. The Qing editors describe the format. Letters or marginal notes by Ming readers would help identify which answers they accepted or questioned." },
               "reading": { "zh-HK": "十篇都用問答體來闡述教義。", "zh-CN": "十篇都用问答体来阐述教义。", "en": "All ten pieces teach through dialogue." }
             }
+          },
+          {
+            "zh-HK": "明代中西接觸常經澳門。耶穌會士先到澳門學習中文，再進入內地。",
+            "zh-CN": "明代中西接触常经澳门。耶稣会士先到澳门学习中文，再进入内地。",
+            "en": "Ming Sino-Western contact often passed through Macau. Jesuits first studied Chinese in Macau and then entered the interior."
           }
         ],
         "explanation": {
@@ -1244,7 +1291,8 @@
         },
         "terms": {
           "christianity-return": { "zh-HK": "基督宗教再度來華", "zh-CN": "基督宗教再度来华", "en": "return of Christianity to China" },
-          "scholar-officials": { "zh-HK": "士大夫", "zh-CN": "士大夫", "en": "scholars" }
+          "scholar-officials": { "zh-HK": "士大夫", "zh-CN": "士大夫", "en": "scholars" },
+          "macau-region": { "zh-HK": "澳門", "zh-CN": "澳门", "en": "Macau" }
         }
       }
     ],
@@ -1311,12 +1359,16 @@
               "question": { "zh-HK": "若要查問地方官是否「苛取」，應怎樣比較官府帳簿和農戶的納稅憑據？", "zh-CN": "若要查问地方官是否「苛取」，应怎样比较官府帐簿和农户的纳税凭据？", "en": "How could government registers and household tax receipts help investigate the emperor’s suspicion of excessive demands?" },
               "answer": { "zh-HK": "把同一年、同一戶名下應繳的數額，和收據所列實繳款項核對。若許多農戶都多繳相同的附加費，再查有沒有法令准許徵收，才可判斷官員有否濫收。", "zh-CN": "把同一年、同一户名下应缴的数额，和收据所列实缴款项核对。若许多农户都多缴相同的附加费，再查有没有法令准许征收，才可判断官员有否滥收。", "en": "Match each household’s recorded liability with its receipts for the same year. If many paid an extra charge, check whether any regulation authorised it before concluding that officials were collecting money improperly." }
             }
-          }
-        ,
+          },
           {
             "zh-HK": "1683 年鄭氏政權在台灣投降，清朝把台灣納入版圖，是清初統一事業的一部分。",
             "zh-CN": "1683 年郑氏政权在台湾投降，清朝把台湾纳入版图，是清初统一事业的一部分。",
             "en": "In 1683 the Zheng regime on Taiwan surrendered, and Qing incorporated Taiwan. This was part of early Qing unification."
+          },
+          {
+            "zh-HK": "1683 年清軍先取澎湖，再收台灣。清初又與沙俄劃界；十九世紀《璦琿條約》等使沙俄與中俄邊界（外東北）大片土地脫離清朝。",
+            "zh-CN": "1683 年清军先取澎湖，再收台湾。清初又与沙俄划界；十九世纪《瑷珲条约》等使沙俄与中俄边界（外东北）大片土地脱离清朝。",
+            "en": "In 1683 Qing forces first took the Penghu Islands and then Taiwan. Early Qing also drew a border with Russia. Later treaties changed Russia and the Sino-Russian border (outer northeast), and large tracts passed out of Qing rule."
           }
         ],
         "explanation": {
@@ -1337,7 +1389,9 @@
           "grand-council": { "zh-HK": "軍機處", "zh-CN": "军机处", "en": "Grand Council" },
           "early-qing-golden": { "zh-HK": "清初盛世", "zh-CN": "清初盛世", "en": "early Qing golden age" },
           "land-tax": { "zh-HK": "攤丁入畝", "zh-CN": "摊丁入亩", "en": "tax reform" },
-          "taiwan-island": { "zh-HK": "台灣", "zh-CN": "台湾", "en": "Taiwan" }
+          "taiwan-island": { "zh-HK": "台灣", "zh-CN": "台湾", "en": "Taiwan" },
+          "penghu-islands": { "zh-HK": "澎湖", "zh-CN": "澎湖", "en": "Penghu Islands" },
+          "sino-russian-border": { "zh-HK": "沙俄與中俄邊界（外東北）", "zh-CN": "沙俄与中俄边界（外东北）", "en": "Russia and the Sino-Russian border (outer northeast)" }
         }
       },
       {
@@ -1367,6 +1421,11 @@
               "heading": { "zh-HK": "復界後，為何香港部分村落出現新居民？", "zh-CN": "复界后，为何香港部分村落出现新居民？", "en": "Why did some Hong Kong villages gain new settlers after the boundary reopened?" },
               "scope": "hongKong"
             }
+          },
+          {
+            "zh-HK": "復界以後，客家人陸續遷入新界開墾。客家是漢族民系，不是另一個民族。",
+            "zh-CN": "复界以后，客家人陆续迁入新界开垦。客家是汉族民系，不是另一个民族。",
+            "en": "After the coastal return, Hakka people moved into the New Territories to farm. Hakka is a Han subgroup, not a separate nationality."
           }
         ],
         "explanation": {
@@ -1385,7 +1444,8 @@
         },
         "terms": {
           "coastal-evacuation": { "zh-HK": "遷界", "zh-CN": "迁界", "en": "coastal evacuation" },
-          "coastal-return": { "zh-HK": "復界", "zh-CN": "复界", "en": "reopening" }
+          "coastal-return": { "zh-HK": "復界", "zh-CN": "复界", "en": "reopening" },
+          "hakka-people": { "zh-HK": "客家人", "zh-CN": "客家人", "en": "Hakka people" }
         }
       },
       {
@@ -1466,12 +1526,16 @@
               "heading": { "zh-HK": "改土歸流後，村民要向誰繳稅和申訴？", "zh-CN": "改土归流后，村民要向谁缴税和申诉？", "en": "After replacing hereditary chiefs, who received taxes and heard complaints?" },
               "row": 1
             }
-          }
-        ,
+          },
           {
             "zh-HK": "乾隆時清廷擊敗準噶爾，再設伊犁將軍管理新疆。平定準噶爾，是清朝鞏固西北邊疆的關鍵一步。",
             "zh-CN": "乾隆时清廷击败准噶尔，再设伊犁将军管理新疆。平定准噶尔，是清朝巩固西北边疆的关键一步。",
             "en": "Under Qianlong the Qing defeated the Dzungars of the Dzungar Khanate and appointed the General of Ili to govern Xinjiang. This was a key step in securing the northwest."
+          },
+          {
+            "zh-HK": "清朝管治多民族地區時，要分辨滿族、回族、藏族、維吾爾族，以及西南少數民族（苗族等）。地理上則有新疆與伊犁、西藏、青海和雲貴（西南）。清代文獻所說的回部，與今天的回族、維吾爾族名稱並不完全相同。",
+            "zh-CN": "清朝管治多民族地区时，要分辨满族、回族、藏族、维吾尔族，以及西南少数民族（苗族等）。地理上则有新疆与伊犁、西藏、青海和云贵（西南）。清代文献所说的回部，与今天的回族、维吾尔族名称并不完全相同。",
+            "en": "When Qing governed multi-ethnic regions, students need to distinguish the Manchu, Hui people, Tibetan people, Uyghur people and Southwestern minority peoples (including the Miao). Geographically there were Xinjiang and Ili, Tibet, Qinghai and Yunnan and Guizhou (the southwest). Qing texts that speak of Muslim regions do not match today’s Hui and Uyghur names exactly."
           }
         ],
         "explanation": {
@@ -1493,7 +1557,16 @@
           "leagues": { "zh-HK": "盟旗制度", "zh-CN": "盟旗制度", "en": "league and banner system" },
           "native-chiefs": { "zh-HK": "土司", "zh-CN": "土司", "en": "local chiefs" },
           "gaitu-guiliu": { "zh-HK": "改土歸流", "zh-CN": "改土归流", "en": "replacement of hereditary chiefs" },
-          "dzungar-khanate": { "zh-HK": "準噶爾", "zh-CN": "准噶尔", "en": "Dzungars" }
+          "dzungar-khanate": { "zh-HK": "準噶爾", "zh-CN": "准噶尔", "en": "Dzungars" },
+          "manchu-people": { "zh-HK": "滿族", "zh-CN": "满族", "en": "Manchu" },
+          "hui-people": { "zh-HK": "回族", "zh-CN": "回族", "en": "Hui people" },
+          "tibetan-people": { "zh-HK": "藏族", "zh-CN": "藏族", "en": "Tibetan people" },
+          "uyghur-people": { "zh-HK": "維吾爾族", "zh-CN": "维吾尔族", "en": "Uyghur people" },
+          "southwest-minorities": { "zh-HK": "西南少數民族（苗族等）", "zh-CN": "西南少数民族（苗族等）", "en": "Southwestern minority peoples (including the Miao)" },
+          "yunnan-guizhou": { "zh-HK": "雲貴（西南）", "zh-CN": "云贵（西南）", "en": "Yunnan and Guizhou (the southwest)" },
+          "xinjiang-region": { "zh-HK": "新疆與伊犁", "zh-CN": "新疆与伊犁", "en": "Xinjiang and Ili" },
+          "tibet-region": { "zh-HK": "西藏", "zh-CN": "西藏", "en": "Tibet" },
+          "qinghai-region": { "zh-HK": "青海", "zh-CN": "青海", "en": "Qinghai" }
         }
       },
       {
@@ -1655,12 +1728,16 @@
               "phrase": { "zh-HK": "九龍半島", "zh-CN": "九龙半岛", "en": "Kowloon Peninsula" },
               "heading": { "zh-HK": "維港北岸為何也成為英國爭取的地方？", "zh-CN": "维港北岸为何也成为英国争取的地方？", "en": "Why did Britain also seek land north of Victoria Harbour?" }
             }
-          }
-        ,
+          },
           {
             "zh-HK": "通商口岸開放後，上海等地出現由外國管理的租界。租界與香港的割讓、租借性質不同，但都顯示晚清主權受到衝擊。",
             "zh-CN": "通商口岸开放后，上海等地出现由外国管理的租界。租界与香港的割让、租借性质不同，但都显示晚清主权受到冲击。",
             "en": "After treaty ports opened, foreign-run concessions appeared in Shanghai and elsewhere. Concessions differed in law from Hong Kong’s cession and lease, but all showed late Qing sovereignty under pressure."
+          },
+          {
+            "zh-HK": "林則徐在虎門銷煙。戰後上海成為通商口岸。香港島、九龍半島與新界則分三階段被割讓或租借。",
+            "zh-CN": "林则徐在虎门销烟。战后上海成为通商口岸。香港岛、九龙半岛与新界则分三阶段被割让或租借。",
+            "en": "Lin Zexu destroyed opium at Humen. After the war Shanghai became a treaty port. Hong Kong Island, Kowloon Peninsula and the New Territories were ceded or leased in three stages."
           }
         ],
         "explanation": {
@@ -1686,7 +1763,10 @@
           "treaty-ports": { "zh-HK": "通商口岸", "zh-CN": "通商口岸", "en": "treaty ports" },
           "cession": { "zh-HK": "割讓", "zh-CN": "割让", "en": "cession" },
           "beijing-convention": { "zh-HK": "《北京條約》", "zh-CN": "《北京条约》", "en": "Convention of Beijing" },
-          "foreign-concessions": { "zh-HK": "租界", "zh-CN": "租界", "en": "concessions" }
+          "foreign-concessions": { "zh-HK": "租界", "zh-CN": "租界", "en": "concessions" },
+          "humen-fortress": { "zh-HK": "虎門", "zh-CN": "虎门", "en": "Humen" },
+          "shanghai-port": { "zh-HK": "上海", "zh-CN": "上海", "en": "Shanghai" },
+          "hk-three-territories": { "zh-HK": "香港島、九龍半島與新界", "zh-CN": "香港岛、九龙半岛与新界", "en": "Hong Kong Island, Kowloon Peninsula and the New Territories" }
         }
       },
       {
@@ -1839,6 +1919,11 @@
               "question": { "zh-HK": "從「新租之地」和「九十九年」判斷，為何不能用這份文件計算英國管治香港島的年期？", "zh-CN": "从「新租之地」和「九十九年」判断，为何不能用这份文件计算英国管治香港岛的年期？", "en": "Why can the references to newly leased land and 99 years not establish how long Britain governed Hong Kong Island?" },
               "answer": { "zh-HK": "這份專條只規定擴展部分的租期。香港島在 1842 年已由《南京條約》割讓，沒有寫明租期。兩地雖於 1997 年一同回歸，原來的條約根據不同。", "zh-CN": "这份专条只规定扩展部分的租期。香港岛在 1842 年已由《南京条约》割让，没有写明租期。两地虽于 1997 年一同回归，原来的条约根据不同。", "en": "The term applied to the newly leased territory. Hong Kong Island had been ceded in 1842 under the Treaty of Nanjing, with no lease period stated. Both returned to Chinese sovereignty in 1997 under different earlier treaty arrangements." }
             }
+          },
+          {
+            "zh-HK": "朝鮮半島先後有高麗與朝鮮（李氏朝鮮）。清末日本勢力進入朝鮮，成為甲午戰爭的導火線。",
+            "zh-CN": "朝鲜半岛先后有高丽与朝鲜（李氏朝鲜）。清末日本势力进入朝鲜，成为甲午战争的导火线。",
+            "en": "The Korean peninsula was ruled first by Goryeo and Joseon Korea. In the late Qing, Japanese power entered Korea and became the fuse of the First Sino-Japanese War."
           }
         ],
         "explanation": {
@@ -1861,7 +1946,8 @@
           "jiawu-war": { "zh-HK": "甲午戰爭", "zh-CN": "甲午战争", "en": "First Sino-Japanese War" },
           "shimonoseki": { "zh-HK": "《馬關條約》", "zh-CN": "《马关条约》", "en": "Treaty of Shimonoseki" },
           "sphere": { "zh-HK": "勢力範圍", "zh-CN": "势力范围", "en": "sphere of influence" },
-          "new-territories-lease": { "zh-HK": "租借新界", "zh-CN": "租借新界", "en": "lease of the New Territories" }
+          "new-territories-lease": { "zh-HK": "租借新界", "zh-CN": "租借新界", "en": "lease of the New Territories" },
+          "goryeo-joseon-korea": { "zh-HK": "高麗與朝鮮（李氏朝鮮）", "zh-CN": "高丽与朝鲜（李氏朝鲜）", "en": "Goryeo and Joseon Korea" }
         },
         "comparison": {
           "title": { "zh-HK": "香港的三份文件，哪一份列明期限？", "zh-CN": "香港的三份文件，哪一份列明期限？", "en": "Which agreement set a time limit?" },
