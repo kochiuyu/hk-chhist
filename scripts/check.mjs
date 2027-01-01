@@ -4180,7 +4180,7 @@ if (locatorView.length !== 4 || locatorView.some((value) => !Number.isFinite(val
 const historicalMapIds = Object.entries(glossaryVisuals)
   .filter(([, visual]) => visual.visualStyle === 'historical_map')
   .map(([id]) => id);
-if (historicalMapIds.length !== 32) fail(`historical_map count ${historicalMapIds.length} != 32`);
+if (historicalMapIds.length !== 90) fail(`historical_map count ${historicalMapIds.length} != 90`);
 function locatorCoordOk(lon, lat) {
   return Number.isFinite(lon) && Number.isFinite(lat)
     && lon >= locatorFrame.lon0 && lon <= locatorFrame.lon1
