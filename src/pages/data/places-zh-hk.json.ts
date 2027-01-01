@@ -1,6 +1,8 @@
 import type { APIRoute } from 'astro';
 import { placesClientPayload } from '../../lib/places-payload';
 
+export const prerender = true;
+
 export const GET: APIRoute = () => {
   const payload = placesClientPayload('zh-HK', import.meta.env.BASE_URL);
   return new Response(JSON.stringify(payload), {

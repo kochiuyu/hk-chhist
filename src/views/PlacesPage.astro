@@ -4,16 +4,18 @@ import Crumbs from '../components/Crumbs.astro';
 import { getPeriod, periodLabel, uiText } from '../lib/data';
 import { historicalPlaces, placeAtlas } from '../lib/places';
 import { featuredHistoricalPlaces, placesDataFile } from '../lib/places-payload';
-import { getSimulationMap } from '../lib/simulations';
+import placesMap from '../data/places-base-map.json';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const map = getSimulationMap(placeAtlas.mapId);
+const map = placesMap;
 const uid = `places-${locale}`;
 const featuredPlaces = featuredHistoricalPlaces();
 const dataHref = `${base}${placesDataFile(locale)}`;
+const mapHref = `${base}data/places-map.json`;
+const [vbX, vbY, vbW, vbH] = placeAtlas.viewBox.split(' ');
 const regionFilters = [
   { id: 'all', label: uiText('placesRegionAll', locale) },
   { id: 'north', label: uiText('placesRegionNorth', locale) },
@@ -41,7 +43,7 @@ const filters = [
   title={`${uiText('placesTitle', locale)} · ${uiText('siteTitle', locale)}`}
   description={uiText('placesIntro', locale)}
 >
-  <div class="places-page" data-places data-locale={locale} data-places-src={dataHref}>
+  <div class="places-page" data-places data-locale={locale} data-places-src={dataHref} data-places-map={mapHref}>
     <Crumbs locale={locale} items={[{ label: uiText('navPlaces', locale) }]} />
     <p class="kicker">{uiText('placesKicker', locale)}</p>
     <h1>{uiText('placesTitle', locale)}</h1>
@@ -79,41 +81,32 @@ const filters = [
           <span class="places-pin-count" data-places-pin-count>{uiText('placesPinCount', locale).replace('{n}', '0')}</span>
         </div>
         <div class="places-svg-wrap">
-          <svg
-            viewBox={placeAtlas.viewBox}
-            data-home-viewbox={placeAtlas.viewBox}
-            role="img"
-            aria-labelledby={`${uid}-map-title`}
-            aria-describedby={`${uid}-map-desc`}
-          >
-            <title id={`${uid}-map-title`}>{uiText('placesTitle', locale)}</title>
-            <desc id={`${uid}-map-desc`}>{uiText('placesMapNote', locale)}</desc>
-            <defs>
-              <pattern id={`${uid}-parchment`} width="22" height="22" patternUnits="userSpaceOnUse">
-                <rect width="22" height="22" fill="#f4efe4"></rect>
-                <circle cx="4" cy="6" r="0.55" fill="#e7dcc6" opacity="0.55"></circle>
-                <circle cx="15" cy="16" r="0.45" fill="#eadfcb" opacity="0.4"></circle>
-              </pattern>
-              <clipPath id={`${uid}-frame`}>
-                <rect x={placeAtlas.viewBox.split(' ')[0]} y={placeAtlas.viewBox.split(' ')[1]} width={placeAtlas.viewBox.split(' ')[2]} height={placeAtlas.viewBox.split(' ')[3]}></rect>
-              </clipPath>
-            </defs>
-            <g clip-path={`url(#${uid}-frame)`}>
-              <rect class="places-sea" x={placeAtlas.viewBox.split(' ')[0]} y={placeAtlas.viewBox.split(' ')[1]} width={placeAtlas.viewBox.split(' ')[2]} height={placeAtlas.viewBox.split(' ')[3]} fill={map.sea.fill}></rect>
-              <path d={map.land.coast ?? map.land.d} fill="none" stroke={map.sea.shallow ?? '#c3d4dc'} stroke-width="7" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path>
-              <path d={map.land.d} fill={`url(#${uid}-parchment)`}></path>
-              {map.grid.d && <path d={map.grid.d} fill="none" stroke={map.grid.stroke} stroke-opacity={map.grid.opacity} stroke-width="0.7" vector-effect="non-scaling-stroke"></path>}
-              {(map.lakes ?? []).map((lake) => (
-                <path class="places-lake" d={lake.d} vector-effect="non-scaling-stroke"></path>
-              ))}
-              {map.rivers.filter((river) => ['yellow-river', 'yangtze-river', 'huai-river', 'pearl-river', 'tarim-river'].includes(river.id)).map((river) => (
-                <path d={river.d} fill="none" stroke="#7aa0b0" stroke-width="1.25" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
-              ))}
-              <path d={map.land.coast ?? map.land.d} fill="none" stroke={map.land.stroke} stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path>
-            </g>
-            <g class="places-clusters" data-places-clusters></g>
-            <g class="places-pins" data-places-pins></g>
-          </svg>
+          <div class="places-svg-stage" data-places-stage>
+            <svg
+              viewBox={placeAtlas.viewBox}
+              data-home-viewbox={placeAtlas.viewBox}
+              role="img"
+              aria-labelledby={`${uid}-map-title`}
+              aria-describedby={`${uid}-map-desc`}
+            >
+              <title id={`${uid}-map-title`}>{uiText('placesTitle', locale)}</title>
+              <desc id={`${uid}-map-desc`}>{uiText('placesMapNote', locale)}</desc>
+              <defs>
+                <clipPath id={`${uid}-frame`}>
+                  <rect x={vbX} y={vbY} width={vbW} height={vbH}></rect>
+                </clipPath>
+              </defs>
+              <g clip-path={`url(#${uid}-frame)`}>
+                <rect class="places-sea" x={vbX} y={vbY} width={vbW} height={vbH} fill={map.sea.fill}></rect>
+                <path data-places-coast d="" fill="none" stroke="#c3d4dc" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path>
+                <path data-places-land d="" fill={map.land.fill} stroke={map.land.stroke} stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path>
+                <g data-places-lakes></g>
+                <g data-places-rivers></g>
+              </g>
+              <g class="places-clusters" data-places-clusters></g>
+              <g class="places-pins" data-places-pins></g>
+            </svg>
+          </div>
           <div class="places-tooltip" data-places-tooltip hidden></div>
         </div>
         <figcaption class="note">{uiText('placesMapNote', locale)}</figcaption>
@@ -215,6 +208,11 @@ const filters = [
           <tbody data-places-table-body></tbody>
         </table>
       </div>
+      <p class="places-more-wrap no-print">
+        <button type="button" class="places-more" data-places-table-more hidden>
+          {uiText('placesShowMoreRows', locale)}
+        </button>
+      </p>
     </section>
   </div>
   <script is:inline src={`${base}places.js`}></script>

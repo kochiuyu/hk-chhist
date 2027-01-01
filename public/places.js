@@ -2,6 +2,7 @@
   const root = document.querySelector('[data-places]');
   if (!root) return;
   const dataUrl = root.getAttribute('data-places-src');
+  const mapUrl = root.getAttribute('data-places-map');
   if (!dataUrl) return;
 
   const searchInput = root.querySelector('[data-places-search]');
@@ -13,6 +14,7 @@
   const countNode = root.querySelector('[data-places-count]');
   const grid = root.querySelector('[data-places-grid]');
   const moreButton = root.querySelector('[data-places-more]');
+  const tableMoreButton = root.querySelector('[data-places-table-more]');
   const tableBody = root.querySelector('[data-places-table-body]');
   const pinLayer = root.querySelector('[data-places-pins]');
   const clusterLayer = root.querySelector('[data-places-clusters]');
@@ -21,8 +23,9 @@
   const pinCountNode = root.querySelector('[data-places-pin-count]');
   const svg = root.querySelector('.places-map svg');
   const svgWrap = root.querySelector('.places-svg-wrap');
+  const svgStage = root.querySelector('[data-places-stage]');
 
-  let payload = { locale: root.dataset.locale || 'zh-HK', places: [], kinds: {}, labels: {}, pageSize: 24 };
+  let payload = { locale: root.dataset.locale || 'zh-HK', places: [], kinds: {}, labels: {}, pageSize: 25 };
   let places = [];
   let byId = new Map();
   let pins = [];
@@ -35,23 +38,24 @@
   let sortDir = 1;
   let selectedId = '';
   let hoverId = '';
-  let shownLimit = 24;
+  let shownLimit = 25;
+  let tableLimit = 25;
   let clusterMode = true;
   let interacting = false;
   const home = parseView(svg?.dataset.homeViewbox || svg?.getAttribute('viewBox') || '0 0 100 100');
   let view = { ...home };
+  let committed = { ...home };
   let dragging = false;
   let dragMoved = false;
   let dragStart = null;
-  let viewRaf = 0;
   let settleTimer = 0;
   let searchTimer = 0;
-  let pendingView = null;
 
   const hongKongIds = new Set();
   const gbaCoreIds = new Set();
   const jiangnanCoreIds = new Set();
   const clusterRegions = ['north', 'jiangnan', 'gba', 'west'];
+  const SVG_NS = 'http://www.w3.org/2000/svg';
 
   function parseView(text) {
     const [x, y, w, h] = String(text).trim().split(/\s+/).map(Number);
@@ -66,6 +70,98 @@
       .replace(/['’]/g, '');
   }
 
+  function localeHref(path) {
+    const base = payload.base || '/';
+    const prefix = payload.localePrefix || '';
+    const clean = String(path || '').replace(/^\/+/, '').replace(/\/+$/, '');
+    const joined = [prefix, clean].filter(Boolean).join('/');
+    const href = `${base.endsWith('/') ? base : `${base}/`}${joined}`;
+    return href.endsWith('/') ? href : `${href}/`;
+  }
+
+  function assetHref(file) {
+    const base = payload.base || '/';
+    return `${base.endsWith('/') ? base : `${base}/`}${String(file || '').replace(/^\/+/, '')}`;
+  }
+
+  function periodName(place) {
+    if (period === 'all') return place.short || place.modern;
+    const index = (payload.periodFilters || []).indexOf(period);
+    return (index >= 0 && place.periodNames?.[index]) || place.short || place.modern;
+  }
+
+  const LICENSE_URLS = {
+    CC0: 'https://creativecommons.org/publicdomain/zero/1.0/',
+    'CC BY 2.0': 'https://creativecommons.org/licenses/by/2.0',
+    'CC BY 2.5': 'https://creativecommons.org/licenses/by/2.5',
+    'CC BY 3.0': 'https://creativecommons.org/licenses/by/3.0',
+    'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0',
+    'CC BY-SA 2.0': 'https://creativecommons.org/licenses/by-sa/2.0',
+    'CC BY-SA 2.5': 'https://creativecommons.org/licenses/by-sa/2.5',
+    'CC BY-SA 3.0': 'https://creativecommons.org/licenses/by-sa/3.0',
+    'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0',
+  };
+
+  function expandSite(site, id) {
+    if (!site) return null;
+    if (site.name) return site;
+    const illustration = Boolean(site.k);
+    const license = site.l || '';
+    const file = site.u || '';
+    return {
+      kind: illustration ? 'illustration' : 'photo',
+      name: site.n,
+      note: site.o,
+      file: `images/places/${id}.jpg`,
+      width: site.w || 800,
+      height: site.y,
+      credit: illustration ? (payload.labels.illustrationCredit || '') : (site.c || ''),
+      url: file ? (file.startsWith('http') ? file : `https://commons.wikimedia.org/wiki/File:${file}`) : '',
+      license,
+      licenseUrl: site.h || LICENSE_URLS[license] || '',
+    };
+  }
+
+  function expandPlace(raw) {
+    if (raw.id) return raw;
+    return {
+      id: raw.i,
+      kind: raw.k,
+      mapRegion: raw.r || '',
+      labelPriority: Boolean(raw.p),
+      x: raw.x,
+      y: raw.y,
+      modern: raw.m,
+      short: raw.s,
+      region: raw.g,
+      aliases: raw.a || [],
+      periodNames: raw.n || [],
+      timeline: raw.t || [],
+      significance: raw.z,
+      lessons: raw.l || [],
+      simulations: raw.v || [],
+      events: raw.e || [],
+      visitableSite: expandSite(raw.f, raw.i),
+    };
+  }
+
+  function searchText(place) {
+    if (place._search) return place._search;
+    const names = Array.isArray(place.periodNames) ? place.periodNames : Object.values(place.periodNames || {});
+    const timeline = (place.timeline || []).flatMap((step) => (Array.isArray(step) ? step : [step.dynasty, step.name]));
+    place._search = fold([
+      place.id,
+      place.modern,
+      place.short,
+      place.region,
+      ...(place.aliases || []),
+      ...names,
+      ...timeline,
+      place.visitableSite?.name,
+    ].join(' '));
+    return place._search;
+  }
+
   function matches(place) {
     if (region === 'hongkong') {
       if (!hongKongIds.has(place.id)) return false;
@@ -73,12 +169,7 @@
       return false;
     }
     if (!query) return true;
-    return fold(place.search).includes(fold(query));
-  }
-
-  function periodName(place) {
-    if (period === 'all') return place.allPeriodName;
-    return place.periodNames[period] || place.short || place.modern;
+    return searchText(place).includes(fold(query));
   }
 
   function zoomLevel() {
@@ -107,6 +198,31 @@
     if (id === 'hongkong') return labels.regionHongKong || id;
     if (id === 'west') return labels.regionWest || id;
     return id;
+  }
+
+  function wrapPoint(clientX, clientY) {
+    const rect = svgWrap.getBoundingClientRect();
+    const px = rect.width > 0 ? (clientX - rect.left) / rect.width : 0.5;
+    const py = rect.height > 0 ? (clientY - rect.top) / rect.height : 0.5;
+    return {
+      x: view.x + px * view.w,
+      y: view.y + py * view.h,
+    };
+  }
+
+  function applyGestureTransform() {
+    if (!svgStage || !svgWrap) return;
+    const width = svgWrap.clientWidth || 1;
+    const height = svgWrap.clientHeight || 1;
+    const scale = committed.w / view.w;
+    const tx = -((view.x - committed.x) / committed.w) * width * scale;
+    const ty = -((view.y - committed.y) / committed.h) * height * scale;
+    svgStage.style.transform = `translate3d(${tx}px, ${ty}px, 0) scale(${scale})`;
+  }
+
+  function clearGestureTransform() {
+    if (!svgStage) return;
+    svgStage.style.transform = '';
   }
 
   function syncMapScale() {
@@ -154,6 +270,8 @@
     if (!svg) return;
     svg.setAttribute('viewBox', `${view.x} ${view.y} ${view.w} ${view.h}`);
     svg.style.setProperty('--places-zoom', String(zoomLevel()));
+    committed = { ...view };
+    clearGestureTransform();
     syncMapScale();
   }
 
@@ -162,18 +280,13 @@
     if (!options || options.labels !== false) settleMap();
   }
 
-  function scheduleView() {
-    pendingView = { ...view };
-    if (viewRaf) return;
-    viewRaf = requestAnimationFrame(() => {
-      viewRaf = 0;
-      if (pendingView) view = pendingView;
-      applyViewBox();
-    });
+  function scheduleGesture() {
     interacting = true;
+    applyGestureTransform();
     window.clearTimeout(settleTimer);
     settleTimer = window.setTimeout(() => {
       interacting = false;
+      applyViewBox();
       settleMap();
     }, 120);
   }
@@ -192,7 +305,7 @@
     const ny = cy - ((cy - view.y) * nextH) / view.h;
     view = clampView({ x: nx, y: ny, w: nextW, h: nextH });
     if (immediate) applyView();
-    else scheduleView();
+    else scheduleGesture();
   }
 
   function resetView() {
@@ -326,7 +439,8 @@
     }
     const pxPerUnit = syncMapScale();
     const pinRadius = 5.2 / pxPerUnit;
-    const pinBoxes = places.map((place) => ({ id: place.id, x: place.x - pinRadius, y: place.y - pinRadius, w: pinRadius * 2, h: pinRadius * 2 }));
+    const visiblePlaces = pins.map((pin) => byId.get(pin.dataset.placePin)).filter(Boolean);
+    const pinBoxes = visiblePlaces.map((place) => ({ id: place.id, x: place.x - pinRadius, y: place.y - pinRadius, w: pinRadius * 2, h: pinRadius * 2 }));
     const occupied = [];
     const visible = pins.filter((pin) => !pin.classList.contains('is-hidden'));
     const reveal = revealMatchingLabels();
@@ -428,6 +542,27 @@
     return places.filter(matches);
   }
 
+  function sortedMatchingPlaces() {
+    const locale = payload.locale === 'en' ? 'en' : 'zh-HK';
+    return matchingPlaces().slice().sort((a, b) => {
+      const left = sortKey === 'period' ? periodName(a) : sortKey === 'region' ? a.region : a.modern;
+      const right = sortKey === 'period' ? periodName(b) : sortKey === 'region' ? b.region : b.modern;
+      return String(left).localeCompare(String(right), locale) * sortDir;
+    });
+  }
+
+  function timelineText(place) {
+    return (place.timeline || []).map((step) => (Array.isArray(step) ? `${step[0]} ${step[1]}` : `${step.dynasty} ${step.name}`)).join(' → ');
+  }
+
+  function timelineSteps(place) {
+    return (place.timeline || []).map((step) => (Array.isArray(step) ? { dynasty: step[0], name: step[1] } : step));
+  }
+
+  function siteSrc(site) {
+    return site?.src || (site?.file ? assetHref(site.file) : '');
+  }
+
   function cardMarkup(place) {
     const article = document.createElement('article');
     article.className = 'places-card';
@@ -442,7 +577,7 @@
     photo.className = 'places-card-photo';
     if (place.visitableSite) {
       const image = document.createElement('img');
-      image.src = place.visitableSite.src;
+      image.src = siteSrc(place.visitableSite);
       image.width = place.visitableSite.width;
       image.height = place.visitableSite.height;
       image.alt = place.visitableSite.name;
@@ -486,71 +621,108 @@
     }
   }
 
-  function renderTable() {
-    if (!tableBody) return;
-    const fragment = document.createDocumentFragment();
-    for (const place of places) {
-      const row = document.createElement('tr');
-      row.id = `place-row-${place.id}`;
-      row.dataset.placeRow = place.id;
-      row.dataset.mapRegion = place.mapRegion || '';
-      row.dataset.modern = place.modern;
-      row.dataset.region = place.region;
-      row.dataset.period = periodName(place);
-      const nameCell = document.createElement('th');
-      nameCell.scope = 'row';
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.dataset.placeOpen = place.id;
-      button.dataset.periodName = '';
-      button.textContent = periodName(place);
-      nameCell.append(button);
-      const modern = document.createElement('td');
-      modern.textContent = place.modern;
-      const regionCell = document.createElement('td');
-      regionCell.textContent = place.region;
-      const timeline = document.createElement('td');
-      timeline.textContent = place.timeline.map((step) => `${step.dynasty} ${step.name}`).join(' → ');
-      row.append(nameCell, modern, regionCell, timeline);
-      fragment.append(row);
-    }
-    tableBody.replaceChildren(fragment);
-    rows = [...tableBody.querySelectorAll('[data-place-row]')];
-    sortRows();
+  function rowMarkup(place) {
+    const row = document.createElement('tr');
+    row.id = `place-row-${place.id}`;
+    row.dataset.placeRow = place.id;
+    row.dataset.mapRegion = place.mapRegion || '';
+    row.dataset.modern = place.modern;
+    row.dataset.region = place.region;
+    row.dataset.period = periodName(place);
+    if (place.id === selectedId) row.classList.add('is-selected');
+    const nameCell = document.createElement('th');
+    nameCell.scope = 'row';
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.dataset.placeOpen = place.id;
+    button.dataset.periodName = '';
+    button.textContent = periodName(place);
+    nameCell.append(button);
+    const modern = document.createElement('td');
+    modern.textContent = place.modern;
+    const regionCell = document.createElement('td');
+    regionCell.textContent = place.region;
+    const timeline = document.createElement('td');
+    timeline.textContent = timelineText(place);
+    row.append(nameCell, modern, regionCell, timeline);
+    return row;
   }
 
-  function ensurePins() {
-    if (!pinLayer || pins.length) return;
-    const fragment = document.createDocumentFragment();
-    for (const place of places) {
-      const group = document.createElementNS('http://www.w3.org/2000/svg', 'g');
-      group.setAttribute('class', place.labelPriority ? 'places-pin is-primary' : 'places-pin is-secondary');
-      group.dataset.placePin = place.id;
-      group.dataset.mapRegion = place.mapRegion || '';
-      group.setAttribute('transform', `translate(${place.x} ${place.y})`);
-      const circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-      circle.setAttribute('r', '4.2');
-      circle.setAttribute('tabindex', '0');
-      circle.setAttribute('role', 'button');
-      circle.setAttribute('aria-label', `${place.modern} · ${place.periodNames['qin-han'] || place.short}`);
-      const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
-      line.setAttribute('class', 'places-leader');
-      line.dataset.placeLeader = '';
-      line.setAttribute('visibility', 'hidden');
-      line.setAttribute('x1', '0');
-      line.setAttribute('y1', '0');
-      line.setAttribute('x2', '0');
-      line.setAttribute('y2', '0');
-      line.setAttribute('vector-effect', 'non-scaling-stroke');
-      const label = document.createElementNS('http://www.w3.org/2000/svg', 'text');
-      label.setAttribute('class', 'places-label');
-      label.dataset.placeLabel = place.id;
-      label.textContent = place.short;
-      group.append(circle, line, label);
-      fragment.append(group);
+  function renderTable() {
+    if (!tableBody) return;
+    const matched = sortedMatchingPlaces();
+    const visible = matched.slice(0, tableLimit);
+    tableBody.replaceChildren(...visible.map(rowMarkup));
+    rows = [...tableBody.querySelectorAll('[data-place-row]')];
+    if (tableMoreButton) {
+      tableMoreButton.hidden = visible.length >= matched.length;
+      tableMoreButton.textContent = payload.labels.showMoreRows || payload.labels.showMore || tableMoreButton.textContent;
     }
-    pinLayer.append(fragment);
+  }
+
+  function inViewport(place) {
+    const padX = view.w * 0.06;
+    const padY = view.h * 0.06;
+    return place.x >= view.x - padX && place.x <= view.x + view.w + padX
+      && place.y >= view.y - padY && place.y <= view.y + view.h + padY;
+  }
+
+  function pinPlaces() {
+    if (clusterViewActive()) return [];
+    return matchingPlaces().filter(inViewport);
+  }
+
+  function makePin(place) {
+    const group = document.createElementNS(SVG_NS, 'g');
+    group.setAttribute('class', place.labelPriority ? 'places-pin is-primary' : 'places-pin is-secondary');
+    group.dataset.placePin = place.id;
+    group.dataset.mapRegion = place.mapRegion || '';
+    group.setAttribute('transform', `translate(${place.x} ${place.y})`);
+    const circle = document.createElementNS(SVG_NS, 'circle');
+    circle.setAttribute('r', '4.2');
+    circle.setAttribute('tabindex', '0');
+    circle.setAttribute('role', 'button');
+    const qinHan = Array.isArray(place.periodNames) ? place.periodNames[1] : place.periodNames?.['qin-han'];
+    circle.setAttribute('aria-label', `${place.modern} · ${qinHan || place.short}`);
+    const line = document.createElementNS(SVG_NS, 'line');
+    line.setAttribute('class', 'places-leader');
+    line.dataset.placeLeader = '';
+    line.setAttribute('visibility', 'hidden');
+    line.setAttribute('x1', '0');
+    line.setAttribute('y1', '0');
+    line.setAttribute('x2', '0');
+    line.setAttribute('y2', '0');
+    line.setAttribute('vector-effect', 'non-scaling-stroke');
+    const label = document.createElementNS(SVG_NS, 'text');
+    label.setAttribute('class', 'places-label');
+    label.dataset.placeLabel = place.id;
+    label.textContent = place.short;
+    group.append(circle, line, label);
+    return group;
+  }
+
+  function syncPins() {
+    if (!pinLayer) return;
+    const wanted = pinPlaces();
+    const wantedIds = new Set(wanted.map((place) => place.id));
+    for (const pin of [...pinLayer.querySelectorAll('[data-place-pin]')]) {
+      if (!wantedIds.has(pin.dataset.placePin)) pin.remove();
+    }
+    const existing = new Set([...pinLayer.querySelectorAll('[data-place-pin]')].map((pin) => pin.dataset.placePin));
+    const fragment = document.createDocumentFragment();
+    for (const place of wanted) {
+      if (!existing.has(place.id)) fragment.append(makePin(place));
+    }
+    if (fragment.childNodes.length) pinLayer.append(fragment);
     pins = [...pinLayer.querySelectorAll('[data-place-pin]')];
+    for (const pin of pins) {
+      const place = byId.get(pin.dataset.placePin);
+      pin.classList.toggle('is-hidden', false);
+      pin.classList.toggle('is-match', Boolean(query));
+      pin.classList.toggle('is-selected', pin.dataset.placePin === selectedId);
+      const label = pin.querySelector('[data-place-label]');
+      if (label && place) label.textContent = periodName(place);
+    }
   }
 
   function renderClusters() {
@@ -561,7 +733,7 @@
       if (!members.length) continue;
       const x = members.reduce((sum, place) => sum + place.x, 0) / members.length;
       const y = members.reduce((sum, place) => sum + place.y, 0) / members.length;
-      const group = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+      const group = document.createElementNS(SVG_NS, 'g');
       group.setAttribute('class', 'places-cluster');
       group.dataset.placeCluster = id;
       group.dataset.count = String(members.length);
@@ -569,14 +741,14 @@
       group.setAttribute('tabindex', '0');
       group.setAttribute('role', 'button');
       group.setAttribute('aria-label', `${regionLabel(id)} · ${members.length}`);
-      const circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+      const circle = document.createElementNS(SVG_NS, 'circle');
       circle.setAttribute('r', '18');
-      const count = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+      const count = document.createElementNS(SVG_NS, 'text');
       count.setAttribute('class', 'places-cluster-count');
       count.setAttribute('text-anchor', 'middle');
       count.setAttribute('y', '4');
       count.textContent = String(members.length);
-      const name = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+      const name = document.createElementNS(SVG_NS, 'text');
       name.setAttribute('class', 'places-cluster-name');
       name.setAttribute('text-anchor', 'middle');
       name.setAttribute('y', '32');
@@ -603,28 +775,15 @@
   }
 
   function syncClustersAndPins() {
-    ensurePins();
     const clustered = clusterViewActive();
     if (clusterLayer) clusterLayer.toggleAttribute('hidden', !clustered);
     if (pinLayer) pinLayer.toggleAttribute('hidden', clustered);
     if (clustered) {
       renderClusters();
-      pins.forEach((pin) => {
-        pin.classList.add('is-hidden');
-        const place = byId.get(pin.dataset.placePin);
-        const label = pin.querySelector('[data-place-label]');
-        if (label && place) label.textContent = periodName(place);
-      });
+      pinLayer?.replaceChildren();
+      pins = [];
     } else {
-      for (const pin of pins) {
-        const place = byId.get(pin.dataset.placePin);
-        const show = Boolean(place && matches(place));
-        pin.classList.toggle('is-hidden', !show);
-        pin.classList.toggle('is-match', Boolean(query) && show);
-        pin.classList.toggle('is-selected', pin.dataset.placePin === selectedId);
-        const label = pin.querySelector('[data-place-label]');
-        if (label && place) label.textContent = periodName(place);
-      }
+      syncPins();
     }
     syncClusterToggle();
     updatePinCount();
@@ -643,6 +802,27 @@
     return byId.has(raw) ? raw : '';
   }
 
+  function lessonHref(entry) {
+    if (typeof entry === 'string') return { href: localeHref(entry), label: payload.lessonLabels?.[entry] || entry };
+    if (Array.isArray(entry)) return { href: localeHref(entry[0]), label: entry[1] };
+    return entry;
+  }
+
+  function simulationHref(entry) {
+    const id = Array.isArray(entry) ? entry[0] : entry;
+    if (typeof id !== 'string') return entry;
+    const path = id === payload.firstSimulationId ? 'simulations' : `simulations/${id}`;
+    const label = Array.isArray(entry) ? entry[1] : (payload.simulationLabels?.[id] || id);
+    return { href: `${localeHref(path)}#sim-${id}`, label };
+  }
+
+  function eventHref(entry) {
+    const id = Array.isArray(entry) ? entry[0] : entry;
+    if (typeof id !== 'string') return entry;
+    const label = Array.isArray(entry) ? entry[1] : (payload.eventLabels?.[id] || id);
+    return { href: `${localeHref('timeline')}#event-${id}`, label };
+  }
+
   function renderInspector(id, options) {
     const place = byId.get(id);
     if (!place || !detail || !empty) return;
@@ -653,7 +833,7 @@
     detail.querySelector('[data-places-modern]').textContent = place.modern;
     detail.querySelector('[data-places-region]').textContent = place.region;
     const timeline = detail.querySelector('[data-places-timeline]');
-    timeline.replaceChildren(...place.timeline.map((step) => {
+    timeline.replaceChildren(...timelineSteps(place).map((step) => {
       const item = document.createElement('li');
       item.textContent = `${step.dynasty}　${step.name}`;
       return item;
@@ -664,6 +844,7 @@
       const site = place.visitableSite;
       visitable.hidden = !site;
       if (site) {
+        const src = siteSrc(site);
         const image = visitable.querySelector('[data-places-visitable-img]');
         const link = visitable.querySelector('[data-places-visitable-link]');
         const open = visitable.querySelector('[data-places-visitable-open]');
@@ -673,13 +854,13 @@
         const photoCredit = visitable.querySelector('[data-places-visitable-photo-credit]');
         const illustrationCredit = visitable.querySelector('[data-places-visitable-illustration-credit]');
         const illustration = site.kind === 'illustration';
-        image.src = site.src;
+        image.src = src;
         image.alt = site.name;
         image.width = site.width;
         image.height = site.height;
         image.decoding = 'async';
-        link.href = site.src;
-        open.href = site.src;
+        link.href = src;
+        open.href = src;
         visitable.querySelector('[data-places-visitable-name]').textContent = site.name;
         visitable.querySelector('[data-places-visitable-note]').textContent = site.note;
         if (badge) {
@@ -706,9 +887,9 @@
     }
     const links = detail.querySelector('[data-places-links]');
     const items = [];
-    for (const lesson of place.lessons) items.push([payload.labels.lessons, lesson]);
-    for (const simulation of place.simulations) items.push([payload.labels.simulations, simulation]);
-    for (const event of place.events) items.push([payload.labels.events, event]);
+    for (const lesson of place.lessons || []) items.push([payload.labels.lessons, lessonHref(lesson)]);
+    for (const simulation of place.simulations || []) items.push([payload.labels.simulations, simulationHref(simulation)]);
+    for (const event of place.events || []) items.push([payload.labels.events, eventHref(event)]);
     links.replaceChildren(...items.map(([kind, link]) => {
       const item = document.createElement('li');
       const anchor = document.createElement('a');
@@ -725,41 +906,30 @@
     if (clusterViewActive()) {
       clusterMode = false;
       zoomToPlaces([place], true);
+    } else if (!inViewport(place)) {
+      zoomToPlaces([place], true);
+    } else {
+      syncClustersAndPins();
     }
     placeLabels();
     if (!options || options.scroll !== false) inspector?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   }
 
   function applyFilters(options) {
-    if (!options || options.resetPage !== false) shownLimit = payload.pageSize || 24;
-    for (const row of rows) {
-      const place = byId.get(row.dataset.placeRow);
-      const show = Boolean(place && matches(place));
-      row.hidden = !show;
-      const name = row.querySelector('[data-period-name]');
-      if (name && place) name.textContent = periodName(place);
-      row.dataset.period = place ? periodName(place) : '';
+    if (!options || options.resetPage !== false) {
+      shownLimit = payload.pageSize || 25;
+      tableLimit = payload.pageSize || 25;
     }
     renderCards();
+    renderTable();
     syncClustersAndPins();
     placeLabels();
-  }
-
-  function sortRows() {
-    if (!tableBody) return;
-    const ordered = [...rows].sort((a, b) => {
-      const left = sortKey === 'period' ? a.dataset.period : sortKey === 'region' ? a.dataset.region : a.dataset.modern;
-      const right = sortKey === 'period' ? b.dataset.period : sortKey === 'region' ? b.dataset.region : b.dataset.modern;
-      return left.localeCompare(right, payload.locale === 'en' ? 'en' : 'zh-HK') * sortDir;
-    });
-    ordered.forEach((row) => tableBody.append(row));
   }
 
   function selectRegion(next, zoom) {
     region = next || 'all';
     regionButtons.forEach((item) => item.setAttribute('aria-pressed', String(item.dataset.placesRegion === region)));
     applyFilters();
-    sortRows();
     if (!zoom) return;
     if (region === 'all') resetView();
     else if (region === 'gba') {
@@ -792,7 +962,6 @@
         period = button.dataset.placesPeriod || 'all';
         periodButtons.forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
         applyFilters();
-        sortRows();
       });
     });
 
@@ -817,8 +986,13 @@
     });
 
     moreButton?.addEventListener('click', () => {
-      shownLimit += payload.pageSize || 24;
+      shownLimit += payload.pageSize || 25;
       renderCards();
+    });
+
+    tableMoreButton?.addEventListener('click', () => {
+      tableLimit += payload.pageSize || 25;
+      renderTable();
     });
 
     clusterToggle?.addEventListener('click', () => {
@@ -896,7 +1070,8 @@
           sortKey = key;
           sortDir = 1;
         }
-        sortRows();
+        tableLimit = payload.pageSize || 25;
+        renderTable();
       });
     });
 
@@ -908,48 +1083,47 @@
       });
     });
 
-    if (svg) {
-      svg.addEventListener('wheel', (event) => {
+    if (svg && svgWrap) {
+      svgWrap.addEventListener('wheel', (event) => {
         event.preventDefault();
-        const point = svg.createSVGPoint();
-        point.x = event.clientX;
-        point.y = event.clientY;
-        const mapped = point.matrixTransform(svg.getScreenCTM().inverse());
-        zoomAt(event.deltaY < 0 ? 1.18 : 1 / 1.18, mapped.x, mapped.y, false);
+        const point = wrapPoint(event.clientX, event.clientY);
+        zoomAt(event.deltaY < 0 ? 1.18 : 1 / 1.18, point.x, point.y, false);
       }, { passive: false });
 
-      svg.addEventListener('pointerdown', (event) => {
+      svgWrap.addEventListener('pointerdown', (event) => {
         if (event.target.closest('[data-place-pin], [data-place-cluster]')) return;
         dragging = true;
         dragMoved = false;
         interacting = true;
         dragStart = { x: event.clientX, y: event.clientY, view: { ...view } };
-        svg.setPointerCapture(event.pointerId);
+        svgWrap.setPointerCapture(event.pointerId);
       });
-      svg.addEventListener('pointermove', (event) => {
+      svgWrap.addEventListener('pointermove', (event) => {
         if (!dragging || !dragStart) return;
         const dx = event.clientX - dragStart.x;
         const dy = event.clientY - dragStart.y;
         if (Math.hypot(dx, dy) > 3) dragMoved = true;
-        const rect = svg.getBoundingClientRect();
+        const rect = svgWrap.getBoundingClientRect();
         view = clampView({
           x: dragStart.view.x - (dx / rect.width) * dragStart.view.w,
           y: dragStart.view.y - (dy / rect.height) * dragStart.view.h,
           w: dragStart.view.w,
           h: dragStart.view.h,
         });
-        scheduleView();
+        scheduleGesture();
       });
       const endDrag = () => {
         if (!dragging) return;
         dragging = false;
         dragStart = null;
         interacting = false;
+        window.clearTimeout(settleTimer);
+        applyViewBox();
         settleMap();
         setTimeout(() => { dragMoved = false; }, 0);
       };
-      svg.addEventListener('pointerup', endDrag);
-      svg.addEventListener('pointercancel', endDrag);
+      svgWrap.addEventListener('pointerup', endDrag);
+      svgWrap.addEventListener('pointercancel', endDrag);
     }
 
     window.addEventListener('resize', () => applyView());
@@ -959,17 +1133,51 @@
     });
   }
 
+  function applyBaseMap(map) {
+    const land = root.querySelector('[data-places-land]');
+    const coast = root.querySelector('[data-places-coast]');
+    if (land && map?.land?.d) land.setAttribute('d', map.land.d);
+    if (coast && map?.land?.d) coast.setAttribute('d', map.land.d);
+    const lakes = root.querySelector('[data-places-lakes]');
+    if (lakes) {
+      lakes.replaceChildren(...(map.lakes || []).map((lake) => {
+        const path = document.createElementNS(SVG_NS, 'path');
+        path.setAttribute('class', 'places-lake');
+        path.setAttribute('d', lake.d);
+        path.setAttribute('vector-effect', 'non-scaling-stroke');
+        return path;
+      }));
+    }
+    const rivers = root.querySelector('[data-places-rivers]');
+    if (rivers) {
+      rivers.replaceChildren(...(map.rivers || []).map((river) => {
+        const path = document.createElementNS(SVG_NS, 'path');
+        path.setAttribute('d', river.d);
+        path.setAttribute('fill', 'none');
+        path.setAttribute('stroke', '#7aa0b0');
+        path.setAttribute('stroke-width', '1.25');
+        path.setAttribute('stroke-linecap', 'round');
+        path.setAttribute('vector-effect', 'non-scaling-stroke');
+        return path;
+      }));
+    }
+  }
+
   async function boot() {
     bindUi();
-    const response = await fetch(dataUrl);
+    const [response, mapResponse] = await Promise.all([
+      fetch(dataUrl),
+      mapUrl ? fetch(mapUrl) : Promise.resolve(null),
+    ]);
     payload = await response.json();
-    places = payload.places || [];
+    if (mapResponse) applyBaseMap(await mapResponse.json());
+    places = (payload.places || []).map(expandPlace);
     byId = new Map(places.map((place) => [place.id, place]));
-    shownLimit = payload.pageSize || 24;
+    shownLimit = payload.pageSize || 25;
+    tableLimit = payload.pageSize || 25;
     for (const id of payload.hongKongIds || []) hongKongIds.add(id);
     for (const id of payload.gbaCoreIds || []) gbaCoreIds.add(id);
     for (const id of payload.jiangnanCoreIds || []) jiangnanCoreIds.add(id);
-    renderTable();
     applyFilters();
     applyView();
     const deepLink = hashPlaceId();

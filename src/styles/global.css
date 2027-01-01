@@ -571,6 +571,7 @@ input[type="checkbox"] {
 .places-map-controls button[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: var(--on-teal); }
 .places-pin-count { padding: 0 0.45rem; color: var(--muted); font-size: 0.88rem; }
 .places-svg-wrap { position: relative; overflow: hidden; max-width: 100%; border: 1px solid var(--line); border-radius: var(--radius-md); background: #d4e2e8; touch-action: none; }
+.places-svg-stage { transform-origin: 0 0; will-change: transform; }
 .places-map svg { display: block; width: 100%; height: auto; min-height: 22rem; cursor: grab; --places-zoom: 1; }
 .places-map svg:active { cursor: grabbing; }
 .places-layout, .places-inspector, .places-table-wrap, .places-table { min-width: 0; max-width: 100%; }
@@ -615,8 +616,9 @@ input[type="checkbox"] {
 .places-inspector { position: sticky; top: 0.8rem; padding: 0.9rem 1rem; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--sheet); box-shadow: var(--shadow-xs); }
 .places-inspector h2, .places-inspector h3, .places-inspector h4 { margin-top: 0; }
 .places-inspector ol, .places-inspector ul { padding-left: 1.15rem; }
-.places-table-wrap { margin-top: 1.6rem; }
+.places-table-wrap { margin-top: 1.6rem; content-visibility: auto; contain-intrinsic-size: 1px 920px; }
 .places-table { overflow: auto; }
+.places-table tbody tr { content-visibility: auto; contain-intrinsic-size: auto 3.1rem; }
 .places-table table { width: 100%; min-width: 40rem; border-collapse: collapse; background: var(--sheet); }
 .places-table th, .places-table td { padding: 0.55rem 0.65rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 .places-table thead button, .places-table [data-place-open] { border: 0; background: none; padding: 0; color: var(--teal); font: inherit; cursor: pointer; text-align: left; }
@@ -650,13 +652,13 @@ input[type="checkbox"] {
 .places-visitable figcaption { margin-top: 0.55rem; }
 .places-visitable figcaption p { margin: 0.35rem 0; }
 .places-visitable small { display: block; color: var(--muted); }
-.places-cards-wrap { margin-top: 1.6rem; }
+.places-cards-wrap { margin-top: 1.6rem; content-visibility: auto; contain-intrinsic-size: 1px 1400px; }
 .places-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.9rem;
 }
-.places-card { min-width: 0; }
+.places-card { min-width: 0; content-visibility: auto; contain-intrinsic-size: 280px 240px; }
 .places-card-open {
   display: grid;
   width: 100%;
