@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
-import { getPeriod, periodLabel, uiText } from '../lib/data';
+import { uiText } from '../lib/data';
 import { historicalPlaces, placeAtlas } from '../lib/places';
 import { featuredHistoricalPlaces, placesDataFile } from '../lib/places-payload';
 import type { Locale } from '../lib/types';
@@ -23,14 +23,20 @@ const regionFilters = [
 ];
 const filters = [
   { id: 'all', label: uiText('placesPeriodAll', locale) },
-  { id: 'prehistoric-xia-shang-zhou', label: `${uiText('s1', locale)} · ${periodLabel(getPeriod('prehistoric-xia-shang-zhou'), locale)}` },
-  { id: 'qin-han', label: `${uiText('s1', locale)} · ${periodLabel(getPeriod('qin-han'), locale)}` },
-  { id: 'three-kingdoms-jin-nb', label: `${uiText('s1', locale)} · ${periodLabel(getPeriod('three-kingdoms-jin-nb'), locale)}` },
-  { id: 'sui-tang', label: `${uiText('s1', locale)} · ${periodLabel(getPeriod('sui-tang'), locale)}` },
-  { id: 'song-yuan', label: `${uiText('s2', locale)} · ${periodLabel(getPeriod('song-yuan'), locale)}` },
-  { id: 'ming', label: `${uiText('s2', locale)} · ${periodLabel(getPeriod('ming'), locale)}` },
-  { id: 'qing', label: `${uiText('s2', locale)} · ${periodLabel(getPeriod('qing'), locale)}` },
-  { id: 's3', label: uiText('placesPeriodS3', locale) },
+  { id: 'xia-shang-zhou', label: uiText('placesDynastyXiaShangZhou', locale) },
+  { id: 'qin', label: uiText('placesDynastyQin', locale) },
+  { id: 'han', label: uiText('placesDynastyHan', locale) },
+  { id: 'three-kingdoms', label: uiText('placesDynastyThreeKingdoms', locale) },
+  { id: 'jin-nb', label: uiText('placesDynastyJinNb', locale) },
+  { id: 'sui', label: uiText('placesDynastySui', locale) },
+  { id: 'tang', label: uiText('placesDynastyTang', locale) },
+  { id: 'northern-song', label: uiText('placesDynastyNorthernSong', locale) },
+  { id: 'southern-song', label: uiText('placesDynastySouthernSong', locale) },
+  { id: 'yuan', label: uiText('placesDynastyYuan', locale) },
+  { id: 'ming', label: uiText('placesDynastyMing', locale) },
+  { id: 'qing', label: uiText('placesDynastyQing', locale) },
+  { id: 'roc', label: uiText('placesDynastyRoc', locale) },
+  { id: 'prc', label: uiText('placesDynastyPrc', locale) },
 ];
 ---
 

@@ -42,6 +42,23 @@ export const PLACE_PERIOD_FILTERS = [
   's3',
 ] as const;
 
+export const PLACE_DYNASTY_FILTERS = [
+  'xia-shang-zhou',
+  'qin',
+  'han',
+  'three-kingdoms',
+  'jin-nb',
+  'sui',
+  'tang',
+  'northern-song',
+  'southern-song',
+  'yuan',
+  'ming',
+  'qing',
+  'roc',
+  'prc',
+] as const;
+
 export function orderedHistoricalPlaces() {
   const priority = historicalPlaces.filter((place) => place.labelPriority);
   const rest = historicalPlaces.filter((place) => !place.labelPriority);
@@ -105,7 +122,30 @@ export function placesClientPayload(locale: Locale, base: string) {
   const lessonLabels: Record<string, string> = {};
   const simulationLabels: Record<string, string> = {};
   const eventLabels: Record<string, string> = {};
+  const nameDict: string[] = [];
+  const nameIndex = new Map<string, number>();
+  const internName = (name: string) => {
+    const existing = nameIndex.get(name);
+    if (existing !== undefined) return existing;
+    const next = nameDict.length;
+    nameDict.push(name);
+    nameIndex.set(name, next);
+    return next;
+  };
   const places = orderedHistoricalPlaces().map((place) => {
+    const dynastyNames = PLACE_DYNASTY_FILTERS.map((id) => {
+      const name = place.dynastyNames?.[id];
+      if (!name) throw new Error(`Place ${place.id} missing dynasty name ${id}`);
+      return name[locale];
+    });
+    const knownNames = new Set([
+      place.modern[locale],
+      place.short[locale],
+      place.region[locale],
+      ...dynastyNames,
+      ...place.timeline.flatMap((step) => [step.dynasty[locale], step.name[locale]]),
+    ]);
+    const aliases = place.aliases.filter((alias) => !knownNames.has(alias));
     const entry: Record<string, unknown> = {
       i: place.id,
       k: place.kind,
@@ -115,8 +155,8 @@ export function placesClientPayload(locale: Locale, base: string) {
       m: place.modern[locale],
       s: place.short[locale],
       g: place.region[locale],
-      a: place.aliases,
-      n: PLACE_PERIOD_FILTERS.map((id) => place.periodNames[id][locale]),
+      a: aliases.length >= 2 ? aliases : place.aliases,
+      n: dynastyNames.map((name) => (name === place.short[locale] ? -1 : internName(name))),
       t: place.timeline.map((step) => [step.dynasty[locale], step.name[locale]]),
       z: place.significance[locale],
     };
@@ -155,7 +195,8 @@ export function placesClientPayload(locale: Locale, base: string) {
     localePrefix: LOCALE_PATH[locale],
     firstSimulationId: warSimulations[0].id,
     pageSize: PLACES_PAGE_SIZE,
-    periodFilters: [...PLACE_PERIOD_FILTERS],
+    periodFilters: [...PLACE_DYNASTY_FILTERS],
+    nameDict,
     hongKongIds: [...HONG_KONG_PLACE_IDS],
     gbaCoreIds: [...GBA_CORE_IDS],
     jiangnanCoreIds: [...JIANGNAN_CORE_IDS],

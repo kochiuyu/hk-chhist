@@ -73,6 +73,8 @@
   const gbaCoreIds = new Set();
   const jiangnanCoreIds = new Set();
   const nationalHubIds = new Set();
+  const dynastyCapitals = new Map();
+  const dynastyKeyCities = new Map();
   const clusterRegions = ['north', 'jiangnan', 'gba', 'west'];
   const TIER2_ZOOM = 1.8;
   const TIER3_ZOOM = 3.8;
@@ -88,6 +90,22 @@
     'guangzhou', 'hongkong', 'dunhuang', 'lhasa', 'taipei', 'chengdu',
     'wuhan', 'shanghai', 'shenyang', 'kashgar', 'harbin', 'kunming',
   ];
+  const DEFAULT_DYNASTY_KEY_PLACES = {
+    'xia-shang-zhou': { capitals: ['yinxu', 'xian', 'luoyang'], keyCities: ['chaoge', 'qufu', 'linzi', 'handan', 'xinzheng', 'shangqiu', 'sanxingdui', 'liangzhu', 'hemudu', 'jingzhou', 'chengdu', 'wuwei', 'hanzhong', 'nanyang', 'suzhou'] },
+    qin: { capitals: ['xianyang'], keyCities: ['xian', 'luoyang', 'lingqu', 'hangu', 'chengdu', 'guangzhou', 'shaoxing', 'handan', 'linzi', 'jingzhou', 'hanzhong', 'datong', 'liaoyang', 'langzhong', 'kuqa'] },
+    han: { capitals: ['xian', 'luoyang'], keyCities: ['dunhuang', 'wuwei', 'zhangye', 'jiuquan', 'yangguan', 'yumen', 'guangzhou', 'chengdu', 'nanjing', 'beijing', 'kashgar', 'turpan', 'hanzhong', 'xuzhou', 'liaoyang'] },
+    'three-kingdoms': { capitals: ['luoyang', 'chengdu', 'nanjing'], keyCities: ['xuchang', 'yecheng', 'chibi', 'guandu', 'hanzhong', 'jingzhou', 'xiangyang', 'hefei', 'baidicheng', 'xian', 'wuhan', 'yichang', 'jian-jx', 'changsha'] },
+    'jin-nb': { capitals: ['nanjing', 'datong', 'luoyang'], keyCities: ['yecheng', 'xian', 'chengdu', 'feishui', 'jingzhou', 'yangzhou', 'guangzhou', 'taiyuan', 'xiangyang', 'hefei', 'hanzhong', 'wuhan', 'jiujiang', 'anqing'] },
+    sui: { capitals: ['xian'], keyCities: ['luoyang', 'yangzhou', 'nanjing', 'beijing', 'kaifeng', 'hangzhou', 'guangzhou', 'chengdu', 'datong', 'xiangyang', 'taiyuan', 'zhangye', 'dunhuang', 'jiujiang'] },
+    tang: { capitals: ['xian', 'luoyang'], keyCities: ['yangzhou', 'guangzhou', 'tuenmun', 'dunhuang', 'chengdu', 'nanjing', 'beijing', 'kashgar', 'turpan', 'lhasa', 'quanzhou', 'ningbo', 'hongkong', 'yangguan', 'wuwei'] },
+    'northern-song': { capitals: ['kaifeng'], keyCities: ['luoyang', 'hangzhou', 'nanjing', 'beijing', 'guangzhou', 'chengdu', 'yangzhou', 'quanzhou', 'ningbo', 'taiyuan', 'yanan', 'xiangyang', 'suzhou', 'xian'] },
+    'southern-song': { capitals: ['hangzhou'], keyCities: ['nanjing', 'xiangyang', 'quanzhou', 'yashan', 'ningbo', 'fuzhou', 'guangzhou', 'chengdu', 'chongqing', 'yangzhou', 'suzhou', 'hongkong', 'wenzhou', 'shaoxing'] },
+    yuan: { capitals: ['beijing', 'xanadu'], keyCities: ['hangzhou', 'quanzhou', 'nanjing', 'guangzhou', 'chengdu', 'yangzhou', 'lhasa', 'kunming', 'ningbo', 'kaifeng', 'xian', 'shanghai', 'dali'] },
+    ming: { capitals: ['nanjing', 'beijing'], keyCities: ['xian', 'hangzhou', 'guangzhou', 'chengdu', 'kaifeng', 'macau', 'ningbo', 'quanzhou', 'shenyang', 'datong', 'jiayuguan', 'shanhaiguan', 'taipei', 'hongkong'] },
+    qing: { capitals: ['beijing', 'shenyang'], keyCities: ['nanjing', 'guangzhou', 'hangzhou', 'chengdu', 'xian', 'shanghai', 'tianjin', 'humen', 'hongkong', 'taipei', 'lhasa', 'urumqi', 'chengde', 'macau', 'harbin'] },
+    roc: { capitals: ['nanjing', 'chongqing'], keyCities: ['beijing', 'shanghai', 'yanan', 'hongkong', 'guangzhou', 'wuhan', 'xian', 'chengdu', 'taipei', 'shenyang', 'changsha', 'kunming', 'luding', 'zunyi', 'xibaipo'] },
+    prc: { capitals: ['beijing'], keyCities: ['shanghai', 'nanjing', 'guangzhou', 'hongkong', 'chengdu', 'xian', 'wuhan', 'chongqing', 'taipei', 'lhasa', 'urumqi', 'harbin', 'shenzhen', 'macau', 'xibaipo'] },
+  };
   let lastLod = { tier: 1, pinPlaces: [], hiddenInView: [], available: 0, shown: 0, subclusters: [], searchOverride: false };
 
   function parseView(text) {
@@ -166,6 +184,10 @@
 
   function expandPlace(raw) {
     if (raw.id) return raw;
+    const dict = payload.nameDict || [];
+    const periodNames = Array.isArray(raw.n)
+      ? raw.n.map((entry) => (entry === -1 ? raw.s : (typeof entry === 'number' ? dict[entry] : entry)))
+      : (raw.n || []);
     return {
       id: raw.i,
       kind: raw.k,
@@ -177,7 +199,7 @@
       short: raw.s,
       region: raw.g,
       aliases: raw.a || [],
-      periodNames: raw.n || [],
+      periodNames,
       timeline: raw.t || [],
       significance: raw.z,
       lessons: raw.l || [],
@@ -220,8 +242,35 @@
     return home.w / view.w;
   }
 
+  function dynastySelected() {
+    return period !== 'all';
+  }
+
+  function dynastyFocusIds() {
+    const ids = new Set();
+    if (!dynastySelected()) return ids;
+    for (const id of dynastyCapitals.get(period) || []) ids.add(id);
+    for (const id of dynastyKeyCities.get(period) || []) ids.add(id);
+    return ids;
+  }
+
+  function isDynastyCapital(place) {
+    return dynastySelected() && (dynastyCapitals.get(period) || []).includes(place.id);
+  }
+
+  function isDynastyKeyPlace(place) {
+    return dynastySelected() && dynastyFocusIds().has(place.id);
+  }
+
+  function dynastyRank(place) {
+    if (!dynastySelected()) return 0;
+    if (isDynastyCapital(place)) return 3;
+    if (isDynastyKeyPlace(place)) return 2;
+    return 1;
+  }
+
   function clusterViewActive() {
-    return clusterMode && region === 'all' && !query && zoomLevel() < TIER2_ZOOM;
+    return clusterMode && period === 'all' && region === 'all' && !query && zoomLevel() < TIER2_ZOOM;
   }
 
   function lodTier() {
@@ -244,6 +293,8 @@
   function pinScore(place) {
     let score = 0;
     if (place.id === selectedId || place.id === hoverId) score += 100;
+    if (isDynastyCapital(place)) score += 80;
+    else if (isDynastyKeyPlace(place)) score += 56;
     if (isNationalHub(place)) score += 40;
     if (place.labelPriority) score += 24;
     if (place.kind === 'capital') score += 16;
@@ -259,7 +310,7 @@
     const keptScreens = [];
     for (const place of ordered) {
       const screen = mapToScreen(place.x, place.y);
-      const forced = place.id === selectedId || place.id === hoverId;
+      const forced = place.id === selectedId || place.id === hoverId || isDynastyKeyPlace(place);
       if (!forced && keptScreens.some((other) => Math.hypot(other.x - screen.x, other.y - screen.y) < minPx)) continue;
       kept.push(place);
       keptScreens.push(screen);
@@ -306,12 +357,19 @@
     const tier = lodTier();
     let candidates = inView;
     if (!searchOverride) {
-      if (tier === 1) candidates = inView.filter((place) => isNationalHub(place));
+      if (dynastySelected()) {
+        const keyIds = dynastyFocusIds();
+        if (tier === 1) candidates = inView.filter((place) => keyIds.has(place.id));
+        else if (tier === 2) candidates = inView.filter((place) => keyIds.has(place.id) || isPrimaryHub(place));
+        for (const place of inView) {
+          if (keyIds.has(place.id) && !candidates.includes(place)) candidates = candidates.concat(place);
+        }
+      } else if (tier === 1) candidates = inView.filter((place) => isNationalHub(place));
       else if (tier === 2) candidates = inView.filter((place) => isPrimaryHub(place));
       if (selected && matches(selected) && inViewport(selected) && !candidates.includes(selected)) candidates = candidates.concat(selected);
       if (hovered && matches(hovered) && inViewport(hovered) && !candidates.includes(hovered)) candidates = candidates.concat(hovered);
       if (tier === 2 || tier === 3) candidates = declutterPins(candidates, tier === 2 ? 18 : 14);
-      if (tier === 1) {
+      if (tier === 1 && !dynastySelected()) {
         const hubs = candidates.filter((place) => isNationalHub(place) || place.id === selectedId || place.id === hoverId);
         candidates = hubs.length ? hubs : candidates;
       }
@@ -378,8 +436,28 @@
     return compact() ? 12 : 11;
   }
 
+  function drawCapitalStar(x, y, r, fill) {
+    ctx.beginPath();
+    for (let i = 0; i < 5; i++) {
+      const angle = -Math.PI / 2 + (i * 2 * Math.PI) / 5;
+      const px = x + Math.cos(angle) * r;
+      const py = y + Math.sin(angle) * r;
+      if (i === 0) ctx.moveTo(px, py);
+      else ctx.lineTo(px, py);
+      const inner = angle + Math.PI / 5;
+      ctx.lineTo(x + Math.cos(inner) * r * 0.42, y + Math.sin(inner) * r * 0.42);
+    }
+    ctx.closePath();
+    ctx.fillStyle = fill;
+    ctx.fill();
+    ctx.lineWidth = 1;
+    ctx.strokeStyle = '#f4d27a';
+    ctx.stroke();
+  }
+
   function pinRadius(place) {
-    if (place?.labelPriority) return compact() ? 4.6 : 4.2;
+    if (isDynastyCapital(place)) return compact() ? 6.2 : 5.6;
+    if (place?.labelPriority || isDynastyKeyPlace(place)) return compact() ? 4.6 : 4.2;
     return compact() ? 3.3 : 3.05;
   }
 
@@ -781,7 +859,9 @@
   }
 
   function matchingPlaces() {
-    return places.filter(matches);
+    const matched = places.filter(matches);
+    if (!dynastySelected()) return matched;
+    return matched.slice().sort((a, b) => dynastyRank(b) - dynastyRank(a) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
   }
 
   function visiblePinPlaces() {
@@ -818,8 +898,8 @@
     const reveal = revealMatchingLabels();
     const offsets = labelOffsets(pinPlaces.length > 180);
     const ordered = pinPlaces.slice().sort((a, b) => {
-      const leftForce = Number(a.id === selectedId || a.id === hoverId) * 2 + Number(a.labelPriority) + Number(isNationalHub(a));
-      const rightForce = Number(b.id === selectedId || b.id === hoverId) * 2 + Number(b.labelPriority) + Number(isNationalHub(b));
+      const leftForce = Number(a.id === selectedId || a.id === hoverId) * 2 + Number(a.labelPriority) + Number(isNationalHub(a)) + dynastyRank(a);
+      const rightForce = Number(b.id === selectedId || b.id === hoverId) * 2 + Number(b.labelPriority) + Number(isNationalHub(b)) + dynastyRank(b);
       return rightForce - leftForce || neighbourCount(b) - neighbourCount(a) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
     });
     const pending = [];
@@ -827,9 +907,9 @@
       const text = periodName(place);
       const screen = mapToScreen(place.x, place.y);
       const focused = place.id === selectedId || place.id === hoverId;
-      const preferLabel = focused || place.labelPriority || isNationalHub(place) || isPrimaryHub(place) || lodTier() >= 3;
+      const preferLabel = focused || place.labelPriority || isNationalHub(place) || isPrimaryHub(place) || isDynastyKeyPlace(place) || lodTier() >= 3;
       const skipSecondary = !preferLabel;
-      const maxPushPx = pinPlaces.length > 180 ? 18 : reveal ? 36 : preferLabel ? 16 : 14;
+      const maxPushPx = isDynastyKeyPlace(place) ? 78 : pinPlaces.length > 180 ? 18 : reveal ? 36 : preferLabel ? 16 : 14;
       let chosen = null;
       if (!skipSecondary) {
         for (const option of offsets) {
@@ -851,9 +931,9 @@
       occupiedIndex.add(chosen.box);
       layouts.set(place.id, chosen);
     }
-    const useFallback = reveal || lodTier() <= 2 || pending.some((place) => place.id === selectedId || place.id === hoverId);
+    const useFallback = reveal || lodTier() <= 2 || dynastySelected() || pending.some((place) => place.id === selectedId || place.id === hoverId || isDynastyKeyPlace(place));
     if (!useFallback) return layouts;
-    if (pinPlaces.length > 180) return layouts;
+    if (pinPlaces.length > 180 && !dynastySelected()) return layouts;
     const extras = fallbackOffsets();
     for (const place of pending) {
       if (!inViewport(place, 0) && place.id !== selectedId) continue;
@@ -863,12 +943,25 @@
       for (const option of extras) {
         const box = labelBox(text, screen.x, screen.y, option[0], option[1], option[2]);
         const distancePx = nearestDistance(box, screen.x, screen.y);
-        if (distancePx > 112) continue;
+        if (distancePx > (isDynastyKeyPlace(place) ? 148 : 112)) continue;
         if (box.x < 2 || box.y < 2 || box.x + box.w > cssW - 2 || box.y + box.h > cssH - 2) continue;
         if (pinIndex.hits(box, pad, place.id)) continue;
         if (occupiedIndex.hits(box, pad)) continue;
         chosen = { text, box, option, distancePx, screen };
         break;
+      }
+      if (!chosen && isDynastyKeyPlace(place)) {
+        for (const option of extras) {
+          const box = labelBox(text, screen.x, screen.y, option[0], option[1], option[2]);
+          if (box.x < 2 || box.y < 2 || box.x + box.w > cssW - 2 || box.y + box.h > cssH - 2) continue;
+          if (occupiedIndex.hits(box, 0.6)) continue;
+          chosen = { text, box, option, distancePx: nearestDistance(box, screen.x, screen.y), screen };
+          break;
+        }
+      }
+      if (!chosen && isDynastyKeyPlace(place)) {
+        const box = labelBox(text, screen.x, screen.y, 10, -8, 'start');
+        chosen = { text, box, option: [10, -8, 'start'], distancePx: 10, screen };
       }
       if (!chosen) continue;
       occupied.push(chosen.box);
@@ -1108,18 +1201,33 @@
       const selected = place.id === selectedId;
       const hovered = place.id === hoverId;
       const match = Boolean(query);
-      let fill = place.labelPriority ? '#b91c1c' : '#c45b5b';
+      const capital = isDynastyCapital(place);
+      let fill = place.labelPriority || isDynastyKeyPlace(place) ? '#b91c1c' : '#c45b5b';
       if (match) fill = '#8a5a12';
       if (selected || hovered) fill = '#0f4c5c';
-      ctx.beginPath();
-      ctx.arc(screen.x, screen.y, pinRadius(place), 0, Math.PI * 2);
-      ctx.globalAlpha = place.labelPriority || selected || hovered ? 1 : 0.78;
-      ctx.fillStyle = fill;
-      ctx.fill();
-      ctx.globalAlpha = 1;
-      ctx.lineWidth = 1.2;
-      ctx.strokeStyle = '#ffffff';
-      ctx.stroke();
+      if (capital) {
+        ctx.beginPath();
+        ctx.arc(screen.x, screen.y, pinRadius(place) + 3.4, 0, Math.PI * 2);
+        ctx.strokeStyle = '#d4a017';
+        ctx.lineWidth = 2.1;
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.arc(screen.x, screen.y, pinRadius(place) + 1.5, 0, Math.PI * 2);
+        ctx.strokeStyle = '#8a1c1c';
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+        drawCapitalStar(screen.x, screen.y, pinRadius(place) + 0.4, selected || hovered ? '#0f4c5c' : '#b45309');
+      } else {
+        ctx.beginPath();
+        ctx.arc(screen.x, screen.y, pinRadius(place), 0, Math.PI * 2);
+        ctx.globalAlpha = place.labelPriority || isDynastyKeyPlace(place) || selected || hovered ? 1 : 0.78;
+        ctx.fillStyle = fill;
+        ctx.fill();
+        ctx.globalAlpha = 1;
+        ctx.lineWidth = 1.2;
+        ctx.strokeStyle = '#ffffff';
+        ctx.stroke();
+      }
     }
     ctx.font = `600 ${fontPx()}px "WenQuanYi Micro Hei", "Noto Sans CJK TC", "Noto Sans TC", sans-serif`;
     ctx.textAlign = 'left';
@@ -1199,8 +1307,8 @@
       button.className = place.labelPriority ? 'places-pin is-primary' : 'places-pin is-secondary';
       button.dataset.placePin = place.id;
       button.dataset.mapRegion = place.mapRegion || '';
-      const qinHan = Array.isArray(place.periodNames) ? place.periodNames[1] : place.periodNames?.['qin-han'];
-      button.setAttribute('aria-label', `${place.modern} · ${qinHan || place.short}`);
+      const hanName = Array.isArray(place.periodNames) ? place.periodNames[2] : place.periodNames?.han;
+      button.setAttribute('aria-label', `${place.modern} · ${hanName || place.short}`);
       const label = document.createElement('span');
       label.dataset.placeLabel = place.id;
       button.append(label);
@@ -1400,6 +1508,10 @@
   function sortedMatchingPlaces() {
     const locale = payload.locale === 'en' ? 'en' : 'zh-HK';
     return matchingPlaces().slice().sort((a, b) => {
+      if (dynastySelected()) {
+        const rank = dynastyRank(b) - dynastyRank(a);
+        if (rank) return rank;
+      }
       const left = sortKey === 'period' ? periodName(a) : sortKey === 'region' ? a.region : a.modern;
       const right = sortKey === 'period' ? periodName(b) : sortKey === 'region' ? b.region : b.modern;
       return String(left).localeCompare(String(right), locale) * sortDir;
@@ -1860,6 +1972,7 @@
         period = button.dataset.placesPeriod || 'all';
         periodButtons.forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
         applyFilters();
+        if (region === 'all' && !query) animateTo({ ...home }, false);
       });
     });
 
@@ -2162,6 +2275,11 @@
     for (const id of payload.gbaCoreIds || []) gbaCoreIds.add(id);
     for (const id of payload.jiangnanCoreIds || []) jiangnanCoreIds.add(id);
     for (const id of payload.nationalHubIds || DEFAULT_NATIONAL_HUBS) nationalHubIds.add(id);
+    const keyPlaces = payload.dynastyKeyPlaces || DEFAULT_DYNASTY_KEY_PLACES;
+    for (const [dynastyId, spec] of Object.entries(keyPlaces)) {
+      dynastyCapitals.set(dynastyId, spec.capitals || []);
+      dynastyKeyCities.set(dynastyId, spec.keyCities || []);
+    }
     warmLabelGlyphs();
     warmDenseLayout();
     ensureA11yPins();

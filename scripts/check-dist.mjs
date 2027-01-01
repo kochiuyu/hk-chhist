@@ -373,6 +373,12 @@ for (const [prefix, locale] of localeMeta) {
   const jsonBytes = statSync(jsonPath).size;
   if (jsonBytes > 520_000) fail(`${dataFile} is ${jsonBytes} bytes; locale JSON should stay under 520 KB`);
   const payload = JSON.parse(readFileSync(jsonPath, 'utf8'));
+  if (!Array.isArray(payload.periodFilters) || payload.periodFilters.length !== 14) {
+    fail(`${dataFile} should expose 14 dynasty filters`);
+  }
+  if (!Array.isArray(payload.nameDict) || !payload.nameDict.length) {
+    fail(`${dataFile} missing dynasty name dictionary`);
+  }
   if (!Array.isArray(payload.places) || payload.places.length !== placeAtlas.places.length) {
     fail(`${dataFile} should contain ${placeAtlas.places.length} places, found ${payload.places?.length ?? 0}`);
   }
@@ -387,6 +393,8 @@ for (const [prefix, locale] of localeMeta) {
     const aliases = entry.a ?? entry.aliases;
     const site = entry.f ?? entry.visitableSite;
     if (modern !== place.modern[locale]) fail(`${dataFile} missing ${locale} modern name for ${place.id}`);
+    if (!Array.isArray(entry.n) || entry.n.length !== 14) fail(`${dataFile} ${place.id} should list 14 dynasty names`);
+    if (!Array.isArray(payload.nameDict)) fail(`${dataFile} missing dynasty name dictionary`);
     if (entry.search) fail(`${dataFile} still stores a precomputed search blob for ${place.id}`);
     if (!Array.isArray(aliases) || aliases.length < 2) fail(`${dataFile} missing aliases for ${place.id}`);
     if (place.visitableSite) {

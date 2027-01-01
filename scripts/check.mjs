@@ -3799,6 +3799,10 @@ if (!Array.isArray(placeAtlas.places) || placeAtlas.places.length !== 400) {
 }
 const placeIds = new Set();
 const periodFilters = ['prehistoric-xia-shang-zhou', 'qin-han', 'three-kingdoms-jin-nb', 'sui-tang', 'song-yuan', 'ming', 'qing', 's3'];
+const dynastyFilters = ['xia-shang-zhou', 'qin', 'han', 'three-kingdoms', 'jin-nb', 'sui', 'tang', 'northern-song', 'southern-song', 'yuan', 'ming', 'qing', 'roc', 'prc'];
+if (JSON.stringify(placeAtlas.dynastyFilters) !== JSON.stringify(dynastyFilters)) {
+  fail('place-names.json dynastyFilters must list the 14 individual dynasties');
+}
 for (const place of placeAtlas.places ?? []) {
   if (!place.id || placeIds.has(place.id)) fail(`duplicate or missing place id ${place.id}`);
   placeIds.add(place.id);
@@ -3817,6 +3821,13 @@ for (const place of placeAtlas.places ?? []) {
   }
   for (const periodId of periodFilters) {
     if (!isLocalized(place.periodNames?.[periodId])) fail(`place ${place.id} missing period name ${periodId}`);
+  }
+  for (const dynastyId of dynastyFilters) {
+    if (!isLocalized(place.dynastyNames?.[dynastyId])) fail(`place ${place.id} missing dynasty name ${dynastyId}`);
+    const zhHK = place.dynastyNames?.[dynastyId]?.['zh-HK'] || '';
+    if (/[／/]/.test(zhHK) && !(place.id === 'hongkong' && dynastyId === 'qing')) {
+      fail(`place ${place.id} dynasty ${dynastyId} still uses a slashed multi-name ${zhHK}`);
+    }
   }
   for (const lesson of place.lessons ?? []) {
     if (!topicKeys.has(`${lesson.periodId}/${lesson.topicId}`)) fail(`place ${place.id} unknown lesson ${lesson.periodId}/${lesson.topicId}`);
@@ -3892,6 +3903,57 @@ for (const place of placeAtlas.places ?? []) {
     }
   }
 }
+for (const dynastyId of dynastyFilters) {
+  const spec = placeAtlas.dynastyKeyPlaces?.[dynastyId];
+  if (!spec?.capitals?.length) fail(`dynastyKeyPlaces.${dynastyId} needs capitals`);
+  if (!Array.isArray(spec?.keyCities) || spec.keyCities.length < 12 || spec.keyCities.length > 20) {
+    fail(`dynastyKeyPlaces.${dynastyId} needs 12–20 key cities, found ${spec?.keyCities?.length ?? 0}`);
+  }
+  for (const id of [...(spec?.capitals ?? []), ...(spec?.keyCities ?? [])]) {
+    if (!placeIds.has(id)) fail(`dynastyKeyPlaces.${dynastyId} unknown place ${id}`);
+  }
+}
+const canonicalDynastyNames = [
+  ['xian', 'xia-shang-zhou', '鎬京'],
+  ['xian', 'qin', '咸陽渭南'],
+  ['xianyang', 'qin', '咸陽'],
+  ['xian', 'han', '長安'],
+  ['xian', 'sui', '大興'],
+  ['xian', 'tang', '長安'],
+  ['xian', 'ming', '西安'],
+  ['beijing', 'han', '幽州'],
+  ['beijing', 'sui', '涿郡'],
+  ['beijing', 'tang', '幽州'],
+  ['beijing', 'northern-song', '幽州（遼南京）'],
+  ['beijing', 'southern-song', '燕京（金中都）'],
+  ['beijing', 'yuan', '大都'],
+  ['beijing', 'roc', '北平'],
+  ['beijing', 'prc', '北京'],
+  ['nanjing', 'three-kingdoms', '建業'],
+  ['nanjing', 'jin-nb', '建康'],
+  ['nanjing', 'ming', '應天（南京）'],
+  ['nanjing', 'qing', '江寧'],
+  ['kaifeng', 'northern-song', '東京（汴京）'],
+  ['hangzhou', 'southern-song', '臨安'],
+  ['hangzhou', 'northern-song', '杭州'],
+  ['luoyang', 'xia-shang-zhou', '洛邑'],
+  ['guangzhou', 'han', '番禺'],
+  ['hongkong', 'tang', '屯門軍鎮'],
+  ['hongkong', 'southern-song', '官富場（宋皇臺）'],
+  ['hongkong', 'qing', '新安縣／香港'],
+  ['yangzhou', 'sui', '江都'],
+  ['yangzhou', 'tang', '揚州'],
+  ['datong', 'jin-nb', '平城'],
+  ['shenyang', 'qing', '盛京'],
+  ['chongqing', 'roc', '陪都重慶'],
+  ['dunhuang', 'tang', '沙州'],
+];
+for (const [id, dynastyId, expected] of canonicalDynastyNames) {
+  const place = (placeAtlas.places ?? []).find((entry) => entry.id === id);
+  if (place?.dynastyNames?.[dynastyId]?.['zh-HK'] !== expected) {
+    fail(`canonical dynasty name ${id} ${dynastyId} should be ${expected}, found ${place?.dynastyNames?.[dynastyId]?.['zh-HK']}`);
+  }
+}
 const visitableCount = (placeAtlas.places ?? []).filter((place) => place.visitableSite).length;
 if (visitableCount < 400) fail(`place-names.json should keep a visual for every location, found ${visitableCount}`);
 const galleryCapitals = ['beijing', 'xian', 'nanjing', 'luoyang', 'hangzhou', 'guangzhou', 'kaifeng', 'suzhou', 'chengdu', 'shanghai'];
@@ -3904,7 +3966,7 @@ const extraLandmarkPhotos = (placeAtlas.places ?? []).reduce((sum, place) => sum
 if (extraLandmarkPhotos < 60 || extraLandmarkPhotos > 72) {
   fail(`expected 60–72 extra capital landmark photos, found ${extraLandmarkPhotos}`);
 }
-for (const key of ['navPlaces', 'placesTitle', 'placesIntro', 'placesSearch', 'placesPeriodS3', 'placesAllLink', 'placesVisitableBadge', 'placesIllustrationBadge', 'placesIllustrationCredit', 'placesCardsTitle', 'placesRegionNav', 'placesRegionHongKong', 'placesZoomReset', 'placesCardCount', 'placesShownCount', 'placesShowMore', 'placesShowMoreRows', 'placesClusters', 'placesAllPins', 'placesPinCount', 'placesLodCount', 'placesSitesBadge', 'placesGalleryPrev', 'placesGalleryNext', 'placesGalleryCount', 'placesZoomLandmarks', 'placesZoomOutLandmarks']) {
+for (const key of ['navPlaces', 'placesTitle', 'placesIntro', 'placesSearch', 'placesPeriodAll', 'placesDynastyXiaShangZhou', 'placesDynastyQin', 'placesDynastyHan', 'placesDynastyThreeKingdoms', 'placesDynastyJinNb', 'placesDynastySui', 'placesDynastyTang', 'placesDynastyNorthernSong', 'placesDynastySouthernSong', 'placesDynastyYuan', 'placesDynastyMing', 'placesDynastyQing', 'placesDynastyRoc', 'placesDynastyPrc', 'placesAllLink', 'placesVisitableBadge', 'placesIllustrationBadge', 'placesIllustrationCredit', 'placesCardsTitle', 'placesRegionNav', 'placesRegionHongKong', 'placesZoomReset', 'placesCardCount', 'placesShownCount', 'placesShowMore', 'placesShowMoreRows', 'placesClusters', 'placesAllPins', 'placesPinCount', 'placesLodCount', 'placesSitesBadge', 'placesGalleryPrev', 'placesGalleryNext', 'placesGalleryCount', 'placesZoomLandmarks', 'placesZoomOutLandmarks']) {
   if (!isLocalized(ui[key])) fail(`UI key ${key} incomplete`);
 }
 const placesBaseMap = readJson('src/data/places-base-map.json');
