@@ -4154,9 +4154,25 @@ const glossaryLocatorBase = readJson('src/data/glossary-locator-base.json');
 const eurasiaMap = readJson('src/data/simulations/eurasia-silk-road-base-map.json');
 const locatorFrame = eurasiaMap.projection.frame;
 const locatorView = String(glossaryLocatorBase.viewBox || '').split(/\s+/).map(Number);
+const locatorComponent = readFileSync('src/components/ChinaLocator.astro', 'utf8');
+if (!locatorComponent.includes('<g id="china-locator-base"')) fail('China locator base must be a <g> so <use> keeps the same origin');
+if (locatorComponent.includes('<symbol id="china-locator-base"')) fail('China locator base must not use a symbol viewBox');
+if (!locatorComponent.includes('id="china-locator-clip"')) fail('China locator base must clip to the locator viewBox');
 if (glossaryLocatorBase.sourceMapId !== 'eurasia-silk-road') fail('glossary locator base must reuse the Eurasia Silk Road map');
 if (glossaryLocatorBase.sourcePlacesMapId !== 'places-base-map') fail('glossary locator base must reuse the places Natural Earth silhouette');
 if (!glossaryLocatorBase.land?.d || glossaryLocatorBase.land.d.length < 1000) fail('glossary locator base missing simplified coastline');
+{
+  const [vx, vy, vw, vh] = locatorView;
+  const coords = [...String(glossaryLocatorBase.land.d).matchAll(/-?\d*\.?\d+/g)].map((match) => Number(match[0]));
+  for (let i = 0; i < coords.length; i += 2) {
+    const x = coords[i];
+    const y = coords[i + 1];
+    if (x < vx - 0.05 || x > vx + vw + 0.05 || y < vy - 0.05 || y > vy + vh + 0.05) {
+      fail(`glossary locator land coordinate ${x},${y} sits outside the locator viewBox`);
+      break;
+    }
+  }
+}
 if (!Array.isArray(glossaryLocatorBase.rivers) || glossaryLocatorBase.rivers.map((river) => river.id).join(',') !== 'yellow-river,yangtze-river') {
   fail('glossary locator base must include Yellow River and Yangtze River');
 }

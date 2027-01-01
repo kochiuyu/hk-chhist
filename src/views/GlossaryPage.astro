@@ -124,10 +124,10 @@ const mapLocators = entries.filter((entry) => entry.locator);
       <h2 id="glossary-lightbox-title" data-glossary-title></h2>
       <p class="scene-desc" data-glossary-desc></p>
       <figure class="lightbox-locator" data-glossary-locator hidden>
-        <svg class="china-locator china-locator-lightbox" viewBox={glossaryLocatorViewBox} role="img" data-glossary-locator-map aria-label={uiText('glossaryLocatorLabel', locale)} focusable="false">
-          <use href="#china-locator-base"></use>
+        <svg class="china-locator china-locator-lightbox" viewBox={glossaryLocatorViewBox} overflow="hidden" role="img" data-glossary-locator-map aria-label={uiText('glossaryLocatorLabel', locale)} focusable="false">
+          <use href="#china-locator-base" data-locator-base></use>
           {mapLocators.map(({ term, locator }) => locator && (
-            <g data-locator-highlight={term.id} style="display:none">
+            <g data-locator-highlight={term.id} data-locator-overlay style="display:none">
               {locator.region && <path class="locator-region" d={locator.region}></path>}
               {locator.route && <path class="locator-route" d={locator.route}></path>}
               <circle class="locator-halo" cx={locator.cx} cy={locator.cy} r="14"></circle>

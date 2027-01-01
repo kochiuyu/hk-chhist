@@ -12,7 +12,7 @@
   "hetao-region": {
     "scope": "china",
     "center": [108.85, 40.65],
-    "bbox": [105.6, 38.7, 112.4, 41.9],
+    "bbox": [105.8, 37.8, 111.5, 41.2],
     "caption": {
       "zh-HK": "黃河河套・內蒙古與寧夏",
       "zh-CN": "黄河河套・内蒙古与宁夏",
@@ -36,7 +36,7 @@
     "caption": {
       "zh-HK": "黃河中下游・洛陽與開封一帶",
       "zh-CN": "黄河中下游・洛阳与开封一带",
-      "en": "Middle Yellow River · Luoyang and Kaifeng"
+      "en": "Middle and lower Yellow River · Luoyang and Kaifeng"
     }
   },
   "jiangnan-region": {
@@ -52,7 +52,7 @@
   "bashu-region": {
     "scope": "china",
     "center": [104.07, 30.67],
-    "bbox": [102.4, 28.4, 108.1, 32.9],
+    "bbox": [102.4, 28.4, 109.8, 32.9],
     "caption": {
       "zh-HK": "四川盆地・成都平原",
       "zh-CN": "四川盆地・成都平原",
@@ -62,7 +62,7 @@
   "jingzhou-region": {
     "scope": "china",
     "center": [112.21, 30.35],
-    "bbox": [110.4, 27.4, 114.6, 32.1],
+    "bbox": [109.5, 26.0, 114.6, 32.4],
     "caption": {
       "zh-HK": "長江中游・湖北與湖南",
       "zh-CN": "长江中游・湖北与湖南",
@@ -71,8 +71,7 @@
   },
   "lingqu-canal": {
     "scope": "china",
-    "center": [110.66, 25.62],
-    "points": [[110.52, 25.82], [110.66, 25.62], [110.78, 25.42]],
+    "center": [110.69, 25.60],
     "caption": {
       "zh-HK": "廣西興安・湘江與灕江之間",
       "zh-CN": "广西兴安・湘江与漓江之间",
@@ -92,7 +91,7 @@
   "maritime-silk-road": {
     "scope": "eurasia",
     "center": [113.26, 23.13],
-    "points": [[113.26, 23.13], [113.95, 22.37], [112.2, 16.4], [109.2, 13.8], [105.8, 8.2], [103.4, 4.6]],
+    "points": [[113.26, 23.13], [113.65, 22.75], [113.95, 22.37], [114.0, 22.0], [113.2, 19.8], [112.2, 16.4], [110.8, 13.8], [110.3, 11.5], [109.6, 9.5], [107.5, 7.5], [105.0, 5.8], [103.8, 4.6]],
     "caption": {
       "zh-HK": "廣州與屯門出海・南海至南洋",
       "zh-CN": "广州与屯门出海・南海至南洋",
@@ -111,12 +110,12 @@
   },
   "wusun-region": {
     "scope": "eurasia",
-    "center": [81.33, 43.92],
-    "bbox": [79.4, 42.4, 84.6, 45.1],
+    "center": [79.5, 43.4],
+    "bbox": [75.5, 41.8, 84.0, 45.0],
     "caption": {
-      "zh-HK": "伊犁河谷・天山北麓",
-      "zh-CN": "伊犁河谷・天山北麓",
-      "en": "Ili valley · Northern Tian Shan"
+      "zh-HK": "伊犁河谷與伊塞克湖一帶",
+      "zh-CN": "伊犁河谷与伊塞克湖一带",
+      "en": "Ili valley and Lake Issyk-Kul area"
     }
   },
   "loulan-shanshan": {
@@ -212,7 +211,7 @@
   "huai-river-basin": {
     "scope": "china",
     "center": [117.0, 33.0],
-    "bbox": [114.4, 31.4, 120.1, 34.6],
+    "bbox": [113.0, 31.5, 120.1, 34.6],
     "caption": {
       "zh-HK": "淮河流域・黃河與長江之間",
       "zh-CN": "淮河流域・黄河与长江之间",
@@ -232,11 +231,11 @@
   "liaodong-northeast": {
     "scope": "china",
     "center": [123.4, 41.8],
-    "bbox": [119.4, 39.4, 128.2, 45.6],
+    "bbox": [119.4, 38.7, 131.3, 46.3],
     "caption": {
-      "zh-HK": "遼東與東北",
-      "zh-CN": "辽东与东北",
-      "en": "Liaodong and the Northeast"
+      "zh-HK": "遼東至東北南部",
+      "zh-CN": "辽东至东北南部",
+      "en": "Liaodong and the southern Northeast"
     }
   },
   "taiwan-island": {
@@ -244,9 +243,9 @@
     "center": [121.0, 23.7],
     "bbox": [120.0, 21.9, 122.0, 25.3],
     "caption": {
-      "zh-HK": "臺灣島・東南沿海之外",
-      "zh-CN": "台湾岛・东南沿海之外",
-      "en": "Taiwan · Off the southeast coast"
+      "zh-HK": "臺灣島・福建以東",
+      "zh-CN": "台湾岛・福建以东",
+      "en": "Taiwan · East of Fujian"
     }
   },
   "nanyang-southeast-asia": {
@@ -254,9 +253,9 @@
     "center": [108.0, 10.5],
     "bbox": [100.0, 4.4, 120.0, 18.0],
     "caption": {
-      "zh-HK": "南海以南・中南半島與南洋北緣",
-      "zh-CN": "南海以南・中南半岛与南洋北缘",
-      "en": "South of the South China Sea · Indochina and northern Nanyang"
+      "zh-HK": "南海水域・中南半島東部和南部",
+      "zh-CN": "南海水域・中南半岛东部和南部",
+      "en": "South China Sea · Eastern and southern Indochina"
     }
   },
   "khitan-liao": {
@@ -264,9 +263,9 @@
     "center": [119.0, 43.6],
     "bbox": [116.0, 41.0, 124.2, 46.2],
     "caption": {
-      "zh-HK": "西拉木倫河一帶・東北西南部",
-      "zh-CN": "西拉木伦河一带・东北西南部",
-      "en": "Shira Muren · Southwestern Northeast"
+      "zh-HK": "契丹故地・西拉木倫河一帶",
+      "zh-CN": "契丹故地・西拉木伦河一带",
+      "en": "Khitan homeland · Shira Muren area"
     }
   },
   "jurchen-jin": {
@@ -314,9 +313,9 @@
     "center": [125.3, 43.9],
     "bbox": [119.4, 40.4, 132.8, 47.4],
     "caption": {
-      "zh-HK": "中國東北",
-      "zh-CN": "中国东北",
-      "en": "Northeast China"
+      "zh-HK": "中國東北中南部（局部示意）",
+      "zh-CN": "中国东北中南部（局部示意）",
+      "en": "Central and southern Northeast China (partial view)"
     }
   }
 }

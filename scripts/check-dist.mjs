@@ -763,7 +763,12 @@ for (const [prefix, locale] of localeMeta) {
   const text = html.replaceAll('&#39;', "'").replaceAll('&apos;', "'").replaceAll('&quot;', '"').replaceAll('&amp;', '&');
   if (!html.includes('data-glossary-lightbox')) fail(`${file} missing glossary illustration lightbox`);
   if (!html.includes('glossary.js')) fail(`${file} missing glossary.js`);
-  if (!html.includes('id="china-locator-base"')) fail(`${file} missing shared China locator symbol`);
+  if (!html.includes('id="china-locator-base"')) fail(`${file} missing shared China locator base`);
+  if (html.includes('<symbol id="china-locator-base"') || html.includes('<symbol id="china-locator-base" ')) {
+    fail(`${file} China locator base must be a <g>, not a symbol with its own viewBox`);
+  }
+  if (!html.includes('data-locator-base')) fail(`${file} missing China locator base use markers`);
+  if (!html.includes('id="china-locator-clip"')) fail(`${file} missing China locator viewBox clip`);
   if (!html.includes('data-glossary-locator')) fail(`${file} missing lightbox China locator`);
   const locatorCaption = locale === 'en' ? 'Location:' : locale === 'zh-CN' ? '位置参考：' : '位置參考：';
   if (!text.includes(locatorCaption)) fail(`${file} missing China locator caption label`);
