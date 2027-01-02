@@ -1,0 +1,384 @@
+---
+import { uiText } from '../lib/data';
+import { getNarration, type NarrationSection } from '../lib/tts';
+import type { Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  section: NarrationSection;
+  itemId: string;
+}
+
+const { locale, section, itemId } = Astro.props;
+const clip = getNarration(section, itemId, locale);
+const base = import.meta.env.BASE_URL;
+const src = clip ? `${base}${clip.path}` : '';
+const duration = clip ? clip.durationSec : 0;
+
+const listenLabel = locale === 'zh-HK'
+  ? uiText('narrationListenYue', locale)
+  : locale === 'zh-CN'
+    ? uiText('narrationListenCmn', locale)
+    : uiText('narrationListenEn', locale);
+const badge = section === 'comics'
+  ? uiText('narrationBadgeStory', locale)
+  : section === 'diagrams'
+    ? uiText('narrationBadgeExplain', locale)
+    : uiText('narrationBadgeSummary', locale);
+
+function formatTime(seconds: number) {
+  const whole = Math.max(0, Math.round(seconds));
+  const m = Math.floor(whole / 60);
+  const s = String(whole % 60).padStart(2, '0');
+  return `${m}:${s}`;
+}
+---
+
+{clip && (
+  <div
+    class="narration-player no-print"
+    data-narration-player
+    data-narration-section={section}
+    data-narration-id={itemId}
+    data-narration-locale={locale}
+    data-duration={duration.toFixed(3)}
+  >
+    <audio preload="none" data-narration-audio data-src={src}></audio>
+    <div class="narration-bar">
+      <button
+        type="button"
+        class="narration-play"
+        data-narration-toggle
+        aria-pressed="false"
+        aria-label={`${uiText('simPlay', locale)} · ${listenLabel}`}
+        data-label-play={uiText('simPlay', locale)}
+        data-label-pause={uiText('simPause', locale)}
+      >
+        <svg class="icon-play" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor">
+          <path d="M8 5.5v13l11-6.5z" />
+        </svg>
+        <svg class="icon-pause" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor">
+          <path d="M7 5h3.5v14H7zm6.5 0H17v14h-3.5z" />
+        </svg>
+      </button>
+      <div class="narration-meta">
+        <span class="narration-badge">{badge}</span>
+        <span class="narration-label">{listenLabel}</span>
+      </div>
+      <label class="narration-scrub">
+        <span class="sr-only">{uiText('narrationSeek', locale)}</span>
+        <input
+          type="range"
+          min="0"
+          max={Math.max(1, duration)}
+          step="0.1"
+          value="0"
+          data-narration-seek
+          aria-valuemin={0}
+          aria-valuemax={duration}
+          aria-valuenow={0}
+        />
+      </label>
+      <span class="narration-time" data-narration-time>
+        <span data-narration-current>0:00</span>
+        <span aria-hidden="true"> / </span>
+        <span data-narration-total>{formatTime(duration)}</span>
+      </span>
+      <button
+        type="button"
+        class="narration-speed"
+        data-narration-speed
+        data-speeds="0.85,1,1.15"
+        aria-label={uiText('narrationSpeed', locale)}
+      >
+        1×
+      </button>
+    </div>
+    <p class="narration-error" data-narration-error hidden>{uiText('audioError', locale)}</p>
+    <noscript>
+      <audio controls preload="none" src={src}>{listenLabel}</audio>
+    </noscript>
+  </div>
+)}
+
+<script>
+  const SPEEDS = [0.85, 1, 1.15];
+
+  function formatTime(seconds: number) {
+    if (!Number.isFinite(seconds) || seconds < 0) seconds = 0;
+    const whole = Math.floor(seconds);
+    const m = Math.floor(whole / 60);
+    const s = String(whole % 60).padStart(2, '0');
+    return `${m}:${s}`;
+  }
+
+  function playerOf(node: EventTarget | null) {
+    return node instanceof Element ? node.closest<HTMLElement>('[data-narration-player]') : null;
+  }
+
+  function audioOf(player: HTMLElement) {
+    return player.querySelector<HTMLAudioElement>('[data-narration-audio]')!;
+  }
+
+  function setPlaying(player: HTMLElement, playing: boolean) {
+    const button = player.querySelector<HTMLButtonElement>('[data-narration-toggle]')!;
+    button.setAttribute('aria-pressed', playing ? 'true' : 'false');
+    const action = playing ? button.dataset.labelPause : button.dataset.labelPlay;
+    const label = player.querySelector('.narration-label')?.textContent ?? '';
+    button.setAttribute('aria-label', `${action} · ${label}`);
+    player.classList.toggle('is-playing', playing);
+  }
+
+  function syncTime(player: HTMLElement) {
+    const audio = audioOf(player);
+    const duration = Number(player.dataset.duration) || audio.duration || 0;
+    const current = audio.currentTime || 0;
+    const seek = player.querySelector<HTMLInputElement>('[data-narration-seek]')!;
+    const currentEl = player.querySelector('[data-narration-current]')!;
+    currentEl.textContent = formatTime(current);
+    if (duration > 0) {
+      seek.max = String(duration);
+      seek.value = String(Math.min(current, duration));
+      seek.setAttribute('aria-valuenow', current.toFixed(1));
+    }
+  }
+
+  function stopPlayer(player: HTMLElement) {
+    const audio = audioOf(player);
+    audio.pause();
+    setPlaying(player, false);
+  }
+
+  function stopOthers(except: HTMLElement) {
+    for (const player of document.querySelectorAll<HTMLElement>('[data-narration-player]')) {
+      if (player !== except) stopPlayer(player);
+    }
+  }
+
+  function ensureSrc(audio: HTMLAudioElement) {
+    if (!audio.getAttribute('src') && audio.dataset.src) audio.src = audio.dataset.src;
+  }
+
+  async function toggle(player: HTMLElement) {
+    const audio = audioOf(player);
+    const error = player.querySelector<HTMLElement>('[data-narration-error]')!;
+    error.hidden = true;
+    if (!audio.paused) {
+      stopPlayer(player);
+      return;
+    }
+    stopOthers(player);
+    ensureSrc(audio);
+    try {
+      await audio.play();
+      setPlaying(player, true);
+    } catch {
+      stopPlayer(player);
+      error.hidden = false;
+    }
+  }
+
+  document.addEventListener('click', (event) => {
+    const target = event.target;
+    if (!(target instanceof Element)) return;
+    const toggleBtn = target.closest('[data-narration-toggle]');
+    if (toggleBtn) {
+      const player = playerOf(toggleBtn);
+      if (player) {
+        event.preventDefault();
+        void toggle(player);
+      }
+      return;
+    }
+    const speedBtn = target.closest<HTMLButtonElement>('[data-narration-speed]');
+    if (speedBtn) {
+      const player = playerOf(speedBtn);
+      if (!player) return;
+      const audio = audioOf(player);
+      const current = Number(speedBtn.dataset.rate || '1');
+      const index = SPEEDS.findIndex((rate) => Math.abs(rate - current) < 0.001);
+      const next = SPEEDS[(index + 1) % SPEEDS.length];
+      audio.playbackRate = next;
+      speedBtn.dataset.rate = String(next);
+      speedBtn.textContent = `${next}×`;
+    }
+  });
+
+  document.addEventListener('input', (event) => {
+    const target = event.target;
+    if (!(target instanceof HTMLInputElement) || !target.matches('[data-narration-seek]')) return;
+    const player = playerOf(target);
+    if (!player) return;
+    const audio = audioOf(player);
+    ensureSrc(audio);
+    audio.currentTime = Number(target.value);
+    syncTime(player);
+  });
+
+  document.addEventListener('play', (event) => {
+    const audio = event.target;
+    if (!(audio instanceof HTMLAudioElement) || !audio.matches('[data-narration-audio]')) return;
+    const player = playerOf(audio);
+    if (!player) return;
+    stopOthers(player);
+    setPlaying(player, true);
+  }, true);
+
+  document.addEventListener('pause', (event) => {
+    const audio = event.target;
+    if (!(audio instanceof HTMLAudioElement) || !audio.matches('[data-narration-audio]')) return;
+    const player = playerOf(audio);
+    if (player) setPlaying(player, false);
+  }, true);
+
+  document.addEventListener('timeupdate', (event) => {
+    const audio = event.target;
+    if (!(audio instanceof HTMLAudioElement) || !audio.matches('[data-narration-audio]')) return;
+    const player = playerOf(audio);
+    if (player) syncTime(player);
+  }, true);
+
+  document.addEventListener('ended', (event) => {
+    const audio = event.target;
+    if (!(audio instanceof HTMLAudioElement) || !audio.matches('[data-narration-audio]')) return;
+    const player = playerOf(audio);
+    if (!player) return;
+    audio.currentTime = 0;
+    syncTime(player);
+    setPlaying(player, false);
+  }, true);
+
+  document.addEventListener('error', (event) => {
+    const audio = event.target;
+    if (!(audio instanceof HTMLAudioElement) || !audio.matches('[data-narration-audio]')) return;
+    const player = playerOf(audio);
+    if (!player) return;
+    stopPlayer(player);
+    const error = player.querySelector<HTMLElement>('[data-narration-error]');
+    if (error) error.hidden = false;
+  }, true);
+
+  function pauseHiddenPlayers() {
+    for (const player of document.querySelectorAll<HTMLElement>('[data-narration-player]')) {
+      if (player.closest('[hidden]')) stopPlayer(player);
+    }
+  }
+
+  const hiddenObserver = new MutationObserver(pauseHiddenPlayers);
+  hiddenObserver.observe(document.documentElement, { subtree: true, attributes: true, attributeFilter: ['hidden'] });
+  document.addEventListener('toggle', (event) => {
+    const details = event.target;
+    if (details instanceof HTMLDetailsElement && !details.open) {
+      for (const player of details.querySelectorAll<HTMLElement>('[data-narration-player]')) stopPlayer(player);
+    }
+    pauseHiddenPlayers();
+  }, true);
+  window.addEventListener('pagehide', () => {
+    for (const player of document.querySelectorAll<HTMLElement>('[data-narration-player]')) stopPlayer(player);
+  });
+</script>
+
+<style>
+  .narration-player {
+    margin-block: 0.55rem 0.7rem;
+    max-width: 40rem;
+  }
+  .narration-bar {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+    grid-template-areas:
+      "play meta speed time"
+      "play seek seek seek";
+    gap: 0.28rem 0.65rem;
+    align-items: center;
+    padding: 0.45rem 0.65rem;
+    background: var(--gold-soft);
+    border: 1px solid var(--line-strong);
+    border-radius: 12px;
+    box-shadow: var(--shadow-xs);
+  }
+  .narration-play {
+    grid-area: play;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background: var(--teal);
+    color: var(--on-teal);
+    cursor: pointer;
+  }
+  .narration-play:hover { background: var(--teal-deep); }
+  .icon-pause { display: none; }
+  .narration-player.is-playing .icon-play { display: none; }
+  .narration-player.is-playing .icon-pause { display: block; }
+  .narration-meta {
+    grid-area: meta;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 0.5rem;
+    align-items: baseline;
+    min-width: 0;
+  }
+  .narration-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.08rem 0.45rem;
+    border-radius: 999px;
+    background: var(--brick-soft);
+    color: var(--brick);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+  }
+  .narration-label {
+    color: var(--teal-deep);
+    font-size: 0.9rem;
+    font-weight: 650;
+  }
+  .narration-scrub { grid-area: seek; min-width: 0; }
+  .narration-scrub input {
+    width: 100%;
+    accent-color: var(--teal);
+    cursor: pointer;
+  }
+  .narration-time {
+    grid-area: time;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.82rem;
+    white-space: nowrap;
+  }
+  .narration-speed {
+    grid-area: speed;
+    min-width: 3.1rem;
+    min-height: 36px;
+    padding: 0.2rem 0.45rem;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    background: var(--sheet);
+    color: var(--teal-deep);
+    font: 650 0.82rem/1 var(--sans);
+    cursor: pointer;
+  }
+  .narration-error {
+    margin: 0.35rem 0 0;
+    color: var(--brick);
+    font-size: 0.86rem;
+  }
+  @media (max-width: 36rem) {
+    .narration-bar {
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      grid-template-areas:
+        "play meta speed"
+        "play seek seek"
+        "time time time";
+    }
+    .narration-time { justify-self: start; }
+  }
+  @media print {
+    .narration-player { display: none; }
+  }
+</style>

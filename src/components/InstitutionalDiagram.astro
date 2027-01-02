@@ -1,6 +1,7 @@
 ---
 import StudyReader from './StudyReader.astro';
 import DiagramPractice from './DiagramPractice.astro';
+import NarrationPlayer from './NarrationPlayer.astro';
 import { uiText } from '../lib/data';
 import { arrowHeadPath, edgeGeometry, edgeLabelOffset, layoutNodeText } from '../lib/diagrams';
 import type { InstitutionalDiagramData, Locale, Localized } from '../lib/types';
@@ -58,6 +59,7 @@ function visible(ids: string[], id: string) {
 >
   <div class="diagram-player" data-diagram-player>
     <Heading class="study-title" id={`${uid}-title`}>{diagram.title[locale]}</Heading>
+    <NarrationPlayer {locale} section="diagrams" itemId={diagram.id} />
     <header class="study-bar no-print">
       <select data-study-jump aria-label={t('diagramJump')}>
         {diagram.modes.map(mode => (

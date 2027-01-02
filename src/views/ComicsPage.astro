@@ -1,6 +1,7 @@
 ---
 import StudyFilters from '../components/StudyFilters.astro';
 import ComicCollage from '../components/ComicCollage.astro';
+import NarrationPlayer from '../components/NarrationPlayer.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
@@ -76,6 +77,7 @@ const base = import.meta.env.BASE_URL;
               <span>{panelCount}</span>
             </div>
             <h2><a href={detailHref + '?theater=1&panel=1'}>{comic.title[locale]}</a></h2>
+            <NarrationPlayer {locale} section="comics" itemId={comic.id} />
             <details class="comic-info">
               <summary>{uiText('comicSynopsis', locale)}</summary>
               <p class="topic-name">{topic.name[locale]}</p>

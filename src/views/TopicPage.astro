@@ -1,6 +1,7 @@
 ---
 import { studyText, studyHref, furtherReading } from '../lib/studies';
 import FigureCard from '../components/FigureCard.astro';
+import NarrationPlayer from '../components/NarrationPlayer.astro';
 import Pronunciation from '../components/Pronunciation.astro';
 import TermLookup from '../components/TermLookup.astro';
 import SourceCheck from '../components/SourceCheck.astro';
@@ -74,6 +75,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
         <p><span class="badge">{uiText('elective', locale)} · {topic.electiveChoose === 3 ? uiText('chooseOneOfThree', locale) : uiText('chooseOneOfTwo', locale)}</span></p>
       )}
       <p class="lede">{content.summary[locale]}</p>
+      <NarrationPlayer {locale} section="topics" itemId={topicId} />
     </header>
 
     <nav class="lesson-guide no-print" aria-label={uiText('contents', locale)}>
@@ -249,6 +251,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
       </section>
       <div class="points">
         <h2 id="key-points">{uiText('keyPoints', locale)}</h2>
+        <NarrationPlayer {locale} section="topics" itemId={topicId} />
         <ul>{content.keyPoints.map((item, index) => (
           <li id={item.point && `study-${item.point.id}`}>
             {item.point && <strong>{item.point.heading[locale]}</strong>}

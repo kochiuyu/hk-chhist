@@ -838,8 +838,35 @@ for (let i = 0; i < allComics.length; i += 1) {
     margin: 0.1rem 0 0.25rem;
     padding: 0;
   }
+  .comic-page[data-fullscreen="true"] :global(.narration-player) {
+    margin: 0.15rem auto 0.2rem;
+    max-width: min(100%, 36rem);
+  }
+  .comic-page[data-fullscreen="true"] :global(.narration-bar) {
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+    grid-template-areas: "play meta speed time";
+    gap: 0.2rem 0.45rem;
+    padding: 0.2rem 0.45rem;
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.16);
+  }
+  .comic-page[data-fullscreen="true"] :global(.narration-play) {
+    width: 36px;
+    height: 36px;
+  }
+  .comic-page[data-fullscreen="true"] :global(.narration-scrub) { display: none; }
+  .comic-page[data-fullscreen="true"] :global(.narration-label),
+  .comic-page[data-fullscreen="true"] :global(.narration-time),
+  .comic-page[data-fullscreen="true"] :global(.narration-speed) {
+    color: #f1efe9;
+  }
+  .comic-page[data-fullscreen="true"] :global(.narration-speed) {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.18);
+    min-height: 28px;
+  }
   .comic-page[data-reader-ready="1"][data-fullscreen="true"] :global(.comic-strip.standalone .comic-tools) {
-    width: min(100%, calc((100dvh - 14.0rem) * 4 / 3));
+    width: min(100%, calc((100dvh - 17.2rem) * 4 / 3));
     min-width: min(100%, 24rem);
     margin: 0 auto 0.2rem;
     justify-content: flex-start;
@@ -868,7 +895,7 @@ for (let i = 0; i < allComics.length; i += 1) {
     color: #fff6dc;
   }
   .comic-page[data-reader-ready="1"][data-fullscreen="true"] :global(.comic-panel) {
-    width: min(100%, calc((100dvh - 14.0rem) * 4 / 3));
+    width: min(100%, calc((100dvh - 17.2rem) * 4 / 3));
     min-width: min(100%, 24rem);
     margin-inline: auto;
   }
