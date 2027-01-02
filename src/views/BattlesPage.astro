@@ -1,0 +1,456 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import ChinaLocator from '../components/ChinaLocator.astro';
+import { localeHref } from '../lib/i18n';
+import { uiText } from '../lib/data';
+import {
+  battleChinaViewBox,
+  battleContextLabel,
+  battleContexts,
+  battleDiagramLabel,
+  battleDynastyFilterLabel,
+  battleDynastyIds,
+  battleEurasiaViewBox,
+  battleFigureHref,
+  battleGradeLabel,
+  battlePageEntries,
+  battlePlaceLabel,
+  battleSimulationHref,
+  battleTimelineLabel,
+  battleComicLabel,
+  battleWarfareLabel,
+  battleWarfareTypes,
+  edbBattleLessonIds,
+  edbFieldTrips,
+} from '../lib/battles';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const entries = battlePageEntries();
+const glossaryHref = localeHref(locale, 'glossary', base);
+const placesHref = localeHref(locale, 'places', base);
+const timelineHref = localeHref(locale, 'timeline', base);
+const eventsHref = localeHref(locale, 'events', base);
+const diagramsHref = localeHref(locale, 'diagrams', base);
+const defaultLeft = 'red-cliffs';
+const defaultRight = 'yellow-sea-battle';
+const edbUrl = 'https://www.edb.gov.hk/tc/curriculum-development/kla/pshe/references-and-resources/chinese-history/war-history.html';
+const sceneLabel = uiText('glossarySceneManhua', locale);
+const mapLabel = uiText('glossarySceneMap', locale);
+---
+
+<Base
+  locale={locale}
+  current="battles"
+  title={`${uiText('battlesTitle', locale)} · ${uiText('siteTitle', locale)}`}
+  description={uiText('battlesIntro', locale)}
+>
+  <Crumbs locale={locale} items={[{ label: uiText('battlesTitle', locale) }]} />
+  <p class="kicker">{uiText('battlesKicker', locale)}</p>
+  <h1>{uiText('battlesTitle', locale)}</h1>
+  <p class="lede">{uiText('battlesIntro', locale)}</p>
+  <p class="note">{uiText('battlesNote', locale).replace('{n}', String(entries.length))}</p>
+  <nav class="battle-backlinks no-print" aria-label={uiText('battlesRelated', locale)}>
+    <a href={glossaryHref}>{uiText('navGlossary', locale)}</a>
+    <a href={eventsHref}>{uiText('navEvents', locale)}</a>
+    <a href={timelineHref}>{uiText('navTimeline', locale)}</a>
+    <a href={placesHref}>{uiText('navPlaces', locale)}</a>
+  </nav>
+
+  <ChinaLocator variant="defs" />
+
+  <section class="battle-atlas" data-battle-atlas data-china-viewbox={battleChinaViewBox} data-eurasia-viewbox={battleEurasiaViewBox}>
+    <div class="atlas-toolbar no-print">
+      <div class="atlas-scope" role="group" aria-label={uiText('battlesAtlasScope', locale)}>
+        <button type="button" data-atlas-scope="china" aria-pressed="true">{uiText('battlesScopeChina', locale)}</button>
+        <button type="button" data-atlas-scope="eurasia" aria-pressed="false">{uiText('battlesScopeEurasia', locale)}</button>
+      </div>
+      <p class="atlas-hint">{uiText('battlesAtlasHint', locale)}</p>
+    </div>
+    <div class="atlas-layout">
+      <svg
+        class="battle-atlas-map china-locator"
+        data-battle-atlas-map
+        viewBox={battleChinaViewBox}
+        overflow="hidden"
+        role="img"
+        aria-label={uiText('battlesAtlasLabel', locale)}
+      >
+        <use href="#china-locator-base" data-locator-base></use>
+        <g data-locator-overlay data-atlas-overlay>
+          {entries.map((entry) => (
+            <g
+              class="atlas-pin"
+              data-atlas-pin={entry.id}
+              data-scope={entry.locatorScope}
+              data-cx={entry.locator.cx}
+              data-cy={entry.locator.cy}
+              tabindex="0"
+              role="button"
+              aria-label={`${entry.term[locale]} · ${entry.record.yearLabel[locale]}`}
+            >
+              {entry.locator.region && <path class="locator-region" d={entry.locator.region}></path>}
+              {entry.locator.route && <path class="locator-route" d={entry.locator.route}></path>}
+              <circle class="locator-halo" cx={entry.locator.cx} cy={entry.locator.cy} r="9"></circle>
+              <circle class="locator-pin" cx={entry.locator.cx} cy={entry.locator.cy} r="3.6"></circle>
+              {entry.record.legendary && (
+                <text class="atlas-legend-mark" x={entry.locator.cx + 8} y={entry.locator.cy - 8}>{uiText('battlesLegendaryMark', locale)}</text>
+              )}
+            </g>
+          ))}
+          <g data-atlas-clusters></g>
+        </g>
+      </svg>
+      <aside class="atlas-preview" data-atlas-preview aria-live="polite">
+        <p class="preview-kicker">{uiText('battlesPreview', locale)}</p>
+        <h2 data-preview-title>{entries.find((entry) => entry.id === defaultLeft)?.term[locale]}</h2>
+        <p data-preview-meta></p>
+        <p data-preview-short></p>
+        <ul class="preview-cluster" data-preview-cluster hidden></ul>
+        <a data-preview-jump href={`#battle-${defaultLeft}`}>{uiText('battlesJumpCard', locale)}</a>
+      </aside>
+    </div>
+  </section>
+
+  <form class="battle-filters no-print" data-battle-filters>
+    <label>
+      <span>{uiText('filterGrade', locale)}</span>
+      <select data-filter-grade>
+        <option value="all">{uiText('filterAll', locale)}</option>
+        <option value="S1">{uiText('navS1', locale)}</option>
+        <option value="S2">{uiText('navS2', locale)}</option>
+        <option value="S3">{uiText('navS3', locale)}</option>
+      </select>
+    </label>
+    <label>
+      <span>{uiText('battlesFilterDynasty', locale)}</span>
+      <select data-filter-dynasty>
+        <option value="all">{uiText('filterAll', locale)}</option>
+        {battleDynastyIds.map((id) => (
+          <option value={id}>{battleDynastyFilterLabel(id, locale)}</option>
+        ))}
+      </select>
+    </label>
+    <label>
+      <span>{uiText('battlesFilterType', locale)}</span>
+      <select data-filter-type>
+        <option value="all">{uiText('filterAll', locale)}</option>
+        {battleWarfareTypes.map((type) => (
+          <option value={type}>{battleWarfareLabel(type, locale)}</option>
+        ))}
+      </select>
+    </label>
+    <label>
+      <span>{uiText('battlesFilterContext', locale)}</span>
+      <select data-filter-context>
+        <option value="all">{uiText('filterAll', locale)}</option>
+        {battleContexts.map((context) => (
+          <option value={context}>{battleContextLabel(context, locale)}</option>
+        ))}
+      </select>
+    </label>
+    <label class="edb-toggle">
+      <input type="checkbox" data-filter-edb />
+      <span>{uiText('battlesFilterEdb', locale)}</span>
+    </label>
+    <label class="battle-search">
+      <span>{uiText('battlesSearch', locale)}</span>
+      <input type="search" data-filter-search placeholder={uiText('battlesSearchHint', locale)} autocomplete="off" />
+    </label>
+    <p class="filter-count" data-filter-count>{entries.length}</p>
+  </form>
+
+  <section class="battle-compare" data-battle-compare>
+    <h2>{uiText('battlesCompareTitle', locale)}</h2>
+    <p class="note">{uiText('battlesCompareIntro', locale)}</p>
+    <div class="compare-picks no-print">
+      <label>
+        <span>{uiText('battlesCompareLeft', locale)}</span>
+        <select data-compare-left>
+          {entries.map((entry) => (
+            <option value={entry.id} selected={entry.id === defaultLeft}>{entry.term[locale]}</option>
+          ))}
+        </select>
+      </label>
+      <label>
+        <span>{uiText('battlesCompareRight', locale)}</span>
+        <select data-compare-right>
+          {entries.map((entry) => (
+            <option value={entry.id} selected={entry.id === defaultRight}>{entry.term[locale]}</option>
+          ))}
+        </select>
+      </label>
+    </div>
+    <div class="compare-grid" data-compare-grid>
+      {[defaultLeft, defaultRight].map((id, index) => {
+        const entry = entries.find((item) => item.id === id)!;
+        return (
+          <article class="compare-card" data-compare-card={index === 0 ? 'left' : 'right'} data-battle-id={entry.id}>
+            <h3 data-compare-title>{entry.term[locale]}</h3>
+            <dl>
+              <div><dt>{uiText('battlesFieldEra', locale)}</dt><dd data-compare-era>{entry.record.yearLabel[locale]} · {entry.record.dynasty[locale]}</dd></div>
+              <div><dt>{uiText('battlesFilterType', locale)}</dt><dd data-compare-type>{battleWarfareLabel(entry.record.warfareType, locale)}</dd></div>
+              <div><dt>{uiText('battlesFieldSides', locale)}</dt><dd data-compare-sides>{entry.record.belligerents[locale]}</dd></div>
+              <div><dt>{uiText('battlesFieldCommanders', locale)}</dt><dd data-compare-commanders>{entry.record.commanders.map((item) => item.name[locale]).join('、')}</dd></div>
+              <div><dt>{uiText('battlesFieldTurning', locale)}</dt><dd data-compare-turning>{entry.record.turningPoint[locale]}</dd></div>
+              <div><dt>{uiText('battlesFieldImpact', locale)}</dt><dd data-compare-impact>{entry.record.significance[locale]}</dd></div>
+            </dl>
+          </article>
+        );
+      })}
+    </div>
+  </section>
+
+  <ol class="battle-list" data-battle-list>
+    {entries.map((entry) => {
+      const { record } = entry;
+      return (
+        <li
+          class="battle-card"
+          id={`battle-${entry.id}`}
+          data-battle-card={entry.id}
+          data-grade={record.grade}
+          data-dynasty={record.dynastyId}
+          data-type={record.warfareType}
+          data-context={record.context}
+          data-edb={record.edbFocus ? 'true' : 'false'}
+          data-scope={entry.locatorScope}
+          data-search={entry.search}
+          data-year={record.yearLabel[locale]}
+          data-dynasty-label={record.dynasty[locale]}
+          data-type-label={battleWarfareLabel(record.warfareType, locale)}
+          data-sides={record.belligerents[locale]}
+          data-commanders={record.commanders.map((item) => item.name[locale]).join(locale === 'en' ? ', ' : '、')}
+          data-turning={record.turningPoint[locale]}
+          data-impact={record.significance[locale]}
+          data-title={entry.term[locale]}
+          data-short={entry.short[locale]}
+        >
+          <div class="battle-visual" data-battle-visual>
+            <img
+              src={`${base}images/glossary/${entry.scene}`}
+              width="768"
+              height="512"
+              alt={`${entry.term[locale]} · ${sceneLabel}`}
+              loading="lazy"
+              decoding="async"
+              data-battle-image
+              data-scene-src={`${base}images/glossary/${entry.scene}`}
+              data-map-src={`${base}images/glossary/${entry.map}`}
+            />
+            <div class="visual-toggle no-print" role="group" aria-label={uiText('battlesVisualToggle', locale)}>
+              <button type="button" data-show-visual="scene" aria-pressed="true">{sceneLabel}</button>
+              <button type="button" data-show-visual="map" aria-pressed="false">{mapLabel}</button>
+            </div>
+          </div>
+          <div class="battle-body">
+            <div class="battle-heading">
+              <h2>{entry.term[locale]}</h2>
+              <p class="battle-badges">
+                <span class="badge">{record.yearLabel[locale]}</span>
+                <span class="badge">{record.result[locale]}</span>
+                <span class="badge">{battleGradeLabel(record.grade, locale)}</span>
+                {record.legendary && <span class="badge badge-legend">{uiText('battlesLegendary', locale)}</span>}
+                {record.edbFocus && <span class="badge badge-edb">{uiText('battlesEdbBadge', locale)}</span>}
+              </p>
+            </div>
+            <p class="battle-short">{entry.short[locale]}</p>
+            <div class="battle-locator">
+              <ChinaLocator variant="card" highlight={entry.locator} />
+              <p>{entry.locatorCaption[locale]}</p>
+            </div>
+            <dl class="battle-facts">
+              <div><dt>{uiText('battlesFieldSides', locale)}</dt><dd>{record.belligerents[locale]}</dd></div>
+              <div>
+                <dt>{uiText('battlesFieldCommanders', locale)}</dt>
+                <dd>
+                  {record.commanders.map((commander, index) => (
+                    <>
+                      {index > 0 && (locale === 'en' ? ', ' : '、')}
+                      {commander.figureId
+                        ? <a href={battleFigureHref(locale, commander.figureId, base)}>{commander.name[locale]}</a>
+                        : commander.name[locale]}
+                    </>
+                  ))}
+                </dd>
+              </div>
+              <div><dt>{uiText('battlesFieldTurning', locale)}</dt><dd>{record.turningPoint[locale]}</dd></div>
+              <div><dt>{uiText('battlesFieldImpact', locale)}</dt><dd>{record.significance[locale]}</dd></div>
+            </dl>
+            {record.edbFocus && (
+              <p class="edb-focus"><strong>{uiText('battlesEdbFocus', locale)}</strong> {record.edbFocus[locale]}</p>
+            )}
+            {record.ginDrinkers && (
+              <section class="gin-drinkers" data-gin-drinkers>
+                <h3>{record.ginDrinkers.title[locale]}</h3>
+                <p class="edb-focus"><strong>{uiText('battlesEdbFocus', locale)}</strong> {record.ginDrinkers.edbFocus[locale]}</p>
+                <p>{record.ginDrinkers.body[locale]}</p>
+              </section>
+            )}
+            <details class="battle-inquiry">
+              <summary>{uiText('battlesInquiry', locale)}</summary>
+              <p>{record.inquiry[locale]}</p>
+            </details>
+            <p class="battle-links">
+              <a href={`${glossaryHref}#term-${entry.id}`}>{uiText('navGlossary', locale)}</a>
+              {(record.links.places ?? []).map((placeId) => (
+                <a href={placesHref}>{battlePlaceLabel(placeId, locale)}</a>
+              ))}
+              {(record.links.timeline ?? []).map((eventId) => (
+                <a href={`${timelineHref}#event-${eventId}`}>{battleTimelineLabel(eventId, locale)}</a>
+              ))}
+              {(record.links.comics ?? []).map((comicId) => (
+                <a href={localeHref(locale, `comics/${comicId}`, base)}>{battleComicLabel(comicId, locale)}</a>
+              ))}
+              {(record.links.simulations ?? []).map((simulationId) => (
+                <a href={battleSimulationHref(locale, simulationId, base)}>{uiText('navSimulations', locale)}</a>
+              ))}
+              {(record.links.diagrams ?? []).map((diagramId) => (
+                <a href={`${diagramsHref}#diagram-${diagramId}`}>{battleDiagramLabel(diagramId, locale)}</a>
+              ))}
+            </p>
+          </div>
+        </li>
+      );
+    })}
+  </ol>
+
+  <section class="edb-pack" data-edb-pack>
+    <h2>{uiText('battlesEdbTitle', locale)}</h2>
+    <p>{uiText('battlesEdbIntro', locale)}</p>
+    <p><a href={edbUrl} rel="noopener noreferrer">{uiText('battlesEdbOfficial', locale)}</a></p>
+    <ol>
+      {edbBattleLessonIds.map((id) => {
+        const entry = entries.find((item) => item.id === id)!;
+        const focus = id === 'battle-of-hong-kong' && entry.record.ginDrinkers
+          ? entry.record.ginDrinkers.edbFocus[locale]
+          : entry.record.edbFocus![locale];
+        const title = id === 'battle-of-hong-kong' && entry.record.ginDrinkers
+          ? entry.record.ginDrinkers.title[locale]
+          : entry.term[locale];
+        return (
+          <li>
+            <a href={`#battle-${id}`}>{title}</a>
+            <span> — {focus}</span>
+          </li>
+        );
+      })}
+    </ol>
+    <h3>{uiText('battlesEdbTrips', locale)}</h3>
+    <ul>
+      {edbFieldTrips.map((trip) => (
+        <li>
+          <a href={placesHref}>{uiText(trip.id === 'humen' ? 'battlesTripHumen' : 'battlesTripShingMun', locale)}</a>
+          <span> — {uiText(trip.id === 'humen' ? 'battlesTripHumenNote' : 'battlesTripShingMunNote', locale)}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>
+
+<style>
+  .kicker, h1, .lede, .note { margin: 0 0 0.45rem; }
+  .lede { max-width: 68ch; }
+  .note { color: var(--muted); max-width: 70ch; }
+  .battle-backlinks { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; margin: 0.4rem 0 1.1rem; }
+  .battle-backlinks a { font-weight: 650; }
+  .battle-atlas, .battle-compare, .edb-pack {
+    margin: 1.2rem 0 1.6rem;
+    padding: 1rem 1.05rem 1.15rem;
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+  }
+  .atlas-toolbar { display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; align-items: center; margin-bottom: 0.7rem; }
+  .atlas-scope { display: flex; gap: 0.4rem; }
+  .atlas-scope button, .visual-toggle button, .battle-filters select, .compare-picks select {
+    border: 1px solid var(--line-strong);
+    background: #fff;
+    color: var(--ink);
+    border-radius: var(--radius-pill);
+    padding: 0.28rem 0.75rem;
+    font: inherit;
+    box-shadow: none;
+  }
+  .atlas-scope button[aria-pressed="true"], .visual-toggle button[aria-pressed="true"] {
+    background: var(--teal);
+    color: #fff;
+    border-color: var(--teal);
+  }
+  .atlas-scope button:hover, .visual-toggle button:hover {
+    background: #eef4f5;
+    color: var(--ink);
+    border-color: var(--teal);
+  }
+  .atlas-scope button[aria-pressed="true"]:hover, .visual-toggle button[aria-pressed="true"]:hover {
+    background: var(--teal-deep);
+    color: #fff;
+  }
+  .atlas-hint { margin: 0; color: var(--muted); font-size: 0.9rem; }
+  .atlas-layout { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(16rem, 0.8fr); gap: 1rem; }
+  .battle-atlas-map { width: 100%; height: auto; background: #c9dbe4; border-radius: 12px; }
+  .atlas-pin { cursor: pointer; }
+  .atlas-pin.is-selected .locator-pin { fill: #0f4c5c; }
+  .atlas-pin.is-hidden { display: none; }
+  .atlas-legend-mark { font-size: 11px; fill: #8a5e1e; font-weight: 700; }
+  .atlas-cluster { cursor: pointer; }
+  .atlas-cluster circle { fill: #0f4c5c; stroke: #fff8ee; stroke-width: 2; }
+  .atlas-cluster text { fill: #fff; font-size: 11px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+  .atlas-preview { padding: 0.2rem 0.1rem; }
+  .preview-kicker { margin: 0; color: var(--brick); font-weight: 700; }
+  .atlas-preview h2 { margin: 0.2rem 0; font-size: 1.2rem; }
+  .preview-cluster { margin: 0.4rem 0; padding-left: 1.1rem; }
+  .battle-filters {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.7rem 0.8rem;
+    margin: 0 0 1.2rem;
+    padding: 0.9rem;
+    background: var(--surface-subtle);
+    border-radius: var(--radius-lg);
+  }
+  .battle-filters label { display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.9rem; }
+  .edb-toggle { flex-direction: row !important; align-items: center; gap: 0.45rem !important; }
+  .battle-search { grid-column: span 2; }
+  .filter-count { margin: 0; align-self: end; font-weight: 700; }
+  .compare-picks { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin: 0.7rem 0; }
+  .compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; }
+  .compare-card { padding: 0.8rem; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+  .compare-card h3 { margin: 0 0 0.5rem; }
+  .compare-card dl, .battle-facts { margin: 0; display: grid; gap: 0.45rem; }
+  .compare-card dt, .battle-facts dt { font-weight: 700; color: var(--teal); }
+  .compare-card dd, .battle-facts dd { margin: 0.1rem 0 0; }
+  .battle-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.1rem; }
+  .battle-card {
+    display: grid;
+    grid-template-columns: minmax(16rem, 0.9fr) minmax(0, 1.2fr);
+    gap: 1rem;
+    padding: 0.9rem;
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+  }
+  .battle-card.is-hidden { display: none; }
+  .battle-visual img { width: 100%; height: auto; border-radius: 12px; display: block; }
+  .visual-toggle { display: flex; gap: 0.4rem; margin-top: 0.5rem; }
+  .battle-heading h2 { margin: 0 0 0.35rem; }
+  .battle-badges { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0 0 0.5rem; }
+  .badge { background: var(--surface-subtle); border-radius: var(--radius-pill); padding: 0.12rem 0.55rem; font-size: 0.82rem; }
+  .badge-legend { background: #f3e2b8; }
+  .badge-edb { background: #dce9ec; }
+  .battle-locator { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0.6rem; align-items: center; margin: 0.6rem 0; }
+  .battle-locator p { margin: 0; color: var(--muted); font-size: 0.88rem; }
+  .edb-focus { margin: 0.55rem 0; }
+  .gin-drinkers { margin: 0.7rem 0; padding: 0.7rem 0.8rem; background: #f7f1e4; border-radius: 12px; }
+  .gin-drinkers h3 { margin: 0 0 0.35rem; }
+  .battle-inquiry { margin: 0.6rem 0; }
+  .battle-links { display: flex; flex-wrap: wrap; gap: 0.35rem 0.8rem; }
+  .edb-pack ol, .edb-pack ul { margin: 0.5rem 0 0; padding-left: 1.2rem; }
+  @media (max-width: 860px) {
+    .atlas-layout, .battle-card, .compare-grid, .compare-picks, .battle-filters { grid-template-columns: 1fr; }
+    .battle-search { grid-column: auto; }
+  }
+</style>

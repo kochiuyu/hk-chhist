@@ -1,0 +1,21 @@
+---
+import { localeHref } from '../lib/i18n';
+import { uiText } from '../lib/data';
+import type { Locale } from '../lib/types';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<p class="battle-crosslink no-print">
+  <a href={localeHref(locale, 'battles', base)}>{uiText('battlesCrossLink', locale)} →</a>
+</p>
+
+<style>
+  .battle-crosslink {
+    margin: 0.35rem 0 0.9rem;
+    font-size: 0.95rem;
+  }
+  .battle-crosslink a { font-weight: 650; }
+</style>

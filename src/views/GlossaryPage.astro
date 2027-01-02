@@ -2,6 +2,7 @@
 import Pronunciation from '../components/Pronunciation.astro';
 import StudyFilters from '../components/StudyFilters.astro';
 import ChinaLocator from '../components/ChinaLocator.astro';
+import BattleCrosslink from '../components/BattleCrosslink.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
@@ -70,6 +71,7 @@ const mapLocators = entries.filter((entry) => entry.locator);
   <h1>{uiText('navGlossary', locale)}</h1>
   <p class="lede">{uiText('glossaryIntro', locale)}</p>
   <p class="scene-note">{uiText('glossarySceneNote', locale)}</p>
+  <BattleCrosslink locale={locale} />
   <p class="no-print">{uiText('pronunciationHelp', locale)}</p>
   <ChinaLocator variant="defs" />
   <div data-filter-root data-glossary-visuals>

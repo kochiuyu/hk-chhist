@@ -69,6 +69,7 @@ for (const prefix of localePrefixes) {
   expected.push(`${prefix}simulations/`);
   expected.push(`${prefix}diagrams/`);
   expected.push(`${prefix}places/`);
+  expected.push(`${prefix}battles/`);
 }
 
 const simulations = [
@@ -753,20 +754,20 @@ const glossaryTerms = [
 ];
 const glossaryVisuals = JSON.parse(readFileSync('src/data/glossary-visuals.json', 'utf8'));
 const glossaryMapLocators = JSON.parse(readFileSync('src/data/glossary-map-locators.json', 'utf8'));
-if (glossaryTerms.length !== 460) fail(`glossary term count ${glossaryTerms.length} != 460`);
+if (glossaryTerms.length !== 462) fail(`glossary term count ${glossaryTerms.length} != 462`);
 const builtGlossaryImages = readdirSync(join(DIST, 'images/glossary')).filter((name) => name.endsWith('.jpg'));
-if (builtGlossaryImages.length !== 502) fail(`built glossary illustration count ${builtGlossaryImages.length} != 502`);
+if (builtGlossaryImages.length !== 506) fail(`built glossary illustration count ${builtGlossaryImages.length} != 506`);
 const historicalMapIds = Object.entries(glossaryVisuals)
   .filter(([, visual]) => visual.visualStyle === 'historical_map')
   .map(([id]) => id);
 if (historicalMapIds.length !== 141) fail(`historical_map count ${historicalMapIds.length} != 141`);
-if (Object.keys(glossaryMapLocators).length !== 225) {
-  fail(`glossary map locator count ${Object.keys(glossaryMapLocators).length} != 225`);
+if (Object.keys(glossaryMapLocators).length !== 227) {
+  fail(`glossary map locator count ${Object.keys(glossaryMapLocators).length} != 227`);
 }
 const dualVisualIds = Object.entries(glossaryVisuals)
   .filter(([, visual]) => visual.companionImage && visual.companionStyle)
   .map(([id]) => id);
-if (dualVisualIds.length !== 42) fail(`dual-visual glossary count ${dualVisualIds.length} != 42`);
+if (dualVisualIds.length !== 44) fail(`dual-visual glossary count ${dualVisualIds.length} != 44`);
 const firstSimulationId = JSON.parse(readFileSync('src/data/s1/simulations/neolithic-xia-shang-zhou.json', 'utf8')).id;
 for (const [prefix, locale] of localeMeta) {
   const file = join(DIST, `${prefix}glossary/index.html`);
@@ -835,9 +836,9 @@ for (const [prefix, locale] of localeMeta) {
     }
   }
   const builtLocatorCount = [...html.matchAll(/data-locator-id="/g)].length;
-  if (builtLocatorCount !== 225) fail(`${file} expected 225 China locator cards, found ${builtLocatorCount}`);
+  if (builtLocatorCount !== 227) fail(`${file} expected 227 China locator cards, found ${builtLocatorCount}`);
   const builtToggleCount = [...html.matchAll(/data-visual-toggle/g)].length;
-  if (builtToggleCount !== 42) fail(`${file} expected 42 scene/map toggles, found ${builtToggleCount}`);
+  if (builtToggleCount !== 44) fail(`${file} expected 44 scene/map toggles, found ${builtToggleCount}`);
   for (const term of glossaryTerms) {
     const visual = glossaryVisuals[term.id];
     for (const diagramId of visual?.diagrams ?? []) {

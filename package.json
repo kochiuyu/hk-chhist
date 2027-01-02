@@ -18,7 +18,8 @@
     "check:comic-previews": "node scripts/check-comic-previews.mjs",
     "check:directories": "node scripts/check-directories.mjs",
     "check:simulations": "node scripts/check-simulations.mjs",
-    "check:glossary-locators": "node scripts/check-glossary-locators.mjs"
+    "check:glossary-locators": "node scripts/check-glossary-locators.mjs",
+    "check:battles": "node scripts/check-battles.mjs"
   },
   "engines": {
     "node": ">=22"

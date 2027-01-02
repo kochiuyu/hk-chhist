@@ -3951,8 +3951,7 @@
     "simulations": [
       "reform-opening-prd-hk"
     ]
-  }
-,
+  },
   "mobei-battle": {
     "visualStyle": "concrete_manhua",
     "diagrams": [
@@ -4221,6 +4220,28 @@
       "kmt-cpc-long-march"
     ],
     "companionImage": "tingsiqiao-heshengqiao-map.jpg",
+    "companionStyle": "historical_map"
+  },
+  "battle-of-xiangzhou": {
+    "visualStyle": "concrete_manhua",
+    "diagrams": [
+      "late-tang-central-weakness"
+    ],
+    "simulations": [
+      "an-lushan-rebellion"
+    ],
+    "companionImage": "battle-of-xiangzhou-map.jpg",
+    "companionStyle": "historical_map"
+  },
+  "battle-of-humen": {
+    "visualStyle": "concrete_manhua",
+    "diagrams": [
+      "late-qing-treaty-impact"
+    ],
+    "simulations": [
+      "opium-wars-hong-kong-treaties"
+    ],
+    "companionImage": "battle-of-humen-map.jpg",
     "companionStyle": "historical_map"
   }
 }

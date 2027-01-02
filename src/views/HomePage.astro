@@ -113,6 +113,13 @@ const studios = [
     preview: 'events' as const,
   },
   {
+    href: localeHref(locale, 'battles', base),
+    title: uiText('battlesTitle', locale),
+    count: 44,
+    desc: uiText('homeStudioBattles', locale),
+    preview: 'battles' as const,
+  },
+  {
     href: localeHref(locale, 'figures', base),
     title: uiText('navFigures', locale),
     count: allFigures.length,
@@ -229,6 +236,9 @@ const strands = ['political', 'cultural', 'hongkong'] as const;
                   <img src={`${base}river.svg`} width="720" height="400" alt="" />
                   <i></i><i></i><i></i>
                 </span>
+              )}
+              {studio.preview === 'battles' && (
+                <img src={`${base}images/glossary/red-cliffs.jpg`} width="768" height="512" alt="" loading="lazy" decoding="async" />
               )}
             </div>
             <div class="studio-body">
