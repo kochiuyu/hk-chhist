@@ -103,8 +103,8 @@ const base = `http://127.0.0.1:${server.port}/hk-chhist/`;
 const browser = await chromium.launch({ executablePath, args: ['--no-sandbox'] });
 
 try {
-  if (locatorIds.length !== 201) fail(`expected 201 glossary locators, found ${locatorIds.length}`);
-  if (dualVisualIds.length !== 18) fail(`expected 18 dual-visual battles, found ${dualVisualIds.length}`);
+  if (locatorIds.length !== 225) fail(`expected 225 glossary locators, found ${locatorIds.length}`);
+  if (dualVisualIds.length !== 42) fail(`expected 42 dual-visual battles, found ${dualVisualIds.length}`);
 
   for (const [prefix, locale] of locales) {
     for (const [width, height] of viewports) {
@@ -121,15 +121,15 @@ try {
       if (await page.locator('.map-locator-inset').count() !== locatorIds.length) {
         fail(`${locale} ${width} expected ${locatorIds.length} card locators`);
       }
-      if (await page.locator('[data-visual-toggle]').count() !== 18) {
-        fail(`${locale} ${width} expected 18 scene/map toggles`);
+      if (await page.locator('[data-visual-toggle]').count() !== 42) {
+        fail(`${locale} ${width} expected 42 scene/map toggles`);
       }
 
-      if (await page.locator('[data-item]').count() !== 436) {
-        fail(`${locale} ${width} expected 436 glossary cards`);
+      if (await page.locator('[data-item]').count() !== 460) {
+        fail(`${locale} ${width} expected 460 glossary cards`);
       }
-      if (await page.locator('.scene-thumb img').count() !== 436) {
-        fail(`${locale} ${width} expected 436 glossary illustrations`);
+      if (await page.locator('.scene-thumb img').count() !== 460) {
+        fail(`${locale} ${width} expected 460 glossary illustrations`);
       }
 
       for (const id of locatorIds) {
