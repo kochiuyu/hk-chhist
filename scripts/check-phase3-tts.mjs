@@ -62,6 +62,14 @@ function sectionSlice(html, sectionId) {
   return html.slice(start, end);
 }
 
+function playerSlice(html, sectionId, locale) {
+  const marker = `data-narration-section="lessons" data-narration-id="${sectionId}" data-narration-locale="${locale}"`;
+  const idx = html.indexOf(marker);
+  if (idx < 0) return '';
+  const end = html.indexOf('data-narration-error', idx);
+  return html.slice(idx, end > idx ? end : idx + 3200);
+}
+
 if (!existsSync(DIST)) {
   console.error('dist/ is missing. Run npm run build first.');
   process.exit(1);
@@ -213,10 +221,11 @@ for (const locale of LOCALES) {
         fail(`${file} missing lessons NarrationPlayer for ${section.id}`);
         continue;
       }
+      const player = playerSlice(html, section.id, locale);
       const url = expectedUrl(section.id, locale);
-      if (!slice.includes(`data-src="${url}"`)) fail(`${file} ${section.id} data-src is not ${url}`);
-      if (!slice.includes('preload="none"')) fail(`${file} ${section.id} narration audio is not preload=none`);
-      if (slice.includes('data-narration-auto')) fail(`${file} ${section.id} lesson NarrationPlayer should not show Auto-advance`);
+      if (!player.includes(`data-src="${url}"`)) fail(`${file} ${section.id} data-src is not ${url}`);
+      if (!player.includes('preload="none"')) fail(`${file} ${section.id} narration audio is not preload=none`);
+      if (player.includes('data-narration-auto')) fail(`${file} ${section.id} lesson NarrationPlayer should not show Auto-advance`);
       players += 1;
     }
   }
