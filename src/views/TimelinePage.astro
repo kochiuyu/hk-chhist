@@ -18,6 +18,7 @@ const base = import.meta.env.BASE_URL;
     <h1>{uiText('navTimeline', locale)}</h1>
     <p class="lede">{uiText('timelineIntro', locale)}</p>
     <p class="scene-note">{uiText('timelineSceneNote', locale)}</p>
+    <p class="scene-note no-print">{uiText('timelineNarrationNote', locale)}</p>
     <BattleCrosslink locale={locale} />
   </div>
   <TimelineExplorer locale={locale} events={allTimeline}>

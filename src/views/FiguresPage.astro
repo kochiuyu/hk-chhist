@@ -1,11 +1,13 @@
 ---
 import Pronunciation from '../components/Pronunciation.astro';
 import FigurePortrait from '../components/FigurePortrait.astro';
+import NarrationPlayer from '../components/NarrationPlayer.astro';
 import StudyFilters from '../components/StudyFilters.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
 import { getPeriod, periodLabel, pronunciationSearch, allFigures, comicsForFigure, uiText } from '../lib/data';
+import { figureAudioUrl } from '../lib/phase2-tts';
 import type { Locale } from '../lib/types';
 
 interface Props { locale: Locale }
@@ -18,10 +20,14 @@ const base = import.meta.env.BASE_URL;
   <h1>{uiText('navFigures', locale)}</h1>
   <p class="lede">{uiText('figuresIntro', locale)}</p>
   <p class="no-print">{uiText('pronunciationHelp', locale)}</p>
+  <p class="scene-note no-print">{uiText('figuresNarrationNote', locale)}</p>
   <div data-filter-root>
     <StudyFilters locale={locale} kind="figure" count={allFigures.length} />
     <ul class="grid directory">
-      {allFigures.map((figure) => (
+      {allFigures.map((figure) => {
+        const narrationSrc = figureAudioUrl(figure.id, locale);
+        if (!narrationSrc) throw new Error(`Missing figure narration clip for ${figure.id} (${locale})`);
+        return (
         <li class="card" id={`person-${figure.id}`} data-item data-grade={getPeriod(figure.periodId).grade} data-strand={figure.strand} data-period={figure.periodId}
           data-search={[
             ...[figure.name, figure.role, figure.significance, figure.dates].flatMap((field) => Object.values(field)),
@@ -36,6 +42,7 @@ const base = import.meta.env.BASE_URL;
             </h2>
             <Pronunciation entry={figure} {locale} />
           </div>
+          <NarrationPlayer {locale} section="figures" itemId={figure.id} src={narrationSrc} compact />
           <p class="date">{figure.dates[locale]}</p>
           <p id={`role-${figure.id}`}>{figure.role[locale]}</p>
           <p>{figure.significance[locale]}</p>
@@ -45,7 +52,8 @@ const base = import.meta.env.BASE_URL;
             <a class="more no-print" href={localeHref(locale, `comics/${comic.id}`, base)}>{uiText('comicLink', locale)} · {comic.title[locale]} →</a>
           ))}
         </li>
-      ))}
+        );
+      })}
     </ul>
     <p data-empty hidden>{uiText('noResults', locale)}</p>
   </div>
@@ -54,4 +62,5 @@ const base = import.meta.env.BASE_URL;
 <style>
   .date { font-weight: 600; color: var(--brick); }
   .directory { align-items: start; }
+  .scene-note { margin: 0 0 0.7rem; max-width: 68ch; color: var(--muted); font-size: 0.88rem; }
 </style>

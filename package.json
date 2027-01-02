@@ -21,7 +21,8 @@
     "check:glossary-locators": "node scripts/check-glossary-locators.mjs",
     "check:battles": "node scripts/check-battles.mjs",
     "check:tts": "node scripts/check-tts.mjs",
-    "check:glossary-tts": "node scripts/check-glossary-tts.mjs"
+    "check:glossary-tts": "node scripts/check-glossary-tts.mjs",
+    "check:phase2-tts": "node scripts/check-phase2-tts.mjs"
   },
   "engines": {
     "node": ">=22"
