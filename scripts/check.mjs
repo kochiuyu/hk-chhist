@@ -4128,6 +4128,7 @@ else {
     'defense-of-beijing-1449', 'battle-of-diaoyucheng', 'battle-of-caishi', 'battle-of-yaksa',
     'battle-of-wuhan', 'hundred-regiments-offensive', 'battle-of-hong-kong', 'yangtze-crossing-campaign',
     'huanghuagang-uprising', 'battle-of-pingxingguan', 'korean-war', 'tingsiqiao-heshengqiao',
+    'battle-of-xiangzhou', 'battle-of-humen',
   ];
   function jpegInfo(path) {
     const data = readFileSync(path);
@@ -4190,7 +4191,7 @@ else {
       }
     }
   }
-  if (dualVisualIds.length !== 42) fail('dual-visual battle list must contain 42 ids');
+  if (dualVisualIds.length !== 44) fail('dual-visual battle list must contain 44 ids');
   for (const id of dualVisualIds) {
     const visual = glossaryVisuals[id];
     if (!visual?.companionImage || !visual?.companionStyle) fail(`dual-visual battle ${id} is missing a companion visual`);
@@ -4210,8 +4211,8 @@ else {
   if (imageFiles.length !== glossary.length + companionFiles.size) {
     fail(`glossary illustration count ${imageFiles.length} != ${glossary.length + companionFiles.size}`);
   }
-  if (companionFiles.size !== 42) fail(`glossary companion illustration count ${companionFiles.size} != 42`);
-  if (glossary.length !== 460) fail(`glossary term count ${glossary.length} != 460`);
+  if (companionFiles.size !== 44) fail(`glossary companion illustration count ${companionFiles.size} != 44`);
+  if (glossary.length !== 462) fail(`glossary term count ${glossary.length} != 462`);
   for (const id of Object.keys(glossaryVisuals)) {
     if (!imageIds.has(id)) fail(`orphan glossary visual ${id}`);
   }
@@ -4268,6 +4269,7 @@ const extraLocatorIds = [
   'defense-of-beijing-1449', 'battle-of-diaoyucheng', 'battle-of-caishi', 'battle-of-yaksa',
   'battle-of-wuhan', 'hundred-regiments-offensive', 'battle-of-hong-kong', 'yangtze-crossing-campaign',
   'huanghuagang-uprising', 'battle-of-pingxingguan', 'korean-war', 'tingsiqiao-heshengqiao',
+  'battle-of-xiangzhou', 'battle-of-humen',
 ];
 const locatorIds = [...historicalMapIds, ...extraLocatorIds];
 function locatorCoordOk(lon, lat, scope) {
@@ -4325,7 +4327,7 @@ for (const id of Object.keys(glossaryMapLocators)) {
 if (Object.keys(glossaryMapLocators).length !== locatorIds.length) {
   fail(`glossary map locator count ${Object.keys(glossaryMapLocators).length} != ${locatorIds.length}`);
 }
-if (locatorIds.length !== 225) fail(`glossary locator id count ${locatorIds.length} != 225`);
+if (locatorIds.length !== 227) fail(`glossary locator id count ${locatorIds.length} != 227`);
 
 if (errors.length) {
   console.error(`check failed with ${errors.length} error(s):`);

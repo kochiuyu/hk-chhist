@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
+import BattleCrosslink from '../components/BattleCrosslink.astro';
 import { localeHref } from '../lib/i18n';
 import { curriculum, periodLabel, uiText } from '../lib/data';
 import {
@@ -44,6 +45,7 @@ const lessonHref = (pathWithHash: string) => {
   <h1>{uiText('navEvents', locale)}</h1>
   <p class="lede">{uiText('eventsIntro', locale)}</p>
   <p class="note">{uiText('eventsNote', locale).replace('{n}', String(importantEventCount))}</p>
+  <BattleCrosslink locale={locale} />
 
   <div class="visual-filters no-print" data-events-filters hidden>
     <p class="visual-filters-label" id="events-filter-label">{uiText('eventsVisualFilter', locale)}</p>
