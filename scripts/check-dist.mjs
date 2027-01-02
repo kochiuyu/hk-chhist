@@ -753,20 +753,20 @@ const glossaryTerms = [
 ];
 const glossaryVisuals = JSON.parse(readFileSync('src/data/glossary-visuals.json', 'utf8'));
 const glossaryMapLocators = JSON.parse(readFileSync('src/data/glossary-map-locators.json', 'utf8'));
-if (glossaryTerms.length !== 436) fail(`glossary term count ${glossaryTerms.length} != 436`);
+if (glossaryTerms.length !== 460) fail(`glossary term count ${glossaryTerms.length} != 460`);
 const builtGlossaryImages = readdirSync(join(DIST, 'images/glossary')).filter((name) => name.endsWith('.jpg'));
-if (builtGlossaryImages.length !== 454) fail(`built glossary illustration count ${builtGlossaryImages.length} != 454`);
+if (builtGlossaryImages.length !== 502) fail(`built glossary illustration count ${builtGlossaryImages.length} != 502`);
 const historicalMapIds = Object.entries(glossaryVisuals)
   .filter(([, visual]) => visual.visualStyle === 'historical_map')
   .map(([id]) => id);
 if (historicalMapIds.length !== 141) fail(`historical_map count ${historicalMapIds.length} != 141`);
-if (Object.keys(glossaryMapLocators).length !== 201) {
-  fail(`glossary map locator count ${Object.keys(glossaryMapLocators).length} != 201`);
+if (Object.keys(glossaryMapLocators).length !== 225) {
+  fail(`glossary map locator count ${Object.keys(glossaryMapLocators).length} != 225`);
 }
 const dualVisualIds = Object.entries(glossaryVisuals)
   .filter(([, visual]) => visual.companionImage && visual.companionStyle)
   .map(([id]) => id);
-if (dualVisualIds.length !== 18) fail(`dual-visual glossary count ${dualVisualIds.length} != 18`);
+if (dualVisualIds.length !== 42) fail(`dual-visual glossary count ${dualVisualIds.length} != 42`);
 const firstSimulationId = JSON.parse(readFileSync('src/data/s1/simulations/neolithic-xia-shang-zhou.json', 'utf8')).id;
 for (const [prefix, locale] of localeMeta) {
   const file = join(DIST, `${prefix}glossary/index.html`);
@@ -835,9 +835,9 @@ for (const [prefix, locale] of localeMeta) {
     }
   }
   const builtLocatorCount = [...html.matchAll(/data-locator-id="/g)].length;
-  if (builtLocatorCount !== 201) fail(`${file} expected 201 China locator cards, found ${builtLocatorCount}`);
+  if (builtLocatorCount !== 225) fail(`${file} expected 225 China locator cards, found ${builtLocatorCount}`);
   const builtToggleCount = [...html.matchAll(/data-visual-toggle/g)].length;
-  if (builtToggleCount !== 18) fail(`${file} expected 18 scene/map toggles, found ${builtToggleCount}`);
+  if (builtToggleCount !== 42) fail(`${file} expected 42 scene/map toggles, found ${builtToggleCount}`);
   for (const term of glossaryTerms) {
     const visual = glossaryVisuals[term.id];
     for (const diagramId of visual?.diagrams ?? []) {

@@ -16,10 +16,10 @@ const viewBox = glossaryLocatorViewBox;
   <svg class="locator-defs" aria-hidden="true" focusable="false">
     <defs>
       <clipPath id="china-locator-clip">
-        <rect x="148" y="52" width="720" height="575"></rect>
+        <rect x="148" y="6" width="720" height="621"></rect>
       </clipPath>
       <g id="china-locator-base" clip-path="url(#china-locator-clip)">
-        <rect x="148" y="52" width="720" height="575" fill={glossaryLocatorBase.sea.fill}></rect>
+        <rect x="148" y="6" width="720" height="621" fill={glossaryLocatorBase.sea.fill}></rect>
         <path d={glossaryLocatorBase.land.d} fill={glossaryLocatorBase.land.fill} stroke={glossaryLocatorBase.land.stroke} stroke-width="3.4"></path>
         {glossaryLocatorBase.rivers.map((river) => (
           <path d={river.d} fill="none" stroke={river.stroke} stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"></path>

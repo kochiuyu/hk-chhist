@@ -4122,6 +4122,12 @@ else {
     'yamen', 'yellow-sea-battle', 'dagu-forts', 'taierzhuang-battlefield',
     'chengpu-battlefield', 'changping-battlefield', 'guandu-battlefield', 'yiling-battlefield',
     'feishui-battlefield', 'tumubao-fortress', 'sarhu-battlefield', 'xiangyang-fortress', 'songhu-battlefield',
+    'mobei-battle', 'jin-conquest-of-wu', 'sui-conquest-of-chen', 'battle-of-talas',
+    'yellow-turban-rebellion', 'battle-of-kunyang', 'battle-of-zhuolu', 'guiling-maling-battles',
+    'battle-of-yancheng', 'battle-of-poyang-lake', 'jingnan-campaign', 'battle-of-ningyuan',
+    'defense-of-beijing-1449', 'battle-of-diaoyucheng', 'battle-of-caishi', 'battle-of-yaksa',
+    'battle-of-wuhan', 'hundred-regiments-offensive', 'battle-of-hong-kong', 'yangtze-crossing-campaign',
+    'huanghuagang-uprising', 'battle-of-pingxingguan', 'korean-war', 'tingsiqiao-heshengqiao',
   ];
   function jpegInfo(path) {
     const data = readFileSync(path);
@@ -4184,7 +4190,7 @@ else {
       }
     }
   }
-  if (dualVisualIds.length !== 18) fail('dual-visual battle list must contain 18 ids');
+  if (dualVisualIds.length !== 42) fail('dual-visual battle list must contain 42 ids');
   for (const id of dualVisualIds) {
     const visual = glossaryVisuals[id];
     if (!visual?.companionImage || !visual?.companionStyle) fail(`dual-visual battle ${id} is missing a companion visual`);
@@ -4204,8 +4210,8 @@ else {
   if (imageFiles.length !== glossary.length + companionFiles.size) {
     fail(`glossary illustration count ${imageFiles.length} != ${glossary.length + companionFiles.size}`);
   }
-  if (companionFiles.size !== 18) fail(`glossary companion illustration count ${companionFiles.size} != 18`);
-  if (glossary.length !== 436) fail(`glossary term count ${glossary.length} != 436`);
+  if (companionFiles.size !== 42) fail(`glossary companion illustration count ${companionFiles.size} != 42`);
+  if (glossary.length !== 460) fail(`glossary term count ${glossary.length} != 460`);
   for (const id of Object.keys(glossaryVisuals)) {
     if (!imageIds.has(id)) fail(`orphan glossary visual ${id}`);
   }
@@ -4256,12 +4262,19 @@ const extraLocatorIds = [
   'whampoa-academy', 'lingnan', 'western-regions', 'silk-road', 'southward-migration', 'grand-canal',
   'xuanzang-journey', 'zheng-he-voyages', 'treaty-ports', 'foreign-concessions', 'chenqiao',
   'southern-crossing', 'xian-incident', 'liberation-hk', 'bandung-conference',
+  'mobei-battle', 'jin-conquest-of-wu', 'sui-conquest-of-chen', 'battle-of-talas',
+  'yellow-turban-rebellion', 'battle-of-kunyang', 'battle-of-zhuolu', 'guiling-maling-battles',
+  'battle-of-yancheng', 'battle-of-poyang-lake', 'jingnan-campaign', 'battle-of-ningyuan',
+  'defense-of-beijing-1449', 'battle-of-diaoyucheng', 'battle-of-caishi', 'battle-of-yaksa',
+  'battle-of-wuhan', 'hundred-regiments-offensive', 'battle-of-hong-kong', 'yangtze-crossing-campaign',
+  'huanghuagang-uprising', 'battle-of-pingxingguan', 'korean-war', 'tingsiqiao-heshengqiao',
 ];
 const locatorIds = [...historicalMapIds, ...extraLocatorIds];
-function locatorCoordOk(lon, lat) {
+function locatorCoordOk(lon, lat, scope) {
+  const latMax = scope === 'eurasia' ? 54.2 : locatorFrame.lat1;
   return Number.isFinite(lon) && Number.isFinite(lat)
     && lon >= locatorFrame.lon0 && lon <= locatorFrame.lon1
-    && lat >= locatorFrame.lat0 && lat <= locatorFrame.lat1;
+    && lat >= locatorFrame.lat0 && lat <= latMax;
 }
 function locatorProjectedOk(lon, lat) {
   const [x, y] = projectOn(eurasiaMap, lon, lat);
@@ -4275,7 +4288,7 @@ for (const id of locatorIds) {
     continue;
   }
   if (locator.scope !== 'china' && locator.scope !== 'eurasia') fail(`glossary locator ${id} has invalid scope`);
-  if (!Array.isArray(locator.center) || locator.center.length !== 2 || !locatorCoordOk(locator.center[0], locator.center[1])) {
+  if (!Array.isArray(locator.center) || locator.center.length !== 2 || !locatorCoordOk(locator.center[0], locator.center[1], locator.scope)) {
     fail(`glossary locator ${id} has invalid center`);
   } else if (!locatorProjectedOk(locator.center[0], locator.center[1])) {
     fail(`glossary locator ${id} center projects outside the locator viewBox`);
@@ -4288,7 +4301,7 @@ for (const id of locatorIds) {
       const [minLon, minLat, maxLon, maxLat] = locator.bbox;
       if (!(minLon < maxLon && minLat < maxLat)) fail(`glossary locator ${id} bbox is inverted`);
       for (const [lon, lat] of [[minLon, minLat], [minLon, maxLat], [maxLon, minLat], [maxLon, maxLat], locator.center]) {
-        if (!locatorCoordOk(lon, lat) || !locatorProjectedOk(lon, lat)) fail(`glossary locator ${id} bbox is outside locator bounds`);
+        if (!locatorCoordOk(lon, lat, locator.scope) || !locatorProjectedOk(lon, lat)) fail(`glossary locator ${id} bbox is outside locator bounds`);
       }
     }
   }
@@ -4296,7 +4309,7 @@ for (const id of locatorIds) {
     if (!Array.isArray(locator.points) || locator.points.length < 2) fail(`glossary locator ${id} needs at least two route points`);
     else {
       for (const point of locator.points) {
-        if (!Array.isArray(point) || point.length !== 2 || !locatorCoordOk(point[0], point[1]) || !locatorProjectedOk(point[0], point[1])) {
+        if (!Array.isArray(point) || point.length !== 2 || !locatorCoordOk(point[0], point[1], locator.scope) || !locatorProjectedOk(point[0], point[1])) {
           fail(`glossary locator ${id} has an out-of-bounds route point`);
         }
       }
@@ -4312,7 +4325,7 @@ for (const id of Object.keys(glossaryMapLocators)) {
 if (Object.keys(glossaryMapLocators).length !== locatorIds.length) {
   fail(`glossary map locator count ${Object.keys(glossaryMapLocators).length} != ${locatorIds.length}`);
 }
-if (locatorIds.length !== 201) fail(`glossary locator id count ${locatorIds.length} != 201`);
+if (locatorIds.length !== 225) fail(`glossary locator id count ${locatorIds.length} != 225`);
 
 if (errors.length) {
   console.error(`check failed with ${errors.length} error(s):`);
