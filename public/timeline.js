@@ -442,12 +442,53 @@
   const lightboxMeta = lightbox.querySelector('[data-scene-meta]');
   const lightboxTitle = lightbox.querySelector('[data-scene-title]');
   const lightboxDesc = lightbox.querySelector('[data-scene-desc]');
+  const lightboxNarration = lightbox.querySelector('[data-timeline-lightbox-narration]');
+  function stopLightboxNarration() {
+    const player = lightboxNarration?.querySelector('[data-narration-player]');
+    const audio = player?.querySelector('[data-narration-audio]');
+    if (audio) {
+      audio.pause();
+      audio.removeAttribute('src');
+    }
+    if (player) player.classList.remove('is-playing');
+  }
+  function bindLightboxNarration(button) {
+    if (!lightboxNarration) return;
+    const eventId = button.dataset.eventId;
+    const item = eventId ? document.getElementById('event-' + eventId) : button.closest('[data-item]');
+    const cardPlayer = item?.querySelector('[data-narration-section="timeline"]');
+    const player = lightboxNarration.querySelector('[data-narration-player]');
+    const audio = player?.querySelector('[data-narration-audio]');
+    const src = cardPlayer?.querySelector('[data-narration-audio]')?.dataset.src;
+    if (!player || !audio || !src) {
+      lightboxNarration.hidden = true;
+      stopLightboxNarration();
+      return;
+    }
+    stopLightboxNarration();
+    player.dataset.narrationId = cardPlayer.dataset.narrationId || eventId || '';
+    player.dataset.duration = '0.000';
+    audio.dataset.src = src;
+    const fallback = player.querySelector('noscript audio');
+    if (fallback) fallback.setAttribute('src', src);
+    const current = player.querySelector('[data-narration-current]');
+    const total = player.querySelector('[data-narration-total]');
+    const seek = player.querySelector('[data-narration-seek]');
+    if (current) current.textContent = '0:00';
+    if (total) total.textContent = '0:00';
+    if (seek) {
+      seek.value = '0';
+      seek.max = '1';
+    }
+    lightboxNarration.hidden = false;
+  }
   function openScene(button) {
     lightboxImg.src = button.dataset.src;
     lightboxImg.alt = button.dataset.title;
     lightboxMeta.textContent = [button.dataset.date, button.dataset.era].filter(Boolean).join(' · ');
     lightboxTitle.textContent = button.dataset.title;
     lightboxDesc.textContent = button.dataset.desc;
+    bindLightboxNarration(button);
     if (!lightbox.open) lightbox.showModal();
     lightbox.querySelector('[data-close-scene]').focus();
   }
@@ -466,6 +507,8 @@
   });
   lightbox.addEventListener('close', () => {
     lightboxImg.removeAttribute('src');
+    if (lightboxNarration) lightboxNarration.hidden = true;
+    stopLightboxNarration();
   });
 
   chart.hidden = find('.level-switch').hidden = false;

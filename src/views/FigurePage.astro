@@ -4,10 +4,12 @@ import { lessons, courseLink } from '../lib/dse';
 import { studyText } from '../lib/studies';
 import Pronunciation from '../components/Pronunciation.astro';
 import FigurePortrait from '../components/FigurePortrait.astro';
+import NarrationPlayer from '../components/NarrationPlayer.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import { localeHref } from '../lib/i18n';
 import { getFigure, getPeriod, getTopic, periodLabel, allFigures, allTimeline, figuresForEvent, comicsForFigure, uiText } from '../lib/data';
+import { figureAudioUrl } from '../lib/phase2-tts';
 import { simulationPath, simulationsForFigure } from '../lib/simulations';
 import type { Locale } from '../lib/types';
 
@@ -24,6 +26,8 @@ const comics = comicsForFigure(figureId);
 const simulations = simulationsForFigure(figureId);
 const alt = locale === 'en' ? 'zh-HK' : 'en';
 const profile = (id: string) => localeHref(locale, `figures/${id}`, base);
+const narrationSrc = figureAudioUrl(figure.id, locale);
+if (!narrationSrc) throw new Error(`Missing figure narration clip for ${figure.id} (${locale})`);
 ---
 
 <Base locale={locale} current="figures" title={`${figure.name[locale]} · ${uiText('siteTitle', locale)}`} description={figure.significance[locale]}>
@@ -36,6 +40,7 @@ const profile = (id: string) => localeHref(locale, `figures/${id}`, base);
     <h1>{figure.name[locale]} <small lang={alt}>{figure.name[alt]}</small></h1>
     <FigurePortrait {figure} {locale} size="profile" />
     <Pronunciation entry={figure} {locale} />
+    <NarrationPlayer {locale} section="figures" itemId={figure.id} src={narrationSrc} compact />
     {figure.extended && <p><span class="badge ext">{uiText('extended', locale)} · {uiText('caseStudy', locale)}</span></p>}
     <dl>
       <dt>{uiText('dates', locale)}</dt>

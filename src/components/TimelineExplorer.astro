@@ -9,6 +9,8 @@ import { simulationsByTopic } from '../lib/simulations';
 import { dynastyRegimes, dynastyRulerNote } from '../lib/dynasty-ruler';
 import type { Locale, TimelineEvent } from '../lib/types';
 import StudyFilters from './StudyFilters.astro';
+import NarrationPlayer from './NarrationPlayer.astro';
+import { timelineAudioUrl } from '../lib/phase2-tts';
 
 interface Props {
   locale: Locale;
@@ -172,6 +174,8 @@ const t = (key: Parameters<typeof uiText>[0]) => uiText(key, locale);
       {events.map((event) => {
         const { lesson, map, source, figures, terms, comic, diagram, simulation } = resources(event);
         const period = getPeriod(event.periodId);
+        const narrationSrc = timelineAudioUrl(event.id, locale);
+        if (!narrationSrc) throw new Error(`Missing timeline narration clip for ${event.id} (${locale})`);
         return (
           <li id={`event-${event.id}`} data-item data-grade={period.grade} data-period={event.periodId}
             data-strand={event.strand} data-level={event.level} data-year={event.year}
@@ -184,6 +188,7 @@ const t = (key: Parameters<typeof uiText>[0]) => uiText(key, locale);
             <div class="event-card">
             <button type="button" class="scene-thumb no-print" data-scene
               data-src={sceneSrc(event.id)}
+              data-event-id={event.id}
               data-date={event.yearLabel[locale]}
               data-era={event.era[locale]}
               data-title={event.title[locale]}
@@ -205,6 +210,7 @@ const t = (key: Parameters<typeof uiText>[0]) => uiText(key, locale);
                 <strong>{event.title[locale]}</strong>
               </summary>
               <div class="explanation">
+                <NarrationPlayer {locale} section="timeline" itemId={event.id} src={narrationSrc} compact />
                 <p><b>{uiText('timelineBackground', locale)}</b>{event.background[locale]}</p>
                 <p><b>{uiText('timelineOutcome', locale)}</b>{event.detail[locale]}</p>
                 {(terms.length > 0 || figures.length > 0) &&
@@ -240,6 +246,9 @@ const t = (key: Parameters<typeof uiText>[0]) => uiText(key, locale);
     <p class="scene-meta" data-scene-meta></p>
     <h2 id="scene-lightbox-title" data-scene-title></h2>
     <p class="scene-desc" data-scene-desc></p>
+    <div data-timeline-lightbox-narration hidden>
+      <NarrationPlayer {locale} section="timeline" itemId="lightbox" src={timelineAudioUrl(events[0].id, locale)} compact />
+    </div>
     <p class="scene-caption">{t('timelineSceneBadge')} · {t('timelineSceneNote')}</p>
   </dialog>
   <script type="application/json" data-timeline-payload set:html={JSON.stringify(payload)} />
@@ -305,6 +314,8 @@ const t = (key: Parameters<typeof uiText>[0]) => uiText(key, locale);
   [data-inspector-body] :global(h3) { margin: .4rem 0; font: 700 1.25rem/1.4 var(--serif); }
   [data-inspector-body] :global(.scene-thumb) { display: block; width: min(36rem, 100%); margin: .35rem 0 .7rem; }
   [data-inspector-body] :global(.explanation) { margin: .4rem 0 0; }
+  [data-timeline-lightbox-narration] { margin-top: 0.7rem; }
+  [data-timeline-lightbox-narration][hidden] { display: none; }
   .list-heading { flex-wrap: wrap; margin: 1.4rem 0 .7rem; }
   .list-heading h2 { margin: 0; }
   .level-switch { display: flex; gap: .35rem; }
