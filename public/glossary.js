@@ -11,8 +11,49 @@
   const lightboxLocatorCaption = lightbox.querySelector('[data-glossary-locator-caption]');
   const lightboxLocatorMap = lightbox.querySelector('[data-glossary-locator-map]');
   const lightboxTabs = lightbox.querySelector('[data-lightbox-visual-tabs]');
+  const lightboxNarration = lightbox.querySelector('[data-glossary-lightbox-narration]');
   const visualFilter = root.querySelector('[data-filter="visual"]');
   let activeButton = null;
+
+  function stopLightboxNarration() {
+    const player = lightboxNarration?.querySelector('[data-narration-player]');
+    const audio = player?.querySelector('[data-narration-audio]');
+    if (audio) {
+      audio.pause();
+      audio.removeAttribute('src');
+    }
+    if (player) player.classList.remove('is-playing');
+  }
+
+  function bindLightboxNarration(button) {
+    if (!lightboxNarration) return;
+    const card = button.closest('[data-item]');
+    const cardPlayer = card?.querySelector('[data-narration-section="glossary"]');
+    const player = lightboxNarration.querySelector('[data-narration-player]');
+    const audio = player?.querySelector('[data-narration-audio]');
+    const src = cardPlayer?.querySelector('[data-narration-audio]')?.dataset.src;
+    if (!player || !audio || !src) {
+      lightboxNarration.hidden = true;
+      stopLightboxNarration();
+      return;
+    }
+    stopLightboxNarration();
+    player.dataset.narrationId = cardPlayer.dataset.narrationId || '';
+    player.dataset.duration = '0.000';
+    audio.dataset.src = src;
+    const fallback = player.querySelector('noscript audio');
+    if (fallback) fallback.setAttribute('src', src);
+    const current = player.querySelector('[data-narration-current]');
+    const total = player.querySelector('[data-narration-total]');
+    const seek = player.querySelector('[data-narration-seek]');
+    if (current) current.textContent = '0:00';
+    if (total) total.textContent = '0:00';
+    if (seek) {
+      seek.value = '0';
+      seek.max = '1';
+    }
+    lightboxNarration.hidden = false;
+  }
 
   function visualChoice(button, style) {
     const companion = button.dataset.companionStyle;
@@ -95,6 +136,7 @@
     lightboxDesc.textContent = button.dataset.desc || '';
     showLocator(button);
     syncLightboxTabs(button);
+    bindLightboxNarration(button);
     if (!lightbox.open) lightbox.showModal();
     lightbox.querySelector('[data-close-glossary]').focus();
   }
@@ -160,6 +202,8 @@
     lightboxImg.removeAttribute('src');
     if (lightboxLocator) lightboxLocator.hidden = true;
     if (lightboxTabs) lightboxTabs.hidden = true;
+    if (lightboxNarration) lightboxNarration.hidden = true;
+    stopLightboxNarration();
     activeButton = null;
   });
   syncVisualPills();
