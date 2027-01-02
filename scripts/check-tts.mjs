@@ -73,10 +73,22 @@ async function mapPool(items, limit, worker) {
 }
 
 async function headAudio(url) {
-  const response = await fetch(url, { method: 'HEAD' });
-  const type = response.headers.get('content-type') || '';
-  const length = Number(response.headers.get('content-length') || '0');
-  return { ok: response.ok, status: response.status, type, length };
+  let lastError;
+  for (let attempt = 1; attempt <= 4; attempt += 1) {
+    try {
+      const response = await fetch(url, { method: 'HEAD' });
+      const type = response.headers.get('content-type') || '';
+      const length = Number(response.headers.get('content-length') || '0');
+      if (response.ok || attempt === 4) {
+        return { ok: response.ok, status: response.status, type, length };
+      }
+    } catch (error) {
+      lastError = error;
+      if (attempt === 4) throw error;
+    }
+    await new Promise((resolve) => setTimeout(resolve, 250 * attempt));
+  }
+  throw lastError;
 }
 
 function playerSlice(html, section, itemId, locale) {
@@ -233,7 +245,7 @@ for (const { section, itemId, locale } of expected) {
 const audio2Index = readJson('src/data/audio-2-index.json');
 if (audio2Index.host !== HOST) fail(`audio-2-index.json host ${audio2Index.host} != ${HOST}`);
 
-await mapPool(expected, 16, async ({ section, itemId, locale }) => {
+await mapPool(expected, 8, async ({ section, itemId, locale }) => {
   const key = `${section}/${itemId}/${locale}`;
   const clip = manifest[key];
   if (!clip) return;
@@ -260,7 +272,7 @@ if (pronunciationPaths.size * 2 !== 1382) {
   fail(`expected 1382 pronunciation clips from site data, found ${pronunciationPaths.size * 2}`);
 }
 
-await mapPool([...pronunciationPaths], 16, async (path) => {
+await mapPool([...pronunciationPaths], 8, async (path) => {
   for (const code of ['yue', 'cmn']) {
     const url = expectedPronunciationUrl(path, code);
     try {
