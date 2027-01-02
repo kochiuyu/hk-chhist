@@ -1,0 +1,280 @@
+{
+  "sourceCommit": "0c6d10e7521719b29f9a0e5a3fc9b3f3c09fa727",
+  "policy": {
+    "yue-HK": "Homophone substitutions apply only to the TTS input text. Webpage text is unchanged. Longest match, one pass.",
+    "cmn-CN": "Google Cloud TTS customPronunciations with PHONETIC_ENCODING_PINYIN. Do not use phrase-level SSML phoneme tags.",
+    "en": "No pronunciation overrides.",
+    "authority": "Site glossary jyutping/pinyin where present; otherwise standard historical readings used in Hong Kong Chinese History."
+  },
+  "yueHK": [
+    {
+      "term": "呼韓邪單于",
+      "simplified": "呼韩邪单于",
+      "speakAs": "呼韓耶澶如",
+      "targetJyutping": "fu1 hon4 je4 sin4 jyu4",
+      "note": "Longest match. 邪 is je4, 單于 is sin4 jyu4. 澶 is sin4; 如 is jyu4."
+    },
+    {
+      "term": "單于",
+      "simplified": "单于",
+      "speakAs": "澶如",
+      "targetJyutping": "sin4 jyu4",
+      "note": "Pilot used 禪如 (sim4 jyu4). 澶如 matches sin4 jyu4 more closely. Listening still useful."
+    },
+    {
+      "term": "呼韓邪",
+      "simplified": "呼韩邪",
+      "speakAs": "呼韓耶",
+      "targetJyutping": "fu1 hon4 je4",
+      "note": "邪 in this name is je4, not ce4."
+    },
+    {
+      "term": "大月氏",
+      "simplified": "大月氏",
+      "speakAs": "大月支",
+      "targetJyutping": "daai6 jyut6 zi1",
+      "note": "Site glossary. 氏 is zi1, not si6."
+    },
+    {
+      "term": "月氏",
+      "simplified": "月氏",
+      "speakAs": "月支",
+      "targetJyutping": "jyut6 zi1",
+      "note": "Applied after 大月氏 by longest match."
+    },
+    {
+      "term": "大宛",
+      "simplified": "大宛",
+      "speakAs": "大淵",
+      "targetJyutping": "daai6 jyun1",
+      "note": "Site glossary daai6 jyun1, not jyun2."
+    },
+    {
+      "term": "身毒",
+      "simplified": "身毒",
+      "speakAs": "冤毒",
+      "targetJyutping": "jyun1 duk6",
+      "note": "Site glossary jyun1 duk6, not san1 duk6."
+    },
+    {
+      "term": "吐蕃",
+      "simplified": "吐蕃",
+      "speakAs": "吐波",
+      "targetJyutping": "tou3 bo1",
+      "note": "Site glossary tou3 bo1. Pilot 吐播 is tou3 bo3, so this freeze follows the site."
+    },
+    {
+      "term": "龜茲",
+      "simplified": "龟兹",
+      "speakAs": "鳩慈",
+      "targetJyutping": "gau1 ci4",
+      "note": "Site glossary gau1 ci4."
+    },
+    {
+      "term": "番禺",
+      "simplified": "番禺",
+      "speakAs": "潘愚",
+      "targetJyutping": "pun1 jyu4",
+      "note": "Site glossary pun1 jyu4."
+    },
+    {
+      "term": "高句麗",
+      "simplified": "高句丽",
+      "speakAs": "高居麗",
+      "targetJyutping": "gou1 geoi1 lai6",
+      "note": "Site glossary gou1 geoi1 lai6. 句 is geoi1, not geoi3."
+    },
+    {
+      "term": "會稽",
+      "simplified": "会稽",
+      "speakAs": "繪稽",
+      "targetJyutping": "kui2 kai1",
+      "note": "《常用字廣州話讀音表》 (via 粵音資料集叢 jyut.net) lists kui2 for 會稽. Homophone override 繪稽 (kui2 kai1), approved by the user on 2027-01-02. Applies only to the TTS input; webpage text unchanged."
+    },
+    {
+      "term": "鎬京",
+      "simplified": "镐京",
+      "speakAs": "浩京",
+      "targetJyutping": "hou6 ging1",
+      "note": "Site glossary hou6 ging1, not gou2."
+    },
+    {
+      "term": "燕雲",
+      "simplified": "燕云",
+      "speakAs": "煙雲",
+      "targetJyutping": "jin1 wan4",
+      "note": "Site glossary jin1 wan4, not jin3."
+    },
+    {
+      "term": "重耳",
+      "simplified": "重耳",
+      "speakAs": "從耳",
+      "targetJyutping": "cung4 ji5",
+      "note": "Name of Jin Wen Gong is cung4 / chong2, not cung5 / zhong4."
+    },
+    {
+      "term": "夫差",
+      "simplified": "夫差",
+      "speakAs": "夫猜",
+      "targetJyutping": "fu1 caai1",
+      "note": "夫差 is fu1 caai1 / fu1 chai1, not caa1 / cha4."
+    },
+    {
+      "term": "翟讓",
+      "simplified": "翟让",
+      "speakAs": "澤讓",
+      "targetJyutping": "zaak6 joeng6",
+      "note": "Surname 翟 is zaak6 / zhai2, not dik6 / di2."
+    },
+    {
+      "term": "降將",
+      "simplified": "降将",
+      "speakAs": "降帳",
+      "targetJyutping": "gong3 zoeng3",
+      "note": "降將 means surrendered general. 將 is zoeng3, not zoeng1."
+    },
+    {
+      "term": "契丹",
+      "simplified": "契丹",
+      "speakAs": "揭丹",
+      "targetJyutping": "kit3 daan1",
+      "note": "Cantonese Wikipedia / yue.forvo: 契丹 is kit3 daan1 (契讀揭). Homophone override 揭丹, approved by the user on 2027-01-02. Applies only to the TTS input; webpage text unchanged."
+    }
+  ],
+  "cmnCN": [
+    {
+      "term": "呼韩邪单于",
+      "traditional": "呼韓邪單于",
+      "pinyin": "hu1 han2 ye2 chan2 yu2"
+    },
+    {
+      "term": "单于",
+      "traditional": "單于",
+      "pinyin": "chan2 yu2"
+    },
+    {
+      "term": "呼韩邪",
+      "traditional": "呼韓邪",
+      "pinyin": "hu1 han2 ye2"
+    },
+    {
+      "term": "大月氏",
+      "traditional": "大月氏",
+      "pinyin": "da4 yue4 zhi1"
+    },
+    {
+      "term": "月氏",
+      "traditional": "月氏",
+      "pinyin": "yue4 zhi1"
+    },
+    {
+      "term": "大宛",
+      "traditional": "大宛",
+      "pinyin": "da4 yuan1"
+    },
+    {
+      "term": "身毒",
+      "traditional": "身毒",
+      "pinyin": "yuan1 du2"
+    },
+    {
+      "term": "吐蕃",
+      "traditional": "吐蕃",
+      "pinyin": "tu3 bo1"
+    },
+    {
+      "term": "龟兹",
+      "traditional": "龜茲",
+      "pinyin": "qiu1 ci2"
+    },
+    {
+      "term": "番禺",
+      "traditional": "番禺",
+      "pinyin": "pan1 yu2"
+    },
+    {
+      "term": "高句丽",
+      "traditional": "高句麗",
+      "pinyin": "gao1 gou1 li4"
+    },
+    {
+      "term": "会稽",
+      "traditional": "會稽",
+      "pinyin": "kuai4 ji1"
+    },
+    {
+      "term": "镐京",
+      "traditional": "鎬京",
+      "pinyin": "hao4 jing1"
+    },
+    {
+      "term": "燕云",
+      "traditional": "燕雲",
+      "pinyin": "yan1 yun2"
+    },
+    {
+      "term": "重耳",
+      "traditional": "重耳",
+      "pinyin": "chong2 er3"
+    },
+    {
+      "term": "夫差",
+      "traditional": "夫差",
+      "pinyin": "fu1 chai1"
+    },
+    {
+      "term": "翟让",
+      "traditional": "翟讓",
+      "pinyin": "zhai2 rang4"
+    },
+    {
+      "term": "降将",
+      "traditional": "降將",
+      "pinyin": "jiang4 jiang4"
+    },
+    {
+      "term": "可汗",
+      "traditional": "可汗",
+      "pinyin": "ke4 han2"
+    },
+    {
+      "term": "长平",
+      "traditional": "長平",
+      "pinyin": "chang2 ping2"
+    }
+  ],
+  "scannedButUnchanged": [
+    {
+      "term": "鮮卑",
+      "reason": "Standard reading; no override."
+    },
+    {
+      "term": "苻堅",
+      "reason": "Standard reading; no override."
+    },
+    {
+      "term": "頡利",
+      "reason": "Default kit3 lei6 / xie2 li4 is the historical reading."
+    },
+    {
+      "term": "可汗",
+      "reason": "Cantonese default hak1 hon4 is the historical reading. Mandarin ke4 han2 is listed as a custom pronunciation in case the engine reads ke3."
+    },
+    {
+      "term": "單超",
+      "reason": "單 is daan1 here, not the 單于 reading."
+    },
+    {
+      "term": "單憑／單獨／單靠／單看",
+      "reason": "單 is daan1. Override is limited to 單于."
+    },
+    {
+      "term": "澶淵",
+      "reason": "Not present in Phase 1 comics, diagrams or topic summaries."
+    },
+    {
+      "term": "冒頓／阿骨打／完顏／鯀",
+      "reason": "Not present in Phase 1 comics, diagrams or topic summaries."
+    }
+  ]
+}

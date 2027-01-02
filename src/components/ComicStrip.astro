@@ -1,5 +1,6 @@
 ---
 import ComicCollage from './ComicCollage.astro';
+import NarrationPlayer from './NarrationPlayer.astro';
 import { allFigures, topicPath, uiText } from '../lib/data';
 import { localeHref } from '../lib/i18n';
 import { splitVerticalComicSpeech } from '../lib/comic-speech.mjs';
@@ -72,6 +73,7 @@ function zhColumns(line: string, cut: number) {
       <div class="strip-preview">
         <div class="no-print"><ComicCollage {comic} {locale} /></div>
         <h4 id={`comic-${comic.id}-title`}><a href={readerHref}>{comic.title[locale]}</a></h4>
+        <NarrationPlayer {locale} section="comics" itemId={comic.id} />
       </div>
       <a href={readerHref} class="strip-full no-print">
         <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -89,6 +91,7 @@ function zhColumns(line: string, cut: number) {
       </summary>
     )}
     <header class="comic-head">
+      {standalone && <NarrationPlayer {locale} section="comics" itemId={comic.id} />}
       {!standalone && comic.lead && <p class="lead">{comic.lead[locale]}</p>}
     <div class="comic-tools no-print">
       <button
@@ -370,7 +373,8 @@ function zhColumns(line: string, cut: number) {
     scroll-margin-top: 7.5rem;
   }
   .comic-strip:not(.standalone):target { outline: 2px solid var(--teal); outline-offset: 2px; }
-  .strip-preview h4 { margin: .65rem 0; font: 700 1.05rem/1.4 var(--serif); }
+  .strip-preview h4 { margin: .65rem 0 .2rem; font: 700 1.05rem/1.4 var(--serif); }
+  .strip-preview :global(.narration-player) { margin-block: 0.2rem 0.45rem; max-width: none; }
   .strip-preview h4 a { color: var(--ink); text-decoration: none; }
   .strip-preview h4 a:hover { text-decoration: underline; }
   .strip-full, details { grid-area: 2 / 1; border-top: 1px solid var(--line); }

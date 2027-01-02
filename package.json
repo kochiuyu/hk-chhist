@@ -19,7 +19,8 @@
     "check:directories": "node scripts/check-directories.mjs",
     "check:simulations": "node scripts/check-simulations.mjs",
     "check:glossary-locators": "node scripts/check-glossary-locators.mjs",
-    "check:battles": "node scripts/check-battles.mjs"
+    "check:battles": "node scripts/check-battles.mjs",
+    "check:tts": "node scripts/check-tts.mjs"
   },
   "engines": {
     "node": ">=22"
