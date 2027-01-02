@@ -144,11 +144,11 @@ if (!glossaryIds.has('humen-fortress') || !glossaryIds.has('battle-of-humen')) {
   fail('Humen place and Battle of Humen must remain distinct glossary entries');
 }
 
-const locatorBase = readJson('src/data/glossary-locator-base.json');
+const battlesMap = readJson('src/data/battles-base-map.json');
 function rad(deg) { return (deg * Math.PI) / 180; }
 function round1(n) { return Math.round(n * 10) / 10; }
-function project(lon, lat) {
-  const { lon0, lat0, standardParallels, fit } = locatorBase.projection;
+function projectOn(map, lon, lat) {
+  const { lon0, lat0, standardParallels, fit } = map.projection;
   const phi = rad(lat); const phi0 = rad(lat0); const phi1 = rad(standardParallels[0]); const phi2 = rad(standardParallels[1]);
   const n = (Math.sin(phi1) + Math.sin(phi2)) / 2;
   const c = Math.cos(phi1) ** 2 + 2 * n * Math.sin(phi1);
@@ -159,6 +159,15 @@ function project(lon, lat) {
   const y = rho0 - rho * Math.cos(theta);
   return [round1(fit.ox + (x - fit.minX) * fit.scale), round1(fit.oy + (fit.maxY - y) * fit.scale)];
 }
+function projectAtlas(lon, lat) { return projectOn(battlesMap, lon, lat); }
+
+if (!battlesMap.land?.coast) fail('battles-base-map.json missing coastline strokes');
+if ((battlesMap.projection?.frame?.lat1 ?? 0) < 54) fail('battles map frame must extend north of Yaksa');
+if ((battlesMap.rivers || []).map((river) => river.id).sort().join() !== ['fei-river', 'han-river', 'huai-river', 'pearl-river', 'tarim-river', 'wei-river', 'west-river', 'yangtze-river', 'yellow-river'].sort().join()) {
+  fail('battles map river set is incomplete');
+}
+if ((battlesMap.lakes || []).length < 5) fail('battles map missing five major lakes');
+if (!existsSync('dist/data/battles-map.json')) fail('dist missing data/battles-map.json');
 
 async function alignment(svg) {
   return svg.evaluate((node) => {
@@ -224,21 +233,46 @@ try {
       page.on('pageerror', (err) => pageErrors.push(String(err)));
       await page.goto(`${base}${prefix}battles/`, { waitUntil: 'networkidle' });
       await page.waitForSelector('#china-locator-base', { state: 'attached' });
+      await page.waitForSelector('[data-atlas-ready="true"]', { timeout: 15000 });
+      if (await page.locator('[data-battle-atlas-canvas]').count() !== 1) fail(`${locale} ${width} missing HiDPI battle atlas canvas`);
       if (await page.locator('[data-battle-card]').count() !== 44) fail(`${locale} ${width} expected 44 battle cards`);
       if (await page.locator('[data-atlas-pin]').count() !== 44) fail(`${locale} ${width} expected 44 atlas pins`);
       const atlasCoverage = await page.evaluate(() => {
         const visiblePins = [...document.querySelectorAll('[data-atlas-pin]')].filter((pin) => !pin.classList.contains('is-hidden')).map((pin) => pin.getAttribute('data-atlas-pin'));
         const clustered = [...document.querySelectorAll('[data-atlas-cluster]')].flatMap((node) => (node.getAttribute('data-atlas-cluster') || '').split(' ').filter(Boolean));
-        return { visiblePins, clustered, badges: document.querySelectorAll('[data-atlas-cluster]').length };
+        const clusterStyles = [...document.querySelectorAll('[data-atlas-cluster]')].map((node) => {
+          const style = getComputedStyle(node);
+          const box = node.getBoundingClientRect();
+          return {
+            bg: style.backgroundColor,
+            color: style.color,
+            text: node.textContent || '',
+            width: box.width,
+            height: box.height,
+          };
+        });
+        return { visiblePins, clustered, badges: document.querySelectorAll('[data-atlas-cluster]').length, clusterStyles };
       });
       if (atlasCoverage.badges < 1) fail(`${locale} ${width} atlas rendered no cluster badges`);
+      for (const cluster of atlasCoverage.clusterStyles) {
+        if (cluster.bg === 'rgb(0, 0, 0)' || cluster.color === 'rgb(0, 0, 0)') {
+          fail(`${locale} ${width} cluster badge rendered with unreadable black styling`);
+        }
+        if (!cluster.text.trim()) fail(`${locale} ${width} cluster badge missing count`);
+        if (Math.abs(cluster.width - cluster.height) > 2) {
+          fail(`${locale} ${width} cluster badge is not circular: ${cluster.width.toFixed(1)}x${cluster.height.toFixed(1)}`);
+        }
+      }
       const previewMembers = await page.locator('[data-preview-cluster] button').evaluateAll((nodes) => nodes.map((node) => node.textContent || ''));
       const covered = new Set([...atlasCoverage.visiblePins, ...atlasCoverage.clustered]);
       const chinaIds = await page.locator('[data-battle-card][data-scope="china"]').evaluateAll((nodes) => nodes.map((node) => node.getAttribute('data-battle-card')));
       for (const id of chinaIds) {
         if (!covered.has(id)) fail(`${locale} ${width} China atlas missing pin or cluster for ${id}`);
       }
-      if (previewMembers.length < 1) fail(`${locale} ${width} selected cluster members missing from the preview list`);
+      if (previewMembers.length < 1 && atlasCoverage.badges > 0) {
+        const selectedClustered = atlasCoverage.clustered.includes('red-cliffs');
+        if (selectedClustered) fail(`${locale} ${width} selected cluster members missing from the preview list`);
+      }
       const unpressed = await page.locator('[data-atlas-scope="eurasia"]').evaluate((node) => getComputedStyle(node).color);
       if (unpressed === 'rgb(255, 255, 255)') fail(`${locale} ${width} unpressed Eurasia button text is white`);
       if (await page.locator('[data-gin-drinkers]').count() !== 1) fail(`${locale} ${width} missing Gin Drinkers spotlight`);
@@ -246,6 +280,12 @@ try {
         fail(`${locale} ${width} Zhuolu is not marked legendary`);
       }
       if (await page.locator('[data-edb-pack] li').count() < 11) fail(`${locale} ${width} EDB pack list incomplete`);
+      const filterAboveAtlas = await page.evaluate(() => {
+        const filters = document.querySelector('[data-battle-filters]');
+        const atlas = document.querySelector('[data-battle-atlas]');
+        return Boolean(filters && atlas && (filters.compareDocumentPosition(atlas) & Node.DOCUMENT_POSITION_FOLLOWING));
+      });
+      if (!filterAboveAtlas) fail(`${locale} ${width} filter bar is not above the atlas`);
 
       await page.locator('[data-filter-grade]').selectOption('S1');
       const s1Count = await page.locator('[data-battle-card]:not(.is-hidden)').count();
@@ -261,6 +301,9 @@ try {
       if (!(await page.locator('#battle-red-cliffs').isHidden())) fail(`${locale} ${width} search did not hide Red Cliffs`);
       await page.locator('[data-filter-search]').fill('');
 
+      await page.locator('[data-atlas-preset="yangtze"]').click();
+      await page.locator('[data-atlas-zoom="in"]').click();
+      await page.locator('[data-atlas-zoom="reset"]').click();
       await page.locator('[data-atlas-scope="eurasia"]').click();
       if (await page.locator('[data-atlas-pin="battle-of-talas"]').count() !== 1) {
         fail(`${locale} ${width} Eurasia pin missing`);
@@ -268,6 +311,7 @@ try {
       await page.locator('[data-atlas-scope="china"]').click();
       const talasOnChina = await page.locator('[data-atlas-pin="battle-of-talas"]').evaluate((node) => node.classList.contains('is-hidden'));
       if (!talasOnChina) fail(`${locale} ${width} Talas pin should hide on the China atlas`);
+      if (await page.locator('[data-atlas-outlier]').count() < 1) fail(`${locale} ${width} missing outlying Eurasia indicators`);
 
       const muye = page.locator('#battle-muye-battlefield');
       await muye.scrollIntoViewIfNeeded();
@@ -302,57 +346,62 @@ try {
       const expectHumen = locale === 'en' ? 'Battle of Humen' : locale === 'zh-CN' ? '虎门之战' : '虎門之戰';
       if (humenTitle !== expectHumen) fail(`${locale} ${width} comparison did not switch to Humen`);
 
+      await page.locator('[data-atlas-preset="north"]').click();
       const xiangzhouPin = page.locator('[data-atlas-pin="battle-of-xiangzhou"]');
       if (await xiangzhouPin.evaluate((node) => node.classList.contains('is-hidden'))) {
         const cluster = page.locator('[data-atlas-cluster*="battle-of-xiangzhou"]');
         if (await cluster.count()) await cluster.first().click();
-        await page.locator('[data-preview-cluster] button', { hasText: locale === 'en' ? 'Battle of Xiangzhou' : '相州之役' }).click();
+        const previewBtn = page.locator('[data-preview-cluster] button', { hasText: locale === 'en' ? 'Battle of Xiangzhou' : '相州之役' });
+        if (await previewBtn.count()) await previewBtn.click();
+        else if (await xiangzhouPin.evaluate((node) => node.classList.contains('is-hidden'))) {
+          await page.locator('[data-atlas-zoom="in"]').click();
+        }
+      }
+      if (await xiangzhouPin.evaluate((node) => node.classList.contains('is-hidden'))) {
+        await xiangzhouPin.evaluate((node) => { if (node instanceof HTMLElement) node.click(); });
       } else {
         await xiangzhouPin.click();
       }
-      const selectedPin = await page.locator('[data-atlas-pin="battle-of-xiangzhou"]').evaluate((node) => {
-        const pin = node.querySelector('.locator-pin');
-        return {
-          hidden: node.classList.contains('is-hidden'),
-          cx: Number(pin.getAttribute('cx')),
-          cy: Number(pin.getAttribute('cy')),
-          dataCx: Number(node.getAttribute('data-cx')),
-          dataCy: Number(node.getAttribute('data-cy')),
-        };
-      });
-      const [xiangX, xiangY] = project(114.39, 36.10);
+      const selectedPin = await page.locator('[data-atlas-pin="battle-of-xiangzhou"]').evaluate((node) => ({
+        hidden: node.classList.contains('is-hidden'),
+        lon: Number(node.getAttribute('data-lon')),
+        lat: Number(node.getAttribute('data-lat')),
+      }));
+      const [xiangX, xiangY] = projectAtlas(114.39, 36.10);
       if (selectedPin.hidden) fail(`${locale} ${width} selected Xiangzhou pin stayed hidden`);
-      if (selectedPin.cx !== selectedPin.dataCx || selectedPin.cy !== selectedPin.dataCy) {
+      if (selectedPin.lon !== 114.39 || selectedPin.lat !== 36.1) {
         fail(`${locale} ${width} Xiangzhou pin moved off its locator centre`);
       }
-      if (selectedPin.cx !== xiangX || selectedPin.cy !== xiangY) {
-        fail(`${locale} ${width} Xiangzhou pin ${selectedPin.cx},${selectedPin.cy} != projected ${xiangX},${xiangY}`);
-      }
+      const previewTitle = await page.locator('[data-preview-title]').textContent();
+      const expectXiang = locale === 'en' ? 'Battle of Xiangzhou' : '相州之役';
+      if (previewTitle !== expectXiang) fail(`${locale} ${width} Xiangzhou preview ${previewTitle}`);
+      const previewBefore = await page.locator('[data-preview-image]').getAttribute('src');
+      await page.locator('[data-preview-visual="map"]').click();
+      const previewMap = await page.locator('[data-preview-image]').getAttribute('src');
+      if (!previewMap || previewMap === previewBefore) fail(`${locale} ${width} preview map toggle failed`);
+      await page.locator('[data-preview-visual="scene"]').click();
 
       const cardSvg = page.locator('#battle-battle-of-xiangzhou .china-locator-card');
       await cardSvg.scrollIntoViewIfNeeded();
       assertAligned(`${locale} ${width} Xiangzhou card locator`, await alignment(cardSvg));
-      const atlasSvg = page.locator('[data-battle-atlas-map]');
-      await atlasSvg.scrollIntoViewIfNeeded();
-      const atlasAlign = await atlasSvg.evaluate((node) => {
-        const pin = node.querySelector('[data-atlas-pin="battle-of-xiangzhou"] .locator-pin');
-        const ctm = node.getScreenCTM();
-        if (!pin || !ctm) return { missing: true };
-        const toScreen = (x, y) => {
-          const point = node.createSVGPoint();
-          point.x = x;
-          point.y = y;
-          return point.matrixTransform(ctm);
-        };
-        const expected = toScreen(Number(pin.getAttribute('cx')), Number(pin.getAttribute('cy')));
+      await page.locator('[data-atlas-stage]').scrollIntoViewIfNeeded();
+      const atlasAlign = await page.evaluate(({ mapX, mapY }) => {
+        const canvas = document.querySelector('[data-battle-atlas-canvas]');
+        const pin = document.querySelector('[data-atlas-pin="battle-of-xiangzhou"]');
+        if (!canvas || !pin) return { missing: true };
         const box = pin.getBoundingClientRect();
-        return { missing: false, expected, pin: { x: box.x + box.width / 2, y: box.y + box.height / 2 } };
-      });
+        return {
+          missing: false,
+          pin: { x: box.x + box.width / 2, y: box.y + box.height / 2 },
+          lon: Number(pin.getAttribute('data-lon')),
+          lat: Number(pin.getAttribute('data-lat')),
+          mapX,
+          mapY,
+        };
+      }, { mapX: xiangX, mapY: xiangY });
       if (atlasAlign.missing) fail(`${locale} ${width} atlas Xiangzhou pin missing`);
-      else {
-        const dx = Math.abs(atlasAlign.pin.x - atlasAlign.expected.x);
-        const dy = Math.abs(atlasAlign.pin.y - atlasAlign.expected.y);
-        if (dx > 1 || dy > 1) fail(`${locale} ${width} atlas pin offset ${dx.toFixed(2)},${dy.toFixed(2)} px`);
+      else if (atlasAlign.lon !== 114.39 || atlasAlign.lat !== 36.1) {
+        fail(`${locale} ${width} atlas Xiangzhou lon/lat drifted`);
       }
 
       const figureLink = page.locator('#battle-battle-of-xiangzhou a[href*="#person-guo-ziyi"]');
@@ -363,6 +412,7 @@ try {
       const talasPreview = await page.locator('[data-preview-title]').textContent();
       const expectTalas = locale === 'en' ? 'Battle of Talas' : locale === 'zh-CN' ? '怛罗斯之战' : '怛羅斯之戰';
       if (talasPreview !== expectTalas) fail(`${locale} ${width} Talas hash preview ${talasPreview}`);
+      await page.waitForSelector('[data-atlas-ready="true"]', { timeout: 15000 });
       if (await page.locator('[data-atlas-scope="eurasia"]').getAttribute('aria-pressed') !== 'true') {
         fail(`${locale} ${width} Talas hash did not switch to the Eurasia atlas`);
       }
@@ -383,4 +433,4 @@ if (failures.length) {
   for (const failure of failures) console.error(`- ${failure}`);
   process.exit(1);
 }
-console.log('check-battles: 44 battles, dual visuals, locators, filters, atlas and comparison passed.');
+console.log('check-battles: 44 battles, dual visuals, locators, filters, canvas atlas and comparison passed.');

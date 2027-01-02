@@ -89,11 +89,18 @@ for (const grade of ['s1', 's2', 's3']) {
 
 const chinaBaseMap = readJson('src/data/simulations/china-base-map.json');
 const eurasiaBaseMap = readJson('src/data/simulations/eurasia-silk-road-base-map.json');
+const battlesBaseMap = readJson('src/data/battles-base-map.json');
 const silkRoadBaseMap = readJson('src/data/simulations/silk-road-overland-base-map.json');
 const yangtzeHuaiBaseMap = readJson('src/data/simulations/middle-yangtze-huai-base-map.json');
 const pearlEstuaryBaseMap = readJson('src/data/simulations/pearl-river-estuary-base-map.json');
 walkLocalized(chinaBaseMap, 'simulations.baseMap');
 walkLocalized(eurasiaBaseMap, 'simulations.eurasiaBaseMap');
+walkLocalized(battlesBaseMap, 'battlesBaseMap');
+if (!battlesBaseMap.land?.coast) fail('battles base map missing true coastline paths');
+if ((battlesBaseMap.projection?.frame?.lat1 ?? 0) < 54) fail('battles base map northern frame must extend past Yaksa');
+if ((battlesBaseMap.yaksa?.y ?? 0) < 40) fail('Yaksa must sit inside the battles atlas, not on a clipped top edge');
+if ((battlesBaseMap.rivers || []).length < 8) fail('battles base map missing full river network');
+if ((battlesBaseMap.lakes || []).length < 5) fail('battles base map missing the five major lakes');
 walkLocalized(silkRoadBaseMap, 'simulations.silkRoadBaseMap');
 walkLocalized(yangtzeHuaiBaseMap, 'simulations.yangtzeHuaiBaseMap');
 walkLocalized(pearlEstuaryBaseMap, 'simulations.pearlEstuaryBaseMap');

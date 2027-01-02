@@ -71,6 +71,7 @@ for (const prefix of localePrefixes) {
   expected.push(`${prefix}places/`);
   expected.push(`${prefix}battles/`);
 }
+if (!existsSync(join(DIST, 'data/battles-map.json'))) fail('missing battles map dataset data/battles-map.json');
 
 const simulations = [
   JSON.parse(readFileSync('src/data/s1/simulations/neolithic-xia-shang-zhou.json', 'utf8')),
