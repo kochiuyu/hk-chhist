@@ -34,8 +34,34 @@ function playerMarkup(html, section, itemId, locale, clipPath) {
   if (!html.includes(marker)) return false;
   const src = `${BASE}/${clipPath}`;
   const idx = html.indexOf(marker);
-  const slice = html.slice(idx, idx + 1800);
+  const slice = html.slice(idx, idx + 3200);
   return slice.includes('preload="none"') && slice.includes(`data-src="${src}"`);
+}
+
+function playerSlice(html, section, itemId, locale) {
+  const marker = `data-narration-section="${section}" data-narration-id="${itemId}" data-narration-locale="${locale}"`;
+  const idx = html.indexOf(marker);
+  if (idx < 0) return '';
+  const end = html.indexOf('data-narration-error', idx);
+  return html.slice(idx, end > idx ? end : idx + 3200);
+}
+
+function decodeAttr(value) {
+  return value
+    .replaceAll('&quot;', '"')
+    .replaceAll('&#34;', '"')
+    .replaceAll('&amp;', '&')
+    .replaceAll('&#39;', "'");
+}
+
+function cuesFromSlice(slice) {
+  const match = slice.match(/data-tts-cues="([^"]*)"/);
+  if (!match) return null;
+  try {
+    return JSON.parse(decodeAttr(match[1]));
+  } catch {
+    return null;
+  }
 }
 
 if (!existsSync(DIST)) {
@@ -44,6 +70,7 @@ if (!existsSync(DIST)) {
 }
 
 const manifest = readJson('src/data/tts-manifest.json');
+const cueMap = readJson('src/data/tts-cues.json');
 const overrides = readJson('src/data/tts-pronunciation-overrides.json');
 const comics = ['s1', 's2', 's3'].flatMap((grade) => readJson(`src/data/${grade}/comics.json`));
 const diagrams = ['s1', 's2', 's3'].flatMap((grade) =>
@@ -73,6 +100,79 @@ if (expected.length !== 501) fail(`expected 501 narration entries, found ${expec
 
 const keys = Object.keys(manifest);
 if (keys.length !== 501) fail(`tts-manifest.json has ${keys.length} entries, expected 501`);
+
+const cueKeys = Object.keys(cueMap);
+if (cueKeys.length !== 420) fail(`tts-cues.json has ${cueKeys.length} entries, expected 420`);
+
+function checkMonotonic(key, list) {
+  for (let i = 0; i < list.length; i += 1) {
+    const cue = list[i];
+    if (!(cue.start < cue.end)) fail(`${key} cue ${i} is not strictly monotonic (${cue.start} < ${cue.end})`);
+    if (i > 0 && !(list[i - 1].end <= cue.start)) {
+      fail(`${key} cue ${i} starts at ${cue.start} before previous end ${list[i - 1].end}`);
+    }
+  }
+}
+
+for (const comic of comics) {
+  for (const locale of LOCALES) {
+    const key = `comics/${comic.id}/${locale}`;
+    const list = cueMap[key];
+    if (!Array.isArray(list)) {
+      fail(`missing comic cues ${key}`);
+      continue;
+    }
+    if (list.length !== comic.panels.length) {
+      fail(`${key} has ${list.length} cues, comic has ${comic.panels.length} panels`);
+    }
+    list.forEach((cue, index) => {
+      if (cue.index !== index) fail(`${key} cue ${index} has index ${cue.index}`);
+      if (cue.kind) fail(`${key} comic cue ${index} should not set kind`);
+    });
+    checkMonotonic(key, list);
+    const duration = manifest[key]?.durationSec;
+    if (typeof duration === 'number' && list.length) {
+      const delta = Math.abs(list[list.length - 1].end - duration);
+      if (delta > 0.25) fail(`${key} final cue end ${list[list.length - 1].end} differs from duration ${duration} by ${delta.toFixed(3)}s`);
+    }
+  }
+}
+
+for (const diagram of diagrams) {
+  const stepCount = diagram.modes.reduce((sum, mode) => sum + mode.steps.length, 0);
+  for (const locale of LOCALES) {
+    const key = `diagrams/${diagram.id}/${locale}`;
+    const list = cueMap[key];
+    if (!Array.isArray(list)) {
+      fail(`missing diagram cues ${key}`);
+      continue;
+    }
+    if (!list.length || list[0].index !== -1 || list[0].kind !== 'intro') {
+      fail(`${key} must start with an intro cue (index -1)`);
+    }
+    const steps = list.slice(1);
+    if (steps.length !== stepCount) {
+      fail(`${key} has ${steps.length} step cues, diagram has ${stepCount} walkthrough steps`);
+    }
+    steps.forEach((cue, index) => {
+      if (cue.kind !== 'step') fail(`${key} cue ${index + 1} kind is ${cue.kind}, expected step`);
+      if (cue.index !== index) fail(`${key} step cue ${index} has index ${cue.index}`);
+    });
+    checkMonotonic(key, list);
+    const duration = manifest[key]?.durationSec;
+    if (typeof duration === 'number' && list.length) {
+      const delta = Math.abs(list[list.length - 1].end - duration);
+      if (delta > 0.25) fail(`${key} final cue end ${list[list.length - 1].end} differs from duration ${duration} by ${delta.toFixed(3)}s`);
+    }
+  }
+}
+
+for (const topic of topics) {
+  for (const locale of LOCALES) {
+    const key = `topics/${topic.id}/${locale}`;
+    if (cueMap[key]) fail(`topic summary ${key} should not have walkthrough cues`);
+  }
+}
 
 for (const { section, itemId, locale } of expected) {
   const key = `${section}/${itemId}/${locale}`;
@@ -147,11 +247,23 @@ for (const locale of LOCALES) {
     if (!playerMarkup(comicsIndex, 'comics', comic.id, locale, clip.path)) {
       fail(`${prefix}comics/ missing NarrationPlayer for ${comic.id}`);
     }
+    const comicsIndexSlice = playerSlice(comicsIndex, 'comics', comic.id, locale);
+    if (comicsIndexSlice.includes('data-tts-cues=') || comicsIndexSlice.includes('data-narration-auto')) {
+      fail(`${prefix}comics/ directory NarrationPlayer should stay compact without walkthrough cues`);
+    }
     const comicPage = readFileSync(join(DIST, `${prefix}comics/${comic.id}/index.html`), 'utf8');
     if (!playerMarkup(comicPage, 'comics', comic.id, locale, clip.path)) {
       fail(`${prefix}comics/${comic.id}/ missing NarrationPlayer`);
     }
     if (!comicPage.includes('preload="none"')) fail(`${prefix}comics/${comic.id}/ narration audio is not preload=none`);
+    const comicSlice = playerSlice(comicPage, 'comics', comic.id, locale);
+    const comicCues = cuesFromSlice(comicSlice);
+    if (!comicCues) fail(`${prefix}comics/${comic.id}/ missing data-tts-cues`);
+    else if (JSON.stringify(comicCues) !== JSON.stringify(cueMap[`comics/${comic.id}/${locale}`])) {
+      fail(`${prefix}comics/${comic.id}/ data-tts-cues does not match tts-cues.json`);
+    }
+    if (!comicSlice.includes('data-narration-auto')) fail(`${prefix}comics/${comic.id}/ missing Auto-advance toggle`);
+    if (!comicSlice.includes('aria-pressed="true"')) fail(`${prefix}comics/${comic.id}/ Auto-advance toggle is not pressed by default`);
   }
 
   for (const diagram of diagrams) {
@@ -159,6 +271,13 @@ for (const locale of LOCALES) {
     if (!playerMarkup(diagramsIndex, 'diagrams', diagram.id, locale, clip.path)) {
       fail(`${prefix}diagrams/ missing NarrationPlayer for ${diagram.id}`);
     }
+    const diagramSlice = playerSlice(diagramsIndex, 'diagrams', diagram.id, locale);
+    const diagramCues = cuesFromSlice(diagramSlice);
+    if (!diagramCues) fail(`${prefix}diagrams/ missing data-tts-cues for ${diagram.id}`);
+    else if (JSON.stringify(diagramCues) !== JSON.stringify(cueMap[`diagrams/${diagram.id}/${locale}`])) {
+      fail(`${prefix}diagrams/ data-tts-cues for ${diagram.id} does not match tts-cues.json`);
+    }
+    if (!diagramSlice.includes('data-narration-auto')) fail(`${prefix}diagrams/ missing Auto-advance toggle for ${diagram.id}`);
   }
 
   for (const topic of topics) {
@@ -166,6 +285,13 @@ for (const locale of LOCALES) {
     const topicPage = readFileSync(join(DIST, `${prefix}${topic.grade}/${topic.periodId}/${topic.id}/index.html`), 'utf8');
     if (!playerMarkup(topicPage, 'topics', topic.id, locale, clip.path)) {
       fail(`${prefix}${topic.grade}/${topic.periodId}/${topic.id}/ missing topic NarrationPlayer`);
+    }
+    const topicSlice = playerSlice(topicPage, 'topics', topic.id, locale);
+    if (topicSlice.includes('data-tts-cues=')) {
+      fail(`${prefix}${topic.grade}/${topic.periodId}/${topic.id}/ topic NarrationPlayer should not embed walkthrough cues`);
+    }
+    if (topicSlice.includes('data-narration-auto')) {
+      fail(`${prefix}${topic.grade}/${topic.periodId}/${topic.id}/ topic NarrationPlayer should not show Auto-advance`);
     }
     const topicComics = comics.filter((comic) => comic.topicId === topic.id);
     for (const comic of topicComics) {
@@ -194,5 +320,5 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`check:tts: 501 narration clips present in public/ and dist/; comics, diagrams and topic summaries render NarrationPlayer with preload="none".`);
+console.log(`check:tts: 501 narration clips present in public/ and dist/; 420 comic/diagram cue lists match panel and step counts; comics, diagrams and topic summaries render NarrationPlayer with preload="none".`);
 console.log(`check:tts: dist/ size ${distMb.toFixed(1)} MB (${distBytes} bytes).`);

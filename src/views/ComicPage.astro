@@ -843,27 +843,43 @@ for (let i = 0; i < allComics.length; i += 1) {
     max-width: min(100%, 36rem);
   }
   .comic-page[data-fullscreen="true"] :global(.narration-bar) {
-    grid-template-columns: auto minmax(0, 1fr) auto auto;
-    grid-template-areas: "play meta speed time";
+    grid-template-columns: auto minmax(0, 1fr) auto auto auto;
+    grid-template-areas:
+      "play meta auto speed time"
+      "play seek seek seek seek";
     gap: 0.2rem 0.45rem;
     padding: 0.2rem 0.45rem;
     background: rgba(255, 255, 255, 0.08);
     border-color: rgba(255, 255, 255, 0.16);
   }
+  @media (max-width: 58rem), (max-height: 38rem) {
+    .comic-page[data-fullscreen="true"] :global(.narration-bar) {
+      grid-template-columns: auto minmax(0, 1fr) auto auto auto;
+      grid-template-areas: "play meta auto speed time";
+    }
+    .comic-page[data-fullscreen="true"] :global(.narration-scrub) { display: none; }
+    .comic-page[data-fullscreen="true"] :global(.narration-label) { display: none; }
+  }
   .comic-page[data-fullscreen="true"] :global(.narration-play) {
     width: 36px;
     height: 36px;
   }
-  .comic-page[data-fullscreen="true"] :global(.narration-scrub) { display: none; }
   .comic-page[data-fullscreen="true"] :global(.narration-label),
   .comic-page[data-fullscreen="true"] :global(.narration-time),
-  .comic-page[data-fullscreen="true"] :global(.narration-speed) {
+  .comic-page[data-fullscreen="true"] :global(.narration-speed),
+  .comic-page[data-fullscreen="true"] :global(.narration-auto) {
     color: #f1efe9;
   }
-  .comic-page[data-fullscreen="true"] :global(.narration-speed) {
+  .comic-page[data-fullscreen="true"] :global(.narration-speed),
+  .comic-page[data-fullscreen="true"] :global(.narration-auto) {
     background: rgba(255, 255, 255, 0.1);
     border-color: rgba(255, 255, 255, 0.18);
     min-height: 28px;
+  }
+  .comic-page[data-fullscreen="true"] :global(.narration-auto[aria-pressed="true"]) {
+    border-color: #e2b15a;
+    background: rgba(226, 177, 90, 0.2);
+    color: #fff6dc;
   }
   .comic-page[data-reader-ready="1"][data-fullscreen="true"] :global(.comic-strip.standalone .comic-tools) {
     width: min(100%, calc((100dvh - 17.2rem) * 4 / 3));

@@ -1,6 +1,14 @@
 import type { DiagramPayload } from '../components/InstitutionalDiagram.astro';
 import { studyReader } from './study-reader';
 import { diagramViewport } from './diagram-viewport';
+import {
+  applyAutoAdvanceState,
+  audioOf,
+  readAutoAdvance,
+  seekPlayerToCue,
+  shouldSeekFromVisual,
+  type CueChangeDetail,
+} from './narration-sync';
 
 function boot(root: HTMLElement) {
   const get = <T extends Element = HTMLElement>(selector: string) => root.querySelector<T>(selector)!;
@@ -29,6 +37,8 @@ function boot(root: HTMLElement) {
   let position = 0;
   let savedPosition = 0;
   let timer: number | undefined;
+  let applyingCue = false;
+  const narration = root.querySelector<HTMLElement>('[data-narration-player][data-narration-section="diagrams"]');
 
   function transport() {
     play.textContent = timer ? ui.pause : position === last ? ui.replay : ui.play;
@@ -152,15 +162,30 @@ function boot(root: HTMLElement) {
     viewport.follow();
   }
 
-  function jump(i: number) {
+  function maybeSeekDiagramAudio(i: number) {
+    if (applyingCue || !narration || !shouldSeekFromVisual(narration)) return;
+    seekPlayerToCue(narration, i);
+  }
+  function jump(i: number, source: 'user' | 'audio' = 'user') {
     stop();
     render(i);
+    if (source === 'user') maybeSeekDiagramAudio(position);
+  }
+  function applyDiagramCue(detail: CueChangeDetail) {
+    if (!readAutoAdvance() || !task.hidden) return;
+    if (narration?.dataset.seekLock === '1') return;
+    const next = detail.kind === 'intro' || detail.index < 0 ? 0 : detail.index;
+    if (next === position) return;
+    applyingCue = true;
+    jump(next, 'audio');
+    applyingCue = false;
   }
   chooser.addEventListener('change', () => jump(chooser.selectedIndex));
   prev.addEventListener('click', () => jump(position - 1));
   next.addEventListener('click', () => jump(position + 1));
   get('[data-diagram-reset]').addEventListener('click', () => { jump(0); viewport.reset(); });
   function start() {
+    if (narration) audioOf(narration)?.pause();
     if (position === last) render(0);
     select();
     reader.start();
@@ -225,10 +250,36 @@ function boot(root: HTMLElement) {
     expand.focus({ preventScroll: true });
   });
 
+  if (narration) {
+    applyAutoAdvanceState(root);
+    narration.addEventListener('narration:cuechange', (event) => {
+      const detail = (event as CustomEvent<CueChangeDetail>).detail;
+      if (detail) applyDiagramCue(detail);
+    });
+    narration.addEventListener('play', () => stop(), true);
+    document.addEventListener('narration:autoadvance', (event) => {
+      const on = (event as CustomEvent<{ on: boolean }>).detail?.on;
+      if (!on || !narration) return;
+      const audio = audioOf(narration);
+      if (!audio || (audio.paused && audio.currentTime <= 0.05)) return;
+      const raw = narration.dataset.activeCue ?? '';
+      const [kind, indexText] = raw.split(':');
+      const index = Number(indexText);
+      if (!Number.isInteger(index)) return;
+      applyDiagramCue({
+        cue: { index, start: audio.currentTime, end: audio.currentTime, kind: kind === 'intro' ? 'intro' : 'step' },
+        index,
+        kind: kind === 'intro' ? 'intro' : 'step',
+        currentTime: audio.currentTime,
+        playing: !audio.paused,
+      });
+    });
+  }
+
   const stage = location.hash === '#' + root.id ? new URLSearchParams(location.search).get('stage') : null;
   const i = Number(stage ?? root.dataset.initialStage) - 1;
   if (stage === 'practice') setPractice(true);
-  else jump(Number.isInteger(i) && i >= 0 && i <= last ? i : 0);
+  else jump(Number.isInteger(i) && i >= 0 && i <= last ? i : 0, 'audio');
   root.dataset.ready = 'true';
 }
 

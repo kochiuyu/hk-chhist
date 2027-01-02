@@ -1,4 +1,12 @@
 import { initComicStripLayers } from './comic-layers';
+import {
+  applyAutoAdvanceState,
+  audioOf,
+  readAutoAdvance,
+  seekPlayerToCue,
+  shouldSeekFromVisual,
+  type CueChangeDetail,
+} from './narration-sync';
 
 type ReaderMode = 'focus' | 'stream';
 
@@ -192,6 +200,7 @@ export function initComicReader() {
   let loadingStream = false;
   let lastWheelAt = 0;
   let lastSwipeAt = 0;
+  let applyingCue = false;
 
   const fetchCache = new Map<string, Promise<FetchedComic | null>>();
   const docTitleCache = new Map<string, string>();
@@ -214,6 +223,36 @@ export function initComicReader() {
   const getPanelsOf = (entry: HTMLElement) =>
     [...entry.querySelectorAll<HTMLElement>('.comic-panels > li')];
 
+  const activeComicPlayer = () =>
+    getEntryElement(activeComicIndex)?.querySelector<HTMLElement>('[data-narration-player]') ?? null;
+
+  function maybeSeekComicAudio(index: number) {
+    if (applyingCue) return;
+    const player = activeComicPlayer();
+    if (!player || !shouldSeekFromVisual(player)) return;
+    seekPlayerToCue(player, index);
+  }
+
+  function goToPanel(index: number) {
+    activePanelIndex = index;
+    renderFocusState();
+    maybeSeekComicAudio(index);
+  }
+
+  function applyComicCue(index: number) {
+    if (mode !== 'focus' || !readAutoAdvance()) return;
+    const player = activeComicPlayer();
+    if (!player) return;
+    if (player.dataset.seekLock === '1') return;
+    if (index === activePanelIndex) return;
+    const panels = getPanelsOf(getEntryElement(activeComicIndex)!);
+    if (index < 0 || index >= panels.length) return;
+    applyingCue = true;
+    activePanelIndex = index;
+    renderFocusState();
+    applyingCue = false;
+  }
+
   function insertEntrySorted(entry: HTMLElement) {
     const targetIdx = Number(entry.dataset.entryIndex ?? 0);
     const existing = getEntryElement(targetIdx);
@@ -228,6 +267,7 @@ export function initComicReader() {
     ensureStageChevrons(entry);
     const strip = entry.querySelector<HTMLElement>('[data-comic]');
     if (strip) initComicStripLayers(strip);
+    applyAutoAdvanceState(entry);
     const printBtn = entry.querySelector<HTMLButtonElement>('[data-print]');
     printBtn?.addEventListener('click', () => window.print());
     if (document.fonts?.ready) {
@@ -386,8 +426,7 @@ export function initComicReader() {
         dot.setAttribute('aria-label', formatTemplate(labels.panel, { n: idx + 1 }));
         if (idx === activePanelIndex) dot.setAttribute('aria-current', 'step');
         dot.addEventListener('click', () => {
-          activePanelIndex = idx;
-          renderFocusState();
+          goToPanel(idx);
         });
         return dot;
       });
@@ -491,6 +530,14 @@ export function initComicReader() {
         : on ? labels.theaterExit : labels.theaterEnter;
     }
     if (preview) syncReaderUrl();
+    if (on) {
+      const player = activeComicPlayer();
+      const audio = player ? audioOf(player) : null;
+      if (player && audio && (!audio.paused || audio.currentTime > 0.05) && readAutoAdvance()) {
+        const cueIndex = Number((player.dataset.activeCue ?? '').split(':').pop());
+        if (Number.isInteger(cueIndex)) applyComicCue(cueIndex);
+      }
+    }
   }
 
   function setMode(next: ReaderMode, options: { persist?: boolean; scrollToActive?: boolean } = {}) {
@@ -541,7 +588,14 @@ export function initComicReader() {
       if (panelTarget === 'first') activePanelIndex = 0;
       else if (panelTarget === 'last') activePanelIndex = Math.max(0, panels.length - 1);
       else activePanelIndex = Math.max(0, Math.min(panelTarget, panels.length - 1));
+      for (const other of entriesInFeed()) {
+        if (other === entry) continue;
+        for (const player of other.querySelectorAll<HTMLElement>('[data-narration-player]')) {
+          audioOf(player)?.pause();
+        }
+      }
       syncActiveMetadata(index);
+      maybeSeekComicAudio(activePanelIndex);
       if (mode === 'focus') {
         renderFocusState();
         if (!fullscreen) {
@@ -563,8 +617,7 @@ export function initComicReader() {
     const panels = getPanelsOf(activeEntry);
     const nextPanel = activePanelIndex + delta;
     if (nextPanel >= 0 && nextPanel < panels.length) {
-      activePanelIndex = nextPanel;
-      renderFocusState();
+      goToPanel(nextPanel);
       return;
     }
     if (delta > 0 && activeComicIndex + 1 < comics.length) {
@@ -626,6 +679,7 @@ export function initComicReader() {
       activePanelIndex = panelIdx;
       syncActiveMetadata(idx);
       setMode('focus', { persist: true, scrollToActive: true });
+      maybeSeekComicAudio(panelIdx);
     }
   });
 
@@ -777,6 +831,25 @@ export function initComicReader() {
     );
     scrollObserver.observe(initialEntry);
   }
+
+  document.addEventListener('narration:cuechange', (event) => {
+    const player = event.target;
+    if (!(player instanceof HTMLElement) || player !== activeComicPlayer()) return;
+    const detail = (event as CustomEvent<CueChangeDetail>).detail;
+    if (!detail) return;
+    applyComicCue(detail.index);
+  });
+
+  document.addEventListener('narration:autoadvance', (event) => {
+    const on = (event as CustomEvent<{ on: boolean }>).detail?.on;
+    if (!on) return;
+    const player = activeComicPlayer();
+    if (!player) return;
+    const cueIndex = Number((player.dataset.activeCue ?? '').split(':').pop());
+    if (Number.isInteger(cueIndex)) applyComicCue(cueIndex);
+  });
+
+  applyAutoAdvanceState(root);
 
   // Initialize state cleanly without overwriting URL unless needed
   setMode(mode, { persist: false });
