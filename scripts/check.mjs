@@ -2393,10 +2393,12 @@ function validateReading(entry, chinese, path) {
       const parts = name.split(' ');
       return parts.length !== syllables[index] || !parts.every((part) => pattern.test(part));
     })) fail(`invalid ${code} pronunciation for ${entry.id}`);
-    const file = `public/pronunciation/${path}-${code}.mp3`;
-    if (!existsSync(file) || statSync(file).size < 1000) fail(`missing or empty audio: ${file}`);
+    if (!/^[a-z0-9/-]+$/.test(path)) fail(`invalid pronunciation path ${path} for ${entry.id}`);
   }
 }
+
+if (existsSync('public/pronunciation')) fail('public/pronunciation should be removed; serve clips from the external audio-2 host');
+if (existsSync('public/audio/narration')) fail('public/audio/narration should be removed; serve clips from the external audio-2 host');
 
 function validateGrade(gradeId) {
   const data = grades[gradeId];

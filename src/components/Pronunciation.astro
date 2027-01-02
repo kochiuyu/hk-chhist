@@ -1,5 +1,6 @@
 ---
 import { uiText } from '../lib/data';
+import { pronunciationAudioUrl } from '../lib/pronunciation-audio';
 import type { FigureRecord, GlossaryTerm, Locale } from '../lib/types';
 
 interface Props { entry: GlossaryTerm | Pick<FigureRecord, 'id' | 'name' | 'jyutping' | 'pinyin' | 'audioId'>; locale: Locale }
@@ -8,14 +9,14 @@ const title = 'name' in entry ? entry.name : entry.term;
 const chinese = title[locale === 'zh-CN' ? 'zh-CN' : 'zh-HK'];
 const path = 'name' in entry ? `figures/${entry.audioId ?? entry.id}` : entry.id;
 const readings = [
-  { code: 'yue', label: uiText('cantonese', locale), text: entry.jyutping },
-  { code: 'cmn', label: uiText('mandarin', locale), text: entry.pinyin },
+  { code: 'yue' as const, label: uiText('cantonese', locale), text: entry.jyutping },
+  { code: 'cmn' as const, label: uiText('mandarin', locale), text: entry.pinyin },
 ];
 ---
 
 <div class="readings">
   {readings.map(({ code, label, text }) => (
-    <a href={`${import.meta.env.BASE_URL}pronunciation/${path}-${code}.mp3`}
+    <a href={pronunciationAudioUrl(path, code)}
       data-pronunciation={code} aria-label={`${uiText('listen', locale)} ${label} · ${chinese} · ${text}`}>
       <span class="language">
         <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor">
