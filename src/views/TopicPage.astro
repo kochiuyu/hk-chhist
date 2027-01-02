@@ -14,6 +14,7 @@ import AnnotatedPhoto from '../components/AnnotatedPhoto.astro';
 import LessonVisual from '../components/LessonVisual.astro';
 import LessonMedia from '../components/LessonMedia.astro';
 import { lessonMedia } from '../lib/lesson-media';
+import { lessonAudioUrl } from '../lib/phase3-tts';
 import StudyTable from '../components/StudyTable.astro';
 import QuizBlock from '../components/QuizBlock.astro';
 import { localeHref } from '../lib/i18n';
@@ -59,6 +60,11 @@ const localTopic = topicId === 'qin-unification' || topicId === 'tang-open-socie
 const advanced = furtherReading(locale, topicId);
 const writtenTask = studyHref(locale, 'question/' + topicId);
 const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
+const lessonNarration = Object.fromEntries(content.sections.map((section) => {
+  const src = lessonAudioUrl(section.id, locale);
+  if (!src) throw new Error(`Missing lesson narration clip for ${section.id} (${locale})`);
+  return [section.id, src];
+}));
 ---
 
 <Base locale={locale} current={period.grade} title={`${topic.name[locale]} · ${uiText('siteTitle', locale)}`} description={content.summary[locale]}>
@@ -173,6 +179,7 @@ const periodHref = localeHref(locale, `${period.grade}/${periodId}`, base);
         <>
           <section id={section.id}>
             <h3><span aria-hidden="true">0{i + 1}</span>{section.heading[locale]}</h3>
+            <NarrationPlayer {locale} section="lessons" itemId={section.id} src={lessonNarration[section.id]} compact />
             {linkTerms(section, locale).map((parts, index) => {
               const { point, subheading, evidence } = section.body[index];
               return <>
