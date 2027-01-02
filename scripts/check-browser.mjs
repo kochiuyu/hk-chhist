@@ -362,7 +362,7 @@ async function checkFigureReadings(page, root) {
   })));
   for (const { id, readings } of names) {
     const figure = figures.find((f) => id === 'name-' + f.id);
-    const path = new URL(base).pathname + 'pronunciation/figures/' + (figure.audioId ?? figure.id);
+    const path = 'https://kochiuyu.github.io/hk-chhist-audio-2/pronunciation/figures/' + (figure.audioId ?? figure.id);
     assert.deepEqual(readings, [[path + '-yue.mp3', figure.jyutping], [path + '-cmn.mp3', figure.pinyin]]);
   }
 
@@ -1963,12 +1963,13 @@ try {
     assert(await offline.locator(`#term-${id} .example`).isVisible());
     for (const code of ['yue', 'cmn']) {
       const audio = offline.locator(`#term-${id} [data-pronunciation=${code}]`);
-      assert((await audio.getAttribute('href')).endsWith(`/pronunciation/${id}-${code}.mp3`));
+      assert.equal(await audio.getAttribute('href'),
+        `https://kochiuyu.github.io/hk-chhist-audio-2/pronunciation/${id}-${code}.mp3`);
     }
   }
   await offline.goto(base + 'figures/mao-zedong-prc/');
   assert.equal(await offline.locator('[data-pronunciation=yue]').getAttribute('href'),
-    '/hk-chhist/pronunciation/figures/mao-zedong-yue.mp3');
+    'https://kochiuyu.github.io/hk-chhist-audio-2/pronunciation/figures/mao-zedong-yue.mp3');
   await offline.close();
   if (process.env.SKIP_NAMEPLATES !== '1') {
     await checkNameplates(browser, base);

@@ -1,6 +1,6 @@
 ---
 import { uiText } from '../lib/data';
-import { getNarration, getNarrationCues, type NarrationSection } from '../lib/tts';
+import { getNarration, getNarrationCues, narrationAudioUrl, type NarrationSection } from '../lib/tts';
 import type { Locale } from '../lib/types';
 
 interface Props {
@@ -17,8 +17,7 @@ const { locale, section, itemId, syncControls = true, src: srcProp, durationSec,
 const clip = srcProp ? undefined : getNarration(section, itemId, locale);
 const cues = syncControls ? getNarrationCues(section, itemId, locale) : undefined;
 const cueJson = cues?.length ? JSON.stringify(cues) : '';
-const base = import.meta.env.BASE_URL;
-const src = srcProp ?? (clip ? `${base}${clip.path}` : '');
+const src = srcProp ?? (clip ? narrationAudioUrl(section, itemId, locale) ?? '' : '');
 const duration = durationSec ?? (clip ? clip.durationSec : 0);
 
 const listenLabel = locale === 'zh-HK'

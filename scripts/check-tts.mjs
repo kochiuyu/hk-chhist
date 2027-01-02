@@ -1,10 +1,18 @@
+import { execFileSync } from 'node:child_process';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
-const BASE = '/hk-chhist';
 const DIST = 'dist';
+const HOST = 'https://kochiuyu.github.io/hk-chhist-audio-2';
 const LOCALES = ['zh-HK', 'zh-CN', 'en'];
 const LOCALE_PREFIX = { 'zh-HK': '', 'zh-CN': 'zh-cn/', en: 'en/' };
+const SAMPLE_URLS = [
+  `${HOST}/audio/narration/comics/an-lushan-rebellion/zh-hk.mp3`,
+  `${HOST}/audio/narration/diagrams/anti-japanese-protracted-war/zh-cn.mp3`,
+  `${HOST}/audio/narration/topics/an-lushan-tang-decline/en.mp3`,
+  `${HOST}/pronunciation/abdication-yue.mp3`,
+  `${HOST}/pronunciation/figures/an-lushan-cmn.mp3`,
+];
 const errors = [];
 
 function fail(message) {
@@ -32,10 +40,43 @@ function dirSizeBytes(dir) {
 function playerMarkup(html, section, itemId, locale, clipPath) {
   const marker = `data-narration-section="${section}" data-narration-id="${itemId}" data-narration-locale="${locale}"`;
   if (!html.includes(marker)) return false;
-  const src = `${BASE}/${clipPath}`;
+  const src = `${HOST}/${clipPath}`;
   const idx = html.indexOf(marker);
   const slice = html.slice(idx, idx + 3200);
   return slice.includes('preload="none"') && slice.includes(`data-src="${src}"`);
+}
+
+function expectedNarrationUrl(clipPath) {
+  return `${HOST}/${clipPath}`;
+}
+
+function expectedPronunciationUrl(path, code) {
+  return `${HOST}/pronunciation/${path}-${code}.mp3`;
+}
+
+function isMigratedMp3(file) {
+  const normalized = file.replaceAll('\\', '/');
+  return normalized.endsWith('.mp3') && (
+    /(?:^|\/)audio\/narration(?:\/|$)/.test(normalized)
+    || /(?:^|\/)pronunciation(?:\/|$)/.test(normalized)
+  );
+}
+
+async function mapPool(items, limit, worker) {
+  const pending = new Set();
+  for (const item of items) {
+    const task = Promise.resolve().then(() => worker(item)).finally(() => pending.delete(task));
+    pending.add(task);
+    if (pending.size >= limit) await Promise.race(pending);
+  }
+  await Promise.all(pending);
+}
+
+async function headAudio(url) {
+  const response = await fetch(url, { method: 'HEAD' });
+  const type = response.headers.get('content-type') || '';
+  const length = Number(response.headers.get('content-length') || '0');
+  return { ok: response.ok, status: response.status, type, length };
 }
 
 function playerSlice(html, section, itemId, locale) {
@@ -187,25 +228,80 @@ for (const { section, itemId, locale } of expected) {
   const localeFile = locale === 'zh-HK' ? 'zh-hk' : locale === 'zh-CN' ? 'zh-cn' : 'en';
   const expectedPath = `audio/narration/${section}/${itemId}/${localeFile}.mp3`;
   if (clip.path !== expectedPath) fail(`${key} path ${clip.path} != ${expectedPath}`);
-  for (const root of ['public', DIST]) {
-    const file = join(root, clip.path);
-    if (!existsSync(file) || !statSync(file).isFile()) {
-      fail(`missing ${file}`);
-      continue;
+}
+
+const audio2Index = readJson('src/data/audio-2-index.json');
+if (audio2Index.host !== HOST) fail(`audio-2-index.json host ${audio2Index.host} != ${HOST}`);
+
+await mapPool(expected, 16, async ({ section, itemId, locale }) => {
+  const key = `${section}/${itemId}/${locale}`;
+  const clip = manifest[key];
+  if (!clip) return;
+  const url = expectedNarrationUrl(clip.path);
+  try {
+    const head = await headAudio(url);
+    if (!head.ok) fail(`narration clip ${url} HTTP ${head.status}`);
+    else if (!head.type.includes('audio/')) fail(`narration clip ${url} content-type ${head.type}`);
+    else if (head.length !== clip.bytes) fail(`narration clip ${url} is ${head.length} bytes, manifest says ${clip.bytes}`);
+  } catch (error) {
+    fail(`could not HEAD narration clip ${url}: ${error instanceof Error ? error.message : error}`);
+  }
+});
+
+const glossary = ['s1', 's2', 's3'].flatMap((grade) => readJson(`src/data/${grade}/glossary.json`));
+const figures = ['s1', 's2', 's3'].flatMap((grade) => readJson(`src/data/${grade}/figures.json`));
+const seniorProfiles = readJson('src/data/dse/profiles.json');
+const pronunciationPaths = new Set();
+for (const term of glossary) pronunciationPaths.add(term.id);
+for (const figure of figures) pronunciationPaths.add(`figures/${figure.audioId ?? figure.id}`);
+for (const person of seniorProfiles) pronunciationPaths.add(`figures/${person.id}`);
+if (glossary.length !== 462) fail(`expected 462 glossary terms, found ${glossary.length}`);
+if (pronunciationPaths.size * 2 !== 1382) {
+  fail(`expected 1382 pronunciation clips from site data, found ${pronunciationPaths.size * 2}`);
+}
+
+await mapPool([...pronunciationPaths], 16, async (path) => {
+  for (const code of ['yue', 'cmn']) {
+    const url = expectedPronunciationUrl(path, code);
+    try {
+      const head = await headAudio(url);
+      if (!head.ok) fail(`pronunciation clip ${url} HTTP ${head.status}`);
+      else if (!head.type.includes('audio/')) fail(`pronunciation clip ${url} content-type ${head.type}`);
+      else if (head.length < 1000) fail(`pronunciation clip ${url} is ${head.length} bytes`);
+    } catch (error) {
+      fail(`could not HEAD pronunciation clip ${url}: ${error instanceof Error ? error.message : error}`);
     }
-    const size = statSync(file).size;
-    if (size <= 0) fail(`empty audio ${file}`);
-    if (size !== clip.bytes) fail(`${file} is ${size} bytes, manifest says ${clip.bytes}`);
+  }
+});
+
+for (const url of SAMPLE_URLS) {
+  try {
+    const head = await headAudio(url);
+    if (!head.ok) fail(`sample clip ${url} HTTP ${head.status}`);
+    else if (!head.type.includes('audio/')) fail(`sample clip ${url} content-type ${head.type}`);
+  } catch (error) {
+    fail(`could not HEAD sample clip ${url}: ${error instanceof Error ? error.message : error}`);
   }
 }
 
-const publicNarration = walk('public/audio/narration').filter((file) => file.endsWith('.mp3'));
-const distNarration = walk(join(DIST, 'audio/narration')).filter((file) => file.endsWith('.mp3'));
-if (publicNarration.length !== 501) fail(`public/audio/narration has ${publicNarration.length} MP3s, expected 501`);
-if (distNarration.length !== 501) fail(`dist/audio/narration has ${distNarration.length} MP3s, expected 501`);
+for (const root of ['public', DIST]) {
+  const mp3s = walk(root).filter(isMigratedMp3);
+  if (mp3s.length) fail(`${root}/ contains ${mp3s.length} narration or pronunciation MP3(s); keep those clips on the external audio-2 host`);
+}
+if (existsSync('public/audio/narration')) fail('public/audio/narration should not exist');
+if (existsSync('public/pronunciation')) fail('public/pronunciation should not exist');
+if (existsSync(join(DIST, 'audio/narration'))) fail('dist/audio/narration should not exist');
+if (existsSync(join(DIST, 'pronunciation'))) fail('dist/pronunciation should not exist');
 
-const pronunciation = walk('public/pronunciation').filter((file) => file.endsWith('.mp3'));
-if (pronunciation.length < 1382) fail(`pronunciation clips dropped to ${pronunciation.length}; expected the existing short clips to remain`);
+try {
+  const tracked = execFileSync('git', ['ls-files', '-z', '--', '*.mp3'], { encoding: 'utf8' })
+    .split('\0')
+    .filter(Boolean)
+    .filter(isMigratedMp3);
+  if (tracked.length) fail(`repository tracks ${tracked.length} narration or pronunciation MP3(s): ${tracked.slice(0, 5).join(', ')}`);
+} catch (error) {
+  fail(`could not list tracked MP3s: ${error instanceof Error ? error.message : error}`);
+}
 
 if (!overrides?.yueHK?.some((item) => item.term === '契丹' && item.targetJyutping === 'kit3 daan1')) {
   fail('pronunciation overrides missing 契丹 kit3 daan1');
@@ -214,8 +310,6 @@ if (!overrides?.yueHK?.some((item) => item.term === '會稽' && item.targetJyutp
   fail('pronunciation overrides missing 會稽 kui2 kai1');
 }
 
-const glossary = ['s1', 's2', 's3'].flatMap((grade) => readJson(`src/data/${grade}/glossary.json`));
-const figures = ['s1', 's2', 's3'].flatMap((grade) => readJson(`src/data/${grade}/figures.json`));
 const khitan = glossary.find((term) => term.id === 'khitan-liao');
 const kuaiji = glossary.find((term) => term.id === 'kuaiji-wu-yue');
 const huhanye = figures.find((figure) => figure.id === 'huhanye');
@@ -241,6 +335,35 @@ for (const locale of LOCALES) {
   const prefix = LOCALE_PREFIX[locale];
   const comicsIndex = readFileSync(join(DIST, `${prefix}comics/index.html`), 'utf8');
   const diagramsIndex = readFileSync(join(DIST, `${prefix}diagrams/index.html`), 'utf8');
+  if (comicsIndex.includes('/hk-chhist/audio/narration/')) {
+    fail(`${prefix}comics/ links narration from this site instead of the external host`);
+  }
+  if (diagramsIndex.includes('/hk-chhist/audio/narration/')) {
+    fail(`${prefix}diagrams/ links narration from this site instead of the external host`);
+  }
+
+  const glossaryPage = readFileSync(join(DIST, `${prefix}glossary/index.html`), 'utf8');
+  if (glossaryPage.includes('/hk-chhist/pronunciation/')) {
+    fail(`${prefix}glossary/ links pronunciation from this site instead of the external host`);
+  }
+  for (const term of glossary) {
+    for (const code of ['yue', 'cmn']) {
+      const url = expectedPronunciationUrl(term.id, code);
+      if (!glossaryPage.includes(`href="${url}"`)) fail(`${prefix}glossary/ missing pronunciation URL ${url}`);
+    }
+  }
+
+  const figuresPage = readFileSync(join(DIST, `${prefix}figures/index.html`), 'utf8');
+  if (figuresPage.includes('/hk-chhist/pronunciation/')) {
+    fail(`${prefix}figures/ links pronunciation from this site instead of the external host`);
+  }
+  for (const figure of figures) {
+    const path = `figures/${figure.audioId ?? figure.id}`;
+    for (const code of ['yue', 'cmn']) {
+      const url = expectedPronunciationUrl(path, code);
+      if (!figuresPage.includes(`href="${url}"`)) fail(`${prefix}figures/ missing pronunciation URL ${url}`);
+    }
+  }
 
   for (const comic of comics) {
     const clip = manifest[`comics/${comic.id}/${locale}`];
@@ -283,6 +406,9 @@ for (const locale of LOCALES) {
   for (const topic of topics) {
     const clip = manifest[`topics/${topic.id}/${locale}`];
     const topicPage = readFileSync(join(DIST, `${prefix}${topic.grade}/${topic.periodId}/${topic.id}/index.html`), 'utf8');
+    if (topicPage.includes('/hk-chhist/audio/narration/')) {
+      fail(`${prefix}${topic.grade}/${topic.periodId}/${topic.id}/ links narration from this site instead of the external host`);
+    }
     if (!playerMarkup(topicPage, 'topics', topic.id, locale, clip.path)) {
       fail(`${prefix}${topic.grade}/${topic.periodId}/${topic.id}/ missing topic NarrationPlayer`);
     }
@@ -320,5 +446,6 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`check:tts: 501 narration clips present in public/ and dist/; 420 comic/diagram cue lists match panel and step counts; comics, diagrams and topic summaries render NarrationPlayer with preload="none".`);
+console.log(`check:tts: 501 narration clips and 1382 pronunciation clips map to the published audio-2 MP3 URLs.`);
+console.log(`check:tts: 420 comic/diagram cue lists match panel and step counts; comics, diagrams and topic summaries render NarrationPlayer with preload="none"; no migrated MP3s under public/ or dist/.`);
 console.log(`check:tts: dist/ size ${distMb.toFixed(1)} MB (${distBytes} bytes).`);
