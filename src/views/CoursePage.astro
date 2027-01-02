@@ -4,7 +4,6 @@ import RevisionClinic from '../components/RevisionClinic.astro';
 import SourceTest from '../components/SourceTest.astro';
 import SourceWorkshop from '../components/SourceWorkshop.astro';
 import { seminarFor } from '../lib/seminar';
-import DraftControls from '../components/DraftControls.astro';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import AnnotatedPhoto from '../components/AnnotatedPhoto.astro';
@@ -58,38 +57,45 @@ const assessment = elective ? t('paper2') : t('paper1');
 <Base {locale} current={grade ?? 'studies'} title={title + ' · ' + s('senior')} description={lesson?.essay[locale] ?? t('practiceNote')}>
   <Crumbs {locale} items={[
     { href: studyHref(locale) + '#senior', label: s('senior') },
-    ...(lesson ? [{ href: back, label: stageName + ' · ' + unit }] : []),
+    ...(lesson ? [{ href: back, label: stageName }] : []),
     { label: lesson ? code.toUpperCase() : t('practice') },
   ]} />
   <article class="course">
     <header>
-      <p class="kicker">HKDSE · {lesson ? assessment + ' · ' + code.toUpperCase() : s('senior')}</p>
+      <p class="kicker">HKDSE · {lesson ? assessment.split(' · ')[0] + ' · ' + code.toUpperCase() : s('senior')}</p>
       <h1>{title}</h1>
-      <p class="lede">{lesson ? lesson.essay[locale] : t('practiceNote')}</p>
-      <nav class="jump no-print" aria-label={uiText('contents', locale)}>
+      {!lesson && <p class="lede">{t('practiceNote')}</p>}
+      <nav class:list={["jump no-print", {compact: lesson}]} aria-label={uiText('contents', locale)}>
         {lesson ? <>
-          <a href="#requirements">{t('requirements')}</a>
-          <a href="#in-depth">{t('deep')}</a>
-          {guide.narrative && <>
-            <a href="#milestones">{t('studyDates')}</a>
-            <a href="#chapter-summary">{t('chapterSummary')}</a>
-          </>}
-          {media.simulations.length > 0 && <a href={`#sim-${media.simulations[0].id}`}>{uiText('simSectionTitle', locale)} ({media.simulations.length})</a>}
-          {media.diagrams.length > 0 && <a href={`#diagram-${media.diagrams[0].id}`}>{uiText('diagramLessonLink', locale)} ({media.diagrams.length})</a>}
-          {Object.hasOwn(paths, code) && <a href="#turning-points">{{'zh-HK':'歷史轉折','zh-CN':'历史转折',en:'Turning points'}[locale]}</a>}
-          <a href="#compare">{t('compare')}</a>
-          <a href="#chapter-people">{t('biogs')}</a>
-          <a href="#notes">{t('quick')}</a>
-          <a href="#chapter-texts">{t('essaySteps')}</a>
-          <a href="#maps">{t('map')} ({lesson.maps.length})</a>
-          <a href="#cases">{t('case')}</a>
-          <a href="#workshop">{t('workshop')}</a>
-          <a href="#sources">{t('docs')} ({lesson.sources.length})</a>
-          {seminar.documents.length > 0 && <a href="#seminar">{t(seminar.task ? 'extension' : 'closeReading')}</a>}
-          <a href="#source-test">{t('shortSource')}</a>
-          <a href="#dbq">{t('dbq')}</a>
-          <a href="#essay">{t('essay')}</a>
-          <a href="#self-check">{uiText('topicQuiz', locale)} ({quiz.questionIds.length}) ↓</a>
+          <a href="#in-depth">{t('shortText')}</a>
+          <a href="#chapter-summary">{t('shortSummary')}</a>
+          <a href="#self-check">{t('shortQuiz')} ({quiz.questionIds.length})</a>
+          <details class="all-links">
+            <summary>{t('moreTools')}</summary>
+            <div>
+              <a href="#requirements">{t('requirements')}</a>
+              <a href="#chapter-index">{t('textGuide')}</a>
+              <a href="#key-terms">{t('chapterTerms')}</a>
+              <a href="#reading-maps">{t('mapPair')}</a>
+              <a href="#milestones">{t('studyDates')}</a>
+              <a href="#drafts" data-draft-shortcut hidden>{s('drafts')}</a>
+              {media.simulations.length > 0 && <a href={`#sim-${media.simulations[0].id}`}>{uiText('simSectionTitle', locale)} ({media.simulations.length})</a>}
+              {media.diagrams.length > 0 && <a href={`#diagram-${media.diagrams[0].id}`}>{uiText('diagramLessonLink', locale)} ({media.diagrams.length})</a>}
+              {Object.hasOwn(paths, code) && <a href="#turning-points">{{'zh-HK':'歷史轉折','zh-CN':'历史转折',en:'Turning points'}[locale]}</a>}
+              <a href="#compare">{t('compare')}</a>
+              <a href="#chapter-people">{t('biogs')}</a>
+              <a href="#notes">{t('quick')}</a>
+              <a href="#chapter-texts">{t('essaySteps')}</a>
+              <a href="#maps">{t('map')} ({lesson.maps.length})</a>
+              <a href="#cases">{t('case')}</a>
+              <a href="#workshop">{t('workshop')}</a>
+              <a href="#sources">{t('docs')} ({lesson.sources.length})</a>
+              {seminar.documents.length > 0 && <a href="#seminar">{t(seminar.task ? 'extension' : 'closeReading')}</a>}
+              <a href="#source-test">{t('shortSource')}</a>
+              <a href="#dbq">{t('dbq')}</a>
+              <a href="#essay">{t('essay')}</a>
+            </div>
+          </details>
         </> : <>
           <a href="#mock-planner">{t('mock')}</a>
           <a href="#papers">{s('paperLink')}</a>
@@ -104,7 +110,6 @@ const assessment = elective ? t('paper2') : t('paper1');
     </header>
 
     {lesson ? <>
-      <DraftControls {locale} />
       <SeniorGuide {locale} {code} />
       <Chapter {chapter} {lesson} {locale} {media} />
       <div class="spread">
@@ -265,7 +270,7 @@ const assessment = elective ? t('paper2') : t('paper1');
 </Base>
 <style>
   /* The sticky navigation wraps in English and at tablet widths. */
-  .course :global(:is(.study-point, .curriculum-readings h3, #textbook [id], #context, #source-test, #notes, #context-entry, #self-check, [id^="chapter-source-"], [id^="lesson-source-"])) {
+  .course :global(:is(.study-point, #in-depth, #drafts, #textbook [id], #context, #source-test, #notes, #context-entry, #self-check, [id^="chapter-source-"], [id^="lesson-source-"])) {
     scroll-margin-top: calc(var(--study-offset, 10rem) + 1rem);
   }
   .course :global(#requirements) { scroll-margin-top: calc(var(--study-offset, 10rem) + 3.8rem); }
@@ -284,7 +289,33 @@ const assessment = elective ? t('paper2') : t('paper1');
   }
   .jump a { padding: 0.25rem 0.6rem; border-radius: var(--radius-pill); color: var(--muted); text-decoration: none; }
   .jump a:hover { background: var(--surface-subtle); color: var(--ink); }
-  .jump a[href="#requirements"] { color: var(--teal-deep); background: var(--teal-soft); font-weight: 700; }
+  .compact {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, max-content));
+    align-items: center;
+    gap: .25rem;
+    padding: .3rem .45rem;
+    margin-top: .75rem;
+    font-size: clamp(.85rem, 3.8vw, 1rem);
+  }
+  .compact > a, .all-links summary { padding: .48rem clamp(.2rem, 1vw, .75rem); }
+  .all-links summary { color: var(--teal-deep); cursor: pointer; }
+  /* Keep the disclosure in column four and let its list use the next row. */
+  .all-links[open] { display: contents; }
+  .all-links[open]::details-content { display: contents; }
+  .all-links[open] summary { background: var(--teal-soft); border-radius: var(--radius-pill); }
+  .all-links div {
+    display: grid;
+    grid-column: 1/-1;
+    grid-template-columns: repeat(auto-fit, minmax(min(8.75rem, 100%), 1fr));
+    padding-top: .35rem;
+    border-top: 1px solid var(--line);
+  }
+  .all-links a { padding: .5rem; }
+  @media screen and (max-width: 42rem) {
+    header:has(.compact) h1 { font-size: clamp(1.48rem, 6.8vw, 1.85rem); line-height: 1.18; }
+  }
+  .compact a[href="#in-depth"] { color: var(--teal-deep); background: var(--teal-soft); font-weight: 700; }
   .review-links { display: grid; gap: .5rem; margin: 1.25rem 0; font-size: .95rem; }
   .neighbours { justify-content: space-between; border-top: 1px solid var(--line); padding: 1.1rem 0; font-weight: 600; margin-top: 1.75rem; }
   .neighbours a { flex: 1 1 12rem; }
@@ -384,6 +415,23 @@ const assessment = elective ? t('paper2') : t('paper1');
 
 <script>
   import '../lib/study-reader';
+  // Linking to a details element itself does not trigger native ancestor expansion.
+  const expandPanel = (hash: string) => {
+    const panel = document.getElementById(hash.slice(1));
+    if (panel instanceof HTMLDetailsElement && panel.closest('#in-depth')) panel.open = true;
+  };
+  expandPanel(location.hash);
+  window.addEventListener('hashchange', () => expandPanel(location.hash));
+  document.querySelector('.course')?.addEventListener('click', event => {
+    const link = event.target instanceof Element && event.target.closest<HTMLAnchorElement>('a[href^="#"]');
+    if (link) expandPanel(link.hash);
+  });
+  const extra = document.querySelector<HTMLDetailsElement>('.all-links');
+  extra?.addEventListener('click', event => {
+    if (event.target instanceof Element && event.target.closest('a')) extra.open = false;
+  });
+  const draftLink = document.querySelector<HTMLElement>('[data-draft-shortcut]');
+  if (draftLink) draftLink.hidden = false;
   const switcher = document.querySelector<HTMLElement>('.map-switch');
   if (switcher) {
     const buttons = switcher.querySelectorAll<HTMLButtonElement>('[data-switch]');

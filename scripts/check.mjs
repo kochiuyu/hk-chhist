@@ -3649,50 +3649,71 @@ for (const [code, unit] of enrolled) {
   }
 }
 if (learningPoints.size !== 88) fail('missing distinct learning points in senior curriculum');
-// Only reviewed chapters opt in. Retain every old quiz destination, even when
-// chronological teaching order differs from the order of the guide.
-const narratives = dse('narratives');
-if (!narratives.a3) fail('missing A3 teaching chapter');
-for (const [code, book] of Object.entries(narratives)) {
-  const lesson = Object.values(dseLessons).flat().find(l => l.code === code);
-  if (!lesson || !chapters[code]) {
-    fail('unknown narrative ' + code);
+// All teaching sequences retain the published destinations used in quizzes and the guide.
+const readingFiles = new Set(readdirSync('src/data/dse/readings'));
+for (const lesson of Object.values(dseLessons).flat()) {
+  const { code } = lesson;
+  if (!readingFiles.delete(code + '.json')) {
+    fail('missing teaching chapter ' + code);
     continue;
   }
+  const book = dse('readings/' + code);
   const { sections, overview, milestones, columns, table, summary, references, backgroundRefs } = book;
   const { rows } = guides[code];
-  const unplaced = new Set(rows.flatMap((row, i) => row.parts.map((_, j) => `study-${code}-${i+1}-${j+1}`)));
-  const validLinks = keys => keys.length && keys.every(key => {
+  const parts = rows.flatMap((row, i) => row.parts.map((_, j) => 'study-' + code + '-' + (i+1) + '-' + (j+1)));
+  const unplaced = new Set(parts);
+  const validLinks = keys => keys.every(key => {
     const ref = references[key];
     return isLocalized(ref?.label) && ref.url.startsWith('https://');
   });
   if (!overview.length || !summary.length || ![...overview, ...summary, ...columns].every(isLocalized)
-      || !validLinks(backgroundRefs) || !table.length || table.some(row => row.length !== columns.length || !row.every(isLocalized))) {
+      || !backgroundRefs.length || !validLinks(backgroundRefs) || columns.length !== 3 || table.length < 3 ||
+      table.some(row => row.length !== columns.length || !row.every(isLocalized))) {
     fail('missing introduction, sources or summary in ' + code);
   }
-  if (new Set(sections.map(s => s.point)).size !== rows.length || sections.filter(s => s.opening).length !== 1) {
-    fail('incomplete learning points or misplaced opening in ' + code);
+  if (new Set(sections.map(s => s.point)).size !== rows.length || sections.filter(s => s.opening).length !== 1 ||
+      sections.filter(s => s.turningPoints).length > 1 || sections.filter(s => s.maps).length !== 1) {
+    fail('incomplete learning points or misplaced reading material in ' + code);
   }
-  if (milestones.length < 6 || milestones.length > 10 || new Set(milestones).size !== milestones.length ||
-      milestones.some((id, i) => !chapters[code].events.includes(id) ||
-        (i && compareDates(eventById.get(milestones[i-1]), eventById.get(id)) > 0))) {
+  const dates = milestones.map(m => typeof m === 'string' ? eventById.get(m) : m);
+  if (dates.length < 6 || dates.length > 10 || new Set(milestones.map(m => JSON.stringify(m))).size !== dates.length ||
+      milestones.some(m => typeof m === 'string' ? !chapters[code].events.includes(m)
+        : !isLocalized(m.title) || !isLocalized(m.yearLabel) || !Number.isInteger(m.year) || !parts.includes(m.target)) ||
+      dates.some((date, i) => !date || (i && compareDates(dates[i-1], date) > 0))) {
     fail('invalid narrative chronology in ' + code);
   }
-  if (sections.filter(s => s.evidence).length < 3 || !sections.some(s => s.maps)) fail('missing teaching material in ' + code);
+  const prose = sections.flatMap(s => s.paragraphs.filter(p => p.text).map(p => p.text));
+  for (const locale of LOCALES) {
+    const size = passages => passages.reduce((sum, text) => sum + (text?.[locale]?.trim().length ?? 0), 0);
+    // Count only the chapter's original paragraphs, excluding reused texts and captions.
+    if (size(overview) < 220 || size(summary) < 260 || size(prose) < (locale === 'en' ? 3500 : 1350)) {
+      fail('incomplete chapter prose in ' + code + ' (' + locale + ')');
+    }
+  }
+  const extracts = new Set();
   for (const section of sections) {
-    const { point, paragraphs, evidence, maps, related } = section;
-    if (!rows[point-1] || !isLocalized(section.title) || !validLinks(section.references) ||
-        !paragraphs.length || paragraphs.some(p => p.part ? !unplaced.delete(p.part) : !isLocalized(p.text)) ||
+    const { point, paragraphs, evidence, maps, related, lead } = section;
+    if (!rows[point-1] || (section.title ? !isLocalized(section.title) : !lead && !section.opening) ||
+        (lead && (!lead.startsWith('study-' + code + '-' + point + '-') || !paragraphs.some(p => p.part === lead))) ||
+        !validLinks(section.references) || (!paragraphs.length && !section.opening) ||
+        paragraphs.some(p => p.part ? !unplaced.delete(p.part) : !isLocalized(p.text)) ||
         (related && (!isLocalized(related.label) || !related.target))) fail('invalid passage in ' + code);
-    if (evidence) {
-      const { source, document, heading, comment } = evidence;
-      const validText = source ? !document && [...chapters[code].sources, ...lesson.sources].includes(source)
-        : document?.url.startsWith('https://') && isLocalized(document.citation) && document.original.trim();
-      if (!validText || !isLocalized(heading) || !isLocalized(comment)) fail('invalid narrative evidence in ' + code);
+    for (const item of evidence ?? []) {
+      const { source, document, witness, seminar, heading, comment } = item;
+      const doc = source ? texts[source] ?? questions.get(source)?.source ?? furtherTexts.get(source)
+        : witness ? witnesses[code] : seminar ? seminarSources[seminar] : document;
+      if ([source, document, witness, seminar].filter(Boolean).length !== 1 ||
+          (source && ![...chapters[code].sources, ...lesson.sources, lesson.workshop.document].includes(source)) ||
+          (seminar && !doc?.lessons.includes(code)) || !doc?.url.startsWith('https://') ||
+          !isLocalized(doc.citation) || !doc.original.trim() || !isLocalized(comment ?? doc.reading) ||
+          (heading && !isLocalized(heading))) fail('invalid narrative evidence in ' + code);
+      extracts.add(doc?.original.trim());
     }
     if (maps) {
-      if (!isLocalized(maps.question) || !isLocalized(maps.response) || maps.pair.length !== 2 ||
-          new Set(maps.pair.map(item => item.map)).size !== 2) fail('incomplete narrative map pair in ' + code);
+      if (!isLocalized(maps.question) || !maps.response.length || !maps.response.every(isLocalized) ||
+          maps.pair.length !== 2 || new Set(maps.pair.map(item => item.map)).size !== 2) {
+        fail('incomplete narrative map pair in ' + code);
+      }
       for (const { map, title, date, pins } of maps.pair) {
         const chart = charts[map] ?? mapped.get(map);
         if (![...chapters[code].maps, ...lesson.maps].includes(map) || !isLocalized(title) || !isLocalized(date)
@@ -3703,9 +3724,10 @@ for (const [code, book] of Object.entries(narratives)) {
       }
     }
   }
+  if (extracts.size < 6) fail('expected six distinct source readings in ' + code);
   if (unplaced.size) fail('missing reading anchors ' + [...unplaced].join(', '));
 }
-
+if (readingFiles.size) fail('unused chapter readings ' + [...readingFiles].join(', '));
 
 const mockEssays = dse('mock-essays');
 const mockGroups = ['paper1', 's6-1', 's6-2', 's6-3', 's6-4', 's6-5', 's6-6'];

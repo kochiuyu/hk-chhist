@@ -983,7 +983,7 @@ async function checkWrittenPractice(page, root) {
   await page.locator('#visual summary').click();
   await page.locator('#visual select').selectOption('3');
   assert.equal(await page.locator('#visual output').textContent(), '3 / 4');
-  await page.locator('.jump a[href="#dbq"]').click();
+  await openLessonLink(page, 'dbq');
   const exercise = page.locator('#dbq');
   assert.equal(await exercise.locator('svg').count(), 1);
   assert.equal(await exercise.locator('blockquote[cite]').count(), 1);
@@ -1023,7 +1023,7 @@ async function checkWrittenPractice(page, root) {
   await chapter.locator('#chapter-maps > summary').click();
   assert.equal(await chapter.locator('#chapter-maps svg:visible').count(), 2);
   await checkWidth(page);
-  await page.locator('.jump a[href="#chapter-texts"]').click();
+  await openLessonLink(page, 'chapter-texts');
   const steps = chapter.locator('#chapter-texts:target .step');
   assert.equal(await steps.count(), 3);
   const draft = chapter.locator('[data-draft]');
@@ -1081,7 +1081,7 @@ async function checkWrittenPractice(page, root) {
   assert.equal(await steps.locator('p:visible').count(), 1);
   assert.equal(await steps.first().locator('textarea').inputValue(), 'My reasoning');
   assert.equal(await exercise.locator('textarea').first().inputValue(), 'Practice draft');
-  await page.locator('.jump a[href="#notes"]').click();
+  await openLessonLink(page, 'notes');
   assert.equal(await page.locator('#notes:target .reading').count(), 4);
   await page.locator('#essay summary').click();
   assert.equal(await page.locator('#essay .focus:visible').count(), 4);
@@ -1154,6 +1154,13 @@ async function checkWrittenDrafts(page, root) {
   assert.equal(await page.locator('textarea').first().inputValue(), '');
 }
 
+async function openLessonLink(page, id) {
+  const extra = page.locator('.compact .all-links');
+  await extra.locator('summary').press('Enter');
+  await extra.locator('a[href="#' + id + '"]').click();
+  assert.equal(await extra.getAttribute('open'), null);
+}
+
 async function checkA3Reading(page, root) {
   await page.goto(root + 'studies/s4/a3/');
   const chapter = page.locator('#in-depth');
@@ -1174,7 +1181,7 @@ async function checkA3Reading(page, root) {
     row.parts.map((_, j) => `#study-a3-${i + 1}-${j + 1}`)).sort();
   assert.equal(points.length, 7);
   assert.deepEqual(await reading.locator('.study-point').evaluateAll(nodes => nodes.map(n => '#' + n.id).sort()), points);
-  await page.locator('.jump a[href="#requirements"]').press('Enter');
+  await openLessonLink(page, 'requirements');
   const guide = page.locator('.outline #requirements');
   await guide.locator('.background[href="#period-overview"]').press('Enter');
   await chapter.locator('#period-overview:target').waitFor();
@@ -1200,7 +1207,14 @@ async function checkA3Reading(page, root) {
   const summary = chapter.locator('#chapter-summary:target');
   await summary.waitFor();
   assert.equal(await summary.locator('table tbody tr:visible').count(), 3);
+  const currentViewport = page.viewportSize();
+  if (await page.locator('html[lang="en"]').count()) await page.setViewportSize({ width: 360, height: 800 });
+  const stacked = await page.evaluate(() => document.documentElement.lang.startsWith('en') && matchMedia('(max-width: 42rem)').matches);
+  assert.equal(await summary.locator('.mobile-label:visible').count(), stacked ? 6 : 0);
+  if (stacked) assert(await summary.locator('td').evaluateAll(cells =>
+    cells.every(cell => cell.clientWidth === cell.scrollWidth && cell.clientWidth > 0.7 * innerWidth)));
   await checkWidth(page);
+  await page.setViewportSize(currentViewport);
 
   await page.evaluate(() => { window.print = () => {}; });
   for (const kind of ['source', 'chapter']) {
@@ -1226,14 +1240,29 @@ async function checkSeniorPractice(page, root) {
   await checkA3Reading(page, root);
   for (const [grade, code] of [['s6', 'c14'], ['s5', 'b12'], ['s4', 'a1']]) {
     await page.goto(root + 'studies/' + grade + '/' + code + '/');
+    const reading = page.locator('#textbook');
+    assert.equal(await page.locator('.compact a:visible').count(), 3);
+    assert.equal(await reading.locator('.map-pair svg:visible').count(), 2);
+    assert.equal(await reading.locator('.map-pair .map-pin').count(), 4);
+    assert.equal(await reading.locator('.evidence blockquote[cite]').count(), 6);
+    const dates = await reading.locator('#milestones li').count();
+    assert(dates >= 6 && dates <= 10);
+    await openLessonLink(page, 'chapter-index');
+    await reading.locator('#chapter-index[open]').waitFor();
+    await reading.locator('#chapter-index ol a').last().click();
+    await reading.locator('.reading-section > h3:target').waitFor();
     const guide = page.locator('.outline');
-    await page.locator('.jump a[href="#requirements"]').press('Enter');
+    await openLessonLink(page, 'requirements');
     await guide.locator('#requirements:target').waitFor();
     assert.equal(await guide.locator('.background').count(), grade === 's6' ? 0 : 1);
-    assert.deepEqual(await guide.locator('ul a').allTextContents(), await page.locator('.study-point h4').allTextContents());
+    const points = page.locator('.study-point');
+    assert.deepEqual(await guide.locator('ul a').evaluateAll(links => links.map(link => link.hash)),
+      await points.evaluateAll(nodes => nodes.map(node => '#' + node.id)));
+    assert.deepEqual(await guide.locator('ul a').allTextContents(),
+      await points.locator(':scope > h3').evaluateAll(nodes => nodes.map(node => node.lastChild.textContent.trim())));
     await guide.locator('ul a').last().click();
     const point = page.locator('.study-point:target');
-    assert(await point.locator('p').isVisible());
+    assert(await point.locator('p').first().isVisible());
     await point.locator('.return').click();
     await guide.locator('.try').click();
     const question = page.locator('#context:target');
@@ -1243,14 +1272,14 @@ async function checkSeniorPractice(page, root) {
     assert.equal(await question.locator('output').textContent(), '4 / 4');
     await checkWidth(page);
   }
-  await page.locator('.jump a[href="#turning-points"]').click();
+  await openLessonLink(page, 'turning-points');
   const path = page.locator('#turning-points:target');
   assert.equal(await path.locator(':scope > ol > li').count(), 3);
   assert(await path.locator('.challenge details p').isHidden());
   await path.locator('.challenge summary').press('Enter');
   assert(await path.locator('.challenge details p').isVisible());
   await checkWidth(page);
-  await page.locator('.jump a[href="#source-test"]').click();
+  await openLessonLink(page, 'source-test');
   const evidence = page.locator('#source-test:target');
   assert.equal(await evidence.locator('blockquote[cite]').count(), 1);
   await evidence.locator('textarea').fill('Check the speaker');
@@ -1542,6 +1571,7 @@ async function checkLessonMedia(page, root) {
   const simulation = page.locator('#turning-points [data-war-sim]');
   assert.equal(await diagram.getAttribute('data-stage'), '2');
   assert.equal(await simulation.getAttribute('data-phase'), '1');
+  await page.locator('.compact .all-links summary').click();
   await page.locator('.jump a[href^="#sim-"]').click();
   assert(await simulation.isVisible());
   await checkWidth(page);

@@ -1,6 +1,8 @@
 ---
 import LessonMedia from './LessonMedia.astro';
-import CurriculumReadings from './CurriculumReadings.astro';
+import ChapterNarrative from './ChapterNarrative.astro';
+import DraftControls from './DraftControls.astro';
+import { guideFor } from '../lib/senior-guide';
 import type { LessonMedia as Media } from '../lib/lesson-media';
 import { lessons, type chapterFor, courseLink, courseText, type Lesson } from '../lib/dse';
 import { localeHref } from '../lib/i18n';
@@ -18,6 +20,7 @@ import MapDrawing from './MapDrawing.astro';
 interface Props { media: Media; locale: Locale; lesson: Lesson; chapter: ReturnType<typeof chapterFor> }
 const { media, locale, lesson, chapter } = Astro.props;
 const t = courseText(locale);
+const { narrative } = guideFor(lesson.code);
 const sourceLetters = ['A', 'B', 'C'];
 const path = (part: string) => localeHref(locale, part, import.meta.env.BASE_URL);
 const biographies = profiles.filter(person => person.lessons.includes(lesson.code));
@@ -27,20 +30,26 @@ const [before, after] = entry.text[locale].split('#');
 const { cases, events, people, terms, maps, sources, related } = chapter;
 ---
 <section id="in-depth" aria-labelledby="chapter-title">
-  <div class="tools">
-    <p class="kicker">{lesson.code.toUpperCase()} · {t('deep')}</p>
-    <button class="no-print secondary" data-chapter-print type="button" hidden>{t('chapterPrint')}</button>
-  </div>
+  <p class="kicker print-heading">{lesson.code.toUpperCase()} · {t('deep')}</p>
   <h2 id="chapter-title">{chapter.inquiry[locale]}</h2>
-  <p class="start">{before}<a id="entry-term" data-term={keyword.id} href={path('glossary')+'#term-'+keyword.id}>{locale === 'en' ? entry.english : keyword.term[locale]}</a>{after}</p>
-  <div class="vocabulary no-print">
-    <p>{uiText('termHint', locale)}</p>
-    {terms.map(term => <a id={'key-'+term.id} data-term={term.id} href={path('glossary')+'#term-'+term.id}>{term.term[locale]}</a>)}
-  </div>
   <TermLookup {locale} {terms} glossaryHref={path('glossary')} />
-  <CurriculumReadings {locale} {chapter} {lesson}>
+  <ChapterNarrative {locale} {chapter} {lesson} {narrative}>
+    <div slot="warmup" class="warmup">
+      <p class="start">{before}<a id="entry-term" data-term={keyword.id} href={path('glossary')+'#term-'+keyword.id}>{locale === 'en' ? entry.english : keyword.term[locale]}</a>{after}</p>
+      <div class="reading-tools no-print">
+        <details class="terms" id="key-terms">
+          <summary>{t('chapterTerms')} ({terms.length})</summary>
+          <div class="vocabulary">
+            <p>{uiText('termHint', locale)}</p>
+            {terms.map(term => <a id={'key-'+term.id} data-term={term.id} href={path('glossary')+'#term-'+term.id}>{term.term[locale]}</a>)}
+          </div>
+        </details>
+        <button class="secondary" data-chapter-print type="button" hidden>{t('chapterPrint')}</button>
+      </div>
+    </div>
+    <HistoricalPath slot="path" {media} {locale} {terms} code={lesson.code} />
     <div class="opening">
-      <h3>{chapter.opening.title[locale]}</h3>
+      {narrative.sections.some(section => section.opening && section.title) && <h3>{chapter.opening.title[locale]}</h3>}
       {chapter.opening.paragraphs.map((para, i) => (
         <>
           <p><CourseText {terms} {locale} anchor={"opening-"+i} text={para[locale]} /></p>
@@ -48,8 +57,8 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
         </>
       ))}
     </div>
-  </CurriculumReadings>
-  <HistoricalPath {media} {locale} {terms} code={lesson.code} />
+  </ChapterNarrative>
+  <DraftControls {locale} />
   <table class="argument">
     <thead>
       <tr><th scope="col">{t('compareCases')}</th><th scope="col">{t('evidenceLine')}</th><th scope="col">{t('meaningLine')}</th></tr>
@@ -57,8 +66,8 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
     <tbody>
       {cases.map((c, i) => <tr>
         <th scope="row"><span>0{i+1}</span> {c.title[locale]}</th>
-        <td><CourseText {terms} {locale} anchor={"evidence-"+i} text={c.evidence[locale]} /></td>
-        <td><CourseText {terms} {locale} anchor={"analysis-"+i} text={c.analysis[locale]} /></td>
+        <td>{locale === 'en' && <b aria-hidden="true" class="cell-label">{t('evidenceLine')}</b>}<CourseText {terms} {locale} anchor={"evidence-"+i} text={c.evidence[locale]} /></td>
+        <td>{locale === 'en' && <b aria-hidden="true" class="cell-label">{t('meaningLine')}</b>}<CourseText {terms} {locale} anchor={"analysis-"+i} text={c.analysis[locale]} /></td>
       </tr>)}
     </tbody>
   </table>
@@ -83,8 +92,8 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
       <tbody>
         {events.map((e) => <tr id={'chapter-date-'+e.id}>
           <th scope="row"><a href={path('timeline')+'#event-'+e.id}>{e.yearLabel[locale]}</a> {e.title[locale]}</th>
-          <td>{e.background[locale]}</td>
-          <td>{e.detail[locale]}</td>
+          <td>{locale === 'en' && <b aria-hidden="true" class="cell-label">{t('whyBefore')}</b>}{e.background[locale]}</td>
+          <td>{locale === 'en' && <b aria-hidden="true" class="cell-label">{t('whatChanged')}</b>}{e.detail[locale]}</td>
         </tr>)}
       </tbody>
     </table>
@@ -195,18 +204,23 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
   </nav>
 </section>
 <style>
+  .warmup { margin-inline: auto; max-width: 80ch; }
+  .reading-tools { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: baseline; gap: .5rem; }
+  .reading-tools button { font-size: .9rem; padding: .35rem .65rem; }
+  .terms summary { cursor: pointer; font-weight: bold; color: var(--teal-deep); }
   .start { padding:.75rem 1rem; border-inline-start:4px solid var(--teal); background:var(--sheet); }
   .start a { text-decoration:underline dotted; text-underline-offset:.2em; }
   .vocabulary { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem; margin-block:.8rem; }
   .vocabulary p { flex-basis:100%; margin:0; color:var(--muted); font-size:.94rem; }
   .vocabulary a { border:1px solid var(--line); padding:.4rem .6rem; background:var(--sheet); text-decoration:underline dotted; text-underline-offset:.2em; }
   .vocabulary a:hover, .vocabulary a:focus-visible { background:var(--sand); }
-  #in-depth { margin-block: 1.75rem; border-bottom: 3px double var(--line); padding-bottom: 1.5rem; }
+  #in-depth { margin-block: 1rem; border-bottom: 3px double var(--line); padding-bottom: 1.5rem; }
   .tools { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .65rem; }
   .tools p { margin: 0; }
   button { font-size: .95rem; padding: .45rem .75rem; }
   h2 { margin: .55rem 0 1.15rem; max-width: 42em; }
   h3 { font-size: 1.24rem; line-height: 1.5; margin: .7rem 0; }
+  .cell-label { display: none; }
   table { width: 100%; border-collapse: collapse; table-layout: fixed; line-height: 1.85; background: var(--sheet); }
   th, td { border-bottom: 1px solid var(--line); padding: .85rem; text-align: start; vertical-align: top; }
   th:first-child { width: 19%; }
@@ -252,8 +266,13 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
   .step textarea { display: block; width: 100%; padding: .65rem; font: inherit; color: inherit; background: var(--sheet); border: 1px solid var(--muted); resize: vertical; }
   .step details { border: 0; }
   .step p { margin: 0 auto 1rem; max-width: 74ch; line-height: 1.85; }
+  @media screen {
+    .print-heading { display: none; }
+    #chapter-title { font-size: 1.28rem; line-height: 1.45; }
+  }
   @media screen and (max-width: 46rem) {
     table, tbody, th, td, tr { display: block; }
+    .cell-label { display: block; color: var(--teal-deep); font-size: .9rem; margin-bottom: .1rem; }
     thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
     th:first-child, .steps th:first-child { width: auto; }
     th span, th a { display: inline; margin-right: .4rem; }

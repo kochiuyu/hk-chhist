@@ -7,7 +7,7 @@ import type { Locale } from '../lib/types';
 interface Props { locale: Locale; code: string }
 const { locale, code } = Astro.props;
 const t = courseText(locale);
-const { rows, period, narrative } = guideFor(code);
+const { rows, period } = guideFor(code);
 const guidePage = (page: number) => frameworks.guide + '#page=' + page;
 const skills = [
   ['methodFind', 'sources', 'docs'],
@@ -24,14 +24,8 @@ const skills = [
       <a href={guidePage(rows[0].page)}>{t('officialGuide')} (PDF) ↗</a>
     </div>
     <p class="note">{t('translationNote')}</p>
-    {period && narrative ? (
+    {period ? (
       <a class="background" href="#period-overview">{t('periodOverview')} · {period.title[locale]} ↓</a>
-    ) : period ? (
-      <details class="background" data-print-expand>
-        <summary>{t('periodOverview')} · {period.title[locale]}</summary>
-        <p class="note">{t('contextOnly')} <a href={guidePage(code.startsWith('a') ? 19 : 25)}>PDF ↗</a></p>
-        <p>{period.body[locale]}</p>
-      </details>
     ) : (
       <p class="note">{t('chooseUnit')} <a href={guidePage(30)}>PDF ↗</a></p>
     )}
@@ -58,7 +52,7 @@ const skills = [
 </details>
 <style>
   .outline {
-    margin: 1.2rem 0;
+    margin: .65rem 0;
     padding: 0 clamp(.8rem, 3vw, 1.4rem);
     border: 1px solid var(--line);
     border-radius: .85rem;
@@ -66,7 +60,7 @@ const skills = [
     box-shadow: var(--shadow-xs);
   }
   summary { cursor: pointer; color: var(--teal-deep); font-weight: 700; padding: .85rem 0; }
-  .outline > summary { font: 700 1.12rem/1.6 var(--sans); }
+  .outline > summary { font: 650 1rem/1.5 var(--sans); padding-block: .55rem; }
   .instructions { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .2rem .9rem; }
   .instructions p, .note { margin: 0; }
   .instructions a, .note { font-size: .92rem; }

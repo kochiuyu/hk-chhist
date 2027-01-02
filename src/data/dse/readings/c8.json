@@ -1,0 +1,587 @@
+{
+  "overview": [
+    {
+      "zh-HK": "漢武帝時，朝廷從各地收到的消息，有使者出行的報告、將領呈報的戰果，也有地方官送來的戶口和財物數目。這些記錄各有用處。可是，一次遠征如何改變百姓的生活，一位敗將的遭遇又與朝廷的決策有何關聯？要把片段連成一段有解釋力的歷史，史家必須自己提出問題。",
+      "zh-CN": "汉武帝时，朝廷从各地收到的消息，有使者出行的报告、将领呈报的战果，也有地方官送来的户口和财物数目。这些记录各有用处。可是，一次远征如何改变百姓的生活，一位败将的遭遇又与朝廷的决策有何关联？要把片段连成一段有解释力的历史，史家必须自己提出问题。",
+      "en": "The court of Emperor Wu received reports from envoys, accounts of victories from generals and local returns on population and wealth. Each served a purpose. But how did an expedition change ordinary lives? What connected a defeated general’s fate to decisions at court? To turn fragments into a history that explained events, a historian had to bring questions of his own."
+    },
+    {
+      "zh-HK": "司馬遷既是接觸朝廷記錄的官員，又曾因評論一場戰事而身陷囹圄。他要寫的書，時間上遠溯黃帝傳說，地域上越出漢朝疆域。了解他如何取得材料、承受政治壓力和安排篇章，有助判斷這位史家留下了怎樣的漢代視野。他在表中把一百多個家族排在一起，在一篇列傳中卻可停下來專寫一頓飯。為甚麼兩者都不可少？",
+      "zh-CN": "司马迁既是接触朝廷记录的官员，又曾因评论一场战事而身陷囹圄。他要写的书，时间上远溯黄帝传说，地域上越出汉朝疆域。了解他如何取得材料、承受政治压力和安排篇章，有助判断这位史家留下了怎样的汉代视野。他在表中把一百多个家族排在一起，在一篇列传中却可停下来专写一顿饭。为什么两者都不可少？",
+      "en": "Sima Qian was both an official with access to court records and a man imprisoned after commenting on a campaign. His intended history reached back to legends of the Yellow Emperor and beyond the frontiers of Han. His sources, political predicament and arrangement of chapters help us identify the Han perspectives he left to later readers. He could set over a hundred families side by side in a table and linger over a meal in a biography. Why did he need both?"
+    }
+  ],
+  "references": {
+    "r1": {
+      "url": "https://zh.wikisource.org/wiki/史記/卷130",
+      "label": {
+        "zh-HK": "《史記．太史公自序》",
+        "zh-CN": "《史记．太史公自序》",
+        "en": "Shiji 130, self-preface"
+      }
+    },
+    "r2": {
+      "url": "https://zh.wikisource.org/wiki/漢書/卷062",
+      "label": {
+        "zh-HK": "《漢書．司馬遷傳》",
+        "zh-CN": "《汉书．司马迁传》",
+        "en": "Hanshu 62, Sima Qian"
+      }
+    },
+    "r3": {
+      "url": "https://zh.wikisource.org/wiki/史記/卷092",
+      "label": {
+        "zh-HK": "《史記．淮陰侯列傳》",
+        "zh-CN": "《史记．淮阴侯列传》",
+        "en": "Shiji 92, Han Xin"
+      }
+    },
+    "r4": {
+      "url": "https://zh.wikisource.org/wiki/史記/卷007",
+      "label": {
+        "zh-HK": "《史記．項羽本紀》",
+        "zh-CN": "《史记．项羽本纪》",
+        "en": "Shiji 7, Xiang Yu"
+      }
+    },
+    "r5": {
+      "url": "https://zh.wikisource.org/wiki/漢書/卷031",
+      "label": {
+        "zh-HK": "《漢書．陳勝項籍傳》",
+        "zh-CN": "《汉书．陈胜项籍传》",
+        "en": "Hanshu 31, Chen Sheng and Xiang Yu"
+      }
+    },
+    "r6": {
+      "url": "https://zh.wikisource.org/wiki/史記/卷018",
+      "label": {
+        "zh-HK": "《史記．高祖功臣侯者年表》",
+        "zh-CN": "《史记．高祖功臣侯者年表》",
+        "en": "Shiji 18, table of marquises rewarded by Gaozu"
+      }
+    },
+    "r7": {
+      "url": "https://zh.wikisource.org/wiki/史記/卷016",
+      "label": {
+        "zh-HK": "《史記．秦楚之際月表》",
+        "zh-CN": "《史记．秦楚之际月表》",
+        "en": "Shiji 16, monthly table of the Qin and Chu transition"
+      }
+    },
+    "r8": {
+      "url": "https://zh.wikisource.org/wiki/史記/卷048",
+      "label": {
+        "zh-HK": "《史記．陳涉世家》",
+        "zh-CN": "《史记．陈涉世家》",
+        "en": "Shiji 48, Chen She"
+      }
+    }
+  },
+  "backgroundRefs": [
+    "r1"
+  ],
+  "sections": [
+    {
+      "point": 1,
+      "lead": "study-c8-1-1",
+      "paragraphs": [
+        {
+          "text": {
+            "zh-HK": "據〈太史公自序〉，司馬遷十歲已讀古文，二十歲南遊江淮，登會稽尋訪大禹的遺跡，又到齊魯求學。年齡和行程是他自述的求學次序，生年則有不同推算。這段經歷給了他一個讀書人難得的機會。古書裏相隔數行的兩個地名，親身走過，才知道中間要渡過多少江河。",
+            "zh-CN": "据〈太史公自序〉，司马迁十岁已读古文，二十岁南游江淮，登会稽寻访大禹的遗迹，又到齐鲁求学。年龄和行程是他自述的求学次序，生年则有不同推算。这段经历给了他一个读书人难得的机会。古书里相隔数行的两个地名，亲身走过，才知道中间要渡过多少江河。",
+            "en": "In his self-preface Sima Qian recalls reading ancient texts at ten. At twenty he travelled south to the Yangzi and Huai, visited sites associated with Yu at Kuaiji and studied in Qi and Lu. These are the ages he gives, though scholars differ over his birth year. Travel offered an unusual education. Two place names just lines apart in a text might in fact be separated by several river crossings."
+          }
+        },
+        {
+          "text": {
+            "zh-HK": "前110年，漢武帝到泰山封禪，告祭天地。司馬遷奉使西南歸來，在河、洛之間見到病重的父親。司馬談憂慮漢興以來許多人的事蹟會散失，兒子答應整理舊聞。到前104年朝廷改用太初曆時，他已能從官府收藏中尋找相互印證的文書。",
+            "zh-CN": "前110年，汉武帝到泰山封禅，告祭天地。司马迁奉使西南归来，在河、洛之间见到病重的父亲。司马谈忧虑汉兴以来许多人的事迹会散失，儿子答应整理旧闻。到前104年朝廷改用太初历时，他已能从官府收藏中寻找相互印证的文书。",
+            "en": "In 110 BCE Emperor Wu went to Mount Tai for the feng and shan sacrifices to Heaven and Earth. Returning from a mission to the south-west, Sima Qian met his gravely ill father near the Yellow and Luo rivers. Sima Tan feared that many careers since the rise of Han would be forgotten. His son promised to put the records in order. By the calendar reform of 104 BCE he could search official collections for corroborating documents."
+          }
+        },
+        {
+          "part": "study-c8-1-1"
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "witness": true
+        }
+      ]
+    },
+    {
+      "point": 1,
+      "opening": true,
+      "paragraphs": [],
+      "references": [],
+      "evidence": [
+        {
+          "source": "letter"
+        }
+      ]
+    },
+    {
+      "point": 1,
+      "lead": "study-c8-1-2",
+      "paragraphs": [
+        {
+          "text": {
+            "zh-HK": "官府何以仍會漏掉重要的人和事？韓信成為漢軍大將後，何時出兵、攻下哪座城，牽涉封賞和土地歸屬，朝廷自然關心。可是當他還在淮陰寄食人家，曾受一位洗滌絲絮的婦人接濟，這種事又有誰會向上報告？若只從戰功寫起，讀者便難明白他顯貴後為甚麼重返故地尋找恩人。",
+            "zh-CN": "官府何以仍会漏掉重要的人和事？韩信成为汉军大将后，何时出兵、攻下哪座城，牵涉封赏和土地归属，朝廷自然关心。可是当他还在淮阴寄食人家，曾受一位洗涤丝絮的妇人接济，这种事又有谁会向上报告？若只从战功写起，读者便难明白他显贵后为什么重返故地寻找恩人。",
+            "en": "Why might official records overlook a significant episode? Once Han Xin commanded armies, campaign dates and captured towns mattered to the court because rewards and territory were at stake. But who would report that a woman washing silk had fed him in Huaiyin when he depended on others for meals? Start with his victories and it becomes harder to understand his search for a benefactor upon returning home in triumph."
+          }
+        },
+        {
+          "text": {
+            "zh-HK": "〈淮陰侯列傳〉把窮困、得志和最後被殺放在同一人生裏。家鄉流傳的往事給人物添了性格，也提出一個查證的難題。鄉人回顧少年韓信時，已經知道故事的結局。",
+            "zh-CN": "〈淮阴侯列传〉把穷困、得志和最后被杀放在同一人生里。家乡流传的往事给人物添了性格，也提出一个查证的难题。乡人回顾少年韩信时，已经知道故事的结局。",
+            "en": "The biography of the Marquis of Huaiyin puts poverty, success and eventual execution into a single life. Local recollections give the subject character and present a problem of verification. People describing the young Han Xin already knew how his story ended."
+          }
+        },
+        {
+          "part": "study-c8-1-2"
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "source": "q-reading-han-politics-exchange"
+        },
+        {
+          "source": "q-source-western-regions"
+        }
+      ],
+      "maps": {
+        "question": {
+          "zh-HK": "地方特產怎樣進入《史記》？",
+          "zh-CN": "地方特产怎样进入《史记》？",
+          "en": "How did local products find their way into the Shiji?"
+        },
+        "pair": [
+          {
+            "map": "explore-han-politics-exchange",
+            "title": {
+              "zh-HK": "長安 · 臨淄（齊）",
+              "zh-CN": "长安 · 临淄（齐）",
+              "en": "Chang’an · Linzi (Qi)"
+            },
+            "date": {
+              "zh-HK": "西漢初年",
+              "zh-CN": "西汉初年",
+              "en": "Early Western Han"
+            },
+            "pins": [
+              {
+                "point": 0,
+                "x": 57,
+                "y": 166,
+                "text": {
+                  "zh-HK": "長安匯集使節的報告，也是太史令供職之處。",
+                  "zh-CN": "长安汇集使节的报告，也是太史令供职之处。",
+                  "en": "Reports reached Chang’an, where the Grand Historian served."
+                }
+              },
+              {
+                "point": 3,
+                "x": 255,
+                "y": 110,
+                "text": {
+                  "zh-HK": "此圖的齊都臨淄可與《史記》記述齊地工商業的段落對讀。",
+                  "zh-CN": "此图的齐都临淄可与《史记》记述齐地工商业的段落对读。",
+                  "en": "Locate Linzi, the capital of Qi, alongside the account of regional production in the Shiji."
+                }
+              }
+            ]
+          },
+          {
+            "map": "han-politics-exchange",
+            "title": {
+              "zh-HK": "蜀 · 大夏",
+              "zh-CN": "蜀 · 大夏",
+              "en": "Shu · Bactria"
+            },
+            "date": {
+              "zh-HK": "漢代",
+              "zh-CN": "汉代",
+              "en": "Han dynasty"
+            },
+            "pins": [
+              {
+                "point": 4,
+                "x": 313,
+                "y": 185,
+                "text": {
+                  "zh-HK": "張騫在異地認出與蜀地有關的物品，向當地人追問來路。",
+                  "zh-CN": "张骞在异地认出与蜀地有关的物品，向当地人追问来路。",
+                  "en": "Zhang Qian recognised products associated with Shu abroad and asked about their origin."
+                }
+              },
+              {
+                "point": 3,
+                "x": 63,
+                "y": 126,
+                "text": {
+                  "zh-HK": "在大夏看見蜀布，和親自從蜀走到大夏，證據性質不同。",
+                  "zh-CN": "在大夏看见蜀布，和亲自从蜀走到大夏，证据性质不同。",
+                  "en": "Seeing Shu cloth in Bactria differs from travelling there from Shu."
+                }
+              }
+            ]
+          }
+        ],
+        "response": [
+          {
+            "zh-HK": "《貨殖列傳》把各地的土產、風俗與商人的活動連起來。臨淄人口集中，又近山海，討論生計時便要考慮鹽、魚和紡織品能賣到哪裏。從長安的朝廷看各地，郡國是行政單位。從商人看出去，產地和銷地同樣重要。",
+            "zh-CN": "《货殖列传》把各地的土产、风俗与商人的活动连起来。临淄人口集中，又近山海，讨论生计时便要考虑盐、鱼和纺织品能卖到哪里。从长安的朝廷看各地，郡国是行政单位。从商人看出去，产地和销地同样重要。",
+            "en": "The Biographies of Money-makers connects local products, customs and merchants. Linzi had a concentrated population and access to hills and sea. Where could its salt, fish and textiles be sold? The court in Chang’an saw administrative units. Merchants also needed to know where goods originated and where buyers lived."
+          },
+          {
+            "zh-HK": "再讀《大宛列傳》，先把看見貨物、聽商人解釋、推想另有通道三步分開。地圖能幫助估計方向。沿途是否安全，途中又有多少次轉手，都超出一次見聞可以證明的範圍。",
+            "zh-CN": "再读《大宛列传》，先把看见货物、听商人解释、推想另有通道三步分开。地图能帮助估计方向。沿途是否安全，途中又有多少次转手，都超出一次见闻可以证明的范围。",
+            "en": "In the account of Dayuan separate three steps. Zhang saw goods, heard an explanation and inferred a possible route. A map suggests directions. A single encounter cannot settle safety along the way or how often the cloth changed hands."
+          },
+          {
+            "zh-HK": "還可比較《大宛列傳》中使者向皇帝報告的內容和《貨殖列傳》中商人選擇的生意。同樣是遠方的物產，朝廷衡量的是通使的利害，商人還要計算販運的成本。",
+            "zh-CN": "还可比较《大宛列传》中使者向皇帝报告的内容和《货殖列传》中商人选择的生意。同样是远方的物产，朝廷衡量的是通使的利害，商人还要计算贩运的成本。",
+            "en": "Compare the envoy’s report in the account of Dayuan with traders’ choices in the Biographies of Money-makers. For the same distant products, the court weighed the gains from diplomatic contact while merchants calculated the cost of carriage."
+          }
+        ]
+      }
+    },
+    {
+      "point": 1,
+      "lead": "study-c8-1-3",
+      "paragraphs": [
+        {
+          "text": {
+            "zh-HK": "前99年，李陵率步卒出塞，與匈奴大軍交戰，矢盡援絕，終於投降。敗訊傳來，司馬遷向武帝陳述李陵以少敵眾的戰績，還推測李陵可能另圖報效。武帝以為他貶低貳師將軍李廣利。一次對戰事得失的判斷，遂成為追究發言者是否忠誠的案件。司馬遷下獄，後受宮刑。",
+            "zh-CN": "前99年，李陵率步卒出塞，与匈奴大军交战，矢尽援绝，终于投降。败讯传来，司马迁向武帝陈述李陵以少敌众的战绩，还推测李陵可能另图报效。武帝以为他贬低贰师将军李广利。一次对战事得失的判断，遂成为追究发言者是否忠诚的案件。司马迁下狱，后受宫刑。",
+            "en": "In 99 BCE Li Ling led infantry beyond the frontier. Fighting a much larger Xiongnu force, he ran out of arrows and received no relief. He surrendered. Sima Qian described to the emperor what Li Ling’s outnumbered men had achieved and suggested he might yet find a way to serve Han. Emperor Wu took this as disparagement of General Li Guangli. An assessment of military performance became a case about the speaker’s loyalty. Sima Qian went to prison and suffered castration."
+          }
+        },
+        {
+          "text": {
+            "zh-HK": "任安後來寫信勸他薦舉賢才。他在回信中解釋，自己已失去公開薦人的聲望，還有一部未完成的書值得活下去。他列舉屈原等人困厄中著述的例子，請朋友把評價的時間從眼前推到後世。這封信也讓人看見他本人如何經歷賢能與際遇不相稱的痛苦。",
+            "zh-CN": "任安后来写信劝他荐举贤才。他在回信中解释，自己已失去公开荐人的声望，还有一部未完成的书值得活下去。他列举屈原等人困厄中著述的例子，请朋友把评价的时间从眼前推到后世。这封信也让人看见他本人如何经历贤能与际遇不相称的痛苦。",
+            "en": "When Ren An later urged him to recommend worthy men, Sima Qian replied that he had lost the standing to do so publicly. His unfinished book gave him a reason to live. Citing Qu Yuan and others who wrote in adversity, he asked his friend to leave room for posterity’s judgement. The letter also reveals his own anguish over the gulf between merit and fortune."
+          }
+        },
+        {
+          "part": "study-c8-1-3"
+        }
+      ],
+      "references": []
+    },
+    {
+      "point": 1,
+      "lead": "study-c8-1-4",
+      "paragraphs": [
+        {
+          "text": {
+            "zh-HK": "重建亡秦以後的局勢，最容易在哪裏弄錯先後？各地起兵者紛紛稱王，沿用同一個「元年」，所指卻可能是不同年份。〈秦楚之際月表〉把時間細分到月，橫向列出不同政權的活動。讀者沿一行查看，可以知道一地易主時，別處還有哪些力量並存。",
+            "zh-CN": "重建亡秦以后的局势，最容易在哪里弄错先后？各地起兵者纷纷称王，沿用同一个「元年」，所指却可能是不同年份。〈秦楚之际月表〉把时间细分到月，横向列出不同政权的活动。读者沿一行查看，可以知道一地易主时，别处还有哪些力量并存。",
+            "en": "Where might a reader go wrong in reconstructing the fall of Qin? Rebel leaders proclaimed themselves kings, each counting a first year which might differ from the others. The Monthly Table of the Qin–Chu Transition breaks time into months and sets rival regimes side by side. Across a row one can see which powers coexisted when a particular place changed hands."
+          }
+        },
+        {
+          "text": {
+            "zh-HK": "年表擅長說明同時發生的事，卻難以容納一場宴會上各人相反的打算。要追問項羽為甚麼沒有在鴻門除掉劉邦，還要轉讀本紀中的人物對話和行動。史家選用哪種體例，會改變讀者看見的因果關係。",
+            "zh-CN": "年表擅长说明同时发生的事，却难以容纳一场宴会上各人相反的打算。要追问项羽为什么没有在鸿门除掉刘邦，还要转读本纪中的人物对话和行动。史家选用哪种体例，会改变读者看见的因果关系。",
+            "en": "A table can show simultaneity but has little room for conflicting plans at a banquet. To ask why Xiang Yu spared Liu Bang at Hongmen, turn to speeches and actions in the Basic Annals. A historian’s choice of form affects which causal connections readers can see."
+          }
+        },
+        {
+          "text": {
+            "zh-HK": "若把觀察的時間從五年拉長到一百年，表格又有另一種用途。〈高祖功臣侯者年表〉開頭說，漢初受封的功臣有一百多人。戰亂剛結束，人口流散，大封國也不過萬戶，有的只有五六百戶。後來居民陸續回鄉，戶口增加，蕭何、曹參等功臣的後人所承受的封地，有些已增至四萬戶。依靠封戶收入生活的家族，未必需要另立軍功，也會隨着戰後恢復日漸富足。",
+            "zh-CN": "若把观察的时间从五年拉长到一百年，表格又有另一种用途。〈高祖功臣侯者年表〉开头说，汉初受封的功臣有一百多人。战乱刚结束，人口流散，大封国也不过万户，有的只有五六百户。后来居民陆续回乡，户口增加，萧何、曹参等功臣的后人所承受的封地，有些已增至四万户。依靠封户收入生活的家族，未必需要另立军功，也会随着战后恢复日渐富足。",
+            "en": "Stretch the span from five years to a century and a table serves another purpose. The table of meritorious marquises under Gaozu opens with over a hundred men who received fiefs. War had scattered the population. Even the largest fief had at most ten thousand households and some had only five or six hundred. As people returned and households multiplied, some fiefs inherited by the heirs of leaders such as Xiao He and Cao Shen grew to forty thousand households. Families living on those revenues could prosper through recovery without winning fresh military honours."
+          }
+        },
+        {
+          "text": {
+            "zh-HK": "到了太初年間，司馬遷回頭點算，竟只見五家仍保有侯爵。他責備子孫驕奢，又提到法網漸密。究竟是富足使人鬆懈，還是朝廷追究過失的尺度有變？若按世代逐欄查看各家失侯的時間和原因，便有機會驗證史家在篇首提出的解釋。年表既是他的結論所本，也留下讓讀者反問他的材料。",
+            "zh-CN": "到了太初年间，司马迁回头点算，竟只见五家仍保有侯爵。他责备子孙骄奢，又提到法网渐密。究竟是富足使人松懈，还是朝廷追究过失的尺度有变？若按世代逐栏查看各家失侯的时间和原因，便有机会验证史家在篇首提出的解释。年表既是他的结论所本，也留下让读者反问他的材料。",
+            "en": "Looking back in the Taichu era, Sima Qian counted just five surviving titles. He blamed descendants’ extravagance but also mentioned a tightening legal net. Had wealth encouraged carelessness or had the court changed its standards? Checking when and why each family lost its title offers a way to test the historian’s opening explanation. The table supplies both the basis for his conclusion and material for questioning it."
+          }
+        },
+        {
+          "part": "study-c8-1-4"
+        }
+      ],
+      "references": [],
+      "turningPoints": true,
+      "evidence": [
+        {
+          "source": "paper-provisions-2"
+        }
+      ]
+    },
+    {
+      "point": 1,
+      "lead": "study-c8-1-5",
+      "paragraphs": [
+        {
+          "text": {
+            "zh-HK": "前209年，陳勝、吳廣在大澤鄉起事。陳勝字涉，所立的政權僅維持數月，論家世和統治年期，都難與世代受封的諸侯相比。《史記》卻為他寫〈陳涉世家〉。沿着這一篇追下去，會發現他派出的人馬有的另立政權，更多反秦力量相繼興起。最先打開缺口的人，未必活到秦亡那一天。",
+            "zh-CN": "前209年，陈胜、吴广在大泽乡起事。陈胜字涉，所立的政权仅维持数月，论家世和统治年期，都难与世代受封的诸侯相比。《史记》却为他写〈陈涉世家〉。沿着这一篇追下去，会发现他派出的人马有的另立政权，更多反秦力量相继兴起。最先打开缺口的人，未必活到秦亡那一天。",
+            "en": "In 209 BCE Chen Sheng and Wu Guang rose at Dazexiang. Chen Sheng, known as Chen She, ruled for only months. Neither his ancestry nor his tenure resembled a long line of hereditary lords. Yet the Shiji gives him a Hereditary House. Following the chapter, we see some of the forces he sent out establishing separate regimes and further resistance spreading. The man who first opened a breach did not live to see Qin fall."
+          }
+        },
+        {
+          "text": {
+            "zh-HK": "後來班固撰《漢書》，把陳勝和項羽合在一篇列傳中。兩書承認同一批人物曾改變局勢，放置他們的位置卻不同。",
+            "zh-CN": "后来班固撰《汉书》，把陈胜和项羽合在一篇列传中。两书承认同一批人物曾改变局势，放置他们的位置却不同。",
+            "en": "In the later Hanshu, Ban Gu paired Chen Sheng and Xiang Yu in one biography. Both works recognised their role in transforming events but gave them different places in the narrative."
+          }
+        },
+        {
+          "part": "study-c8-1-5"
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "source": "study-c11"
+        }
+      ]
+    },
+    {
+      "synthesis": true,
+      "point": 1,
+      "title": {
+        "zh-HK": "史料研讀",
+        "zh-CN": "史料研读",
+        "en": "Working with evidence"
+      },
+      "paragraphs": [
+        {
+          "text": {
+            "zh-HK": "司馬遷在〈太史公自序〉中說自己整理舊聞，不敢自比孔子作《春秋》。他是否相信史官只須照抄記錄？先看這句話是回答誰的。上大夫壺遂指出，孔子身處君主不明、自己又不獲任用的時代，才要藉《春秋》裁斷是非。司馬遷身逢明主，自己又有官職，究竟還要藉一部史書說明甚麼？",
+            "zh-CN": "司马迁在〈太史公自序〉中说自己整理旧闻，不敢自比孔子作《春秋》。他是否相信史官只须照抄记录？先看这句话是回答谁的。上大夫壶遂指出，孔子身处君主不明、自己又不获任用的时代，才要藉《春秋》裁断是非。司马迁身逢明主，自己又有官职，究竟还要藉一部史书说明什么？",
+            "en": "In his self-preface Sima Qian describes putting old accounts in order and disclaims comparison with Confucius composing the Spring and Autumn Annals. Did he think a historian should simply copy records? Consider who asked the question. The senior official Hu Sui argued that Confucius had written to judge right and wrong under poor rulers who denied him office. What did Sima Qian, an official serving an enlightened sovereign, still need to demonstrate in a history?"
+          }
+        },
+        {
+          "text": {
+            "zh-HK": "壺遂把作史與批評當世相連，答話稍有不慎，就像暗示武帝治下也有待撥亂反正。司馬遷先舉堯舜時仍有文獻記功的例子，再說若使當朝功臣賢士的事業散失，自己也有罪責。明主有功，恰好更需要有人記下來，讓後世知道。這番話替作史爭得一個朝廷容易接受的理由。",
+            "zh-CN": "壶遂把作史与批评当世相连，答话稍有不慎，就像暗示武帝治下也有待拨乱反正。司马迁先举尧舜时仍有文献记功的例子，再说若使当朝功臣贤士的事业散失，自己也有罪责。明主有功，恰好更需要有人记下来，让后世知道。这番话替作史争得一个朝廷容易接受的理由。",
+            "en": "Hu Sui linked historical writing to criticism of the present. A careless reply might suggest that Emperor Wu’s reign also needed correction. Sima Qian first recalled records celebrating the exemplary reigns of Yao and Shun. He then argued that allowing the deeds of worthy men under the present dynasty to vanish would itself be a fault. The worthier the ruler, the greater the need to preserve his achievements for posterity. This gave historical writing a justification the court could accept."
+          }
+        },
+        {
+          "text": {
+            "zh-HK": "翻到〈秦楚之際月表〉，篇首卻明白分判陳涉發難、項氏滅秦和漢家平定天下各有何功。單是分配這三份功勞，已包含史家對因果的判斷。自序可見他如何向同僚解釋職責，書中實際怎樣褒貶人物，還得逐篇查讀。兩篇同出一人筆下，解釋時要把聽者的疑問也算進去。",
+            "zh-CN": "翻到〈秦楚之际月表〉，篇首却明白分判陈涉发难、项氏灭秦和汉家平定天下各有何功。单是分配这三份功劳，已包含史家对因果的判断。自序可见他如何向同僚解释职责，书中实际怎样褒贬人物，还得逐篇查读。两篇同出一人笔下，解释时要把听者的疑问也算进去。",
+            "en": "Yet the monthly table of Qin and Chu opens by distinguishing Chen She’s initiative, the Xiang family’s destruction of Qin and the Han settlement. Apportioning credit already involves historical judgement about causes. The preface shows how he explained his duties to a colleague. Judgements of particular people have to be traced through the work itself. The same author wrote both passages. The concerns of the audience help explain the difference."
+          }
+        }
+      ],
+      "references": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8"
+      ],
+      "related": {
+        "target": "source-test",
+        "label": {
+          "zh-HK": "史料練習",
+          "zh-CN": "史料练习",
+          "en": "Source exercise"
+        }
+      }
+    }
+  ],
+  "milestones": [
+    {
+      "year": -209,
+      "yearLabel": {
+        "zh-HK": "前209年",
+        "zh-CN": "前209年",
+        "en": "209 BCE"
+      },
+      "title": {
+        "zh-HK": "陳勝、吳廣在大澤鄉起事",
+        "zh-CN": "陈胜、吴广在大泽乡起事",
+        "en": "Chen Sheng and Wu Guang rise at Dazexiang"
+      },
+      "target": "study-c8-1-5"
+    },
+    {
+      "year": -138,
+      "yearLabel": {
+        "zh-HK": "前138年",
+        "zh-CN": "前138年",
+        "en": "138 BCE"
+      },
+      "title": {
+        "zh-HK": "張騫首次出使西域",
+        "zh-CN": "张骞首次出使西域",
+        "en": "Zhang Qian leaves on his first western mission"
+      },
+      "target": "study-c8-1-2"
+    },
+    {
+      "year": -126,
+      "yearLabel": {
+        "zh-HK": "前126年",
+        "zh-CN": "前126年",
+        "en": "126 BCE"
+      },
+      "title": {
+        "zh-HK": "張騫回到漢地",
+        "zh-CN": "张骞回到汉地",
+        "en": "Zhang Qian returns to Han territory"
+      },
+      "target": "study-c8-1-2"
+    },
+    {
+      "year": -110,
+      "yearLabel": {
+        "zh-HK": "前110年",
+        "zh-CN": "前110年",
+        "en": "110 BCE"
+      },
+      "title": {
+        "zh-HK": "司馬談去世，遺命修史",
+        "zh-CN": "司马谈去世，遗命修史",
+        "en": "Sima Tan entrusts his historical project to his son before dying"
+      },
+      "target": "study-c8-1-1"
+    },
+    {
+      "year": -108,
+      "yearLabel": {
+        "zh-HK": "前108年",
+        "zh-CN": "前108年",
+        "en": "108 BCE"
+      },
+      "title": {
+        "zh-HK": "司馬遷約於此時任太史令",
+        "zh-CN": "司马迁约于此时任太史令",
+        "en": "Sima Qian becomes Grand Historian around this time"
+      },
+      "target": "study-c8-1-1"
+    },
+    {
+      "year": -104,
+      "yearLabel": {
+        "zh-HK": "前104年",
+        "zh-CN": "前104年",
+        "en": "104 BCE"
+      },
+      "title": {
+        "zh-HK": "漢廷改用太初曆",
+        "zh-CN": "汉廷改用太初历",
+        "en": "Adoption of the Taichu calendar"
+      },
+      "target": "study-c8-1-1"
+    },
+    {
+      "year": -99,
+      "yearLabel": {
+        "zh-HK": "前99年",
+        "zh-CN": "前99年",
+        "en": "99 BCE"
+      },
+      "title": {
+        "zh-HK": "李陵兵敗降匈奴",
+        "zh-CN": "李陵兵败降匈奴",
+        "en": "Li Ling surrenders to the Xiongnu"
+      },
+      "target": "study-c8-1-3"
+    }
+  ],
+  "columns": [
+    {
+      "zh-HK": "體例",
+      "zh-CN": "体例",
+      "en": "Division"
+    },
+    {
+      "zh-HK": "追問",
+      "zh-CN": "追问",
+      "en": "Question"
+    },
+    {
+      "zh-HK": "閱讀方法",
+      "zh-CN": "阅读方法",
+      "en": "How to read"
+    }
+  ],
+  "table": [
+    [
+      {
+        "zh-HK": "本紀",
+        "zh-CN": "本纪",
+        "en": "Basic Annals"
+      },
+      {
+        "zh-HK": "誰主導政局？",
+        "zh-CN": "谁主导政局？",
+        "en": "Who shaped politics?"
+      },
+      {
+        "zh-HK": "比較項羽與漢高祖",
+        "zh-CN": "比较项羽与汉高祖",
+        "en": "Compare Xiang Yu and Gaozu"
+      }
+    ],
+    [
+      {
+        "zh-HK": "表",
+        "zh-CN": "表",
+        "en": "Tables"
+      },
+      {
+        "zh-HK": "各地同時發生甚麼事？",
+        "zh-CN": "各地同时发生什么事？",
+        "en": "What happened concurrently?"
+      },
+      {
+        "zh-HK": "橫讀同一年的各欄",
+        "zh-CN": "横读同一年的各栏",
+        "en": "Read across the same year"
+      }
+    ],
+    [
+      {
+        "zh-HK": "列傳",
+        "zh-CN": "列传",
+        "en": "Biographies"
+      },
+      {
+        "zh-HK": "個人行動有何作用？",
+        "zh-CN": "个人行动有何作用？",
+        "en": "What could individuals do?"
+      },
+      {
+        "zh-HK": "把言行放回處境",
+        "zh-CN": "把言行放回处境",
+        "en": "Read actions in context"
+      }
+    ]
+  ],
+  "summary": [
+    {
+      "zh-HK": "從司馬談臨終囑託到司馬遷受刑後的回信，可以分清兩種責任。整理散佚舊聞，是承接家學和官職的責任。當朝廷已經作出裁決，仍要保存人物作出抉擇時的處境，則是他向將來讀者承擔的責任。李陵案使這第二層意義格外迫切。",
+      "zh-CN": "从司马谈临终嘱托到司马迁受刑后的回信，可以分清两种责任。整理散佚旧闻，是承接家学和官职的责任。当朝廷已经作出裁决，仍要保存人物作出抉择时的处境，则是他向将来读者承担的责任。李陵案使这第二层意义格外迫切。",
+      "en": "From his father’s last request to the letter written after his punishment, two obligations emerge. Recovering scattered records followed from family training and public office. Preserving the circumstances in which people made choices, even after the court had passed judgement, was an obligation to future readers. The Li Ling affair made this second task urgent."
+    },
+    {
+      "zh-HK": "閱讀《史記》可從一件小事入手。韓信的故鄉留下甚麼可見的遺跡，鄉人如何解說，作者為何把它放進列傳？再將眼光放大，項羽、陳涉各佔哪一類篇章，與他們的身分、成敗是否相稱？從核對地點到選擇體例，每一步都包含史家的判斷。",
+      "zh-CN": "阅读《史记》可从一件小事入手。韩信的故乡留下什么可见的遗迹，乡人如何解说，作者为何把它放进列传？再将眼光放大，项羽、陈涉各占哪一类篇章，与他们的身份、成败是否相称？从核对地点到选择体例，每一步都包含史家的判断。",
+      "en": "Start with a small detail. What could a visitor see at Han Xin’s birthplace, how did local people explain it, and why include it in a biography? Then widen the enquiry. Which sections contain Xiang Yu and Chen She, and how do those positions compare with their rank and fortunes? Judgement enters at every stage from checking a site to choosing a form."
+    },
+    {
+      "zh-HK": "後人採用紀傳體，仍能另定時限和人物的位置。這種可以承用、也容許重新解釋歷史的寫法，是司馬遷留給後世史家的重要工具。他還容許讀者在同一部書裏，循着表格留下的年份和列傳留下的行動，重新檢驗自己提出的解釋。",
+      "zh-CN": "后人采用纪传体，仍能另定时限和人物的位置。这种可以承用、也容许重新解释历史的写法，是司马迁留给后世史家的重要工具。他还容许读者在同一部书里，循着表格留下的年份和列传留下的行动，重新检验自己提出的解释。",
+      "en": "Later historians could adopt this structure while redefining its time span and reclassifying individuals. Sima Qian left them a tool that could sustain fresh interpretations. The dates in his tables and the actions in his biographies also let readers test his explanations within the covers of the same book."
+    }
+  ]
+}

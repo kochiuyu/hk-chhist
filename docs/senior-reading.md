@@ -2,13 +2,21 @@
 
 The [Education Bureau guide](https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/CHistCAGuide_updated_c_20180108_clean.pdf#page=19) sets the content and gives teachers room to choose a sequence. The year labels on this site describe one such sequence. In each lesson, **Turning points** gives three connected episodes and a question. Ask a student to explain what changed between two episodes, name the person or group able to act differently, then check the example answer. The page reference links to the learning focus in the guide. The guide is a curriculum reference, not the source of every detail in the narrative.
 
-## A3 pilot and expansion notes
+## Using the 45 chapters
 
-See the [45-chapter reading audit](senior-narrative-audit.md) for existing explanations and proposed additions. The A3 teaching sequence in `src/data/dse/narratives.json` combines new prose with references to existing curriculum passages. Each numbered point refers to the chapter’s rows in `requirements.json`. Preserve their order, as existing links and exercises use these positions. To change the teaching sequence, rearrange the narrative sections instead. Each original passage appears once.
+Open **Read** for the introduction and chapter contents, **Summary** for the comparison and closing explanation, or **Quiz** for the 30 multiple-choice and ten fill-in-the-blank items. **More** leads to the maps, vocabulary, shorter revision notes, saved drafts and exam practice. On a phone, an English summary groups each case with its labelled comparisons. The print version keeps the columns side by side.
 
-The eight sections explore how officials, soldiers, households and rulers experienced policy. The paired maps show relative positions. Consult the written evidence to assess a king’s control over resources. The final ten dates link to the full chronology. The Salt and Iron debate took place under Emperor Zhao and offers a retrospective assessment of Emperor Wu’s policies.
+Start with the overview. In S4 and S5 it provides context outside the assessment range. In S6 it introduces the chosen elective case. Read the cited excerpts alongside the explanations. For a map pair, compare the dates before interpreting either marker. The outlines provide orientation. Use written or archaeological evidence to investigate borders and the reach of government. Follow a key date to the fuller chronology or to a passage on that event.
 
-Use the chapter print control for the whole reading, including the summary and worked examples. Use the source worksheet control to print the three original argument-building sources and writing space. The pilot keeps the same draft fields and quiz IDs across languages.
+For example, [A3](https://kochiuyu.github.io/hk-chhist/en/studies/s4/a3/#reading-maps) compares routes from Xianyang and Chang’an. In [B8](https://kochiuyu.github.io/hk-chhist/en/studies/s5/b8/#reading-maps) students trace how the fall of Jinzhou narrowed the Nationalists’ options in the north. In [C10](https://kochiuyu.github.io/hk-chhist/en/studies/s6/c10/#textbook) they compare Ho Kai’s original proposal with the time limit adopted by the Legislative Council.
+
+Use **Print this chapter** below the overview for the whole reading, summary and worked examples. The source worksheet control prints the three argument-building sources and writing space. The original draft fields and quiz identifiers are preserved.
+
+## Maintaining the readings
+
+The [45-chapter audit](senior-narrative-audit.md) records the starting point. Each file in `src/data/dse/readings/` combines new prose with references to existing curriculum passages. Each numbered point refers to its chapter’s rows in `requirements.json`. Preserve the order of those rows and parts, as links and quizzes use their positions. Change the reading sequence by rearranging sections in the chapter file. Each original passage belongs in the reading exactly once.
+
+Source identifiers reuse the original wording, translations and exercise links. Provide a citation, URL and explanatory comment when adding a separate extract. Use a chronology identifier for a date in the existing timeline or a dated entry with a passage target for an event specific to a chapter. Run `npm run check` for completeness and ordering, then `npm run build` and `npm run check:dist` for the published targets.
 
 ## How much detail?
 

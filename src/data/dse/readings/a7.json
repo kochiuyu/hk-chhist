@@ -1,0 +1,508 @@
+{
+  "overview": [
+    {
+      "zh-HK": "開皇、貞觀、開元都是年號。開皇年間（581至600年），隋文帝楊堅承接北周的軍政基礎，先整頓北方，再渡江滅陳。隋末徭役和戰爭頻仍，李淵起兵建唐。唐太宗李世民以貞觀為年號（627至649年），即位時首要的難題是讓連年作戰的百姓恢復生產。",
+      "zh-CN": "开皇、贞观、开元都是年号。开皇年间（581至600年），隋文帝杨坚承接北周的军政基础，先整顿北方，再渡江灭陈。隋末徭役和战争频仍，李渊起兵建唐。唐太宗李世民以贞观为年号（627至649年），即位时首要的难题是让连年作战的百姓恢复生产。",
+      "en": "Kaihuang, Zhenguan and Kaiyuan are reign periods. In the Kaihuang years (581–600), Emperor Wen of Sui, Yang Jian, built on Northern Zhou military and administrative institutions, reorganised the north and conquered Chen across the Yangzi. Amid heavy labour demands and wars at the end of Sui, Li Yuan raised an army and founded Tang. For his son Li Shimin, Emperor Taizong, a priority in the Zhenguan period (627–649) was to help families resume production after years of fighting."
+    },
+    {
+      "zh-HK": "武則天一度改唐為周，唐室復辟後，宮廷又幾次發生政變。唐玄宗李隆基在開元年間（713至741年）穩定朝局，接手的已是人口增長、邊防和京師開支龐大的帝國。相同的「治世」稱號，放在這三個起點上，究竟各指甚麼成就？",
+      "zh-CN": "武则天一度改唐为周，唐室复辟后，宫廷又几次发生政变。唐玄宗李隆基在开元年间（713至741年）稳定朝局，接手的已是人口增长、边防和京师开支庞大的帝国。相同的「治世」称号，放在这三个起点上，究竟各指什么成就？",
+      "en": "Wu Zetian briefly replaced Tang with her own Zhou dynasty. Palace coups followed the Tang restoration. When Emperor Xuanzong, Li Longji, stabilised the court in the Kaiyuan period (713–741), he governed a growing population with costly frontiers and an expensive capital. Given such different starting points, what achievement earned each period a reputation for good government?"
+    },
+    {
+      "zh-HK": "把這三個時期的糧食問題並排來看，便可追問天下一統以後，政府怎樣知道哪裏有餘糧，又怎樣把糧食交到需要的人手中。",
+      "zh-CN": "把这三个时期的粮食问题并排来看，便可追问天下一统以后，政府怎样知道哪里有余粮，又怎样把粮食交到需要的人手中。",
+      "en": "Grain supplies link all three periods. Once the realm was united, how could governments locate a surplus and get the grain to people in need?"
+    }
+  ],
+  "references": {
+    "r1": {
+      "url": "https://zh.wikisource.org/wiki/隋書/卷02",
+      "label": {
+        "zh-HK": "《隋書》高祖紀下",
+        "zh-CN": "《隋书》高祖纪下",
+        "en": "Suishu 2"
+      }
+    },
+    "r2": {
+      "url": "https://zh.wikisource.org/wiki/隋書/卷24",
+      "label": {
+        "zh-HK": "《隋書》食貨志",
+        "zh-CN": "《隋书》食货志",
+        "en": "Suishu 24"
+      }
+    },
+    "r3": {
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷2",
+      "label": {
+        "zh-HK": "《舊唐書》太宗紀上",
+        "zh-CN": "《旧唐书》太宗纪上",
+        "en": "Jiu Tang shu 2"
+      }
+    },
+    "r4": {
+      "url": "https://zh.wikisource.org/wiki/舊唐書/卷8",
+      "label": {
+        "zh-HK": "《舊唐書》玄宗紀上",
+        "zh-CN": "《旧唐书》玄宗纪上",
+        "en": "Jiu Tang shu 8"
+      }
+    },
+    "r5": {
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷051",
+      "label": {
+        "zh-HK": "《新唐書》食貨志一",
+        "zh-CN": "《新唐书》食货志一",
+        "en": "Xin Tang shu 51"
+      }
+    },
+    "r6": {
+      "url": "https://zh.wikisource.org/wiki/新唐書/卷053",
+      "label": {
+        "zh-HK": "《新唐書》食貨志三",
+        "zh-CN": "《新唐书》食货志三",
+        "en": "Xin Tang shu 53"
+      }
+    },
+    "r7": {
+      "url": "https://zh.wikisource.org/wiki/資治通鑑/卷192",
+      "label": {
+        "zh-HK": "《資治通鑑》卷一九二",
+        "zh-CN": "《资治通鉴》卷一九二",
+        "en": "Zizhi tongjian 192"
+      }
+    }
+  },
+  "backgroundRefs": [
+    "r1"
+  ],
+  "sections": [
+    {
+      "point": 1,
+      "lead": "study-a7-1-1",
+      "paragraphs": [
+        {
+          "text": {
+            "zh-HK": "朝廷下令救荒，一道命令要經過幾重官署，才能變成送到村民手上的一斗米？地方若有幾級官員各自申報，送到京師的災情可能已過時。若皇帝一聽見歉收，便下令從別州調糧，卻沒有大臣敢指出該州也在鬧荒，又會使災情擴大。至於負責發糧的官員太多，出了差錯，誰都可以把責任推給別人。",
+            "zh-CN": "朝廷下令救荒，一道命令要经过几重官署，才能变成送到村民手上的一斗米？地方若有几级官员各自申报，送到京师的灾情可能已过时。若皇帝一听见歉收，便下令从别州调粮，却没有大臣敢指出该州也在闹荒，又会使灾情扩大。至于负责发粮的官员太多，出了差错，谁都可以把责任推给别人。",
+            "en": "When the court ordered famine relief, how many offices stood between an order and a measure of rice in a villager’s hands? Reports travelling up several tiers could be out of date on reaching the capital. An emperor might order supplies from a neighbouring prefecture without hearing that it too faced famine, if ministers feared speaking up. Too many officials involved in distribution could give each an excuse to blame another when something went wrong."
+          }
+        },
+        {
+          "text": {
+            "zh-HK": "縮短辦事途徑、讓大臣覆核詔令、說清由誰負責，都是處理這類困難的辦法。要判斷哪一步最需要改動，先得了解當時積下了甚麼弊病。",
+            "zh-CN": "缩短办事途径、让大臣复核诏令、说清由谁负责，都是处理这类困难的办法。要判断哪一步最需要改动，先得了解当时积下了什么弊病。",
+            "en": "Shortening the administrative chain, allowing ministers to review orders and assigning clear responsibility could all help. The priority depended on the problems each court had inherited."
+          }
+        },
+        {
+          "part": "study-a7-1-1"
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "source": "q-reading-sui-kaihuang"
+        }
+      ]
+    },
+    {
+      "point": 1,
+      "opening": true,
+      "paragraphs": [],
+      "references": [],
+      "evidence": [
+        {
+          "source": "q-document-sui-kaihuang"
+        }
+      ]
+    },
+    {
+      "point": 1,
+      "lead": "study-a7-1-2",
+      "paragraphs": [
+        {
+          "text": {
+            "zh-HK": "開皇時，官府大規模核對戶籍與居民實際年貌，稱為「大索貌閱」。有人把壯丁的年齡報大或報小，以求免役。核查後，帳上突然多出一批丁口，其中一部分只是從前未如實登記的人。到開元時，宇文融又主持清查逃戶和籍外田地。單看戶口數字上升，還不能斷定百姓都過得更好。",
+            "zh-CN": "开皇时，官府大规模核对户籍与居民实际年貌，称为「大索貌阅」。有人把壮丁的年龄报大或报小，以求免役。核查后，帐上突然多出一批丁口，其中一部分只是从前未如实登记的人。到开元时，宇文融又主持清查逃户和籍外田地。单看户口数字上升，还不能断定百姓都过得更好。",
+            "en": "In the Kaihuang period officials conducted the dasuo maoyue, a large-scale comparison of household registers with residents’ apparent ages. Some families understated or overstated the ages of able-bodied men to avoid service. Newly recorded men included people previously misclassified. In the Kaiyuan period Yuwen Rong again sought out unregistered land and households that had left their registered homes. Rising totals alone tell us little about improvements in living standards."
+          }
+        },
+        {
+          "text": {
+            "zh-HK": "戶籍查明後，收成好時可以積穀。長孫平建議在鄉里設義倉，由當地收存粟麥，記帳檢查。遇荒可以就近取糧，但倉糧也會損耗，後來隋廷把部分地方的存糧改交州府管理。村民要及時領到糧，還要看倉庫離家多遠。",
+            "zh-CN": "户籍查明后，收成好时可以积谷。长孙平建议在乡里设义仓，由当地收存粟麦，记帐检查。遇荒可以就近取粮，但仓粮也会损耗，后来隋廷把部分地方的存粮改交州府管理。村民要及时领到粮，还要看仓库离家多远。",
+            "en": "With households identified, grain could be collected in good years. Zhangsun Ping proposed community granaries where local people would store millet and wheat and check the accounts. Food would be close at hand in a crisis, but stocks suffered losses. The Sui court later transferred some reserves to prefectural custody. Distance from home then mattered to villagers seeking timely help."
+          }
+        },
+        {
+          "part": "study-a7-1-2"
+        }
+      ],
+      "references": [],
+      "turningPoints": true,
+      "evidence": [
+        {
+          "source": "q-source-sui-unify"
+        }
+      ],
+      "maps": {
+        "question": {
+          "zh-HK": "河上糧倉充足，京師為何仍會缺糧？",
+          "zh-CN": "河上粮仓充足，京师为何仍会缺粮？",
+          "en": "How could the capital run short when riverside granaries were full?"
+        },
+        "pair": [
+          {
+            "map": "context-sui-kaihuang",
+            "title": {
+              "zh-HK": "黎陽倉 · 廣通倉",
+              "zh-CN": "黎阳仓 · 广通仓",
+              "en": "Liyang · Guangtong"
+            },
+            "date": {
+              "zh-HK": "開皇年間｜黃河與關中",
+              "zh-CN": "开皇年间｜黄河与关中",
+              "en": "Kaihuang era · Yellow River and Guanzhong"
+            },
+            "pins": [
+              {
+                "point": 1,
+                "x": 367,
+                "y": 75,
+                "text": {
+                  "zh-HK": "黎陽倉在黃河下游一帶，收集東方各地糧食。",
+                  "zh-CN": "黎阳仓在黄河下游一带，收集东方各地粮食。",
+                  "en": "Liyang granary collected supplies from the east near the lower Yellow River."
+                }
+              },
+              {
+                "point": 4,
+                "x": 119,
+                "y": 141,
+                "text": {
+                  "zh-HK": "廣通倉較接近大興。東面的糧食還要逆流運到關中。",
+                  "zh-CN": "广通仓较接近大兴。东面的粮食还要逆流运到关中。",
+                  "en": "Guangtong granary was nearer Daxing. Grain from the east still had to travel upstream to Guanzhong."
+                }
+              }
+            ]
+          },
+          {
+            "map": "explore-tang-founding-prosperity",
+            "title": {
+              "zh-HK": "長安 · 洛陽",
+              "zh-CN": "长安 · 洛阳",
+              "en": "Chang’an · Luoyang"
+            },
+            "date": {
+              "zh-HK": "690–705 年",
+              "zh-CN": "690–705 年",
+              "en": "690–705 CE"
+            },
+            "pins": [
+              {
+                "point": 0,
+                "x": 117,
+                "y": 135,
+                "text": {
+                  "zh-HK": "唐長安與隋大興在同一地區。兩朝都要在關中養活官員、軍隊和居民。",
+                  "zh-CN": "唐长安与隋大兴在同一地区。两朝都要在关中养活官员、军队和居民。",
+                  "en": "Tang Chang’an occupied the area of Sui Daxing. Both capitals had to feed officials, troops and residents."
+                }
+              },
+              {
+                "point": 2,
+                "x": 333,
+                "y": 144,
+                "text": {
+                  "zh-HK": "洛陽接近東方糧源，朝廷東赴洛陽就食，可以暫時減少西運需求。",
+                  "zh-CN": "洛阳接近东方粮源，朝廷东赴洛阳就食，可以暂时减少西运需求。",
+                  "en": "Luoyang was closer to eastern grain supplies. Moving the court there temporarily reduced the need to ship grain west."
+                }
+              }
+            ]
+          }
+        ],
+        "response": [
+          {
+            "zh-HK": "試沿黃河從東向西讀圖。糧船要逆水而上，三門一帶的險灘尤其難過。朝廷可以分段設倉，讓一段水路的船隻往返固定地點，在險段轉用陸路。這樣能少損失船糧，每次卸糧、裝車和看守倉庫卻都需要人手。",
+            "zh-CN": "试沿黄河从东向西读图。粮船要逆水而上，三门一带的险滩尤其难过。朝廷可以分段设仓，让一段水路的船只往返固定地点，在险段转用陆路。这样能少损失船粮，每次卸粮、装车和看守仓库却都需要人手。",
+            "en": "Trace the Yellow River upstream from east to west. Rapids around Sanmen were especially difficult. With granaries at intervals, boats could shuttle along a single stretch and grain could move by land past obstacles. This saved boats and cargo but unloading, carting and guarding stores all required labour."
+          },
+          {
+            "zh-HK": "開皇的義倉還有另一個目的。災年若能在本地開倉，農民可留鄉復耕。要評價治世，宜分清地方救濟、京師供應和國家儲備，再查收糧與運糧的負擔落在誰身上。",
+            "zh-CN": "开皇的义仓还有另一个目的。灾年若能在本地开仓，农民可留乡复耕。要评价治世，宜分清地方救济、京师供应和国家储备，再查收粮与运粮的负担落在谁身上。",
+            "en": "The Kaihuang community granaries served another purpose. Local relief could keep farmers on their land after a disaster. Assess relief, urban provisioning and state reserves separately, then identify who bore the costs of collection and transport."
+          }
+        ]
+      }
+    },
+    {
+      "point": 1,
+      "lead": "study-a7-1-3",
+      "paragraphs": [
+        {
+          "text": {
+            "zh-HK": "南北統一也改變了讀書人遇到的問題。一位南方教師帶着學生熟讀的經書到北方，可能發現當地對同一句經文另有解說。倘若官學要教來自各地的學生，考官又要評定他們對經義的理解，就得有可共同參照的本子。這說明朝廷何以肯供養大批學者，花多年時間搜書、比對異文和整理注解。",
+            "zh-CN": "南北统一也改变了读书人遇到的问题。一位南方教师带着学生熟读的经书到北方，可能发现当地对同一句经文另有解说。倘若官学要教来自各地的学生，考官又要评定他们对经义的理解，就得有可共同参照的本子。这说明朝廷何以肯供养大批学者，花多年时间搜书、比对异文和整理注解。",
+            "en": "Reunification also posed problems for scholars. A southern teacher taking a familiar classic north might find a different interpretation of the same sentence. Official schools teaching pupils from many places and examiners assessing their understanding needed a shared reference text. This helps explain why courts supported teams of scholars for years to collect books, compare variant readings and edit commentaries."
+          }
+        },
+        {
+          "part": "study-a7-1-3"
+        }
+      ],
+      "references": []
+    },
+    {
+      "point": 1,
+      "lead": "study-a7-1-4",
+      "paragraphs": [
+        {
+          "text": {
+            "zh-HK": "長安的官員、軍隊都要吃糧。江淮的租米運往關中，沿途有河水深淺的變化，黃河三門一帶更有急流險石。裴耀卿的辦法是讓船到倉卸糧，遇險段改用陸路，過了險段再裝船。糧可以在倉等候水漲，原船卻可早些返航。省下的船期和損耗，都是朝廷能長期供養軍民的條件。",
+            "zh-CN": "长安的官员、军队都要吃粮。江淮的租米运往关中，沿途有河水深浅的变化，黄河三门一带更有急流险石。裴耀卿的办法是让船到仓卸粮，遇险段改用陆路，过了险段再装船。粮可以在仓等候水涨，原船却可早些返航。省下的船期和损耗，都是朝廷能长期供养军民的条件。",
+            "en": "The officials and troops of Chang’an needed food. Tax rice from the Yangzi and Huai regions travelled through rivers of varying depth to Guanzhong. At Sanmen on the Yellow River boats faced rapids and rocks. Pei Yaoqing proposed unloading at depots, moving grain overland past dangerous stretches and loading it on fresh vessels. The grain could wait for water levels to rise while the first boats returned home. Saving sailing time and reducing losses helped sustain troops and civilians over many years."
+          }
+        },
+        {
+          "text": {
+            "zh-HK": "《新唐書》還記下改道以前的一種險事。有人曾在三門開鑿棧道，想讓縴夫沿岸拉船逆流而上。繩索一斷，縴夫墜水身亡，有時竟被報作逃亡。若只查逃亡名冊，朝廷可能以為漕工怕苦離隊，實情卻是水勢與設備使人送命。裴耀卿改在險段東面設集津倉，西面設鹽倉，另鑿山開闢十八里陸路。兩倉相隔這一小段，要靠地方調車、僱工、查點入倉和出倉的數量。水運可以避險，岸上的工作卻增多了。衡量辦法好壞，除了京師收到多少糧，還要問沿途的人付出了多少勞力。",
+            "zh-CN": "《新唐书》还记下改道以前的一种险事。有人曾在三门开凿栈道，想让纤夫沿岸拉船逆流而上。绳索一断，纤夫坠水身亡，有时竟被报作逃亡。若只查逃亡名册，朝廷可能以为漕工怕苦离队，实情却是水势与设备使人送命。裴耀卿改在险段东面设集津仓，西面设盐仓，另凿山开辟十八里陆路。两仓相隔这一小段，要靠地方调车、雇工、查点入仓和出仓的数量。水运可以避险，岸上的工作却增多了。衡量办法好坏，除了京师收到多少粮，还要问沿途的人付出了多少劳力。",
+            "en": "The New History of the Tang records a hazard before the change. A cliff path was cut at Sanmen so that hauliers could drag boats upstream. When ropes snapped and men fell to their deaths, some were reported as deserters. A list of deserters might mislead the court about a lethal combination of current and equipment. Pei Yaoqing placed Jijin Granary to the east and Yan Granary to the west, cutting an eighteen-li road through the hills. The short link required carts, labourers and checks on each load entering or leaving storage. Safer navigation meant more work on land. To judge the change we need to weigh labour along the route alongside deliveries to the capital."
+          }
+        },
+        {
+          "part": "study-a7-1-4"
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "source": "q-reading-tang-founding-prosperity"
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "lead": "study-a7-2-1",
+      "paragraphs": [
+        {
+          "text": {
+            "zh-HK": "若把眼光從京師移到災區，對同一位皇帝的評價也會改變。《隋書》記載，開皇年間關中大旱，文帝率領民戶到洛陽就食。皇帝陪同百姓遠行，能使官員正視饑荒。百姓仍須搶在口糧耗盡前趕路，卻也說明國家有積粟，未必每個災區都能及時得到供應。",
+            "zh-CN": "若把眼光从京师移到灾区，对同一位皇帝的评价也会改变。《隋书》记载，开皇年间关中大旱，文帝率领民户到洛阳就食。皇帝陪同百姓远行，能使官员正视饥荒。百姓仍须抢在口粮耗尽前赶路，却也说明国家有积粟，未必每个灾区都能及时得到供应。",
+            "en": "The same ruler can appear in a different light when seen from a disaster area. The Suishu records that during a severe drought in Guanzhong, Emperor Wen led households to Luoyang in search of food. Travelling with his subjects brought the famine to officials’ attention. Yet families still had to reach food before their own supplies ran out. State reserves did not guarantee timely relief in every district."
+          }
+        },
+        {
+          "part": "study-a7-2-1"
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "source": "q-source-zhenguan"
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "lead": "study-a7-2-2",
+      "paragraphs": [
+        {
+          "text": {
+            "zh-HK": "貞觀初年，關中也鬧饑荒，窮困人家甚至要賣掉兒女。據《資治通鑑》，太宗命人動用宮中金帛贖回孩子，讓他們跟父母團聚。貞觀二年又下令州縣設義倉。前者幫助已經拆散的家庭，後者要防止下一次失收造成同樣悲劇。比較皇帝一時的決定和一項可以沿用的制度，能看出兩者各有甚麼作用。",
+            "zh-CN": "贞观初年，关中也闹饥荒，穷困人家甚至要卖掉儿女。据《资治通鉴》，太宗命人动用宫中金帛赎回孩子，让他们跟父母团聚。贞观二年又下令州县设义仓。前者帮助已经拆散的家庭，后者要防止下一次失收造成同样悲剧。比较皇帝一时的决定和一项可以沿用的制度，能看出两者各有什么作用。",
+            "en": "Guanzhong also suffered famine early in the Zhenguan period. Some families were driven to sell their children. The Zizhi tongjian records that Taizong ordered gold and silk from palace stores used to redeem children and return them to their parents. In the second Zhenguan year he also ordered granaries established in prefectures and counties. One measure helped families already broken up. The other aimed to prevent a similar tragedy after the next failed harvest. An immediate decision and an enduring institution worked in different ways."
+          }
+        },
+        {
+          "part": "study-a7-2-2"
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "source": "study-a7"
+        }
+      ]
+    },
+    {
+      "point": 2,
+      "lead": "study-a7-2-3",
+      "paragraphs": [
+        {
+          "text": {
+            "zh-HK": "715年，蝗群危及秋收，姚崇建議派御史督促地方官動員人手捕殺蝗蟲。《舊唐書》把這項決定和當年還有收穫聯繫起來。這個例子可以考察玄宗如何把宰相的建議變成地方行動。到了晚年，邊將的兵力和意圖更難查明，他還能否聽到並採納不同的判斷？",
+            "zh-CN": "715年，蝗群危及秋收，姚崇建议派御史督促地方官动员人手捕杀蝗虫。《旧唐书》把这项决定和当年还有收获联系起来。这个例子可以考察玄宗如何把宰相的建议变成地方行动。到了晚年，边将的兵力和意图更难查明，他还能否听到并采纳不同的判断？",
+            "en": "In 715 locusts threatened the autumn harvest. Yao Chong proposed sending censors to press local officials to mobilise people to destroy them. The Jiu Tang shu links that decision to the survival of part of the crop. Here we can see Xuanzong turning a chief minister’s proposal into local action. Later, when the strength and intentions of frontier commanders were harder to establish, could he still hear and act on differing assessments?"
+          }
+        },
+        {
+          "part": "study-a7-2-3"
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "source": "q-document-tang-open-society"
+        }
+      ]
+    },
+    {
+      "synthesis": true,
+      "point": 2,
+      "title": {
+        "zh-HK": "史料研讀",
+        "zh-CN": "史料研读",
+        "en": "Working with evidence"
+      },
+      "paragraphs": [
+        {
+          "text": {
+            "zh-HK": "隋文帝的義倉究竟由誰管？《隋書．食貨志》記開皇五年長孫平奏請立倉，收穫時勸百姓和軍人隨所得交出粟麥，在本社建倉，由社司持帳檢查，遇荒年救濟本社饑民。連讀幾處「社」字，便可知道出糧者、管倉者和受助者原來住得很近。官府批准制度，日常看管和逐年點算存糧卻靠鄉里。",
+            "zh-CN": "隋文帝的义仓究竟由谁管？《隋书．食货志》记开皇五年长孙平奏请立仓，收获时劝百姓和军人随所得交出粟麦，在本社建仓，由社司持帐检查，遇荒年救济本社饥民。连读几处「社」字，便可知道出粮者、管仓者和受助者原来住得很近。官府批准制度，日常看管和逐年点算存粮却靠乡里。",
+            "en": "Who managed the Sui relief granaries? The Book of Sui records Zhangsun Ping’s proposal in 585. Households and soldiers contributed grain according to the harvest. The local community built storage, a community officer checked accounts and residents received relief in lean years. The repeated reference to the community puts contributors, keepers and recipients close together. Government authorised the system and neighbours oversaw it and checked stocks each year."
+          }
+        },
+        {
+          "text": {
+            "zh-HK": "十年後，詔書責備百姓未作長遠打算，存穀多有耗損，命雲、夏等北方州把義倉雜種交州收存。翌年，又有一批地方的社倉改在縣裏安置。朝廷收回部分保管權，或有利集中查核，偏遠村落的居民卻可能要走更遠才能領糧。",
+            "zh-CN": "十年后，诏书责备百姓未作长远打算，存谷多有耗损，命云、夏等北方州把义仓杂种交州收存。翌年，又有一批地方的社仓改在县里安置。朝廷收回部分保管权，或有利集中查核，偏远村落的居民却可能要走更远才能领粮。",
+            "en": "Ten years later an edict blamed residents’ poor foresight for losses and ordered certain grains from northern prefectures including Yun and Xia to be stored at prefectural level. The next year some other communities moved storage to county seats. Concentration might ease inspection while making recipients in distant villages travel further."
+          }
+        },
+        {
+          "text": {
+            "zh-HK": "詔書列出州名，正好限制了我們可以推論的範圍。不能把北方若干州的命令說成全國同日改制，也不宜照單接受詔書對耗損原因的解釋。要分辨私取、霉壞或緊急賑濟，還得找出入帳冊、倉窖情況和當年災情互相核對。",
+            "zh-CN": "诏书列出州名，正好限制了我们可以推论的范围。不能把北方若干州的命令说成全国同日改制，也不宜照单接受诏书对耗损原因的解释。要分辨私取、霉坏或紧急赈济，还得找出入帐册、仓窖情况和当年灾情互相核对。",
+            "en": "The place names limit the conclusion. An order for particular northern prefectures cannot establish a nationwide change on the same date. Its explanation of losses also deserves testing. Accounts, storage conditions and local disasters would help distinguish theft, spoilage and emergency distributions."
+          }
+        }
+      ],
+      "references": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7"
+      ],
+      "related": {
+        "target": "source-test",
+        "label": {
+          "zh-HK": "史料練習",
+          "zh-CN": "史料练习",
+          "en": "Source exercise"
+        }
+      }
+    }
+  ],
+  "milestones": [
+    "sui-581",
+    "kaihuang-law",
+    "kaihuang-585-2",
+    "sui-589",
+    "kaihuang-drought",
+    "zhenguan-627",
+    "zhenguan-630",
+    "ten-thoughts",
+    "kaiyuan-713",
+    "an-lushan-hedong"
+  ],
+  "columns": [
+    {
+      "zh-HK": "治世",
+      "zh-CN": "治世",
+      "en": "Reign"
+    },
+    {
+      "zh-HK": "施政條件",
+      "zh-CN": "施政条件",
+      "en": "Conditions"
+    },
+    {
+      "zh-HK": "評價的限制",
+      "zh-CN": "评价的限制",
+      "en": "Limits to the achievement"
+    }
+  ],
+  "table": [
+    [
+      {
+        "zh-HK": "開皇",
+        "zh-CN": "开皇",
+        "en": "Kaihuang"
+      },
+      {
+        "zh-HK": "統一後整頓戶籍法令",
+        "zh-CN": "统一后整顿户籍法令",
+        "en": "Unification and administrative reform"
+      },
+      {
+        "zh-HK": "節用未能消除猜忌及繼承危機",
+        "zh-CN": "节用未能消除猜忌及继承危机",
+        "en": "Thrift coexisted with suspicion and succession problems"
+      }
+    ],
+    [
+      {
+        "zh-HK": "貞觀",
+        "zh-CN": "贞观",
+        "en": "Zhenguan"
+      },
+      {
+        "zh-HK": "戰後輕徭、重納諫",
+        "zh-CN": "战后轻徭、重纳谏",
+        "en": "Relief and remonstrance after war"
+      },
+      {
+        "zh-HK": "晚年用兵加重負擔",
+        "zh-CN": "晚年用兵加重负担",
+        "en": "Later campaigns increased burdens"
+      }
+    ],
+    [
+      {
+        "zh-HK": "開元",
+        "zh-CN": "开元",
+        "en": "Kaiyuan"
+      },
+      {
+        "zh-HK": "積累人口財富、改善漕運",
+        "zh-CN": "积累人口财富、改善漕运",
+        "en": "Population, wealth and transport grew"
+      },
+      {
+        "zh-HK": "邊鎮坐大須連同後期施政考察",
+        "zh-CN": "边镇坐大须连同后期施政考察",
+        "en": "Assess frontier commands alongside later decisions"
+      }
+    ]
+  ],
+  "summary": [
+    {
+      "zh-HK": "開皇重建統一國家的行政和戶籍，貞觀在戰後恢復民力，開元應付人口、交通和常備邊軍的需要。三朝都希望財賦充足，考察成績時，還要看新增戶口從何而來，徵收有沒有耽誤農時，糧食最終送到誰手上。",
+      "zh-CN": "开皇重建统一国家的行政和户籍，贞观在战后恢复民力，开元应付人口、交通和常备边军的需要。三朝都希望财赋充足，考察成绩时，还要看新增户口从何而来，征收有没有耽误农时，粮食最终送到谁手上。",
+      "en": "Kaihuang restored unified administration and registration. Zhenguan rebuilt livelihoods after war. Kaiyuan tackled the needs of a growing population, transport and permanent frontier forces. All three sought ample revenues. To assess their performance, ask where additional registered households came from, whether collection disrupted farming and who eventually received the grain."
+    },
+    {
+      "zh-HK": "同是糧政，鄉里義倉使荒年有糧可取，宮中出資贖回被賣的孩子能解救眼前困境，分段轉運則改善京師供應。三者受惠的人和見效的時間不同。從文教和軍事看，也要分清搜集典籍和統一經說、攻取土地和長期守衞的差別。",
+      "zh-CN": "同是粮政，乡里义仓使荒年有粮可取，宫中出资赎回被卖的孩子能解救眼前困境，分段转运则改善京师供应。三者受惠的人和见效的时间不同。从文教和军事看，也要分清搜集典籍和统一经说、攻取土地和长期守卫的差别。",
+      "en": "Community stores provided reserves for bad years, palace funds to redeem children met an immediate need and staged transport improved the capital’s supply. The beneficiaries and timescales differed. In learning and war, too, collecting books differed from establishing shared interpretations, and taking territory from defending it over time."
+    },
+    {
+      "zh-HK": "文帝的節儉與嚴苛、太宗的納諫與猜忌、玄宗早晚用人的轉變，都提醒我們，治世可以留下長期制度，卻未能保證君主在權力受到挑戰時仍肯接受約束。",
+      "zh-CN": "文帝的节俭与严苛、太宗的纳谏与猜忌、玄宗早晚用人的转变，都提醒我们，治世可以留下长期制度，却未能保证君主在权力受到挑战时仍肯接受约束。",
+      "en": "Emperor Wen combined frugality with severity. Taizong listened to criticism yet could be suspicious. Xuanzong changed his choice of advisers over time. Good government could leave enduring institutions without ensuring that a ruler would accept restraint when his power came under pressure."
+    },
+    {
+      "zh-HK": "一紙詔書傳到州縣，還有一段從公布到實行的距離。沿途留下的帳冊、倉窖和道路，都是了解太平盛世如何維持的重要線索。",
+      "zh-CN": "一纸诏书传到州县，还有一段从公布到实行的距离。沿途留下的帐册、仓窖和道路，都是了解太平盛世如何维持的重要线索。",
+      "en": "An edict reaching a county still had to be put into effect. Accounts, storage pits and roads along the way help explain what sustained these celebrated reigns."
+    }
+  ]
+}

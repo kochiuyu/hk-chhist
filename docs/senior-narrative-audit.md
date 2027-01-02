@@ -4,7 +4,7 @@ This audit records the starting point at `beffde0` for the [2018 EDB guide](http
 
 For each row, read the curriculum passages in isolation first. Then check the opening, revision notes, turning points, comparisons, maps and work with sources. The last column identifies a connection that a student should be able to explain before opening a model answer. Suggestions for further teaching are editorial judgements. The guide determines the syllabus, and the historical details require their own sources.
 
-**A3 pilot** — The integrated reading addresses the four points on p. 13. It follows the transition from the Qin court’s debate to the early Han kingdoms, explains the different incentives in the inheritance order, and compares the financing of war with the burdens on households. Its seven existing passages keep their original links. The other 44 rows remain proposals for later chapters.
+**A3 pilot** — The integrated reading addresses the four points on p. 13. It follows the transition from the Qin court’s debate to the early Han kingdoms, explains the different incentives in the inheritance order, and compares the financing of war with the burdens on households. Its seven existing passages keep their original links. All 44 other chapters now have integrated readings in the three site languages. The tables below preserve the original audit for comparison. See the [reading guide](senior-reading.md) for the current structure and examples.
 
 ## S4
 

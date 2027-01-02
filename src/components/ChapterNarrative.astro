@@ -3,10 +3,13 @@ import { courseText, mapFor, sourceFor, type chapterFor, type Lesson } from '../
 import { guideFor, type Narrative } from '../lib/senior-guide';
 import { uiText } from '../lib/data';
 import { frameworks } from '../lib/studies';
-import type { Locale } from '../lib/types';
+import type { Locale, Localized } from '../lib/types';
+import witnesses from '../data/dse/witnesses.json';
+import seminars from '../data/dse/seminar-sources.json';
 import CourseText from './CourseText.astro';
 import MapDrawing from './MapDrawing.astro';
 
+type Passage = Pick<ReturnType<typeof sourceFor>, 'citation' | 'original' | 'url'> & { lang?: string; reading?: Localized };
 interface Props {
   locale: Locale;
   chapter: ReturnType<typeof chapterFor>;
@@ -19,43 +22,60 @@ const { terms, events } = chapter;
 const { rows, period } = guideFor(lesson.code);
 const parts = new Map(rows.flatMap(row => row.parts.map(part => [part.id, part] as const)));
 const { sections, references, milestones, summary, columns, table } = narrative;
-const dates = events.filter(event => milestones.includes(event.id));
+const dates = milestones.map(item => {
+  if (typeof item !== 'string') return item;
+  const event = events.find(e => e.id === item)!;
+  return { ...event, target: 'chapter-date-' + event.id };
+});
 // Preserve syllabus links even where the explanation follows a different teaching order.
 const sectionsWithIds = sections.map((section, i) => {
   const row = rows[section.point - 1];
   const id = sections.findIndex(s => s.point === section.point) === i ? row.id : 'reading-' + (i + 1);
-  const item = section.evidence;
-  const doc = item && ('source' in item ? sourceFor(item.source) : item.document);
-  const link = item && 'source' in item && doc && ('#' + (lesson.sources.includes(item.source)
-    ? 'lesson-source-' + lesson.sources.indexOf(item.source)
-    : 'chapter-source-' + chapter.sources.findIndex(source => source === doc)));
-  return { ...section, id, row, doc, link };
+  const title = section.title ?? (section.lead ? parts.get(section.lead)!.title : chapter.opening.title);
+  const evidence = section.evidence?.map(item => {
+    const doc: Passage = 'source' in item ? sourceFor(item.source)
+      : 'witness' in item ? witnesses[lesson.code as keyof typeof witnesses]
+      : 'seminar' in item ? seminars[item.seminar as keyof typeof seminars] : item.document;
+    const link = 'source' in item ? (lesson.sources.includes(item.source)
+      ? 'lesson-source-' + lesson.sources.indexOf(item.source)
+      : lesson.workshop.document === item.source ? 'workshop'
+      : 'chapter-source-' + chapter.sources.findIndex(source => source.url === doc.url && source.original === doc.original))
+      : 'witness' in item ? 'source-test' : 'seminar' in item ? 'seminar' : undefined;
+    return { doc, link, heading: item.heading, comment: item.comment ?? doc.reading };
+  });
+  return { ...section, id, row, title, evidence };
 });
 ---
 <article id="textbook" aria-label={t('mainText')}>
   <section class="intro" id="period-overview">
-    <h3>{t('periodOverview')} · {period?.title[locale] ?? lesson.title[locale]}</h3>
+    <h3>{period ? t('periodOverview') + ' · ' + period.title[locale] : t('caseBackground')}</h3>
     {period && <a class="context" href={frameworks.guide + '#page=' + (lesson.grade === 's4' ? 19 : 25)}>{t('contextOnly')} ↗</a>}
     {narrative.overview.map((text, i) => <p><CourseText {terms} {locale} anchor={'overview-' + i} text={text[locale]} /></p>)}
     <div class="refs">{t('textSources')}{narrative.backgroundRefs.map(key =>
       <a href={references[key].url}>{references[key].label[locale]}</a>)}</div>
   </section>
-  <nav id="chapter-index" class="no-print" aria-label={t('textGuide')}>
-    <h3>{t('textGuide')}</h3>
-    <ol>{sectionsWithIds.map(s => <li><a href={'#' + s.id}>{s.title[locale]}</a></li>)}</ol>
-    <div class="links">
-      <a href="#milestones">{t('studyDates')} ↓</a>
-      <a href="#chapter-summary">{t('chapterSummary')} ↓</a>
-      <a href="#notes">{t('quick')} ↓</a>
-    </div>
+  <slot name="warmup" />
+  <nav class="no-print" aria-label={t('textGuide')}>
+    <details id="chapter-index">
+      <summary>{t('textGuide')} ({sections.length})</summary>
+      <ol>{sectionsWithIds.map(s => <li><a href={'#' + s.id}>{s.title[locale]}</a></li>)}</ol>
+      <div class="links">
+        <a href="#milestones">{t('studyDates')} ↓</a>
+        <a href="#chapter-summary">{t('chapterSummary')} ↓</a>
+        <a href="#notes">{t('quick')} ↓</a>
+      </div>
+    </details>
   </nav>
   {sectionsWithIds.map((section, i) => (
-    <section class="reading-section" aria-labelledby={section.id}>
+    <section class:list={["reading-section", { "study-point": section.lead }]} id={section.lead} aria-labelledby={section.id}>
       <h3 id={section.id}><span>{String(i + 1).padStart(2, '0')}</span>{section.title[locale]}</h3>
-      <a class="point-link no-print" href="#requirements">{t('requirements')} · {section.row.point[locale]} ↑</a>
+      {!section.synthesis && <a class="point-link no-print" href="#requirements">{t('requirements')} · {section.row.point[locale]} ↑</a>}
       {section.paragraphs.map((paragraph, j) => {
         if ('text' in paragraph) return <p><CourseText {terms} {locale} anchor={section.id + '-para-' + j} text={paragraph.text[locale]} /></p>;
         const part = parts.get(paragraph.part)!;
+        if (section.lead === part.id) return (
+          <p><CourseText {terms} {locale} anchor={'term-' + part.id} text={part.body[locale]} /></p>
+        );
         return (
           <div class="study-point" id={part.id}>
             <h4>{part.title[locale]}</h4>
@@ -65,19 +85,21 @@ const sectionsWithIds = sections.map((section, i) => {
         );
       })}
       {section.opening && <slot />}
-      {section.evidence && section.doc && (
+      {section.lead && <a class="return no-print" href="#requirements">↑ {t('returnGuide')}</a>}
+      {section.evidence?.map(({ doc, heading, comment, link }) => (
         <figure class="evidence">
-          <figcaption><b>{section.evidence.heading[locale]}</b>
-            <a href={section.doc.url}>{section.doc.citation[locale]} ↗</a>
+          <figcaption><b>{heading?.[locale] ?? t('sourceCheck')}</b>
+            <a href={doc.url}>{doc.citation[locale]} ↗</a>
           </figcaption>
-          <blockquote lang="zh-Hant" cite={section.doc.url}>{section.doc.original}</blockquote>
-          <p>{section.evidence.comment[locale]}</p>
-          {section.link && <a class="no-print" href={section.link}>{t('readAlong')} ↓</a>}
+          <blockquote lang={doc.lang ?? 'zh-Hant'} cite={doc.url}>{doc.original}</blockquote>
+          {comment && <p>{comment[locale]}</p>}
+          {link && <a class="no-print" href={'#' + link}>{t('readAlong')} ↓</a>}
         </figure>
-      )}
+      ))}
+      {section.turningPoints && <slot name="path" />}
       {section.maps && (
         <section class="map-study" id="reading-maps">
-          <h4>{t('readMaps')} · {t('readerMapNote')}</h4>
+          <h4>{t('readMaps')}{section.maps.heading && ' · ' + section.maps.heading[locale]}</h4>
           <p><strong>{section.maps.question[locale]}</strong></p>
           <div class="map-pair">
             {section.maps.pair.map((item, n) => {
@@ -98,33 +120,36 @@ const sectionsWithIds = sections.map((section, i) => {
             })}
           </div>
           <small>{t('mapLimits')} <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth ↗</a></small>
-          <p>{section.maps.response[locale]}</p>
+          {section.maps.response.map((text, n) => <p><CourseText {terms} {locale} anchor={'map-reading-' + n} text={text[locale]} /></p>)}
         </section>
       )}
-      <div class="refs">{t('textSources')}
+      {section.references.length > 0 && <div class="refs">{t('textSources')}
         {section.references.map(key => <a href={references[key].url}>{references[key].label[locale]}</a>)}
-      </div>
+      </div>}
       <div class="links no-print">
         {section.related && <a href={'#' + section.related.target}>{section.related.label[locale]} ↓</a>}
         <a href="#chapter-index">↑ {t('textGuide')}</a>
       </div>
     </section>
   ))}
+  {!sections.some(section => section.turningPoints) && <slot name="path" />}
   <section id="milestones">
     <h3>{t('studyDates')}</h3>
     <ol>{dates.map(event => (
-      <li><a href={'#chapter-date-' + event.id}><b>{event.yearLabel[locale]}</b>{event.title[locale]}</a></li>
+      <li><a href={'#' + event.target}><b>{event.yearLabel[locale]}</b>{event.title[locale]}</a></li>
     ))}</ol>
-    <a class="no-print" href="#chapter-dates">{t('viewAllDates')} ({events.length}) ↓</a>
+    <a class="no-print" href="#chapter-dates">{t(milestones.some(item => typeof item !== 'string') ? 'widerContext' : 'viewAllDates')} ({events.length}) ↓</a>
   </section>
   <section id="chapter-summary">
-    <h3>{t('chapterSummary')}</h3>
-    <table>
-      <thead><tr>{columns.map(cell => <th scope="col">{cell[locale]}</th>)}</tr></thead>
-      <tbody>
-        {table.map(([criterion, ...cells]) => <tr>
-          <th scope="row">{criterion[locale]}</th>
-          {cells.map(cell => <td>{cell[locale]}</td>)}
+    <h3 id="summary-title">{t('chapterSummary')}</h3>
+    <table role="table" aria-labelledby="summary-title">
+      <thead role="rowgroup"><tr role="row">{columns.map(cell => <th role="columnheader" scope="col">{cell[locale]}</th>)}</tr></thead>
+      <tbody role="rowgroup">
+        {table.map(([criterion, ...cells]) => <tr role="row">
+          <th scope="row" role="rowheader">{criterion[locale]}</th>
+          {cells.map((cell, n) => <td role="cell">
+            <b class="mobile-label" aria-hidden="true">{columns[n + 1][locale]}</b>{cell[locale]}
+          </td>)}
         </tr>)}
       </tbody>
     </table>
@@ -139,7 +164,10 @@ const sectionsWithIds = sections.map((section, i) => {
 </article>
 
 <style>
-  article { margin: 1.35rem auto 2rem; }
+  .mobile-label { display: none; }
+  nav summary { font-weight: 700; cursor: pointer; color: var(--teal-deep); }
+  nav { padding-block: .7rem; }
+  article { clear: both; margin: 1.35rem auto 2rem; }
   :is(article > section, nav) { max-width: 80ch; margin-inline: auto; }
   .intro, nav, #chapter-summary {
     background: var(--sheet); border-block-start: 3px solid var(--teal);
@@ -160,10 +188,10 @@ const sectionsWithIds = sections.map((section, i) => {
   a { text-decoration: underline; text-underline-offset: .18em; }
   .reading-section, #milestones { border-top: 1px solid var(--line); margin-block: 1.6rem; padding-top: 1.3rem; }
   .study-point { margin-top: 1.15rem; }
-  .study-point p { margin-top: .25rem; }
+  div.study-point p { margin-top: .25rem; }
   .return { display: none; }
   .study-point:target .return { display: inline-block; }
-  .study-point:target h4, h3:target { background: var(--teal-soft); border-left: 3px solid var(--teal); padding: .4rem .7rem; }
+  .study-point:target > :is(h3,h4), h3:target { background: var(--teal-soft); border-left: 3px solid var(--teal); padding: .4rem .7rem; }
   nav ol, #milestones ol { padding: 0; display: grid; gap: .3rem 1.4rem; grid-template-columns: repeat(auto-fit,minmax(min(100%,16rem),1fr)); }
   nav ol { padding-inline-start: 1.6rem; }
   nav li::marker, .map-pair li::marker { color: var(--teal-deep); font-weight: 700; }
@@ -191,6 +219,18 @@ const sectionsWithIds = sections.map((section, i) => {
     h3 { font-size: 1.25rem; }
     td, th { padding: .38rem; font-size: .92rem; }
     tbody th { width: 26%; }
+  }
+  @media screen and (max-width: 42rem) {
+    table:lang(en), table:lang(en) :is(tbody, tr, th, td) { display: block; }
+    table:lang(en) thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    table:lang(en) tbody tr { border: 1px solid var(--line); margin-bottom: .85rem; }
+    table:lang(en) tbody :is(th,td) {
+      border: none; width: auto; padding: .55rem .75rem; font-size: 1rem;
+      overflow-wrap: normal; word-break: normal; hyphens: auto;
+    }
+    table:lang(en) tbody th { color: white; background: var(--teal-deep); }
+    table:lang(en) tbody td + td { border-top: 1px solid var(--line); }
+    table:lang(en) .mobile-label { display: block; color: var(--teal-deep); margin-bottom: .15rem; font-size: .9rem; }
   }
   @media print {
     article, .intro, #chapter-summary, .reading-section, #milestones, .map-study { margin: 0; padding: 0; border: none; }
