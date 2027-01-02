@@ -179,10 +179,12 @@
       const terms = normalizeSearch(values.query || '').trim().split(/\s+/);
       let shown = 0;
       entries.forEach(({ item, search }) => {
+        const visualStyles = (item.dataset.visualStyles || item.dataset.visualStyle || '').split(/\s+/).filter(Boolean);
         const match = (!values.grade || values.grade === 'all' || item.dataset.grade === values.grade)
           && (!values.period || values.period === 'all' || item.dataset.period === values.period)
           && (!values.strand || values.strand === 'all' || item.dataset.strand === values.strand)
           && (!values.level || values.level === 'all' || item.dataset.level === values.level)
+          && (!values.visual || values.visual === 'all' || visualStyles.includes(values.visual))
           && terms.every((term) => search.includes(term));
         item.hidden = !match;
         if (match) shown++;
@@ -202,13 +204,15 @@
         url.hash = expand && !period ? 'timeline' : '';
         history.replaceState(history.state, '', url);
       }
+      root.dispatchEvent(new CustomEvent('glossary-filter-applied', { detail: { visual: values.visual || 'all' } }));
     }
     function restore() {
       const params = new URLSearchParams(location.search);
       fields.forEach((field) => {
         const value = params.get(field.dataset.filter) || '';
         if (field.type === 'search') field.value = value;
-        else field.value = Array.from(field.options).some((option) => option.value === value) ? value : 'all';
+        else if (field.tagName === 'SELECT') field.value = Array.from(field.options).some((option) => option.value === value) ? value : 'all';
+        else field.value = value || 'all';
       });
       apply(false);
     }

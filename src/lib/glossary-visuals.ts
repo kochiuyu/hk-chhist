@@ -9,6 +9,8 @@ export interface GlossaryVisual {
   visualStyle: GlossaryVisualStyle;
   diagrams: string[];
   simulations: string[];
+  companionImage?: string;
+  companionStyle?: GlossaryVisualStyle;
 }
 
 const visuals = visualsJson as Record<string, GlossaryVisual>;
@@ -17,6 +19,15 @@ export function glossaryVisual(id: string): GlossaryVisual {
   const visual = visuals[id];
   if (!visual) throw new Error(`Missing glossary visual for ${id}`);
   return visual;
+}
+
+export function glossaryVisualStyles(id: string): GlossaryVisualStyle[] {
+  const visual = glossaryVisual(id);
+  return visual.companionStyle ? [visual.visualStyle, visual.companionStyle] : [visual.visualStyle];
+}
+
+export function glossaryCompanionImage(id: string): string | undefined {
+  return glossaryVisual(id).companionImage;
 }
 
 export function glossaryDiagrams(id: string): InstitutionalDiagramData[] {
@@ -34,4 +45,3 @@ export function glossarySimulations(id: string): WarSimulationData[] {
     return simulation;
   });
 }
-

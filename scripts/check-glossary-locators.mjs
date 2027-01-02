@@ -16,7 +16,11 @@ if (!existsSync('dist/glossary/index.html')) {
 }
 
 const visuals = JSON.parse(readFileSync('src/data/glossary-visuals.json', 'utf8'));
-const mapIds = Object.entries(visuals).filter(([, visual]) => visual.visualStyle === 'historical_map').map(([id]) => id);
+const locators = JSON.parse(readFileSync('src/data/glossary-map-locators.json', 'utf8'));
+const locatorIds = Object.keys(locators);
+const dualVisualIds = Object.entries(visuals)
+  .filter(([, visual]) => visual.companionImage && visual.companionStyle)
+  .map(([id]) => id);
 const locales = [
   ['', 'zh-HK'],
   ['zh-cn/', 'zh-CN'],
@@ -85,6 +89,10 @@ function assertAligned(label, boxes) {
   if (boxes.overlay.width < 1 || boxes.overlay.height < 1) fail(`${label} overlay highlight has empty bounds`);
 }
 
+function boxesOverlap(a, b) {
+  return !(a.right <= b.left || a.left >= b.right || a.bottom <= b.top || a.top >= b.bottom);
+}
+
 const probe = createServer().listen(0, '127.0.0.1');
 await once(probe, 'listening');
 const { port } = probe.address();
@@ -95,6 +103,9 @@ const base = `http://127.0.0.1:${server.port}/hk-chhist/`;
 const browser = await chromium.launch({ executablePath, args: ['--no-sandbox'] });
 
 try {
+  if (locatorIds.length !== 201) fail(`expected 201 glossary locators, found ${locatorIds.length}`);
+  if (dualVisualIds.length !== 18) fail(`expected 18 dual-visual battles, found ${dualVisualIds.length}`);
+
   for (const [prefix, locale] of locales) {
     for (const [width, height] of viewports) {
       const page = await browser.newPage({ viewport: { width, height } });
@@ -107,8 +118,11 @@ try {
       if (await page.locator('symbol#china-locator-base').count()) {
         fail(`${locale} ${width} still uses a symbol#china-locator-base`);
       }
-      if (await page.locator('.map-locator-inset').count() !== mapIds.length) {
-        fail(`${locale} ${width} expected ${mapIds.length} card locators`);
+      if (await page.locator('.map-locator-inset').count() !== locatorIds.length) {
+        fail(`${locale} ${width} expected ${locatorIds.length} card locators`);
+      }
+      if (await page.locator('[data-visual-toggle]').count() !== 18) {
+        fail(`${locale} ${width} expected 18 scene/map toggles`);
       }
 
       if (await page.locator('[data-item]').count() !== 436) {
@@ -118,7 +132,7 @@ try {
         fail(`${locale} ${width} expected 436 glossary illustrations`);
       }
 
-      for (const id of mapIds) {
+      for (const id of locatorIds) {
         const cardSvg = page.locator(`#term-${id} .china-locator-card`);
         await cardSvg.scrollIntoViewIfNeeded();
         assertAligned(`${locale} ${width} card ${id}`, await alignment(cardSvg));
@@ -137,11 +151,102 @@ try {
       if (routeCount !== 1) fail(`${locale} ${width} maritime silk road missing route highlight`);
       await page.locator('[data-close-glossary]').click();
 
-      await page.locator('[data-visual-style="concrete_manhua"]').first().locator('[data-glossary-scene]').click();
-      if (!(await page.locator('[data-glossary-locator]').isHidden())) {
-        fail(`${locale} ${width} locator still visible for a non-map card`);
+      await page.locator('#term-muye-battlefield [data-glossary-scene]').click();
+      await lightboxSvg.waitFor({ state: 'visible' });
+      assertAligned(`${locale} ${width} lightbox muye-battlefield`, await alignment(lightboxSvg));
+      if (await page.locator('[data-lightbox-visual-tabs]').isHidden()) {
+        fail(`${locale} ${width} dual-visual lightbox missing scene/map tabs`);
       }
       await page.locator('[data-close-glossary]').click();
+
+      const noLocatorCard = page.locator('[data-item]:not(:has([data-locator-id]))').first();
+      await noLocatorCard.locator('[data-glossary-scene]').click();
+      if (!(await page.locator('[data-glossary-locator]').isHidden())) {
+        fail(`${locale} ${width} locator still visible for a card without a locator`);
+      }
+      await page.locator('[data-close-glossary]').click();
+
+      for (const id of ['muye-battlefield', 'gaixia-battlefield']) {
+        const card = page.locator(`#term-${id}`);
+        await card.scrollIntoViewIfNeeded();
+        const before = await card.locator('[data-glossary-thumb]').getAttribute('src');
+        await card.locator('[data-show-style="historical_map"]').click();
+        const afterMap = await card.locator('[data-glossary-thumb]').getAttribute('src');
+        if (!afterMap?.includes(`${id}-map.jpg`)) fail(`${locale} ${width} ${id} card toggle did not show the battle map`);
+        if (afterMap === before) fail(`${locale} ${width} ${id} card image did not change`);
+        if (await page.locator('[data-glossary-lightbox]').evaluate((node) => node.open)) {
+          fail(`${locale} ${width} ${id} card toggle opened the lightbox`);
+        }
+        const overlap = await card.evaluate((node) => {
+          const badge = node.querySelector('.scene-badge')?.getBoundingClientRect();
+          const toggle = node.querySelector('[data-visual-toggle]')?.getBoundingClientRect();
+          const locator = node.querySelector('.map-locator-inset')?.getBoundingClientRect();
+          return { badge, toggle, locator };
+        });
+        if (!overlap.badge || !overlap.toggle || !overlap.locator) {
+          fail(`${locale} ${width} ${id} missing badge, toggle or locator for overlap check`);
+        } else {
+          if (boxesOverlap(overlap.badge, overlap.toggle)) fail(`${locale} ${width} ${id} style badge overlaps scene/map toggle`);
+          if (boxesOverlap(overlap.badge, overlap.locator)) fail(`${locale} ${width} ${id} style badge overlaps China locator`);
+          if (boxesOverlap(overlap.toggle, overlap.locator)) fail(`${locale} ${width} ${id} scene/map toggle overlaps China locator`);
+        }
+        await card.locator('[data-glossary-scene]').click();
+        await page.locator('[data-lightbox-style="concrete_manhua"]').click();
+        const sceneSrc = await page.locator('[data-glossary-full]').getAttribute('src');
+        if (!sceneSrc?.includes(`${id}.jpg`) || sceneSrc.includes('-map.jpg')) {
+          fail(`${locale} ${width} ${id} lightbox scene tab did not show the manhua scene`);
+        }
+        await page.locator('[data-lightbox-style="historical_map"]').click();
+        const mapSrc = await page.locator('[data-glossary-full]').getAttribute('src');
+        if (!mapSrc?.includes(`${id}-map.jpg`)) fail(`${locale} ${width} ${id} lightbox map tab did not show the battle map`);
+        if (await page.locator('[data-glossary-locator]').isHidden()) {
+          fail(`${locale} ${width} ${id} lightbox locator missing`);
+        }
+        await page.locator('[data-close-glossary]').click();
+        await card.locator('[data-show-style="concrete_manhua"]').click();
+      }
+
+      await page.locator('[data-visual-filter="historical_map"]').click();
+      const muyeFiltered = await page.locator('#term-muye-battlefield [data-glossary-thumb]').getAttribute('src');
+      if (!muyeFiltered?.includes('muye-battlefield-map.jpg')) {
+        fail(`${locale} ${width} historical map filter did not default Muye to the battle map`);
+      }
+      if (await page.locator('#term-muye-battlefield').isHidden()) {
+        fail(`${locale} ${width} dual-visual Muye hidden by historical map filter`);
+      }
+      if (await page.locator('#term-chengpu-battlefield').isHidden()) {
+        fail(`${locale} ${width} dual-visual Chengpu hidden by historical map filter`);
+      }
+      await page.locator('[data-visual-filter="concrete_manhua"]').click();
+      const chengpuFiltered = await page.locator('#term-chengpu-battlefield [data-glossary-thumb]').getAttribute('src');
+      if (!chengpuFiltered?.includes('chengpu-battlefield-scene.jpg')) {
+        fail(`${locale} ${width} historical scene filter did not default Chengpu to the manhua scene`);
+      }
+      if (await page.locator('#term-muye-battlefield').isHidden()) {
+        fail(`${locale} ${width} dual-visual Muye hidden by historical scene filter`);
+      }
+      await page.locator('[data-visual-filter="all"]').click();
+
+      const companionLoads = await page.evaluate(async (ids) => {
+        const results = [];
+        for (const id of ids) {
+          const button = document.querySelector(`#term-${id} [data-glossary-scene]`);
+          const src = button?.getAttribute('data-companion-src');
+          if (!src) {
+            results.push(`${id}: missing companion src`);
+            continue;
+          }
+          const ok = await new Promise((resolve) => {
+            const img = new Image();
+            img.onload = () => resolve(img.naturalWidth === 768 && img.naturalHeight === 512);
+            img.onerror = () => resolve(false);
+            img.src = src;
+          });
+          if (!ok) results.push(`${id}: companion failed to load`);
+        }
+        return results;
+      }, dualVisualIds);
+      if (companionLoads.length) fail(`${locale} ${width} companion images: ${companionLoads.join(', ')}`);
 
       await page.evaluate(async () => {
         const step = Math.max(400, Math.floor(window.innerHeight * 0.8));
