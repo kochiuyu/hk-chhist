@@ -73,7 +73,7 @@ function zhColumns(line: string, cut: number) {
       <div class="strip-preview">
         <div class="no-print"><ComicCollage {comic} {locale} /></div>
         <h4 id={`comic-${comic.id}-title`}><a href={readerHref}>{comic.title[locale]}</a></h4>
-        <NarrationPlayer {locale} section="comics" itemId={comic.id} />
+        <NarrationPlayer {locale} section="comics" itemId={comic.id} syncControls={false} />
       </div>
       <a href={readerHref} class="strip-full no-print">
         <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">

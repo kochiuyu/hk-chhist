@@ -1,16 +1,19 @@
 ---
 import { uiText } from '../lib/data';
-import { getNarration, type NarrationSection } from '../lib/tts';
+import { getNarration, getNarrationCues, type NarrationSection } from '../lib/tts';
 import type { Locale } from '../lib/types';
 
 interface Props {
   locale: Locale;
   section: NarrationSection;
   itemId: string;
+  syncControls?: boolean;
 }
 
-const { locale, section, itemId } = Astro.props;
+const { locale, section, itemId, syncControls = true } = Astro.props;
 const clip = getNarration(section, itemId, locale);
+const cues = syncControls ? getNarrationCues(section, itemId, locale) : undefined;
+const cueJson = cues?.length ? JSON.stringify(cues) : '';
 const base = import.meta.env.BASE_URL;
 const src = clip ? `${base}${clip.path}` : '';
 const duration = clip ? clip.durationSec : 0;
@@ -25,6 +28,7 @@ const badge = section === 'comics'
   : section === 'diagrams'
     ? uiText('narrationBadgeExplain', locale)
     : uiText('narrationBadgeSummary', locale);
+const autoAdvanceLabel = uiText('narrationAutoAdvance', locale);
 
 function formatTime(seconds: number) {
   const whole = Math.max(0, Math.round(seconds));
@@ -42,6 +46,7 @@ function formatTime(seconds: number) {
     data-narration-id={itemId}
     data-narration-locale={locale}
     data-duration={duration.toFixed(3)}
+    data-tts-cues={cueJson || undefined}
   >
     <audio preload="none" data-narration-audio data-src={src}></audio>
     <div class="narration-bar">
@@ -84,6 +89,16 @@ function formatTime(seconds: number) {
         <span aria-hidden="true"> / </span>
         <span data-narration-total>{formatTime(duration)}</span>
       </span>
+      {cues?.length ? (
+        <button
+          type="button"
+          class="narration-auto is-on"
+          data-narration-auto
+          aria-pressed="true"
+        >
+          {autoAdvanceLabel}
+        </button>
+      ) : null}
       <button
         type="button"
         class="narration-speed"
@@ -102,6 +117,14 @@ function formatTime(seconds: number) {
 )}
 
 <script>
+  import {
+    applyAutoAdvanceState,
+    emitCueChange,
+    seekPlayerToCue,
+    seekPlayerToTime,
+    writeAutoAdvance,
+  } from '../lib/narration-sync';
+
   const SPEEDS = [0.85, 1, 1.15];
 
   function formatTime(seconds: number) {
@@ -129,7 +152,7 @@ function formatTime(seconds: number) {
     player.classList.toggle('is-playing', playing);
   }
 
-  function syncTime(player: HTMLElement) {
+  function syncTime(player: HTMLElement, emitCue = true) {
     const audio = audioOf(player);
     const duration = Number(player.dataset.duration) || audio.duration || 0;
     const current = audio.currentTime || 0;
@@ -141,6 +164,7 @@ function formatTime(seconds: number) {
       seek.value = String(Math.min(current, duration));
       seek.setAttribute('aria-valuenow', current.toFixed(1));
     }
+    if (emitCue) emitCueChange(player);
   }
 
   function stopPlayer(player: HTMLElement) {
@@ -171,16 +195,34 @@ function formatTime(seconds: number) {
     ensureSrc(audio);
     try {
       await audio.play();
+      player.dataset.narrationStarted = '1';
       setPlaying(player, true);
+      emitCueChange(player);
     } catch {
       stopPlayer(player);
       error.hidden = false;
     }
   }
 
+  function setAutoAdvance(on: boolean) {
+    writeAutoAdvance(on);
+    applyAutoAdvanceState(document, on);
+    document.dispatchEvent(new CustomEvent('narration:autoadvance', { detail: { on } }));
+  }
+
+  applyAutoAdvanceState();
+
   document.addEventListener('click', (event) => {
     const target = event.target;
     if (!(target instanceof Element)) return;
+    const autoBtn = target.closest<HTMLButtonElement>('[data-narration-auto]');
+    if (autoBtn) {
+      event.preventDefault();
+      setAutoAdvance(autoBtn.getAttribute('aria-pressed') !== 'true');
+      const player = playerOf(autoBtn);
+      if (player) emitCueChange(player);
+      return;
+    }
     const toggleBtn = target.closest('[data-narration-toggle]');
     if (toggleBtn) {
       const player = playerOf(toggleBtn);
@@ -221,7 +263,9 @@ function formatTime(seconds: number) {
     const player = playerOf(audio);
     if (!player) return;
     stopOthers(player);
+    player.dataset.narrationStarted = '1';
     setPlaying(player, true);
+    emitCueChange(player);
   }, true);
 
   document.addEventListener('pause', (event) => {
@@ -238,13 +282,24 @@ function formatTime(seconds: number) {
     if (player) syncTime(player);
   }, true);
 
+  document.addEventListener('seeked', (event) => {
+    const audio = event.target;
+    if (!(audio instanceof HTMLAudioElement) || !audio.matches('[data-narration-audio]')) return;
+    const player = playerOf(audio);
+    if (!player) return;
+    delete player.dataset.seekLock;
+    syncTime(player);
+  }, true);
+
   document.addEventListener('ended', (event) => {
     const audio = event.target;
     if (!(audio instanceof HTMLAudioElement) || !audio.matches('[data-narration-audio]')) return;
     const player = playerOf(audio);
     if (!player) return;
     audio.currentTime = 0;
-    syncTime(player);
+    delete player.dataset.narrationStarted;
+    delete player.dataset.activeCue;
+    syncTime(player, false);
     setPlaying(player, false);
   }, true);
 
@@ -257,6 +312,24 @@ function formatTime(seconds: number) {
     const error = player.querySelector<HTMLElement>('[data-narration-error]');
     if (error) error.hidden = false;
   }, true);
+
+  document.addEventListener('narration:seekcue', (event) => {
+    const player = event.target;
+    if (!(player instanceof HTMLElement) || !player.matches('[data-narration-player]')) return;
+    const index = Number((event as CustomEvent<{ index: number }>).detail?.index);
+    if (!Number.isInteger(index)) return;
+    seekPlayerToCue(player, index);
+    syncTime(player);
+  });
+
+  document.addEventListener('narration:seektime', (event) => {
+    const player = event.target;
+    if (!(player instanceof HTMLElement) || !player.matches('[data-narration-player]')) return;
+    const seconds = Number((event as CustomEvent<{ seconds: number }>).detail?.seconds);
+    if (!Number.isFinite(seconds)) return;
+    seekPlayerToTime(player, seconds);
+    syncTime(player);
+  });
 
   function pauseHiddenPlayers() {
     for (const player of document.querySelectorAll<HTMLElement>('[data-narration-player]')) {
@@ -285,10 +358,10 @@ function formatTime(seconds: number) {
   }
   .narration-bar {
     display: grid;
-    grid-template-columns: auto minmax(0, 1fr) auto auto;
+    grid-template-columns: auto minmax(0, 1fr) auto auto auto;
     grid-template-areas:
-      "play meta speed time"
-      "play seek seek seek";
+      "play meta auto speed time"
+      "play seek seek seek seek";
     gap: 0.28rem 0.65rem;
     align-items: center;
     padding: 0.45rem 0.65rem;
@@ -296,6 +369,12 @@ function formatTime(seconds: number) {
     border: 1px solid var(--line-strong);
     border-radius: 12px;
     box-shadow: var(--shadow-xs);
+  }
+  .narration-player:not(:has([data-narration-auto])) .narration-bar {
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+    grid-template-areas:
+      "play meta speed time"
+      "play seek seek seek";
   }
   .narration-play {
     grid-area: play;
@@ -351,6 +430,23 @@ function formatTime(seconds: number) {
     font-size: 0.82rem;
     white-space: nowrap;
   }
+  .narration-auto {
+    grid-area: auto;
+    min-height: 36px;
+    padding: 0.2rem 0.55rem;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    background: var(--sheet);
+    color: var(--muted);
+    font: 650 0.78rem/1.1 var(--sans);
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .narration-auto[aria-pressed="true"] {
+    border-color: var(--teal);
+    background: var(--teal-soft, #e6f0f2);
+    color: var(--teal-deep);
+  }
   .narration-speed {
     grid-area: speed;
     min-width: 3.1rem;
@@ -369,14 +465,22 @@ function formatTime(seconds: number) {
     font-size: 0.86rem;
   }
   @media (max-width: 36rem) {
-    .narration-bar {
+    .narration-bar,
+    .narration-player:not(:has([data-narration-auto])) .narration-bar {
       grid-template-columns: auto minmax(0, 1fr) auto;
+      grid-template-areas:
+        "play meta speed"
+        "play seek seek"
+        "auto time time";
+    }
+    .narration-player:not(:has([data-narration-auto])) .narration-bar {
       grid-template-areas:
         "play meta speed"
         "play seek seek"
         "time time time";
     }
     .narration-time { justify-self: start; }
+    .narration-auto { justify-self: start; }
   }
   @media print {
     .narration-player { display: none; }
