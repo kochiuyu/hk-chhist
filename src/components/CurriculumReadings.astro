@@ -1,33 +1,42 @@
 ---
-import { courseText } from '../lib/dse';
+import { courseText, type chapterFor, type Lesson } from '../lib/dse';
 import { guideFor } from '../lib/senior-guide';
-import type { GlossaryTerm, Locale } from '../lib/types';
+import ChapterNarrative from './ChapterNarrative.astro';
+import type { Locale } from '../lib/types';
 import CourseText from './CourseText.astro';
 
-interface Props { code: string; locale: Locale; terms: GlossaryTerm[] }
-const { code, locale, terms } = Astro.props;
-const { rows } = guideFor(code);
+interface Props { locale: Locale; chapter: ReturnType<typeof chapterFor>; lesson: Lesson }
+const { chapter, lesson, locale } = Astro.props;
+const { terms } = chapter;
+const { rows, narrative } = guideFor(lesson.code);
 const t = courseText(locale);
 ---
-<div class="curriculum-readings">
-  {rows.map(row => (
-    <section aria-labelledby={row.id}>
-      <h3 id={row.id}>{row.point[locale]}</h3>
-      {row.parts.map(part => (
-        <div class="study-point" id={part.id}>
-          <h4>{part.title[locale]}</h4>
-          <p><CourseText {terms} {locale} anchor={'term-' + part.id} text={part.body[locale]} /></p>
-          <a class="return no-print" href="#requirements">↑ {t('returnGuide')}</a>
-        </div>
+{narrative ? (
+  <ChapterNarrative {locale} {narrative} {chapter} {lesson}><slot /></ChapterNarrative>
+) : (
+  <>
+    <slot />
+    <div class="curriculum-readings">
+      {rows.map(row => (
+        <section aria-labelledby={row.id}>
+          <h3 id={row.id}>{row.point[locale]}</h3>
+          {row.parts.map(part => (
+            <div class="study-point" id={part.id}>
+              <h4>{part.title[locale]}</h4>
+              <p><CourseText {terms} {locale} anchor={'term-' + part.id} text={part.body[locale]} /></p>
+              <a class="return no-print" href="#requirements">↑ {t('returnGuide')}</a>
+            </div>
+          ))}
+        </section>
       ))}
-    </section>
-  ))}
-  <nav class="no-print" aria-label={t('pointReading')}>
-    <a href="#requirements">↑ {t('returnGuide')}</a>
-    <a href="#context">{t('contextTask')} ↓</a>
-    <a href="#notes">{t('quick')} ↓</a>
-  </nav>
-</div>
+      <nav class="no-print" aria-label={t('pointReading')}>
+        <a href="#requirements">↑ {t('returnGuide')}</a>
+        <a href="#context">{t('contextTask')} ↓</a>
+        <a href="#notes">{t('quick')} ↓</a>
+      </nav>
+    </div>
+  </>
+)}
 <style>
   .curriculum-readings { max-width: 80ch; margin: 1.5rem auto; }
   section { border-top: 1px solid var(--line); margin-top: 1.4rem; }

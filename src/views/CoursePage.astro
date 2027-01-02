@@ -36,6 +36,7 @@ const quiz = lesson && getQuizSet(topicQuizId(code));
 const media = lesson && lessonMedia(lesson.code);
 const lab = lesson && workshopFor(lesson);
 const chapter = lesson && chapterFor(lesson);
+const guide = lesson && guideFor(code);
 const title = lesson?.title[locale] ?? t('paperHub');
 const seminar = seminarFor(code);
 const grade = stages.find((id) => id === lesson?.grade);
@@ -69,6 +70,10 @@ const assessment = elective ? t('paper2') : t('paper1');
         {lesson ? <>
           <a href="#requirements">{t('requirements')}</a>
           <a href="#in-depth">{t('deep')}</a>
+          {guide.narrative && <>
+            <a href="#milestones">{t('studyDates')}</a>
+            <a href="#chapter-summary">{t('chapterSummary')}</a>
+          </>}
           {media.simulations.length > 0 && <a href={`#sim-${media.simulations[0].id}`}>{uiText('simSectionTitle', locale)} ({media.simulations.length})</a>}
           {media.diagrams.length > 0 && <a href={`#diagram-${media.diagrams[0].id}`}>{uiText('diagramLessonLink', locale)} ({media.diagrams.length})</a>}
           {Object.hasOwn(paths, code) && <a href="#turning-points">{{'zh-HK':'歷史轉折','zh-CN':'历史转折',en:'Turning points'}[locale]}</a>}
@@ -115,7 +120,7 @@ const assessment = elective ? t('paper2') : t('paper1');
           </div>
           <nav class="review-links no-print" aria-label={t('pointReading')}>
             <b>{t('pointReading')}</b>
-            {guideFor(code).rows.map(row => <a href={'#' + row.id}>{row.point[locale]} ↑</a>)}
+            {guide.rows.map(row => <a href={'#' + row.id}>{row.point[locale]} ↑</a>)}
           </nav>
         </section>
         <section id="maps">
@@ -168,7 +173,7 @@ const assessment = elective ? t('paper2') : t('paper1');
         <div class="sources">
           {lesson.sources.map((key,i) => {
             const doc = sourceFor(key);
-            return <figure>
+            return <figure id={'lesson-source-' + i}>
               <figcaption><b>{s(i === 0 ? 'a' : i === 1 ? 'b' : 'c')}</b>
                 <a href={doc.url}>{doc.citation[locale]} ↗</a>
               </figcaption>
@@ -260,7 +265,7 @@ const assessment = elective ? t('paper2') : t('paper1');
 </Base>
 <style>
   /* The sticky navigation wraps in English and at tablet widths. */
-  .course :global(:is(.study-point, .curriculum-readings h3, #context, #source-test, #notes, #context-entry, #self-check)) {
+  .course :global(:is(.study-point, .curriculum-readings h3, #textbook [id], #context, #source-test, #notes, #context-entry, #self-check, [id^="chapter-source-"], [id^="lesson-source-"])) {
     scroll-margin-top: calc(var(--study-offset, 10rem) + 1rem);
   }
   .course :global(#requirements) { scroll-margin-top: calc(var(--study-offset, 10rem) + 3.8rem); }

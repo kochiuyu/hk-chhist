@@ -7,7 +7,7 @@ import type { Locale } from '../lib/types';
 interface Props { locale: Locale; code: string }
 const { locale, code } = Astro.props;
 const t = courseText(locale);
-const { rows, period } = guideFor(code);
+const { rows, period, narrative } = guideFor(code);
 const guidePage = (page: number) => frameworks.guide + '#page=' + page;
 const skills = [
   ['methodFind', 'sources', 'docs'],
@@ -24,7 +24,9 @@ const skills = [
       <a href={guidePage(rows[0].page)}>{t('officialGuide')} (PDF) ↗</a>
     </div>
     <p class="note">{t('translationNote')}</p>
-    {period ? (
+    {period && narrative ? (
+      <a class="background" href="#period-overview">{t('periodOverview')} · {period.title[locale]} ↓</a>
+    ) : period ? (
       <details class="background" data-print-expand>
         <summary>{t('periodOverview')} · {period.title[locale]}</summary>
         <p class="note">{t('contextOnly')} <a href={guidePage(code.startsWith('a') ? 19 : 25)}>PDF ↗</a></p>
@@ -70,6 +72,7 @@ const skills = [
   .instructions a, .note { font-size: .92rem; }
   .note { color: var(--muted); margin-top: .35rem; }
   .background, .skills { margin-top: .8rem; border-block-start: 1px solid var(--line); }
+  a.background { display: block; padding-top: .75rem; }
   .background p { max-width: 80ch; margin-block: 0 .7rem; }
   ol { padding-inline-start: 1.5rem; margin: .5rem 0; }
   li::marker { color: var(--brick); }
@@ -81,7 +84,7 @@ const skills = [
   @media print {
     .outline { box-shadow: none; border: none; padding: 0; }
     summary { padding: 0; }
-    .try, .skills, .instructions, ul, #requirements > p { display: none; }
+    .try, .skills, .instructions, ul, #requirements > p, a.background { display: none; }
     ol { font-size: 10pt; margin-block: 1mm; }
     ol > li { margin: 0; break-inside: avoid; }
     .point { font-weight: 500; text-decoration: none; }

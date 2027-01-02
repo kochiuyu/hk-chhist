@@ -1,0 +1,215 @@
+---
+import { courseText, mapFor, sourceFor, type chapterFor, type Lesson } from '../lib/dse';
+import { guideFor, type Narrative } from '../lib/senior-guide';
+import { uiText } from '../lib/data';
+import { frameworks } from '../lib/studies';
+import type { Locale } from '../lib/types';
+import CourseText from './CourseText.astro';
+import MapDrawing from './MapDrawing.astro';
+
+interface Props {
+  locale: Locale;
+  chapter: ReturnType<typeof chapterFor>;
+  lesson: Lesson;
+  narrative: Narrative;
+}
+const { locale, chapter, lesson, narrative } = Astro.props;
+const t = courseText(locale);
+const { terms, events } = chapter;
+const { rows, period } = guideFor(lesson.code);
+const parts = new Map(rows.flatMap(row => row.parts.map(part => [part.id, part] as const)));
+const { sections, references, milestones, summary, columns, table } = narrative;
+const dates = events.filter(event => milestones.includes(event.id));
+// Preserve syllabus links even where the explanation follows a different teaching order.
+const sectionsWithIds = sections.map((section, i) => {
+  const row = rows[section.point - 1];
+  const id = sections.findIndex(s => s.point === section.point) === i ? row.id : 'reading-' + (i + 1);
+  const item = section.evidence;
+  const doc = item && ('source' in item ? sourceFor(item.source) : item.document);
+  const link = item && 'source' in item && doc && ('#' + (lesson.sources.includes(item.source)
+    ? 'lesson-source-' + lesson.sources.indexOf(item.source)
+    : 'chapter-source-' + chapter.sources.findIndex(source => source === doc)));
+  return { ...section, id, row, doc, link };
+});
+---
+<article id="textbook" aria-label={t('mainText')}>
+  <section class="intro" id="period-overview">
+    <h3>{t('periodOverview')} · {period?.title[locale] ?? lesson.title[locale]}</h3>
+    {period && <a class="context" href={frameworks.guide + '#page=' + (lesson.grade === 's4' ? 19 : 25)}>{t('contextOnly')} ↗</a>}
+    {narrative.overview.map((text, i) => <p><CourseText {terms} {locale} anchor={'overview-' + i} text={text[locale]} /></p>)}
+    <div class="refs">{t('textSources')}{narrative.backgroundRefs.map(key =>
+      <a href={references[key].url}>{references[key].label[locale]}</a>)}</div>
+  </section>
+  <nav id="chapter-index" class="no-print" aria-label={t('textGuide')}>
+    <h3>{t('textGuide')}</h3>
+    <ol>{sectionsWithIds.map(s => <li><a href={'#' + s.id}>{s.title[locale]}</a></li>)}</ol>
+    <div class="links">
+      <a href="#milestones">{t('studyDates')} ↓</a>
+      <a href="#chapter-summary">{t('chapterSummary')} ↓</a>
+      <a href="#notes">{t('quick')} ↓</a>
+    </div>
+  </nav>
+  {sectionsWithIds.map((section, i) => (
+    <section class="reading-section" aria-labelledby={section.id}>
+      <h3 id={section.id}><span>{String(i + 1).padStart(2, '0')}</span>{section.title[locale]}</h3>
+      <a class="point-link no-print" href="#requirements">{t('requirements')} · {section.row.point[locale]} ↑</a>
+      {section.paragraphs.map((paragraph, j) => {
+        if ('text' in paragraph) return <p><CourseText {terms} {locale} anchor={section.id + '-para-' + j} text={paragraph.text[locale]} /></p>;
+        const part = parts.get(paragraph.part)!;
+        return (
+          <div class="study-point" id={part.id}>
+            <h4>{part.title[locale]}</h4>
+            <p><CourseText {terms} {locale} anchor={'term-' + part.id} text={part.body[locale]} /></p>
+            <a class="return no-print" href="#requirements">↑ {t('returnGuide')}</a>
+          </div>
+        );
+      })}
+      {section.opening && <slot />}
+      {section.evidence && section.doc && (
+        <figure class="evidence">
+          <figcaption><b>{section.evidence.heading[locale]}</b>
+            <a href={section.doc.url}>{section.doc.citation[locale]} ↗</a>
+          </figcaption>
+          <blockquote lang="zh-Hant" cite={section.doc.url}>{section.doc.original}</blockquote>
+          <p>{section.evidence.comment[locale]}</p>
+          {section.link && <a class="no-print" href={section.link}>{t('readAlong')} ↓</a>}
+        </figure>
+      )}
+      {section.maps && (
+        <section class="map-study" id="reading-maps">
+          <h4>{t('readMaps')} · {t('readerMapNote')}</h4>
+          <p><strong>{section.maps.question[locale]}</strong></p>
+          <div class="map-pair">
+            {section.maps.pair.map((item, n) => {
+              const map = mapFor(item.map);
+              const id = 'reading-map-' + n;
+              return (
+                <figure>
+                  <small>{item.date[locale]}</small>
+                  <h5 id={id + '-title'}>{item.title[locale]}</h5>
+                  <MapDrawing {locale} {map} {id} pins={item.pins} />
+                  <figcaption>
+                    <ol>{item.pins.map(pin => (
+                      <li><b>{map.points[pin.point].label[locale]}</b> · {pin.text[locale]}</li>
+                    ))}</ol>
+                  </figcaption>
+                </figure>
+              );
+            })}
+          </div>
+          <small>{t('mapLimits')} <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth ↗</a></small>
+          <p>{section.maps.response[locale]}</p>
+        </section>
+      )}
+      <div class="refs">{t('textSources')}
+        {section.references.map(key => <a href={references[key].url}>{references[key].label[locale]}</a>)}
+      </div>
+      <div class="links no-print">
+        {section.related && <a href={'#' + section.related.target}>{section.related.label[locale]} ↓</a>}
+        <a href="#chapter-index">↑ {t('textGuide')}</a>
+      </div>
+    </section>
+  ))}
+  <section id="milestones">
+    <h3>{t('studyDates')}</h3>
+    <ol>{dates.map(event => (
+      <li><a href={'#chapter-date-' + event.id}><b>{event.yearLabel[locale]}</b>{event.title[locale]}</a></li>
+    ))}</ol>
+    <a class="no-print" href="#chapter-dates">{t('viewAllDates')} ({events.length}) ↓</a>
+  </section>
+  <section id="chapter-summary">
+    <h3>{t('chapterSummary')}</h3>
+    <table>
+      <thead><tr>{columns.map(cell => <th scope="col">{cell[locale]}</th>)}</tr></thead>
+      <tbody>
+        {table.map(([criterion, ...cells]) => <tr>
+          <th scope="row">{criterion[locale]}</th>
+          {cells.map(cell => <td>{cell[locale]}</td>)}
+        </tr>)}
+      </tbody>
+    </table>
+    {summary.map((text, i) => <p><CourseText {terms} {locale} anchor={'summary-' + i} text={text[locale]} /></p>)}
+    <div class="links no-print">
+      <a href="#chapter-index">↑ {t('textGuide')}</a>
+      <a href="#context">{t('contextTask')} ↓</a>
+      <a href="#notes">{t('quick')} ↓</a>
+      <a href="#self-check">{uiText('topicQuiz', locale)} ↓</a>
+    </div>
+  </section>
+</article>
+
+<style>
+  article { margin: 1.35rem auto 2rem; }
+  :is(article > section, nav) { max-width: 80ch; margin-inline: auto; }
+  .intro, nav, #chapter-summary {
+    background: var(--sheet); border-block-start: 3px solid var(--teal);
+    padding: clamp(.8rem, 2vw, 1.5rem); margin-block-end: 1.25rem;
+  }
+  .intro { background: var(--teal-soft); }
+  h3, h4, h5 { line-height: 1.45; margin: 0; text-wrap: pretty; }
+  h3 { font-size: 1.42rem; display: flex; gap: .7rem; align-items: baseline; }
+  h3 span { color: var(--brick); font: 700 1.05rem var(--sans); font-variant-numeric: tabular-nums; }
+  h4, h5 { color: var(--teal-deep); font: 680 1.09rem/1.5 var(--sans); }
+  h5 { margin-bottom: .5rem; }
+  p { margin-block: .7rem; max-width: none; line-height: 1.9; }
+  small, .refs, .context, .point-link { color: var(--muted); font: 500 .92rem/1.6 var(--sans); }
+  .context, .point-link { display: inline-block; margin-top: .35rem; }
+  .refs, .links { display: flex; gap: .35rem 1rem; flex-wrap: wrap; align-items: baseline; }
+  .refs { margin-top: 1rem; }
+  .links { margin-top: .75rem; font-size: .95rem; }
+  a { text-decoration: underline; text-underline-offset: .18em; }
+  .reading-section, #milestones { border-top: 1px solid var(--line); margin-block: 1.6rem; padding-top: 1.3rem; }
+  .study-point { margin-top: 1.15rem; }
+  .study-point p { margin-top: .25rem; }
+  .return { display: none; }
+  .study-point:target .return { display: inline-block; }
+  .study-point:target h4, h3:target { background: var(--teal-soft); border-left: 3px solid var(--teal); padding: .4rem .7rem; }
+  nav ol, #milestones ol { padding: 0; display: grid; gap: .3rem 1.4rem; grid-template-columns: repeat(auto-fit,minmax(min(100%,16rem),1fr)); }
+  nav ol { padding-inline-start: 1.6rem; }
+  nav li::marker, .map-pair li::marker { color: var(--teal-deep); font-weight: 700; }
+  nav li a { display: block; padding-block: .24rem; }
+  #milestones li { list-style: none; border-inline-start: 2px solid var(--line); padding-inline-start: .85rem; margin-block: .32rem; }
+  #milestones b { display: block; color: var(--brick); font-variant-numeric: tabular-nums; }
+  .evidence { margin: 1.1rem 0; padding: .95rem 1.15rem; background: var(--sheet); border-inline-start: .23rem solid var(--brick); }
+  .evidence b { display: block; color: var(--brick); }
+  .evidence a { font-size: .93rem; }
+  .evidence blockquote { margin: .6rem 0; padding: 0; border: none; white-space: pre-line; font: 550 1.17rem/1.8 var(--serif); }
+  .evidence p { font-size: .97rem; line-height: 1.75; }
+  .map-study { margin: 1.5rem 0; border-block: 1px solid var(--line); padding-block: .8rem; }
+  .map-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; margin-block: .8rem; }
+  .map-pair figure { background: var(--sheet); padding: .8rem; margin: 0; }
+  .map-pair small { color: var(--brick); font-weight: 700; }
+  .map-pair ol { margin: 0; padding-left: 1.25rem; font-size: .94rem; line-height: 1.65; }
+  .map-pair li { margin-top: .55rem; }
+  table { width: 100%; margin: .9rem 0; border-collapse: collapse; text-align: start; line-height: 1.6; }
+  td, th { text-align: start; vertical-align: top; padding: .6rem; border: 1px solid var(--line); }
+  thead th { color: white; background: var(--teal-deep); }
+  tbody th { width: 21%; background: var(--teal-soft); }
+  @media screen and (max-width: 46rem) {
+    .map-pair { grid-template-columns: 1fr; }
+    .evidence { padding: .65rem .8rem; }
+    h3 { font-size: 1.25rem; }
+    td, th { padding: .38rem; font-size: .92rem; }
+    tbody th { width: 26%; }
+  }
+  @media print {
+    article, .intro, #chapter-summary, .reading-section, #milestones, .map-study { margin: 0; padding: 0; border: none; }
+    article > section { max-width: none; }
+    p, .evidence p, .map-pair ol, th, td { font-size: 10pt; line-height: 1.49; margin-block: 1.5mm; widows: 2; orphans: 2; }
+    h3, h4, h5 { font-size: 12pt; break-after: avoid; margin: 3mm 0 1mm; }
+    h4, h5 { font-size: 11pt; }
+    .evidence, .study-point { margin-block: 2mm; }
+    .evidence, .map-study, tr, #milestones, table { break-inside: avoid; }
+    .evidence { padding: 2mm 3mm; }
+    .evidence blockquote { font-size: 11pt; line-height: 1.45; margin: 1mm 0; }
+    .refs, .context, small, .evidence a { font-size: 8.5pt; line-height: 1.45; margin: 0; }
+    .refs { break-before: avoid; gap: 0 3mm; }
+    .map-pair { gap: 3mm; margin-block: 1mm; }
+    .map-pair figure, td, th { padding: 1.5mm; }
+    .map-pair :global(.legend), .map-pair h5 { margin-block: 1mm; }
+    #milestones ol { margin-block: 2mm; grid-template-columns: repeat(2, 1fr); font-size: 9pt; }
+    #milestones li { margin: 0; }
+    #milestones b { display: inline; margin-inline-end: 2mm; }
+    thead th { background: #eee; color: black; }
+  }
+</style>

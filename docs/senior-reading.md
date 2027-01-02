@@ -2,6 +2,14 @@
 
 The [Education Bureau guide](https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/CHistCAGuide_updated_c_20180108_clean.pdf#page=19) sets the content and gives teachers room to choose a sequence. The year labels on this site describe one such sequence. In each lesson, **Turning points** gives three connected episodes and a question. Ask a student to explain what changed between two episodes, name the person or group able to act differently, then check the example answer. The page reference links to the learning focus in the guide. The guide is a curriculum reference, not the source of every detail in the narrative.
 
+## A3 pilot and expansion notes
+
+See the [45-chapter reading audit](senior-narrative-audit.md) for existing explanations and proposed additions. The A3 teaching sequence in `src/data/dse/narratives.json` combines new prose with references to existing curriculum passages. Each numbered point refers to the chapter’s rows in `requirements.json`. Preserve their order, as existing links and exercises use these positions. To change the teaching sequence, rearrange the narrative sections instead. Each original passage appears once.
+
+The eight sections explore how officials, soldiers, households and rulers experienced policy. The paired maps show relative positions. Consult the written evidence to assess a king’s control over resources. The final ten dates link to the full chronology. The Salt and Iron debate took place under Emperor Zhao and offers a retrospective assessment of Emperor Wu’s policies.
+
+Use the chapter print control for the whole reading, including the summary and worked examples. Use the source worksheet control to print the three original argument-building sources and writing space. The pilot keeps the same draft fields and quiz IDs across languages.
+
 ## How much detail?
 
 Hong Kong Educational Publishing's [public corrections to 新視野中國歷史, second edition](https://www.hkep.com/nss/CHIST2/index_2026.htm) include selected maps and passages from four core volumes and five electives. They show how dates, location and the wording of a claim can matter. These are samples. They cannot establish an average chapter length or prove parity with a complete textbook series.

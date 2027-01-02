@@ -38,16 +38,17 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
     {terms.map(term => <a id={'key-'+term.id} data-term={term.id} href={path('glossary')+'#term-'+term.id}>{term.term[locale]}</a>)}
   </div>
   <TermLookup {locale} {terms} glossaryHref={path('glossary')} />
-  <div class="opening">
-    <h3>{chapter.opening.title[locale]}</h3>
-    {chapter.opening.paragraphs.map((para, i) => (
-      <>
-        <p><CourseText {terms} {locale} anchor={"opening-"+i} text={para[locale]} /></p>
-        <LessonMedia {locale} {media} after={`opening-${i + 1}`} />
-      </>
-    ))}
-  </div>
-  <CurriculumReadings {locale} {terms} code={lesson.code} />
+  <CurriculumReadings {locale} {chapter} {lesson}>
+    <div class="opening">
+      <h3>{chapter.opening.title[locale]}</h3>
+      {chapter.opening.paragraphs.map((para, i) => (
+        <>
+          <p><CourseText {terms} {locale} anchor={"opening-"+i} text={para[locale]} /></p>
+          <LessonMedia {locale} {media} after={`opening-${i + 1}`} />
+        </>
+      ))}
+    </div>
+  </CurriculumReadings>
   <HistoricalPath {media} {locale} {terms} code={lesson.code} />
   <table class="argument">
     <thead>
@@ -148,7 +149,7 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
       <button class="no-print secondary" data-source-print type="button" hidden>{t('stepPrint')}</button>
     </div>
     <div class="extracts">
-      {sources.map((doc, i) => <figure>
+      {sources.map((doc, i) => <figure id={'chapter-source-' + i}>
         <span class="letter">{sourceLetters[i]}</span>{' '}
         <a href={doc.url}>{doc.citation[locale]} ↗</a>
         <blockquote lang={doc.lang ?? 'zh-Hant'} cite={doc.url}>{doc.original}</blockquote>
@@ -264,7 +265,7 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
     .step { break-inside: avoid; margin-bottom: 2mm; }
     .step h4 { margin: 0; font-size: 11pt; }
     .step p { margin: 0 0 2mm; max-width: none; font-size: 10pt; line-height: 1.45; }
-    .step summary, :global([data-source-sheet]) #in-depth > :not(#chapter-texts),
+    .step summary, :global([data-source-sheet]) #in-depth > :global(:not(#chapter-texts)),
     :global([data-source-sheet]) #chapter-texts details { display: none; }
     :global([data-source-sheet]) .step { padding-bottom: 30mm; }
     .opening { max-width: none; margin-block: 2mm; }
@@ -304,6 +305,7 @@ const { cases, events, people, terms, maps, sources, related } = chapter;
           preview.replaceChildren();
           if (show) {
             const copy = extracts[i].cloneNode(true) as HTMLElement;
+            copy.removeAttribute('id');
             const citation = copy.querySelector('a')!;
             citation.target = '_blank';
             citation.rel = 'noopener';

@@ -1018,7 +1018,7 @@ async function checkWrittenPractice(page, root) {
   const chapter = page.locator('#in-depth');
   await page.locator('.jump a[href="#in-depth"]').click();
   assert.equal(await chapter.locator('.argument tbody tr').count(), 3);
-  assert.equal(await chapter.locator('blockquote[cite]').count(), 3);
+  assert.equal(await chapter.locator('#chapter-texts .extracts blockquote[cite]').count(), 3);
   await chapter.locator('#chapter-dates summary').click();
   await chapter.locator('#chapter-maps > summary').click();
   assert.equal(await chapter.locator('#chapter-maps svg:visible').count(), 2);
@@ -1154,7 +1154,76 @@ async function checkWrittenDrafts(page, root) {
   assert.equal(await page.locator('textarea').first().inputValue(), '');
 }
 
+async function checkA3Reading(page, root) {
+  await page.goto(root + 'studies/s4/a3/');
+  const chapter = page.locator('#in-depth');
+  const reading = chapter.locator('#textbook');
+  assert(await chapter.locator('#period-overview').isVisible());
+  assert.equal(await reading.locator('.reading-section').count(), 8);
+  assert(await reading.locator('.evidence blockquote[cite]').count() >= 6);
+  const maps = reading.locator('.map-pair svg');
+  assert.equal(await maps.count(), 2);
+  for (const map of await maps.all()) {
+    assert(await map.isVisible());
+    assert.equal(await map.locator('g.map-pin').count(), 2);
+  }
+  await checkWidth(page);
+
+  // The narrative can change teaching order without changing published quiz links.
+  const points = data('requirements', 'dse').a3.rows.flatMap((row, i) =>
+    row.parts.map((_, j) => `#study-a3-${i + 1}-${j + 1}`)).sort();
+  assert.equal(points.length, 7);
+  assert.deepEqual(await reading.locator('.study-point').evaluateAll(nodes => nodes.map(n => '#' + n.id).sort()), points);
+  await page.locator('.jump a[href="#requirements"]').press('Enter');
+  const guide = page.locator('.outline #requirements');
+  await guide.locator('.background[href="#period-overview"]').press('Enter');
+  await chapter.locator('#period-overview:target').waitFor();
+  const links = guide.locator('ul a[href^="#study-a3-"]');
+  assert.deepEqual(await links.evaluateAll(nodes => nodes.map(n => n.hash).sort()), points);
+  await links.last().click();
+  await reading.locator('.study-point:target').waitFor();
+
+  const milestones = chapter.locator('#milestones li');
+  const dates = chapter.locator('#chapter-dates tbody tr');
+  assert.equal(await milestones.count(), 10);
+  assert.equal(await dates.count(), 22);
+  const targets = await milestones.evaluateAll(items =>
+    items.map(item => item.querySelector('a[href^="#chapter-date-"]')?.hash));
+  const rows = await dates.evaluateAll(nodes => nodes.map(n => '#' + n.id));
+  assert.equal(new Set(targets).size, 10);
+  for (const target of targets) assert(rows.includes(target), `Unknown A3 milestone ${target}`);
+  await milestones.last().locator('a[href^="#chapter-date-"]').press('Enter');
+  await chapter.locator('#chapter-dates ' + targets.at(-1) + ':target').waitFor();
+  await checkWidth(page);
+
+  await page.locator('.jump a[href="#chapter-summary"]').press('Enter');
+  const summary = chapter.locator('#chapter-summary:target');
+  await summary.waitFor();
+  assert.equal(await summary.locator('table tbody tr:visible').count(), 3);
+  await checkWidth(page);
+
+  await page.evaluate(() => { window.print = () => {}; });
+  for (const kind of ['source', 'chapter']) {
+    await chapter.locator('[data-' + kind + '-print]').click();
+    await page.emulateMedia({ media: 'print' });
+    assert.equal(await reading.isVisible(), kind === 'chapter');
+    assert.equal(await chapter.locator('#chapter-texts .extracts blockquote:visible').count(), 3);
+    assert.equal(await chapter.locator('textarea:visible').count(), 0);
+    await page.evaluate(() => window.dispatchEvent(new Event('afterprint')));
+    await page.emulateMedia({ media: 'screen' });
+  }
+  await page.locator('.jump a[href="#self-check"]').click();
+  const quiz = page.locator('#self-check');
+  assert.equal(await quiz.locator('[data-quiz-q]').count(), 40);
+  assert.equal(await quiz.locator('[data-kind="choice"]').count(), 30);
+  await quiz.locator('[data-mode="blank"]').press('Enter');
+  assert.equal(await quiz.locator('[data-quiz-q]:visible').count(), 10);
+  assert.equal(await quiz.locator('[data-fill]:visible').count(), 10);
+  await checkWidth(page);
+}
+
 async function checkSeniorPractice(page, root) {
+  await checkA3Reading(page, root);
   for (const [grade, code] of [['s6', 'c14'], ['s5', 'b12'], ['s4', 'a1']]) {
     await page.goto(root + 'studies/' + grade + '/' + code + '/');
     const guide = page.locator('.outline');
