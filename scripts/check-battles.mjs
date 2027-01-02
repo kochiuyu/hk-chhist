@@ -242,7 +242,14 @@ try {
         const clustered = [...document.querySelectorAll('[data-atlas-cluster]')].flatMap((node) => (node.getAttribute('data-atlas-cluster') || '').split(' ').filter(Boolean));
         const clusterStyles = [...document.querySelectorAll('[data-atlas-cluster]')].map((node) => {
           const style = getComputedStyle(node);
-          return { bg: style.backgroundColor, color: style.color, text: node.textContent || '' };
+          const box = node.getBoundingClientRect();
+          return {
+            bg: style.backgroundColor,
+            color: style.color,
+            text: node.textContent || '',
+            width: box.width,
+            height: box.height,
+          };
         });
         return { visiblePins, clustered, badges: document.querySelectorAll('[data-atlas-cluster]').length, clusterStyles };
       });
@@ -252,6 +259,9 @@ try {
           fail(`${locale} ${width} cluster badge rendered with unreadable black styling`);
         }
         if (!cluster.text.trim()) fail(`${locale} ${width} cluster badge missing count`);
+        if (Math.abs(cluster.width - cluster.height) > 2) {
+          fail(`${locale} ${width} cluster badge is not circular: ${cluster.width.toFixed(1)}x${cluster.height.toFixed(1)}`);
+        }
       }
       const previewMembers = await page.locator('[data-preview-cluster] button').evaluateAll((nodes) => nodes.map((node) => node.textContent || ''));
       const covered = new Set([...atlasCoverage.visiblePins, ...atlasCoverage.clustered]);

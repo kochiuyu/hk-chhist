@@ -414,6 +414,15 @@
     labelLayer.replaceChildren();
     const occupied = [];
     const zoom = home.w / view.w;
+    for (const group of clusters) {
+      if (group.members.length < 2) continue;
+      occupied.push({ x: group.sx - 20, y: group.sy - 20, w: 40, h: 40 });
+    }
+    for (const pin of activePins) {
+      if (pin.classList.contains('is-hidden')) continue;
+      const screen = pin._map ? mapToScreen(pin._map.x, pin._map.y) : pinScreen(pin);
+      occupied.push({ x: screen.x - 12, y: screen.y - 12, w: 24, h: 24 });
+    }
     const addLabel = (text, x, y, className) => {
       const screen = mapToScreen(x, y);
       if (screen.x < 8 || screen.y < 8 || screen.x > cssW - 8 || screen.y > cssH - 8) return;
@@ -421,10 +430,14 @@
       const h = 15;
       const candidates = [
         { x: screen.x - w / 2, y: screen.y - h / 2 },
-        { x: screen.x - w / 2, y: screen.y - h - 8 },
-        { x: screen.x - w / 2, y: screen.y + 8 },
-        { x: screen.x + 8, y: screen.y - h / 2 },
-        { x: screen.x - w - 8, y: screen.y - h / 2 },
+        { x: screen.x - w / 2, y: screen.y - h - 10 },
+        { x: screen.x - w / 2, y: screen.y + 10 },
+        { x: screen.x + 12, y: screen.y - h / 2 },
+        { x: screen.x - w - 12, y: screen.y - h / 2 },
+        { x: screen.x - w / 2, y: screen.y - h - 22 },
+        { x: screen.x - w / 2, y: screen.y + 22 },
+        { x: screen.x + 22, y: screen.y - h / 2 },
+        { x: screen.x - w - 22, y: screen.y - h / 2 },
       ];
       for (const pos of candidates) {
         const box = { x: pos.x, y: pos.y, w, h };
