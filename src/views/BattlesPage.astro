@@ -5,13 +5,11 @@ import ChinaLocator from '../components/ChinaLocator.astro';
 import { localeHref } from '../lib/i18n';
 import { uiText } from '../lib/data';
 import {
-  battleChinaViewBox,
   battleContextLabel,
   battleContexts,
   battleDiagramLabel,
   battleDynastyFilterLabel,
   battleDynastyIds,
-  battleEurasiaViewBox,
   battleFigureHref,
   battleGradeLabel,
   battlePageEntries,
@@ -37,9 +35,13 @@ const eventsHref = localeHref(locale, 'events', base);
 const diagramsHref = localeHref(locale, 'diagrams', base);
 const defaultLeft = 'red-cliffs';
 const defaultRight = 'yellow-sea-battle';
+const defaultEntry = entries.find((entry) => entry.id === defaultLeft)!;
 const edbUrl = 'https://www.edb.gov.hk/tc/curriculum-development/kla/pshe/references-and-resources/chinese-history/war-history.html';
 const sceneLabel = uiText('glossarySceneManhua', locale);
 const mapLabel = uiText('glossarySceneMap', locale);
+const previewSceneLabel = uiText('glossaryToggleScene', locale);
+const previewMapLabel = uiText('glossaryToggleMap', locale);
+const mapHref = `${base}data/battles-map.json`;
 ---
 
 <Base
@@ -61,59 +63,6 @@ const mapLabel = uiText('glossarySceneMap', locale);
   </nav>
 
   <ChinaLocator variant="defs" />
-
-  <section class="battle-atlas" data-battle-atlas data-china-viewbox={battleChinaViewBox} data-eurasia-viewbox={battleEurasiaViewBox}>
-    <div class="atlas-toolbar no-print">
-      <div class="atlas-scope" role="group" aria-label={uiText('battlesAtlasScope', locale)}>
-        <button type="button" data-atlas-scope="china" aria-pressed="true">{uiText('battlesScopeChina', locale)}</button>
-        <button type="button" data-atlas-scope="eurasia" aria-pressed="false">{uiText('battlesScopeEurasia', locale)}</button>
-      </div>
-      <p class="atlas-hint">{uiText('battlesAtlasHint', locale)}</p>
-    </div>
-    <div class="atlas-layout">
-      <svg
-        class="battle-atlas-map china-locator"
-        data-battle-atlas-map
-        viewBox={battleChinaViewBox}
-        overflow="hidden"
-        role="img"
-        aria-label={uiText('battlesAtlasLabel', locale)}
-      >
-        <use href="#china-locator-base" data-locator-base></use>
-        <g data-locator-overlay data-atlas-overlay>
-          {entries.map((entry) => (
-            <g
-              class="atlas-pin"
-              data-atlas-pin={entry.id}
-              data-scope={entry.locatorScope}
-              data-cx={entry.locator.cx}
-              data-cy={entry.locator.cy}
-              tabindex="0"
-              role="button"
-              aria-label={`${entry.term[locale]} · ${entry.record.yearLabel[locale]}`}
-            >
-              {entry.locator.region && <path class="locator-region" d={entry.locator.region}></path>}
-              {entry.locator.route && <path class="locator-route" d={entry.locator.route}></path>}
-              <circle class="locator-halo" cx={entry.locator.cx} cy={entry.locator.cy} r="9"></circle>
-              <circle class="locator-pin" cx={entry.locator.cx} cy={entry.locator.cy} r="3.6"></circle>
-              {entry.record.legendary && (
-                <text class="atlas-legend-mark" x={entry.locator.cx + 8} y={entry.locator.cy - 8}>{uiText('battlesLegendaryMark', locale)}</text>
-              )}
-            </g>
-          ))}
-          <g data-atlas-clusters></g>
-        </g>
-      </svg>
-      <aside class="atlas-preview" data-atlas-preview aria-live="polite">
-        <p class="preview-kicker">{uiText('battlesPreview', locale)}</p>
-        <h2 data-preview-title>{entries.find((entry) => entry.id === defaultLeft)?.term[locale]}</h2>
-        <p data-preview-meta></p>
-        <p data-preview-short></p>
-        <ul class="preview-cluster" data-preview-cluster hidden></ul>
-        <a data-preview-jump href={`#battle-${defaultLeft}`}>{uiText('battlesJumpCard', locale)}</a>
-      </aside>
-    </div>
-  </section>
 
   <form class="battle-filters no-print" data-battle-filters>
     <label>
@@ -162,6 +111,120 @@ const mapLabel = uiText('glossarySceneMap', locale);
     </label>
     <p class="filter-count" data-filter-count>{entries.length}</p>
   </form>
+
+  <section
+    class="battle-atlas"
+    data-battle-atlas
+    data-locale={locale}
+    data-battles-map={mapHref}
+    data-places-href={placesHref}
+    data-timeline-href={timelineHref}
+  >
+    <div class="atlas-toolbar no-print">
+      <div class="atlas-presets" role="group" aria-label={uiText('battlesAtlasScope', locale)}>
+        <button type="button" data-atlas-preset="china" data-atlas-scope="china" aria-pressed="true">{uiText('battlesPresetChina', locale)}</button>
+        <button type="button" data-atlas-preset="north" aria-pressed="false">{uiText('battlesPresetNorth', locale)}</button>
+        <button type="button" data-atlas-preset="yangtze" aria-pressed="false">{uiText('battlesPresetYangtze', locale)}</button>
+        <button type="button" data-atlas-preset="gba" aria-pressed="false">{uiText('battlesPresetGba', locale)}</button>
+        <button type="button" data-atlas-preset="eurasia" data-atlas-scope="eurasia" aria-pressed="false">{uiText('battlesPresetEurasia', locale)}</button>
+      </div>
+      <div class="atlas-zoom" role="group" aria-label={uiText('placesZoomReset', locale)}>
+        <button type="button" data-atlas-zoom="in" aria-label={uiText('placesZoomIn', locale)}>+</button>
+        <button type="button" data-atlas-zoom="out" aria-label={uiText('placesZoomOut', locale)}>−</button>
+        <button type="button" data-atlas-zoom="reset">{uiText('placesZoomReset', locale)}</button>
+      </div>
+      <label class="canal-toggle">
+        <input type="checkbox" data-atlas-canal />
+        <span>{uiText('battlesCanalToggle', locale)}</span>
+      </label>
+      <p class="atlas-hint">{uiText('battlesAtlasHint', locale)}</p>
+    </div>
+    <div class="atlas-layout">
+      <div class="atlas-stage" data-atlas-stage>
+        <canvas
+          class="battle-atlas-canvas"
+          data-battle-atlas-map
+          data-battle-atlas-canvas
+          tabindex="0"
+          role="img"
+          aria-label={uiText('battlesAtlasLabel', locale)}
+        ></canvas>
+        <div class="atlas-overlay" data-atlas-overlay>
+          {entries.map((entry) => (
+            <button
+              type="button"
+              class="atlas-pin"
+              data-atlas-pin={entry.id}
+              data-scope={entry.locatorScope}
+              data-lon={entry.locatorLon}
+              data-lat={entry.locatorLat}
+              data-type={entry.record.warfareType}
+              data-edb={entry.record.edbFocus ? 'true' : 'false'}
+              data-legendary={entry.record.legendary ? 'true' : 'false'}
+              data-title={entry.term[locale]}
+              data-route={entry.locatorPoints ? JSON.stringify(entry.locatorPoints) : ''}
+              data-bbox={entry.locatorBbox ? JSON.stringify(entry.locatorBbox) : ''}
+              aria-label={`${entry.term[locale]} · ${entry.record.yearLabel[locale]}`}
+            >
+              <span class="atlas-pin-shape" aria-hidden="true"></span>
+            </button>
+          ))}
+          <div class="atlas-clusters" data-atlas-clusters></div>
+          <div class="atlas-fan" data-atlas-fan hidden></div>
+          <div class="atlas-labels" data-atlas-labels></div>
+          <div class="atlas-outliers" data-atlas-outliers aria-label={uiText('battlesOutlying', locale)}></div>
+        </div>
+        <div class="atlas-chrome" aria-hidden="true">
+          <div class="atlas-scale" data-atlas-scale><span></span><em>200 {uiText('battlesScaleKm', locale)}</em></div>
+          <div class="atlas-north" data-atlas-north>{uiText('battlesNorth', locale)}</div>
+          <canvas class="atlas-inset" data-atlas-inset hidden></canvas>
+        </div>
+        <p class="atlas-loading" data-atlas-loading>{uiText('battlesMapLoading', locale)}</p>
+      </div>
+      <aside class="atlas-preview" data-atlas-preview aria-live="polite">
+        <p class="preview-kicker">{uiText('battlesPreview', locale)}</p>
+        <div class="preview-visual">
+          <img
+            data-preview-image
+            src={`${base}images/glossary/${defaultEntry.scene}`}
+            width="768"
+            height="512"
+            alt={`${defaultEntry.term[locale]} · ${previewSceneLabel}`}
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="visual-toggle no-print" role="group" aria-label={uiText('battlesPreviewVisual', locale)}>
+            <button type="button" data-preview-visual="scene" aria-pressed="true">{previewSceneLabel}</button>
+            <button type="button" data-preview-visual="map" aria-pressed="false">{previewMapLabel}</button>
+          </div>
+        </div>
+        <h2 data-preview-title>{defaultEntry.term[locale]}</h2>
+        <p data-preview-meta></p>
+        <dl class="preview-facts">
+          <div><dt>{uiText('battlesFieldSides', locale)}</dt><dd data-preview-sides></dd></div>
+          <div><dt>{uiText('battlesFieldCommanders', locale)}</dt><dd data-preview-commanders></dd></div>
+          <div><dt>{uiText('battlesFieldTurning', locale)}</dt><dd data-preview-turning></dd></div>
+        </dl>
+        <ul class="preview-cluster" data-preview-cluster hidden></ul>
+        <div class="preview-actions no-print">
+          <a data-preview-jump href={`#battle-${defaultLeft}`}>{uiText('battlesJumpCard', locale)}</a>
+          <button type="button" data-preview-compare>{uiText('battlesAddCompare', locale)}</button>
+          <a data-preview-places href={placesHref}>{uiText('navPlaces', locale)}</a>
+          <a data-preview-timeline href={timelineHref}>{uiText('navTimeline', locale)}</a>
+        </div>
+      </aside>
+    </div>
+    <div class="atlas-legend" data-atlas-legend>
+      <p>{uiText('battlesLegend', locale)}</p>
+      <ul>
+        <li><span class="legend-swatch legend-naval"></span>{uiText('battlesLegendNaval', locale)}</li>
+        <li><span class="legend-swatch legend-siege"></span>{uiText('battlesLegendSiege', locale)}</li>
+        <li><span class="legend-swatch legend-land"></span>{uiText('battlesLegendLand', locale)}</li>
+        <li><span class="legend-swatch legend-edb"></span>{uiText('battlesLegendEdb', locale)}</li>
+        <li><span class="legend-swatch legend-legend"></span>{uiText('battlesLegendary', locale)}</li>
+      </ul>
+    </div>
+  </section>
 
   <section class="battle-compare" data-battle-compare>
     <h2>{uiText('battlesCompareTitle', locale)}</h2>
@@ -228,6 +291,8 @@ const mapLabel = uiText('glossarySceneMap', locale);
           data-impact={record.significance[locale]}
           data-title={entry.term[locale]}
           data-short={entry.short[locale]}
+          data-scene-src={`${base}images/glossary/${entry.scene}`}
+          data-map-src={`${base}images/glossary/${entry.map}`}
         >
           <div class="battle-visual" data-battle-visual>
             <img
@@ -355,59 +420,80 @@ const mapLabel = uiText('glossarySceneMap', locale);
   .kicker, h1, .lede, .note { margin: 0 0 0.45rem; }
   .lede { max-width: 68ch; }
   .note { color: var(--muted); max-width: 70ch; }
-  .battle-backlinks { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; margin: 0.4rem 0 1.1rem; }
+  .battle-backlinks { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; margin: 0.4rem 0 0.8rem; }
   .battle-backlinks a { font-weight: 650; }
   .battle-atlas, .battle-compare, .edb-pack {
-    margin: 1.2rem 0 1.6rem;
-    padding: 1rem 1.05rem 1.15rem;
+    margin: 1rem 0 1.4rem;
+    padding: 0.85rem 0.95rem 1rem;
     background: var(--sheet);
     border: 1px solid var(--line);
     border-radius: var(--radius-lg);
   }
-  .atlas-toolbar { display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; align-items: center; margin-bottom: 0.7rem; }
-  .atlas-scope { display: flex; gap: 0.4rem; }
-  .atlas-scope button, .visual-toggle button, .battle-filters select, .compare-picks select {
+  .atlas-toolbar { display: flex; flex-wrap: wrap; gap: 0.5rem 0.8rem; align-items: center; margin-bottom: 0.65rem; }
+  .atlas-presets, .atlas-zoom { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  .atlas-presets button, .atlas-zoom button, .visual-toggle button, .battle-filters select, .compare-picks select, .preview-actions button, .preview-actions a {
     border: 1px solid var(--line-strong);
     background: #fff;
     color: var(--ink);
     border-radius: var(--radius-pill);
-    padding: 0.28rem 0.75rem;
+    padding: 0.26rem 0.7rem;
     font: inherit;
     box-shadow: none;
+    text-decoration: none;
   }
-  .atlas-scope button[aria-pressed="true"], .visual-toggle button[aria-pressed="true"] {
+  .atlas-presets button[aria-pressed="true"], .visual-toggle button[aria-pressed="true"] {
     background: var(--teal);
     color: #fff;
     border-color: var(--teal);
   }
-  .atlas-scope button:hover, .visual-toggle button:hover {
+  .atlas-presets button:hover, .atlas-zoom button:hover, .visual-toggle button:hover, .preview-actions button:hover, .preview-actions a:hover {
     background: #eef4f5;
     color: var(--ink);
     border-color: var(--teal);
   }
-  .atlas-scope button[aria-pressed="true"]:hover, .visual-toggle button[aria-pressed="true"]:hover {
+  .atlas-presets button[aria-pressed="true"]:hover, .visual-toggle button[aria-pressed="true"]:hover {
     background: var(--teal-deep);
     color: #fff;
   }
-  .atlas-hint { margin: 0; color: var(--muted); font-size: 0.9rem; }
-  .atlas-layout { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(16rem, 0.8fr); gap: 1rem; }
-  .battle-atlas-map { width: 100%; height: auto; background: #c9dbe4; border-radius: 12px; }
-  .atlas-pin { cursor: pointer; }
-  .atlas-pin.is-selected .locator-pin { fill: #0f4c5c; }
-  .atlas-pin.is-hidden { display: none; }
-  .atlas-legend-mark { font-size: 11px; fill: #8a5e1e; font-weight: 700; }
-  .atlas-cluster { cursor: pointer; }
-  .atlas-cluster circle { fill: #0f4c5c; stroke: #fff8ee; stroke-width: 2; }
-  .atlas-cluster text { fill: #fff; font-size: 11px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
-  .atlas-preview { padding: 0.2rem 0.1rem; }
+  .canal-toggle { display: flex; align-items: center; gap: 0.35rem; font-size: 0.9rem; }
+  .atlas-hint { margin: 0; color: var(--muted); font-size: 0.88rem; flex: 1 1 16rem; }
+  .atlas-layout { display: grid; grid-template-columns: minmax(0, 7fr) minmax(16rem, 3fr); gap: 0.9rem; align-items: stretch; }
+  .atlas-stage {
+    position: relative;
+    height: 600px;
+    background: #d7e4ea;
+    border-radius: 12px;
+    overflow: hidden;
+    touch-action: pan-y;
+  }
+  .battle-atlas-canvas { display: block; width: 100%; height: 100%; cursor: grab; }
+  .atlas-overlay, .atlas-chrome { position: absolute; inset: 0; pointer-events: none; }
+  .atlas-loading { position: absolute; left: 0.8rem; bottom: 0.7rem; margin: 0; color: #3d4a50; font-size: 0.85rem; }
+  .atlas-preview { padding: 0.1rem 0.15rem; display: flex; flex-direction: column; min-width: 0; }
   .preview-kicker { margin: 0; color: var(--brick); font-weight: 700; }
-  .atlas-preview h2 { margin: 0.2rem 0; font-size: 1.2rem; }
-  .preview-cluster { margin: 0.4rem 0; padding-left: 1.1rem; }
+  .preview-visual img { width: 100%; height: auto; border-radius: 10px; display: block; background: #efe6d4; }
+  .visual-toggle { display: flex; gap: 0.4rem; margin-top: 0.45rem; }
+  .atlas-preview h2 { margin: 0.45rem 0 0.2rem; font-size: 1.15rem; }
+  .preview-facts { margin: 0.35rem 0; display: grid; gap: 0.35rem; }
+  .preview-facts dt { font-weight: 700; color: var(--teal); font-size: 0.82rem; }
+  .preview-facts dd { margin: 0.08rem 0 0; font-size: 0.9rem; }
+  .preview-cluster { margin: 0.4rem 0; padding: 0; list-style: none; display: grid; gap: 0.25rem; }
+  .preview-actions { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: auto; }
+  .atlas-legend { margin-top: 0.65rem; }
+  .atlas-legend p { margin: 0 0 0.3rem; font-weight: 700; font-size: 0.88rem; }
+  .atlas-legend ul { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; margin: 0; padding: 0; list-style: none; font-size: 0.84rem; }
+  .atlas-legend li { display: flex; align-items: center; gap: 0.35rem; }
+  .legend-swatch { width: 12px; height: 12px; border: 1.5px solid #3d4a50; display: inline-block; }
+  .legend-naval { background: #1d6f8a; transform: rotate(45deg); }
+  .legend-siege { background: #8a4b2f; }
+  .legend-land { background: #3f6b3a; border-radius: 50%; }
+  .legend-edb { background: #f4efe4; border: 2px solid #c9a227; border-radius: 50%; }
+  .legend-legend { background: #f4efe4; border: 1.5px dashed #8a5e1e; border-radius: 50%; }
   .battle-filters {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 0.7rem 0.8rem;
-    margin: 0 0 1.2rem;
+    margin: 0 0 0.9rem;
     padding: 0.9rem;
     background: var(--surface-subtle);
     border-radius: var(--radius-lg);
@@ -435,7 +521,6 @@ const mapLabel = uiText('glossarySceneMap', locale);
   }
   .battle-card.is-hidden { display: none; }
   .battle-visual img { width: 100%; height: auto; border-radius: 12px; display: block; }
-  .visual-toggle { display: flex; gap: 0.4rem; margin-top: 0.5rem; }
   .battle-heading h2 { margin: 0 0 0.35rem; }
   .battle-badges { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0 0 0.5rem; }
   .badge { background: var(--surface-subtle); border-radius: var(--radius-pill); padding: 0.12rem 0.55rem; font-size: 0.82rem; }
@@ -452,5 +537,157 @@ const mapLabel = uiText('glossarySceneMap', locale);
   @media (max-width: 860px) {
     .atlas-layout, .battle-card, .compare-grid, .compare-picks, .battle-filters { grid-template-columns: 1fr; }
     .battle-search { grid-column: auto; }
+    .atlas-stage { height: 420px; }
+  }
+</style>
+
+<style is:global>
+  .atlas-pin {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    margin: -7px 0 0 -7px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    pointer-events: auto;
+    cursor: pointer;
+  }
+  .atlas-pin.is-hidden, .atlas-cluster.is-hidden { display: none; }
+  .atlas-pin-shape {
+    display: block;
+    width: 12px;
+    height: 12px;
+    margin: 1px;
+    border: 1.5px solid #fff8ee;
+    box-shadow: 0 0 0 1px rgba(40, 36, 28, 0.35);
+    background: #3f6b3a;
+  }
+  .atlas-pin[data-type="naval"] .atlas-pin-shape,
+  .atlas-pin[data-type="coastal-modern"] .atlas-pin-shape {
+    background: #1d6f8a;
+    transform: rotate(45deg);
+    border-radius: 1px;
+  }
+  .atlas-pin[data-type="siege"] .atlas-pin-shape { background: #8a4b2f; border-radius: 1px; }
+  .atlas-pin[data-type="cavalry-field"] .atlas-pin-shape { background: #3f6b3a; border-radius: 50%; }
+  .atlas-pin[data-type="mountain-ambush"] .atlas-pin-shape { background: #5b4b8a; border-radius: 50%; }
+  .atlas-pin[data-type="modern-guerrilla"] .atlas-pin-shape { background: #8a3d4a; border-radius: 50%; }
+  .atlas-pin[data-edb="true"] .atlas-pin-shape { box-shadow: 0 0 0 2px #c9a227, 0 0 0 3.5px #fff8ee; }
+  .atlas-pin[data-legendary="true"] .atlas-pin-shape { border-style: dashed; border-color: #8a5e1e; }
+  .atlas-pin.is-selected .atlas-pin-shape { box-shadow: 0 0 0 3px rgba(15, 76, 92, 0.35), 0 0 0 5px #0f4c5c; }
+  .atlas-cluster {
+    position: absolute;
+    width: 26px;
+    height: 26px;
+    margin: -13px 0 0 -13px;
+    border: 2px solid #fff8ee;
+    border-radius: 50%;
+    background: #0f766e;
+    color: #fff;
+    font: 700 12px/22px "WenQuanYi Micro Hei", "Noto Sans CJK TC", "Noto Sans TC", sans-serif;
+    text-align: center;
+    pointer-events: auto;
+    cursor: pointer;
+    padding: 0;
+  }
+  .atlas-label {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    font: 600 12.5px/1.15 "WenQuanYi Micro Hei", "Noto Sans CJK TC", "Noto Sans TC", sans-serif;
+    color: #2c3338;
+    text-shadow: 0 0 3px #fff8ee, 0 0 6px #fff8ee, 1px 0 0 #fff8ee, -1px 0 0 #fff8ee, 0 1px 0 #fff8ee, 0 -1px 0 #fff8ee;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+  .atlas-label.is-water { color: #3d6270; font-style: italic; font-weight: 600; }
+  .atlas-label.is-capital { font-weight: 700; }
+  .atlas-outlier {
+    position: absolute;
+    pointer-events: auto;
+    border: 1px solid #8aa0a8;
+    background: rgba(255, 248, 238, 0.94);
+    color: #1d2428;
+    border-radius: 999px;
+    padding: 0.12rem 0.45rem;
+    font: 600 11px/1.3 inherit;
+    cursor: pointer;
+    white-space: nowrap;
+    writing-mode: horizontal-tb;
+  }
+  .atlas-fan {
+    position: absolute;
+    pointer-events: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    background: rgba(255, 248, 238, 0.96);
+    border: 1px solid #c9b89a;
+    border-radius: 10px;
+    padding: 0.35rem;
+    min-width: 9rem;
+  }
+  .atlas-fan button {
+    border: 0;
+    background: transparent;
+    text-align: left;
+    font: inherit;
+    cursor: pointer;
+    color: #1d2428;
+  }
+  .preview-cluster button {
+    border: 1px solid #c9b89a;
+    background: #fff;
+    color: #1d2428;
+    border-radius: 8px;
+    padding: 0.2rem 0.5rem;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+  .atlas-scale {
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+    color: #2c3338;
+    font: 600 11px/1.2 sans-serif;
+    text-shadow: 0 0 3px #fff8ee;
+  }
+  .atlas-scale span {
+    display: block;
+    height: 0;
+    border-bottom: 2px solid #2c3338;
+    margin-bottom: 2px;
+  }
+  .atlas-north {
+    position: absolute;
+    left: 12px;
+    top: 10px;
+    width: 22px;
+    height: 28px;
+    text-align: center;
+    font: 700 11px/1 sans-serif;
+    color: #2c3338;
+  }
+  .atlas-north::before {
+    content: "";
+    display: block;
+    width: 0;
+    height: 0;
+    margin: 0 auto 2px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 12px solid #2c3338;
+  }
+  .atlas-inset {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    width: 108px;
+    height: 81px;
+    border: 1px solid #8a7d68;
+    border-radius: 6px;
+    background: #d7e4ea;
+    pointer-events: none;
   }
 </style>

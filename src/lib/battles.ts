@@ -79,6 +79,10 @@ export interface BattlePageEntry {
   locator: LocatorHighlight;
   locatorScope: GlossaryLocatorScope;
   locatorCaption: Localized;
+  locatorLon: number;
+  locatorLat: number;
+  locatorBbox?: [number, number, number, number];
+  locatorPoints?: [number, number][];
   search: string;
 }
 
@@ -196,6 +200,10 @@ export function battlePageEntries(): BattlePageEntry[] {
         locator,
         locatorScope: locatorRecord.scope,
         locatorCaption: locatorRecord.caption,
+        locatorLon: locatorRecord.center[0],
+        locatorLat: locatorRecord.center[1],
+        locatorBbox: locatorRecord.bbox,
+        locatorPoints: locatorRecord.points,
         search,
       };
     })
