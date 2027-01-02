@@ -36,7 +36,9 @@ const badge = section === 'comics'
         ? uiText('narrationBadgeTimeline', locale)
         : section === 'figures'
           ? uiText('narrationBadgeFigures', locale)
-          : uiText('narrationBadgeSummary', locale);
+          : section === 'lessons'
+            ? uiText('narrationBadgeLessons', locale)
+            : uiText('narrationBadgeSummary', locale);
 const autoAdvanceLabel = uiText('narrationAutoAdvance', locale);
 
 function formatTime(seconds: number) {
