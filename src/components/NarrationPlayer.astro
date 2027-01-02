@@ -8,15 +8,18 @@ interface Props {
   section: NarrationSection;
   itemId: string;
   syncControls?: boolean;
+  src?: string;
+  durationSec?: number;
+  compact?: boolean;
 }
 
-const { locale, section, itemId, syncControls = true } = Astro.props;
-const clip = getNarration(section, itemId, locale);
+const { locale, section, itemId, syncControls = true, src: srcProp, durationSec, compact = false } = Astro.props;
+const clip = srcProp ? undefined : getNarration(section, itemId, locale);
 const cues = syncControls ? getNarrationCues(section, itemId, locale) : undefined;
 const cueJson = cues?.length ? JSON.stringify(cues) : '';
 const base = import.meta.env.BASE_URL;
-const src = clip ? `${base}${clip.path}` : '';
-const duration = clip ? clip.durationSec : 0;
+const src = srcProp ?? (clip ? `${base}${clip.path}` : '');
+const duration = durationSec ?? (clip ? clip.durationSec : 0);
 
 const listenLabel = locale === 'zh-HK'
   ? uiText('narrationListenYue', locale)
@@ -27,7 +30,9 @@ const badge = section === 'comics'
   ? uiText('narrationBadgeStory', locale)
   : section === 'diagrams'
     ? uiText('narrationBadgeExplain', locale)
-    : uiText('narrationBadgeSummary', locale);
+    : section === 'glossary'
+      ? uiText('narrationBadgeGlossary', locale)
+      : uiText('narrationBadgeSummary', locale);
 const autoAdvanceLabel = uiText('narrationAutoAdvance', locale);
 
 function formatTime(seconds: number) {
@@ -38,9 +43,9 @@ function formatTime(seconds: number) {
 }
 ---
 
-{clip && (
+{(clip || src) && (
   <div
-    class="narration-player no-print"
+    class:list={['narration-player', 'no-print', compact && 'is-compact']}
     data-narration-player
     data-narration-section={section}
     data-narration-id={itemId}
@@ -275,6 +280,19 @@ function formatTime(seconds: number) {
     if (player) setPlaying(player, false);
   }, true);
 
+  document.addEventListener('loadedmetadata', (event) => {
+    const audio = event.target;
+    if (!(audio instanceof HTMLAudioElement) || !audio.matches('[data-narration-audio]')) return;
+    const player = playerOf(audio);
+    if (!player) return;
+    if ((!Number(player.dataset.duration) || Number(player.dataset.duration) <= 0) && Number.isFinite(audio.duration) && audio.duration > 0) {
+      player.dataset.duration = audio.duration.toFixed(3);
+      const total = player.querySelector('[data-narration-total]');
+      if (total) total.textContent = formatTime(audio.duration);
+    }
+    syncTime(player);
+  }, true);
+
   document.addEventListener('timeupdate', (event) => {
     const audio = event.target;
     if (!(audio instanceof HTMLAudioElement) || !audio.matches('[data-narration-audio]')) return;
@@ -481,6 +499,17 @@ function formatTime(seconds: number) {
     }
     .narration-time { justify-self: start; }
     .narration-auto { justify-self: start; }
+  }
+  .narration-player.is-compact {
+    margin-block: 0.4rem 0.55rem;
+    max-width: none;
+  }
+  .narration-player.is-compact .narration-bar {
+    padding: 0.35rem 0.5rem;
+    gap: 0.22rem 0.5rem;
+  }
+  .narration-player.is-compact .narration-label {
+    font-size: 0.84rem;
   }
   @media print {
     .narration-player { display: none; }

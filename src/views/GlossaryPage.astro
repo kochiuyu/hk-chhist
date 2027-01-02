@@ -1,5 +1,6 @@
 ---
 import Pronunciation from '../components/Pronunciation.astro';
+import NarrationPlayer from '../components/NarrationPlayer.astro';
 import StudyFilters from '../components/StudyFilters.astro';
 import ChinaLocator from '../components/ChinaLocator.astro';
 import BattleCrosslink from '../components/BattleCrosslink.astro';
@@ -9,6 +10,7 @@ import { localeHref } from '../lib/i18n';
 import { topicPath, getPeriod, lessonLabel, periodLabel, pronunciationSearch, allGlossary, allTopics, uiText } from '../lib/data';
 import { glossaryDiagrams, glossarySimulations, glossaryVisual, glossaryVisualStyles } from '../lib/glossary-visuals';
 import { glossaryLocatorCaption, glossaryLocatorHighlight, glossaryLocatorViewBox } from '../lib/glossary-map-locators';
+import { glossaryAudioUrl } from '../lib/glossary-tts';
 import { simulationPath } from '../lib/simulations';
 import type { Locale } from '../lib/types';
 import type { GlossaryVisualStyle } from '../lib/glossary-visuals';
@@ -49,6 +51,8 @@ const entries = allGlossary.map((term) => {
     : undefined;
   const locator = glossaryLocatorHighlight(term.id);
   const locatorCaption = locator ? glossaryLocatorCaption(term.id, locale) : undefined;
+  const narrationSrc = glossaryAudioUrl(term.id, locale);
+  if (!narrationSrc) throw new Error(`Missing glossary narration clip for ${term.id} (${locale})`);
   return {
     term,
     lessons,
@@ -61,6 +65,7 @@ const entries = allGlossary.map((term) => {
     styles: glossaryVisualStyles(term.id).join(' '),
     locator,
     locatorCaption,
+    narrationSrc,
   };
 });
 const mapLocators = entries.filter((entry) => entry.locator);
@@ -71,6 +76,7 @@ const mapLocators = entries.filter((entry) => entry.locator);
   <h1>{uiText('navGlossary', locale)}</h1>
   <p class="lede">{uiText('glossaryIntro', locale)}</p>
   <p class="scene-note">{uiText('glossarySceneNote', locale)}</p>
+  <p class="scene-note no-print">{uiText('glossaryNarrationNote', locale)}</p>
   <BattleCrosslink locale={locale} />
   <p class="no-print">{uiText('pronunciationHelp', locale)}</p>
   <ChinaLocator variant="defs" />
@@ -83,7 +89,7 @@ const mapLocators = entries.filter((entry) => entry.locator);
       <button type="button" class="visual-style-pill" data-visual-filter="institutional_diagram" aria-pressed="false">{uiText('glossarySceneDiagram', locale)}</button>
     </div>
     <ul class="grid directory">
-      {entries.map(({ term, lessons, visual, diagrams, simulations, badge, alt, companion, styles, locator, locatorCaption }) => (
+      {entries.map(({ term, lessons, visual, diagrams, simulations, badge, alt, companion, styles, locator, locatorCaption, narrationSrc }) => (
         <li class="card" tabindex="-1" id={`term-${term.id}`} data-item data-grade={getPeriod(term.periodId).grade} data-strand={term.strand} data-period={term.periodId}
           data-visual-style={visual.visualStyle}
           data-visual-styles={styles}
@@ -132,6 +138,7 @@ const mapLocators = entries.filter((entry) => entry.locator);
             <small lang={locale === 'en' ? 'zh-HK' : 'en'}>{term.term[locale === 'en' ? 'zh-HK' : 'en']}</small>
           </h2>
           <Pronunciation entry={term} {locale} />
+          <NarrationPlayer {locale} section="glossary" itemId={term.id} src={narrationSrc} compact />
           <div data-memory id={`definition-${term.id}`}>
             <p><strong>{term.short[locale]}</strong></p>
             <p>{term.definition[locale]}</p>
@@ -170,6 +177,9 @@ const mapLocators = entries.filter((entry) => entry.locator);
       <p class="scene-badge-inline" data-glossary-badge></p>
       <h2 id="glossary-lightbox-title" data-glossary-title></h2>
       <p class="scene-desc" data-glossary-desc></p>
+      <div data-glossary-lightbox-narration hidden>
+        <NarrationPlayer {locale} section="glossary" itemId="lightbox" src={glossaryAudioUrl(allGlossary[0].id, locale)} compact />
+      </div>
       <figure class="lightbox-locator" data-glossary-locator hidden>
         <svg class="china-locator china-locator-lightbox" viewBox={glossaryLocatorViewBox} overflow="hidden" role="img" data-glossary-locator-map aria-label={uiText('glossaryLocatorLabel', locale)} focusable="false">
           <use href="#china-locator-base" data-locator-base></use>
@@ -466,6 +476,8 @@ const mapLocators = entries.filter((entry) => entry.locator);
   }
   .scene-lightbox h2 { margin: 0 0 .4rem; font: 700 1.25rem/1.35 var(--serif); }
   .scene-desc { margin: 0; max-width: var(--measure); }
+  [data-glossary-lightbox-narration] { margin-top: 0.7rem; }
+  [data-glossary-lightbox-narration][hidden] { display: none; }
   @media (max-width: 640px) {
     .map-locator-inset { width: 72px; height: 54px; }
     .visual-toggle button { min-height: 32px; }
