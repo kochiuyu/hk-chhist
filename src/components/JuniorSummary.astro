@@ -1,0 +1,75 @@
+---
+import { uiText } from '../lib/data';
+import { localeHref } from '../lib/i18n';
+import type { JuniorReading } from '../lib/junior-readings';
+import type { GlossaryTerm, Locale, TimelineEvent } from '../lib/types';
+import CourseText from './CourseText.astro';
+import StudyTable from './StudyTable.astro';
+
+interface Props {
+  locale: Locale;
+  reading: JuniorReading;
+  events: TimelineEvent[];
+  terms: GlossaryTerm[];
+}
+const { locale, reading, events, terms } = Astro.props;
+const timeline = localeHref(locale, 'timeline', import.meta.env.BASE_URL);
+const dates = reading.milestones.map(id => {
+  const event = events.find(item => item.id === id);
+  if (!event) throw new Error(`Missing junior timeline event ${id}`);
+  return event;
+});
+const headings = {
+  dates: { 'zh-HK': '大事年表', 'zh-CN': '大事年表', en: 'Key dates' },
+  summary: { 'zh-HK': '本章總結', 'zh-CN': '本章总结', en: 'Chapter summary' },
+};
+---
+
+<section id="milestones" aria-labelledby="milestones-title">
+  <h2 id="milestones-title">{headings.dates[locale]}</h2>
+  <ol role="list">
+    {dates.map(event => (
+      <li>
+        <b>{event.yearLabel[locale]}</b>
+        {event.level === 'extension' && <small class="badge">{uiText('timelineExtension', locale)}</small>}
+        <a href={`${timeline}#event-${event.id}`}>{event.title[locale]}</a>
+      </li>
+    ))}
+  </ol>
+</section>
+<section id="chapter-summary" aria-labelledby="summary-title">
+  <h2 id="summary-title">{headings.summary[locale]}</h2>
+  <StudyTable {locale} table={reading} labelledBy="summary-title" />
+  {reading.summary.map((paragraph, i) => (
+    <p><CourseText {terms} {locale} text={paragraph[locale]} anchor={`junior-summary-${i}`} /></p>
+  ))}
+</section>
+
+<style>
+  section { scroll-margin-top: calc(var(--study-offset, 6.5rem) + 1rem); }
+  h2 { margin: 0 0 .85rem; }
+  #milestones { border-top: 1px solid var(--line); margin-block: 1.6rem; padding-top: 1.3rem; }
+  ol {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: 1rem 1.4rem; padding: 0; list-style: none;
+  }
+  li { border-inline-start: 2px solid var(--line); padding-inline-start: .85rem; }
+  b { display: block; color: var(--brick); font-variant-numeric: tabular-nums; }
+  a { text-decoration: underline; text-underline-offset: .18em; }
+  #chapter-summary {
+    background: var(--sheet); border-top: 3px solid var(--teal);
+    padding: clamp(.8rem, 2vw, 1.5rem); margin-bottom: 1.5rem;
+  }
+  p { margin: .85rem 0 0; line-height: 1.9; }
+  @media screen and (max-width: 59.999rem) {
+    section { scroll-margin-top: 1.5rem; }
+  }
+  @media print {
+    #milestones, #chapter-summary { border: none; padding: 0; margin-block: 3mm; background: none; }
+    #milestones, p { break-inside: avoid; }
+    h2 { break-after: avoid; margin-bottom: 2mm; }
+    ol { grid-template-columns: repeat(2, 1fr); margin: 0; gap: 2mm 4mm; font-size: 9pt; }
+    b { display: inline; margin-inline-end: 2mm; }
+    p { margin-top: 2mm; line-height: 1.4; }
+  }
+</style>

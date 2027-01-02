@@ -15,6 +15,10 @@ import LessonVisual from '../components/LessonVisual.astro';
 import LessonMedia from '../components/LessonMedia.astro';
 import { lessonMedia } from '../lib/lesson-media';
 import { lessonAudioUrl } from '../lib/phase3-tts';
+import { juniorReadings } from '../lib/junior-readings';
+import CourseText from '../components/CourseText.astro';
+import JuniorEvidence from '../components/JuniorEvidence.astro';
+import JuniorSummary from '../components/JuniorSummary.astro';
 import StudyTable from '../components/StudyTable.astro';
 import QuizBlock from '../components/QuizBlock.astro';
 import { localeHref } from '../lib/i18n';
@@ -35,6 +39,12 @@ const base = import.meta.env.BASE_URL;
 const period = getPeriod(periodId);
 const topic = getTopic(periodId, topicId);
 const content = getTopicContent(topicId);
+const reading = juniorReadings[topicId];
+const labels = {
+  'zh-HK': { read: '課文', summary: '總結', quiz: '自測', more: '更多', intro: '本章導讀', text: '課文研習', dates: '大事年表', maps: '對讀地圖' },
+  'zh-CN': { read: '课文', summary: '总结', quiz: '自测', more: '更多', intro: '本章导读', text: '课文研习', dates: '大事年表', maps: '对读地图' },
+  en: { read: 'Read', summary: 'Summary', quiz: 'Quiz', more: 'More', intro: 'Chapter overview', text: 'Explore the chapter', dates: 'Key dates', maps: 'Compare maps' },
+}[locale];
 const { requirements, extended, hongKong, keyPoints } = linkStudyGuide(content, topic, locale);
 const events = allTimeline.filter((event) => event.topicId === topicId);
 const figures = allFigures.filter((figure) => figure.topicIds.includes(topicId));
@@ -80,58 +90,70 @@ const lessonNarration = Object.fromEntries(content.sections.map((section) => {
       {(topic.kind === 'elective' || topic.electives) && (
         <p><span class="badge">{uiText('elective', locale)} · {topic.electiveChoose === 3 ? uiText('chooseOneOfThree', locale) : uiText('chooseOneOfTwo', locale)}</span></p>
       )}
-      <p class="lede">{content.summary[locale]}</p>
-      <NarrationPlayer {locale} section="topics" itemId={topicId} />
     </header>
 
     <nav class="lesson-guide no-print" aria-label={uiText('contents', locale)}>
-      <details open>
-        <summary>{uiText('contents', locale)}</summary>
-        <ol>
-          {content.sections.map((section) => (
-            <li><a href={`#${section.id}`}>{section.heading[locale]}</a></li>
-          ))}
-        </ol>
-        <div class="links">
-          <a href="#requirements">{uiText('expected', locale)}</a>
-          {localTopic && <a href="#local-sources">{uiText('localHistory', locale)}</a>}
-          <a href="#key-points">{uiText('keyPoints', locale)}</a>
-          {terms.length > 0 && <a href="#terms">{uiText('terms', locale)}</a>}
-          {figures.length > 0 && <a href="#people">{uiText('relatedFigures', locale)}</a>}
+      <a href="#period-overview">{labels.read}</a>
+      <a href="#chapter-summary">{labels.summary}</a>
+      <a href="#self-check">{labels.quiz} ({questions.length})</a>
+      <details class="directory">
+        <summary>{labels.more}</summary>
+        <div class="directory-list">
+          <ol>
+            {content.sections.map((section) => (
+              <li><a href={`#${section.id}`}>{section.heading[locale]}</a></li>
+            ))}
+          </ol>
+          <div class="links">
+            <a href="#requirements">{uiText('expected', locale)}</a>
+            <a href="#reading-source">{uiText('sourcePractice', locale)}</a>
+            <a href="#reading-maps">{labels.maps}</a>
+            <a href="#milestones">{labels.dates}</a>
+            {localTopic && <a href="#local-sources">{uiText('localHistory', locale)}</a>}
+            <a href="#key-points">{uiText('keyPoints', locale)}</a>
+            {terms.length > 0 && <a href="#terms">{uiText('terms', locale)}</a>}
+            {figures.length > 0 && <a href="#people">{uiText('relatedFigures', locale)}</a>}
+          </div>
+          <div class="links shortcuts">
+            {[
+              { kind: 'navSimulations', prefix: 'sim', items: simulations },
+              { kind: 'navDiagrams', prefix: 'diagram', items: diagrams },
+              { kind: 'navComics', prefix: 'comic', items: comics },
+            ].map(({ kind, prefix, items }) => items.length > 0 && (
+              <details class="media-shortcuts">
+                <summary>{uiText(kind, locale)} ({items.length})</summary>
+                {items.map(item => <a href={`#${prefix}-${item.id}`}>{item.title[locale]} ↓</a>)}
+              </details>
+            ))}
+            {visual && <a href={`#visual-${topicId}`}>{uiText('visualStudy', locale)} ↓</a>}
+            <a href="#photos">{uiText('photoGallery', locale)} ↓</a>
+            {maps.map((map) => (
+              <a class="map-link" href={`${periodHref}#map-${mapKey(map)}`} title={map.title[locale]}>
+                {uiText('lessonMap', locale)} · {map.label[locale]} ↗
+              </a>
+            ))}
+            <a href={writtenTask}>{studyText(locale)('written')} ↗</a>
+            <a href={advanced.href}>{studyText(locale)('fromCourse')} ↗</a>
+            <a href={`#q-photo-${topicId}`}>{uiText('pictureStudy', locale)} 1</a>
+            <a href={`#q-scene-${topicId}`}>{uiText('pictureStudy', locale)} 2</a>
+            {sourceQuestions.map((question, i) => (
+              <a class="source-link" href={`#${question.id}`} title={question.source?.citation[locale]}>
+                {uiText('sourcePractice', locale)} {i + 1}
+              </a>
+            ))}
+          </div>
         </div>
       </details>
-      <div class="links shortcuts">
-        {[
-          { kind: 'navSimulations', prefix: 'sim', items: simulations },
-          { kind: 'navDiagrams', prefix: 'diagram', items: diagrams },
-          { kind: 'navComics', prefix: 'comic', items: comics },
-        ].map(({ kind, prefix, items }) => items.length > 0 && (
-          <details class="media-shortcuts">
-            <summary>{uiText(kind, locale)} ({items.length})</summary>
-            {items.map(item => <a href={`#${prefix}-${item.id}`}>{item.title[locale]} ↓</a>)}
-          </details>
-        ))}
-        {visual && <a href={`#visual-${topicId}`}>{uiText('visualStudy', locale)} ↓</a>}
-        <a href="#photos">{uiText('photoGallery', locale)} ↓</a>
-        {maps.map((map) => (
-          <a class="map-link" href={`${periodHref}#map-${mapKey(map)}`} title={map.title[locale]}>
-            {uiText('lessonMap', locale)} · {map.label[locale]} ↗
-          </a>
-        ))}
-        <a href={writtenTask}>{studyText(locale)('written')} ↗</a>
-        <a href={advanced.href}>{studyText(locale)('fromCourse')} ↗</a>
-        <a href="#self-check">{uiText('topicQuiz', locale)} ({questions.length})</a>
-        <a href={`#q-photo-${topicId}`}>{uiText('pictureStudy', locale)} 1</a>
-        <a href={`#q-scene-${topicId}`}>{uiText('pictureStudy', locale)} 2</a>
-        {sourceQuestions.map((question, i) => (
-          <a class="source-link" href={`#${question.id}`} title={question.source?.citation[locale]}>
-            {uiText('sourcePractice', locale)} {i + 1}
-          </a>
-        ))}
-      </div>
     </nav>
 
     <div class="reading">
+      <section id="period-overview" aria-labelledby="overview-title">
+        <h2 id="overview-title">{labels.intro}</h2>
+        {reading.overview.map((paragraph, i) => (
+          <p><CourseText {locale} {terms} text={paragraph[locale]} anchor={`intro-${i}`} /></p>
+        ))}
+        <NarrationPlayer {locale} section="topics" itemId={topicId} compact />
+      </section>
       <details class="outline" data-print-expand>
         <summary>
           {uiText('outline', locale)} · {uiText('maxLessons', locale)} {topic.maxLessons} {uiText('lessons', locale)}
@@ -173,12 +195,15 @@ const lessonNarration = Object.fromEntries(content.sections.map((section) => {
         )}
       </details>
 
-      <h2 id="notes">{uiText('studyNotes', locale)}</h2>
+      <h2 id="notes">{labels.text}</h2>
       {terms.length > 0 && <p class="term-hint no-print">{uiText('termHint', locale)}</p>}
       {content.sections.map((section, i) => (
         <>
           <section id={section.id}>
             <h3><span aria-hidden="true">0{i + 1}</span>{section.heading[locale]}</h3>
+            <p class="section-lead">
+              <CourseText {locale} {terms} text={reading.leads[section.id][locale]} anchor={`lead-${section.id}`} />
+            </p>
             <NarrationPlayer {locale} section="lessons" itemId={section.id} src={lessonNarration[section.id]} compact />
             {linkTerms(section, locale).map((parts, index) => {
               const { point, subheading, evidence } = section.body[index];
@@ -197,6 +222,7 @@ const lessonNarration = Object.fromEntries(content.sections.map((section) => {
                 {evidence && <SourceCheck {locale} {evidence} />}
               </>;
             })}
+            {reading.source.section === section.id && <JuniorEvidence {locale} source={reading.source} />}
             <div class="explanation">
               <h4 id={`explain-${section.id}`}>{section.explanation.title[locale]}</h4>
               {section.explanation.paragraphs.map((paragraph, index) => (
@@ -225,6 +251,7 @@ const lessonNarration = Object.fromEntries(content.sections.map((section) => {
                 <span>{question.source?.citation[locale]} ↓</span>
               </a>
             ))}
+            {reading.maps.section === section.id && <JuniorEvidence {locale} {maps} {periodHref} comparison={reading.maps} />}
             <SectionDates locale={locale} events={events.filter((event) => event.noteAnchor === section.id)} />
             {table?.section === section.id && <StudyTable table={table} locale={locale} />}
           </section>
@@ -250,14 +277,10 @@ const lessonNarration = Object.fromEntries(content.sections.map((section) => {
         </div>
       )}
       {localTopic && <LocalSources locale={locale} topicId={localTopic} mapHref={`${periodHref}#map-${topicId}`} />}
-      <section class="photo-gallery" aria-labelledby="photos">
-        <h2 id="photos">{uiText('photoGallery', locale)}</h2>
-        <div class="visual-pair">
-          {photos.map(({ id, image }) => <AnnotatedPhoto photo={image} {locale} questionId={id} />)}
-        </div>
-      </section>
+      <JuniorSummary {locale} {reading} {events} {terms} />
       <div class="points">
         <h2 id="key-points">{uiText('keyPoints', locale)}</h2>
+        <p>{content.summary[locale]}</p>
         <NarrationPlayer {locale} section="topics" itemId={topicId} />
         <ul>{content.keyPoints.map((item, index) => (
           <li id={item.point && `study-${item.point.id}`}>
@@ -269,6 +292,13 @@ const lessonNarration = Object.fromEntries(content.sections.map((section) => {
           </li>
         ))}</ul>
       </div>
+
+      <section class="photo-gallery" aria-labelledby="photos">
+        <h2 id="photos">{uiText('photoGallery', locale)}</h2>
+        <div class="visual-pair">
+          {photos.map(({ id, image }) => <AnnotatedPhoto photo={image} {locale} questionId={id} />)}
+        </div>
+      </section>
 
       {terms.length > 0 && (
         <div class="terms">
@@ -337,6 +367,12 @@ const lessonNarration = Object.fromEntries(content.sections.map((section) => {
     guide.open = desktop.matches;
     desktop.addEventListener('change', () => { guide.open = desktop.matches; });
 
+    guide.closest('nav')?.addEventListener('click', (event) => {
+      if (!desktop.matches && event.target instanceof Element && event.target.closest('a[href^="#"]')) {
+        guide.open = false;
+      }
+    });
+
     const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('.lesson-guide a[href^="#"]'));
     // Shortcuts are grouped by medium, but the active link follows the text.
     links.sort((a, b) => {
@@ -399,7 +435,7 @@ const lessonNarration = Object.fromEntries(content.sections.map((section) => {
     margin-inline-start: 0.45rem;
     flex-shrink: 0;
   }
-  .lesson-guide details[open] summary::after { transform: rotate(225deg); margin-top: 0.15rem; }
+  .lesson-guide details[open] > summary::after { transform: rotate(225deg); margin-top: 0.15rem; }
   .lesson-guide ol { margin: 0.15rem 0 0.55rem; padding-left: 1.25rem; }
   .lesson-guide li::marker { font-weight: 700; color: var(--brick); font-size: 0.85em; }
   .lesson-guide a {
@@ -411,6 +447,10 @@ const lessonNarration = Object.fromEntries(content.sections.map((section) => {
     text-decoration: none;
     transition: background-color 0.15s ease, color 0.15s ease;
   }
+  .lesson-guide > a { color: var(--teal-deep); font-size: .89rem; font-weight: 650; }
+  .directory > summary { border-bottom: 1px solid var(--line); }
+  #period-overview { margin-block: 1rem 1.25rem; }
+  #overview-title { font: 700 1rem var(--sans); color: var(--brick); margin: 0; }
   .lesson-guide a[aria-current] {
     background: var(--brick-soft);
     color: var(--brick);
@@ -610,8 +650,24 @@ const lessonNarration = Object.fromEntries(content.sections.map((section) => {
   .more a[rel="next"] { text-align: right; align-items: flex-end; }
   @media (max-width: 59.999rem) {
     .lesson { display: block; max-width: 46rem; margin-inline: auto; }
-    .lesson-guide { padding: 0.35rem 0.9rem 0.65rem; margin-bottom: 1.15rem; }
-    .lesson-guide summary { font-size: 1rem; }
+    .lesson header h1 { font-size: clamp(1.48rem, 6.8vw, 2.2rem); line-height: 1.2; }
+    .lesson-guide {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, max-content));
+      justify-content: space-between;
+      align-items: center;
+      padding: .15rem .4rem;
+      margin-block: .85rem 1.15rem;
+    }
+    .lesson-guide > a, .directory > summary {
+      justify-content: center;
+      font-size: clamp(.825rem, 3.8vw, 1rem);
+      padding: .4rem clamp(.15rem, .9vw, .7rem);
+      border: none;
+    }
+    .directory[open], .directory[open]::details-content { display: contents; }
+    .directory[open] > summary { background: var(--teal-soft); border-radius: var(--radius-sm); }
+    .directory-list { grid-column: 1/-1; padding: .5rem; border-top: 1px solid var(--line); }
     .lesson-guide a { min-height: 44px; display: inline-flex; align-items: center; }
     .lesson-guide ol a { display: flex; }
     .links { gap: 0.35rem; }

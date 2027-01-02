@@ -1,32 +1,39 @@
 ---
 import type { LessonTable, Locale } from '../lib/types';
 
-interface Props {
-  table: LessonTable;
-  locale: Locale;
-}
-const { table, locale } = Astro.props;
+type Props = { locale: Locale } & (
+  | { table: LessonTable; labelledBy?: never }
+  | { table: Pick<LessonTable, 'headers' | 'rows'>; labelledBy: string }
+);
+const { table, locale, labelledBy } = Astro.props;
+const lesson = 'detail' in table ? table : undefined;
 ---
-<div class="study-table">
-  <table>
-    <caption>{table.title[locale]}</caption>
-    <thead>
-      <tr>{table.headers.map((header) => <th scope="col">{header[locale]}</th>)}</tr>
+<div class={lesson ? 'study-table' : 'summary-table'}>
+  <table role="table" aria-labelledby={labelledBy}>
+    {lesson && <caption>{lesson.title[locale]}</caption>}
+    <thead role="rowgroup">
+      <tr role="row">{table.headers.map((header) => <th role="columnheader" scope="col">{header[locale]}</th>)}</tr>
     </thead>
-    <tbody>
+    <tbody role="rowgroup">
       {table.rows.map(([heading, ...cells]) => (
-        <tr>
-          <th scope="row">{heading[locale]}</th>
-          {cells.map((cell) => <td>{cell[locale]}</td>)}
+        <tr role="row">
+          <th role="rowheader" scope="row">{heading[locale]}</th>
+          {cells.map((cell, i) => (
+            <td role="cell">
+              {locale === 'en' && <b class="mobile-label" aria-hidden="true">{table.headers[i + 1][locale]}</b>}
+              {cell[locale]}
+            </td>
+          ))}
         </tr>
       ))}
     </tbody>
   </table>
-  <p>{table.detail[locale]}</p>
+  {lesson && <p>{lesson.detail[locale]}</p>}
 </div>
 
 <style>
   .study-table { margin-block: 1.3rem; border-top: 3px solid var(--teal); }
+  .mobile-label { display: none; }
   table { width: 100%; border-collapse: collapse; text-align: start; line-height: 1.5; }
   caption { text-align: start; font: bold 1.15rem var(--serif); color: var(--teal); padding: 0.8rem 0; }
   th, td { text-align: start; vertical-align: top; border-bottom: 1px solid var(--line); padding: 0.6rem; }
@@ -34,15 +41,29 @@ const { table, locale } = Astro.props;
   tbody th { color: var(--teal); }
   tbody tr:nth-child(even) { background: #e5eeeb; }
   p { margin: 0.85rem 0; line-height: 1.7; }
-  @media (max-width: 40rem) {
+  @media screen and (max-width: 40rem) {
     table { font-size: 0.94rem; hyphens: auto; overflow-wrap: normal; }
     th, td { padding: 0.45rem 0.3rem; }
   }
-  @media (max-width: 19rem) {
+  @media screen and (max-width: 19rem) {
     table { overflow-wrap: anywhere; }
   }
+  @media screen and (max-width: 42rem) {
+    table:lang(en), table:lang(en) :is(caption, tbody, tr, th, td) { display: block; }
+    table:lang(en) thead {
+      position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);
+    }
+    table:lang(en) tbody tr { border: 1px solid var(--line); margin-bottom: .85rem; }
+    table:lang(en) tbody :is(th, td) {
+      border: none; padding: .55rem .75rem; font-size: 1rem;
+      overflow-wrap: anywhere; word-break: normal; hyphens: auto;
+    }
+    table:lang(en) tbody th { color: var(--on-teal); background: var(--teal-deep); }
+    table:lang(en) tbody td + td { border-top: 1px solid var(--line); }
+    table:lang(en) .mobile-label { display: block; color: var(--teal-deep); margin-bottom: .15rem; font-size: .9rem; }
+  }
   @media print {
-    .study-table { break-inside: avoid; }
+    .study-table, .summary-table, tr { break-inside: avoid; }
     thead { color: black; background: none; }
     th, td { padding: 0.25rem; }
     p { line-height: 1.4; }

@@ -37,3 +37,23 @@ The baseline is [9582bb1](https://github.com/kochiuyu/hk-chhist/commit/9582bb1).
 | Total | 27 | 79 | 178 | 34,030 → 50,267 | 18,003 → 26,687 |
 
 The new paragraphs are original and appear in Traditional Chinese, Simplified Chinese and English. The same sections link to the existing 81 written-source exercises where relevant. Each lesson now pairs an annotated map with a photograph in the notes. For example, the [S3 defence of Hong Kong](https://kochiuyu.github.io/hk-chhist/s3/republic-of-china/anti-japanese-war/#visual-anti-japanese-war) places a photograph of the Mount Davis battery beside a map of the Japanese landing at North Point. Students locate both sites and consider what else they would need to know about the range of the gun. The textbook samples also use groups of photographs on a single spread. The figures above measure growth in the site’s own prose and do not establish full textbook equivalence.
+
+## Adapting the S4 A3 chapter format for junior readers
+
+The junior course uses the sequence from [S4 A3](https://kochiuyu.github.io/hk-chhist/en/studies/s4/a3/). Students start with a concrete problem, follow a historical explanation, test a claim against evidence and return to the opening problem in a short summary. This follows the [EDB junior curriculum guide](https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pshe/CHist_Curr_Guide_S1-3_Chi_final.pdf), printed pp. 62–63, on reading sources and locating events in time and space. The number of activities and selected dates are editorial choices.
+
+| Form | Example activity | What students practise |
+| --- | --- | --- |
+| [S1 · Supplying Qin troops](https://kochiuyu.github.io/hk-chhist/en/s1/qin-han/qin-unification/#reading-maps) | Trace the Straight Road and the Lingqu Canal. Where were the troops going and how could food reach them? | Use two labelled places on each map to explain a practical problem. |
+| [S2 · Song reunification](https://kochiuyu.github.io/hk-chhist/en/s2/song-yuan/five-dynasties-song-unification/#reading-source) | Compare the mobilisation at Taiyuan in 969 with the capture of the city in 979. | Distinguish the date of a campaign from the date a state fell. |
+| [S3 · Hong Kong and reform](https://kochiuyu.github.io/hk-chhist/en/s3/prc/reform-opening/#reading-source) | Read the date of the Joint Declaration alongside the date specified in its first clause. | Distinguish an agreement from its implementation and suggest evidence of what happened on the day. |
+
+The additions below count only the two opening paragraphs, one introduction to each existing section and two concluding paragraphs. Chinese figures include punctuation. English figures count words separated by spaces. These counts exclude the summary table, quotations, questions, answers and map annotations.
+
+| Form | Lessons | Section introductions | Traditional Chinese characters | English words | Selected timeline events |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| S1 | 13 | 35 | 6,376 | 3,818 | 72 |
+| S2 | 8 | 26 | 4,956 | 2,952 | 48 |
+| S3 | 6 | 18 | 4,035 | 2,265 | 36 |
+
+Each map comparison draws on two existing atlas views. Each guided reading keeps the original wording of the quotation, gives its meaning in the page language and lets the student reveal a worked answer. Students can go straight to the summary table and revision points. The short timeline omits extension-only events. The original curriculum links and elective choices remain in the chapter.

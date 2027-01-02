@@ -1,0 +1,105 @@
+---
+import { mapKey, uiText } from '../lib/data';
+import type { JuniorReading } from '../lib/junior-readings';
+import type { Locale, StudyMap } from '../lib/types';
+import MapDrawing from './MapDrawing.astro';
+
+type Props =
+  | { locale: Locale; source: JuniorReading['source'] }
+  | { locale: Locale; comparison: JuniorReading['maps']; maps: StudyMap[]; periodHref: string };
+
+const props = Astro.props;
+const { locale } = props;
+const source = 'source' in props ? props.source : undefined;
+const study = 'source' in props ? props.source : props.comparison;
+const id = source ? 'reading-source' : 'reading-maps';
+const heading = source ? uiText('sourcePractice', locale)
+  : { 'zh-HK': '對讀地圖', 'zh-CN': '对读地图', en: 'Compare maps' }[locale];
+const panels = 'comparison' in props ? props.comparison.pair.map(({ map: key, pins }, index) => {
+  const map = props.maps.find((entry) => mapKey(entry) === key);
+  if (!map) throw new Error(`Missing lesson map ${key}`);
+  return { map, pins, drawingId: `reading-map-${index + 1}`, href: `${props.periodHref}#map-${key}` };
+}) : [];
+---
+<div class="junior-evidence" {id} role="region" aria-labelledby={`${id}-title`}>
+  <h4 id={`${id}-title`}>{heading}</h4>
+  {source && (
+    <>
+      <figure>
+        <blockquote lang={source.lang ?? 'zh-Hant'} cite={source.url}>{source.original}</blockquote>
+        <figcaption><a href={source.url}>{source.citation[locale]} ↗</a></figcaption>
+      </figure>
+      <p class="gloss">{source.reading[locale]}</p>
+    </>
+  )}
+  <p class="prompt">{study.question[locale]}</p>
+  {!source && (
+    <>
+      <div class="map-pair">
+        {panels.map(({ map, pins, drawingId, href }) => (
+          <figure>
+            <h5 id={`${drawingId}-title`}>
+              <a {href} title={map.title[locale]}>{map.label[locale]} ↗</a>
+              <small>{map.era[locale]}</small>
+            </h5>
+            <MapDrawing {locale} {map} {pins} id={drawingId} />
+            <figcaption>
+              <ol>
+                {pins.map((pin) => (
+                  <li><strong>{map.points[pin.point].label[locale]}</strong> · {pin.text[locale]}</li>
+                ))}
+              </ol>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+      <small>{uiText('mapIntro', locale)} <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth ↗</a></small>
+    </>
+  )}
+  <details data-print-expand>
+    <summary>{uiText('answerKey', locale)}</summary>
+    <p>{study.answer[locale]}</p>
+  </details>
+</div>
+
+<style>
+  .junior-evidence {
+    margin: 1.35rem 0;
+    padding: 1rem clamp(.65rem, 2vw, 1.15rem) .45rem;
+    scroll-margin-top: calc(var(--study-offset, 6.5rem) + 1rem);
+    background: var(--sheet);
+    border-inline-start: .2rem solid var(--teal);
+    overflow-wrap: anywhere;
+  }
+  #reading-source { border-color: var(--brick); max-width: var(--measure); }
+  h4 { margin: 0 0 .55rem; font: 700 1.18rem/1.4 var(--serif); color: var(--teal-deep); }
+  #reading-source h4 { color: var(--brick); }
+  figure { margin: 0; min-width: 0; }
+  blockquote { margin: 0; font: 600 1.2rem/1.65 var(--serif); }
+  figcaption { margin-top: .35rem; font-size: .94rem; }
+  p { margin: .6rem 0; max-width: var(--measure); line-height: 1.75; }
+  .gloss { color: var(--muted); }
+  .prompt { font-weight: 650; }
+  .map-pair {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    gap: 1rem;
+  }
+  h5 { margin: 0 0 .55rem; font: 650 1rem/1.5 var(--sans); }
+  small { display: block; color: var(--muted); font-size: .86rem; font-weight: 400; }
+  ol { padding-inline-start: 1.45rem; margin: .6rem 0; }
+  li + li { margin-top: .35rem; }
+  li::marker { font-weight: 700; color: var(--teal-deep); }
+  details { margin-top: .65rem; border-top: 1px solid var(--line); }
+  summary { cursor: pointer; padding: .6rem 0; font-weight: 650; color: var(--teal); }
+  details p { margin-top: 0; }
+  @media print {
+    .junior-evidence { break-inside: avoid; margin: .75rem 0; padding: .45rem .75rem; }
+    .map-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    h4, h5, .prompt { break-after: avoid; }
+    h4, blockquote { font-size: 11pt; }
+    h5, figcaption, p, summary { font-size: 10pt; line-height: 1.4; }
+    ol, p { margin-block: .3rem; }
+    small { font-size: 8.5pt; }
+  }
+</style>

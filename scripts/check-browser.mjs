@@ -12,6 +12,7 @@ const data = (name, grade = 's1') => JSON.parse(readFileSync(`src/data/${grade}/
 const grades = ['s1', 's2', 's3'];
 const periods = grades.flatMap((grade) => data('periods', grade).map((period) => ({ ...period, grade })));
 const topics = grades.flatMap((grade) => data('topics', grade).map((topic) => ({ ...topic, grade })));
+const juniorReadings = Object.assign({}, ...grades.map((grade) => data('readings', grade)));
 const visuals = new Map(grades.flatMap((grade) => data('visuals', grade)).map((v) => [v.topicId, v]));
 const figures = grades.flatMap((grade) => data('figures', grade));
 const comics = grades.flatMap((grade) => data('comics', grade));
@@ -190,6 +191,68 @@ async function checkStudyGuide(page, topic, locale) {
     exercises.map(e => e.answer[locale]), page.url());
 }
 
+async function checkLessonGuideState(page) {
+  const guide = page.locator('.lesson-guide > details');
+  assert(await guide.evaluate(el => el.open === matchMedia('(min-width: 60rem)').matches), page.url());
+}
+
+async function openLessonGuide(page) {
+  const guide = page.locator('.lesson-guide > details');
+  if (await guide.getAttribute('open') === null) await guide.locator(':scope > summary').click();
+  assert(await guide.locator('.shortcuts').isVisible(), page.url());
+}
+
+async function checkJuniorReading(page, root, topic, locale, lessonMaps) {
+  const reading = juniorReadings[topic.id];
+  const url = page.url();
+  await checkLessonGuideState(page);
+  assert.deepEqual(await page.locator('.lesson-guide > a:visible').evaluateAll(links => links.map(a => a.hash)),
+    ['#period-overview', '#chapter-summary', '#self-check'], url);
+  assert.equal(await page.locator('#period-overview p:visible').count(), 2, url);
+  assert.deepEqual(await page.locator('.section-lead:visible').evaluateAll(leads => leads.map(p => p.closest('section').id)),
+    topic.sections.map(section => section.id), url);
+  assert(await page.locator(':is(#period-overview, .section-lead, #chapter-summary) a[data-term]').evaluateAll(links =>
+    links.every(a => a.hash === '#term-' + a.dataset.term &&
+      document.getElementById(a.getAttribute('aria-controls'))?.querySelector('.full-entry')?.href === a.href)), url);
+
+  const source = page.locator('#reading-source');
+  assert.equal(await source.locator('blockquote').textContent(), reading.source.original, url);
+  assert.equal(await source.locator('figcaption a').getAttribute('href'), reading.source.url, url);
+  assert.equal(await source.locator('.gloss').textContent(), reading.source.reading[locale], url);
+  const maps = page.locator('#reading-maps .map-pair figure');
+  assert.equal(await maps.locator('svg:visible').count(), 2, url);
+  assert.deepEqual(await maps.evaluateAll(figures => figures.map(figure => ({
+    href: figure.querySelector('h5 a').href,
+    labels: [...figure.querySelectorAll('svg .map-pin text')].map(t => t.textContent),
+    notes: [...figure.querySelectorAll('figcaption li')].map(li => li.textContent),
+  }))), reading.maps.pair.map(({ map, pins }) => {
+    const study = lessonMaps.find(m => (m.id ?? m.topicId) === map);
+    return {
+      href: `${root}${topic.grade}/${topic.periodId}/#map-${map}`,
+      labels: pins.map((_, i) => String(i + 1)),
+      notes: pins.map(pin => study.points[pin.point].label[locale] + ' · ' + pin.text[locale]),
+    };
+  }), url);
+  for (const kind of ['source', 'maps']) {
+    const study = page.locator('#reading-' + kind);
+    assert.equal(await study.locator('.prompt').textContent(), reading[kind].question[locale], url);
+    assert.equal(await study.locator('details:not([open]) > p').textContent(), reading[kind].answer[locale], url);
+  }
+
+  assert(reading.milestones.length >= 4 && reading.milestones.length <= 6, url);
+  assert.deepEqual(await page.locator('#milestones li a:visible').evaluateAll(links => links.map(a => a.href)),
+    reading.milestones.map(id => root + 'timeline/#event-' + id), url);
+  assert.deepEqual(await page.locator('#chapter-summary > p:visible').allTextContents(), reading.summary.map(p => p[locale]), url);
+  assert.equal(await page.locator('#chapter-summary tbody tr:visible').count(), 3, url);
+  if (locale === 'en') {
+    assert(await page.locator(':is(.study-table, .summary-table) td').evaluateAll(cells => cells.every(cell => {
+      const label = cell.querySelector('.mobile-label');
+      return label.textContent === cell.closest('table').tHead.rows[0].cells[cell.cellIndex].textContent
+        && Boolean(label.getClientRects().length) === matchMedia('(max-width: 42rem)').matches;
+    })), url);
+  }
+}
+
 async function checkTermLinks(page, root, width) {
   const locale = await page.locator('html').getAttribute('lang');
   for (const size of [width, width < 800 ? 1200 : 320]) {
@@ -198,10 +261,13 @@ async function checkTermLinks(page, root, width) {
       await page.goto(`${root}${topic.grade}/${topic.periodId}/${topic.id}/`);
       await checkWidth(page);
       await checkStudyGuide(page, topic, locale);
+      const lessonMaps = Object.values(atlas).flat().filter((map) => map.topicId === topic.id);
+      await checkJuniorReading(page, root, topic, locale, lessonMaps);
+      await openLessonGuide(page);
+      await checkWidth(page);
       await checkLessonVisual(page, topic, locale);
       assert.equal(await page.locator('.study-table tbody tr').count(), 3);
       assert((await page.locator('[data-quiz-q]').count()) >= 23);
-      const lessonMaps = Object.values(atlas).flat().filter((map) => map.topicId === topic.id);
       assert.deepEqual(await page.locator('.shortcuts .map-link').evaluateAll((links) => links.map((a) => a.href)),
         lessonMaps.map((map) => `${root}${topic.grade}/${topic.periodId}/#map-${map.id ?? topic.id}`));
       assert(await page.locator(`#q-map-explore-${topic.id} .quiz-map`).isVisible());
@@ -222,7 +288,7 @@ async function checkTermLinks(page, root, width) {
       await image.evaluate((img) => { img.loading = 'eager'; return img.decode(); });
       assert(await image.evaluate((img) => img.naturalWidth === Number(img.getAttribute('width'))));
       assert(await page.locator(`#q-map-${topic.id} .quiz-map`).isVisible());
-      const links = await page.locator('a[data-term]').evaluateAll((nodes) => nodes.map((node) => {
+      const links = await page.locator('a[id^="word-"][data-term]').evaluateAll((nodes) => nodes.map((node) => {
         const dialog = document.getElementById(node.getAttribute('aria-controls'));
         return {
           section: node.closest('section').id,
@@ -265,7 +331,7 @@ async function checkTermLinks(page, root, width) {
 
 async function checkLookup(page, root, width, path, section, id) {
   await page.goto(root + path + '#' + section);
-  const term = page.locator(`#${section} [data-term="${id}"]`);
+  const term = page.locator(`#${section} a[id^="word-"][data-term="${id}"]`);
   await term.evaluate((el) => el.scrollIntoView({ block: 'center' }));
   const dialog = page.getByRole('dialog');
   await term.focus();
@@ -319,8 +385,11 @@ async function checkGradeNavigation(page, root) {
     await page.locator(`#${first.id} [data-explain] a`).first().click();
     assert(page.url().endsWith(`/${grade}/${first.periodId}/${first.topicId}/#${first.noteAnchor}`));
     await checkWidth(page);
+    await openLessonGuide(page);
     await page.locator(`.shortcuts a[href="#visual-${first.topicId}"]`).click();
     assert(await page.locator('.lesson-visual:target svg').isVisible());
+    await checkLessonGuideState(page);
+    await openLessonGuide(page);
     await page.locator(`.shortcuts a[href$="#map-${first.topicId}"]`).click();
     assert(await page.locator(`#map-${first.topicId} svg`).isVisible());
     await checkWidth(page);
@@ -916,6 +985,7 @@ async function checkReasoningPractice(page, root) {
 
 async function checkWrittenPractice(page, root) {
   await page.goto(root + 's1/qin-han/qin-unification/');
+  await openLessonGuide(page);
   await page.locator('.shortcuts a[href*="/studies/question/"]').click();
   await page.waitForURL(root + 'studies/question/qin-unification/');
   assert.equal(await page.locator('.materials figure').count(), 3);
@@ -1528,6 +1598,18 @@ async function checkPrinting(page, root) {
 async function checkLessonMedia(page, root) {
   const lesson = root + 's1/qin-han/qin-unification/';
   await page.goto(lesson);
+  for (const id of ['period-overview', 'chapter-summary', 'self-check']) {
+    await page.locator(`.lesson-guide > a[href="#${id}"]`).click();
+    assert(await page.locator(`#${id}:target`).isVisible());
+  }
+  for (const kind of ['source', 'maps']) {
+    const answer = page.locator(`#reading-${kind} details`);
+    await answer.locator('summary').press('Enter');
+    assert(await answer.locator('p').isVisible());
+    await checkWidth(page);
+    await answer.locator('summary').press('Enter');
+    assert(await answer.locator('p').isHidden());
+  }
   const outline = page.locator('.outline');
   await outline.locator('summary').press('Enter');
   const requirements = outline.locator('a.requirement');
@@ -1547,6 +1629,7 @@ async function checkLessonMedia(page, root) {
   await law.locator('a[href="#requirements"]').click();
   assert(await page.locator('#requirements:target').isVisible());
   await outline.locator('summary').press('Enter');
+  await openLessonGuide(page);
   const index = page.locator('.media-shortcuts:has(a[href="#diagram-lingqu-flash-locks"])');
   const canal = page.locator('#qin-measures .case-study .lesson-media[data-after="case-1"] [data-lesson-player]');
   assert.equal(await page.locator('[data-lesson-player][open]').count(), 0);
@@ -1958,7 +2041,7 @@ try {
   assert(await offline.locator('.quiz-q details[open] strong').first().isVisible());
   for (const [path, section, id] of lookupExamples) {
     await offline.goto(base + 'en/' + path);
-    await offline.locator(`#${section} [data-term="${id}"]`).click();
+    await offline.locator(`#${section} a[id^="word-"][data-term="${id}"]`).click();
     await offline.waitForURL(base + 'en/glossary/#term-' + id);
     assert(await offline.locator(`#term-${id} .example`).isVisible());
     for (const code of ['yue', 'cmn']) {

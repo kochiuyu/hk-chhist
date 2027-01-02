@@ -46,6 +46,7 @@ function loadGrade(grade) {
   return {
     periods: readJson(`src/data/${grade}/periods.json`),
     topics: readJson(`src/data/${grade}/topics.json`),
+    readings: readJson(`src/data/${grade}/readings.json`),
     figures: readJson(`src/data/${grade}/figures.json`),
     glossary: readJson(`src/data/${grade}/glossary.json`),
     timeline: readJson(`src/data/${grade}/timeline.json`),
@@ -2596,6 +2597,7 @@ function checkRequirements(topic) {
   }
 }
 
+const juniorReadings = Object.assign({}, ...Object.values(grades).map(g => g.readings));
 for (const topic of allTopics) {
   checkRequirements(topic);
   const passages = new Set();
@@ -2650,6 +2652,7 @@ for (const topic of allTopics) {
       fail(`incomplete comparison in ${section.id}`);
     }
   }
+  if (passages.has(juniorReadings[topic.id]?.source.original)) fail('repeated guided source in ' + topic.id);
   if (passages.size < 5) fail(`missing written source practice in ${topic.id}`);
 }
 
@@ -2845,6 +2848,50 @@ for (const [id, study] of Object.entries(localSources)) {
 }
 
 const eventById = new Map(timeline.map((event) => [event.id, event]));
+for (const [grade, { topics, readings }] of Object.entries(grades)) {
+  if (Object.keys(readings).length !== topics.length) fail(grade + ' needs one reading per lesson');
+  for (const { id, sections } of topics) {
+    const chapter = readings[id];
+    if (!chapter) {
+      fail('missing junior reading for ' + id);
+      continue;
+    }
+    const { overview, leads, source, maps, milestones, headers, rows, summary } = chapter;
+    if (![overview, summary].every(list => list.length === 2 && list.every(isLocalized))
+        || Object.keys(leads).length !== sections.length || sections.some(s => !isLocalized(leads[s.id]))) {
+      fail('incomplete overview, section introductions or summary in ' + id);
+    }
+    if (headers.length !== 3 || !headers.every(isLocalized) || rows.length !== 3
+        || rows.some(row => row.length !== headers.length || !row.every(isLocalized))) {
+      fail('invalid junior summary table in ' + id);
+    }
+    checkSource(source, id);
+    for (const task of [source, maps]) {
+      if (!sectionIds.get(id).has(task.section) || !isLocalized(task.question) || !isLocalized(task.answer)) {
+        fail('missing or misplaced guided question in ' + id);
+      }
+    }
+    if (maps.pair.length !== 2 || new Set(maps.pair.map(item => item.map)).size !== 2) {
+      fail('need two different maps in ' + id);
+    }
+    for (const { map, pins } of maps.pair) {
+      const sheet = mapped.get(map);
+      if (sheet?.topicId !== id || pins.length !== 2 || new Set(pins.map(p => p.point)).size !== 2
+          || pins.some(({ point, x, y, text }) => !Number.isInteger(point)
+            || !['capital', 'site', 'ceded', 'battle'].includes(sheet.points[point]?.type)
+            || ![x, y].every(Number.isFinite) || x < 14 || x > 386 || y < 14 || y > 296 || !isLocalized(text))) {
+        fail('invalid map or annotation in ' + id + ' / ' + map);
+      }
+    }
+    const dates = milestones.map(key => eventById.get(key));
+    if (dates.length < 4 || dates.length > 6 || new Set(milestones).size !== dates.length
+        || dates.some(event => event?.topicId !== id || event.level === 'extension')
+        || dates.some((event, i) => i > 0 && compareDates(dates[i - 1], event) > 0)) {
+      fail('invalid junior key dates in ' + id);
+    }
+  }
+}
+
 function checkTimelineQuestion(question, chapter) {
   const { skill, eventIds } = question.timeline;
   const events = eventIds.map((id) => eventById.get(id));
